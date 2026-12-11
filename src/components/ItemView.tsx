@@ -3,9 +3,12 @@ import { TheoryCard, FlashcardView } from './Cards';
 import { ItemFooter } from './ItemFooter';
 import { McqQuestion, TfQuestion } from './Questions';
 import { SubjectChip, subjectStyle } from './SubjectChip';
+import { ClozeGame } from './games/ClozeGame';
+import { OrderGame } from './games/OrderGame';
+import { PairsGame } from './games/PairsGame';
 
-/** Typy pozycji, które umie pokazać feed (reszta dojdzie z minigrami w etapie 1). */
-export const FEED_TYPES = new Set(['card', 'mcq', 'tf', 'flashcard']);
+/** Typy pozycji pokazywane w feedzie — wszystkie, żeby przewijanie było urozmaicone. */
+export const FEED_TYPES = new Set(['card', 'mcq', 'tf', 'flashcard', 'cloze', 'pairs', 'order']);
 
 export function ItemView({ entry, onAnswered }: { entry: ItemRef; onAnswered?: (correct: boolean) => void }) {
   const { item, topic } = entry;
@@ -23,8 +26,15 @@ export function ItemView({ entry, onAnswered }: { entry: ItemRef; onAnswered?: (
     case 'flashcard':
       body = <FlashcardView item={item} onGraded={onAnswered} />;
       break;
-    default:
-      body = <p className="muted">Ten format pojawi się wkrótce.</p>;
+    case 'cloze':
+      body = <ClozeGame item={item} onAnswered={onAnswered} />;
+      break;
+    case 'pairs':
+      body = <PairsGame item={item} onAnswered={onAnswered} />;
+      break;
+    case 'order':
+      body = <OrderGame item={item} onAnswered={onAnswered} />;
+      break;
   }
   return (
     <article className="item" style={subjectStyle(topic.subject)}>

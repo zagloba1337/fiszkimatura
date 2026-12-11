@@ -4,6 +4,7 @@ import { SUBJECT_IDS, type SubjectId } from '../content/schema';
 import { SUBJECTS } from '../content/subjects';
 import { subjectStyle } from '../components/SubjectChip';
 import { BackLink } from '../components/BackLink';
+import { ModeList } from '../components/ModeList';
 import { useProgress } from '../lib/progress';
 import { NotFound } from './NotFound';
 
@@ -19,15 +20,6 @@ export function SubjectScreen() {
       <BackLink to="/" label="Start" />
       <h1 className="page-title subj-accent">{s.name}</h1>
       <p className="muted">Poziom {s.level}</p>
-
-      <div className="actions">
-        <Link to={`/feed/s-${s.id}`} className="btn btn--primary">
-          Przewijaj cały przedmiot
-        </Link>
-        <Link to={`/quiz/s-${s.id}`} className="btn btn--ghost">
-          Szybki quiz
-        </Link>
-      </div>
 
       <h2 className="section-title">Działy</h2>
       {topics.length === 0 ? (
@@ -50,6 +42,9 @@ export function SubjectScreen() {
           })}
         </ul>
       )}
+
+      <h2 className="section-title">Cały przedmiot</h2>
+      <ModeList scope={{ kind: 'subject', subject: s.id }} />
     </main>
   );
 }

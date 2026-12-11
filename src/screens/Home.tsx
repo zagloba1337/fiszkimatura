@@ -3,24 +3,27 @@ import { itemsIn, topicsOf } from '../content';
 import { SUBJECT_LIST } from '../content/subjects';
 import { subjectStyle } from '../components/SubjectChip';
 import { dayKey, streakOf, useProgress } from '../lib/progress';
+import { planReview } from '../lib/review';
 
 export function Home() {
   const progress = useProgress();
   const streak = streakOf(progress.days);
   const today = progress.days[dayKey()] ?? 0;
+  const plan = planReview(itemsIn({ kind: 'all' }), progress);
+  const toReview = plan.due.length + plan.fresh.length;
 
   return (
     <main className="page">
       <header className="home-head">
         <span className="logo">Fiszkimatura</span>
-        <div className="stats" aria-label="Twoje statystyki">
+        <Link to="/postep" className="stats" aria-label="Twój postęp — szczegóły">
           <span className="stat">
             <strong>{streak}</strong> {streak === 1 ? 'dzień' : 'dni'} z rzędu
           </span>
           <span className="stat">
             <strong>{today}</strong> dziś
           </span>
-        </div>
+        </Link>
       </header>
 
       <section className="hero">
@@ -29,6 +32,14 @@ export function Home() {
         <Link to="/feed/all" className="btn btn--primary btn--lg">
           Zacznij przewijać
         </Link>
+        <div className="actions">
+          <Link to="/review/all" className="btn btn--ghost">
+            Powtórki fiszek{toReview > 0 && <span className="count-badge">{toReview}</span>}
+          </Link>
+          <Link to="/sprint/all" className="btn btn--ghost">
+            Sprint 60 s
+          </Link>
+        </div>
       </section>
 
       <section aria-labelledby="subjects-h">

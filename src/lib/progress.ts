@@ -1,8 +1,9 @@
 import { useSyncExternalStore } from 'react';
+import { review, Rating, type Grade, type StoredCard } from './srs';
 
 /**
- * Postęp trzymany lokalnie w przeglądarce (localStorage).
- * Etap 1 przeniesie to do IndexedDB z algorytmem powtórek FSRS — API zostaje podobne.
+ * Postęp trzymany lokalnie w przeglądarce (localStorage): statystyki pozycji, dni nauki,
+ * stan powtórek FSRS i rekordy sprintu. Przy kilku tysiącach pozycji to wciąż ~setki kB.
  */
 
 export interface ItemStat {
@@ -13,22 +14,41 @@ export interface ItemStat {
   last: number;
 }
 
-interface ProgressState {
-  version: 1;
+export interface ProgressState {
+  version: 2;
   items: Record<string, ItemStat>;
   /** liczba odpowiedzi w danym dniu, klucz YYYY-MM-DD (czas lokalny) */
   days: Record<string, number>;
+  /** stan powtórek FSRS fiszek */
+  srs: Record<string, StoredCard>;
+  /** ile nowych fiszek wprowadzono danego dnia */
+  newCards: Record<string, number>;
+  /** najlepsze wyniki sprintu, klucz = zakres */
+  best: Record<string, number>;
 }
 
 const KEY = 'fiszkimatura:progress';
-const EMPTY: ProgressState = { version: 1, items: {}, days: {} };
+const EMPTY: ProgressState = { version: 2, items: {}, days: {}, srs: {}, newCards: {}, best: {} };
+
+/** Przyjmuje zapis w wersji 1 lub 2 (np. z importu) i zwraca wersję 2; null = śmieci. */
+export function migrate(raw: unknown): ProgressState | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const p = raw as Partial<Omit<ProgressState, 'version'>> & { version?: number };
+  if ((p.version !== 1 && p.version !== 2) || typeof p.items !== 'object' || typeof p.days !== 'object') return null;
+  return {
+    version: 2,
+    items: p.items ?? {},
+    days: p.days ?? {},
+    srs: p.srs ?? {},
+    newCards: p.newCards ?? {},
+    best: p.best ?? {},
+  };
+}
 
 function read(): ProgressState {
   try {
     const raw = localStorage.getItem(KEY);
-    if (!raw) return EMPTY;
-    const parsed = JSON.parse(raw) as ProgressState;
-    return parsed?.version === 1 && parsed.items && parsed.days ? parsed : EMPTY;
+    return (raw && migrate(JSON.parse(raw))) || EMPTY;
   } catch {
     return EMPTY;
   }
@@ -47,30 +67,53 @@ function commit(next: ProgressState) {
   listeners.forEach((l) => l());
 }
 
+export const getProgress = () => state;
+
 export function dayKey(d = new Date()): string {
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const day = String(d.getDate()).padStart(2, '0');
   return `${d.getFullYear()}-${m}-${day}`;
 }
 
-function bump(id: string, patch: (s: ItemStat) => ItemStat, countsAsAnswer: boolean) {
-  const prev = state.items[id] ?? { seen: 0, correct: 0, wrong: 0, last: 0 };
+function withStat(s: ProgressState, id: string, patch: (st: ItemStat) => ItemStat, countsAsAnswer: boolean): ProgressState {
+  const prev = s.items[id] ?? { seen: 0, correct: 0, wrong: 0, last: 0 };
   const today = dayKey();
+  return {
+    ...s,
+    items: { ...s.items, [id]: { ...patch(prev), last: Date.now() } },
+    days: countsAsAnswer ? { ...s.days, [today]: (s.days[today] ?? 0) + 1 } : s.days,
+  };
+}
+
+const answerPatch = (correct: boolean) => (s: ItemStat) => ({
+  ...s,
+  seen: s.seen + 1,
+  correct: s.correct + (correct ? 1 : 0),
+  wrong: s.wrong + (correct ? 0 : 1),
+});
+
+export const markSeen = (id: string) => commit(withStat(state, id, (s) => ({ ...s, seen: s.seen + 1 }), false));
+
+export const recordAnswer = (id: string, correct: boolean) => commit(withStat(state, id, answerPatch(correct), true));
+
+/** Ocena fiszki: aktualizuje harmonogram FSRS i statystyki. „Trudne” liczy się jako trafienie. */
+export function gradeCard(id: string, grade: Grade, now = new Date()) {
+  const isNew = !state.srs[id];
+  const today = dayKey(now);
+  const next = withStat(state, id, answerPatch(grade !== Rating.Again), true);
   commit({
-    ...state,
-    items: { ...state.items, [id]: { ...patch(prev), last: Date.now() } },
-    days: countsAsAnswer ? { ...state.days, [today]: (state.days[today] ?? 0) + 1 } : state.days,
+    ...next,
+    srs: { ...next.srs, [id]: review(state.srs[id], grade, now) },
+    newCards: isNew ? { ...next.newCards, [today]: (next.newCards[today] ?? 0) + 1 } : next.newCards,
   });
 }
 
-export const markSeen = (id: string) => bump(id, (s) => ({ ...s, seen: s.seen + 1 }), false);
-
-export const recordAnswer = (id: string, correct: boolean) =>
-  bump(
-    id,
-    (s) => ({ ...s, seen: s.seen + 1, correct: s.correct + (correct ? 1 : 0), wrong: s.wrong + (correct ? 0 : 1) }),
-    true,
-  );
+/** Zapisuje wynik sprintu; zwraca true, jeśli to nowy rekord. */
+export function saveBest(key: string, score: number): boolean {
+  if (score <= (state.best[key] ?? 0)) return false;
+  commit({ ...state, best: { ...state.best, [key]: score } });
+  return true;
+}
 
 /** Seria: liczba kolejnych dni z co najmniej jedną odpowiedzią, licząc od dziś (albo od wczoraj). */
 export function streakOf(days: Record<string, number>, now = new Date()): number {
@@ -100,11 +143,15 @@ export function exportProgress(): string {
 
 export function importProgress(json: string): boolean {
   try {
-    const parsed = JSON.parse(json) as ProgressState;
-    if (parsed?.version !== 1 || typeof parsed.items !== 'object' || typeof parsed.days !== 'object') return false;
+    const parsed = migrate(JSON.parse(json));
+    if (!parsed) return false;
     commit(parsed);
     return true;
   } catch {
     return false;
   }
+}
+
+export function resetProgress() {
+  commit(EMPTY);
 }
