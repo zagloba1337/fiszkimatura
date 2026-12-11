@@ -1,0 +1,155 @@
+# Fizyka (rozszerzona) — Dynamika: zasady dynamiki Newtona, pęd, tarcie.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-dynamika
+subject: fizyka
+title: Dynamika — zasady Newtona
+cke: Mechanika
+order: 20
+items:
+  - id: fiz-dyn-001
+    type: card
+    difficulty: 1
+    title: I zasada dynamiki
+    body: |-
+      Jeżeli na ciało **nie działają siły** albo działające siły **się równoważą**, to w inercjalnym układzie odniesienia ciało pozostaje w spoczynku lub porusza się ruchem jednostajnym prostoliniowym.
+
+      To zasada bezwładności — ciało „samo z siebie” nie zmienia prędkości.
+
+  - id: fiz-dyn-002
+    type: card
+    difficulty: 1
+    title: II zasada dynamiki
+    body: |-
+      Przyspieszenie ciała jest wprost proporcjonalne do siły wypadkowej i odwrotnie proporcjonalne do masy:
+      $$\vec a = \frac{\vec F_{wyp}}{m}$$
+      Ogólniejsza postać, przez pęd:
+      $$\vec F_{wyp} = \frac{\Delta \vec p}{\Delta t}$$
+
+  - id: fiz-dyn-003
+    type: card
+    difficulty: 1
+    title: III zasada dynamiki
+    body: |-
+      Jeżeli ciało A działa na ciało B siłą $\vec F_{AB}$, to ciało B działa na A siłą $\vec F_{BA} = -\vec F_{AB}$.
+
+      Siły akcji i reakcji mają **równe wartości, przeciwne zwroty** i są przyłożone do **różnych ciał** — dlatego nigdy się nie równoważą.
+
+  - id: fiz-dyn-004
+    type: card
+    difficulty: 2
+    title: Układ nieinercjalny i siła bezwładności
+    body: |-
+      Układ poruszający się z przyspieszeniem $\vec a_u$ jest nieinercjalny — zasady dynamiki nie działają w nim „wprost”.
+
+      Żeby je stosować, dodajemy pozorną siłę bezwładności:
+      $$\vec F_b = -m\,\vec a_u$$
+      Ma zwrot przeciwny do przyspieszenia układu i nie ma dla niej siły reakcji.
+
+  - id: fiz-dyn-005
+    type: tf
+    difficulty: 1
+    statement: Siły akcji i reakcji równoważą się, bo mają równe wartości i przeciwne zwroty.
+    answer: false
+    explanation: Są przyłożone do dwóch różnych ciał, więc nie mogą się równoważyć. Równoważą się tylko siły działające na to samo ciało.
+
+  - id: fiz-dyn-006
+    type: tf
+    difficulty: 2
+    statement: W układzie nieinercjalnym I zasada dynamiki nie jest spełniona, dopóki nie uwzględnimy sił bezwładności.
+    answer: true
+    explanation: 'Ciało, na które nic nie działa, w układzie przyspieszającym „samo” przyspiesza. Pozorne siły bezwładności przywracają zgodność z zasadami Newtona.'
+
+  - id: fiz-dyn-007
+    type: mcq
+    difficulty: 2
+    question: Winda rusza w górę i przyspiesza. Co pokazuje waga łazienkowa, na której stoi człowiek o masie $m$?
+    options:
+      - Więcej niż $mg$
+      - Dokładnie $mg$
+      - Mniej niż $mg$
+      - Zero
+    answer: 0
+    explanation: |-
+      Podłoga musi nadać człowiekowi przyspieszenie w górę, więc $N - mg = ma$, czyli $N = m(g+a) > mg$. Waga pokazuje nacisk $N$.
+
+  - id: fiz-dyn-008
+    type: mcq
+    difficulty: 1
+    question: Jak wyrazić niuton przez jednostki podstawowe SI?
+    options:
+      - $\mathrm{kg\cdot m/s^2}$
+      - $\mathrm{kg\cdot m/s}$
+      - $\mathrm{kg\cdot m^2/s^2}$
+      - $\mathrm{kg/(m\cdot s^2)}$
+    answer: 0
+    explanation: Z II zasady $F = ma$, więc $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to jednostka pędu, trzecia — dżul, czwarta — paskal.
+
+  - id: fiz-dyn-009
+    type: mcq
+    difficulty: 2
+    question: Czym jest siła dośrodkowa w ruchu po okręgu?
+    options:
+      - Osobnym rodzajem siły, który pojawia się zawsze w ruchu po okręgu
+      - Rolą, którą pełni wypadkowa sił skierowana do środka okręgu
+      - Siłą bezwładności działającą od środka okręgu
+      - Siłą reakcji na siłę odśrodkową
+    answer: 1
+    explanation: 'Dośrodkowa to nazwa „funkcji”, nie nowa siła. Może nią być naciąg nici, grawitacja, tarcie czy siła elektryczna — ważne, że wypadkowa ma wartość $mv^2/r$ i jest skierowana do środka.'
+
+  - id: fiz-dyn-010
+    type: mcq
+    difficulty: 2
+    question: Ciało zsuwa się bez tarcia po równi pochyłej o kącie nachylenia $\alpha$. Jakie ma przyspieszenie?
+    options:
+      - $g\sin\alpha$
+      - $g\cos\alpha$
+      - $g\tan\alpha$
+      - $g$
+    answer: 0
+    explanation: Wzdłuż równi działa tylko składowa ciężaru $mg\sin\alpha$, a składowa $mg\cos\alpha$ jest zrównoważona przez reakcję podłoża. Masa się skraca.
+
+  - id: fiz-dyn-011
+    type: flashcard
+    difficulty: 1
+    front: Zasada zachowania pędu
+    back: Jeżeli wypadkowa sił **zewnętrznych** działających na układ ciał jest równa zeru, to całkowity pęd układu się nie zmienia.
+
+  - id: fiz-dyn-012
+    type: flashcard
+    difficulty: 1
+    front: Siła tarcia kinetycznego — wzór i kierunek
+    back: '$T = \mu N$ — iloczyn współczynnika tarcia i siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
+
+  - id: fiz-dyn-013
+    type: tf
+    difficulty: 2
+    statement: Dla danej pary powierzchni współczynnik tarcia statycznego jest zwykle większy (albo równy) od współczynnika tarcia kinetycznego.
+    answer: true
+    explanation: Dlatego trudniej ruszyć szafę z miejsca niż potem ją przesuwać.
+
+  - id: fiz-dyn-014
+    type: cloze
+    difficulty: 2
+    text: 'Popęd siły $\vec F\,\Delta t$ jest równy [[zmianie pędu]] ciała.'
+    explanation: To II zasada dynamiki zapisana jako $\vec F\,\Delta t = \Delta \vec p$.
+
+  - id: fiz-dyn-015
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj wielkość do jednostki
+    pairs:
+      - [Siła, N]
+      - [Pęd, kg·m/s]
+      - [Przyspieszenie, m/s²]
+      - [Popęd siły, N·s]
+
+  - id: fiz-dyn-016
+    type: order
+    difficulty: 2
+    prompt: Ułóż kroki rozwiązywania zadania z dynamiki
+    items:
+      - Wybierz ciało i układ odniesienia
+      - Narysuj wszystkie siły działające na ciało
+      - Rozłóż siły na składowe wzdłuż osi
+      - Zapisz II zasadę dynamiki dla każdej osi
+      - Rozwiąż układ równań

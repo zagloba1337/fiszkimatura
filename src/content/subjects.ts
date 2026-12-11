@@ -1,0 +1,19 @@
+import type { SubjectId } from './schema';
+
+export interface SubjectMeta {
+  id: SubjectId;
+  name: string;
+  level: 'podstawowy' | 'rozszerzony';
+  /** Kolor przedmiotu (akcent na kartach) — zdefiniowany w tokens.css. */
+  colorVar: string;
+  symbol: string;
+}
+
+export const SUBJECTS: Record<SubjectId, SubjectMeta> = {
+  fizyka: { id: 'fizyka', name: 'Fizyka', level: 'rozszerzony', colorVar: '--subj-fizyka', symbol: 'F' },
+  matematyka: { id: 'matematyka', name: 'Matematyka', level: 'rozszerzony', colorVar: '--subj-matematyka', symbol: 'M' },
+  polski: { id: 'polski', name: 'Język polski', level: 'podstawowy', colorVar: '--subj-polski', symbol: 'P' },
+  angielski: { id: 'angielski', name: 'Język angielski', level: 'rozszerzony', colorVar: '--subj-angielski', symbol: 'A' },
+};
+
+export const SUBJECT_LIST = Object.values(SUBJECTS);

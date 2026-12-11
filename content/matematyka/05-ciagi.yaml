@@ -1,0 +1,143 @@
+# Matematyka (rozszerzona) — Ciągi: arytmetyczny, geometryczny, granice, szereg geometryczny.
+id: mat-ciagi
+subject: matematyka
+title: Ciągi i granice
+cke: Ciągi
+order: 50
+items:
+  - id: mat-ciagi-001
+    type: card
+    difficulty: 1
+    title: Ciąg arytmetyczny
+    body: |-
+      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$.
+
+      Wyraz ogólny: $$a_n = a_1 + (n-1)r$$
+      Suma $n$ początkowych wyrazów: $$S_n = \frac{a_1 + a_n}{2}\cdot n$$
+
+  - id: mat-ciagi-002
+    type: card
+    difficulty: 1
+    title: Ciąg geometryczny
+    body: |-
+      Iloraz kolejnych wyrazów jest stały: $a_{n+1} = a_n \cdot q$.
+
+      Wyraz ogólny: $$a_n = a_1 q^{\,n-1}$$
+      Suma $n$ początkowych wyrazów dla $q \neq 1$: $$S_n = a_1\cdot\frac{1-q^n}{1-q}$$
+      Dla $q = 1$: $S_n = n\,a_1$.
+
+  - id: mat-ciagi-003
+    type: card
+    difficulty: 2
+    title: Szereg geometryczny
+    body: |-
+      Szereg $a_1 + a_1q + a_1q^2 + \dots$ jest zbieżny, gdy $|q| < 1$ (albo $a_1 = 0$). Jego suma:
+      $$S = \frac{a_1}{1-q}$$
+      Dla $|q| \ge 1$ i $a_1 \neq 0$ szereg jest rozbieżny.
+
+  - id: mat-ciagi-004
+    type: card
+    difficulty: 2
+    title: Granica ciągu
+    body: |-
+      Liczba $g$ jest granicą ciągu $(a_n)$, gdy w każdym otoczeniu $g$ — nawet bardzo małym — leżą prawie wszystkie wyrazy ciągu (wszystkie poza skończoną liczbą).
+
+      Ciąg mający granicę będącą liczbą to ciąg **zbieżny**. Pozostałe są **rozbieżne** (w tym rozbieżne do $\pm\infty$).
+
+  - id: mat-ciagi-005
+    type: mcq
+    difficulty: 2
+    question: Który warunek (dla każdego $n \ge 2$) charakteryzuje ciąg arytmetyczny?
+    options:
+      - $2a_n = a_{n-1} + a_{n+1}$
+      - $a_n^2 = a_{n-1}\cdot a_{n+1}$
+      - $a_n = a_{n-1} + a_{n+1}$
+      - $a_{n+1} = 2a_n$
+    answer: 0
+    explanation: Każdy wyraz (od drugiego) jest średnią arytmetyczną sąsiadów. Warunek z kwadratem (średnia geometryczna) dotyczy ciągu geometrycznego o wyrazach niezerowych.
+
+  - id: mat-ciagi-006
+    type: mcq
+    difficulty: 1
+    question: Ciąg $(a_n)$ jest rosnący, gdy dla każdego $n$…
+    options:
+      - $a_{n+1} - a_n > 0$
+      - $a_{n+1} - a_n \ge 0$
+      - $a_n > 0$
+      - $a_{n+1} \cdot a_n > 0$
+    answer: 0
+    explanation: Warunek z $\ge 0$ opisuje ciąg niemalejący — dopuszcza równe wyrazy.
+
+  - id: mat-ciagi-007
+    type: mcq
+    difficulty: 2
+    question: Ile wynosi granica ilorazu dwóch wielomianów zmiennej $n$ tego samego stopnia?
+    options:
+      - Ilorazowi współczynników przy najwyższych potęgach
+      - Ilorazowi wyrazów wolnych
+      - Zawsze 1
+      - Zawsze $+\infty$
+    answer: 0
+    explanation: 'Dzielimy licznik i mianownik przez najwyższą potęgę $n$, np. $\lim\frac{3n^2+1}{n^2-5} = \frac{3}{1} = 3$.'
+
+  - id: mat-ciagi-008
+    type: mcq
+    difficulty: 1
+    question: Ile wynosi $\lim\limits_{n\to\infty} q^n$ dla $|q| < 1$?
+    options:
+      - '0'
+      - '1'
+      - $q$
+      - $+\infty$
+    answer: 0
+    explanation: Potęgi liczby o module mniejszym od 1 zbliżają się do zera.
+
+  - id: mat-ciagi-009
+    type: tf
+    difficulty: 2
+    statement: Każdy ciąg monotoniczny i ograniczony jest zbieżny.
+    answer: true
+    explanation: To twierdzenie o ciągu monotonicznym i ograniczonym. Przykład — ciąg $1 - \frac1n$ rośnie, jest ograniczony z góry przez 1 i do 1 zmierza.
+
+  - id: mat-ciagi-010
+    type: tf
+    difficulty: 1
+    statement: Szereg geometryczny o $a_1 = 1$ i $q = 1$ jest zbieżny.
+    answer: false
+    explanation: Suma $1 + 1 + 1 + \dots$ rośnie nieograniczenie. Warunkiem zbieżności (przy $a_1 \neq 0$) jest $|q| < 1$.
+
+  - id: mat-ciagi-011
+    type: tf
+    difficulty: 2
+    statement: Każdy ciąg zbieżny jest ograniczony.
+    answer: true
+    explanation: 'Prawie wszystkie wyrazy leżą blisko granicy, a pozostałych jest skończenie wiele. Odwrotnie nie działa: $(-1)^n$ jest ograniczony, ale rozbieżny.'
+
+  - id: mat-ciagi-012
+    type: flashcard
+    difficulty: 1
+    front: Suma $n$ wyrazów ciągu arytmetycznego (dwa wzory)
+    back: |-
+      $$S_n = \frac{a_1+a_n}{2}\cdot n = \frac{2a_1 + (n-1)r}{2}\cdot n$$
+
+  - id: mat-ciagi-013
+    type: flashcard
+    difficulty: 2
+    front: Granica sumy, iloczynu i ilorazu ciągów zbieżnych
+    back: |-
+      Jeśli $a_n \to a$ i $b_n \to b$, to $a_n \pm b_n \to a \pm b$, $a_n b_n \to ab$, a $\frac{a_n}{b_n} \to \frac{a}{b}$ przy $b_n \neq 0$ i $b \neq 0$.
+
+  - id: mat-ciagi-014
+    type: cloze
+    difficulty: 1
+    text: Ciąg, którego granicą jest liczba rzeczywista, nazywamy [[zbieżnym]], a ciąg bez takiej granicy — [[rozbieżnym]].
+
+  - id: mat-ciagi-015
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj wzór do jego znaczenia
+    pairs:
+      - ['$a_1 + (n-1)r$', 'wyraz ogólny ciągu arytmetycznego']
+      - ['$a_1 q^{n-1}$', 'wyraz ogólny ciągu geometrycznego']
+      - ['$\frac{a_1}{1-q}$', 'suma szeregu geometrycznego']
+      - ['$a_1\frac{1-q^n}{1-q}$', 'suma $n$ wyrazów ciągu geometrycznego']

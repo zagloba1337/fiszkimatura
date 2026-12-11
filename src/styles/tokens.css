@@ -1,0 +1,71 @@
+/* Tokeny projektu Fiszkimatura. Komponenty używają tylko zmiennych semantycznych.
+   Domyślnie ciemny motyw (wieczorne przewijanie), jasny wg preferencji systemu. */
+:root {
+  --n-0: #ffffff; --n-50: #f5f6fa; --n-100: #e9ebf2; --n-200: #d6d9e4; --n-300: #b4b9ca;
+  --n-400: #8b91a6; --n-500: #6a7086; --n-600: #4a4f63; --n-700: #33374a; --n-800: #1f2232;
+  --n-850: #181a28; --n-900: #10121c;
+
+  --primary: #8b7dff;
+  --primary-hover: #a397ff;
+  --primary-contrast: #10121c;
+  --success: #34d399;
+  --danger: #fb7185;
+
+  /* Kolory przedmiotów — wyjątek od zasady „1 akcent”: służą do rozpoznania przedmiotu. */
+  --subj-fizyka: #7aa2ff;
+  --subj-matematyka: #2dd4bf;
+  --subj-polski: #fb923c;
+  --subj-angielski: #f472b6;
+
+  --color-bg: var(--n-900);
+  --color-surface: var(--n-850);
+  --color-surface-2: var(--n-800);
+  --color-border: var(--n-700);
+  --color-text: var(--n-50);
+  --color-text-muted: var(--n-400);
+  --color-success-bg: rgba(52, 211, 153, 0.14);
+  --color-danger-bg: rgba(251, 113, 133, 0.14);
+
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-base: 1rem; --text-lg: 1.25rem;
+  --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --leading-tight: 1.15; --leading-body: 1.5; --tracking-tight: -0.02em;
+
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.5rem; --space-6: 2rem; --space-8: 3rem; --space-10: 4rem;
+
+  --radius-sm: 6px; --radius-md: 12px; --radius-lg: 20px; --radius-full: 999px;
+  --shadow-2: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+  --ease-out: cubic-bezier(.16, .84, .44, 1);
+  --dur-fast: 120ms; --dur-base: 200ms; --dur-slow: 300ms;
+
+  --container: 560px;
+  --measure: 62ch;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --primary: #5b4ce0;
+    --primary-hover: #4a3cc8;
+    --primary-contrast: #ffffff;
+    --success: #059669;
+    --danger: #e11d48;
+    --subj-fizyka: #2f5fd6;
+    --subj-matematyka: #0f8f80;
+    --subj-polski: #c2560c;
+    --subj-angielski: #c0267a;
+    --color-bg: var(--n-50);
+    --color-surface: var(--n-0);
+    --color-surface-2: var(--n-100);
+    --color-border: var(--n-200);
+    --color-text: var(--n-900);
+    --color-text-muted: var(--n-500);
+    --color-success-bg: rgba(5, 150, 105, 0.1);
+    --color-danger-bg: rgba(225, 29, 72, 0.1);
+    --shadow-2: 0 4px 12px rgba(16, 18, 28, 0.08);
+    color-scheme: light;
+  }
+}
