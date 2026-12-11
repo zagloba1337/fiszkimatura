@@ -2,7 +2,7 @@
  * Adres repozytorium na GitHubie (np. "https://github.com/uzytkownik/fiszkimatura").
  * Gdy jest ustawiony, przy każdej pozycji pojawia się link „Zgłoś błąd” (gotowe issue).
  */
-export const REPO_URL: string = 'https://github.com/Niki321123/fiszkimatura';
+export const REPO_URL: string = 'https://github.com/zagloba1337/fiszkimatura';
 
 export function reportIssueUrl(itemId: string, topicTitle: string): string | null {
   if (!REPO_URL) return null;
