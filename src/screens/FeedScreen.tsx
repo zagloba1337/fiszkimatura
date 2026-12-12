@@ -81,7 +81,7 @@ function Feed({ scope }: { scope: Scope }) {
       ) : (
         <div className="feed" ref={container} tabIndex={0} aria-label="Feed z teorią, przewijaj w dół">
           {queue.map((entry, i) => (
-            <section key={`${entry.item.id}-${i}`} className="slide" data-index={i}>
+            <section key={`${entry.item.id}-${i}`} className="slide" data-index={i} data-item={entry.item.id}>
               <ItemView entry={entry} />
               {i === 0 && <p className="scroll-hint" aria-hidden>przewiń w dół <ChevronDown size={18} strokeWidth={2.5} /></p>}
             </section>

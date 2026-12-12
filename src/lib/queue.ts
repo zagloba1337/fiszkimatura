@@ -10,8 +10,8 @@ import { shuffle } from './random';
  *  - fresh — jeszcze nie ruszone,
  *  - later — termin jeszcze nie minął: bierzemy dopiero, gdy nic innego nie zostało
  *            (najpierw te z najbliższym terminem), żeby feed się nie kończył.
- * Pytanie należy do informacji (karty, pole `info`): nowe pytanie pojawia się dopiero po jej karcie,
- * a przy powtórkach karta idzie przed swoimi pytaniami. Kolejność jest losowa dla każdego wejścia.
+ * Pytanie należy do informacji (karty, pole `info`): pojawia się dopiero 15–40 przewinięć po jej karcie
+ * (albo po innym pytaniu do niej), żeby sprawdzało pamięć z zaskoczenia. Kolejność jest losowa.
  */
 export type Bucket = 'weak' | 'due' | 'fresh' | 'later';
 
@@ -33,53 +33,70 @@ export function sortIntoBuckets(items: ItemRef[], p: Progress): Record<Bucket, I
 /** Pozycje „na później”, od najbliższego terminu (do dopełnienia, gdy nic innego nie zostało). */
 const soonest = (later: ItemRef[], p: Progress) => [...later].sort((a, b) => p.rep[a.item.id].due - p.rep[b.item.id].due);
 
-/** Powtórki pogrupowane po informacji: grupy losowo, w grupie karta przed pytaniami. */
+/**
+ * Odstęp (w przewinięciach) między informacją a pytaniem do niej: 15–40, stały dla danego pytania
+ * (z jego id), żeby pytanie pojawiało się „z zaskoczenia”, a nie zaraz po karcie. Ten sam odstęp
+ * dzieli pytania do jednej informacji: po odpowiedzi na jedno kolejne czeka znów 15–40 slajdów.
+ */
+export const INFO_GAP = [15, 40] as const;
+export function gapFor(id: string): number {
+  let h = 0;
+  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
+  return INFO_GAP[0] + (h % (INFO_GAP[1] - INFO_GAP[0] + 1));
+}
+
+/** Kiedy (licznik przewinięć) ostatnio pokazano informację albo odpowiadano na pytanie do niej. */
+function lastTouch(items: ItemRef[], p: Progress): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const r of items) {
+    const s = p.rep[r.item.id];
+    if (!s) continue;
+    const k = infoKey(r.item);
+    out.set(k, Math.max(out.get(k) ?? -Infinity, s.due - s.ivl));
+  }
+  // karta mogła nie trafić do zakresu (np. quiz z samych pytań), a i tak liczy się jej pokazanie
+  for (const r of items) {
+    const k = r.item.type === 'card' ? undefined : r.item.info;
+    const s = k ? p.rep[k] : undefined;
+    if (k && s) out.set(k, Math.max(out.get(k) ?? -Infinity, s.due - s.ivl));
+  }
+  return out;
+}
+
+/** Pytanie wstrzymane: jego informacja jeszcze nie była pokazana albo była przed chwilą. */
+function heldBack(r: ItemRef, touched: Map<string, number>, unseenCards: Set<string>, tick: number): boolean {
+  if (r.item.type === 'card' || !r.item.info) return false;
+  if (unseenCards.has(r.item.info)) return true;
+  return (touched.get(r.item.info) ?? -Infinity) + gapFor(r.item.id) > tick;
+}
+
+/** Powtórki losowo; z jednej informacji najwyżej jedna pozycja na porcję (karta ma pierwszeństwo). */
 function reviewStream(weak: ItemRef[], due: ItemRef[]): ItemRef[] {
-  const grouped = (list: ItemRef[]) => {
-    const groups = new Map<string, ItemRef[]>();
+  const onePerInfo = (list: ItemRef[]) => {
+    const pick = new Map<string, ItemRef>();
     for (const r of shuffle(list)) {
       const k = infoKey(r.item);
-      groups.set(k, [...(groups.get(k) ?? []), r]);
+      const had = pick.get(k);
+      if (!had || (r.item.type === 'card' && had.item.type !== 'card')) pick.set(k, r);
     }
-    return [...groups.values()].flatMap((g) => [...g.filter((r) => r.item.type === 'card'), ...g.filter((r) => r.item.type !== 'card')]);
+    return [...pick.values()];
   };
-  return [...grouped(weak), ...grouped(due)];
+  return [...onePerInfo(weak), ...onePerInfo(due)];
 }
 
 /**
- * Nowości: losowe informacje, a ich pytania wchodzą do puli „gotowych” po pokazaniu karty
- * (co najmniej jeden slajd odstępu). Pytania do informacji poznanej wcześniej są gotowe od razu.
+ * Nowości: losowe informacje przeplatane losowymi pytaniami do informacji poznanych wcześniej
+ * (najwyżej jedno pytanie na informację w porcji).
  */
 function freshStream(fresh: ItemRef[]): ItemRef[] {
   const cards = shuffle(fresh.filter((r) => r.item.type === 'card'));
-  const cardIds = new Set(cards.map((r) => r.item.id));
-  const waiting = new Map<string, ItemRef[]>();
-  const ready: { r: ItemRef; from: number }[] = [];
-  for (const r of shuffle(fresh.filter((r) => r.item.type !== 'card'))) {
-    const k = infoKey(r.item);
-    if (cardIds.has(k)) waiting.set(k, [...(waiting.get(k) ?? []), r]);
-    else ready.push({ r, from: 0 }); // informacja już znana (albo brak karty w tym zakresie)
-  }
+  const byInfo = new Map<string, ItemRef>();
+  for (const r of shuffle(fresh.filter((r) => r.item.type !== 'card'))) if (!byInfo.has(infoKey(r.item))) byInfo.set(infoKey(r.item), r);
+  const questions = [...byInfo.values()];
   const out: ItemRef[] = [];
-  let ci = 0;
-  let takeQuestion = ready.length > 0 && cards.length === 0;
-  while (ci < cards.length || ready.length > 0) {
-    const pos = out.length;
-    const usable = ready.filter((x) => x.from <= pos);
-    if (takeQuestion && usable.length > 0) {
-      const pick = usable[Math.floor(Math.random() * usable.length)];
-      ready.splice(ready.indexOf(pick), 1);
-      out.push(pick.r);
-    } else if (ci < cards.length) {
-      const card = cards[ci++];
-      out.push(card);
-      for (const q of waiting.get(card.item.id) ?? []) ready.push({ r: q, from: pos + 2 });
-    } else {
-      // zostały tylko pytania czekające na odstęp: bierzemy najwcześniej dostępne
-      ready.sort((a, b) => a.from - b.from);
-      out.push(ready.shift()!.r);
-    }
-    takeQuestion = !takeQuestion;
+  for (let i = 0; cards.length + questions.length > 0; i++) {
+    const want = i % 2 === 0 ? cards : questions;
+    out.push((want.length > 0 ? want : want === cards ? questions : cards).shift()!);
   }
   return out;
 }
@@ -99,15 +116,34 @@ export interface QueueOptions {
  * dopełnia pozycjami z najbliższym terminem, więc feed się nie kończy (chyba że zakres jest pusty).
  */
 export function buildQueue(items: ItemRef[], p: Progress, { exclude = new Set(), limit = Infinity }: QueueOptions = {}): ItemRef[] {
-  const b = sortIntoBuckets(items.filter((r) => !exclude.has(r.item.id)), p);
+  const touched = lastTouch(items, p);
+  const unseenCards = new Set(items.filter((r) => r.item.type === 'card' && !p.rep[r.item.id]).map((r) => r.item.id));
+  const pool = items.filter((r) => !exclude.has(r.item.id));
+  const held = pool.filter((r) => heldBack(r, touched, unseenCards, p.tick));
+  const heldIds = new Set(held.map((r) => r.item.id));
+  const b = sortIntoBuckets(pool.filter((r) => !heldIds.has(r.item.id)), p);
   const lists = { review: reviewStream(b.weak, b.due), fresh: freshStream(b.fresh) };
   const out: ItemRef[] = [];
+  const usedInfo = new Set<string>();
   for (let i = 0; out.length < limit && lists.review.length + lists.fresh.length > 0; i++) {
     const want = PATTERN[i % PATTERN.length];
     const from = lists[want].length > 0 ? want : want === 'review' ? 'fresh' : 'review';
-    out.push(lists[from].shift()!);
+    const r = lists[from].shift()!;
+    // dwie pozycje z tej samej informacji w jednej porcji byłyby za blisko siebie
+    if (usedInfo.has(infoKey(r.item))) continue;
+    usedInfo.add(infoKey(r.item));
+    out.push(r);
   }
-  if (out.length < limit && Number.isFinite(limit)) out.push(...soonest(b.later, p).slice(0, limit - out.length));
+  if (out.length < limit && Number.isFinite(limit)) {
+    // dopełnienie: najpierw odłożone na później, na końcu wstrzymane pytania (czekają na odstęp od informacji)
+    const rest = [...soonest(b.later, p), ...held.filter((r) => !unseenCards.has(r.item.info ?? ''))].filter((r) => !usedInfo.has(infoKey(r.item)));
+    for (const r of rest) {
+      if (out.length >= limit) break;
+      if (usedInfo.has(infoKey(r.item))) continue;
+      usedInfo.add(infoKey(r.item));
+      out.push(r);
+    }
+  }
   return out;
 }
 

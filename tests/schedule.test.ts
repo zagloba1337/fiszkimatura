@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { afterAnswer, afterInfoSeen, fromLegacy, infoAfterQuestion } from '../src/lib/schedule';
-import { buildQueue, pickByNeed, sortIntoBuckets } from '../src/lib/queue';
+import { buildQueue, gapFor, pickByNeed, sortIntoBuckets } from '../src/lib/queue';
 import { planReview } from '../src/lib/review';
 import type { ItemRef } from '../src/content';
 
@@ -60,13 +60,25 @@ describe('kolejka feedu', () => {
     expect(q.map((r) => r.item.id)).toEqual(['c', 'b', 'a']);
   });
 
-  it('nowa informacja idzie przed swoimi pytaniami, z odstępem', () => {
-    for (let n = 0; n < 20; n++) {
-      const items = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'mcq', 'c1'), ref('c2', 'card'), ref('q3', 'tf', 'c2')];
-      const ids = buildQueue(items, { rep: {}, tick: T }).map((r) => r.item.id);
-      expect(ids).toHaveLength(5);
-      for (const [q, c] of [['q1', 'c1'], ['q2', 'c1'], ['q3', 'c2']]) expect(ids.indexOf(q)).toBeGreaterThan(ids.indexOf(c) + 1);
-    }
+  it('pytanie czeka na swoją informację i pojawia się dopiero 15–40 przewinięć po niej', () => {
+    const items = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'mcq', 'c1'), ref('x', 'tf')];
+    // karta jeszcze nieobejrzana: jej pytań nie ma w porcji
+    expect(buildQueue(items, { rep: {}, tick: T }, { limit: 10 }).map((r) => r.item.id).sort()).toEqual(['c1', 'x']);
+    const seenAt = (t: number) => ({ c1: { due: t + 400, ivl: 400, ok: true, last: 1 } });
+    const g = gapFor('q1');
+    expect(g).toBeGreaterThanOrEqual(15);
+    expect(g).toBeLessThanOrEqual(40);
+    // przed upływem odstępu q1 nie wchodzi jako nowość
+    const early = buildQueue([ref('q1', 'tf', 'c1')], { rep: seenAt(T - g + 1), tick: T });
+    expect(early).toHaveLength(0);
+    const late = buildQueue([ref('q1', 'tf', 'c1')], { rep: seenAt(T - g), tick: T });
+    expect(late.map((r) => r.item.id)).toEqual(['q1']);
+  });
+
+  it('z jednej informacji najwyżej jedna pozycja w porcji', () => {
+    const items = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'mcq', 'c1'), ref('q3', 'tf', 'c1')];
+    const rep = { c1: { due: T + 500, ivl: 1000, ok: true, last: 1 } };
+    for (let n = 0; n < 10; n++) expect(buildQueue(items, { rep, tick: T }, { limit: 10 }).filter((r) => r.item.type !== 'card')).toHaveLength(1);
   });
 
   it('kolejność jest losowa (różna przy kolejnych wejściach)', () => {
