@@ -44,13 +44,14 @@ items:
   - id: mat-stereo-005
     type: card
     difficulty: 1
-    title: Objętości brył
+    title: Objętości brył — związki
     body: |-
-      - graniastosłup: $V = P_p \cdot H$
-      - ostrosłup: $V = \frac{1}{3}P_p \cdot H$
-      - walec: $V = \pi r^2 H$
-      - stożek: $V = \frac{1}{3}\pi r^2 H$
-      - kula: $V = \frac{4}{3}\pi r^3$, pole powierzchni $P = 4\pi r^2$
+      Wzory są na karcie; warto rozumieć ich budowę:
+
+      - ostrosłup ma $\frac{1}{3}$ objętości graniastosłupa o tej samej podstawie i wysokości; tak samo stożek względem walca
+      - walec i stożek to „graniastosłup” i „ostrosłup” o podstawie będącej kołem
+      - objętość walca i stożka zależy od $r^2$ i od $H$: podwojenie promienia zwiększa ją 4 razy, a podwojenie wysokości — 2 razy
+      - objętość kuli zależy od $r^3$, a pole jej powierzchni od $r^2$
 
   - id: mat-stereo-006
     type: card
@@ -64,14 +65,14 @@ items:
   - id: mat-stereo-007
     type: mcq
     difficulty: 1
-    question: 'Objętość ostrosłupa o polu podstawy $P_p$ i wysokości $H$ wynosi:'
+    question: 'Stożek i walec mają podstawy o tym samym promieniu i równe objętości. Jak wysokość stożka ma się do wysokości walca?'
     options:
-      - $\frac{1}{3}P_p H$
-      - $P_p H$
-      - $\frac{1}{2}P_p H$
-      - $\frac{2}{3}P_p H$
+      - Jest 3 razy większa
+      - Jest 3 razy mniejsza
+      - Jest taka sama
+      - Jest $\sqrt{3}$ razy większa
     answer: 0
-    explanation: 'Ostrosłup ma trzy razy mniejszą objętość niż graniastosłup o tej samej podstawie i wysokości.'
+    explanation: 'Przy tej samej podstawie stożek ma $\frac{1}{3}$ objętości walca o tej samej wysokości. Żeby objętości były równe, stożek musi być 3 razy wyższy.'
 
   - id: mat-stereo-008
     type: mcq
@@ -165,8 +166,8 @@ items:
   - id: mat-stereo-018
     type: flashcard
     difficulty: 1
-    front: Objętość i pole powierzchni kuli
-    back: '$V = \frac{4}{3}\pi r^3$, $\ P = 4\pi r^2$'
+    front: Jak zmienią się objętość i pole powierzchni kuli, gdy promień wzrośnie 3 razy?
+    back: 'Objętość wzrośnie $3^3 = 27$ razy, a pole powierzchni $3^2 = 9$ razy (objętość zależy od $r^3$, pole od $r^2$).'
 
   - id: mat-stereo-019
     type: cloze
@@ -176,10 +177,10 @@ items:
   - id: mat-stereo-020
     type: pairs
     difficulty: 1
-    prompt: Dopasuj bryłę do wzoru na jej objętość
+    prompt: Dopasuj zmianę wymiarów walca do zmiany jego objętości
     pairs:
-      - ['walec', '$\pi r^2 H$']
-      - ['stożek', '$\frac{1}{3}\pi r^2 H$']
-      - ['kula', '$\frac{4}{3}\pi r^3$']
-      - ['graniastosłup', '$P_p \cdot H$']
-      - ['ostrosłup', '$\frac{1}{3}P_p \cdot H$']
+      - ['promień 2 razy większy, wysokość bez zmian', 'objętość 4 razy większa']
+      - ['wysokość 2 razy większa, promień bez zmian', 'objętość 2 razy większa']
+      - ['promień i wysokość 2 razy większe', 'objętość 8 razy większa']
+      - ['promień 2 razy mniejszy, wysokość 4 razy większa', 'objętość bez zmian']
+      - ['promień 3 razy większy, wysokość 3 razy mniejsza', 'objętość 3 razy większa']

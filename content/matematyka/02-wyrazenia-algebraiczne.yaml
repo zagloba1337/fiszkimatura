@@ -8,22 +8,24 @@ items:
   - id: mat-wyr-001
     type: card
     difficulty: 1
-    title: Wzory skróconego mnożenia — kwadraty
+    title: Wzory skróconego mnożenia — czytane od prawej
     body: |-
-      $$(a+b)^2 = a^2 + 2ab + b^2$$
-      $$(a-b)^2 = a^2 - 2ab + b^2$$
-      $$a^2 - b^2 = (a-b)(a+b)$$
-      Suma kwadratów $a^2 + b^2$ nie ma analogicznego rozkładu na czynniki o współczynnikach rzeczywistych.
+      Same wzory są na karcie; na maturze liczy się rozpoznanie ich „od tyłu”: $x^2 - 6x + 9$ to $(x-3)^2$, a $x^2 - 5$ to $(x-\sqrt{5})(x+\sqrt{5})$.
+
+      Suma kwadratów $x^2 + c$ przy $c > 0$ nie rozkłada się na czynniki liniowe o współczynnikach rzeczywistych.
+
+      Z $(a-b)^2 \ge 0$ wynika nierówność $a^2 + b^2 \ge 2ab$, prawdziwa dla wszystkich $a, b \in \mathbb{R}$; równość zachodzi tylko dla $a = b$.
 
   - id: mat-wyr-002
     type: card
     difficulty: 2
-    title: Wzory skróconego mnożenia — sześciany
+    title: Suma i różnica sześcianów — wnioski
     body: |-
-      $$(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$$
-      $$(a-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$$
-      $$a^3 - b^3 = (a-b)(a^2 + ab + b^2)$$
-      $$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$$
+      W rozkładzie $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$ drugi czynnik jest dodatni, gdy $a$ i $b$ nie są jednocześnie zerami (jako trójmian zmiennej $a$ ma $\Delta = -3b^2$).
+
+      Wnioski: $a^3 - b^3$ ma ten sam znak co $a - b$, więc $a^3 = b^3 \iff a = b$, a funkcja $y = x^3$ jest rosnąca.
+
+      Analogicznie $x^3 + 8 = (x+2)(x^2 - 2x + 4)$ — drugi czynnik nie ma pierwiastków, więc jedynym pierwiastkiem jest $-2$.
 
   - id: mat-wyr-003
     type: card
@@ -39,9 +41,9 @@ items:
     difficulty: 1
     title: Symbol Newtona
     body: |-
-      Dla liczb całkowitych $0 \le k \le n$:
-      $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad 0! = 1$$
-      Własności: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = \binom{n}{n-1} = n$, $\binom{n}{k} = \binom{n}{n-k}$.
+      $\binom{n}{k}$ (dla całkowitych $0 \le k \le n$) to liczba $k$-elementowych podzbiorów zbioru $n$-elementowego — wybieramy bez kolejności i bez powtórzeń.
+
+      Z tej interpretacji widać własności: $\binom{n}{0} = \binom{n}{n} = 1$ (jeden pusty podzbiór, jeden cały zbiór), $\binom{n}{1} = n$ oraz symetrię $\binom{n}{k} = \binom{n}{n-k}$ — wybranie $k$ elementów to to samo, co wskazanie $n-k$ pominiętych.
 
   - id: mat-wyr-005
     type: card
@@ -63,6 +65,8 @@ items:
 
       W $(a-b)^n$ znaki się przeplatają: składnik ma postać $(-1)^k\binom{n}{k}a^{n-k}b^k$.
 
+      Sumę współczynników rozwinięcia dostaje się, podstawiając za zmienne jedynki — dla $(a+b)^n$ jest to $2^n$.
+
   - id: mat-wyr-007
     type: card
     difficulty: 2
@@ -77,14 +81,14 @@ items:
   - id: mat-wyr-008
     type: mcq
     difficulty: 1
-    question: 'Wyrażenie $a^3 - b^3$ jest równe:'
+    question: 'Dlaczego dla liczb rzeczywistych równość $a^3 = b^3$ jest równoważna równości $a = b$?'
     options:
-      - $(a-b)(a^2+ab+b^2)$
-      - $(a-b)(a^2-ab+b^2)$
-      - $(a-b)^3$
-      - $(a-b)(a^2+2ab+b^2)$
+      - Czynnik $a^2+ab+b^2$ jest dodatni, chyba że $a = b = 0$
+      - Czynnik $a^2+ab+b^2$ zeruje się tylko dla $a = -b$
+      - Różnica $a^3 - b^3$ jest równa $(a-b)^3$
+      - Czynnik $a^2+ab+b^2$ jest równy $(a+b)^2$
     answer: 0
-    explanation: 'W drugim nawiasie jest „niepełny kwadrat” $a^2 + ab + b^2$ (bez dwójki). Znak minus przy $ab$ występuje we wzorze na sumę sześcianów.'
+    explanation: '$a^3 - b^3 = (a-b)(a^2+ab+b^2)$, a $a^2+ab+b^2 = \left(a+\frac{b}{2}\right)^2 + \frac{3b^2}{4} > 0$ poza $a = b = 0$. Zatem iloczyn zeruje się tylko dla $a = b$.'
 
   - id: mat-wyr-009
     type: mcq
@@ -101,26 +105,26 @@ items:
   - id: mat-wyr-010
     type: mcq
     difficulty: 2
-    question: 'Która równość jest prawdziwa dla wszystkich liczb całkowitych $0 \le k < n$?'
+    question: 'Które uzasadnienie równości $\binom{n}{k} = \binom{n}{n-k}$ jest poprawne?'
     options:
-      - $\binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1}$
-      - $\binom{n}{k} + \binom{n}{k+1} = \binom{n}{k+2}$
-      - $\binom{n}{k} + \binom{n}{k+1} = \binom{2n}{2k+1}$
-      - $\binom{n}{k} \cdot \binom{n}{1} = \binom{n}{k+1}$
+      - Wybór $k$ elementów jednoznacznie wyznacza $n-k$ elementów pominiętych
+      - Przy wyborze podzbioru kolejność elementów nie ma znaczenia
+      - Liczby $k!$ oraz $(n-k)!$ są sobie równe dla każdego $k$
+      - Każda liczba w trójkącie Pascala jest sumą dwóch liczb nad nią
     answer: 0
-    explanation: 'To reguła trójkąta Pascala: dwie sąsiednie liczby w wierszu $n$ dają liczbę w wierszu $n+1$ pod nimi.'
+    explanation: 'Podzbiorów $k$-elementowych jest tyle samo co ich dopełnień, które mają $n-k$ elementów. Brak kolejności to cecha kombinacji, ale nie tłumaczy symetrii; reguła Pascala to inna własność.'
 
   - id: mat-wyr-011
     type: mcq
     difficulty: 3
-    question: 'Współczynnik przy $a^{n-k}b^k$ w rozwinięciu $(a-b)^n$ jest równy:'
+    question: 'Od czego zależy znak składnika zawierającego $a^{n-k}b^k$ w rozwinięciu $(a-b)^n$ (dla $a, b > 0$)?'
     options:
-      - $(-1)^k\binom{n}{k}$
-      - $\binom{n}{k}$
-      - $-\binom{n}{k}$
-      - $(-1)^n\binom{n}{k}$
+      - Od parzystości $k$, czyli wykładnika przy $b$
+      - Od parzystości $n$, czyli wykładnika całej potęgi
+      - Od parzystości $n - k$, czyli wykładnika przy $a$
+      - Od niczego — wszystkie składniki poza pierwszym są ujemne
     answer: 0
-    explanation: 'Składnik ma postać $\binom{n}{k}a^{n-k}(-b)^k = (-1)^k\binom{n}{k}a^{n-k}b^k$ — znak zależy od potęgi przy $b$.'
+    explanation: 'Składnik to $\binom{n}{k}a^{n-k}(-b)^k = (-1)^k\binom{n}{k}a^{n-k}b^k$, więc znaki się przeplatają: plus dla parzystego $k$, minus dla nieparzystego.'
 
   - id: mat-wyr-012
     type: mcq
@@ -137,9 +141,9 @@ items:
   - id: mat-wyr-013
     type: tf
     difficulty: 1
-    statement: 'Dla dowolnych $a$, $b$ zachodzi $(a+b)^2 = a^2 + b^2$.'
-    answer: false
-    explanation: 'Brakuje składnika $2ab$: $(a+b)^2 = a^2 + 2ab + b^2$.'
+    statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $a^2 + b^2 \ge 2ab$.'
+    answer: true
+    explanation: 'Nierówność jest równoważna $(a-b)^2 \ge 0$, a kwadrat liczby rzeczywistej jest nieujemny. Równość zachodzi tylko dla $a = b$.'
 
   - id: mat-wyr-014
     type: tf
@@ -165,14 +169,14 @@ items:
   - id: mat-wyr-017
     type: flashcard
     difficulty: 1
-    front: 'Wzór na $\binom{n}{k}$'
-    back: '$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$ dla całkowitych $0 \le k \le n$; przyjmujemy $0! = 1$.'
+    front: 'Co liczy symbol Newtona $\binom{n}{k}$?'
+    back: 'Liczbę $k$-elementowych podzbiorów zbioru $n$-elementowego (kombinacji: kolejność wyboru nie ma znaczenia, elementy się nie powtarzają).'
 
   - id: mat-wyr-018
     type: flashcard
     difficulty: 2
-    front: 'Rozkład $a^3 + b^3$'
-    back: '$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$'
+    front: 'Ile pierwiastków rzeczywistych ma wielomian $x^3 + 8$ i dlaczego?'
+    back: 'Jeden: $-2$. Ze wzoru na sumę sześcianów $x^3 + 8 = (x+2)(x^2 - 2x + 4)$, a trójmian $x^2 - 2x + 4$ ma $\Delta < 0$.'
 
   - id: mat-wyr-019
     type: cloze
@@ -182,10 +186,10 @@ items:
   - id: mat-wyr-020
     type: pairs
     difficulty: 2
-    prompt: Dopasuj wyrażenie do jego postaci iloczynowej
+    prompt: Dopasuj wielomian do zbioru jego pierwiastków rzeczywistych (rozpoznaj wzór skróconego mnożenia)
     pairs:
-      - ['$a^2 - b^2$', '$(a-b)(a+b)$']
-      - ['$a^3 - b^3$', '$(a-b)(a^2+ab+b^2)$']
-      - ['$a^3 + b^3$', '$(a+b)(a^2-ab+b^2)$']
-      - ['$a^2 + 2ab + b^2$', '$(a+b)^2$']
-      - ['$a^2 - 2ab + b^2$', '$(a-b)^2$']
+      - ['$x^2 - 9$', '$\{-3, 3\}$']
+      - ['$x^2 - 6x + 9$', '$\{3\}$']
+      - ['$x^3 + 27$', '$\{-3\}$']
+      - ['$x^2 + 9$', '$\varnothing$']
+      - ['$x^3 - 9x$', '$\{-3, 0, 3\}$']

@@ -164,10 +164,10 @@ items:
     options:
       - Składniowy
       - Fleksyjny
-      - Ortograficzny
-      - Fonetyczny
+      - Leksykalny
+      - Stylistyczny
     answer: 0
-    explanation: Przyimek „wbrew” łączy się z celownikiem — poprawnie „wbrew pozorom”. To błąd w związku rządu, czyli składniowy.
+    explanation: Przyimek „wbrew” łączy się z celownikiem — poprawnie „wbrew pozorom”. Sama forma „pozorów” istnieje (to poprawny dopełniacz), zły jest wybór przypadku w związku rządu — to błąd składniowy, nie fleksyjny.
 
   - id: pol-kom-016
     type: mcq
@@ -272,12 +272,12 @@ items:
     difficulty: 3
     question: Które zdanie jest zgodne z normą wzorcową?
     options:
-      - Proszę o tę książkę.
-      - Poproszę tą książkę.
-      - Weź tą książkę.
-      - Kupiłem tą książkę.
+      - Wziąłem tę książkę z półki.
+      - Wziąłem tą książkę z półki.
+      - Wziełem tę książkę z półki.
+      - Poszłem po tę książkę.
     answer: 0
-    explanation: W bierniku liczby pojedynczej rodzaju żeńskiego wzorcowa forma zaimka to „tę”; „tą” dopuszcza tylko norma użytkowa w mowie.
+    explanation: W bierniku liczby pojedynczej rodzaju żeńskiego wzorcowa forma zaimka to „tę” („tą” dopuszcza tylko norma użytkowa w mowie). Wzorcowe formy czasownika to „wziąłem” i „poszedłem” — „wziełem” i „poszłem” są błędami fleksyjnymi.
 
   - id: pol-kom-029
     type: tf
@@ -285,3 +285,53 @@ items:
     statement: Homonimy to wyrazy o różnym brzmieniu, ale bardzo podobnym znaczeniu.
     answer: false
     explanation: Tak definiuje się synonimy. Homonimy brzmią tak samo, a znaczą coś innego.
+
+  - id: pol-kom-030
+    type: tf
+    difficulty: 1
+    statement: Środki niewerbalne, np. mimika czy ton głosu, mogą przeczyć znaczeniu wypowiadanych słów.
+    answer: true
+    explanation: Np. „Cieszę się” wypowiedziane ze skrzywioną miną. Gest, mimika i intonacja mogą słowa wzmacniać, osłabiać albo im przeczyć.
+
+  - id: pol-kom-031
+    type: mcq
+    difficulty: 2
+    question: Wypowiedź „Wiem, że nic nie wiem” to przykład…
+    options:
+      - paradoksu
+      - oksymoronu
+      - antytezy
+      - homonimii
+    answer: 0
+    explanation: Paradoks to sąd pozornie sprzeczny, który zawiera głębszą prawdę. Oksymoron łączy sprzeczne słowa w jednym wyrażeniu („gorący lód”), antyteza zestawia przeciwstawne obrazy, a homonimia to identyczne brzmienie wyrazów o różnych znaczeniach.
+
+  - id: pol-kom-032
+    type: mcq
+    difficulty: 1
+    question: Zwroty „Szanowny Panie”, „dziękuję”, „przepraszam” należą do zasad…
+    options:
+      - etykiety językowej
+      - etyki wypowiedzi
+      - perswazji
+      - funkcji ekspresywnej
+    answer: 0
+    explanation: Etykieta językowa to zwyczajowe formy grzecznościowe. Etyka wypowiedzi dotyczy prawdomówności, szacunku i uczciwej argumentacji, a nie konkretnych formuł.
+
+  - id: pol-kom-033
+    type: mcq
+    difficulty: 1
+    question: Które zdanie wyraża opinię, a nie fakt?
+    options:
+      - To najciekawsza wystawa w historii muzeum.
+      - Wystawę otwarto w sobotę o godzinie 10.00.
+      - Na wystawie pokazano sto dwadzieścia obrazów.
+      - Wystawa potrwa do końca marca.
+    answer: 0
+    explanation: Opinia to subiektywna ocena („najciekawsza”), której nie da się sprawdzić. Pozostałe zdania podają informacje możliwe do zweryfikowania.
+
+  - id: pol-kom-034
+    type: tf
+    difficulty: 2
+    statement: Stereotyp językowy to celowe rozpowszechnianie fałszywych informacji w celu wprowadzenia odbiorców w błąd.
+    answer: false
+    explanation: To definicja dezinformacji. Stereotyp językowy to uproszczony, uogólniony i często wartościujący obraz grupy ludzi lub zjawiska, utrwalony w języku.

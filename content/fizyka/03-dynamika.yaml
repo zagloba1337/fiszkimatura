@@ -22,8 +22,13 @@ items:
     body: |-
       Przyspieszenie ciała jest wprost proporcjonalne do siły wypadkowej i odwrotnie proporcjonalne do masy:
       $$\vec a = \frac{\vec F_{wyp}}{m}$$
-      Ogólniejsza postać, przez pęd:
+      Ogólniejsza postać, przez pęd $\vec p = m\vec v$:
       $$\vec F_{wyp} = \frac{\Delta \vec p}{\Delta t}$$
+      gdzie:
+      - $\vec F_{wyp}$ — siła wypadkowa (suma wektorowa wszystkich sił) [N]
+      - $m$ — masa ciała [kg]
+      - $\vec a$ — przyspieszenie [m/s²]
+      - $\vec p$ — pęd [kg·m/s]; $\Delta\vec p$ — jego zmiana w czasie $\Delta t$ [s]
 
   - id: fiz-dyn-003
     type: card
@@ -67,7 +72,7 @@ items:
       - Więcej niż $mg$
       - Dokładnie $mg$
       - Mniej niż $mg$
-      - Zero
+      - Zależy od prędkości windy, a nie od jej przyspieszenia
     answer: 0
     explanation: |-
       Podłoga musi nadać człowiekowi przyspieszenie w górę, więc $N - mg = ma$, czyli $N = m(g+a) > mg$. Waga pokazuje nacisk $N$.
@@ -148,9 +153,13 @@ items:
     difficulty: 2
     title: Opory ruchu
     body: |-
-      **Tarcie statyczne** ma wartość od zera do $\mu_s F_N$ ($T_s \le \mu_s F_N$) — dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało.
+      $$T_s \le \mu_s F_N, \qquad T_k = \mu_k F_N$$
+      gdzie:
+      - $T_s$, $T_k$ — siła tarcia statycznego i kinetycznego [N]
+      - $\mu_s$, $\mu_k$ — współczynniki tarcia statycznego i kinetycznego (bez jednostki)
+      - $F_N$ — siła nacisku, prostopadła do podłoża [N]
 
-      **Tarcie kinetyczne** $T_k = \mu_k F_N$ działa podczas poślizgu ($F_N$ — siła nacisku); w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
+      **Tarcie statyczne** dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało — od zera do $\mu_s F_N$. **Tarcie kinetyczne** działa podczas poślizgu; w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
 
       **Opór ośrodka** (powietrza, wody) rośnie wraz z prędkością ciała.
 
@@ -185,3 +194,71 @@ items:
       - $mg$
     answer: 0
     explanation: Tarcie statyczne równoważy składową ciężaru wzdłuż równi, czyli $mg\sin\alpha$. Wyrażenie $\mu mg\cos\alpha$ opisuje tarcie kinetyczne albo maksymalne tarcie statyczne.
+
+  - id: fiz-dyn-021
+    type: tf
+    difficulty: 1
+    statement: Jeżeli ciało porusza się względem układu inercjalnego ruchem jednostajnym prostoliniowym, to wypadkowa działających na nie sił jest równa zeru.
+    answer: true
+    explanation: To I zasada dynamiki. Do utrzymania stałej prędkości nie jest potrzebna siła wypadkowa — potrzebna jest tylko do zmiany prędkości.
+
+  - id: fiz-dyn-022
+    type: mcq
+    difficulty: 2
+    question: W którym rodzaju zderzenia ubytek energii kinetycznej układu jest największy?
+    options:
+      - W zderzeniu doskonale niesprężystym
+      - W zderzeniu sprężystym
+      - W zderzeniu niesprężystym, po którym ciała odskakują od siebie
+      - Ubytek jest w każdym zderzeniu taki sam, bo pęd jest zachowany
+    answer: 0
+    explanation: W zderzeniu doskonale niesprężystym ciała poruszają się dalej razem — wtedy w energię wewnętrzną zamienia się największa możliwa część energii kinetycznej. W sprężystym ubytku nie ma. Zachowanie pędu nie przesądza o energii.
+
+  - id: fiz-dyn-023
+    type: tf
+    difficulty: 2
+    statement: Doświadczeniami mechanicznymi wykonanymi wewnątrz zamkniętego wagonu jadącego ruchem jednostajnym prostoliniowym można wyznaczyć prędkość tego wagonu.
+    answer: false
+    explanation: Zgodnie z zasadą względności Galileusza wszystkie układy inercjalne są równoważne — wewnątrz wagonu doświadczenia przebiegają tak samo jak w spoczynku.
+
+  - id: fiz-dyn-024
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\mu_k$ we wzorze $T_k = \mu_k F_N$?
+    options:
+      - Współczynnik tarcia kinetycznego — liczbę bez jednostki
+      - Współczynnik tarcia kinetycznego wyrażony w niutonach
+      - Przenikalność magnetyczną ośrodka, w którym porusza się ciało
+      - Największą możliwą siłę tarcia statycznego
+    answer: 0
+    explanation: '$\mu_k$ jest stosunkiem dwóch sił ($T_k/F_N$), więc nie ma jednostki. Litera $\mu$ z indeksem 0 ($\mu_0$) oznacza w tablicach przenikalność magnetyczną próżni, a największa siła tarcia statycznego to $\mu_s F_N$.'
+
+  - id: fiz-dyn-025
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z wzorów dynamiki do wielkości i jej jednostki
+    pairs:
+      - ['$\vec p$', pęd (kg·m/s)]
+      - ['$F_N$', siła nacisku (N)]
+      - ['$T_s$', siła tarcia statycznego (N)]
+      - ['$\mu_s$', współczynnik tarcia statycznego (bez jednostki)]
+      - ['$\vec F_{wyp}$', siła wypadkowa (N)]
+      - ['$\Delta t$', czas działania siły (s)]
+
+  - id: fiz-dyn-026
+    type: flashcard
+    difficulty: 1
+    front: $F_N$ we wzorze na siłę tarcia
+    back: 'Siła nacisku — wartość siły, którą ciało naciska prostopadle na podłoże (równa co do wartości sile reakcji podłoża), w niutonach. Na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$; na równi o kącie $\alpha$: $F_N = mg\cos\alpha$.'
+
+  - id: fiz-dyn-027
+    type: mcq
+    difficulty: 2
+    question: W jakiej jednostce wyraża się zmianę pędu $\Delta p$ we wzorze $\Delta p = F\,\Delta t$?
+    options:
+      - $\mathrm{N\cdot s}$
+      - $\mathrm{N/s}$
+      - $\mathrm{kg\cdot m/s^2}$
+      - $\mathrm{J\cdot s}$
+    answer: 0
+    explanation: 'Iloczyn siły i czasu ma jednostkę $\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}$ — taką samą jak pęd. $\mathrm{kg\cdot m/s^2}$ to niuton, a $\mathrm{J\cdot s}$ — jednostka momentu pędu i stałej Plancka.'

@@ -65,10 +65,10 @@ items:
     options:
       - obie granice jednostronne w $x_0$ istnieją i są równe
       - funkcja jest określona w punkcie $x_0$
-      - $f(x_0) = 0$
+      - funkcja jest ciągła w punkcie $x_0$
       - istnieje co najmniej jedna granica jednostronna w $x_0$
     answer: 0
-    explanation: 'Gdy granice jednostronne są różne (lub któraś nie istnieje), granicy w punkcie nie ma. Określoność funkcji w $x_0$ nie jest potrzebna.'
+    explanation: 'Gdy granice jednostronne są różne (lub któraś nie istnieje), granicy w punkcie nie ma. Ciągłość w $x_0$ wystarcza do istnienia granicy, ale nie jest konieczna — np. $\frac{x^2-4}{x-2}$ ma granicę w 2, choć nie jest tam określona.'
 
   - id: mat-gran-008
     type: mcq
@@ -78,9 +78,9 @@ items:
       - $\lim\limits_{x \to x_0} f(x) = f(x_0)$
       - wartość $f(x_0)$ istnieje
       - istnieje granica $\lim\limits_{x \to x_0} f(x)$
-      - $f(x_0) = 0$
+      - granice jednostronne w $x_0$ istnieją i są równe
     answer: 0
-    explanation: 'Potrzebne są naraz: wartość w punkcie, granica w punkcie i ich równość. Samo istnienie granicy nie wystarcza — może się różnić od $f(x_0)$.'
+    explanation: 'Potrzebne są naraz: wartość w punkcie, granica w punkcie i ich równość. Samo istnienie granicy (czyli równość granic jednostronnych) nie wystarcza — granica może się różnić od $f(x_0)$.'
 
   - id: mat-gran-009
     type: mcq
@@ -102,9 +102,9 @@ items:
       - $-\infty$
       - $+\infty$
       - '0'
-      - '1'
+      - nie istnieje
     answer: 0
-    explanation: 'Dla małych ujemnych $x$ iloraz $\frac{1}{x}$ jest ujemny i ma dowolnie duży moduł.'
+    explanation: 'Dla małych ujemnych $x$ iloraz $\frac{1}{x}$ jest ujemny i ma dowolnie duży moduł. Nie istnieje granica obustronna w zerze — jednostronne istnieją (są niewłaściwe).'
 
   - id: mat-gran-011
     type: mcq

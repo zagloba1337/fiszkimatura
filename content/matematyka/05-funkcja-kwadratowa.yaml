@@ -8,30 +8,31 @@ items:
   - id: mat-kwadr-001
     type: card
     difficulty: 1
-    title: Trzy postacie funkcji kwadratowej
+    title: Trzy postacie — co z której widać
     body: |-
-      - ogólna: $f(x) = ax^2 + bx + c$, $a \neq 0$
-      - kanoniczna: $f(x) = a(x-p)^2 + q$, wierzchołek $W = (p, q)$
-      - iloczynowa: $f(x) = a(x-x_1)(x-x_2)$ — istnieje tylko, gdy $\Delta \ge 0$
+      - ogólna $ax^2 + bx + c$: znak $a$ (ramiona) i punkt $(0, c)$ przecięcia z osią $Oy$
+      - kanoniczna $a(x-p)^2 + q$: wierzchołek, oś symetrii $x = p$, zbiór wartości, przedziały monotoniczności
+      - iloczynowa $a(x-x_1)(x-x_2)$: miejsca zerowe i znak funkcji; istnieje tylko, gdy $\Delta \ge 0$
 
   - id: mat-kwadr-002
     type: card
     difficulty: 1
-    title: Wierzchołek i wyróżnik
+    title: Wierzchołek i wyróżnik — interpretacja
     body: |-
-      $$\Delta = b^2 - 4ac, \qquad p = -\frac{b}{2a}, \qquad q = -\frac{\Delta}{4a} = f(p)$$
-      $\Delta > 0$ — dwa miejsca zerowe, $\Delta = 0$ — jedno ($x_0 = -\frac{b}{2a}$), $\Delta < 0$ — brak.
+      Znak $\Delta$ mówi, ile razy parabola przecina oś $Ox$: $\Delta > 0$ — dwa razy, $\Delta = 0$ — wierzchołek leży na osi, $\Delta < 0$ — wcale.
 
-      Prosta $x = p$ jest osią symetrii paraboli. Dla $a > 0$ ramiona są skierowane w górę, dla $a < 0$ — w dół.
+      Oś symetrii $x = p$ leży dokładnie w połowie między miejscami zerowymi: $p = \frac{x_1 + x_2}{2}$.
+
+      $q = f(p)$ to wartość najmniejsza funkcji (gdy $a > 0$) albo największa (gdy $a < 0$) — stąd zbiór wartości $\langle q, +\infty)$ lub $(-\infty, q\rangle$.
 
   - id: mat-kwadr-003
     type: card
     difficulty: 2
     title: Wzory Viète'a
     body: |-
-      Jeśli $\Delta \ge 0$, to pierwiastki równania $ax^2 + bx + c = 0$ spełniają:
-      $$x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a}$$
-      Warunek $\Delta \ge 0$ trzeba sprawdzić zawsze — bez niego pierwiastków rzeczywistych może nie być.
+      Wzory na sumę i iloczyn pierwiastków są na karcie. Pozwalają badać pierwiastki **bez ich wyznaczania**: ich znaki oraz wyrażenia symetryczne, np. $x_1^2 + x_2^2 = (x_1+x_2)^2 - 2x_1x_2$.
+
+      Warunek $\Delta \ge 0$ (albo $\Delta > 0$, gdy pierwiastki mają być różne) trzeba sprawdzić zawsze. Bez niego rachunek da „wynik” także wtedy, gdy pierwiastków rzeczywistych nie ma.
 
   - id: mat-kwadr-004
     type: card
@@ -63,14 +64,14 @@ items:
   - id: mat-kwadr-007
     type: mcq
     difficulty: 1
-    question: 'Wierzchołek paraboli $y = a(x-p)^2 + q$ ma współrzędne:'
+    question: 'Jak zmieni się wykres funkcji $y = a(x-p)^2 + q$, gdy $p$ zwiększymy o 2, a $a$ i $q$ pozostaną bez zmian?'
     options:
-      - $(p, q)$
-      - $(-p, q)$
-      - $(p, -q)$
-      - $(q, p)$
+      - Przesunie się o 2 jednostki w prawo
+      - Przesunie się o 2 jednostki w lewo
+      - Przesunie się o 2 jednostki w górę
+      - Przesunie się o 2 jednostki w dół
     answer: 0
-    explanation: 'Wyrażenie $a(x-p)^2$ zeruje się dla $x = p$, a wtedy $y = q$. Częsty błąd to zmiana znaku $p$.'
+    explanation: 'Wierzchołek $(p, q)$ przechodzi w $(p+2, q)$. Częsty błąd: minus w nawiasie $(x - p)$ sugeruje ruch w lewo, ale zwiększenie $p$ przesuwa wykres w prawo.'
 
   - id: mat-kwadr-008
     type: mcq
@@ -87,14 +88,14 @@ items:
   - id: mat-kwadr-009
     type: mcq
     difficulty: 2
-    question: 'Przy jakim warunku dla równania $ax^2 + bx + c = 0$ ($a \neq 0$) obowiązują wzory Viète''a w zbiorze liczb rzeczywistych?'
+    question: 'Wzory Viète''a w zbiorze liczb rzeczywistych można stosować do równania $ax^2 + bx + c = 0$ ($a \neq 0$) dokładnie wtedy, gdy:'
     options:
       - $\Delta \ge 0$
-      - tylko gdy $\Delta < 0$
+      - $\Delta \ge 0$ i $c \neq 0$
+      - $\Delta \ge 0$ i $a > 0$
       - zawsze, niezależnie od $\Delta$
-      - tylko gdy $a > 0$
     answer: 0
-    explanation: 'Wzory dotyczą pierwiastków rzeczywistych, a te istnieją dla $\Delta \ge 0$. Przy $\Delta = 0$ przyjmujemy $x_1 = x_2$.'
+    explanation: 'Wzory dotyczą pierwiastków rzeczywistych, a te istnieją dla $\Delta \ge 0$ (przy $\Delta = 0$ przyjmujemy $x_1 = x_2$). Znak $a$ ani zerowanie się $c$ nie mają znaczenia — $c = 0$ oznacza tylko, że jeden z pierwiastków jest zerem.'
 
   - id: mat-kwadr-010
     type: mcq
@@ -111,14 +112,14 @@ items:
   - id: mat-kwadr-011
     type: mcq
     difficulty: 3
-    question: 'Suma kwadratów pierwiastków $x_1^2 + x_2^2$ wyrażona przez sumę i iloczyn pierwiastków to:'
+    question: 'Uczeń wyznaczył ze wzorów Viète''a $x_1^2 + x_2^2 = (x_1+x_2)^2 - 2x_1x_2$ dla równania $x^2 + x + 1 = 0$ i otrzymał $-1$. Co z tego wynika?'
     options:
-      - $(x_1 + x_2)^2 - 2x_1x_2$
-      - $(x_1 + x_2)^2 + 2x_1x_2$
-      - $(x_1 + x_2)^2 - x_1x_2$
-      - $(x_1x_2)^2 - 2(x_1 + x_2)$
+      - Równanie nie ma pierwiastków rzeczywistych — pominięto sprawdzenie $\Delta$
+      - Uczeń pomylił się w rachunkach — poprawny wynik jest dodatni
+      - Oba pierwiastki równania są ujemne, więc suma ich kwadratów też
+      - Równanie ma pierwiastek podwójny, więc wzór daje wynik ujemny
     answer: 0
-    explanation: 'Ze wzoru $(x_1+x_2)^2 = x_1^2 + 2x_1x_2 + x_2^2$ odejmujemy $2x_1x_2$. Potem podstawiamy wzory Viète''a.'
+    explanation: 'Rachunek jest poprawny: $(-1)^2 - 2 \cdot 1 = -1$. Suma kwadratów liczb rzeczywistych nie może być ujemna, bo tu $\Delta = -3 < 0$ — pierwiastków rzeczywistych nie ma i wzorów nie wolno było stosować.'
 
   - id: mat-kwadr-012
     type: tf
@@ -151,14 +152,14 @@ items:
   - id: mat-kwadr-016
     type: flashcard
     difficulty: 1
-    front: Wzory Viète'a
-    back: '$x_1 + x_2 = -\frac{b}{a}$, $\ x_1 x_2 = \frac{c}{a}$ (gdy $\Delta \ge 0$)'
+    front: 'Co trzeba sprawdzić, zanim użyjesz wzorów Viète''a w zadaniu z parametrem?'
+    back: 'Że równanie jest kwadratowe ($a \neq 0$) i ma pierwiastki rzeczywiste: $\Delta \ge 0$, a gdy pierwiastki mają być różne — $\Delta > 0$.'
 
   - id: mat-kwadr-017
     type: flashcard
     difficulty: 2
-    front: '$\frac{1}{x_1} + \frac{1}{x_2}$ przez wzory Viète''a'
-    back: '$\frac{x_1 + x_2}{x_1x_2} = -\frac{b}{c}$ (gdy $\Delta \ge 0$ i $c \neq 0$)'
+    front: 'Jaki warunek (oprócz $\Delta \ge 0$) trzeba dopisać, gdy w zadaniu występuje $\frac{1}{x_1} + \frac{1}{x_2}$?'
+    back: 'Żaden pierwiastek nie może być zerem: $x_1x_2 \neq 0$, czyli $c \neq 0$.'
 
   - id: mat-kwadr-018
     type: cloze

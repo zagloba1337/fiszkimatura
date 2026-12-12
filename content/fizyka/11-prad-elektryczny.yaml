@@ -12,7 +12,7 @@ items:
     title: Natężenie prądu i nośniki ładunku
     body: |-
       $$I = \frac{\Delta q}{\Delta t}$$
-      Jednostka: amper. Umowny kierunek prądu — w obwodzie zewnętrznym od bieguna dodatniego do ujemnego, czyli **przeciwnie** do ruchu elektronów.
+      gdzie $I$ — natężenie prądu [A], $\Delta q$ — ładunek przepływający przez przekrój przewodnika [C] w czasie $\Delta t$ [s]. Umowny kierunek prądu — w obwodzie zewnętrznym od bieguna dodatniego do ujemnego, czyli **przeciwnie** do ruchu elektronów.
 
       Nośniki ładunku:
 
@@ -26,17 +26,20 @@ items:
     title: Prawo Ohma i opór przewodnika
     body: |-
       Dla przewodnika metalowego w stałej temperaturze natężenie prądu jest wprost proporcjonalne do napięcia. Opór:
-      $$R = \frac{U}{I}$$
-      Jednostka: om ($\Omega$).
-
-      Opór drutu: $R = \rho\dfrac{l}{S}$ — rośnie z długością, maleje z polem przekroju. $\rho$ — opór właściwy materiału.
+      $$R = \frac{U}{I}, \qquad R = \rho\frac{l}{S}$$
+      gdzie:
+      - $R$ — opór [Ω]; $U$ — napięcie [V]; $I$ — natężenie prądu [A]
+      - $\rho$ — opór właściwy materiału (nie gęstość!) [Ω·m]
+      - $l$ — długość drutu [m]; $S$ — pole przekroju poprzecznego [m²]
 
   - id: fiz-prad-003
     type: card
     difficulty: 2
     title: Opór a temperatura
     body: |-
-      **Metale** — opór rośnie ze wzrostem temperatury: silniejsze drgania sieci krystalicznej utrudniają ruch elektronów.
+      **Metale** — opór rośnie ze wzrostem temperatury: silniejsze drgania sieci krystalicznej utrudniają ruch elektronów. W pewnym zakresie temperatur:
+      $$R(T) = R(T_0)\,(1 + \alpha\,\Delta T)$$
+      gdzie $\alpha$ — temperaturowy współczynnik oporu [1/K], $\Delta T = T - T_0$ [K].
 
       **Półprzewodniki** — opór maleje ze wzrostem temperatury, bo szybko rośnie liczba nośników ładunku.
 
@@ -75,9 +78,14 @@ items:
     difficulty: 2
     title: Siła elektromotoryczna i opór wewnętrzny
     body: |-
-      Źródło ma SEM $\mathcal E$ i opór wewnętrzny $r$. Napięcie na zaciskach:
-      $$U = \mathcal E - Ir$$
-      Wykres $U(I)$ to prosta malejąca: przecięcie z osią napięcia to $\mathcal E$, nachylenie to $-r$. Gdy prąd nie płynie, $U = \mathcal E$.
+      $$\mathcal E = U + I R_w$$
+      gdzie:
+      - $\mathcal E$ — siła elektromotoryczna źródła [V]
+      - $U$ — napięcie na zaciskach źródła [V]
+      - $I$ — natężenie pobieranego prądu [A]
+      - $R_w$ — opór wewnętrzny źródła [Ω] (w wielu podręcznikach $r$)
+
+      Wykres $U(I)$ to prosta malejąca: przecięcie z osią napięcia to $\mathcal E$, nachylenie to $-R_w$. Gdy prąd nie płynie, $U = \mathcal E$.
 
   - id: fiz-prad-008
     type: card
@@ -85,7 +93,7 @@ items:
     title: Moc prądu i ciepło Joule’a-Lenza
     body: |-
       $$P = UI = I^2R = \frac{U^2}{R}$$
-      Ciepło wydzielone na oporniku w czasie $t$: $Q = I^2Rt$.
+      gdzie $P$ — moc [W], $U$ — napięcie na oporniku [V], $I$ — natężenie [A], $R$ — opór [Ω]. Ciepło wydzielone na oporniku w czasie $t$: $Q = I^2Rt$ [J].
 
       Dane znamionowe, np. „230 V, 60 W”, oznaczają moc pobieraną przy napięciu znamionowym — z nich można wyznaczyć opór i prąd urządzenia.
 
@@ -116,9 +124,9 @@ items:
     question: Jak zmienia się opór półprzewodnika, gdy rośnie jego temperatura?
     options:
       - Maleje
-      - Rośnie
-      - Nie zmienia się
-      - Rośnie, a potem gwałtownie spada do zera
+      - Rośnie, bo silniej drga sieć krystaliczna
+      - Nie zmienia się, bo liczba nośników jest stała
+      - Maleje tylko w temperaturach poniżej 0 °C
     answer: 0
     explanation: W wyższej temperaturze więcej elektronów uzyskuje energię potrzebną do przewodzenia — przybywa nośników ładunku. Opór metali zachowuje się odwrotnie.
 
@@ -132,7 +140,7 @@ items:
       - Natężenie prądu zwarcia
       - Moc maksymalna baterii
     answer: 0
-    explanation: 'Z $U = \mathcal E - Ir$ dla $I = 0$ mamy $U = \mathcal E$. Opór wewnętrzny to wartość bezwzględna nachylenia prostej, a prąd zwarcia — punkt przecięcia z osią natężenia.'
+    explanation: 'Z $U = \mathcal E - IR_w$ dla $I = 0$ mamy $U = \mathcal E$. Opór wewnętrzny to wartość bezwzględna nachylenia prostej, a prąd zwarcia — punkt przecięcia z osią natężenia.'
 
   - id: fiz-prad-013
     type: mcq
@@ -151,7 +159,7 @@ items:
     difficulty: 2
     statement: Napięcie na zaciskach źródła jest zawsze równe jego sile elektromotorycznej.
     answer: false
-    explanation: Gdy płynie prąd, część napięcia „odkłada się” na oporze wewnętrznym — $U = \mathcal E - Ir$. Równość zachodzi tylko przy $I = 0$.
+    explanation: Gdy płynie prąd, część napięcia „odkłada się” na oporze wewnętrznym — $U = \mathcal E - IR_w$. Równość zachodzi tylko przy $I = 0$.
 
   - id: fiz-prad-015
     type: tf
@@ -188,3 +196,86 @@ items:
     statement: Opór zastępczy kilku oporników połączonych równolegle jest mniejszy od najmniejszego z ich oporów.
     answer: true
     explanation: Każda dodatkowa gałąź to dodatkowa droga dla prądu, więc przy tym samym napięciu płynie większy prąd całkowity.
+
+  - id: fiz-prad-020
+    type: mcq
+    difficulty: 1
+    question: Co jest nośnikiem prądu elektrycznego w elektrolicie?
+    options:
+      - Jony dodatnie i ujemne
+      - Wyłącznie elektrony swobodne
+      - Wyłącznie jony dodatnie
+      - Elektrony swobodne i jony dodatnie
+    answer: 0
+    explanation: W elektrolicie (roztworze soli, kwasu, zasady) poruszają się jony obu znaków — w przeciwne strony. Elektrony swobodne są nośnikami w metalach.
+
+  - id: fiz-prad-021
+    type: tf
+    difficulty: 2
+    statement: Charakterystyka prądowo-napięciowa żarówki jest prostą przechodzącą przez początek układu.
+    answer: false
+    explanation: Włókno nagrzewa się tym bardziej, im większy płynie prąd, a opór metalu rośnie z temperaturą. Wykres $I(U)$ zakrzywia się więc w stronę osi napięcia.
+
+  - id: fiz-prad-022
+    type: mcq
+    difficulty: 1
+    question: Jaką rolę pełni dioda w prostowniku?
+    options:
+      - Przepuszcza prąd praktycznie tylko w jednym kierunku
+      - Podwyższa wartość napięcia przemiennego
+      - Magazynuje ładunek i wygładza napięcie
+      - Ogranicza natężenie prądu zgodnie z prawem Ohma
+    answer: 0
+    explanation: Dlatego z prądu przemiennego powstaje prąd płynący w jednym kierunku. Napięcie podwyższa transformator, ładunek magazynuje kondensator, a prąd ogranicza opornik.
+
+  - id: fiz-prad-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\rho$ we wzorze $R = \rho\dfrac{l}{S}$?
+    options:
+      - Opór właściwy materiału, w Ω·m
+      - Gęstość materiału przewodu, w kg/m³
+      - Opór przypadający na jeden metr przewodu, w Ω/m
+      - Temperaturowy współczynnik oporu, w 1/K
+    answer: 0
+    explanation: 'Opór właściwy to cecha materiału. Litera $\rho$ oznacza też gęstość (w hydrostatyce), ale tu chodzi o własność elektryczną. Opór na metr długości to $\rho/S$ — zależy jeszcze od przekroju.'
+
+  - id: fiz-prad-024
+    type: mcq
+    difficulty: 3
+    question: Co oznacza symbol $\alpha$ we wzorze $R(T) = R(T_0)(1 + \alpha\Delta T)$?
+    options:
+      - Temperaturowy współczynnik oporu, w 1/K
+      - Współczynnik rozszerzalności liniowej drutu, w 1/K
+      - Opór właściwy metalu w temperaturze $T_0$, w Ω·m
+      - Przyrost oporu przypadający na 1 K, w Ω/K
+    answer: 0
+    explanation: '$\alpha$ mówi, o jaką część oporu początkowego rośnie opór przy ogrzaniu o 1 K. Przyrost oporu na kelwin w omach to iloczyn $\alpha R(T_0)$, a nie samo $\alpha$. Wzrost oporu metali wynika z drgań sieci, a nie z rozszerzalności drutu.'
+
+  - id: fiz-prad-025
+    type: tf
+    difficulty: 2
+    statement: We wzorze $\mathcal E = U + IR_w$ symbol $R_w$ oznacza opór odbiornika podłączonego do źródła.
+    answer: false
+    explanation: '$R_w$ to opór wewnętrzny samego źródła. Iloczyn $IR_w$ to napięcie „tracone” wewnątrz źródła, a $U$ — napięcie na jego zaciskach (i na odbiorniku).'
+
+  - id: fiz-prad-026
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z działu „prąd elektryczny” do wielkości i jej jednostki
+    pairs:
+      - ['$I$', natężenie prądu (A)]
+      - ['$R$', opór elektryczny (Ω)]
+      - ['$\rho$', opór właściwy (Ω·m)]
+      - ['$\mathcal E$', siła elektromotoryczna (V)]
+      - ['$R_w$', opór wewnętrzny źródła (Ω)]
+      - ['$\alpha$', temperaturowy współczynnik oporu (1/K)]
+
+  - id: fiz-prad-027
+    type: flashcard
+    difficulty: 2
+    front: Litera $I$ we wzorach z tablic CKE — jakie ma znaczenia?
+    back: |-
+      - natężenie prądu [A] — $I = \Delta Q/\Delta t$,
+      - moment bezwładności [kg·m²] — $L = I\omega$,
+      - natężenie fali [W/m²] — $I \sim A^2$.

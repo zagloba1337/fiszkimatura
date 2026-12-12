@@ -10,18 +10,18 @@ items:
     difficulty: 1
     title: Model klasyczny
     body: |-
-      Jeśli zbiór zdarzeń elementarnych $\Omega$ jest skończony, a wszystkie zdarzenia elementarne są jednakowo prawdopodobne, to $$P(A) = \frac{|A|}{|\Omega|}$$
-      gdzie $|A|$ to liczba zdarzeń elementarnych sprzyjających zdarzeniu $A$.
+      $P(A) = \frac{|A|}{|\Omega|}$ wolno stosować tylko wtedy, gdy $\Omega$ jest skończony, a **wszystkie zdarzenia elementarne są jednakowo prawdopodobne**.
+
+      Pułapka: przy rzucie dwiema kostkami sumy oczek $2, 3, \dots, 12$ nie są jednakowo prawdopodobne. Zdarzeniami elementarnymi są uporządkowane pary wyników (36 par), a nie sumy (11 wartości).
 
   - id: mat-prawd-002
     type: card
     difficulty: 1
     title: Własności prawdopodobieństwa
     body: |-
-      - $0 \le P(A) \le 1$, $P(\Omega) = 1$, $P(\varnothing) = 0$
-      - $P(A') = 1 - P(A)$ — zdarzenie przeciwne
-      - $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
-      - jeśli $A \subset B$, to $P(A) \le P(B)$
+      - $P(A') = 1 - P(A)$: przy „co najmniej jeden” zwykle łatwiej policzyć zdarzenie przeciwne „ani jeden”
+      - w $P(A \cup B)$ odejmujemy $P(A \cap B)$, bo wyniki wspólne policzylibyśmy dwa razy; dla zdarzeń rozłącznych ta poprawka znika
+      - jeśli $A \subset B$, to $P(A) \le P(B)$; zawsze $0 \le P(A) \le 1$
 
   - id: mat-prawd-003
     type: card
@@ -36,9 +36,9 @@ items:
     difficulty: 2
     title: Prawdopodobieństwo całkowite
     body: |-
-      Jeśli zdarzenia $B_1, \dots, B_n$ są parami rozłączne, mają dodatnie prawdopodobieństwa i w sumie dają $\Omega$, to dla każdego zdarzenia $A$:
-      $$P(A) = P(A \mid B_1)P(B_1) + \dots + P(A \mid B_n)P(B_n)$$
-      W drzewku: mnożymy wzdłuż gałęzi, dodajemy gałęzie prowadzące do $A$.
+      Stosujemy, gdy wynik zależy od tego, który z kilku wykluczających się przypadków zaszedł (np. z której urny losujemy). Założenia: zdarzenia $B_1, \dots, B_n$ są parami rozłączne, mają dodatnie prawdopodobieństwa i w sumie dają $\Omega$.
+
+      W drzewku: mnożymy prawdopodobieństwa wzdłuż gałęzi, a dodajemy gałęzie prowadzące do $A$ — to właśnie wzór z karty.
 
   - id: mat-prawd-005
     type: card
@@ -54,16 +54,19 @@ items:
     difficulty: 2
     title: Schemat Bernoullego
     body: |-
-      $n$ niezależnych prób, w każdej sukces z tym samym prawdopodobieństwem $p$, porażka z $q = 1 - p$. Prawdopodobieństwo dokładnie $k$ sukcesów: $$P(S_n = k) = \binom{n}{k}p^k q^{n-k}$$
+      Warunki: $n$ **niezależnych** prób, w każdej tylko sukces lub porażka, a prawdopodobieństwo sukcesu $p$ jest w każdej próbie takie samo.
+
+      We wzorze z karty $p^k q^{n-k}$ to prawdopodobieństwo jednego konkretnego układu $k$ sukcesów, a $\binom{n}{k}$ — liczba sposobów wyboru prób, w których te sukcesy wystąpią.
 
   - id: mat-prawd-007
     type: card
     difficulty: 1
     title: Średnie i mediana
     body: |-
-      - średnia ważona (wagi $w_i > 0$): $\frac{w_1x_1 + \dots + w_nx_n}{w_1 + \dots + w_n}$
-      - mediana: po uporządkowaniu danych — wyraz środkowy (nieparzysta liczba danych) albo średnia arytmetyczna dwóch środkowych (parzysta)
-      - dominanta: wartość występująca najczęściej
+      - mediana: po **uporządkowaniu** danych — wyraz środkowy albo średnia arytmetyczna dwóch środkowych (przy parzystej liczbie danych); jest odporna na wartości skrajne
+      - średnia arytmetyczna: jedna skrajna wartość może ją mocno przesunąć
+      - średnia ważona: każda wartość liczy się tyle razy, ile wskazuje jej waga
+      - dominanta: wartość występująca najczęściej; może ich być kilka
 
   - id: mat-prawd-008
     type: mcq
@@ -80,26 +83,26 @@ items:
   - id: mat-prawd-009
     type: mcq
     difficulty: 2
-    question: 'Prawdopodobieństwo warunkowe $P(A \mid B)$, gdzie $P(B) > 0$, wyraża się wzorem:'
+    question: 'Co oznacza zapis $P(A \mid B)$ (przy $P(B) > 0$)?'
     options:
-      - $\frac{P(A \cap B)}{P(B)}$
-      - $\frac{P(A \cap B)}{P(A)}$
-      - $P(A) \cdot P(B)$
-      - $\frac{P(A)}{P(B)}$
+      - Prawdopodobieństwo $A$, gdy wiadomo, że zaszło $B$
+      - Prawdopodobieństwo $B$, gdy wiadomo, że zaszło $A$
+      - Prawdopodobieństwo, że $A$ i $B$ zajdą jednocześnie
+      - Prawdopodobieństwo, że zajdzie $A$, a nie zajdzie $B$
     answer: 0
-    explanation: 'Dzielimy przez prawdopodobieństwo warunku, czyli zdarzenia, o którym wiemy, że zaszło. Wzór z $P(A)$ w mianowniku daje $P(B \mid A)$.'
+    explanation: 'Warunek (to, co wiemy) stoi za kreską. Zawężamy $\Omega$ do $B$, dlatego we wzorze dzielimy przez $P(B)$. Jednoczesne zajście to $P(A \cap B)$.'
 
   - id: mat-prawd-010
     type: mcq
     difficulty: 2
-    question: 'W schemacie Bernoullego prawdopodobieństwo dokładnie $k$ sukcesów w $n$ próbach to:'
+    question: 'Co oznacza czynnik $\binom{n}{k}$ we wzorze na prawdopodobieństwo $k$ sukcesów w schemacie Bernoullego?'
     options:
-      - $\binom{n}{k}p^k(1-p)^{n-k}$
-      - $p^k(1-p)^{n-k}$
-      - $\binom{n}{k}p^k$
-      - $\binom{n}{k}p^{n-k}(1-p)^k$
+      - Liczbę sposobów wyboru, w których $k$ spośród $n$ prób wystąpią sukcesy
+      - Prawdopodobieństwo jednego konkretnego układu $k$ sukcesów i $n - k$ porażek
+      - Liczbę wszystkich możliwych wyników serii $n$ prób
+      - Liczbę sukcesów, której średnio należy oczekiwać w $n$ próbach
     answer: 0
-    explanation: 'Wyrażenie $p^k(1-p)^{n-k}$ to prawdopodobieństwo jednego konkretnego układu sukcesów; takich układów jest $\binom{n}{k}$.'
+    explanation: 'Prawdopodobieństwo jednego układu to $p^k q^{n-k}$, a takich układów (wyborów miejsc dla sukcesów) jest $\binom{n}{k}$. Wszystkich wyników serii jest $2^n$, a oczekiwana liczba sukcesów to $np$.'
 
   - id: mat-prawd-011
     type: mcq
@@ -119,18 +122,18 @@ items:
     question: 'W której sytuacji stosujemy wzór Bayesa?'
     options:
       - Znamy $P(A \mid B_i)$ i $P(B_i)$, a szukamy $P(B_k \mid A)$
-      - Szukamy prawdopodobieństwa sumy dwóch zdarzeń
-      - Liczymy prawdopodobieństwo $k$ sukcesów w $n$ próbach
-      - Zbiór $\Omega$ jest nieskończony
+      - Znamy $P(A \mid B_i)$ i $P(B_i)$, a szukamy $P(A)$
+      - Liczymy prawdopodobieństwo $k$ sukcesów w $n$ niezależnych próbach
+      - Znamy $P(A \cap B)$ i $P(B)$, a szukamy $P(A \cup B)$
     answer: 0
-    explanation: 'Wzór Bayesa „odwraca” warunek: z prawdopodobieństw skutku przy danych przyczynach wyznacza prawdopodobieństwo przyczyny przy znanym skutku.'
+    explanation: 'Wzór Bayesa „odwraca” warunek: z prawdopodobieństw skutku przy danych przyczynach wyznacza prawdopodobieństwo przyczyny przy znanym skutku. Samo $P(A)$ daje wzór na prawdopodobieństwo całkowite.'
 
   - id: mat-prawd-013
     type: tf
     difficulty: 1
-    statement: 'Dla każdego zdarzenia $A$ zachodzi $P(A'') = 1 - P(A)$, gdzie $A''$ to zdarzenie przeciwne.'
-    answer: true
-    explanation: 'Zdarzenia $A$ i $A''$ są rozłączne i w sumie dają $\Omega$, więc $P(A) + P(A'') = 1$.'
+    statement: 'Zdarzeniem przeciwnym do zdarzenia „w 5 rzutach monetą wypadnie co najmniej jeden orzeł” jest zdarzenie „wypadnie co najmniej jedna reszka”.'
+    answer: false
+    explanation: 'Zdarzenie przeciwne to „nie wypadnie ani jeden orzeł”, czyli same reszki. Stąd $P = 1 - \left(\frac{1}{2}\right)^5$.'
 
   - id: mat-prawd-014
     type: tf
@@ -174,10 +177,17 @@ items:
   - id: mat-prawd-020
     type: pairs
     difficulty: 2
-    prompt: Dopasuj wzór do jego nazwy
+    prompt: Dopasuj sytuację do narzędzia, którego należy użyć
     pairs:
-      - ['$\frac{P(A \cap B)}{P(B)}$', 'prawdopodobieństwo warunkowe']
-      - ['$\frac{|A|}{|\Omega|}$', 'model klasyczny']
-      - ['$\binom{n}{k}p^k q^{n-k}$', 'schemat Bernoullego']
-      - ['$P(A \mid B_1)P(B_1) + \dots + P(A \mid B_n)P(B_n)$', 'prawdopodobieństwo całkowite']
-      - ['$P(A) + P(B) - P(A \cap B)$', 'prawdopodobieństwo sumy zdarzeń']
+      - ['urnę wybieramy rzutem monetą, potem losujemy kulę; szukamy P(kula biała)', 'prawdopodobieństwo całkowite']
+      - ['wylosowano kulę białą; szukamy P, że pochodzi z pierwszej urny', 'wzór Bayesa']
+      - ['10 rzutów kostką; szukamy P dokładnie trzech szóstek', 'schemat Bernoullego']
+      - ['4 rzuty kostką; szukamy P co najmniej jednej szóstki', 'zdarzenie przeciwne']
+      - ['wiadomo, że suma oczek na dwóch kostkach jest parzysta; szukamy P dubletu', 'prawdopodobieństwo warunkowe']
+
+  - id: mat-prawd-021
+    type: tf
+    difficulty: 2
+    statement: 'Przy rzucie dwiema kostkami możliwych sum oczek jest 11, więc prawdopodobieństwo sumy równej 7 wynosi $\frac{1}{11}$.'
+    answer: false
+    explanation: 'Sumy nie są jednakowo prawdopodobne, więc nie mogą być zdarzeniami elementarnymi modelu klasycznego. Par wyników jest 36, sumę 7 daje 6 z nich: $P = \frac{1}{6}$.'

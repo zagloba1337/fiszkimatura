@@ -171,12 +171,24 @@ items:
 
   - id: ang-wf-020
     type: pairs
-    difficulty: 1
-    prompt: Dopasuj przymiotnik do jego zaprzeczenia
+    difficulty: 2
+    prompt: Dopasuj przymiotnik do przedrostka, który tworzy jego zaprzeczenie
     pairs:
-      - ["responsible", "irresponsible"]
-      - ["mature", "immature"]
-      - ["logical", "illogical"]
-      - ["honest", "dishonest"]
-      - ["correct", "incorrect"]
-      - ["usual", "unusual"]
+      - ["responsible", "ir-"]
+      - ["mature", "im-"]
+      - ["logical", "il-"]
+      - ["honest", "dis-"]
+      - ["correct", "in-"]
+      - ["usual", "un-"]
+
+  - id: ang-wf-021
+    type: mcq
+    difficulty: 2
+    question: "Przymiotnik od *access* (np. *a building ___ to wheelchair users*) to:"
+    options:
+      - accessible
+      - accessable
+      - accessive
+      - accessful
+    answer: 0
+    explanation: "*Access → accessible* (przyrostek *-ible*, nie *-able*). Podobnie *response → responsible*, ale *rely → reliable*."

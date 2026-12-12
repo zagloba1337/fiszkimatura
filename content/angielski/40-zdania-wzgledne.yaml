@@ -173,3 +173,10 @@ items:
       - ["where", "miejsce"]
       - ["when", "czas"]
       - ["why", "przyczyna (po *reason*)"]
+
+  - id: ang-rel-020
+    type: tf
+    difficulty: 2
+    statement: "W zdaniu *The man called you yesterday is my uncle* poprawnie pominięto zaimek względny."
+    answer: false
+    explanation: "Zaimek jest tu podmiotem zdania względnego (*who called you*), więc nie można go pominąć. Pomijamy go tylko jako dopełnienie: *The man (who) you called is my uncle.*"

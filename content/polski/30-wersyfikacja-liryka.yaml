@@ -127,9 +127,9 @@ items:
       - Wiersz wolny
       - Wiersz biały
       - Wiersz sylabiczny
-      - Sonet
+      - Wiersz toniczny
     answer: 0
-    explanation: Wiersz biały zachowuje regularną miarę, rezygnuje tylko z rymów; wiersz wolny nie ma żadnych stałych miar.
+    explanation: Wiersz biały zachowuje regularną miarę, rezygnuje tylko z rymów; wiersz sylabiczny ma stałą liczbę sylab, a toniczny — stałą liczbę akcentów. Wiersz wolny nie ma żadnych stałych miar.
 
   - id: pol-wers-014
     type: mcq
@@ -243,10 +243,10 @@ items:
     difficulty: 3
     question: Jaką funkcję pełni zwykle przerzutnia?
     options:
-      - Wyróżnia przeniesione słowo i zaburza płynność, oddając np. napięcie lub wzruszenie
-      - Wyznacza stałą przerwę intonacyjną w środku wersu
-      - Powtarza ten sam wers na końcu każdej strofy
-      - Łączy sąsiednie wersy współbrzmieniem zakończeń
+      - Wyróżnia przeniesione słowo i oddaje napięcie lub wzruszenie
+      - Dzieli dłuższy wers na dwie części stałą przerwą intonacyjną
+      - Powtarza ten sam wers na końcu strofy, podkreślając główną myśl
+      - Łączy sąsiednie wersy współbrzmieniem ich zakończeń
     answer: 0
     explanation: Pozostałe odpowiedzi opisują średniówkę, refren i rym.
 
@@ -256,3 +256,34 @@ items:
     statement: Rym żeński jest w polszczyźnie najczęstszy, ponieważ akcent wyrazowy pada zwykle na przedostatnią sylabę.
     answer: true
     explanation: Większość polskich wyrazów ma akcent paroksytoniczny, więc współbrzmienie obejmuje zwykle dwie ostatnie sylaby.
+
+  - id: pol-wers-030
+    type: mcq
+    difficulty: 2
+    question: Opisanie, kto mówi w wierszu, do kogo, gdzie, kiedy i w jakich okolicznościach, to określenie…
+    options:
+      - sytuacji lirycznej
+      - podmiotu lirycznego
+      - adresata lirycznego
+      - liryki pośredniej
+    answer: 0
+    explanation: Sytuacja liryczna obejmuje wszystkie okoliczności wypowiedzi. Podmiot i adresat to tylko jej elementy (kto mówi i do kogo).
+
+  - id: pol-wers-031
+    type: mcq
+    difficulty: 2
+    question: Wiersz zbudowany z apostrof i wezwań w trybie rozkazującym, skierowanych do konkretnego „ty”, to przykład liryki…
+    options:
+      - zwrotu do adresata
+      - podmiotu zbiorowego
+      - opisowej
+      - sytuacyjnej
+    answer: 0
+    explanation: Liryka zwrotu do adresata (apelatywna) to wypowiedź skierowana do kogoś. W liryce podmiotu zbiorowego mówi „my”, a liryka opisowa i sytuacyjna to odmiany liryki pośredniej.
+
+  - id: pol-wers-032
+    type: tf
+    difficulty: 3
+    statement: W rymie męskim współbrzmienie obejmuje dwie ostatnie sylaby wersu, np. „góry — chmury”.
+    answer: false
+    explanation: „Góry — chmury” to rym żeński (akcent na przedostatniej sylabie). W rymie męskim współbrzmi tylko ostatnia, akcentowana sylaba, np. „dzień — cień”.

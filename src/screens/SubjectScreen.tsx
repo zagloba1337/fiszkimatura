@@ -1,4 +1,6 @@
+import { ChevronDown } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
+import { SubjectIcon } from '../components/icons';
 import { itemsIn, topicsOf } from '../content';
 import { SUBJECT_IDS, type SubjectId } from '../content/schema';
 import { SUBJECTS } from '../content/subjects';
@@ -18,7 +20,12 @@ export function SubjectScreen() {
   return (
     <main className="page" style={subjectStyle(s.id)}>
       <BackLink to="/" label="Start" />
-      <h1 className="page-title subj-accent">{s.name}</h1>
+      <h1 className="page-title page-title--icon">
+        <span className="icon-tile">
+          <SubjectIcon subject={s.id} size={26} />
+        </span>
+        {s.name}
+      </h1>
       <p className="muted">Poziom {s.level}</p>
       <div className="actions">
         <Link to={`/feed/s-${s.id}`} className="btn btn--primary">
@@ -29,7 +36,7 @@ export function SubjectScreen() {
           className="btn btn--ghost"
           onClick={() => document.getElementById('caly-przedmiot')?.scrollIntoView({ behavior: 'smooth' })}
         >
-          Powtórki, sprint, quizy ↓
+          Powtórki, sprint, quizy <ChevronDown aria-hidden size={18} strokeWidth={2.5} />
         </button>
       </div>
 

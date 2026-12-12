@@ -153,11 +153,11 @@ items:
     question: „Nie słuchajcie go — przecież on nawet nie skończył studiów”. Jaki to argument?
     options:
       - Ad personam
-      - Do litości
+      - Do autorytetu
       - Rzeczowy
       - Do niewiedzy
     answer: 0
-    explanation: Mówiący atakuje osobę, a nie jej poglądy — to argument pozamerytoryczny ad personam.
+    explanation: Mówiący atakuje osobę (jej wykształcenie), a nie poglądy — to argument pozamerytoryczny ad personam. Argument do autorytetu polegałby na powołaniu się na czyjeś zdanie, a rzeczowy — na faktach dotyczących samej sprawy.
 
   - id: pol-ret-015
     type: mcq
@@ -189,9 +189,9 @@ items:
     question: Czym hipoteza różni się od tezy?
     options:
       - Jest przypuszczeniem, które weryfikujemy dopiero w toku wywodu
-      - Jest zawsze fałszywa
-      - Nie wymaga żadnego uzasadnienia
-      - Może pojawić się wyłącznie w zakończeniu pracy
+      - Jest stanowiskiem, które formułujemy dopiero w zakończeniu pracy
+      - Jest stanowiskiem, którego nie trzeba uzasadniać argumentami
+      - Jest pytaniem retorycznym, które otwiera wypracowanie
     answer: 0
     explanation: Tezę stawiamy i udowadniamy, hipotezę sprawdzamy — w zakończeniu ją potwierdzamy, odrzucamy lub modyfikujemy.
 
@@ -213,11 +213,11 @@ items:
     question: Która forma rozmowy polega na rzeczowej wymianie poglądów w celu zbliżenia się do prawdy lub porozumienia?
     options:
       - Dyskusja
+      - Spór
       - Kłótnia
       - Erystyka
-      - Monolog
     answer: 0
-    explanation: Dyskusja jest rzeczowa i oparta na szacunku. W kłótni dominują emocje, erystyka zaś służy wygraniu sporu za wszelką cenę.
+    explanation: Dyskusja jest rzeczowa i służy zbliżeniu się do prawdy lub porozumienia. W sporze strony bronią przeciwnych stanowisk, w kłótni dominują emocje i ataki osobiste, a erystyka służy wygraniu sporu za wszelką cenę.
 
   - id: pol-ret-020
     type: tf
@@ -303,3 +303,60 @@ items:
       - Niepostrzeżenie zmienia się temat rozmowy
     answer: 0
     explanation: Np. „albo jesteś z nami, albo przeciwko nam” — pomija się wszystkie stanowiska pośrednie.
+
+  - id: pol-ret-031
+    type: tf
+    difficulty: 1
+    statement: Samo przywołanie postaci z lektury jest już argumentem — nie trzeba wyjaśniać, co z tego przykładu wynika dla tezy.
+    answer: false
+    explanation: Przykład tylko ilustruje argument. Żeby wspierał tezę, trzeba pokazać, co z niego wynika (odpowiedzieć na pytanie „dlaczego tak uważam?”).
+
+  - id: pol-ret-032
+    type: mcq
+    difficulty: 2
+    question: Mówca przekonuje słuchaczy, odwołując się do ich dumy z osiągnięć przodków. Jakiego rodzaju to argument?
+    options:
+      - emocjonalny
+      - rzeczowy
+      - logiczny
+      - ad personam
+    answer: 0
+    explanation: Argument emocjonalny odwołuje się do uczuć odbiorcy (dumy, współczucia, lęku). Rzeczowy opiera się na faktach i danych, logiczny — na wnioskowaniu z przesłanek, a ad personam atakuje osobę.
+
+  - id: pol-ret-033
+    type: mcq
+    difficulty: 2
+    question: Na czym polega gradacyjny (rosnący) układ argumentów?
+    options:
+      - Argumenty następują od najsłabszego do najmocniejszego
+      - Argumenty następują od najmocniejszego do najsłabszego
+      - Argumenty następują w kolejności powstania omawianych lektur
+      - Argumenty przeplatają się na przemian z kontrargumentami
+    answer: 0
+    explanation: Najmocniejszy argument stoi na końcu, bo ostatni najlepiej zostaje w pamięci odbiorcy.
+
+  - id: pol-ret-034
+    type: tf
+    difficulty: 2
+    statement: Na maturze, omawiając środek retoryczny, wystarczy go poprawnie nazwać — nie trzeba wyjaśniać, jak oddziałuje na odbiorcę.
+    answer: false
+    explanation: Trzeba umieć także wyjaśnić funkcję środka — np. że pytanie retoryczne angażuje odbiorcę i wzmacnia przekaz.
+
+  - id: pol-ret-035
+    type: tf
+    difficulty: 1
+    statement: W wypracowaniu tezę lub hipotezę formułuje się we wstępie, a w zakończeniu podsumowuje się wywód i potwierdza (lub weryfikuje) stanowisko.
+    answer: true
+    explanation: Wstęp wprowadza w problem i stawia tezę lub hipotezę, rozwinięcie zawiera argumenty z przykładami i kontekstami, zakończenie zbiera wnioski.
+
+  - id: pol-ret-036
+    type: mcq
+    difficulty: 3
+    question: Którą cechę nowomowy (wg Michała Głowińskiego) opisuje zjawisko, że władza sama narzuca słowom znaczenia?
+    options:
+      - arbitralność
+      - rytualność
+      - magiczność
+      - wartościowanie
+    answer: 0
+    explanation: Arbitralność to narzucanie znaczeń przez władzę. Rytualność to powtarzanie gotowych formuł, magiczność — przekonanie, że słowo zastępuje rzeczywistość, a wartościowanie — ostry podział na „my” i „oni”.

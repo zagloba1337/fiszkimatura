@@ -103,9 +103,9 @@ items:
     question: "It's the first time I ___ sushi."
     options:
       - have eaten
-      - eat
+      - had eaten
       - ate
-      - am eating
+      - eat
     answer: 0
     explanation: "Po *It's the first/second time…* używamy Present Perfect. W przeszłości odpowiednio Past Perfect: *It was the first time I had eaten sushi.*"
 
@@ -156,8 +156,8 @@ items:
   - id: ang-tns-018
     type: cloze
     difficulty: 3
-    text: "She was exhausted because she [[had been running|'d been running]] for over an hour. (run)"
-    explanation: "Czynność trwała do momentu w przeszłości i wyjaśnia stan w tym momencie → Past Perfect Continuous."
+    text: "She was exhausted because she [[had been running|'d been running]] for over an hour. (run — forma ciągła)"
+    explanation: "Czynność trwała do momentu w przeszłości i wyjaśnia stan w tym momencie → Past Perfect Continuous (*had been* + -ing)."
 
   - id: ang-tns-019
     type: pairs
@@ -182,3 +182,34 @@ items:
       - "been"
       - "to"
       - "Japan?"
+
+  - id: ang-tns-021
+    type: mcq
+    difficulty: 2
+    question: "I ___ three chapters of this book since lunch, so I'm almost halfway through."
+    options:
+      - have read
+      - have been reading
+      - read
+      - had read
+    answer: 0
+    explanation: "Liczba ukończonych rzeczy (*three chapters*) → Present Perfect Simple; forma ciągła akcentuje czas trwania, a nie wynik. *Since* wyklucza Past Simple, a odniesienie do teraz — Past Perfect."
+
+  - id: ang-tns-022
+    type: mcq
+    difficulty: 1
+    question: "W zdaniu *Look at those black clouds! It's going to rain.* konstrukcja *going to* wyraża:"
+    options:
+      - przewidywanie na podstawie widocznych oznak
+      - decyzję podjętą w chwili mówienia
+      - ustalony plan z konkretną datą
+      - zdarzenie wynikające z rozkładu jazdy
+    answer: 0
+    explanation: "*Going to* — przewidywanie oparte na tym, co widać, oraz zamiar. Decyzja w chwili mówienia → *will*, ustalony plan → Present Continuous, rozkład jazdy → Present Simple."
+
+  - id: ang-tns-023
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *I have lost my keys yesterday* jest poprawne, bo skutek (brak kluczy) jest widoczny teraz."
+    answer: false
+    explanation: "Określony czas przeszły (*yesterday*) wymusza Past Simple: *I lost my keys yesterday.* Bez okolicznika czasu: *I have lost my keys.*"

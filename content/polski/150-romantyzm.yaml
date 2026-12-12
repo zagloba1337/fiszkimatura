@@ -108,21 +108,21 @@ items:
     question: Którym utworem rozpoczął się romantyzm w Polsce?
     options:
       - „Balladami i romansami” Mickiewicza
-      - „Panem Tadeuszem” Mickiewicza
-      - „Balladyną” Słowackiego
-      - „Zemstą” Fredry
+      - „Grażyną” Mickiewicza
+      - „Sonetami krymskimi” Mickiewicza
+      - „Konradem Wallenrodem” Mickiewicza
     answer: 0
-    explanation: Tom „Ballady i romanse” wydano w 1822 r. w Wilnie — to umowna data początku polskiego romantyzmu.
+    explanation: Tom „Ballady i romanse” wydano w 1822 r. w Wilnie — to umowna data początku polskiego romantyzmu. „Grażyna” ukazała się w 1823 r., „Sonety krymskie” w 1826 r., „Konrad Wallenrod” w 1828 r.
 
   - id: pol-rom-011
     type: mcq
     difficulty: 1
     question: Kogo w „Romantyczności” symbolizuje Starzec ze „szkiełkiem i okiem”?
     options:
-      - Racjonalistę, uczonego wierzącego tylko w naukę i zmysły
-      - Księdza, który potępia dziewczynę
-      - Ojca zmarłego Jasieńka
-      - Ducha przodków
+      - Racjonalistę, który ufa tylko nauce i zmysłom
+      - Duchownego, który potępia wiarę w zjawy
+      - Ojca dziewczyny, który chce ją uspokoić
+      - Lud, który boi się świata zmarłych
     answer: 0
     explanation: Starzec to uosobienie oświeceniowego racjonalizmu. Narrator przeciwstawia mu „czucie i wiarę”.
 
@@ -132,9 +132,9 @@ items:
     question: Którą cechę ballady jako gatunku podkreśla określenie „synkretyczny”?
     options:
       - Łączy cechy epiki, liryki i dramatu
-      - Opisuje wyłącznie wydarzenia historyczne
-      - Zawsze kończy się szczęśliwie
-      - Jest pisana prozą poetycką
+      - Łączy wątki historyczne z miłosnymi
+      - Łączy fragmenty wierszowane z prozą
+      - Łączy motywy ludowe z mitologią antyczną
     answer: 0
     explanation: Ballada ma fabułę (epika), nastrojowość i rytm (liryka) oraz dialogi (dramat).
 
@@ -143,12 +143,12 @@ items:
     difficulty: 1
     question: Jak ginie Balladyna?
     options:
-      - Zostaje rażona piorunem po wydaniu wyroku śmierci na samą siebie
-      - Zostaje otruta przez Kostryna
+      - Ginie od pioruna po wydaniu wyroku na samą siebie
+      - Umiera otruta przez Kostryna podczas uczty
       - Ginie w bitwie z wojskami Kirkora
-      - Topi się w jeziorze Gopło
+      - Topi się w Gople, dręczona wyrzutami sumienia
     answer: 0
-    explanation: Jako królowa sądzi m.in. sprawę zabójstwa siostry i wydaje wyrok „winna śmierci” — wtedy spada piorun. To kara boska.
+    explanation: Jako królowa sądzi m.in. sprawę zabójstwa siostry i wydaje wyrok „winna śmierci” — wtedy spada piorun. To kara boska. To Balladyna otruła Kostryna, a Kirkor zginął w bitwie z jej wojskami.
 
   - id: pol-rom-014
     type: mcq
@@ -168,9 +168,9 @@ items:
     question: O co kłócą się Cześnik i Rejent w „Zemście”?
     options:
       - O mur graniczny w zamku, który dzielą
-      - O rękę Klary
-      - O spadek po Podstolinie
-      - O urząd sędziego
+      - O granice pól i lasów przy zamku
+      - O dług niespłacony od czasów młodości
+      - O pierwszeństwo w urzędach powiatu
     answer: 0
     explanation: Spór o naprawę muru granicznego to pretekst do zadawnionej wrogości sąsiadów.
 
@@ -179,10 +179,10 @@ items:
     difficulty: 3
     question: Na czym polega „zemsta” Cześnika?
     options:
-      - Zmusza Wacława, syna Rejenta, do natychmiastowego ślubu z Klarą, by pokrzyżować plany Rejenta
-      - Zmusza Wacława do ślubu z Podstoliną
-      - Burzy mur graniczny
-      - Pozywa Rejenta przed sąd
+      - Zmusza Wacława do natychmiastowego ślubu z Klarą
+      - Zmusza Wacława do natychmiastowego ślubu z Podstoliną
+      - Sam żeni się z Podstoliną, którą Rejent wybrał dla syna
+      - Zmusza Rejenta, by na swój koszt rozebrał mur
     answer: 0
     explanation: Rejent planował ślub syna z Podstoliną. Cześnik, by pokrzyżować te plany, zwabia Wacława i każe mu natychmiast poślubić Klarę — zemsta obraca się w szczęście zakochanych i prowadzi do zgody.
 
@@ -203,9 +203,9 @@ items:
   - id: pol-rom-019
     type: tf
     difficulty: 2
-    statement: W „Zemście” Papkin jest odważnym rycerzem, którego wszyscy się boją.
+    statement: W „Zemście” Podstolina, chcąc sprawdzić odwagę Papkina, każe mu przywieźć żywego krokodyla.
     answer: false
-    explanation: Papkin tylko udaje bohatera („lew Północy”). W rzeczywistości jest tchórzem i samochwałem.
+    explanation: Zadanie zdobycia krokodyla daje zalecającemu się Papkinowi Klara — żartuje w ten sposób z samochwały, który nazywa siebie „lwem Północy”, a jest tchórzem.
 
   - id: pol-rom-020
     type: tf
@@ -272,3 +272,10 @@ items:
       - Balladyna wypędza matkę z zamku w czasie burzy
       - Balladyna zostaje królową
       - Balladyna wydaje wyrok na samą siebie i ginie od pioruna
+
+  - id: pol-rom-029
+    type: tf
+    difficulty: 2
+    statement: Do trzech wieszczów polskiego romantyzmu zalicza się Mickiewicza, Słowackiego i Fredrę.
+    answer: false
+    explanation: Trzej wieszczowie to Mickiewicz, Słowacki i Krasiński. Fredro to najwybitniejszy komediopisarz epoki, ale nie zalicza się go do wieszczów.

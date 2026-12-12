@@ -13,7 +13,11 @@ items:
     body: |-
       Każde dwa ciała przyciągają się siłą
       $$F = G\frac{m_1 m_2}{r^2}$$
-      Dla jednorodnych kul $r$ to odległość ich środków.
+      gdzie:
+      - $F$ — wartość siły grawitacji [N]
+      - $G$ — stała grawitacji, ok. $6{,}67\cdot10^{-11}\,\mathrm{N\cdot m^2/kg^2}$
+      - $m_1$, $m_2$ — masy ciał [kg]
+      - $r$ — odległość ciał; dla jednorodnych kul — odległość ich **środków** [m]
 
       Siły, którymi ciała działają na siebie nawzajem, mają **równe wartości** i przeciwne zwroty (III zasada dynamiki) — także gdy masy są bardzo różne.
 
@@ -24,7 +28,9 @@ items:
     body: |-
       Na powierzchni planety o masie $M$ i promieniu $R$:
       $$g = \frac{GM}{R^2}$$
-      W odległości $r$ od środka planety (nad jej powierzchnią) $g = GM/r^2$ — maleje z kwadratem odległości od środka.
+      gdzie $M$ — masa planety [kg], $R$ — jej promień [m], $g$ — przyspieszenie grawitacyjne [m/s²].
+
+      W odległości $r$ od środka planety (nad jej powierzchnią) $g = GM/r^2$ — maleje z kwadratem odległości od środka. Tę samą wartość ma natężenie pola grawitacyjnego $\gamma = F/m$ [N/kg = m/s²].
 
   - id: fiz-graw-003
     type: card
@@ -33,7 +39,7 @@ items:
     body: |-
       Siła grawitacji pełni rolę siły dośrodkowej:
       $$\frac{GMm}{r^2} = \frac{mv^2}{r} \;\Rightarrow\; v = \sqrt{\frac{GM}{r}}$$
-      Prędkość orbitalna **nie zależy od masy satelity**. Im większy promień orbity, tym mniejsza prędkość i dłuższy okres obiegu.
+      ($M$ — masa ciała centralnego, $m$ — masa satelity, $r$ — promień orbity liczony od środka planety.) Prędkość orbitalna **nie zależy od masy satelity**. Im większy promień orbity, tym mniejsza prędkość i dłuższy okres obiegu.
 
   - id: fiz-graw-004
     type: card
@@ -42,7 +48,7 @@ items:
     body: |-
       - **I** — planety krążą po elipsach, a Słońce jest w jednym z ognisk.
       - **II** — promień wodzący planety zakreśla w równych czasach równe pola. Wynika z zasady zachowania momentu pędu: planeta porusza się najszybciej w peryhelium.
-      - **III** — dla ciał krążących wokół tego samego ciała centralnego $T^2/a^3$ jest stałe ($a$ — półoś wielka). Wynika z prawa powszechnego ciążenia.
+      - **III** — dla ciał krążących wokół tego samego ciała centralnego $T^2/a^3$ jest stałe ($T$ — okres obiegu, $a$ — półoś wielka orbity lub promień orbity kołowej). Wynika z prawa powszechnego ciążenia.
 
   - id: fiz-graw-005
     type: card
@@ -84,7 +90,7 @@ items:
 
       **Prawo Hubble’a**: dalekie galaktyki oddalają się od nas z prędkością proporcjonalną do odległości $d$:
       $$v = H\,d$$
-      Świadczy o tym przesunięcie linii w ich widmach ku czerwieni.
+      gdzie $v$ — prędkość oddalania się galaktyki [km/s], $d$ — jej odległość [Mpc], $H$ — stała Hubble’a, ok. 70 (km/s)/Mpc. Świadczy o tym przesunięcie linii w widmach galaktyk ku czerwieni.
 
   - id: fiz-graw-009
     type: mcq
@@ -183,3 +189,78 @@ items:
     statement: Prędkość satelity na orbicie kołowej o danym promieniu nie zależy od masy satelity.
     answer: true
     explanation: 'Masa satelity skraca się w równaniu $GMm/r^2 = mv^2/r$, więc $v = \sqrt{GM/r}$.'
+
+  - id: fiz-graw-020
+    type: tf
+    difficulty: 1
+    statement: Ziemia przyciąga Księżyc siłą o większej wartości niż ta, którą Księżyc przyciąga Ziemię, bo ma większą masę.
+    answer: false
+    explanation: 'Siły wzajemnego oddziaływania mają równe wartości (III zasada dynamiki; we wzorze $Gm_1m_2/r^2$ obie masy występują symetrycznie). Większa masa Ziemi oznacza tylko, że jej przyspieszenie jest mniejsze.'
+
+  - id: fiz-graw-021
+    type: mcq
+    difficulty: 3
+    question: Na jakiej wysokości nad powierzchnią Ziemi przyspieszenie grawitacyjne jest 4 razy mniejsze niż przy powierzchni ($R$ — promień Ziemi)?
+    options:
+      - $R$
+      - $2R$
+      - $R/2$
+      - $4R$
+    answer: 0
+    explanation: 'Przyspieszenie maleje z kwadratem odległości od **środka** Ziemi. Ma być 4 razy mniejsze, więc odległość od środka musi być 2 razy większa: $r = 2R$, czyli wysokość nad powierzchnią $h = r - R = R$.'
+
+  - id: fiz-graw-022
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $G$ we wzorze $F = G\dfrac{m_1 m_2}{r^2}$?
+    options:
+      - Stałą grawitacji, w N·m²/kg²
+      - Przyspieszenie ziemskie, w m/s²
+      - Natężenie pola grawitacyjnego, w N/kg
+      - Ciężar ciała, w niutonach
+    answer: 0
+    explanation: 'Duże $G$ to uniwersalna stała grawitacji, ok. $6{,}67\cdot10^{-11}\,\mathrm{N\cdot m^2/kg^2}$ — ta sama w całym Wszechświecie. Małe $g$ to przyspieszenie grawitacyjne, zależne od planety i wysokości.'
+
+  - id: fiz-graw-023
+    type: tf
+    difficulty: 2
+    statement: Natężenie pola grawitacyjnego $\gamma$ wyraża się w N/kg, a jednostka ta jest równoważna m/s².
+    answer: true
+    explanation: '$1\,\mathrm{N/kg} = 1\,\mathrm{(kg\cdot m/s^2)/kg} = 1\,\mathrm{m/s^2}$. Dlatego w tablicach CKE natężenie pola i przyspieszenie grawitacyjne są sobie równe: $a_g = \gamma$.'
+
+  - id: fiz-graw-024
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $H$ w prawie Hubble’a $v = Hd$?
+    options:
+      - Stałą Hubble’a, wyrażaną np. w (km/s)/Mpc
+      - Wiek Wszechświata, wyrażany w latach
+      - Przesunięcie linii widmowych ku czerwieni
+      - Odległość galaktyki, wyrażaną w megaparsekach
+    answer: 0
+    explanation: '$H$ (w tablicach $H_0 \approx 70$ (km/s)/Mpc) to współczynnik proporcjonalności między prędkością oddalania się galaktyki a jej odległością $d$. Odwrotność $H$ daje tylko oszacowanie wieku Wszechświata — to nie ta sama wielkość.'
+
+  - id: fiz-graw-025
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z działu „grawitacja” do wielkości i jej jednostki
+    pairs:
+      - ['$G$', stała grawitacji (N·m²/kg²)]
+      - ['$g$', przyspieszenie grawitacyjne (m/s²)]
+      - ['$\gamma$', natężenie pola grawitacyjnego (N/kg)]
+      - ['$M$', masa ciała centralnego (kg)]
+      - ['$a$', półoś wielka orbity (m)]
+      - ['$T$', okres obiegu (s)]
+
+  - id: fiz-graw-026
+    type: flashcard
+    difficulty: 2
+    front: Symbol $r$ we wzorze $F = G\dfrac{m_1 m_2}{r^2}$
+    back: 'Odległość między **środkami** ciał (dla jednorodnych kul), a nie wysokość nad powierzchnią. Dla satelity na wysokości $h$ nad planetą o promieniu $R$: $r = R + h$.'
+
+  - id: fiz-graw-027
+    type: tf
+    difficulty: 2
+    statement: We wzorze na prędkość na orbicie kołowej $v = \sqrt{GM/r}$ symbol $M$ oznacza masę satelity.
+    answer: false
+    explanation: To masa ciała centralnego (np. Ziemi). Masa satelity skraca się, dlatego prędkość orbitalna od niej nie zależy.

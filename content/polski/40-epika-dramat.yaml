@@ -275,12 +275,12 @@ items:
     difficulty: 3
     question: Który fragment jest przykładem mowy pozornie zależnej?
     options:
-      - Spojrzał na zegar. Znowu się spóźni! Co ona sobie pomyśli?
-      - „Znowu się spóźnię” — pomyślał.
-      - Pomyślał, że znowu się spóźni.
-      - Znowu się spóźnię! — krzyknąłem.
+      - Zamknęła list. Jak on mógł tak postąpić? Nigdy mu tego nie wybaczy!
+      - Zamknęła list. „Jak on mógł tak postąpić?” — pomyślała.
+      - Zamknęła list i pomyślała, że nigdy mu tego nie wybaczy.
+      - Zamknęła list i długo siedziała nad nim w milczeniu.
     answer: 0
-    explanation: Myśli bohatera są wplecione w tekst narratora w 3. osobie, bez cudzysłowu i bez „że”, ale z jego emocjami.
+    explanation: W mowie pozornie zależnej myśli bohaterki są wplecione w tekst narratora w 3. osobie, bez cudzysłowu i bez „że”, ale z jej emocjami. Druga opcja to mowa niezależna, trzecia — zależna, czwarta — zwykła narracja.
 
   - id: pol-epik-030
     type: tf
@@ -288,3 +288,33 @@ items:
     statement: Zasadę trzech jedności w pełnej postaci sformułował Arystoteles w „Poetyce”.
     answer: false
     explanation: Arystoteles wymagał przede wszystkim jedności akcji, o czasie wspomniał jako o zwyczaju (ok. jednego obiegu słońca), a o miejscu nie pisał. Zasadę trzech jedności sformułowali teoretycy renesansu i klasycyzmu.
+
+  - id: pol-epik-031
+    type: mcq
+    difficulty: 1
+    question: Postać, która w toku utworu przechodzi wyraźną przemianę wewnętrzną, to bohater…
+    options:
+      - dynamiczny
+      - statyczny
+      - zbiorowy
+    answer: 0
+    explanation: Bohater dynamiczny zmienia się pod wpływem zdarzeń; statyczny pozostaje taki sam. Bohater zbiorowy to grupa (np. społeczność wsi).
+
+  - id: pol-epik-032
+    type: mcq
+    difficulty: 2
+    question: Ciąg zdarzeń związanych z jedną postacią lub jedną sprawą to…
+    options:
+      - wątek
+      - fabuła
+      - akcja
+      - kompozycja
+    answer: 0
+    explanation: Fabuła to wszystkie zdarzenia w porządku chronologicznym, akcja — główny ciąg zdarzeń powiązanych przyczynowo, kompozycja — układ elementów utworu. Utwór może mieć wątek główny i wątki poboczne.
+
+  - id: pol-epik-033
+    type: tf
+    difficulty: 2
+    statement: Kompozycja otwarta polega na tym, że początek i koniec utworu odpowiadają sobie.
+    answer: false
+    explanation: To kompozycja klamrowa. Kompozycja otwarta pozostawia zakończenie niedopowiedziane — losy bohaterów nie zostają rozstrzygnięte.

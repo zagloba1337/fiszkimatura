@@ -86,11 +86,11 @@ items:
     question: O co Achilles pokłócił się z Agamemnonem na początku „Iliady”?
     options:
       - O brankę Bryzeidę, którą Agamemnon mu odebrał
-      - O to, kto ma dowodzić wojskami greckimi
-      - O łupy z Troi po jej zdobyciu
-      - O zabicie Patroklosa
+      - O naczelne dowództwo nad wojskami greckimi
+      - O to, czy wydać Helenę Trojanom w zamian za pokój
+      - O złożenie w ofierze Ifigenii, córki Agamemnona
     answer: 0
-    explanation: Agamemnon musiał oddać Chryzeidę jej ojcu, kapłanowi Apollina, więc w zamian zabrał Achillesowi Bryzeidę. Urażony Achilles wycofał się z walki.
+    explanation: Agamemnon musiał oddać Chryzeidę jej ojcu, kapłanowi Apollina, więc w zamian zabrał Achillesowi Bryzeidę. Urażony Achilles wycofał się z walki. Ofiara z Ifigenii to mit sprzed wyprawy pod Troję, nieopisany w „Iliadzie”.
 
   - id: pol-ant-009
     type: mcq
@@ -99,10 +99,10 @@ items:
     options:
       - Hektor
       - Parys
-      - Agamemnon
-      - Priam
+      - Eneasz
+      - Sarpedon
     answer: 0
-    explanation: Patroklos walczył w zbroi Achillesa i zginął z ręki Hektora. Ta śmierć skłoniła Achillesa do powrotu do walki.
+    explanation: Patroklos walczył w zbroi Achillesa; ogłuszony przez Apollina i zraniony przez Euforbosa, zginął z ręki Hektora. Sarpedona zabił wcześniej sam Patroklos. Śmierć przyjaciela skłoniła Achillesa do powrotu do walki.
 
   - id: pol-ant-010
     type: mcq
@@ -112,21 +112,21 @@ items:
       - Pogrzebem Hektora po wydaniu jego ciała Priamowi
       - Zdobyciem Troi dzięki koniowi trojańskiemu
       - Śmiercią Achillesa trafionego w piętę
-      - Powrotem Greków do domów
+      - Pojedynkiem Parysa z Menelaosem o Helenę
     answer: 0
-    explanation: Priam nocą przybywa do namiotu Achillesa i wykupuje ciało syna. Koń trojański i śmierć Achillesa nie są opisane w „Iliadzie”.
+    explanation: Priam nocą przybywa do namiotu Achillesa i wykupuje ciało syna. Koń trojański i śmierć Achillesa nie są opisane w „Iliadzie”, a pojedynek Parysa z Menelaosem rozgrywa się na początku eposu (pieśń III).
 
   - id: pol-ant-011
     type: mcq
     difficulty: 2
-    question: Jaki konflikt racji przedstawia „Antygona”?
+    question: Jaki konflikt racji jest osią tragedii „Antygona”?
     options:
-      - Prawa boskiego i moralnego (obowiązek pochowania brata) z prawem państwowym (rozkaz władcy)
-      - Miłości i obowiązku żołnierskiego
-      - Wiary chrześcijańskiej i pogańskiej
-      - Interesu Teb i interesu Aten
+      - Prawa boskiego (obowiązku pochowania brata) z prawem stanowionym przez władcę
+      - Prawa rodu do krwawej zemsty z prawem miasta do sądzenia winnych
+      - Obowiązku wobec ojczyzny z miłością do żony i dziecka
+      - Woli bogów olimpijskich z buntem człowieka w imię ludzkości
     answer: 0
-    explanation: Antygona kieruje się odwiecznym prawem bogów nakazującym pogrzeb zmarłych, Kreon — dobrem państwa i autorytetem władzy.
+    explanation: Antygona kieruje się odwiecznym prawem bogów nakazującym pogrzeb zmarłych, Kreon — dobrem państwa i autorytetem władzy. Dylemat obowiązku i miłości rodzinnej to Hektor z „Iliady”, bunt w imię ludzi — mit o Prometeuszu.
 
   - id: pol-ant-012
     type: mcq
@@ -220,19 +220,20 @@ items:
   - id: pol-ant-024
     type: cloze
     difficulty: 1
-    text: "Głównym tematem „Iliady” jest [[gniew]] Achillesa, a jej akcja rozgrywa się w [[dziesiątym]] roku wojny trojańskiej."
+    text: "Głównym tematem „Iliady” jest [[gniew]] Achillesa, a jej akcja rozgrywa się w [[dziesiątym|10.]] roku wojny trojańskiej."
 
   - id: pol-ant-025
     type: pairs
     difficulty: 1
-    prompt: Dopasuj postać do utworu lub mitu
+    prompt: Dopasuj postać do jej roli lub losu
     pairs:
-      - [Kreon, Antygona]
-      - [Hektor, Iliada]
-      - [Prometeusz, mit o kradzieży ognia]
-      - [Persefona, mit o porach roku]
-      - [Ikar, mit o ucieczce na skrzydłach]
-      - [Tyrezjasz, wróżbita z Teb]
+      - [Kreon, władca Teb zakazujący pogrzebu Polinika]
+      - [Tyrezjasz, ślepy wieszcz ostrzegający władcę przed gniewem bogów]
+      - [Hektor, "obrońca Troi, zabójca Patroklosa"]
+      - [Prometeusz, wykradł bogom ogień dla ludzi]
+      - [Tantal, cierpi głód i pragnienie mimo bliskości wody i owoców]
+      - [Persefona, "porwana do podziemi, co tłumaczy pory roku"]
+      - [Ikar, "zginął, bo za bardzo zbliżył się do słońca"]
 
   - id: pol-ant-026
     type: order
@@ -257,3 +258,22 @@ items:
       - Tyrezjasz ostrzega Kreona przed gniewem bogów
       - Antygona i Hajmon odbierają sobie życie
       - Eurydyka, żona Kreona, popełnia samobójstwo
+
+  - id: pol-ant-028
+    type: tf
+    difficulty: 2
+    statement: Za umowny koniec starożytności przyjmuje się upadek Konstantynopola w 1453 roku.
+    answer: false
+    explanation: Antyk umownie kończy się upadkiem cesarstwa zachodniorzymskiego w 476 r. Zdobycie Konstantynopola (1453) to jedna z umownych dat końca średniowiecza.
+
+  - id: pol-ant-029
+    type: mcq
+    difficulty: 2
+    question: Kto w micie o Demeter porwał jej córkę Persefonę?
+    options:
+      - Hades, władca podziemi
+      - Posejdon, władca mórz
+      - Hermes, posłaniec bogów
+      - Charon, przewoźnik zmarłych
+    answer: 0
+    explanation: Hades uprowadził Persefonę do podziemi. Zrozpaczona Demeter pogrążyła ziemię w żałobie; odtąd Persefona część roku spędza pod ziemią (zima), a część z matką — tak mit tłumaczy pory roku.

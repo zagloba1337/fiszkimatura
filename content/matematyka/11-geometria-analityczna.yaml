@@ -19,28 +19,29 @@ items:
   - id: mat-geoan-002
     type: card
     difficulty: 2
-    title: Proste równoległe i prostopadłe
+    title: Równoległość i prostopadłość — skąd warunki
     body: |-
-      Postać kierunkowa: równoległe $\iff a_1 = a_2$; prostopadłe $\iff a_1 \cdot a_2 = -1$.
+      Współczynnik kierunkowy to tangens kąta nachylenia, więc równe $a$ oznaczają ten sam kąt — proste równoległe. Warunek $a_1 a_2 = -1$ na prostopadłość nie obejmuje prostych pionowych: $x = c$ nie ma współczynnika kierunkowego, a jest prostopadła do każdej prostej poziomej.
 
-      Postać ogólna: równoległe $\iff A_1B_2 - A_2B_1 = 0$; prostopadłe $\iff A_1A_2 + B_1B_2 = 0$.
+      W postaci ogólnej $Ax + By + C = 0$ wektor $[A, B]$ jest prostopadły do prostej. Proste są więc prostopadłe, gdy ich wektory $[A_1, B_1]$ i $[A_2, B_2]$ są prostopadłe, a równoległe — gdy te wektory są równoległe.
 
   - id: mat-geoan-003
     type: card
     difficulty: 1
-    title: Długość i środek odcinka
+    title: Długość i środek odcinka — interpretacja
     body: |-
-      Dla $A = (x_A, y_A)$, $B = (x_B, y_B)$:
-      $$|AB| = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$$
-      $$S = \left(\frac{x_A + x_B}{2}, \frac{y_A + y_B}{2}\right)$$
+      Wzór na długość odcinka (karta) to twierdzenie Pitagorasa: różnice współrzędnych są przyprostokątnymi. Współrzędne środka to średnie arytmetyczne współrzędnych końców.
+
+      Typowe zastosowania środka: przekątne równoległoboku mają wspólny środek (tak wyznacza się czwarty wierzchołek), a środek okręgu opisanego na trójkącie prostokątnym to środek przeciwprostokątnej.
 
   - id: mat-geoan-004
     type: card
     difficulty: 2
     title: Równanie okręgu
     body: |-
-      Okrąg o środku $S = (a, b)$ i promieniu $r > 0$: $$(x-a)^2 + (y-b)^2 = r^2$$
-      Równanie $x^2 + y^2 - 2ax - 2by + c = 0$ opisuje okrąg tylko wtedy, gdy $a^2 + b^2 - c > 0$; wtedy $S = (a, b)$, $r = \sqrt{a^2 + b^2 - c}$.
+      Równanie $(x-a)^2 + (y-b)^2 = r^2$ mówi, że punkt $(x, y)$ leży w odległości $r$ od środka $S = (a, b)$ — to twierdzenie Pitagorasa zapisane dla wszystkich punktów okręgu.
+
+      Postać $x^2 + y^2 - 2ax - 2by + c = 0$ po uzupełnieniu do kwadratów daje $(x-a)^2 + (y-b)^2 = a^2 + b^2 - c$. To okrąg tylko wtedy, gdy $a^2 + b^2 - c > 0$. Przy zerze równanie opisuje jeden punkt, przy liczbie ujemnej — zbiór pusty.
 
   - id: mat-geoan-005
     type: card
@@ -49,7 +50,8 @@ items:
     body: |-
       Niech $d$ — odległość środka okręgu od prostej. Gdy $d < r$ — dwa punkty wspólne (sieczna), $d = r$ — jeden (styczna), $d > r$ — brak.
 
-      Odległość punktu $P = (x_0, y_0)$ od prostej $Ax + By + C = 0$: $$d = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}$$
+      Wzór na odległość punktu od prostej (karta) korzysta ze współczynników postaci **ogólnej** — prostą $y = ax + b$ trzeba najpierw zapisać jako $ax - y + b = 0$.
+
       Styczna jest prostopadła do promienia poprowadzonego do punktu styczności.
 
   - id: mat-geoan-006
@@ -77,26 +79,26 @@ items:
   - id: mat-geoan-008
     type: mcq
     difficulty: 1
-    question: 'Proste $y = a_1x + b_1$ i $y = a_2x + b_2$ są prostopadłe wtedy i tylko wtedy, gdy:'
+    question: 'Dlaczego prostopadłości prostych $x = 2$ i $y = 5$ nie da się sprawdzić warunkiem $a_1 \cdot a_2 = -1$?'
     options:
-      - $a_1 \cdot a_2 = -1$
-      - $a_1 = a_2$
-      - $a_1 = -a_2$
-      - $a_1 \cdot a_2 = 1$
+      - Prosta $x = 2$ nie ma współczynnika kierunkowego
+      - Proste te nie są prostopadłe, więc warunek nie zachodzi
+      - Obie proste mają współczynnik kierunkowy równy 0
+      - Warunek dotyczy tylko prostych przez początek układu
     answer: 0
-    explanation: 'Warunek $a_1 = a_2$ oznacza równoległość. Np. $y = 2x$ jest prostopadła do $y = -\frac{1}{2}x$.'
+    explanation: 'Prostej pionowej nie da się zapisać jako $y = ax + b$. Proste $x = 2$ i $y = 5$ są prostopadłe — sprawdzimy to w postaci ogólnej: $[1, 0] \cdot [0, 1] = 0$.'
 
   - id: mat-geoan-009
     type: mcq
     difficulty: 3
-    question: 'Proste $A_1x + B_1y + C_1 = 0$ i $A_2x + B_2y + C_2 = 0$ są prostopadłe wtedy i tylko wtedy, gdy:'
+    question: 'Jak położony jest wektor $[A, B]$ względem prostej $Ax + By + C = 0$?'
     options:
-      - $A_1A_2 + B_1B_2 = 0$
-      - $A_1B_2 - A_2B_1 = 0$
-      - $A_1B_1 + A_2B_2 = 0$
-      - $A_1A_2 - B_1B_2 = 0$
+      - Jest do niej prostopadły
+      - Jest do niej równoległy
+      - Jest równoległy do osi $Ox$, gdy prosta jest pozioma
+      - Jego kierunek zależy od $C$, czyli od przesunięcia prostej
     answer: 0
-    explanation: 'Wektory $[A_1, B_1]$ i $[A_2, B_2]$ są prostopadłe do odpowiednich prostych, więc proste są prostopadłe, gdy te wektory są prostopadłe. Warunek $A_1B_2 - A_2B_1 = 0$ oznacza równoległość.'
+    explanation: 'Np. dla prostej poziomej $y = 3$ ($0x + 1y - 3 = 0$) wektor $[0, 1]$ jest pionowy. Stąd warunek prostopadłości prostych w postaci ogólnej: $A_1A_2 + B_1B_2 = 0$.'
 
   - id: mat-geoan-010
     type: mcq
@@ -106,7 +108,7 @@ items:
       - $d = r$
       - $d < r$
       - $d > r$
-      - $d = 2r$
+      - $d = 0$
     answer: 0
     explanation: 'Przy $d < r$ prosta jest sieczną (dwa punkty wspólne), przy $d > r$ nie ma punktów wspólnych z okręgiem.'
 
@@ -165,14 +167,14 @@ items:
   - id: mat-geoan-017
     type: flashcard
     difficulty: 2
-    front: 'Odległość punktu $P = (x_0, y_0)$ od prostej $Ax + By + C = 0$'
-    back: '$d = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}$'
+    front: 'Co trzeba zrobić z równaniem $y = ax + b$, zanim użyjesz wzoru na odległość punktu od prostej?'
+    back: 'Zapisać je w postaci ogólnej $ax - y + b = 0$ — wzór korzysta ze współczynników $A$, $B$, $C$ tej postaci.'
 
   - id: mat-geoan-018
     type: flashcard
     difficulty: 1
-    front: 'Współrzędne wektora $\overrightarrow{AB}$'
-    back: '$\overrightarrow{AB} = [x_B - x_A, \ y_B - y_A]$ — „koniec minus początek”.'
+    front: 'Jak za pomocą wektorów sprawdzić, że czworokąt $ABCD$ jest równoległobokiem?'
+    back: 'Wystarczy $\overrightarrow{AB} = \overrightarrow{DC}$ (równe współrzędne, czyli ta sama długość, kierunek i zwrot). Współrzędne wektora: „koniec minus początek”.'
 
   - id: mat-geoan-019
     type: cloze
@@ -189,3 +191,15 @@ items:
       - ['$r_1 - r_2 < d < r_1 + r_2$', 'przecinające się w dwóch punktach']
       - ['$d = r_1 - r_2$', 'styczne wewnętrznie']
       - ['$d < r_1 - r_2$', 'jeden wewnątrz drugiego, bez punktów wspólnych']
+
+  - id: mat-geoan-021
+    type: mcq
+    difficulty: 2
+    question: 'Znamy wierzchołki $A$, $B$, $C$ równoległoboku $ABCD$. Która własność pozwala wyznaczyć $D$ samymi średnimi współrzędnych?'
+    options:
+      - Przekątne równoległoboku mają wspólny środek
+      - Przekątne równoległoboku mają równe długości
+      - Przekątne równoległoboku są prostopadłe
+      - Przekątne równoległoboku są dwusiecznymi kątów
+    answer: 0
+    explanation: 'Środek $AC$ jest środkiem $BD$, więc $D$ wyznaczamy z tego warunku. Równe przekątne ma prostokąt, prostopadłe i będące dwusiecznymi — romb.'

@@ -103,9 +103,9 @@ items:
       - Że nikt go nie pokona, dopóki las birnamski nie podejdzie pod Dunsinane
       - Że jego synowie będą królami
       - Że Banko zostanie tanem Kawdoru
-      - Że Lady Makbet przeżyje go o wiele lat
+      - Że powinien strzec się Makdufa, tana Fife
     answer: 0
-    explanation: Makbet uważa to za niemożliwe. Tymczasem żołnierze Malkolma maskują się gałęziami z lasu birnamskiego — i „las” rusza.
+    explanation: Makbet uważa to za niemożliwe. Tymczasem żołnierze Malkolma maskują się gałęziami z lasu birnamskiego — i „las” rusza. Ostrzeżenie przed Makdufem nie uspokaja Makbeta, lecz popycha go do wymordowania rodziny tana.
 
   - id: pol-renbar-010
     type: mcq
@@ -114,22 +114,22 @@ items:
     options:
       - Że jego potomkowie będą królami, choć on sam nie zostanie królem
       - Że zostanie królem po Makbecie
-      - Że zginie z ręki Makdufa
-      - Że zostanie tanem Glamis
+      - Że zostanie tanem Kawdoru
+      - Że jego ród wygaśnie wraz z nim
     answer: 0
     explanation: To proroctwo niepokoi Makbeta — dlatego zleca zabójstwo Banka i jego syna Fleance’a. Fleance ucieka.
 
   - id: pol-renbar-011
     type: mcq
     difficulty: 1
-    question: Jaką wadę ośmiesza Molier w postaci Harpagona?
+    question: Który bohater „Skąpca” pracuje u Harpagona i schlebia mu, by być blisko ukochanej?
     options:
-      - Skąpstwo
-      - Pychę rodową
-      - Hipokryzję religijną
-      - Rozrzutność
+      - Walery
+      - Kleant
+      - Strzałka
+      - Anzelm
     answer: 0
-    explanation: Harpagon jest uosobieniem skąpstwa — szkatułka z pieniędzmi jest dla niego ważniejsza niż dzieci.
+    explanation: Walery, zakochany w Elizie, zatrudnił się u jej ojca i przytakuje mu we wszystkim, bo uważa pochlebstwo za najlepszą drogę do zjednania sobie ludzi. Kleant to syn Harpagona, Strzałka — jego sługa.
 
   - id: pol-renbar-012
     type: mcq
@@ -137,11 +137,11 @@ items:
     question: Dlaczego Harpagon chce wydać Elizę za Anzelma?
     options:
       - Bo Anzelm zgadza się wziąć ją bez posagu
-      - Bo Anzelm jest szlachcicem z dawnego rodu
-      - Bo Eliza kocha Anzelma
+      - Bo chce w ten sposób odsunąć Elizę od Walerego
+      - Bo Anzelm jest ojcem Marianny, którą Harpagon chce poślubić
       - Bo Anzelm obiecał spłacić długi Kleanta
     answer: 0
-    explanation: Harpagon powtarza „bez posagu!” jak zaklęcie — to jedyny argument, który się dla niego liczy.
+    explanation: Harpagon powtarza „bez posagu!” jak zaklęcie — to jedyny argument, który się dla niego liczy. O miłości Elizy i Walerego oraz o tym, że Anzelm jest ojcem Marianny, dowiaduje się dopiero później.
 
   - id: pol-renbar-013
     type: mcq
@@ -229,12 +229,14 @@ items:
     difficulty: 2
     prompt: Dopasuj postać do jej opisu
     pairs:
-      - [Duncan, król zamordowany we śnie przez Makbeta]
+      - [Duncan, król zamordowany we śnie w zamku Makbeta]
+      - [Banko, "wódz, którego potomkom wiedźmy obiecały tron"]
       - [Makduf, "tan, który zabija Makbeta"]
+      - [Malkolm, syn Duncana i nowy król Szkocji]
       - [Harpagon, skąpiec chcący poślubić Mariannę]
-      - [Strzałka, "sługa, który kradnie szkatułkę"]
-      - [Polinik, brat Antygony pozostawiony bez pogrzebu]
-      - [Oliwier, rozważny przyjaciel Rolanda]
+      - [Strzałka, "sługa Kleanta, który kradnie szkatułkę"]
+      - [Walery, ukochany Elizy zatrudniony u Harpagona]
+      - [Anzelm, odnaleziony ojciec Walerego i Marianny]
 
   - id: pol-renbar-026
     type: order

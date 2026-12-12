@@ -13,6 +13,10 @@ items:
     body: |-
       Światło jest strumieniem fotonów o energii i pędzie:
       $$E = hf = \frac{hc}{\lambda}, \qquad p = \frac{h}{\lambda} = \frac{E}{c}$$
+      gdzie:
+      - $E$ — energia fotonu [J lub eV]; $p$ — pęd fotonu [kg·m/s]
+      - $h \approx 6{,}63\cdot10^{-34}\,\mathrm{J\cdot s}$ — stała Plancka
+      - $f$ — częstotliwość [Hz]; $\lambda$ — długość fali [m]; $c$ — prędkość światła [m/s]
       **Dualizm korpuskularno-falowy**: interferencja, dyfrakcja i polaryzacja pokazują falową naturę światła, a zjawisko fotoelektryczne i odrzut atomu przy emisji — korpuskularną.
 
   - id: fiz-atom-002
@@ -22,6 +26,7 @@ items:
     body: |-
       Światło wybija elektrony z metalu tylko wtedy, gdy jego częstotliwość jest nie mniejsza od **częstotliwości granicznej** (energia fotonu ≥ praca wyjścia $W$):
       $$hf = W + E_{k\,max}$$
+      gdzie $hf$ — energia fotonu, $W$ — praca wyjścia elektronu z danego metalu, $E_{k\,max}$ — maksymalna energia kinetyczna wybitego elektronu (wszystko w J lub eV; w tablicach CKE: $E_f = W_{el} + E_{kin\,el\,max}$).
       Maksymalna energia kinetyczna elektronów zależy od częstotliwości światła, a nie od jego natężenia. Natężenie decyduje o **liczbie** wybitych elektronów.
 
   - id: fiz-atom-003
@@ -41,7 +46,7 @@ items:
     title: Poziomy energetyczne atomu wodoru
     body: |-
       $$E_n = -\frac{13{,}6\,\mathrm{eV}}{n^2}$$
-      $n = 1$ — stan podstawowy, $n \geq 2$ — stany wzbudzone. Energia jonizacji ze stanu podstawowego: 13,6 eV.
+      gdzie $E_n$ — energia elektronu w atomie na $n$-tym poziomie [eV], $n = 1, 2, 3, \ldots$ — numer poziomu. $n = 1$ — stan podstawowy, $n \geq 2$ — stany wzbudzone. Energia jonizacji ze stanu podstawowego: 13,6 eV.
 
       Serie widmowe: **Lymana** — przejścia na $n = 1$ (nadfiolet), **Balmera** — na $n = 2$ (m.in. linie widzialne), **Paschena** — na $n = 3$ (podczerwień).
 
@@ -61,6 +66,7 @@ items:
     body: |-
       Każdej cząstce o pędzie $p$ odpowiada fala o długości
       $$\lambda = \frac{h}{p} = \frac{h}{mv}$$
+      ($\lambda$ — długość fali materii [m], $p$ — pęd cząstki [kg·m/s], $m$ — masa [kg], $v$ — prędkość [m/s]; wzór $p = mv$ dla prędkości dużo mniejszych od $c$.)
       Dyfrakcja i interferencja elektronów (np. na krysztale) potwierdzają falową naturę cząstek. Im większy pęd, tym krótsza fala — wykorzystuje to mikroskop elektronowy.
 
   - id: fiz-atom-007
@@ -166,3 +172,64 @@ items:
       - [Seria Lymana, Przejścia na poziom n = 1 — nadfiolet]
       - [Seria Balmera, Przejścia na poziom n = 2 — m.in. światło widzialne]
       - [Seria Paschena, Przejścia na poziom n = 3 — podczerwień]
+
+  - id: fiz-atom-021
+    type: tf
+    difficulty: 1
+    statement: Zjawisko fotoelektryczne świadczy o falowej naturze światła.
+    answer: false
+    explanation: Świadczy o naturze korpuskularnej — energię przekazują pojedyncze fotony. O falowej naturze świadczą interferencja, dyfrakcja i polaryzacja.
+
+  - id: fiz-atom-022
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $h$ we wzorze na energię fotonu $E = hf$?
+    options:
+      - Stałą Plancka, w J·s
+      - Stałą Boltzmanna, w J/K
+      - Ładunek elementarny, w C
+      - Pracę wyjścia elektronu, w J
+    answer: 0
+    explanation: 'Stała Plancka $h \approx 6{,}63\cdot10^{-34}\,\mathrm{J\cdot s}$ — iloczyn J·s i Hz (1/s) daje dżule. Stała Boltzmanna $k_B$ występuje w termodynamice, ładunek elementarny $e$ w elektryczności, a praca wyjścia to $W$ we wzorze Einsteina.'
+
+  - id: fiz-atom-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $W$ we wzorze Einsteina $hf = W + E_{k\,max}$?
+    options:
+      - Pracę wyjścia elektronu z metalu
+      - Moc światła padającego na metal
+      - Energię jonizacji atomu wodoru
+      - Pracę wykonaną przez pole elektryczne nad wybitym elektronem
+    answer: 0
+    explanation: 'Praca wyjścia (w tablicach $W_{el}$) to najmniejsza energia potrzebna do uwolnienia elektronu z danego metalu, $W = hf_{gr}$. Moc mierzy się w watach — to inna wielkość, choć jednostka ma ten sam symbol W.'
+
+  - id: fiz-atom-024
+    type: tf
+    difficulty: 2
+    statement: We wzorze $E_n = -\dfrac{13{,}6\,\mathrm{eV}}{n^2}$ symbol $n$ oznacza liczbę elektronów w atomie.
+    answer: false
+    explanation: 'Atom wodoru ma jeden elektron; $n = 1, 2, 3, \ldots$ to numer poziomu energetycznego, na którym ten elektron się znajduje.'
+
+  - id: fiz-atom-025
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z fizyki atomowej do wielkości i jej jednostki
+    pairs:
+      - ['$h$', stała Plancka (J·s)]
+      - ['$f$', częstotliwość fotonu (Hz)]
+      - ['$W$', praca wyjścia (J lub eV)]
+      - ['$E_n$', energia elektronu na n-tym poziomie (eV)]
+
+  - id: fiz-atom-026
+    type: flashcard
+    difficulty: 2
+    front: Symbol $p$ we wzorze de Broglie’a $\lambda = h/p$
+    back: 'Pęd cząstki [kg·m/s] — dla cząstki poruszającej się wolno w porównaniu ze światłem $p = mv$. W innych działach małe $p$ oznacza ciśnienie [Pa] (hydrostatyka, gazy) albo powiększenie obrazu (optyka).'
+
+  - id: fiz-atom-027
+    type: tf
+    difficulty: 2
+    statement: Atom wodoru w stanie podstawowym może zostać zjonizowany przez pojedynczy foton o energii co najmniej 13,6 eV.
+    answer: true
+    explanation: 'Energia jonizacji ze stanu podstawowego to $0 - E_1 = 13{,}6\,\mathrm{eV}$. Nadwyżka energii fotonu przechodzi w energię kinetyczną uwolnionego elektronu.'

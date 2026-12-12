@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { CircleCheck, CircleX } from 'lucide-react';
+import { useMemo, useState, type ReactNode } from 'react';
 import type { Item } from '../content/schema';
 import { recordAnswer } from '../lib/progress';
 import { shuffledIndices } from '../lib/random';
@@ -12,10 +13,20 @@ interface QuestionProps<T> {
   onAnswered?: (correct: boolean) => void;
 }
 
+/** Nagłówek informacji zwrotnej z ikoną — wspólny dla pytań i minigier. */
+export function FeedbackTitle({ correct, children }: { correct: boolean; children: ReactNode }) {
+  return (
+    <strong className="feedback__title">
+      {correct ? <CircleCheck aria-hidden size={22} strokeWidth={2.5} /> : <CircleX aria-hidden size={22} strokeWidth={2.5} />}
+      {children}
+    </strong>
+  );
+}
+
 function Feedback({ correct, explanation }: { correct: boolean; explanation: string }) {
   return (
     <div className={`feedback ${correct ? 'is-correct' : 'is-wrong'}`} role="status">
-      <strong>{correct ? 'Dobrze!' : 'Nie tym razem'}</strong>
+      <FeedbackTitle correct={correct}>{correct ? 'Dobrze!' : 'Nie tym razem'}</FeedbackTitle>
       <Rich text={explanation} block />
     </div>
   );

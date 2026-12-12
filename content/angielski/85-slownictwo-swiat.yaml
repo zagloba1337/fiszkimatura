@@ -91,9 +91,9 @@ items:
       - robbed
       - stole
       - thieved
-      - kidnapped
+      - mugged
     answer: 0
-    explanation: "*Rob* + miejsce lub osoba; *steal* + rzecz (*They stole £10,000 from a bank*)."
+    explanation: "*Rob* + miejsce lub osoba; *steal* + rzecz (*They stole £10,000 from a bank*). *Mug* = napaść na przechodnia na ulicy, a *thieve* nie łączy się z miejscem."
 
   - id: ang-ss-009
     type: mcq
@@ -166,12 +166,23 @@ items:
 
   - id: ang-ss-018
     type: pairs
-    difficulty: 1
-    prompt: Dopasuj przestępstwo do sprawcy
+    difficulty: 2
+    prompt: Dopasuj sprawcę do opisu
     pairs:
-      - ["burglary", "burglar"]
-      - ["theft", "thief"]
-      - ["robbery", "robber"]
-      - ["murder", "murderer"]
-      - ["kidnapping", "kidnapper"]
-      - ["shoplifting", "shoplifter"]
+      - ["burglar", "włamuje się do domu pod nieobecność mieszkańców"]
+      - ["robber", "napada z bronią na bank"]
+      - ["pickpocket", "wyciąga portfele z kieszeni w tłumie"]
+      - ["shoplifter", "wynosi towar ze sklepu bez płacenia"]
+      - ["kidnapper", "porywa ludzi dla okupu"]
+
+  - id: ang-ss-019
+    type: mcq
+    difficulty: 2
+    question: "The man was ___ to ten years in prison for armed robbery."
+    options:
+      - sentenced
+      - judged
+      - accused
+      - arrested
+    answer: 0
+    explanation: "*Be sentenced to* (+ kara) = zostać skazanym na. *Judge* (kalka z „osądzić”) nie łączy się z wymiarem kary; *accuse of* = oskarżyć o, *arrest* = aresztować."

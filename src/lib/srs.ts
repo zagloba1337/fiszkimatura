@@ -78,3 +78,10 @@ export function formatIn(ms: number): string {
   if (d < 365) return `${Math.round(d / 30)} mies.`;
   return `${(d / 365).toFixed(1).replace('.', ',')} r.`;
 }
+
+/** Szansa (0–1), że w tej chwili pamiętasz pozycję — krzywa zapominania FSRS. */
+export function recallChance(s: StoredCard, now = Date.now()): number {
+  const at = new Date(now);
+  const r = scheduler.retrievability(toCard(s, at), at);
+  return Number.isFinite(r) ? r : 0;
+}

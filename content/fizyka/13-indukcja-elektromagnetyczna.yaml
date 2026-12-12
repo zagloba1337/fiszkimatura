@@ -12,7 +12,11 @@ items:
     title: Strumień pola magnetycznego
     body: |-
       $$\Phi = B S \cos\alpha$$
-      $\alpha$ — kąt między wektorem $\vec B$ a prostą prostopadłą do powierzchni. Jednostka: weber, $1\,\mathrm{Wb} = 1\,\mathrm{T\cdot m^2}$.
+      gdzie:
+      - $\Phi$ (duże fi) — strumień pola magnetycznego [Wb = T·m²]
+      - $B$ — indukcja magnetyczna [T]
+      - $S$ — pole powierzchni [m²]
+      - $\alpha$ — kąt między $\vec B$ a prostą **prostopadłą** do powierzchni (w tablicach: kąt między wektorem $\vec S$ a $\vec B$)
 
       Strumień jest największy, gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy — gdy biegną równolegle do niej.
 
@@ -32,7 +36,7 @@ items:
     body: |-
       SEM indukcji jest równa szybkości zmiany strumienia:
       $$\mathcal E = -\frac{\Delta\Phi}{\Delta t}$$
-      Dla zwojnicy o $N$ zwojach — $N$ razy więcej. Znak minus wyraża regułę Lenza.
+      gdzie $\mathcal E$ — SEM indukcji [V], $\Delta\Phi$ — zmiana strumienia [Wb] w czasie $\Delta t$ [s]. Dla zwojnicy o $N$ zwojach — $N$ razy więcej. Znak minus wyraża regułę Lenza.
 
       Liczy się **szybkość zmian** strumienia, a nie jego wartość.
 
@@ -52,7 +56,7 @@ items:
     body: |-
       Ramka (zwojnica) obraca się w polu magnetycznym, więc zmienia się strumień przez nią i indukuje się zmienna SEM:
       $$\mathcal E = N B S \omega \sin(\omega t)$$
-      Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
+      gdzie $N$ — liczba zwojów ramki, $B$ — indukcja [T], $S$ — pole powierzchni ramki [m²], $\omega$ — prędkość kątowa obrotu ramki [rad/s], $t$ — czas [s]. Amplituda SEM: $\mathcal E_0 = NBS\omega$. Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
 
   - id: fiz-ind-006
     type: card
@@ -61,6 +65,7 @@ items:
     body: |-
       Wartość skuteczna to wartość prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc. Dla przebiegu sinusoidalnego:
       $$U_{sk} = \frac{U_0}{\sqrt2}, \qquad I_{sk} = \frac{I_0}{\sqrt2}$$
+      ($U_0$, $I_0$ — amplitudy, czyli wartości maksymalne napięcia i natężenia.)
       Napięcie sieci 230 V to wartość skuteczna — amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
 
   - id: fiz-ind-007
@@ -71,7 +76,8 @@ items:
       Dwie zwojnice na wspólnym rdzeniu ferromagnetycznym. Zmienny prąd w uzwojeniu pierwotnym wywołuje zmienny strumień, który indukuje napięcie we wtórnym. Działa tylko przy prądzie **przemiennym**.
 
       Transformator idealny:
-      $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad \frac{I_2}{I_1} = \frac{N_1}{N_2}$$
+      $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad U_1 I_1 = U_2 I_2$$
+      ($N_1$, $N_2$ — liczby zwojów uzwojenia pierwotnego i wtórnego; $U$, $I$ — napięcia i natężenia w uzwojeniach.) Ile razy rośnie napięcie, tyle razy maleje natężenie.
       Energię przesyła się pod wysokim napięciem, bo mniejszy prąd oznacza mniejsze straty ciepła w liniach.
 
   - id: fiz-ind-008
@@ -127,7 +133,7 @@ items:
       - Przy tej samej mocy płynie mniejszy prąd, więc straty ciepła w przewodach są mniejsze
       - Przy wysokim napięciu prąd płynie szybciej
       - Wysokie napięcie zmniejsza opór przewodów
-      - Tylko przy wysokim napięciu prąd może być przemienny
+      - Przy tej samej mocy płynie większy prąd, więc linia przesyła więcej energii
     answer: 0
     explanation: 'Moc przesyłana $P = UI$, a straty w liniach $I^2R$. Zwiększając napięcie, zmniejszamy natężenie i straty.'
 
@@ -173,3 +179,59 @@ items:
       - [Silnik elektryczny, Zamienia energię elektryczną na mechaniczną]
       - [Transformator, Zmienia wartość napięcia przemiennego]
       - [Prostownik z diodami, Zamienia prąd przemienny na jednokierunkowy]
+
+  - id: fiz-ind-019
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $\Phi$ we wzorze $\mathcal E = -\dfrac{\Delta\Phi}{\Delta t}$?
+    options:
+      - Strumień pola magnetycznego, w Wb
+      - Indukcję magnetyczną, w T
+      - Fazę napięcia przemiennego, w radianach
+      - Pole powierzchni obwodu, w m²
+    answer: 0
+    explanation: 'Duże $\Phi$ to strumień, $\Phi = BS\cos\alpha$ — łączy w sobie indukcję i pole powierzchni. Faza oznaczana jest małą literą $\varphi$.'
+
+  - id: fiz-ind-020
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\omega$ we wzorze na SEM prądnicy $\mathcal E = NBS\omega\sin(\omega t)$?
+    options:
+      - Prędkość kątową obrotu ramki, w rad/s
+      - Liczbę obrotów ramki na sekundę, w Hz
+      - Kąt, o jaki obróciła się ramka, w radianach
+      - Okres obrotu ramki, w sekundach
+    answer: 0
+    explanation: '$\omega = 2\pi f$, gdzie $f$ — liczba obrotów na sekundę (i częstotliwość prądu). Kąt obrotu ramki to $\omega t$, a okres $T = 2\pi/\omega$.'
+
+  - id: fiz-ind-021
+    type: tf
+    difficulty: 1
+    statement: Symbol $U_0$ we wzorze $U_{sk} = U_0/\sqrt2$ oznacza amplitudę, czyli największą wartość napięcia przemiennego.
+    answer: true
+    explanation: 'Dla sieci 230 V: $U_{sk} = 230\,\mathrm{V}$, a $U_0 = 230\,\mathrm{V}\cdot\sqrt2 \approx 325\,\mathrm{V}$.'
+
+  - id: fiz-ind-022
+    type: tf
+    difficulty: 2
+    statement: We wzorze $\Phi = BS\cos\alpha$ kąt $\alpha$ to kąt między liniami pola a płaszczyzną ramki.
+    answer: false
+    explanation: 'To kąt między $\vec B$ a prostą prostopadłą do powierzchni. Gdy linie pola są prostopadłe do płaszczyzny ramki, $\alpha = 0$ i strumień jest największy, równy $BS$.'
+
+  - id: fiz-ind-023
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol do wielkości i jej jednostki
+    pairs:
+      - ['$\Phi$', strumień pola magnetycznego (Wb)]
+      - ['$\mathcal E$', siła elektromotoryczna indukcji (V)]
+      - ['$U_{sk}$', napięcie skuteczne (V)]
+      - ['$U_0$', amplituda napięcia (V)]
+      - ['$N_1$', liczba zwojów uzwojenia pierwotnego]
+      - ['$S$', pole powierzchni ramki (m²)]
+
+  - id: fiz-ind-024
+    type: flashcard
+    difficulty: 2
+    front: $\Phi$ czy $\varphi$?
+    back: 'Duże $\Phi$ — strumień pola magnetycznego [Wb], np. $\mathcal E = -\Delta\Phi/\Delta t$. Małe $\varphi$ — faza drgań lub fali [rad], np. $\varphi_0$ — faza początkowa w $x(t) = A\sin(\omega t + \varphi_0)$.'

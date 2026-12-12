@@ -86,12 +86,12 @@ items:
     difficulty: 1
     question: Do kogo NIE zwraca się Matka Boża w „Lamencie świętokrzyskim”?
     options:
-      - Do Piłata
+      - Do apostoła Jana
       - Do Syna
       - Do archanioła Gabriela
       - Do matek
     answer: 0
-    explanation: Maryja mówi do ludzi („bracia”), do Syna, do Gabriela (przypomina mu obietnicę radości przy zwiastowaniu) i do matek. Piłat w utworze się nie pojawia.
+    explanation: Maryja mówi do ludzi („bracia”), do Syna, do Gabriela (przypomina mu obietnicę radości przy zwiastowaniu) i do matek. Apostoł Jan, w tradycji stojący pod krzyżem, w „Lamencie” się nie pojawia.
 
   - id: pol-sre-009
     type: mcq
@@ -100,20 +100,20 @@ items:
     options:
       - Ukazanie jej jako zwykłej, cierpiącej matki, bezradnej wobec męki dziecka
       - Ukazanie jej jako Królowej Niebios, spokojnej i majestatycznej
-      - Podkreślenie jej roli jako orędowniczki rycerstwa
+      - Ukazanie jej jako pośredniczki, która wstawia się u Syna za ludźmi
       - Przedstawienie jej radości ze zmartwychwstania Syna
     answer: 0
-    explanation: Utwór uczłowiecza Maryję — skupia się na jej bólu i bezradności, a nie na majestacie.
+    explanation: Utwór uczłowiecza Maryję — skupia się na jej bólu i bezradności, a nie na majestacie. Maryję jako pośredniczkę między ludźmi a Chrystusem ukazuje „Bogurodzica”.
 
   - id: pol-sre-010
     type: mcq
     difficulty: 1
     question: Jak wygląda Śmierć w „Rozmowie Mistrza Polikarpa ze Śmiercią”?
     options:
-      - Jak naga, wychudzona, blada kobieta z kosą
-      - Jak rycerz w czarnej zbroi
-      - Jak piękna młoda dziewczyna w bieli
-      - Jak szkielet grający na skrzypcach
+      - Jak naga, wychudzona kobieta o żółtej twarzy, z kosą
+      - Jak szkielet w czarnym płaszczu, z klepsydrą w dłoni
+      - Jak piękna, blada dziewczyna w białej szacie
+      - Jak zgarbiony starzec w łachmanach, z sierpem
     answer: 0
     explanation: Opis jest naturalistyczny i odrażający — chuda, blada, żółta, bez warg i z odpadającym nosem, z kosą w ręku.
 
@@ -135,7 +135,7 @@ items:
     question: Który motyw najlepiej opisuje „Rozmowę Mistrza Polikarpa ze Śmiercią”?
     options:
       - Danse macabre — śmierć zrównuje wszystkich ludzi niezależnie od stanu
-      - Arkadia — szczęśliwa kraina pasterzy
+      - Koło Fortuny — zmienność ludzkiego losu
       - Carpe diem — korzystaj z chwili
       - Ubi sunt — gdzie są dawni bohaterowie
     answer: 0
@@ -148,10 +148,10 @@ items:
     options:
       - Uważa, że wzywanie pomocy przyniosłoby mu i jego rodowi hańbę
       - Nie wie, że wrogów jest bardzo wielu
-      - Chce, by Karol Wielki zginął w zasadzce
-      - Róg został mu wcześniej odebrany przez Ganelona
+      - Obawia się, że Karol zawróci i wpadnie w tę samą zasadzkę
+      - Liczy, że Saraceni wycofają się po pierwszym starciu
     answer: 0
-    explanation: Roland stawia honor ponad rozsądek. Gdy w końcu zadmie w róg, jest już za późno dla tylnej straży.
+    explanation: Roland stawia honor ponad rozsądek — choć Oliwier widzi ogromne wojsko pogan i mu o tym mówi. Gdy w końcu zadmie w róg, jest już za późno dla tylnej straży.
 
   - id: pol-sre-014
     type: tf
@@ -177,9 +177,9 @@ items:
   - id: pol-sre-017
     type: tf
     difficulty: 1
-    statement: „Pieśń o Rolandzie” jest polskim utworem z czasów Bolesława Chrobrego.
+    statement: Roland ginie w pojedynku z królem Marsylem, który zadaje mu śmiertelny cios.
     answer: false
-    explanation: To francuski epos rycerski (chanson de geste), osnuty wokół wyprawy Karola Wielkiego do Hiszpanii.
+    explanation: To Roland odcina Marsylowi prawą rękę, a ten ucieka z pola bitwy. Roland umiera wyczerpany i ranny — od dęcia w róg pękła mu skroń — pod sosną, twarzą ku Hiszpanii.
 
   - id: pol-sre-018
     type: tf
@@ -225,13 +225,13 @@ items:
   - id: pol-sre-025
     type: pairs
     difficulty: 2
-    prompt: Dopasuj postać do utworu
+    prompt: Dopasuj postać „Pieśni o Rolandzie” do jej roli
     pairs:
-      - [Ganelon, Pieśń o Rolandzie]
-      - [Polikarp, Rozmowa Mistrza Polikarpa ze Śmiercią]
-      - [Matka Boża pod krzyżem, Lament świętokrzyski]
-      - [Kreon, Antygona]
-      - [Hiob, Biblia]
+      - [Ganelon, "ojczym Rolanda, który wydał go wrogom"]
+      - [Oliwier, "rozważny przyjaciel, radzi zadąć w róg"]
+      - [Turpin, arcybiskup walczący w tylnej straży]
+      - [Marsyl, saraceński król Saragossy]
+      - [Karol Wielki, cesarz mszczący śmierć siostrzeńca]
 
   - id: pol-sre-026
     type: order
@@ -244,3 +244,22 @@ items:
       - Roland zbyt późno dmie w róg i umiera
       - Karol Wielki mści się na poganach
       - Ganelon zostaje osądzony i stracony
+
+  - id: pol-sre-027
+    type: mcq
+    difficulty: 2
+    question: Od jakiego wydarzenia umownie liczy się początek średniowiecza w Polsce?
+    options:
+      - Od chrztu Mieszka I w 966 r.
+      - Od zjazdu gnieźnieńskiego w 1000 r.
+      - Od koronacji Bolesława Chrobrego w 1025 r.
+      - Od upadku cesarstwa zachodniorzymskiego w 476 r.
+    answer: 0
+    explanation: W Polsce średniowiecze zaczyna się wraz z chrztem (966), który włączył kraj w krąg kultury łacińskiej. Rok 476 to umowny początek średniowiecza w Europie, nie w Polsce.
+
+  - id: pol-sre-028
+    type: tf
+    difficulty: 2
+    statement: Nazwę „wieki średnie” nadali epoce humaniści, widzący w niej czas przerwy między świetnością antyku a jego odrodzeniem.
+    answer: true
+    explanation: Określenie ma pochodzenie renesansowe i początkowo było oceniające — średniowiecze miało być „środkiem” między dwiema epokami rozkwitu kultury.

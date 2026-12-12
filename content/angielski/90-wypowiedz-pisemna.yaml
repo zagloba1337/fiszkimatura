@@ -85,12 +85,12 @@ items:
   - id: ang-wyp-008
     type: mcq
     difficulty: 1
-    question: "Jaką formułą zakończysz list formalny, który zaczyna się od *Dear Sir or Madam*?"
+    question: "Jaką formułą zakończysz list formalny, który zaczyna się od *Dear Sir or Madam*? (konwencja brytyjska)"
     options:
       - Yours faithfully
       - Yours sincerely
       - Best wishes
-      - Love
+      - All the best
     answer: 0
     explanation: "Gdy nie znamy nazwiska adresata — *Yours faithfully* (BrE). *Yours sincerely* — gdy zwracamy się po nazwisku."
 
@@ -99,12 +99,12 @@ items:
     difficulty: 1
     question: "Która forma NIE należy do form wypowiedzi pisemnej na poziomie rozszerzonym (formuła 2023)?"
     options:
-      - opowiadanie
+      - e-mail do kolegi
       - rozprawka
       - artykuł publicystyczny
       - list formalny
     answer: 0
-    explanation: "Na poziomie rozszerzonym zdający pisze tekst argumentacyjny: rozprawkę, artykuł publicystyczny albo list formalny."
+    explanation: "Na poziomie rozszerzonym zdający pisze tekst argumentacyjny: rozprawkę, artykuł publicystyczny albo list formalny. E-mail do kolegi to forma z poziomu podstawowego."
 
   - id: ang-wyp-010
     type: mcq
@@ -171,7 +171,7 @@ items:
   - id: ang-wyp-017
     type: cloze
     difficulty: 1
-    text: "I would be [[grateful]] if you could reply as soon as possible. (wdzięczny)"
+    text: "I would be [[grateful|thankful]] if you could reply as soon as possible. (wdzięczny)"
     explanation: "Formalna prośba: *I would be grateful if you could…*"
 
   - id: ang-wyp-018
@@ -185,7 +185,7 @@ items:
     difficulty: 2
     prompt: Dopasuj słowo potoczne do formalnego odpowiednika
     pairs:
-      - ["get", "receive"]
+      - ["get (a letter)", "receive"]
       - ["ask for", "request"]
       - ["tell", "inform"]
       - ["need", "require"]
@@ -203,3 +203,15 @@ items:
       - "I look forward to hearing from you."
       - "Yours faithfully,"
       - "Imię i nazwisko (podpis)"
+
+  - id: ang-wyp-021
+    type: mcq
+    difficulty: 1
+    question: "Który element jest charakterystyczny dla artykułu publicystycznego, a nie dla listu formalnego?"
+    options:
+      - tytuł przyciągający uwagę czytelnika
+      - zwrot grzecznościowy do adresata na początku
+      - określenie celu pisania we wstępie
+      - formuła pożegnalna przed podpisem
+    answer: 0
+    explanation: "Artykuł ma tytuł i wstęp zachęcający do lektury (fakt, anegdota, pytanie). Zwrot do adresata, cel pisania na wstępie i formuła pożegnalna to elementy listu formalnego."

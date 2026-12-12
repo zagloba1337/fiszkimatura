@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronDown, X } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { FEED_TYPES, ItemView } from '../components/ItemView';
@@ -22,8 +23,7 @@ function Feed({ scope }: { scope: Scope }) {
   const pool = useMemo(() => itemsIn(scope).filter((r) => FEED_TYPES.has(r.item.type)), [scope]);
 
   // Kolejkę liczymy raz na wejście — odpowiedzi w trakcie nie mieszają już przewiniętych kart.
-  const statsAtStart = useRef(progress.items);
-  const [queue, setQueue] = useState<ItemRef[]>(() => buildQueue(pool, statsAtStart.current));
+  const [queue, setQueue] = useState<ItemRef[]>(() => buildQueue(pool, progress));
   const [rendered, setRendered] = useState(CHUNK);
   const [active, setActive] = useState(0);
   const [score, setScore] = useState({ ok: 0, all: 0 });
@@ -54,17 +54,17 @@ function Feed({ scope }: { scope: Scope }) {
     // Dociągaj kolejne slajdy; po końcu kolejki zaczynamy nową rundę (feed bez końca).
     if (active >= rendered - 4) {
       if (rendered + CHUNK > queue.length && pool.length > 0) {
-        setQueue((q) => [...q, ...buildQueue(pool, progress.items)]);
+        setQueue((q) => [...q, ...buildQueue(pool, progress)]);
       }
       setRendered((n) => n + CHUNK);
     }
-  }, [active, queue, rendered, pool, progress.items]);
+  }, [active, queue, rendered, pool, progress]);
 
   return (
     <div className="feed-shell">
       <div className="feed-bar">
         <Link to={scopeBackLink(scope)} className="icon-btn" aria-label="Zamknij feed">
-          ✕
+          <X aria-hidden strokeWidth={2.5} />
         </Link>
         <span className="feed-bar__title">{scopeLabel(scope)}</span>
         <span className="feed-bar__score" aria-label="Wynik w tej sesji">
@@ -83,7 +83,7 @@ function Feed({ scope }: { scope: Scope }) {
                 entry={entry}
                 onAnswered={(ok) => setScore((s) => ({ ok: s.ok + (ok ? 1 : 0), all: s.all + 1 }))}
               />
-              {i === 0 && <p className="scroll-hint" aria-hidden>przewiń w dół ↓</p>}
+              {i === 0 && <p className="scroll-hint" aria-hidden>przewiń w dół <ChevronDown size={18} strokeWidth={2.5} /></p>}
             </section>
           ))}
         </div>

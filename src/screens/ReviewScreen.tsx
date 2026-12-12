@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from 'react';
+import { X } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { FlipCard } from '../components/Cards';
@@ -70,7 +71,7 @@ function Review({ scope }: { scope: Scope }) {
   return (
     <main className="page quiz" style={subjectStyle(current.topic.subject)}>
       <div className="quiz-top">
-        <Link to={back} className="icon-btn" aria-label="Zakończ powtórki">✕</Link>
+        <Link to={back} className="icon-btn" aria-label="Zakończ powtórki"><X aria-hidden strokeWidth={2.5} /></Link>
         <span className="feed-bar__title">Powtórki · {scopeLabel(scope)}</span>
         <span className="muted" aria-label="Zostało w tej sesji">{queue.length}</span>
       </div>

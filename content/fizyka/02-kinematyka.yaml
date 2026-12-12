@@ -34,9 +34,15 @@ items:
     title: Ruch jednostajnie zmienny prostoliniowy
     body: |-
       Przyspieszenie jest stałe, a prędkość zmienia się liniowo z czasem:
-      $$v = v_0 + at$$
-      $$x = x_0 + v_0 t + \frac{at^2}{2}$$
-      Gdy zwrot przyspieszenia jest przeciwny do prędkości, ruch jest opóźniony.
+      $$v = v_0 + at, \qquad s = v_0 t + \frac{at^2}{2}$$
+      gdzie:
+      - $v_0$ — prędkość początkowa (w chwili $t = 0$) [m/s]
+      - $v$ — prędkość w chwili $t$ [m/s]
+      - $a$ — przyspieszenie [m/s²]
+      - $t$ — czas ruchu [s]
+      - $s$ — droga przebyta w czasie $t$ (gdy ciało nie zawraca) [m]
+
+      Droga z rozpędzania ze spoczynku rośnie z **kwadratem** czasu. Gdy zwrot przyspieszenia jest przeciwny do prędkości, ruch jest opóźniony.
 
   - id: fiz-kin-004
     type: card
@@ -64,12 +70,16 @@ items:
     difficulty: 2
     title: Ruch jednostajny po okręgu
     body: |-
-      Okres $T$, częstotliwość $f = 1/T$, prędkość kątowa $\omega = \Delta\varphi/\Delta t = 2\pi/T$.
+      $$\omega = \frac{2\pi}{T} = 2\pi f, \qquad v = \omega r, \qquad a_d = \frac{v^2}{r} = \omega^2 r$$
+      gdzie:
+      - $T$ — okres, czas jednego obiegu [s]
+      - $f = 1/T$ — częstotliwość, liczba obiegów w 1 s [Hz]
+      - $\omega$ — prędkość kątowa, kąt zakreślany w 1 s [rad/s]
+      - $r$ — promień okręgu [m]
+      - $v$ — prędkość liniowa [m/s]
+      - $a_d$ — przyspieszenie dośrodkowe [m/s²]
 
-      Prędkość liniowa: $v = \omega r$ — styczna do okręgu, o stałej wartości, ale zmiennym kierunku.
-
-      Dlatego jest przyspieszenie dośrodkowe, skierowane do środka okręgu:
-      $$a_d = \frac{v^2}{r} = \omega^2 r$$
+      Prędkość jest styczna do okręgu: ma stałą wartość, ale zmienny kierunek — dlatego istnieje przyspieszenie skierowane do środka okręgu.
 
   - id: fiz-kin-007
     type: card
@@ -79,7 +89,7 @@ items:
       Gdy wartość prędkości się zmienia, przyspieszenie ma dwie składowe:
 
       - **dośrodkową** $a_d = v^2/r$ — zmienia kierunek prędkości,
-      - **styczną** $a_s$ — zmienia wartość prędkości.
+      - **styczną** $a_s = \varepsilon r$ — zmienia wartość prędkości; $\varepsilon = \Delta\omega/\Delta t$ to przyspieszenie kątowe [rad/s²].
 
       Wypadkowe przyspieszenie: $a = \sqrt{a_d^2 + a_s^2}$ — nie jest już skierowane do środka okręgu.
 
@@ -185,3 +195,71 @@ items:
       - [Częstotliwość, Hz]
       - [Okres, s]
       - [Prędkość liniowa, m/s]
+
+  - id: fiz-kin-019
+    type: mcq
+    difficulty: 2
+    question: Ciało porusza się po okręgu coraz szybciej. Jak skierowane jest jego przyspieszenie wypadkowe?
+    options:
+      - Ukośnie — ma składową do środka okręgu i składową styczną zgodną z prędkością
+      - Dokładnie do środka okręgu
+      - Stycznie do okręgu, zgodnie z prędkością
+      - Ukośnie — ma składową od środka okręgu i składową styczną zgodną z prędkością
+    answer: 0
+    explanation: 'Składowa dośrodkowa $v^2/r$ zmienia kierunek prędkości, a styczna $a_s$ — jej wartość. Wypadkowa jest ich sumą wektorową, więc nie celuje w środek okręgu.'
+
+  - id: fiz-kin-020
+    type: tf
+    difficulty: 2
+    statement: Tor ruchu ciała nie zależy od wyboru układu odniesienia — od układu zależy tylko prędkość.
+    answer: false
+    explanation: 'Tor też jest względny. Wentyl jadącego roweru względem osi koła porusza się po okręgu, a względem drogi — po zupełnie innej krzywej (cykloidzie).'
+
+  - id: fiz-kin-021
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $\omega$ we wzorze $v = \omega r$?
+    options:
+      - Prędkość kątową, wyrażoną w rad/s
+      - Częstotliwość obiegu, wyrażoną w Hz
+      - Przyspieszenie kątowe, wyrażone w rad/s²
+      - Okres obiegu, wyrażony w sekundach
+    answer: 0
+    explanation: '$\omega$ to prędkość kątowa — kąt zakreślany przez promień w jednostce czasu. Z częstotliwością wiąże ją wzór $\omega = 2\pi f$, więc to nie ta sama wielkość. Przyspieszenie kątowe oznacza się $\varepsilon$.'
+
+  - id: fiz-kin-022
+    type: tf
+    difficulty: 2
+    statement: We wzorze $a_d = \omega^2 r$ można za $\omega$ wstawić częstotliwość obiegu w hercach.
+    answer: false
+    explanation: '$\omega$ to prędkość kątowa w rad/s, a $\omega = 2\pi f$. Wstawienie $f$ zamiast $\omega$ daje wynik $4\pi^2$ razy za mały.'
+
+  - id: fiz-kin-023
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $v_0$ we wzorze $s = v_0 t + \frac12 a t^2$?
+    options:
+      - Prędkość w chwili $t = 0$
+      - Prędkość średnią w czasie $t$
+      - Prędkość w chwili $t$
+      - Przyrost prędkości w czasie $t$
+    answer: 0
+    explanation: 'Indeks 0 oznacza wartość początkową. Prędkość w chwili $t$ to $v = v_0 + at$, a przyrost prędkości to $at$.'
+
+  - id: fiz-kin-024
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj symbol z wzorów kinematyki do wielkości i jej jednostki
+    pairs:
+      - ['$\omega$', prędkość kątowa (rad/s)]
+      - ['$\varepsilon$', przyspieszenie kątowe (rad/s²)]
+      - ['$f$', częstotliwość (Hz)]
+      - ['$T$', okres (s)]
+      - ['$a_d$', przyspieszenie dośrodkowe (m/s²)]
+      - ['$v_0$', prędkość początkowa (m/s)]
+
+  - id: fiz-kin-025
+    type: flashcard
+    difficulty: 2
+    front: Symbol $\varepsilon$ w kinematyce
+    back: 'Przyspieszenie kątowe: $\varepsilon = \Delta\omega/\Delta t$, jednostka rad/s²; w ruchu po okręgu $a_s = \varepsilon r$. Nie mylić z przenikalnością elektryczną ($\varepsilon_0$, $\varepsilon_r$) ani z siłą elektromotoryczną $\mathcal E$.'

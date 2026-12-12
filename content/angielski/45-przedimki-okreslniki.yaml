@@ -160,8 +160,33 @@ items:
     difficulty: 1
     prompt: Dopasuj rzeczownik niepoliczalny do wyrażenia, które pozwala go policzyć
     pairs:
-      - ["advice", "a piece of advice"]
-      - ["bread", "a loaf of bread"]
-      - ["chocolate", "a bar of chocolate"]
-      - ["toothpaste", "a tube of toothpaste"]
-      - ["lightning", "a flash of lightning"]
+      - ["advice", "a word of"]
+      - ["bread", "a loaf of"]
+      - ["chocolate", "a bar of"]
+      - ["toothpaste", "a tube of"]
+      - ["lightning", "a flash of"]
+      - ["furniture", "an item of"]
+
+  - id: ang-art-019
+    type: mcq
+    difficulty: 1
+    question: "Który zapis jest poprawny?"
+    options:
+      - an hour and a university
+      - a hour and an university
+      - an hour and an university
+      - a hour and a university
+    answer: 0
+    explanation: "O wyborze *a/an* decyduje wymowa: *hour* zaczyna się od samogłoski (nieme *h*) → *an*, *university* od dźwięku /j/ → *a*."
+
+  - id: ang-art-020
+    type: mcq
+    difficulty: 1
+    question: "Neil Armstrong was ___ first man to walk on ___ Moon."
+    options:
+      - the / the
+      - a / the
+      - the / a
+      - – / the
+    answer: 0
+    explanation: "Liczebnik porządkowy (*the first*) i rzecz jedyna w swoim rodzaju (*the Moon*) wymagają *the*."

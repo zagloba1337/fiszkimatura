@@ -11,11 +11,15 @@ items:
     difficulty: 1
     title: Ciśnienie hydrostatyczne
     body: |-
-      Ciśnienie: $p = F/S$, jednostka paskal: $1\,\mathrm{Pa} = 1\,\mathrm{N/m^2}$.
+      $$p = \frac{F}{S}, \qquad p_h = \rho g h$$
+      gdzie:
+      - $p$ — ciśnienie [Pa = N/m²]
+      - $F$ — siła parcia, prostopadła do powierzchni [N]; $S$ — pole powierzchni [m²]
+      - $p_h$ — ciśnienie hydrostatyczne na głębokości $h$ [Pa]
+      - $\rho$ — gęstość cieczy [kg/m³]
+      - $g$ — przyspieszenie ziemskie [m/s²]; $h$ — głębokość pod powierzchnią cieczy [m]
 
-      Ciśnienie słupa cieczy na głębokości $h$:
-      $$p_h = \rho g h$$
-      Zależy od gęstości cieczy i głębokości — **nie** od kształtu naczynia ani ilości cieczy. Całkowite ciśnienie pod otwartą powierzchnią: $p = p_{atm} + \rho g h$.
+      Ciśnienie hydrostatyczne **nie** zależy od kształtu naczynia ani ilości cieczy. Pod otwartą powierzchnią: $p = p_{atm} + \rho g h$.
 
   - id: fiz-hydro-002
     type: card
@@ -45,17 +49,21 @@ items:
     title: Prawo Archimedesa
     body: |-
       Na ciało zanurzone w cieczy (lub gazie) działa siła wyporu skierowana pionowo w górę, równa ciężarowi wypartego płynu:
-      $$F_w = \rho_{p}\, g\, V_{zan}$$
-      $\rho_p$ — gęstość płynu, $V_{zan}$ — objętość zanurzonej części ciała.
+      $$F_{wyp} = \rho\, V_{zan}\, g$$
+      gdzie:
+      - $F_{wyp}$ — siła wyporu [N]
+      - $\rho$ — gęstość **płynu** (cieczy lub gazu), a nie ciała [kg/m³]
+      - $V_{zan}$ — objętość zanurzonej części ciała [m³]
+      - $g$ — przyspieszenie ziemskie [m/s²]
 
   - id: fiz-hydro-005
     type: card
     difficulty: 2
     title: Warunki pływania ciał
     body: |-
-      Porównujemy średnią gęstość ciała z gęstością cieczy:
+      Porównujemy średnią gęstość ciała $\rho_c$ z gęstością cieczy $\rho_p$:
 
-      - $\rho_c < \rho_p$ — ciało pływa częściowo zanurzone, a $F_w = mg$,
+      - $\rho_c < \rho_p$ — ciało pływa częściowo zanurzone, a $F_{wyp} = mg$,
       - $\rho_c = \rho_p$ — ciało pozostaje w równowadze całkowicie zanurzone (unosi się w cieczy),
       - $\rho_c > \rho_p$ — ciało tonie.
 
@@ -83,7 +91,7 @@ items:
       - Od gęstości materiału, z którego wykonano ciało
       - Od głębokości, na której znajduje się całkowicie zanurzone ciało
     answer: 0
-    explanation: '$F_w = \rho_p g V_{zan}$. Masa i gęstość ciała decydują tylko o tym, czy siła wyporu zrównoważy ciężar.'
+    explanation: '$F_{wyp} = \rho V_{zan} g$, gdzie $\rho$ to gęstość cieczy. Masa i gęstość ciała decydują tylko o tym, czy siła wyporu zrównoważy ciężar.'
 
   - id: fiz-hydro-008
     type: mcq
@@ -105,9 +113,9 @@ items:
       - Zmniejsza się
       - Zwiększa się
       - Nie zmienia się
-      - Zależy tylko od prędkości statku
+      - Zależy od tego, czy statek jest pusty, czy załadowany
     answer: 0
-    explanation: Siła wyporu nadal równoważy ten sam ciężar statku. Przy większej gęstości wody wystarczy mniejsza objętość zanurzona.
+    explanation: Siła wyporu nadal równoważy ten sam ciężar statku. Przy większej gęstości wody wystarczy mniejsza objętość zanurzona — niezależnie od ładunku, bo ciężar statku w obu wodach jest ten sam.
 
   - id: fiz-hydro-010
     type: mcq
@@ -167,3 +175,63 @@ items:
       - [Pływanie statku, Prawo Archimedesa]
       - [Ten sam poziom wody w czajniku i dzióbku, Zasada naczyń połączonych]
       - [Wzrost ciśnienia wraz z głębokością nurkowania, Ciśnienie hydrostatyczne ρgh]
+
+  - id: fiz-hydro-018
+    type: mcq
+    difficulty: 2
+    question: W U-rurce są woda i olej o mniejszej gęstości; ciecze się nie mieszają. Który słup cieczy, mierzony od poziomu granicy cieczy, jest wyższy?
+    options:
+      - Słup oleju
+      - Słup wody
+      - Oba słupy są równe
+      - Wyższy jest słup w węższym ramieniu
+    answer: 0
+    explanation: 'Na poziomie granicy cieczy ciśnienia w obu ramionach są równe: $\rho_1 h_1 = \rho_2 h_2$. Ciecz o mniejszej gęstości musi tworzyć wyższy słup. Szerokość ramion nie ma znaczenia.'
+
+  - id: fiz-hydro-019
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $\rho$ we wzorze $p = \rho g h$?
+    options:
+      - Gęstość cieczy, w kg/m³
+      - Gęstość ciała zanurzonego w cieczy, w kg/m³
+      - Ciężar właściwy cieczy, w N/m³
+      - Masę cieczy nad danym punktem, w kg
+    answer: 0
+    explanation: 'Ciśnienie hydrostatyczne zależy od gęstości cieczy, a nie od ciała w niej zanurzonego. Ciężar właściwy to iloczyn $\rho g$ — we wzorze jest osobno $\rho$ i osobno $g$.'
+
+  - id: fiz-hydro-020
+    type: tf
+    difficulty: 2
+    statement: We wzorze na siłę wyporu $F_{wyp} = \rho V_{zan} g$ symbol $\rho$ oznacza gęstość ciała zanurzonego.
+    answer: false
+    explanation: To gęstość cieczy (lub gazu), w której ciało jest zanurzone. Gęstość ciała decyduje tylko o tym, czy ciało pływa, czy tonie.
+
+  - id: fiz-hydro-021
+    type: tf
+    difficulty: 2
+    statement: Paskal można wyrazić przez jednostki podstawowe SI jako $\mathrm{kg/(m\cdot s^2)}$.
+    answer: true
+    explanation: '$1\,\mathrm{Pa} = 1\,\mathrm{N/m^2} = 1\,\mathrm{\dfrac{kg\cdot m/s^2}{m^2}} = 1\,\mathrm{kg/(m\cdot s^2)}$.'
+
+  - id: fiz-hydro-022
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj symbol do wielkości i jej jednostki
+    pairs:
+      - ['$p$', ciśnienie (Pa)]
+      - ['$\rho$', gęstość (kg/m³)]
+      - ['$V_{zan}$', objętość zanurzonej części ciała (m³)]
+      - ['$F_{wyp}$', siła wyporu (N)]
+      - ['$h$', głębokość pod powierzchnią cieczy (m)]
+      - ['$S$', pole powierzchni (m²)]
+
+  - id: fiz-hydro-023
+    type: flashcard
+    difficulty: 2
+    front: Symbol $\rho$ — dwa znaczenia w tablicach CKE
+    back: |-
+      - gęstość [kg/m³] — w hydrostatyce: $p = \rho g h$, $F_{wyp} = \rho V_{zan} g$,
+      - opór właściwy [Ω·m] — w prądzie elektrycznym: $R = \rho\,l/S$.
+
+      Rozróżniasz je po dziale i jednostce.

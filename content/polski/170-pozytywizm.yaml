@@ -99,7 +99,7 @@ items:
     body: |-
       Powieść **Fiodora Dostojewskiego** (1866). Petersburg. Biedny były student **Rodion Raskolnikow** zabija siekierą starą **lichwiarkę** oraz — przypadkiem — jej siostrę Lizawietę (w starszym przekładzie: Elżbietę).
 
-      Nie potrafi jednak żyć ze zbrodnią: dręczy go gorączka i lęk. Śledczy **Porfiry** prowadzi z nim psychologiczną grę. Pod wpływem **Soni Marmieładowej** Raskolnikow przyznaje się do winy. Zostaje skazany na **8 lat katorgi** na Syberii; Sonia jedzie za nim.
+      Nie potrafi jednak żyć ze zbrodnią: dręczy go gorączka i lęk. Śledczy **Porfiry** prowadzi z nim psychologiczną grę. Pod wpływem **Soni Marmieładowej** (w starszym przekładzie: Zosi) Raskolnikow przyznaje się do winy. Zostaje skazany na **8 lat katorgi** na Syberii; Sonia jedzie za nim.
 
   - id: pol-poz-010
     type: card
@@ -130,12 +130,12 @@ items:
     difficulty: 2
     question: Skąd pochodzi tytuł „Lalki”?
     options:
-      - M.in. od procesu, w którym baronowa Krzeszowska oskarża Helenę Stawską o kradzież lalki
-      - Od imienia córki Wokulskiego
-      - Od nazwy sklepu Wokulskiego
-      - Od sztuki teatralnej, którą ogląda Izabela
+      - Od procesu, w którym baronowa Krzeszowska oskarża Stawską o kradzież lalki
+      - Od lalki, którą Wokulski przywiózł Izabeli w prezencie z Paryża
+      - Od nazwy sklepu z zabawkami, który Wokulski przejął po Minclu
+      - Od przezwiska, którym Starski nazywa Izabelę w rozmowie z Wokulskim
     answer: 0
-    explanation: Proces o lalkę to jeden z wątków. Tytuł bywa też odczytywany symbolicznie — jako obraz Izabeli i ludzi, którymi kierują konwenanse.
+    explanation: Proces o lalkę to jeden z wątków (Stawska zostaje uniewinniona). Tytuł bywa też odczytywany symbolicznie — jako obraz Izabeli i ludzi, którymi kierują konwenanse. Sklep Wokulskiego to sklep galanteryjny.
 
   - id: pol-poz-013
     type: mcq
@@ -145,7 +145,7 @@ items:
       - Pracę u podstaw — poprawę bytu najuboższych
       - Asymilację Żydów
       - Emancypację kobiet
-      - Walkę zbrojną o niepodległość
+      - Pracę organiczną — rozwój przemysłu i handlu
     answer: 0
     explanation: Wokulski m.in. pomaga Wysockiemu i jego bratu oraz wyciąga z nędzy Mariannę. To działania na rzecz najbiedniejszych.
 
@@ -164,14 +164,14 @@ items:
   - id: pol-poz-015
     type: mcq
     difficulty: 3
-    question: Co oznacza, że Kmicic jest bohaterem dynamicznym?
+    question: Dlaczego Kmicic pozostaje przy Januszu Radziwille, gdy ten w Kiejdanach przechodzi na stronę Szwedów?
     options:
-      - Zmienia się w toku akcji — od warchoła do bohatera narodowego
-      - Bierze udział w wielu bitwach
-      - Często podróżuje po kraju
-      - Ma dwie tożsamości jednocześnie przez całą powieść
+      - Wcześniej przysiągł na krucyfiks, że go nie opuści, i wierzy w jego dobre intencje
+      - Książę obiecał mu rękę Oleńki Billewiczówny w zamian za wierność
+      - Szwedzi obiecali mu dowództwo nad całą jazdą litewską
+      - Książę Bogusław więzi w Kiejdanach jego kompanów z chorągwi
     answer: 0
-    explanation: Bohater dynamiczny przechodzi przemianę wewnętrzną. Kmicic odkupuje winy pokutą i walką za ojczyznę.
+    explanation: Kmicic, związany przysięgą złożoną na krucyfiks, daje się przekonać, że Radziwiłł działa dla ratowania ojczyzny. Gdy poznaje prawdę, porywa Bogusława i zaczyna drogę pokuty — to przemiana bohatera dynamicznego.
 
   - id: pol-poz-016
     type: mcq
@@ -277,3 +277,34 @@ items:
       - Małżeństwo z wdową Minclową
       - Zdobycie majątku w czasie wojny rosyjsko-tureckiej
       - Wyjazd do Paryża i wizyta u Geista
+
+  - id: pol-poz-030
+    type: mcq
+    difficulty: 2
+    question: Który myśliciel pozytywizmu porównał społeczeństwo do organizmu, w którym każda część ma swoją funkcję?
+    options:
+      - Herbert Spencer
+      - August Comte
+      - John Stuart Mill
+      - Hipolit Taine
+    answer: 0
+    explanation: Organicyzm Spencera stał się podstawą hasła pracy organicznej. Comte to twórca pozytywizmu, Mill — utylitaryzmu, a Taine wskazywał wpływ rasy, środowiska i momentu historycznego.
+
+  - id: pol-poz-031
+    type: tf
+    difficulty: 1
+    statement: Bohater powieści realistycznej jest zwykle typowy dla swojej warstwy społecznej i ukazany na tle realiów epoki.
+    answer: true
+    explanation: Realizm dąży do prawdopodobieństwa — bohater (np. Wokulski) jest uwikłany w warunki społeczne swojego czasu, a narrator opisuje je szczegółowo i z dystansem.
+
+  - id: pol-poz-032
+    type: mcq
+    difficulty: 2
+    question: Na czym polega teoria, którą Raskolnikow chce sprawdzić, popełniając zbrodnię?
+    options:
+      - Jednostkom niezwykłym wolno przekroczyć prawo dla wyższego celu
+      - Zbrodnia jest zawsze skutkiem nędzy i złych warunków życia
+      - Każdą winę można odkupić cierpieniem i wiarą
+      - Kto działa w gorączce i nędzy, nie odpowiada za swoje czyny
+    answer: 0
+    explanation: Raskolnikow dzieli ludzi na „zwykłych”, posłusznych prawu, i „niezwykłych” (jak Napoleon), którym wolno je łamać. Droga przez cierpienie i wiarę to perspektywa Soni, a nie jego teoria.

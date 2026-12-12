@@ -56,9 +56,11 @@ items:
     difficulty: 2
     title: Wzrost i spadek o stały procent
     body: |-
-      Wielkość, która w równych odstępach czasu zmienia się o ten sam procent, opisuje funkcja wykładnicza: $N(t) = N_0 \cdot q^t$ ($q > 1$ — wzrost, $0 < q < 1$ — zanik).
+      Zmiana o ten sam **procent** w równych odstępach czasu to mnożenie za każdym razem przez ten sam czynnik $q$. Dlatego opisuje ją funkcja wykładnicza $N(t) = N_0 \cdot q^t$, a kolejne wartości tworzą ciąg geometryczny ($q > 1$ — wzrost, $0 < q < 1$ — zanik).
 
-      Procent składany: kapitał $K_0$ po $n$ latach przy $p\%$ rocznie (kapitalizacja roczna) $$K_n = K_0\left(1 + \frac{p}{100}\right)^n$$
+      Zmiana o tę samą **kwotę** to dodawanie — ciąg arytmetyczny, funkcja liniowa.
+
+      Procent składany (wzór na karcie) to właśnie wzrost wykładniczy: odsetki doliczane są do kapitału i same przynoszą odsetki.
 
   - id: mat-wykl-007
     type: mcq
@@ -157,8 +159,8 @@ items:
   - id: mat-wykl-017
     type: flashcard
     difficulty: 2
-    front: Wzór na procent składany (kapitalizacja roczna)
-    back: '$K_n = K_0\left(1 + \frac{p}{100}\right)^n$ — kolejne kapitały tworzą ciąg geometryczny o ilorazie $1 + \frac{p}{100}$.'
+    front: Czym różni się wzrost o stały procent od wzrostu o stałą wartość?
+    back: 'Stały procent: każda wartość to poprzednia pomnożona przez ten sam czynnik — ciąg geometryczny, funkcja wykładnicza. Stała wartość: co krok dodajemy tę samą liczbę — ciąg arytmetyczny, funkcja liniowa.'
 
   - id: mat-wykl-018
     type: cloze

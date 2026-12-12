@@ -26,7 +26,10 @@ items:
     title: I zasada termodynamiki
     body: |-
       $$\Delta U = Q + W$$
-      $Q$ — ciepło dostarczone do układu, $W$ — praca wykonana **nad** układem.
+      gdzie:
+      - $\Delta U$ — zmiana energii wewnętrznej [J]
+      - $Q$ — ciepło dostarczone do układu [J]
+      - $W$ — praca wykonana **nad** układem [J]
 
       Sprężanie gazu: $W > 0$. Rozprężanie (gaz wykonuje pracę): $W < 0$. Gaz oddaje ciepło: $Q < 0$.
 
@@ -37,9 +40,13 @@ items:
     difficulty: 2
     title: Bilans cieplny i przemiany fazowe
     body: |-
-      Ogrzewanie bez zmiany fazy: $Q = c\,m\,\Delta T$ ($c$ — ciepło właściwe).
+      $$Q = c_w\,m\,\Delta T, \qquad Q = L\,m$$
+      gdzie:
+      - $Q$ — ciepło [J]; $m$ — masa [kg]; $\Delta T$ — zmiana temperatury [K]
+      - $c_w$ — ciepło właściwe [J/(kg·K)]
+      - $L$ — ciepło przemiany fazowej, np. topnienia, parowania [J/kg]
 
-      Przemiana fazowa (topnienie, wrzenie): $Q = L\,m$ ($L$ — ciepło przemiany). Zachodzi w **stałej temperaturze**, a energia wewnętrzna zmienia się skokowo.
+      Przemiana fazowa zachodzi w **stałej temperaturze**, a energia wewnętrzna zmienia się skokowo. Ciepło molowe $C = Q/(n\Delta T)$ [J/(mol·K)] odnosi ciepło do liczby moli $n$.
 
       W układzie izolowanym ciepło oddane przez ciała cieplejsze jest równe ciepłu pobranemu przez chłodniejsze.
 
@@ -52,7 +59,7 @@ items:
 
       Średnia energia kinetyczna ruchu postępowego cząsteczki jest proporcjonalna do temperatury bezwzględnej:
       $$\bar E_k = \tfrac32 k_B T$$
-      ($k_B$ — stała Boltzmanna; w tablicach CKE ogólnie $E_{śr} = \tfrac{s}{2}k_B T$, dla ruchu postępowego $s = 3$). Dlatego energia wewnętrzna danej ilości gazu doskonałego zależy **tylko od temperatury**.
+      ($k_B$ — stała Boltzmanna [J/K], $T$ — temperatura bezwzględna [K]; w tablicach CKE ogólnie $E_{śr} = \tfrac{s}{2}k_B T$, gdzie $s$ — liczba współrzędnych opisujących położenie cząsteczki, dla ruchu postępowego $s = 3$). Dlatego energia wewnętrzna danej ilości gazu doskonałego zależy **tylko od temperatury**.
 
   - id: fiz-term-005
     type: card
@@ -60,7 +67,7 @@ items:
     title: Równanie Clapeyrona i przemiany gazowe
     body: |-
       $$pV = nRT$$
-      ($T$ zawsze w kelwinach.) Dla stałej ilości gazu:
+      $p$ — ciśnienie [Pa], $V$ — objętość [m³], $n$ — liczba moli [mol], $R \approx 8{,}31\,\mathrm{J/(mol\cdot K)}$ — stała gazowa, $T$ — temperatura **w kelwinach**. Dla stałej ilości gazu:
 
       - **izotermiczna** ($T$ = const): $pV$ = const, $\Delta U = 0$, więc $Q = -W$,
       - **izobaryczna** ($p$ = const): $V/T$ = const,
@@ -206,3 +213,91 @@ items:
       - [Izobaryczna, Ciśnienie]
       - [Izochoryczna, Objętość]
       - [Adiabatyczna, Brak wymiany ciepła z otoczeniem]
+
+  - id: fiz-term-020
+    type: tf
+    difficulty: 1
+    statement: Ciepło jest formą energii zawartą w ciele — im cieplejsze ciało, tym więcej ciepła zawiera.
+    answer: false
+    explanation: Ciało ma energię wewnętrzną. Ciepło to sposób przekazywania energii wywołany różnicą temperatur — istnieje tylko podczas przepływu.
+
+  - id: fiz-term-021
+    type: mcq
+    difficulty: 2
+    question: Gaz wykonuje cykl zamknięty przedstawiony na wykresie $p(V)$. Czemu jest równa wartość pracy netto wykonanej przez gaz w jednym cyklu?
+    options:
+      - Polu figury ograniczonej wykresem cyklu
+      - Polu pod górną częścią wykresu cyklu
+      - Zeru, bo gaz wraca do stanu początkowego
+      - Sumie pól pod wszystkimi odcinkami wykresu
+    answer: 0
+    explanation: 'Praca przy rozprężaniu (pole pod górną częścią) i przy sprężaniu (pole pod dolną) mają przeciwne znaki. Po odjęciu zostaje pole wewnątrz cyklu. Do stanu początkowego wraca energia wewnętrzna ($\Delta U = 0$), a nie praca.'
+
+  - id: fiz-term-022
+    type: tf
+    difficulty: 1
+    statement: Woda ma największą gęstość w temperaturze około 4 °C.
+    answer: true
+    explanation: Dlatego zimą przy dnie zbiornika zalega woda o temperaturze ok. 4 °C, a lód tworzy się od góry.
+
+  - id: fiz-term-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $n$ w równaniu Clapeyrona $pV = nRT$?
+    options:
+      - Liczbę moli gazu
+      - Liczbę cząsteczek gazu
+      - Liczbę cząsteczek w jednostce objętości
+      - Liczbę współrzędnych opisujących położenie cząsteczki
+    answer: 0
+    explanation: '$n$ to liczność materii w molach, dlatego stała $R$ ma jednostkę J/(mol·K). Liczbę cząsteczek oznacza się zwykle $N$ ($N = nN_A$), a liczbę współrzędnych w tablicach CKE — $s$.'
+
+  - id: fiz-term-024
+    type: tf
+    difficulty: 2
+    statement: W równaniu $pV = nRT$ można podstawiać temperaturę w stopniach Celsjusza, jeśli ciśnienie podano w paskalach.
+    answer: false
+    explanation: 'W równaniu Clapeyrona $T$ to zawsze temperatura bezwzględna w kelwinach: $T = t + 273{,}15$. W skali Celsjusza dla 0 °C wyszłoby zerowe ciśnienie.'
+
+  - id: fiz-term-025
+    type: mcq
+    difficulty: 2
+    question: W jakiej jednostce wyraża się ciepło właściwe $c_w$?
+    options:
+      - $\mathrm{J/(kg\cdot K)}$
+      - $\mathrm{J/(mol\cdot K)}$
+      - $\mathrm{J/kg}$
+      - $\mathrm{J/K}$
+    answer: 0
+    explanation: '$c_w = Q/(m\Delta T)$. W J/(mol·K) wyraża się ciepło molowe $C$, w J/kg — ciepło przemiany fazowej $L$, a w J/K — stałą Boltzmanna.'
+
+  - id: fiz-term-026
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z termodynamiki do wielkości i jej jednostki
+    pairs:
+      - ['$c_w$', ciepło właściwe (J/(kg·K))]
+      - ['$C$', ciepło molowe (J/(mol·K))]
+      - ['$L$', ciepło przemiany fazowej (J/kg)]
+      - ['$R$', stała gazowa (J/(mol·K))]
+      - ['$k_B$', stała Boltzmanna (J/K)]
+      - ['$\Delta U$', zmiana energii wewnętrznej (J)]
+
+  - id: fiz-term-027
+    type: mcq
+    difficulty: 3
+    question: Co oznacza symbol $s$ we wzorze z tablic CKE $E_{śr} = \dfrac{s}{2}k_B T$?
+    options:
+      - Liczbę współrzędnych opisujących położenie cząsteczki
+      - Liczbę atomów w cząsteczce
+      - Średnią drogę cząsteczki między zderzeniami
+      - Liczbę moli gazu
+    answer: 0
+    explanation: 'Na każdą współrzędną przypada średnio energia $\tfrac12 k_B T$. Dla ruchu postępowego $s = 3$, stąd $\bar E_k = \tfrac32 k_B T$. To nie jest droga ani liczba atomów, choć od budowy cząsteczki zależy, ile współrzędnych trzeba uwzględnić.'
+
+  - id: fiz-term-028
+    type: tf
+    difficulty: 1
+    statement: Zmiana temperatury o 10 K jest równa zmianie temperatury o 10 °C.
+    answer: true
+    explanation: 'Stopień Celsjusza i kelwin mają tę samą „wielkość” działki — skale różnią się tylko przesunięciem o 273,15. Dlatego we wzorze $Q = c_w m \Delta T$ można użyć różnicy temperatur w °C.'

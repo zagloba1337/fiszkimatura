@@ -106,9 +106,9 @@ items:
       - z $x_1 < x_2$ wynika $f(x_1) < f(x_2)$
       - z $x_1 < x_2$ wynika $f(x_1) \le f(x_2)$
       - istnieją $x_1 < x_2$, dla których $f(x_1) < f(x_2)$
-      - $f(x_1) > 0$ i $f(x_2) > 0$
+      - z $x_1 < x_2$ wynika $f(x_1) > f(x_2)$
     answer: 0
-    explanation: 'Warunek z $\le$ definiuje funkcję niemalejącą. Istnienie jednej pary punktów to za mało — warunek ma dotyczyć każdej pary.'
+    explanation: 'Warunek z $\le$ definiuje funkcję niemalejącą, a z odwróconą nierównością wartości — malejącą. Istnienie jednej pary punktów to za mało — warunek ma dotyczyć każdej pary.'
 
   - id: mat-funk-011
     type: mcq
@@ -175,13 +175,14 @@ items:
   - id: mat-funk-019
     type: pairs
     difficulty: 2
-    prompt: 'Dopasuj wzór do przekształcenia wykresu $y = f(x)$'
+    prompt: 'Dopasuj funkcję do przekształcenia, które daje jej wykres z wykresu $y = f(x)$'
     pairs:
       - ['$y = f(x) + 3$', 'przesunięcie o 3 w górę']
-      - ['$y = f(x - 3)$', 'przesunięcie o 3 w prawo']
+      - ['$y = f(x + 3)$', 'przesunięcie o 3 w lewo']
       - ['$y = -f(x)$', 'symetria względem osi $Ox$']
       - ['$y = f(-x)$', 'symetria względem osi $Oy$']
       - ['$y = -f(-x)$', 'symetria względem początku układu']
+      - ['$y = |f(x)|$', 'część wykresu pod osią $Ox$ odbita nad oś']
 
   - id: mat-funk-020
     type: tf
@@ -189,3 +190,10 @@ items:
     statement: 'Funkcja $f(x) = \frac{x-1}{x+2}$ jest rosnąca w przedziale $(-\infty, -2)$.'
     answer: true
     explanation: 'Dla $x_1 < x_2 < -2$ różnica $f(x_2) - f(x_1) = \frac{3(x_2 - x_1)}{(x_1+2)(x_2+2)}$ jest dodatnia: licznik dodatni, a mianownik jest iloczynem dwóch liczb ujemnych.'
+
+  - id: mat-funk-021
+    type: tf
+    difficulty: 1
+    statement: 'Miejscem zerowym funkcji $f(x) = x - 2$ jest punkt $(2, 0)$.'
+    answer: false
+    explanation: 'Miejsce zerowe to argument, czyli liczba $2$. Punkt $(2, 0)$ to punkt przecięcia wykresu z osią $Ox$.'

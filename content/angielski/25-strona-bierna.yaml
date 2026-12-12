@@ -87,7 +87,7 @@ items:
       - have
       - make
       - let
-      - am
+      - do
     answer: 0
     explanation: "Usługa wykonana przez kogoś innego → *have/get something done*."
 
@@ -151,7 +151,7 @@ items:
   - id: ang-pas-016
     type: cloze
     difficulty: 2
-    text: "Our flat [[is being painted]] at the moment, so we're staying with friends. (paint)"
+    text: "Our flat [[is being painted|'s being painted]] at the moment, so we're staying with friends. (paint)"
     explanation: "Present Continuous w stronie biernej: *is/are being* + III forma."
 
   - id: ang-pas-017
@@ -177,3 +177,22 @@ items:
       - ["They will build a school.", "A school will be built."]
       - ["They had built a school.", "A school had been built."]
       - ["They must build a school.", "A school must be built."]
+
+  - id: ang-pas-020
+    type: tf
+    difficulty: 1
+    statement: "W zdaniu *My bike has been stolen* trzeba dodać wykonawcę (np. *by someone*), bo strona bierna bez *by* jest niepełna."
+    answer: false
+    explanation: "Wykonawcę pomijamy, gdy jest nieznany lub nieistotny — *by someone* nic nie wnosi. *By* dodajemy tylko, gdy wykonawca jest ważną informacją."
+
+  - id: ang-pas-021
+    type: mcq
+    difficulty: 2
+    question: "The documents ___ by Friday, or we'll lose the contract."
+    options:
+      - must be signed
+      - must sign
+      - must be signing
+      - must have signed
+    answer: 0
+    explanation: "Dokumenty same nie podpisują — potrzebna strona bierna po modalu: *must be* + III forma. *Must have signed* to dedukcja o przeszłości w stronie czynnej."

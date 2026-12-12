@@ -14,7 +14,7 @@ export function TopicScreen() {
   return (
     <main className="page" style={subjectStyle(topic.subject)}>
       <BackLink to={`/s/${topic.subject}`} label={SUBJECTS[topic.subject].name} />
-      <h1 className="page-title subj-accent">{topic.title}</h1>
+      <h1 className="page-title">{topic.title}</h1>
       {topic.cke && <p className="muted">Wymagania CKE: {topic.cke}</p>}
       <ModeList scope={{ kind: 'topic', topicId: topic.id }} />
     </main>

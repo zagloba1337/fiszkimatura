@@ -22,10 +22,15 @@ items:
     difficulty: 1
     title: Moment siły
     body: |-
-      $$M = r\,F\sin\alpha$$
-      $r$ — odległość punktu przyłożenia siły od osi obrotu, $\alpha$ — kąt między $\vec r$ a $\vec F$. Równoważnie: $M = F\cdot d$, gdzie $d$ to ramię siły (odległość osi od linii działania siły).
+      $$M = r\,F\sin\alpha = F\,d$$
+      gdzie:
+      - $M$ — moment siły [N·m]
+      - $r$ — odległość punktu przyłożenia siły od osi obrotu [m]
+      - $F$ — wartość siły [N]
+      - $\alpha$ — kąt między wektorami $\vec r$ i $\vec F$
+      - $d$ — ramię siły, czyli odległość osi od linii działania siły [m]
 
-      Jednostka: N·m. Gdy linia działania siły przechodzi przez oś, moment jest zerowy.
+      Gdy linia działania siły przechodzi przez oś, moment jest zerowy.
 
   - id: fiz-bryla-003
     type: card
@@ -46,7 +51,9 @@ items:
     body: |-
       Miara „bezwładności” bryły w ruchu obrotowym:
       $$I = \sum m_i r_i^2$$
-      Zależy od masy, jej **rozkładu** względem osi i od położenia osi. Jednostka: kg·m².
+      gdzie $m_i$ — masa $i$-tego punktu bryły [kg], $r_i$ — jego odległość od osi obrotu [m]; $I$ ma jednostkę kg·m².
+
+      Zależy od masy, jej **rozkładu** względem osi i od położenia osi.
 
       Przy tej samej masie i promieniu obręcz (cała masa na brzegu, $I = mR^2$) ma większy moment bezwładności niż pełny walec ($I = \tfrac12 mR^2$). Takich wzorów nie ma w tablicach CKE — podaje się je w treści zadania.
 
@@ -56,7 +63,10 @@ items:
     title: II zasada dynamiki dla ruchu obrotowego
     body: |-
       $$\varepsilon = \frac{M_{wyp}}{I}$$
-      Przyspieszenie kątowe $\varepsilon$ (rad/s²) jest wprost proporcjonalne do wypadkowego momentu sił i odwrotnie proporcjonalne do momentu bezwładności.
+      gdzie:
+      - $\varepsilon$ — przyspieszenie kątowe [rad/s²]
+      - $M_{wyp}$ — wypadkowy moment sił [N·m]
+      - $I$ — moment bezwładności względem osi obrotu [kg·m²]
 
       Odpowiedniki: siła → moment siły, masa → moment bezwładności, przyspieszenie → przyspieszenie kątowe.
 
@@ -69,14 +79,14 @@ items:
 
       Toczenie: energia ruchu postępowego środka masy plus energia obrotu wokół osi przez środek masy:
       $$E_k = \frac{m v_{sm}^2}{2} + \frac{I_{sm}\,\omega^2}{2}$$
-      Przy toczeniu bez poślizgu $v_{sm} = \omega R$.
+      gdzie $I$ — moment bezwładności [kg·m²], $\omega$ — prędkość kątowa [rad/s], $v_{sm}$ — prędkość środka masy [m/s]. Przy toczeniu bez poślizgu $v_{sm} = \omega R$ ($R$ — promień koła).
 
   - id: fiz-bryla-007
     type: card
     difficulty: 2
     title: Moment pędu i jego zachowanie
     body: |-
-      Bryła obracająca się wokół osi: $L = I\omega$. Punkt materialny poruszający się po okręgu: $L = m v r$.
+      Bryła obracająca się wokół osi: $L = I\omega$. Punkt materialny poruszający się po okręgu: $L = m v r$. Moment pędu $L$ ma jednostkę kg·m²/s.
 
       Jeżeli wypadkowy moment sił zewnętrznych jest równy zeru, **moment pędu jest stały**.
 
@@ -126,9 +136,9 @@ items:
       - Wypadkowy moment sił zewnętrznych musi być równy zeru
       - Wypadkowa sił zewnętrznych musi być równa zeru
       - Bryła musi się obracać ze stałą prędkością kątową
-      - Na bryłę nie może działać siła ciężkości
+      - Bryła nie może zmieniać swojego kształtu
     answer: 0
-    explanation: Zerowa wypadkowa sił nie wystarczy — para sił ma zerową wypadkową, a zmienia moment pędu. Prędkość kątowa może się zmieniać przy stałym $L$, jeśli zmienia się moment bezwładności.
+    explanation: Zerowa wypadkowa sił nie wystarczy — para sił ma zerową wypadkową, a zmienia moment pędu. Ciało może zmieniać kształt (łyżwiarka), a wtedy przy stałym $L$ zmienia się moment bezwładności i prędkość kątowa.
 
   - id: fiz-bryla-012
     type: tf
@@ -177,3 +187,79 @@ items:
       - [Przyspieszenie, Przyspieszenie kątowe]
       - [Pęd, Moment pędu]
       - [Prędkość, Prędkość kątowa]
+
+  - id: fiz-bryla-019
+    type: mcq
+    difficulty: 2
+    question: Dwa małe ciała o masach $m$ i $3m$ połączono lekkim prętem. Gdzie leży środek masy układu?
+    options:
+      - W 1/4 długości pręta, licząc od ciała o masie $3m$
+      - W 1/4 długości pręta, licząc od ciała o masie $m$
+      - W połowie długości pręta
+      - W 1/3 długości pręta, licząc od ciała o masie $3m$
+    answer: 0
+    explanation: 'Środek masy leży bliżej cięższego ciała, a odległości od ciał są odwrotnie proporcjonalne do ich mas — w stosunku 1 : 3 (od cięższego : od lżejszego), czyli 1/4 i 3/4 długości.'
+
+  - id: fiz-bryla-020
+    type: tf
+    difficulty: 2
+    statement: Przy tym samym wypadkowym momencie sił bryła o 2 razy większym momencie bezwładności uzyskuje 2 razy mniejsze przyspieszenie kątowe.
+    answer: true
+    explanation: 'Z II zasady dynamiki ruchu obrotowego $\varepsilon = M/I$ — przyspieszenie kątowe jest odwrotnie proporcjonalne do momentu bezwładności.'
+
+  - id: fiz-bryla-021
+    type: mcq
+    difficulty: 1
+    question: W jakiej sytuacji siła przyłożona do bryły nie wytwarza momentu względem osi obrotu?
+    options:
+      - Gdy linia działania siły przechodzi przez oś obrotu
+      - Gdy siła jest prostopadła do odcinka łączącego oś z punktem przyłożenia
+      - Gdy punkt przyłożenia siły leży daleko od osi
+      - Gdy siła działa w płaszczyźnie prostopadłej do osi
+    answer: 0
+    explanation: 'Ramię siły $d$ jest wtedy równe zeru, więc $M = Fd = 0$. Siła prostopadła do $\vec r$ daje przeciwnie — największy moment.'
+
+  - id: fiz-bryla-022
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $I$ we wzorze $L = I\omega$?
+    options:
+      - Moment bezwładności bryły, w kg·m²
+      - Moment siły działający na bryłę, w N·m
+      - Moment pędu bryły, w kg·m²/s
+      - Natężenie prądu płynącego w obwodzie, w A
+    answer: 0
+    explanation: 'W mechanice bryły $I$ to moment bezwładności. Moment siły oznacza się $M$, moment pędu — $L$. Ta sama litera $I$ w elektryczności oznacza natężenie prądu, a w falach — natężenie fali.'
+
+  - id: fiz-bryla-023
+    type: mcq
+    difficulty: 2
+    question: W jakiej jednostce wyraża się moment pędu $L$?
+    options:
+      - $\mathrm{kg\cdot m^2/s}$
+      - $\mathrm{kg\cdot m/s}$
+      - $\mathrm{kg\cdot m^2}$
+      - $\mathrm{N\cdot m}$
+    answer: 0
+    explanation: '$L = I\omega$: $\mathrm{kg\cdot m^2}\cdot\mathrm{rad/s}$. Jednostka $\mathrm{kg\cdot m/s}$ to pęd, $\mathrm{kg\cdot m^2}$ — moment bezwładności, $\mathrm{N\cdot m}$ — moment siły.'
+
+  - id: fiz-bryla-024
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z mechaniki bryły sztywnej do wielkości i jej jednostki
+    pairs:
+      - ['$M$', moment siły (N·m)]
+      - ['$I$', moment bezwładności (kg·m²)]
+      - ['$L$', moment pędu (kg·m²/s)]
+      - ['$\varepsilon$', przyspieszenie kątowe (rad/s²)]
+      - ['$\omega$', prędkość kątowa (rad/s)]
+      - ['$d$', ramię siły (m)]
+
+  - id: fiz-bryla-025
+    type: flashcard
+    difficulty: 3
+    front: Litera $L$ we wzorach z tablic CKE — jakie ma znaczenia?
+    back: |-
+      - moment pędu [kg·m²/s] — $L = I\omega$,
+      - ciepło przemiany fazowej [J/kg] — $L = Q/m$,
+      - długość zwojnicy [m] — $B = \mu_0 N I / L$.

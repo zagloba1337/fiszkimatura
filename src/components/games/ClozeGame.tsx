@@ -1,3 +1,4 @@
+import { FeedbackTitle } from '../Questions';
 import { Fragment, useMemo, useState, type FormEvent } from 'react';
 import type { Item } from '../../content/schema';
 import { checkGap, parseCloze, type GapResult } from '../../lib/games';
@@ -56,7 +57,7 @@ export function ClozeGame({ item, onAnswered }: { item: Cloze; onAnswered?: (ok:
         </button>
       ) : (
         <div className={`feedback ${allOk ? 'is-correct' : 'is-wrong'}`} role="status">
-          <strong>{allOk ? (anyLoose ? 'Dobrze — uważaj na polskie znaki' : 'Dobrze!') : 'Nie tym razem'}</strong>
+          <FeedbackTitle correct={!!allOk}>{allOk ? (anyLoose ? 'Dobrze — uważaj na polskie znaki' : 'Dobrze!') : 'Nie tym razem'}</FeedbackTitle>
           {!allOk || anyLoose ? (
             <p>
               Poprawnie:{' '}

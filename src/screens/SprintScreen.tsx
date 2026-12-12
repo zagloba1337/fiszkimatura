@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { X } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { Rich } from '../components/Rich';
@@ -152,7 +153,7 @@ function Sprint({ scope }: { scope: Scope }) {
   return (
     <main className="page quiz sprint" style={subjectStyle(entry.topic.subject)}>
       <div className="quiz-top">
-        <Link to={back} className="icon-btn" aria-label="Przerwij sprint">✕</Link>
+        <Link to={back} className="icon-btn" aria-label="Przerwij sprint"><X aria-hidden strokeWidth={2.5} /></Link>
         <div className={`quiz-progress sprint-time ${seconds <= 10 ? 'is-low' : ''}`} role="timer" aria-label={`Zostało ${seconds} s`}>
           <span style={{ width: `${(left / (SPRINT_SECONDS * 1000)) * 100}%` }} />
         </div>

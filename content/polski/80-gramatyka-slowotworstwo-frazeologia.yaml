@@ -145,7 +145,7 @@ items:
       - Pracę daremną, której nie da się ukończyć
       - Pracę wymagającą ogromnej siły, ale zakończoną sukcesem
       - Pracę wykonaną podstępem
-      - Pracę dobrze opłacaną
+      - Pracę wykonywaną w poświęceniu dla innych
     answer: 0
     explanation: Syzyf za karę wtaczał na górę głaz, który zawsze staczał się w dół. Ogromny, ale skuteczny wysiłek to raczej „herkulesowa praca”.
 
@@ -169,9 +169,8 @@ items:
       - Złożenie
       - Zrost
       - Zestawienie
-      - Zdrobnienie
     answer: 0
-    explanation: Dwa rdzenie („dług-”, „-pis”) połączone łącznikiem -o- tworzą złożenie.
+    explanation: Dwa rdzenie („dług-”, „-pis”) połączone łącznikiem -o- tworzą złożenie. Zrost nie ma łącznika („Wielkanoc”), a zestawienie to osobno pisane wyrazy („maszyna do szycia”).
 
   - id: pol-gram-016
     type: mcq
@@ -202,12 +201,12 @@ items:
     difficulty: 3
     question: Jaki efekt daje zwykle użycie strony biernej, np. „Decyzja została podjęta”?
     options:
-      - Ukrywa wykonawcę czynności i nadaje wypowiedzi bezosobowy charakter
-      - Wyraża silne emocje nadawcy
-      - Bezpośrednio nakłania odbiorcę do działania
-      - Ożywia narrację o przeszłych zdarzeniach
+      - Ukrywa wykonawcę czynności i nadaje wypowiedzi bezosobowy ton
+      - Wyraża emocje nadawcy i nadaje wypowiedzi osobisty ton
+      - Bezpośrednio nakłania odbiorcę do działania lub zmiany postawy
+      - Ożywia narrację i daje wrażenie naoczności zdarzeń
     answer: 0
-    explanation: Strona bierna przesuwa uwagę z wykonawcy na samą czynność — dlatego jest typowa dla stylu urzędowego i naukowego.
+    explanation: Strona bierna przesuwa uwagę z wykonawcy na samą czynność — dlatego jest typowa dla stylu urzędowego i naukowego. Nakłania tryb rozkazujący, a naoczność daje czas teraźniejszy w opowieści o przeszłości.
 
   - id: pol-gram-019
     type: tf
@@ -290,3 +289,53 @@ items:
     statement: Frazeologizm „jabłko niezgody” ma pochodzenie mitologiczne.
     answer: true
     explanation: Nawiązuje do złotego jabłka bogini Eris, które wywołało spór bogiń, a w konsekwencji wojnę trojańską.
+
+  - id: pol-gram-030
+    type: mcq
+    difficulty: 2
+    question: Przyrostki w wyrazach „przebieralnia” i „czytelnia” tworzą…
+    options:
+      - nazwy miejsc
+      - nazwy wykonawców czynności
+      - nazwy cech
+      - zgrubienia
+    answer: 0
+    explanation: „Przebieralnia” i „czytelnia” to miejsca, w których wykonuje się czynność. Wykonawców nazywają np. „pisarz”, „nauczyciel”, cechy — „młodość”, „dobroć”, a zgrubieniem jest np. „domisko”.
+
+  - id: pol-gram-031
+    type: mcq
+    difficulty: 2
+    question: Anonimowe zdanie „Gdzie kucharek sześć, tam nie ma co jeść”, utrwalone w tradycji ludowej, to…
+    options:
+      - przysłowie
+      - sentencja
+      - aforyzm
+      - skrzydlate słowa
+    answer: 0
+    explanation: Przysłowie jest ludowe i anonimowe. Sentencja i aforyzm to myśli autorskie (np. „Carpe diem” Horacego), a skrzydlate słowa — cytaty ze znanych utworów lub wypowiedzi.
+
+  - id: pol-gram-032
+    type: mcq
+    difficulty: 2
+    question: Jakie to zdanie — „Padało, więc zostaliśmy w domu”?
+    options:
+      - Złożone współrzędnie wynikowe
+      - Złożone współrzędnie łączne
+      - Złożone współrzędnie przeciwstawne
+      - Złożone podrzędnie okolicznikowe przyczyny
+    answer: 0
+    explanation: Spójnik „więc” łączy zdania współrzędne, z których drugie wynika z pierwszego. Zdanie przyczyny miałoby spójnik podrzędny „bo”, „ponieważ”, „gdyż” („Zostaliśmy w domu, ponieważ padało”).
+
+  - id: pol-gram-033
+    type: tf
+    difficulty: 2
+    statement: W tekście argumentacyjnym spójniki „choć” i „mimo że” służą przede wszystkim do wprowadzenia wniosku.
+    answer: false
+    explanation: „Choć”, „mimo że”, „wprawdzie…, ale…” wyrażają ustępstwo wobec kontrargumentu. Wniosek wprowadzają np. „więc”, „zatem”, „dlatego”.
+
+  - id: pol-gram-034
+    type: tf
+    difficulty: 3
+    statement: W polskim zdaniu informacja nowa i najważniejsza trafia zwykle na jego początek.
+    answer: false
+    explanation: Zwykle trafia na koniec zdania. Dlatego w zdaniu „Książkę czyta Ania” wyróżnione jest to, kto czyta.

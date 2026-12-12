@@ -97,7 +97,7 @@ items:
     body: |-
       - **Olga Tokarczuk, „Profesor Andrews w Warszawie”** (tom „Gra na wielu bębenkach”) — angielski profesor przyjeżdża do Warszawy tuż przed **stanem wojennym**; zostaje sam w obcym mieście, którego języka i sytuacji nie rozumie.
       - **Andrzej Stasiuk, „Miejsce”** (tom „Opowieści galicyjskie”) — pusty plac po łemkowskiej cerkwi przeniesionej do skansenu; pamięć i duch miejsca.
-      - **Marek Nowakowski, „Górą »Edek«”** (tom „Prawo prerii”, 1999) — spór o miejsce parkingowe w latach 90.; arogancki kierowca forda wygrywa jak Edek z „Tanga”.
+      - **Marek Nowakowski, „Górą »Edek«”** (tom „Prawo prerii”, 1999) — spór o miejsce parkingowe w latach 90.; wygrywa siła i tupet — jak Edek z „Tanga”.
 
       Tokarczuk otrzymała **Nagrodę Nobla** (za 2018 r.).
 
@@ -142,24 +142,24 @@ items:
     difficulty: 1
     question: Gdzie pracuje Winston Smith?
     options:
-      - W Ministerstwie Prawdy, gdzie fałszuje dokumenty
-      - W Ministerstwie Miłości jako strażnik
-      - W Ministerstwie Pokoju jako żołnierz
-      - W redakcji podziemnej gazety
+      - W Ministerstwie Prawdy, gdzie poprawia dawne artykuły prasowe
+      - W Ministerstwie Miłości, gdzie przesłuchuje zatrzymanych
+      - W Ministerstwie Pokoju, gdzie planuje działania wojenne
+      - W Ministerstwie Dobrobytu, gdzie układa plany produkcji
     answer: 0
-    explanation: Ministerstwo Prawdy zajmuje się propagandą i „poprawianiem” przeszłości tak, by zgadzała się z bieżącą linią Partii.
+    explanation: Ministerstwo Prawdy zajmuje się propagandą i „poprawianiem” przeszłości tak, by zgadzała się z bieżącą linią Partii. Ministerstwo Miłości pilnuje „porządku” (tam Winston jest torturowany), Ministerstwo Pokoju zajmuje się wojną, a Ministerstwo Dobrobytu — gospodarką.
 
   - id: pol-wsp-014
     type: mcq
     difficulty: 2
     question: Czym jest nowomowa w „Roku 1984”?
     options:
-      - Oficjalnym językiem Oceanii, zubożonym tak, by nie dało się w nim wyrazić myśli sprzecznych z ideologią
-      - Tajnym szyfrem opozycji
-      - Językiem używanym tylko przez proli
-      - Nazwą codziennych komunikatów z teleekranu
+      - Urzędowym językiem Oceanii, okrojonym tak, by nie dało się wyrazić myśli wrogich Partii
+      - Umiejętnością wierzenia jednocześnie w dwie sprzeczne rzeczy i zapominania o sprzeczności
+      - Systemem stałej obserwacji obywateli przez urządzenia zainstalowane w mieszkaniach
+      - Codziennym rytuałem wyrażania zbiorowej wrogości wobec wroga Partii, Goldsteina
     answer: 0
-    explanation: Zubożenie języka ma ograniczyć myślenie — skoro nie ma słowa na „bunt”, trudno go pomyśleć.
+    explanation: Zubożenie języka ma ograniczyć myślenie — skoro nie ma słowa na „bunt”, trudno go pomyśleć. Pozostałe opcje opisują dwójmyślenie, teleekrany i Dwie Minuty Nienawiści.
 
   - id: pol-wsp-015
     type: mcq
@@ -168,8 +168,8 @@ items:
     options:
       - Przeciw braku norm i zasad w domu rodziców
       - Przeciw surowej tradycji narzucanej przez ojca
-      - Przeciw władzy Edka od początku dramatu
-      - Przeciw zakazowi studiowania medycyny
+      - Przeciw ubóstwu rodziny i brakowi pieniędzy
+      - Przeciw zakazowi poślubienia kuzynki Ali
     answer: 0
     explanation: Rodzice zniszczyli wszystkie konwenanse w imię wolności. Artur — paradoksalnie — domaga się powrotu do porządku.
 
@@ -188,9 +188,9 @@ items:
   - id: pol-wsp-017
     type: tf
     difficulty: 1
-    statement: „Rok 1984” to antyutopia przedstawiająca państwo totalitarne.
-    answer: true
-    explanation: Antyutopia (dystopia) to wizja przyszłości, w której społeczeństwo zostało zniewolone — przestroga przed totalitaryzmem.
+    statement: W „Roku 1984” O’Brien okazuje się przywódcą Bractwa, potajemnie walczącego z Partią.
+    answer: false
+    explanation: O’Brien, członek Wewnętrznej Partii, tylko udaje spiskowca, by zdemaskować Winstona i Julię. Potem osobiście prowadzi tortury Winstona w Ministerstwie Miłości.
 
   - id: pol-wsp-018
     type: tf
@@ -266,16 +266,16 @@ items:
 
   - id: pol-wsp-029
     type: pairs
-    difficulty: 1
-    prompt: Dopasuj autora do utworu
+    difficulty: 2
+    prompt: Dopasuj postać do jej roli w utworze
     pairs:
-      - [Albert Camus, Dżuma]
-      - [George Orwell, Rok 1984]
-      - [Sławomir Mrożek, Tango]
-      - [Ryszard Kapuściński, Podróże z Herodotem]
-      - [Olga Tokarczuk, Profesor Andrews w Warszawie]
-      - [Andrzej Stasiuk, Miejsce]
-      - [Marek Nowakowski, Górą „Edek”]
+      - [Rieux, lekarz i ukryty narrator kroniki dżumy]
+      - [Tarrou, organizator ochotniczych oddziałów sanitarnych]
+      - [Cottard, człowiek zadowolony z epidemii]
+      - [Grand, urzędnik poprawiający pierwsze zdanie książki]
+      - [O’Brien, członek Wewnętrznej Partii łamiący Winstona]
+      - [Stomil, ojciec Artura — artysta awangardowy]
+      - [Eugeniusz, wuj tańczący na końcu tango z Edkiem]
 
   - id: pol-wsp-030
     type: order
@@ -287,3 +287,15 @@ items:
       - Tango
       - Zdążyć przed Panem Bogiem
       - Podróże z Herodotem
+
+  - id: pol-wsp-031
+    type: mcq
+    difficulty: 2
+    question: Który rok przyjmuje się za umowny koniec socrealizmu w literaturze polskiej?
+    options:
+      - '1956'
+      - '1949'
+      - '1968'
+      - '1981'
+    answer: 0
+    explanation: Socrealizm obowiązywał ok. 1949–1955; odwilż 1956 r. złagodziła cenzurę. Rok 1949 to początek socrealizmu, a 1981 — wprowadzenie stanu wojennego.

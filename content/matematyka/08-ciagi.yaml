@@ -10,30 +10,31 @@ items:
     difficulty: 1
     title: Ciąg arytmetyczny
     body: |-
-      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$.
+      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$. Wyraz ogólny jest funkcją liniową zmiennej $n$ — punkty $(n, a_n)$ leżą na prostej, a $r$ gra rolę współczynnika kierunkowego: $r > 0$ — ciąg rosnący, $r < 0$ — malejący, $r = 0$ — stały.
 
-      Wyraz ogólny: $$a_n = a_1 + (n-1)r$$
-      Suma $n$ początkowych wyrazów: $$S_n = \frac{a_1 + a_n}{2}\cdot n$$
+      Każdy wyraz (od drugiego) jest średnią arytmetyczną sąsiadów. Suma $n$ wyrazów to $n$ razy średnia pierwszego i ostatniego wyrazu (wzory są na karcie).
 
   - id: mat-ciagi-002
     type: card
     difficulty: 1
     title: Ciąg geometryczny
     body: |-
-      Iloraz kolejnych wyrazów jest stały: $a_{n+1} = a_n \cdot q$.
+      Każdy wyraz powstaje z poprzedniego przez pomnożenie przez stały iloraz: $a_{n+1} = a_n \cdot q$.
 
-      Wyraz ogólny: $$a_n = a_1 q^{\,n-1}$$
-      Suma $n$ początkowych wyrazów dla $q \neq 1$: $$S_n = a_1\cdot\frac{1-q^n}{1-q}$$
-      Dla $q = 1$: $S_n = n\,a_1$.
+      Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$. Przy $q < 0$ znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
+
+      Wzór na sumę $n$ wyrazów (z karty) ma mianownik $1 - q$, więc nie działa dla $q = 1$ — wtedy $S_n = n\,a_1$.
 
   - id: mat-ciagi-003
     type: card
     difficulty: 2
     title: Szereg geometryczny
     body: |-
-      Jeśli $|q| < 1$, to szereg $a_1 + a_1q + a_1q^2 + \dots$ jest zbieżny, a jego suma (granica ciągu sum częściowych $S_n$) wynosi:
-      $$S = \frac{a_1}{1-q}$$
-      Dla $|q| \ge 1$ i $a_1 \neq 0$ szereg jest rozbieżny.
+      Suma szeregu $a_1 + a_1q + a_1q^2 + \dots$ to granica ciągu sum częściowych $S_n$. Istnieje ona (przy $a_1 \neq 0$) tylko dla $|q| < 1$, bo wtedy $q^n \to 0$ — i tylko wtedy wolno użyć wzoru $S = \frac{a_1}{1-q}$.
+
+      Dla $|q| \ge 1$ i $a_1 \neq 0$ szereg jest rozbieżny, a „wynik” ze wzoru nie ma sensu.
+
+      Przykład zastosowania: ułamek okresowy $0{,}(3) = 0{,}3 + 0{,}03 + \dots$ to szereg o $q = \frac{1}{10}$.
 
   - id: mat-ciagi-004
     type: card
@@ -63,10 +64,10 @@ items:
     options:
       - $a_{n+1} - a_n > 0$
       - $a_{n+1} - a_n \ge 0$
-      - $a_n > 0$
-      - $a_{n+1} \cdot a_n > 0$
+      - $\frac{a_{n+1}}{a_n} > 1$
+      - $a_{n+1}^2 > a_n^2$
     answer: 0
-    explanation: Warunek z $\ge 0$ opisuje ciąg niemalejący — dopuszcza równe wyrazy.
+    explanation: 'Warunek z $\ge 0$ opisuje ciąg niemalejący. Warunek z ilorazem działa tylko dla wyrazów dodatnich: ciąg $-1, -2, -4, \dots$ ma iloraz $2$, a maleje. Kwadraty porównują wartości bezwzględne, nie same wyrazy.'
 
   - id: mat-ciagi-007
     type: mcq
@@ -75,8 +76,8 @@ items:
     options:
       - ilorazowi współczynników przy najwyższych potęgach $n$
       - ilorazowi wyrazów wolnych
-      - zawsze 1
-      - zawsze $+\infty$
+      - zeru, bo licznik i mianownik rosną tak samo szybko
+      - $+\infty$ lub $-\infty$, zależnie od znaków współczynników
     answer: 0
     explanation: 'Dzielimy licznik i mianownik przez najwyższą potęgę $n$, np. $\lim\frac{3n^2+1}{n^2-5} = \frac{3}{1} = 3$.'
 
@@ -109,9 +110,8 @@ items:
   - id: mat-ciagi-012
     type: flashcard
     difficulty: 1
-    front: Suma $n$ wyrazów ciągu arytmetycznego (dwa wzory)
-    back: |-
-      $$S_n = \frac{a_1+a_n}{2}\cdot n = \frac{2a_1 + (n-1)r}{2}\cdot n$$
+    front: Dlaczego suma $n$ wyrazów ciągu arytmetycznego to $n$ razy średnia pierwszego i ostatniego wyrazu?
+    back: 'Wyrazy równo oddalone od końców mają tę samą sumę: $a_2 + a_{n-1} = a_1 + a_n$ itd. Takich par jest $\frac{n}{2}$, więc $S_n = \frac{a_1 + a_n}{2} \cdot n$.'
 
   - id: mat-ciagi-013
     type: flashcard
@@ -128,12 +128,13 @@ items:
   - id: mat-ciagi-015
     type: pairs
     difficulty: 1
-    prompt: Dopasuj wzór do jego znaczenia
+    prompt: Dopasuj ciąg do jego własności
     pairs:
-      - ['$a_1 + (n-1)r$', 'wyraz ogólny ciągu arytmetycznego']
-      - ['$a_1 q^{n-1}$', 'wyraz ogólny ciągu geometrycznego']
-      - ['$\frac{a_1}{1-q}$', 'suma szeregu geometrycznego ($|q| < 1$)']
-      - ['$a_1\frac{1-q^n}{1-q}$', 'suma $n$ początkowych wyrazów ciągu geometrycznego ($q \neq 1$)']
+      - ['$a_n = 3 - 2n$', 'arytmetyczny malejący']
+      - ['$a_n = 3 \cdot 2^n$', 'geometryczny rosnący']
+      - ['$a_n = (-2)^n$', 'geometryczny niemonotoniczny']
+      - ['$a_n = 5 \cdot \left(\frac{1}{2}\right)^n$', 'geometryczny malejący, zbieżny do 0']
+      - ['$a_n = n^2$', 'ani arytmetyczny, ani geometryczny']
 
   - id: mat-ciagi-016
     type: card
@@ -191,3 +192,10 @@ items:
     type: cloze
     difficulty: 2
     text: 'Szereg geometryczny o pierwszym wyrazie różnym od zera jest zbieżny wtedy i tylko wtedy, gdy wartość bezwzględna ilorazu jest [[mniejsza od 1|mniejsza od jedności|mniejsza niż 1|mniejsza od jeden]].'
+
+  - id: mat-ciagi-023
+    type: tf
+    difficulty: 3
+    statement: 'Każdy ciąg geometryczny o ilorazie $q > 1$ jest rosnący.'
+    answer: false
+    explanation: 'Monotoniczność zależy też od znaku $a_1$. Np. $-1, -2, -4, \dots$ ma $q = 2$, a jest malejący.'

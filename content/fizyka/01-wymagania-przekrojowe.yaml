@@ -179,3 +179,59 @@ items:
       - [kilo (k), 10³]
       - [mega (M), 10⁶]
       - [giga (G), 10⁹]
+
+  - id: fiz-przekr-019
+    type: card
+    difficulty: 1
+    title: Symbol wielkości a symbol jednostki
+    body: |-
+      Symbole **wielkości** piszemy kursywą, a symbole **jednostek** i przedrostków — pismem prostym. Ta sama litera może więc znaczyć co innego:
+
+      - $m$ — masa, a $\mathrm{m}$ — metr (albo przedrostek mili-),
+      - $W$ — praca, a $\mathrm{W}$ — wat,
+      - $V$ — objętość lub potencjał, a $\mathrm{V}$ — wolt,
+      - $C$ — pojemność lub ciepło molowe, a $\mathrm{C}$ — kulomb,
+      - $T$ — okres lub temperatura, a $\mathrm{T}$ — tesla.
+
+      Tablice CKE nie objaśniają symboli we wzorach — trzeba je znać.
+
+  - id: fiz-przekr-020
+    type: mcq
+    difficulty: 1
+    question: Co oznacza litera $W$ we wzorze na moc $P = \dfrac{W}{\Delta t}$?
+    options:
+      - Pracę, wyrażoną w dżulach
+      - Wat, czyli jednostkę mocy
+      - Moc, wyrażoną w watach
+      - Ciężar ciała, wyrażony w niutonach
+    answer: 0
+    explanation: 'We wzorze kursywą $W$ to praca [J]. Wat ($\mathrm{W}$, pismo proste) to jednostka, którą wychodzi wynik: $1\,\mathrm{W} = 1\,\mathrm{J/s}$. Moc oznacza $P$.'
+
+  - id: fiz-przekr-021
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj zapis do jego znaczenia
+    pairs:
+      - ['$m$ (kursywa)', masa]
+      - ['$\mathrm{m}$ (pismo proste)', metr]
+      - ['$W$ (kursywa)', praca]
+      - ['$\mathrm{W}$ (pismo proste)', wat]
+      - ['$T$ (kursywa, ruch po okręgu)', okres]
+      - ['$\mathrm{T}$ (pismo proste)', tesla]
+
+  - id: fiz-przekr-022
+    type: tf
+    difficulty: 2
+    statement: Zapis „5 mN” oznacza 5 milinewtonów, a nie iloczyn metra i niutona.
+    answer: true
+    explanation: 'Litera m stojąca tuż przed jednostką to przedrostek mili- ($10^{-3}$). Iloczyn jednostek zapisuje się z kropką lub spacją, zwykle jako N·m.'
+
+  - id: fiz-przekr-023
+    type: flashcard
+    difficulty: 2
+    front: Litera $T$ we wzorach z tablic CKE — jakie ma znaczenia?
+    back: |-
+      - $T$ — okres ruchu po okręgu, drgań lub fali [s],
+      - $T$ — temperatura bezwzględna [K],
+      - $T_k$, $T_s$ — siła tarcia kinetycznego i statycznego [N],
+      - $T$ w prawie rozpadu $N(t) = N_0(\tfrac12)^{t/T}$ — czas połowicznego rozpadu [s].

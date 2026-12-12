@@ -1,9 +1,11 @@
 import { useMemo, useState } from 'react';
+import { X } from 'lucide-react';
 import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { ItemView } from '../components/ItemView';
 import { isSessionMode, SESSION_MODES, type SessionMode } from '../lib/modes';
-import { shuffle } from '../lib/random';
+import { getProgress } from '../lib/progress';
+import { pickByNeed } from '../lib/queue';
 import { parseScope, scopeBackLink, scopeLabel } from '../lib/scope';
 import { NotFound } from './NotFound';
 
@@ -16,9 +18,10 @@ export function SessionScreen({ fixedMode }: { fixedMode?: SessionMode }) {
   return <Session key={`${mode}-${raw}`} mode={mode} scope={scope} />;
 }
 
+/** Najpierw to, czego nie umiesz, potem nowe — ten sam model wiedzy co w feedzie. */
 function pick(pool: ItemRef[], mode: SessionMode): ItemRef[] {
   const { types, length } = SESSION_MODES[mode];
-  return shuffle(pool.filter((r) => types.includes(r.item.type))).slice(0, length);
+  return pickByNeed(pool.filter((r) => types.includes(r.item.type)), getProgress(), length);
 }
 
 function Session({ mode, scope }: { mode: SessionMode; scope: Scope }) {
@@ -69,7 +72,7 @@ function Session({ mode, scope }: { mode: SessionMode; scope: Scope }) {
   return (
     <main className="page quiz">
       <div className="quiz-top">
-        <Link to={back} className="icon-btn" aria-label="Przerwij">✕</Link>
+        <Link to={back} className="icon-btn" aria-label="Przerwij"><X aria-hidden strokeWidth={2.5} /></Link>
         <div className="quiz-progress" role="progressbar" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={index}>
           <span style={{ width: `${(index / questions.length) * 100}%` }} />
         </div>

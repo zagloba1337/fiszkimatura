@@ -105,22 +105,22 @@ items:
     options:
       - Wykres dotyka osi $Ox$, a znak wartości $W$ się nie zmienia
       - Wykres przecina oś $Ox$, a znak wartości $W$ się zmienia
-      - Wykres ma tam przerwę
-      - Zależy to wyłącznie od znaku wyrazu wolnego
+      - Wykres dotyka osi $Ox$, a znak wartości $W$ się zmienia
+      - Zależy to od znaku współczynnika przy najwyższej potędze
     answer: 0
     explanation: 'Czynnik $(x-a)^2$ jest nieujemny po obu stronach $a$, więc w pobliżu $a$ znak $W$ zależy od pozostałych czynników, które się tam nie zerują.'
 
   - id: mat-wiel-011
     type: mcq
     difficulty: 2
-    question: 'Równanie dwukwadratowe $x^4 - 5x^2 + 4 = 0$ rozwiązujemy, stosując podstawienie:'
+    question: 'Równanie $ax^4 + bx^2 + c = 0$ rozwiązujemy przez podstawienie $t = x^2$. Które rozwiązania równania z niewiadomą $t$ odrzucamy?'
     options:
-      - $t = x^2$, przy czym $t \ge 0$
-      - $t = x^2$, przy czym $t \in \mathbb{R}$
-      - $t = x^4$
-      - $t = x - 2$
+      - Tylko ujemne
+      - Ujemne oraz $t = 0$
+      - Żadnych, bo każde $t$ daje jakieś $x$
+      - Niewymierne
     answer: 0
-    explanation: 'Kwadrat liczby rzeczywistej jest nieujemny, więc ujemne rozwiązania równania z $t$ odrzucamy — nie dają żadnego $x$.'
+    explanation: 'Kwadrat liczby rzeczywistej jest nieujemny, więc $t < 0$ nie daje żadnego $x$. Wartość $t = 0$ daje $x = 0$, a każde $t > 0$ (także niewymierne) daje dwa rozwiązania $\pm\sqrt{t}$.'
 
   - id: mat-wiel-012
     type: tf

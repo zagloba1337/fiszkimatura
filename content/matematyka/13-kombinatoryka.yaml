@@ -19,24 +19,27 @@ items:
     difficulty: 1
     title: Permutacje
     body: |-
-      Liczba sposobów ustawienia $n$ różnych elementów w ciąg (permutacji zbioru $n$-elementowego) to $$n! = 1 \cdot 2 \cdot \ldots \cdot n, \qquad 0! = 1$$
+      Permutacja to ustawienie **wszystkich** $n$ różnych elementów w ciąg (kolejka, półka, kolejność startu).
+
+      Ich liczba $n!$ wynika z reguły mnożenia: na pierwsze miejsce $n$ możliwości, na drugie $n - 1$, …, na ostatnie $1$. Umowa $0! = 1$ sprawia, że wzory działają też w przypadkach skrajnych.
 
   - id: mat-komb-003
     type: card
     difficulty: 2
     title: Wariacje
     body: |-
-      Wariacje to $k$-wyrazowe ciągi elementów zbioru $n$-elementowego — **kolejność ma znaczenie**.
+      Wariacje to $k$-wyrazowe ciągi elementów zbioru $n$-elementowego — **kolejność ma znaczenie**. Wzory są na karcie; trzeba rozpoznać, który przypadek zachodzi:
 
-      - bez powtórzeń ($k \le n$): $\frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$
-      - z powtórzeniami: $n^k$
+      - bez powtórzeń — element raz użyty odpada (podium, funkcje w samorządzie)
+      - z powtórzeniami — na każde miejsce znów mamy $n$ możliwości (PIN, wyniki kolejnych rzutów kostką)
 
   - id: mat-komb-004
     type: card
     difficulty: 2
     title: Kombinacje
     body: |-
-      Kombinacje to $k$-elementowe podzbiory zbioru $n$-elementowego — **kolejność nie ma znaczenia**. Ich liczba to $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$$
+      Kombinacje to $k$-elementowe podzbiory zbioru $n$-elementowego — **kolejność nie ma znaczenia** (delegacja, zestaw pytań, odcinek $AB$ = odcinek $BA$). Ich liczba to $\binom{n}{k}$.
+
       Każdy $k$-elementowy podzbiór można uporządkować na $k!$ sposobów, dlatego wariacji bez powtórzeń jest $k!$ razy więcej niż kombinacji.
 
   - id: mat-komb-005
@@ -51,14 +54,14 @@ items:
   - id: mat-komb-006
     type: mcq
     difficulty: 1
-    question: 'Liczba wszystkich $k$-elementowych podzbiorów zbioru $n$-elementowego to:'
+    question: 'Na płaszczyźnie jest 10 punktów, z których żadne trzy nie są współliniowe. Dlaczego odcinków o końcach w tych punktach jest $\binom{10}{2}$, a nie $10 \cdot 9$?'
     options:
-      - $\binom{n}{k}$
-      - $n^k$
-      - $\frac{n!}{(n-k)!}$
-      - $k!$
+      - Odcinek $AB$ to ten sam odcinek co $BA$, więc liczą się pary bez kolejności
+      - Żadne trzy punkty nie są współliniowe, więc każdy odcinek liczymy dwa razy
+      - Iloczyn $10 \cdot 9$ obejmuje też „odcinki” o obu końcach w tym samym punkcie
+      - Końce odcinka mogą się powtarzać, więc trzeba użyć wariacji z powtórzeniami
     answer: 0
-    explanation: 'Podzbiór to wybór bez kolejności, czyli kombinacja. $\frac{n!}{(n-k)!}$ liczy ciągi (wariacje bez powtórzeń).'
+    explanation: '$10 \cdot 9$ liczy uporządkowane pary różnych punktów, czyli każdy odcinek dwa razy. Warunek o współliniowości ma znaczenie np. przy liczeniu trójkątów, a nie odcinków.'
 
   - id: mat-komb-007
     type: mcq
@@ -139,8 +142,8 @@ items:
   - id: mat-komb-015
     type: flashcard
     difficulty: 1
-    front: Liczba wariacji bez powtórzeń ($k$ z $n$)
-    back: '$\frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$ — liczba $k$-wyrazowych ciągów o różnych wyrazach z $n$ elementów.'
+    front: Dlaczego wariacji bez powtórzeń ($k$ z $n$) jest $n(n-1)\cdots(n-k+1)$?
+    back: 'Reguła mnożenia: na pierwsze miejsce $n$ możliwości, na drugie $n - 1$ (użyty element odpada), …, na $k$-te $n - k + 1$.'
 
   - id: mat-komb-016
     type: flashcard
@@ -151,7 +154,7 @@ items:
   - id: mat-komb-017
     type: cloze
     difficulty: 1
-    text: 'Liczba permutacji zbioru $n$-elementowego to [[n!|n silnia]].'
+    text: 'Każde ustawienie wszystkich $n$ różnych książek na półce to [[permutacja|permutacją]] zbioru $n$-elementowego.'
 
   - id: mat-komb-018
     type: cloze
@@ -161,9 +164,21 @@ items:
   - id: mat-komb-019
     type: pairs
     difficulty: 2
-    prompt: 'Dopasuj sytuację do wzoru ($n$ elementów, wybieramy $k$)'
+    prompt: 'Dopasuj sytuację do modelu kombinatorycznego'
     pairs:
-      - ['ustawienie wszystkich $n$ elementów w kolejce', '$n!$']
-      - ['$k$-elementowy podzbiór', '$\binom{n}{k}$']
-      - ['$k$-wyrazowy ciąg różnych elementów', '$\frac{n!}{(n-k)!}$']
-      - ['$k$-wyrazowy ciąg, elementy mogą się powtarzać', '$n^k$']
+      - ['ustawienie 8 książek na półce', 'permutacje']
+      - ['wybór 6 liczb z 49 w Lotto', 'kombinacje']
+      - ['kolejność pierwszych 5 miejsc w wyścigu 12 koni', 'wariacje bez powtórzeń']
+      - ['zapis wyników pięciu kolejnych rzutów kostką', 'wariacje z powtórzeniami']
+
+  - id: mat-komb-020
+    type: mcq
+    difficulty: 3
+    question: 'Jak poprawnie policzyć liczby czterocyfrowe zawierające co najmniej jedną cyfrę 5?'
+    options:
+      - Od liczby wszystkich czterocyfrowych odjąć liczbę tych, w których nie ma cyfry 5
+      - Wybrać miejsce dla piątki na 4 sposoby, a pozostałe cyfry dobrać dowolnie i wymnożyć
+      - Od liczby wszystkich czterocyfrowych odjąć liczbę tych, w których jest dokładnie jedna piątka
+      - Dodać liczby tych, w których piątka stoi na 1., 2., 3. i 4. miejscu
+    answer: 0
+    explanation: 'Dopełnienie zdarzenia „co najmniej jedna piątka” to „żadnej piątki”. Wybór miejsca dla piątki i suma po miejscach liczą liczby z kilkoma piątkami wielokrotnie (np. 5505).'

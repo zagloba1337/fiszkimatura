@@ -124,7 +124,7 @@ items:
       - Alegorii
       - Symbolu
       - Groteski
-      - Toposu arkadii
+      - Ironii
     answer: 0
     explanation: Alegoria ma jedno, umowne i łatwe do odczytania znaczenie. Symbol jest wieloznaczny.
 
@@ -136,9 +136,9 @@ items:
       - Topos
       - Alegoria
       - Konwencja
-      - Archetyp
+      - Symbol
     answer: 0
-    explanation: Topos to motyw zakorzeniony w tradycji (antycznej lub biblijnej), powracający w kolejnych epokach.
+    explanation: Topos to motyw zakorzeniony w tradycji (antycznej lub biblijnej), powracający w kolejnych epokach. Alegoria to pojedynczy obraz o umownym znaczeniu, a symbol jest wieloznaczny.
 
   - id: pol-mot-013
     type: mcq
@@ -262,3 +262,40 @@ items:
     statement: Humor, w odróżnieniu od satyry, zwykle nie służy piętnowaniu i ośmieszaniu wad.
     answer: true
     explanation: Humor jest pogodny i życzliwy; satyra krytykuje i ośmiesza.
+
+  - id: pol-mot-028
+    type: tf
+    difficulty: 2
+    statement: Każdy motyw literacki jest toposem.
+    answer: false
+    explanation: Topos to tylko taki motyw, który utrwalił się w kulturze od wieków (zwykle od antyku lub Biblii) i ma stałe, rozpoznawalne znaczenie. Motywem jest każdy powracający element treści — postać, sytuacja, przedmiot, przeżycie, idea.
+
+  - id: pol-mot-029
+    type: mcq
+    difficulty: 1
+    question: W jakiej konwencji napisany jest utwór, którego świat jest prawdopodobny i wiernie odwzorowuje rzeczywistość?
+    options:
+      - realistycznej
+      - symbolicznej
+      - groteskowej
+      - fantastycznej
+    answer: 0
+    explanation: Konwencja realistyczna (mimetyczna) naśladuje rzeczywistość. Fantastyczna wprowadza elementy nadprzyrodzone, groteskowa deformuje świat, a symboliczna nadaje przedmiotom i zdarzeniom ukryte sensy.
+
+  - id: pol-mot-030
+    type: mcq
+    difficulty: 2
+    question: Bohater komedii bierze nieznajomego za kogoś innego, co wywołuje serię zabawnych nieporozumień. To komizm…
+    options:
+      - sytuacyjny
+      - słowny
+      - postaci
+    answer: 0
+    explanation: Komizm sytuacyjny wynika z pomyłek i zdarzeń. Komizm słowny opiera się na języku (gry słów, przejęzyczenia), a komizm postaci — na jej przerysowanych cechach.
+
+  - id: pol-mot-031
+    type: tf
+    difficulty: 1
+    statement: Granica między kulturą wysoką a popularną jest ostra — popkultura nie korzysta z motywów kultury wysokiej.
+    answer: false
+    explanation: Granica bywa płynna — kultura popularna często przetwarza motywy z kultury wysokiej (np. mity, Biblię, klasykę literatury).

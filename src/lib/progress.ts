@@ -12,6 +12,8 @@ export interface ItemStat {
   wrong: number;
   /** ostatnia interakcja, ms od epoki */
   last: number;
+  /** wynik ostatniej odpowiedzi (brak = jeszcze bez odpowiedzi) */
+  lastOk?: boolean;
 }
 
 export interface ProgressState {
@@ -19,7 +21,7 @@ export interface ProgressState {
   items: Record<string, ItemStat>;
   /** liczba odpowiedzi w danym dniu, klucz YYYY-MM-DD (czas lokalny) */
   days: Record<string, number>;
-  /** stan powtórek FSRS fiszek */
+  /** stan pamięci FSRS każdej pozycji, na którą odpowiadałeś (fiszki, quizy, minigry, sprint) */
   srs: Record<string, StoredCard>;
   /** ile nowych fiszek wprowadzono danego dnia */
   newCards: Record<string, number>;
@@ -69,6 +71,15 @@ function commit(next: ProgressState) {
 
 export const getProgress = () => state;
 
+/** Podmiana całego stanu (synchronizacja z kontem). */
+export const setProgress = (next: ProgressState) => commit(next);
+
+/** Nasłuch zmian postępu poza Reactem (wysyłka na konto). */
+export function subscribeProgress(cb: () => void): () => void {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
+}
+
 export function dayKey(d = new Date()): string {
   const m = String(d.getMonth() + 1).padStart(2, '0');
   const day = String(d.getDate()).padStart(2, '0');
@@ -90,11 +101,19 @@ const answerPatch = (correct: boolean) => (s: ItemStat) => ({
   seen: s.seen + 1,
   correct: s.correct + (correct ? 1 : 0),
   wrong: s.wrong + (correct ? 0 : 1),
+  lastOk: correct,
 });
 
 export const markSeen = (id: string) => commit(withStat(state, id, (s) => ({ ...s, seen: s.seen + 1 }), false));
 
-export const recordAnswer = (id: string, correct: boolean) => commit(withStat(state, id, answerPatch(correct), true));
+/**
+ * Odpowiedź w dowolnym trybie (feed, quiz, minigra, sprint) aktualizuje statystyki i pamięć FSRS
+ * tej pozycji: trafienie = „dobrze”, pomyłka = „nie pamiętam”. Z tego korzysta algorytm feedu.
+ */
+export function recordAnswer(id: string, correct: boolean, now = new Date()) {
+  const next = withStat(state, id, answerPatch(correct), true);
+  commit({ ...next, srs: { ...next.srs, [id]: review(state.srs[id], correct ? Rating.Good : Rating.Again, now) } });
+}
 
 /** Ocena fiszki: aktualizuje harmonogram FSRS i statystyki. „Trudne” liczy się jako trafienie. */
 export function gradeCard(id: string, grade: Grade, now = new Date()) {
@@ -128,13 +147,7 @@ export function streakOf(days: Record<string, number>, now = new Date()): number
 }
 
 export function useProgress(): ProgressState {
-  return useSyncExternalStore(
-    (cb) => {
-      listeners.add(cb);
-      return () => listeners.delete(cb);
-    },
-    () => state,
-  );
+  return useSyncExternalStore(subscribeProgress, () => state);
 }
 
 export function exportProgress(): string {

@@ -44,20 +44,22 @@ items:
   - id: mat-tryg-005
     type: card
     difficulty: 2
-    title: Sinus i cosinus sumy i różnicy
+    title: Funkcje sumy kątów — co z nich wynika
     body: |-
-      $$\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta$$
-      $$\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta$$
-      Uwaga na znak w cosinusie: dla sumy jest minus, dla różnicy plus.
+      Wzory na $\sin(\alpha \pm \beta)$, $\cos(\alpha \pm \beta)$ i $\operatorname{tg}(\alpha \pm \beta)$ są na karcie. Najważniejszy wniosek: funkcje trygonometryczne **nie są addytywne** — na ogół $\sin(\alpha + \beta) \neq \sin\alpha + \sin\beta$.
+
+      Zastosowania: dokładne wartości dla kątów typu $75^\circ = 45^\circ + 30^\circ$, dowody tożsamości, a po podstawieniu $\beta = \alpha$ — wzory dla kąta podwojonego.
+
+      Wzoru na $\operatorname{tg}(\alpha + \beta)$ wolno użyć tylko wtedy, gdy istnieją $\operatorname{tg}\alpha$, $\operatorname{tg}\beta$ i $\operatorname{tg}(\alpha + \beta)$.
 
   - id: mat-tryg-006
     type: card
     difficulty: 2
-    title: Funkcje kąta podwojonego
+    title: Kąt podwojony w równaniach
     body: |-
-      $$\sin 2\alpha = 2\sin\alpha\cos\alpha$$
-      $$\cos 2\alpha = \cos^2\alpha - \sin^2\alpha = 2\cos^2\alpha - 1 = 1 - 2\sin^2\alpha$$
-      Trzy postacie $\cos 2\alpha$ wybieramy tak, by w równaniu została jedna funkcja.
+      $\cos 2x$ ma trzy postacie (karta wzorów). Wybieramy tę, po której w równaniu zostaje jedna funkcja: przy $\sin x$ — postać $1 - 2\sin^2 x$, przy $\cos x$ — postać $2\cos^2 x - 1$.
+
+      Pułapka: w równaniu $\sin 2x = \sin x$, czyli $2\sin x\cos x = \sin x$, nie wolno dzielić przez $\sin x$ — zgubimy rozwiązania $\sin x = 0$. Przenosimy wszystko na jedną stronę i wyłączamy $\sin x$ przed nawias.
 
   - id: mat-tryg-007
     type: card
@@ -70,13 +72,18 @@ items:
       - $\cos x = \cos\alpha \iff x = \alpha + 2k\pi$ lub $x = -\alpha + 2k\pi$
       - $\operatorname{tg} x = \operatorname{tg}\alpha \iff x = \alpha + k\pi$
 
+      Dwie serie dla sinusa i cosinusa biorą się z symetrii na okręgu jednostkowym (sinus: względem osi $Oy$, cosinus: względem osi $Ox$), jedna dla tangensa — z okresu $\pi$.
+
   - id: mat-tryg-008
     type: card
     difficulty: 2
     title: Twierdzenie sinusów
     body: |-
-      W dowolnym trójkącie o bokach $a, b, c$, kątach $\alpha, \beta, \gamma$ (naprzeciw tych boków) i promieniu okręgu opisanego $R$:
-      $$\frac{a}{\sin\alpha} = \frac{b}{\sin\beta} = \frac{c}{\sin\gamma} = 2R$$
+      $\frac{a}{\sin\alpha} = 2R$ (wzór na karcie): stosunek boku do sinusa kąta **naprzeciw** niego jest w całym trójkącie stały i równy średnicy okręgu opisanego.
+
+      Stosujemy, gdy znamy parę „bok i kąt naprzeciw” oraz jeszcze jeden kąt lub bok, albo gdy w zadaniu pojawia się okrąg opisany. Przy dwóch bokach i kącie między nimi — twierdzenie cosinusów.
+
+      Pułapka: wyznaczając kąt z sinusa, pamiętaj, że $\sin\alpha = \sin(180^\circ - \alpha)$ — kąt może być ostry albo rozwarty.
 
   - id: mat-tryg-009
     type: mcq
@@ -93,38 +100,38 @@ items:
   - id: mat-tryg-010
     type: mcq
     difficulty: 2
-    question: 'Które wyrażenie NIE jest równe $\cos 2\alpha$?'
+    question: 'Równanie zawiera $\cos 2x$ i $\sin x$. Którą postać $\cos 2x$ trzeba podstawić, by zostało równanie z jedną funkcją $\sin x$?'
     options:
-      - $2\sin\alpha\cos\alpha$
-      - $\cos^2\alpha - \sin^2\alpha$
-      - $1 - 2\sin^2\alpha$
-      - $2\cos^2\alpha - 1$
+      - $1 - 2\sin^2 x$
+      - $2\cos^2 x - 1$
+      - $\cos^2 x - \sin^2 x$
+      - $2\sin x\cos x$
     answer: 0
-    explanation: '$2\sin\alpha\cos\alpha$ to $\sin 2\alpha$. Pozostałe trzy wyrażenia są równoważne dzięki jedynce trygonometrycznej.'
+    explanation: 'Tylko postać $1 - 2\sin^2 x$ zawiera wyłącznie sinus. Wyrażenie $2\sin x\cos x$ to $\sin 2x$, a nie $\cos 2x$.'
 
   - id: mat-tryg-011
     type: mcq
     difficulty: 1
-    question: 'Wyrażenie $\sin(180^\circ - \alpha)$ jest równe:'
+    question: 'Dlaczego $\sin(180^\circ - \alpha) = \sin\alpha$?'
     options:
-      - $\sin\alpha$
-      - $-\sin\alpha$
-      - $\cos\alpha$
-      - $-\cos\alpha$
+      - Punkty okręgu jednostkowego dla tych kątów są symetryczne względem osi $Oy$, więc mają równe rzędne
+      - Punkty okręgu jednostkowego dla tych kątów są symetryczne względem osi $Ox$, więc mają równe rzędne
+      - Punkty okręgu jednostkowego dla tych kątów są symetryczne względem osi $Oy$, więc mają równe odcięte
+      - Punkty okręgu jednostkowego dla tych kątów są symetryczne względem początku układu, więc mają równe rzędne
     answer: 0
-    explanation: 'Przy $180^\circ$ funkcja się nie zmienia, a kąt $180^\circ - \alpha$ (dla ostrego $\alpha$) leży w II ćwiartce, gdzie sinus jest dodatni.'
+    explanation: 'Punkt $(x, y)$ przechodzi w $(-x, y)$: rzędna (sinus) się nie zmienia, a odcięta (cosinus) zmienia znak — stąd też $\cos(180^\circ - \alpha) = -\cos\alpha$.'
 
   - id: mat-tryg-012
     type: mcq
     difficulty: 3
-    question: 'Wszystkie rozwiązania równania $\sin x = \sin\alpha$ ($k \in \mathbb{Z}$) to:'
+    question: 'Dlaczego rozwiązanie ogólne równania $\sin x = \sin\alpha$ ma dwie serie, a nie jedną?'
     options:
-      - $x = \alpha + 2k\pi$ lub $x = \pi - \alpha + 2k\pi$
-      - $x = \alpha + k\pi$
-      - $x = \alpha + 2k\pi$ lub $x = -\alpha + 2k\pi$
-      - $x = \alpha + 2k\pi$
+      - W jednym okresie sinus przyjmuje tę wartość na ogół dla dwóch kątów, $\alpha$ i $\pi - \alpha$
+      - Sinus ma okres $\pi$, więc druga seria to pierwsza przesunięta o $\pi$
+      - Sinus jest funkcją nieparzystą, więc druga seria to $-\alpha + 2k\pi$
+      - Jedna seria obejmuje rozwiązania dodatnie, a druga ujemne
     answer: 0
-    explanation: 'Sinus przyjmuje tę samą wartość dla kątów $\alpha$ i $\pi - \alpha$ (symetria względem osi $Oy$ na okręgu). Wersja z $-\alpha$ dotyczy cosinusa.'
+    explanation: 'Okres sinusa to $2\pi$, a w nim punkty okręgu o tej samej rzędnej są dwa (symetryczne względem osi $Oy$). Seria z $-\alpha$ dotyczy cosinusa; okres $\pi$ ma tangens.'
 
   - id: mat-tryg-013
     type: mcq
@@ -141,9 +148,9 @@ items:
   - id: mat-tryg-014
     type: tf
     difficulty: 1
-    statement: 'Równość $\sin^2\alpha + \cos^2\alpha = 1$ jest prawdziwa dla każdego kąta $\alpha$.'
-    answer: true
-    explanation: 'Wynika z definicji: $\frac{y^2}{r^2} + \frac{x^2}{r^2} = \frac{x^2+y^2}{r^2} = 1$.'
+    statement: 'Jeśli $\sin\alpha = \frac{3}{5}$, to z jedynki trygonometrycznej wynika, że $\cos\alpha = \frac{4}{5}$.'
+    answer: false
+    explanation: 'Jedynka daje tylko $\cos^2\alpha = \frac{16}{25}$, czyli $\cos\alpha = \frac{4}{5}$ lub $\cos\alpha = -\frac{4}{5}$. Znak zależy od ćwiartki: dla kąta rozwartego cosinus jest ujemny.'
 
   - id: mat-tryg-015
     type: tf
@@ -169,8 +176,8 @@ items:
   - id: mat-tryg-018
     type: flashcard
     difficulty: 2
-    front: 'Wzór na $\operatorname{tg}(\alpha + \beta)$'
-    back: '$\frac{\operatorname{tg}\alpha + \operatorname{tg}\beta}{1 - \operatorname{tg}\alpha \operatorname{tg}\beta}$ — gdy $\operatorname{tg}\alpha$, $\operatorname{tg}\beta$ i $\operatorname{tg}(\alpha+\beta)$ istnieją.'
+    front: 'Kiedy nie wolno użyć wzoru na $\operatorname{tg}(\alpha + \beta)$?'
+    back: 'Gdy nie istnieje $\operatorname{tg}\alpha$, $\operatorname{tg}\beta$ lub $\operatorname{tg}(\alpha+\beta)$ — np. dla $\alpha + \beta = 90^\circ$, gdy $\operatorname{tg}\alpha\operatorname{tg}\beta = 1$ i mianownik wzoru się zeruje.'
 
   - id: mat-tryg-019
     type: cloze
@@ -180,10 +187,18 @@ items:
   - id: mat-tryg-020
     type: pairs
     difficulty: 2
-    prompt: Dopasuj wyrażenie do równego mu wyrażenia
+    prompt: Dopasuj kąt do znaków jego sinusa i cosinusa
     pairs:
-      - ['$\sin(90^\circ - \alpha)$', '$\cos\alpha$']
-      - ['$\cos(180^\circ - \alpha)$', '$-\cos\alpha$']
-      - ['$\sin(180^\circ + \alpha)$', '$-\sin\alpha$']
-      - ['$\operatorname{tg}(180^\circ - \alpha)$', '$-\operatorname{tg}\alpha$']
-      - ['$\sin(180^\circ - \alpha)$', '$\sin\alpha$']
+      - ['$\frac{\pi}{3}$', '$\sin > 0$, $\cos > 0$']
+      - ['$\frac{2\pi}{3}$', '$\sin > 0$, $\cos < 0$']
+      - ['$\frac{7\pi}{6}$', '$\sin < 0$, $\cos < 0$']
+      - ['$\frac{5\pi}{3}$', '$\sin < 0$, $\cos > 0$']
+      - ['$\pi$', '$\sin = 0$, $\cos < 0$']
+      - ['$\frac{3\pi}{2}$', '$\sin < 0$, $\cos = 0$']
+
+  - id: mat-tryg-021
+    type: tf
+    difficulty: 2
+    statement: 'Kąt o mierze $1$ radiana jest większy od kąta $60^\circ$.'
+    answer: false
+    explanation: '$1 \text{ rad} = \frac{180^\circ}{\pi} \approx 57{,}3^\circ$. Łuk równy promieniowi jest nieco krótszy od łuku dla $60^\circ$ (ten ma długość $\frac{\pi}{3}r \approx 1{,}05r$).'

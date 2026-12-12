@@ -1,3 +1,4 @@
+import { FeedbackTitle } from '../Questions';
 import { useMemo, useState } from 'react';
 import type { Item } from '../../content/schema';
 import { checkOrder } from '../../lib/games';
@@ -66,7 +67,7 @@ export function OrderGame({ item, onAnswered }: { item: Order; onAnswered?: (ok:
         </button>
       ) : (
         <div className={`feedback ${result ? 'is-correct' : 'is-wrong'}`} role="status">
-          <strong>{result ? 'Dobrze!' : 'Poprawna kolejność:'}</strong>
+          <FeedbackTitle correct={result}>{result ? 'Dobrze!' : 'Poprawna kolejność:'}</FeedbackTitle>
           {!result && (
             <ol className="order-solution">
               {item.items.map((x, i) => (

@@ -80,9 +80,9 @@ items:
       - it was
       - was it
       - is it
-      - did it be
+      - it had been
     answer: 0
-    explanation: "W pytaniu zależnym szyk jest oznajmujący (podmiot + orzeczenie), a czas cofamy."
+    explanation: "W pytaniu zależnym szyk jest oznajmujący (podmiot + orzeczenie), a Present Simple cofamy do Past Simple. *Had been* sugerowałoby czynność wcześniejszą niż pytanie."
 
   - id: ang-rep-008
     type: mcq
@@ -176,3 +176,22 @@ items:
       - ["accuse", "+ osoba + of + -ing"]
       - ["blame", "+ osoba + for + -ing"]
       - ["insist", "+ on + -ing"]
+
+  - id: ang-rep-020
+    type: tf
+    difficulty: 2
+    statement: "Gdy czasownik wprowadzający jest w czasie teraźniejszym (*She says…*), czas w mowie zależnej cofamy o jeden stopień."
+    answer: false
+    explanation: "Przy *says / tells* czasu nie cofamy: *„I'm tired.” → She says she is tired.* Cofamy go po czasowniku wprowadzającym w przeszłości (*said*)."
+
+  - id: ang-rep-021
+    type: mcq
+    difficulty: 1
+    question: "Last month Tom told me: „I'll call you tomorrow.” → Last month Tom said he would call me ___."
+    options:
+      - the following day
+      - the previous day
+      - that day
+      - the day before
+    answer: 0
+    explanation: "*Tomorrow* → *the next day / the following day*. *The previous day / the day before* zastępują *yesterday*, a *that day* — *today*."

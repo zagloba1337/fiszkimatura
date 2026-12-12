@@ -76,10 +76,10 @@ items:
     options:
       - have I seen
       - I have seen
-      - I saw
-      - seen I have
+      - have I saw
+      - did I saw
     answer: 0
-    explanation: "Po *Never* na początku zdania — inwersja: operator (*have*) + podmiot + III forma."
+    explanation: "Po *Never* na początku zdania — inwersja: operator (*have*) + podmiot + III forma (*seen*). *I have seen* nie ma inwersji, a *saw* to II forma, której nie łączymy z *have* ani *did*."
 
   - id: ang-inv-008
     type: mcq
@@ -100,10 +100,10 @@ items:
     options:
       - was he
       - he was
-      - he did
-      - did he be
+      - did he
+      - had he
     answer: 0
-    explanation: "*Not only* na początku → inwersja; przy *be* operatorem jest sam czasownik: *was he*."
+    explanation: "*Not only* na początku → inwersja; przy *be* operatorem jest sam czasownik: *was he*. *Did / had* nie mogą stać przed przymiotnikiem *late* bez czasownika *be*."
 
   - id: ang-inv-010
     type: mcq
@@ -111,7 +111,7 @@ items:
     question: "The doctor recommended that he ___ smoking immediately."
     options:
       - stop
-      - stops
+      - will stop
       - to stop
       - stopping
     answer: 0

@@ -21,7 +21,10 @@ items:
     title: Prawo załamania
     body: |-
       $$\frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} = \frac{n_2}{n_1}$$
-      Współczynnik załamania ośrodka: $n = c/v$.
+      gdzie:
+      - $\alpha$ — kąt padania, $\beta$ — kąt załamania (mierzone od normalnej)
+      - $v_1$, $v_2$ — prędkości światła w ośrodku 1 i 2 [m/s]
+      - $n_1$, $n_2$ — współczynniki załamania ośrodków (bez jednostki); $n = c/v$
 
       Przy przejściu do ośrodka o większym $n$ (optycznie gęstszego) światło zwalnia, a promień załamuje się **ku normalnej**. Częstotliwość się nie zmienia, długość fali maleje.
 
@@ -32,6 +35,7 @@ items:
     body: |-
       Gdy światło przechodzi z ośrodka o większym $n_1$ do ośrodka o mniejszym $n_2$, a kąt padania jest nie mniejszy od **kąta granicznego**, całe światło się odbija:
       $$\sin\alpha_{gr} = \frac{n_2}{n_1}$$
+      ($\alpha_{gr}$ — kąt graniczny, $n_1 > n_2$.)
       Światłowód: rdzeń ma większy współczynnik załamania niż płaszcz, więc światło biegnie wewnątrz, odbijając się całkowicie od ich granicy.
 
   - id: fiz-opt-004
@@ -60,8 +64,12 @@ items:
     title: Siatka dyfrakcyjna
     body: |-
       Kierunki jasnych prążków spełniają warunek:
-      $$n\lambda = d\sin\alpha_n$$
-      $d$ — stała siatki, $n$ — rząd widma.
+      $$d\sin\alpha_n = n\lambda$$
+      gdzie:
+      - $d$ — stała siatki, odległość między sąsiednimi szczelinami [m]
+      - $\alpha_n$ — kąt między kierunkiem prążka a kierunkiem wiązki padającej
+      - $n = 0, 1, 2, \ldots$ — rząd widma (prążka)
+      - $\lambda$ — długość fali [m]
 
       Większa długość fali daje większy kąt odchylenia: światło czerwone jest odchylane bardziej niż fioletowe. W świetle białym prążek zerowy jest biały, a w kolejnych rzędach powstają barwne widma.
 
@@ -72,14 +80,15 @@ items:
     body: |-
       Ogniskowa zależy od promieni krzywizny powierzchni i od współczynnika załamania soczewki względem otoczenia:
       $$\frac1f = \left(\frac{n_s}{n_o} - 1\right)\left(\pm\frac1{R_1} \pm \frac1{R_2}\right)$$
-      Znak „+” dla powierzchni wypukłej, „−” dla wklęsłej (jak w tablicach CKE). Zdolność skupiająca $Z = 1/f$, jednostka dioptria ($1\,\mathrm{D} = 1\,\mathrm{m^{-1}}$). Dla soczewki rozpraszającej $f$ i $Z$ są ujemne.
+      $n_s$ — współczynnik załamania materiału soczewki, $n_o$ — otoczenia, $R_1$, $R_2$ — promienie krzywizny powierzchni [m]; znak „+” dla powierzchni wypukłej, „−” dla wklęsłej (jak w tablicach CKE). Zdolność skupiająca $Z = 1/f$ ($f$ w metrach), jednostka dioptria ($1\,\mathrm{D} = 1\,\mathrm{m^{-1}}$). Dla soczewki rozpraszającej $f$ i $Z$ są ujemne.
 
   - id: fiz-opt-008
     type: card
     difficulty: 2
     title: Obrazy w soczewce skupiającej
     body: |-
-      Równanie soczewki: $\dfrac1f = \dfrac1x + \dfrac1y$ ($y < 0$ — obraz pozorny), powiększenie $p = |y|/x$.
+      $$\frac1f = \frac1x + \frac1y, \qquad p = \frac{|y|}{x}$$
+      $f$ — ogniskowa, $x$ — odległość przedmiotu od soczewki, $y$ — odległość obrazu ($y < 0$ — obraz pozorny), $p$ — powiększenie (bez jednostki).
 
       - $x > 2f$ — obraz rzeczywisty, odwrócony, pomniejszony,
       - $f < x < 2f$ — rzeczywisty, odwrócony, powiększony,
@@ -183,3 +192,78 @@ items:
     statement: Przy przejściu z powietrza do wody promień światła załamuje się w stronę normalnej.
     answer: true
     explanation: Woda ma większy współczynnik załamania niż powietrze, więc kąt załamania jest mniejszy od kąta padania.
+
+  - id: fiz-opt-020
+    type: tf
+    difficulty: 1
+    statement: Kąt padania promienia na zwierciadło mierzy się między promieniem a powierzchnią zwierciadła.
+    answer: false
+    explanation: Kąty padania, odbicia i załamania mierzy się od normalnej — prostej prostopadłej do powierzchni w punkcie padania.
+
+  - id: fiz-opt-021
+    type: mcq
+    difficulty: 2
+    question: Która cecha odróżnia światło lasera od światła zwykłej żarówki?
+    options:
+      - Jest monochromatyczne i spójne
+      - Rozchodzi się w próżni szybciej
+      - Zawsze ma większą częstotliwość niż światło widzialne
+      - Nie ulega dyfrakcji ani interferencji
+    answer: 0
+    explanation: Laser wysyła wąską, prawie równoległą wiązkę fal o jednej długości i zgodnych fazach. Prędkość w próżni jest dla każdego światła taka sama, a właśnie spójność sprawia, że laser świetnie nadaje się do doświadczeń interferencyjnych.
+
+  - id: fiz-opt-022
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $n$ we wzorze na siatkę dyfrakcyjną $d\sin\alpha_n = n\lambda$?
+    options:
+      - Rząd widma (numer prążka)
+      - Współczynnik załamania szkła siatki
+      - Liczbę szczelin przypadającą na 1 mm siatki
+      - Liczbę wszystkich oświetlonych szczelin
+    answer: 0
+    explanation: '$n = 0, 1, 2, \ldots$ numeruje kolejne jasne prążki. Liczba szczelin na 1 mm jest związana ze stałą siatki ($d = 1\,\mathrm{mm}/N$), a współczynnik załamania nie występuje w tym wzorze.'
+
+  - id: fiz-opt-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $d$ we wzorze na siatkę dyfrakcyjną $d\sin\alpha_n = n\lambda$?
+    options:
+      - Odległość między sąsiednimi szczelinami (stałą siatki)
+      - Szerokość pojedynczej szczeliny
+      - Odległość siatki od ekranu
+      - Odległość prążka od środka obrazu na ekranie
+    answer: 0
+    explanation: 'Stała siatki $d$ to odległość środków sąsiednich szczelin. Odległość od ekranu i położenie prążka na ekranie przydają się do wyznaczenia kąta $\alpha_n$, ale nie są symbolem $d$ w tym wzorze.'
+
+  - id: fiz-opt-024
+    type: tf
+    difficulty: 2
+    statement: W równaniu soczewki $\dfrac1x + \dfrac1y = \dfrac1f$ ujemna wartość $y$ oznacza, że obraz jest pozorny.
+    answer: true
+    explanation: Tak umówiono się w tablicach CKE — $y > 0$ to obraz rzeczywisty, $y < 0$ — pozorny (po tej samej stronie soczewki co przedmiot).
+
+  - id: fiz-opt-025
+    type: tf
+    difficulty: 2
+    statement: Zdolność skupiająca soczewki w dioptriach jest odwrotnością jej ogniskowej wyrażonej w centymetrach.
+    answer: false
+    explanation: 'Dioptria to $\mathrm{m^{-1}}$, więc ogniskową trzeba wyrazić w metrach. Soczewka o ogniskowej 50 cm ma zdolność skupiającą 2 D, a nie 0,02 D.'
+
+  - id: fiz-opt-026
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z optyki do wielkości i jej jednostki
+    pairs:
+      - ['$n$ (prawo załamania)', współczynnik załamania (bez jednostki)]
+      - ['$f$ (równanie soczewki)', ogniskowa (m)]
+      - ['$x$', odległość przedmiotu od soczewki (m)]
+      - ['$y$', odległość obrazu od soczewki (m)]
+      - ['$Z$', zdolność skupiająca (D)]
+      - ['$d$ (siatka dyfrakcyjna)', stała siatki (m)]
+
+  - id: fiz-opt-027
+    type: flashcard
+    difficulty: 2
+    front: Litera $f$ — ogniskowa czy częstotliwość?
+    back: 'W optyce geometrycznej $f$ to ogniskowa [m]: $\dfrac1x + \dfrac1y = \dfrac1f$. W falach i fizyce kwantowej $f$ to częstotliwość [Hz]: $v = \lambda f$, $E = hf$.'

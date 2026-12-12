@@ -1,7 +1,11 @@
 import { useRef, useState, type ChangeEvent } from 'react';
+import { Link } from 'react-router-dom';
 import { BackLink } from '../components/BackLink';
-import { TOPICS } from '../content';
-import { exportProgress, importProgress, resetProgress, streakOf, useProgress } from '../lib/progress';
+import { SyncBadge } from './AccountScreen';
+import { useAccount } from '../lib/account';
+import { sortIntoBuckets } from '../lib/queue';
+import { itemsIn, TOPICS } from '../content';
+import { dayKey, exportProgress, importProgress, resetProgress, streakOf, useProgress } from '../lib/progress';
 
 const TOTAL = TOPICS.reduce((n, t) => n + t.items.length, 0);
 
@@ -11,7 +15,10 @@ export function ProgressScreen() {
   const [msg, setMsg] = useState<string | null>(null);
   const seen = Object.values(p.items).filter((s) => s.seen > 0).length;
   const answers = Object.values(p.days).reduce((a, b) => a + b, 0);
-  const cards = Object.keys(p.srs).length;
+  const account = useAccount();
+  const buckets = sortIntoBuckets(itemsIn({ kind: 'all' }), p);
+  const mastered = buckets.known.filter((r) => r.item.type !== 'card').length;
+  const toFix = buckets.weak.length + buckets.due.filter((r) => r.item.type !== 'card').length;
 
   function download() {
     const blob = new Blob([exportProgress()], { type: 'application/json' });
@@ -45,12 +52,24 @@ export function ProgressScreen() {
       <dl className="stat-grid">
         <div><dt>Seria</dt><dd>{streakOf(p.days) === 1 ? "1 dzień" : `${streakOf(p.days)} dni`}</dd></div>
         <div><dt>Odpowiedzi</dt><dd>{answers}</dd></div>
+        <div><dt>Dziś</dt><dd>{p.days[dayKey()] ?? 0}</dd></div>
         <div><dt>Przerobione</dt><dd>{seen}/{TOTAL}</dd></div>
-        <div><dt>Fiszki w powtórkach</dt><dd>{cards}</dd></div>
+        <div><dt>Opanowane</dt><dd>{mastered}</dd></div>
+        <div><dt>Do powtórki</dt><dd>{toFix}</dd></div>
       </dl>
 
-      <h2 className="section-title">Przenieś na inne urządzenie</h2>
-      <p className="muted">Postęp jest zapisany tylko w tej przeglądarce. Pobierz plik i wczytaj go na telefonie albo komputerze.</p>
+      {account.status === 'signed-in' ? (
+        <p>
+          Postęp zapisuje się na koncie <strong>{account.nick}</strong>. <SyncBadge sync={account.sync} />
+        </p>
+      ) : account.status === 'signed-out' ? (
+        <p className="muted">
+          Postęp jest tylko na tym urządzeniu. <Link to="/konto" className="link-muted">Załóż konto</Link>, żeby go nie stracić.
+        </p>
+      ) : null}
+
+      <h2 className="section-title">Kopia w pliku</h2>
+      <p className="muted">Możesz też pobrać postęp jako plik i wczytać go na innym urządzeniu.</p>
       <div className="actions">
         <button type="button" className="btn btn--primary" onClick={download}>Pobierz postęp</button>
         <button type="button" className="btn btn--ghost" onClick={() => fileInput.current?.click()}>Wczytaj z pliku</button>

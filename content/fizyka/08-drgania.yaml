@@ -12,8 +12,13 @@ items:
     title: Siła sprężystości
     body: |-
       Siła sprężystości jest proporcjonalna do wydłużenia (ściśnięcia) i skierowana przeciwnie do niego:
-      $$F = -kx$$
-      $k$ — współczynnik sprężystości, jednostka N/m. Im większe $k$, tym „sztywniejsza” sprężyna.
+      $$F_s = -kx$$
+      gdzie:
+      - $F_s$ — siła sprężystości [N]
+      - $k$ — współczynnik sprężystości [N/m]; im większe $k$, tym „sztywniejsza” sprężyna
+      - $x$ — wydłużenie (ściśnięcie) sprężyny, liczone od stanu nienapiętego [m]
+
+      Minus oznacza, że siła jest skierowana przeciwnie do wydłużenia.
 
   - id: fiz-drg-002
     type: card
@@ -24,7 +29,11 @@ items:
       $$a = -\omega^2 x$$
       Wychylenie zmienia się sinusoidalnie:
       $$x(t) = A\sin(\omega t + \varphi_0)$$
-      $A$ — amplituda, $\omega = 2\pi/T$ — częstość kołowa, $\varphi_0$ — faza początkowa.
+      gdzie:
+      - $x$ — wychylenie z położenia równowagi [m]
+      - $A$ — amplituda, największe wychylenie [m]
+      - $\omega = 2\pi/T = 2\pi f$ — częstość kołowa [rad/s]
+      - $\varphi_0$ — faza początkowa [rad]
 
   - id: fiz-drg-003
     type: card
@@ -41,13 +50,13 @@ items:
     difficulty: 2
     title: Okres wahadła i ciężarka na sprężynie
     body: |-
-      Wahadło matematyczne (małe wychylenia):
-      $$T = 2\pi\sqrt{\frac{l}{g}}$$
-      Nie zależy od masy ani od amplitudy.
+      $$T_{wah} = 2\pi\sqrt{\frac{l}{g}}, \qquad T_{spr} = 2\pi\sqrt{\frac{m}{k}}$$
+      gdzie:
+      - $T$ — okres drgań [s]
+      - $l$ — długość wahadła matematycznego [m]; $g$ — przyspieszenie grawitacyjne [m/s²]
+      - $m$ — masa ciężarka [kg]; $k$ — współczynnik sprężystości [N/m]
 
-      Ciężarek na sprężynie:
-      $$T = 2\pi\sqrt{\frac{m}{k}}$$
-      Nie zależy od $g$ ani od amplitudy.
+      Okres wahadła (dla małych wychyleń) nie zależy od masy ani amplitudy, a ciężarka na sprężynie — od $g$ ani amplitudy. W tablicach CKE te same zależności zapisano przez $\omega = \sqrt{g/l}$ i $\omega = \sqrt{k/m}$.
 
   - id: fiz-drg-005
     type: card
@@ -57,7 +66,8 @@ items:
       Energia potencjalna sprężystości: $E_p = \dfrac{kx^2}{2}$.
 
       Bez tłumienia energia całkowita jest stała:
-      $$E = \frac{kA^2}{2}$$
+      $$E = \frac{kA^2}{2} = \frac{m A^2\omega^2}{2}$$
+      ($A$ — amplituda, $\omega$ — częstość kołowa; drugą postać podają tablice CKE.)
       Energia przechodzi cyklicznie z potencjalnej w kinetyczną i z powrotem. Energia drgań jest proporcjonalna do **kwadratu amplitudy**.
 
   - id: fiz-drg-006
@@ -111,7 +121,7 @@ items:
       - Nie zmieni się
       - Wzrośnie
       - Zmaleje
-      - Na Księżycu ciężarek nie będzie drgał
+      - Wzrośnie około $\sqrt6$ razy, bo $g$ jest tam ok. 6 razy mniejsze
     answer: 0
     explanation: '$T = 2\pi\sqrt{m/k}$ nie zawiera $g$. Grawitacja przesuwa tylko położenie równowagi. Okres wahadła matematycznego na Księżycu by wzrósł.'
 
@@ -193,3 +203,79 @@ items:
     statement: W skrajnym położeniu ciało w ruchu harmonicznym ma prędkość równą zeru i przyspieszenie o największej wartości.
     answer: true
     explanation: Wychylenie jest wtedy największe, a przyspieszenie jest do niego proporcjonalne ($a = -\omega^2 x$).
+
+  - id: fiz-drg-020
+    type: mcq
+    difficulty: 2
+    question: Dwie sprężyny rozciągnięto jednakowymi siłami. Pierwsza wydłużyła się 2 razy bardziej niż druga. Co wynika z tego dla ich współczynników sprężystości?
+    options:
+      - Współczynnik pierwszej jest 2 razy mniejszy
+      - Współczynnik pierwszej jest 2 razy większy
+      - Współczynniki są równe, bo siły są równe
+      - Współczynnik pierwszej jest 4 razy mniejszy
+    answer: 0
+    explanation: 'Z $F = kx$ przy tej samej sile $k = F/x$ — większe wydłużenie oznacza mniejszy współczynnik sprężystości (bardziej „miękką” sprężynę).'
+
+  - id: fiz-drg-021
+    type: mcq
+    difficulty: 2
+    question: Dwa wahadła drgają z tym samym okresem w przeciwnych fazach. Pierwsze ma właśnie największe wychylenie w prawo. Co robi wtedy drugie?
+    options:
+      - Ma największe wychylenie w lewo
+      - Przechodzi przez położenie równowagi
+      - Ma największe wychylenie w prawo
+      - Jest wychylone w lewo o połowę amplitudy
+    answer: 0
+    explanation: 'Przesunięcie fazowe $\pi$ oznacza, że wychylenia mają zawsze przeciwne znaki — gdy jedno wahadło jest w skrajnym położeniu, drugie jest w przeciwnym skrajnym. Przez położenie równowagi przechodziłoby przy przesunięciu $\pi/2$.'
+
+  - id: fiz-drg-022
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $k$ we wzorze $T = 2\pi\sqrt{m/k}$?
+    options:
+      - Współczynnik sprężystości sprężyny, w N/m
+      - Stałą Boltzmanna, w J/K
+      - Stałą elektryczną z prawa Coulomba, w N·m²/C²
+      - Wydłużenie sprężyny, w metrach
+    answer: 0
+    explanation: 'Okres ciężarka na sprężynie zależy od jej sztywności, czyli współczynnika sprężystości $k$. Stała Boltzmanna ($k_B$) i stała z prawa Coulomba też bywają oznaczane literą $k$, ale występują w termodynamice i elektrostatyce. Wydłużenie to $x$.'
+
+  - id: fiz-drg-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\omega$ w równaniu $x(t) = A\sin(\omega t + \varphi_0)$?
+    options:
+      - Częstość kołową drgań, w rad/s
+      - Częstotliwość drgań, w Hz
+      - Fazę początkową, w radianach
+      - Największą prędkość drgającego ciała, w m/s
+    answer: 0
+    explanation: '$\omega = 2\pi/T = 2\pi f$ — częstość kołowa, a nie częstotliwość (różnią się czynnikiem $2\pi$). Faza początkowa to $\varphi_0$, a największa prędkość to $A\omega$.'
+
+  - id: fiz-drg-024
+    type: tf
+    difficulty: 2
+    statement: Częstość kołowa $\omega$ i częstotliwość $f$ to ta sama wielkość oznaczona różnymi symbolami.
+    answer: false
+    explanation: 'Wiąże je zależność $\omega = 2\pi f$. Częstotliwość [Hz] to liczba drgań na sekundę, a częstość kołowa [rad/s] — kąt fazowy przyrastający w ciągu sekundy.'
+
+  - id: fiz-drg-025
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj symbol z równań ruchu harmonicznego do wielkości i jej jednostki
+    pairs:
+      - ['$A$', amplituda (m)]
+      - ['$x$', wychylenie z położenia równowagi (m)]
+      - ['$\omega$', częstość kołowa (rad/s)]
+      - ['$\varphi_0$', faza początkowa (rad)]
+      - ['$k$', współczynnik sprężystości (N/m)]
+      - ['$l$', długość wahadła (m)]
+
+  - id: fiz-drg-026
+    type: flashcard
+    difficulty: 2
+    front: Litera $k$ we wzorach z tablic CKE — jakie ma znaczenia?
+    back: |-
+      - współczynnik sprężystości [N/m] — $F_s = -kx$, $\omega = \sqrt{k/m}$,
+      - stała Boltzmanna $k_B$ [J/K] — $E_{śr} = \tfrac{s}{2}k_B T$,
+      - stała z prawa Coulomba $k = \dfrac{1}{4\pi\varepsilon_0}$ [N·m²/C²] — $F = k\dfrac{q_1q_2}{r^2}$.

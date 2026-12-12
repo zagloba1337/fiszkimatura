@@ -24,10 +24,14 @@ items:
     body: |-
       Pole magnetyczne opisuje wektor indukcji $\vec B$, jednostka tesla (T).
 
-      Długi przewodnik prostoliniowy, w odległości $r$:
-      $$B = \frac{\mu_0 I}{2\pi r}$$
-      Długa zwojnica ($N$ zwojów, długość $l$), wewnątrz:
-      $$B = \frac{\mu_0 N I}{l}$$
+      Długi przewodnik prostoliniowy i wnętrze długiej zwojnicy (w próżni):
+      $$B = \frac{\mu_0 I}{2\pi r}, \qquad B = \frac{\mu_0 N I}{l}$$
+      gdzie:
+      - $B$ — indukcja magnetyczna [T]
+      - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$ — przenikalność magnetyczna próżni
+      - $I$ — natężenie prądu [A]
+      - $r$ — odległość od przewodnika [m]
+      - $N$ — liczba zwojów; $l$ — długość zwojnicy (w tablicach CKE $L$) [m]
 
   - id: fiz-magn-003
     type: card
@@ -36,7 +40,7 @@ items:
     body: |-
       Na przewodnik z prądem w polu magnetycznym działa siła
       $$F = B I l \sin\alpha$$
-      $\alpha$ — kąt między przewodnikiem (kierunkiem prądu) a $\vec B$. Siła jest prostopadła do przewodnika i do linii pola.
+      gdzie $F$ — siła [N], $B$ — indukcja [T], $I$ — natężenie prądu [A], $l$ — długość odcinka przewodnika w polu [m], $\alpha$ — kąt między przewodnikiem (kierunkiem prądu) a $\vec B$. Siła jest prostopadła do przewodnika i do linii pola.
 
       Gdy przewodnik jest równoległy do linii pola, siła jest zerowa.
 
@@ -47,7 +51,7 @@ items:
     body: |-
       Na ładunek poruszający się w polu magnetycznym działa siła
       $$F = q v B \sin\alpha$$
-      Jest prostopadła do prędkości, więc **nie wykonuje pracy** — zmienia kierunek prędkości, a nie jej wartość.
+      gdzie $q$ — ładunek [C], $v$ — prędkość [m/s], $B$ — indukcja [T], $\alpha$ — kąt między $\vec v$ a $\vec B$. Siła jest prostopadła do prędkości, więc **nie wykonuje pracy** — zmienia kierunek prędkości, a nie jej wartość.
 
       Na ładunek nieruchomy lub poruszający się wzdłuż linii pola siła Lorentza nie działa.
 
@@ -58,7 +62,7 @@ items:
     body: |-
       Gdy $\vec v \perp \vec B$, cząstka porusza się po okręgu — siła Lorentza jest siłą dośrodkową:
       $$r = \frac{mv}{qB}, \qquad T = \frac{2\pi m}{qB}$$
-      Okres obiegu nie zależy od prędkości.
+      ($r$ — promień toru [m], $T$ — okres obiegu [s], $m$ — masa cząstki [kg].) Okres obiegu nie zależy od prędkości.
 
       Gdy prędkość jest ukośna do linii pola, torem jest linia śrubowa.
 
@@ -190,3 +194,62 @@ items:
     statement: Pole magnetyczne wewnątrz długiej zwojnicy z prądem jest w przybliżeniu jednorodne.
     answer: true
     explanation: Linie pola w środku zwojnicy są równoległe i równomiernie rozmieszczone; niejednorodność pojawia się przy jej końcach.
+
+  - id: fiz-magn-020
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\mu_0$ we wzorze $B = \dfrac{\mu_0 I}{2\pi r}$?
+    options:
+      - Przenikalność magnetyczną próżni, $4\pi\cdot10^{-7}\,\mathrm{N/A^2}$
+      - Względną przenikalność magnetyczną materiału (bez jednostki)
+      - Współczynnik tarcia między przewodem a podłożem
+      - Indukcję magnetyczną tuż przy powierzchni przewodu, w T
+    answer: 0
+    explanation: '$\mu_0$ to stała przyrody (w tablicach CKE). Względna przenikalność $\mu_r$ opisuje materiał, np. rdzeń. Litera $\mu$ z indeksem $k$ lub $s$ oznacza w mechanice współczynnik tarcia.'
+
+  - id: fiz-magn-021
+    type: mcq
+    difficulty: 3
+    question: Co oznacza $L$ we wzorze z tablic CKE na indukcję pola wewnątrz zwojnicy $B = \mu_0\dfrac{NI}{L}$?
+    options:
+      - Długość zwojnicy
+      - Długość drutu, z którego nawinięto zwojnicę
+      - Promień pojedynczego zwoju
+      - Średnicę zwojnicy
+    answer: 0
+    explanation: '$N/L$ to liczba zwojów przypadająca na jednostkę długości zwojnicy. Ani długość drutu, ani średnica zwojnicy nie występują we wzorze — ten sam drut nawinięty gęściej da silniejsze pole. Litera $L$ oznacza w innych wzorach moment pędu lub ciepło przemiany fazowej.'
+
+  - id: fiz-magn-022
+    type: tf
+    difficulty: 2
+    statement: 'Jednostkę indukcji magnetycznej, teslę, można zapisać jako $1\,\mathrm{T} = 1\,\mathrm{N/(A\cdot m)}$.'
+    answer: true
+    explanation: 'Z wzoru na siłę elektrodynamiczną $F = BIl$ wynika $B = F/(Il)$, czyli niuton podzielony przez amper i metr.'
+
+  - id: fiz-magn-023
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z działu „magnetyzm” do wielkości i jej jednostki
+    pairs:
+      - ['$B$', indukcja magnetyczna (T)]
+      - ['$\mu_0$', przenikalność magnetyczna próżni (N/A²)]
+      - ['$N$', liczba zwojów (bez jednostki)]
+      - ['$q$', ładunek cząstki (C)]
+      - ['$v$', prędkość cząstki (m/s)]
+      - ['$l$', długość przewodnika w polu (m)]
+
+  - id: fiz-magn-024
+    type: flashcard
+    difficulty: 2
+    front: Litera $\mu$ — jakie ma znaczenia?
+    back: |-
+      - $\mu_k$, $\mu_s$ — współczynniki tarcia (bez jednostki),
+      - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$ — przenikalność magnetyczna próżni,
+      - µ (pismo proste) przed jednostką — przedrostek mikro-, $10^{-6}$ (np. µm, µF).
+
+  - id: fiz-magn-025
+    type: tf
+    difficulty: 2
+    statement: We wzorze na siłę Lorentza $F = qvB\sin\alpha$ kąt $\alpha$ to kąt między wektorem prędkości cząstki a wektorem indukcji magnetycznej.
+    answer: true
+    explanation: 'Dlatego dla cząstki poruszającej się wzdłuż linii pola ($\alpha = 0$) siła jest zerowa, a dla prostopadłej ($\alpha = 90^\circ$) — największa.'

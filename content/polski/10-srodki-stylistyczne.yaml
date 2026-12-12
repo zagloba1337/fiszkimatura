@@ -49,7 +49,7 @@ items:
       - Porównanie
       - Metafora
       - Epitet
-      - Hiperbola
+      - Uosobienie
     answer: 0
     explanation: Porównanie zestawia dwa elementy za pomocą wyrazu porównującego — „jak”, „niby”, „jakby”, „podobny do”.
 
@@ -60,20 +60,20 @@ items:
     options:
       - Apostrofa
       - Pytanie retoryczne
-      - Inwersja
+      - Personifikacja
       - Peryfraza
     answer: 0
-    explanation: 'Klasyczny przykład to początek „Pana Tadeusza”: „Litwo! Ojczyzno moja!”.'
+    explanation: 'Klasyczny przykład to początek „Pana Tadeusza”: „Litwo! Ojczyzno moja!”. Personifikacja nadaje cechy ludzkie, ale nie musi być zwrotem do kogokolwiek.'
 
   - id: pol-srodki-008
     type: mcq
     difficulty: 2
-    question: Celowe wyolbrzymienie, np. „wylać morze łez”, to…
+    question: Celowe wyolbrzymienie, np. „Mówiłem ci to już tysiąc razy!”, to…
     options:
       - Hiperbola
       - Eufemizm
       - Ironia
-      - Peryfraza
+      - Pytanie retoryczne
     answer: 0
     explanation: 'Hiperbola przesadnie wzmacnia obraz. Eufemizm działa odwrotnie — łagodzi (np. „odszedł” zamiast „umarł”).'
 
@@ -122,7 +122,7 @@ items:
       - [Oksymoron, wymowne milczenie]
       - [Porównanie, biały jak śnieg]
       - [Personifikacja, Las szepcze o dawnych dziejach]
-      - [Hiperbola, morze łez]
+      - [Hiperbola, tysiąc razy ci mówiłem]
       - [Onomatopeja, plum]
 
   - id: pol-srodki-016
@@ -195,10 +195,10 @@ items:
     options:
       - Antyteza
       - Oksymoron
-      - Paralelizm
-      - Peryfraza
+      - Paradoks
+      - Eufemizm
     answer: 0
-    explanation: Antyteza buduje kontrast między obrazami lub sądami. Oksymoron łączy sprzeczne słowa w jedno wyrażenie („żywy trup”).
+    explanation: Antyteza buduje kontrast między obrazami lub sądami. Oksymoron łączy sprzeczne słowa w jedno wyrażenie („żywy trup”), a paradoks to sąd pozornie sprzeczny, który kryje głębszą prawdę („Wiem, że nic nie wiem”).
 
   - id: pol-srodki-024
     type: mcq
@@ -261,3 +261,41 @@ items:
     type: cloze
     difficulty: 2
     text: "Powtórzenie tej samej konstrukcji składniowej w sąsiednich wersach to [[paralelizm]], a zestawienie przeciwstawnych obrazów lub sądów to [[antyteza]]."
+
+  - id: pol-srodki-031
+    type: tf
+    difficulty: 2
+    statement: Animizacja polega na nadawaniu przedmiotom i zjawiskom cech wyłącznie ludzkich, a personifikacja — cech istot żywych w ogóle.
+    answer: false
+    explanation: Jest odwrotnie. Personifikacja (uosobienie) nadaje cechy ludzkie („Las szepcze o dawnych dziejach”), animizacja (ożywienie) — cechy istot żywych w ogóle („rzeka biegnie”).
+
+  - id: pol-srodki-032
+    type: mcq
+    difficulty: 2
+    question: Które wyrażenie jest metaforą?
+    options:
+      - morze traw
+      - trawy falujące jak morze
+      - bujne, zielone trawy
+      - trawa, trawa i znowu trawa
+    answer: 0
+    explanation: W metaforze słowo zyskuje znaczenie przenośne bez wyrazu porównującego. „Jak morze” to porównanie, „bujne, zielone” — epitety, a ostatni przykład to powtórzenie.
+
+  - id: pol-srodki-033
+    type: mcq
+    difficulty: 2
+    question: Określenie „szybkonogi” powtarzane w „Iliadzie” za każdym razem przy imieniu Achillesa to…
+    options:
+      - epitet stały
+      - epitet metaforyczny
+      - porównanie homeryckie
+      - peryfraza
+    answer: 0
+    explanation: Epitet stały towarzyszy tej samej postaci w całym utworze — to cecha stylu eposu. Peryfraza zastępowałaby imię opisem, a epitet metaforyczny ma znaczenie przenośne („złote serce”).
+
+  - id: pol-srodki-034
+    type: tf
+    difficulty: 2
+    statement: Anafora jest odmianą powtórzenia — to samo słowo lub zwrot pojawia się na początku kolejnych wersów, zdań lub strof.
+    answer: true
+    explanation: Każda anafora jest powtórzeniem, ale nie każde powtórzenie jest anaforą — decyduje miejsce (początek wersu lub zdania).

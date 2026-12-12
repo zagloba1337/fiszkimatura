@@ -21,8 +21,11 @@ items:
     title: Energia całkowita i spoczynkowa
     body: |-
       Energia całkowita cząstki o masie $m$ poruszającej się z prędkością $v$:
-      $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}$$
-      Energia spoczynkowa: $E_0 = mc^2$, a energia kinetyczna: $E_k = E - E_0$.
+      $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}, \qquad E_0 = mc^2, \qquad E_k = E - E_0$$
+      gdzie:
+      - $E$ — energia całkowita [J]; $E_0$ — energia spoczynkowa [J]; $E_k$ — energia kinetyczna [J]
+      - $m$ — masa ciała (ta sama, którą zmierzymy w spoczynku) [kg]
+      - $v$ — prędkość ciała [m/s]; $c$ — prędkość światła w próżni [m/s]
 
       Gdy $v \to c$, energia rośnie nieograniczenie — ciała o niezerowej masie nie da się rozpędzić do prędkości światła.
 
@@ -45,8 +48,8 @@ items:
     title: Deficyt masy i energia wiązania
     body: |-
       Masa jądra jest mniejsza od sumy mas swobodnych nukleonów:
-      $$\Delta m = Z m_p + (A-Z) m_n - m_j$$
-      Energia wiązania $E_w = \Delta m\,c^2$ to energia potrzebna do rozbicia jądra na swobodne nukleony.
+      $$\Delta m = Z m_p + (A-Z) m_n - m_j, \qquad E_w = \Delta m\,c^2$$
+      gdzie $\Delta m$ — deficyt masy [kg lub u], $m_p$, $m_n$ — masy protonu i neutronu, $m_j$ — masa jądra, $E_w$ — energia wiązania [J lub MeV], czyli energia potrzebna do rozbicia jądra na swobodne nukleony.
 
       Miarą trwałości jądra jest energia wiązania **na nukleon** — największa dla jąder w okolicy żelaza.
 
@@ -92,7 +95,8 @@ items:
     title: Czas połowicznego rozpadu
     body: |-
       Rozpad jest **przypadkowy** — nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie $T_{1/2}$ rozpada się połowa jąder:
-      $$N = N_0\left(\tfrac12\right)^{t/T_{1/2}}$$
+      $$N(t) = N_0\left(\tfrac12\right)^{t/T_{1/2}}$$
+      gdzie $N_0$ — początkowa liczba jąder, $N(t)$ — liczba jąder nierozpadniętych po czasie $t$, $T_{1/2}$ — czas połowicznego rozpadu (w tablicach CKE oznaczony po prostu $T$).
       **Datowanie $^{14}$C**: w żywym organizmie udział $^{14}$C jest stały; po śmierci maleje ($T_{1/2} \approx 5730$ lat), co pozwala wyznaczyć wiek próbki.
 
   - id: fiz-jadro-009
@@ -207,3 +211,95 @@ items:
     statement: Emisja promieniowania γ nie zmienia ani liczby masowej, ani liczby atomowej jądra.
     answer: true
     explanation: Foton nie ma ładunku i nie jest nukleonem — jądro przechodzi tylko ze stanu wzbudzonego do stanu o niższej energii.
+
+  - id: fiz-jadro-021
+    type: mcq
+    difficulty: 1
+    question: Czym różnią się jądra dwóch izotopów tego samego pierwiastka?
+    options:
+      - Liczbą neutronów
+      - Liczbą protonów
+      - Liczbą elektronów w obojętnym atomie
+      - Rodzajem cząstek tworzących jądro
+    answer: 0
+    explanation: 'Izotopy mają to samo $Z$ (liczbę protonów, a więc i liczbę atomową oraz liczbę elektronów w obojętnym atomie), a różną liczbę neutronów — dlatego i różne liczby masowe $A$.'
+
+  - id: fiz-jadro-022
+    type: mcq
+    difficulty: 1
+    question: Które promieniowanie najsilniej jonizuje, a jednocześnie ma najmniejszą przenikliwość?
+    options:
+      - α
+      - β⁻
+      - β⁺
+      - γ
+    answer: 0
+    explanation: Cząstki α są ciężkie i mają ładunek +2e, więc na krótkiej drodze jonizują bardzo wiele atomów i szybko tracą energię — zatrzymuje je kartka papieru. Promieniowanie γ jest najbardziej przenikliwe.
+
+  - id: fiz-jadro-023
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $T$ w zapisanym w tablicach CKE prawie rozpadu $N(t) = N_0\left(\tfrac12\right)^{t/T}$?
+    options:
+      - Czas połowicznego rozpadu
+      - Temperaturę bezwzględną próbki
+      - Czas, który upłynął od początku obserwacji
+      - Czas, po którym rozpadną się wszystkie jądra
+    answer: 0
+    explanation: 'Po czasie $t = T$ wykładnik wynosi 1 i zostaje połowa jąder. Czas od początku obserwacji to $t$. Rozpad nie zależy od temperatury, a „czasu rozpadu wszystkich jąder” nie da się podać — rozpad jest statystyczny.'
+
+  - id: fiz-jadro-024
+    type: mcq
+    difficulty: 1
+    question: Co oznacza liczba $A$ w zapisie jądra $^{A}_{Z}\mathrm{X}$?
+    options:
+      - Liczbę nukleonów w jądrze
+      - Liczbę neutronów w jądrze
+      - Masę atomową pierwiastka w jednostkach u
+      - Liczbę protonów w jądrze
+    answer: 0
+    explanation: 'Liczba masowa $A$ to łączna liczba protonów i neutronów — liczba całkowita. Masa atomowa w u jest jej bliska, ale nie równa. Protonów jest $Z$, neutronów $A - Z$.'
+
+  - id: fiz-jadro-025
+    type: tf
+    difficulty: 3
+    statement: We wzorze $E = \dfrac{mc^2}{\sqrt{1 - v^2/c^2}}$ symbol $m$ oznacza masę ciała, która nie zależy od jego prędkości.
+    answer: true
+    explanation: 'W tablicach CKE (i we współczesnej fizyce) $m$ to masa mierzona w spoczynku — stała cecha ciała. Z prędkością rośnie energia całkowita i pęd, a nie masa.'
+
+  - id: fiz-jadro-026
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj symbol z fizyki jądrowej i relatywistycznej do jego znaczenia
+    pairs:
+      - ['$N_0$', początkowa liczba jąder]
+      - ['$N(t)$', liczba jąder nierozpadniętych po czasie t]
+      - ['$Z$', liczba protonów w jądrze]
+      - ['$A$', liczba nukleonów w jądrze]
+      - ['$\Delta m$', deficyt masy (kg lub u)]
+      - ['$E_0$', energia spoczynkowa (J)]
+
+  - id: fiz-jadro-027
+    type: flashcard
+    difficulty: 2
+    front: Litera $N$ — jakie ma znaczenia?
+    back: |-
+      - $N(t)$, $N_0$ — liczba jąder w prawie rozpadu,
+      - $N = A - Z$ — liczba neutronów w jądrze,
+      - $N$ — liczba zwojów zwojnicy lub uzwojenia transformatora,
+      - $F_N$ — siła nacisku [N],
+      - N (pismo proste) — niuton, jednostka siły.
+
+  - id: fiz-jadro-028
+    type: tf
+    difficulty: 2
+    statement: We wzorze $E_w = \Delta m\,c^2$ symbol $\Delta m$ oznacza masę jądra.
+    answer: false
+    explanation: To deficyt masy — różnica między sumą mas swobodnych nukleonów a masą jądra. Masa jądra jest od tej sumy mniejsza właśnie o $\Delta m$.
+
+  - id: fiz-jadro-029
+    type: tf
+    difficulty: 1
+    statement: W reakcji jądrowej suma liczb masowych substratów jest równa sumie liczb masowych produktów.
+    answer: true
+    explanation: 'Zachowana jest liczba nukleonów (a także ładunek, czyli suma liczb atomowych). Nie jest natomiast zachowana suma mas — różnica $\Delta m$ odpowiada wydzielonej lub pochłoniętej energii.'

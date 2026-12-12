@@ -14,7 +14,7 @@ items:
       - **can't** — jestem pewien, że tak nie jest: *He can't be at home — I've just seen him in town.*
       - **may / might / could** — możliwe, że: *They might be a little late.*
 
-      W dedukcji przeczącej używamy *can't*, a nie *mustn't*.
+      W dedukcji przeczącej (standard maturalny, BrE) używamy *can't*; *mustn't* oznacza zakaz. (W AmE spotyka się też *must not* w znaczeniu „chyba nie”.)
 
   - id: ang-mod-002
     type: card
@@ -77,9 +77,9 @@ items:
       - mustn't
       - don't have to
       - needn't
-      - might not
+      - don't need to
     answer: 0
-    explanation: "Zakaz → *mustn't*. *Don't have to* i *needn't* oznaczają brak konieczności."
+    explanation: "Zakaz → *mustn't*. *Don't have to*, *don't need to* i *needn't* oznaczają brak konieczności, a nie zakaz."
 
   - id: ang-mod-008
     type: mcq
@@ -88,10 +88,10 @@ items:
     options:
       - must have
       - can't have
-      - need have
-      - had to
+      - mustn't have
+      - needn't have
     answer: 0
-    explanation: "Logiczny wniosek o przeszłości z dużą pewnością → *must have* + III forma. *Can't have* przeczyłoby faktom (światła są zgaszone)."
+    explanation: "Logiczny wniosek o przeszłości z dużą pewnością → *must have* + III forma. *Can't have* i *mustn't have* przeczyłyby faktom (światła są zgaszone), a *needn't have* znaczy „niepotrzebnie zrobili”."
 
   - id: ang-mod-009
     type: mcq
@@ -99,11 +99,11 @@ items:
     question: "Whoever you saw, it ___ been John — he's in Spain this week."
     options:
       - can't have
-      - mustn't have
+      - must have
       - needn't have
       - shouldn't have
     answer: 0
-    explanation: "Pewność, że coś nie było prawdą → *can't have / couldn't have*. *Mustn't* nie wyraża dedukcji."
+    explanation: "Pewność, że coś nie było prawdą (John jest w Hiszpanii) → *can't have / couldn't have*. *Must have* wyraża pewność odwrotną, *needn't have* — zbędność, *shouldn't have* — krytykę."
 
   - id: ang-mod-010
     type: mcq
@@ -125,9 +125,9 @@ items:
       - was able to
       - could
       - can
-      - must
+      - has been able to
     answer: 0
-    explanation: "Jednorazowy sukces w konkretnej sytuacji w przeszłości → *was able to / managed to*, nie *could*."
+    explanation: "Jednorazowy sukces w konkretnej sytuacji w przeszłości → *was able to / managed to*, nie *could*. *Last night* wyklucza *can* i Present Perfect."
 
   - id: ang-mod-012
     type: tf
@@ -170,8 +170,8 @@ items:
   - id: ang-mod-018
     type: cloze
     difficulty: 2
-    text: "Take an umbrella — it's [[bound to|sure to|certain to]] rain later. (na pewno)"
-    explanation: "*Be bound / sure / certain to* + bezokolicznik = coś na pewno się stanie."
+    text: "Take an umbrella — it's [[bound to]] rain later. (na pewno; użyj słowa bound)"
+    explanation: "*Be bound to* + bezokolicznik = coś na pewno się stanie (podobnie *be sure / certain to*)."
 
   - id: ang-mod-019
     type: pairs

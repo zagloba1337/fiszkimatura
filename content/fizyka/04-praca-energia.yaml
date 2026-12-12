@@ -13,7 +13,11 @@ items:
     body: |-
       Praca stałej siły:
       $$W = F\,s\cos\alpha$$
-      gdzie $\alpha$ — kąt między siłą a przemieszczeniem. Jednostka: dżul (J).
+      gdzie:
+      - $W$ — praca [J]
+      - $F$ — wartość siły [N]
+      - $s$ — wartość przemieszczenia (w tablicach CKE $\Delta r$) [m]
+      - $\alpha$ — kąt między wektorem siły a wektorem przemieszczenia
 
       Gdy siła jest prostopadła do przemieszczenia, praca jest równa zeru. Gdy $\alpha > 90^\circ$, praca jest ujemna.
 
@@ -22,9 +26,12 @@ items:
     difficulty: 1
     title: Energia kinetyczna i potencjalna
     body: |-
-      Energia kinetyczna: $E_k = \dfrac{mv^2}{2}$
-
-      Energia potencjalna grawitacji w pobliżu powierzchni Ziemi: $E_p = mgh$, gdzie $h$ to wysokość nad wybranym poziomem zerowym.
+      $$E_k = \frac{mv^2}{2}, \qquad E_p = mgh$$
+      gdzie:
+      - $E_k$, $E_p$ — energia kinetyczna i potencjalna grawitacji (przy powierzchni Ziemi) [J]
+      - $m$ — masa [kg], $v$ — wartość prędkości [m/s]
+      - $g$ — przyspieszenie ziemskie [m/s²]
+      - $h$ — wysokość nad wybranym poziomem zerowym [m]
 
       Sens fizyczny mają **zmiany** energii potencjalnej — nie zależą od wyboru poziomu zerowego.
 
@@ -51,11 +58,13 @@ items:
     difficulty: 1
     title: Moc i sprawność
     body: |-
-      Moc — szybkość wykonywania pracy: $P = \dfrac{W}{t}$, jednostka wat (W).
+      $$P = \frac{W}{\Delta t}, \qquad \eta = \frac{W_{\text{użyteczna}}}{W_{\text{włożona}}}$$
+      gdzie:
+      - $P$ — moc, czyli szybkość wykonywania pracy [W = J/s]
+      - $W$ — praca wykonana w czasie $\Delta t$ [J]
+      - $\eta$ — sprawność (bez jednostki, często w %)
 
-      Dla siły równoległej do prędkości: $P = F v$.
-
-      Sprawność urządzenia: $\eta = \dfrac{W_{\text{użyteczna}}}{W_{\text{włożona}}}$ — zawsze mniejsza od 1 (100%), bo część energii jest tracona, głównie jako ciepło.
+      Dla siły równoległej do prędkości $P = Fv$. Sprawność rzeczywistych urządzeń jest mniejsza od 1 (100%), bo część energii jest tracona, głównie jako ciepło.
 
   - id: fiz-ener-006
     type: card
@@ -175,3 +184,59 @@ items:
       - [Siła, niuton (N)]
       - [Sprawność, wielkość bezwymiarowa]
       - [Energia w rachunku za prąd, kilowatogodzina (kWh)]
+
+  - id: fiz-ener-019
+    type: tf
+    difficulty: 2
+    statement: Pole pod wykresem zależności mocy od czasu, $P(t)$, jest równe pracy wykonanej w tym przedziale czasu.
+    answer: true
+    explanation: 'Iloczyn mocy i czasu to praca ($W = P\,\Delta t$), więc pole pod wykresem $P(t)$ — także dla zmiennej mocy — jest równe pracy.'
+
+  - id: fiz-ener-020
+    type: mcq
+    difficulty: 1
+    question: Co oznacza symbol $P$ we wzorze $P = \dfrac{W}{\Delta t}$?
+    options:
+      - Moc, wyrażoną w watach
+      - Pęd, wyrażony w kg·m/s
+      - Ciśnienie, wyrażone w paskalach
+      - Pracę, wyrażoną w dżulach
+    answer: 0
+    explanation: 'Duże $P$ to moc [W]. Pęd i ciśnienie oznacza się małą literą $p$, a pracę — literą $W$.'
+
+  - id: fiz-ener-021
+    type: tf
+    difficulty: 2
+    statement: We wzorze $W = Fs\cos\alpha$ kąt $\alpha$ to kąt między wektorem siły a powierzchnią, po której porusza się ciało.
+    answer: false
+    explanation: To kąt między wektorem siły a wektorem przemieszczenia. Gdy ciało przesuwa się po poziomej podłodze, oba kąty bywają równe, ale np. na równi już nie.
+
+  - id: fiz-ener-022
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $h$ we wzorze $E_p = mgh$?
+    options:
+      - Wysokość ciała nad przyjętym poziomem zerowym
+      - Drogę przebytą przez ciało
+      - Odległość ciała od środka Ziemi
+      - Stałą Plancka
+    answer: 0
+    explanation: 'W $E_p = mgh$ liczy się wysokość nad wybranym poziomem zerowym (wzór obowiązuje blisko powierzchni Ziemi). Odległość od środka Ziemi występuje we wzorze $E_p = -GMm/r$, a stała Plancka — w fizyce kwantowej ($E = hf$).'
+
+  - id: fiz-ener-023
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj symbol do wielkości i jej jednostki
+    pairs:
+      - ['$W$', praca (J)]
+      - ['$P$', moc (W)]
+      - ['$E_k$', energia kinetyczna (J)]
+      - ['$\eta$', sprawność (bez jednostki)]
+      - ['$h$', wysokość nad poziomem zerowym (m)]
+      - ['$g$', przyspieszenie ziemskie (m/s²)]
+
+  - id: fiz-ener-024
+    type: flashcard
+    difficulty: 1
+    front: Symbol $\eta$ (eta)
+    back: 'Sprawność — stosunek pracy (energii) użytecznej do włożonej: $\eta = W_{\text{użyteczna}}/W_{\text{włożona}}$. Wielkość bezwymiarowa, często podawana w procentach; zawsze mniejsza od 1.'

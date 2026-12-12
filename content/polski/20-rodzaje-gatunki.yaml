@@ -110,11 +110,11 @@ items:
     question: Który gatunek łączy cechy liryki, epiki i dramatu?
     options:
       - Ballada
-      - Sonet
+      - Epos
       - Oda
-      - Satyra
+      - Sonet
     answer: 0
-    explanation: Ballada ma fabułę (epika), formę wiersza i nastrój (liryka) oraz dialogi (dramat) — to klasyczny przykład synkretyzmu.
+    explanation: Ballada ma fabułę (epika), formę wiersza i nastrój (liryka) oraz dialogi (dramat) — to klasyczny przykład synkretyzmu. Epos, choć pisany wierszem, pozostaje utworem epickim.
 
   - id: pol-gat-012
     type: mcq
@@ -148,7 +148,7 @@ items:
       - Inwokacja i porównania homeryckie
       - Podział na akty i sceny
       - Podmiot liryczny wyrażający własne uczucia
-      - Brak fabuły
+      - Zwięzłość i zaskakująca puenta
     answer: 0
     explanation: Epos rozpoczyna się inwokacją, stosuje rozbudowane porównania i epitety stałe. Podział na akty to cecha dramatu.
 
@@ -158,11 +158,11 @@ items:
     question: „Rok 1984” George’a Orwella to przykład…
     options:
       - Antyutopii (dystopii)
+      - Utopii
       - Powieści historycznej
       - Powieści epistolarnej
-      - Eposu
     answer: 0
-    explanation: Orwell przedstawia przerażającą wizję państwa totalitarnego — to wzorcowa antyutopia.
+    explanation: Orwell przedstawia przerażającą wizję państwa totalitarnego — to wzorcowa antyutopia. Utopia działa odwrotnie — pokazuje wymarzone, idealne społeczeństwo.
 
   - id: pol-gat-016
     type: mcq
@@ -263,9 +263,9 @@ items:
     question: Dlaczego „Romantyczność” Mickiewicza uznaje się za utwór synkretyczny?
     options:
       - Ma fabułę i dialogi, a jednocześnie wierszowaną formę i liryczny nastrój
-      - Jest napisana prozą poetycką
-      - Składa się z czternastu wersów
-      - Nie ma ani podmiotu lirycznego, ani narratora
+      - Jest napisana prozą poetycką, a jej narrator ujawnia swoje uczucia
+      - Ma budowę sonetu, a zarazem podniosły, pochwalny styl ody
+      - Ma wszechwiedzącego narratora i inwokację, jak epos
     answer: 0
     explanation: Ballada łączy cechy epiki (fabuła), liryki (forma wierszowana, nastrój) i dramatu (dialogi, sceniczność).
 
@@ -275,3 +275,22 @@ items:
     statement: Ballada jako gatunek została wymyślona przez polskich romantyków.
     answer: false
     explanation: Ballada wywodzi się z ludowej poezji; przed Mickiewiczem uprawiali ją m.in. poeci niemieccy i angielscy. Polscy romantycy uczynili ją swoim sztandarowym gatunkiem.
+
+  - id: pol-gat-031
+    type: tf
+    difficulty: 2
+    statement: Dramat romantyczny przestrzega klasycznej zasady oddzielania tragizmu od komizmu i nie wprowadza fantastyki.
+    answer: false
+    explanation: Dramat romantyczny świadomie łamie klasyczne reguły — łączy realizm z fantastyką oraz tragizm z komizmem.
+
+  - id: pol-gat-032
+    type: mcq
+    difficulty: 2
+    question: Do której odmiany dramatu zalicza się „Wesele” Wyspiańskiego?
+    options:
+      - dramatu symbolicznego
+      - komedii charakterów
+      - tragedii antycznej
+      - tragedii szekspirowskiej
+    answer: 0
+    explanation: „Wesele” to dramat symboliczny — sens utworu odczytujemy z symboli (złoty róg, chochoł, osoby dramatu z drugiej części).

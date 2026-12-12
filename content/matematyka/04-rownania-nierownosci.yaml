@@ -106,7 +106,6 @@ items:
       - sprzeczny
       - oznaczony
       - nieoznaczony
-      - spełniony przez dokładnie dwie pary liczb
     answer: 0
     explanation: Różne proste równoległe nie mają punktów wspólnych, więc układ nie ma rozwiązań.
 
@@ -116,7 +115,7 @@ items:
     question: 'Dlaczego nierówności $\frac{1}{x} > 2$ nie wolno po prostu pomnożyć obustronnie przez $x$?'
     options:
       - Bo znak $x$ jest nieznany, a mnożenie przez liczbę ujemną zmienia zwrot nierówności
-      - Bo $x$ może nie być liczbą całkowitą
+      - Bo dla $x > 0$ mnożenie przez $x$ zmienia zwrot nierówności
       - Bo nierówności nigdy nie wolno mnożyć przez wyrażenie z niewiadomą
       - Bo po pomnożeniu zmienia się dziedzina na $x > 0$
     answer: 0
@@ -171,8 +170,8 @@ items:
   - id: mat-rown-018
     type: flashcard
     difficulty: 2
-    front: '$|x - a| \ge r$ dla $r \ge 0$'
-    back: '$x \le a - r$ lub $x \ge a + r$'
+    front: 'Co oznacza geometrycznie nierówność $|x - a| \ge r$ (dla $r > 0$)?'
+    back: 'Punkt $x$ leży na osi liczbowej w odległości co najmniej $r$ od punktu $a$, czyli poza przedziałem $(a - r, a + r)$.'
 
   - id: mat-rown-019
     type: cloze
@@ -182,9 +181,29 @@ items:
   - id: mat-rown-020
     type: pairs
     difficulty: 2
-    prompt: 'Dopasuj nierówność do zbioru rozwiązań (zakładamy $r > 0$)'
+    prompt: 'Dopasuj nierówność do jej zbioru rozwiązań (uwaga na znak prawej strony)'
     pairs:
-      - ['$|x| < r$', '$(-r, r)$']
-      - ['$|x| \le r$', '$\langle -r, r \rangle$']
-      - ['$|x| > r$', '$(-\infty, -r) \cup (r, +\infty)$']
-      - ['$|x| = r$', '$\{-r, r\}$']
+      - ['$|x - 1| < -2$', '$\varnothing$']
+      - ['$|x - 1| > -2$', '$\mathbb{R}$']
+      - ['$|x - 1| \le 0$', '$\{1\}$']
+      - ['$|x - 1| > 0$', '$\mathbb{R} \setminus \{1\}$']
+      - ['$|x - 1| < 2$', '$(-1, 3)$']
+
+  - id: mat-rown-021
+    type: tf
+    difficulty: 2
+    statement: 'W metodzie przedziałów rozwiązanie otrzymane po opuszczeniu wartości bezwzględnej w danym przedziale odrzucamy, jeśli do tego przedziału nie należy.'
+    answer: true
+    explanation: 'Postać bez wartości bezwzględnej jest poprawna tylko w tym przedziale, więc liczba spoza niego nie spełnia wyjściowego równania (chyba że pojawi się w obliczeniach dla innego przedziału).'
+
+  - id: mat-rown-022
+    type: mcq
+    difficulty: 3
+    question: 'Odejmujemy stronami równania dwóch okręgów o różnych środkach, zapisane w postaci $x^2 + y^2 + ax + by = c$. Co otrzymujemy?'
+    options:
+      - Równanie prostej, na której leżą wszystkie punkty wspólne okręgów
+      - Równanie okręgu przechodzącego przez punkty wspólne obu okręgów
+      - Równanie prostej przechodzącej przez środki obu okręgów
+      - Równanie sprzeczne, jeśli okręgi mają punkty wspólne
+    answer: 0
+    explanation: 'Wyrazy $x^2 + y^2$ się redukują, a przy różnych środkach zostaje równanie liniowe. Każdy punkt spełniający oba równania spełnia też ich różnicę, więc punkty wspólne leżą na tej prostej (jest ona prostopadła do prostej łączącej środki).'

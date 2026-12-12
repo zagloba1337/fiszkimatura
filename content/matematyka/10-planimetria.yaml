@@ -61,10 +61,14 @@ items:
   - id: mat-plan-007
     type: card
     difficulty: 2
-    title: Wzory na pole trójkąta
+    title: Pole trójkąta — który wzór wybrać
     body: |-
-      $$P = \frac{1}{2}a h_a = \frac{1}{2}ab\sin\gamma = \frac{abc}{4R} = r \cdot p$$
-      gdzie $R$, $r$ — promienie okręgów opisanego i wpisanego, $p$ — połowa obwodu. Wzór Herona: $P = \sqrt{p(p-a)(p-b)(p-c)}$.
+      Wzory są na karcie; sztuka to dobrać je do danych:
+
+      - dwa boki i kąt **między nimi** — $\frac{1}{2}ab\sin\gamma$ (kąty $\gamma$ i $180^\circ - \gamma$ dają to samo pole)
+      - okrąg opisany — $\frac{abc}{4R}$
+      - okrąg wpisany — $r \cdot p$ ($p$ — połowa obwodu): środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o wysokości $r$
+      - same trzy boki — wzór Herona
 
   - id: mat-plan-008
     type: mcq
@@ -109,7 +113,7 @@ items:
     options:
       - $k^2$
       - $k$
-      - $2k$
+      - $\sqrt{k}$
       - $k^3$
     answer: 0
     explanation: 'Pole zależy od iloczynu dwóch wymiarów liniowych, z których każdy zmienia się $k$ razy. $k^3$ dotyczy objętości brył podobnych.'
@@ -180,3 +184,41 @@ items:
       - ['środek okręgu wpisanego', 'dwusieczne kątów']
       - ['ortocentrum', 'proste zawierające wysokości']
       - ['środek ciężkości', 'środkowe']
+
+  - id: mat-plan-021
+    type: mcq
+    difficulty: 3
+    question: 'Dlaczego pole trójkąta jest równe $r \cdot p$, gdzie $r$ — promień okręgu wpisanego, $p$ — połowa obwodu?'
+    options:
+      - Środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o podstawach $a$, $b$, $c$ i wspólnej wysokości $r$
+      - Środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o równych polach i wspólnej wysokości $r$
+      - Promień $r$ jest równy jednej trzeciej każdej wysokości trójkąta, a $p$ zastępuje bok
+      - 'Środek okręgu wpisanego dzieli każdą dwusieczną w stosunku $2 : 1$, licząc od wierzchołka'
+    answer: 0
+    explanation: 'Okrąg wpisany jest styczny do boków, więc odległość środka od każdego boku to $r$. Suma pól: $\frac{1}{2}ar + \frac{1}{2}br + \frac{1}{2}cr = r \cdot p$. Trójkąty te mają równe pola tylko w trójkącie równobocznym; podział $2 : 1$ dotyczy środkowych.'
+
+  - id: mat-plan-022
+    type: tf
+    difficulty: 2
+    statement: 'Trójkąt o bokach $a$, $b$ i kącie $30^\circ$ między nimi ma takie samo pole jak trójkąt o tych samych bokach i kącie $150^\circ$ między nimi.'
+    answer: true
+    explanation: 'Pole to $\frac{1}{2}ab\sin\gamma$, a $\sin 150^\circ = \sin 30^\circ = \frac{1}{2}$.'
+
+  - id: mat-plan-023
+    type: mcq
+    difficulty: 2
+    question: 'Do czego służy twierdzenie odwrotne do twierdzenia Talesa?'
+    options:
+      - Do uzasadnienia, że dwie proste są równoległe
+      - Do obliczenia odcinka na ramieniu kąta przeciętego prostymi równoległymi
+      - Do uzasadnienia, że trójkąt jest prostokątny
+      - Do uzasadnienia, że cztery punkty leżą na jednym okręgu
+    answer: 0
+    explanation: 'Z proporcjonalności odcinków na ramionach kąta wnioskujemy równoległość prostych. Obliczanie odcinków przy danych prostych równoległych to samo twierdzenie Talesa.'
+
+  - id: mat-plan-024
+    type: tf
+    difficulty: 3
+    statement: 'Dwa trójkąty są podobne, jeśli dwa boki jednego są proporcjonalne do dwóch boków drugiego, a któreś z kątów (niekoniecznie między tymi bokami) są równe.'
+    answer: false
+    explanation: 'Cecha bok–kąt–bok wymaga równości kątów zawartych **między** proporcjonalnymi bokami. Przy kącie leżącym naprzeciw jednego z boków trójkąty nie muszą być podobne.'

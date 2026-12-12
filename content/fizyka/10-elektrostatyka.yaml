@@ -23,7 +23,14 @@ items:
     title: Prawo Coulomba
     body: |-
       Dwa ładunki punktowe oddziałują siłą
-      $$F = k\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0} \approx 9\cdot10^9\,\mathrm{\frac{N\cdot m^2}{C^2}}$$
+      $$F = k\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0}$$
+      gdzie:
+      - $F$ — wartość siły elektrostatycznej [N]
+      - $q_1$, $q_2$ — ładunki [C]
+      - $r$ — odległość ładunków [m]
+      - $k \approx 9\cdot10^9\,\mathrm{N\cdot m^2/C^2}$ — stała elektryczna z prawa Coulomba
+      - $\varepsilon_0$ — przenikalność elektryczna próżni [C²/(N·m²)]
+
       Ładunki jednoimienne się odpychają, różnoimienne — przyciągają. Siły wzajemne mają równe wartości.
 
   - id: fiz-elst-003
@@ -32,7 +39,7 @@ items:
     title: Natężenie pola elektrycznego
     body: |-
       $$\vec E = \frac{\vec F}{q}$$
-      — siła działająca na dodatni ładunek próbny, podzielona przez ten ładunek. Jednostka: N/C = V/m.
+      gdzie $\vec E$ — natężenie pola [N/C = V/m], $\vec F$ — siła działająca na dodatni ładunek próbny [N], $q$ — wartość tego ładunku [C].
 
       Ładunek punktowy: $E = kQ/r^2$ (pole centralne). Między okładkami kondensatora płaskiego pole jest jednorodne.
 
@@ -58,7 +65,7 @@ items:
 
       Praca sił pola przy przesunięciu ładunku $q$ z A do B: $W = q(V_A - V_B)$. W tablicach CKE napięcie zapisano przez pracę **przeciw** sile elektrycznej: $U_{AB} = W_{AB}/q = V_B - V_A$.
 
-      W polu jednorodnym: $E = U/d$.
+      W polu jednorodnym: $U = Ed$ ($E$ — natężenie pola [V/m], $d$ — odległość punktów mierzona wzdłuż linii pola [m]). Uwaga: $V$ to tu potencjał (w woltach), a nie objętość.
 
   - id: fiz-elst-006
     type: card
@@ -79,10 +86,12 @@ items:
     body: |-
       Dwa przewodniki (okładki) z ładunkami $+Q$ i $-Q$; między nimi jest napięcie $U$.
 
-      Pojemność: $C = Q/U$, jednostka farad (F). Kondensator płaski: $C = \varepsilon_0\varepsilon_r S/d$.
-
-      Kondensator magazynuje energię:
-      $$W = \frac{QU}{2} = \frac{CU^2}{2} = \frac{Q^2}{2C}$$
+      $$C = \frac{Q}{U}, \qquad C = \varepsilon_r\varepsilon_0\frac{S}{d}, \qquad W = \frac{QU}{2} = \frac{CU^2}{2}$$
+      gdzie:
+      - $C$ — pojemność [F = C/V]; $Q$ — ładunek okładki [C]; $U$ — napięcie [V]
+      - $\varepsilon_r$ — względna przenikalność dielektryka (bez jednostki, ≥ 1)
+      - $S$ — pole powierzchni okładki [m²]; $d$ — odległość okładek [m]
+      - $W$ — energia zgromadzona w kondensatorze [J]
 
   - id: fiz-elst-008
     type: mcq
@@ -127,10 +136,10 @@ items:
     options:
       - $eU$
       - $U/e$
-      - $eU^2$
+      - $\tfrac12 eU$
       - $e/U$
     answer: 0
-    explanation: Praca sił pola $W = qU$ zamienia się w energię kinetyczną. Dla $U = 1\,\mathrm{V}$ to właśnie 1 eV.
+    explanation: 'Praca sił pola $W = qU$ zamienia się w energię kinetyczną. Dla $U = 1\,\mathrm{V}$ to właśnie 1 eV. Czynnik $\tfrac12$ występuje we wzorze na energię kondensatora, nie tutaj.'
 
   - id: fiz-elst-012
     type: tf
@@ -180,3 +189,70 @@ items:
       - [Ładunek, C]
       - [Pojemność, F]
       - [Energia kondensatora, J]
+
+  - id: fiz-elst-019
+    type: mcq
+    difficulty: 1
+    question: Odległość między dwoma ładunkami punktowymi zwiększono 3 razy. Jak zmieniła się wartość siły ich oddziaływania?
+    options:
+      - Zmalała 9 razy
+      - Zmalała 3 razy
+      - Zmalała $\sqrt3$ razy
+      - Nie zmieniła się
+    answer: 0
+    explanation: 'W prawie Coulomba siła jest odwrotnie proporcjonalna do kwadratu odległości: $3^2 = 9$.'
+
+  - id: fiz-elst-020
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $E$ we wzorze $U = Ed$?
+    options:
+      - Natężenie pola elektrycznego, w V/m
+      - Energię potencjalną ładunku w polu, w J
+      - Siłę elektromotoryczną źródła, w V
+      - Energię zgromadzoną w kondensatorze, w J
+    answer: 0
+    explanation: 'W elektrostatyce $E$ bez indeksu to natężenie pola. Iloczyn natężenia [V/m] i odległości [m] daje napięcie [V]. Energie mają indeksy ($E_p$) lub inną literę ($W$), a SEM oznacza się $\mathcal E$.'
+
+  - id: fiz-elst-021
+    type: mcq
+    difficulty: 2
+    question: Co oznacza symbol $\varepsilon_r$ we wzorze $C = \varepsilon_r\varepsilon_0\dfrac{S}{d}$?
+    options:
+      - Względną przenikalność elektryczną dielektryka (bez jednostki)
+      - Przenikalność elektryczną próżni, w C²/(N·m²)
+      - Gęstość powierzchniową ładunku na okładce, w C/m²
+      - Natężenie pola między okładkami, w V/m
+    answer: 0
+    explanation: '$\varepsilon_r$ mówi, ile razy dielektryk zwiększa pojemność (i osłabia pole: $E = E_0/\varepsilon_r$). Przenikalność próżni to $\varepsilon_0$, a gęstość powierzchniowa ładunku — $\sigma$.'
+
+  - id: fiz-elst-022
+    type: tf
+    difficulty: 2
+    statement: Jednostka natężenia pola elektrycznego N/C jest równoważna V/m.
+    answer: true
+    explanation: '$1\,\mathrm{V} = 1\,\mathrm{J/C} = 1\,\mathrm{N\cdot m/C}$, więc $1\,\mathrm{V/m} = 1\,\mathrm{N/C}$.'
+
+  - id: fiz-elst-023
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj symbol z elektrostatyki do wielkości i jej jednostki
+    pairs:
+      - ['$q$', ładunek (C)]
+      - ['$E$', natężenie pola elektrycznego (V/m)]
+      - ['$V$', potencjał elektryczny (V)]
+      - ['$U$', napięcie między dwoma punktami (V)]
+      - ['$C$', pojemność kondensatora (F)]
+      - ['$\varepsilon_0$', przenikalność elektryczna próżni (C²/(N·m²))]
+
+  - id: fiz-elst-024
+    type: flashcard
+    difficulty: 3
+    front: Symbol $\sigma$ we wzorze $E = \dfrac{\sigma}{\varepsilon_0}$
+    back: 'Gęstość powierzchniowa ładunku na płycie: $\sigma = Q/\Delta S$ [C/m²]. Wzór daje natężenie pola między dwiema płytami naładowanymi różnoimiennie.'
+
+  - id: fiz-elst-025
+    type: flashcard
+    difficulty: 2
+    front: Litera $E$ — energia czy natężenie pola?
+    back: 'W elektrostatyce $E$ (często jako wektor $\vec E$) to natężenie pola [V/m = N/C]. Energia ma indeks albo inną literę: $E_p$ (w tablicach $E_{pot}$) — energia potencjalna, $W$ — energia kondensatora, $E_k$ — energia kinetyczna [J].'
