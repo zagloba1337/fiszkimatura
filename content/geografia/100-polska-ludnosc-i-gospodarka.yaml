@@ -1,0 +1,442 @@
+# Geografia (rozszerzona): Polska, ludność, migracje, rynek pracy, urbanizacja, rolnictwo, przemysł, transport, dziedzictwo kulturowe, turystyka.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-polska-gospodarka
+subject: geografia
+title: 'Polska: ludność i gospodarka'
+cke: 'XV. Społeczeństwo i gospodarka Polski (P)'
+order: 100
+items:
+  # ---------- XV.1 rozmieszczenie ludności ----------
+  - id: geo-plg-001
+    type: card
+    cke: XV.1
+    difficulty: 1
+    title: Rozmieszczenie ludności Polski
+    body: |-
+      Średnia gęstość zaludnienia to ok. 120 osób na km² (2024).
+
+      - **największa**: województwo **śląskie** (konurbacja górnośląska) i okolice wielkich miast (Warszawa, Kraków, Łódź, Trójmiasto, Poznań, Wrocław),
+      - **najmniejsza**: województwa **podlaskie** i **warmińsko-mazurskie**, a także część Pomorza Zachodniego i Ziemi Lubuskiej.
+
+      Prawidłowość: południowy pas wyżyn i kotlin jest gęściej zaludniony niż północ kraju.
+
+  - id: geo-plg-002
+    type: card
+    cke: XV.1
+    difficulty: 2
+    title: Przyczyny zróżnicowania gęstości zaludnienia
+    body: |-
+      - **przyrodnicze**: żyzne gleby (wyżyny lessowe), surowce (Górny Śląsk), łagodniejszy klimat; słabe gleby, lasy, jeziora i bagna ograniczają osadnictwo,
+      - **historyczne**: wczesne uprzemysłowienie Górnego Śląska, przeludnienie wsi w dawnej Galicji, przesiedlenia po II wojnie na ziemiach północnych i zachodnich,
+      - **gospodarcze**: rynek pracy i usługi w dużych miastach przyciągają migrantów.
+
+  - id: geo-plg-003
+    type: mcq
+    cke: XV.1
+    difficulty: 2
+    question: 'Które województwo ma największą gęstość zaludnienia w Polsce?'
+    options:
+      - śląskie
+      - mazowieckie
+      - małopolskie
+      - dolnośląskie
+    answer: 0
+    explanation: 'Śląskie ma najwyższą gęstość dzięki konurbacji górnośląskiej, ukształtowanej przez górnictwo i przemysł. Mazowieckie ma najwięcej mieszkańców, ale też dużą powierzchnię i słabo zaludnione obszary wiejskie.'
+
+  - id: geo-plg-004
+    type: tf
+    cke: XV.1
+    difficulty: 2
+    statement: 'Mała gęstość zaludnienia województwa warmińsko-mazurskiego wiąże się m.in. z dużym udziałem lasów, jezior i podmokłych terenów.'
+    answer: true
+    explanation: 'Na pojezierzach duża część powierzchni jest zajęta przez wody i lasy, a gleby są przeciętne. Dochodzą czynniki historyczne, w tym wymiana ludności po 1945 r.'
+
+  # ---------- XV.2 struktura demograficzna ----------
+  - id: geo-plg-005
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Piramida wieku i płci Polski
+    body: |-
+      - **zwężona podstawa**: mała liczba urodzeń w ostatnich dekadach, czyli piramida typu regresywnego,
+      - wyraźne **wyże** (powojenny z lat 50. i jego echo z pierwszej połowy lat 80.) i **niże** (m.in. urodzeni około 2000 r.),
+      - w młodszych rocznikach nieco więcej mężczyzn (rodzi się więcej chłopców), w starszych zdecydowanie więcej kobiet (dłuższe trwanie życia),
+      - ogółem przewaga kobiet: ok. 107 kobiet na 100 mężczyzn (wskaźnik feminizacji).
+
+  - id: geo-plg-006
+    type: mcq
+    cke: XV.2
+    difficulty: 2
+    question: 'W piramidzie wieku Polski wyraźnie szerszy pas obejmuje osoby urodzone na początku lat 80. XX w. Jak wyjaśnić ten wyż?'
+    options:
+      - 'Jest to echo wyżu powojennego: liczne roczniki z lat 50. weszły w wiek rodzicielski'
+      - 'Jest to skutek masowej imigracji młodych ludzi z zagranicy w latach 80.'
+      - 'Wynika z gwałtownego spadku umieralności niemowląt w latach 2000.'
+      - 'Jest skutkiem programów prorodzinnych wprowadzonych po 2016 r.'
+    answer: 0
+    explanation: 'Wyże demograficzne powtarzają się co około pokolenie: liczne roczniki powojenne miały dzieci na przełomie lat 70. i 80.'
+
+  - id: geo-plg-007
+    type: tf
+    cke: XV.2
+    difficulty: 2
+    statement: 'Przewaga liczebna kobiet w Polsce wynika głównie z tego, że rodzi się więcej dziewczynek niż chłopców.'
+    answer: false
+    explanation: 'Rodzi się nieco więcej chłopców. Przewaga kobiet pojawia się w starszych rocznikach, bo kobiety żyją przeciętnie kilka lat dłużej.'
+
+  # ---------- XV.3 zmiany liczby ludności ----------
+  - id: geo-plg-008
+    type: card
+    cke: XV.3
+    difficulty: 2
+    title: Przemiany demograficzne Polski
+    body: |-
+      - **przyrost rzeczywisty** = przyrost naturalny + saldo migracji,
+      - w latach 2020. przyrost naturalny jest wyraźnie **ujemny**, a liczba ludności maleje (ok. 37,5 mln w 2024 r.),
+      - współczynnik dzietności spadł poniżej 1,2 (2023), przy poziomie zastępowalności pokoleń ok. **2,1**,
+      - postępuje **starzenie się** społeczeństwa: rośnie udział osób w wieku poprodukcyjnym i mediana wieku.
+
+      Skutki: mniej osób w wieku produkcyjnym, obciążenie systemu emerytalnego i ochrony zdrowia, rozwój usług dla seniorów, wyludnianie się małych miejscowości, rosnąca rola imigrantów na rynku pracy.
+
+  - id: geo-plg-009
+    type: mcq
+    cke: XV.3
+    difficulty: 2
+    question: 'W gminie przyrost naturalny jest ujemny, a liczba ludności rośnie. Co to oznacza?'
+    options:
+      - 'Dodatnie saldo migracji przewyższa ubytek naturalny'
+      - 'Liczba urodzeń przewyższa liczbę zgonów'
+      - 'Ujemne saldo migracji powiększa liczbę mieszkańców'
+      - 'Współczynnik dzietności przekracza poziom zastępowalności pokoleń'
+    answer: 0
+    explanation: 'Przyrost rzeczywisty to suma przyrostu naturalnego i salda migracji. Skoro naturalny jest ujemny, wzrost liczby ludności zapewnia napływ migrantów, typowy dla gmin podmiejskich.'
+
+  - id: geo-plg-010
+    type: tf
+    cke: XV.3
+    difficulty: 2
+    statement: 'Utrzymujący się w Polsce współczynnik dzietności poniżej 1,5 zapewnia prostą zastępowalność pokoleń.'
+    answer: false
+    explanation: 'Prosta zastępowalność wymaga ok. 2,1 dziecka na kobietę. Dzietność w Polsce jest znacznie niższa, więc kolejne pokolenia są mniej liczne.'
+
+  - id: geo-plg-011
+    type: mcq
+    cke: XV.3
+    difficulty: 3
+    question: 'Która konsekwencja obecnych przemian demograficznych w Polsce jest najbardziej prawdopodobna w najbliższych dekadach?'
+    options:
+      - 'Rosnący niedobór pracowników i wzrost zapotrzebowania na usługi opiekuńcze'
+      - 'Wzrost liczby uczniów i konieczność budowy wielu nowych szkół'
+      - 'Spadek wydatków na emerytury przy rosnącej liczbie pracujących'
+      - 'Odmłodzenie struktury wieku ludności wiejskiej'
+    answer: 0
+    explanation: 'Do wieku emerytalnego wchodzą liczne roczniki, a na rynek pracy mało liczne. Liczba dzieci maleje, a wydatki na emerytury i opiekę rosną.'
+
+  # ---------- XV.4 migracje ----------
+  - id: geo-plg-012
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: Migracje w Polsce
+    body: |-
+      **Wewnętrzne**: dodatnie saldo mają strefy podmiejskie dużych miast (suburbanizacja) i same największe ośrodki; ujemne obszary peryferyjne, zwłaszcza na wschodzie i w północnej Polsce, oraz wiele średnich miast. Od początku XXI w. z miast na wieś wyprowadza się więcej osób niż w przeciwnym kierunku.
+
+      **Zagraniczne**: po wejściu do UE (2004) masowa emigracja zarobkowa, głównie do **Wielkiej Brytanii, Niemiec, Irlandii, Holandii** i Norwegii. Przyczyny: wyższe płace, bezrobocie w kraju, otwarte rynki pracy, sieci rodzinne. W ostatnich latach wzrosła **imigracja**, zwłaszcza z Ukrainy.
+
+  - id: geo-plg-013
+    type: mcq
+    cke: XV.4
+    difficulty: 2
+    question: 'Które gminy mają zwykle najwyższe dodatnie saldo migracji wewnętrznych w Polsce?'
+    options:
+      - 'Gminy wiejskie w strefie podmiejskiej dużych miast'
+      - 'Gminy wiejskie przy wschodniej granicy kraju'
+      - 'Średnie miasta, które utraciły funkcje wojewódzkie'
+      - 'Gminy w głębi obszarów górskich, daleko od dróg'
+    answer: 0
+    explanation: 'Ludzie przenoszą się z dużych miast do ich otoczenia (suburbanizacja), zachowując pracę w mieście. Peryferyjne wsie i średnie miasta tracą mieszkańców.'
+
+  - id: geo-plg-014
+    type: tf
+    cke: XV.4
+    difficulty: 2
+    statement: 'Po 2004 r. głównym kierunkiem emigracji zarobkowej Polaków były Stany Zjednoczone.'
+    answer: false
+    explanation: 'Po wejściu do UE dominowały kraje Unii otwierające rynki pracy, zwłaszcza Wielka Brytania, Irlandia i Niemcy. USA były ważnym kierunkiem wcześniej.'
+
+  # ---------- XV.5 rynek pracy ----------
+  - id: geo-plg-015
+    type: card
+    cke: XV.5
+    difficulty: 2
+    title: Zatrudnienie i bezrobocie
+    body: |-
+      Zmiany struktury zatrudnienia: **spadek** udziału rolnictwa (choć wciąż wyższy niż średnio w UE), spadek w górnictwie i przemyśle ciężkim, **wzrost** w usługach.
+
+      Rodzaje bezrobocia: **strukturalne** (kwalifikacje nie pasują do ofert pracy), **frykcyjne** (czas szukania nowej pracy), **koniunkturalne** (spowolnienie gospodarki), **sezonowe** (np. budownictwo, turystyka).
+
+      Zróżnicowanie: niskie bezrobocie w dużych miastach i w Wielkopolsce, wyższe na peryferiach, m.in. na Warmii i Mazurach i w części Pomorza Zachodniego, gdzie po 1990 r. zlikwidowano PGR-y.
+
+  - id: geo-plg-016
+    type: pairs
+    cke: XV.5
+    difficulty: 2
+    prompt: 'Dopasuj sytuację do rodzaju bezrobocia.'
+    pairs:
+      - ['Górnik po likwidacji kopalni nie ma kwalifikacji do pracy w usługach IT', 'strukturalne']
+      - ['Absolwentka przez dwa miesiące wybiera najlepszą z kilku ofert', 'frykcyjne']
+      - ['Ratownik nad morzem nie ma pracy od października do maja', 'sezonowe']
+      - ['W czasie recesji firmy zwalniają pracowników w całym kraju', 'koniunkturalne']
+
+  - id: geo-plg-017
+    type: mcq
+    cke: XV.5
+    difficulty: 2
+    question: 'Dlaczego na początku lat 90. bardzo wysokie bezrobocie dotknęło szczególnie wsie Pomorza Zachodniego oraz Warmii i Mazur?'
+    options:
+      - 'Likwidowano tam państwowe gospodarstwa rolne, które były głównym pracodawcą'
+      - 'Zamykano tam kopalnie węgla kamiennego'
+      - 'Przeniesiono stamtąd do miast wszystkie szkoły i urzędy'
+      - 'Wprowadzono tam zakaz działalności rolniczej w strefie przygranicznej'
+    answer: 0
+    explanation: 'Na ziemiach północnych i zachodnich duża część ziemi należała do PGR-ów. Ich likwidacja pozbawiła pracy mieszkańców osiedli popegeerowskich, często słabo skomunikowanych z miastami.'
+
+  # ---------- XV.6 urbanizacja ----------
+  - id: geo-plg-018
+    type: card
+    cke: XV.6
+    difficulty: 2
+    title: Urbanizacja i osadnictwo wiejskie
+    body: |-
+      - w PRL szybka urbanizacja związana z industrializacją,
+      - wskaźnik urbanizacji ok. **60%** (2023), od końca lat 90. lekko **spada**, bo ludzie przeprowadzają się do wsi podmiejskich (**suburbanizacja**),
+      - rozwijają się **obszary metropolitalne**; w 2017 r. utworzono pierwszy związek metropolitalny: **Górnośląsko-Zagłębiowską Metropolię**,
+      - zespoły miejskie: monocentryczne (warszawski, krakowski) i policentryczne (górnośląski, trójmiejski),
+      - wieś staje się **wielofunkcyjna**: maleje udział ludności utrzymującej się z rolnictwa, rośnie znaczenie usług, mieszkalnictwa i turystyki.
+
+  - id: geo-plg-019
+    type: mcq
+    cke: XV.6
+    difficulty: 3
+    question: 'Wskaźnik urbanizacji Polski od końca lat 90. lekko spada, choć duże miasta wraz z otoczeniem rosną. Jak to wyjaśnić?'
+    options:
+      - 'Mieszkańcy miast przenoszą się do podmiejskich wsi, które formalnie nie są miastami, choć mają miejski styl życia'
+      - 'Masowo odchodzi się od pracy w usługach na rzecz rolnictwa'
+      - 'Duże miasta tracą prawa miejskie na rzecz gmin wiejskich'
+      - 'Ludność wiejska ma wyraźnie wyższy przyrost naturalny niż w czasach PRL'
+    answer: 0
+    explanation: 'Wskaźnik urbanizacji liczy mieszkańców miast w granicach administracyjnych. Suburbanizacja przenosi ludność do gmin wiejskich wokół miast, choć ci ludzie pracują i korzystają z usług w mieście.'
+
+  - id: geo-plg-020
+    type: tf
+    cke: XV.6
+    difficulty: 2
+    statement: 'Aglomeracja górnośląska jest zespołem policentrycznym, w którym obok siebie leży kilkanaście miast o podobnej randze.'
+    answer: true
+    explanation: 'Konurbacja górnośląska (Katowice, Sosnowiec, Gliwice, Zabrze, Bytom i inne) powstała przez zrośnięcie się wielu ośrodków. Warszawska jest monocentryczna.'
+
+  # ---------- XV.7 rolnictwo ----------
+  - id: geo-plg-021
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Warunki rozwoju rolnictwa w Polsce
+    body: |-
+      **Przyrodnicze**: ocenia je **wskaźnik waloryzacji rolniczej przestrzeni produkcyjnej** (gleby, agroklimat, rzeźba, stosunki wodne). Najlepsze warunki: **Żuławy**, **Kujawy**, **Nizina Śląska** (Opolszczyzna), **Wyżyna Lubelska** i inne wyżyny lessowe. Najsłabsze: góry, północny wschód, obszary piaszczystych sandrów.
+
+      **Pozaprzyrodnicze**: struktura agrarna (rozdrobnione gospodarstwa na południowym wschodzie, duże na północy i zachodzie; średnio ok. 11 ha w 2020 r.), mechanizacja, wykształcenie rolników, kultura rolna (Wielkopolska), dopłaty z Unii Europejskiej, rynki zbytu i przetwórstwo.
+
+  - id: geo-plg-022
+    type: mcq
+    cke: XV.7
+    difficulty: 2
+    question: 'Dlaczego średnia powierzchnia gospodarstwa rolnego jest w Małopolsce i na Podkarpaciu znacznie mniejsza niż na Pomorzu Zachodnim?'
+    options:
+      - 'Na południowym wschodzie przez stulecia dzielono ziemię między spadkobierców, a na ziemiach zachodnich po 1945 r. tworzono duże PGR-y'
+      - 'Na południu gleby są najsłabsze w Polsce, więc gospodarstwa celowo zmniejszano'
+      - 'Na Pomorzu Zachodnim prawo zabraniało podziału gruntów od średniowiecza'
+      - 'Małe gospodarstwa w Małopolsce są skutkiem melioracji przeprowadzonych w latach 90.'
+    answer: 0
+    explanation: 'Rozdrobnienie agrarne Galicji to skutek przeludnienia wsi i podziałów spadkowych. Na ziemiach przyłączonych po wojnie powstały duże gospodarstwa państwowe, które po 1990 r. przejęli w dużej części dzierżawcy i nabywcy.'
+
+  - id: geo-plg-023
+    type: tf
+    cke: XV.7
+    difficulty: 2
+    statement: 'Żuławy Wiślane i Kujawy należą do obszarów o najkorzystniejszych w Polsce warunkach przyrodniczych dla rolnictwa.'
+    answer: true
+    explanation: 'Żuławy mają żyzne mady, a Kujawy czarne ziemie, przy płaskim terenie. Na Kujawach ograniczeniem bywa jednak niedobór opadów.'
+
+  # ---------- XV.8 rolnictwo ekologiczne ----------
+  - id: geo-plg-024
+    type: card
+    cke: XV.8
+    difficulty: 2
+    title: Rolnictwo ekologiczne i oznaczenia żywności
+    body: |-
+      **Rolnictwo ekologiczne**: bez syntetycznych nawozów i środków ochrony roślin, bez GMO; płodozmian, nawozy naturalne, dobrostan zwierząt. Gospodarstwo przechodzi **okres konwersji** (zwykle 2 lata dla upraw jednorocznych, 3 lata dla wieloletnich).
+
+      **Certyfikacja**: kontrolę prowadzą upoważnione jednostki certyfikujące, a nadzór sprawuje Inspekcja Jakości Handlowej Artykułów Rolno-Spożywczych. Produkt oznacza się unijnym logo (**euroliść**). Cel: pewność konsumenta, że produkt spełnia zasady.
+
+      Inne oznaczenia UE: **ChNP** (Chroniona Nazwa Pochodzenia, np. oscypek), **ChOG** (Chronione Oznaczenie Geograficzne, np. rogal świętomarciński), **GTS** (Gwarantowana Tradycyjna Specjalność).
+
+  - id: geo-plg-025
+    type: mcq
+    cke: XV.8
+    difficulty: 2
+    question: 'Co oznacza unijne logo z zielonym liściem utworzonym z gwiazdek na opakowaniu żywności?'
+    options:
+      - 'Produkt pochodzi z certyfikowanego rolnictwa ekologicznego'
+      - 'Produkt ma chronioną nazwę pochodzenia z określonego regionu'
+      - 'Produkt wytworzono wyłącznie z surowców pochodzących z Polski'
+      - 'Produkt nie zawiera alergenów'
+    answer: 0
+    explanation: 'Euroliść oznacza produkt ekologiczny, wytworzony zgodnie z przepisami UE i skontrolowany przez jednostkę certyfikującą. Pochodzenie z regionu oznacza się symbolami ChNP lub ChOG.'
+
+  - id: geo-plg-026
+    type: tf
+    cke: XV.8
+    difficulty: 2
+    statement: 'Gospodarstwo, które zrezygnowało z nawozów sztucznych, może od razu sprzedawać plony jako ekologiczne, bez okresu przestawiania.'
+    answer: false
+    explanation: 'Obowiązuje okres konwersji pod kontrolą jednostki certyfikującej. Dopiero po nim produkty mogą być oznaczane jako ekologiczne.'
+
+  # ---------- XV.9 przemysł po 1989 ----------
+  - id: geo-plg-027
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Przemiany przemysłu po 1989 r.
+    body: |-
+      **Przyczyny**: przejście do gospodarki rynkowej, utrata rynków RWPG, przestarzałe i energochłonne technologie, nierentowność zakładów, przerost zatrudnienia.
+
+      **Przebieg**: prywatyzacja, restrukturyzacja górnictwa i hutnictwa (zamykanie kopalń, wygaszanie wielkich pieców), upadek wielu zakładów włókienniczych (Łódź), napływ **bezpośrednich inwestycji zagranicznych**, **specjalne strefy ekonomiczne** (od 1994 r.).
+
+      **Skutki**: bezrobocie w regionach monofunkcyjnych, poprawa stanu środowiska, rozwój przemysłu motoryzacyjnego, AGD, elektronicznego i spożywczego, wzrost udziału usług.
+
+  - id: geo-plg-028
+    type: mcq
+    cke: XV.9
+    difficulty: 2
+    question: 'Który skutek przemian przemysłu w Polsce po 1989 r. jest pozytywny dla środowiska przyrodniczego?'
+    options:
+      - 'Spadek emisji pyłów i dwutlenku siarki po zamknięciu lub modernizacji energochłonnych zakładów'
+      - 'Wzrost wydobycia węgla kamiennego w nowych kopalniach'
+      - 'Rozwój przemysłu ciężkiego w Łodzi'
+      - 'Zwiększenie liczby hałd na Górnym Śląsku'
+    answer: 0
+    explanation: 'Likwidacja przestarzałych zakładów, inwestycje w filtry i odsiarczanie spalin oraz spadek energochłonności znacząco zmniejszyły emisje. Wydobycie węgla po 1989 r. spadało.'
+
+  - id: geo-plg-029
+    type: tf
+    cke: XV.9
+    difficulty: 2
+    statement: 'Specjalne strefy ekonomiczne przyciągały inwestorów m.in. ulgami podatkowymi i przygotowanymi terenami pod zabudowę.'
+    answer: true
+    explanation: 'Zwolnienia z podatku dochodowego i uzbrojone tereny miały ściągać inwestycje, zwłaszcza do regionów z wysokim bezrobociem po restrukturyzacji przemysłu.'
+
+  # ---------- XV.10 transport ----------
+  - id: geo-plg-030
+    type: card
+    cke: XV.10
+    difficulty: 2
+    title: Sieć transportowa Polski
+    body: |-
+      - po 2004 r. szybka rozbudowa **autostrad i dróg ekspresowych** dzięki funduszom UE: **A1** (północ i południe: Gdańsk, Łódź, Katowice), **A2** (zachód i wschód: Poznań, Łódź, Warszawa), **A4** (Wrocław, Katowice, Kraków, Rzeszów); A1 i A2 krzyżują się pod Strykowem,
+      - w przewozach ładunków dominuje **transport samochodowy**, kolej traci udział,
+      - główne węzły: Warszawa, Kraków, Katowice, Łódź, Poznań, Wrocław, Trójmiasto,
+      - lotniska: największe Warszawa-Chopin, dalej m.in. Kraków-Balice, Gdańsk, Katowice-Pyrzowice,
+      - terminale: porty morskie, centra logistyczne i terminale przeładunkowe, np. **Małaszewicze** przy granicy z Białorusią, gdzie ładunki przeładowuje się z torów szerokich (1520 mm) na normalne (1435 mm).
+
+  - id: geo-plg-031
+    type: mcq
+    cke: XV.10
+    difficulty: 3
+    question: 'Dlaczego w Małaszewiczach koło Terespola rozwinął się duży terminal przeładunkowy?'
+    options:
+      - 'Na granicy z Białorusią zmienia się rozstaw torów, więc ładunki z kolei szerokotorowej trzeba przeładować na wagony normalnotorowe'
+      - 'Leży tam największy port lotniczy wschodniej Polski'
+      - 'Krzyżują się tam autostrady A1 i A2'
+      - 'Wpływają tam statki morskie z Zatoki Gdańskiej'
+    answer: 0
+    explanation: 'Na wschód od Polski kolej ma rozstaw 1520 mm, a w Polsce 1435 mm. Pociągi, m.in. z Chin, wymagają przeładunku lub wymiany wózków, stąd terminal na przejściu granicznym.'
+
+  - id: geo-plg-032
+    type: tf
+    cke: XV.10
+    difficulty: 2
+    statement: 'Autostrada A4 łączy zachodnią granicę z Niemcami przez Wrocław, Katowice i Kraków z południowo-wschodnią granicą z Ukrainą.'
+    answer: true
+    explanation: 'A4 biegnie równoleżnikowo przez południową Polskę: od Jędrzychowic przez Wrocław, Katowice, Kraków i Rzeszów do Korczowej.'
+
+  # ---------- XV.11 dziedzictwo kulturowe ----------
+  - id: geo-plg-033
+    type: card
+    cke: XV.11
+    difficulty: 2
+    title: Dziedzictwo kulturowe i szlaki
+    body: |-
+      Obiekty dziedzictwa mają wartość historyczną, artystyczną, naukową i tożsamościową. Przykłady z **Listy światowego dziedzictwa UNESCO**: stare miasto w Krakowie, kopalnie soli w Wieliczce i Bochni, Zamość, średniowieczny Toruń, zamek w Malborku, Kościoły Pokoju w Jaworze i Świdnicy, kopalnia w Tarnowskich Górach.
+
+      Szlaki turystyczne: **Szlak Orlich Gniazd** (zamki na Jurze), **Szlak Piastowski** (Gniezno, Poznań, Ostrów Lednicki), **Szlak Zabytków Techniki** (województwo śląskie), **Szlak Architektury Drewnianej**.
+
+      Formy ochrony zabytków: wpis do rejestru zabytków, uznanie za **pomnik historii**, park kulturowy, ustalenia planu miejscowego.
+
+  - id: geo-plg-034
+    type: pairs
+    cke: XV.11
+    difficulty: 2
+    prompt: 'Dopasuj szlak turystyczny do jego charakteru.'
+    pairs:
+      - ['Szlak Orlich Gniazd', 'średniowieczne zamki na Wyżynie Krakowsko-Częstochowskiej']
+      - ['Szlak Piastowski', 'miejsca związane z początkami państwa polskiego']
+      - ['Szlak Zabytków Techniki', 'dawne kopalnie, huty i browary na Śląsku']
+      - ['Szlak Architektury Drewnianej', 'drewniane kościoły, cerkwie i chałupy']
+
+  - id: geo-plg-035
+    type: mcq
+    cke: XV.11
+    difficulty: 2
+    question: 'Które miasto, założone pod koniec XVI w. przez Jana Zamoyskiego, wpisano na Listę UNESCO jako przykład renesansowego „miasta idealnego”?'
+    options:
+      - Zamość
+      - Sandomierz
+      - Toruń
+      - Kazimierz Dolny
+    answer: 0
+    explanation: 'Zamość zaprojektował Bernardo Morando na zamówienie kanclerza Jana Zamoyskiego. Toruń wpisano za średniowieczny zespół miejski, a Sandomierz i Kazimierz Dolny nie są na liście UNESCO.'
+
+  # ---------- XV.12 projekt wycieczki ----------
+  - id: geo-plg-036
+    type: card
+    cke: XV.12
+    difficulty: 1
+    title: Projektowanie trasy wycieczki
+    body: |-
+      Walory turystyczne dzielimy na:
+      - **wypoczynkowe** (czyste powietrze, woda, cisza, krajobraz),
+      - **krajoznawcze** (zabytki, muzea, osobliwości przyrody, tradycje ludowe),
+      - **specjalistyczne** (warunki do uprawiania np. narciarstwa, żeglarstwa, wspinaczki, nurkowania).
+
+      Projekt trasy: cel i grupa uczestników, dobór atrakcji, logiczna kolejność punktów (bez zbędnych powrotów, najlepiej pętla), czas przejazdu i zwiedzania, dostępność komunikacyjna, godziny otwarcia, noclegi i wyżywienie, plan na złą pogodę.
+
+  - id: geo-plg-037
+    type: mcq
+    cke: XV.12
+    difficulty: 2
+    question: 'Do której grupy walorów turystycznych należą dobre warunki do żeglarstwa na Wielkich Jeziorach Mazurskich?'
+    options:
+      - specjalistycznych
+      - krajoznawczych
+      - wypoczynkowych
+      - kulturowych
+    answer: 0
+    explanation: 'Walory specjalistyczne umożliwiają uprawianie określonych form turystyki kwalifikowanej, np. żeglarstwa. Krajoznawcze to obiekty do poznawania, a wypoczynkowe sprzyjają odpoczynkowi.'
+
+  - id: geo-plg-038
+    type: tf
+    cke: XV.12
+    difficulty: 1
+    statement: 'Przy projektowaniu jednodniowej wycieczki autokarowej należy uwzględnić godziny otwarcia zwiedzanych obiektów i czas przejazdów między nimi.'
+    answer: true
+    explanation: 'Bez tego plan może okazać się niewykonalny. Trasa powinna być ułożona logicznie, a czasy zwiedzania realne.'

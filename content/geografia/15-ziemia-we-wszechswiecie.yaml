@@ -1,0 +1,624 @@
+# Geografia (rozszerzona), Ziemia we Wszechświecie: planeta Ziemia, ruchy Ziemi i ich następstwa,
+# Układ Słoneczny, Wszechświat, gwiazdozbiory, Księżyc, pływy, Kopernik i współczesne badania.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-ziemia
+subject: geografia
+title: Ziemia we Wszechświecie
+cke: 'II. Ziemia we Wszechświecie; II R. Obserwacje astronomiczne i współczesne badania Wszechświata'
+order: 15
+items:
+  - id: geo-zw-001
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: Ziemia jako planeta
+    body: |-
+      Ziemia jest trzecią planetą od Słońca i największą z czterech planet skalistych. Średnia odległość od Słońca to ok. 150 mln km (1 jednostka astronomiczna).
+
+      Kształt: **geoida**, w przybliżeniu elipsoida spłaszczona na biegunach. Promień równikowy ok. 6378 km, biegunowy ok. 6357 km, obwód ok. 40 tys. km.
+
+      Cechy wyjątkowe: woda w trzech stanach skupienia, atmosfera z tlenem, pole magnetyczne osłaniające przed wiatrem słonecznym, jeden naturalny satelita (Księżyc).
+
+  - id: geo-zw-002
+    type: card
+    cke: II.2
+    difficulty: 1
+    title: Ruch obrotowy Ziemi
+    body: |-
+      Ziemia obraca się wokół osi z zachodu na wschód (patrząc znad bieguna północnego: przeciwnie do ruchu wskazówek zegara). Doba gwiazdowa trwa ok. 23 h 56 min, doba słoneczna 24 h.
+
+      Prędkość kątowa jest wszędzie jednakowa (15° na godzinę), a prędkość liniowa maleje od ok. 465 m/s na równiku do zera na biegunach.
+
+      Następstwa: dzień i noc, pozorna wędrówka Słońca i gwiazd ze wschodu na zachód, różnica czasu słonecznego między południkami, siła Coriolisa, spłaszczenie Ziemi.
+
+  - id: geo-zw-003
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Siła Coriolisa
+    body: |-
+      **Siła Coriolisa** to siła pozorna wynikająca z ruchu obrotowego Ziemi. Odchyla ciała poruszające się nad powierzchnią Ziemi: na półkuli północnej **w prawo**, na południowej **w lewo** (względem kierunku ruchu).
+
+      Na równiku jest równa zeru, rośnie ku biegunom.
+
+      Skutki: pasaty wieją z kierunku północno-wschodniego i południowo-wschodniego, a nie wprost ku równikowi; powietrze w niżach i wyżach porusza się wirowo; prądy morskie tworzą wielkie kręgi.
+
+  - id: geo-zw-004
+    type: card
+    cke: II.2
+    difficulty: 1
+    title: Ruch obiegowy Ziemi
+    body: |-
+      Ziemia obiega Słońce po lekko eliptycznej orbicie w ciągu ok. 365,25 doby, ze średnią prędkością ok. 30 km/s. Najbliżej Słońca (peryhelium) jest na początku stycznia, najdalej (aphelium) na początku lipca.
+
+      Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem 66°33′ i zachowuje stały kierunek w przestrzeni.
+
+      Następstwa ruchu obiegowego przy nachylonej osi: zmiana wysokości górowania Słońca w ciągu roku, zmienna długość dnia i nocy, pory roku, strefy oświetlenia, dzień i noc polarna.
+
+  - id: geo-zw-005
+    type: card
+    cke: II.2
+    difficulty: 1
+    title: Równonoce i przesilenia
+    body: |-
+      - **21 III i 23 IX** (równonoce): Słońce góruje w zenicie nad równikiem, na całej Ziemi dzień i noc trwają po ok. 12 h.
+      - **22 VI**: Słońce w zenicie nad Zwrotnikiem Raka; za kołem podbiegunowym północnym dzień polarny, za południowym noc polarna.
+      - **22 XII**: Słońce w zenicie nad Zwrotnikiem Koziorożca; sytuacja odwrotna.
+
+      Na równiku dzień trwa ok. 12 h przez cały rok. Na kole podbiegunowym dzień polarny trwa jedną dobę, a na biegunie ok. pół roku.
+
+  - id: geo-zw-006
+    type: card
+    cke: II.1R
+    difficulty: 2
+    title: Wysokość górowania Słońca
+    body: |-
+      Wysokość górowania Słońca $h$ to kąt między płaszczyzną horyzontu a Słońcem w momencie południa słonecznego. Zależy od szerokości geograficznej $\varphi$ i dnia roku:
+      - w dniach równonocy: $h = 90^\circ - \varphi$
+      - w dniu przesilenia na półkuli, na której zaczyna się lato: $h = 90^\circ - \varphi + 23^\circ 27'$
+      - w dniu przesilenia na półkuli, na której zaczyna się zima: $h = 90^\circ - \varphi - 23^\circ 27'$
+
+      (wzory na przesilenia dotyczą miejsc poza strefą międzyzwrotnikową). Im wyżej góruje Słońce, tym większy kąt padania promieni i większy dopływ energii na jednostkę powierzchni.
+
+  - id: geo-zw-007
+    type: card
+    cke: II.2R
+    difficulty: 2
+    title: Jak wyznacza się współrzędne geograficzne
+    body: |-
+      **Szerokość geograficzną** wyznacza się z wysokości górowania Słońca w dniu równonocy lub przesilenia (np. w dniu równonocy $\varphi = 90^\circ - h$). Trzeba wiedzieć, po której stronie nieba Słońce góruje: w dniu równonocy po południowej stronie oznacza półkulę północną, po północnej stronie półkulę południową.
+
+      **Długość geograficzną** wyznacza się z różnicy czasu słonecznego względem południka 0°: 1° to 4 minuty, 15° to 1 godzina. Gdy czas słoneczny jest późniejszy niż w Greenwich, miejsce leży na długości wschodniej.
+
+  - id: geo-zw-008
+    type: card
+    cke: II.3
+    difficulty: 1
+    title: Planety Układu Słonecznego
+    body: |-
+      Kolejno od Słońca: Merkury, Wenus, Ziemia, Mars, Jowisz, Saturn, Uran, Neptun.
+      - **planety wewnętrzne (skaliste)**: małe, o dużej gęstości, ze stałą powierzchnią, z niewieloma księżycami lub bez nich,
+      - **planety zewnętrzne (olbrzymy)**: Jowisz i Saturn (gazowe) oraz Uran i Neptun (lodowe); duże, o małej gęstości, z licznymi księżycami i pierścieniami.
+
+      Największą planetą jest Jowisz, najmniejszą Merkury. Najgorętszą powierzchnię ma Wenus, bo jej gęsta atmosfera z dwutlenku węgla wywołuje silny efekt cieplarniany.
+
+  - id: geo-zw-009
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Małe ciała Układu Słonecznego
+    body: |-
+      - **Planety karłowate** (np. Pluton, Ceres): krążą wokół Słońca i są prawie kuliste, ale nie oczyściły otoczenia swojej orbity z innych ciał.
+      - **Planetoidy**: skaliste lub metaliczne bryły, głównie w pasie między orbitami Marsa i Jowisza.
+      - **Komety**: jądra z lodu i pyłu; w pobliżu Słońca tworzą głowę i warkocz skierowany od Słońca. Pochodzą z Pasa Kuipera i obłoku Oorta.
+      - **Meteoroidy**: drobne okruchy skalne. W atmosferze dają świecący ślad (**meteor**), a ich fragment, który spadł na Ziemię, to **meteoryt**.
+
+  - id: geo-zw-010
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Wszechświat i Wielki Wybuch
+    body: |-
+      Według teorii **Wielkiego Wybuchu** Wszechświat powstał ok. 13,8 mld lat temu z bardzo gęstego i gorącego stanu i od tamtej pory się rozszerza.
+
+      Dowody: oddalanie się galaktyk (przesunięcie ku czerwieni w ich widmach, prawo Hubble'a), mikrofalowe promieniowanie tła (reliktowe), przewaga wodoru i helu w składzie Wszechświata.
+
+      Zwykła materia to tylko ok. 5% zawartości Wszechświata; resztę stanowią słabo poznane **ciemna materia** i **ciemna energia**.
+
+  - id: geo-zw-011
+    type: card
+    cke: II.4
+    difficulty: 1
+    title: Droga Mleczna i Słońce
+    body: |-
+      **Droga Mleczna** to galaktyka spiralna z poprzeczką, licząca setki miliardów gwiazd. Układ Słoneczny leży w jednym z jej ramion, ok. 26 tys. lat świetlnych od centrum, w którym znajduje się supermasywna czarna dziura. Droga Mleczna należy do Grupy Lokalnej galaktyk, razem m.in. z Galaktyką Andromedy.
+
+      **Słońce** to przeciętna gwiazda (żółty karzeł) w wieku ok. 4,6 mld lat. Świeci dzięki syntezie termojądrowej, w której wodór przemienia się w hel.
+
+  - id: geo-zw-012
+    type: card
+    cke: II.5
+    difficulty: 1
+    title: Wielki Wóz i Gwiazda Polarna
+    body: |-
+      - **Wielka Niedźwiedzica**: jej najjaśniejsze gwiazdy tworzą Wielki Wóz. Przedłużenie odcinka łączącego dwie tylne gwiazdy „czerpaka” (ok. 5 razy) prowadzi do Gwiazdy Polarnej.
+      - **Mała Niedźwiedzica**: Gwiazda Polarna to ostatnia gwiazda dyszla Małego Wozu; leży prawie dokładnie nad biegunem północnym nieba.
+      - **Kasjopeja**: pięć jasnych gwiazd układających się w literę W.
+
+      W Polsce gwiazdy Wielkiego Wozu, Małej Niedźwiedzicy i Kasjopei nigdy nie zachodzą (są okołobiegunowe). Wysokość Gwiazdy Polarnej nad horyzontem jest w przybliżeniu równa szerokości geograficznej obserwatora.
+
+  - id: geo-zw-013
+    type: card
+    cke: II.5
+    difficulty: 2
+    title: Gwiazdozbiory pór roku
+    body: |-
+      Część gwiazdozbiorów widać w Polsce tylko w niektórych porach roku, bo w ruchu obiegowym Ziemi nocna strona zwraca się ku innym obszarom nieba.
+
+      - **Lato**: wysoko na niebie Trójkąt Letni z jasnych gwiazd trzech gwiazdozbiorów: Wega (Lutnia), Deneb (Łabędź), Altair (Orzeł).
+      - **Zima**: **Orion** z charakterystycznym pasem trzech gwiazd ustawionych w linii; obok Byk i Bliźnięta.
+
+  - id: geo-zw-014
+    type: card
+    cke: II.3R
+    difficulty: 1
+    title: Fazy Księżyca
+    body: |-
+      Księżyc świeci światłem odbitym; oświetlona jest zawsze połowa zwrócona do Słońca. Fazy wynikają ze zmiany położenia Księżyca względem Ziemi i Słońca:
+      - **nów**: Księżyc między Ziemią a Słońcem, niewidoczny,
+      - **pierwsza kwadra**: widać połowę tarczy, Księżyca przybywa,
+      - **pełnia**: Księżyc po przeciwnej stronie Ziemi niż Słońce, cała tarcza jasna,
+      - **ostatnia kwadra**: znów połowa tarczy, Księżyca ubywa.
+
+      Pełny cykl faz (miesiąc synodyczny) trwa ok. 29,5 doby. Księżyc jest zwrócony do Ziemi stale tą samą stroną.
+
+  - id: geo-zw-015
+    type: card
+    cke: II.3R
+    difficulty: 2
+    title: Zaćmienia Słońca i Księżyca
+    body: |-
+      **Zaćmienie Słońca** zachodzi w nowiu, gdy cień Księżyca pada na Ziemię. Całkowite widać tylko w wąskim pasie, częściowe na szerszym obszarze. Gdy Księżyc jest dalej od Ziemi i jego tarcza nie zakrywa całego Słońca, zaćmienie jest obrączkowe.
+
+      **Zaćmienie Księżyca** zachodzi w pełni, gdy Księżyc wchodzi w cień Ziemi; widać je z całej nocnej półkuli. W czasie całkowitego zaćmienia Księżyc ma barwę miedzianoczerwoną.
+
+      Zaćmienia nie zdarzają się co miesiąc, bo orbita Księżyca jest nachylona (ok. 5°) do płaszczyzny orbity Ziemi.
+
+  - id: geo-zw-016
+    type: card
+    cke: II.3R
+    difficulty: 2
+    title: Pływy morskie
+    body: |-
+      Pływy to okresowe podnoszenie (przypływ) i opadanie (odpływ) poziomu wody w morzach. Wywołuje je przyciąganie Księżyca i Słońca oraz siła odśrodkowa wynikająca z obiegu Ziemi i Księżyca wokół wspólnego środka masy. Wpływ Księżyca jest ok. 2 razy silniejszy niż Słońca, bo Księżyc jest znacznie bliżej.
+
+      W ciągu ok. 24 h 50 min są zwykle dwa przypływy i dwa odpływy.
+      - **pływy syzygijne** (największe): w nowiu i pełni, gdy Słońce, Ziemia i Księżyc są w jednej linii,
+      - **pływy kwadraturowe** (najmniejsze): w kwadrach.
+
+      Największe pływy występują w lejkowatych zatokach (np. Zatoka Fundy); w Bałtyku są znikome.
+
+  - id: geo-zw-017
+    type: card
+    cke: II.4R
+    difficulty: 1
+    title: Teoria heliocentryczna Kopernika
+    body: |-
+      Mikołaj Kopernik w dziele „O obrotach sfer niebieskich” (1543) przedstawił **teorię heliocentryczną**:
+      - w centrum jest Słońce, a Ziemia jest jedną z planet, które je obiegają,
+      - Ziemia obraca się wokół własnej osi, co wyjaśnia dobowy ruch nieba,
+      - pozorne pętle (ruchy wsteczne) planet na niebie wynikają z ruchu samej Ziemi,
+      - Księżyc krąży wokół Ziemi.
+
+      Kopernik przyjmował orbity kołowe; eliptyczny kształt orbit wykazał później Johannes Kepler. Teorię wsparły obserwacje teleskopowe Galileusza (fazy Wenus, księżyce Jowisza).
+
+  - id: geo-zw-018
+    type: card
+    cke: II.4R
+    difficulty: 2
+    title: Współczesne badania i polscy badacze
+    body: |-
+      Współczesne metody: teleskopy kosmiczne (np. Hubble'a, Jamesa Webba) obserwujące bez zakłóceń ze strony atmosfery, radioteleskopy, sondy i łaziki (np. na Marsie), Międzynarodowa Stacja Kosmiczna.
+
+      Polacy: **Jan Heweliusz** (XVII w., mapy Księżyca, katalog gwiazd), **Aleksander Wolszczan** (1992, pierwsze odkryte planety pozasłoneczne, krążące wokół pulsara), **Bohdan Paczyński** i **Andrzej Udalski** (mikrosoczewkowanie grawitacyjne, projekt OGLE), **Mirosław Hermaszewski** (1978, pierwszy Polak w kosmosie), **Sławosz Uznański-Wiśniewski** (2025, drugi Polak w kosmosie, misja na ISS).
+
+  - id: geo-zw-019
+    type: mcq
+    cke: II.1
+    difficulty: 2
+    question: W którym okresie roku Ziemia znajduje się najbliżej Słońca?
+    options:
+      - Na początku stycznia
+      - Na początku lipca
+      - W dniu równonocy wiosennej
+      - W dniu przesilenia letniego
+    answer: 0
+    explanation: Peryhelium przypada na początku stycznia, czyli w czasie zimy na półkuli północnej. Pory roku wynikają z nachylenia osi Ziemi, a nie ze zmian odległości od Słońca.
+
+  - id: geo-zw-020
+    type: tf
+    cke: II.1
+    difficulty: 1
+    statement: Ziemia jest spłaszczona na biegunach, dlatego jej promień biegunowy jest dłuższy od równikowego.
+    answer: false
+    explanation: Przy spłaszczeniu na biegunach krótszy jest promień biegunowy (ok. 6357 km), a dłuższy równikowy (ok. 6378 km).
+
+  - id: geo-zw-021
+    type: mcq
+    cke: II.2
+    difficulty: 2
+    question: Jak zmienia się prędkość liniowa punktu na powierzchni Ziemi w ruchu obrotowym wraz ze wzrostem szerokości geograficznej?
+    options:
+      - Maleje i na biegunach jest równa zeru
+      - Rośnie i jest największa na biegunach
+      - Nie zmienia się, bo każdy punkt obraca się o 15° na godzinę
+      - Maleje, ale na biegunach wynosi połowę wartości z równika
+    answer: 0
+    explanation: Punkty bliżej biegunów zataczają w ciągu doby coraz mniejsze okręgi (równoleżniki), więc ich prędkość liniowa maleje do zera. Stała jest prędkość kątowa (15°/h), nie liniowa.
+
+  - id: geo-zw-022
+    type: tf
+    cke: II.2
+    difficulty: 1
+    statement: Na półkuli południowej siła Coriolisa odchyla poruszające się ciała w lewo względem kierunku ich ruchu.
+    answer: true
+    explanation: Na półkuli północnej odchylenie następuje w prawo, na południowej w lewo.
+
+  - id: geo-zw-023
+    type: mcq
+    cke: II.2
+    difficulty: 2
+    question: Gdzie siła Coriolisa jest równa zeru?
+    options:
+      - Na równiku
+      - Na biegunach
+      - Na zwrotnikach
+      - Na kołach podbiegunowych
+    answer: 0
+    explanation: Siła Coriolisa zależy od szerokości geograficznej; na równiku jest równa zeru, a największa jest na biegunach.
+
+  - id: geo-zw-024
+    type: mcq
+    cke: II.2
+    difficulty: 2
+    question: Które zjawisko jest następstwem ruchu obiegowego Ziemi przy nachylonej osi, a nie samego ruchu obrotowego?
+    options:
+      - Zmiana wysokości górowania Słońca w ciągu roku
+      - Następstwo dnia i nocy
+      - Odchylanie kierunku wiatrów
+      - Różnica czasu słonecznego między południkami
+    answer: 0
+    explanation: Wysokość górowania Słońca zmienia się w ciągu roku, bo oś Ziemi jest nachylona do płaszczyzny orbity. Dzień i noc, odchylanie wiatrów i różnice czasu wynikają z ruchu obrotowego.
+
+  - id: geo-zw-025
+    type: pairs
+    cke: II.2
+    difficulty: 2
+    prompt: Dopasuj równoleżnik lub punkt do zjawiska, które na nim występuje.
+    pairs:
+      - [Zwrotnik Raka, Górowanie Słońca w zenicie 22 czerwca]
+      - [Zwrotnik Koziorożca, Górowanie Słońca w zenicie 22 grudnia]
+      - [Równik, Górowanie Słońca w zenicie w dniach równonocy]
+      - [Koło podbiegunowe północne, Dzień polarny trwający jedną dobę]
+      - [Biegun północny, Dzień polarny trwający ok. pół roku]
+
+  - id: geo-zw-026
+    type: tf
+    cke: II.1R
+    difficulty: 1
+    statement: W dniu równonocy wysokość górowania Słońca jest równa 90° minus szerokość geograficzna miejsca.
+    answer: true
+    explanation: W dniu równonocy Słońce góruje w zenicie nad równikiem, więc jego wysokość maleje o tyle stopni, o ile miejsce leży dalej od równika.
+
+  - id: geo-zw-027
+    type: mcq
+    cke: II.1R
+    difficulty: 2
+    question: Jak zmienia się wysokość górowania Słońca w dniu 22 czerwca, gdy przemieszczamy się z Krakowa do Gdańska?
+    options:
+      - Maleje
+      - Rośnie
+      - Nie zmienia się
+      - Rośnie tylko przed południem słonecznym
+    answer: 0
+    explanation: Gdańsk leży dalej na północ od Zwrotnika Raka, nad którym 22 czerwca Słońce góruje w zenicie. Im dalej od zwrotnika, tym niżej góruje Słońce.
+
+  - id: geo-zw-028
+    type: tf
+    cke: II.1R
+    difficulty: 3
+    statement: W każdym miejscu położonym między Zwrotnikiem Raka a kołem podbiegunowym północnym różnica wysokości górowania Słońca między 22 czerwca a 22 grudnia wynosi 46°54′.
+    answer: true
+    explanation: Poza strefą międzyzwrotnikową wysokość górowania w przesileniach różni się od wysokości w równonocy o 23°27′ w górę i w dół, więc różnica to dwa razy 23°27′. W strefie międzyzwrotnikowej ta zależność nie obowiązuje.
+
+  - id: geo-zw-029
+    type: mcq
+    cke: II.1R
+    difficulty: 2
+    question: Dlaczego w Polsce latem do powierzchni Ziemi dociera więcej energii słonecznej niż zimą?
+    options:
+      - Słońce góruje wyżej, a dzień jest dłuższy
+      - Ziemia znajduje się latem bliżej Słońca
+      - Atmosfera latem jest cieńsza i słabiej pochłania promieniowanie
+      - Ziemia porusza się latem najszybciej po orbicie
+    answer: 0
+    explanation: Większy kąt padania promieni oznacza więcej energii na jednostkę powierzchni, a dłuższy dzień wydłuża czas nasłonecznienia. Latem na półkuli północnej Ziemia jest w rzeczywistości najdalej od Słońca.
+
+  - id: geo-zw-030
+    type: flashcard
+    cke: II.2R
+    difficulty: 1
+    front: O ile różni się czas słoneczny dwóch miejsc oddalonych o 1° długości geograficznej?
+    back: O 4 minuty (360° w 24 h, czyli 15° na godzinę). W miejscu położonym bardziej na wschód czas słoneczny jest późniejszy.
+
+  - id: geo-zw-031
+    type: tf
+    cke: II.2R
+    difficulty: 2
+    statement: Jeśli w danym miejscu jest południe słoneczne, a w Greenwich jest już godzina 14 czasu słonecznego, to miejsce to leży na półkuli wschodniej.
+    answer: false
+    explanation: W Greenwich czas słoneczny jest późniejszy, więc Słońce dotarło tam do górowania wcześniej. Miejsce leży na zachód od południka 0°, czyli na półkuli zachodniej.
+
+  - id: geo-zw-032
+    type: mcq
+    cke: II.2R
+    difficulty: 2
+    question: Obserwator w dniu równonocy widzi, że Słońce góruje po północnej stronie nieba. Co z tego wynika?
+    options:
+      - Znajduje się na półkuli południowej
+      - Znajduje się na półkuli północnej
+      - Znajduje się dokładnie na równiku
+      - Znajduje się za kołem podbiegunowym północnym
+    answer: 0
+    explanation: W dniu równonocy Słońce góruje w zenicie nad równikiem. Z półkuli południowej widać je więc po stronie północnej, z półkuli północnej po stronie południowej.
+
+  - id: geo-zw-033
+    type: mcq
+    cke: II.3
+    difficulty: 2
+    question: Która planeta ma najwyższą średnią temperaturę powierzchni?
+    options:
+      - Wenus
+      - Merkury
+      - Mars
+      - Jowisz
+    answer: 0
+    explanation: Merkury jest bliżej Słońca, ale nie ma gęstej atmosfery i szybko traci ciepło. Gęsta atmosfera Wenus, złożona głównie z dwutlenku węgla, wywołuje bardzo silny efekt cieplarniany.
+
+  - id: geo-zw-034
+    type: pairs
+    cke: II.3
+    difficulty: 2
+    prompt: Dopasuj planetę do jej cechy.
+    pairs:
+      - [Jowisz, Największa planeta Układu Słonecznego]
+      - [Saturn, Średnia gęstość mniejsza od gęstości wody]
+      - [Mars, Olympus Mons i dwa małe księżyce]
+      - [Uran, Oś obrotu prawie leżąca w płaszczyźnie orbity]
+      - [Merkury, Najmniejsza planeta i najbliższa Słońcu]
+      - [Wenus, Bardzo gęsta atmosfera z dwutlenku węgla]
+
+  - id: geo-zw-035
+    type: tf
+    cke: II.3
+    difficulty: 2
+    statement: Warkocz komety jest skierowany przeciwnie do kierunku jej ruchu po orbicie.
+    answer: false
+    explanation: Warkocz jest odpychany przez wiatr słoneczny i ciśnienie promieniowania, więc jest skierowany od Słońca, niezależnie od kierunku ruchu komety.
+
+  - id: geo-zw-036
+    type: mcq
+    cke: II.3
+    difficulty: 1
+    question: Jak nazywa się świecący ślad, który powstaje, gdy drobne ciało wpada w atmosferę Ziemi i spala się w niej?
+    options:
+      - Meteor
+      - Meteoryt
+      - Meteoroid
+      - Planetoida
+    answer: 0
+    explanation: Meteoroid to okruch w przestrzeni kosmicznej, meteor to zjawisko świetlne w atmosferze, a meteoryt to fragment, który spadł na powierzchnię Ziemi.
+
+  - id: geo-zw-037
+    type: mcq
+    cke: II.3
+    difficulty: 2
+    question: Gdzie znajduje się główny pas planetoid Układu Słonecznego?
+    options:
+      - Między orbitami Marsa i Jowisza
+      - Między orbitami Ziemi i Marsa
+      - Za orbitą Neptuna
+      - Między orbitami Jowisza i Saturna
+    answer: 0
+    explanation: Główny pas planetoid leży między Marsem a Jowiszem. Za orbitą Neptuna znajduje się Pas Kuipera, z którego pochodzą m.in. Pluton i część komet.
+
+  - id: geo-zw-038
+    type: mcq
+    cke: II.4
+    difficulty: 2
+    question: Na co wskazuje przesunięcie ku czerwieni w widmach odległych galaktyk?
+    options:
+      - Galaktyki oddalają się od nas, czyli Wszechświat się rozszerza
+      - Galaktyki zbliżają się do Drogi Mlecznej
+      - W odległych galaktykach przeważają chłodne, czerwone gwiazdy
+      - Światło galaktyk jest pochłaniane przez pył w Układzie Słonecznym
+    answer: 0
+    explanation: Przesunięcie widma ku czerwieni oznacza oddalanie się źródła światła; im dalsza galaktyka, tym szybciej się oddala. To jeden z głównych dowodów teorii Wielkiego Wybuchu.
+
+  - id: geo-zw-039
+    type: tf
+    cke: II.4
+    difficulty: 1
+    statement: Układ Słoneczny znajduje się w centrum Drogi Mlecznej.
+    answer: false
+    explanation: Układ Słoneczny leży w jednym z ramion galaktyki, ok. 26 tys. lat świetlnych od jej centrum.
+
+  - id: geo-zw-040
+    type: flashcard
+    cke: II.4
+    difficulty: 1
+    front: Rok świetlny
+    back: Jednostka odległości (nie czasu); droga, jaką światło przebywa w próżni w ciągu roku, ok. 9,46 bln km.
+
+  - id: geo-zw-041
+    type: mcq
+    cke: II.4
+    difficulty: 1
+    question: Z jakiego procesu pochodzi energia promieniowania Słońca?
+    options:
+      - Z syntezy termojądrowej wodoru w hel
+      - Z rozszczepienia jąder uranu
+      - Ze spalania gazów w obecności tlenu
+      - Z rozpadu promieniotwórczego helu
+    answer: 0
+    explanation: W jądrze Słońca, w bardzo wysokiej temperaturze i pod ogromnym ciśnieniem, jądra wodoru łączą się w hel i wydziela się energia.
+
+  - id: geo-zw-042
+    type: mcq
+    cke: II.5
+    difficulty: 2
+    question: Jak najłatwiej odnaleźć na niebie Gwiazdę Polarną?
+    options:
+      - Przedłużając ok. 5 razy odcinek łączący dwie tylne gwiazdy czerpaka Wielkiego Wozu
+      - Szukając ostatniej gwiazdy dyszla Wielkiego Wozu
+      - Szukając środkowej gwiazdy litery W w Kasjopei
+      - Przedłużając linię pasa Oriona ku północy
+    answer: 0
+    explanation: Dwie tylne gwiazdy czerpaka Wielkiego Wozu wskazują Gwiazdę Polarną. Jest ona ostatnią gwiazdą dyszla Małego Wozu, a nie Wielkiego.
+
+  - id: geo-zw-043
+    type: tf
+    cke: II.5
+    difficulty: 2
+    statement: Na półkuli północnej wysokość Gwiazdy Polarnej nad horyzontem jest w przybliżeniu równa szerokości geograficznej obserwatora.
+    answer: true
+    explanation: Gwiazda Polarna leży prawie dokładnie nad biegunem północnym nieba; na biegunie jest w zenicie (90°), na równiku przy horyzoncie (0°).
+
+  - id: geo-zw-044
+    type: tf
+    cke: II.5
+    difficulty: 2
+    statement: Gwiazdozbiór Oriona jest w Polsce gwiazdozbiorem okołobiegunowym, widocznym przez cały rok.
+    answer: false
+    explanation: Orion leży w pobliżu równika niebieskiego i jest widoczny w Polsce głównie zimą. Okołobiegunowe są np. Mała Niedźwiedzica i Kasjopeja.
+
+  - id: geo-zw-045
+    type: order
+    cke: II.3R
+    difficulty: 1
+    prompt: Ułóż fazy Księżyca w kolejności, zaczynając od nowiu.
+    items:
+      - Nów
+      - Pierwsza kwadra
+      - Pełnia
+      - Ostatnia kwadra
+    explanation: Po nowiu oświetlonej części tarczy przybywa aż do pełni, potem ubywa aż do kolejnego nowiu.
+
+  - id: geo-zw-046
+    type: mcq
+    cke: II.3R
+    difficulty: 1
+    question: W której fazie Księżyca może wystąpić zaćmienie Słońca?
+    options:
+      - W nowiu
+      - W pełni
+      - W pierwszej kwadrze
+      - W ostatniej kwadrze
+    answer: 0
+    explanation: Zaćmienie Słońca wymaga, by Księżyc znalazł się między Ziemią a Słońcem, a tak jest w nowiu. Zaćmienie Księżyca zachodzi w pełni.
+
+  - id: geo-zw-047
+    type: tf
+    cke: II.3R
+    difficulty: 2
+    statement: Zaćmienia Słońca nie zdarzają się co miesiąc, ponieważ orbita Księżyca jest nachylona do płaszczyzny orbity Ziemi.
+    answer: true
+    explanation: Zwykle w nowiu cień Księżyca przechodzi nad lub pod Ziemią. Zaćmienie jest możliwe tylko wtedy, gdy nów wypada blisko miejsca przecięcia obu płaszczyzn orbit.
+
+  - id: geo-zw-048
+    type: cloze
+    cke: II.3R
+    difficulty: 1
+    text: 'Całkowite zaćmienie Księżyca następuje wtedy, gdy Księżyc w fazie [[pełni]] znajdzie się w cieniu [[Ziemi]].'
+    explanation: W pełni Ziemia leży między Słońcem a Księżycem, więc może zasłonić mu światło Słońca.
+
+  - id: geo-zw-049
+    type: mcq
+    cke: II.3R
+    difficulty: 2
+    question: Kiedy występują największe pływy (syzygijne)?
+    options:
+      - W nowiu i w pełni
+      - W pierwszej i w ostatniej kwadrze
+      - Tylko w pełni
+      - Tylko w czasie zaćmień
+    answer: 0
+    explanation: W nowiu i pełni Słońce, Ziemia i Księżyc są w jednej linii, więc oddziaływania pływowe Słońca i Księżyca się sumują. W kwadrach działają pod kątem prostym i pływy są najmniejsze.
+
+  - id: geo-zw-050
+    type: tf
+    cke: II.3R
+    difficulty: 2
+    statement: Słońce wpływa na pływy morskie silniej niż Księżyc, bo ma znacznie większą masę.
+    answer: false
+    explanation: Siła pływowa bardzo silnie maleje z odległością. Księżyc jest znacznie bliżej Ziemi, dlatego jego wpływ na pływy jest ok. 2 razy większy niż wpływ Słońca.
+
+  - id: geo-zw-051
+    type: tf
+    cke: II.3R
+    difficulty: 3
+    statement: Obserwowany z półkuli północnej Księżyc kilka dni po nowiu ma oświetloną prawą stronę tarczy.
+    answer: true
+    explanation: Po nowiu Księżyc przesuwa się na wschód od Słońca i jest widoczny wieczorem; z półkuli północnej widać oświetlony prawy brzeg tarczy. Na półkuli południowej obraz jest odwrócony.
+
+  - id: geo-zw-052
+    type: mcq
+    cke: II.4R
+    difficulty: 2
+    question: Które twierdzenie należało do teorii heliocentrycznej w postaci przedstawionej przez Mikołaja Kopernika?
+    options:
+      - Ziemia obraca się wokół własnej osi i obiega Słońce jak inne planety
+      - Planety poruszają się wokół Słońca po orbitach eliptycznych
+      - Słońce jest jedną z wielu gwiazd w spiralnej galaktyce
+      - Ziemia spoczywa w środku świata, a Słońce krąży wokół niej
+    answer: 0
+    explanation: Orbity eliptyczne opisał dopiero Kepler, budowę Galaktyki poznano w XX w., a ostatnia opcja to teoria geocentryczna, którą Kopernik odrzucił.
+
+  - id: geo-zw-053
+    type: cloze
+    cke: II.4R
+    difficulty: 1
+    text: 'Dzieło Mikołaja Kopernika „O obrotach sfer niebieskich”, przedstawiające teorię [[heliocentryczną]], ukazało się w [[1543]] roku.'
+
+  - id: geo-zw-054
+    type: pairs
+    cke: II.4R
+    difficulty: 2
+    prompt: Dopasuj polskiego badacza do jego osiągnięcia.
+    pairs:
+      - [Mikołaj Kopernik, Teoria heliocentryczna]
+      - [Jan Heweliusz, Mapy Księżyca i katalog gwiazd w XVII w.]
+      - [Aleksander Wolszczan, Odkrycie pierwszych planet pozasłonecznych]
+      - [Bohdan Paczyński, Wykorzystanie mikrosoczewkowania grawitacyjnego]
+      - [Mirosław Hermaszewski, Pierwszy lot Polaka w kosmos]
+
+  - id: geo-zw-055
+    type: tf
+    cke: II.4R
+    difficulty: 3
+    statement: Planety odkryte przez Aleksandra Wolszczana w 1992 r. krążą wokół gwiazdy podobnej do Słońca.
+    answer: false
+    explanation: Wolszczan odkrył planety krążące wokół pulsara, czyli szybko wirującej gwiazdy neutronowej. Pierwszą planetę przy gwieździe podobnej do Słońca odkryto kilka lat później.
+
+  - id: geo-zw-056
+    type: mcq
+    cke: II.4R
+    difficulty: 2
+    question: Jaka jest główna przewaga teleskopów umieszczonych w przestrzeni kosmicznej nad teleskopami naziemnymi?
+    options:
+      - Obserwują bez zakłóceń i pochłaniania promieniowania przez atmosferę
+      - Są bliżej obserwowanych obiektów, więc widzą je wyraźniej
+      - Mają zawsze większe zwierciadła niż teleskopy naziemne
+      - Mogą obserwować wyłącznie w świetle widzialnym, które jest najdokładniejsze
+    answer: 0
+    explanation: Atmosfera rozmywa obraz i pochłania część promieniowania (np. dużą część podczerwieni i ultrafioletu). Odległość kilkuset kilometrów od Ziemi nie ma znaczenia przy odległościach do gwiazd, a największe zwierciadła mają teleskopy naziemne.

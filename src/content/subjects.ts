@@ -14,6 +14,7 @@ export const SUBJECTS: Record<SubjectId, SubjectMeta> = {
   matematyka: { id: 'matematyka', name: 'Matematyka', level: 'rozszerzony', colorVar: '--subj-matematyka', symbol: 'M' },
   polski: { id: 'polski', name: 'Język polski', level: 'podstawowy', colorVar: '--subj-polski', symbol: 'P' },
   angielski: { id: 'angielski', name: 'Język angielski', level: 'rozszerzony', colorVar: '--subj-angielski', symbol: 'A' },
+  geografia: { id: 'geografia', name: 'Geografia', level: 'rozszerzony', colorVar: '--subj-geografia', symbol: 'G' },
 };
 
 export const SUBJECT_LIST = Object.values(SUBJECTS);

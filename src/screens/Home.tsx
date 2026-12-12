@@ -1,7 +1,7 @@
 import { CircleUser, Flame, Layers, Target, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { itemsIn, topicsOf } from '../content';
-import { SUBJECT_LIST } from '../content/subjects';
+import { activeSubjects, itemsIn, topicsOf } from '../content';
+import { SUBJECTS } from '../content/subjects';
 import { SubjectIcon } from '../components/icons';
 import { useAccount } from '../lib/account';
 import { dayKey, streakOf, useProgress } from '../lib/progress';
@@ -28,18 +28,16 @@ export function Home() {
             <Target aria-hidden size={22} strokeWidth={2.5} />
             {today}
           </Link>
-          {account.status !== 'off' && (
-            <Link to="/konto" className="icon-btn" aria-label={account.status === 'signed-in' ? `Konto: ${account.nick}` : 'Zaloguj się'}>
-              <CircleUser aria-hidden size={26} strokeWidth={2.25} />
-            </Link>
-          )}
+          <Link to="/profil" className="icon-btn" aria-label={account.status === 'signed-in' ? `Profil: ${account.nick}` : 'Profil'}>
+            <CircleUser aria-hidden size={26} strokeWidth={2.25} />
+          </Link>
         </nav>
       </header>
 
       {account.status === 'signed-out' && (
         <div className="tile account-banner">
           <p>Załóż konto, żeby postęp nie przepadł i był na każdym urządzeniu.</p>
-          <Link to="/konto" className="btn btn--primary">
+          <Link to="/profil" className="btn btn--primary">
             Konto
           </Link>
         </div>
@@ -65,11 +63,17 @@ export function Home() {
       </section>
 
       <section aria-labelledby="subjects-h">
-        <h2 id="subjects-h" className="section-title">
-          Przedmioty
-        </h2>
+        <div className="section-head">
+          <h2 id="subjects-h" className="section-title">
+            Twoje przedmioty
+          </h2>
+          <Link to="/profil" className="link-muted">
+            Zmień
+          </Link>
+        </div>
         <ul className="subject-grid">
-          {SUBJECT_LIST.map((s) => {
+          {activeSubjects(progress.subjects?.ids).map((id) => {
+            const s = SUBJECTS[id];
             const items = itemsIn({ kind: 'subject', subject: s.id });
             const seen = items.filter(({ item }) => progress.items[item.id]?.seen).length;
             const pct = items.length ? Math.round((seen / items.length) * 100) : 0;

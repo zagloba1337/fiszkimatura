@@ -6,7 +6,7 @@ import { z } from 'zod';
  * więc raz nadanego id nie zmieniamy.
  */
 
-export const SUBJECT_IDS = ['fizyka', 'matematyka', 'polski', 'angielski'] as const;
+export const SUBJECT_IDS = ['fizyka', 'matematyka', 'polski', 'angielski', 'geografia'] as const;
 export const subjectIdSchema = z.enum(SUBJECT_IDS);
 export type SubjectId = z.infer<typeof subjectIdSchema>;
 

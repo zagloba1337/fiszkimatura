@@ -27,6 +27,13 @@ export interface ProgressState {
   newCards: Record<string, number>;
   /** najlepsze wyniki sprintu, klucz = zakres */
   best: Record<string, number>;
+  /** przedmioty wybrane w profilu (brak = wszystkie); `at` rozstrzyga przy łączeniu urządzeń */
+  subjects?: SubjectChoice;
+}
+
+export interface SubjectChoice {
+  ids: string[];
+  at: number;
 }
 
 const KEY = 'fiszkimatura:progress';
@@ -44,7 +51,13 @@ export function migrate(raw: unknown): ProgressState | null {
     srs: p.srs ?? {},
     newCards: p.newCards ?? {},
     best: p.best ?? {},
+    ...(validChoice(p.subjects) ? { subjects: p.subjects } : {}),
   };
+}
+
+function validChoice(v: unknown): v is SubjectChoice {
+  const c = v as SubjectChoice | undefined;
+  return !!c && Array.isArray(c.ids) && c.ids.every((x) => typeof x === 'string') && typeof c.at === 'number';
 }
 
 function read(): ProgressState {
@@ -125,6 +138,12 @@ export function gradeCard(id: string, grade: Grade, now = new Date()) {
     srs: { ...next.srs, [id]: review(state.srs[id], grade, now) },
     newCards: isNew ? { ...next.newCards, [today]: (next.newCards[today] ?? 0) + 1 } : next.newCards,
   });
+}
+
+/** Wybór przedmiotów w profilu (co najmniej jeden). */
+export function setSubjects(ids: string[]) {
+  if (ids.length === 0) return;
+  commit({ ...state, subjects: { ids: [...ids], at: Date.now() } });
 }
 
 /** Zapisuje wynik sprintu; zwraca true, jeśli to nowy rekord. */

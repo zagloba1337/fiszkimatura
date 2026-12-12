@@ -1,0 +1,426 @@
+# Geografia (rozszerzona): Polska, klimat, okres wegetacyjny, wody, niedobór wody, stan i ochrona środowiska, Bałtyk i gospodarka morska.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-polska-klimat-wody
+subject: geografia
+title: 'Polska: klimat, wody, ochrona przyrody, Bałtyk'
+cke: 'XIV. Regionalne zróżnicowanie środowiska przyrodniczego Polski oraz XVI. Morze Bałtyckie i gospodarka morska Polski (P)'
+order: 95
+items:
+  # ---------- XIV.5 klimat Polski ----------
+  - id: geo-pkw-001
+    type: card
+    cke: XIV.5
+    difficulty: 1
+    title: Klimat Polski, czyli klimat przejściowy
+    body: |-
+      Polska leży w strefie klimatu umiarkowanego, w obszarze **przejściowym** między klimatem morskim (zachód) a kontynentalnym (wschód). Ścierają się tu masy powietrza:
+      - **polarnomorskie** (najczęstsze): zimą ocieplenie i odwilż, latem ochłodzenie i opady,
+      - **polarnokontynentalne**: zimą mróz i pogoda bezchmurna, latem upał i susza,
+      - **arktyczne**: silne ochłodzenia, przymrozki wiosną,
+      - **zwrotnikowe**: upały latem.
+
+      Skutek: duża **zmienność pogody** i przewaga wiatrów zachodnich.
+
+  - id: geo-pkw-002
+    type: card
+    cke: XIV.5
+    difficulty: 2
+    title: Temperatura i opady w Polsce
+    body: |-
+      - **izotermy stycznia** przebiegają w przybliżeniu **południkowo**: zimą temperatura spada ku wschodowi, bo słabnie wpływ Atlantyku,
+      - **izotermy lipca** przebiegają w przybliżeniu **równoleżnikowo**: latem cieplej jest na południu (poza górami), chłodniej nad morzem,
+      - **roczna amplituda temperatury** rośnie ku wschodowi; „biegun zimna” poza górami to Suwalszczyzna,
+      - średni roczny opad wynosi ok. 600 mm; najmniej pada na Kujawach i w Wielkopolsce (poniżej 500 mm), najwięcej w Tatrach (ponad 1500 mm); maksimum opadów przypada na lato.
+
+  - id: geo-pkw-003
+    type: mcq
+    cke: XIV.5
+    difficulty: 2
+    question: 'Dlaczego izotermy stycznia w Polsce mają przebieg zbliżony do południkowego?'
+    options:
+      - 'Zimą o temperaturze decyduje głównie łagodzący wpływ Atlantyku, który słabnie ku wschodowi'
+      - 'Zimą o temperaturze decyduje głównie kąt padania promieni słonecznych, malejący ku północy'
+      - 'Zimą nad Polską przeważa wyż azorski, który ogrzewa jej wschodnią część'
+      - 'Zimą temperatura zależy głównie od wysokości nad poziomem morza, rosnącej ku wschodowi'
+    answer: 0
+    explanation: 'Zimą insolacja jest mała, a rolę grają masy powietrza: ciepłe polarnomorskie znad oceanu ocieplają zachód. Ku wschodowi rośnie wpływ mroźnego powietrza kontynentalnego.'
+
+  - id: geo-pkw-004
+    type: tf
+    cke: XIV.5
+    difficulty: 2
+    statement: 'Najniższe roczne sumy opadów w Polsce występują na Kujawach i we wschodniej Wielkopolsce, m.in. z powodu położenia w cieniu opadowym wzniesień pojezierzy.'
+    answer: true
+    explanation: 'Wilgotne powietrze z zachodu oddaje część wilgoci nad wyżej położonymi pojezierzami, a Kujawy leżą nisko po stronie zawietrznej. Roczne sumy spadają tam poniżej 500 mm.'
+
+  - id: geo-pkw-005
+    type: mcq
+    cke: XIV.5
+    difficulty: 2
+    question: 'Zimą w Zakopanem nagle rośnie temperatura, wieje porywisty, suchy i ciepły wiatr z południa. Jaki to wiatr?'
+    options:
+      - halny
+      - bryza górska
+      - monsun
+      - bora
+    answer: 0
+    explanation: 'Halny to wiatr fenowy: powietrze traci wilgoć na nawietrznej stronie Tatr, a spływając po stronie polskiej ogrzewa się suchoadiabatycznie, więc jest ciepłe i suche.'
+
+  # ---------- XIV.6 zróżnicowanie klimatu, okres wegetacyjny ----------
+  - id: geo-pkw-006
+    type: card
+    cke: XIV.6
+    difficulty: 2
+    title: Okres wegetacyjny w Polsce
+    body: |-
+      **Okres wegetacyjny**: część roku ze średnią dobową temperaturą powietrza co najmniej **5°C**, gdy rośliny rosną.
+
+      - najdłuższy na **południowym zachodzie** (Nizina Śląska, ponad 220 dni),
+      - najkrótszy na **północnym wschodzie** (Suwalszczyzna, ok. 190–200 dni) i w górach.
+
+      Konsekwencje: na południowym zachodzie uprawy ciepłolubne (kukurydza na ziarno, winorośl, wczesne warzywa, owoce); na północnym wschodzie i w górach przewaga łąk i pastwisk, chów bydła mlecznego, uprawy o krótszym okresie wzrostu (żyto, owies, ziemniaki).
+
+  - id: geo-pkw-007
+    type: mcq
+    cke: XIV.6
+    difficulty: 2
+    question: 'W którym regionie Polski okres wegetacyjny jest najdłuższy?'
+    options:
+      - 'Nizina Śląska'
+      - 'Pojezierze Suwalskie'
+      - 'Pojezierze Pomorskie'
+      - 'Podhale'
+    answer: 0
+    explanation: 'Nizina Śląska ma łagodne zimy i wczesną wiosnę. Suwalszczyzna jest najchłodniejsza poza górami, Pomorze ma chłodną wiosnę, a Podhale leży wysoko.'
+
+  - id: geo-pkw-008
+    type: tf
+    cke: XIV.6
+    difficulty: 2
+    statement: 'Krótki okres wegetacyjny na północnym wschodzie Polski sprzyja tam przewadze łąk i pastwisk oraz chowowi bydła mlecznego.'
+    answer: true
+    explanation: 'Krótszy okres wzrostu i słabsze gleby ograniczają uprawy ciepłolubne, a trawy dobrze znoszą te warunki. Podlasie jest ważnym regionem produkcji mleka.'
+
+  - id: geo-pkw-009
+    type: cloze
+    cke: XIV.6
+    difficulty: 1
+    text: 'Okres wegetacyjny to część roku, w której średnia dobowa temperatura powietrza wynosi co najmniej [[5]]°C.'
+
+  # ---------- XIV.7 sieć rzeczna ----------
+  - id: geo-pkw-010
+    type: card
+    cke: XIV.7
+    difficulty: 2
+    title: Sieć rzeczna Polski
+    body: |-
+      - prawie cała Polska (ok. 99,7%) należy do **zlewiska Bałtyku**; dorzecze **Wisły** zajmuje ok. 54% powierzchni kraju, **Odry** ok. 34%, resztę rzeki Przymorza,
+      - drobne fragmenty należą do zlewiska Morza Czarnego (np. dorzecze Dunaju na Orawie) i Morza Północnego (dorzecze Łaby, np. Izera),
+      - dorzecze Wisły jest **asymetryczne**: większą powierzchnię mają dopływy prawe (Dunajec, San, Narew z Bugiem),
+      - przeważa ustrój **śnieżno-deszczowy** z wezbraniem wiosennym; rzeki karpackie mają też gwałtowne wezbrania letnie po ulewach,
+      - sieć rzeczna jest gęsta w górach, rzadka na obszarach krasowych i piaszczystych.
+
+  - id: geo-pkw-011
+    type: mcq
+    cke: XIV.7
+    difficulty: 2
+    question: 'Który dopływ Wisły jest jej dopływem lewym?'
+    options:
+      - Pilica
+      - San
+      - Dunajec
+      - Narew
+    answer: 0
+    explanation: 'Pilica wpada do Wisły z lewej strony (od zachodu). San, Dunajec i Narew to dopływy prawe, które tworzą przewagę prawej części dorzecza.'
+
+  - id: geo-pkw-012
+    type: mcq
+    cke: XIV.7
+    difficulty: 3
+    question: 'Dlaczego na dolnej Wiśle i dolnej Odrze zdarzają się wiosną groźne powodzie zatorowe?'
+    options:
+      - 'Rzeki płyną na północ, więc lód topnieje najpierw w górnym biegu, a kry spiętrzają się na wciąż zamarzniętym dolnym odcinku'
+      - 'Rzeki płyną na południe, więc kry z cieplejszego południa blokują ujście'
+      - 'Wiosną nad dolnymi odcinkami rzek występują najwyższe w Polsce opady deszczu'
+      - 'Wezbranie wywołuje topnienie lodowców w Tatrach i Karkonoszach'
+    answer: 0
+    explanation: 'Dolne biegi obu rzek leżą w chłodniejszej, północnej części kraju i dłużej pozostają skute lodem. Spływające z południa kry tworzą tam zatory, które piętrzą wodę.'
+
+  - id: geo-pkw-013
+    type: tf
+    cke: XIV.7
+    difficulty: 2
+    statement: 'Cała Polska leży w zlewisku Morza Bałtyckiego.'
+    answer: false
+    explanation: 'Ok. 99,7% kraju należy do zlewiska Bałtyku, ale małe obszary na południu odwadniane są do Morza Czarnego (Dunaj, Dniestr) i Morza Północnego (Łaba).'
+
+  # ---------- XIV.8 jeziora i zbiorniki ----------
+  - id: geo-pkw-014
+    type: card
+    cke: XIV.8
+    difficulty: 2
+    title: Jeziora i sztuczne zbiorniki
+    body: |-
+      Polska ma ok. 7 tys. jezior o powierzchni ponad 1 ha, głównie **polodowcowych** w pasie pojezierzy. Największe to **Śniardwy**, najgłębsze **Hańcza**.
+
+      **Znaczenie jezior**: turystyka i rekreacja (szlak Wielkich Jezior Mazurskich), rybactwo, retencja wody, siedliska ptaków i roślin.
+
+      **Sztuczne zbiorniki**: ochrona przeciwpowodziowa i retencja (Czorsztyn na Dunajcu), energetyka (**Solina** na Sanie, zbiornik o największej pojemności, z najwyższą zaporą w Polsce; elektrownia szczytowo-pompowa Żarnowiec), **woda pitna** (Dobczyce dla Krakowa, Goczałkowice dla Górnego Śląska), żegluga, rekreacja.
+
+  - id: geo-pkw-015
+    type: mcq
+    cke: XIV.8
+    difficulty: 2
+    question: 'Którą podstawową funkcję pełni zbiornik Dobczycki na Rabie?'
+    options:
+      - 'Zaopatrzenie Krakowa w wodę pitną'
+      - 'Zasilanie elektrowni szczytowo-pompowej dla Trójmiasta'
+      - 'Utrzymanie drogi wodnej dla żeglugi towarowej na Wiśle'
+      - 'Chłodzenie bloków Elektrowni Bełchatów'
+    answer: 0
+    explanation: 'Zbiornik Dobczycki jest głównym źródłem wody pitnej dla Krakowa, a dodatkowo ogranicza fale powodziowe na Rabie.'
+
+  - id: geo-pkw-016
+    type: tf
+    cke: XIV.8
+    difficulty: 2
+    statement: 'Najgłębszym jeziorem Polski jest Śniardwy, a największym powierzchniowo Hańcza.'
+    answer: false
+    explanation: 'Jest odwrotnie: Śniardwy to największe jezioro (płytkie, morenowe), a Hańcza to najgłębsze (rynnowe) jezioro Polski.'
+
+  - id: geo-pkw-017
+    type: mcq
+    cke: XIV.8
+    difficulty: 3
+    question: 'Który argument najlepiej uzasadnia budowę zbiornika retencyjnego w górnym biegu rzeki karpackiej?'
+    options:
+      - 'Zbiornik przechwytuje część gwałtownych wezbrań letnich i zmniejsza zagrożenie powodziowe poniżej zapory'
+      - 'Zbiornik zwiększa ilość namułów docierających do ujścia rzeki'
+      - 'Zbiornik ułatwia wędrówki ryb w górę rzeki'
+      - 'Zbiornik zmniejsza parowanie wody w całym dorzeczu'
+    answer: 0
+    explanation: 'Rzeki karpackie mają gwałtowne wezbrania po ulewach, a rezerwa pojemności w zbiorniku pozwala je spłaszczyć. Zapora zatrzymuje namuły i utrudnia wędrówki ryb, a parowanie z dużej tafli wody rośnie.'
+
+  # ---------- XIV.9 niedobór wody ----------
+  - id: geo-pkw-018
+    type: card
+    cke: XIV.9
+    difficulty: 2
+    title: Niedobór wody w Polsce
+    body: |-
+      Odnawialne zasoby wód Polski to ok. 1,5 tys. m³ na mieszkańca rocznie, około trzykrotnie mniej niż średnio w Europie, a w latach suchych jeszcze mniej.
+
+      **Przyczyny** (szczególnie Kujawy, Wielkopolska, Mazowsze): niskie opady przy dużym parowaniu, przepuszczalne podłoże, mała retencja zbiornikowa, melioracje odwadniające i osuszenie mokradeł, uszczelnienie powierzchni w miastach, **leje depresji** kopalń odkrywkowych.
+
+      **Skutki**: susze rolnicze i spadek plonów, obniżanie się wód gruntowych, zanik małych cieków i jezior, problemy z chłodzeniem elektrowni, pożary.
+
+  - id: geo-pkw-019
+    type: mcq
+    cke: XIV.9
+    difficulty: 2
+    question: 'Które działanie zwiększa tzw. małą retencję i łagodzi skutki suszy na obszarze rolniczym?'
+    options:
+      - 'Budowa zastawek na rowach melioracyjnych i odtwarzanie oczek wodnych'
+      - 'Pogłębianie rowów, by szybciej odprowadzić wodę wiosenną'
+      - 'Prostowanie koryt małych rzek i usuwanie zadrzewień nad brzegami'
+      - 'Osuszanie torfowisk i zamiana ich na grunty orne'
+    answer: 0
+    explanation: 'Zastawki i oczka zatrzymują wodę w krajobrazie. Pogłębianie rowów, prostowanie koryt i osuszanie torfowisk przyspieszają odpływ, więc pogłębiają niedobór wody.'
+
+  - id: geo-pkw-020
+    type: tf
+    cke: XIV.9
+    difficulty: 2
+    statement: 'Odwadnianie kopalni odkrywkowej węgla brunatnego może przyczyniać się do obniżania poziomu wody w jeziorach położonych nawet kilkanaście kilometrów od wyrobiska.'
+    answer: true
+    explanation: 'Lej depresji wokół kopalni może mieć duży zasięg. Na Pojezierzu Gnieźnieńskim w pobliżu kopalń rejonu Konina obserwowano spadki poziomu wód jezior.'
+
+  # ---------- XIV.10 stan środowiska ----------
+  - id: geo-pkw-021
+    type: card
+    cke: XIV.10
+    difficulty: 2
+    title: Analiza stanu środowiska
+    body: |-
+      Dane o stanie środowiska gromadzi **Państwowy Monitoring Środowiska** (Główny Inspektorat Ochrony Środowiska): jakość powietrza, wód, gleb, hałas. Mapy i dane dostępne są w internecie i w aplikacjach GIS.
+
+      Prawidłowości:
+      - najgorsza jakość powietrza zimą w **południowej Polsce** (Śląsk, Małopolska), z powodu niskiej emisji i warunków przewietrzania; groźny jest pył zawieszony i rakotwórczy benzo(a)piren,
+      - większość rzek i jezior nie osiąga dobrego stanu wód (biogeny z rolnictwa, ścieki),
+      - lesistość wynosi ok. 30% (2023), najwyższa w lubuskim, najniższa w łódzkim (tereny o żyznych glebach i dawnym osadnictwie są słabiej zalesione).
+
+  - id: geo-pkw-022
+    type: mcq
+    cke: XIV.10
+    difficulty: 2
+    question: 'Na mapie średniego stężenia pyłu PM10 w sezonie grzewczym najwyższe wartości występują w południowej Polsce. Które wyjaśnienie jest najtrafniejsze?'
+    options:
+      - 'Duże zagęszczenie zabudowy ogrzewanej paliwami stałymi i położenie miast w kotlinach i dolinach utrudniające przewietrzanie'
+      - 'Najwyższe na południu natężenie ruchu na autostradach tranzytowych latem'
+      - 'Brak elektrowni w południowej Polsce i ogrzewanie domów wyłącznie prądem'
+      - 'Wiatry znad Bałtyku przynoszące zanieczyszczenia z portów morskich'
+    answer: 0
+    explanation: 'Zimowe zanieczyszczenie pyłem pochodzi głównie z domowych pieców, a w obniżeniach terenu przy słabym wietrze i inwersji pył się kumuluje.'
+
+  # ---------- XIV.11 ochrona przyrody ----------
+  - id: geo-pkw-023
+    type: card
+    cke: XIV.11
+    difficulty: 1
+    title: Formy ochrony przyrody w Polsce
+    body: |-
+      Ustawa o ochronie przyrody (2004) wymienia: **parki narodowe**, **rezerwaty przyrody**, **parki krajobrazowe**, obszary chronionego krajobrazu, **obszary Natura 2000**, **pomniki przyrody**, stanowiska dokumentacyjne, **użytki ekologiczne**, zespoły przyrodniczo-krajobrazowe oraz **ochronę gatunkową** roślin, zwierząt i grzybów.
+
+      Park narodowy obejmuje obszar co najmniej 1000 ha o wyróżniających się wartościach przyrodniczych. Największy jest Biebrzański, najmniejszy Ojcowski (stan na 2024 r.).
+
+  - id: geo-pkw-024
+    type: card
+    cke: XIV.11
+    difficulty: 2
+    title: Różnice między formami ochrony
+    body: |-
+      - **park krajobrazowy**: chroni wartości przyrodnicze, historyczne i kulturowe, ale dopuszcza działalność gospodarczą i zamieszkanie,
+      - **rezerwat**: zwykle mniejszy obszar o zachowanych ekosystemach lub siedliskach rzadkich gatunków,
+      - **pomnik przyrody**: pojedynczy twór, np. stare drzewo, głaz narzutowy, źródło, jaskinia,
+      - **użytek ekologiczny**: pozostałość ekosystemu, np. oczko wodne, bagno, kępa drzew wśród pól,
+      - **Natura 2000**: sieć unijna; obszary specjalnej ochrony ptaków (dyrektywa ptasia) i specjalne obszary ochrony siedlisk (dyrektywa siedliskowa).
+
+  - id: geo-pkw-025
+    type: pairs
+    cke: XIV.11
+    difficulty: 2
+    prompt: 'Dopasuj obiekt do najwłaściwszej formy ochrony.'
+    pairs:
+      - ['kilkusetletni dąb przy drodze', 'pomnik przyrody']
+      - ['małe oczko wodne z płazami wśród pól', 'użytek ekologiczny']
+      - ['rozległy obszar z wsiami, lasami i zabytkami, gdzie dopuszcza się gospodarkę', 'park krajobrazowy']
+      - ['obszar ważny dla ptaków, wskazany na podstawie dyrektywy unijnej', 'obszar Natura 2000']
+
+  - id: geo-pkw-026
+    type: tf
+    cke: XIV.11
+    difficulty: 2
+    statement: 'Park narodowy może obejmować obszar o dowolnej powierzchni, jeśli występują na nim rzadkie gatunki.'
+    answer: false
+    explanation: 'Zgodnie z ustawą park narodowy obejmuje obszar o powierzchni nie mniejszej niż 1000 ha. Mniejsze cenne obszary chroni się np. jako rezerwaty.'
+
+  - id: geo-pkw-027
+    type: mcq
+    cke: XIV.11
+    difficulty: 2
+    question: 'Który park narodowy chroni przede wszystkim rozległe, naturalne torfowiska i bagna w dolinie rzeki na północnym wschodzie Polski?'
+    options:
+      - 'Biebrzański'
+      - 'Ojcowski'
+      - 'Karkonoski'
+      - 'Woliński'
+    answer: 0
+    explanation: 'Biebrzański Park Narodowy, największy w Polsce, chroni bagna doliny Biebrzy. Ojcowski chroni krajobraz krasowy Jury, Karkonoski wysokie góry, a Woliński wybrzeże klifowe i Zalew Szczeciński.'
+
+  # ---------- XVI.1 Bałtyk ----------
+  - id: geo-pkw-028
+    type: card
+    cke: XVI.1
+    difficulty: 2
+    title: Cechy Morza Bałtyckiego
+    body: |-
+      - morze **śródlądowe**, płytkie (średnio ok. 50 m), połączone z oceanem tylko przez wąskie i płytkie **Cieśniny Duńskie**,
+      - **młode**: powstało po ustąpieniu lądolodu,
+      - **niskie zasolenie** (w południowym Bałtyku ok. 7‰, w Zatoce Botnickiej kilka promili), bo dopływ wód rzecznych i opady przewyższają parowanie, a wymiana wód z Morzem Północnym jest słaba,
+      - słone, natlenione wody z Morza Północnego docierają rzadko, podczas tzw. **wlewów**,
+      - znikome pływy; północne zatoki zimą zamarzają.
+
+  - id: geo-pkw-029
+    type: order
+    cke: XVI.1
+    difficulty: 3
+    prompt: 'Ułóż etapy rozwoju Bałtyku po ustąpieniu lądolodu od najstarszego.'
+    items:
+      - Bałtyckie Jezioro Lodowe
+      - Morze Yoldiowe
+      - Jezioro Ancylusowe
+      - Morze Litorynowe
+      - współczesne Morze Bałtyckie
+    explanation: 'Fazy słodkowodne (jeziora) przeplatały się z morskimi, zależnie od połączenia z oceanem i od podnoszenia się lądu po ustąpieniu lądolodu.'
+
+  - id: geo-pkw-030
+    type: mcq
+    cke: XVI.1
+    difficulty: 2
+    question: 'Która przyczyna NIE wpływa na niskie zasolenie wód Bałtyku?'
+    options:
+      - 'Duża liczba wysp i półwyspów u wybrzeży Skandynawii'
+      - 'Duży dopływ słodkiej wody z rzek'
+      - 'Utrudniona wymiana wód przez płytkie Cieśniny Duńskie'
+      - 'Niskie parowanie w chłodnym klimacie'
+    answer: 0
+    explanation: 'Zasolenie zależy od bilansu wody słodkiej i parowania oraz od wymiany z oceanem. Ukształtowanie linii brzegowej nie ma tu znaczenia.'
+
+  - id: geo-pkw-031
+    type: card
+    cke: XVI.1
+    difficulty: 2
+    title: Zagrożenia i ochrona Bałtyku
+    body: |-
+      - **eutrofizacja**: nadmiar azotu i fosforu z rolnictwa i ścieków, zakwity sinic,
+      - **strefy beztlenowe** w głębiach, często z siarkowodorem: słona, ciężka woda przy dnie słabo miesza się z powierzchniową, a rozkład materii zużywa tlen,
+      - zanieczyszczenia z żeglugi, ryzyko wycieków ropy, zatopiona po II wojnie światowej broń chemiczna, przełowienie.
+
+      Ochrona: **Konwencja helsińska** i jej organ **HELCOM**, oczyszczalnie ścieków, ograniczanie nawożenia, limity połowów.
+
+  - id: geo-pkw-032
+    type: tf
+    cke: XVI.1
+    difficulty: 2
+    statement: 'Powstawaniu beztlenowych stref w głębiach Bałtyku sprzyja słabe mieszanie się wód powierzchniowych z cięższą, bardziej zasoloną wodą przydenną.'
+    answer: true
+    explanation: 'Warstwowanie wód utrudnia dopływ tlenu do dna, a rozkład dużej ilości materii organicznej (skutek eutrofizacji) zużywa tlen, który się tam znajduje.'
+
+  # ---------- XVI.2 gospodarka morska ----------
+  - id: geo-pkw-033
+    type: card
+    cke: XVI.2
+    difficulty: 2
+    title: Gospodarka morska Polski
+    body: |-
+      - **porty**: Gdańsk (największe przeładunki w kraju, głębokowodny terminal kontenerowy, Naftoport), Gdynia (kontenery, promy do Szwecji), zespół Szczecin i Świnoujście (Terminal LNG w Świnoujściu, promy),
+      - **przemysł stoczniowy**: po upadku wielkich stoczni produkcja statków specjalistycznych, remonty, konstrukcje dla energetyki morskiej,
+      - **rybołówstwo**: głównie szprot i śledź; od 2019 r. obowiązuje zakaz połowów ukierunkowanych na dorsza we wschodnim Bałtyku,
+      - **energetyka**: budowa morskich farm wiatrowych od połowy lat 2020., wydobycie ropy z dna (platformy),
+      - **turystyka nadmorska** i żegluga promowa.
+
+      Przekop Mierzei Wiślanej (2022) otworzył drogę z Zalewu Wiślanego do Zatoki Gdańskiej bez przepływania przez wody Rosji.
+
+  - id: geo-pkw-034
+    type: mcq
+    cke: XVI.2
+    difficulty: 2
+    question: 'W którym porcie działa terminal do odbioru skroplonego gazu ziemnego (LNG)?'
+    options:
+      - Świnoujście
+      - Gdynia
+      - Elbląg
+      - Kołobrzeg
+    answer: 0
+    explanation: 'Terminal LNG w Świnoujściu przyjmuje od 2016 r. skroplony gaz dostarczany statkami, co zwiększyło bezpieczeństwo energetyczne kraju.'
+
+  - id: geo-pkw-035
+    type: tf
+    cke: XVI.2
+    difficulty: 2
+    statement: 'Podstawą współczesnych polskich połowów bałtyckich jest dorsz, którego połowy rosną od kilkunastu lat.'
+    answer: false
+    explanation: 'Stado dorsza we wschodnim Bałtyku jest w złym stanie i od 2019 r. obowiązuje zakaz połowów ukierunkowanych na ten gatunek. Polskie połowy opierają się głównie na szprocie i śledziu.'
+
+  - id: geo-pkw-036
+    type: mcq
+    cke: XVI.2
+    difficulty: 3
+    question: 'Jaki był główny cel budowy kanału przez Mierzeję Wiślaną?'
+    options:
+      - 'Umożliwienie statkom wpływania do portu w Elblągu bez korzystania z Cieśniny Pilawskiej leżącej w Rosji'
+      - 'Odprowadzanie wód powodziowych Wisły bezpośrednio do Zalewu Wiślanego'
+      - 'Zwiększenie zasolenia Zalewu Wiślanego w celu rozwoju rybołówstwa'
+      - 'Połączenie portu w Gdyni z Zalewem Szczecińskim drogą wodną'
+    answer: 0
+    explanation: 'Jedyne wcześniej połączenie Zalewu Wiślanego z Bałtykiem, Cieśnina Pilawska, leży w obwodzie królewieckim. Kanał w Nowym Świecie daje niezależny dostęp do morza dla Elbląga.'

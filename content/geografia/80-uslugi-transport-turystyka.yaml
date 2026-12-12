@@ -1,0 +1,655 @@
+# Geografia (rozszerzona): usługi, transport, łączność, finanse, turystyka.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-uslugi
+subject: geografia
+title: Usługi, transport i turystyka
+cke: 'XII. Usługi; XII R. Rola tradycyjnych i nowoczesnych usług w rozwoju społeczno-gospodarczym'
+order: 80
+items:
+  - id: geo-uslug-001
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Zróżnicowanie sektora usług
+    body: |-
+      Usługi są zwykle niematerialne, nie da się ich magazynować, często wytwarza się je i konsumuje jednocześnie.
+
+      Podziały:
+      - **rynkowe** (sprzedawane z zyskiem) i **nierynkowe** (publiczne: administracja, obrona, bezpieczeństwo publiczne),
+      - **konsumpcyjne** (dla ludności: handel detaliczny, gastronomia, fryzjer) i **dla biznesu** (finanse, logistyka, doradztwo, reklama),
+      - **tradycyjne** i **nowoczesne** (informatyka, badania i rozwój, usługi finansowe),
+      - **niższego rzędu** (codzienne, mały zasięg: sklep spożywczy, szkoła podstawowa) i **wyższego rzędu** (rzadsze, duży zasięg: szpital kliniczny, uniwersytet, opera).
+
+  - id: geo-uslug-002
+    type: mcq
+    cke: XII.1
+    difficulty: 1
+    question: Która usługa jest usługą wyższego rzędu?
+    options:
+      - leczenie w specjalistycznym szpitalu klinicznym
+      - zakupy w osiedlowym sklepie spożywczym
+      - nauka w szkole podstawowej
+      - realizacja recepty w aptece osiedlowej
+    answer: 0
+    explanation: 'Usługi wyższego rzędu są potrzebne rzadziej i obsługują duży obszar, dlatego są dostępne tylko w większych miastach. Pozostałe usługi są codzienne i dostępne blisko domu.'
+
+  - id: geo-uslug-003
+    type: tf
+    cke: XII.1
+    difficulty: 1
+    statement: Usługi, w odróżnieniu od towarów, zwykle nie mogą być magazynowane.
+    answer: true
+    explanation: 'Niewykorzystanego miejsca w samolocie czy wolnego pokoju hotelowego nie da się „odłożyć” na później, dlatego usługi są wrażliwe na wahania popytu.'
+
+  - id: geo-uslug-004
+    type: mcq
+    cke: XII.1
+    difficulty: 2
+    question: Która z wymienionych usług jest usługą nierynkową?
+    options:
+      - obrona narodowa
+      - hotelarstwo
+      - bankowość
+      - transport lotniczy
+    answer: 0
+    explanation: 'Obronę zapewnia państwo i finansuje ją z podatków, a nie ze sprzedaży. Hotele, banki i linie lotnicze sprzedają swoje usługi na rynku.'
+
+  - id: geo-uslug-005
+    type: card
+    cke: XII.2
+    difficulty: 2
+    title: Znaczenie usług w rozwoju społeczno-gospodarczym
+    body: |-
+      - **transport i łączność**: łączą rynki, umożliwiają handel, dojazdy do pracy i globalizację,
+      - **edukacja**: podnosi kwalifikacje, czyli kapitał ludzki, i sprzyja innowacjom,
+      - **finanse**: dostarczają kapitału na inwestycje, ubezpieczają od ryzyka, obsługują rozliczenia,
+      - **turystyka**: dochody, miejsca pracy, wpływy dewizowe, rozwój regionów peryferyjnych,
+      - **handel**: pozwala państwom specjalizować się i korzystać z tańszych dóbr.
+
+  - id: geo-uslug-006
+    type: mcq
+    cke: XII.2
+    difficulty: 1
+    question: Który rodzaj usług bezpośrednio dostarcza przedsiębiorstwom kapitału na inwestycje?
+    options:
+      - usługi finansowe
+      - usługi turystyczne
+      - usługi edukacyjne
+      - usługi transportowe
+    answer: 0
+    explanation: 'Banki, fundusze i giełdy pozwalają firmom pożyczać pieniądze lub zbierać je od inwestorów. Pozostałe usługi wspierają rozwój w inny sposób.'
+
+  - id: geo-uslug-007
+    type: tf
+    cke: XII.2
+    difficulty: 1
+    statement: Rozwój transportu i łączności jest jednym z warunków globalizacji gospodarki.
+    answer: true
+    explanation: 'Tani transport kontenerowy i szybka łączność pozwalają rozdzielać produkcję między wiele państw i sprzedawać towary na całym świecie.'
+
+  - id: geo-uslug-008
+    type: mcq
+    cke: XII.2
+    difficulty: 1
+    question: W jaki sposób usługi edukacyjne przyczyniają się do rozwoju gospodarczego?
+    options:
+      - podnoszą kwalifikacje i wydajność pracowników, czyli zwiększają kapitał ludzki
+      - dostarczają przedsiębiorstwom kredytów na zakup maszyn
+      - obniżają koszt przewozu towarów na duże odległości
+      - zapewniają wpływy dewizowe od turystów zagranicznych
+    answer: 0
+    explanation: 'Wykształceni pracownicy są wydajniejsi i tworzą innowacje. Kredyty to rola finansów, koszt przewozu dotyczy transportu, a wpływy od turystów turystyki.'
+
+  - id: geo-uslug-009
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Zalety i wady rodzajów transportu
+    body: |-
+      - **drogowy**: elastyczny, dowóz „od drzwi do drzwi”; ale wypadki, korki, emisje,
+      - **kolejowy**: masowe przewozy lądowe, mniejsze zużycie energii i emisje; ale mała elastyczność, kosztowna infrastruktura,
+      - **morski**: najtańszy na duże odległości, ogromne ładunki; ale powolny, zależny od portów i cieśnin,
+      - **śródlądowy wodny**: tani, masowy; ale wolny, zależny od stanów wody i zamarzania,
+      - **lotniczy**: najszybszy; ale drogi, duże emisje, przewozi ładunki cenne, pilne lub nietrwałe,
+      - **przesyłowy** (rurociągi): ciągły i tani w eksploatacji przesył ropy i gazu; ale tylko wąski zakres ładunków.
+
+  - id: geo-uslug-010
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Uwarunkowania rozwoju transportu
+    body: |-
+      - **rzeźba**: w górach potrzebne są tunele (Szwajcaria: Tunel Gotthard, najdłuższy tunel kolejowy świata, 57 km),
+      - **klimat**: wieczna zmarzlina i zamarzanie rzek (Rosja, Kanada),
+      - **sieć rzeczna**: Ren to najważniejsza śródlądowa droga wodna Europy,
+      - **gęstość zaludnienia i poziom rozwoju**,
+      - **polityka i inwestycje**: Japonia uruchomiła pierwszą kolej dużych prędkości (Shinkansen, 1964), Chiny mają dziś największą sieć takich kolei.
+
+      **Polska**: dominuje transport drogowy (rozbudowa autostrad i dróg ekspresowych z funduszy UE), kolej jest modernizowana, a żegluga śródlądowa ma znikome znaczenie (słabo uregulowane rzeki, zmienne stany wody). Polska ma jeden z największych w UE sektorów drogowego transportu ładunków.
+
+  - id: geo-uslug-011
+    type: mcq
+    cke: XII.3
+    difficulty: 1
+    question: Który rodzaj transportu jest najtańszy w przeliczeniu na tonę ładunku przewożonego na bardzo duże odległości?
+    options:
+      - morski
+      - lotniczy
+      - drogowy
+      - kolejowy
+    answer: 0
+    explanation: 'Wielkie kontenerowce i masowce przewożą ogromne ładunki przy niskim koszcie jednostkowym, dlatego morzem odbywa się większość handlu międzynarodowego.'
+
+  - id: geo-uslug-012
+    type: mcq
+    cke: XII.3
+    difficulty: 3
+    question: Dlaczego żegluga śródlądowa w Polsce ma bardzo małe znaczenie?
+    options:
+      - rzeki są słabo uregulowane i mają zmienne, często zbyt niskie stany wody
+      - w Polsce nie ma dużych rzek
+      - rzeki płyną równoleżnikowo, z zachodu na wschód, i nie łączą miast z morzem
+      - transport wodny jest najdroższym rodzajem transportu
+    answer: 0
+    explanation: 'Wisła i Odra mają długie odcinki o niewystarczającej głębokości. Polska ma duże rzeki płynące ku Bałtykowi, a transport wodny jest zwykle tani.'
+
+  - id: geo-uslug-013
+    type: tf
+    cke: XII.3
+    difficulty: 1
+    statement: Transport lotniczy służy głównie do przewozu ładunków masowych, takich jak węgiel i ruda żelaza.
+    answer: false
+    explanation: 'Samolotem przewozi się ładunki lekkie, cenne, pilne lub szybko psujące się (elektronika, leki, kwiaty). Ładunki masowe wozi się statkami i koleją.'
+
+  - id: geo-uslug-014
+    type: pairs
+    cke: XII.3
+    difficulty: 1
+    prompt: Dopasuj rodzaj transportu do jego głównej zalety.
+    pairs:
+      - [drogowy, dowóz od drzwi do drzwi]
+      - [kolejowy, masowe przewozy lądowe przy małym zużyciu energii]
+      - [morski, najniższy koszt przewozu na duże odległości]
+      - [lotniczy, największa szybkość]
+      - [przesyłowy, ciągły przesył ropy naftowej i gazu]
+
+  - id: geo-uslug-015
+    type: tf
+    cke: XII.3
+    difficulty: 2
+    statement: Pierwszą na świecie koleją dużych prędkości była japońska linia Shinkansen, otwarta w 1964 r.
+    answer: true
+    explanation: 'Linia połączyła Tokio z Osaką przed igrzyskami olimpijskimi w Tokio. Dziś największą sieć kolei dużych prędkości mają Chiny.'
+
+  - id: geo-uslug-016
+    type: card
+    cke: XII.4
+    difficulty: 1
+    title: Atrakcyjność regionów turystycznych
+    body: |-
+      O atrakcyjności decydują:
+      - **walory przyrodnicze**: klimat, plaże, góry, parki narodowe, wody,
+      - **walory kulturowe**: zabytki, obiekty z listy UNESCO, muzea, wydarzenia, kuchnia,
+      - **zagospodarowanie turystyczne**: noclegi, gastronomia, wyciągi,
+      - **dostępność komunikacyjna**,
+      - **bezpieczeństwo**, ceny i wizerunek.
+
+      Do najczęściej odwiedzanych państw należą Francja, Hiszpania, USA, Włochy i Turcja. Największym regionem turystycznym świata jest basen Morza Śródziemnego; ważne są też Alpy, Karaiby i Azja Południowo-Wschodnia.
+
+  - id: geo-uslug-017
+    type: mcq
+    cke: XII.4
+    difficulty: 1
+    question: Który region turystyczny przyjmuje najwięcej turystów zagranicznych?
+    options:
+      - basen Morza Śródziemnego
+      - Karaiby
+      - Azja Południowo-Wschodnia
+      - Ameryka Południowa
+    answer: 0
+    explanation: 'Basen Morza Śródziemnego łączy ciepły klimat, plaże i bogate zabytki z bliskością zamożnych krajów Europy.'
+
+  - id: geo-uslug-018
+    type: mcq
+    cke: XII.4
+    difficulty: 2
+    question: Region A ma wiele cennych zabytków, ale brakuje w nim hoteli i lotniska. Region B ma przeciętne walory, ale dużą bazę noclegową i bezpośrednie połączenia lotnicze. Region B przyjmuje więcej turystów. Który wniosek jest poprawny?
+    options:
+      - o liczbie turystów decydują nie tylko walory, ale też zagospodarowanie i dostępność komunikacyjna
+      - o liczbie turystów decydują wyłącznie walory kulturowe
+      - baza noclegowa nie wpływa na liczbę turystów
+      - region z większą liczbą zabytków zawsze przyjmuje więcej turystów
+    answer: 0
+    explanation: 'Walory są warunkiem koniecznym, ale bez noclegów i dojazdu turyści nie mogą z nich korzystać. Dane zaprzeczają pozostałym wnioskom.'
+
+  - id: geo-uslug-019
+    type: tf
+    cke: XII.4
+    difficulty: 1
+    statement: Francja należy do państw najczęściej odwiedzanych przez turystów zagranicznych.
+    answer: true
+    explanation: 'Francja od lat jest w czołówce dzięki Paryżowi, Alpom, wybrzeżom i bogatym zabytkom, a także położeniu w centrum Europy.'
+
+  - id: geo-uslug-020
+    type: card
+    cke: XII.1R
+    difficulty: 2
+    title: Udział rodzajów transportu w przewozach
+    body: |-
+      Przewozy ładunków mierzy się w **tonach** (masa) i w **tonokilometrach** (praca przewozowa: masa razy odległość). Rodzaj transportu wożący ładunki daleko ma większy udział w tonokilometrach niż w tonach.
+
+      Na świecie w pracy przewozowej dominuje **transport morski** (większość handlu międzynarodowego według masy). W wielu krajach w masie ładunków przeważa **transport drogowy** (krótkie przewozy). Rosja i Kanada: duża rola kolei i rurociągów (wielkie odległości, surowce).
+
+      **Polska**: w masie przewożonych ładunków zdecydowanie przeważa transport drogowy, dalej kolejowy i rurociągowy; żegluga śródlądowa jest marginalna. W przewozach pasażerów w krajach rozwiniętych dominuje samochód osobowy, ale w Japonii czy Szwajcarii dużą rolę ma kolej.
+
+  - id: geo-uslug-021
+    type: mcq
+    cke: XII.1R
+    difficulty: 3
+    question: W pewnym kraju udział kolei w przewozach ładunków jest wyraźnie większy w tonokilometrach niż w tonach. Co z tego wynika?
+    options:
+      - kolej przewozi ładunki średnio na większe odległości niż inne rodzaje transportu
+      - kolej przewozi więcej ton ładunków niż transport drogowy
+      - kolej przewozi głównie lekkie ładunki
+      - kolej jest najszybszym rodzajem transportu w tym kraju
+    answer: 0
+    explanation: 'Tonokilometry uwzględniają odległość, więc rodzaj transportu wożący daleko ma w nich większy udział niż w samej masie ładunków. Dane nie mówią nic o szybkości ani o tym, że kolej przewozi najwięcej ton.'
+
+  - id: geo-uslug-022
+    type: tf
+    cke: XII.1R
+    difficulty: 1
+    statement: W przewozach ładunków w Polsce, liczonych w tonach, zdecydowanie przeważa transport drogowy.
+    answer: true
+    explanation: 'Gęsta sieć dróg i elastyczność samochodów ciężarowych sprawiają, że ciężarówki przewożą większość ładunków, zwłaszcza na krótsze odległości.'
+
+  - id: geo-uslug-023
+    type: flashcard
+    cke: XII.1R
+    difficulty: 1
+    front: Tonokilometr
+    back: Jednostka pracy przewozowej, odpowiadająca przewiezieniu 1 tony ładunku na odległość 1 km.
+
+  - id: geo-uslug-024
+    type: mcq
+    cke: XII.1R
+    difficulty: 1
+    question: W którym państwie, ze względu na ogromną powierzchnię i eksport surowców, szczególnie duże znaczenie w przewozach ładunków mają kolej i rurociągi?
+    options:
+      - w Rosji
+      - w Holandii
+      - w Japonii
+      - w Grecji
+    answer: 0
+    explanation: 'Surowce trzeba przewozić z Syberii na tysiące kilometrów, a ropę i gaz eksportuje się m.in. rurociągami. Holandia, Japonia i Grecja są niewielkie lub korzystają głównie z transportu morskiego i drogowego.'
+
+  - id: geo-uslug-025
+    type: card
+    cke: XII.2R
+    difficulty: 2
+    title: Telekomunikacja a społeczeństwo informacyjne
+    body: |-
+      Infrastruktura: światłowody, **kable podmorskie** (przenoszą zdecydowaną większość międzykontynentalnego ruchu internetowego), sieci komórkowe (4G, 5G), satelity na niskiej orbicie (internet na odludziach).
+
+      Telekomunikacja daje dostęp do informacji, e-usług, pracy i nauki zdalnej oraz handlu internetowego. W Afryce telefonia komórkowa pozwoliła pominąć etap telefonów stacjonarnych, a płatności mobilne (np. M-Pesa w Kenii) dały dostęp do usług finansowych osobom bez konta bankowego.
+
+      Z internetu korzysta ok. dwóch trzecich ludności świata (2024); najmniej w krajach najsłabiej rozwiniętych, zwłaszcza w Afryce Subsaharyjskiej.
+
+  - id: geo-uslug-026
+    type: mcq
+    cke: XII.2R
+    difficulty: 2
+    question: Którędy przesyłana jest zdecydowana większość międzykontynentalnego ruchu internetowego?
+    options:
+      - podmorskimi kablami światłowodowymi
+      - przez satelity geostacjonarne
+      - falami radiowymi krótkimi
+      - przewodami linii wysokiego napięcia
+    answer: 0
+    explanation: 'Kable światłowodowe na dnie oceanów mają ogromną przepustowość i małe opóźnienia. Łączność satelitarna uzupełnia je głównie na obszarach odległych.'
+
+  - id: geo-uslug-027
+    type: tf
+    cke: XII.2R
+    difficulty: 2
+    statement: System płatności mobilnych M-Pesa w Kenii pokazuje, że telefonia komórkowa może dać dostęp do usług finansowych osobom bez konta bankowego.
+    answer: true
+    explanation: 'Przelewy i płatności wykonuje się zwykłym telefonem komórkowym, co ułatwia handel i przekazy pieniężne na obszarach bez oddziałów banków.'
+
+  - id: geo-uslug-028
+    type: tf
+    cke: XII.2R
+    difficulty: 1
+    statement: Z internetu korzysta obecnie mniej niż jedna czwarta ludności świata.
+    answer: false
+    explanation: 'Z internetu korzysta ok. dwóch trzecich ludzi na świecie, choć w krajach najsłabiej rozwiniętych odsetek ten jest znacznie niższy.'
+
+  - id: geo-uslug-029
+    type: card
+    cke: XII.3R
+    difficulty: 2
+    title: Dostęp do edukacji i nakłady na badania
+    body: |-
+      Dostęp do edukacji rośnie wraz z poziomem rozwoju. Miarą jest m.in. **współczynnik skolaryzacji**. Najwięcej dzieci poza szkołą jest w Afryce Subsaharyjskiej; dostęp różni się też między miastem a wsią oraz ze względu na płeć.
+
+      **Nakłady na badania i rozwój (B+R)**: w wartościach bezwzględnych przodują USA i Chiny; w relacji do PKB Izrael i Korea Południowa (ok. 5–6%), a także Tajwan, Szwecja, Japonia, USA. Średnia UE to ok. 2,2%, a w krajach najbiedniejszych poniżej 0,5%. W krajach wysoko rozwiniętych B+R finansują głównie przedsiębiorstwa, w słabiej rozwiniętych głównie państwo.
+
+  - id: geo-uslug-030
+    type: mcq
+    cke: XII.3R
+    difficulty: 1
+    question: Które państwo przeznacza na badania i rozwój jeden z najwyższych na świecie odsetków PKB?
+    options:
+      - Izrael
+      - Nigeria
+      - Grecja
+      - Meksyk
+    answer: 0
+    explanation: 'Izrael wydaje na B+R ok. 5–6% PKB, co wiąże się z rozwiniętym sektorem technologicznym. Pozostałe państwa przeznaczają na ten cel znacznie mniejszą część PKB.'
+
+  - id: geo-uslug-031
+    type: tf
+    cke: XII.3R
+    difficulty: 2
+    statement: W krajach wysoko rozwiniętych większość nakładów na badania i rozwój finansują przedsiębiorstwa.
+    answer: true
+    explanation: 'Firmy prowadzą własne laboratoria i finansują badania, by tworzyć nowe produkty. W krajach słabiej rozwiniętych głównym źródłem nakładów jest budżet państwa.'
+
+  - id: geo-uslug-032
+    type: flashcard
+    cke: XII.3R
+    difficulty: 1
+    front: Współczynnik skolaryzacji
+    back: Odsetek dzieci i młodzieży w danym wieku (lub na danym poziomie kształcenia), które uczą się w szkołach.
+
+  - id: geo-uslug-033
+    type: mcq
+    cke: XII.3R
+    difficulty: 2
+    question: Która prawidłowość dotycząca nakładów na badania i rozwój jest prawdziwa?
+    options:
+      - im wyższy poziom rozwoju gospodarczego, tym zwykle wyższy udział nakładów na B+R w PKB
+      - najwyższy udział nakładów na B+R w PKB mają państwa o największych złożach surowców
+      - udział nakładów na B+R w PKB nie zależy od poziomu rozwoju
+      - najwyższy udział nakładów na B+R w PKB mają państwa rolnicze Afryki
+    answer: 0
+    explanation: 'Bogate państwa stać na kosztowne badania, a ich gospodarki opierają się na innowacjach. Państwa surowcowe i rolnicze wydają na B+R zwykle niewielką część PKB.'
+
+  - id: geo-uslug-034
+    type: card
+    cke: XII.4R
+    difficulty: 2
+    title: Usługi finansowe i centra finansowe
+    body: |-
+      Banki, ubezpieczenia, giełdy, fundusze inwestycyjne i leasing:
+      - dają kredyty na inwestycje w przemyśle, rolnictwie i usługach,
+      - ubezpieczają od ryzyka (np. uprawy od suszy i gradu),
+      - finansują handel zagraniczny,
+      - przez giełdę pozwalają firmom zbierać kapitał, a fundusze wysokiego ryzyka finansują nowe firmy technologiczne.
+
+      **Główne centra finansowe**: Nowy Jork (Wall Street, największa giełda świata), Londyn (City), Tokio, Hongkong, Szanghaj, Singapur, Frankfurt nad Menem (siedziba EBC), Zurych, Paryż. W Warszawie działa największa giełda Europy Środkowo-Wschodniej.
+
+  - id: geo-uslug-035
+    type: mcq
+    cke: XII.4R
+    difficulty: 1
+    question: W którym mieście działa największa na świecie giełda papierów wartościowych pod względem wartości notowanych spółek?
+    options:
+      - w Nowym Jorku
+      - w Londynie
+      - w Tokio
+      - we Frankfurcie nad Menem
+    answer: 0
+    explanation: 'Nowojorska giełda przy Wall Street notuje spółki o największej łącznej wartości. Londyn, Tokio i Frankfurt są ważnymi, ale mniejszymi centrami.'
+
+  - id: geo-uslug-036
+    type: pairs
+    cke: XII.4R
+    difficulty: 2
+    prompt: Dopasuj miasto do jego roli w świecie finansów.
+    pairs:
+      - [Nowy Jork, Wall Street i największa giełda świata]
+      - [Londyn, dzielnica finansowa City]
+      - [Frankfurt nad Menem, siedziba Europejskiego Banku Centralnego]
+      - [Warszawa, największa giełda Europy Środkowo-Wschodniej]
+
+  - id: geo-uslug-037
+    type: tf
+    cke: XII.4R
+    difficulty: 1
+    statement: Usługi finansowe nie wpływają na rozwój przemysłu i rolnictwa, bo same nie wytwarzają dóbr materialnych.
+    answer: false
+    explanation: 'Kredyty, leasing i ubezpieczenia pozwalają kupować maszyny, budować zakłady i ograniczać ryzyko strat, więc silnie wspierają inne sektory.'
+
+  - id: geo-uslug-038
+    type: card
+    cke: XII.5R
+    difficulty: 2
+    title: Przyczyny szybkiego rozwoju turystyki
+    body: |-
+      - wzrost dochodów i liczebności klasy średniej (także w Chinach i Indiach),
+      - więcej czasu wolnego, płatne urlopy,
+      - tanie linie lotnicze i lepszy transport,
+      - internet i rezerwacje online,
+      - zniesienie kontroli granicznych (strefa Schengen),
+      - moda na podróże, media społecznościowe,
+      - starzenie się zamożnych społeczeństw (turystyka seniorów).
+
+      Ruch turystyczny gwałtownie załamał się w czasie pandemii COVID-19 (2020), ale potem odbudował się.
+
+  - id: geo-uslug-039
+    type: card
+    cke: XII.5R
+    difficulty: 2
+    title: Skutki rozwoju turystyki
+    body: |-
+      **Społeczno-kulturowe**: wymiana kulturowa, środki na ochronę zabytków; ale komercjalizacja tradycji (folklor „na pokaz”), zmiana zwyczajów, napięcia z mieszkańcami, **nadmierna turystyka** (np. Wenecja od 2024 r. pobiera opłatę od turystów jednodniowych, protesty mieszkańców Barcelony), wzrost czynszów przez najem krótkoterminowy, wypieranie mieszkańców z centrów.
+
+      **Gospodarcze**: dochody, miejsca pracy, wpływy dewizowe, rozwój infrastruktury; ale sezonowość zatrudnienia, **przecieki** dochodów do zagranicznych sieci hotelowych i biur podróży, wzrost cen, uzależnienie od turystyki, wrażliwej na kryzysy, pandemie i zamachy.
+
+  - id: geo-uslug-040
+    type: mcq
+    cke: XII.5R
+    difficulty: 1
+    question: Który czynnik najbardziej przyczynił się do upowszechnienia krótkich wyjazdów zagranicznych w Europie od początku XXI w.?
+    options:
+      - rozwój tanich linii lotniczych
+      - wydłużenie czasu pracy
+      - wprowadzenie wiz między państwami strefy Schengen
+      - spadek dochodów mieszkańców Europy
+    answer: 0
+    explanation: 'Tanie bilety lotnicze umożliwiły masowe wyjazdy weekendowe do miast Europy. Pozostałe czynniki ograniczałyby turystykę, a w strefie Schengen nie ma wiz ani kontroli granicznych.'
+
+  - id: geo-uslug-041
+    type: mcq
+    cke: XII.5R
+    difficulty: 3
+    question: Co oznacza zjawisko przecieków dochodów z turystyki?
+    options:
+      - odpływ części dochodów za granicę, np. do zagranicznych właścicieli hoteli i biur podróży
+      - spadek liczby turystów poza sezonem
+      - nielegalne zatrudnianie pracowników w hotelarstwie
+      - utratę walorów przyrodniczych wskutek ruchu turystycznego
+    answer: 0
+    explanation: 'Gdy hotele, linie lotnicze i biura podróży należą do firm zagranicznych, a żywność się importuje, znaczna część wydatków turystów nie zostaje w kraju docelowym.'
+
+  - id: geo-uslug-042
+    type: tf
+    cke: XII.5R
+    difficulty: 2
+    statement: Nadmierna turystyka w miastach takich jak Wenecja czy Barcelona prowadzi m.in. do wzrostu czynszów i wypierania stałych mieszkańców z centrów.
+    answer: true
+    explanation: 'Mieszkania zamienia się w lokale na wynajem krótkoterminowy, a sklepy dla mieszkańców w sklepy z pamiątkami, co zniechęca mieszkańców do pozostania.'
+
+  - id: geo-uslug-043
+    type: tf
+    cke: XII.5R
+    difficulty: 1
+    statement: Silne uzależnienie gospodarki od turystyki zwiększa jej odporność na kryzysy, takie jak pandemie czy zamachy terrorystyczne.
+    answer: false
+    explanation: 'Takie gospodarki są szczególnie wrażliwe: spadek liczby turystów od razu odbiera dochody i pracę dużej części mieszkańców, co pokazała pandemia COVID-19.'
+
+  - id: geo-uslug-044
+    type: flashcard
+    cke: XII.5R
+    difficulty: 2
+    front: Nadmierna turystyka (overtourism)
+    back: Napływ turystów przekraczający możliwości danego miejsca, który obniża jakość życia mieszkańców i jakość pobytu odwiedzających oraz szkodzi zabytkom i środowisku.
+
+  - id: geo-uslug-045
+    type: card
+    cke: XII.6R
+    difficulty: 2
+    title: Mierniki roli turystyki w regionie
+    body: |-
+      - **wpływy z turystyki międzynarodowej** (największe ma USA),
+      - **udział turystyki w PKB i zatrudnieniu** (największy w małych państwach wyspiarskich: Malediwy, Seszele, Karaiby),
+      - **saldo turystyczne**: wpływy od turystów zagranicznych minus wydatki własnych mieszkańców za granicą; dodatnie w krajach recepcyjnych (np. Hiszpania, Tajlandia), ujemne w emisyjnych (np. Niemcy, Chiny),
+      - **wskaźnik Baretje'a i Defferta**: liczba miejsc noclegowych na 100 mieszkańców,
+      - **wskaźnik Schneidera**: liczba turystów korzystających z noclegów na 100 mieszkańców,
+      - **wskaźnik Charvata**: liczba udzielonych noclegów na 100 mieszkańców.
+
+  - id: geo-uslug-046
+    type: mcq
+    cke: XII.6R
+    difficulty: 2
+    question: 'Co oznacza bardzo wysoka wartość wskaźnika Baretje''a i Defferta w gminie?'
+    options:
+      - turystyka jest ważną funkcją gminy, bo na jej mieszkańca przypada dużo miejsc noclegowych
+      - wielu mieszkańców gminy wyjeżdża na urlop za granicę
+      - gmina ma wysoki przyrost naturalny
+      - w gminie jest duży udział zatrudnionych w przemyśle
+    answer: 0
+    explanation: 'Wskaźnik porównuje liczbę miejsc noclegowych z liczbą mieszkańców; wysokie wartości mają typowe miejscowości turystyczne (np. nadmorskie i górskie). Nie mówi nic o wyjazdach mieszkańców, przyroście ani przemyśle.'
+
+  - id: geo-uslug-047
+    type: mcq
+    cke: XII.6R
+    difficulty: 3
+    question: Państwo ma ujemne saldo turystyczne. Co to oznacza?
+    options:
+      - jego mieszkańcy wydają na turystykę za granicą więcej, niż wydają w nim turyści zagraniczni
+      - przyjeżdża do niego więcej turystów, niż wyjeżdża z niego mieszkańców
+      - turystyka nie ma w nim żadnego znaczenia gospodarczego
+      - zmniejsza się w nim liczba miejsc noclegowych
+    answer: 0
+    explanation: 'Saldo porównuje pieniądze, a nie liczbę osób: ujemne mają zamożne kraje emisyjne, których mieszkańcy dużo podróżują, np. Niemcy.'
+
+  - id: geo-uslug-048
+    type: tf
+    cke: XII.6R
+    difficulty: 3
+    statement: Niemcy mają dodatnie saldo turystyczne, ponieważ przyjmują wielu turystów zagranicznych.
+    answer: false
+    explanation: 'Niemcy przyjmują wielu turystów, ale ich mieszkańcy wydają za granicą jeszcze więcej, więc saldo jest ujemne.'
+
+  - id: geo-uslug-049
+    type: mcq
+    cke: XII.6R
+    difficulty: 1
+    question: W którym państwie turystyka ma największy udział w tworzeniu PKB?
+    options:
+      - na Malediwach
+      - w Niemczech
+      - w Japonii
+      - w Kanadzie
+    answer: 0
+    explanation: 'Gospodarka Malediwów opiera się na luksusowych kurortach na wyspach koralowych. W dużych, zróżnicowanych gospodarkach Niemiec, Japonii i Kanady udział turystyki jest niewielki.'
+
+  - id: geo-uslug-050
+    type: card
+    cke: XII.7R
+    difficulty: 2
+    title: Główne miejsca pielgrzymkowe świata
+    body: |-
+      - **islam**: Mekka (pielgrzymka hadżdż, Kaaba) i Medyna (grób Mahometa) w Arabii Saudyjskiej; dla szyitów Karbala i Nadżaf (Irak) oraz Meszhed (Iran),
+      - **chrześcijaństwo**: Rzym i Watykan, Jerozolima, Lourdes (Francja), Fatima (Portugalia), Santiago de Compostela (Hiszpania), Guadalupe (Meksyk),
+      - **judaizm**: Ściana Płaczu w Jerozolimie,
+      - **hinduizm**: Waranasi nad Gangesem (rytualne kąpiele),
+      - **buddyzm**: Bodh Gaja (miejsce oświecenia Buddy, Indie), Lumbini (miejsce narodzin Buddy, Nepal),
+      - **sikhizm**: Złota Świątynia w Amritsarze.
+
+      Jerozolima jest święta dla judaizmu, chrześcijaństwa i islamu.
+
+  - id: geo-uslug-051
+    type: card
+    cke: XII.7R
+    difficulty: 1
+    title: Miejsca pielgrzymkowe w Polsce
+    body: |-
+      - **Częstochowa** (Jasna Góra): najważniejsze sanktuarium maryjne, cel pieszych pielgrzymek z całego kraju,
+      - **Kraków-Łagiewniki**: Sanktuarium Bożego Miłosierdzia,
+      - **Licheń**: największa świątynia w Polsce,
+      - **Kalwaria Zebrzydowska**: zespół kalwaryjny na liście UNESCO,
+      - **Wadowice**, **Niepokalanów**, **Gniezno**,
+      - **Grabarka** na Podlasiu: najważniejsze miejsce pielgrzymkowe prawosławia w Polsce,
+      - **Leżajsk**: grób cadyka Elimelecha, cel pielgrzymek chasydów.
+
+  - id: geo-uslug-052
+    type: pairs
+    cke: XII.7R
+    difficulty: 2
+    prompt: Dopasuj miejsce pielgrzymkowe do religii.
+    pairs:
+      - [Mekka, islam]
+      - [Waranasi, hinduizm]
+      - [Bodh Gaja, buddyzm]
+      - [Santiago de Compostela, chrześcijaństwo]
+      - [Złota Świątynia w Amritsarze, sikhizm]
+      - [Ściana Płaczu, judaizm]
+
+  - id: geo-uslug-053
+    type: mcq
+    cke: XII.7R
+    difficulty: 1
+    question: Które miasto jest święte jednocześnie dla judaizmu, chrześcijaństwa i islamu?
+    options:
+      - Jerozolima
+      - Mekka
+      - Rzym
+      - Medyna
+    answer: 0
+    explanation: 'W Jerozolimie są m.in. Ściana Płaczu, Bazylika Grobu Świętego oraz meczet Al-Aksa. Mekka i Medyna są święte dla islamu, a Rzym przede wszystkim dla katolików.'
+
+  - id: geo-uslug-054
+    type: mcq
+    cke: XII.7R
+    difficulty: 2
+    question: Które miejsce pielgrzymkowe w Polsce jest najważniejsze dla wyznawców prawosławia?
+    options:
+      - Grabarka
+      - Licheń
+      - Kalwaria Zebrzydowska
+      - Leżajsk
+    answer: 0
+    explanation: 'Na Świętą Górę Grabarkę na Podlasiu pielgrzymi przynoszą krzyże. Licheń i Kalwaria Zebrzydowska to sanktuaria katolickie, a do Leżajska pielgrzymują chasydzi.'
+
+  - id: geo-uslug-055
+    type: tf
+    cke: XII.7R
+    difficulty: 2
+    statement: Pielgrzymka do Mekki (hadżdż) jest obowiązkiem religijnym muzułmanina przynajmniej raz w życiu, jeśli pozwala mu na to zdrowie i sytuacja materialna.
+    answer: true
+    explanation: 'Hadżdż jest jednym z pięciu filarów islamu i co roku gromadzi w Mekce ponad milion pielgrzymów.'
+
+  - id: geo-uslug-056
+    type: tf
+    cke: XII.7R
+    difficulty: 1
+    statement: Lourdes i Fatima to sanktuaria maryjne położone we Włoszech.
+    answer: false
+    explanation: 'Lourdes leży we Francji (u podnóża Pirenejów), a Fatima w Portugalii.'
+
+  - id: geo-uslug-057
+    type: cloze
+    cke: XII.1R
+    difficulty: 1
+    text: 'Przewiezienie 1 tony ładunku na odległość 1 km to jeden [[tonokilometr]].'
+    explanation: 'Tonokilometry mierzą pracę przewozową, uwzględniając odległość.'
+
+  - id: geo-uslug-058
+    type: cloze
+    cke: XII.7R
+    difficulty: 1
+    text: 'Pielgrzymka do Mekki, jeden z pięciu filarów islamu, to [[hadżdż]].'
+    explanation: 'Obowiązuje muzułmanina przynajmniej raz w życiu, jeśli pozwala na to zdrowie i sytuacja materialna.'

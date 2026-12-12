@@ -1,4 +1,5 @@
-import type { Item, SubjectId, Topic } from './schema';
+import { getProgress } from '../lib/progress';
+import { SUBJECT_IDS, type Item, type SubjectId, type Topic } from './schema';
 
 /**
  * Ładuje wszystkie działy z content/**\/*.yaml. Plugin w vite.config.ts już je zwalidował
@@ -32,13 +33,24 @@ export function topicsOf(subject: SubjectId): Topic[] {
   return TOPICS.filter((t) => t.subject === subject);
 }
 
-/** Zakres treści: wszystko, jeden przedmiot albo jeden dział. */
+/**
+ * Przedmioty wybrane w profilu. Bez wyboru (albo gdy wybór nie pasuje do żadnego przedmiotu)
+ * zwraca wszystkie, żeby aplikacja nigdy nie była pusta.
+ */
+export function activeSubjects(ids = getProgress().subjects?.ids): SubjectId[] {
+  const chosen = SUBJECT_IDS.filter((s) => ids?.includes(s));
+  return chosen.length ? chosen : [...SUBJECT_IDS];
+}
+
+/** Zakres treści: wszystko (z wybranych przedmiotów), jeden przedmiot albo jeden dział. */
 export type Scope = { kind: 'all' } | { kind: 'subject'; subject: SubjectId } | { kind: 'topic'; topicId: string };
 
 export function itemsIn(scope: Scope): ItemRef[] {
   switch (scope.kind) {
-    case 'all':
-      return ALL_ITEMS;
+    case 'all': {
+      const active = activeSubjects();
+      return active.length === SUBJECT_IDS.length ? ALL_ITEMS : ALL_ITEMS.filter((r) => active.includes(r.topic.subject));
+    }
     case 'subject':
       return ALL_ITEMS.filter((r) => r.topic.subject === scope.subject);
     case 'topic':

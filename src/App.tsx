@@ -24,6 +24,7 @@ export function App() {
         <Route path="/play/:mode/:scope" element={<SessionScreen />} />
         <Route path="/quiz/:scope" element={<SessionScreen fixedMode="quiz" />} />
         <Route path="/postep" element={<ProgressScreen />} />
+        <Route path="/profil" element={<AccountScreen />} />
         <Route path="/konto" element={<AccountScreen />} />
         <Route path="*" element={<NotFound />} />
       </Routes>

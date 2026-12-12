@@ -15,7 +15,17 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
     days: maxOf(a.days, b.days),
     newCards: maxOf(a.newCards, b.newCards),
     best: maxOf(a.best, b.best),
+    ...newerChoice(a, b),
   };
+}
+
+function newerChoice(a: ProgressState, b: ProgressState): Pick<ProgressState, 'subjects'> {
+  const x = a.subjects, y = b.subjects;
+  if (!x) return y ? { subjects: y } : {};
+  if (!y) return { subjects: x };
+  // przy remisie czasu wygrywa „większy” zapis, żeby wynik nie zależał od kolejności argumentów
+  if (x.at !== y.at) return { subjects: x.at > y.at ? x : y };
+  return { subjects: x.ids.join() >= y.ids.join() ? x : y };
 }
 
 function pickNewer<T>(a: Record<string, T>, b: Record<string, T>, time: (v: T) => number): Record<string, T> {

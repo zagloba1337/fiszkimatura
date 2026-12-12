@@ -1,0 +1,505 @@
+# Geografia (rozszerzona): człowiek a środowisko geograficzne (konflikty interesów) oraz analiza własnego regionu.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-czlowiek-srodowisko
+subject: geografia
+title: Człowiek a środowisko, własny region
+cke: 'XIII. Człowiek a środowisko geograficzne, konflikty interesów (P) oraz XVI. Elementy przestrzeni geograficznej we własnym regionie (R)'
+order: 85
+items:
+  # ---------- XIII.1 smog ----------
+  - id: geo-crs-001
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Smog londyński i fotochemiczny
+    body: |-
+      **Smog typu londyńskiego (kwaśny)**: jesień i zima, niska temperatura, duża wilgotność, mgła, bezwietrzna pogoda i **inwersja temperatury**. Składniki: dwutlenek siarki, pyły, sadza ze **spalania węgla** (piece domowe, elektrociepłownie).
+
+      **Smog fotochemiczny (typu Los Angeles)**: lato, silne nasłonecznienie, wysoka temperatura. Powstaje z **tlenków azotu i węglowodorów ze spalin samochodowych**; w reakcjach w świetle słonecznym tworzy się m.in. **ozon troposferyczny**.
+
+  - id: geo-crs-002
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Smog w polskich miastach
+    body: |-
+      W Polsce dominuje zimowy smog typu londyńskiego, głównie z **niskiej emisji**, czyli spalania węgla i drewna w domowych piecach. Najgorzej bywa w miastach położonych w obniżeniach terenu, słabo przewietrzanych, np. w **Krakowie** w dolinie Wisły.
+
+      Przeciwdziałanie: wymiana starych pieców (kotłów), podłączanie budynków do sieci ciepłowniczej, termomodernizacja, uchwały antysmogowe (w Krakowie od września 2019 r. zakaz spalania paliw stałych), rozwój transportu publicznego.
+
+  - id: geo-crs-003
+    type: mcq
+    cke: XIII.1
+    difficulty: 2
+    question: 'Które warunki sprzyjają powstawaniu smogu fotochemicznego?'
+    options:
+      - 'Silne nasłonecznienie, wysoka temperatura, duże natężenie ruchu samochodowego'
+      - 'Mroźna, bezwietrzna pogoda z mgłą i inwersją temperatury'
+      - 'Opady deszczu i silny wiatr przy przejściu frontu chłodnego'
+      - 'Duża wilgotność powietrza i spalanie węgla w piecach domowych'
+    answer: 0
+    explanation: 'Smog fotochemiczny powstaje z tlenków azotu i węglowodorów ze spalin pod wpływem promieniowania słonecznego, więc latem w słoneczne dni. Mróz, mgła i spalanie węgla to warunki smogu londyńskiego.'
+
+  - id: geo-crs-004
+    type: tf
+    cke: XIII.1
+    difficulty: 2
+    statement: 'Inwersja temperatury sprzyja kumulacji zanieczyszczeń przy powierzchni ziemi, bo ogranicza pionowe mieszanie się powietrza.'
+    answer: true
+    explanation: 'Przy inwersji cieplejsza warstwa leży nad chłodniejszą, powietrze przy gruncie nie unosi się i zanieczyszczenia gromadzą się nisko, co nasila smog zimowy.'
+
+  - id: geo-crs-005
+    type: mcq
+    cke: XIII.1
+    difficulty: 3
+    question: 'Które działanie najskuteczniej ograniczy zimowy smog w małym mieście z przewagą domów jednorodzinnych ogrzewanych węglem?'
+    options:
+      - 'Dofinansowanie wymiany starych kotłów na pompy ciepła lub podłączenia do sieci ciepłowniczej'
+      - 'Wprowadzenie strefy czystego transportu w centrum miasta'
+      - 'Zakaz wjazdu ciężarówek do miasta w godzinach szczytu'
+      - 'Budowa wysokiego komina w miejskiej elektrociepłowni'
+    answer: 0
+    explanation: 'Główną przyczyną smogu zimowego w takim mieście jest niska emisja z domowych pieców. Ograniczenia ruchu dotyczą raczej smogu fotochemicznego, a wysoki komin tylko rozprasza zanieczyszczenia na większy obszar.'
+
+  # ---------- XIII.2 inwestycje hydrologiczne ----------
+  - id: geo-crs-006
+    type: card
+    cke: XIII.2
+    difficulty: 2
+    title: Wielkie inwestycje hydrologiczne
+    body: |-
+      Korzyści: energia elektryczna, ochrona przeciwpowodziowa, nawadnianie, żegluga, zaopatrzenie w wodę.
+
+      Skutki negatywne:
+      - zalanie dolin, **przesiedlenia ludności** (Zapora Trzech Przełomów na Jangcy: ponad milion osób),
+      - **zatrzymanie namułów** w zbiorniku: mniej żyznych osadów na polach i cofanie się delty (Wysoka Tama w Asuanie na Nilu),
+      - przerwanie wędrówek ryb, zmiana ekosystemów,
+      - przy nawadnianiu: wtórne zasolenie gleb; nadmierny pobór wody z Amu-darii i Syr-darii doprowadził do zaniku **Jeziora Aralskiego**.
+
+  - id: geo-crs-007
+    type: mcq
+    cke: XIII.2
+    difficulty: 2
+    question: 'Jaki był jeden z negatywnych skutków budowy Wysokiej Tamy w Asuanie dla doliny i delty Nilu?'
+    options:
+      - 'Zmniejszenie dostawy żyznych namułów i cofanie się linii brzegowej delty'
+      - 'Wzrost częstotliwości katastrofalnych powodzi w dolnym biegu rzeki'
+      - 'Zwiększenie zasolenia wód Jeziora Nasera wskutek dopływu wód morskich'
+      - 'Obniżenie poziomu wód gruntowych w całej dolinie na skutek braku nawadniania'
+    answer: 0
+    explanation: 'Zbiornik zatrzymuje osady niesione przez Nil. Pola nie są już nawożone przez wylewy, a delta, pozbawiona dostawy materiału, ulega abrazji. Tama ograniczyła powodzie, a nawadnianie wręcz się rozwinęło.'
+
+  - id: geo-crs-008
+    type: tf
+    cke: XIII.2
+    difficulty: 2
+    statement: 'Główną przyczyną zaniku Jeziora Aralskiego był pobór wody z zasilających je rzek do nawadniania upraw bawełny.'
+    answer: true
+    explanation: 'Od lat 60. XX w. wodę Amu-darii i Syr-darii kierowano na pola bawełny, więc do jeziora docierało jej coraz mniej. Skutki: wysychanie dna, burze solno-pyłowe, upadek rybołówstwa.'
+
+  # ---------- XIII.3 rolnictwo ----------
+  - id: geo-crs-009
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Wpływ rolnictwa na środowisko
+    body: |-
+      - **monokultura**: wyjałowienie gleby, rozwój szkodników i chorób, większe zużycie środków ochrony roślin,
+      - **chemizacja**: spływ azotu i fosforu do wód i **eutrofizacja** (zakwity glonów, przyducha), zanieczyszczenie wód podziemnych,
+      - **mechanizacja**: zagęszczenie gleby ciężkim sprzętem, nasilenie erozji,
+      - **melioracje**: osuszanie mokradeł obniża poziom wód gruntowych; nawadnianie w klimacie suchym grozi **wtórnym zasoleniem**,
+      - **nadmierny wypas**: niszczenie darni, erozja i pustynnienie (np. Sahel).
+
+  - id: geo-crs-010
+    type: mcq
+    cke: XIII.3
+    difficulty: 2
+    question: 'Nadmierne stosowanie nawozów azotowych i fosforowych na polach w zlewni Bałtyku prowadzi bezpośrednio do:'
+    options:
+      - 'eutrofizacji wód i zakwitów glonów'
+      - 'wtórnego zasolenia gleb'
+      - 'zakwaszenia opadów atmosferycznych'
+      - 'zagęszczenia warstwy ornej gleby'
+    answer: 0
+    explanation: 'Biogeny spływające z pól użyźniają wody, co powoduje masowy rozwój glonów i sinic, a po ich rozkładzie niedobór tlenu. Zasolenie wiąże się z nawadnianiem, zakwaszenie opadów ze spalaniem paliw, zagęszczenie z ciężkim sprzętem.'
+
+  - id: geo-crs-011
+    type: tf
+    cke: XIII.3
+    difficulty: 2
+    statement: 'Wtórne zasolenie gleb jest typowym skutkiem melioracji odwadniających na nizinach Europy Środkowej.'
+    answer: false
+    explanation: 'Wtórne zasolenie powoduje nawadnianie w klimacie suchym, gdy woda paruje i pozostawia sole. Melioracje odwadniające prowadzą raczej do przesuszenia terenu i zaniku mokradeł.'
+
+  # ---------- XIII.4 górnictwo ----------
+  - id: geo-crs-012
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Górnictwo a środowisko
+    body: |-
+      **Odkrywkowe** (np. węgiel brunatny w rejonie Bełchatowa, Turowa, Konina): wielkie wyrobiska, zwałowiska nadkładu, **lej depresji** wokół kopalni (obniżenie wód gruntowych, wysychanie studni i jezior).
+
+      **Głębinowe** (np. węgiel kamienny na Górnym Śląsku, miedź w Legnicko-Głogowskim Okręgu Miedziowym): **osiadanie terenu**, zapadliska, zalewiska w nieckach osiadania, uszkodzenia budynków, hałdy, zasolone wody kopalniane zrzucane do rzek.
+
+  - id: geo-crs-013
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Rekultywacja terenów pogórniczych
+    body: |-
+      Rekultywacja to przywracanie wartości użytkowych terenom zniszczonym przez działalność człowieka. Kierunki:
+      - **wodny**: zalanie wyrobiska i utworzenie zbiornika, np. Jezioro Tarnobrzeskie w dawnej kopalni siarki Machów, zbiorniki Pogoria w Dąbrowie Górniczej w wyrobiskach piasku,
+      - **leśny**: zalesianie zwałowisk i hałd,
+      - **rolny**: przywrócenie upraw,
+      - **rekreacyjny**: tereny sportowe, stoki narciarskie na zwałowiskach.
+
+  - id: geo-crs-014
+    type: mcq
+    cke: XIII.4
+    difficulty: 2
+    question: 'Który skutek jest typowy dla górnictwa głębinowego, a nie odkrywkowego?'
+    options:
+      - 'Osiadanie powierzchni terenu nad wyrobiskami i powstawanie zalewisk w nieckach'
+      - 'Powstanie wielkiego wyrobiska widocznego na zdjęciu satelitarnym'
+      - 'Zwałowisko nadkładu usuniętego znad złoża'
+      - 'Usunięcie całej pokrywy glebowej i roślinności nad złożem'
+    answer: 0
+    explanation: 'Przy eksploatacji podziemnej skały nad wybranym złożem osiadają, tworząc niecki, w których gromadzi się woda. Wyrobisko, zwałowisko nadkładu i zdjęcie gleby nad złożem to cechy kopalni odkrywkowej.'
+
+  - id: geo-crs-015
+    type: tf
+    cke: XIII.4
+    difficulty: 2
+    statement: 'Lej depresji wokół kopalni odkrywkowej węgla brunatnego może powodować obniżanie się poziomu wody w okolicznych studniach i jeziorach.'
+    answer: true
+    explanation: 'Kopalnię odwadnia się, by wyrobisko nie zostało zalane. Obniżenie zwierciadła wód podziemnych sięga daleko poza kopalnię i dotyka studni, jezior oraz rolnictwa.'
+
+  - id: geo-crs-016
+    type: cloze
+    cke: XIII.4
+    difficulty: 1
+    text: 'Przywracanie wartości użytkowych i przyrodniczych terenom zniszczonym przez górnictwo to [[rekultywacja]]. Zalanie wyrobiska i utworzenie zbiornika to kierunek [[wodny]].'
+
+  # ---------- XIII.5 turystyka ----------
+  - id: geo-crs-017
+    type: card
+    cke: XIII.5
+    difficulty: 1
+    title: Turystyka a środowisko
+    body: |-
+      Negatywne skutki masowej turystyki: wydeptywanie roślinności i **erozja szlaków** (np. w Tatrach), zaśmiecanie, płoszenie zwierząt, presja zabudowy (hotele, wyciągi), korki i spaliny, nadmierne zużycie wody, zanik lokalnej kultury.
+
+      **Turystyka zrównoważona**: limity wejść i miejsc, utwardzanie szlaków, transport zbiorowy do atrakcji, opłaty przeznaczane na ochronę, rozwój ekoturystyki i agroturystyki, korzystanie z lokalnych usług i produktów.
+
+  - id: geo-crs-018
+    type: mcq
+    cke: XIII.5
+    difficulty: 2
+    question: 'Które działanie najlepiej odpowiada zasadom turystyki zrównoważonej w popularnym parku narodowym?'
+    options:
+      - 'Ograniczenie liczby wejść na najbardziej oblegane szlaki i dowóz turystów transportem zbiorowym'
+      - 'Budowa dużego parkingu przy samym wejściu na szlak, by skrócić dojście'
+      - 'Wytyczenie nowych szlaków przez dotąd niedostępne obszary ochrony ścisłej'
+      - 'Budowa nowej kolei linowej na szczyt w celu przyjęcia większej liczby turystów'
+    answer: 0
+    explanation: 'Turystyka zrównoważona ogranicza presję na przyrodę przy zachowaniu dostępu dla ludzi. Pozostałe działania zwiększają ruch, zabudowę lub ingerencję w najcenniejsze obszary.'
+
+  # ---------- XIII.6 transport ----------
+  - id: geo-crs-019
+    type: card
+    cke: XIII.6
+    difficulty: 2
+    title: Transport, warunki życia i przyroda
+    body: |-
+      - zanieczyszczenie powietrza spalinami (tlenki azotu, pyły) i **hałas**, zwłaszcza w miastach i przy głównych drogach,
+      - kongestia (korki), wypadki, zajmowanie terenu pod drogi i parkingi,
+      - **fragmentacja siedlisk**: drogi i ogrodzenia przecinają szlaki migracji zwierząt.
+
+      Łagodzenie: ekrany akustyczne, **przejścia dla zwierząt** nad i pod autostradami, obwodnice wyprowadzające ruch tranzytowy z miast, transport szynowy i rowerowy.
+
+  - id: geo-crs-020
+    type: tf
+    cke: XIII.6
+    difficulty: 2
+    statement: 'Przejścia dla zwierząt nad autostradami budowane są głównie w celu ograniczenia hałasu w sąsiednich wsiach.'
+    answer: false
+    explanation: 'Przejścia dla zwierząt ograniczają fragmentację siedlisk: pozwalają zwierzętom przekraczać drogę i zmniejszają liczbę kolizji. Przed hałasem chronią ekrany akustyczne.'
+
+  - id: geo-crs-021
+    type: mcq
+    cke: XIII.6
+    difficulty: 2
+    question: 'Budowa obwodnicy małego miasta leżącego przy ruchliwej drodze krajowej przede wszystkim:'
+    options:
+      - 'zmniejsza hałas i zanieczyszczenie powietrza w centrum, wyprowadzając ruch tranzytowy'
+      - 'zwiększa ruch samochodów ciężarowych na ulicach w centrum'
+      - 'eliminuje problem fragmentacji siedlisk wokół miasta'
+      - 'ogranicza wszystkie skutki transportu, bo zmniejsza liczbę pojazdów w regionie'
+    answer: 0
+    explanation: 'Obwodnica przenosi ruch przelotowy poza zabudowę. Sama nie zmniejsza liczby pojazdów w regionie, a nowa droga może wręcz pogłębić fragmentację siedlisk.'
+
+  # ---------- XIII.7 krajobraz kulturowy i planowanie ----------
+  - id: geo-crs-022
+    type: card
+    cke: XIII.7
+    difficulty: 2
+    title: Degradacja krajobrazu kulturowego i planowanie przestrzenne
+    body: |-
+      Przykłady degradacji: chaotyczne rozlewanie się zabudowy wokół miast, nadmiar reklam, zabudowa niepasująca skalą i formą do otoczenia, zaniedbane zabytki, wielkie obiekty handlowe na skraju historycznych miasteczek.
+
+      Narzędzia: **miejscowy plan zagospodarowania przestrzennego** (uchwalany przez radę gminy, przepis prawa miejscowego określający przeznaczenie terenów), **uchwała krajobrazowa** gminy (zasady dla reklam, ogrodzeń, małej architektury), ochrona zabytków. Brak planów i zabudowa na podstawie pojedynczych decyzji sprzyja chaosowi przestrzennemu.
+
+  - id: geo-crs-023
+    type: mcq
+    cke: XIII.7
+    difficulty: 2
+    question: 'Kto uchwala miejscowy plan zagospodarowania przestrzennego?'
+    options:
+      - 'Rada gminy'
+      - 'Wojewoda'
+      - 'Sejmik województwa'
+      - 'Starosta powiatu'
+    answer: 0
+    explanation: 'Miejscowy plan jest aktem prawa miejscowego uchwalanym przez radę gminy. Planowanie na poziomie województwa ma charakter ogólny i nie przesądza o przeznaczeniu konkretnych działek.'
+
+  - id: geo-crs-024
+    type: tf
+    cke: XIII.7
+    difficulty: 2
+    statement: 'Uchwała krajobrazowa pozwala gminie określić zasady umieszczania reklam i szyldów, by chronić estetykę przestrzeni.'
+    answer: true
+    explanation: 'Na podstawie tzw. ustawy krajobrazowej (2015) gmina może w uchwale ustalić m.in. zasady dla tablic reklamowych, szyldów, ogrodzeń i obiektów małej architektury.'
+
+  # ---------- XIII.8 konflikty interesów i zrównoważony rozwój ----------
+  - id: geo-crs-025
+    type: card
+    cke: XIII.8
+    difficulty: 2
+    title: Konflikty interesów człowiek a środowisko
+    body: |-
+      Konflikt pojawia się, gdy cele gospodarcze lub społeczne (budowa drogi, kopalni, wycinka lasu, zabudowa) zagrażają wartościom przyrodniczym. Przykłady z Polski: przebieg obwodnicy Augustowa przez **dolinę Rospudy** (zmieniono go po protestach), wycinka w **Puszczy Białowieskiej** w 2017 r. (w 2018 r. TSUE uznał ją za naruszenie prawa UE).
+
+      **Zrównoważony rozwój**: zaspokajanie potrzeb obecnego pokolenia bez ograniczania możliwości zaspokajania potrzeb przyszłych pokoleń. Rozwiązania: zmiana lokalizacji lub technologii, kompensacja przyrodnicza, konsultacje społeczne, ocena oddziaływania na środowisko.
+
+  - id: geo-crs-026
+    type: flashcard
+    cke: XIII.8
+    difficulty: 1
+    front: Zrównoważony rozwój
+    back: 'Rozwój, który zaspokaja potrzeby obecnego pokolenia bez ograniczania możliwości zaspokajania potrzeb przyszłych pokoleń; łączy cele gospodarcze, społeczne i środowiskowe.'
+
+  - id: geo-crs-027
+    type: mcq
+    cke: XIII.8
+    difficulty: 3
+    question: 'Planowana droga ekspresowa ma przeciąć cenną przyrodniczo dolinę rzeczną. Które rozwiązanie najlepiej godzi interesy obu stron zgodnie z zasadą zrównoważonego rozwoju?'
+    options:
+      - 'Poprowadzenie drogi innym wariantem omijającym dolinę lub przekroczenie jej długą estakadą po ocenie oddziaływania na środowisko'
+      - 'Rezygnacja z jakiejkolwiek drogi w regionie, niezależnie od potrzeb mieszkańców'
+      - 'Budowa drogi najkrótszym wariantem po nasypie przez dolinę, by obniżyć koszty'
+      - 'Przeniesienie chronionych gatunków do innej doliny i budowa drogi na nasypie'
+    answer: 0
+    explanation: 'Zrównoważone rozwiązanie zaspokaja potrzebę transportową i chroni przyrodę: zmiana przebiegu lub estakada zachowują ciągłość doliny. Rezygnacja z drogi pomija potrzeby ludzi, a nasyp niszczy siedliska.'
+
+  # ---------- XIII.9 rewitalizacja i rozwiązania proekologiczne ----------
+  - id: geo-crs-028
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: Rewitalizacja i rozwiązania proekologiczne
+    body: |-
+      Przykłady rewitalizacji w Polsce: **Manufaktura** w Łodzi (dawne zakłady włókiennicze Poznańskiego), **Strefa Kultury** w Katowicach na terenie dawnej kopalni Katowice (Muzeum Śląskie, siedziba NOSPR), Centrum Praskie Koneser w Warszawie.
+
+      Rozwiązania proekologiczne:
+      - rolnictwo: płodozmian, zadrzewienia śródpolne, rolnictwo ekologiczne, precyzyjne nawożenie,
+      - przemysł: odsiarczanie spalin, filtry, zamknięte obiegi wody, odzysk surowców,
+      - usługi: budynki energooszczędne, segregacja odpadów, transport elektryczny.
+
+  - id: geo-crs-029
+    type: pairs
+    cke: XIII.9
+    difficulty: 2
+    prompt: 'Dopasuj obiekt do jego wcześniejszej funkcji przed rewitalizacją.'
+    pairs:
+      - ['Manufaktura w Łodzi', 'zakłady włókiennicze']
+      - ['Strefa Kultury w Katowicach', 'kopalnia węgla kamiennego']
+      - ['Jezioro Tarnobrzeskie', 'kopalnia odkrywkowa siarki']
+      - ['Zbiorniki Pogoria w Dąbrowie Górniczej', 'wyrobiska piasku']
+
+  - id: geo-crs-030
+    type: tf
+    cke: XIII.9
+    difficulty: 2
+    statement: 'Zadrzewienia śródpolne są rozwiązaniem proekologicznym w rolnictwie, ponieważ ograniczają erozję wietrzną i sprzyjają różnorodności biologicznej.'
+    answer: true
+    explanation: 'Pasy drzew i krzewów osłabiają wiatr, zatrzymują wodę i stanowią siedlisko dla zwierząt, w tym owadów zapylających i naturalnych wrogów szkodników.'
+
+  # ---------- XVI.1R przedsiębiorstwo a otoczenie ----------
+  - id: geo-crs-031
+    type: card
+    cke: XVI.1R
+    difficulty: 2
+    title: Wpływ przedsiębiorstwa na otoczenie
+    body: |-
+      Analizując zakład przemysłowy lub usługowy w okolicy, bierzemy pod uwagę:
+      - **środowisko**: emisje, ścieki, odpady, hałas, zajęcie terenu, ruch ciężarówek,
+      - **rynek pracy**: liczba miejsc pracy, zatrudnienie u kooperantów i w usługach,
+      - **jakość życia**: dochody mieszkańców, uciążliwości, sponsoring lokalnych inicjatyw,
+      - **rozwój gospodarczy**: podatki dla gminy (np. od nieruchomości), nowe firmy powiązane z zakładem (efekt mnożnikowy), infrastruktura.
+
+  - id: geo-crs-032
+    type: mcq
+    cke: XVI.1R
+    difficulty: 2
+    question: 'Duży zakład otworzył się w gminie, a po kilku latach powstały w niej firmy transportowe, serwisowe i stołówki obsługujące zakład. Jak nazywa się to zjawisko?'
+    options:
+      - 'efekt mnożnikowy'
+      - 'suburbanizacja'
+      - 'dezindustrializacja'
+      - 'gentryfikacja'
+    answer: 0
+    explanation: 'Efekt mnożnikowy polega na tym, że nowa inwestycja tworzy popyt na usługi i dostawy, więc powstają kolejne firmy i miejsca pracy poza samym zakładem.'
+
+  # ---------- XVI.2R dostępność usług, ankieta ----------
+  - id: geo-crs-033
+    type: card
+    cke: XVI.2R
+    difficulty: 2
+    title: Dostępność i jakość usług w okolicy
+    body: |-
+      **Dostępność** usługi ma kilka wymiarów:
+      - przestrzenny: odległość lub czas dojścia i dojazdu,
+      - czasowy: godziny otwarcia, czas oczekiwania (np. na wizytę u lekarza),
+      - ekonomiczny: cena usługi wobec dochodów mieszkańców.
+
+      **Jakość** ocenia się np. ankietą wśród użytkowników (zadowolenie w skali), uzupełnioną obserwacją. Wyniki zestawia się w tabelach i nanosi na mapę okolicy.
+
+  - id: geo-crs-034
+    type: mcq
+    cke: XVI.2R
+    difficulty: 3
+    question: 'W ankiecie 80% mieszkańców osiedla oceniło przychodnię dobrze, ale 70% wskazało, że na wizytę czeka ponad dwa tygodnie. Który wniosek jest poprawny?'
+    options:
+      - 'Jakość obsługi oceniana jest dobrze, ale dostępność czasowa usługi jest niska'
+      - 'Przychodnia jest za daleko od osiedla, czyli ma niską dostępność przestrzenną'
+      - 'Wyniki są sprzeczne, więc ankieta jest bezwartościowa'
+      - 'Usługa jest za droga dla mieszkańców, czyli ma niską dostępność ekonomiczną'
+    answer: 0
+    explanation: 'Długie oczekiwanie dotyczy wymiaru czasowego dostępności. Wysoka ocena jakości mu nie przeczy. O odległości i cenie dane nic nie mówią.'
+
+  # ---------- XVI.3R funkcje i zagospodarowanie terenu ----------
+  - id: geo-crs-035
+    type: card
+    cke: XVI.3R
+    difficulty: 2
+    title: Ocena zagospodarowania terenu
+    body: |-
+      Źródła: obserwacja w terenie, **miejscowy plan zagospodarowania przestrzennego**, geoportal (ortofotomapa, granice działek), zdjęcia satelitarne.
+
+      W planie miejscowym przeznaczenie terenu oznacza się symbolami literowymi, np. **MN** zabudowa mieszkaniowa jednorodzinna, **MW** wielorodzinna, **U** usługi, **P** produkcja i magazyny, **ZL** lasy, **R** tereny rolnicze, **KD** drogi publiczne.
+
+      Ocena: czy funkcje są zgodne z planem, czy sąsiadują ze sobą bez konfliktu (np. zakład obok osiedla), czy jest zieleń i dostęp do usług.
+
+  - id: geo-crs-036
+    type: pairs
+    cke: XVI.3R
+    difficulty: 2
+    prompt: 'Dopasuj symbol z miejscowego planu zagospodarowania przestrzennego do przeznaczenia terenu.'
+    pairs:
+      - ['MN', 'zabudowa mieszkaniowa jednorodzinna']
+      - ['MW', 'zabudowa mieszkaniowa wielorodzinna']
+      - ['U', 'zabudowa usługowa']
+      - ['ZL', 'lasy']
+      - ['R', 'tereny rolnicze']
+
+  # ---------- XVI.4R zmiany układu przestrzennego ----------
+  - id: geo-crs-037
+    type: card
+    cke: XVI.4R
+    difficulty: 2
+    title: Zmiany układu przestrzennego miejscowości
+    body: |-
+      Zmiany zabudowy śledzi się, porównując **mapy archiwalne** i współczesne, stare fotografie i ortofotomapy z różnych lat oraz obserwacje w terenie.
+
+      Typowe układy wsi: **ulicówka** (zabudowa wzdłuż drogi), **owalnica** (zabudowa wokół wrzecionowatego placu), **wielodrożnica** (nieregularna sieć dróg), **łańcuchówka** (zagrody w dolinie wzdłuż potoku, pola pasami za domami).
+
+      Miasta lokacyjne mają zwykle **rynek** i regularną, szachownicową siatkę ulic.
+
+  - id: geo-crs-038
+    type: mcq
+    cke: XVI.4R
+    difficulty: 2
+    question: 'Na mapie z XIX w. widać wieś z zagrodami po obu stronach jednej drogi, a na ortofotomapie z ostatnich lat nowe domy rozrzucone na dawnych polach. Jak można opisać tę zmianę?'
+    options:
+      - 'Pierwotna ulicówka uległa rozproszeniu zabudowy na skutek zabudowy dawnych gruntów rolnych'
+      - 'Pierwotna owalnica przekształciła się w miasto lokacyjne z rynkiem'
+      - 'Pierwotna łańcuchówka zmieniła się w ulicówkę, bo zabudowa skupiła się wzdłuż drogi'
+      - 'Wieś nie zmieniła układu, bo liczba zagród pozostała taka sama'
+    answer: 0
+    explanation: 'Zabudowa po obu stronach jednej drogi to ulicówka. Nowe domy na polach oznaczają rozpraszanie się zabudowy, częste w strefach podmiejskich.'
+
+  # ---------- XVI.5R rewitalizacja ----------
+  - id: geo-crs-039
+    type: card
+    cke: XVI.5R
+    difficulty: 3
+    title: Rewitalizacja obszarów zdegradowanych
+    body: |-
+      Rewitalizacja to **kompleksowy proces** wyprowadzania obszaru ze stanu kryzysowego, łączący działania społeczne, gospodarcze, przestrzenne i środowiskowe, prowadzony z udziałem mieszkańców. Sam remont elewacji nią nie jest.
+
+      Według ustawy o rewitalizacji (2015) obszar zdegradowany to taki, w którym koncentrują się **negatywne zjawiska społeczne** (bezrobocie, ubóstwo, przestępczość) i co najmniej jedno inne: gospodarcze, środowiskowe, przestrzenno-funkcjonalne lub techniczne. Gmina przyjmuje **gminny program rewitalizacji**.
+
+      Ryzyko: wypieranie dotychczasowych mieszkańców przez zamożniejszych (gentryfikacja).
+
+  - id: geo-crs-040
+    type: tf
+    cke: XVI.5R
+    difficulty: 2
+    statement: 'Odnowienie elewacji kamienic przy rynku, bez działań na rzecz mieszkańców i lokalnej gospodarki, jest pełną rewitalizacją obszaru.'
+    answer: false
+    explanation: 'Rewitalizacja obejmuje równocześnie sferę społeczną, gospodarczą i przestrzenną. Sam remont budynków to modernizacja, która nie rozwiązuje przyczyn kryzysu.'
+
+  - id: geo-crs-041
+    type: mcq
+    cke: XVI.5R
+    difficulty: 3
+    question: 'Który skutek rewitalizacji dzielnicy uważa się za zagrożenie dla jej dotychczasowych mieszkańców?'
+    options:
+      - 'Wzrost czynszów i cen mieszkań, który wypiera mniej zamożnych mieszkańców'
+      - 'Powstanie nowych miejsc pracy w usługach na terenie dzielnicy'
+      - 'Poprawa stanu technicznego budynków i przestrzeni publicznych'
+      - 'Zwiększenie udziału zieleni i terenów rekreacyjnych'
+    answer: 0
+    explanation: 'Gentryfikacja, czyli napływ zamożniejszych osób i wzrost kosztów życia, może wypchnąć z dzielnicy jej dawnych mieszkańców. Pozostałe skutki są celami rewitalizacji.'
+
+  # ---------- XVI.6R analiza SWOT ----------
+  - id: geo-crs-042
+    type: card
+    cke: XVI.6R
+    difficulty: 1
+    title: Analiza SWOT miejscowości
+    body: |-
+      - **mocne strony (S)** i **słabe strony (W)**: czynniki **wewnętrzne**, dotyczące samej miejscowości (np. zabytki, czyste środowisko; brak kanalizacji, odpływ młodych),
+      - **szanse (O)** i **zagrożenia (T)**: czynniki **zewnętrzne**, z otoczenia (np. fundusze UE, planowana droga ekspresowa w regionie; spadek liczby ludności kraju, konkurencja sąsiednich ośrodków).
+
+      Wyniki służą do planowania strategii rozwoju gminy.
+
+  - id: geo-crs-043
+    type: pairs
+    cke: XVI.6R
+    difficulty: 2
+    prompt: 'Przyporządkuj czynnik do kategorii analizy SWOT dla małego miasteczka.'
+    pairs:
+      - ['Dobrze zachowany średniowieczny układ rynku', 'mocna strona']
+      - ['Brak sieci kanalizacyjnej na przedmieściach', 'słaba strona']
+      - ['Nowy program dotacji UE na rozwój turystyki', 'szansa']
+      - ['Starzenie się ludności w całym regionie', 'zagrożenie']
+
+  - id: geo-crs-044
+    type: tf
+    cke: XVI.6R
+    difficulty: 2
+    statement: 'W analizie SWOT gminy planowana przez państwo budowa autostrady przez region jest jej mocną stroną.'
+    answer: false
+    explanation: 'Budowa autostrady to czynnik zewnętrzny, niezależny od gminy, więc zalicza się ją do szans. Mocne strony to wewnętrzne atuty samej gminy.'

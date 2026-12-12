@@ -21,7 +21,7 @@ export function scopeParam(scope: Scope): string {
 }
 
 export function scopeLabel(scope: Scope): string {
-  if (scope.kind === 'all') return 'Wszystkie przedmioty';
+  if (scope.kind === 'all') return 'Twoje przedmioty';
   if (scope.kind === 'subject') return SUBJECTS[scope.subject].name;
   return getTopic(scope.topicId)?.title ?? '';
 }

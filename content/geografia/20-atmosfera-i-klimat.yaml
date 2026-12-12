@@ -1,0 +1,730 @@
+# Geografia (rozszerzona), Atmosfera, pogoda, klimat: budowa atmosfery, czynniki klimatotwórcze, rozkład
+# temperatury, ciśnienia i opadów, cyrkulacja, fronty, wiatry, mapa synoptyczna, strefy i typy klimatów, zmiany klimatu.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-atmosfera
+subject: geografia
+title: Atmosfera, pogoda, klimat
+cke: 'III. Atmosfera; III R. Dynamika procesów atmosferycznych'
+order: 20
+items:
+  - id: geo-atm-001
+    type: card
+    cke: III.1
+    difficulty: 1
+    title: Czynniki klimatotwórcze
+    body: |-
+      - **szerokość geograficzna**: decyduje o kącie padania promieni słonecznych i długości dnia, więc o dopływie energii,
+      - **rozkład lądów i mórz**: woda nagrzewa się i stygnie wolniej niż ląd, dlatego nad morzem amplitudy temperatury są mniejsze,
+      - **prądy morskie**: ciepłe ocieplają i zwiększają opady, zimne ochładzają i osuszają klimat wybrzeży,
+      - **wysokość nad poziomem morza**: temperatura spada średnio o ok. 0,6°C na 100 m,
+      - **ukształtowanie terenu**: pasma górskie zatrzymują masy powietrza i opady,
+      - **cyrkulacja atmosferyczna**, **pokrycie terenu** (albedo, roślinność) i **działalność człowieka**.
+
+  - id: geo-atm-002
+    type: card
+    cke: III.1R
+    difficulty: 1
+    title: Pionowa budowa atmosfery
+    body: |-
+      - **troposfera**: od ok. 8 km grubości nad biegunami do ok. 17 km nad równikiem; temperatura spada z wysokością; zawiera prawie całą parę wodną, więc tu powstają chmury i opady,
+      - **stratosfera**: do ok. 50 km; temperatura rośnie z wysokością, bo ozon pochłania promieniowanie ultrafioletowe (warstwa ozonowa),
+      - **mezosfera**: do ok. 85 km; temperatura spada do ok. -90°C; spalają się w niej meteoroidy,
+      - **termosfera**: powyżej; bardzo rozrzedzona; tu powstają zorze polarne i leży większa część jonosfery, odbijającej fale radiowe.
+
+      Skład suchego powietrza: azot ok. 78%, tlen ok. 21%, argon ok. 0,9%, dwutlenek węgla ok. 0,04%.
+
+  - id: geo-atm-003
+    type: card
+    cke: III.1R
+    difficulty: 2
+    title: Spadek temperatury z wysokością i inwersja
+    body: |-
+      Powietrze wznoszące się rozpręża się i ochładza (przemiana adiabatyczna):
+      - powietrze suche (nienasycone): o ok. 1°C na 100 m,
+      - powietrze wilgotne (nasycone, w którym zachodzi kondensacja): wolniej, średnio o ok. 0,6°C na 100 m, bo kondensacja uwalnia ciepło.
+
+      **Inwersja temperatury** to wzrost temperatury z wysokością. Tworzy się np. w pogodne, bezwietrzne noce w dolinach i kotlinach, gdzie spływa zimne powietrze. Hamuje pionowe mieszanie się powietrza, więc sprzyja mgłom i smogowi.
+
+  - id: geo-atm-004
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Rozkład temperatury powietrza na Ziemi
+    body: |-
+      Temperatura maleje od równika ku biegunom, ale:
+      - najwyższe średnie roczne temperatury notuje się w strefie zwrotnikowej (pustynie), a nie na równiku, gdzie duże zachmurzenie ogranicza nagrzewanie,
+      - **równik termiczny** (linia najwyższych temperatur) leży średnio na półkuli północnej, bo jest na niej więcej lądów,
+      - najniższe temperatury notuje się na Antarktydzie (wysoki lądolód), a na półkuli północnej we wschodniej Syberii (Ojmiakon, Wierchojańsk), a nie na biegunie północnym, gdzie ocean łagodzi mrozy.
+
+      Roczna amplituda temperatury rośnie wraz z szerokością geograficzną i z odległością od oceanu.
+
+  - id: geo-atm-005
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Rozkład ciśnienia atmosferycznego
+    body: |-
+      Przy powierzchni Ziemi układają się pasy ciśnienia:
+      - **niż równikowy**: silnie nagrzane powietrze się wznosi,
+      - **wyże zwrotnikowe** (ok. 30° N i S): powietrze opada,
+      - **niże subpolarne** (ok. 60° N i S): zbiegają się ciepłe i zimne masy powietrza,
+      - **wyże polarne**: wychłodzone, ciężkie powietrze nad obszarami polarnymi.
+
+      Na półkuli północnej pasy rozrywają kontynenty: zimą nad Azją tworzy się rozległy wyż (azjatycki), latem niż. Pogodę Europy kształtują m.in. niż islandzki i wyż azorski.
+
+  - id: geo-atm-006
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Ogólna cyrkulacja atmosfery
+    body: |-
+      Wiatr wieje od wyżu do niżu, a siła Coriolisa odchyla go (na półkuli N w prawo, na S w lewo). Powstają wiatry stałe:
+      - **pasaty**: z wyżów zwrotnikowych ku niżowi równikowemu; na półkuli N z północnego wschodu, na S z południowego wschodu,
+      - **wiatry zachodnie**: w strefie umiarkowanej, od wyżów zwrotnikowych ku niżom subpolarnym,
+      - **wiatry wschodnie polarne**: z wyżów polarnych.
+
+      Strefa zbiegania się pasatów to **strefa zbieżności międzyzwrotnikowej** (ITCZ); przesuwa się w ciągu roku za Słońcem górującym w zenicie.
+
+  - id: geo-atm-007
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Rozkład opadów na Ziemi
+    body: |-
+      - **strefa równikowa**: najwyższe opady (często ponad 2000 mm rocznie); silna konwekcja wilgotnego powietrza w niżu równikowym,
+      - **strefa zwrotnikowa**: najmniejsze opady; w wyżach powietrze opada i się ogrzewa, więc chmury się nie tworzą; najsuchsze są zachodnie wybrzeża ochładzane zimnymi prądami (Atakama, Namib),
+      - **strefa umiarkowana**: drugie maksimum, opady frontalne w niżach; maleją w głąb kontynentów,
+      - **obszary polarne**: opady bardzo małe, bo zimne powietrze zawiera mało pary wodnej.
+
+      Dużo opadów pada na stokach dowietrznych gór, mało w ich **cieniu opadowym**.
+
+  - id: geo-atm-008
+    type: card
+    cke: III.4
+    difficulty: 1
+    title: Mapa synoptyczna
+    body: |-
+      Mapa synoptyczna przedstawia stan pogody w danej chwili: **izobary** (linie jednakowego ciśnienia), ośrodki niżowe (N) i wyżowe (W), fronty atmosferyczne.
+
+      - front ciepły: linia z półkolami (czerwona),
+      - front zimny: linia z trójkątami (niebieska),
+      - front zokludowany: półkola i trójkąty na przemian po jednej stronie (fioletowa).
+
+      Znaki frontu skierowane są w stronę jego przemieszczania się. Im gęściej leżą izobary, tym silniejszy wiatr.
+
+  - id: geo-atm-009
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: Niż i wyż a pogoda
+    body: |-
+      **Niż (cyklon)**: ciśnienie najniższe w środku; na półkuli N powietrze krąży przeciwnie do ruchu wskazówek zegara i zbiega się do środka, gdzie się wznosi. Pogoda: duże zachmurzenie, opady, często silny wiatr, fronty.
+
+      **Wyż (antycyklon)**: ciśnienie najwyższe w środku; na półkuli N powietrze krąży zgodnie z ruchem wskazówek zegara i wypływa na zewnątrz, w środku opada. Pogoda: małe zachmurzenie, słaby wiatr; latem upał, zimą mróz i często mgły.
+
+      Na półkuli S kierunki krążenia są odwrotne. Zdjęcia satelitarne pokazują układ chmur, np. spiralę chmur wokół niżu.
+
+  - id: geo-atm-010
+    type: card
+    cke: III.2R
+    difficulty: 2
+    title: Front ciepły
+    body: |-
+      Ciepłe powietrze napiera na chłodne i łagodnie wślizguje się po nim w górę.
+
+      **Przed frontem**: ciśnienie spada, pojawiają się kolejno chmury pierzaste (Ci), warstwowe pierzaste (Cs), średnie warstwowe (As), a w końcu deszczowe warstwowe (Ns) z długotrwałymi opadami ciągłymi na szerokim obszarze.
+
+      **Po przejściu**: temperatura i wilgotność rosną, opady słabną lub ustają, wiatr zmienia kierunek.
+
+  - id: geo-atm-011
+    type: card
+    cke: III.2R
+    difficulty: 2
+    title: Front zimny i zokludowany
+    body: |-
+      **Front zimny**: zimne powietrze wciska się klinem pod ciepłe i gwałtownie je wypycha w górę. Tworzą się chmury kłębiaste deszczowe (Cb); opady są intensywne, przelotne, często z burzami, gradem i porywistym wiatrem, ale trwają krótko.
+
+      **Po przejściu**: temperatura spada, ciśnienie rośnie, następują przejaśnienia i poprawa widzialności.
+
+      **Front zokludowany**: szybszy front zimny dogania ciepły i wypycha ciepłe powietrze od ziemi w górę; to oznaka starzenia się niżu.
+
+  - id: geo-atm-012
+    type: card
+    cke: III.3R
+    difficulty: 2
+    title: Monsuny
+    body: |-
+      Monsuny to wiatry okresowe, zmieniające kierunek w ciągu roku wskutek różnego nagrzewania się lądu i oceanu (i przesuwania się strefy zbieżności międzyzwrotnikowej).
+
+      - **monsun letni**: ląd jest cieplejszy, nad lądem niż; wilgotne powietrze napływa znad oceanu i przynosi ulewne deszcze,
+      - **monsun zimowy**: ląd jest chłodniejszy, nad lądem wyż; suche powietrze wieje z lądu nad ocean.
+
+      Najsilniejsze monsuny występują w Azji Południowej i Południowo-Wschodniej oraz we wschodnich Chinach.
+
+  - id: geo-atm-013
+    type: card
+    cke: III.3R
+    difficulty: 1
+    title: Bryza oraz wiatry górskie i dolinne
+    body: |-
+      Wiatry lokalne o zmianie kierunku w ciągu doby, najlepiej widoczne przy pogodzie wyżowej:
+      - **bryza morska** (w dzień): ląd nagrzewa się szybciej, ciśnienie nad nim spada i wiatr wieje znad morza na ląd,
+      - **bryza lądowa** (w nocy): ląd wychładza się szybciej, wiatr wieje z lądu nad morze,
+      - **wiatr dolinny** (w dzień): wieje w górę doliny i stoków,
+      - **wiatr górski** (w nocy): chłodne powietrze spływa w dół stoków i doliny.
+
+  - id: geo-atm-014
+    type: card
+    cke: III.3R
+    difficulty: 2
+    title: Fen i inne wiatry lokalne
+    body: |-
+      **Fen**: powietrze wznosi się po stoku dowietrznym, ochładza, para wodna się skrapla i pada deszcz lub śnieg. Za grzbietem suche już powietrze opada i ogrzewa się o ok. 1°C na 100 m, czyli szybciej, niż ochładzało się powyżej poziomu kondensacji. Stąd wiatr ciepły, suchy, porywisty. W Polsce to **halny** w Tatrach, w Ameryce Północnej chinook.
+
+      Inne: **bora** (zimny wiatr spadający z gór nad Adriatyk), **mistral** (zimny wiatr w dolinie Rodanu), **sirocco** (gorący wiatr znad Sahary nad południowe Włochy), **harmattan** (suchy, pylisty wiatr znad Sahary w Afryce Zachodniej).
+
+  - id: geo-atm-015
+    type: card
+    cke: III.5
+    difficulty: 1
+    title: Strefy klimatyczne
+    body: |-
+      Strefy klimatyczne układają się równoleżnikowo, zgodnie z dopływem energii słonecznej i cyrkulacją atmosfery: równikowa, podrównikowe, zwrotnikowe, podzwrotnikowe, umiarkowane, okołobiegunowe.
+
+      W obrębie stref wyróżnia się typy klimatu, zależne głównie od odległości od oceanu, prądów morskich i ukształtowania terenu, np. w strefie umiarkowanej: morski, przejściowy, kontynentalny; w strefie podzwrotnikowej: śródziemnomorski na zachodnich wybrzeżach kontynentów, monsunowy na wschodnich.
+
+  - id: geo-atm-016
+    type: card
+    cke: III.5
+    difficulty: 2
+    title: Wybrane typy klimatów
+    body: |-
+      - **równikowy wilgotny**: ok. 25 do 28°C przez cały rok, roczna amplituda temperatury mniejsza niż dobowa, codzienne opady konwekcyjne,
+      - **zwrotnikowy suchy**: bardzo gorące lata, największe dobowe amplitudy temperatury, opady znikome,
+      - **śródziemnomorski**: suche, gorące lato (wyż zwrotnikowy) i łagodna, deszczowa zima (niże z wiatrami zachodnimi),
+      - **umiarkowany morski**: chłodne lato, łagodna zima, mała amplituda, opady przez cały rok,
+      - **umiarkowany kontynentalny**: mroźna zima, ciepłe lato, duża amplituda, maksimum opadów latem.
+
+  - id: geo-atm-017
+    type: card
+    cke: III.4R
+    difficulty: 2
+    title: Klimaty strefowe i astrefowe
+    body: |-
+      Cechy **klimatów strefowych** wynikają głównie z szerokości geograficznej (dopływ energii) i z położenia w ogólnej cyrkulacji atmosfery (pasy ciśnienia, wiatry stałe).
+
+      **Klimaty astrefowe** powstają tam, gdzie czynniki lokalne przeważają nad strefowymi. Najważniejszy jest **klimat górski**: z wysokością spada temperatura i ciśnienie, rośnie natężenie promieniowania, a opady rosną do pewnej wysokości. W wysokich górach klimat zmienia się piętrowo, podobnie jak strefy od równika ku biegunom.
+
+      Typy klimatu modyfikują też prądy morskie (np. pustynie nadbrzeżne przy zimnych prądach) i odległość od oceanu.
+
+  - id: geo-atm-018
+    type: card
+    cke: III.6R
+    difficulty: 2
+    title: Jak rozpoznać klimat z klimatogramu
+    body: |-
+      - najcieplejsze miesiące XII–II: półkula południowa,
+      - wszystkie miesiące ok. 25°C i obfite opady co miesiąc: równikowy,
+      - gorąco, deszcze latem, susza zimą: podrównikowy lub monsunowy,
+      - gorąco i prawie brak opadów: zwrotnikowy suchy,
+      - suche lato, maksimum opadów zimą: śródziemnomorski,
+      - mała amplituda, zima powyżej 0°C, opady przez cały rok: umiarkowany morski,
+      - duża amplituda, mroźna zima, maksimum opadów latem: umiarkowany kontynentalny,
+      - najcieplejszy miesiąc od 0 do 10°C: subpolarny (tundra); wszystkie miesiące poniżej 0°C: polarny.
+
+  - id: geo-atm-019
+    type: card
+    cke: III.5R
+    difficulty: 2
+    title: Klimat własnego regionu i klimat lokalny
+    body: |-
+      Przebieg roczny temperatury i opadów w swoim regionie opisuje się na podstawie danych ze stacji meteorologicznej (np. IMGW): średnie miesięczne temperatury, roczna amplituda, roczna suma opadów, miesiąc z maksimum opadów (w Polsce zwykle lipiec).
+
+      **Klimat lokalny** zależy od cech najbliższego otoczenia:
+      - w miastach powstaje **miejska wyspa ciepła** (zabudowa i asfalt gromadzą ciepło, ciepło z ogrzewania i transportu),
+      - w dolinach i kotlinach w nocy gromadzi się zimne powietrze (przymrozki, mgły, inwersje),
+      - stoki o ekspozycji południowej są cieplejsze niż północne,
+      - zbiorniki wodne i lasy łagodzą wahania temperatury.
+
+  - id: geo-atm-020
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Przyczyny zmian klimatu
+    body: |-
+      **Naturalne**: zmiany parametrów orbity i nachylenia osi Ziemi (cykle Milankovicia), zmiany aktywności Słońca, silne erupcje wulkanów (pył i aerozole siarczanowe w stratosferze chwilowo ochładzają klimat), zmiany cyrkulacji oceanicznej, w długiej skali dryf kontynentów.
+
+      **Antropogeniczne**: wzrost stężenia gazów cieplarnianych (dwutlenek węgla ze spalania paliw kopalnych, metan z hodowli bydła, pól ryżowych i składowisk, podtlenek azotu z nawozów), wylesianie, zmiany pokrycia terenu.
+
+  - id: geo-atm-021
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Skutki zmian klimatu
+    body: |-
+      Średnia temperatura przy powierzchni Ziemi wzrosła o ponad 1°C w stosunku do okresu przedprzemysłowego. Skutki:
+      - cofanie się lodowców górskich, zmniejszanie zasięgu lodu morskiego w Arktyce, topnienie lądolodów,
+      - podnoszenie się poziomu oceanu (topnienie lodu na lądach i rozszerzalność cieplna wody),
+      - częstsze fale upałów, susze i gwałtowne opady,
+      - przesuwanie się zasięgów roślin i zwierząt, bielenie raf koralowych, zakwaszanie oceanów.
+
+      Zmiany lokalne: miejska wyspa ciepła, zmiany mikroklimatu po wylesieniu lub osuszeniu terenu.
+
+  - id: geo-atm-022
+    type: card
+    cke: III.7R
+    difficulty: 3
+    title: Prawidłowości w rozmieszczeniu zjawisk atmosferycznych
+    body: |-
+      - **cyklony tropikalne** powstają nad ciepłymi oceanami (powyżej ok. 26°C), nie bliżej niż ok. 5° od równika, bo potrzebna jest siła Coriolisa,
+      - **burze** najczęściej występują w strefie równikowej (silna konwekcja),
+      - **mgły adwekcyjne** są częste nad zimnymi prądami morskimi u zachodnich wybrzeży (Peru, Namibia, Kalifornia),
+      - największe pustynie leżą w pobliżu zwrotników, zwłaszcza w zachodnich częściach kontynentów,
+      - **zorze polarne** obserwuje się głównie w strefach okołobiegunowych.
+
+  - id: geo-atm-023
+    type: flashcard
+    cke: III.1R
+    difficulty: 1
+    front: Dlaczego temperatura w stratosferze rośnie z wysokością?
+    back: Bo znajdujący się w niej ozon pochłania promieniowanie ultrafioletowe Słońca i ogrzewa powietrze.
+
+  - id: geo-atm-024
+    type: flashcard
+    cke: III.2
+    difficulty: 1
+    front: Roczna amplituda temperatury powietrza
+    back: Różnica między średnią temperaturą najcieplejszego i najchłodniejszego miesiąca. Rośnie wraz z oddalaniem się od oceanu (kontynentalizm).
+
+  - id: geo-atm-025
+    type: flashcard
+    cke: III.3
+    difficulty: 2
+    front: Strefa zbieżności międzyzwrotnikowej (ITCZ)
+    back: Strefa zbiegania się pasatów obu półkul, z silnym wznoszeniem powietrza, chmurami kłębiastymi i ulewami. Przesuwa się w ciągu roku za Słońcem górującym w zenicie.
+
+  - id: geo-atm-026
+    type: flashcard
+    cke: III.2R
+    difficulty: 1
+    front: Front atmosferyczny
+    back: Strefa przejściowa między dwiema masami powietrza o różnej temperaturze i wilgotności. Jego przejście zmienia pogodę.
+
+  - id: geo-atm-027
+    type: flashcard
+    cke: III.6
+    difficulty: 2
+    front: Efekt cieplarniany
+    back: Gazy cieplarniane (m.in. para wodna, dwutlenek węgla, metan) przepuszczają promieniowanie słoneczne, a pochłaniają długofalowe promieniowanie Ziemi i zatrzymują ciepło. Naturalny efekt podnosi średnią temperaturę przy powierzchni z ok. -18°C do ok. 15°C.
+
+  - id: geo-atm-028
+    type: flashcard
+    cke: III.4R
+    difficulty: 2
+    front: Cień opadowy
+    back: Obszar po zawietrznej stronie gór, na który spada mało opadów, bo powietrze straciło wilgoć na stoku dowietrznym, a opadając ogrzewa się i oddala od nasycenia.
+
+  - id: geo-atm-029
+    type: mcq
+    cke: III.1
+    difficulty: 2
+    question: Dlaczego Bergen w Norwegii ma znacznie łagodniejsze zimy niż miejsca w głębi Azji na tej samej szerokości geograficznej?
+    options:
+      - Ogrzewa go ciepły Prąd Północnoatlantycki, a wiatry zachodnie niosą powietrze znad oceanu
+      - Leży na mniejszej wysokości nad poziomem morza niż obszary Azji
+      - Zimą dzień jest tam dłuższy niż w głębi Azji
+      - Góry Skandynawskie zatrzymują ciepłe powietrze znad Syberii
+    answer: 0
+    explanation: Na tej samej szerokości dopływ energii słonecznej jest taki sam. O różnicy decydują ciepły prąd morski i napływ powietrza oceanicznego, które łagodzą zimę.
+
+  - id: geo-atm-030
+    type: tf
+    cke: III.1
+    difficulty: 1
+    statement: Wraz ze wzrostem wysokości nad poziomem morza temperatura powietrza w troposferze spada średnio o ok. 0,6°C na każde 100 m.
+    answer: true
+    explanation: To średni pionowy gradient temperatury w troposferze; dlatego wysokie góry są chłodniejsze od otaczających nizin.
+
+  - id: geo-atm-031
+    type: mcq
+    cke: III.1R
+    difficulty: 1
+    question: W której warstwie atmosfery zachodzą prawie wszystkie zjawiska pogodowe, takie jak chmury i opady?
+    options:
+      - W troposferze
+      - W stratosferze
+      - W mezosferze
+      - W termosferze
+    answer: 0
+    explanation: W troposferze znajduje się prawie cała para wodna i zachodzą pionowe ruchy powietrza, dlatego tam powstają chmury i opady.
+
+  - id: geo-atm-032
+    type: tf
+    cke: III.1R
+    difficulty: 2
+    statement: Troposfera jest najgrubsza nad biegunami, gdzie powietrze jest najchłodniejsze.
+    answer: false
+    explanation: Troposfera jest najgrubsza nad równikiem (ok. 17 km), gdzie silne nagrzewanie i konwekcja unoszą powietrze wysoko, a najcieńsza nad biegunami (ok. 8 km).
+
+  - id: geo-atm-033
+    type: mcq
+    cke: III.1R
+    difficulty: 3
+    question: Dlaczego wilgotne powietrze wznoszące się po stoku ochładza się wolniej niż powietrze suche?
+    options:
+      - Bo podczas skraplania pary wodnej wydziela się ciepło
+      - Bo para wodna pochłania promieniowanie słoneczne
+      - Bo wilgotne powietrze jest gęstsze i wolniej się rozpręża
+      - Bo chmury nad stokiem zatrzymują ciepło wypromieniowane przez ziemię
+    answer: 0
+    explanation: Ciepło utajone uwalniane przy kondensacji częściowo równoważy ochładzanie wskutek rozprężania, dlatego spadek temperatury wynosi ok. 0,6°C, a nie 1°C na 100 m.
+
+  - id: geo-atm-034
+    type: tf
+    cke: III.1R
+    difficulty: 2
+    statement: Inwersja temperatury w kotlinach górskich sprzyja gromadzeniu się zanieczyszczeń powietrza przy ziemi.
+    answer: true
+    explanation: Przy inwersji chłodne powietrze leży pod cieplejszym i nie unosi się, więc mieszanie pionowe jest słabe, a dym i spaliny zalegają przy ziemi.
+
+  - id: geo-atm-035
+    type: mcq
+    cke: III.2
+    difficulty: 2
+    question: Gdzie notuje się najwyższe średnie roczne temperatury powietrza na Ziemi?
+    options:
+      - Na pustyniach strefy zwrotnikowej
+      - W strefie równikowej nad Amazonią
+      - Nad oceanem w strefie równikowej
+      - Na wybrzeżach strefy podzwrotnikowej
+    answer: 0
+    explanation: Na pustyniach zwrotnikowych niebo jest prawie bezchmurne, a powietrze suche, więc nagrzewanie jest bardzo silne. Na równiku duże zachmurzenie i parowanie ograniczają wzrost temperatury.
+
+  - id: geo-atm-036
+    type: tf
+    cke: III.2
+    difficulty: 2
+    statement: Biegun zimna półkuli północnej leży we wschodniej Syberii, a nie na biegunie północnym.
+    answer: true
+    explanation: Biegun północny leży na oceanie pokrytym lodem, który łagodzi mrozy. W głębi kontynentu azjatyckiego, w wyżu zimowym, wypromieniowanie ciepła jest bardzo silne.
+
+  - id: geo-atm-037
+    type: pairs
+    cke: III.2
+    difficulty: 2
+    prompt: Dopasuj pas ciśnienia do jego położenia lub przyczyny powstania.
+    pairs:
+      - [Niż równikowy, Wznoszenie silnie nagrzanego powietrza]
+      - [Wyże zwrotnikowe, Opadanie powietrza ok. 30° od równika]
+      - [Niże subpolarne, Zbieganie się mas ciepłych i zimnych ok. 60° od równika]
+      - [Wyże polarne, Wychłodzone ciężkie powietrze nad obszarami polarnymi]
+
+  - id: geo-atm-038
+    type: mcq
+    cke: III.3
+    difficulty: 2
+    question: Z jakiego kierunku wieją pasaty na półkuli południowej?
+    options:
+      - Z południowego wschodu
+      - Z północnego wschodu
+      - Z południowego zachodu
+      - Z północnego zachodu
+    answer: 0
+    explanation: Pasaty płyną z wyżu zwrotnikowego ku równikowi, czyli na półkuli S z południa na północ, a siła Coriolisa odchyla je w lewo. W efekcie wieją z południowego wschodu.
+
+  - id: geo-atm-039
+    type: mcq
+    cke: III.3
+    difficulty: 2
+    question: Dlaczego w strefie zwrotnikowej opady są bardzo małe?
+    options:
+      - W wyżach zwrotnikowych powietrze opada i ogrzewa się, więc para wodna się nie skrapla
+      - Pasaty przynoszą tam suche powietrze znad biegunów
+      - Duże zachmurzenie zatrzymuje opady w wyższych warstwach atmosfery
+      - Słońce nigdy nie góruje tam w zenicie, więc nie ma parowania
+    answer: 0
+    explanation: Opadające powietrze ogrzewa się adiabatycznie i oddala od stanu nasycenia. Dlatego wzdłuż zwrotników leżą największe pustynie świata.
+
+  - id: geo-atm-040
+    type: cloze
+    cke: III.3
+    difficulty: 2
+    text: 'Wiatry wiejące z wyżów zwrotnikowych ku niżowi równikowemu to [[pasaty]], a wiatry wiejące w strefie umiarkowanej od wyżów zwrotnikowych ku niżom subpolarnym to wiatry [[zachodnie]].'
+
+  - id: geo-atm-041
+    type: mcq
+    cke: III.4
+    difficulty: 2
+    question: Jak porusza się powietrze w niżu barycznym na półkuli północnej?
+    options:
+      - Przeciwnie do ruchu wskazówek zegara, zbiegając się do środka
+      - Zgodnie z ruchem wskazówek zegara, zbiegając się do środka
+      - Przeciwnie do ruchu wskazówek zegara, wypływając na zewnątrz
+      - Zgodnie z ruchem wskazówek zegara, wypływając na zewnątrz
+    answer: 0
+    explanation: Powietrze płynie do ośrodka niskiego ciśnienia, a siła Coriolisa odchyla je w prawo, co daje krążenie przeciwne do ruchu wskazówek zegara. Ruch zgodny z ruchem wskazówek i rozbieżny cechuje wyż.
+
+  - id: geo-atm-042
+    type: tf
+    cke: III.4
+    difficulty: 1
+    statement: Na mapie synoptycznej gęsto ułożone izobary oznaczają słaby wiatr.
+    answer: false
+    explanation: Gęste izobary oznaczają duży spadek ciśnienia na krótkim odcinku, czyli silny wiatr.
+
+  - id: geo-atm-043
+    type: mcq
+    cke: III.4
+    difficulty: 1
+    question: Jaka pogoda towarzyszy zwykle zimą rozległemu wyżowi nad Polską?
+    options:
+      - Bezchmurne niebo, słaby wiatr, silny mróz
+      - Duże zachmurzenie, odwilż i opady deszczu
+      - Silny wiatr i obfite opady śniegu
+      - Częste burze z opadami gradu
+    answer: 0
+    explanation: W wyżu powietrze opada, więc chmury się nie tworzą. Zimą przy bezchmurnym niebie ziemia silnie wypromieniowuje ciepło i temperatura mocno spada.
+
+  - id: geo-atm-044
+    type: order
+    cke: III.2R
+    difficulty: 2
+    prompt: Ułóż rodzaje chmur w kolejności pojawiania się nad obserwatorem, do którego zbliża się front ciepły.
+    items:
+      - Chmury pierzaste (Cirrus)
+      - Chmury warstwowe pierzaste (Cirrostratus)
+      - Chmury średnie warstwowe (Altostratus)
+      - Chmury deszczowe warstwowe (Nimbostratus)
+    explanation: Powierzchnia frontu ciepłego jest łagodnie nachylona, więc najpierw widać wysokie chmury z przodu frontu, a im bliżej linii frontu przy ziemi, tym chmury są niższe i grubsze.
+
+  - id: geo-atm-045
+    type: mcq
+    cke: III.2R
+    difficulty: 2
+    question: Jaka zmiana pogody następuje zwykle po przejściu frontu zimnego?
+    options:
+      - Ochłodzenie, wzrost ciśnienia i przejaśnienia
+      - Ocieplenie, spadek ciśnienia i długotrwałe opady
+      - Ocieplenie i wzrost wilgotności powietrza
+      - Zachmurzenie warstwowe i mżawka przez kilka dni
+    answer: 0
+    explanation: Za frontem zimnym napływa chłodne powietrze, ciśnienie rośnie, a burzowe chmury przesuwają się dalej. Ocieplenie i wzrost wilgotności następują po przejściu frontu ciepłego.
+
+  - id: geo-atm-046
+    type: tf
+    cke: III.2R
+    difficulty: 2
+    statement: Opady związane z frontem ciepłym są zwykle krótkotrwałe, ulewne i połączone z burzami.
+    answer: false
+    explanation: Front ciepły daje opady ciągłe, umiarkowane i długotrwałe z chmur Nimbostratus. Krótkie ulewy i burze są typowe dla frontu zimnego.
+
+  - id: geo-atm-047
+    type: mcq
+    cke: III.3R
+    difficulty: 2
+    question: Co jest główną przyczyną monsunu letniego w Azji Południowej?
+    options:
+      - Silne nagrzanie lądu i niż nad nim, do którego napływa wilgotne powietrze znad oceanu
+      - Wyż nad lądem, z którego suche powietrze odpływa nad ocean
+      - Ciepły prąd morski płynący wzdłuż wybrzeży Indii
+      - Przesunięcie wiatrów zachodnich na równik
+    answer: 0
+    explanation: Latem ląd nagrzewa się silniej niż ocean, więc nad nim powstaje niż. Wilgotne powietrze znad Oceanu Indyjskiego napływa nad ląd i przynosi ulewy. Wyż nad lądem to sytuacja zimowa.
+
+  - id: geo-atm-048
+    type: tf
+    cke: III.3R
+    difficulty: 1
+    statement: W dzień bryza wieje z lądu nad morze.
+    answer: false
+    explanation: W dzień ląd nagrzewa się szybciej niż woda, ciśnienie nad nim jest niższe, więc wiatr wieje znad morza na ląd (bryza morska). Z lądu wieje nocą.
+
+  - id: geo-atm-049
+    type: mcq
+    cke: III.3R
+    difficulty: 3
+    question: Dlaczego powietrze po zawietrznej stronie gór przy wietrze fenowym jest cieplejsze niż na tej samej wysokości po stronie dowietrznej?
+    options:
+      - Opadając, ogrzewa się szybciej, niż ochładzało się podczas wznoszenia z kondensacją
+      - Po stronie zawietrznej nasłonecznienie jest zawsze większe
+      - Po stronie zawietrznej powietrze napływa znad cieplejszego morza
+      - Opady po stronie dowietrznej ochładzają tylko tamto zbocze
+    answer: 0
+    explanation: Wznosząc się, wilgotne powietrze ochładza się wolno (ok. 0,6°C na 100 m), bo kondensacja oddaje ciepło. Po zejściu ze szczytu suche już powietrze ogrzewa się o ok. 1°C na 100 m.
+
+  - id: geo-atm-050
+    type: pairs
+    cke: III.3R
+    difficulty: 2
+    prompt: Dopasuj wiatr lokalny do jego opisu.
+    pairs:
+      - [Halny, Ciepły suchy wiatr typu fen w Tatrach]
+      - [Bora, Zimny wiatr spadający z gór nad Adriatyk]
+      - [Mistral, Zimny wiatr wiejący doliną Rodanu]
+      - [Sirocco, Gorący wiatr znad Sahary nad południowe Włochy]
+      - [Harmattan, Suchy pylisty wiatr znad Sahary w Afryce Zachodniej]
+
+  - id: geo-atm-051
+    type: mcq
+    cke: III.5
+    difficulty: 2
+    question: Który typ klimatu ma suche, gorące lato i łagodną, deszczową zimę?
+    options:
+      - Śródziemnomorski
+      - Umiarkowany morski
+      - Podrównikowy
+      - Monsunowy
+    answer: 0
+    explanation: Latem nad obszarami śródziemnomorskimi panuje wyż zwrotnikowy, a zimą docierają niże z wiatrami zachodnimi. W klimacie podrównikowym i monsunowym deszcze padają latem.
+
+  - id: geo-atm-052
+    type: tf
+    cke: III.5
+    difficulty: 2
+    statement: W klimacie równikowym wilgotnym roczna amplituda temperatury jest mniejsza niż dobowa.
+    answer: true
+    explanation: Słońce przez cały rok góruje wysoko, więc średnie miesięczne temperatury są prawie jednakowe (różnica kilku stopni), a różnice między dniem a nocą bywają większe.
+
+  - id: geo-atm-053
+    type: mcq
+    cke: III.5
+    difficulty: 2
+    question: Czym różni się klimat umiarkowany kontynentalny od umiarkowanego morskiego?
+    options:
+      - Większą roczną amplitudą temperatury i maksimum opadów latem
+      - Mniejszą roczną amplitudą temperatury i opadami przez cały rok
+      - Łagodniejszymi zimami i chłodniejszymi latami
+      - Wyższą roczną sumą opadów i maksimum opadów zimą
+    answer: 0
+    explanation: Ląd w głębi kontynentu silnie nagrzewa się latem i wychładza zimą, więc amplituda jest duża, a opady są mniejsze i skupiają się latem.
+
+  - id: geo-atm-054
+    type: mcq
+    cke: III.4R
+    difficulty: 2
+    question: Który klimat uznaje się za astrefowy?
+    options:
+      - Wysokogórski
+      - Śródziemnomorski
+      - Równikowy wilgotny
+      - Umiarkowany kontynentalny
+    answer: 0
+    explanation: Cechy klimatu wysokogórskiego wynikają głównie z wysokości nad poziomem morza, a nie z szerokości geograficznej. Pozostałe klimaty są strefowe.
+
+  - id: geo-atm-055
+    type: tf
+    cke: III.4R
+    difficulty: 3
+    statement: Pustynie nadbrzeżne, takie jak Atakama i Namib, są przykładem modyfikacji klimatu strefowego przez zimne prądy morskie.
+    answer: true
+    explanation: Zimny prąd ochładza dolną warstwę powietrza, która staje się stabilna, więc chmury deszczowe się nie tworzą. Tworzą się tylko mgły.
+
+  - id: geo-atm-056
+    type: mcq
+    cke: III.6R
+    difficulty: 2
+    question: Na klimatogramie najwyższe temperatury przypadają na grudzień i styczeń, a opady są największe w czerwcu i lipcu, przy suchym lecie. Jaki to klimat?
+    options:
+      - Śródziemnomorski półkuli południowej
+      - Śródziemnomorski półkuli północnej
+      - Monsunowy półkuli północnej
+      - Umiarkowany morski półkuli południowej
+    answer: 0
+    explanation: Ciepłe miesiące XII i I wskazują półkulę południową. Suche lato i deszczowa zima (czerwiec, lipiec) to cecha klimatu śródziemnomorskiego, np. w Kapsztadzie.
+
+  - id: geo-atm-057
+    type: mcq
+    cke: III.6R
+    difficulty: 2
+    question: Klimatogram pokazuje średnie temperatury od 25 do 27°C w każdym miesiącu i opady powyżej 150 mm w każdym miesiącu. Do której strefy klimatycznej należy stacja?
+    options:
+      - Równikowej
+      - Podrównikowej
+      - Zwrotnikowej
+      - Podzwrotnikowej
+    answer: 0
+    explanation: Stała, wysoka temperatura i obfite opady przez cały rok są cechą strefy równikowej. W strefie podrównikowej wyraźna jest pora sucha.
+
+  - id: geo-atm-058
+    type: tf
+    cke: III.6R
+    difficulty: 2
+    statement: Jeśli średnia temperatura najcieplejszego miesiąca wynosi 6°C, a zimą spada poniżej -20°C, to stacja leży w klimacie subpolarnym (tundry).
+    answer: true
+    explanation: Najcieplejszy miesiąc w przedziale od 0 do 10°C to cecha klimatu subpolarnego; zbyt chłodne lato nie pozwala na wzrost lasu.
+
+  - id: geo-atm-059
+    type: mcq
+    cke: III.5R
+    difficulty: 2
+    question: Na stacji w centrum dużego miasta średnia temperatura roczna jest wyższa niż na stacji na podmiejskim lotnisku. Co najlepiej to wyjaśnia?
+    options:
+      - Miejska wyspa ciepła
+      - Inwersja temperatury nad miastem
+      - Większe zachmurzenie nad terenami podmiejskimi
+      - Bliskość dużego zbiornika wodnego
+    answer: 0
+    explanation: Zabudowa i nawierzchnie gromadzą ciepło, a ogrzewanie, przemysł i transport dodatkowo je oddają. Miasto jest więc cieplejsze od otoczenia, zwłaszcza nocą.
+
+  - id: geo-atm-060
+    type: tf
+    cke: III.5R
+    difficulty: 2
+    statement: W pogodne noce dna dolin są zwykle cieplejsze niż ich stoki, bo zimne powietrze unosi się do góry.
+    answer: false
+    explanation: Zimne powietrze jest cięższe i spływa w dół, gromadząc się w dolinach i kotlinach. Dlatego tam najczęściej występują przymrozki i mgły.
+
+  - id: geo-atm-061
+    type: mcq
+    cke: III.6
+    difficulty: 2
+    question: Który czynnik powoduje krótkotrwałe ochłodzenie klimatu na Ziemi?
+    options:
+      - Silna erupcja wulkanu wprowadzająca aerozole do stratosfery
+      - Wzrost stężenia dwutlenku węgla w atmosferze
+      - Wycinanie lasów równikowych
+      - Wzrost liczby pól ryżowych w Azji
+    answer: 0
+    explanation: Aerozole siarczanowe z dużych erupcji odbijają część promieniowania słonecznego i przez rok lub dwa obniżają temperaturę. Pozostałe czynniki zwiększają efekt cieplarniany.
+
+  - id: geo-atm-062
+    type: tf
+    cke: III.6
+    difficulty: 2
+    statement: Główną przyczyną współczesnego globalnego ocieplenia jest dziura ozonowa nad Antarktydą.
+    answer: false
+    explanation: Dziura ozonowa zwiększa dopływ promieniowania ultrafioletowego, ale nie jest przyczyną ocieplenia. Ocieplenie wynika głównie ze wzrostu stężenia gazów cieplarnianych.
+
+  - id: geo-atm-063
+    type: mcq
+    cke: III.6
+    difficulty: 3
+    question: Dlaczego topnienie lodu morskiego w Arktyce przyspiesza ocieplenie w tym regionie?
+    options:
+      - Ciemna woda odbija mniej promieniowania niż lód i silniej się nagrzewa
+      - Topniejący lód uwalnia do atmosfery duże ilości metanu
+      - Woda z lodu podnosi poziom oceanu i zalewa wybrzeża
+      - Topniejący lód zwiększa zasolenie wód powierzchniowych, które przez to silniej się nagrzewają
+    answer: 0
+    explanation: Lód ma duże albedo, a otwarta woda małe. Ubytek lodu oznacza więcej pochłoniętej energii, co dalej przyspiesza topnienie (dodatnie sprzężenie zwrotne). Lód morski pływa, więc jego topnienie praktycznie nie podnosi poziomu oceanu.
+
+  - id: geo-atm-064
+    type: mcq
+    cke: III.7R
+    difficulty: 2
+    question: Dlaczego cyklony tropikalne nie tworzą się w pasie kilku stopni wokół równika?
+    options:
+      - Siła Coriolisa jest tam zbyt mała, by wywołać wirowanie powietrza
+      - Temperatura wody oceanu jest tam zbyt niska
+      - Nad równikiem panuje wyż, który hamuje wznoszenie powietrza
+      - Nad równikiem jest zbyt mało pary wodnej
+    answer: 0
+    explanation: Ciepła woda i wilgoć są nad równikiem w nadmiarze, ale bez siły Coriolisa powietrze nie zaczyna wirować. Cyklony powstają zwykle od ok. 5 do 20° od równika.
+
+  - id: geo-atm-065
+    type: tf
+    cke: III.7R
+    difficulty: 2
+    statement: Mgły adwekcyjne są szczególnie częste u zachodnich wybrzeży kontynentów w strefie zwrotnikowej, opływanych przez zimne prądy morskie.
+    answer: true
+    explanation: Ciepłe, wilgotne powietrze znad oceanu ochładza się nad zimną wodą do punktu rosy i tworzy mgłę, np. na wybrzeżu Namibii i Peru.

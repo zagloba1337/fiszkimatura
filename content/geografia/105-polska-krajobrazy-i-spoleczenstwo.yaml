@@ -1,0 +1,473 @@
+# Geografia (rozszerzona): Polska, krajobrazy i ich ochrona, regiony etnograficzne, poziom życia, demografia regionów, miasto i wieś, partycypacja, ubóstwo.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-polska-krajobrazy
+subject: geografia
+title: 'Polska: krajobrazy i społeczeństwo'
+cke: 'XIV. Zróżnicowanie krajobrazowe Polski oraz XV. Zróżnicowanie społeczno-kulturowe Polski (R)'
+order: 105
+items:
+  # ---------- XIV.1R krajobrazy Polski ----------
+  - id: geo-pks-001
+    type: card
+    cke: XIV.1R
+    difficulty: 1
+    title: Krajobrazy przyrodnicze Polski
+    body: |-
+      - **wód powierzchniowych**: Wielkie Jeziora Mazurskie, czyli jeziora połączone kanałami, lasy, żeglarstwo,
+      - **leśny**: Puszcza Białowieska, jeden z najlepiej zachowanych lasów nizinnych Europy, z drzewostanami o naturalnym charakterze i żubrem,
+      - **bagienno-łąkowy**: Biebrzański Park Narodowy, czyli rozległe torfowiska, turzycowiska i łąki w dolinie rzeki, ptaki wodno-błotne, łoś,
+      - **górski ponad granicą lasu**: Karkonosze, czyli kosodrzewina, murawy wysokogórskie, kotły polodowcowe, rumowiska skalne.
+
+  - id: geo-pks-002
+    type: card
+    cke: XIV.1R
+    difficulty: 1
+    title: Krajobrazy kulturowe Polski
+    body: |-
+      - **rolniczy, wiejski**: Roztocze, czyli mozaika wąskich pól, miedze, wsie, wąwozy,
+      - **podmiejski i rezydencjalny**: miejscowości podwarszawskie, czyli domy jednorodzinne, osiedla grodzone, wille wśród lasów,
+      - **małomiasteczkowy**: Tykocin, czyli rynek, niska zabudowa, kościół i synagoga,
+      - **wielkich miast**: Poznań, czyli zwarta zabudowa śródmieścia, osiedla bloków, centra handlowe i biurowe,
+      - **przemysłowy**: Dąbrowa Górnicza, czyli rozległy kombinat metalurgiczny, bocznice, składowiska,
+      - **górniczy**: kopalnia Bełchatów, czyli ogromne wyrobisko odkrywkowe, zwałowisko, elektrownia,
+      - **komunikacyjny**: węzeł Kraków-Balice, czyli lotnisko, autostrada, linia kolejowa.
+
+  - id: geo-pks-003
+    type: pairs
+    cke: XIV.1R
+    difficulty: 2
+    prompt: 'Dopasuj przykład z podstawy programowej do rodzaju krajobrazu.'
+    pairs:
+      - ['Biebrzański Park Narodowy', 'krajobraz bagienno-łąkowy']
+      - ['Karkonosze', 'krajobraz górski ponad granicą lasu']
+      - ['Tykocin', 'krajobraz małomiasteczkowy']
+      - ['Roztocze', 'krajobraz rolniczy, wiejski']
+      - ['obszar kopalni Bełchatów', 'krajobraz górniczy']
+      - ['Dąbrowa Górnicza, kombinat metalurgiczny', 'krajobraz przemysłowy']
+
+  - id: geo-pks-004
+    type: mcq
+    cke: XIV.1R
+    difficulty: 2
+    question: 'Na zdjęciu lotniczym widać szeroki pas startowy, terminal, parkingi, wielopoziomowy węzeł autostrady i tory kolejowe prowadzące pod budynek. Jaki to krajobraz?'
+    options:
+      - komunikacyjny
+      - przemysłowy
+      - wielkich miast
+      - podmiejski i rezydencjalny
+    answer: 0
+    explanation: 'Dominują obiekty transportu: lotnisko, węzeł drogowy i kolej, jak w przykładzie Kraków-Balice. W krajobrazie przemysłowym dominowałyby hale i instalacje produkcyjne.'
+
+  - id: geo-pks-005
+    type: mcq
+    cke: XIV.1R
+    difficulty: 2
+    question: 'Na obrazie satelitarnym widać mozaikę wąskich, wydłużonych pól, miedze z zadrzewieniami, wsie wzdłuż dróg i płaty lasów na wzniesieniach. Który przykład z Polski najlepiej pasuje do tego opisu?'
+    options:
+      - Roztocze
+      - Puszcza Białowieska
+      - Wielkie Jeziora Mazurskie
+      - Karkonosze
+    answer: 0
+    explanation: 'Taki obraz to krajobraz rolniczy, wiejski. Puszcza Białowieska to zwarty las, Wielkie Jeziora Mazurskie to krajobraz wód, a Karkonosze to krajobraz górski.'
+
+  - id: geo-pks-006
+    type: tf
+    cke: XIV.1R
+    difficulty: 2
+    statement: 'Krajobraz podmiejski i rezydencjalny cechuje zwarta, wysoka zabudowa śródmiejska z przewagą funkcji biurowych.'
+    answer: false
+    explanation: 'To opis krajobrazu wielkiego miasta. Krajobraz podmiejski i rezydencjalny tworzą głównie domy jednorodzinne, osiedla grodzone i wille, często wśród zieleni.'
+
+  # ---------- XIV.2R czynniki kształtujące krajobraz ----------
+  - id: geo-pks-007
+    type: card
+    cke: XIV.2R
+    difficulty: 2
+    title: Czynniki kształtujące krajobraz
+    body: |-
+      **Przyrodnicze**: budowa geologiczna i rzeźba, klimat, wody, gleby, roślinność i zwierzęta.
+
+      **Antropogeniczne**: rolnictwo, osadnictwo, przemysł i górnictwo, transport, a także historia i tradycje (np. układ wsi, styl zabudowy).
+
+      Przykłady: krajobraz Wielkich Jezior Mazurskich ukształtował lądolód (rynny, moreny); Biebrzę tworzą płaska dolina, wysoki poziom wód gruntowych i torfy; krajobraz Bełchatowa ukształtowało wydobycie węgla brunatnego.
+
+  - id: geo-pks-008
+    type: mcq
+    cke: XIV.2R
+    difficulty: 2
+    question: 'Który czynnik ma decydujące znaczenie dla istnienia krajobrazu bagienno-łąkowego doliny Biebrzy?'
+    options:
+      - 'Płaskie dno doliny i wysoki poziom wód gruntowych sprzyjający tworzeniu się torfowisk'
+      - 'Duże deniwelacje terenu i szybki spływ wód opadowych'
+      - 'Przepuszczalne podłoże wapienne z licznymi zjawiskami krasowymi'
+      - 'Intensywne melioracje odwadniające i uprawy zbóż'
+    answer: 0
+    explanation: 'Bagna powstają tam, gdzie woda długo stagnuje przy powierzchni. Duże spadki, kras i melioracje odwadniające działają odwrotnie, osuszając teren.'
+
+  # ---------- XIV.3R ocena krajobrazu ----------
+  - id: geo-pks-009
+    type: card
+    cke: XIV.3R
+    difficulty: 2
+    title: Ocena stanu krajobrazu
+    body: |-
+      - **harmonijny**: elementy przyrodnicze i kulturowe współgrają, zabudowa pasuje skalą i formą do otoczenia, np. dobrze zachowane miasteczko z zabytkowym rynkiem,
+      - **przekształcony** (dysharmonijny): przewaga zmian wprowadzonych przez człowieka, które zaburzają ład, np. chaotyczna zabudowa podmiejska, reklamy, przypadkowe formy budynków,
+      - **zdegradowany**: zniszczone elementy środowiska i krajobrazu, np. nierekultywowane wyrobiska i hałdy, zdewastowane tereny poprzemysłowe.
+
+      Ocena uwzględnia wartości przyrodnicze, kulturowe (zabytki, układ przestrzenny) i stan zachowania.
+
+  - id: geo-pks-010
+    type: mcq
+    cke: XIV.3R
+    difficulty: 2
+    question: 'Teren po kopalni piasku: niezasypane wyrobisko, dzikie wysypisko śmieci, zniszczona pokrywa glebowa, brak roślinności. Jak ocenić ten krajobraz?'
+    options:
+      - zdegradowany
+      - harmonijny
+      - przekształcony, ale harmonijny
+      - naturalny
+    answer: 0
+    explanation: 'Zniszczone gleby, roślinność i zaśmiecenie wskazują na degradację. Po rekultywacji (np. zbiornik wodny, zalesienie) teren mógłby uzyskać nowe wartości.'
+
+  - id: geo-pks-011
+    type: tf
+    cke: XIV.3R
+    difficulty: 3
+    statement: 'Krajobraz kulturowy, w którym zabudowa i pola dominują nad przyrodą, zawsze należy ocenić jako zdegradowany.'
+    answer: false
+    explanation: 'Krajobraz rolniczy czy małomiasteczkowy może być harmonijny, jeśli zabudowa i użytkowanie ziemi współgrają z rzeźbą i tradycją. Degradacja oznacza zniszczenie wartości, a nie samą obecność człowieka.'
+
+  # ---------- XIV.4R ochrona krajobrazu ----------
+  - id: geo-pks-012
+    type: card
+    cke: XIV.4R
+    difficulty: 2
+    title: Ochrona krajobrazów
+    body: |-
+      - formy ochrony przyrody: parki narodowe i krajobrazowe, obszary chronionego krajobrazu,
+      - ochrona zabytków: rejestr zabytków, **pomniki historii**, **parki kulturowe** (tworzone przez radę gminy),
+      - **audyt krajobrazowy**: sporządza go samorząd województwa nie rzadziej niż raz na 20 lat; wskazuje m.in. krajobrazy priorytetowe,
+      - **uchwała krajobrazowa** gminy (reklamy, ogrodzenia) i **miejscowe plany zagospodarowania przestrzennego**,
+      - rekultywacja i rewitalizacja terenów zdegradowanych, wspieranie tradycyjnej zabudowy i rolnictwa.
+
+  - id: geo-pks-013
+    type: mcq
+    cke: XIV.4R
+    difficulty: 3
+    question: 'Który dokument identyfikuje krajobrazy występujące w województwie i wskazuje krajobrazy priorytetowe?'
+    options:
+      - 'audyt krajobrazowy'
+      - 'miejscowy plan zagospodarowania przestrzennego'
+      - 'uchwała krajobrazowa gminy'
+      - 'decyzja o warunkach zabudowy'
+    answer: 0
+    explanation: 'Audyt krajobrazowy sporządza samorząd województwa. Plan miejscowy i uchwała krajobrazowa działają na poziomie gminy, a decyzja o warunkach zabudowy dotyczy pojedynczej inwestycji.'
+
+  - id: geo-pks-014
+    type: tf
+    cke: XIV.4R
+    difficulty: 2
+    statement: 'Park kulturowy to forma ochrony zabytków, która pozwala gminie chronić krajobraz kulturowy, np. ograniczając reklamy i nową zabudowę.'
+    answer: true
+    explanation: 'Park kulturowy tworzy rada gminy w celu ochrony krajobrazu kulturowego i wyróżniających się terenów z zabytkami; może wprowadzić zakazy i ograniczenia.'
+
+  # ---------- XV.1R regiony etnograficzne ----------
+  - id: geo-pks-015
+    type: card
+    cke: XV.1R
+    difficulty: 2
+    title: Regiony etnograficzne Polski
+    body: |-
+      - **Kaszuby**: język kaszubski, ustawowo uznany **język regionalny** (od 2005 r.), haft kaszubski,
+      - **Kurpie** (Puszcza Zielona i Biała): wycinanki, palmy wielkanocne, tradycje bartnicze,
+      - **Podhale**: górale, gwara, haft **parzenica** na spodniach, budownictwo drewniane i **styl zakopiański** (Stanisław Witkiewicz),
+      - **Księstwo Łowickie**: barwne **pasiaki**, wycinanki łowickie, procesja Bożego Ciała w strojach,
+      - **Górny Śląsk**: odrębna mowa (etnolekt śląski), osiedla robotnicze,
+      - **Łemkowie** (Beskid Niski): mniejszość etniczna, drewniane cerkwie.
+
+  - id: geo-pks-016
+    type: pairs
+    cke: XV.1R
+    difficulty: 2
+    prompt: 'Dopasuj element kultury ludowej do regionu.'
+    pairs:
+      - ['język regionalny uznany ustawą z 2005 r.', 'Kaszuby']
+      - ['parzenica i styl zakopiański', 'Podhale']
+      - ['barwne pasiaki i procesje w strojach ludowych', 'Łowicz i okolice']
+      - ['wycinanki i palmy z Puszczy Zielonej', 'Kurpie']
+      - ['drewniane cerkwie w Beskidzie Niskim', 'Łemkowszczyzna']
+
+  - id: geo-pks-017
+    type: tf
+    cke: XV.1R
+    difficulty: 2
+    statement: 'Łemkowie, zamieszkujący dawniej głównie Beskid Niski, są w polskim prawie uznani za mniejszość narodową.'
+    answer: false
+    explanation: 'Ustawa o mniejszościach narodowych i etnicznych oraz o języku regionalnym zalicza Łemków do mniejszości etnicznych, czyli grup, które nie utożsamiają się z narodem mającym własne państwo.'
+
+  # ---------- XV.2R poziom życia ----------
+  - id: geo-pks-018
+    type: card
+    cke: XV.2R
+    difficulty: 2
+    title: Poziom życia w regionach Polski
+    body: |-
+      Mierniki: warunki mieszkaniowe (powierzchnia na osobę, wyposażenie), infrastruktura komunalna (wodociąg, **kanalizacja**, gaz), dostęp do lekarzy i szpitali, szkół i przedszkoli, kultury (kina, biblioteki, teatry), stan środowiska, dochody.
+
+      Prawidłowości:
+      - najwyższy poziom w dużych miastach, zwłaszcza w **Warszawie** i jej otoczeniu,
+      - niższy na wsi (zwłaszcza dostęp do kanalizacji, specjalistów, kultury) i w regionach peryferyjnych **wschodniej Polski**,
+      - silne kontrasty wewnątrz województw; dlatego do celów statystycznych UE od 2018 r. wydzielono region **Warszawski stołeczny** z województwa mazowieckiego.
+
+  - id: geo-pks-019
+    type: mcq
+    cke: XV.2R
+    difficulty: 2
+    question: 'Który wskaźnik najlepiej pokaże różnice w dostępie do ochrony zdrowia między powiatami?'
+    options:
+      - 'Liczba lekarzy na 10 tys. mieszkańców'
+      - 'Liczba ludności powiatu'
+      - 'Odsetek ludności w wieku przedprodukcyjnym'
+      - 'Powierzchnia użytków rolnych na mieszkańca'
+    answer: 0
+    explanation: 'Wartość przeliczona na liczbę mieszkańców pozwala porównywać powiaty różnej wielkości. Sama liczba ludności czy struktura wieku nie mówią o dostępności usług medycznych.'
+
+  - id: geo-pks-020
+    type: tf
+    cke: XV.2R
+    difficulty: 2
+    statement: 'Dostęp do sieci kanalizacyjnej jest w Polsce wyraźnie gorszy na wsi niż w miastach.'
+    answer: true
+    explanation: 'Na wsi zabudowa jest rozproszona, a budowa sieci kosztowna, więc wiele gospodarstw korzysta ze zbiorników bezodpływowych lub przydomowych oczyszczalni.'
+
+  # ---------- XV.3R zachowania prokreacyjne ----------
+  - id: geo-pks-021
+    type: card
+    cke: XV.3R
+    difficulty: 2
+    title: Zachowania prokreacyjne Polaków
+    body: |-
+      - dzietność jest niska w całym kraju, a kobiety coraz później rodzą pierwsze dziecko (średnio ok. 28–29 lat, 2022),
+      - stosunkowo wysokim przyrostem naturalnym wyróżniają się m.in. **Kaszuby** (np. powiat kartuski) i strefy podmiejskie dużych miast, do których przenoszą się młode rodziny,
+      - niskie wartości mają regiony starzejące się i tracące młodych przez migracje.
+
+      Uwarunkowania: model rodziny i tradycje, religijność, wykształcenie i aktywność zawodowa kobiet, sytuacja mieszkaniowa, dostęp do żłobków i przedszkoli, polityka prorodzinna (od 2024 r. świadczenie 800+).
+
+  - id: geo-pks-022
+    type: mcq
+    cke: XV.3R
+    difficulty: 3
+    question: 'Gminy podmiejskie dużych miast mają wyższy przyrost naturalny niż wiele peryferyjnych gmin wiejskich. Co najlepiej to wyjaśnia?'
+    options:
+      - 'Napływ młodych par w wieku rodzicielskim, które budują tam domy'
+      - 'Wyraźnie wyższa dzietność ludności rolniczej w strefie podmiejskiej'
+      - 'Mniejsza liczba zgonów, bo gminy podmiejskie mają lepszy klimat'
+      - 'Odpływ młodych ludzi ze strefy podmiejskiej do centrum miasta'
+    answer: 0
+    explanation: 'Struktura wieku decyduje o liczbie urodzeń i zgonów. W gminach podmiejskich przybywa ludzi w wieku 25–40 lat, a w gminach peryferyjnych przeważają starsi, bo młodzi wyjechali.'
+
+  - id: geo-pks-023
+    type: tf
+    cke: XV.3R
+    difficulty: 2
+    statement: 'Przesuwanie decyzji o pierwszym dziecku na późniejszy wiek sprzyja zmniejszaniu się liczby urodzeń.'
+    answer: true
+    explanation: 'Późniejszy start skraca okres, w którym rodzi się kolejne dzieci, więc częściej rodziny poprzestają na jednym lub dwojgu dzieciach.'
+
+  # ---------- XV.4R depopulacja wsi, wieś i miasto ----------
+  - id: geo-pks-024
+    type: card
+    cke: XV.4R
+    difficulty: 2
+    title: Depopulacja wsi; życie na wsi i w mieście
+    body: |-
+      **Wyludnianie się wsi** dotyczy głównie obszarów peryferyjnych, z dala od dużych miast, m.in. we wschodniej części Podlasia i Lubelszczyzny. Przyczyny: brak pracy poza rolnictwem, słaba komunikacja zbiorowa, odpływ młodych na studia i do pracy, starzenie się mieszkańców, likwidacja szkół i usług.
+
+      **Wieś**: zalety: cisza, przestrzeń, przyroda, tańsza ziemia; wady: dojazdy, gorszy dostęp do usług i pracy.
+
+      **Duże miasto**: zalety: rynek pracy, uczelnie, kultura, szpitale; wady: koszty mieszkań, hałas, korki, zanieczyszczenie powietrza.
+
+  - id: geo-pks-025
+    type: mcq
+    cke: XV.4R
+    difficulty: 2
+    question: 'Która przyczyna najbardziej przyczynia się do wyludniania wsi położonej daleko od miast?'
+    options:
+      - 'Brak pozarolniczych miejsc pracy i odpływ młodych ludzi'
+      - 'Napływ mieszkańców miast budujących domy jednorodzinne'
+      - 'Wysoki przyrost naturalny prowadzący do przeludnienia'
+      - 'Rozwój komunikacji zbiorowej ułatwiający dojazdy do pracy'
+    answer: 0
+    explanation: 'Młodzi wyjeżdżają tam, gdzie jest praca i nauka, więc wieś się starzeje i traci mieszkańców. Napływ mieszczuchów i dobra komunikacja hamują depopulację, a przyrost naturalny w takich wsiach jest zwykle ujemny.'
+
+  # ---------- XV.5R gettoizacja ----------
+  - id: geo-pks-026
+    type: card
+    cke: XV.5R
+    difficulty: 2
+    title: Gettoizacja przestrzeni miasta
+    body: |-
+      **Gettoizacja**: skupianie się w odizolowanych częściach miasta grup o podobnym statusie, odciętych od reszty mieszkańców.
+
+      - **getta biedy**: zaniedbane kwartały starych kamienic, budynki z dużym udziałem mieszkań socjalnych,
+      - **getta bogactwa**: **osiedla grodzone** z ogrodzeniem, szlabanem, ochroną.
+
+      Przyczyny: różnice dochodów i cen mieszkań, polityka mieszkaniowa, potrzeba poczucia bezpieczeństwa i prestiżu.
+
+      Konsekwencje: segregacja społeczna, utrwalanie ubóstwa i gorszych szans edukacyjnych, zawłaszczenie i przerwanie przestrzeni publicznej, spadek zaufania między mieszkańcami.
+
+  - id: geo-pks-027
+    type: tf
+    cke: XV.5R
+    difficulty: 2
+    statement: 'Osiedla grodzone, choć zamieszkują je zamożni ludzie, są również przejawem gettoizacji przestrzeni miasta.'
+    answer: true
+    explanation: 'Gettoizacja to izolacja grup społecznych w przestrzeni. Osiedla grodzone wydzielają zamożnych mieszkańców i ograniczają dostęp do przestrzeni dla innych.'
+
+  - id: geo-pks-028
+    type: mcq
+    cke: XV.5R
+    difficulty: 2
+    question: 'Które działanie najskuteczniej przeciwdziała tworzeniu się gett biedy w mieście?'
+    options:
+      - 'Rozpraszanie mieszkań socjalnych w różnych dzielnicach i rewitalizacja zaniedbanych kwartałów'
+      - 'Skupienie wszystkich mieszkań socjalnych w jednym nowym osiedlu na obrzeżach'
+      - 'Ograniczenie komunikacji miejskiej do dzielnic o niskich dochodach'
+      - 'Grodzenie osiedli i dopuszczanie do nich tylko mieszkańców'
+    answer: 0
+    explanation: 'Mieszanie zabudowy o różnym statusie i kompleksowa odnowa zaniedbanych miejsc zmniejszają izolację. Koncentracja mieszkań socjalnych, odcięcie komunikacyjne i grodzenie pogłębiają segregację.'
+
+  # ---------- XV.6R genius loci ----------
+  - id: geo-pks-029
+    type: card
+    cke: XV.6R
+    difficulty: 1
+    title: Genius loci miast
+    body: |-
+      **Genius loci** (duch miejsca) to niepowtarzalny charakter miejsca, wynikający z położenia, historii, architektury, tradycji i ludzi.
+
+      Przykłady: **Kraków** (Wawel, Rynek, dawna stolica), **Gdańsk** (dawne miasto hanzeatyckie, Długi Targ, Żuraw, stocznia i Solidarność), **Toruń** (gotyckie miasto Kopernika, pierniki), **Łódź** (XIX-wieczne miasto przemysłowe: fabryki z czerwonej cegły, pałace fabrykantów, ulica Piotrkowska), **Zamość** (renesansowe „miasto idealne”), **Wrocław** (miasto na wyspach i licznych mostach).
+
+  - id: geo-pks-030
+    type: pairs
+    cke: XV.6R
+    difficulty: 2
+    prompt: 'Dopasuj miasto do elementu jego genius loci.'
+    pairs:
+      - ['Łódź', 'fabryki z czerwonej cegły i pałace fabrykantów']
+      - ['Toruń', 'gotyckie kamienice i tradycja piernikarska']
+      - ['Gdańsk', 'dziedzictwo Hanzy i Żuraw nad Motławą']
+      - ['Zamość', 'renesansowy układ „miasta idealnego”']
+      - ['Wrocław', 'wyspy na Odrze i liczne mosty']
+
+  - id: geo-pks-031
+    type: tf
+    cke: XV.6R
+    difficulty: 1
+    statement: 'Genius loci to termin określający wyłącznie wartość przyrodniczą miejsca, np. bogactwo gatunków roślin.'
+    answer: false
+    explanation: 'Genius loci to duch miejsca: jego niepowtarzalny charakter, na który składają się historia, architektura, krajobraz, tradycje i ludzie.'
+
+  # ---------- XV.7R preferencje wyborcze ----------
+  - id: geo-pks-032
+    type: card
+    cke: XV.7R
+    difficulty: 3
+    title: Geografia wyborcza Polski
+    body: |-
+      Wyniki wyborów (dane Państwowej Komisji Wyborczej) dla gmin lub powiatów można przedstawić w GIS **kartogramem** (odsetek głosów, frekwencja) i nałożyć na inne warstwy, np. dawne granice zaborów, wskaźnik urbanizacji, wykształcenie.
+
+      Utrwalone prawidłowości: wyraźne różnice między **wschodem i południowym wschodem** a **zachodem i północą** kraju, częściowo pokrywające się z granicami zaborów i obszarem powojennych przesiedleń, oraz różnice między **dużymi miastami a wsią**. Frekwencja jest zwykle najwyższa w dużych miastach.
+
+      Wyjaśnienia szuka się w historii, strukturze wieku i wykształcenia, religijności i sytuacji gospodarczej.
+
+  - id: geo-pks-033
+    type: mcq
+    cke: XV.7R
+    difficulty: 2
+    question: 'Którą metodą najlepiej przedstawić w GIS odsetek głosów oddanych na komitet w poszczególnych gminach?'
+    options:
+      - kartogramu
+      - kropkową
+      - izolinii
+      - ruchu
+    answer: 0
+    explanation: 'Odsetek głosów to wartość względna przypisana do jednostki administracyjnej, więc właściwy jest kartogram. Izolinie służą zjawiskom ciągłym, a metoda ruchu przemieszczeniom.'
+
+  - id: geo-pks-034
+    type: tf
+    cke: XV.7R
+    difficulty: 3
+    statement: 'Zbieżność przestrzennego zróżnicowania wyników wyborów z dawnymi granicami zaborów sama w sobie dowodzi, że jedyną przyczyną różnic są wydarzenia z XIX w.'
+    answer: false
+    explanation: 'Zbieżność to korelacja przestrzenna. Granice zaborów pokrywają się też z różnicami w urbanizacji, strukturze wieku czy wykształcenia, więc przyczyn jest wiele i trzeba je weryfikować na innych danych.'
+
+  # ---------- XV.8R partycypacja społeczna ----------
+  - id: geo-pks-035
+    type: card
+    cke: XV.8R
+    difficulty: 2
+    title: Partycypacja społeczna
+    body: |-
+      **Partycypacja**: udział mieszkańców w podejmowaniu decyzji i działaniach dotyczących ich otoczenia.
+
+      Formy: **budżet obywatelski** (w miastach na prawach powiatu obowiązkowy od 2019 r., co najmniej 0,5% wydatków gminy), konsultacje społeczne (np. planów miejscowych), rady osiedli i sołectwa, inicjatywa lokalna, organizacje pozarządowe, wolontariat, lokalne grupy działania na wsi.
+
+      Korzyści: lepiej dopasowane inwestycje, poczucie wpływu i odpowiedzialności, więzi sąsiedzkie, wyższa jakość życia.
+
+  - id: geo-pks-036
+    type: mcq
+    cke: XV.8R
+    difficulty: 2
+    question: 'Mieszkańcy zgłosili projekt skweru z ławkami, który wygrał głosowanie i został sfinansowany z części wydatków miasta przeznaczonej na pomysły obywateli. Jaka to forma partycypacji?'
+    options:
+      - 'budżet obywatelski'
+      - 'referendum lokalne'
+      - 'miejscowy plan zagospodarowania przestrzennego'
+      - 'audyt krajobrazowy'
+    answer: 0
+    explanation: 'W budżecie obywatelskim mieszkańcy zgłaszają i wybierają w głosowaniu projekty finansowane z budżetu gminy. Referendum rozstrzyga ważne sprawy gminy, a plan miejscowy i audyt to dokumenty planistyczne.'
+
+  # ---------- XV.9R ubóstwo i wykluczenie ----------
+  - id: geo-pks-037
+    type: card
+    cke: XV.9R
+    difficulty: 2
+    title: Ubóstwo w Polsce
+    body: |-
+      GUS mierzy ubóstwo trzema granicami:
+      - **skrajne**: wydatki poniżej **minimum egzystencji** (zagrożenie biologicznego przetrwania),
+      - **relatywne**: wydatki poniżej połowy średnich wydatków gospodarstw domowych,
+      - **ustawowe**: dochód poniżej progu uprawniającego do świadczeń pomocy społecznej.
+
+      Ubóstwo jest częstsze **na wsi**, w regionach **wschodniej Polski**, w rodzinach wielodzietnych, z osobami z niepełnosprawnością, o niskim wykształceniu i utrzymujących się ze świadczeń. Przeciwdziałanie: aktywizacja zawodowa, edukacja, dostęp do usług, świadczenia, budownictwo społeczne, działania organizacji pozarządowych i **solidarność społeczna** (banki żywności, zbiórki, wolontariat).
+
+  - id: geo-pks-038
+    type: flashcard
+    cke: XV.9R
+    difficulty: 2
+    front: Ubóstwo skrajne (definicja GUS)
+    back: 'Sytuacja gospodarstwa domowego, którego wydatki są niższe niż minimum egzystencji, czyli poziom pozwalający jedynie zaspokoić najbardziej podstawowe potrzeby. Poniżej tej granicy zagrożone jest biologiczne przetrwanie.'
+
+  - id: geo-pks-039
+    type: mcq
+    cke: XV.9R
+    difficulty: 3
+    question: 'Uczeń postawił hipotezę: „Zasięg ubóstwa w województwach zależy głównie od poziomu bezrobocia”. Które dane najlepiej posłużą do jej sprawdzenia?'
+    options:
+      - 'Zestawienie stopy bezrobocia i odsetka osób w ubóstwie dla wszystkich województw w tym samym roku'
+      - 'Liczba osób bezrobotnych w województwie mazowieckim w kolejnych latach'
+      - 'Liczba gospodarstw domowych w poszczególnych województwach'
+      - 'Odsetek osób w ubóstwie w jednym województwie, porównany ze średnią krajową'
+    answer: 0
+    explanation: 'Do zweryfikowania związku potrzebne są obie zmienne dla wielu jednostek z tego samego okresu. Dane o jednej zmiennej albo o jednym województwie nie pozwalają ocenić zależności.'
+
+  - id: geo-pks-040
+    type: tf
+    cke: XV.9R
+    difficulty: 2
+    statement: 'W Polsce zasięg ubóstwa skrajnego jest wyższy na wsi niż w dużych miastach.'
+    answer: true
+    explanation: 'Na wsi częściej występują niskie dochody, wielodzietność, niższe wykształcenie i słabszy dostęp do pracy. W największych miastach zasięg ubóstwa jest najniższy.'

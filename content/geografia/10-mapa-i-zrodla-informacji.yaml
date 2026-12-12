@@ -1,0 +1,629 @@
+# Geografia (rozszerzona): źródła informacji geograficznej, mapa, metody kartograficzne, GPS, GIS, metody badań.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-mapa
+subject: geografia
+title: Mapa, źródła informacji i GIS
+cke: 'I. Źródła informacji geograficznej i technologie geoinformacyjne (P) oraz I. Metody badań geograficznych (R)'
+order: 10
+items:
+  # ---------- I.1 źródła informacji ----------
+  - id: geo-map-001
+    type: card
+    cke: I.1
+    difficulty: 1
+    title: Źródła informacji geograficznej
+    body: |-
+      **Pierwotne (bezpośrednie)**: dane zebrane samodzielnie, czyli obserwacje i pomiary w terenie, wywiady, ankiety.
+
+      **Wtórne (pośrednie)**: opracowania innych, np. mapy, roczniki statystyczne GUS, raporty, publikacje, bazy danych w internecie.
+
+      Przydatność źródła oceniamy według: aktualności, wiarygodności autora lub instytucji, szczegółowości (np. skali mapy, poziomu agregacji danych) i zakresu (czy dotyczy badanego obszaru i okresu).
+
+  - id: geo-map-002
+    type: mcq
+    cke: I.1
+    difficulty: 2
+    question: 'Które z wymienionych źródeł jest źródłem pierwotnym informacji geograficznej?'
+    options:
+      - 'Wyniki pomiaru natężenia ruchu na skrzyżowaniu wykonanego przez ucznia'
+      - 'Tabela liczby ludności gmin z Banku Danych Lokalnych GUS'
+      - 'Mapa użytkowania ziemi w atlasie szkolnym'
+      - 'Raport o stanie środowiska województwa'
+    answer: 0
+    explanation: 'Źródło pierwotne to dane zebrane bezpośrednio przez badacza (pomiar, obserwacja, wywiad). Dane GUS, mapa w atlasie i raport to opracowania innych, czyli źródła wtórne.'
+
+  - id: geo-map-003
+    type: tf
+    cke: I.1
+    difficulty: 2
+    statement: 'Do analizy obecnego zasięgu zabudowy w strefie podmiejskiej najbardziej przydatna jest mapa topograficzna wydana kilkadziesiąt lat temu, bo ma dużą skalę.'
+    answer: false
+    explanation: 'Duża skala daje szczegółowość, ale stara mapa nie jest aktualna. Do oceny obecnej zabudowy lepsza jest aktualna ortofotomapa lub świeże zdjęcie satelitarne. Stara mapa przyda się do porównania zmian.'
+
+  # ---------- I.2 metody prezentacji i rodzaje map ----------
+  - id: geo-map-004
+    type: card
+    cke: I.2
+    difficulty: 1
+    title: Rodzaje map
+    body: |-
+      Według treści:
+      - **ogólnogeograficzne**: przedstawiają wiele elementów środowiska (rzeźbę, wody, osadnictwo, drogi), np. mapy topograficzne,
+      - **tematyczne**: przedstawiają wybrane zjawisko, np. mapy klimatyczne, gleb, gęstości zaludnienia, synoptyczne.
+
+      Według skali: **wielkoskalowe** (plany, mapy topograficzne), **średnioskalowe** i **małoskalowe** (mapy kontynentów, świata).
+
+  - id: geo-map-054
+    type: tf
+    cke: I.2
+    difficulty: 2
+    statement: 'Mapa topograficzna jest mapą tematyczną, ponieważ przedstawia przede wszystkim rzeźbę terenu.'
+    answer: false
+    explanation: 'Mapa topograficzna to mapa ogólnogeograficzna: oprócz rzeźby pokazuje wody, roślinność, osadnictwo, drogi i granice. Mapa tematyczna skupia się na wybranym zjawisku.'
+
+  - id: geo-map-005
+    type: card
+    cke: I.2
+    difficulty: 2
+    title: Skala mapy jako pojęcie
+    body: |-
+      Skala to stopień zmniejszenia odległości na mapie w stosunku do terenu. Formy zapisu:
+      - **liczbowa**, np. 1:50 000 (1 cm na mapie to 50 000 cm w terenie),
+      - **mianowana**, np. 1 cm na mapie odpowiada 500 m w terenie,
+      - **liniowa (podziałka)**: odcinek z podziałem na odległości w terenie.
+
+      **Im mniejszy mianownik, tym większa skala**: mapa jest bardziej szczegółowa, a ten sam arkusz obejmuje mniejszy obszar.
+
+  - id: geo-map-006
+    type: mcq
+    cke: I.2
+    difficulty: 2
+    question: 'Ten sam obszar przedstawiono na dwóch mapach: w skali 1:25 000 i 1:100 000. Które zdanie jest poprawne?'
+    options:
+      - 'Mapa 1:25 000 ma większą skalę i pokazuje obszar dokładniej'
+      - 'Mapa 1:100 000 ma większą skalę, bo ma większy mianownik'
+      - 'Obie mapy mają tę samą dokładność, różnią się tylko formatem arkusza'
+      - 'Mapa 1:100 000 pokazuje obszar dokładniej, bo obejmuje go w całości'
+    answer: 0
+    explanation: 'Większa skala to mniejszy mianownik. Mapa 1:25 000 przedstawia teren w mniejszym zmniejszeniu, więc mieści więcej szczegółów.'
+
+  - id: geo-map-007
+    type: tf
+    cke: I.2
+    difficulty: 3
+    statement: 'Po skserowaniu mapy z powiększeniem nadal poprawnie można odczytywać odległości z podziałki liniowej, ale nie ze skali liczbowej nadrukowanej na mapie.'
+    answer: true
+    explanation: 'Podziałka liniowa powiększa się razem z mapą, więc zachowuje poprawną relację do terenu. Zapis liczbowy (np. 1:50 000) po powiększeniu przestaje odpowiadać rzeczywistej skali kopii.'
+
+  - id: geo-map-008
+    type: flashcard
+    cke: I.2
+    difficulty: 2
+    front: Generalizacja kartograficzna
+    back: 'Upraszczanie treści mapy przy zmniejszaniu skali: wybór najważniejszych obiektów, uproszczenie ich kształtu, łączenie drobnych elementów, zastępowanie ich znakami umownymi.'
+
+  # ---------- I.3R metody kartograficzne (ilościowe i jakościowe) ----------
+  - id: geo-map-009
+    type: card
+    cke: I.3R
+    difficulty: 2
+    title: Metody prezentacji cech jakościowych
+    body: |-
+      - **sygnaturowa**: znaki punktowe lub liniowe w miejscu obiektu (obrazkowe, geometryczne, literowe), np. kopalnie, zabytki,
+      - **zasięgów**: linia lub barwa wyznacza obszar występowania zjawiska, np. zasięg uprawy, lądolodu,
+      - **powierzchniowa jakościowa (chorochromatyczna)**: barwy oznaczają rodzaje obszarów, np. mapa gleb, geologiczna, użytkowania ziemi.
+
+      Sygnatury o wielkości proporcjonalnej do wartości przedstawiają już cechy ilościowe.
+
+  - id: geo-map-010
+    type: card
+    cke: I.3R
+    difficulty: 2
+    title: Metody prezentacji cech ilościowych
+    body: |-
+      - **kropkowa**: każda kropka oznacza stałą liczbę jednostek, umieszczona tam, gdzie zjawisko występuje,
+      - **kartogram**: natężenie zjawiska w jednostkach odniesienia (gminy, województwa) barwą lub szrafem; **wartości względne** (np. gęstość zaludnienia, %),
+      - **kartodiagram**: diagramy w jednostkach odniesienia; **wartości bezwzględne**, często też struktura,
+      - **izolinii**: linie łączące punkty o tej samej wartości zjawiska ciągłego (temperatura, opady),
+      - **ruchu (strzałkowa)**: kierunek i wielkość przemieszczeń (migracje, wymiana handlowa).
+
+  - id: geo-map-011
+    type: mcq
+    cke: I.3R
+    difficulty: 2
+    question: 'Którą metodą kartograficzną najwłaściwiej przedstawić gęstość zaludnienia w powiatach Polski?'
+    options:
+      - kartogramu
+      - kartodiagramu
+      - sygnaturową
+      - ruchu
+    answer: 0
+    explanation: 'Gęstość zaludnienia to wartość względna (osoby na km²) przypisana do jednostki odniesienia, a do takich danych służy kartogram. Kartodiagram przedstawia wartości bezwzględne, np. liczbę ludności.'
+
+  - id: geo-map-012
+    type: mcq
+    cke: I.3R
+    difficulty: 3
+    question: 'Uczeń przedstawił kartogramem liczbę mieszkańców (w tysiącach) poszczególnych województw. Na czym polega błąd?'
+    options:
+      - 'Kartogram służy do wartości względnych, a liczba mieszkańców jest wartością bezwzględną zależną od wielkości jednostki'
+      - 'Kartogramem można przedstawiać tylko zjawiska przyrodnicze, a nie społeczne'
+      - 'Kartogram wymaga podania danych dla punktów, a nie dla jednostek administracyjnych'
+      - 'Liczbę mieszkańców należy przedstawić metodą izolinii, bo jest zjawiskiem ciągłym'
+    answer: 0
+    explanation: 'Barwa kartogramu sugeruje natężenie zjawiska na jednostkę powierzchni. Duże województwo „ciemnieje” tylko z powodu swojej wielkości. Wartości bezwzględne pokazuje się kartodiagramem lub metodą kropkową.'
+
+  - id: geo-map-013
+    type: pairs
+    cke: I.3R
+    difficulty: 2
+    prompt: 'Dopasuj zjawisko do najwłaściwszej metody kartograficznej.'
+    pairs:
+      - ['Kierunki i wielkość migracji zagranicznych', 'metoda ruchu']
+      - ['Rozmieszczenie typów gleb', 'metoda powierzchniowa jakościowa']
+      - ['Średnia roczna temperatura powietrza', 'metoda izolinii']
+      - ['Struktura użytków rolnych w województwach', 'kartodiagram']
+      - ['Lokalizacja elektrowni wodnych', 'metoda sygnaturowa']
+      - ['Udział lasów w powierzchni gmin (%)', 'kartogram']
+
+  - id: geo-map-014
+    type: pairs
+    cke: I.3R
+    difficulty: 1
+    prompt: 'Dopasuj nazwę izolinii do zjawiska.'
+    pairs:
+      - ['izotermy', 'temperatura powietrza']
+      - ['izohiety', 'suma opadów']
+      - ['izobary', 'ciśnienie atmosferyczne']
+      - ['poziomice (izohipsy)', 'wysokość nad poziomem morza']
+      - ['izobaty', 'głębokość zbiornika wodnego']
+
+  - id: geo-map-015
+    type: tf
+    cke: I.3R
+    difficulty: 3
+    statement: 'Na kartogramie wykonanym w GIS z tych samych danych obraz przestrzennego zróżnicowania może wyglądać inaczej w zależności od przyjętych przedziałów klasowych.'
+    answer: true
+    explanation: 'Wybór liczby i granic przedziałów (klas) decyduje, które jednostki otrzymają tę samą barwę. Ten sam zbiór danych może więc dawać różne wrażenie kontrastów.'
+
+  # ---------- odwzorowania (I.3 czytanie map) ----------
+  - id: geo-map-016
+    type: card
+    cke: I.3
+    difficulty: 2
+    title: Odwzorowania kartograficzne
+    body: |-
+      Odwzorowanie to sposób przeniesienia siatki geograficznej z kuli na płaszczyznę (powstaje siatka kartograficzna). Podział:
+      - według powierzchni: **azymutalne** (płaszczyzna), **walcowe**, **stożkowe**,
+      - według położenia: normalne, poprzeczne, ukośne,
+      - według wierności: **wiernokątne**, **wiernopolowe**, wiernoodległościowe (tylko w wybranych kierunkach), dowolne.
+
+      Żadne odwzorowanie nie jest jednocześnie wiernokątne i wiernopolowe, więc każda mapa coś zniekształca.
+
+  - id: geo-map-017
+    type: mcq
+    cke: I.3
+    difficulty: 2
+    question: 'Na mapie świata w odwzorowaniu Merkatora Grenlandia wydaje się podobnej wielkości jak Afryka. Z czego to wynika?'
+    options:
+      - 'Odwzorowanie walcowe wiernokątne silnie powiększa pola ku biegunom'
+      - 'Odwzorowanie azymutalne normalne zniekształca obszary przy równiku'
+      - 'Odwzorowanie wiernopolowe zachowuje kształty, ale nie powierzchnie'
+      - 'Odwzorowanie stożkowe przedstawia bieguny jako odcinki'
+    answer: 0
+    explanation: 'Merkator to walcowe normalne odwzorowanie wiernokątne. Zachowuje kąty, ale skala pól rośnie wraz z szerokością geograficzną, więc obszary okołobiegunowe są silnie powiększone.'
+
+  - id: geo-map-018
+    type: pairs
+    cke: I.3
+    difficulty: 3
+    prompt: 'Dopasuj odwzorowanie (położenie normalne) do obszaru, który najlepiej przedstawia.'
+    pairs:
+      - ['azymutalne', 'obszary okołobiegunowe']
+      - ['walcowe', 'obszary wokół równika']
+      - ['stożkowe', 'obszary w średnich szerokościach']
+
+  - id: geo-map-019
+    type: tf
+    cke: I.3
+    difficulty: 2
+    statement: 'Odwzorowanie Merkatora jest używane w nawigacji, ponieważ linia o stałym kursie (loksodroma) jest na nim linią prostą.'
+    answer: true
+    explanation: 'W odwzorowaniu wiernokątnym Merkatora loksodroma przecina wszystkie południki pod tym samym kątem i jest odcinkiem prostym, co ułatwia wyznaczanie kursu.'
+
+  # ---------- I.3 mapa topograficzna ----------
+  - id: geo-map-020
+    type: card
+    cke: I.3
+    difficulty: 1
+    title: Poziomice na mapie topograficznej
+    body: |-
+      **Poziomica (izohipsa)** łączy punkty o tej samej wysokości bezwzględnej (n.p.m.). **Cięcie poziomicowe** to stała różnica wysokości między sąsiednimi poziomicami.
+
+      - poziomice gęsto: stok stromy, rzadko: stok łagodny,
+      - **stok wypukły**: poziomice zagęszczają się ku podnóżu,
+      - **stok wklęsły**: poziomice zagęszczają się ku górze stoku.
+
+      Wysokość **względna** to różnica wysokości między dwoma punktami.
+
+  - id: geo-map-021
+    type: card
+    cke: I.3
+    difficulty: 2
+    title: Formy terenu w obrazie poziomicowym
+    body: |-
+      - **dolina**: poziomice wygięte w stronę wyższej części terenu (w górę doliny), dnem często płynie ciek,
+      - **grzbiet**: poziomice wygięte w stronę niższej części terenu (w dół stoku),
+      - **wierzchołek**: zamknięte poziomice, najwyższa w środku,
+      - **przełęcz**: obniżenie grzbietu między dwoma wzniesieniami,
+      - **zagłębienie bezodpływowe**: zamknięte poziomice z wartością malejącą do środka (często kreski spadu do wnętrza).
+
+  - id: geo-map-022
+    type: mcq
+    cke: I.3
+    difficulty: 2
+    question: 'Na mapie topograficznej poziomice na stoku są rzadko rozmieszczone u góry i coraz gęstsze ku podnóżu. Jaki to stok?'
+    options:
+      - wypukły
+      - wklęsły
+      - prosty o stałym nachyleniu
+      - tarasowy
+    answer: 0
+    explanation: 'Zagęszczenie poziomic przy podnóżu oznacza, że stok jest najbardziej stromy w dolnej części, czyli wypukły. Przy stoku wklęsłym najgęściej jest u góry.'
+
+  - id: geo-map-023
+    type: tf
+    cke: I.3
+    difficulty: 2
+    statement: 'W obrazie poziomicowym doliny poziomice są wygięte w kierunku niższej części terenu, czyli w dół stoku.'
+    answer: false
+    explanation: 'Tak wyglądają poziomice na grzbiecie. W dolinie wygięcie poziomic skierowane jest w górę doliny, ku wyższej części terenu.'
+
+  - id: geo-map-024
+    type: cloze
+    cke: I.3
+    difficulty: 1
+    text: 'Stała różnica wysokości między sąsiednimi poziomicami na mapie to [[cięcie poziomicowe|cięcie poziomic]]. Im poziomice leżą gęściej, tym stok jest [[bardziej stromy|stromszy]].'
+
+  # ---------- I.6R mapa w terenie ----------
+  - id: geo-map-025
+    type: card
+    cke: I.6R
+    difficulty: 2
+    title: Mapa topograficzna w terenie
+    body: |-
+      **Orientowanie mapy**: obracamy ją tak, by kierunek północy na mapie pokrywał się z północą w terenie, za pomocą busoli lub obiektów widocznych w terenie i na mapie (prosta droga, linia kolejowa, wieża).
+
+      **Azymut**: kąt mierzony od kierunku północnego **zgodnie z ruchem wskazówek zegara** do kierunku na obiekt, od 0° do 360°. Busola wskazuje północ magnetyczną; kąt między południkiem geograficznym a magnetycznym to **deklinacja magnetyczna**.
+
+  - id: geo-map-026
+    type: mcq
+    cke: I.6R
+    difficulty: 1
+    question: 'Turysta idzie w terenie zgodnie z azymutem 270°. W którym kierunku się porusza?'
+    options:
+      - na zachód
+      - na wschód
+      - na południe
+      - na północny zachód
+    answer: 0
+    explanation: 'Azymut liczymy od północy zgodnie z ruchem wskazówek zegara: 90° to wschód, 180° południe, 270° zachód.'
+
+  - id: geo-map-027
+    type: tf
+    cke: I.6R
+    difficulty: 2
+    statement: 'Zorientowanie mapy w terenie polega na takim jej ułożeniu, aby kierunki na mapie pokrywały się z kierunkami w terenie.'
+    answer: true
+    explanation: 'Po zorientowaniu mapy obiekty w terenie leżą w tych samych kierunkach co ich obraz na mapie, co pozwala ustalić własne położenie i trasę.'
+
+  # ---------- I.4 obserwacje i pomiary w terenie ----------
+  - id: geo-map-028
+    type: card
+    cke: I.4
+    difficulty: 1
+    title: Obserwacje i pomiary w terenie
+    body: |-
+      Przykłady informacji z terenu:
+      - pogoda: temperatura (termometr), opad (deszczomierz), ciśnienie (barometr), prędkość wiatru (anemometr), wilgotność (higrometr), zachmurzenie,
+      - rzeka: szerokość i głębokość koryta, prędkość nurtu (np. pływakiem), przezroczystość i temperatura wody,
+      - gleba: budowa profilu glebowego, barwa i miąższość poziomów, odczyn,
+      - społeczne i gospodarcze: natężenie ruchu, funkcje budynków, użytkowanie terenu.
+
+  - id: geo-map-029
+    type: pairs
+    cke: I.4
+    difficulty: 1
+    prompt: 'Dopasuj przyrząd do mierzonej wielkości.'
+    pairs:
+      - ['deszczomierz', 'wysokość opadu']
+      - ['barometr', 'ciśnienie atmosferyczne']
+      - ['anemometr', 'prędkość wiatru']
+      - ['higrometr', 'wilgotność powietrza']
+      - ['wiatrowskaz', 'kierunek wiatru']
+
+  # ---------- I.5 tabele i wykresy ----------
+  - id: geo-map-030
+    type: card
+    cke: I.5
+    difficulty: 2
+    title: Wykresy i wskaźniki
+    body: |-
+      - **liniowy**: zmiany zjawiska w czasie,
+      - **słupkowy**: porównanie wartości między obiektami,
+      - **kołowy (strukturalny)**: udział części w całości (suma 100%),
+      - **trójkątny**: struktura złożona z trzech składników, np. zatrudnienie w rolnictwie, przemyśle i usługach.
+
+      **Wskaźnik dynamiki** porównuje wartość z wartością w roku bazowym przyjętą za 100: powyżej 100 to wzrost, poniżej 100 spadek. Do porównań między krajami różnej wielkości używa się wartości względnych (np. na 1000 mieszkańców).
+
+  - id: geo-map-031
+    type: mcq
+    cke: I.5
+    difficulty: 2
+    question: 'Jaki wykres najlepiej przedstawi udział rolnictwa, przemysłu i usług w zatrudnieniu kilkudziesięciu państw jednocześnie, tak by państwa dało się pogrupować?'
+    options:
+      - trójkątny
+      - liniowy
+      - kołowy
+      - piramida wieku i płci
+    answer: 0
+    explanation: 'Diagram trójkątny przedstawia strukturę z trzech składników sumujących się do 100%; każde państwo jest jednym punktem, więc widać grupy krajów. Wykres kołowy pokazałby tylko jedno państwo.'
+
+  - id: geo-map-032
+    type: tf
+    cke: I.5
+    difficulty: 2
+    statement: 'Jeśli wskaźnik dynamiki liczby ludności miasta (rok bazowy = 100) wynosi 92, to liczba ludności zmniejszyła się w stosunku do roku bazowego.'
+    answer: true
+    explanation: 'Wartość poniżej 100 oznacza spadek względem roku bazowego (tu o 8%), wartość powyżej 100 wzrost.'
+
+  # ---------- I.6 fotografie i zdjęcia satelitarne ----------
+  - id: geo-map-033
+    type: card
+    cke: I.6
+    difficulty: 2
+    title: Zdjęcia lotnicze i satelitarne
+    body: |-
+      **Teledetekcja**: zdalne pozyskiwanie informacji o powierzchni Ziemi przez czujniki na samolotach, dronach i satelitach.
+
+      - zdjęcia mogą być pionowe lub ukośne (perspektywiczne),
+      - **ortofotomapa**: zdjęcia przetworzone tak, by usunąć zniekształcenia wynikające z rzeźby i nachylenia kamery; ma skalę i współrzędne jak mapa,
+      - w **kompozycji w barwach umownych** z kanałem bliskiej podczerwieni zdrowa roślinność jest czerwona, bo silnie odbija to promieniowanie.
+
+      Zastosowania: zasięg powodzi i pożarów, wylesianie, zmiany lodowców, rozwój zabudowy, stan upraw.
+
+  - id: geo-map-034
+    type: mcq
+    cke: I.6
+    difficulty: 3
+    question: 'Na zdjęciu satelitarnym w standardowej kompozycji w barwach umownych (bliska podczerwień wyświetlana jako barwa czerwona) intensywnie czerwone są obszary:'
+    options:
+      - 'pokryte bujną, zdrową roślinnością'
+      - 'zabudowane, o dużym udziale betonu'
+      - 'pokryte głęboką, czystą wodą'
+      - 'świeżo zaorane, bez roślinności'
+    answer: 0
+    explanation: 'Zdrowe liście silnie odbijają bliską podczerwień, więc w tej kompozycji są czerwone. Woda pochłania podczerwień i jest ciemna, zabudowa i odkryta gleba mają barwy szare i niebieskawe.'
+
+  - id: geo-map-035
+    type: flashcard
+    cke: I.6
+    difficulty: 2
+    front: Ortofotomapa
+    back: 'Obraz z przetworzonych zdjęć lotniczych lub satelitarnych, z usuniętymi zniekształceniami wynikającymi z rzeźby terenu i nachylenia kamery, osadzony w układzie współrzędnych. Można na niej mierzyć jak na mapie.'
+
+  # ---------- I.7 i I.4R GPS ----------
+  - id: geo-map-036
+    type: card
+    cke: I.7
+    difficulty: 2
+    title: GPS i inne systemy nawigacji satelitarnej
+    body: |-
+      Odbiornik GPS wyznacza położenie na podstawie sygnałów z satelitów; do określenia położenia w trzech wymiarach i poprawki zegara potrzebuje sygnału z **co najmniej 4 satelitów**.
+
+      Współrzędne podaje się jako szerokość (N lub S) i długość (E lub W), w stopniach, minutach i sekundach albo w stopniach dziesiętnych, zwykle w układzie **WGS 84**.
+
+      Inne systemy (GNSS): GLONASS (Rosja), **Galileo** (Unia Europejska), BeiDou (Chiny).
+
+  - id: geo-map-037
+    type: mcq
+    cke: I.7
+    difficulty: 2
+    question: 'Odbiornik GPS wskazał współrzędne 52°14′N, 21°01′E. Co oznacza ten zapis?'
+    options:
+      - 'Punkt leży na półkuli północnej i wschodniej'
+      - 'Punkt leży na półkuli północnej i zachodniej'
+      - 'Punkt leży na półkuli południowej i wschodniej'
+      - 'Punkt leży 52° na wschód od południka zerowego'
+    answer: 0
+    explanation: 'Pierwsza współrzędna to szerokość geograficzna (N: na północ od równika), druga to długość (E: na wschód od południka 0°). Tak wyglądają współrzędne miejsc w Polsce.'
+
+  - id: geo-map-038
+    type: tf
+    cke: I.7
+    difficulty: 2
+    statement: 'Europejskim systemem nawigacji satelitarnej, niezależnym od amerykańskiego GPS, jest GLONASS.'
+    answer: false
+    explanation: 'GLONASS to system rosyjski. System Unii Europejskiej nosi nazwę Galileo.'
+
+  - id: geo-map-039
+    type: card
+    cke: I.4R
+    difficulty: 2
+    title: GPS w dokumentowaniu obserwacji
+    body: |-
+      - **punkt (waypoint)**: zapisane współrzędne miejsca obserwacji, np. źródła, odsłonięcia skał, dzikiego wysypiska,
+      - **ślad (track)**: zapis przebytej trasy, np. przebiegu ścieżki dydaktycznej,
+      - **geotagowanie**: dopisanie współrzędnych do zdjęcia, co pozwala umieścić je potem na mapie w GIS.
+
+      Dzięki temu wyniki obserwacji można powtórzyć, porównać w czasie i nanieść na mapę.
+
+  - id: geo-map-040
+    type: mcq
+    cke: I.4R
+    difficulty: 2
+    question: 'Uczniowie fotografują dzikie wysypiska śmieci w lesie i chcą później nanieść je na mapę w GIS. Która funkcja odbiornika GPS lub telefonu jest do tego najprzydatniejsza?'
+    options:
+      - 'Zapisywanie współrzędnych przy zdjęciach (geotagowanie) lub jako punktów'
+      - 'Zapis śladu całej trasy bez zaznaczania punktów'
+      - 'Odczyt wysokości bezwzględnej z barometru'
+      - 'Wyznaczanie azymutu marszu na kolejny punkt'
+    answer: 0
+    explanation: 'Do nałożenia obiektów na mapę potrzebne są współrzędne każdego obiektu. Ślad trasy pokazuje drogę, ale nie wskazuje, gdzie leżą wysypiska.'
+
+  # ---------- I.8 i I.5R GIS, TIK ----------
+  - id: geo-map-041
+    type: card
+    cke: I.8
+    difficulty: 2
+    title: GIS, czyli system informacji geograficznej
+    body: |-
+      GIS gromadzi, analizuje i prezentuje dane przestrzenne w postaci **warstw** (np. drogi, rzeki, budynki, gleby).
+
+      - **dane wektorowe**: punkty, linie, poligony z tabelą atrybutów,
+      - **dane rastrowe**: siatka komórek (pikseli), np. zdjęcie satelitarne, numeryczny model terenu.
+
+      Typowe analizy: **strefa buforowa** (obszar w zadanej odległości od obiektu), **nakładanie warstw**, wyszukiwanie najkrótszej trasy, analiza widoczności.
+
+  - id: geo-map-042
+    type: mcq
+    cke: I.8
+    difficulty: 2
+    question: 'Gmina chce wyznaczyć wszystkie działki leżące w odległości do 100 m od rzeki. Jaką analizę GIS należy wykonać?'
+    options:
+      - 'Wyznaczyć strefę buforową wokół rzeki i nałożyć ją na warstwę działek'
+      - 'Wykonać kartogram powierzchni działek w obrębach'
+      - 'Obliczyć najkrótszą trasę między działkami a rzeką'
+      - 'Wykonać analizę widoczności z koryta rzeki'
+    answer: 0
+    explanation: 'Bufor wyznacza obszar w zadanej odległości od obiektu, a nałożenie go na warstwę działek wskazuje te, które w nim leżą.'
+
+  - id: geo-map-043
+    type: tf
+    cke: I.8
+    difficulty: 2
+    statement: 'Zdjęcie satelitarne i numeryczny model terenu są w GIS przykładami danych wektorowych.'
+    answer: false
+    explanation: 'To dane rastrowe, czyli siatka pikseli, z których każdy ma wartość (barwę, wysokość). Dane wektorowe to punkty, linie i poligony.'
+
+  - id: geo-map-044
+    type: card
+    cke: I.5R
+    difficulty: 2
+    title: Technologie informacyjne w geografii
+    body: |-
+      Przykłady źródeł danych przestrzennych w internecie:
+      - **Geoportal krajowy** (GUGiK): ortofotomapy, numeryczny model terenu, mapy topograficzne, granice administracyjne,
+      - **Bank Danych Lokalnych GUS**: dane statystyczne dla gmin, powiatów i województw,
+      - **Copernicus**: unijny program obserwacji Ziemi (satelity Sentinel),
+      - globusy i mapy cyfrowe, np. Google Earth.
+
+      W Unii Europejskiej zasady udostępniania danych przestrzennych określa dyrektywa **INSPIRE**.
+
+  - id: geo-map-045
+    type: mcq
+    cke: I.5R
+    difficulty: 2
+    question: 'Uczeń chce porównać przyrost naturalny w gminach swojego powiatu w ostatnich latach. Z którego źródła najlepiej skorzysta?'
+    options:
+      - 'Bank Danych Lokalnych GUS'
+      - 'Geoportal krajowy z ortofotomapą'
+      - 'Program Copernicus i zdjęcia z satelitów Sentinel'
+      - 'Mapa topograficzna w skali 1:10 000'
+    answer: 0
+    explanation: 'Dane demograficzne dla gmin publikuje GUS w Banku Danych Lokalnych. Ortofotomapa, zdjęcia satelitarne i mapa topograficzna pokazują zagospodarowanie terenu, a nie statystykę ludności.'
+
+  # ---------- I.1R i I.2R metody badań ----------
+  - id: geo-map-046
+    type: card
+    cke: I.1R
+    difficulty: 2
+    title: Metody ilościowe i jakościowe
+    body: |-
+      **Ilościowe**: dają wyniki liczbowe, które można porównać i opracować statystycznie, np. pomiary, liczenie (natężenie ruchu), ankieta z pytaniami zamkniętymi, analiza danych statystycznych.
+
+      **Jakościowe**: pozwalają poznać opinie, motywacje, znaczenia, np. wywiad swobodny (pogłębiony), obserwacja, analiza dokumentów, fotografii, map archiwalnych.
+
+      Często łączy się obie grupy metod, np. ankietę z kilkoma wywiadami pogłębionymi.
+
+  - id: geo-map-047
+    type: mcq
+    cke: I.1R
+    difficulty: 2
+    question: 'Który przykład to badanie jakościowe?'
+    options:
+      - 'Wywiady pogłębione z mieszkańcami o powodach przeprowadzki na wieś podmiejską'
+      - 'Liczenie pieszych przechodzących przez rynek w godzinach szczytu'
+      - 'Pomiar prędkości nurtu rzeki w kilku przekrojach'
+      - 'Obliczenie udziału lasów w powierzchni gmin na podstawie danych GUS'
+    answer: 0
+    explanation: 'Wywiad pogłębiony pozwala poznać motywy i opinie, czyli cechy jakościowe. Liczenie, pomiar i obliczanie udziałów dają wyniki liczbowe, więc są metodami ilościowymi.'
+
+  - id: geo-map-048
+    type: card
+    cke: I.2R
+    difficulty: 2
+    title: Ankieta i wywiad
+    body: |-
+      **Ankieta**: respondent sam wypełnia kwestionariusz. Pytania bywają:
+      - **zamknięte** (wybór z kafeterii odpowiedzi), **otwarte** (własna odpowiedź), **półotwarte** (lista plus „inne, jakie?”).
+
+      Zasady: pytania jednoznaczne, krótkie, niesugerujące odpowiedzi, dotyczące jednej sprawy. **Metryczka** (wiek, płeć, wykształcenie) zwykle na końcu. Przed badaniem warto zrobić **pilotaż**.
+
+      **Wywiad**: badacz zadaje pytania i notuje odpowiedzi; może być swobodny albo skategoryzowany (według stałej listy pytań).
+
+      Opracowanie: zliczenie odpowiedzi, procenty, tabele, wykresy, wnioski.
+
+  - id: geo-map-049
+    type: mcq
+    cke: I.2R
+    difficulty: 3
+    question: 'Które pytanie z ankiety o usługach w dzielnicy jest skonstruowane poprawnie?'
+    options:
+      - 'Jak często korzystasz z osiedlowej przychodni? (co tydzień / co miesiąc / kilka razy w roku / rzadziej / wcale)'
+      - 'Czy zgadzasz się, że osiedlowa przychodnia działa źle i należy ją zamknąć?'
+      - 'Czy w dzielnicy jest czysto i bezpiecznie?'
+      - 'Jak oceniasz infrastrukturę usługowo-społeczną w aspekcie funkcjonalno-przestrzennym?'
+    answer: 0
+    explanation: 'Pierwsze pytanie jest jednoznaczne i ma rozłączne odpowiedzi. Drugie sugeruje odpowiedź, trzecie pyta o dwie sprawy naraz, czwarte jest niezrozumiałe dla respondenta.'
+
+  - id: geo-map-050
+    type: tf
+    cke: I.2R
+    difficulty: 2
+    statement: 'Pytanie półotwarte w ankiecie zawiera listę odpowiedzi do wyboru oraz możliwość dopisania własnej odpowiedzi.'
+    answer: true
+    explanation: 'Półotwarte łączy cechy pytania zamkniętego (kafeteria) i otwartego (pozycja „inne, jakie?”).'
+
+  # ---------- I.7R zależności i prawidłowości ----------
+  - id: geo-map-051
+    type: card
+    cke: I.7R
+    difficulty: 3
+    title: Zależności i twierdzenia o prawidłowościach
+    body: |-
+      - **przyczynowo-skutkowe**: jedno zjawisko wywołuje drugie (wylesienie stoku, a potem nasilenie spływu i erozji),
+      - **funkcjonalne**: elementy przestrzeni są powiązane działaniem (miasto i strefa podmiejska połączone dojazdami do pracy),
+      - **czasowe**: następstwo zjawisk w czasie (najpierw osadzanie skał, potem ich fałdowanie).
+
+      Twierdzenie o prawidłowości ma często postać „im..., tym...”. Samo współwystępowanie dwóch zjawisk (korelacja) nie dowodzi, że jedno jest przyczyną drugiego.
+
+  - id: geo-map-052
+    type: mcq
+    cke: I.7R
+    difficulty: 3
+    question: 'W gminach z dużą liczbą żłobków jest więcej małych dzieci. Który wniosek jest najlepiej uzasadniony?'
+    options:
+      - 'Oba zjawiska współwystępują; sam ten fakt nie rozstrzyga, co jest przyczyną, a co skutkiem'
+      - 'Budowa żłobków jest przyczyną wzrostu liczby urodzeń w gminie'
+      - 'Liczba dzieci nie ma związku z liczbą żłobków, bo to zjawiska różnego rodzaju'
+      - 'Żłobki powstają wyłącznie w gminach, w których rośnie liczba ludności'
+    answer: 0
+    explanation: 'Korelacja nie wskazuje kierunku zależności: żłobki mogą powstawać tam, gdzie jest dużo dzieci, albo przyciągać młode rodziny. Do wniosku o przyczynie potrzeba dodatkowych danych, np. o kolejności zmian w czasie.'
+
+  - id: geo-map-053
+    type: flashcard
+    cke: I.7R
+    difficulty: 2
+    front: Zależność funkcjonalna w przestrzeni geograficznej (przykład)
+    back: 'Powiązanie elementów przez ich działanie, np. miasto jako miejsce pracy i usług oraz strefa podmiejska jako miejsce zamieszkania, połączone codziennymi dojazdami.'

@@ -1,0 +1,613 @@
+# Geografia (rozszerzona): rolnictwo, leśnictwo, rybactwo.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: geo-rolnictwo
+subject: geografia
+title: Rolnictwo, leśnictwo i rybactwo
+cke: 'X. Rolnictwo, leśnictwo i rybactwo; X R. Zróżnicowanie gospodarki rolnej'
+order: 70
+items:
+  - id: geo-roln-001
+    type: card
+    cke: X.1
+    difficulty: 1
+    title: Przyrodnicze czynniki rozwoju rolnictwa
+    body: |-
+      - **klimat**: długość okresu wegetacyjnego, temperatura, ilość i rozkład opadów, nasłonecznienie,
+      - **gleby**: żyzność, struktura, odczyn,
+      - **rzeźba**: wysokość, nachylenie stoków (utrudnia mechanizację, sprzyja erozji),
+      - **stosunki wodne**: dostęp do wód powierzchniowych i podziemnych, poziom wód gruntowych.
+
+      Najkorzystniejsze warunki mają niziny o żyznych glebach (czarnoziemy, mady) w klimacie umiarkowanym ciepłym i podzwrotnikowym.
+
+  - id: geo-roln-002
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Pozaprzyrodnicze czynniki rozwoju rolnictwa
+    body: |-
+      Zasoby i kwalifikacje pracy, kapitał, mechanizacja i chemizacja, melioracje, **struktura agrarna** (wielkość gospodarstw), polityka rolna (dopłaty, cła), rynki zbytu, transport i przechowalnictwo, nauka (nowe odmiany), tradycje i religia.
+
+      Człowiek pokonuje ograniczenia przyrody: **nawadnianie** (Egipt, nawadnianie kropelkowe w Izraelu), **tarasy** na stokach (ryż w Azji), **szklarnie** (Holandia, okolice Almerii w Hiszpanii), odwadnianie terenów podmokłych.
+
+  - id: geo-roln-003
+    type: mcq
+    cke: X.1
+    difficulty: 1
+    question: Który czynnik rozwoju rolnictwa jest czynnikiem pozaprzyrodniczym?
+    options:
+      - struktura agrarna (wielkość gospodarstw)
+      - długość okresu wegetacyjnego
+      - żyzność gleb
+      - nachylenie stoków
+    answer: 0
+    explanation: 'Wielkość gospodarstw wynika z historii, prawa i gospodarki. Pozostałe czynniki są przyrodnicze: klimatyczny, glebowy i związany z rzeźbą.'
+
+  - id: geo-roln-004
+    type: mcq
+    cke: X.1
+    difficulty: 1
+    question: Jak rolnicy w Azji Południowo-Wschodniej przystosowują strome stoki do uprawy ryżu?
+    options:
+      - budują tarasy z wałami zatrzymującymi wodę
+      - przykrywają stoki szklarniami foliowymi
+      - odwadniają stoki rowami melioracyjnymi
+      - zastępują uprawy pastwiskami dla bydła
+    answer: 0
+    explanation: 'Tarasy tworzą poziome pola, na których można utrzymać wodę potrzebną ryżowi i ograniczyć erozję. Odwadnianie byłoby sprzeczne z potrzebami ryżu.'
+
+  - id: geo-roln-005
+    type: tf
+    cke: X.1
+    difficulty: 2
+    statement: Holandia, mimo niewielkiej powierzchni, jest jednym z największych eksporterów żywności na świecie dzięki intensywnemu rolnictwu i uprawom szklarniowym.
+    answer: true
+    explanation: 'O sukcesie decydują czynniki pozaprzyrodnicze: kapitał, nowoczesne technologie, nauka i dobra logistyka, a nie wielkość czy wyjątkowa żyzność obszaru.'
+
+  - id: geo-roln-006
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Struktura użytków rolnych
+    body: |-
+      Użytki rolne to **grunty orne**, **łąki i pastwiska trwałe** oraz **uprawy trwałe** (sady, winnice, plantacje).
+
+      Na świecie ok. dwóch trzecich użytków rolnych to łąki i pastwiska. W **Polsce** grunty orne zajmują ok. trzech czwartych użytków rolnych, łąki i pastwiska ok. jednej piątej, sady kilka procent.
+
+      Przewaga pastwisk: kraje suche (Australia, Mongolia, Argentyna) oraz wilgotne i chłodne (Irlandia, Wielka Brytania, Nowa Zelandia). Przewaga gruntów ornych: np. Indie, Bangladesz, Dania, Ukraina, Polska.
+
+  - id: geo-roln-007
+    type: mcq
+    cke: X.2
+    difficulty: 2
+    question: W którym państwie w strukturze użytków rolnych przeważają grunty orne?
+    options:
+      - w Indiach
+      - w Australii
+      - w Mongolii
+      - w Irlandii
+    answer: 0
+    explanation: 'Gęsto zaludnione Indie przeznaczają większość użytków rolnych pod uprawy. W suchej Australii i Mongolii przeważają rozległe pastwiska, a w wilgotnej Irlandii łąki i pastwiska dla bydła.'
+
+  - id: geo-roln-008
+    type: tf
+    cke: X.2
+    difficulty: 1
+    statement: W Polsce łąki i pastwiska trwałe zajmują większość użytków rolnych.
+    answer: false
+    explanation: 'W Polsce przeważają grunty orne (ok. trzech czwartych użytków rolnych). Łąki i pastwiska zajmują ok. jednej piątej.'
+
+  - id: geo-roln-009
+    type: mcq
+    cke: X.2
+    difficulty: 3
+    question: Dlaczego w Irlandii łąki i pastwiska zajmują większość użytków rolnych?
+    options:
+      - wilgotny klimat morski z chłodnym latem sprzyja trawom i chowowi bydła bardziej niż uprawom zbóż
+      - suchy klimat z niewielkimi opadami uniemożliwia uprawy bez nawadniania
+      - górzysta rzeźba zajmuje większość powierzchni kraju
+      - wieczna zmarzlina w podłożu uniemożliwia orkę
+    answer: 0
+    explanation: 'Obfite opady i łagodne zimy pozwalają trawom rosnąć niemal cały rok, a chłodne, wilgotne lato utrudnia dojrzewanie zbóż. Irlandia nie jest krajem suchym, przeważnie górzystym ani z wieczną zmarzliną.'
+
+  - id: geo-roln-010
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Zboża i rośliny przemysłowe
+    body: |-
+      - **pszenica**: klimat umiarkowany i podzwrotnikowy, żyzne gleby; Chiny, Indie, Rosja, USA, Kanada; Rosja jest największym eksporterem,
+      - **ryż**: wysoka temperatura i dużo wody; Azja monsunowa, największymi producentami są Chiny i Indie,
+      - **kukurydza**: ciepłe lato; USA, Chiny, Brazylia; pasza i biopaliwa,
+      - **soja**: Brazylia, USA, Argentyna; pasza i olej,
+      - **trzcina cukrowa**: strefa międzyzwrotnikowa; Brazylia, Indie,
+      - **burak cukrowy**: strefa umiarkowana; m.in. Rosja, Francja, Niemcy, USA, Polska.
+
+  - id: geo-roln-011
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Używki, rośliny oleiste i włókniste
+    body: |-
+      - **kawa**: wyżyny strefy międzyzwrotnikowej; największy producent Brazylia, dalej Wietnam i Kolumbia,
+      - **kakao**: gorący i wilgotny klimat równikowy; ponad połowę zbiorów dają Wybrzeże Kości Słoniowej i Ghana,
+      - **herbata**: wilgotne stoki gór; Chiny, Indie, Kenia, Sri Lanka,
+      - **bawełna**: dużo ciepła i słońca, często nawadnianie; Chiny, Indie, USA, Brazylia,
+      - **oliwka**: klimat śródziemnomorski; największy producent Hiszpania,
+      - **palma oleista**: strefa równikowa; ok. 85% produkcji to Indonezja i Malezja.
+
+  - id: geo-roln-012
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Chów zwierząt na świecie
+    body: |-
+      - **bydło**: największe pogłowie m.in. Brazylia, Indie, USA, Chiny; w Indiach głównie zwierzęta mleczne i pociągowe,
+      - **trzoda chlewna**: blisko połowa pogłowia świata w Chinach; prawie brak w krajach muzułmańskich,
+      - **owce i kozy**: obszary suche, półsuche i górskie (Chiny, Australia, Indie, Iran, Nowa Zelandia),
+      - **wielbłądy**: pustynie i półpustynie Afryki i Azji,
+      - **renifery**: tundra,
+      - **lamy i alpaki**: Andy.
+
+  - id: geo-roln-013
+    type: mcq
+    cke: X.3
+    difficulty: 1
+    question: Które państwo jest największym producentem kawy na świecie?
+    options:
+      - Brazylia
+      - Kolumbia
+      - Etiopia
+      - Kenia
+    answer: 0
+    explanation: 'Brazylia od dawna przoduje w produkcji kawy dzięki rozległym wyżynom w strefie międzyzwrotnikowej. Kolumbia i Etiopia są ważnymi, ale mniejszymi producentami.'
+
+  - id: geo-roln-014
+    type: mcq
+    cke: X.3
+    difficulty: 2
+    question: Które dwa państwa dostarczają ponad połowę światowych zbiorów kakao?
+    options:
+      - Wybrzeże Kości Słoniowej i Ghana
+      - Brazylia i Ekwador
+      - Indonezja i Malezja
+      - Nigeria i Kamerun
+    answer: 0
+    explanation: 'Oba państwa leżą nad Zatoką Gwinejską w gorącym i wilgotnym klimacie. Indonezja i Malezja przodują w produkcji oleju palmowego, a pozostałe kraje są mniejszymi producentami kakao.'
+
+  - id: geo-roln-015
+    type: mcq
+    cke: X.3
+    difficulty: 1
+    question: Dlaczego ryż uprawia się głównie w Azji Wschodniej, Południowej i Południowo-Wschodniej?
+    options:
+      - wymaga wysokiej temperatury i dużej ilości wody, którą zapewniają deszcze monsunowe i nawadnianie
+      - najlepiej rośnie na suchych stepach z niewielkimi opadami
+      - potrzebuje długiej i mroźnej zimy do wykiełkowania
+      - jego uprawa wymaga bardzo małych nakładów pracy
+    answer: 0
+    explanation: 'Ryż uprawia się zwykle na zalewanych polach w ciepłym i wilgotnym klimacie monsunowym. Tradycyjna uprawa ryżu jest bardzo pracochłonna, a gęste zaludnienie Azji zapewnia siłę roboczą.'
+
+  - id: geo-roln-016
+    type: pairs
+    cke: X.3
+    difficulty: 2
+    prompt: Dopasuj roślinę uprawną do warunków lub obszaru jej uprawy.
+    pairs:
+      - [oliwka, klimat śródziemnomorski z suchym latem]
+      - [kakao, gorący i wilgotny klimat równikowy]
+      - [burak cukrowy, klimat umiarkowany i żyzne gleby]
+      - [herbata, wilgotne stoki gór w strefie monsunowej]
+      - [bawełna, ciepły i słoneczny klimat z nawadnianiem]
+
+  - id: geo-roln-017
+    type: tf
+    cke: X.3
+    difficulty: 2
+    statement: Chów trzody chlewnej jest bardzo słabo rozwinięty w Azji Wschodniej ze względów religijnych.
+    answer: false
+    explanation: 'W Chinach żyje blisko połowa świń świata. Zakaz religijny (islam) ogranicza chów świń w Afryce Północnej, na Bliskim Wschodzie i w części Azji Południowej i Południowo-Wschodniej.'
+
+  - id: geo-roln-018
+    type: tf
+    cke: X.3
+    difficulty: 2
+    statement: Soja jest uprawiana głównie jako roślina paszowa i oleista, a jej największymi producentami są Brazylia i USA.
+    answer: true
+    explanation: 'Śruta sojowa jest podstawową paszą wysokobiałkową. Brazylia wyprzedziła USA pod względem zbiorów soi.'
+
+  - id: geo-roln-019
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Lesistość na świecie i w Polsce
+    body: |-
+      **Wskaźnik lesistości**: udział lasów w powierzchni obszaru (%). Na świecie ok. 31% (FAO, 2020).
+
+      Najwyższa lesistość: Surinam, Gujana, Gabon (ponad 85%), w Europie Finlandia i Szwecja, w Azji Japonia (ok. dwóch trzecich). Najniższa: kraje pustynne (np. Egipt, Libia) i Islandia.
+
+      **Polska**: ok. 30% (2023) i rośnie dzięki zalesieniom. Najwyższa w województwie lubuskim (ok. 49%), najniższa w łódzkim (ok. 21%). Lasy rosną głównie na słabych, piaszczystych glebach, a żyzne tereny wylesiono pod uprawy.
+
+      Zróżnicowanie wynika z klimatu, gleb, historii wylesiania i polityki zalesiania.
+
+  - id: geo-roln-020
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Zrównoważona gospodarka leśna
+    body: |-
+      - pozyskanie drewna nie przekracza jego przyrostu,
+      - odnawianie lasu po wycince,
+      - ochrona różnorodności biologicznej: lasy mieszane zamiast monokultur, pozostawianie starych drzew i martwego drewna,
+      - ochrona przed pożarami i szkodnikami,
+      - uwzględnianie funkcji przyrodniczych i społecznych, a nie tylko produkcji drewna,
+      - certyfikaty (FSC, PEFC).
+
+      Wylesianie zagraża m.in. Amazonii (pastwiska, soja), Indonezji (palma oleista) i Afryce Środkowej. W Polsce większość lasów to lasy publiczne, zarządzane przez Lasy Państwowe.
+
+  - id: geo-roln-021
+    type: mcq
+    cke: X.4
+    difficulty: 3
+    question: W którym województwie lesistość jest najwyższa?
+    options:
+      - w lubuskim
+      - w podkarpackim
+      - w pomorskim
+      - w warmińsko-mazurskim
+    answer: 0
+    explanation: 'Lasy zajmują blisko połowę województwa lubuskiego, gdzie przeważają piaszczyste gleby. Podkarpackie i pomorskie mają wysoką lesistość, ale niższą, a warmińsko-mazurskie zbliżoną do średniej krajowej.'
+
+  - id: geo-roln-022
+    type: mcq
+    cke: X.4
+    difficulty: 1
+    question: Które państwo europejskie ma najwyższą lesistość?
+    options:
+      - Finlandia
+      - Polska
+      - Holandia
+      - Hiszpania
+    answer: 0
+    explanation: 'Lasy borealne (tajga) zajmują ok. trzech czwartych powierzchni Finlandii. Polska ma ok. 30%, Hiszpania ok. 37%, a Holandia należy do najsłabiej zalesionych państw Europy.'
+
+  - id: geo-roln-023
+    type: tf
+    cke: X.4
+    difficulty: 1
+    statement: Zrównoważona gospodarka leśna zakłada, że ilość pozyskiwanego drewna nie przekracza jego przyrostu.
+    answer: true
+    explanation: 'Dzięki temu zasoby drzewne nie maleją, a las może pełnić swoje funkcje także w przyszłości.'
+
+  - id: geo-roln-024
+    type: mcq
+    cke: X.4
+    difficulty: 1
+    question: Co jest główną przyczyną wylesiania w Amazonii?
+    options:
+      - przekształcanie lasu w pastwiska dla bydła i pola uprawne (m.in. soi)
+      - kwaśne deszcze powodowane przez elektrownie węglowe
+      - odkrywkowe wydobycie węgla brunatnego
+      - pożary wywoływane wyłącznie przez wyładowania atmosferyczne
+    answer: 0
+    explanation: 'Las wycina się i wypala, by zdobyć ziemię pod chów bydła i uprawy. Kwaśne deszcze i odkrywki węgla nie są tu głównym problemem, a większość pożarów wzniecają ludzie.'
+
+  - id: geo-roln-025
+    type: tf
+    cke: X.4
+    difficulty: 2
+    statement: Lesistość Polski wynosi ok. 30% i od kilkudziesięciu lat rośnie.
+    answer: true
+    explanation: 'Po II wojnie światowej lesistość wynosiła ok. 21%. Wzrosła dzięki zalesianiu gruntów słabych do uprawy.'
+
+  - id: geo-roln-026
+    type: card
+    cke: X.5
+    difficulty: 1
+    title: Znaczenie lasów
+    body: |-
+      **Przyrodnicze**: pochłanianie CO2 i wytwarzanie tlenu, retencja wody, ochrona gleb przed erozją, łagodzenie klimatu lokalnego (mniejsze wahania temperatury, osłabienie wiatru), siedlisko wielu organizmów.
+
+      **Społeczne**: rekreacja i zdrowie, edukacja przyrodnicza, wartości kulturowe, miejsca pracy.
+
+      **Gospodarcze**: drewno dla przemysłu tartacznego, meblarskiego, celulozowo-papierniczego i budownictwa, biomasa energetyczna, runo leśne (grzyby, jagody), turystyka.
+
+  - id: geo-roln-027
+    type: mcq
+    cke: X.5
+    difficulty: 1
+    question: Która funkcja lasu jest funkcją przyrodniczą?
+    options:
+      - zatrzymywanie wody opadowej i ochrona gleb przed erozją
+      - dostarczanie drewna dla tartaków
+      - zapewnianie miejsc pracy w leśnictwie
+      - miejsce wypoczynku mieszkańców miast
+    answer: 0
+    explanation: 'Retencja wody i ochrona gleb to funkcje przyrodnicze. Drewno to funkcja gospodarcza, a praca i wypoczynek to funkcje społeczne.'
+
+  - id: geo-roln-028
+    type: tf
+    cke: X.5
+    difficulty: 2
+    statement: Lasy wpływają na klimat lokalny, m.in. zmniejszając dobowe wahania temperatury i prędkość wiatru.
+    answer: true
+    explanation: 'Korony drzew ograniczają nagrzewanie i wypromieniowanie ciepła oraz osłabiają wiatr, a parowanie zwiększa wilgotność powietrza.'
+
+  - id: geo-roln-029
+    type: card
+    cke: X.6
+    difficulty: 2
+    title: Główne łowiska
+    body: |-
+      Najbogatsze łowiska leżą na **szelfach** i w strefach **upwellingu**, gdzie zimne, bogate w składniki odżywcze wody głębinowe wypływają ku powierzchni, oraz tam, gdzie mieszają się prądy ciepłe i zimne. Plankton jest tam obfity, więc i ryb jest dużo.
+
+      Przykłady: wybrzeża Peru i Chile (Prąd Peruwiański), północno-zachodni Atlantyk (Ławica Nowofundlandzka: Prąd Labradorski i Golfsztrom), Morze Północne i Norweskie, północno-zachodni Pacyfik przy Japonii, wybrzeża Namibii (Prąd Benguelski) i północno-zachodniej Afryki (Prąd Kanaryjski).
+
+      **El Niño** osłabia upwelling przy Peru i obniża połowy.
+
+  - id: geo-roln-030
+    type: card
+    cke: X.6
+    difficulty: 2
+    title: Akwakultura i przełowienie
+    body: |-
+      **Akwakultura**: hodowla ryb, skorupiaków, mięczaków i roślin wodnych. Od 2022 r. dostarcza więcej zwierząt wodnych niż połowy (FAO); ponad połowa produkcji to Chiny. Ponad jedna trzecia morskich stad ryb jest przełowiona.
+
+      **Zagrożenia**: wycinanie lasów namorzynowych pod stawy krewetkowe, zanieczyszczenie wód odchodami, resztkami paszy i antybiotykami, przenoszenie chorób i pasożytów na dzikie ryby, ucieczki ryb hodowlanych, pasza z ryb dzikich.
+
+      **Rozwiązania**: hodowla małży i glonów (filtrują wodę), zamknięte systemy z recyrkulacją wody, certyfikaty (ASC dla hodowli, MSC dla połowów). W Polsce tradycją są stawy karpiowe, np. w Dolinie Baryczy.
+
+  - id: geo-roln-031
+    type: mcq
+    cke: X.6
+    difficulty: 3
+    question: Dlaczego wody u wybrzeży Peru należą do najbogatszych łowisk świata?
+    options:
+      - zimny prąd morski i upwelling wynoszą ku powierzchni wody bogate w składniki odżywcze, w których rozwija się plankton
+      - ciepły prąd morski podnosi temperaturę wody, co przyspiesza wzrost ryb
+      - szelf kontynentalny jest tam wyjątkowo szeroki i płytki
+      - Amazonka dostarcza tam ogromne ilości substancji odżywczych
+    answer: 0
+    explanation: 'Prąd Peruwiański jest prądem zimnym, a wiatry odsuwają wody powierzchniowe od brzegu, co wywołuje upwelling. Szelf przy Peru jest wąski, a Amazonka uchodzi do Atlantyku.'
+
+  - id: geo-roln-032
+    type: tf
+    cke: X.6
+    difficulty: 2
+    statement: Zjawisko El Niño, osłabiające upwelling u wybrzeży Peru, zwiększa połowy sardeli peruwiańskiej.
+    answer: false
+    explanation: 'W czasie El Niño do wybrzeży napływa ciepła, uboga w składniki odżywcze woda, plankton i ryby zanikają, a połowy gwałtownie spadają.'
+
+  - id: geo-roln-033
+    type: mcq
+    cke: X.6
+    difficulty: 2
+    question: Które działanie ogranicza negatywny wpływ akwakultury na ekosystemy wodne?
+    options:
+      - hodowla małży i glonów, które filtrują i oczyszczają wodę
+      - zastępowanie lasów namorzynowych stawami do hodowli krewetek
+      - zwiększanie dawek antybiotyków dodawanych do paszy
+      - karmienie ryb hodowlanych wyłącznie mączką z ryb dzikich
+    answer: 0
+    explanation: 'Małże i glony nie wymagają paszy i usuwają z wody nadmiar substancji odżywczych. Pozostałe działania szkodzą ekosystemom: niszczą namorzyny, zanieczyszczają wodę lub zwiększają presję na dzikie ryby.'
+
+  - id: geo-roln-034
+    type: tf
+    cke: X.6
+    difficulty: 3
+    statement: Od 2022 r. akwakultura dostarcza więcej zwierząt wodnych niż połowy w morzach i wodach śródlądowych.
+    answer: true
+    explanation: 'Według FAO w 2022 r. po raz pierwszy produkcja zwierząt wodnych z hodowli przewyższyła połowy. Połowy od lat utrzymują się na podobnym poziomie, a hodowla szybko rośnie.'
+
+  - id: geo-roln-035
+    type: flashcard
+    cke: X.6
+    difficulty: 2
+    front: Upwelling
+    back: Wypływanie zimnych, bogatych w składniki odżywcze wód głębinowych ku powierzchni oceanu, zwykle przy zachodnich wybrzeżach kontynentów; sprzyja rozwojowi planktonu i ryb.
+
+  - id: geo-roln-036
+    type: card
+    cke: X.1R
+    difficulty: 2
+    title: Kryteria podziału rolnictwa
+    body: |-
+      - według **celu produkcji**: samozaopatrzeniowe (naturalne, na własne potrzeby) i towarowe (na sprzedaż),
+      - według **nakładów**: intensywne (duże nakłady pracy lub kapitału na hektar, wysokie plony) i ekstensywne (małe nakłady, niskie plony z hektara),
+      - według **kierunku**: roślinne, zwierzęce, mieszane,
+      - według **sposobu gospodarowania**: uprzemysłowione (konwencjonalne) i ekologiczne.
+
+  - id: geo-roln-037
+    type: card
+    cke: X.1R
+    difficulty: 2
+    title: Typy rolnictwa i regiony rolnicze
+    body: |-
+      - **koczownicze pasterstwo**: Sahel, Półwysep Arabski, Mongolia,
+      - **żarowo-odłogowe**: wypalenie lasu, kilka lat upraw i przeniesienie się w nowe miejsce; lasy równikowe Afryki i Amazonii,
+      - **intensywna uprawa ryżu**: Azja monsunowa, małe gospodarstwa, dużo pracy ręcznej,
+      - **plantacyjne**: wielkie monokultury na eksport (kawa, kakao, banany, palma oleista) w strefie międzyzwrotnikowej,
+      - **wielkoobszarowe farmerskie**: USA i Kanada, specjalizacja w pasach upraw (np. pas kukurydziany),
+      - **ekstensywny chów na ranczach**: pampa w Argentynie, Australia,
+      - **śródziemnomorskie**: oliwki, winorośl, cytrusy, nawadnianie.
+
+  - id: geo-roln-038
+    type: pairs
+    cke: X.1R
+    difficulty: 2
+    prompt: Dopasuj typ rolnictwa do obszaru, na którym jest typowy.
+    pairs:
+      - [koczownicze pasterstwo, stepy Mongolii i Sahel]
+      - [żarowo-odłogowe, lasy równikowe Afryki i Amazonii]
+      - [intensywna uprawa ryżu, Azja monsunowa]
+      - [ekstensywny chów bydła na ranczach, pampa w Argentynie]
+      - [wielkoobszarowe farmerskie, Wielkie Równiny w USA i Kanadzie]
+
+  - id: geo-roln-039
+    type: mcq
+    cke: X.1R
+    difficulty: 2
+    question: Które cechy opisują rolnictwo plantacyjne?
+    options:
+      - wielkie gospodarstwa z monokulturą roślin uprawianych na eksport, często z kapitałem zagranicznym
+      - małe gospodarstwa wytwarzające żywność głównie na własne potrzeby rodziny
+      - wędrowne uprawy na polach uzyskanych przez wypalenie lasu
+      - wypas stad na rozległych naturalnych pastwiskach
+    answer: 0
+    explanation: 'Plantacje powstawały w czasach kolonialnych i nadal produkują głównie na rynki światowe. Pozostałe opcje opisują rolnictwo samozaopatrzeniowe, żarowo-odłogowe i pasterskie.'
+
+  - id: geo-roln-040
+    type: tf
+    cke: X.1R
+    difficulty: 2
+    statement: Intensywna uprawa ryżu w Azji monsunowej charakteryzuje się dużymi nakładami pracy ręcznej i wysokimi plonami z hektara.
+    answer: true
+    explanation: 'Gospodarstwa są małe, a mechanizacja ograniczona, ale staranna uprawa i nawadnianie dają wysokie plony, często dwa lub trzy zbiory w roku.'
+
+  - id: geo-roln-041
+    type: mcq
+    cke: X.1R
+    difficulty: 2
+    question: 'Rolnictwo żarowo-odłogowe polega na:'
+    options:
+      - wypaleniu fragmentu lasu, uprawie przez kilka lat i przeniesieniu się w nowe miejsce po wyjałowieniu gleby
+      - zmianie roślin uprawianych na tym samym polu w kolejnych latach
+      - wędrówce ze stadami zwierząt między pastwiskami w rytmie pór roku
+      - uprawie roślin na tarasach zalewanych wodą
+    answer: 0
+    explanation: 'Gleby lasów równikowych są ubogie, a popiół z wypalenia nawozi je tylko na krótko. Pozostałe opcje opisują płodozmian, koczownicze pasterstwo i uprawę ryżu.'
+
+  - id: geo-roln-042
+    type: card
+    cke: X.2R
+    difficulty: 2
+    title: Zasady rolnictwa ekologicznego
+    body: |-
+      - zakaz syntetycznych nawozów mineralnych i większości syntetycznych środków ochrony roślin,
+      - zakaz roślin modyfikowanych genetycznie oraz profilaktycznego podawania antybiotyków i hormonów zwierzętom,
+      - nawozy naturalne (obornik, kompost), uprawa roślin bobowatych (motylkowych), które wzbogacają glebę w azot,
+      - płodozmian i biologiczna ochrona roślin (np. naturalni wrogowie szkodników),
+      - dobrostan zwierząt (wybieg, więcej miejsca),
+      - kontrola i certyfikacja (w UE wspólne logo).
+
+  - id: geo-roln-043
+    type: card
+    cke: X.2R
+    difficulty: 2
+    title: Rolnictwo uprzemysłowione a ekologiczne
+    body: |-
+      **Uprzemysłowione**: zalety: wysokie plony i wydajność, tania żywność, mechanizacja i specjalizacja. Wady: spływ nawozów i eutrofizacja wód, degradacja gleb, monokultury i spadek bioróżnorodności, pozostałości pestycydów, emisje gazów cieplarnianych, gorszy dobrostan zwierząt na wielkich fermach.
+
+      **Ekologiczne**: zalety: mniejsze zanieczyszczenie środowiska, ochrona gleb i bioróżnorodności, żywność bez pozostałości syntetycznych pestycydów. Wady: niższe plony, więcej pracy, wyższe ceny, potrzeba większej powierzchni do wytworzenia tej samej ilości żywności.
+
+  - id: geo-roln-044
+    type: mcq
+    cke: X.2R
+    difficulty: 1
+    question: Które działanie jest dozwolone w rolnictwie ekologicznym?
+    options:
+      - nawożenie obornikiem i kompostem oraz uprawa roślin bobowatych
+      - stosowanie syntetycznych nawozów azotowych
+      - uprawa roślin modyfikowanych genetycznie
+      - profilaktyczne podawanie antybiotyków zwierzętom
+    answer: 0
+    explanation: 'Rolnictwo ekologiczne opiera się na naturalnych sposobach utrzymania żyzności gleby. Pozostałe działania są w nim zakazane.'
+
+  - id: geo-roln-045
+    type: tf
+    cke: X.2R
+    difficulty: 3
+    statement: W rolnictwie ekologicznym nie wolno stosować żadnych środków ochrony roślin.
+    answer: false
+    explanation: 'Zakazane są syntetyczne pestycydy, ale dopuszcza się ograniczoną listę środków naturalnych i mineralnych (np. niektóre preparaty siarkowe i miedziowe) oraz metody biologiczne.'
+
+  - id: geo-roln-046
+    type: mcq
+    cke: X.2R
+    difficulty: 2
+    question: Który skutek jest typowy dla rolnictwa uprzemysłowionego?
+    options:
+      - eutrofizacja wód wskutek spływu nawozów z pól
+      - niższe plony z hektara niż w gospodarstwach ekologicznych
+      - większe nakłady pracy ręcznej na hektar
+      - większa różnorodność gatunków na polach
+    answer: 0
+    explanation: 'Nadmiar azotu i fosforu z nawozów trafia do rzek i jezior, powodując zakwity glonów. Pozostałe cechy są przeciwne: rolnictwo uprzemysłowione daje wyższe plony, mniej pracy ręcznej i mniejszą bioróżnorodność.'
+
+  - id: geo-roln-047
+    type: flashcard
+    cke: X.2R
+    difficulty: 1
+    front: Płodozmian
+    back: Uprawa różnych roślin na tym samym polu w kolejnych latach według ustalonego porządku; ogranicza choroby i szkodniki oraz poprawia strukturę i żyzność gleby.
+
+  - id: geo-roln-048
+    type: card
+    cke: X.3R
+    difficulty: 2
+    title: Rośliny modyfikowane genetycznie (GMO)
+    body: |-
+      Rośliny GM mają zmieniony materiał genetyczny metodami inżynierii genetycznej, np. przez wprowadzenie genu innego organizmu.
+
+      **Korzyści**: odporność na szkodniki (kukurydza i bawełna Bt wytwarzają białko toksyczne dla owadów dzięki genowi bakterii), tolerancja na herbicydy (soja), wyższe plony, mniej oprysków, wzbogacona wartość odżywcza (złoty ryż z prowitaminą A).
+
+      **Problemy**: chwasty i szkodniki odporne na herbicydy i toksyny, przenoszenie genów na dzikie rośliny pokrewne, zależność rolników od koncernów nasiennych (patenty, coroczny zakup nasion), obawy konsumentów, mniejsza różnorodność odmian.
+
+  - id: geo-roln-049
+    type: card
+    cke: X.3R
+    difficulty: 2
+    title: Rozmieszczenie upraw roślin GM
+    body: |-
+      Najwięcej roślin GM uprawia się w **obu Amerykach**: w USA, Brazylii, Argentynie i Kanadzie, a także w Indiach (bawełna Bt). Główne rośliny: soja (największa powierzchnia), kukurydza, bawełna, rzepak.
+
+      Rozmieszczenie wynika z wielkoobszarowego, towarowego rolnictwa nastawionego na eksport pasz oraz z liberalnych przepisów.
+
+      **Unia Europejska** ma restrykcyjne przepisy: do uprawy dopuszczono tylko jedną odmianę kukurydzy GM, uprawianą głównie w Hiszpanii. W Polsce nie prowadzi się komercyjnych upraw roślin GM.
+
+  - id: geo-roln-050
+    type: mcq
+    cke: X.3R
+    difficulty: 3
+    question: Dlaczego kukurydza Bt jest odporna na niektóre owady-szkodniki?
+    options:
+      - wprowadzono do niej gen bakterii, dzięki któremu roślina sama wytwarza białko toksyczne dla tych owadów
+      - jest regularnie opryskiwana preparatem zawierającym bakterie zabijające owady
+      - wyhodowano ją przez tradycyjne krzyżowanie z odpornymi dzikimi odmianami
+      - ma grubszą łodygę dzięki intensywnemu nawożeniu azotem
+    answer: 0
+    explanation: 'Odporność kukurydzy Bt wynika z modyfikacji genetycznej: gen bakterii Bacillus thuringiensis koduje białko toksyczne dla gąsienic niektórych motyli. Oprysk preparatem z bakterii to inna metoda, stosowana też w rolnictwie ekologicznym.'
+
+  - id: geo-roln-051
+    type: mcq
+    cke: X.3R
+    difficulty: 1
+    question: W którym regionie świata uprawy roślin modyfikowanych genetycznie zajmują największą powierzchnię?
+    options:
+      - w Ameryce Północnej i Południowej
+      - w Unii Europejskiej
+      - w Afryce Subsaharyjskiej
+      - w Australii i Oceanii
+    answer: 0
+    explanation: 'USA, Brazylia, Argentyna i Kanada mają razem zdecydowaną większość światowej powierzchni upraw GM. UE ogranicza je przepisami, a w Afryce i Australii uprawy GM są niewielkie.'
+
+  - id: geo-roln-052
+    type: tf
+    cke: X.3R
+    difficulty: 2
+    statement: Jednym z problemów upraw roślin odpornych na herbicydy jest pojawianie się chwastów odpornych na te herbicydy.
+    answer: true
+    explanation: 'Częste stosowanie tego samego herbicydu sprzyja przetrwaniu i rozprzestrzenianiu się odpornych chwastów, co zmusza rolników do użycia kolejnych środków.'
+
+  - id: geo-roln-053
+    type: cloze
+    cke: X.4
+    difficulty: 1
+    text: 'Udział lasów w powierzchni danego obszaru, wyrażony w procentach, to wskaźnik [[lesistości]].'
+    explanation: 'W Polsce wynosi on ok. 30%.'
+
+  - id: geo-roln-054
+    type: cloze
+    cke: X.6
+    difficulty: 2
+    text: 'Wypływanie zimnych, bogatych w składniki odżywcze wód głębinowych ku powierzchni oceanu to [[upwelling]].'
+    explanation: 'Sprzyja rozwojowi planktonu i bogatym łowiskom, np. przy wybrzeżach Peru.'

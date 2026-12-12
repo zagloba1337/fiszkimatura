@@ -64,7 +64,7 @@ export function ProgressScreen() {
         </p>
       ) : account.status === 'signed-out' ? (
         <p className="muted">
-          Postęp jest tylko na tym urządzeniu. <Link to="/konto" className="link-muted">Załóż konto</Link>, żeby go nie stracić.
+          Postęp jest tylko na tym urządzeniu. <Link to="/profil" className="link-muted">Załóż konto</Link>, żeby go nie stracić.
         </p>
       ) : null}
 

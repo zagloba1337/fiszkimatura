@@ -50,3 +50,22 @@ describe('nick', () => {
     expect(nickToEmail(' Ola_2007 ')).toBe(nickToEmail('ola_2007'));
   });
 });
+
+describe('wybór przedmiotów w profilu', () => {
+  it('przy łączeniu wygrywa nowszy wybór, niezależnie od kolejności', () => {
+    const phone = { ...base(), subjects: { ids: ['fizyka'], at: 300 } };
+    const cloud = { ...base(), subjects: { ids: ['polski', 'geografia'], at: 100 } };
+    expect(mergeProgress(phone, cloud).subjects).toEqual(phone.subjects);
+    expect(mergeProgress(cloud, phone).subjects).toEqual(phone.subjects);
+    expect(mergeProgress(base(), cloud).subjects).toEqual(cloud.subjects);
+    expect(mergeProgress(base(), base()).subjects).toBeUndefined();
+  });
+
+  it('bez wyboru albo z pustym wyborem pokazuje wszystkie przedmioty', async () => {
+    const { activeSubjects } = await import('../src/content');
+    const { SUBJECT_IDS } = await import('../src/content/schema');
+    expect(activeSubjects(undefined)).toEqual([...SUBJECT_IDS]);
+    expect(activeSubjects(['nieznany'])).toEqual([...SUBJECT_IDS]);
+    expect(activeSubjects(['geografia', 'fizyka'])).toEqual(['fizyka', 'geografia']);
+  });
+});
