@@ -12,7 +12,8 @@ import { shuffle, weightedShuffle } from './random';
  *            (najpierw te z najbliższym terminem), żeby feed się nie kończył.
  * Pytanie należy do informacji (karty, pole `info`): pojawia się dopiero 15–40 przewinięć po jej karcie
  * (albo po innym pytaniu do niej), żeby sprawdzało pamięć z zaskoczenia. Kolejność jest losowa,
- * ale działy, w których ostatnio częściej są pomyłki, wypadają częściej (topicWeights).
+ * ale w feedzie działy, w których ostatnio częściej są pomyłki, wypadają częściej (topicWeights).
+ * Quiz i sprint (pickByNeed) nie ważą działów.
  */
 export type Bucket = 'weak' | 'due' | 'fresh' | 'later';
 
@@ -180,7 +181,7 @@ export function pickByNeed(items: ItemRef[], p: Progress, n: number): ItemRef[] 
   const qs = items.filter((r) => r.item.type !== 'card');
   const b = sortIntoBuckets(qs, p);
   const infoSeen = (r: ItemRef) => !!p.rep[infoKey(r.item)];
-  const w = topicWeights(items, p);
-  const fresh = weightedShuffle(b.fresh, (r) => w.get(r.topic.id) ?? 1);
+  // bez ważenia działów: w quizie i sprincie każdy dział ma równe szanse (ważenie tylko w feedzie)
+  const fresh = shuffle(b.fresh);
   return [...shuffle(b.weak), ...shuffle(b.due), ...fresh.filter(infoSeen), ...fresh.filter((r) => !infoSeen(r)), ...soonest(b.later, p)].slice(0, n);
 }

@@ -105,6 +105,16 @@ describe('kolejka feedu', () => {
       for (const r of buildQueue([...cards, ...answered], { rep, tick: T }, { limit: 12 })) r.topic.id === 'A' ? a++ : b++;
     expect(a / (a + b)).toBeGreaterThan(0.65);
     expect(b).toBeGreaterThan(0);
+    // quiz i sprint nie ważą działów: nowe pytania z obu działów po równo
+    const freshQs = [...Array.from({ length: 40 }, (_, i) => inT(tA, `fa${i}`, 'tf')), ...Array.from({ length: 40 }, (_, i) => inT(tB, `fb${i}`, 'tf'))];
+    let qa = 0;
+    let qall = 0;
+    for (let n = 0; n < 200; n++)
+      for (const r of pickByNeed([...freshQs, ...answered], { rep, tick: T }, 12)) {
+        qall++;
+        if (r.topic.id === 'A') qa++;
+      }
+    expect(Math.abs(qa / qall - 0.5)).toBeLessThan(0.06);
     // bez odpowiedzi oba działy po równo
     expect([...topicWeights(cards, { rep: {}, tick: T }).values()]).toEqual([1, 1]);
   });
