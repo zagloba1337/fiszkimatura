@@ -65,7 +65,7 @@ export function FlashcardView({ item, onGraded }: { item: Flashcard; onGraded?: 
       )}
       {graded !== null && (
         <p className="muted center" role="status">
-          {graded ? 'Super — trafi do powtórek za kilka dni.' : 'Zapisane — wróci w powtórkach jeszcze dziś.'}
+          {graded ? 'Super, trafi do powtórek za kilka dni.' : 'Zapisane. Wróci w powtórkach jeszcze dziś.'}
         </p>
       )}
     </div>

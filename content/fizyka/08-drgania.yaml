@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Drgania: ruch harmoniczny, wahadło, sprężyna, energia, rezonans.
+# Fizyka (rozszerzona), Drgania: ruch harmoniczny, wahadło, sprężyna, energia, rezonans.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-drgania
 subject: fizyka
@@ -8,20 +8,22 @@ order: 80
 items:
   - id: fiz-drg-001
     type: card
+    cke: V.1
     difficulty: 1
     title: Siła sprężystości
     body: |-
       Siła sprężystości jest proporcjonalna do wydłużenia (ściśnięcia) i skierowana przeciwnie do niego:
       $$F_s = -kx$$
       gdzie:
-      - $F_s$ — siła sprężystości [N]
-      - $k$ — współczynnik sprężystości [N/m]; im większe $k$, tym „sztywniejsza” sprężyna
-      - $x$ — wydłużenie (ściśnięcie) sprężyny, liczone od stanu nienapiętego [m]
+      - $F_s$: siła sprężystości [N]
+      - $k$: współczynnik sprężystości [N/m]; im większe $k$, tym „sztywniejsza” sprężyna
+      - $x$: wydłużenie (ściśnięcie) sprężyny, liczone od stanu nienapiętego [m]
 
       Minus oznacza, że siła jest skierowana przeciwnie do wydłużenia.
 
   - id: fiz-drg-002
     type: card
+    cke: V.3
     difficulty: 1
     title: Ruch harmoniczny
     body: |-
@@ -30,13 +32,14 @@ items:
       Wychylenie zmienia się sinusoidalnie:
       $$x(t) = A\sin(\omega t + \varphi_0)$$
       gdzie:
-      - $x$ — wychylenie z położenia równowagi [m]
-      - $A$ — amplituda, największe wychylenie [m]
-      - $\omega = 2\pi/T = 2\pi f$ — częstość kołowa [rad/s]
-      - $\varphi_0$ — faza początkowa [rad]
+      - $x$: wychylenie z położenia równowagi [m]
+      - $A$: amplituda, największe wychylenie [m]
+      - $\omega = 2\pi/T = 2\pi f$: częstość kołowa [rad/s]
+      - $\varphi_0$: faza początkowa [rad]
 
   - id: fiz-drg-003
     type: card
+    cke: V.4
     difficulty: 2
     title: Prędkość i przyspieszenie w ruchu harmonicznym
     body: |-
@@ -47,19 +50,21 @@ items:
 
   - id: fiz-drg-004
     type: card
+    cke: V.5
     difficulty: 2
     title: Okres wahadła i ciężarka na sprężynie
     body: |-
       $$T_{wah} = 2\pi\sqrt{\frac{l}{g}}, \qquad T_{spr} = 2\pi\sqrt{\frac{m}{k}}$$
       gdzie:
-      - $T$ — okres drgań [s]
-      - $l$ — długość wahadła matematycznego [m]; $g$ — przyspieszenie grawitacyjne [m/s²]
-      - $m$ — masa ciężarka [kg]; $k$ — współczynnik sprężystości [N/m]
+      - $T$: okres drgań [s]
+      - $l$: długość wahadła matematycznego [m]; $g$: przyspieszenie grawitacyjne [m/s²]
+      - $m$: masa ciężarka [kg]; $k$: współczynnik sprężystości [N/m]
 
-      Okres wahadła (dla małych wychyleń) nie zależy od masy ani amplitudy, a ciężarka na sprężynie — od $g$ ani amplitudy. W tablicach CKE te same zależności zapisano przez $\omega = \sqrt{g/l}$ i $\omega = \sqrt{k/m}$.
+      Okres wahadła (dla małych wychyleń) nie zależy od masy ani amplitudy, a okres ciężarka na sprężynie nie zależy od $g$ ani amplitudy. W tablicach CKE te same zależności zapisano przez $\omega = \sqrt{g/l}$ i $\omega = \sqrt{k/m}$.
 
   - id: fiz-drg-005
     type: card
+    cke: V.6
     difficulty: 2
     title: Energia w ruchu harmonicznym
     body: |-
@@ -67,30 +72,33 @@ items:
 
       Bez tłumienia energia całkowita jest stała:
       $$E = \frac{kA^2}{2} = \frac{m A^2\omega^2}{2}$$
-      ($A$ — amplituda, $\omega$ — częstość kołowa; drugą postać podają tablice CKE.)
+      ($A$ to amplituda, $\omega$ to częstość kołowa; drugą postać podają tablice CKE.)
       Energia przechodzi cyklicznie z potencjalnej w kinetyczną i z powrotem. Energia drgań jest proporcjonalna do **kwadratu amplitudy**.
 
   - id: fiz-drg-006
     type: card
+    cke: V.7
     difficulty: 2
     title: Rezonans mechaniczny
     body: |-
-      Gdy na układ działa okresowa siła wymuszająca o częstotliwości bliskiej **częstotliwości drgań własnych**, amplituda drgań gwałtownie rośnie — to rezonans.
+      Gdy na układ działa okresowa siła wymuszająca o częstotliwości bliskiej **częstotliwości drgań własnych**, amplituda drgań gwałtownie rośnie; to rezonans.
 
       Przykłady: rozhuśtywanie huśtawki w rytm jej drgań, drgania obudowy pralki przy określonych obrotach bębna, pękanie kieliszka od dźwięku o odpowiedniej częstotliwości.
 
   - id: fiz-drg-007
     type: card
+    cke: V.3
     difficulty: 3
     title: Drgania zgodne i przeciwne w fazie
     body: |-
       Dwa drgania o tym samym okresie:
 
-      - **zgodne w fazie** (przesunięcie fazowe 0) — oba ciała jednocześnie osiągają maksymalne wychylenie w tę samą stronę,
-      - **w przeciwnych fazach** (przesunięcie fazowe $\pi$) — gdy jedno ma maksymalne wychylenie w górę, drugie ma maksymalne wychylenie w dół.
+      - **zgodne w fazie** (przesunięcie fazowe 0): oba ciała jednocześnie osiągają maksymalne wychylenie w tę samą stronę,
+      - **w przeciwnych fazach** (przesunięcie fazowe $\pi$): gdy jedno ma maksymalne wychylenie w górę, drugie ma maksymalne wychylenie w dół.
 
   - id: fiz-drg-008
     type: mcq
+    cke: V.4
     difficulty: 1
     question: W którym miejscu ciało wykonujące ruch harmoniczny ma największą wartość prędkości?
     options:
@@ -99,10 +107,11 @@ items:
       - W połowie odległości między położeniem równowagi a skrajnym
       - Wartość prędkości jest wszędzie jednakowa
     answer: 0
-    explanation: W położeniu równowagi cała energia drgań jest energią kinetyczną, a w skrajnym położeniu — potencjalną (prędkość zerowa).
+    explanation: W położeniu równowagi cała energia drgań jest energią kinetyczną, a w skrajnym położeniu potencjalną (prędkość zerowa).
 
   - id: fiz-drg-009
     type: mcq
+    cke: V.5
     difficulty: 2
     question: Długość wahadła matematycznego zwiększono 4 razy. Jak zmienił się okres jego małych drgań?
     options:
@@ -115,6 +124,7 @@ items:
 
   - id: fiz-drg-010
     type: mcq
+    cke: V.5
     difficulty: 3
     question: Ciężarek drgający na sprężynie przeniesiono z Ziemi na Księżyc. Jak zmieni się okres jego drgań?
     options:
@@ -127,6 +137,7 @@ items:
 
   - id: fiz-drg-011
     type: mcq
+    cke: V.6
     difficulty: 2
     question: Amplitudę drgań ciężarka na sprężynie zwiększono 2 razy. Jak zmieniła się energia całkowita drgań?
     options:
@@ -135,10 +146,11 @@ items:
       - Nie zmieniła się
       - Wzrosła $\sqrt 2$ razy
     answer: 0
-    explanation: '$E = kA^2/2$ — energia jest proporcjonalna do kwadratu amplitudy.'
+    explanation: '$E = kA^2/2$, więc energia jest proporcjonalna do kwadratu amplitudy.'
 
   - id: fiz-drg-012
     type: mcq
+    cke: V.4
     difficulty: 2
     question: Jak jest skierowane przyspieszenie ciała w ruchu harmonicznym?
     options:
@@ -151,6 +163,7 @@ items:
 
   - id: fiz-drg-013
     type: mcq
+    cke: V.4
     difficulty: 3
     question: Jak wygląda wykres zależności przyspieszenia od wychylenia, $a(x)$, dla ruchu harmonicznego?
     options:
@@ -163,31 +176,36 @@ items:
 
   - id: fiz-drg-014
     type: tf
+    cke: V.5
     difficulty: 1
     statement: Okres małych drgań wahadła matematycznego zależy od masy ciężarka.
     answer: false
-    explanation: '$T = 2\pi\sqrt{l/g}$ — zależy tylko od długości wahadła i przyspieszenia grawitacyjnego.'
+    explanation: '$T = 2\pi\sqrt{l/g}$, więc zależy tylko od długości wahadła i przyspieszenia grawitacyjnego.'
 
   - id: fiz-drg-015
     type: tf
+    cke: V.7
     difficulty: 3
     statement: Do rezonansu dochodzi zawsze wtedy, gdy amplituda siły wymuszającej jest bardzo duża.
     answer: false
-    explanation: O rezonansie decyduje częstotliwość, a nie amplituda siły — musi być bliska częstotliwości drgań własnych układu.
+    explanation: 'O rezonansie decyduje częstotliwość, a nie amplituda siły: musi ona być bliska częstotliwości drgań własnych układu.'
 
   - id: fiz-drg-016
     type: flashcard
+    cke: V.7
     difficulty: 2
     front: Drgania wymuszone
     back: Drgania pod wpływem okresowej siły zewnętrznej. Po ustaleniu się odbywają się z częstotliwością siły wymuszającej, a ich amplituda jest największa w rezonansie.
 
   - id: fiz-drg-017
     type: cloze
+    cke: V.7
     difficulty: 2
     text: 'Gdy częstotliwość siły wymuszającej jest bliska częstotliwości drgań własnych układu, zachodzi [[rezonans|rezonans mechaniczny]].'
 
   - id: fiz-drg-018
     type: pairs
+    cke: V.3
     difficulty: 1
     prompt: Dopasuj pojęcie do opisu
     pairs:
@@ -199,6 +217,7 @@ items:
 
   - id: fiz-drg-019
     type: tf
+    cke: V.4
     difficulty: 2
     statement: W skrajnym położeniu ciało w ruchu harmonicznym ma prędkość równą zeru i przyspieszenie o największej wartości.
     answer: true
@@ -206,6 +225,7 @@ items:
 
   - id: fiz-drg-020
     type: mcq
+    cke: V.1
     difficulty: 2
     question: Dwie sprężyny rozciągnięto jednakowymi siłami. Pierwsza wydłużyła się 2 razy bardziej niż druga. Co wynika z tego dla ich współczynników sprężystości?
     options:
@@ -214,10 +234,11 @@ items:
       - Współczynniki są równe, bo siły są równe
       - Współczynnik pierwszej jest 4 razy mniejszy
     answer: 0
-    explanation: 'Z $F = kx$ przy tej samej sile $k = F/x$ — większe wydłużenie oznacza mniejszy współczynnik sprężystości (bardziej „miękką” sprężynę).'
+    explanation: 'Z $F = kx$ przy tej samej sile $k = F/x$, więc większe wydłużenie oznacza mniejszy współczynnik sprężystości (bardziej „miękką” sprężynę).'
 
   - id: fiz-drg-021
     type: mcq
+    cke: V.3
     difficulty: 2
     question: Dwa wahadła drgają z tym samym okresem w przeciwnych fazach. Pierwsze ma właśnie największe wychylenie w prawo. Co robi wtedy drugie?
     options:
@@ -226,10 +247,11 @@ items:
       - Ma największe wychylenie w prawo
       - Jest wychylone w lewo o połowę amplitudy
     answer: 0
-    explanation: 'Przesunięcie fazowe $\pi$ oznacza, że wychylenia mają zawsze przeciwne znaki — gdy jedno wahadło jest w skrajnym położeniu, drugie jest w przeciwnym skrajnym. Przez położenie równowagi przechodziłoby przy przesunięciu $\pi/2$.'
+    explanation: 'Przesunięcie fazowe $\pi$ oznacza, że wychylenia mają zawsze przeciwne znaki: gdy jedno wahadło jest w skrajnym położeniu, drugie jest w przeciwnym skrajnym. Przez położenie równowagi przechodziłoby przy przesunięciu $\pi/2$.'
 
   - id: fiz-drg-022
     type: mcq
+    cke: V.5
     difficulty: 2
     question: Co oznacza symbol $k$ we wzorze $T = 2\pi\sqrt{m/k}$?
     options:
@@ -242,6 +264,7 @@ items:
 
   - id: fiz-drg-023
     type: mcq
+    cke: V.3
     difficulty: 2
     question: Co oznacza symbol $\omega$ w równaniu $x(t) = A\sin(\omega t + \varphi_0)$?
     options:
@@ -250,17 +273,19 @@ items:
       - Fazę początkową, w radianach
       - Największą prędkość drgającego ciała, w m/s
     answer: 0
-    explanation: '$\omega = 2\pi/T = 2\pi f$ — częstość kołowa, a nie częstotliwość (różnią się czynnikiem $2\pi$). Faza początkowa to $\varphi_0$, a największa prędkość to $A\omega$.'
+    explanation: '$\omega = 2\pi/T = 2\pi f$ to częstość kołowa, a nie częstotliwość (różnią się czynnikiem $2\pi$). Faza początkowa to $\varphi_0$, a największa prędkość to $A\omega$.'
 
   - id: fiz-drg-024
     type: tf
+    cke: V.3
     difficulty: 2
     statement: Częstość kołowa $\omega$ i częstotliwość $f$ to ta sama wielkość oznaczona różnymi symbolami.
     answer: false
-    explanation: 'Wiąże je zależność $\omega = 2\pi f$. Częstotliwość [Hz] to liczba drgań na sekundę, a częstość kołowa [rad/s] — kąt fazowy przyrastający w ciągu sekundy.'
+    explanation: 'Wiąże je zależność $\omega = 2\pi f$. Częstotliwość [Hz] to liczba drgań na sekundę, a częstość kołowa [rad/s] to kąt fazowy przyrastający w ciągu sekundy.'
 
   - id: fiz-drg-025
     type: pairs
+    cke: V.3
     difficulty: 1
     prompt: Dopasuj symbol z równań ruchu harmonicznego do wielkości i jej jednostki
     pairs:
@@ -273,9 +298,10 @@ items:
 
   - id: fiz-drg-026
     type: flashcard
+    cke: I.2
     difficulty: 2
-    front: Litera $k$ we wzorach z tablic CKE — jakie ma znaczenia?
+    front: Jakie znaczenia ma litera $k$ we wzorach z tablic CKE?
     back: |-
-      - współczynnik sprężystości [N/m] — $F_s = -kx$, $\omega = \sqrt{k/m}$,
-      - stała Boltzmanna $k_B$ [J/K] — $E_{śr} = \tfrac{s}{2}k_B T$,
-      - stała z prawa Coulomba $k = \dfrac{1}{4\pi\varepsilon_0}$ [N·m²/C²] — $F = k\dfrac{q_1q_2}{r^2}$.
+      - współczynnik sprężystości [N/m]: $F_s = -kx$, $\omega = \sqrt{k/m}$,
+      - stała Boltzmanna $k_B$ [J/K]: $E_{śr} = \tfrac{s}{2}k_B T$,
+      - stała z prawa Coulomba $k = \dfrac{1}{4\pi\varepsilon_0}$ [N·m²/C²]: $F = k\dfrac{q_1q_2}{r^2}$.

@@ -1,31 +1,34 @@
-# Język angielski (rozszerzony) — Conditionals, wish / if only, inwersja.
+# Język angielski (rozszerzony): Conditionals, wish / if only, inwersja.
 id: ang-conditionals
 subject: angielski
 title: Conditionals i tryb nierzeczywisty
-cke: I. Znajomość środków językowych — gramatyka (zdania warunkowe, wyrażanie życzeń i preferencji)
+cke: I. Znajomość środków językowych, gramatyka (zdania warunkowe, wyrażanie życzeń i preferencji)
 order: 20
 items:
   - id: ang-cond-001
+    cke: G.SK.14
     type: card
     difficulty: 1
     title: Zero i first conditional
     body: |-
-      **Zero** — prawdy ogólne: *If you heat ice, it melts.* (Present Simple + Present Simple)
+      **Zero**: prawdy ogólne, np. *If you heat ice, it melts.* (Present Simple + Present Simple)
 
-      **First** — realna przyszłość: *If it rains, we will stay at home.* (Present Simple + will)
+      **First**: realna przyszłość, np. *If it rains, we will stay at home.* (Present Simple + will)
 
       Po *if* nie używamy *will* w znaczeniu przyszłości.
 
   - id: ang-cond-002
+    cke: G.SK.14
     type: card
     difficulty: 1
     title: Second i third conditional
     body: |-
-      **Second** — nierealna teraźniejszość/przyszłość: *If I had more time, I would learn Japanese.* (Past Simple + would)
+      **Second**: nierealna teraźniejszość/przyszłość, np. *If I had more time, I would learn Japanese.* (Past Simple + would)
 
-      **Third** — nierealna przeszłość: *If she had left earlier, she would have caught the train.* (Past Perfect + would have + III forma)
+      **Third**: nierealna przeszłość, np. *If she had left earlier, she would have caught the train.* (Past Perfect + would have + III forma)
 
   - id: ang-cond-003
+    cke: G.SK.14
     type: card
     difficulty: 2
     title: Mixed conditionals
@@ -34,18 +37,8 @@ items:
 
       **Stała cecha → przeszłość:** *If I were braver, I would have told her the truth.* (Past Simple + would have + III forma)
 
-  - id: ang-cond-004
-    type: card
-    difficulty: 2
-    title: Inwersja w zdaniach warunkowych
-    body: |-
-      W stylu formalnym można pominąć *if* i odwrócić szyk:
-
-      - *Should you need help, call me.* = If you should need…
-      - *Were I in your shoes, I would refuse.* = If I were…
-      - *Had I known, I would have come.* = If I had known…
-
   - id: ang-cond-005
+    cke: G.SK.14
     type: mcq
     difficulty: 2
     question: "If she ___ harder last year, she would be at university now."
@@ -58,18 +51,20 @@ items:
     explanation: "Mixed conditional: przyczyna w przeszłości (Past Perfect), skutek teraz (would + bezokolicznik)."
 
   - id: ang-cond-006
+    cke: G.SK.15
     type: mcq
     difficulty: 1
-    question: "I wish I ___ speak French — it would help me at work."
+    question: "I wish I ___ speak French. It would help me at work."
     options:
       - could
       - can
       - will
       - would
     answer: 0
-    explanation: "Żal dotyczący teraźniejszości: wish + Past Simple, a dla *can* — *could*. *I wish I would…* jest błędne (wish + would dotyczy cudzego zachowania)."
+    explanation: "Żal dotyczący teraźniejszości: wish + Past Simple, a zamiast *can* używamy *could*. *I wish I would…* jest błędne (wish + would dotyczy cudzego zachowania)."
 
   - id: ang-cond-007
+    cke: G.SP
     type: mcq
     difficulty: 2
     question: "Co znaczy *provided that* w zdaniu warunkowym?"
@@ -82,9 +77,10 @@ items:
     explanation: "*Provided (that)* / *providing* / *as long as* = pod warunkiem, że. *In case* = na wypadek, gdyby."
 
   - id: ang-cond-008
+    cke: G.SK.15
     type: mcq
     difficulty: 2
-    question: "I'd rather you ___ in here from now on — it's a non-smoking area."
+    question: "I'd rather you ___ in here from now on. It's a non-smoking area."
     options:
       - didn't smoke
       - hadn't smoked
@@ -94,6 +90,7 @@ items:
     explanation: "*Would rather* + inna osoba + Past Simple dla teraźniejszości/przyszłości (*from now on*). Past Perfect dotyczyłby przeszłości."
 
   - id: ang-cond-009
+    cke: G.SP
     type: tf
     difficulty: 1
     statement: "W zdaniu *Unless you hurry, you'll be late* spójnik *unless* ma znaczenie *if… not*."
@@ -101,6 +98,7 @@ items:
     explanation: "*Unless you hurry, you'll be late* = *If you don't hurry, you'll be late.* Po *unless* nie dodajemy drugiego przeczenia."
 
   - id: ang-cond-010
+    cke: G.SK.14
     type: tf
     difficulty: 2
     statement: "W second conditional forma *If I was…* jest zawsze błędna."
@@ -108,36 +106,35 @@ items:
     explanation: "*Were* jest formalne i preferowane (zwłaszcza *If I were you*), ale *was* jest poprawne w języku potocznym. Na maturze bezpieczniej użyć *were*."
 
   - id: ang-cond-011
+    cke: G.SK.14
     type: flashcard
     difficulty: 2
-    front: "But for + rzeczownik"
-    back: "= *If it hadn't been for* / *If it weren't for*. *But for your help, I would have failed.*"
+    front: "If it weren't for / If it hadn't been for + rzeczownik"
+    back: "Gdyby nie… *If it weren't for* (second conditional) dotyczy teraźniejszości: *If it weren't for the rain, we would go out.* *If it hadn't been for* (third conditional) dotyczy przeszłości: *If it hadn't been for your help, I would have failed.*"
 
   - id: ang-cond-012
+    cke: G.SK.15
     type: flashcard
     difficulty: 2
     front: "wish / if only + Past Perfect"
     back: "Żal dotyczący przeszłości: *I wish I hadn't said that.* / *If only I had listened!*"
 
   - id: ang-cond-013
+    cke: G.SK.15
     type: flashcard
     difficulty: 2
     front: "wish + would"
     back: "Irytacja cudzym zachowaniem lub chęć zmiany, na którą nie mamy wpływu: *I wish you would stop interrupting.* Nie mówimy *I wish I would…*"
 
   - id: ang-cond-014
+    cke: G.SK.14
     type: cloze
     difficulty: 2
-    text: "[[Had]] I known about the problem, I would have helped you."
-    explanation: "Inwersja w third conditional: Had + podmiot + III forma."
-
-  - id: ang-cond-015
-    type: cloze
-    difficulty: 2
-    text: "[[Should]] you need any help, don't hesitate to call me."
-    explanation: "Formalna inwersja w first conditional: Should + podmiot + bezokolicznik."
+    text: "If I [[had known|'d known]] about the problem, I would have helped you. (know)"
+    explanation: "Third conditional: w zdaniu z *if* Past Perfect (*had* + III forma), w zdaniu głównym *would have* + III forma."
 
   - id: ang-cond-016
+    cke: G.SK.14
     type: pairs
     difficulty: 1
     prompt: Dopasuj typ okresu warunkowego do przykładu
@@ -149,6 +146,7 @@ items:
       - [Mixed, "If I had slept more, I wouldn't be tired now."]
 
   - id: ang-cond-017
+    cke: G.SK.14
     type: order
     difficulty: 1
     prompt: Ułóż zdanie
@@ -162,30 +160,33 @@ items:
       - apologise.
 
   - id: ang-cond-018
+    cke: G.SK.15
     type: card
     difficulty: 2
     title: It's time, would rather, as if
     body: |-
-      **It's (high) time** + Past Simple — najwyższy czas, żeby: *It's high time he found a job.*
+      **It's (high) time** + Past Simple: najwyższy czas, żeby…, np. *It's high time he found a job.*
 
-      **would rather** + inna osoba + Past Simple: *They would rather you didn't smoke here.* Ta sama osoba — bezokolicznik bez *to*: *I'd rather stay at home.*
+      **would rather** + inna osoba + Past Simple: *They would rather you didn't smoke here.* Gdy chodzi o tę samą osobę, bezokolicznik bez *to*: *I'd rather stay at home.*
 
-      **as if / as though** — jak gdyby: *She felt as if all her worries had gone.*
+      **as if / as though**: jak gdyby, np. *She felt as if all her worries had gone.*
 
   - id: ang-cond-019
+    cke: G.SP
     type: card
     difficulty: 2
     title: Inne spójniki warunkowe
     body: |-
       - **unless** = if… not: *Unless you hurry, you'll miss the bus.*
-      - **provided / providing (that), as long as, on condition that** — pod warunkiem, że.
-      - **supposing** — przypuśćmy, że: *Supposing you lost your job, what would you do?*
-      - **in case** — na wypadek, gdyby (środek ostrożności, nie warunek): *Take a coat in case it gets cold.*
+      - **provided / providing (that), as long as, on condition that**: pod warunkiem, że…
+      - **supposing** (przypuśćmy, że): *Supposing you lost your job, what would you do?*
+      - **in case**: na wypadek, gdyby (środek ostrożności, nie warunek), np. *Take a coat in case it gets cold.*
 
   - id: ang-cond-020
+    cke: G.SK.15
     type: mcq
     difficulty: 2
-    question: "It's high time we ___ home — it's almost midnight."
+    question: "It's high time we ___ home. It's almost midnight."
     options:
       - went
       - would go
@@ -195,14 +196,16 @@ items:
     explanation: "Po *It's (high) time* + podmiot stosujemy Past Simple, choć mowa o teraźniejszości."
 
   - id: ang-cond-021
+    cke: G.SP
     type: tf
     difficulty: 3
     statement: "*Take a coat in case it gets cold* znaczy: weź płaszcz tylko wtedy, gdy zrobi się zimno."
     answer: false
-    explanation: "*In case* = na wypadek, gdyby — płaszcz bierzemy teraz, zapobiegawczo. Znaczenie „tylko jeśli” ma *if*."
+    explanation: "*In case* = na wypadek, gdyby: płaszcz bierzemy teraz, zapobiegawczo. Znaczenie „tylko jeśli” ma *if*."
 
   - id: ang-cond-022
+    cke: G.SK.14
     type: cloze
     difficulty: 2
     text: "If it [[hadn't been|had not been]] for your help, I would have failed the exam."
-    explanation: "*If it hadn't been for…* = gdyby nie… (w przeszłości); odpowiednik: *But for your help…*"
+    explanation: "*If it hadn't been for…* = gdyby nie… (w przeszłości, third conditional); o teraźniejszości: *If it weren't for…*"

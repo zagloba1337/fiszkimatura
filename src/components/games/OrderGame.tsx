@@ -42,7 +42,7 @@ export function OrderGame({ item, onAnswered }: { item: Order; onAnswered?: (ok:
               className={chip}
               disabled={result !== null}
               onClick={() => setPicked((p) => p.filter((x) => x !== i))}
-              aria-label={`Pozycja ${pos + 1}: ${item.items[i]} — stuknij, by cofnąć`}
+              aria-label={`Pozycja ${pos + 1}: ${item.items[i]}. Stuknij, by cofnąć`}
             >
               {!compact && <span className="chip-btn__num">{pos + 1}</span>}
               <Rich text={item.items[i]} />

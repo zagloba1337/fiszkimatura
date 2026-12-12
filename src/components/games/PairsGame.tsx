@@ -67,7 +67,7 @@ export function PairsGame({ item, onAnswered }: { item: Pairs; onAnswered?: (ok:
         {done
           ? mistakes === 0
             ? 'Bezbłędnie!'
-            : `Gotowe — pomyłki: ${mistakes}.`
+            : `Gotowe. Pomyłki: ${mistakes}.`
           : selected === null
             ? 'Wybierz element z lewej kolumny.'
             : 'Teraz dopasuj go z prawej.'}

@@ -1,0 +1,266 @@
+# Matematyka, zakres rozszerzony (matura od 2025).
+# Punkty przepisane z podstawy programowej w brzmieniu po zmianie z 2024 r.
+# Wymagania szczegółowe zakresu rozszerzonego obejmują wymagania zakresu podstawowego,
+# dlatego lista zawiera oba rodzaje punktów:
+#   V.3  = punkt 3) zakresu podstawowego w dziale V,
+#   V.3R = punkt 3) zakresu rozszerzonego w dziale V,
+#   I.R, IV.R = jedyny (nienumerowany w źródle) punkt zakresu rozszerzonego w dziale,
+#   XIII.P = jedyny (nienumerowany w źródle) punkt zakresu podstawowego w dziale XIII.
+# Zmiany z 2024 r. (uzasadnienie zespołu MEN/CKE do projektu zmian): usunięto skalę centylową,
+# odchylenie standardowe, nierówności trygonometryczne z zakresu rozszerzonego, ograniczono
+# geometrię analityczną; w obecnym brzmieniu XII nie ma też wartości oczekiwanej.
+# Takich treści nie ma na liście i nie mogą występować w pozycjach.
+subject: matematyka
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), załącznik: MATEMATYKA, zakres podstawowy i rozszerzony, treści nauczania (wymagania szczegółowe), s. 327–335, https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019 ; Informator o egzaminie maturalnym z matematyki (poziom rozszerzony) od roku szkolnego 2024/2025, CKE 2024 (egzamin sprawdza działy I–XIII podstawy), https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/'
+requirements:
+  # I. Liczby rzeczywiste
+  - id: I.1
+    text: 'Uczeń wykonuje działania (dodawanie, odejmowanie, mnożenie, dzielenie, potęgowanie, pierwiastkowanie, logarytmowanie) w zbiorze liczb rzeczywistych.'
+  - id: I.2
+    text: 'Uczeń przeprowadza proste dowody dotyczące podzielności liczb całkowitych i reszt z dzielenia, np.: a) dowód podzielności przez 24 iloczynu czterech kolejnych liczb naturalnych, b) dowód własności: jeśli liczba przy dzieleniu przez 4 daje resztę 3, to nie jest kwadratem liczby całkowitej.'
+  - id: I.3
+    text: 'Uczeń stosuje własności pierwiastków dowolnego stopnia, w tym pierwiastków stopnia nieparzystego z liczb ujemnych.'
+  - id: I.4
+    text: 'Uczeń stosuje związek pierwiastkowania z potęgowaniem oraz prawa działań na potęgach i pierwiastkach.'
+  - id: I.5
+    text: 'Uczeń stosuje monotoniczność potęgowania, w szczególności własności: jeśli x < y oraz a > 1, to a^x < a^y, zaś gdy x < y i 0 < a < 1, to a^x > a^y.'
+  - id: I.6
+    text: 'Uczeń posługuje się pojęciem przedziału liczbowego, zaznacza przedziały na osi liczbowej.'
+  - id: I.7
+    text: 'Uczeń stosuje interpretację geometryczną i algebraiczną wartości bezwzględnej, rozwiązuje równania typu: |x + 4| = 5.'
+  - id: I.8
+    text: 'Uczeń wykorzystuje własności potęgowania i pierwiastkowania w sytuacjach praktycznych, w tym do obliczania procentów składanych, zysków z lokat i kosztów kredytów.'
+  - id: I.9
+    text: 'Uczeń stosuje związek logarytmowania z potęgowaniem, posługuje się wzorami na logarytm iloczynu, logarytm ilorazu i logarytm potęgi.'
+  - id: I.R
+    text: 'Zakres rozszerzony: uczeń spełnia wymagania określone dla zakresu podstawowego, a ponadto stosuje wzór na zamianę podstawy logarytmu.'
+  # II. Wyrażenia algebraiczne
+  - id: II.1
+    text: 'Uczeń stosuje wzory skróconego mnożenia na: (a + b)^2, (a − b)^2, a^2 − b^2.'
+  - id: II.2
+    text: 'Uczeń dodaje, odejmuje i mnoży wielomiany jednej i wielu zmiennych.'
+  - id: II.3
+    text: 'Uczeń wyłącza poza nawias jednomian z sumy algebraicznej.'
+  - id: II.4
+    text: 'Uczeń mnoży i dzieli wyrażenia wymierne.'
+  - id: II.1R
+    text: 'Uczeń dzieli wielomian jednej zmiennej W(x) przez dwumian postaci x − a.'
+  - id: II.2R
+    text: 'Uczeń rozkłada wielomiany na czynniki metodą wyłączania wspólnego czynnika przed nawias oraz metodą grupowania wyrazów.'
+  - id: II.3R
+    text: 'Uczeń znajduje pierwiastki całkowite wielomianu o współczynnikach całkowitych.'
+  - id: II.4R
+    text: 'Uczeń stosuje podstawowe własności trójkąta Pascala oraz następujące własności współczynnika dwumianowego (symbolu Newtona): C(n,0) = 1, C(n,1) = n, C(n,n−1) = n, C(n,k) = C(n,n−k), C(n,k) + C(n,k+1) = C(n+1,k+1).'
+  - id: II.5R
+    text: 'Uczeń korzysta ze wzorów na: a^3 + b^3, a^3 − b^3, a^n − b^n, (a + b)^n i (a − b)^n.'
+  - id: II.6R
+    text: 'Uczeń dodaje i odejmuje wyrażenia wymierne, np.: 1/(x + 1) − 1/x, 1/x + 1/x^2 + 1/x^3, (x + 1)/(x + 2) + (x − 1)/(x + 1).'
+  # III. Równania i nierówności
+  - id: III.1
+    text: 'Uczeń przekształca równania i nierówności w sposób równoważny, w tym np. przekształca równoważnie równanie 5/(x + 1) = (x + 3)/(2x − 1).'
+  - id: III.2
+    text: 'Uczeń interpretuje równania i nierówności liniowe sprzeczne oraz tożsamościowe.'
+  - id: III.3
+    text: 'Uczeń rozwiązuje nierówności liniowe z jedną niewiadomą.'
+  - id: III.4
+    text: 'Uczeń rozwiązuje równania i nierówności kwadratowe.'
+  - id: III.5
+    text: 'Uczeń rozwiązuje równania wielomianowe postaci W(x) = 0 dla wielomianów doprowadzonych do postaci iloczynowej.'
+  - id: III.1R
+    text: 'Uczeń rozwiązuje równania wielomianowe postaci W(x) = 0 oraz nierówności wielomianowe typu: W(x) > 0, W(x) ≥ 0, W(x) < 0, W(x) ≤ 0 dla wielomianów doprowadzonych do postaci iloczynowej lub takich, które dają się doprowadzić do postaci iloczynowej metodą wyłączania wspólnego czynnika przed nawias lub metodą grupowania.'
+  - id: III.2R
+    text: 'Uczeń rozwiązuje równania i nierówności wymierne, które dadzą się sprowadzić do równania lub nierówności liniowej lub kwadratowej.'
+  - id: III.3R
+    text: 'Uczeń stosuje wzory Viète’a dla równań kwadratowych.'
+  - id: III.4R
+    text: 'Uczeń rozwiązuje równania i nierówności z wartością bezwzględną.'
+  - id: III.5R
+    text: 'Uczeń analizuje równania i nierówności liniowe z parametrami oraz równania i nierówności kwadratowe z parametrami, w szczególności: wyznacza liczbę rozwiązań w zależności od parametrów, podaje warunki, przy których rozwiązania mają określone znaki bądź należą do określonego przedziału, wyznacza rozwiązania w zależności od parametrów.'
+  - id: III.6R
+    text: 'Uczeń rozwiązuje równania wielomianowe, które dają się doprowadzić do równania kwadratowego, w szczególności równania dwukwadratowe.'
+  - id: III.7R
+    text: 'Uczeń rozwiązuje równania wymierne postaci V(x)/W(x) = 0, gdzie wielomiany V(x) i W(x) są zapisane w postaci iloczynowej.'
+  # IV. Układy równań
+  - id: IV.1
+    text: 'Uczeń rozwiązuje układy równań liniowych z dwiema niewiadomymi, podaje interpretację geometryczną układów oznaczonych, nieoznaczonych i sprzecznych.'
+  - id: IV.2
+    text: 'Uczeń stosuje układy równań do rozwiązywania zadań tekstowych.'
+  - id: IV.R
+    text: 'Zakres rozszerzony: uczeń spełnia wymagania określone dla zakresu podstawowego, a ponadto rozwiązuje układy równań liniowych i kwadratowych z dwiema niewiadomymi, które można sprowadzić do równania kwadratowego lub liniowego, a które nie są trudniejsze niż układ: x^2 + y^2 + ax + by = c, x^2 + y^2 + dx + ey = f.'
+  # V. Funkcje
+  - id: V.1
+    text: 'Uczeń określa funkcje jako jednoznaczne przyporządkowanie za pomocą opisu słownego, tabeli, wykresu, wzoru (także różnymi wzorami na różnych przedziałach).'
+  - id: V.2
+    text: 'Uczeń oblicza wartość funkcji zadanej wzorem algebraicznym.'
+  - id: V.3
+    text: 'Uczeń odczytuje i interpretuje wartości funkcji określonych za pomocą tabel, wykresów, wzorów itp., również w sytuacjach wielokrotnego użycia tego samego źródła informacji lub kilku źródeł jednocześnie.'
+  - id: V.4
+    text: 'Uczeń odczytuje z wykresu funkcji: dziedzinę, zbiór wartości, miejsca zerowe, przedziały monotoniczności, przedziały, w których funkcja przyjmuje wartości większe (nie mniejsze) lub mniejsze (nie większe) od danej liczby, największe i najmniejsze wartości funkcji (o ile istnieją) w danym przedziale domkniętym oraz argumenty, dla których wartości największe i najmniejsze są przez funkcję przyjmowane.'
+  - id: V.5
+    text: 'Uczeń interpretuje współczynniki występujące we wzorze funkcji liniowej.'
+  - id: V.6
+    text: 'Uczeń wyznacza wzór funkcji liniowej na podstawie informacji o jej wykresie lub o jej własnościach.'
+  - id: V.7
+    text: 'Uczeń szkicuje wykres funkcji kwadratowej zadanej wzorem.'
+  - id: V.8
+    text: 'Uczeń interpretuje współczynniki występujące we wzorze funkcji kwadratowej w postaci ogólnej, kanonicznej i iloczynowej (jeśli istnieje).'
+  - id: V.9
+    text: 'Uczeń wyznacza wzór funkcji kwadratowej na podstawie informacji o tej funkcji lub o jej wykresie.'
+  - id: V.10
+    text: 'Uczeń wyznacza największą i najmniejszą wartość funkcji kwadratowej w przedziale domkniętym.'
+  - id: V.11
+    text: 'Uczeń wykorzystuje własności funkcji liniowej i kwadratowej do interpretacji zagadnień geometrycznych, fizycznych itp., także osadzonych w kontekście praktycznym.'
+  - id: V.12
+    text: 'Uczeń na podstawie wykresu funkcji y = f(x) szkicuje wykresy funkcji y = f(x − a), y = f(x) + b.'
+  - id: V.13
+    text: 'Uczeń posługuje się funkcją f(x) = a/x, w tym jej wykresem, do opisu i interpretacji zagadnień związanych z wielkościami odwrotnie proporcjonalnymi, również w zastosowaniach praktycznych.'
+  - id: V.14
+    text: 'Uczeń posługuje się funkcjami wykładniczą i logarytmiczną, w tym ich wykresami, do opisu i interpretacji zagadnień związanych z zastosowaniami praktycznymi.'
+  - id: V.1R
+    text: 'Uczeń na podstawie wykresu funkcji y = f(x) rysuje wykresy funkcji y = −f(x), y = f(−x).'
+  - id: V.2R
+    text: 'Uczeń posługuje się złożeniami funkcji.'
+  - id: V.3R
+    text: 'Uczeń dowodzi monotoniczności funkcji zadanej wzorem, jak w przykładzie: wykaż, że funkcja f(x) = (x − 1)/(x + 2) jest monotoniczna w przedziale (−∞, −2).'
+  # VI. Ciągi
+  - id: VI.1
+    text: 'Uczeń oblicza wyrazy ciągu określonego wzorem ogólnym.'
+  - id: VI.2
+    text: 'Uczeń oblicza początkowe wyrazy ciągów określonych rekurencyjnie.'
+  - id: VI.3
+    text: 'Uczeń w prostych przypadkach bada, czy ciąg jest rosnący, czy malejący.'
+  - id: VI.4
+    text: 'Uczeń sprawdza, czy dany ciąg jest arytmetyczny lub geometryczny.'
+  - id: VI.5
+    text: 'Uczeń stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu arytmetycznego.'
+  - id: VI.6
+    text: 'Uczeń stosuje wzór na n-ty wyraz i na sumę n początkowych wyrazów ciągu geometrycznego.'
+  - id: VI.7
+    text: 'Uczeń wykorzystuje własności ciągów, w tym arytmetycznych i geometrycznych, do rozwiązywania zadań, również osadzonych w kontekście praktycznym.'
+  - id: VI.1R
+    text: 'Uczeń oblicza granice ciągów, korzystając z granic ciągów typu 1/n, pierwiastek n-tego stopnia z a oraz twierdzeń o granicach sumy, różnicy, iloczynu i ilorazu ciągów zbieżnych, a także twierdzenia o trzech ciągach.'
+  - id: VI.2R
+    text: 'Uczeń rozpoznaje zbieżne szeregi geometryczne i oblicza ich sumę.'
+  # VII. Trygonometria
+  - id: VII.1
+    text: 'Uczeń wykorzystuje definicje funkcji: sinus, cosinus i tangens dla kątów od 0° do 180°, w szczególności wyznacza wartości funkcji trygonometrycznych dla kątów 30°, 45°, 60°.'
+  - id: VII.2
+    text: 'Uczeń korzysta z wzorów sin^2 α + cos^2 α = 1, tg α = sin α / cos α.'
+  - id: VII.3
+    text: 'Uczeń stosuje twierdzenie cosinusów oraz wzór na pole trójkąta P = 1/2 · a · b · sin γ.'
+  - id: VII.4
+    text: 'Uczeń oblicza kąty trójkąta prostokątnego i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty prostokątne, w tym z wykorzystaniem funkcji trygonometrycznych).'
+  - id: VII.1R
+    text: 'Uczeń stosuje miarę łukową, zamienia stopnie na radiany i odwrotnie.'
+  - id: VII.2R
+    text: 'Uczeń posługuje się wykresami funkcji trygonometrycznych: sinus, cosinus, tangens.'
+  - id: VII.3R
+    text: 'Uczeń wykorzystuje okresowość funkcji trygonometrycznych.'
+  - id: VII.4R
+    text: 'Uczeń stosuje wzory redukcyjne dla funkcji trygonometrycznych.'
+  - id: VII.5R
+    text: 'Uczeń korzysta z wzorów na sinus, cosinus i tangens sumy i różnicy kątów, a także na funkcje trygonometryczne kątów podwojonych.'
+  - id: VII.6R
+    text: 'Uczeń rozwiązuje równania trygonometryczne.'
+  - id: VII.7R
+    text: 'Uczeń stosuje twierdzenie sinusów.'
+  - id: VII.8R
+    text: 'Uczeń oblicza kąty trójkąta i długości jego boków przy odpowiednich danych (rozwiązuje trójkąty).'
+  # VIII. Planimetria
+  - id: VIII.1
+    text: 'Uczeń wyznacza promienie i średnice okręgów, długości cięciw okręgów oraz odcinków stycznych, w tym z wykorzystaniem twierdzenia Pitagorasa.'
+  - id: VIII.2
+    text: 'Uczeń rozpoznaje trójkąty ostrokątne, prostokątne i rozwartokątne przy danych długościach boków (m.in. stosuje twierdzenie odwrotne do twierdzenia Pitagorasa i twierdzenie cosinusów); stosuje twierdzenie: w trójkącie naprzeciw większego kąta wewnętrznego leży dłuższy bok.'
+  - id: VIII.3
+    text: 'Uczeń rozpoznaje wielokąty foremne i korzysta z ich podstawowych własności.'
+  - id: VIII.4
+    text: 'Uczeń korzysta z własności kątów i przekątnych w prostokątach, równoległobokach, rombach i trapezach.'
+  - id: VIII.5
+    text: 'Uczeń stosuje własności kątów wpisanych i środkowych.'
+  - id: VIII.6
+    text: 'Uczeń stosuje wzory na pole wycinka koła i długość łuku okręgu.'
+  - id: VIII.7
+    text: 'Uczeń stosuje twierdzenie Talesa.'
+  - id: VIII.8
+    text: 'Uczeń korzysta z cech podobieństwa trójkątów.'
+  - id: VIII.9
+    text: 'Uczeń wykorzystuje zależności między obwodami oraz między polami figur podobnych.'
+  - id: VIII.10
+    text: 'Uczeń wskazuje podstawowe punkty szczególne w trójkącie: środek okręgu wpisanego w trójkąt, środek okręgu opisanego na trójkącie, ortocentrum, środek ciężkości oraz korzysta z ich własności.'
+  - id: VIII.11
+    text: 'Uczeń przeprowadza dowody geometryczne.'
+  - id: VIII.12
+    text: 'Uczeń stosuje funkcje trygonometryczne do wyznaczania długości odcinków w figurach płaskich oraz obliczania pól figur.'
+  - id: VIII.1R
+    text: 'Uczeń stosuje własności czworokątów wpisanych w okrąg i opisanych na okręgu.'
+  - id: VIII.2R
+    text: 'Uczeń stosuje twierdzenie odwrotne do twierdzenia Talesa.'
+  # IX. Geometria analityczna na płaszczyźnie kartezjańskiej
+  - id: IX.1
+    text: 'Uczeń rozpoznaje wzajemne położenie prostych na płaszczyźnie na podstawie ich równań, w tym znajduje wspólny punkt dwóch prostych, jeśli taki istnieje.'
+  - id: IX.2
+    text: 'Uczeń posługuje się równaniami prostych na płaszczyźnie, w postaci kierunkowej i ogólnej, w tym wyznacza równanie prostej o zadanych własnościach (takich, jak np. przechodzenie przez dwa dane punkty, znany współczynnik kierunkowy, równoległość do innej prostej).'
+  - id: IX.3
+    text: 'Uczeń oblicza odległość dwóch punktów w układzie współrzędnych.'
+  - id: IX.4
+    text: 'Uczeń posługuje się równaniem okręgu (x − a)^2 + (y − b)^2 = r^2.'
+  - id: IX.5
+    text: 'Uczeń wyznacza obrazy okręgów i wielokątów w symetriach osiowych względem osi układu współrzędnych, symetrii środkowej (o środku w początku układu współrzędnych).'
+  - id: IX.1R
+    text: 'Uczeń znajduje punkty wspólne prostej i okręgu.'
+  - id: IX.2R
+    text: 'Uczeń znajduje punkty wspólne dwóch okręgów.'
+  - id: IX.3R
+    text: 'Uczeń zna pojęcie wektora i oblicza jego współrzędne oraz długość, dodaje wektory i mnoży wektor przez liczbę, oba te działania wykonuje zarówno analitycznie, jak i geometrycznie.'
+  - id: IX.4R
+    text: 'Uczeń wyznacza równanie prostej prostopadłej do zadanej prostej i prostej stycznej do zadanego okręgu.'
+  # X. Stereometria
+  - id: X.1
+    text: 'Uczeń rozpoznaje wzajemne położenie prostych w przestrzeni, w szczególności proste prostopadłe nieprzecinające się.'
+  - id: X.2
+    text: 'Uczeń posługuje się pojęciem kąta między prostą a płaszczyzną oraz pojęciem kąta dwuściennego między półpłaszczyznami.'
+  - id: X.3
+    text: 'Uczeń rozpoznaje w graniastosłupach i ostrosłupach kąty między odcinkami (np. krawędziami, krawędziami i przekątnymi) oraz kąty między ścianami, oblicza miary tych kątów.'
+  - id: X.4
+    text: 'Uczeń rozpoznaje w walcach i w stożkach kąt między odcinkami oraz kąt między odcinkami i płaszczyznami (np. kąt rozwarcia stożka, kąt między tworzącą a podstawą), oblicza miary tych kątów.'
+  - id: X.5
+    text: 'Uczeń oblicza objętości i pola powierzchni graniastosłupów, ostrosłupów, walca, stożka i kuli, również z wykorzystaniem trygonometrii.'
+  - id: X.6
+    text: 'Uczeń wykorzystuje zależność między objętościami brył podobnych.'
+  - id: X.1R
+    text: 'Uczeń zna i stosuje twierdzenie o prostej prostopadłej do płaszczyzny i o trzech prostopadłych.'
+  - id: X.2R
+    text: 'Uczeń wyznacza przekroje sześcianu i ostrosłupów prawidłowych oraz oblicza ich pola, także z wykorzystaniem trygonometrii.'
+  # XI. Kombinatoryka
+  - id: XI.1
+    text: 'Uczeń zlicza obiekty w prostych sytuacjach kombinatorycznych.'
+  - id: XI.2
+    text: 'Uczeń zlicza obiekty, stosując reguły mnożenia i dodawania (także łącznie) dla dowolnej liczby czynności, np.: a) obliczenie, ile jest czterocyfrowych nieparzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 1 i dokładnie jedna cyfra 2, b) obliczenie, ile jest czterocyfrowych parzystych liczb całkowitych dodatnich takich, że w ich zapisie dziesiętnym występuje dokładnie jedna cyfra 0 i dokładnie jedna cyfra 1.'
+  - id: XI.1R
+    text: 'Uczeń oblicza liczbę możliwych sytuacji, spełniających określone kryteria, z wykorzystaniem reguły mnożenia i dodawania (także łącznie) oraz wzorów na liczbę: permutacji, kombinacji i wariacji.'
+  - id: XI.2R
+    text: 'Uczeń stosuje współczynnik dwumianowy (symbol Newtona) i jego własności przy rozwiązywaniu problemów kombinatorycznych.'
+  # XII. Rachunek prawdopodobieństwa i statystyka
+  - id: XII.1
+    text: 'Uczeń oblicza prawdopodobieństwo w modelu klasycznym.'
+  - id: XII.2
+    text: 'Uczeń oblicza średnią arytmetyczną i średnią ważoną, znajduje medianę i dominantę.'
+  - id: XII.1R
+    text: 'Uczeń oblicza prawdopodobieństwo warunkowe i stosuje wzór Bayesa, stosuje twierdzenie o prawdopodobieństwie całkowitym.'
+  - id: XII.2R
+    text: 'Uczeń stosuje schemat Bernoullego.'
+  # XIII. Optymalizacja i rachunek różniczkowy
+  - id: XIII.P
+    text: 'Zakres podstawowy: uczeń rozwiązuje zadania optymalizacyjne w sytuacjach dających się opisać funkcją kwadratową.'
+  - id: XIII.1R
+    text: 'Uczeń oblicza granice funkcji (w tym jednostronne).'
+  - id: XIII.2R
+    text: 'Uczeń stosuje własność Darboux do uzasadniania istnienia miejsca zerowego funkcji.'
+  - id: XIII.3R
+    text: 'Uczeń stosuje definicję pochodnej funkcji, podaje interpretację geometryczną i fizyczną pochodnej.'
+  - id: XIII.4R
+    text: 'Uczeń oblicza pochodną funkcji potęgowej o wykładniku rzeczywistym oraz oblicza pochodną, korzystając z twierdzeń o pochodnej sumy, różnicy, iloczynu, ilorazu i funkcji złożonej.'
+  - id: XIII.5R
+    text: 'Uczeń stosuje pochodną do badania monotoniczności funkcji.'
+  - id: XIII.6R
+    text: 'Uczeń rozwiązuje zadania optymalizacyjne z zastosowaniem pochodnej.'

@@ -1,11 +1,12 @@
-# Język angielski (rozszerzony) — przedimki, rzeczowniki policzalne/niepoliczalne, określniki.
+# Język angielski (rozszerzony): przedimki, rzeczowniki policzalne/niepoliczalne, określniki.
 id: ang-przedimki-okreslniki
 subject: angielski
 title: Przedimki i określniki
-cke: I. Znajomość środków językowych — gramatyka (przedimek, rzeczownik, zaimki nieokreślone)
+cke: I. Znajomość środków językowych, gramatyka (przedimek, rzeczownik, zaimki nieokreślone)
 order: 45
 items:
   - id: ang-art-001
+    cke: G.PD.1
     type: card
     difficulty: 1
     title: Przedimek a / an
@@ -15,6 +16,7 @@ items:
       Wybór *a/an* zależy od **wymowy**, nie pisowni: *an hour, an honest man*, ale *a university, a European, a one-way ticket*.
 
   - id: ang-art-002
+    cke: G.PD.2
     type: card
     difficulty: 1
     title: Przedimek the
@@ -26,44 +28,49 @@ items:
       - określenie zawężające: *the house of my dreams, the table on the right*
 
   - id: ang-art-003
+    cke: G.PD.3
     type: card
     difficulty: 2
     title: Przedimek zerowy
     body: |-
       Bez przedimka: rzeczowniki niepoliczalne i liczba mnoga w znaczeniu ogólnym (*Dogs and cats are our favourite pets.*), posiłki (*have lunch*), sporty, języki.
 
-      *go to school / university / hospital / prison / church* — instytucja zgodnie z jej przeznaczeniem; *the school* — budynek (np. idę do szkoły na zebranie). W AmE: *go to / be in the hospital*.
+      *go to school / university / hospital / prison / church*: instytucja zgodnie z jej przeznaczeniem; *the school*: budynek (np. idę do szkoły na zebranie). W AmE: *go to / be in the hospital*.
 
   - id: ang-art-004
+    cke: G.PD.2
     type: card
     difficulty: 2
     title: Nazwy geograficzne
     body: |-
-      **the** — rzeki, morza, oceany, łańcuchy górskie, pustynie, kraje w liczbie mnogiej lub z *Republic/Kingdom/States*: *the Thames, the Himalayas, the Sahara, the Netherlands, the USA, the UK*.
+      **the**: rzeki, morza, oceany, łańcuchy górskie, pustynie, kraje w liczbie mnogiej lub z *Republic/Kingdom/States*, np. *the Thames, the Himalayas, the Sahara, the Netherlands, the USA, the UK*.
 
-      **bez the** — pojedyncze góry, jeziora, kontynenty, większość krajów i miast: *Mount Everest, Lake Como, Europe, Poland*.
+      **bez the**: pojedyncze góry, jeziora, kontynenty, większość krajów i miast, np. *Mount Everest, Lake Como, Europe, Poland*.
 
   - id: ang-art-005
+    cke: G.ZA.8
     type: card
     difficulty: 1
     title: few / a few, little / a little
     body: |-
-      **few / little** — mało (wydźwięk negatywny): *He has few friends.* *There's little time.*
+      **few / little**: mało (wydźwięk negatywny), np. *He has few friends.* *There's little time.*
 
-      **a few / a little** — kilka, trochę (wydźwięk pozytywny): *I have a few friends here.* *Add a little salt.*
+      **a few / a little**: kilka, trochę (wydźwięk pozytywny), np. *I have a few friends here.* *Add a little salt.*
 
       *few / a few* + policzalne w l. mnogiej; *little / a little* + niepoliczalne.
 
   - id: ang-art-006
+    cke: G.ZA.8
     type: card
     difficulty: 2
     title: both, either, neither, none
     body: |-
-      - **both** — oba; **either** — jeden lub drugi (z dwóch); **neither** — żaden z dwóch
-      - **none (of)** — żaden z trzech lub więcej / nic z niepoliczalnego: *None of my friends can drive.*
-      - **either… or** — albo… albo; **neither… nor** — ani… ani
+      - **both**: oba; **either**: jeden lub drugi (z dwóch); **neither**: żaden z dwóch
+      - **none (of)**: żaden z trzech lub więcej / nic z niepoliczalnego, np. *None of my friends can drive.*
+      - **either… or**: albo… albo; **neither… nor**: ani… ani
 
   - id: ang-art-007
+    cke: G.PM.5
     type: mcq
     difficulty: 2
     question: "___ rich should pay higher taxes."
@@ -76,6 +83,7 @@ items:
     explanation: "*The* + przymiotnik oznacza całą grupę ludzi (*the rich, the poor, the elderly*); czasownik w liczbie mnogiej."
 
   - id: ang-art-008
+    cke: G.PD.3
     type: mcq
     difficulty: 3
     question: "Jak w brytyjskim angielskim (BrE) zwykle mówimy, że dziadek leży w szpitalu jako pacjent?"
@@ -85,9 +93,10 @@ items:
       - "My grandfather is at hospital."
       - "My grandfather is on hospital."
     answer: 0
-    explanation: "W BrE *in hospital* (bez przedimka) = jest pacjentem — szpital jako instytucja. *In the hospital* to wersja typowa dla AmE."
+    explanation: "W BrE *in hospital* (bez przedimka) = jest pacjentem (szpital jako instytucja). *In the hospital* to wersja typowa dla AmE."
 
   - id: ang-art-009
+    cke: G.ZA.8
     type: mcq
     difficulty: 2
     question: "Hurry up! We have very ___ time left."
@@ -100,9 +109,10 @@ items:
     explanation: "*Time* jest tu niepoliczalne; *very little* = bardzo mało (negatywnie). *Very a little* jest niepoprawne."
 
   - id: ang-art-010
+    cke: G.ZA.8
     type: mcq
     difficulty: 2
-    question: "___ of my five friends can drive — they're all too young."
+    question: "___ of my five friends can drive. They're all too young."
     options:
       - None
       - Neither
@@ -112,50 +122,58 @@ items:
     explanation: "Więcej niż dwie osoby → *none of*. *Neither of* dotyczy dwóch; *no* nie łączy się z *of*."
 
   - id: ang-art-011
+    cke: G.PD.3
     type: tf
     difficulty: 1
     statement: "Przed nazwami pojedynczych gór (*Mount Everest*) stawiamy *the*."
     answer: false
-    explanation: "Pojedyncze szczyty — bez przedimka; *the* stoi przed łańcuchami górskimi (*the Alps*)."
+    explanation: "Pojedyncze szczyty nie mają przedimka; *the* stoi przed łańcuchami górskimi (*the Alps*)."
 
   - id: ang-art-012
+    cke: G.ZA.8
     type: tf
     difficulty: 2
-    statement: "*Neither* odnosi się do dwóch osób lub rzeczy, a *none* — do trzech lub więcej (albo do rzeczownika niepoliczalnego)."
+    statement: "*Neither* odnosi się do dwóch osób lub rzeczy, a *none* do trzech lub więcej (albo do rzeczownika niepoliczalnego)."
     answer: true
     explanation: "*Neither of my parents* (dwoje), *none of my classmates* (wielu)."
 
   - id: ang-art-013
+    cke: G.PM.5
     type: flashcard
     difficulty: 2
     front: "the + przymiotnik"
     back: "Grupa ludzi, czasownik w liczbie mnogiej: *the rich, the poor, the elderly, the unemployed*. *The elderly need more care.*"
 
   - id: ang-art-014
+    cke: G.ZA.8
     type: flashcard
     difficulty: 2
     front: "another / other / the other / others"
-    back: "*another* + l. poj. — jeszcze jeden, inny; *other* + l. mn. — inne; *the other(s)* — ten drugi / pozostali; *others* — inni (bez rzeczownika)."
+    back: "*another* + l. poj.: jeszcze jeden, inny; *other* + l. mn.: inne; *the other(s)*: ten drugi / pozostali; *others*: inni (bez rzeczownika)."
 
   - id: ang-art-015
+    cke: G.PD.2
     type: cloze
     difficulty: 2
     text: "This summer I'd like to visit [[the]] Netherlands and climb in [[the]] Alps."
     explanation: "Kraje w liczbie mnogiej i łańcuchy górskie mają *the*."
 
   - id: ang-art-016
+    cke: G.RZ.1
     type: cloze
     difficulty: 1
     text: "Could you give me [[a piece of|a bit of|a word of]] advice about my CV? (jedną radę)"
-    explanation: "*Advice* jest niepoliczalne — nie mówimy *an advice*; jedną radę wyrażamy przez *a piece of advice*."
+    explanation: "*Advice* jest niepoliczalne, więc nie mówimy *an advice*; jedną radę wyrażamy przez *a piece of advice*."
 
   - id: ang-art-017
+    cke: G.ZA.8
     type: cloze
     difficulty: 2
     text: "Only [[a few]] people came to the concert, but they really enjoyed it. (kilka)"
     explanation: "*Only a few* = tylko kilka (osób). *People* jest policzalne, więc nie *a little*."
 
   - id: ang-art-018
+    cke: G.RZ.1
     type: pairs
     difficulty: 1
     prompt: Dopasuj rzeczownik niepoliczalny do wyrażenia, które pozwala go policzyć
@@ -168,6 +186,7 @@ items:
       - ["furniture", "an item of"]
 
   - id: ang-art-019
+    cke: G.PD.1
     type: mcq
     difficulty: 1
     question: "Który zapis jest poprawny?"
@@ -180,6 +199,7 @@ items:
     explanation: "O wyborze *a/an* decyduje wymowa: *hour* zaczyna się od samogłoski (nieme *h*) → *an*, *university* od dźwięku /j/ → *a*."
 
   - id: ang-art-020
+    cke: G.PD.2
     type: mcq
     difficulty: 1
     question: "Neil Armstrong was ___ first man to walk on ___ Moon."
@@ -187,6 +207,6 @@ items:
       - the / the
       - a / the
       - the / a
-      - – / the
+      - (brak przedimka) / the
     answer: 0
     explanation: "Liczebnik porządkowy (*the first*) i rzecz jedyna w swoim rodzaju (*the Moon*) wymagają *the*."

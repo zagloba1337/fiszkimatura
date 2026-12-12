@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Planimetria: kąty w okręgu, czworokąty wpisane i opisane, punkty szczególne trójkąta, Tales, podobieństwo, pola.
+# Matematyka (rozszerzona): Planimetria: kąty w okręgu, czworokąty wpisane i opisane, punkty szczególne trójkąta, Tales, podobieństwo, pola.
 id: mat-planimetria
 subject: matematyka
 title: Planimetria
@@ -7,6 +7,7 @@ order: 100
 items:
   - id: mat-plan-001
     type: card
+    cke: VIII.5
     difficulty: 1
     title: Kąty wpisane i środkowe
     body: |-
@@ -16,6 +17,7 @@ items:
 
   - id: mat-plan-002
     type: card
+    cke: VIII.1R
     difficulty: 2
     title: Czworokąt wpisany w okrąg
     body: |-
@@ -24,6 +26,7 @@ items:
 
   - id: mat-plan-003
     type: card
+    cke: VIII.1R
     difficulty: 2
     title: Czworokąt opisany na okręgu
     body: |-
@@ -32,46 +35,51 @@ items:
 
   - id: mat-plan-004
     type: card
+    cke: VIII.10
     difficulty: 1
     title: Punkty szczególne trójkąta
     body: |-
-      - środek okręgu opisanego — przecięcie symetralnych boków
-      - środek okręgu wpisanego — przecięcie dwusiecznych kątów
-      - ortocentrum — przecięcie prostych zawierających wysokości
-      - środek ciężkości — przecięcie środkowych; dzieli każdą środkową w stosunku $2 : 1$, licząc od wierzchołka
+      - środek okręgu opisanego: przecięcie symetralnych boków
+      - środek okręgu wpisanego: przecięcie dwusiecznych kątów
+      - ortocentrum: przecięcie prostych zawierających wysokości
+      - środek ciężkości: przecięcie środkowych; dzieli każdą środkową w stosunku $2 : 1$, licząc od wierzchołka
 
   - id: mat-plan-005
     type: card
+    cke: VIII.2R
     difficulty: 2
     title: Twierdzenie Talesa i odwrotne
     body: |-
       Jeśli ramiona kąta przetniemy prostymi równoległymi, to odcinki wyznaczone przez te proste na jednym ramieniu są proporcjonalne do odpowiednich odcinków na drugim ramieniu.
 
-      Twierdzenie odwrotne: jeśli na jednym ramieniu kąta o wierzchołku $O$ leżą punkty $A$ i $A'$, na drugim — $B$ i $B'$, oraz $\frac{|OA|}{|OA'|} = \frac{|OB|}{|OB'|}$, to proste $AB$ i $A'B'$ są równoległe.
+      Twierdzenie odwrotne: jeśli na jednym ramieniu kąta o wierzchołku $O$ leżą punkty $A$ i $A'$, na drugim punkty $B$ i $B'$, oraz $\frac{|OA|}{|OA'|} = \frac{|OB|}{|OB'|}$, to proste $AB$ i $A'B'$ są równoległe.
 
   - id: mat-plan-006
     type: card
+    cke: VIII.8
     difficulty: 2
     title: Podobieństwo
     body: |-
-      Cechy podobieństwa trójkątów: bok–bok–bok (boki proporcjonalne), bok–kąt–bok (dwa boki proporcjonalne i kąt między nimi równy), kąt–kąt–kąt (wystarczą dwa równe kąty).
+      Cechy podobieństwa trójkątów: bbb (trzy boki proporcjonalne), bkb (dwa boki proporcjonalne i równy kąt między nimi), kkk (wystarczą dwa równe kąty).
 
       Dla figur podobnych w skali $k$: obwody są w stosunku $k$, a pola w stosunku $k^2$.
 
   - id: mat-plan-007
     type: card
+    cke: VIII.12
     difficulty: 2
-    title: Pole trójkąta — który wzór wybrać
+    title: 'Pole trójkąta: który wzór wybrać'
     body: |-
       Wzory są na karcie; sztuka to dobrać je do danych:
 
-      - dwa boki i kąt **między nimi** — $\frac{1}{2}ab\sin\gamma$ (kąty $\gamma$ i $180^\circ - \gamma$ dają to samo pole)
-      - okrąg opisany — $\frac{abc}{4R}$
-      - okrąg wpisany — $r \cdot p$ ($p$ — połowa obwodu): środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o wysokości $r$
-      - same trzy boki — wzór Herona
+      - dwa boki i kąt **między nimi**: $\frac{1}{2}ab\sin\gamma$ (kąty $\gamma$ i $180^\circ - \gamma$ dają to samo pole)
+      - okrąg opisany: $\frac{abc}{4R}$
+      - okrąg wpisany: $r \cdot p$, gdzie $p$ to połowa obwodu; środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o wysokości $r$
+      - same trzy boki: wzór Herona
 
   - id: mat-plan-008
     type: mcq
+    cke: VIII.5
     difficulty: 1
     question: 'Kąt wpisany oparty na półokręgu ma miarę:'
     options:
@@ -84,6 +92,7 @@ items:
 
   - id: mat-plan-009
     type: mcq
+    cke: VIII.1R
     difficulty: 2
     question: 'Na którym z czworokątów zawsze można opisać okrąg?'
     options:
@@ -92,10 +101,11 @@ items:
       - na równoległoboku
       - na trapezie
     answer: 0
-    explanation: 'W prostokącie przeciwległe kąty sumują się do $180^\circ$. Romb i równoległobok spełniają to tylko, gdy są prostokątami; trapez — tylko gdy jest równoramienny.'
+    explanation: 'W prostokącie przeciwległe kąty sumują się do $180^\circ$. Romb i równoległobok spełniają to tylko, gdy są prostokątami, a trapez tylko wtedy, gdy jest równoramienny.'
 
   - id: mat-plan-010
     type: mcq
+    cke: VIII.1R
     difficulty: 2
     question: 'W który z czworokątów zawsze można wpisać okrąg?'
     options:
@@ -108,6 +118,7 @@ items:
 
   - id: mat-plan-011
     type: mcq
+    cke: VIII.9
     difficulty: 2
     question: 'Figury są podobne w skali $k$. Stosunek ich pól wynosi:'
     options:
@@ -120,6 +131,7 @@ items:
 
   - id: mat-plan-012
     type: mcq
+    cke: VIII.10
     difficulty: 3
     question: 'Gdzie leży środek okręgu opisanego na trójkącie rozwartokątnym?'
     options:
@@ -128,10 +140,11 @@ items:
       - na najdłuższym boku
       - w środku ciężkości trójkąta
     answer: 0
-    explanation: 'Wewnątrz trójkąta leży on dla trójkąta ostrokątnego, a w środku przeciwprostokątnej — dla prostokątnego.'
+    explanation: 'Wewnątrz trójkąta leży on dla trójkąta ostrokątnego, a dla prostokątnego w środku przeciwprostokątnej.'
 
   - id: mat-plan-013
     type: tf
+    cke: VIII.10
     difficulty: 1
     statement: Środek okręgu wpisanego w trójkąt jest punktem przecięcia dwusiecznych jego kątów.
     answer: true
@@ -139,13 +152,15 @@ items:
 
   - id: mat-plan-014
     type: tf
+    cke: VIII.1R
     difficulty: 2
     statement: Na każdym trapezie można opisać okrąg.
     answer: false
-    explanation: 'Okrąg można opisać tylko na trapezie równoramiennym — tylko wtedy sumy przeciwległych kątów wynoszą $180^\circ$.'
+    explanation: 'Okrąg można opisać tylko na trapezie równoramiennym, bo tylko wtedy sumy przeciwległych kątów wynoszą $180^\circ$.'
 
   - id: mat-plan-015
     type: tf
+    cke: VIII.10
     difficulty: 2
     statement: Środek okręgu opisanego na trójkącie prostokątnym leży w środku przeciwprostokątnej.
     answer: true
@@ -153,6 +168,7 @@ items:
 
   - id: mat-plan-016
     type: tf
+    cke: VIII.1R
     difficulty: 3
     statement: 'Jeśli w czworokącie wypukłym sumy przeciwległych kątów są równe $180^\circ$, to można w niego wpisać okrąg.'
     answer: false
@@ -160,23 +176,27 @@ items:
 
   - id: mat-plan-017
     type: flashcard
+    cke: VIII.1R
     difficulty: 1
     front: Warunek opisania okręgu na czworokącie
     back: 'Sumy przeciwległych kątów równe $180^\circ$: $\alpha + \gamma = \beta + \delta = 180^\circ$.'
 
   - id: mat-plan-018
     type: flashcard
+    cke: VIII.1R
     difficulty: 2
     front: Warunek wpisania okręgu w czworokąt wypukły
     back: 'Sumy przeciwległych boków równe: $a + c = b + d$.'
 
   - id: mat-plan-019
     type: cloze
+    cke: VIII.10
     difficulty: 2
     text: 'Środek okręgu opisanego na trójkącie to punkt przecięcia [[symetralnych]] boków.'
 
   - id: mat-plan-020
     type: pairs
+    cke: VIII.10
     difficulty: 1
     prompt: Dopasuj punkt szczególny trójkąta do linii, które się w nim przecinają
     pairs:
@@ -187,8 +207,9 @@ items:
 
   - id: mat-plan-021
     type: mcq
+    cke: VIII.10
     difficulty: 3
-    question: 'Dlaczego pole trójkąta jest równe $r \cdot p$, gdzie $r$ — promień okręgu wpisanego, $p$ — połowa obwodu?'
+    question: 'Dlaczego pole trójkąta jest równe $r \cdot p$, gdzie $r$ to promień okręgu wpisanego, a $p$ to połowa obwodu?'
     options:
       - Środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o podstawach $a$, $b$, $c$ i wspólnej wysokości $r$
       - Środek okręgu wpisanego dzieli trójkąt na trzy trójkąty o równych polach i wspólnej wysokości $r$
@@ -199,6 +220,7 @@ items:
 
   - id: mat-plan-022
     type: tf
+    cke: VII.3
     difficulty: 2
     statement: 'Trójkąt o bokach $a$, $b$ i kącie $30^\circ$ między nimi ma takie samo pole jak trójkąt o tych samych bokach i kącie $150^\circ$ między nimi.'
     answer: true
@@ -206,6 +228,7 @@ items:
 
   - id: mat-plan-023
     type: mcq
+    cke: VIII.2R
     difficulty: 2
     question: 'Do czego służy twierdzenie odwrotne do twierdzenia Talesa?'
     options:
@@ -218,7 +241,8 @@ items:
 
   - id: mat-plan-024
     type: tf
+    cke: VIII.8
     difficulty: 3
     statement: 'Dwa trójkąty są podobne, jeśli dwa boki jednego są proporcjonalne do dwóch boków drugiego, a któreś z kątów (niekoniecznie między tymi bokami) są równe.'
     answer: false
-    explanation: 'Cecha bok–kąt–bok wymaga równości kątów zawartych **między** proporcjonalnymi bokami. Przy kącie leżącym naprzeciw jednego z boków trójkąty nie muszą być podobne.'
+    explanation: 'Cecha bkb (bok, kąt, bok) wymaga równości kątów zawartych **między** proporcjonalnymi bokami. Przy kącie leżącym naprzeciw jednego z boków trójkąty nie muszą być podobne.'

@@ -59,7 +59,7 @@ function Session({ mode, scope }: { mode: SessionMode; scope: Scope }) {
         <p className="eyebrow">{meta.title} · {scopeLabel(scope)}</p>
         <h1 className="page-title">{ok}/{n}</h1>
         <p className="muted">
-          {ok === n ? 'Komplet. Pięknie!' : ok >= n / 2 ? 'Dobra robota — jeszcze trochę i będzie komplet.' : 'Warto przewinąć teorię i spróbować jeszcze raz.'}
+          {ok === n ? 'Komplet. Pięknie!' : ok >= n / 2 ? 'Dobra robota. Jeszcze trochę i będzie komplet.' : 'Warto przewinąć teorię i spróbować jeszcze raz.'}
         </p>
         <div className="actions">
           <button type="button" className="btn btn--primary" onClick={restart}>Jeszcze raz</button>

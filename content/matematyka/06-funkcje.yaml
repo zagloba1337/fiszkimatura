@@ -1,21 +1,23 @@
-# Matematyka (rozszerzona) — Funkcje: pojęcie, monotoniczność i jej dowodzenie, przekształcenia wykresów, złożenie, f(x) = a/x.
+# Matematyka (rozszerzona): Funkcje: pojęcie, monotoniczność i jej dowodzenie, przekształcenia wykresów, złożenie, f(x) = a/x.
 id: mat-funkcje
 subject: matematyka
-title: Funkcje — własności i przekształcenia
+title: 'Funkcje: własności i przekształcenia'
 cke: V. Funkcje
 order: 60
 items:
   - id: mat-funk-001
     type: card
+    cke: V.1
     difficulty: 1
     title: Funkcja
     body: |-
       Funkcja przyporządkowuje każdemu elementowi dziedziny **dokładnie jeden** element zbioru wartości.
 
-      Miejsce zerowe to argument $x$, dla którego $f(x) = 0$ — liczba na osi $Ox$, a nie punkt.
+      Miejsce zerowe to argument $x$, dla którego $f(x) = 0$, czyli liczba na osi $Ox$, a nie punkt.
 
   - id: mat-funk-002
     type: card
+    cke: V.4
     difficulty: 1
     title: Monotoniczność
     body: |-
@@ -28,38 +30,42 @@ items:
 
   - id: mat-funk-003
     type: card
+    cke: V.3R
     difficulty: 2
     title: Dowód monotoniczności
     body: |-
       Bierzemy **dowolne** $x_1 < x_2$ z przedziału i badamy znak różnicy $f(x_2) - f(x_1)$.
 
       Np. dla $f(x) = \frac{x-1}{x+2}$: $$f(x_2) - f(x_1) = \frac{3(x_2 - x_1)}{(x_1+2)(x_2+2)}$$
-      W przedziale $(-\infty, -2)$ oba czynniki mianownika są ujemne, więc różnica jest dodatnia — funkcja jest tam rosnąca.
+      W przedziale $(-\infty, -2)$ oba czynniki mianownika są ujemne, więc różnica jest dodatnia i funkcja jest tam rosnąca.
 
   - id: mat-funk-004
     type: card
+    cke: V.12
     difficulty: 1
     title: Przesunięcia wykresu
     body: |-
-      - $y = f(x - a)$ — przesunięcie o $a$ wzdłuż osi $Ox$ (dla $a > 0$ w prawo)
-      - $y = f(x) + b$ — przesunięcie o $b$ wzdłuż osi $Oy$ (dla $b > 0$ w górę)
-      - $y = f(x - a) + b$ — przesunięcie o wektor $[a, b]$
+      - $y = f(x - a)$: przesunięcie o $a$ wzdłuż osi $Ox$ (dla $a > 0$ w prawo)
+      - $y = f(x) + b$: przesunięcie o $b$ wzdłuż osi $Oy$ (dla $b > 0$ w górę)
+      - $y = f(x - a) + b$: przesunięcie o wektor $[a, b]$
 
   - id: mat-funk-005
     type: card
+    cke: V.1R
     difficulty: 2
     title: Symetrie wykresu
     body: |-
-      - $y = -f(x)$ — symetria względem osi $Ox$
-      - $y = f(-x)$ — symetria względem osi $Oy$
-      - $y = -f(-x)$ — symetria względem początku układu współrzędnych
+      - $y = -f(x)$: symetria względem osi $Ox$
+      - $y = f(-x)$: symetria względem osi $Oy$
+      - $y = -f(-x)$: symetria względem początku układu współrzędnych
 
   - id: mat-funk-006
     type: card
+    cke: V.2R
     difficulty: 2
     title: Złożenie funkcji
     body: |-
-      $(f \circ g)(x) = f(g(x))$ — najpierw działa $g$, potem $f$.
+      $(f \circ g)(x) = f(g(x))$, czyli najpierw działa $g$, potem $f$.
 
       Dziedzina złożenia: te $x \in D_g$, dla których $g(x) \in D_f$.
 
@@ -67,15 +73,17 @@ items:
 
   - id: mat-funk-007
     type: card
+    cke: V.13
     difficulty: 2
     title: 'Funkcja $f(x) = \frac{a}{x}$'
     body: |-
-      Dla $a \neq 0$: dziedzina $\mathbb{R} \setminus \{0\}$, wykres — hiperbola. Opisuje wielkości odwrotnie proporcjonalne: $x \cdot y = a$.
+      Dla $a \neq 0$: dziedzina $\mathbb{R} \setminus \{0\}$, wykresem jest hiperbola. Opisuje wielkości odwrotnie proporcjonalne: $x \cdot y = a$.
 
       Dla $a > 0$ funkcja jest malejąca w przedziale $(-\infty, 0)$ i osobno w przedziale $(0, +\infty)$, ale **nie** w całej dziedzinie.
 
   - id: mat-funk-008
     type: mcq
+    cke: V.12
     difficulty: 1
     question: 'Wykres funkcji $y = f(x + 3)$ powstaje z wykresu $y = f(x)$ przez przesunięcie:'
     options:
@@ -88,6 +96,7 @@ items:
 
   - id: mat-funk-009
     type: mcq
+    cke: V.1R
     difficulty: 2
     question: 'Wykres funkcji $y = f(-x)$ jest symetryczny do wykresu $y = f(x)$ względem:'
     options:
@@ -96,10 +105,11 @@ items:
       - początku układu współrzędnych
       - prostej $y = x$
     answer: 0
-    explanation: 'Punkt $(x, y)$ przechodzi na $(-x, y)$ — zmienia się tylko pierwsza współrzędna, co jest odbiciem względem osi $Oy$.'
+    explanation: 'Punkt $(x, y)$ przechodzi na $(-x, y)$; zmienia się tylko pierwsza współrzędna, co jest odbiciem względem osi $Oy$.'
 
   - id: mat-funk-010
     type: mcq
+    cke: V.3R
     difficulty: 2
     question: 'Funkcja $f$ jest rosnąca w przedziale $I$, gdy dla dowolnych $x_1, x_2 \in I$:'
     options:
@@ -108,10 +118,11 @@ items:
       - istnieją $x_1 < x_2$, dla których $f(x_1) < f(x_2)$
       - z $x_1 < x_2$ wynika $f(x_1) > f(x_2)$
     answer: 0
-    explanation: 'Warunek z $\le$ definiuje funkcję niemalejącą, a z odwróconą nierównością wartości — malejącą. Istnienie jednej pary punktów to za mało — warunek ma dotyczyć każdej pary.'
+    explanation: 'Warunek z $\le$ definiuje funkcję niemalejącą, a z odwróconą nierównością wartości malejącą. Istnienie jednej pary punktów to za mało, bo warunek ma dotyczyć każdej pary.'
 
   - id: mat-funk-011
     type: mcq
+    cke: V.2R
     difficulty: 2
     question: 'Dla $f(x) = x^2$ i $g(x) = x + 1$ złożenie $(f \circ g)(x)$ jest równe:'
     options:
@@ -124,6 +135,7 @@ items:
 
   - id: mat-funk-012
     type: mcq
+    cke: V.2R
     difficulty: 3
     question: 'Dziedziną funkcji $h(x) = f(g(x))$, gdzie $f(x) = \sqrt{x}$ i $g(x) = x - 2$, jest:'
     options:
@@ -136,6 +148,7 @@ items:
 
   - id: mat-funk-013
     type: tf
+    cke: V.13
     difficulty: 2
     statement: 'Funkcja $f(x) = \frac{1}{x}$ jest malejąca w całej swojej dziedzinie.'
     answer: false
@@ -143,6 +156,7 @@ items:
 
   - id: mat-funk-014
     type: tf
+    cke: V.2R
     difficulty: 2
     statement: 'Dla dowolnych funkcji $f$ i $g$ zachodzi $f \circ g = g \circ f$.'
     answer: false
@@ -150,30 +164,35 @@ items:
 
   - id: mat-funk-015
     type: tf
+    cke: V.3R
     difficulty: 3
     statement: 'Aby udowodnić, że funkcja jest rosnąca w przedziale, wystarczy sprawdzić, że $f(1) < f(2) < f(3)$.'
     answer: false
-    explanation: 'Kilka przykładów nie jest dowodem — funkcja może między tymi punktami maleć. Trzeba rozważyć dowolne $x_1 < x_2$ z przedziału.'
+    explanation: 'Kilka przykładów nie jest dowodem, bo funkcja może między tymi punktami maleć. Trzeba rozważyć dowolne $x_1 < x_2$ z przedziału.'
 
   - id: mat-funk-016
     type: flashcard
+    cke: V.12
     difficulty: 1
     front: 'Wektor przesunięcia wykresu $y = f(x - a) + b$ względem $y = f(x)$'
-    back: '$[a, b]$ — o $a$ w poziomie i o $b$ w pionie.'
+    back: '$[a, b]$, czyli o $a$ w poziomie i o $b$ w pionie.'
 
   - id: mat-funk-017
     type: flashcard
+    cke: V.2R
     difficulty: 2
     front: 'Dziedzina złożenia $f \circ g$'
     back: 'Zbiór tych $x \in D_g$, dla których $g(x) \in D_f$.'
 
   - id: mat-funk-018
     type: cloze
+    cke: V.1R
     difficulty: 2
     text: 'Wykres funkcji $y = -f(x)$ jest symetryczny do wykresu $y = f(x)$ względem osi [[Ox|x|OX]].'
 
   - id: mat-funk-019
     type: pairs
+    cke: V.1R
     difficulty: 2
     prompt: 'Dopasuj funkcję do przekształcenia, które daje jej wykres z wykresu $y = f(x)$'
     pairs:
@@ -182,10 +201,10 @@ items:
       - ['$y = -f(x)$', 'symetria względem osi $Ox$']
       - ['$y = f(-x)$', 'symetria względem osi $Oy$']
       - ['$y = -f(-x)$', 'symetria względem początku układu']
-      - ['$y = |f(x)|$', 'część wykresu pod osią $Ox$ odbita nad oś']
 
   - id: mat-funk-020
     type: tf
+    cke: V.3R
     difficulty: 2
     statement: 'Funkcja $f(x) = \frac{x-1}{x+2}$ jest rosnąca w przedziale $(-\infty, -2)$.'
     answer: true
@@ -193,6 +212,7 @@ items:
 
   - id: mat-funk-021
     type: tf
+    cke: V.1
     difficulty: 1
     statement: 'Miejscem zerowym funkcji $f(x) = x - 2$ jest punkt $(2, 0)$.'
     answer: false

@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Geometria analityczna: proste, okręgi, wzajemne położenie, wektory, symetrie.
+# Matematyka (rozszerzona): Geometria analityczna: proste, okręgi, wzajemne położenie, wektory, symetrie.
 id: mat-geoanalityczna
 subject: matematyka
 title: Geometria analityczna
@@ -7,10 +7,11 @@ order: 110
 items:
   - id: mat-geoan-001
     type: card
+    cke: IX.2
     difficulty: 1
     title: Równania prostej
     body: |-
-      Postać kierunkowa: $y = ax + b$; $a$ — współczynnik kierunkowy, równy tangensowi kąta nachylenia prostej do osi $Ox$.
+      Postać kierunkowa: $y = ax + b$; $a$ to współczynnik kierunkowy, równy tangensowi kąta nachylenia prostej do osi $Ox$.
 
       Postać ogólna: $Ax + By + C = 0$, gdzie $A$ i $B$ nie są jednocześnie zerami.
 
@@ -18,17 +19,19 @@ items:
 
   - id: mat-geoan-002
     type: card
+    cke: IX.4R
     difficulty: 2
-    title: Równoległość i prostopadłość — skąd warunki
+    title: 'Równoległość i prostopadłość: skąd warunki'
     body: |-
-      Współczynnik kierunkowy to tangens kąta nachylenia, więc równe $a$ oznaczają ten sam kąt — proste równoległe. Warunek $a_1 a_2 = -1$ na prostopadłość nie obejmuje prostych pionowych: $x = c$ nie ma współczynnika kierunkowego, a jest prostopadła do każdej prostej poziomej.
+      Współczynnik kierunkowy to tangens kąta nachylenia, więc równe $a$ oznaczają ten sam kąt, czyli proste równoległe. Warunek $a_1 a_2 = -1$ na prostopadłość nie obejmuje prostych pionowych: $x = c$ nie ma współczynnika kierunkowego, a jest prostopadła do każdej prostej poziomej.
 
-      W postaci ogólnej $Ax + By + C = 0$ wektor $[A, B]$ jest prostopadły do prostej. Proste są więc prostopadłe, gdy ich wektory $[A_1, B_1]$ i $[A_2, B_2]$ są prostopadłe, a równoległe — gdy te wektory są równoległe.
+      W postaci ogólnej proste $A_1x + B_1y + C_1 = 0$ i $A_2x + B_2y + C_2 = 0$ są prostopadłe, gdy $A_1A_2 + B_1B_2 = 0$, a równoległe, gdy $A_1B_2 - A_2B_1 = 0$. Te warunki działają także dla prostych pionowych.
 
   - id: mat-geoan-003
     type: card
+    cke: IX.3
     difficulty: 1
-    title: Długość i środek odcinka — interpretacja
+    title: 'Długość i środek odcinka: interpretacja'
     body: |-
       Wzór na długość odcinka (karta) to twierdzenie Pitagorasa: różnice współrzędnych są przyprostokątnymi. Współrzędne środka to średnie arytmetyczne współrzędnych końców.
 
@@ -36,48 +39,53 @@ items:
 
   - id: mat-geoan-004
     type: card
+    cke: IX.4
     difficulty: 2
     title: Równanie okręgu
     body: |-
-      Równanie $(x-a)^2 + (y-b)^2 = r^2$ mówi, że punkt $(x, y)$ leży w odległości $r$ od środka $S = (a, b)$ — to twierdzenie Pitagorasa zapisane dla wszystkich punktów okręgu.
+      Równanie $(x-a)^2 + (y-b)^2 = r^2$ mówi, że punkt $(x, y)$ leży w odległości $r$ od środka $S = (a, b)$; to twierdzenie Pitagorasa zapisane dla wszystkich punktów okręgu.
 
-      Postać $x^2 + y^2 - 2ax - 2by + c = 0$ po uzupełnieniu do kwadratów daje $(x-a)^2 + (y-b)^2 = a^2 + b^2 - c$. To okrąg tylko wtedy, gdy $a^2 + b^2 - c > 0$. Przy zerze równanie opisuje jeden punkt, przy liczbie ujemnej — zbiór pusty.
+      Postać $x^2 + y^2 - 2ax - 2by + c = 0$ po uzupełnieniu do kwadratów daje $(x-a)^2 + (y-b)^2 = a^2 + b^2 - c$. To okrąg tylko wtedy, gdy $a^2 + b^2 - c > 0$. Przy zerze równanie opisuje jeden punkt, a przy liczbie ujemnej zbiór pusty.
 
   - id: mat-geoan-005
     type: card
+    cke: IX.1R
     difficulty: 2
     title: Prosta i okrąg
     body: |-
-      Niech $d$ — odległość środka okręgu od prostej. Gdy $d < r$ — dwa punkty wspólne (sieczna), $d = r$ — jeden (styczna), $d > r$ — brak.
+      Niech $d$ oznacza odległość środka okręgu od prostej. Gdy $d < r$, są dwa punkty wspólne (sieczna), gdy $d = r$, jeden (styczna), a gdy $d > r$, nie ma ich wcale.
 
-      Wzór na odległość punktu od prostej (karta) korzysta ze współczynników postaci **ogólnej** — prostą $y = ax + b$ trzeba najpierw zapisać jako $ax - y + b = 0$.
+      Analitycznie punkty wspólne znajdujemy, rozwiązując układ równań prostej i okręgu. Po podstawieniu dostajemy równanie kwadratowe, a znak jego wyróżnika mówi, ile jest punktów wspólnych.
 
       Styczna jest prostopadła do promienia poprowadzonego do punktu styczności.
 
   - id: mat-geoan-006
     type: card
+    cke: IX.2R
     difficulty: 2
     title: Dwa okręgi
     body: |-
-      $d$ — odległość środków, $r_1 \ge r_2$ (okręgi nie pokrywają się):
+      $d$ to odległość środków, $r_1 \ge r_2$ (okręgi nie pokrywają się):
 
-      - $d > r_1 + r_2$ — rozłączne zewnętrznie
-      - $d = r_1 + r_2$ — styczne zewnętrznie
-      - $r_1 - r_2 < d < r_1 + r_2$ — przecinają się w dwóch punktach
-      - $d = r_1 - r_2 > 0$ — styczne wewnętrznie
-      - $d < r_1 - r_2$ — jeden leży wewnątrz drugiego, bez punktów wspólnych
+      - $d > r_1 + r_2$: rozłączne zewnętrznie
+      - $d = r_1 + r_2$: styczne zewnętrznie
+      - $r_1 - r_2 < d < r_1 + r_2$: przecinają się w dwóch punktach
+      - $d = r_1 - r_2 > 0$: styczne wewnętrznie
+      - $d < r_1 - r_2$: jeden leży wewnątrz drugiego, bez punktów wspólnych
 
   - id: mat-geoan-007
     type: card
+    cke: IX.3R
     difficulty: 1
     title: Wektory
     body: |-
       $\overrightarrow{AB} = [x_B - x_A, \ y_B - y_A]$, długość $|\vec{v}| = \sqrt{v_x^2 + v_y^2}$.
 
-      Dodawanie i mnożenie przez liczbę wykonujemy na współrzędnych: $[a, b] + [c, d] = [a+c, b+d]$, $k[a, b] = [ka, kb]$. Dla $k > 0$ wektor $k\vec{v}$ ma ten sam zwrot co $\vec{v}$, dla $k < 0$ — przeciwny.
+      Dodawanie i mnożenie przez liczbę wykonujemy na współrzędnych: $[a, b] + [c, d] = [a+c, b+d]$, $k[a, b] = [ka, kb]$. Dla $k > 0$ wektor $k\vec{v}$ ma ten sam zwrot co $\vec{v}$, a dla $k < 0$ przeciwny.
 
   - id: mat-geoan-008
     type: mcq
+    cke: IX.4R
     difficulty: 1
     question: 'Dlaczego prostopadłości prostych $x = 2$ i $y = 5$ nie da się sprawdzić warunkiem $a_1 \cdot a_2 = -1$?'
     options:
@@ -86,22 +94,24 @@ items:
       - Obie proste mają współczynnik kierunkowy równy 0
       - Warunek dotyczy tylko prostych przez początek układu
     answer: 0
-    explanation: 'Prostej pionowej nie da się zapisać jako $y = ax + b$. Proste $x = 2$ i $y = 5$ są prostopadłe — sprawdzimy to w postaci ogólnej: $[1, 0] \cdot [0, 1] = 0$.'
+    explanation: 'Prostej pionowej nie da się zapisać jako $y = ax + b$. Proste $x = 2$ i $y = 5$ są prostopadłe, co sprawdzimy w postaci ogólnej warunkiem $A_1A_2 + B_1B_2 = 0$: $1 \cdot 0 + 0 \cdot 1 = 0$.'
 
   - id: mat-geoan-009
     type: mcq
+    cke: IX.4R
     difficulty: 3
-    question: 'Jak położony jest wektor $[A, B]$ względem prostej $Ax + By + C = 0$?'
+    question: 'Proste $A_1x + B_1y + C_1 = 0$ i $A_2x + B_2y + C_2 = 0$ są prostopadłe wtedy i tylko wtedy, gdy:'
     options:
-      - Jest do niej prostopadły
-      - Jest do niej równoległy
-      - Jest równoległy do osi $Ox$, gdy prosta jest pozioma
-      - Jego kierunek zależy od $C$, czyli od przesunięcia prostej
+      - $A_1A_2 + B_1B_2 = 0$
+      - $A_1B_2 - A_2B_1 = 0$
+      - $A_1A_2 - B_1B_2 = 0$
+      - $A_1A_2 + B_1B_2 = -1$
     answer: 0
-    explanation: 'Np. dla prostej poziomej $y = 3$ ($0x + 1y - 3 = 0$) wektor $[0, 1]$ jest pionowy. Stąd warunek prostopadłości prostych w postaci ogólnej: $A_1A_2 + B_1B_2 = 0$.'
+    explanation: 'Dla prostych niepionowych to odpowiednik warunku $a_1a_2 = -1$, bo $a = -\frac{A}{B}$. Warunek $A_1B_2 - A_2B_1 = 0$ oznacza równoległość, a „$= -1$” to pomylenie z warunkiem dla współczynników kierunkowych.'
 
   - id: mat-geoan-010
     type: mcq
+    cke: IX.1R
     difficulty: 2
     question: 'Prosta jest styczna do okręgu o promieniu $r$, gdy odległość $d$ środka okręgu od tej prostej spełnia warunek:'
     options:
@@ -114,6 +124,7 @@ items:
 
   - id: mat-geoan-011
     type: mcq
+    cke: IX.2R
     difficulty: 2
     question: 'Okręgi o promieniach $r_1 > r_2$ i odległości środków $d$ są styczne wewnętrznie, gdy:'
     options:
@@ -126,6 +137,7 @@ items:
 
   - id: mat-geoan-012
     type: mcq
+    cke: IX.4
     difficulty: 3
     question: 'Równanie $x^2 + y^2 - 2ax - 2by + c = 0$ opisuje okrąg wtedy i tylko wtedy, gdy:'
     options:
@@ -138,13 +150,15 @@ items:
 
   - id: mat-geoan-013
     type: tf
+    cke: IX.2
     difficulty: 2
     statement: 'Każdą prostą na płaszczyźnie można zapisać w postaci kierunkowej $y = ax + b$.'
     answer: false
-    explanation: 'Proste pionowe $x = c$ mają tylko postać ogólną — nie są wykresami funkcji.'
+    explanation: 'Proste pionowe $x = c$ mają tylko postać ogólną, bo nie są wykresami funkcji.'
 
   - id: mat-geoan-014
     type: tf
+    cke: IX.4R
     difficulty: 2
     statement: Styczna do okręgu jest prostopadła do promienia poprowadzonego do punktu styczności.
     answer: true
@@ -152,39 +166,45 @@ items:
 
   - id: mat-geoan-015
     type: tf
+    cke: IX.2R
     difficulty: 3
     statement: 'Jeśli odległość środków dwóch okręgów jest mniejsza od sumy ich promieni, to okręgi mają dwa punkty wspólne.'
     answer: false
-    explanation: 'Trzeba też, by była większa od różnicy promieni. Gdy $d = |r_1 - r_2|$, okręgi są styczne wewnętrznie, a gdy $d < |r_1 - r_2|$ — jeden leży wewnątrz drugiego.'
+    explanation: 'Trzeba też, by była większa od różnicy promieni. Gdy $d = |r_1 - r_2|$, okręgi są styczne wewnętrznie, a gdy $d < |r_1 - r_2|$, jeden leży wewnątrz drugiego.'
 
   - id: mat-geoan-016
     type: tf
+    cke: IX.5
     difficulty: 2
     statement: 'Obrazem punktu $(x, y)$ w symetrii względem osi $Oy$ jest punkt $(-x, y)$.'
     answer: true
-    explanation: 'Symetria względem $Oy$ zmienia znak odciętej, względem $Ox$ — rzędnej, a względem początku układu — obu współrzędnych.'
+    explanation: 'Symetria względem $Oy$ zmienia znak odciętej, względem $Ox$ znak rzędnej, a względem początku układu znaki obu współrzędnych.'
 
   - id: mat-geoan-017
     type: flashcard
+    cke: IX.1R
     difficulty: 2
-    front: 'Co trzeba zrobić z równaniem $y = ax + b$, zanim użyjesz wzoru na odległość punktu od prostej?'
-    back: 'Zapisać je w postaci ogólnej $ax - y + b = 0$ — wzór korzysta ze współczynników $A$, $B$, $C$ tej postaci.'
+    front: 'Jak analitycznie ustalić, ile punktów wspólnych ma prosta $y = ax + b$ z okręgiem?'
+    back: 'Podstawić $y = ax + b$ do równania okręgu i zbadać znak $\Delta$ otrzymanego równania kwadratowego: $\Delta > 0$ oznacza dwa punkty, $\Delta = 0$ jeden (styczna), $\Delta < 0$ brak punktów wspólnych.'
 
   - id: mat-geoan-018
     type: flashcard
+    cke: IX.3R
     difficulty: 1
     front: 'Jak za pomocą wektorów sprawdzić, że czworokąt $ABCD$ jest równoległobokiem?'
     back: 'Wystarczy $\overrightarrow{AB} = \overrightarrow{DC}$ (równe współrzędne, czyli ta sama długość, kierunek i zwrot). Współrzędne wektora: „koniec minus początek”.'
 
   - id: mat-geoan-019
     type: cloze
+    cke: IX.1R
     difficulty: 1
     text: 'Prosta mająca z okręgiem dwa punkty wspólne to [[sieczna]], a prosta mająca z nim dokładnie jeden punkt wspólny to [[styczna]].'
 
   - id: mat-geoan-020
     type: pairs
+    cke: IX.2R
     difficulty: 2
-    prompt: 'Dopasuj warunek do położenia dwóch okręgów ($d$ — odległość środków, $r_1 > r_2$)'
+    prompt: 'Dopasuj warunek do położenia dwóch okręgów ($d$ to odległość środków, $r_1 > r_2$)'
     pairs:
       - ['$d > r_1 + r_2$', 'rozłączne zewnętrznie']
       - ['$d = r_1 + r_2$', 'styczne zewnętrznie']
@@ -194,6 +214,7 @@ items:
 
   - id: mat-geoan-021
     type: mcq
+    cke: IX.3R
     difficulty: 2
     question: 'Znamy wierzchołki $A$, $B$, $C$ równoległoboku $ABCD$. Która własność pozwala wyznaczyć $D$ samymi średnimi współrzędnych?'
     options:
@@ -202,4 +223,4 @@ items:
       - Przekątne równoległoboku są prostopadłe
       - Przekątne równoległoboku są dwusiecznymi kątów
     answer: 0
-    explanation: 'Środek $AC$ jest środkiem $BD$, więc $D$ wyznaczamy z tego warunku. Równe przekątne ma prostokąt, prostopadłe i będące dwusiecznymi — romb.'
+    explanation: 'Środek $AC$ jest środkiem $BD$, więc $D$ wyznaczamy z tego warunku. Równe przekątne ma prostokąt, a prostopadłe i będące dwusiecznymi kątów ma romb.'

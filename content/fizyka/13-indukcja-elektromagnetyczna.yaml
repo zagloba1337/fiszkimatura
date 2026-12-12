@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Indukcja elektromagnetyczna, prąd przemienny, transformator, fale EM.
+# Fizyka (rozszerzona), Indukcja elektromagnetyczna, prąd przemienny, transformator, fale EM.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-indukcja
 subject: fizyka
@@ -8,20 +8,22 @@ order: 130
 items:
   - id: fiz-ind-001
     type: card
+    cke: IX.9
     difficulty: 1
     title: Strumień pola magnetycznego
     body: |-
       $$\Phi = B S \cos\alpha$$
       gdzie:
-      - $\Phi$ (duże fi) — strumień pola magnetycznego [Wb = T·m²]
-      - $B$ — indukcja magnetyczna [T]
-      - $S$ — pole powierzchni [m²]
-      - $\alpha$ — kąt między $\vec B$ a prostą **prostopadłą** do powierzchni (w tablicach: kąt między wektorem $\vec S$ a $\vec B$)
+      - $\Phi$ (duże fi): strumień pola magnetycznego [Wb = T·m²]
+      - $B$: indukcja magnetyczna [T]
+      - $S$: pole powierzchni [m²]
+      - $\alpha$: kąt między $\vec B$ a prostą **prostopadłą** do powierzchni (w tablicach: kąt między wektorem $\vec S$ a $\vec B$)
 
-      Strumień jest największy, gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy — gdy biegną równolegle do niej.
+      Strumień jest największy, gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy, gdy biegną równolegle do niej.
 
   - id: fiz-ind-002
     type: card
+    cke: IX.10
     difficulty: 1
     title: Zjawisko indukcji elektromagnetycznej
     body: |-
@@ -31,45 +33,50 @@ items:
 
   - id: fiz-ind-003
     type: card
+    cke: IX.11
     difficulty: 2
     title: Prawo Faradaya
     body: |-
       SEM indukcji jest równa szybkości zmiany strumienia:
       $$\mathcal E = -\frac{\Delta\Phi}{\Delta t}$$
-      gdzie $\mathcal E$ — SEM indukcji [V], $\Delta\Phi$ — zmiana strumienia [Wb] w czasie $\Delta t$ [s]. Dla zwojnicy o $N$ zwojach — $N$ razy więcej. Znak minus wyraża regułę Lenza.
+      gdzie $\mathcal E$ to SEM indukcji [V], a $\Delta\Phi$ to zmiana strumienia [Wb] w czasie $\Delta t$ [s]. Dla zwojnicy o $N$ zwojach SEM jest $N$ razy większa. Znak minus wyraża regułę Lenza.
 
       Liczy się **szybkość zmian** strumienia, a nie jego wartość.
 
   - id: fiz-ind-004
     type: card
+    cke: IX.10
     difficulty: 2
     title: Reguła Lenza
     body: |-
       Prąd indukcyjny ma taki kierunek, że wytworzone przez niego pole magnetyczne **przeciwdziała zmianie strumienia**, która ten prąd wywołała.
 
-      Zbliżany magnes jest odpychany, a oddalany — przyciągany. Trzeba więc wykonać pracę, by wytworzyć prąd — reguła Lenza wynika z zasady zachowania energii.
+      Zbliżany magnes jest odpychany, a oddalany przyciągany. Trzeba więc wykonać pracę, by wytworzyć prąd; reguła Lenza wynika z zasady zachowania energii.
 
   - id: fiz-ind-005
     type: card
+    cke: IX.10
     difficulty: 2
     title: Prądnica
     body: |-
       Ramka (zwojnica) obraca się w polu magnetycznym, więc zmienia się strumień przez nią i indukuje się zmienna SEM:
       $$\mathcal E = N B S \omega \sin(\omega t)$$
-      gdzie $N$ — liczba zwojów ramki, $B$ — indukcja [T], $S$ — pole powierzchni ramki [m²], $\omega$ — prędkość kątowa obrotu ramki [rad/s], $t$ — czas [s]. Amplituda SEM: $\mathcal E_0 = NBS\omega$. Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
+      gdzie $N$ to liczba zwojów ramki, $B$ to indukcja [T], $S$ to pole powierzchni ramki [m²], $\omega$ to prędkość kątowa obrotu ramki [rad/s], a $t$ to czas [s]. Amplituda SEM: $\mathcal E_0 = NBS\omega$. Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
 
   - id: fiz-ind-006
     type: card
+    cke: IX.12
     difficulty: 2
     title: Prąd przemienny i wartości skuteczne
     body: |-
       Wartość skuteczna to wartość prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc. Dla przebiegu sinusoidalnego:
       $$U_{sk} = \frac{U_0}{\sqrt2}, \qquad I_{sk} = \frac{I_0}{\sqrt2}$$
-      ($U_0$, $I_0$ — amplitudy, czyli wartości maksymalne napięcia i natężenia.)
-      Napięcie sieci 230 V to wartość skuteczna — amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
+      ($U_0$, $I_0$ to amplitudy, czyli wartości maksymalne napięcia i natężenia.)
+      Napięcie sieci 230 V to wartość skuteczna; amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
 
   - id: fiz-ind-007
     type: card
+    cke: IX.13
     difficulty: 2
     title: Transformator
     body: |-
@@ -77,20 +84,22 @@ items:
 
       Transformator idealny:
       $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad U_1 I_1 = U_2 I_2$$
-      ($N_1$, $N_2$ — liczby zwojów uzwojenia pierwotnego i wtórnego; $U$, $I$ — napięcia i natężenia w uzwojeniach.) Ile razy rośnie napięcie, tyle razy maleje natężenie.
+      ($N_1$, $N_2$ to liczby zwojów uzwojenia pierwotnego i wtórnego; $U$, $I$ to napięcia i natężenia w uzwojeniach.) Ile razy rośnie napięcie, tyle razy maleje natężenie.
       Energię przesyła się pod wysokim napięciem, bo mniejszy prąd oznacza mniejsze straty ciepła w liniach.
 
   - id: fiz-ind-008
     type: card
+    cke: IX.14
     difficulty: 2
     title: Fale elektromagnetyczne
     body: |-
-      Zmienne pole magnetyczne wytwarza pole elektryczne, a zmienne pole elektryczne — pole magnetyczne. Wzajemnie się podtrzymując, rozchodzą się jako **fala elektromagnetyczna** — także w próżni, z prędkością $c$.
+      Zmienne pole magnetyczne wytwarza pole elektryczne, a zmienne pole elektryczne wytwarza pole magnetyczne. Wzajemnie się podtrzymując, rozchodzą się jako **fala elektromagnetyczna**, także w próżni, z prędkością $c$.
 
-      Wektory $\vec E$ i $\vec B$ są prostopadłe do siebie i do kierunku rozchodzenia się fali — fala jest poprzeczna.
+      Wektory $\vec E$ i $\vec B$ są prostopadłe do siebie i do kierunku rozchodzenia się fali, więc fala jest poprzeczna.
 
   - id: fiz-ind-009
     type: mcq
+    cke: IX.10
     difficulty: 2
     question: Zwojnicę podłączono do czułego amperomierza. W której sytuacji amperomierz wskaże prąd?
     options:
@@ -103,6 +112,7 @@ items:
 
   - id: fiz-ind-010
     type: mcq
+    cke: IX.10
     difficulty: 2
     question: Do zawieszonego aluminiowego pierścienia szybko zbliżamy biegun N magnesu. Jak zachowa się pierścień?
     options:
@@ -111,14 +121,15 @@ items:
       - Pozostanie w spoczynku, bo aluminium nie jest ferromagnetykiem
       - Zacznie się obracać wokół osi magnesu
     answer: 0
-    explanation: Zgodnie z regułą Lenza prąd indukowany w pierścieniu wytwarza pole przeciwdziałające wzrostowi strumienia — od strony magnesu powstaje biegun N i pierścień jest odpychany.
+    explanation: 'Zgodnie z regułą Lenza prąd indukowany w pierścieniu wytwarza pole przeciwdziałające wzrostowi strumienia: od strony magnesu powstaje biegun N i pierścień jest odpychany.'
 
   - id: fiz-ind-011
     type: mcq
+    cke: IX.13
     difficulty: 3
     question: Uzwojenie pierwotne transformatora podłączono do baterii. Jakie napięcie jest na uzwojeniu wtórnym, gdy prąd w uzwojeniu pierwotnym już się ustalił?
     options:
-      - Zero — pojawia się tylko krótko przy włączaniu i wyłączaniu
+      - Zero (poza krótkimi chwilami włączania i wyłączania)
       - Napięcie baterii pomnożone przez $N_2/N_1$
       - Napięcie równe napięciu baterii
       - Napięcie dwa razy większe od napięcia baterii
@@ -127,6 +138,7 @@ items:
 
   - id: fiz-ind-012
     type: mcq
+    cke: IX.13
     difficulty: 2
     question: Dlaczego energię elektryczną przesyła się liniami wysokiego napięcia?
     options:
@@ -139,39 +151,45 @@ items:
 
   - id: fiz-ind-013
     type: tf
+    cke: IX.13
     difficulty: 2
     statement: Transformator podwyższający napięcie zwiększa też moc dostarczaną do odbiornika.
     answer: false
-    explanation: Transformator nie wytwarza energii. Napięcie rośnie, ale natężenie prądu maleje — w idealnym transformatorze moc wtórna jest równa pierwotnej, a w rzeczywistym mniejsza.
+    explanation: Transformator nie wytwarza energii. Napięcie rośnie, ale natężenie prądu maleje; w idealnym transformatorze moc wtórna jest równa pierwotnej, a w rzeczywistym mniejsza.
 
   - id: fiz-ind-014
     type: tf
+    cke: IX.10
     difficulty: 2
     statement: Reguła Lenza jest konsekwencją zasady zachowania energii.
     answer: true
-    explanation: Gdyby prąd indukcyjny wspomagał zmianę strumienia, energia elektryczna powstawałaby bez pracy — co przeczy zasadzie zachowania energii.
+    explanation: Gdyby prąd indukcyjny wspomagał zmianę strumienia, energia elektryczna powstawałaby bez pracy, co przeczy zasadzie zachowania energii.
 
   - id: fiz-ind-015
     type: tf
+    cke: IX.12
     difficulty: 1
     statement: Napięcie 230 V w domowym gniazdku to amplituda napięcia sieci.
     answer: false
-    explanation: To wartość skuteczna. Amplituda jest $\sqrt2$ razy większa — ok. 325 V.
+    explanation: To wartość skuteczna. Amplituda jest $\sqrt2$ razy większa i wynosi ok. 325 V.
 
   - id: fiz-ind-016
     type: tf
+    cke: IX.14
     difficulty: 3
     statement: W fali elektromagnetycznej wektory $\vec E$ i $\vec B$ są równoległe do kierunku rozchodzenia się fali.
     answer: false
-    explanation: Oba są prostopadłe do kierunku rozchodzenia się fali i do siebie nawzajem — fala elektromagnetyczna jest poprzeczna.
+    explanation: Oba są prostopadłe do kierunku rozchodzenia się fali i do siebie nawzajem, więc fala elektromagnetyczna jest poprzeczna.
 
   - id: fiz-ind-017
     type: cloze
+    cke: IX.10
     difficulty: 2
     text: 'Prąd indukcyjny ma taki kierunek, że jego pole magnetyczne [[przeciwdziała|przeciwstawia się]] zmianie strumienia, która go wywołała.'
 
   - id: fiz-ind-018
     type: pairs
+    cke: IX.10
     difficulty: 1
     prompt: Dopasuj urządzenie do jego funkcji
     pairs:
@@ -182,6 +200,7 @@ items:
 
   - id: fiz-ind-019
     type: mcq
+    cke: IX.11
     difficulty: 1
     question: Co oznacza symbol $\Phi$ we wzorze $\mathcal E = -\dfrac{\Delta\Phi}{\Delta t}$?
     options:
@@ -190,10 +209,11 @@ items:
       - Fazę napięcia przemiennego, w radianach
       - Pole powierzchni obwodu, w m²
     answer: 0
-    explanation: 'Duże $\Phi$ to strumień, $\Phi = BS\cos\alpha$ — łączy w sobie indukcję i pole powierzchni. Faza oznaczana jest małą literą $\varphi$.'
+    explanation: 'Duże $\Phi$ to strumień, $\Phi = BS\cos\alpha$, który łączy w sobie indukcję i pole powierzchni. Faza oznaczana jest małą literą $\varphi$.'
 
   - id: fiz-ind-020
     type: mcq
+    cke: IX.10
     difficulty: 2
     question: Co oznacza symbol $\omega$ we wzorze na SEM prądnicy $\mathcal E = NBS\omega\sin(\omega t)$?
     options:
@@ -202,10 +222,11 @@ items:
       - Kąt, o jaki obróciła się ramka, w radianach
       - Okres obrotu ramki, w sekundach
     answer: 0
-    explanation: '$\omega = 2\pi f$, gdzie $f$ — liczba obrotów na sekundę (i częstotliwość prądu). Kąt obrotu ramki to $\omega t$, a okres $T = 2\pi/\omega$.'
+    explanation: '$\omega = 2\pi f$, gdzie $f$ to liczba obrotów na sekundę (i częstotliwość prądu). Kąt obrotu ramki to $\omega t$, a okres $T = 2\pi/\omega$.'
 
   - id: fiz-ind-021
     type: tf
+    cke: IX.12
     difficulty: 1
     statement: Symbol $U_0$ we wzorze $U_{sk} = U_0/\sqrt2$ oznacza amplitudę, czyli największą wartość napięcia przemiennego.
     answer: true
@@ -213,6 +234,7 @@ items:
 
   - id: fiz-ind-022
     type: tf
+    cke: IX.9
     difficulty: 2
     statement: We wzorze $\Phi = BS\cos\alpha$ kąt $\alpha$ to kąt między liniami pola a płaszczyzną ramki.
     answer: false
@@ -220,6 +242,7 @@ items:
 
   - id: fiz-ind-023
     type: pairs
+    cke: IX.11
     difficulty: 2
     prompt: Dopasuj symbol do wielkości i jej jednostki
     pairs:
@@ -232,6 +255,7 @@ items:
 
   - id: fiz-ind-024
     type: flashcard
+    cke: IX.9
     difficulty: 2
     front: $\Phi$ czy $\varphi$?
-    back: 'Duże $\Phi$ — strumień pola magnetycznego [Wb], np. $\mathcal E = -\Delta\Phi/\Delta t$. Małe $\varphi$ — faza drgań lub fali [rad], np. $\varphi_0$ — faza początkowa w $x(t) = A\sin(\omega t + \varphi_0)$.'
+    back: 'Duże $\Phi$ to strumień pola magnetycznego [Wb], np. $\mathcal E = -\Delta\Phi/\Delta t$. Małe $\varphi$ to faza drgań lub fali [rad], np. $\varphi_0$ to faza początkowa w $x(t) = A\sin(\omega t + \varphi_0)$.'

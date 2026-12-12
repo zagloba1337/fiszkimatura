@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Fale: opis fali, natężenie, interferencja, dyfrakcja, efekt Dopplera, polaryzacja.
+# Fizyka (rozszerzona), Fale: opis fali, natężenie, interferencja, dyfrakcja, efekt Dopplera, polaryzacja.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-fale
 subject: fizyka
@@ -8,14 +8,15 @@ order: 140
 items:
   - id: fiz-fale-001
     type: card
+    cke: SP-VIII.4
     difficulty: 1
     title: Wielkości opisujące falę
     body: |-
       $$v = \lambda f = \frac{\lambda}{T}, \qquad f = \frac1T$$
       gdzie:
-      - $v$ — prędkość rozchodzenia się fali [m/s]
-      - $\lambda$ — długość fali, odległość między sąsiednimi grzbietami [m]
-      - $f$ — częstotliwość [Hz]; $T$ — okres [s]
+      - $v$: prędkość rozchodzenia się fali [m/s]
+      - $\lambda$: długość fali, odległość między sąsiednimi grzbietami [m]
+      - $f$: częstotliwość [Hz]; $T$: okres [s]
 
       Fala przenosi energię, ale nie materię.
 
@@ -23,30 +24,33 @@ items:
 
   - id: fiz-fale-002
     type: card
+    cke: X.13
     difficulty: 1
     title: Fale poprzeczne i podłużne
     body: |-
-      **Poprzeczna** — drgania zachodzą prostopadle do kierunku rozchodzenia się fali (fala na linie; w fali elektromagnetycznej drgają wektory pól $\vec E$ i $\vec B$).
+      **Poprzeczna**: drgania zachodzą prostopadle do kierunku rozchodzenia się fali (fala na linie; w fali elektromagnetycznej drgają wektory pól $\vec E$ i $\vec B$).
 
-      **Podłużna** — drgania wzdłuż kierunku rozchodzenia się (dźwięk w powietrzu: zagęszczenia i rozrzedzenia).
+      **Podłużna**: drgania wzdłuż kierunku rozchodzenia się (dźwięk w powietrzu: zagęszczenia i rozrzedzenia).
 
       Spolaryzować można tylko fale poprzeczne.
 
   - id: fiz-fale-003
     type: card
+    cke: X.1
     difficulty: 2
     title: Powierzchnie falowe
     body: |-
-      Powierzchnia falowa łączy punkty drgające w tej samej fazie. Na wodzie od punktowego źródła — okręgi, dla dźwięku od małego źródła — sfery (fala kulista).
+      Powierzchnia falowa łączy punkty drgające w tej samej fazie. Na wodzie od punktowego źródła są to okręgi, a dla dźwięku od małego źródła sfery (fala kulista).
 
       Kierunek rozchodzenia się fali (promień) jest prostopadły do powierzchni falowych. Daleko od źródła fragment fali kulistej można traktować jak falę płaską.
 
   - id: fiz-fale-004
     type: card
+    cke: X.2
     difficulty: 2
     title: Natężenie fali
     body: |-
-      Natężenie $I$ — energia przenoszona w jednostce czasu przez jednostkową powierzchnię prostopadłą do kierunku rozchodzenia się: $I = \dfrac{E}{S\,\Delta t} = \dfrac{P}{S}$, jednostka W/m² ($E$ — energia [J], $S$ — pole [m²], $P$ — moc [W]).
+      Natężenie $I$ to energia przenoszona w jednostce czasu przez jednostkową powierzchnię prostopadłą do kierunku rozchodzenia się: $I = \dfrac{E}{S\,\Delta t} = \dfrac{P}{S}$, jednostka W/m² ($E$ to energia [J], $S$ to pole [m²], $P$ to moc [W]).
 
       Natężenie jest proporcjonalne do **kwadratu amplitudy**.
 
@@ -54,51 +58,56 @@ items:
 
   - id: fiz-fale-005
     type: card
+    cke: X.9
     difficulty: 2
     title: Superpozycja i interferencja
     body: |-
       Gdy fale się nakładają, wychylenia się dodają. Dla dwóch źródeł spójnych drgających w zgodnych fazach:
 
-      - **wzmocnienie** — różnica dróg $\Delta r = n\lambda$,
-      - **wygaszenie** — $\Delta r = \left(n + \tfrac12\right)\lambda$,
+      - **wzmocnienie**: różnica dróg $\Delta r = n\lambda$,
+      - **wygaszenie**: $\Delta r = \left(n + \tfrac12\right)\lambda$,
 
-      gdzie $\Delta r$ — różnica odległości punktu od obu źródeł [m], $n = 0, 1, 2, \ldots$ — liczba całkowita.
+      gdzie $\Delta r$ to różnica odległości punktu od obu źródeł [m], a $n = 0, 1, 2, \ldots$ to liczba całkowita.
 
       Obszary wzmocnień są tym bardziej rozsunięte, im większa długość fali i im mniejsza odległość między źródłami.
 
   - id: fiz-fale-006
     type: card
+    cke: X.8
     difficulty: 2
     title: Dyfrakcja
     body: |-
-      Dyfrakcja to uginanie się fali na szczelinie lub krawędzi przeszkody — fala wchodzi w obszar „cienia”.
+      Dyfrakcja to uginanie się fali na szczelinie lub krawędzi przeszkody: fala wchodzi w obszar „cienia”.
 
       Jest wyraźna, gdy szerokość szczeliny jest porównywalna z długością fali lub mniejsza. Im węższa szczelina albo dłuższa fala, tym silniejsze ugięcie.
 
   - id: fiz-fale-007
     type: card
+    cke: X.12
     difficulty: 2
     title: Efekt Dopplera
     body: |-
-      Gdy źródło i obserwator się **zbliżają**, odbierana częstotliwość jest większa od wysyłanej; gdy się **oddalają** — mniejsza.
+      Gdy źródło i obserwator się **zbliżają**, odbierana częstotliwość jest większa od wysyłanej; gdy się **oddalają**, mniejsza.
 
-      Źródło porusza się z prędkością $v_z$, obserwator stoi, $v$ — prędkość fali:
+      Źródło porusza się z prędkością $v_z$, obserwator stoi, a $v$ to prędkość fali:
       $$f_{odb} = f_z\frac{v}{v \mp v_z}$$
-      ($f_{odb}$ — częstotliwość odbierana, $f_z$ — wysyłana przez źródło; minus przy zbliżaniu). Gdy $v_z \ll v$: $f_{odb} \approx f_z\left(1 \pm \frac{v_z}{v}\right)$. Przykłady: syrena karetki, radar drogowy, przesunięcie ku czerwieni widm galaktyk.
+      ($f_{odb}$ to częstotliwość odbierana, $f_z$ to wysyłana przez źródło; minus przy zbliżaniu). Gdy $v_z \ll v$: $f_{odb} \approx f_z\left(1 \pm \frac{v_z}{v}\right)$. Przykłady: syrena karetki, radar drogowy, przesunięcie ku czerwieni widm galaktyk.
 
   - id: fiz-fale-008
     type: card
+    cke: X.13
     difficulty: 2
     title: Polaryzacja światła
     body: |-
       Światło jest poprzeczną falą elektromagnetyczną. W świetle niespolaryzowanym wektor $\vec E$ drga we wszystkich kierunkach prostopadłych do promienia.
 
-      Polaryzator przepuszcza tylko drgania wzdłuż swojej osi — natężenie światła niespolaryzowanego spada o połowę.
+      Polaryzator przepuszcza tylko drgania wzdłuż swojej osi, więc natężenie światła niespolaryzowanego spada o połowę.
 
-      Dwa polaryzatory o osiach prostopadłych nie przepuszczają światła. Gdy osie tworzą kąt $\alpha$, drugi przepuszcza tylko składową amplitudy $E_1\cos\alpha$, a natężenie jest proporcjonalne do kwadratu amplitudy, więc $I = I_1\cos^2\alpha$ ($I_1$ — natężenie za pierwszym).
+      Dwa polaryzatory o osiach prostopadłych nie przepuszczają światła. Gdy osie tworzą kąt $\alpha$, drugi przepuszcza tylko składową amplitudy $E_1\cos\alpha$, a natężenie jest proporcjonalne do kwadratu amplitudy, więc $I = I_1\cos^2\alpha$ ($I_1$ to natężenie za pierwszym).
 
   - id: fiz-fale-009
     type: mcq
+    cke: X.3
     difficulty: 2
     question: Jak zmieni się natężenie fali kulistej z punktowego źródła, gdy odległość od źródła wzrośnie 2 razy?
     options:
@@ -111,6 +120,7 @@ items:
 
   - id: fiz-fale-010
     type: mcq
+    cke: X.9
     difficulty: 2
     question: Dwa spójne źródła drgają w zgodnych fazach. Przy jakiej różnicy dróg fal od źródeł do danego punktu nastąpi wygaszenie?
     options:
@@ -119,10 +129,11 @@ items:
       - Równej zeru
       - Równej całkowitej wielokrotności połowy długości fali
     answer: 0
-    explanation: 'Dla $\Delta r = (n+\tfrac12)\lambda$ fale docierają w przeciwnych fazach i się znoszą. Dla $\Delta r = n\lambda$ (także zera) jest wzmocnienie — a parzyste wielokrotności $\lambda/2$ to właśnie całkowite wielokrotności $\lambda$.'
+    explanation: 'Dla $\Delta r = (n+\tfrac12)\lambda$ fale docierają w przeciwnych fazach i się znoszą. Dla $\Delta r = n\lambda$ (także zera) jest wzmocnienie, a parzyste wielokrotności $\lambda/2$ to właśnie całkowite wielokrotności $\lambda$.'
 
   - id: fiz-fale-011
     type: mcq
+    cke: X.12
     difficulty: 2
     question: Karetka z włączoną syreną oddala się od stojącego człowieka. Co on słyszy w porównaniu z dźwiękiem, który słyszy kierowca karetki?
     options:
@@ -135,6 +146,7 @@ items:
 
   - id: fiz-fale-012
     type: mcq
+    cke: X.8
     difficulty: 3
     question: Kiedy dyfrakcja fali na szczelinie jest najwyraźniejsza?
     options:
@@ -143,10 +155,11 @@ items:
       - Gdy fala ma bardzo małą amplitudę
       - Wyrazistość dyfrakcji nie zależy od szerokości szczeliny
     answer: 0
-    explanation: Dla szczeliny dużo szerszej od $\lambda$ fala przechodzi prawie bez ugięcia. Dlatego dźwięk (długie fale) łatwo „zagląda za róg”, a światło — nie.
+    explanation: Dla szczeliny dużo szerszej od $\lambda$ fala przechodzi prawie bez ugięcia. Dlatego dźwięk (długie fale) łatwo „zagląda za róg”, a światło nie.
 
   - id: fiz-fale-013
     type: tf
+    cke: X.13
     difficulty: 2
     statement: Dźwięk w powietrzu można spolaryzować tak samo jak światło.
     answer: false
@@ -154,6 +167,7 @@ items:
 
   - id: fiz-fale-014
     type: tf
+    cke: X.12
     difficulty: 2
     statement: Efekt Dopplera występuje zarówno dla fal dźwiękowych, jak i elektromagnetycznych.
     answer: true
@@ -161,6 +175,7 @@ items:
 
   - id: fiz-fale-015
     type: tf
+    cke: X.13
     difficulty: 3
     statement: Światło niespolaryzowane po przejściu przez idealny polaryzator ma natężenie dwa razy mniejsze.
     answer: true
@@ -168,17 +183,20 @@ items:
 
   - id: fiz-fale-016
     type: flashcard
+    cke: X.9
     difficulty: 2
     front: Fale spójne
     back: Fale o jednakowej częstotliwości i stałej w czasie różnicy faz. Tylko one dają trwały, nieruchomy obraz interferencyjny.
 
   - id: fiz-fale-017
     type: cloze
+    cke: X.8
     difficulty: 1
     text: 'Uginanie się fali na szczelinie lub krawędzi przeszkody to [[dyfrakcja]].'
 
   - id: fiz-fale-018
     type: pairs
+    cke: X.9
     difficulty: 1
     prompt: Dopasuj zjawisko do opisu
     pairs:
@@ -189,20 +207,23 @@ items:
 
   - id: fiz-fale-019
     type: tf
+    cke: X.6
     difficulty: 1
     statement: Gdy fala przechodzi do innego ośrodka, zmienia się jej częstotliwość.
     answer: false
-    explanation: 'Częstotliwość narzuca źródło, więc się nie zmienia. Zmieniają się prędkość i długość fali — w stałym stosunku $\lambda = v/f$.'
+    explanation: 'Częstotliwość narzuca źródło, więc się nie zmienia. Zmieniają się prędkość i długość fali, w stałym stosunku $\lambda = v/f$.'
 
   - id: fiz-fale-020
     type: tf
+    cke: X.1
     difficulty: 2
     statement: Kierunek rozchodzenia się fali (promień) jest prostopadły do powierzchni falowych.
     answer: true
-    explanation: Dla fali kulistej promienie biegną wzdłuż promieni sfer, a dla fali płaskiej — prostopadle do płaszczyzn falowych.
+    explanation: Dla fali kulistej promienie biegną wzdłuż promieni sfer, a dla fali płaskiej prostopadle do płaszczyzn falowych.
 
   - id: fiz-fale-021
     type: mcq
+    cke: SP-VIII.4
     difficulty: 1
     question: Co oznacza symbol $\lambda$ we wzorze $v = \lambda f$?
     options:
@@ -211,10 +232,11 @@ items:
       - Odległość punktu od źródła fali
       - Różnicę dróg fal od dwóch źródeł
     answer: 0
-    explanation: 'Wszystkie cztery wielkości mierzy się w metrach, ale w związku $v = \lambda f$ występuje długość fali — droga, jaką fala przebywa w czasie jednego okresu. Amplitudę oznacza się $A$, a różnicę dróg $\Delta r$.'
+    explanation: 'Wszystkie cztery wielkości mierzy się w metrach, ale w związku $v = \lambda f$ występuje długość fali, czyli droga, jaką fala przebywa w czasie jednego okresu. Amplitudę oznacza się $A$, a różnicę dróg $\Delta r$.'
 
   - id: fiz-fale-022
     type: mcq
+    cke: X.2
     difficulty: 2
     question: Co oznacza symbol $I$ w zależności $I \sim A^2$?
     options:
@@ -223,17 +245,19 @@ items:
       - Energię przeniesioną przez falę, w J
       - Natężenie prądu w źródle fali, w A
     answer: 0
-    explanation: 'Natężenie fali (moc na jednostkę powierzchni) rośnie z kwadratem amplitudy $A$. Moc samego źródła się nie zmienia, gdy oddalamy się od niego — zmienia się natężenie.'
+    explanation: 'Natężenie fali (moc na jednostkę powierzchni) rośnie z kwadratem amplitudy $A$. Moc samego źródła się nie zmienia, gdy oddalamy się od niego; zmienia się natężenie.'
 
   - id: fiz-fale-023
     type: tf
+    cke: X.9
     difficulty: 2
     statement: W warunku wzmocnienia $\Delta r = n\lambda$ symbol $n$ oznacza współczynnik załamania ośrodka.
     answer: false
-    explanation: 'Tu $n$ to liczba całkowita (0, 1, 2…) — mówi, ile pełnych długości fali mieści się w różnicy dróg. Współczynnik załamania też oznacza się $n$, ale występuje w prawie załamania.'
+    explanation: 'Tu $n$ to liczba całkowita (0, 1, 2…), która mówi, ile pełnych długości fali mieści się w różnicy dróg. Współczynnik załamania też oznacza się $n$, ale występuje w prawie załamania.'
 
   - id: fiz-fale-024
     type: pairs
+    cke: SP-VIII.4
     difficulty: 1
     prompt: Dopasuj symbol opisujący falę do wielkości i jej jednostki
     pairs:
@@ -246,9 +270,10 @@ items:
 
   - id: fiz-fale-025
     type: flashcard
+    cke: I.2
     difficulty: 2
     front: Symbol $\lambda$ we wzorach z tablic CKE
     back: |-
       Zawsze długość fali [m]: $v = \lambda f$, $d\sin\alpha_n = n\lambda$, $E_f = hc/\lambda$, $\lambda = h/p$ (fale de Broglie’a).
 
-      W niektórych podręcznikach $\lambda$ oznacza też stałą rozpadu promieniotwórczego [1/s] — w tablicach CKE prawo rozpadu zapisano bez niej, przez czas połowicznego rozpadu.
+      W niektórych podręcznikach $\lambda$ oznacza też stałą rozpadu promieniotwórczego [1/s]; w tablicach CKE prawo rozpadu zapisano bez niej, przez czas połowicznego rozpadu.

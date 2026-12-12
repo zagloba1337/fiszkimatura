@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Liczby rzeczywiste: wartość bezwzględna, potęgi, pierwiastki, logarytmy.
+# Matematyka (rozszerzona): Liczby rzeczywiste: wartość bezwzględna, potęgi, pierwiastki, logarytmy.
 id: mat-liczby
 subject: matematyka
 title: Liczby rzeczywiste i logarytmy
@@ -7,16 +7,18 @@ order: 10
 items:
   - id: mat-licz-001
     type: card
+    cke: I.7
     difficulty: 1
     title: Wartość bezwzględna
     body: |-
       $$|a| = \begin{cases} a & \text{dla } a \ge 0 \\ -a & \text{dla } a < 0 \end{cases}$$
-      Geometrycznie $|a|$ to odległość punktu $a$ od zera na osi liczbowej, a $|a-b|$ — odległość punktów $a$ i $b$.
+      Geometrycznie $|a|$ to odległość punktu $a$ od zera na osi liczbowej, a $|a-b|$ to odległość punktów $a$ i $b$.
 
       Zawsze $|a| \ge 0$ oraz $|a+b| \le |a| + |b|$.
 
   - id: mat-licz-002
     type: card
+    cke: III.4R
     difficulty: 2
     title: Nierówności z wartością bezwzględną
     body: |-
@@ -27,6 +29,7 @@ items:
 
   - id: mat-licz-003
     type: card
+    cke: I.3
     difficulty: 1
     title: Pierwiastki
     body: |-
@@ -38,6 +41,7 @@ items:
 
   - id: mat-licz-004
     type: card
+    cke: I.5
     difficulty: 2
     title: Potęgi i ich monotoniczność
     body: |-
@@ -49,6 +53,7 @@ items:
 
   - id: mat-licz-005
     type: card
+    cke: I.9
     difficulty: 1
     title: Logarytm
     body: |-
@@ -60,17 +65,19 @@ items:
 
   - id: mat-licz-006
     type: card
+    cke: I.9
     difficulty: 2
-    title: Prawa logarytmów — kiedy wolno ich użyć
+    title: 'Prawa logarytmów: kiedy wolno ich użyć'
     body: |-
       Wzory na logarytm iloczynu, ilorazu i potęgi (są na karcie wzorów) są prawdziwe tylko wtedy, gdy istnieją wszystkie logarytmy po obu stronach, czyli dla $x > 0$, $y > 0$.
 
-      Pułapka: $\log(xy)$ istnieje też dla $x < 0$, $y < 0$, a $\log x + \log y$ — nie. Zamiana $\log x + \log y$ na $\log(xy)$ **rozszerza dziedzinę** (mogą pojawić się rozwiązania obce), a przejście odwrotne ją **zawęża** (można zgubić rozwiązania).
+      Pułapka: $\log(xy)$ istnieje też dla $x < 0$, $y < 0$, a $\log x + \log y$ już nie. Zamiana $\log x + \log y$ na $\log(xy)$ **rozszerza dziedzinę** (mogą pojawić się rozwiązania obce), a przejście odwrotne ją **zawęża** (można zgubić rozwiązania).
 
       Dlatego dziedzinę równania wyznaczamy na początku i z nią porównujemy wyniki.
 
   - id: mat-licz-007
     type: mcq
+    cke: I.3
     difficulty: 2
     question: Dla jakich liczb rzeczywistych $x$ zachodzi równość $\sqrt{x^2} = x$?
     options:
@@ -83,6 +90,7 @@ items:
 
   - id: mat-licz-008
     type: mcq
+    cke: I.7
     difficulty: 2
     question: 'Co oznacza na osi liczbowej nierówność $|x+a| < r$, gdzie $r > 0$?'
     options:
@@ -95,6 +103,7 @@ items:
 
   - id: mat-licz-009
     type: mcq
+    cke: III.1
     difficulty: 1
     question: 'Równanie $\log_2 x + \log_2(x-3) = 2$ zastąpiono równaniem $\log_2\big(x(x-3)\big) = 2$. Co trzeba wiedzieć o tym przekształceniu?'
     options:
@@ -107,6 +116,7 @@ items:
 
   - id: mat-licz-010
     type: mcq
+    cke: I.9
     difficulty: 3
     question: 'Równość $\log_a x^2 = 2\log_a x$ (gdzie $a > 0$, $a \neq 1$) jest prawdziwa:'
     options:
@@ -119,6 +129,7 @@ items:
 
   - id: mat-licz-011
     type: tf
+    cke: I.3
     difficulty: 1
     statement: Pierwiastek stopnia trzeciego z liczby ujemnej istnieje w zbiorze liczb rzeczywistych.
     answer: true
@@ -126,6 +137,7 @@ items:
 
   - id: mat-licz-012
     type: tf
+    cke: I.3
     difficulty: 2
     statement: 'Dla każdej liczby rzeczywistej $a$ zachodzi $\sqrt{a^2} = a$.'
     answer: false
@@ -133,6 +145,7 @@ items:
 
   - id: mat-licz-013
     type: tf
+    cke: I.5
     difficulty: 2
     statement: 'Jeśli $0 < a < 1$ i $x < y$, to $a^x < a^y$.'
     answer: false
@@ -140,6 +153,7 @@ items:
 
   - id: mat-licz-014
     type: tf
+    cke: I.7
     difficulty: 2
     statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $|a+b| \le |a| + |b|$.'
     answer: true
@@ -147,6 +161,7 @@ items:
 
   - id: mat-licz-015
     type: tf
+    cke: I.2
     difficulty: 3
     statement: Iloczyn czterech kolejnych liczb naturalnych jest podzielny przez 24.
     answer: true
@@ -154,6 +169,7 @@ items:
 
   - id: mat-licz-016
     type: tf
+    cke: I.2
     difficulty: 3
     statement: Kwadrat liczby całkowitej może przy dzieleniu przez 4 dawać resztę 3.
     answer: false
@@ -161,23 +177,27 @@ items:
 
   - id: mat-licz-017
     type: flashcard
+    cke: I.9
     difficulty: 1
     front: Definicja logarytmu (z założeniami)
     back: 'Dla $a > 0$, $a \neq 1$, $b > 0$: $\log_a b = c \iff a^c = b$.'
 
   - id: mat-licz-018
     type: flashcard
+    cke: I.R
     difficulty: 2
     front: 'Ile wynosi $\log_a b \cdot \log_b a$?'
-    back: '$1$ (dla $a, b > 0$, $a \neq 1$, $b \neq 1$) — bo ze wzoru na zamianę podstawy $\log_a b = \frac{1}{\log_b a}$.'
+    back: '$1$ (dla $a, b > 0$, $a \neq 1$, $b \neq 1$), bo ze wzoru na zamianę podstawy $\log_a b = \frac{1}{\log_b a}$.'
 
   - id: mat-licz-019
     type: cloze
+    cke: I.9
     difficulty: 1
     text: 'Logarytm $\log_a b$ jest określony, gdy podstawa $a$ jest [[dodatnia|większa od zera|większa od 0]] i różna od [[1|jeden|jedności|jedynki]], a liczba logarytmowana $b$ jest [[dodatnia|większa od zera|większa od 0]].'
 
   - id: mat-licz-020
     type: pairs
+    cke: I.9
     difficulty: 2
     prompt: 'Dopasuj wyrażenie do zbioru wszystkich $x$, dla których jest określone'
     pairs:

@@ -46,7 +46,7 @@ export function Home() {
       )}
 
       <section className="hero">
-        <h1>Zamiast scrollować bez sensu — scrolluj teorię.</h1>
+        <h1>Zamiast scrollować bez sensu, scrolluj teorię.</h1>
         <p className="muted">Krótkie karty i szybkie pytania z matury. Częściej wraca to, czego jeszcze nie umiesz.</p>
         <Link to="/feed/all" className="btn btn--primary btn--lg btn--block">
           Zacznij przewijać

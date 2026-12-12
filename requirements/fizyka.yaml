@@ -1,0 +1,371 @@
+# Wymagania szczegółowe z fizyki, zakres rozszerzony, przepisane z podstawy programowej
+# w brzmieniu rozporządzenia MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), załącznik, s. 312–323.
+# Pominięto wymagania fakultatywne oznaczone w źródle przypisem 6 („Z takiego wymagania nie jest
+# przeprowadzany egzamin maturalny”): I.16, VII.11, VIII.11, IX.3, X.10, X.17, XI.1, XII.14, XII.16, XII.18, XII.19.
+subject: fizyka
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), fizyka, zakres rozszerzony, treści nauczania (bez wymagań fakultatywnych); punkty SP-: rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. dla szkoły podstawowej (Dz.U. 2024 poz. 996), fizyka, przywoływane w Informatorze CKE jako [szkoła podstawowa]; Informator o egzaminie maturalnym z fizyki od roku szkolnego 2024/2025 (CKE). https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241019 ; https://eli.gov.pl/eli/DU/2024/1019/ogl ; https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240000996 ; https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/'
+requirements:
+  # I. Wymagania przekrojowe
+  - id: I.1
+    text: 'Uczeń przedstawia jednostki wielkości fizycznych, wyraża je poprzez jednostki podstawowe; przelicza wielokrotności i podwielokrotności.'
+  - id: I.2
+    text: 'Uczeń posługuje się materiałami pomocniczymi, w tym tablicami fizycznymi i chemicznymi oraz kartą wybranych wzorów i stałych fizykochemicznych.'
+  - id: I.3
+    text: 'Uczeń prowadzi obliczenia szacunkowe i poddaje analizie otrzymany wynik.'
+  - id: I.4
+    text: 'Uczeń przeprowadza obliczenia liczbowe, posługując się kalkulatorem.'
+  - id: I.5
+    text: 'Uczeń rozróżnia wielkości wektorowe i skalarne, wykonuje graficznie działania na wektorach (dodawanie, odejmowanie, mnożenie przez liczbę, rozkładanie na składowe).'
+  - id: I.6
+    text: 'Uczeń tworzy teksty, tabele, diagramy lub wykresy, rysunki schematyczne lub blokowe dla zilustrowania zjawisk bądź problemu; właściwie skaluje, oznacza i dobiera zakresy osi.'
+  - id: I.7
+    text: 'Uczeń wyodrębnia z tekstów, tabel, diagramów lub wykresów, rysunków schematycznych lub blokowych informacje kluczowe dla opisywanego zjawiska bądź problemu; przedstawia te informacje w różnych postaciach.'
+  - id: I.8
+    text: 'Uczeń rozpoznaje zależność rosnącą bądź malejącą na podstawie danych z tabeli lub na podstawie wykresu; rozpoznaje proporcjonalność prostą na podstawie wykresu.'
+  - id: I.9
+    text: 'Uczeń dopasowuje prostą do danych przedstawionych w postaci wykresu; interpretuje nachylenie tej prostej i punkty przecięcia z osiami.'
+  - id: I.10
+    text: 'Uczeń przeprowadza wybrane obserwacje, pomiary i doświadczenia na podstawie ich opisów; planuje i modyfikuje ich przebieg; formułuje hipotezę i prezentuje kroki niezbędne do jej weryfikacji.'
+  - id: I.11
+    text: 'Uczeń opisuje przebieg doświadczenia lub pokazu; wyróżnia kluczowe kroki i sposób postępowania oraz wskazuje rolę użytych przyrządów i uwzględnia ich rozdzielczość.'
+  - id: I.12
+    text: 'Uczeń przestrzega zasad bezpieczeństwa podczas wykonywania obserwacji, pomiarów i doświadczeń.'
+  - id: I.13
+    text: 'Uczeń wyznacza średnią z kilku pomiarów jako końcowy wynik pomiaru powtarzanego.'
+  - id: I.14
+    text: 'Uczeń posługuje się pojęciem niepewności pomiaru wielkości prostych; zapisuje wynik pomiaru wraz z jego jednostką oraz z uwzględnieniem informacji o niepewności; uwzględnia niepewności przy sporządzaniu wykresów.'
+  - id: I.15
+    text: 'Uczeń przeprowadza obliczenia i zapisuje wynik zaokrąglony do zadanej liczby cyfr znaczących.'
+  - id: I.17
+    text: 'Uczeń przedstawia własnymi słowami główne tezy tekstu popularnonaukowego z dziedziny fizyki lub astronomii.'
+  - id: I.18
+    text: 'Uczeń wyodrębnia zjawisko z kontekstu, nazywa je oraz wskazuje czynniki istotne i nieistotne dla jego przebiegu.'
+  - id: I.19
+    text: 'Uczeń tworzy modele fizyczne lub matematyczne wybranych zjawisk i opisuje ich założenia; ilustruje prawa i zależności fizyczne z wykorzystaniem tych założeń.'
+
+  # II. Mechanika
+  - id: II.1
+    text: 'Uczeń opisuje ruch względem różnych układów odniesienia.'
+  - id: II.2
+    text: 'Uczeń rozróżnia pojęcia położenie, tor i droga.'
+  - id: II.3
+    text: 'Uczeń opisuje ruchy postępowe, posługując się wielkościami wektorowymi: przemieszczeniem, prędkością i przyspieszeniem wraz z ich jednostkami.'
+  - id: II.4
+    text: 'Uczeń opisuje ruchy prostoliniowe jednostajne i jednostajnie zmienne, posługując się zależnościami położenia, wartości prędkości i przyspieszenia oraz drogi od czasu.'
+  - id: II.5
+    text: 'Uczeń sporządza i interpretuje wykresy zależności parametrów ruchu od czasu.'
+  - id: II.6
+    text: 'Uczeń wyznacza położenie, wartość prędkości, wartość przyspieszenia i drogę w ruchu jednostajnym i jednostajnie zmiennym na podstawie danych zawartych w postaci tabel i wykresów.'
+  - id: II.7
+    text: 'Uczeń opisuje ruchy złożone jako sumę ruchów prostych; analizuje rzut poziomy jako przykład ruchu dwuwymiarowego.'
+  - id: II.8
+    text: 'Uczeń opisuje ruch jednostajny po okręgu, posługując się pojęciami: okresu, częstotliwości, prędkości liniowej oraz przemieszczenia kątowego, prędkości kątowej i przyspieszenia dośrodkowego wraz z ich jednostkami.'
+  - id: II.9
+    text: 'Uczeń stosuje do obliczeń związki między promieniem okręgu, prędkością kątową, prędkością liniową oraz przyspieszeniem dośrodkowym.'
+  - id: II.10
+    text: 'Uczeń identyfikuje siłę wypadkową działającą na ciało w ruchu jednostajnym po okręgu jako siłę dośrodkową.'
+  - id: II.11
+    text: 'Uczeń opisuje ruch niejednostajny po okręgu.'
+  - id: II.12
+    text: 'Uczeń wyznacza graficznie siłę wypadkową dla sił działających w dowolnych kierunkach na płaszczyźnie.'
+  - id: II.13
+    text: 'Uczeń stosuje zasady dynamiki do opisu zachowania się ciał.'
+  - id: II.14
+    text: 'Uczeń posługuje się pojęciem pędu i jego jednostką; interpretuje II zasadę dynamiki jako związek między zmianą pędu, siłą wypadkową i czasem działania tej siły wypadkowej.'
+  - id: II.15
+    text: 'Uczeń wykorzystuje zasadę zachowania pędu do opisu zachowania się izolowanego układu ciał.'
+  - id: II.16
+    text: 'Uczeń rozróżnia i analizuje zderzenia sprężyste i niesprężyste.'
+  - id: II.17
+    text: 'Uczeń opisuje opory ruchu (opory ośrodka, tarcie statyczne, tarcie kinetyczne); rozróżnia współczynniki tarcia kinetycznego oraz tarcia statycznego; omawia rolę tarcia na wybranych przykładach.'
+  - id: II.18
+    text: 'Uczeń rozróżnia układy inercjalne i nieinercjalne; omawia różnice między opisem ruchu ciał w układach inercjalnych i nieinercjalnych; posługuje się pojęciem siły bezwładności.'
+  - id: II.19
+    text: 'Uczeń stosuje zasadę równoważności układów inercjalnych (zasadę względności Galileusza).'
+  - id: II.20
+    text: 'Uczeń posługuje się pojęciami pracy mechanicznej, mocy, energii kinetycznej, energii potencjalnej wraz z ich jednostkami; wykorzystuje równość między pracą siły wypadkowej i zmianą energii kinetycznej oraz zasadę zachowania energii mechanicznej do obliczeń.'
+  - id: II.21
+    text: 'Uczeń posługuje się pojęciem sprawności urządzeń mechanicznych.'
+  - id: II.22
+    text: 'Uczeń interpretuje pole pod wykresem zależności siły od drogi i pole pod wykresem zależności mocy od czasu jako wykonaną pracę.'
+  - id: II.23
+    text: 'Uczeń opisuje ruch ciał na równi pochyłej.'
+  - id: II.24
+    text: 'Uczeń posługuje się pojęciem ciśnienia hydrostatycznego i stosuje je do obliczeń; analizuje równowagę cieczy w naczyniach połączonych.'
+  - id: II.25
+    text: 'Uczeń stosuje do obliczeń prawo Archimedesa i objaśnia warunki pływania ciał.'
+  - id: II.26
+    text: 'Uczeń doświadczalnie: a) demonstruje zachowanie ciał w układach poruszających się z przyspieszeniem, b) bada zderzenia ciał oraz wyznacza masę lub prędkość jednego z ciał, korzystając z zasady zachowania pędu, c) jakościowo bada związek między siłą dośrodkową a masą, prędkością liniową i promieniem w ruchu jednostajnym po okręgu, d) wyznacza współczynnik tarcia statycznego na podstawie analizy zachowania się ciała na równi.'
+
+  # III. Mechanika bryły sztywnej
+  - id: III.1
+    text: 'Uczeń wyznacza położenie środka masy układu ciał.'
+  - id: III.2
+    text: 'Uczeń stosuje pojęcie bryły sztywnej; opisuje ruch obrotowy bryły sztywnej wokół osi.'
+  - id: III.3
+    text: 'Uczeń stosuje warunki statyki bryły sztywnej; posługuje się pojęciem momentu sił wraz z jednostką.'
+  - id: III.4
+    text: 'Uczeń stosuje zasady dynamiki dla ruchu obrotowego; posługuje się pojęciami przyspieszenia kątowego oraz momentu bezwładności jako wielkości zależnej od rozkładu mas, wraz z ich jednostkami.'
+  - id: III.5
+    text: 'Uczeń oblicza energię kinetyczną ruchu obrotowego bryły sztywnej dookoła nieruchomej osi przy zadanym momencie bezwładności względem tej osi; oblicza energię ruchu bryły sztywnej jako sumę energii kinetycznej ruchu postępowego środka masy i ruchu obrotowego wokół osi przechodzącej przez środek masy.'
+  - id: III.6
+    text: 'Uczeń posługuje się pojęciem momentu pędu punktu materialnego i bryły; stosuje do obliczeń związek między momentem pędu i prędkością kątową.'
+  - id: III.7
+    text: 'Uczeń stosuje zasadę zachowania momentu pędu.'
+  - id: III.8
+    text: 'Uczeń doświadczalnie: a) demonstruje zasadę zachowania momentu pędu, b) bada ruch ciał o różnych momentach bezwładności.'
+
+  # IV. Grawitacja i elementy astronomii
+  - id: IV.1
+    text: 'Uczeń posługuje się prawem powszechnego ciążenia do opisu oddziaływania grawitacyjnego; wskazuje siłę grawitacji jako przyczynę spadania ciał.'
+  - id: IV.2
+    text: 'Uczeń stosuje do obliczeń związek między przyspieszeniem grawitacyjnym na powierzchni planety a jej masą i promieniem.'
+  - id: IV.3
+    text: 'Uczeń analizuje jakościowo wpływ siły grawitacji Słońca na niejednostajny ruch planet po orbitach eliptycznych i siły grawitacji planet na ruch ich księżyców.'
+  - id: IV.4
+    text: 'Uczeń wskazuje siłę grawitacji jako siłę dośrodkową w ruchu po orbicie kołowej, oblicza wartość prędkości na orbicie kołowej o dowolnym promieniu; omawia ruch satelitów wokół Ziemi.'
+  - id: IV.5
+    text: 'Uczeń interpretuje III prawo Keplera jako konsekwencję prawa powszechnego ciążenia; stosuje do obliczeń III prawo Keplera dla orbit kołowych i eliptycznych.'
+  - id: IV.6
+    text: 'Uczeń interpretuje II prawo Keplera jako konsekwencję zasady zachowania momentu pędu.'
+  - id: IV.7
+    text: 'Uczeń oblicza zmiany energii potencjalnej grawitacji i stosuje zasadę zachowania energii do ruchu pod wpływem siły grawitacji; posługuje się pojęciem drugiej prędkości kosmicznej (prędkości ucieczki).'
+  - id: IV.8
+    text: 'Uczeń opisuje stan nieważkości i stan przeciążenia oraz podaje warunki i przykłady jego występowania.'
+  - id: IV.9
+    text: 'Uczeń opisuje budowę Układu Słonecznego; wskazuje Słońce jako jedną z wielu gwiazd w Galaktyce oraz Galaktykę jako jedną z wielu galaktyk we Wszechświecie; posługuje się pojęciami jednostki astronomicznej, roku świetlnego.'
+  - id: IV.10
+    text: 'Uczeń opisuje Wielki Wybuch jako początek znanego nam Wszechświata; zna przybliżony wiek Wszechświata, opisuje rozszerzanie się Wszechświata (ucieczkę galaktyk); stosuje do obliczeń prawo Hubble’a jako proporcjonalność prostą między odległością względną dalekich galaktyk a ich prędkością względną.'
+
+  # V. Drgania
+  - id: V.1
+    text: 'Uczeń opisuje proporcjonalność siły sprężystości do wydłużenia; posługuje się pojęciem współczynnika sprężystości i jego jednostką.'
+  - id: V.2
+    text: 'Uczeń analizuje ruch pod wpływem siły sprężystości; posługuje się pojęciem ruchu harmonicznego; podaje przykłady takich ruchów.'
+  - id: V.3
+    text: 'Uczeń opisuje ruch harmoniczny, posługując się pojęciami wychylenia, amplitudy, częstości kołowej i przesunięcia fazowego; rozróżnia drgania o fazach zgodnych lub przeciwnych.'
+  - id: V.4
+    text: 'Uczeń analizuje zależności położenia, prędkości i przyspieszenia od czasu dla ciała w ruchu drgającym harmonicznym oraz interpretuje wykresy tych zależności.'
+  - id: V.5
+    text: 'Uczeń stosuje do obliczeń zależność okresu małych drgań wahadła matematycznego i ciężarka na sprężynie od ich parametrów.'
+  - id: V.6
+    text: 'Uczeń oblicza energię potencjalną sprężystości i uwzględnia ją w analizie przemian energii.'
+  - id: V.7
+    text: 'Uczeń omawia zjawisko rezonansu mechanicznego na wybranych przykładach.'
+  - id: V.8
+    text: 'Uczeń doświadczalnie: a) demonstruje niezależność okresu małych drgań wahadła od amplitudy, b) bada zależność okresu drgań od długości wahadła, c) bada zależność okresu drgań ciężarka od jego masy i od współczynnika sprężystości sprężyny, d) demonstruje zjawisko rezonansu mechanicznego, e) wyznacza wartość przyspieszenia ziemskiego za pomocą wahadła matematycznego.'
+
+  # VI. Termodynamika
+  - id: VI.1
+    text: 'Uczeń opisuje zjawisko rozszerzalności cieplnej: liniowej ciał stałych oraz objętościowej gazów i cieczy.'
+  - id: VI.2
+    text: 'Uczeń rozróżnia przekaz energii w postaci ciepła między układami o różnych temperaturach i przekaz energii w formie pracy.'
+  - id: VI.3
+    text: 'Uczeń posługuje się pojęciem energii wewnętrznej; analizuje pierwszą zasadę termodynamiki jako zasadę zachowania energii.'
+  - id: VI.4
+    text: 'Uczeń opisuje przykłady współistnienia substancji w różnych fazach w stanie równowagi termodynamicznej.'
+  - id: VI.5
+    text: 'Uczeń wykorzystuje pojęcie ciepła właściwego oraz ciepła przemiany fazowej w analizie bilansu cieplnego.'
+  - id: VI.6
+    text: 'Uczeń opisuje skokową zmianę energii wewnętrznej w przemianach fazowych.'
+  - id: VI.7
+    text: 'Uczeń wymienia szczególne własności wody i ich konsekwencje dla życia na Ziemi.'
+  - id: VI.8
+    text: 'Uczeń stosuje pierwszą zasadę termodynamiki do analizy przemian gazowych; rozróżnia przemiany: izotermiczną, izobaryczną, izochoryczną i adiabatyczną gazów.'
+  - id: VI.9
+    text: 'Uczeń posługuje się założeniami teorii kinetyczno-molekularnej gazu doskonałego.'
+  - id: VI.10
+    text: 'Uczeń opisuje związek między temperaturą w skali Kelvina a średnią energią ruchu cząsteczek i energią wewnętrzną gazu doskonałego.'
+  - id: VI.11
+    text: 'Uczeń analizuje wykresy przemian gazu doskonałego.'
+  - id: VI.12
+    text: 'Uczeń stosuje równanie gazu doskonałego (równanie Clapeyrona) do wyznaczenia parametrów gazu.'
+  - id: VI.13
+    text: 'Uczeń posługuje się pojęciem ciepła molowego gazu; interpretuje związek między ciepłem molowym przy stałym ciśnieniu a ciepłem molowym w stałej objętości dla gazu doskonałego.'
+  - id: VI.14
+    text: 'Uczeń analizuje przepływ energii w postaci ciepła i pracy mechanicznej w silnikach i pompach cieplnych.'
+  - id: VI.15
+    text: 'Uczeń analizuje przedstawione cykle termodynamiczne, oblicza sprawność silników cieplnych.'
+  - id: VI.16
+    text: 'Uczeń interpretuje drugą zasadę termodynamiki, podaje przykłady zjawisk odwracalnych i nieodwracalnych.'
+  - id: VI.17
+    text: 'Uczeń doświadczalnie: a) demonstruje rozszerzalność cieplną wybranych ciał stałych, b) bada proces wyrównywania temperatury ciał i posługuje się bilansem cieplnym, c) demonstruje stałość temperatury podczas przemiany fazowej.'
+
+  # VII. Elektrostatyka
+  - id: VII.1
+    text: 'Uczeń posługuje się zasadą zachowania ładunku.'
+  - id: VII.2
+    text: 'Uczeń oblicza wartość siły wzajemnego oddziaływania ładunków, stosując prawo Coulomba.'
+  - id: VII.3
+    text: 'Uczeń posługuje się wektorem natężenia pola elektrycznego wraz z jego jednostką; ilustruje graficznie pole elektryczne za pomocą linii pola; interpretuje zagęszczenie linii pola jako miarę natężenia pola; rozróżnia pole centralne i pole jednorodne.'
+  - id: VII.4
+    text: 'Uczeń analizuje natężenie pola wytwarzanego przez układ ładunków punktowych i oblicza jego wartość.'
+  - id: VII.5
+    text: 'Uczeń opisuje pole na zewnątrz sferycznie symetrycznego układu ładunków.'
+  - id: VII.6
+    text: 'Uczeń opisuje jakościowo rozkład ładunków w przewodnikach, zerowe natężenie pola elektrycznego wewnątrz przewodnika (klatka Faradaya), duże natężenie pola wokół ostrzy na powierzchni przewodnika.'
+  - id: VII.7
+    text: 'Uczeń analizuje ruch cząstek naładowanych w polu elektrycznym.'
+  - id: VII.8
+    text: 'Uczeń analizuje zmianę energii potencjalnej podczas ruchu ładunku w polu elektrycznym; posługuje się pojęciem napięcia między punktami w polu elektrycznym; posługuje się pojęciem potencjału pola i jego jednostką.'
+  - id: VII.9
+    text: 'Uczeń oblicza zmianę energii ładunku w polu centralnym i jednorodnym; stosuje związek między napięciem i natężeniem pola w jednorodnym polu elektrycznym.'
+  - id: VII.10
+    text: 'Uczeń opisuje kondensator jako układ dwóch przeciwnie naładowanych przewodników, między którymi istnieje napięcie elektryczne, oraz jako urządzenie magazynujące energię; opisuje ilościowo pole elektryczne wewnątrz kondensatora płaskiego.'
+  - id: VII.12
+    text: 'Uczeń doświadczalnie: a) ilustruje pole elektryczne oraz układ linii pola wokół przewodnika, b) demonstruje przekaz energii podczas rozładowania kondensatora (np. lampa błyskowa, przeskok iskry).'
+
+  # VIII. Prąd elektryczny
+  - id: VIII.1
+    text: 'Uczeń opisuje przewodnictwo w metalach, elektrolitach i gazach.'
+  - id: VIII.2
+    text: 'Uczeń posługuje się pojęciami natężenia prądu elektrycznego, napięcia elektrycznego; oporu elektrycznego oraz mocy wraz z ich jednostkami.'
+  - id: VIII.3
+    text: 'Uczeń analizuje zależność oporu od wymiarów przewodnika, posługuje się pojęciem oporu właściwego materiału i jego jednostką.'
+  - id: VIII.4
+    text: 'Uczeń rozróżnia metale i półprzewodniki; omawia zależność oporu od temperatury dla metali i półprzewodników.'
+  - id: VIII.5
+    text: 'Uczeń stosuje do obliczeń proporcjonalność natężenia prądu stałego do napięcia dla przewodników (prawo Ohma).'
+  - id: VIII.6
+    text: 'Uczeń analizuje charakterystykę prądowo-napięciową elementów obwodu (zgodną lub niezgodną z prawem Ohma).'
+  - id: VIII.7
+    text: 'Uczeń posługuje się pojęciami oporu wewnętrznego i siły elektromotorycznej jako cechami źródła napięcia.'
+  - id: VIII.8
+    text: 'Uczeń stosuje do obliczeń związek mocy wydzielonej na oporniku (ciepła Joule’a-Lenza) z natężeniem prądu i oporem oraz napięciem i oporem.'
+  - id: VIII.9
+    text: 'Uczeń wykorzystuje dane znamionowe urządzeń elektrycznych do obliczeń.'
+  - id: VIII.10
+    text: 'Uczeń interpretuje I prawo Kirchhoffa jako przykład zasady zachowania ładunku.'
+  - id: VIII.12
+    text: 'Uczeń analizuje dodawanie i odejmowanie napięć w obwodzie, z uwzględnieniem źródeł i odbiorników energii (II prawo Kirchhoffa).'
+  - id: VIII.13
+    text: 'Uczeń posługuje się pojęciem oporu zastępczego; oblicza opór zastępczy układu oporników połączonych szeregowo lub równolegle.'
+  - id: VIII.14
+    text: 'Uczeń opisuje funkcję diody półprzewodnikowej jako elementu przewodzącego w jednym kierunku; przedstawia jej zastosowanie w prostownikach oraz jako źródła światła.'
+  - id: VIII.15
+    text: 'Uczeń doświadczalnie: a) demonstruje I prawo Kirchhoffa, b) bada dodawanie napięć w układzie ogniw połączonych szeregowo, c) demonstruje rolę diody jako elementu składowego prostowników i źródła światła, d) bada charakterystykę prądowo-napięciową elementu, który nie spełnia prawa Ohma.'
+
+  # IX. Magnetyzm
+  - id: IX.1
+    text: 'Uczeń posługuje się pojęciem pola magnetycznego; rysuje linie pola magnetycznego w pobliżu magnesów stałych i przewodników z prądem (przewodnik prostoliniowy, zwojnica).'
+  - id: IX.2
+    text: 'Uczeń posługuje się pojęciem wektora indukcji magnetycznej wraz z jego jednostką, analizuje oddziaływanie pola magnetycznego na przewodnik z prądem oraz na poruszającą się cząstkę naładowaną (siła elektrodynamiczna, siła Lorentza).'
+  - id: IX.4
+    text: 'Uczeń analizuje tor cząstki naładowanej w jednorodnym polu magnetycznym.'
+  - id: IX.5
+    text: 'Uczeń rysuje siły działające na pętlę z przewodnika w jednorodnym polu magnetycznym; na podstawie tego rysunku omawia zasadę działania silnika elektrycznego.'
+  - id: IX.6
+    text: 'Uczeń stosuje do obliczeń związek wartości indukcji pola magnetycznego i natężenia prądu dla prostoliniowego przewodnika i długiej zwojnicy.'
+  - id: IX.7
+    text: 'Uczeń analizuje siłę oddziaływania dwóch długich przewodników prostoliniowych.'
+  - id: IX.8
+    text: 'Uczeń opisuje jakościowo podstawowe właściwości oraz zastosowania ferromagnetyków.'
+  - id: IX.9
+    text: 'Uczeń oblicza strumień pola magnetycznego przez powierzchnię, stosuje jednostkę strumienia.'
+  - id: IX.10
+    text: 'Uczeń opisuje zjawisko indukcji elektromagnetycznej; stosuje regułę Lenza; opisuje przemiany energii podczas działania prądnicy.'
+  - id: IX.11
+    text: 'Uczeń oblicza siłę elektromotoryczną indukcji jako szybkość zmiany strumienia.'
+  - id: IX.12
+    text: 'Uczeń opisuje cechy prądu przemiennego; posługuje się pojęciem napięcia i natężenia skutecznego; oblicza napięcie i natężenie skuteczne dla przebiegu sinusoidalnego.'
+  - id: IX.13
+    text: 'Uczeń opisuje zasadę działania transformatora; przedstawia uproszczony model transformatora, w którym przekładnia napięciowa i przekładnia prądowa zależą tylko od liczb zwojów; opisuje zastosowania transformatorów.'
+  - id: IX.14
+    text: 'Uczeń opisuje jakościowo współzależność zmian pola magnetycznego i elektrycznego oraz rozchodzenie się fal elektromagnetycznych.'
+  - id: IX.15
+    text: 'Uczeń doświadczalnie: a) ilustruje układ linii pola magnetycznego, b) demonstruje zjawisko indukcji elektromagnetycznej i jego związek ze względnym ruchem magnesu i zwojnicy oraz ze zmianą natężenia prądu w elektromagnesie.'
+
+  # X. Fale i optyka
+  - id: X.1
+    text: 'Uczeń analizuje rozchodzenie się fal na powierzchni wody i dźwięku w powietrzu na podstawie obrazu powierzchni falowych.'
+  - id: X.2
+    text: 'Uczeń posługuje się pojęciem natężenia fali wraz z jej jednostką (W/m2) oraz proporcjonalnością do kwadratu amplitudy.'
+  - id: X.3
+    text: 'Uczeń opisuje zależność natężenia i amplitudy fali kulistej od odległości od punktowego źródła.'
+  - id: X.4
+    text: 'Uczeń opisuje widmo światła białego jako mieszaniny fal elektromagnetycznych o różnych częstotliwościach.'
+  - id: X.5
+    text: 'Uczeń opisuje światło laserowe jako skolimowaną wiązkę światła monochromatycznego o zgodnej fazie.'
+  - id: X.6
+    text: 'Uczeń stosuje prawo odbicia i prawo załamania fal na granicy dwóch ośrodków; posługuje się pojęciem współczynnika załamania ośrodka; oblicza kąt graniczny.'
+  - id: X.7
+    text: 'Uczeń opisuje działanie światłowodu jako przykład wykorzystania zjawiska całkowitego wewnętrznego odbicia.'
+  - id: X.8
+    text: 'Uczeń opisuje jakościowo związek między dyfrakcją na szczelinie a szerokością szczeliny i długością fali.'
+  - id: X.9
+    text: 'Uczeń stosuje zasadę superpozycji fal; wyjaśnia zjawisko interferencji fal; podaje warunki wzmocnienia oraz wygaszenia się fal.'
+  - id: X.11
+    text: 'Uczeń opisuje zależność przestrzennego obrazu interferencji od długości fali i odległości między źródłami.'
+  - id: X.12
+    text: 'Uczeń analizuje efekt Dopplera dla fal w przypadku, gdy źródło lub obserwator poruszają się znacznie wolniej niż fala; podaje przykłady występowania tego efektu dla fal dźwiękowych i elektromagnetycznych.'
+  - id: X.13
+    text: 'Uczeń rozróżnia fale poprzeczne i podłużne; opisuje światło jako falę elektromagnetyczną poprzeczną; rozróżnia światło spolaryzowane i niespolaryzowane; analizuje polaryzację światła po przejściu przez polaryzator, wynikającą z poprzecznego charakteru fali elektromagnetycznej.'
+  - id: X.14
+    text: 'Uczeń opisuje obraz powstający po przejściu światła przez siatkę dyfrakcyjną; stosuje do obliczeń związek między kątem dyfrakcji, stałą siatki i długością fali.'
+  - id: X.15
+    text: 'Uczeń opisuje jakościowo zależność ogniskowej soczewki od jej krzywizny oraz współczynnika załamania; stosuje do obliczeń pojęcie zdolności skupiającej wraz z jej jednostką.'
+  - id: X.16
+    text: 'Uczeń rysuje konstrukcyjnie obrazy wytworzone przez soczewki; stosuje do obliczeń równanie soczewki.'
+  - id: X.18
+    text: 'Uczeń doświadczalnie: a) obserwuje zmiany natężenia światła po przejściu przez dwa polaryzatory, których osie polaryzacji tworzą różne kąty, b) obserwuje zjawisko dyfrakcji fali na szczelinie, c) obserwuje zjawisko interferencji fal, d) demonstruje rozpraszanie światła w ośrodku, e) wyznacza wartość współczynnika załamania światła z pomiaru kąta granicznego, f) bada związek między ogniskową soczewki a położeniami przedmiotu i obrazu.'
+
+  # XI. Fizyka atomowa
+  - id: XI.2
+    text: 'Uczeń opisuje dualizm korpuskularno-falowy światła; posługuje się pojęciem fotonu oraz oblicza jego energię.'
+  - id: XI.3
+    text: 'Uczeń rozróżnia widma emisyjne i absorpcyjne gazów; interpretuje linie widmowe jako skutek przejść między poziomami energetycznymi w atomach z emisją lub absorpcją kwantu światła; rozróżnia stan podstawowy i stany wzbudzone atomu.'
+  - id: XI.4
+    text: 'Uczeń analizuje seryjny układ linii widmowych na przykładzie widma atomu wodoru; oblicza różnice energii między poziomami energetycznymi w atomie wodoru.'
+  - id: XI.5
+    text: 'Uczeń posługuje się pojęciem pędu fotonu; stosuje zasadę zachowania energii i zasadę zachowania pędu do opisu emisji i absorpcji przez swobodne atomy; opisuje odrzut atomu emitującego kwant światła.'
+  - id: XI.6
+    text: 'Uczeń opisuje zjawiska jonizacji i fotoelektryczne jako wywołane tylko przez promieniowanie o częstotliwości większej od granicznej.'
+  - id: XI.7
+    text: 'Uczeń opisuje zjawiska dyfrakcji oraz interferencji elektronów i innych cząstek; oblicza długość fali de Broglie’a poruszających się cząstek.'
+  - id: XI.8
+    text: 'Uczeń doświadczalnie: obserwuje widma atomowe za pomocą siatki dyfrakcyjnej.'
+
+  # XII. Elementy fizyki relatywistycznej i fizyka jądrowa
+  - id: XII.1
+    text: 'Uczeń wskazuje niezależność prędkości światła w próżni od prędkości źródła i prędkości obserwatora.'
+  - id: XII.2
+    text: 'Uczeń posługuje się związkiem między energią całkowitą, masą cząstki i jej prędkością; posługuje się pojęciem energii spoczynkowej.'
+  - id: XII.3
+    text: 'Uczeń opisuje równoważność masy i energii spoczynkowej.'
+  - id: XII.4
+    text: 'Uczeń wskazuje prędkość światła w próżni jako maksymalną prędkość przekazu energii i informacji.'
+  - id: XII.5
+    text: 'Uczeń posługuje się pojęciami pierwiastek, jądro atomowe, izotop, proton, neutron, elektron; opisuje skład jądra atomowego na podstawie liczb masowej i atomowej.'
+  - id: XII.6
+    text: 'Uczeń zapisuje reakcje jądrowe, stosując zasadę zachowania liczby nukleonów i zasadę zachowania ładunku.'
+  - id: XII.7
+    text: 'Uczeń stosuje zasadę zachowania energii do opisu reakcji jądrowych; posługuje się pojęciem energii wiązania.'
+  - id: XII.8
+    text: 'Uczeń oblicza dla dowolnego izotopu energię spoczynkową, deficyt masy i energię wiązania.'
+  - id: XII.9
+    text: 'Uczeń wymienia właściwości promieniowania jądrowego; opisuje rozpady alfa, beta (β+, β–).'
+  - id: XII.10
+    text: 'Uczeń posługuje się pojęciem jądra stabilnego i niestabilnego; opisuje powstawanie promieniowania gamma.'
+  - id: XII.11
+    text: 'Uczeń opisuje przypadkowy charakter rozpadu jąder atomowych.'
+  - id: XII.12
+    text: 'Uczeń opisuje rozpad izotopu promieniotwórczego; posługuje się pojęciem czasu połowicznego rozpadu; oblicza liczbę jąder izotopu promieniotwórczego, które pozostają w próbce po dowolnym czasie; opisuje zasadę datowania substancji na podstawie węgla 14C.'
+  - id: XII.13
+    text: 'Uczeń wskazuje wpływ promieniowania jonizującego na organizmy żywe.'
+  - id: XII.15
+    text: 'Uczeń opisuje reakcję rozszczepienia jądra uranu 235U zachodzącą w wyniku pochłonięcia neutronu; podaje warunki zajścia reakcji łańcuchowej.'
+  - id: XII.17
+    text: 'Uczeń wskazuje reakcję termojądrową przemiany wodoru w hel jako źródło energii gwiazd; analizuje reakcję termojądrową na podstawie podanego schematu reakcji.'
+
+  # Wymagania ze szkoły podstawowej, na które Informator CKE 2024/2025 powołuje się przy zadaniach
+  # maturalnych („[szkoła podstawowa]”, np. V.5 prawo Pascala, VIII.4 związek v = λf).
+  # Źródło: rozporządzenie MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 996), fizyka, szkoła podstawowa.
+  # Prefiks SP- odróżnia je od numeracji zakresu rozszerzonego. Ujęto tylko punkty użyte w treściach.
+  - id: SP-IV.2
+    text: 'Uczeń posługuje się skalami temperatur (Celsjusza, Kelvina); przelicza temperaturę w skali Celsjusza na temperaturę w skali Kelvina i odwrotnie. [szkoła podstawowa, IV. Zjawiska cieplne]'
+  - id: SP-V.3
+    text: 'Uczeń posługuje się pojęciem siły parcia oraz pojęciem ciśnienia w cieczach i gazach wraz z jego jednostką; stosuje do obliczeń związek między siłą parcia a ciśnieniem. [szkoła podstawowa, V. Właściwości materii]'
+  - id: SP-V.5
+    text: 'Uczeń posługuje się prawem Pascala, zgodnie z którym zwiększenie ciśnienia zewnętrznego powoduje jednakowy przyrost ciśnienia w całej objętości cieczy lub gazu. [szkoła podstawowa, V. Właściwości materii]'
+  - id: SP-VIII.4
+    text: 'Uczeń posługuje się pojęciami amplitudy, okresu, częstotliwości, długości fali i prędkości rozchodzenia się fali do opisu fal oraz stosuje do obliczeń związki między tymi wielkościami wraz z ich jednostkami. [szkoła podstawowa, VIII. Ruch drgający i fale]'

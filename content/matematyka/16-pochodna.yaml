@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Pochodna: definicja, interpretacje, reguły różniczkowania, monotoniczność, ekstrema, optymalizacja.
+# Matematyka (rozszerzona): Pochodna: definicja, interpretacje, reguły różniczkowania, monotoniczność, ekstrema, optymalizacja.
 id: mat-pochodna
 subject: matematyka
 title: Pochodna i optymalizacja
@@ -7,14 +7,16 @@ order: 160
 items:
   - id: mat-poch-001
     type: card
+    cke: XIII.3R
     difficulty: 1
     title: Definicja pochodnej
     body: |-
       $$f'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h}$$
-      o ile ta granica istnieje i jest liczbą. Ułamek pod granicą to iloraz różnicowy — średnie tempo zmian funkcji na odcinku od $x_0$ do $x_0 + h$.
+      o ile ta granica istnieje i jest liczbą. Ułamek pod granicą to iloraz różnicowy, czyli średnie tempo zmian funkcji na odcinku od $x_0$ do $x_0 + h$.
 
   - id: mat-poch-002
     type: card
+    cke: XIII.3R
     difficulty: 1
     title: Interpretacja geometryczna
     body: |-
@@ -24,26 +26,29 @@ items:
 
   - id: mat-poch-003
     type: card
+    cke: XIII.3R
     difficulty: 2
     title: Interpretacja fizyczna
     body: |-
-      Pochodna to chwilowe tempo zmian. Jeśli $s(t)$ to położenie ciała w chwili $t$, to $s'(t)$ jest prędkością chwilową, a pochodna prędkości $v'(t)$ — przyspieszeniem.
+      Pochodna to chwilowe tempo zmian. Jeśli $s(t)$ to położenie ciała w chwili $t$, to $s'(t)$ jest prędkością chwilową, a pochodna prędkości $v'(t)$ jest przyspieszeniem.
 
   - id: mat-poch-004
     type: card
+    cke: XIII.3R
     difficulty: 1
     title: Gdzie pochodna istnieje
     body: |-
       Wzory na pochodne są na karcie, ale trzeba pilnować, **gdzie** obowiązują. Funkcja może być określona (i ciągła) w punkcie, a nie mieć w nim pochodnej:
 
-      - $\sqrt{x}$ jest określona dla $x \ge 0$, a pochodną ma tylko dla $x > 0$ — w zerze styczna jest pionowa
-      - $|x|$ nie ma pochodnej w zerze — wykres ma tam „ostrze”, a granice jednostronne ilorazu różnicowego to $-1$ i $1$
-      - pochodna stałej jest równa 0 — wykres jest poziomy
+      - $\sqrt{x}$ jest określona dla $x \ge 0$, a pochodną ma tylko dla $x > 0$, bo w zerze styczna jest pionowa
+      - $|x|$ nie ma pochodnej w zerze: wykres ma tam „ostrze”, a granice jednostronne ilorazu różnicowego to $-1$ i $1$
+      - pochodna stałej jest równa 0, bo wykres jest poziomy
 
   - id: mat-poch-005
     type: card
+    cke: XIII.4R
     difficulty: 2
-    title: Reguły różniczkowania — typowe błędy
+    title: 'Reguły różniczkowania: typowe błędy'
     body: |-
       Reguły są na karcie; najczęstsze pomyłki:
 
@@ -53,26 +58,29 @@ items:
 
   - id: mat-poch-006
     type: card
+    cke: XIII.5R
     difficulty: 2
     title: Pochodna a monotoniczność
     body: |-
-      Jeśli $f'(x) > 0$ dla każdego $x$ z przedziału, to $f$ jest w tym przedziale rosnąca. Jeśli $f'(x) < 0$ — malejąca.
+      Jeśli $f'(x) > 0$ dla każdego $x$ z przedziału, to $f$ jest w tym przedziale rosnąca. Jeśli $f'(x) < 0$, to jest malejąca.
 
       Przedziały monotoniczności odczytujemy więc ze znaku pochodnej.
 
   - id: mat-poch-007
     type: card
+    cke: XIII.5R
     difficulty: 2
     title: Ekstrema lokalne
     body: |-
       **Warunek konieczny:** jeśli $f$ ma ekstremum w $x_0$ i jest tam różniczkowalna, to $f'(x_0) = 0$.
 
-      **Warunek wystarczający:** $f'(x_0) = 0$ i pochodna zmienia znak przy przejściu przez $x_0$: z $+$ na $-$ — maksimum, z $-$ na $+$ — minimum.
+      **Warunek wystarczający:** $f'(x_0) = 0$ i pochodna zmienia znak przy przejściu przez $x_0$. Zmiana z $+$ na $-$ oznacza maksimum, a z $-$ na $+$ minimum.
 
       Samo $f'(x_0) = 0$ nie wystarcza: dla $f(x) = x^3$ jest $f'(0) = 0$, a ekstremum nie ma.
 
   - id: mat-poch-008
     type: card
+    cke: XIII.6R
     difficulty: 2
     title: Zadanie optymalizacyjne
     body: |-
@@ -82,6 +90,7 @@ items:
 
   - id: mat-poch-009
     type: mcq
+    cke: XIII.3R
     difficulty: 1
     question: 'Funkcja $f(x) = \sqrt{x}$ jest określona dla $x \ge 0$. W jakim zbiorze jest różniczkowalna?'
     options:
@@ -90,10 +99,11 @@ items:
       - W $(0, +\infty)$, bo w zerze wykres ma ostrze jak $|x|$
       - W $\langle 0, +\infty)$, bo jest ciągła w całej dziedzinie
     answer: 0
-    explanation: 'Iloraz różnicowy $\frac{\sqrt{h}}{h} = \frac{1}{\sqrt{h}}$ dąży do $+\infty$ przy $h \to 0^+$, więc pochodnej w zerze nie ma — styczna jest pionowa. Ciągłość nie gwarantuje różniczkowalności, a ostrze to inna sytuacja (różne granice jednostronne).'
+    explanation: 'Iloraz różnicowy $\frac{\sqrt{h}}{h} = \frac{1}{\sqrt{h}}$ dąży do $+\infty$ przy $h \to 0^+$, więc pochodnej w zerze nie ma; styczna jest pionowa. Ciągłość nie gwarantuje różniczkowalności, a ostrze to inna sytuacja (różne granice jednostronne).'
 
   - id: mat-poch-010
     type: mcq
+    cke: XIII.4R
     difficulty: 2
     question: 'Uczeń obliczył pochodną $f(x) = x^2 \cdot x^3$ jako $2x \cdot 3x^2 = 6x^3$. Na czym polega błąd?'
     options:
@@ -102,22 +112,24 @@ items:
       - Należało użyć wzoru na pochodną ilorazu, bo $x^2 \cdot x^3 = \frac{x^5}{1}$
       - Należało jeszcze pomnożyć wynik przez pochodną funkcji wewnętrznej $x^3$
     answer: 0
-    explanation: 'Z reguły iloczynu: $2x \cdot x^3 + x^2 \cdot 3x^2 = 5x^4$ — to samo daje pochodna $x^5$. To nie jest funkcja złożona.'
+    explanation: 'Z reguły iloczynu: $2x \cdot x^3 + x^2 \cdot 3x^2 = 5x^4$; to samo daje pochodna $x^5$. To nie jest funkcja złożona.'
 
   - id: mat-poch-011
     type: mcq
+    cke: XIII.4R
     difficulty: 3
     question: 'Uczeń obliczył pochodną $f(x) = (3x+1)^4$ jako $4(3x+1)^3$. Czego zabrakło?'
     options:
       - Pomnożenia przez pochodną funkcji wewnętrznej, czyli przez $3$
       - Pomnożenia przez funkcję wewnętrzną, czyli przez $3x + 1$
       - Dodania pochodnej funkcji wewnętrznej, czyli liczby $3$
-      - Niczego — wynik jest poprawny
+      - Niczego, wynik jest poprawny
     answer: 0
     explanation: 'Dla funkcji złożonej pochodną zewnętrznej (liczoną w $3x + 1$) mnożymy przez pochodną wewnętrznej: $f''(x) = 12(3x+1)^3$.'
 
   - id: mat-poch-012
     type: mcq
+    cke: XIII.3R
     difficulty: 1
     question: 'Współczynnik kierunkowy stycznej do wykresu $f$ w punkcie $(x_0, f(x_0))$ jest równy:'
     options:
@@ -130,10 +142,11 @@ items:
 
   - id: mat-poch-013
     type: mcq
+    cke: XIII.5R
     difficulty: 3
     question: 'Dla $f(x) = x^3$ mamy $f''(0) = 0$. Co z tego wynika?'
     options:
-      - Nic o ekstremum — pochodna $3x^2$ nie zmienia znaku w 0, więc ekstremum tam nie ma
+      - Pochodna $3x^2$ nie zmienia znaku w 0, więc ekstremum tam nie ma
       - $f$ ma w 0 minimum lokalne
       - $f$ ma w 0 maksimum lokalne
       - $f$ jest stała w pobliżu 0
@@ -142,6 +155,7 @@ items:
 
   - id: mat-poch-014
     type: tf
+    cke: XIII.5R
     difficulty: 2
     statement: 'Jeśli $f''(x_0) = 0$, to funkcja $f$ ma ekstremum w punkcie $x_0$.'
     answer: false
@@ -149,6 +163,7 @@ items:
 
   - id: mat-poch-015
     type: tf
+    cke: XIII.5R
     difficulty: 2
     statement: 'Jeśli $f''(x) > 0$ dla każdego $x \in (a, b)$, to $f$ jest rosnąca w przedziale $(a, b)$.'
     answer: true
@@ -156,13 +171,15 @@ items:
 
   - id: mat-poch-016
     type: tf
+    cke: XIII.6R
     difficulty: 3
     statement: 'Największą wartość funkcji ciągłej w przedziale domkniętym zawsze przyjmuje ona w punkcie, w którym pochodna jest równa 0.'
     answer: false
-    explanation: 'Wartość największa może być na końcu przedziału, np. $f(x) = x$ w $\langle 0, 1 \rangle$ — pochodna nigdzie się nie zeruje, a maksimum to $f(1)$.'
+    explanation: 'Wartość największa może być na końcu przedziału, np. $f(x) = x$ w $\langle 0, 1 \rangle$: pochodna nigdzie się nie zeruje, a maksimum to $f(1)$.'
 
   - id: mat-poch-017
     type: tf
+    cke: XIII.3R
     difficulty: 2
     statement: Prędkość chwilowa jest pochodną położenia względem czasu.
     answer: true
@@ -170,17 +187,20 @@ items:
 
   - id: mat-poch-018
     type: flashcard
+    cke: XIII.3R
     difficulty: 1
     front: 'Jak sprawdzić, czy prosta $y = ax + b$ jest styczna do wykresu $f$ w punkcie o odciętej $x_0$?'
     back: 'Muszą zajść dwa warunki: $f''(x_0) = a$ (to samo nachylenie) oraz $f(x_0) = ax_0 + b$ (wspólny punkt).'
 
   - id: mat-poch-019
     type: cloze
+    cke: XIII.5R
     difficulty: 2
     text: 'Jeśli pochodna zmienia znak z dodatniego na ujemny, to funkcja ma w tym punkcie [[maksimum]] lokalne.'
 
   - id: mat-poch-020
     type: order
+    cke: XIII.6R
     difficulty: 2
     prompt: Ułóż etapy rozwiązania zadania optymalizacyjnego
     items:
@@ -193,7 +213,8 @@ items:
 
   - id: mat-poch-021
     type: tf
+    cke: XIII.3R
     difficulty: 2
     statement: 'Iloraz różnicowy $\frac{f(x_0 + h) - f(x_0)}{h}$ jest współczynnikiem kierunkowym siecznej wykresu $f$ przechodzącej przez punkty o odciętych $x_0$ i $x_0 + h$.'
     answer: true
-    explanation: 'To przyrost wartości podzielony przez przyrost argumentu. Gdy $h \to 0$, sieczne zbliżają się do stycznej, a ich współczynniki — do $f''(x_0)$.'
+    explanation: 'To przyrost wartości podzielony przez przyrost argumentu. Gdy $h \to 0$, sieczne zbliżają się do stycznej, a ich współczynniki dążą do $f''(x_0)$.'

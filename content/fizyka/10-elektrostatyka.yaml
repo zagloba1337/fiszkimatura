@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Elektrostatyka: ładunek, prawo Coulomba, pole, potencjał, kondensator.
+# Fizyka (rozszerzona), Elektrostatyka: ładunek, prawo Coulomba, pole, potencjał, kondensator.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-elektrostatyka
 subject: fizyka
@@ -8,10 +8,11 @@ order: 100
 items:
   - id: fiz-elst-001
     type: card
+    cke: VII.1
     difficulty: 1
     title: Ładunek elektryczny i jego zachowanie
     body: |-
-      Ładunek jest skwantowany — jest wielokrotnością ładunku elementarnego $e \approx 1{,}6\cdot10^{-19}$ C.
+      Ładunek jest skwantowany: jest wielokrotnością ładunku elementarnego $e \approx 1{,}6\cdot10^{-19}$ C.
 
       **Zasada zachowania ładunku**: w układzie izolowanym suma algebraiczna ładunków jest stała.
 
@@ -19,27 +20,29 @@ items:
 
   - id: fiz-elst-002
     type: card
+    cke: VII.2
     difficulty: 1
     title: Prawo Coulomba
     body: |-
       Dwa ładunki punktowe oddziałują siłą
       $$F = k\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0}$$
       gdzie:
-      - $F$ — wartość siły elektrostatycznej [N]
-      - $q_1$, $q_2$ — ładunki [C]
-      - $r$ — odległość ładunków [m]
-      - $k \approx 9\cdot10^9\,\mathrm{N\cdot m^2/C^2}$ — stała elektryczna z prawa Coulomba
-      - $\varepsilon_0$ — przenikalność elektryczna próżni [C²/(N·m²)]
+      - $F$: wartość siły elektrostatycznej [N]
+      - $q_1$, $q_2$: ładunki [C]
+      - $r$: odległość ładunków [m]
+      - $k \approx 9\cdot10^9\,\mathrm{N\cdot m^2/C^2}$: stała elektryczna z prawa Coulomba
+      - $\varepsilon_0$: przenikalność elektryczna próżni [C²/(N·m²)]
 
-      Ładunki jednoimienne się odpychają, różnoimienne — przyciągają. Siły wzajemne mają równe wartości.
+      Ładunki jednoimienne się odpychają, różnoimienne się przyciągają. Siły wzajemne mają równe wartości.
 
   - id: fiz-elst-003
     type: card
+    cke: VII.3
     difficulty: 2
     title: Natężenie pola elektrycznego
     body: |-
       $$\vec E = \frac{\vec F}{q}$$
-      gdzie $\vec E$ — natężenie pola [N/C = V/m], $\vec F$ — siła działająca na dodatni ładunek próbny [N], $q$ — wartość tego ładunku [C].
+      gdzie $\vec E$ to natężenie pola [N/C = V/m], $\vec F$ to siła działająca na dodatni ładunek próbny [N], a $q$ to wartość tego ładunku [C].
 
       Ładunek punktowy: $E = kQ/r^2$ (pole centralne). Między okładkami kondensatora płaskiego pole jest jednorodne.
 
@@ -47,6 +50,7 @@ items:
 
   - id: fiz-elst-004
     type: card
+    cke: VII.6
     difficulty: 2
     title: Linie pola i przewodniki
     body: |-
@@ -58,43 +62,48 @@ items:
 
   - id: fiz-elst-005
     type: card
+    cke: VII.8
     difficulty: 2
     title: Potencjał i napięcie
     body: |-
-      Potencjał — energia potencjalna ładunku próbnego podzielona przez ten ładunek: $V = E_p/q$, jednostka wolt. Dla ładunku punktowego $V = kQ/r$.
+      Potencjał to energia potencjalna ładunku próbnego podzielona przez ten ładunek: $V = E_p/q$, jednostka wolt. Dla ładunku punktowego $V = kQ/r$.
 
       Praca sił pola przy przesunięciu ładunku $q$ z A do B: $W = q(V_A - V_B)$. W tablicach CKE napięcie zapisano przez pracę **przeciw** sile elektrycznej: $U_{AB} = W_{AB}/q = V_B - V_A$.
 
-      W polu jednorodnym: $U = Ed$ ($E$ — natężenie pola [V/m], $d$ — odległość punktów mierzona wzdłuż linii pola [m]). Uwaga: $V$ to tu potencjał (w woltach), a nie objętość.
+      W polu jednorodnym: $U = Ed$ ($E$ to natężenie pola [V/m], $d$ to odległość punktów mierzona wzdłuż linii pola [m]). Uwaga: $V$ to tu potencjał (w woltach), a nie objętość.
 
   - id: fiz-elst-006
     type: card
+    cke: VII.7
     difficulty: 2
     title: Cząstka naładowana w polu elektrycznym
     body: |-
       W polu jednorodnym na cząstkę działa stała siła $qE$, więc jej przyspieszenie jest stałe.
 
-      Cząstka wpadająca prostopadle do linii pola porusza się po paraboli — jak w rzucie poziomym.
+      Cząstka wpadająca prostopadle do linii pola porusza się po paraboli, jak w rzucie poziomym.
 
       Cząstka przyspieszana ze spoczynku napięciem $U$ uzyskuje energię kinetyczną
       $$E_k = qU$$
 
   - id: fiz-elst-007
     type: card
+    cke: VII.10
     difficulty: 2
     title: Kondensator
     body: |-
       Dwa przewodniki (okładki) z ładunkami $+Q$ i $-Q$; między nimi jest napięcie $U$.
 
-      $$C = \frac{Q}{U}, \qquad C = \varepsilon_r\varepsilon_0\frac{S}{d}, \qquad W = \frac{QU}{2} = \frac{CU^2}{2}$$
+      Między okładkami kondensatora płaskiego pole jest **jednorodne** (poza brzegami):
+      $$E = \frac{\sigma}{\varepsilon_0} = \frac{U}{d}, \qquad \sigma = \frac{Q}{S}$$
       gdzie:
-      - $C$ — pojemność [F = C/V]; $Q$ — ładunek okładki [C]; $U$ — napięcie [V]
-      - $\varepsilon_r$ — względna przenikalność dielektryka (bez jednostki, ≥ 1)
-      - $S$ — pole powierzchni okładki [m²]; $d$ — odległość okładek [m]
-      - $W$ — energia zgromadzona w kondensatorze [J]
+      - $\sigma$: gęstość powierzchniowa ładunku na okładce [C/m²]
+      - $S$: pole powierzchni okładki [m²]; $d$: odległość okładek [m]
+
+      Naładowany kondensator **magazynuje energię** $W = \tfrac12 QU$ [J] i oddaje ją przy rozładowaniu, np. w lampie błyskowej.
 
   - id: fiz-elst-008
     type: mcq
+    cke: VII.6
     difficulty: 2
     question: Jakie jest natężenie pola elektrycznego wewnątrz zamkniętej metalowej puszki, którą naelektryzowano z zewnątrz?
     options:
@@ -103,10 +112,11 @@ items:
       - Takie samo jak tuż przy jej zewnętrznej powierzchni
       - Proporcjonalne do ładunku puszki
     answer: 0
-    explanation: Ładunek rozkłada się na zewnętrznej powierzchni przewodnika tak, że wewnątrz pole się znosi — to zasada klatki Faradaya.
+    explanation: Ładunek rozkłada się na zewnętrznej powierzchni przewodnika tak, że wewnątrz pole się znosi; to zasada klatki Faradaya.
 
   - id: fiz-elst-009
     type: mcq
+    cke: VII.6
     difficulty: 2
     question: W którym miejscu powierzchni naładowanego przewodnika natężenie pola elektrycznego jest największe?
     options:
@@ -119,6 +129,7 @@ items:
 
   - id: fiz-elst-010
     type: mcq
+    cke: VII.10
     difficulty: 3
     question: Naładowany kondensator płaski odłączono od źródła, a potem odsunięto jego okładki na 2 razy większą odległość. Jak zmieniło się napięcie między okładkami?
     options:
@@ -127,10 +138,11 @@ items:
       - Nie zmieniło się
       - Wzrosło 4 razy
     answer: 0
-    explanation: 'Ładunek się nie zmienia (kondensator odłączony), a pojemność $C = \varepsilon_0 S/d$ maleje 2 razy. Z $U = Q/C$ napięcie rośnie 2 razy; natężenie $E = U/d$ pozostaje stałe.'
+    explanation: 'Ładunek się nie zmienia (kondensator odłączony), więc gęstość ładunku $\sigma$ i natężenie pola $E = \sigma/\varepsilon_0$ pozostają stałe. Z $U = Ed$ napięcie rośnie 2 razy, tak jak odległość okładek.'
 
   - id: fiz-elst-011
     type: mcq
+    cke: VII.9
     difficulty: 2
     question: Elektron, początkowo w spoczynku, przyspieszono napięciem $U$. Jaką energię kinetyczną uzyskał?
     options:
@@ -143,6 +155,7 @@ items:
 
   - id: fiz-elst-012
     type: tf
+    cke: VII.1
     difficulty: 1
     statement: Podczas elektryzowania przez tarcie powstaje nowy ładunek elektryczny.
     answer: false
@@ -150,6 +163,7 @@ items:
 
   - id: fiz-elst-013
     type: tf
+    cke: VII.7
     difficulty: 2
     statement: Elektron puszczony swobodnie w polu elektrycznym zaczyna się poruszać zgodnie ze zwrotem linii pola.
     answer: false
@@ -157,41 +171,47 @@ items:
 
   - id: fiz-elst-014
     type: tf
+    cke: VII.9
     difficulty: 3
     statement: W jednorodnym polu elektrycznym potencjał ma jednakową wartość we wszystkich punktach.
     answer: false
-    explanation: Stałe jest natężenie pola. Potencjał maleje wzdłuż linii pola — między punktami odległymi o $d$ wzdłuż linii pola napięcie wynosi $Ed$.
+    explanation: 'Stałe jest natężenie pola. Potencjał maleje wzdłuż linii pola: między punktami odległymi o $d$ wzdłuż linii pola napięcie wynosi $Ed$.'
 
   - id: fiz-elst-015
     type: flashcard
+    cke: VII.9
     difficulty: 1
     front: Elektronowolt (eV)
     back: 'Energia, jaką uzyskuje cząstka o ładunku $e$ przyspieszona napięciem 1 V: $1\,\mathrm{eV} \approx 1{,}6\cdot10^{-19}$ J. To jednostka energii, nie napięcia.'
 
   - id: fiz-elst-016
     type: flashcard
+    cke: VII.10
     difficulty: 2
-    front: Pojemność kondensatora
-    back: '$C = Q/U$, jednostka farad: $1\,\mathrm{F} = 1\,\mathrm{C/V}$. Zależy od budowy kondensatora (dla płaskiego $C = \varepsilon_0\varepsilon_r S/d$), a nie od jego ładunku.'
+    front: Pole elektryczne w kondensatorze płaskim
+    back: 'Między okładkami pole jest jednorodne, o natężeniu $E = \sigma/\varepsilon_0 = U/d$, gdzie $\sigma = Q/S$ to gęstość powierzchniowa ładunku. Przy stałym ładunku natężenie nie zależy od odległości okładek.'
 
   - id: fiz-elst-017
     type: cloze
+    cke: VII.6
     difficulty: 1
     text: 'Wewnątrz przewodnika w równowadze elektrostatycznej natężenie pola elektrycznego jest równe [[zeru|zero]].'
 
   - id: fiz-elst-018
     type: pairs
+    cke: VII.3
     difficulty: 1
     prompt: Dopasuj wielkość do jednostki
     pairs:
       - [Natężenie pola elektrycznego, V/m]
       - [Potencjał, V]
       - [Ładunek, C]
-      - [Pojemność, F]
+      - [Gęstość powierzchniowa ładunku, C/m²]
       - [Energia kondensatora, J]
 
   - id: fiz-elst-019
     type: mcq
+    cke: VII.2
     difficulty: 1
     question: Odległość między dwoma ładunkami punktowymi zwiększono 3 razy. Jak zmieniła się wartość siły ich oddziaływania?
     options:
@@ -204,6 +224,7 @@ items:
 
   - id: fiz-elst-020
     type: mcq
+    cke: VII.9
     difficulty: 2
     question: Co oznacza symbol $E$ we wzorze $U = Ed$?
     options:
@@ -214,20 +235,9 @@ items:
     answer: 0
     explanation: 'W elektrostatyce $E$ bez indeksu to natężenie pola. Iloczyn natężenia [V/m] i odległości [m] daje napięcie [V]. Energie mają indeksy ($E_p$) lub inną literę ($W$), a SEM oznacza się $\mathcal E$.'
 
-  - id: fiz-elst-021
-    type: mcq
-    difficulty: 2
-    question: Co oznacza symbol $\varepsilon_r$ we wzorze $C = \varepsilon_r\varepsilon_0\dfrac{S}{d}$?
-    options:
-      - Względną przenikalność elektryczną dielektryka (bez jednostki)
-      - Przenikalność elektryczną próżni, w C²/(N·m²)
-      - Gęstość powierzchniową ładunku na okładce, w C/m²
-      - Natężenie pola między okładkami, w V/m
-    answer: 0
-    explanation: '$\varepsilon_r$ mówi, ile razy dielektryk zwiększa pojemność (i osłabia pole: $E = E_0/\varepsilon_r$). Przenikalność próżni to $\varepsilon_0$, a gęstość powierzchniowa ładunku — $\sigma$.'
-
   - id: fiz-elst-022
     type: tf
+    cke: VII.3
     difficulty: 2
     statement: Jednostka natężenia pola elektrycznego N/C jest równoważna V/m.
     answer: true
@@ -235,6 +245,7 @@ items:
 
   - id: fiz-elst-023
     type: pairs
+    cke: VII.8
     difficulty: 1
     prompt: Dopasuj symbol z elektrostatyki do wielkości i jej jednostki
     pairs:
@@ -242,17 +253,19 @@ items:
       - ['$E$', natężenie pola elektrycznego (V/m)]
       - ['$V$', potencjał elektryczny (V)]
       - ['$U$', napięcie między dwoma punktami (V)]
-      - ['$C$', pojemność kondensatora (F)]
+      - ['$\sigma$', gęstość powierzchniowa ładunku (C/m²)]
       - ['$\varepsilon_0$', przenikalność elektryczna próżni (C²/(N·m²))]
 
   - id: fiz-elst-024
     type: flashcard
+    cke: VII.10
     difficulty: 3
     front: Symbol $\sigma$ we wzorze $E = \dfrac{\sigma}{\varepsilon_0}$
     back: 'Gęstość powierzchniowa ładunku na płycie: $\sigma = Q/\Delta S$ [C/m²]. Wzór daje natężenie pola między dwiema płytami naładowanymi różnoimiennie.'
 
   - id: fiz-elst-025
     type: flashcard
+    cke: VII.3
     difficulty: 2
-    front: Litera $E$ — energia czy natężenie pola?
-    back: 'W elektrostatyce $E$ (często jako wektor $\vec E$) to natężenie pola [V/m = N/C]. Energia ma indeks albo inną literę: $E_p$ (w tablicach $E_{pot}$) — energia potencjalna, $W$ — energia kondensatora, $E_k$ — energia kinetyczna [J].'
+    front: Litera $E$ oznacza energię czy natężenie pola?
+    back: 'W elektrostatyce $E$ (często jako wektor $\vec E$) to natężenie pola [V/m = N/C]. Energia ma indeks albo inną literę: $E_p$ (w tablicach $E_{pot}$) to energia potencjalna, $W$ to energia kondensatora, a $E_k$ to energia kinetyczna [J].'

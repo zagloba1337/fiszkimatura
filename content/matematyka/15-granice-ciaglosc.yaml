@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Granica funkcji (w tym jednostronne), ciągłość, własność Darboux.
+# Matematyka (rozszerzona): Granica funkcji (w tym jednostronne), ciągłość, własność Darboux.
 id: mat-granice
 subject: matematyka
 title: Granica i ciągłość funkcji
@@ -7,24 +7,27 @@ order: 150
 items:
   - id: mat-gran-001
     type: card
+    cke: XIII.1R
     difficulty: 1
     title: Granica funkcji w punkcie
     body: |-
       $\lim\limits_{x \to x_0} f(x) = g$ oznacza, że wartości $f(x)$ są dowolnie bliskie $g$, gdy $x \neq x_0$ jest dostatecznie blisko $x_0$. Ściślej: dla każdego ciągu $(x_n)$ o wyrazach z dziedziny $f$, różnych od $x_0$ i zbieżnego do $x_0$, ciąg $f(x_n)$ dąży do $g$.
 
-      Wartość $f(x_0)$ nie ma znaczenia — funkcja może nawet nie być określona w $x_0$.
+      Wartość $f(x_0)$ nie ma znaczenia; funkcja może nawet nie być określona w $x_0$.
 
   - id: mat-gran-002
     type: card
+    cke: XIII.1R
     difficulty: 2
     title: Granice jednostronne
     body: |-
-      $\lim\limits_{x \to x_0^-} f(x)$ — gdy $x$ zbliża się do $x_0$ z lewej strony, $\lim\limits_{x \to x_0^+} f(x)$ — z prawej.
+      Granica lewostronna $\lim\limits_{x \to x_0^-} f(x)$ opisuje zachowanie $f$, gdy $x$ zbliża się do $x_0$ z lewej strony, a prawostronna $\lim\limits_{x \to x_0^+} f(x)$, gdy zbliża się z prawej.
 
       Granica w punkcie istnieje wtedy i tylko wtedy, gdy obie granice jednostronne istnieją i są równe.
 
   - id: mat-gran-003
     type: card
+    cke: XIII.1R
     difficulty: 2
     title: Granice niewłaściwe
     body: |-
@@ -34,15 +37,17 @@ items:
 
   - id: mat-gran-004
     type: card
+    cke: XIII.1R
     difficulty: 2
     title: Działania na granicach
     body: |-
       Jeśli $\lim f = a$ i $\lim g = b$ (liczby), to granica sumy, różnicy i iloczynu to $a \pm b$ i $ab$, a granica ilorazu to $\frac{a}{b}$, o ile $b \neq 0$.
 
-      Wyrażenie typu $\frac{0}{0}$ jest symbolem nieoznaczonym — trzeba je przekształcić, np. rozłożyć licznik i mianownik na czynniki i skrócić.
+      Wyrażenie typu $\frac{0}{0}$ jest symbolem nieoznaczonym: trzeba je przekształcić, np. rozłożyć licznik i mianownik na czynniki i skrócić.
 
   - id: mat-gran-005
     type: card
+    cke: XIII.2R
     difficulty: 1
     title: Ciągłość
     body: |-
@@ -51,6 +56,7 @@ items:
 
   - id: mat-gran-006
     type: card
+    cke: XIII.2R
     difficulty: 2
     title: Własność Darboux
     body: |-
@@ -60,6 +66,7 @@ items:
 
   - id: mat-gran-007
     type: mcq
+    cke: XIII.1R
     difficulty: 2
     question: 'Granica $\lim\limits_{x \to x_0} f(x)$ (właściwa lub niewłaściwa) istnieje wtedy i tylko wtedy, gdy:'
     options:
@@ -68,10 +75,11 @@ items:
       - funkcja jest ciągła w punkcie $x_0$
       - istnieje co najmniej jedna granica jednostronna w $x_0$
     answer: 0
-    explanation: 'Gdy granice jednostronne są różne (lub któraś nie istnieje), granicy w punkcie nie ma. Ciągłość w $x_0$ wystarcza do istnienia granicy, ale nie jest konieczna — np. $\frac{x^2-4}{x-2}$ ma granicę w 2, choć nie jest tam określona.'
+    explanation: 'Gdy granice jednostronne są różne (lub któraś nie istnieje), granicy w punkcie nie ma. Ciągłość w $x_0$ wystarcza do istnienia granicy, ale nie jest konieczna, np. $\frac{x^2-4}{x-2}$ ma granicę w 2, choć nie jest tam określona.'
 
   - id: mat-gran-008
     type: mcq
+    cke: XIII.2R
     difficulty: 3
     question: 'Funkcja $f$ jest ciągła w punkcie $x_0$ swojej dziedziny, gdy:'
     options:
@@ -80,10 +88,11 @@ items:
       - istnieje granica $\lim\limits_{x \to x_0} f(x)$
       - granice jednostronne w $x_0$ istnieją i są równe
     answer: 0
-    explanation: 'Potrzebne są naraz: wartość w punkcie, granica w punkcie i ich równość. Samo istnienie granicy (czyli równość granic jednostronnych) nie wystarcza — granica może się różnić od $f(x_0)$.'
+    explanation: 'Potrzebne są naraz: wartość w punkcie, granica w punkcie i ich równość. Samo istnienie granicy (czyli równość granic jednostronnych) nie wystarcza, bo granica może się różnić od $f(x_0)$.'
 
   - id: mat-gran-009
     type: mcq
+    cke: XIII.2R
     difficulty: 3
     question: 'Własność Darboux pozwala stwierdzić, że $f$ ma miejsce zerowe w przedziale $(a, b)$, jeśli:'
     options:
@@ -96,6 +105,7 @@ items:
 
   - id: mat-gran-010
     type: mcq
+    cke: XIII.1R
     difficulty: 2
     question: 'Ile wynosi $\lim\limits_{x \to 0^-} \frac{1}{x}$?'
     options:
@@ -104,10 +114,11 @@ items:
       - '0'
       - nie istnieje
     answer: 0
-    explanation: 'Dla małych ujemnych $x$ iloraz $\frac{1}{x}$ jest ujemny i ma dowolnie duży moduł. Nie istnieje granica obustronna w zerze — jednostronne istnieją (są niewłaściwe).'
+    explanation: 'Dla małych ujemnych $x$ iloraz $\frac{1}{x}$ jest ujemny i ma dowolnie duży moduł. Nie istnieje granica obustronna w zerze, ale jednostronne istnieją (są niewłaściwe).'
 
   - id: mat-gran-011
     type: mcq
+    cke: XIII.1R
     difficulty: 3
     question: 'Jak poprawnie wyznaczyć $\lim\limits_{x \to 2} \frac{x^2 - 4}{x - 2}$?'
     options:
@@ -120,6 +131,7 @@ items:
 
   - id: mat-gran-012
     type: tf
+    cke: XIII.1R
     difficulty: 1
     statement: 'Aby istniała granica funkcji w punkcie $x_0$, funkcja musi być określona w $x_0$.'
     answer: false
@@ -127,6 +139,7 @@ items:
 
   - id: mat-gran-013
     type: tf
+    cke: XIII.1R
     difficulty: 2
     statement: 'Jeśli granice jednostronne funkcji w punkcie $x_0$ są różne, to funkcja nie ma granicy w $x_0$.'
     answer: true
@@ -134,20 +147,23 @@ items:
 
   - id: mat-gran-014
     type: tf
+    cke: XIII.2R
     difficulty: 2
     statement: Każda funkcja wymierna jest ciągła w swojej dziedzinie.
     answer: true
-    explanation: 'Iloraz funkcji ciągłych jest ciągły tam, gdzie mianownik jest różny od zera — czyli w całej dziedzinie.'
+    explanation: 'Iloraz funkcji ciągłych jest ciągły tam, gdzie mianownik jest różny od zera, czyli w całej dziedzinie.'
 
   - id: mat-gran-015
     type: tf
+    cke: XIII.2R
     difficulty: 3
     statement: 'Jeśli $f(a) \cdot f(b) < 0$, to funkcja $f$ ma miejsce zerowe w przedziale $(a, b)$.'
     answer: false
-    explanation: 'Potrzebna jest ciągłość w $\langle a, b \rangle$. Kontrprzykład: funkcja równa $-1$ dla $x < 0$ i $1$ dla $x \ge 0$, przedział $\langle -1, 1 \rangle$ — „przeskakuje” przez zero.'
+    explanation: 'Potrzebna jest ciągłość w $\langle a, b \rangle$. Kontrprzykład: funkcja równa $-1$ dla $x < 0$ i $1$ dla $x \ge 0$, przedział $\langle -1, 1 \rangle$; funkcja „przeskakuje” przez zero.'
 
   - id: mat-gran-016
     type: tf
+    cke: XIII.2R
     difficulty: 3
     statement: 'Jeśli $f$ jest ciągła w $\langle a, b \rangle$ i $f(a) \cdot f(b) < 0$, to $f$ ma w $(a, b)$ dokładnie jedno miejsce zerowe.'
     answer: false
@@ -155,23 +171,27 @@ items:
 
   - id: mat-gran-017
     type: flashcard
+    cke: XIII.2R
     difficulty: 1
     front: Ciągłość funkcji w punkcie $x_0$
     back: '$x_0$ należy do dziedziny i $\lim\limits_{x \to x_0} f(x) = f(x_0)$.'
 
   - id: mat-gran-018
     type: flashcard
+    cke: XIII.2R
     difficulty: 2
     front: Własność Darboux (wersja o miejscu zerowym)
     back: 'Jeśli $f$ jest ciągła w $\langle a, b \rangle$ i $f(a) \cdot f(b) < 0$, to istnieje $c \in (a, b)$ takie, że $f(c) = 0$.'
 
   - id: mat-gran-019
     type: cloze
+    cke: XIII.1R
     difficulty: 2
-    text: 'Wyrażenie typu $\frac{0}{0}$ to symbol [[nieoznaczony]] — jego granicy nie da się ustalić bez przekształceń.'
+    text: 'Wyrażenie typu $\frac{0}{0}$ to symbol [[nieoznaczony]]: jego granicy nie da się ustalić bez przekształceń.'
 
   - id: mat-gran-020
     type: pairs
+    cke: XIII.1R
     difficulty: 2
     prompt: Dopasuj granicę do jej wartości
     pairs:

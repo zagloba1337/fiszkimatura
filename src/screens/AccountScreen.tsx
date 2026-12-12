@@ -7,8 +7,8 @@ const SYNC_LABEL: Record<SyncState, string> = {
   idle: 'Zmiany czekają na zapis…',
   saving: 'Zapisuję na koncie…',
   saved: 'Postęp zapisany na koncie',
-  error: 'Nie udało się zapisać — spróbujemy ponownie',
-  offline: 'Brak internetu — zapiszemy, gdy wróci',
+  error: 'Nie udało się zapisać. Spróbujemy ponownie',
+  offline: 'Brak internetu. Zapiszemy, gdy wróci',
 };
 
 export function SyncBadge({ sync }: { sync: SyncState }) {
@@ -70,7 +70,7 @@ function AuthForm() {
       <p className="muted">
         {mode === 'in'
           ? 'Twój postęp wróci na każdym urządzeniu, na którym się zalogujesz.'
-          : 'Postęp z tego urządzenia trafi na nowe konto. Nie podajesz maila — zapamiętaj hasło, bo nie da się go zresetować.'}
+          : 'Postęp z tego urządzenia trafi na nowe konto. Nie podajesz maila, więc zapamiętaj hasło, bo nie da się go zresetować.'}
       </p>
       <div className="field">
         <label htmlFor="nick">Nick</label>

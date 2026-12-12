@@ -27,7 +27,7 @@ export function ModeList({ scope }: { scope: Scope }) {
   const quizQs = countTypes(items, ['mcq', 'tf']);
 
   const modes: Mode[] = [
-    { to: `/feed/${param}`, name: 'Feed', desc: 'Teoria i pytania — częściej to, czego jeszcze nie umiesz', primary: true, icon: GalleryVerticalEnd },
+    { to: `/feed/${param}`, name: 'Feed', desc: 'Teoria i pytania. Częściej to, czego jeszcze nie umiesz', primary: true, icon: GalleryVerticalEnd },
   ];
   if (flashcards > 0) {
     const todo = plan.due.length + plan.fresh.length;

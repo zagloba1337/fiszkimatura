@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Mechanika bryły sztywnej: moment siły, moment bezwładności, moment pędu.
+# Fizyka (rozszerzona), Mechanika bryły sztywnej: moment siły, moment bezwładności, moment pędu.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-bryla-sztywna
 subject: fizyka
@@ -8,10 +8,11 @@ order: 60
 items:
   - id: fiz-bryla-001
     type: card
+    cke: III.1
     difficulty: 1
     title: Bryła sztywna i środek masy
     body: |-
-      **Bryła sztywna** — model ciała, w którym odległości między dowolnymi punktami się nie zmieniają (ciało się nie odkształca).
+      **Bryła sztywna**: model ciała, w którym odległości między dowolnymi punktami się nie zmieniają (ciało się nie odkształca).
 
       **Środek masy** układu ciał (dla jednej osi):
       $$x_{sm} = \frac{m_1x_1 + m_2x_2 + \ldots}{m_1 + m_2 + \ldots}$$
@@ -19,59 +20,64 @@ items:
 
   - id: fiz-bryla-002
     type: card
+    cke: III.3
     difficulty: 1
     title: Moment siły
     body: |-
       $$M = r\,F\sin\alpha = F\,d$$
       gdzie:
-      - $M$ — moment siły [N·m]
-      - $r$ — odległość punktu przyłożenia siły od osi obrotu [m]
-      - $F$ — wartość siły [N]
-      - $\alpha$ — kąt między wektorami $\vec r$ i $\vec F$
-      - $d$ — ramię siły, czyli odległość osi od linii działania siły [m]
+      - $M$: moment siły [N·m]
+      - $r$: odległość punktu przyłożenia siły od osi obrotu [m]
+      - $F$: wartość siły [N]
+      - $\alpha$: kąt między wektorami $\vec r$ i $\vec F$
+      - $d$: ramię siły, czyli odległość osi od linii działania siły [m]
 
       Gdy linia działania siły przechodzi przez oś, moment jest zerowy.
 
   - id: fiz-bryla-003
     type: card
+    cke: III.3
     difficulty: 2
     title: Warunki równowagi bryły sztywnej
     body: |-
       Bryła pozostaje w spoczynku (lub zachowuje stan ruchu), gdy:
 
-      - wypadkowa wszystkich sił jest równa zeru — brak przyspieszenia środka masy,
-      - wypadkowy moment sił względem dowolnej osi jest równy zeru — brak przyspieszenia kątowego.
+      - wypadkowa wszystkich sił jest równa zeru (brak przyspieszenia środka masy),
+      - wypadkowy moment sił względem dowolnej osi jest równy zeru (brak przyspieszenia kątowego).
 
       Sam pierwszy warunek nie wystarcza: para sił ma zerową wypadkową, ale obraca ciało.
 
   - id: fiz-bryla-004
     type: card
+    cke: III.4
     difficulty: 2
     title: Moment bezwładności
     body: |-
       Miara „bezwładności” bryły w ruchu obrotowym:
       $$I = \sum m_i r_i^2$$
-      gdzie $m_i$ — masa $i$-tego punktu bryły [kg], $r_i$ — jego odległość od osi obrotu [m]; $I$ ma jednostkę kg·m².
+      gdzie $m_i$ to masa $i$-tego punktu bryły [kg], a $r_i$ to jego odległość od osi obrotu [m]; $I$ ma jednostkę kg·m².
 
       Zależy od masy, jej **rozkładu** względem osi i od położenia osi.
 
-      Przy tej samej masie i promieniu obręcz (cała masa na brzegu, $I = mR^2$) ma większy moment bezwładności niż pełny walec ($I = \tfrac12 mR^2$). Takich wzorów nie ma w tablicach CKE — podaje się je w treści zadania.
+      Przy tej samej masie i promieniu obręcz (cała masa na brzegu, $I = mR^2$) ma większy moment bezwładności niż pełny walec ($I = \tfrac12 mR^2$). Takich wzorów nie ma w tablicach CKE; podaje się je w treści zadania.
 
   - id: fiz-bryla-005
     type: card
+    cke: III.4
     difficulty: 2
     title: II zasada dynamiki dla ruchu obrotowego
     body: |-
       $$\varepsilon = \frac{M_{wyp}}{I}$$
       gdzie:
-      - $\varepsilon$ — przyspieszenie kątowe [rad/s²]
-      - $M_{wyp}$ — wypadkowy moment sił [N·m]
-      - $I$ — moment bezwładności względem osi obrotu [kg·m²]
+      - $\varepsilon$: przyspieszenie kątowe [rad/s²]
+      - $M_{wyp}$: wypadkowy moment sił [N·m]
+      - $I$: moment bezwładności względem osi obrotu [kg·m²]
 
       Odpowiedniki: siła → moment siły, masa → moment bezwładności, przyspieszenie → przyspieszenie kątowe.
 
   - id: fiz-bryla-006
     type: card
+    cke: III.5
     difficulty: 2
     title: Energia kinetyczna bryły
     body: |-
@@ -79,10 +85,11 @@ items:
 
       Toczenie: energia ruchu postępowego środka masy plus energia obrotu wokół osi przez środek masy:
       $$E_k = \frac{m v_{sm}^2}{2} + \frac{I_{sm}\,\omega^2}{2}$$
-      gdzie $I$ — moment bezwładności [kg·m²], $\omega$ — prędkość kątowa [rad/s], $v_{sm}$ — prędkość środka masy [m/s]. Przy toczeniu bez poślizgu $v_{sm} = \omega R$ ($R$ — promień koła).
+      gdzie $I$ to moment bezwładności [kg·m²], $\omega$ to prędkość kątowa [rad/s], a $v_{sm}$ to prędkość środka masy [m/s]. Przy toczeniu bez poślizgu $v_{sm} = \omega R$, gdzie $R$ to promień koła.
 
   - id: fiz-bryla-007
     type: card
+    cke: III.7
     difficulty: 2
     title: Moment pędu i jego zachowanie
     body: |-
@@ -94,6 +101,7 @@ items:
 
   - id: fiz-bryla-008
     type: mcq
+    cke: III.4
     difficulty: 2
     question: Od czego zależy moment bezwładności bryły?
     options:
@@ -102,10 +110,11 @@ items:
       - Od prędkości kątowej bryły
       - Od momentu siły działającego na bryłę
     answer: 0
-    explanation: '$I = \sum m_i r_i^2$ — liczą się masy i ich odległości od osi. Moment bezwładności nie zależy od stanu ruchu ani od działających sił.'
+    explanation: '$I = \sum m_i r_i^2$, więc liczą się masy i ich odległości od osi. Moment bezwładności nie zależy od stanu ruchu ani od działających sił.'
 
   - id: fiz-bryla-009
     type: mcq
+    cke: III.7
     difficulty: 2
     question: Obracająca się łyżwiarka przyciąga ręce do tułowia. Co się dzieje (tarcie pomijamy)?
     options:
@@ -118,6 +127,7 @@ items:
 
   - id: fiz-bryla-010
     type: mcq
+    cke: III.5
     difficulty: 3
     question: Obręcz i pełny walec o tych samych masach i promieniach staczają się bez poślizgu z tej samej równi, startując z jednakowej wysokości. Które ciało pierwsze dotrze na dół?
     options:
@@ -126,10 +136,11 @@ items:
       - Dotrą jednocześnie
       - Zależy to od wspólnej masy ciał
     answer: 0
-    explanation: Walec ma mniejszy moment bezwładności, więc mniejsza część energii potencjalnej przechodzi w energię obrotu, a większa — w energię ruchu postępowego. Walec ma więc większą prędkość środka masy.
+    explanation: Walec ma mniejszy moment bezwładności, więc mniejsza część energii potencjalnej przechodzi w energię obrotu, a większa w energię ruchu postępowego. Walec ma więc większą prędkość środka masy.
 
   - id: fiz-bryla-011
     type: mcq
+    cke: III.7
     difficulty: 3
     question: Jaki warunek musi być spełniony, żeby moment pędu bryły był zachowany?
     options:
@@ -138,47 +149,54 @@ items:
       - Bryła musi się obracać ze stałą prędkością kątową
       - Bryła nie może zmieniać swojego kształtu
     answer: 0
-    explanation: Zerowa wypadkowa sił nie wystarczy — para sił ma zerową wypadkową, a zmienia moment pędu. Ciało może zmieniać kształt (łyżwiarka), a wtedy przy stałym $L$ zmienia się moment bezwładności i prędkość kątowa.
+    explanation: 'Zerowa wypadkowa sił nie wystarczy: para sił ma zerową wypadkową, a zmienia moment pędu. Ciało może zmieniać kształt (łyżwiarka), a wtedy przy stałym $L$ zmienia się moment bezwładności i prędkość kątowa.'
 
   - id: fiz-bryla-012
     type: tf
+    cke: III.3
     difficulty: 2
     statement: Jeżeli wypadkowa sił działających na spoczywającą bryłę jest równa zeru, to bryła na pewno nie zacznie się obracać.
     answer: false
-    explanation: Para sił (równe wartości, przeciwne zwroty, różne linie działania) ma zerową wypadkową, ale niezerowy moment — wprawia bryłę w obrót.
+    explanation: Para sił (równe wartości, przeciwne zwroty, różne linie działania) ma zerową wypadkową, ale niezerowy moment, więc wprawia bryłę w obrót.
 
   - id: fiz-bryla-013
     type: tf
+    cke: III.5
     difficulty: 2
     statement: Przy toczeniu bez poślizgu prędkość środka koła jest równa iloczynowi jego prędkości kątowej i promienia.
     answer: true
-    explanation: 'To warunek toczenia bez poślizgu: $v_{sm} = \omega R$ — punkt styku z podłożem chwilowo spoczywa.'
+    explanation: 'To warunek toczenia bez poślizgu: $v_{sm} = \omega R$; punkt styku z podłożem chwilowo spoczywa.'
 
   - id: fiz-bryla-014
     type: tf
+    cke: III.4
     difficulty: 3
     statement: Moment bezwładności danego ciała ma taką samą wartość względem każdej osi obrotu.
     answer: false
-    explanation: Zależy od położenia osi — np. pręt obracany wokół osi przechodzącej przez jego koniec ma większy moment bezwładności niż obracany wokół osi przez środek.
+    explanation: Zależy od położenia osi, np. pręt obracany wokół osi przechodzącej przez jego koniec ma większy moment bezwładności niż obracany wokół osi przez środek.
 
   - id: fiz-bryla-015
     type: flashcard
+    cke: III.4
     difficulty: 2
     front: Przyspieszenie kątowe
     back: '$\varepsilon = \Delta\omega / \Delta t$, jednostka rad/s². Punkt odległy o $r$ od osi ma przyspieszenie styczne $a_s = \varepsilon r$.'
 
   - id: fiz-bryla-016
     type: cloze
+    cke: III.3
     difficulty: 2
     text: 'Bryła sztywna jest w równowadze, gdy równe zeru są wypadkowa sił oraz wypadkowy [[moment sił|moment siły]] działających na nią.'
 
   - id: fiz-bryla-017
     type: cloze
+    cke: III.4
     difficulty: 2
     text: 'Moment bezwładności ciała zależy nie tylko od jego masy, ale także od [[rozkładu masy|rozmieszczenia masy]] względem osi obrotu.'
 
   - id: fiz-bryla-018
     type: pairs
+    cke: III.4
     difficulty: 2
     prompt: Dopasuj wielkość z ruchu postępowego do jej odpowiednika w ruchu obrotowym
     pairs:
@@ -190,6 +208,7 @@ items:
 
   - id: fiz-bryla-019
     type: mcq
+    cke: III.1
     difficulty: 2
     question: Dwa małe ciała o masach $m$ i $3m$ połączono lekkim prętem. Gdzie leży środek masy układu?
     options:
@@ -198,17 +217,19 @@ items:
       - W połowie długości pręta
       - W 1/3 długości pręta, licząc od ciała o masie $3m$
     answer: 0
-    explanation: 'Środek masy leży bliżej cięższego ciała, a odległości od ciał są odwrotnie proporcjonalne do ich mas — w stosunku 1 : 3 (od cięższego : od lżejszego), czyli 1/4 i 3/4 długości.'
+    explanation: 'Środek masy leży bliżej cięższego ciała, a odległości od ciał są odwrotnie proporcjonalne do ich mas, więc mają się jak 1 : 3 (od cięższego : od lżejszego), czyli wynoszą 1/4 i 3/4 długości.'
 
   - id: fiz-bryla-020
     type: tf
+    cke: III.4
     difficulty: 2
     statement: Przy tym samym wypadkowym momencie sił bryła o 2 razy większym momencie bezwładności uzyskuje 2 razy mniejsze przyspieszenie kątowe.
     answer: true
-    explanation: 'Z II zasady dynamiki ruchu obrotowego $\varepsilon = M/I$ — przyspieszenie kątowe jest odwrotnie proporcjonalne do momentu bezwładności.'
+    explanation: 'Z II zasady dynamiki ruchu obrotowego $\varepsilon = M/I$, więc przyspieszenie kątowe jest odwrotnie proporcjonalne do momentu bezwładności.'
 
   - id: fiz-bryla-021
     type: mcq
+    cke: III.3
     difficulty: 1
     question: W jakiej sytuacji siła przyłożona do bryły nie wytwarza momentu względem osi obrotu?
     options:
@@ -217,10 +238,11 @@ items:
       - Gdy punkt przyłożenia siły leży daleko od osi
       - Gdy siła działa w płaszczyźnie prostopadłej do osi
     answer: 0
-    explanation: 'Ramię siły $d$ jest wtedy równe zeru, więc $M = Fd = 0$. Siła prostopadła do $\vec r$ daje przeciwnie — największy moment.'
+    explanation: 'Ramię siły $d$ jest wtedy równe zeru, więc $M = Fd = 0$. Siła prostopadła do $\vec r$ daje przeciwnie największy moment.'
 
   - id: fiz-bryla-022
     type: mcq
+    cke: III.6
     difficulty: 2
     question: Co oznacza symbol $I$ we wzorze $L = I\omega$?
     options:
@@ -229,10 +251,11 @@ items:
       - Moment pędu bryły, w kg·m²/s
       - Natężenie prądu płynącego w obwodzie, w A
     answer: 0
-    explanation: 'W mechanice bryły $I$ to moment bezwładności. Moment siły oznacza się $M$, moment pędu — $L$. Ta sama litera $I$ w elektryczności oznacza natężenie prądu, a w falach — natężenie fali.'
+    explanation: 'W mechanice bryły $I$ to moment bezwładności. Moment siły oznacza się $M$, moment pędu $L$. Ta sama litera $I$ w elektryczności oznacza natężenie prądu, a w falach natężenie fali.'
 
   - id: fiz-bryla-023
     type: mcq
+    cke: III.6
     difficulty: 2
     question: W jakiej jednostce wyraża się moment pędu $L$?
     options:
@@ -241,10 +264,11 @@ items:
       - $\mathrm{kg\cdot m^2}$
       - $\mathrm{N\cdot m}$
     answer: 0
-    explanation: '$L = I\omega$: $\mathrm{kg\cdot m^2}\cdot\mathrm{rad/s}$. Jednostka $\mathrm{kg\cdot m/s}$ to pęd, $\mathrm{kg\cdot m^2}$ — moment bezwładności, $\mathrm{N\cdot m}$ — moment siły.'
+    explanation: '$L = I\omega$: $\mathrm{kg\cdot m^2}\cdot\mathrm{rad/s}$. Jednostka $\mathrm{kg\cdot m/s}$ to pęd, $\mathrm{kg\cdot m^2}$ to moment bezwładności, a $\mathrm{N\cdot m}$ to moment siły.'
 
   - id: fiz-bryla-024
     type: pairs
+    cke: III.3
     difficulty: 2
     prompt: Dopasuj symbol z mechaniki bryły sztywnej do wielkości i jej jednostki
     pairs:
@@ -257,9 +281,10 @@ items:
 
   - id: fiz-bryla-025
     type: flashcard
+    cke: I.2
     difficulty: 3
-    front: Litera $L$ we wzorach z tablic CKE — jakie ma znaczenia?
+    front: Jakie znaczenia ma litera $L$ we wzorach z tablic CKE?
     back: |-
-      - moment pędu [kg·m²/s] — $L = I\omega$,
-      - ciepło przemiany fazowej [J/kg] — $L = Q/m$,
-      - długość zwojnicy [m] — $B = \mu_0 N I / L$.
+      - moment pędu [kg·m²/s]: $L = I\omega$,
+      - ciepło przemiany fazowej [J/kg]: $L = Q/m$,
+      - długość zwojnicy [m]: $B = \mu_0 N I / L$.

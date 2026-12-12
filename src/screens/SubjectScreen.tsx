@@ -42,7 +42,7 @@ export function SubjectScreen() {
 
       <h2 className="section-title">Działy</h2>
       {topics.length === 0 ? (
-        <p className="muted">Na razie pusto — treści są w drodze.</p>
+        <p className="muted">Na razie pusto. Treści są w drodze.</p>
       ) : (
         <ul className="topic-list">
           {topics.map((t) => {

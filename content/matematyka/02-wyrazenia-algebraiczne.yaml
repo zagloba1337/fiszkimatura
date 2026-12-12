@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Wyrażenia algebraiczne: wzory skróconego mnożenia, symbol Newtona, dwumian Newtona, wyrażenia wymierne.
+# Matematyka (rozszerzona): Wyrażenia algebraiczne: wzory skróconego mnożenia, symbol Newtona, dwumian Newtona, wyrażenia wymierne.
 id: mat-wyrazenia
 subject: matematyka
 title: Wyrażenia algebraiczne i dwumian Newtona
@@ -7,8 +7,9 @@ order: 20
 items:
   - id: mat-wyr-001
     type: card
+    cke: II.1
     difficulty: 1
-    title: Wzory skróconego mnożenia — czytane od prawej
+    title: Wzory skróconego mnożenia czytane od prawej
     body: |-
       Same wzory są na karcie; na maturze liczy się rozpoznanie ich „od tyłu”: $x^2 - 6x + 9$ to $(x-3)^2$, a $x^2 - 5$ to $(x-\sqrt{5})(x+\sqrt{5})$.
 
@@ -18,17 +19,19 @@ items:
 
   - id: mat-wyr-002
     type: card
+    cke: II.5R
     difficulty: 2
-    title: Suma i różnica sześcianów — wnioski
+    title: 'Suma i różnica sześcianów: wnioski'
     body: |-
       W rozkładzie $a^3 - b^3 = (a-b)(a^2 + ab + b^2)$ drugi czynnik jest dodatni, gdy $a$ i $b$ nie są jednocześnie zerami (jako trójmian zmiennej $a$ ma $\Delta = -3b^2$).
 
       Wnioski: $a^3 - b^3$ ma ten sam znak co $a - b$, więc $a^3 = b^3 \iff a = b$, a funkcja $y = x^3$ jest rosnąca.
 
-      Analogicznie $x^3 + 8 = (x+2)(x^2 - 2x + 4)$ — drugi czynnik nie ma pierwiastków, więc jedynym pierwiastkiem jest $-2$.
+      Analogicznie $x^3 + 8 = (x+2)(x^2 - 2x + 4)$, a drugi czynnik nie ma pierwiastków, więc jedynym pierwiastkiem jest $-2$.
 
   - id: mat-wyr-003
     type: card
+    cke: II.5R
     difficulty: 2
     title: Różnica n-tych potęg
     body: |-
@@ -38,15 +41,17 @@ items:
 
   - id: mat-wyr-004
     type: card
+    cke: II.4R
     difficulty: 1
     title: Symbol Newtona
     body: |-
-      $\binom{n}{k}$ (dla całkowitych $0 \le k \le n$) to liczba $k$-elementowych podzbiorów zbioru $n$-elementowego — wybieramy bez kolejności i bez powtórzeń.
+      $\binom{n}{k}$ (dla całkowitych $0 \le k \le n$) to liczba $k$-elementowych podzbiorów zbioru $n$-elementowego (wybieramy bez kolejności i bez powtórzeń).
 
-      Z tej interpretacji widać własności: $\binom{n}{0} = \binom{n}{n} = 1$ (jeden pusty podzbiór, jeden cały zbiór), $\binom{n}{1} = n$ oraz symetrię $\binom{n}{k} = \binom{n}{n-k}$ — wybranie $k$ elementów to to samo, co wskazanie $n-k$ pominiętych.
+      Z tej interpretacji widać własności: $\binom{n}{0} = \binom{n}{n} = 1$ (jeden pusty podzbiór, jeden cały zbiór), $\binom{n}{1} = n$ oraz symetrię $\binom{n}{k} = \binom{n}{n-k}$, bo wybranie $k$ elementów to to samo, co wskazanie $n-k$ pominiętych.
 
   - id: mat-wyr-005
     type: card
+    cke: II.4R
     difficulty: 2
     title: Trójkąt Pascala
     body: |-
@@ -57,6 +62,7 @@ items:
 
   - id: mat-wyr-006
     type: card
+    cke: II.5R
     difficulty: 2
     title: Wzór dwumianowy Newtona
     body: |-
@@ -65,10 +71,11 @@ items:
 
       W $(a-b)^n$ znaki się przeplatają: składnik ma postać $(-1)^k\binom{n}{k}a^{n-k}b^k$.
 
-      Sumę współczynników rozwinięcia dostaje się, podstawiając za zmienne jedynki — dla $(a+b)^n$ jest to $2^n$.
+      Sumę współczynników rozwinięcia dostaje się, podstawiając za zmienne jedynki; dla $(a+b)^n$ jest to $2^n$.
 
   - id: mat-wyr-007
     type: card
+    cke: II.6R
     difficulty: 2
     title: Wyrażenia wymierne
     body: |-
@@ -80,6 +87,7 @@ items:
 
   - id: mat-wyr-008
     type: mcq
+    cke: II.5R
     difficulty: 1
     question: 'Dlaczego dla liczb rzeczywistych równość $a^3 = b^3$ jest równoważna równości $a = b$?'
     options:
@@ -92,6 +100,7 @@ items:
 
   - id: mat-wyr-009
     type: mcq
+    cke: II.5R
     difficulty: 1
     question: Ile składników ma rozwinięcie $(a+b)^n$ ze wzoru dwumianowego Newtona?
     options:
@@ -104,6 +113,7 @@ items:
 
   - id: mat-wyr-010
     type: mcq
+    cke: II.4R
     difficulty: 2
     question: 'Które uzasadnienie równości $\binom{n}{k} = \binom{n}{n-k}$ jest poprawne?'
     options:
@@ -116,18 +126,20 @@ items:
 
   - id: mat-wyr-011
     type: mcq
+    cke: II.5R
     difficulty: 3
     question: 'Od czego zależy znak składnika zawierającego $a^{n-k}b^k$ w rozwinięciu $(a-b)^n$ (dla $a, b > 0$)?'
     options:
       - Od parzystości $k$, czyli wykładnika przy $b$
       - Od parzystości $n$, czyli wykładnika całej potęgi
       - Od parzystości $n - k$, czyli wykładnika przy $a$
-      - Od niczego — wszystkie składniki poza pierwszym są ujemne
+      - 'Od niczego: wszystkie składniki poza pierwszym są ujemne'
     answer: 0
     explanation: 'Składnik to $\binom{n}{k}a^{n-k}(-b)^k = (-1)^k\binom{n}{k}a^{n-k}b^k$, więc znaki się przeplatają: plus dla parzystego $k$, minus dla nieparzystego.'
 
   - id: mat-wyr-012
     type: mcq
+    cke: II.4
     difficulty: 2
     question: 'Dla jakich $x$ zachodzi równość $\frac{x^2-1}{x-1} = x+1$?'
     options:
@@ -140,6 +152,7 @@ items:
 
   - id: mat-wyr-013
     type: tf
+    cke: II.1
     difficulty: 1
     statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $a^2 + b^2 \ge 2ab$.'
     answer: true
@@ -147,6 +160,7 @@ items:
 
   - id: mat-wyr-014
     type: tf
+    cke: II.5R
     difficulty: 2
     statement: 'Wielomian $x^n - 1$ jest podzielny przez $x - 1$ dla każdej liczby całkowitej dodatniej $n$.'
     answer: true
@@ -154,6 +168,7 @@ items:
 
   - id: mat-wyr-015
     type: tf
+    cke: II.4
     difficulty: 2
     statement: 'Ułamek $\frac{x+2}{x+5}$ można skrócić przez $x$ i otrzymać $\frac{2}{5}$.'
     answer: false
@@ -161,30 +176,35 @@ items:
 
   - id: mat-wyr-016
     type: tf
+    cke: II.5R
     difficulty: 3
     statement: 'Suma wszystkich współczynników $\binom{n}{0} + \binom{n}{1} + \dots + \binom{n}{n}$ w rozwinięciu $(a+b)^n$ jest równa $2^n$.'
     answer: true
-    explanation: 'Wystarczy we wzorze dwumianowym Newtona podstawić $a = b = 1$: lewa strona to $(1+1)^n = 2^n$, a prawa — suma wszystkich współczynników.'
+    explanation: 'Wystarczy we wzorze dwumianowym Newtona podstawić $a = b = 1$: lewa strona to $(1+1)^n = 2^n$, a prawa to suma wszystkich współczynników.'
 
   - id: mat-wyr-017
     type: flashcard
+    cke: II.4R
     difficulty: 1
     front: 'Co liczy symbol Newtona $\binom{n}{k}$?'
     back: 'Liczbę $k$-elementowych podzbiorów zbioru $n$-elementowego (kombinacji: kolejność wyboru nie ma znaczenia, elementy się nie powtarzają).'
 
   - id: mat-wyr-018
     type: flashcard
+    cke: II.5R
     difficulty: 2
     front: 'Ile pierwiastków rzeczywistych ma wielomian $x^3 + 8$ i dlaczego?'
     back: 'Jeden: $-2$. Ze wzoru na sumę sześcianów $x^3 + 8 = (x+2)(x^2 - 2x + 4)$, a trójmian $x^2 - 2x + 4$ ma $\Delta < 0$.'
 
   - id: mat-wyr-019
     type: cloze
+    cke: II.4R
     difficulty: 2
     text: 'Każda liczba wewnątrz trójkąta Pascala jest [[sumą]] dwóch liczb stojących bezpośrednio nad nią.'
 
   - id: mat-wyr-020
     type: pairs
+    cke: II.1
     difficulty: 2
     prompt: Dopasuj wielomian do zbioru jego pierwiastków rzeczywistych (rozpoznaj wzór skróconego mnożenia)
     pairs:

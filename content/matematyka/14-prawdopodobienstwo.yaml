@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Rachunek prawdopodobieństwa i statystyka: model klasyczny, własności, warunkowe, całkowite, Bayes, Bernoulli, średnie i mediana.
+# Matematyka (rozszerzona): Rachunek prawdopodobieństwa i statystyka: model klasyczny, własności, warunkowe, całkowite, Bayes, Bernoulli, średnie i mediana.
 id: mat-prawdopodobienstwo
 subject: matematyka
 title: Prawdopodobieństwo i statystyka
@@ -7,6 +7,7 @@ order: 140
 items:
   - id: mat-prawd-001
     type: card
+    cke: XII.1
     difficulty: 1
     title: Model klasyczny
     body: |-
@@ -16,6 +17,7 @@ items:
 
   - id: mat-prawd-002
     type: card
+    cke: XII.1
     difficulty: 1
     title: Własności prawdopodobieństwa
     body: |-
@@ -25,23 +27,26 @@ items:
 
   - id: mat-prawd-003
     type: card
+    cke: XII.1R
     difficulty: 2
     title: Prawdopodobieństwo warunkowe
     body: |-
       Dla $P(B) > 0$: $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$
-      To prawdopodobieństwo $A$, gdy wiemy, że zaszło $B$ — „zawężamy” $\Omega$ do zdarzenia $B$. Na ogół $P(A \mid B) \neq P(B \mid A)$.
+      To prawdopodobieństwo $A$, gdy wiemy, że zaszło $B$: „zawężamy” $\Omega$ do zdarzenia $B$. Na ogół $P(A \mid B) \neq P(B \mid A)$.
 
   - id: mat-prawd-004
     type: card
+    cke: XII.1R
     difficulty: 2
     title: Prawdopodobieństwo całkowite
     body: |-
       Stosujemy, gdy wynik zależy od tego, który z kilku wykluczających się przypadków zaszedł (np. z której urny losujemy). Założenia: zdarzenia $B_1, \dots, B_n$ są parami rozłączne, mają dodatnie prawdopodobieństwa i w sumie dają $\Omega$.
 
-      W drzewku: mnożymy prawdopodobieństwa wzdłuż gałęzi, a dodajemy gałęzie prowadzące do $A$ — to właśnie wzór z karty.
+      W drzewku: mnożymy prawdopodobieństwa wzdłuż gałęzi, a dodajemy gałęzie prowadzące do $A$; to właśnie wzór z karty.
 
   - id: mat-prawd-005
     type: card
+    cke: XII.1R
     difficulty: 3
     title: Wzór Bayesa
     body: |-
@@ -51,25 +56,28 @@ items:
 
   - id: mat-prawd-006
     type: card
+    cke: XII.2R
     difficulty: 2
     title: Schemat Bernoullego
     body: |-
       Warunki: $n$ **niezależnych** prób, w każdej tylko sukces lub porażka, a prawdopodobieństwo sukcesu $p$ jest w każdej próbie takie samo.
 
-      We wzorze z karty $p^k q^{n-k}$ to prawdopodobieństwo jednego konkretnego układu $k$ sukcesów, a $\binom{n}{k}$ — liczba sposobów wyboru prób, w których te sukcesy wystąpią.
+      We wzorze z karty $p^k q^{n-k}$ to prawdopodobieństwo jednego konkretnego układu $k$ sukcesów, a $\binom{n}{k}$ to liczba sposobów wyboru prób, w których te sukcesy wystąpią.
 
   - id: mat-prawd-007
     type: card
+    cke: XII.2
     difficulty: 1
     title: Średnie i mediana
     body: |-
-      - mediana: po **uporządkowaniu** danych — wyraz środkowy albo średnia arytmetyczna dwóch środkowych (przy parzystej liczbie danych); jest odporna na wartości skrajne
+      - mediana: po **uporządkowaniu** danych jest to wyraz środkowy albo średnia arytmetyczna dwóch środkowych (przy parzystej liczbie danych); jest odporna na wartości skrajne
       - średnia arytmetyczna: jedna skrajna wartość może ją mocno przesunąć
       - średnia ważona: każda wartość liczy się tyle razy, ile wskazuje jej waga
       - dominanta: wartość występująca najczęściej; może ich być kilka
 
   - id: mat-prawd-008
     type: mcq
+    cke: XII.1
     difficulty: 1
     question: 'Zdarzenia $A$ i $B$ są rozłączne. Wtedy $P(A \cup B)$ jest równe:'
     options:
@@ -82,6 +90,7 @@ items:
 
   - id: mat-prawd-009
     type: mcq
+    cke: XII.1R
     difficulty: 2
     question: 'Co oznacza zapis $P(A \mid B)$ (przy $P(B) > 0$)?'
     options:
@@ -94,18 +103,20 @@ items:
 
   - id: mat-prawd-010
     type: mcq
+    cke: XII.2R
     difficulty: 2
     question: 'Co oznacza czynnik $\binom{n}{k}$ we wzorze na prawdopodobieństwo $k$ sukcesów w schemacie Bernoullego?'
     options:
       - Liczbę sposobów wyboru, w których $k$ spośród $n$ prób wystąpią sukcesy
       - Prawdopodobieństwo jednego konkretnego układu $k$ sukcesów i $n - k$ porażek
       - Liczbę wszystkich możliwych wyników serii $n$ prób
-      - Liczbę sukcesów, której średnio należy oczekiwać w $n$ próbach
+      - Liczbę porażek w serii $n$ prób, w której jest $k$ sukcesów
     answer: 0
-    explanation: 'Prawdopodobieństwo jednego układu to $p^k q^{n-k}$, a takich układów (wyborów miejsc dla sukcesów) jest $\binom{n}{k}$. Wszystkich wyników serii jest $2^n$, a oczekiwana liczba sukcesów to $np$.'
+    explanation: 'Prawdopodobieństwo jednego układu to $p^k q^{n-k}$, a takich układów (wyborów miejsc dla sukcesów) jest $\binom{n}{k}$. Wszystkich wyników serii (ciągów sukcesów i porażek) jest $2^n$, a liczba porażek to po prostu $n - k$.'
 
   - id: mat-prawd-011
     type: mcq
+    cke: XII.2
     difficulty: 2
     question: 'Medianą zestawu o parzystej liczbie danych jest:'
     options:
@@ -118,6 +129,7 @@ items:
 
   - id: mat-prawd-012
     type: mcq
+    cke: XII.1R
     difficulty: 3
     question: 'W której sytuacji stosujemy wzór Bayesa?'
     options:
@@ -130,6 +142,7 @@ items:
 
   - id: mat-prawd-013
     type: tf
+    cke: XII.1
     difficulty: 1
     statement: 'Zdarzeniem przeciwnym do zdarzenia „w 5 rzutach monetą wypadnie co najmniej jeden orzeł” jest zdarzenie „wypadnie co najmniej jedna reszka”.'
     answer: false
@@ -137,6 +150,7 @@ items:
 
   - id: mat-prawd-014
     type: tf
+    cke: XII.1R
     difficulty: 3
     statement: 'Dla dowolnych zdarzeń o dodatnich prawdopodobieństwach $P(A \mid B) = P(B \mid A)$.'
     answer: false
@@ -144,13 +158,15 @@ items:
 
   - id: mat-prawd-015
     type: tf
+    cke: XII.2R
     difficulty: 2
-    statement: 'W schemacie Bernoullego próby muszą być niezależne, a prawdopodobieństwo sukcesu w każdej próbie — takie samo.'
+    statement: 'W schemacie Bernoullego próby muszą być niezależne, a prawdopodobieństwo sukcesu w każdej próbie takie samo.'
     answer: true
     explanation: 'Np. losowanie kul bez zwracania nie jest schematem Bernoullego, bo skład urny zmienia się po każdym losowaniu.'
 
   - id: mat-prawd-016
     type: tf
+    cke: XII.1
     difficulty: 2
     statement: 'Dla dowolnych zdarzeń $A$ i $B$ zachodzi $P(A \cup B) = P(A) + P(B)$.'
     answer: false
@@ -158,24 +174,28 @@ items:
 
   - id: mat-prawd-017
     type: tf
+    cke: XII.2
     difficulty: 2
     statement: Średnia arytmetyczna zestawu danych jest zawsze równa jego medianie.
     answer: false
-    explanation: 'Np. dla danych 1, 2, 9 mediana to 2, a średnia 4. Jedna skrajna wartość mocno zmienia średnią, a medianę — nie.'
+    explanation: 'Np. dla danych 1, 2, 9 mediana to 2, a średnia 4. Jedna skrajna wartość może mocno zmienić średnią, a na medianę wpływa słabo.'
 
   - id: mat-prawd-018
     type: flashcard
+    cke: XII.1R
     difficulty: 2
     front: Założenia twierdzenia o prawdopodobieństwie całkowitym
     back: 'Zdarzenia $B_1, \dots, B_n$ parami rozłączne, o dodatnich prawdopodobieństwach, w sumie dające $\Omega$.'
 
   - id: mat-prawd-019
     type: cloze
+    cke: XII.1R
     difficulty: 2
     text: 'Prawdopodobieństwo warunkowe $P(A \mid B)$ jest określone tylko wtedy, gdy $P(B)$ jest [[dodatnie|większe od zera|większe od 0|większe niż 0]].'
 
   - id: mat-prawd-020
     type: pairs
+    cke: XII.1R
     difficulty: 2
     prompt: Dopasuj sytuację do narzędzia, którego należy użyć
     pairs:
@@ -187,6 +207,7 @@ items:
 
   - id: mat-prawd-021
     type: tf
+    cke: XII.1
     difficulty: 2
     statement: 'Przy rzucie dwiema kostkami możliwych sum oczek jest 11, więc prawdopodobieństwo sumy równej 7 wynosi $\frac{1}{11}$.'
     answer: false

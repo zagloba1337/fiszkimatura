@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Ciągi: arytmetyczny, geometryczny, granice, szereg geometryczny.
+# Matematyka (rozszerzona): Ciągi: arytmetyczny, geometryczny, granice, szereg geometryczny.
 id: mat-ciagi
 subject: matematyka
 title: Ciągi i granice
@@ -7,15 +7,17 @@ order: 80
 items:
   - id: mat-ciagi-001
     type: card
+    cke: VI.5
     difficulty: 1
     title: Ciąg arytmetyczny
     body: |-
-      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$. Wyraz ogólny jest funkcją liniową zmiennej $n$ — punkty $(n, a_n)$ leżą na prostej, a $r$ gra rolę współczynnika kierunkowego: $r > 0$ — ciąg rosnący, $r < 0$ — malejący, $r = 0$ — stały.
+      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$. Wyraz ogólny jest funkcją liniową zmiennej $n$: punkty $(n, a_n)$ leżą na prostej, a $r$ gra rolę współczynnika kierunkowego. Przy $r > 0$ ciąg jest rosnący, przy $r < 0$ malejący, a przy $r = 0$ stały.
 
       Każdy wyraz (od drugiego) jest średnią arytmetyczną sąsiadów. Suma $n$ wyrazów to $n$ razy średnia pierwszego i ostatniego wyrazu (wzory są na karcie).
 
   - id: mat-ciagi-002
     type: card
+    cke: VI.6
     difficulty: 1
     title: Ciąg geometryczny
     body: |-
@@ -23,14 +25,15 @@ items:
 
       Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$. Przy $q < 0$ znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
 
-      Wzór na sumę $n$ wyrazów (z karty) ma mianownik $1 - q$, więc nie działa dla $q = 1$ — wtedy $S_n = n\,a_1$.
+      Wzór na sumę $n$ wyrazów (z karty) ma mianownik $1 - q$, więc nie działa dla $q = 1$; wtedy $S_n = n\,a_1$.
 
   - id: mat-ciagi-003
     type: card
+    cke: VI.2R
     difficulty: 2
     title: Szereg geometryczny
     body: |-
-      Suma szeregu $a_1 + a_1q + a_1q^2 + \dots$ to granica ciągu sum częściowych $S_n$. Istnieje ona (przy $a_1 \neq 0$) tylko dla $|q| < 1$, bo wtedy $q^n \to 0$ — i tylko wtedy wolno użyć wzoru $S = \frac{a_1}{1-q}$.
+      Suma szeregu $a_1 + a_1q + a_1q^2 + \dots$ to granica ciągu sum częściowych $S_n$. Istnieje ona (przy $a_1 \neq 0$) tylko dla $|q| < 1$, bo wtedy $q^n \to 0$, i tylko wtedy wolno użyć wzoru $S = \frac{a_1}{1-q}$.
 
       Dla $|q| \ge 1$ i $a_1 \neq 0$ szereg jest rozbieżny, a „wynik” ze wzoru nie ma sensu.
 
@@ -38,15 +41,17 @@ items:
 
   - id: mat-ciagi-004
     type: card
+    cke: VI.1R
     difficulty: 2
     title: Granica ciągu
     body: |-
-      Liczba $g$ jest granicą ciągu $(a_n)$, gdy w każdym otoczeniu $g$ — nawet bardzo małym — leżą prawie wszystkie wyrazy ciągu (wszystkie poza skończoną liczbą).
+      Liczba $g$ jest granicą ciągu $(a_n)$, gdy w każdym otoczeniu $g$ (nawet bardzo małym) leżą prawie wszystkie wyrazy ciągu (wszystkie poza skończoną liczbą).
 
       Ciąg mający granicę będącą liczbą to ciąg **zbieżny**. Pozostałe są **rozbieżne** (w tym rozbieżne do $\pm\infty$).
 
   - id: mat-ciagi-005
     type: mcq
+    cke: VI.4
     difficulty: 2
     question: Który warunek (dla każdego $n \ge 2$) charakteryzuje ciąg arytmetyczny?
     options:
@@ -59,6 +64,7 @@ items:
 
   - id: mat-ciagi-006
     type: mcq
+    cke: VI.3
     difficulty: 1
     question: Ciąg $(a_n)$ jest rosnący, gdy dla każdego $n$…
     options:
@@ -71,6 +77,7 @@ items:
 
   - id: mat-ciagi-007
     type: mcq
+    cke: VI.1R
     difficulty: 2
     question: 'Granica ilorazu dwóch wielomianów zmiennej $n$ tego samego stopnia jest równa:'
     options:
@@ -83,6 +90,7 @@ items:
 
   - id: mat-ciagi-008
     type: mcq
+    cke: VI.1R
     difficulty: 1
     question: Ile wynosi $\lim\limits_{n\to\infty} q^n$ dla $|q| < 1$?
     options:
@@ -95,6 +103,7 @@ items:
 
   - id: mat-ciagi-009
     type: tf
+    cke: VI.2R
     difficulty: 2
     statement: 'Wzór $S = \frac{a_1}{1-q}$ na sumę szeregu geometrycznego można stosować dla każdego ilorazu $q \neq 1$.'
     answer: false
@@ -102,6 +111,7 @@ items:
 
   - id: mat-ciagi-010
     type: tf
+    cke: VI.2R
     difficulty: 1
     statement: Szereg geometryczny o $a_1 = 1$ i $q = 1$ jest zbieżny.
     answer: false
@@ -109,12 +119,14 @@ items:
 
   - id: mat-ciagi-012
     type: flashcard
+    cke: VI.5
     difficulty: 1
     front: Dlaczego suma $n$ wyrazów ciągu arytmetycznego to $n$ razy średnia pierwszego i ostatniego wyrazu?
     back: 'Wyrazy równo oddalone od końców mają tę samą sumę: $a_2 + a_{n-1} = a_1 + a_n$ itd. Takich par jest $\frac{n}{2}$, więc $S_n = \frac{a_1 + a_n}{2} \cdot n$.'
 
   - id: mat-ciagi-013
     type: flashcard
+    cke: VI.1R
     difficulty: 2
     front: Granica sumy, iloczynu i ilorazu ciągów zbieżnych
     back: |-
@@ -122,11 +134,13 @@ items:
 
   - id: mat-ciagi-014
     type: cloze
+    cke: VI.1R
     difficulty: 1
-    text: Ciąg, którego granicą jest liczba rzeczywista, nazywamy [[zbieżnym]], a ciąg bez takiej granicy — [[rozbieżnym]].
+    text: 'Ciąg, którego granicą jest liczba rzeczywista, nazywamy [[zbieżnym]], a ciąg, który takiej granicy nie ma, nazywamy [[rozbieżnym]].'
 
   - id: mat-ciagi-015
     type: pairs
+    cke: VI.4
     difficulty: 1
     prompt: Dopasuj ciąg do jego własności
     pairs:
@@ -138,6 +152,7 @@ items:
 
   - id: mat-ciagi-016
     type: card
+    cke: VI.1R
     difficulty: 2
     title: Twierdzenie o trzech ciągach
     body: |-
@@ -147,17 +162,18 @@ items:
 
   - id: mat-ciagi-017
     type: card
+    cke: VI.1R
     difficulty: 2
     title: Ważne granice ciągów
     body: |-
       - $\lim \frac{1}{n^a} = 0$ dla $a > 0$, w szczególności $\lim \frac{1}{n} = 0$
-      - $\lim \sqrt[n]{a} = 1$ dla $a > 0$ oraz $\lim \sqrt[n]{n} = 1$
+      - $\lim \sqrt[n]{a} = 1$ dla $a > 0$
       - $\lim q^n = 0$ dla $|q| < 1$
       - $\lim n^a = +\infty$ dla $a > 0$
-      - $\lim \left(1 + \frac{1}{n}\right)^n = e \approx 2{,}72$
 
   - id: mat-ciagi-018
     type: mcq
+    cke: VI.1R
     difficulty: 2
     question: 'Ile wynosi $\lim\limits_{n\to\infty} \sqrt[n]{a}$ dla $a > 0$?'
     options:
@@ -166,10 +182,11 @@ items:
       - $a$
       - $+\infty$
     answer: 0
-    explanation: 'Pierwiastek coraz wyższego stopnia z ustalonej liczby dodatniej zbliża się do 1 — zarówno dla $a > 1$ (z góry), jak i dla $0 < a < 1$ (z dołu).'
+    explanation: 'Pierwiastek coraz wyższego stopnia z ustalonej liczby dodatniej zbliża się do 1, zarówno dla $a > 1$ (z góry), jak i dla $0 < a < 1$ (z dołu).'
 
   - id: mat-ciagi-019
     type: tf
+    cke: VI.1R
     difficulty: 3
     statement: 'Jeśli ciągi $(a_n)$ i $(b_n)$ są rozbieżne, to ciąg $(a_n + b_n)$ też jest rozbieżny.'
     answer: false
@@ -177,6 +194,7 @@ items:
 
   - id: mat-ciagi-020
     type: tf
+    cke: VI.1R
     difficulty: 2
     statement: 'Granica ilorazu dwóch wielomianów zmiennej $n$, gdy stopień licznika jest mniejszy od stopnia mianownika, jest równa 0.'
     answer: true
@@ -184,17 +202,20 @@ items:
 
   - id: mat-ciagi-021
     type: flashcard
+    cke: VI.1R
     difficulty: 2
     front: Twierdzenie o trzech ciągach
     back: 'Jeśli $a_n \le b_n \le c_n$ dla każdego $n$, a $(a_n)$ i $(c_n)$ zbiegają do tej samej granicy $g$, to $(b_n)$ też zbiega do $g$.'
 
   - id: mat-ciagi-022
     type: cloze
+    cke: VI.2R
     difficulty: 2
     text: 'Szereg geometryczny o pierwszym wyrazie różnym od zera jest zbieżny wtedy i tylko wtedy, gdy wartość bezwzględna ilorazu jest [[mniejsza od 1|mniejsza od jedności|mniejsza niż 1|mniejsza od jeden]].'
 
   - id: mat-ciagi-023
     type: tf
+    cke: VI.3
     difficulty: 3
     statement: 'Każdy ciąg geometryczny o ilorazie $q > 1$ jest rosnący.'
     answer: false

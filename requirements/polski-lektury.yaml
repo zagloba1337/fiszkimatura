@@ -1,0 +1,91 @@
+subject: polski
+source: 'Informator o egzaminie maturalnym z języka polskiego od roku szkolnego 2024/2025 (CKE 2024), część pierwsza, rozdział „Utwory literackie na egzaminie”: 1. Lektury obowiązkowe (utwory epickie i dramatyczne w części ustnej i w teście historycznoliterackim), lista lektur ze szkoły podstawowej z wymagania I.1.11), 3.1. Utwory poetyckie w teście historycznoliterackim; uwagi o Biblii i Mitologii z zasad oceniania wypracowania; https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/ . Zgodne z listą „Lektura obowiązkowa, zakres podstawowy” w podstawie programowej (Dz.U. 2024 poz. 1019, załącznik). Lektury z podstawy z 2018 r. i z zakresu rozszerzonego (dopuszczalne tylko jako odwołania w wypracowaniu) pominięto. Wymagania ogólne: polski-podstawa.yaml.'
+requirements:
+  # 1. Lektury obowiązkowe: utwory epickie i dramatyczne w części ustnej i w teście historycznoliterackim
+  - id: L.LO.1
+    text: 'Biblia, w tym fragmenty Księgi Rodzaju, Księgi Hioba, Księgi Koheleta, Księgi Psalmów, Apokalipsy św. Jana (za lekturę obowiązkową uznaje się odwołanie do każdej księgi biblijnej; Biblia nie obowiązuje w całości)'
+  - id: L.LO.2
+    text: 'Jan Parandowski, Mitologia, cz. I Grecja'
+  - id: L.LO.3
+    text: 'Homer, Iliada (fragmenty)'
+  - id: L.LO.4
+    text: 'Sofokles, Antygona'
+  - id: L.LO.5
+    text: 'Lament świętokrzyski (fragmenty)'
+  - id: L.LO.6
+    text: 'Rozmowa Mistrza Polikarpa ze Śmiercią (fragmenty)'
+  - id: L.LO.7
+    text: 'Pieśń o Rolandzie (fragmenty)'
+  - id: L.LO.8
+    text: 'William Szekspir, Makbet'
+  - id: L.LO.9
+    text: 'Molier, Skąpiec'
+  - id: L.LO.10
+    text: 'Ignacy Krasicki, wybrana satyra'
+  - id: L.LO.11
+    text: 'Adam Mickiewicz, wybrane ballady, w tym Romantyczność; Dziady cz. III'
+  - id: L.LO.12
+    text: 'Bolesław Prus, Lalka'
+  - id: L.LO.13
+    text: 'Henryk Sienkiewicz, Potop (fragmenty)'
+  - id: L.LO.14
+    text: 'Fiodor Dostojewski, Zbrodnia i kara'
+  - id: L.LO.15
+    text: 'Stanisław Wyspiański, Wesele'
+  - id: L.LO.16
+    text: 'Władysław Stanisław Reymont, Chłopi (fragmenty)'
+  - id: L.LO.17
+    text: 'Stefan Żeromski, Przedwiośnie'
+  - id: L.LO.18
+    text: 'Witold Gombrowicz, Ferdydurke (fragmenty)'
+  - id: L.LO.19
+    text: 'Tadeusz Borowski, Proszę państwa do gazu'
+  - id: L.LO.20
+    text: 'Gustaw Herling-Grudziński, Inny świat (fragmenty)'
+  - id: L.LO.21
+    text: 'Hanna Krall, Zdążyć przed Panem Bogiem'
+  - id: L.LO.22
+    text: 'Albert Camus, Dżuma'
+  - id: L.LO.23
+    text: 'George Orwell, Rok 1984'
+  - id: L.LO.24
+    text: 'Sławomir Mrożek, Tango'
+  - id: L.LO.25
+    text: 'Marek Nowakowski, Górą „Edek” (z tomu Prawo prerii)'
+  - id: L.LO.26
+    text: 'Andrzej Stasiuk, Miejsce (z tomu Opowieści galicyjskie)'
+  - id: L.LO.27
+    text: 'Olga Tokarczuk, Profesor Andrews w Warszawie (z tomu Gra na wielu bębenkach)'
+  - id: L.LO.28
+    text: 'Ryszard Kapuściński, Podróże z Herodotem (fragmenty)'
+  # Lektury obowiązkowe z zakresu szkoły podstawowej (wymaganie I.1.11); w teście historycznoliterackim zawsze z fragmentem w arkuszu
+  - id: L.SP.1
+    text: 'Ignacy Krasicki, bajki'
+  - id: L.SP.2
+    text: 'Adam Mickiewicz, Dziady cz. II'
+  - id: L.SP.3
+    text: 'Adam Mickiewicz, Pan Tadeusz (księgi: I, II, IV, X, XI, XII)'
+  - id: L.SP.4
+    text: 'Aleksander Fredro, Zemsta'
+  - id: L.SP.5
+    text: 'Juliusz Słowacki, Balladyna'
+  # 3.1. Utwory poetyckie w teście historycznoliterackim: a) znajomość treści i problematyki tylko tych utworów (zawsze z fragmentem w arkuszu)
+  - id: L.POE.1
+    text: 'Bogurodzica'
+  - id: L.POE.2
+    text: 'Jan Kochanowski, Pieśń IX ks. I'
+  - id: L.POE.3
+    text: 'Jan Kochanowski, Pieśń V ks. II'
+  - id: L.POE.4
+    text: 'Jan Kochanowski, treny IX, X, XI'
+  - id: L.POE.5
+    text: 'Ignacy Krasicki, Hymn do miłości ojczyzny'
+  - id: L.POE.6
+    text: 'Adam Mickiewicz, Oda do młodości'
+  - id: L.POE.7
+    text: 'Juliusz Słowacki, Testament mój'
+  # 3.1. b) oraz zadania na fragmentach utworów spoza listy
+  - id: L.POE.8
+    text: 'Utwory poetyckie autorów wskazanych w podstawie programowej i niewymienionych w niej jako teksty źródłowe; zadania nie sprawdzają znajomości treści konkretnego utworu, lecz umiejętność odczytywania tego typu tekstów'
+  - id: L.FR.1
+    text: 'Fragmenty utworów epickich i dramatycznych niebędących lekturami obowiązkowymi; do rozwiązania zadań wystarczy zrozumienie i zinterpretowanie fragmentu zamieszczonego w arkuszu'

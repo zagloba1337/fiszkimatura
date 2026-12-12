@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Hydrostatyka: ciśnienie, prawo Pascala, naczynia połączone, prawo Archimedesa.
+# Fizyka (rozszerzona), Hydrostatyka: ciśnienie, prawo Pascala, naczynia połączone, prawo Archimedesa.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-hydrostatyka
 subject: fizyka
@@ -8,21 +8,23 @@ order: 50
 items:
   - id: fiz-hydro-001
     type: card
+    cke: II.24
     difficulty: 1
     title: Ciśnienie hydrostatyczne
     body: |-
       $$p = \frac{F}{S}, \qquad p_h = \rho g h$$
       gdzie:
-      - $p$ — ciśnienie [Pa = N/m²]
-      - $F$ — siła parcia, prostopadła do powierzchni [N]; $S$ — pole powierzchni [m²]
-      - $p_h$ — ciśnienie hydrostatyczne na głębokości $h$ [Pa]
-      - $\rho$ — gęstość cieczy [kg/m³]
-      - $g$ — przyspieszenie ziemskie [m/s²]; $h$ — głębokość pod powierzchnią cieczy [m]
+      - $p$: ciśnienie [Pa = N/m²]
+      - $F$: siła parcia, prostopadła do powierzchni [N]; $S$: pole powierzchni [m²]
+      - $p_h$: ciśnienie hydrostatyczne na głębokości $h$ [Pa]
+      - $\rho$: gęstość cieczy [kg/m³]
+      - $g$: przyspieszenie ziemskie [m/s²]; $h$: głębokość pod powierzchnią cieczy [m]
 
       Ciśnienie hydrostatyczne **nie** zależy od kształtu naczynia ani ilości cieczy. Pod otwartą powierzchnią: $p = p_{atm} + \rho g h$.
 
   - id: fiz-hydro-002
     type: card
+    cke: SP-V.5
     difficulty: 1
     title: Prawo Pascala
     body: |-
@@ -34,43 +36,47 @@ items:
 
   - id: fiz-hydro-003
     type: card
+    cke: II.24
     difficulty: 2
     title: Naczynia połączone
     body: |-
-      Jedna ciecz w spoczynku — powierzchnie we wszystkich ramionach są na tej samej wysokości.
+      Jedna ciecz w spoczynku: powierzchnie we wszystkich ramionach są na tej samej wysokości.
 
-      Dwie niemieszające się ciecze w U-rurce — na poziomie granicy cieczy ciśnienia w obu ramionach są równe:
+      Dwie niemieszające się ciecze w U-rurce: na poziomie granicy cieczy ciśnienia w obu ramionach są równe:
       $$\rho_1 h_1 = \rho_2 h_2$$
       (wysokości mierzone od tego poziomu). Wyższy słup tworzy ciecz o mniejszej gęstości.
 
   - id: fiz-hydro-004
     type: card
+    cke: II.25
     difficulty: 1
     title: Prawo Archimedesa
     body: |-
       Na ciało zanurzone w cieczy (lub gazie) działa siła wyporu skierowana pionowo w górę, równa ciężarowi wypartego płynu:
       $$F_{wyp} = \rho\, V_{zan}\, g$$
       gdzie:
-      - $F_{wyp}$ — siła wyporu [N]
-      - $\rho$ — gęstość **płynu** (cieczy lub gazu), a nie ciała [kg/m³]
-      - $V_{zan}$ — objętość zanurzonej części ciała [m³]
-      - $g$ — przyspieszenie ziemskie [m/s²]
+      - $F_{wyp}$: siła wyporu [N]
+      - $\rho$: gęstość **płynu** (cieczy lub gazu), a nie ciała [kg/m³]
+      - $V_{zan}$: objętość zanurzonej części ciała [m³]
+      - $g$: przyspieszenie ziemskie [m/s²]
 
   - id: fiz-hydro-005
     type: card
+    cke: II.25
     difficulty: 2
     title: Warunki pływania ciał
     body: |-
       Porównujemy średnią gęstość ciała $\rho_c$ z gęstością cieczy $\rho_p$:
 
-      - $\rho_c < \rho_p$ — ciało pływa częściowo zanurzone, a $F_{wyp} = mg$,
-      - $\rho_c = \rho_p$ — ciało pozostaje w równowadze całkowicie zanurzone (unosi się w cieczy),
-      - $\rho_c > \rho_p$ — ciało tonie.
+      - $\rho_c < \rho_p$: ciało pływa częściowo zanurzone, a $F_{wyp} = mg$,
+      - $\rho_c = \rho_p$: ciało pozostaje w równowadze całkowicie zanurzone (unosi się w cieczy),
+      - $\rho_c > \rho_p$: ciało tonie.
 
       Dla ciała pływającego: $V_{zan}/V = \rho_c/\rho_p$.
 
   - id: fiz-hydro-006
     type: mcq
+    cke: II.24
     difficulty: 1
     question: Trzy naczynia o różnych kształtach napełniono wodą do tej samej wysokości. W którym ciśnienie hydrostatyczne przy dnie jest największe?
     options:
@@ -83,6 +89,7 @@ items:
 
   - id: fiz-hydro-007
     type: mcq
+    cke: II.25
     difficulty: 2
     question: Od czego zależy wartość siły wyporu działającej na ciało w cieczy?
     options:
@@ -95,6 +102,7 @@ items:
 
   - id: fiz-hydro-008
     type: mcq
+    cke: II.25
     difficulty: 2
     question: Gęstość lodu wynosi około 0,9 gęstości wody. Jaka część objętości kostki lodu pływającej w wodzie jest zanurzona?
     options:
@@ -107,6 +115,7 @@ items:
 
   - id: fiz-hydro-009
     type: mcq
+    cke: II.25
     difficulty: 3
     question: Statek wpływa z rzeki do morza, gdzie woda ma większą gęstość. Jak zmienia się jego zanurzenie?
     options:
@@ -115,10 +124,11 @@ items:
       - Nie zmienia się
       - Zależy od tego, czy statek jest pusty, czy załadowany
     answer: 0
-    explanation: Siła wyporu nadal równoważy ten sam ciężar statku. Przy większej gęstości wody wystarczy mniejsza objętość zanurzona — niezależnie od ładunku, bo ciężar statku w obu wodach jest ten sam.
+    explanation: Siła wyporu nadal równoważy ten sam ciężar statku. Przy większej gęstości wody wystarczy mniejsza objętość zanurzona, niezależnie od ładunku, bo ciężar statku w obu wodach jest ten sam.
 
   - id: fiz-hydro-010
     type: mcq
+    cke: SP-V.5
     difficulty: 2
     question: Pole dużego tłoka prasy hydraulicznej jest 10 razy większe od pola małego tłoka. Jak ma się siła działająca na duży tłok do siły działającej na mały?
     options:
@@ -131,6 +141,7 @@ items:
 
   - id: fiz-hydro-011
     type: tf
+    cke: II.25
     difficulty: 2
     statement: Siła wyporu działająca na ciało całkowicie zanurzone w wodzie nie zależy od głębokości, na jakiej ono się znajduje.
     answer: true
@@ -138,6 +149,7 @@ items:
 
   - id: fiz-hydro-012
     type: tf
+    cke: II.25
     difficulty: 2
     statement: Ciało całkowicie zanurzone w cieczy i puszczone swobodnie tonie, gdy jego średnia gęstość jest większa od gęstości cieczy.
     answer: true
@@ -145,29 +157,34 @@ items:
 
   - id: fiz-hydro-013
     type: tf
+    cke: SP-V.5
     difficulty: 3
     statement: Prasa hydrauliczna pozwala uzyskać na dużym tłoku większą pracę niż praca wykonana na małym tłoku.
     answer: false
-    explanation: Prasa zwiększa siłę, ale duży tłok przesuwa się na proporcjonalnie mniejszą odległość. W idealnej prasie prace są równe — energia nie bierze się z niczego.
+    explanation: Prasa zwiększa siłę, ale duży tłok przesuwa się na proporcjonalnie mniejszą odległość. W idealnej prasie prace są równe, bo energia nie bierze się z niczego.
 
   - id: fiz-hydro-014
     type: flashcard
+    cke: SP-V.3
     difficulty: 1
     front: Paskal (Pa)
     back: 'Jednostka ciśnienia: $1\,\mathrm{Pa} = 1\,\mathrm{N/m^2}$. Normalne ciśnienie atmosferyczne to około 1013 hPa, czyli około $10^5$ Pa.'
 
   - id: fiz-hydro-015
     type: cloze
+    cke: II.24
     difficulty: 1
     text: 'Ciśnienie hydrostatyczne zależy od [[gęstości]] cieczy i od głębokości, a nie zależy od kształtu naczynia.'
 
   - id: fiz-hydro-016
     type: cloze
+    cke: II.25
     difficulty: 2
     text: 'Ciało pływa częściowo zanurzone w cieczy, gdy jego średnia gęstość jest [[mniejsza]] od gęstości tej cieczy.'
 
   - id: fiz-hydro-017
     type: pairs
+    cke: II.24
     difficulty: 1
     prompt: Dopasuj zjawisko lub urządzenie do prawa, które je wyjaśnia
     pairs:
@@ -178,6 +195,7 @@ items:
 
   - id: fiz-hydro-018
     type: mcq
+    cke: II.24
     difficulty: 2
     question: W U-rurce są woda i olej o mniejszej gęstości; ciecze się nie mieszają. Który słup cieczy, mierzony od poziomu granicy cieczy, jest wyższy?
     options:
@@ -190,6 +208,7 @@ items:
 
   - id: fiz-hydro-019
     type: mcq
+    cke: II.24
     difficulty: 1
     question: Co oznacza symbol $\rho$ we wzorze $p = \rho g h$?
     options:
@@ -198,10 +217,11 @@ items:
       - Ciężar właściwy cieczy, w N/m³
       - Masę cieczy nad danym punktem, w kg
     answer: 0
-    explanation: 'Ciśnienie hydrostatyczne zależy od gęstości cieczy, a nie od ciała w niej zanurzonego. Ciężar właściwy to iloczyn $\rho g$ — we wzorze jest osobno $\rho$ i osobno $g$.'
+    explanation: 'Ciśnienie hydrostatyczne zależy od gęstości cieczy, a nie od ciała w niej zanurzonego. Ciężar właściwy to iloczyn $\rho g$, a we wzorze jest osobno $\rho$ i osobno $g$.'
 
   - id: fiz-hydro-020
     type: tf
+    cke: II.25
     difficulty: 2
     statement: We wzorze na siłę wyporu $F_{wyp} = \rho V_{zan} g$ symbol $\rho$ oznacza gęstość ciała zanurzonego.
     answer: false
@@ -209,6 +229,7 @@ items:
 
   - id: fiz-hydro-021
     type: tf
+    cke: I.1
     difficulty: 2
     statement: Paskal można wyrazić przez jednostki podstawowe SI jako $\mathrm{kg/(m\cdot s^2)}$.
     answer: true
@@ -216,6 +237,7 @@ items:
 
   - id: fiz-hydro-022
     type: pairs
+    cke: II.24
     difficulty: 1
     prompt: Dopasuj symbol do wielkości i jej jednostki
     pairs:
@@ -228,10 +250,11 @@ items:
 
   - id: fiz-hydro-023
     type: flashcard
+    cke: I.2
     difficulty: 2
-    front: Symbol $\rho$ — dwa znaczenia w tablicach CKE
+    front: Dwa znaczenia symbolu $\rho$ w tablicach CKE
     back: |-
-      - gęstość [kg/m³] — w hydrostatyce: $p = \rho g h$, $F_{wyp} = \rho V_{zan} g$,
-      - opór właściwy [Ω·m] — w prądzie elektrycznym: $R = \rho\,l/S$.
+      - gęstość [kg/m³] w hydrostatyce: $p = \rho g h$, $F_{wyp} = \rho V_{zan} g$,
+      - opór właściwy [Ω·m] w prądzie elektrycznym: $R = \rho\,l/S$.
 
       Rozróżniasz je po dziale i jednostce.

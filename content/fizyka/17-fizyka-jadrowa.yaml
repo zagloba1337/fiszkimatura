@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Elementy fizyki relatywistycznej i fizyka jądrowa.
+# Fizyka (rozszerzona), Elementy fizyki relatywistycznej i fizyka jądrowa.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-fizyka-jadrowa
 subject: fizyka
@@ -8,55 +8,60 @@ order: 170
 items:
   - id: fiz-jadro-001
     type: card
+    cke: XII.1
     difficulty: 1
     title: Prędkość światła w próżni
     body: |-
-      Prędkość światła w próżni $c$ jest jednakowa dla wszystkich obserwatorów — **nie zależy od ruchu źródła ani obserwatora**. Prędkości światła nie dodaje się do prędkości źródła, jak w mechanice klasycznej.
+      Prędkość światła w próżni $c$ jest jednakowa dla wszystkich obserwatorów: **nie zależy od ruchu źródła ani obserwatora**. Prędkości światła nie dodaje się do prędkości źródła, jak w mechanice klasycznej.
 
       $c$ jest największą możliwą prędkością przekazu energii i informacji.
 
   - id: fiz-jadro-002
     type: card
+    cke: XII.2
     difficulty: 2
     title: Energia całkowita i spoczynkowa
     body: |-
       Energia całkowita cząstki o masie $m$ poruszającej się z prędkością $v$:
       $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}, \qquad E_0 = mc^2, \qquad E_k = E - E_0$$
       gdzie:
-      - $E$ — energia całkowita [J]; $E_0$ — energia spoczynkowa [J]; $E_k$ — energia kinetyczna [J]
-      - $m$ — masa ciała (ta sama, którą zmierzymy w spoczynku) [kg]
-      - $v$ — prędkość ciała [m/s]; $c$ — prędkość światła w próżni [m/s]
+      - $E$: energia całkowita [J]; $E_0$: energia spoczynkowa [J]; $E_k$: energia kinetyczna [J]
+      - $m$: masa ciała (ta sama, którą zmierzymy w spoczynku) [kg]
+      - $v$: prędkość ciała [m/s]; $c$: prędkość światła w próżni [m/s]
 
-      Gdy $v \to c$, energia rośnie nieograniczenie — ciała o niezerowej masie nie da się rozpędzić do prędkości światła.
+      Gdy $v \to c$, energia rośnie nieograniczenie, więc ciała o niezerowej masie nie da się rozpędzić do prędkości światła.
 
   - id: fiz-jadro-003
     type: card
+    cke: XII.5
     difficulty: 1
     title: Budowa jądra atomowego
     body: |-
       Zapis $^{A}_{Z}\mathrm{X}$:
 
-      - $Z$ — liczba atomowa = liczba protonów,
-      - $A$ — liczba masowa = liczba nukleonów (protonów i neutronów),
-      - $N = A - Z$ — liczba neutronów.
+      - $Z$: liczba atomowa = liczba protonów,
+      - $A$: liczba masowa = liczba nukleonów (protonów i neutronów),
+      - $N = A - Z$: liczba neutronów.
 
-      **Izotopy** — jądra tego samego pierwiastka (to samo $Z$) o różnej liczbie neutronów.
+      **Izotopy**: jądra tego samego pierwiastka (to samo $Z$) o różnej liczbie neutronów.
 
   - id: fiz-jadro-004
     type: card
+    cke: XII.8
     difficulty: 2
     title: Deficyt masy i energia wiązania
     body: |-
       Masa jądra jest mniejsza od sumy mas swobodnych nukleonów:
       $$\Delta m = Z m_p + (A-Z) m_n - m_j, \qquad E_w = \Delta m\,c^2$$
-      gdzie $\Delta m$ — deficyt masy [kg lub u], $m_p$, $m_n$ — masy protonu i neutronu, $m_j$ — masa jądra, $E_w$ — energia wiązania [J lub MeV], czyli energia potrzebna do rozbicia jądra na swobodne nukleony.
+      gdzie $\Delta m$ to deficyt masy [kg lub u], $m_p$, $m_n$ to masy protonu i neutronu, $m_j$ to masa jądra, a $E_w$ to energia wiązania [J lub MeV], czyli energia potrzebna do rozbicia jądra na swobodne nukleony.
 
-      Miarą trwałości jądra jest energia wiązania **na nukleon** — największa dla jąder w okolicy żelaza.
+      Miarą trwałości jądra jest energia wiązania **na nukleon**, największa dla jąder w okolicy żelaza.
 
   - id: fiz-jadro-005
     type: card
+    cke: XII.6
     difficulty: 2
-    title: Reakcje jądrowe — zasady zachowania
+    title: 'Reakcje jądrowe: zasady zachowania'
     body: |-
       W reakcji jądrowej zachowane są:
 
@@ -68,20 +73,22 @@ items:
 
   - id: fiz-jadro-006
     type: card
+    cke: XII.9
     difficulty: 1
     title: Rozpady promieniotwórcze
     body: |-
-      - **α** — jądro emituje jądro helu $^4_2\mathrm{He}$: $A$ maleje o 4, $Z$ o 2.
-      - **β⁻** — neutron zamienia się w proton, emitowane są elektron i antyneutrino: $Z$ rośnie o 1, $A$ bez zmian.
-      - **β⁺** — proton zamienia się w neutron, emitowane są pozyton i neutrino: $Z$ maleje o 1, $A$ bez zmian.
-      - **γ** — wzbudzone jądro emituje foton: $A$ i $Z$ bez zmian.
+      - **α**: jądro emituje jądro helu $^4_2\mathrm{He}$, więc $A$ maleje o 4, a $Z$ o 2.
+      - **β⁻**: neutron zamienia się w proton, emitowane są elektron i antyneutrino; $Z$ rośnie o 1, $A$ bez zmian.
+      - **β⁺**: proton zamienia się w neutron, emitowane są pozyton i neutrino; $Z$ maleje o 1, $A$ bez zmian.
+      - **γ**: wzbudzone jądro emituje foton; $A$ i $Z$ bez zmian.
 
   - id: fiz-jadro-007
     type: card
+    cke: XII.9
     difficulty: 2
     title: Właściwości promieniowania jądrowego
     body: |-
-      **Przenikliwość**: α zatrzymuje kartka papieru, β — kilka milimetrów aluminium, γ osłabia dopiero gruba warstwa ołowiu lub betonu.
+      **Przenikliwość**: α zatrzymuje kartka papieru, β kilka milimetrów aluminium, γ osłabia dopiero gruba warstwa ołowiu lub betonu.
 
       **Jonizacja**: najsilniej jonizuje promieniowanie α.
 
@@ -91,25 +98,28 @@ items:
 
   - id: fiz-jadro-008
     type: card
+    cke: XII.12
     difficulty: 2
     title: Czas połowicznego rozpadu
     body: |-
-      Rozpad jest **przypadkowy** — nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie $T_{1/2}$ rozpada się połowa jąder:
+      Rozpad jest **przypadkowy**: nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie $T_{1/2}$ rozpada się połowa jąder:
       $$N(t) = N_0\left(\tfrac12\right)^{t/T_{1/2}}$$
-      gdzie $N_0$ — początkowa liczba jąder, $N(t)$ — liczba jąder nierozpadniętych po czasie $t$, $T_{1/2}$ — czas połowicznego rozpadu (w tablicach CKE oznaczony po prostu $T$).
+      gdzie $N_0$ to początkowa liczba jąder, $N(t)$ to liczba jąder nierozpadniętych po czasie $t$, a $T_{1/2}$ to czas połowicznego rozpadu (w tablicach CKE oznaczony po prostu $T$).
       **Datowanie $^{14}$C**: w żywym organizmie udział $^{14}$C jest stały; po śmierci maleje ($T_{1/2} \approx 5730$ lat), co pozwala wyznaczyć wiek próbki.
 
   - id: fiz-jadro-009
     type: card
+    cke: XII.15
     difficulty: 2
     title: Rozszczepienie i synteza jąder
     body: |-
-      **Rozszczepienie**: jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra, emitując 2–3 neutrony i energię. **Reakcja łańcuchowa** zachodzi, gdy uwolnione neutrony wywołują kolejne rozszczepienia — potrzebna jest co najmniej masa krytyczna materiału.
+      **Rozszczepienie**: jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra, emitując 2–3 neutrony i energię. **Reakcja łańcuchowa** zachodzi, gdy uwolnione neutrony wywołują kolejne rozszczepienia; potrzebna jest co najmniej masa krytyczna materiału.
 
       **Synteza termojądrowa**: łączenie lekkich jąder; w gwiazdach wodór przemienia się w hel. Wymaga bardzo wysokiej temperatury.
 
   - id: fiz-jadro-010
     type: mcq
+    cke: XII.9
     difficulty: 1
     question: Jak zmieniają się liczba masowa $A$ i liczba atomowa $Z$ jądra w rozpadzie α?
     options:
@@ -118,10 +128,11 @@ items:
       - $A$ się nie zmienia, $Z$ rośnie o 1
       - $A$ maleje o 4, $Z$ rośnie o 2
     answer: 0
-    explanation: 'Cząstka α to jądro helu $^4_2\mathrm{He}$ — unosi 2 protony i 2 neutrony.'
+    explanation: 'Cząstka α to jądro helu $^4_2\mathrm{He}$, więc unosi 2 protony i 2 neutrony.'
 
   - id: fiz-jadro-011
     type: mcq
+    cke: XII.9
     difficulty: 2
     question: Co dzieje się w jądrze podczas rozpadu β⁻?
     options:
@@ -130,10 +141,11 @@ items:
       - Liczba masowa maleje o 1
       - Jądro wyrzuca jeden z elektronów krążących wokół niego
     answer: 0
-    explanation: Elektron β⁻ powstaje w jądrze przy przemianie neutronu w proton — nie pochodzi z powłok elektronowych. Liczba nukleonów się nie zmienia.
+    explanation: Elektron β⁻ powstaje w jądrze przy przemianie neutronu w proton, a nie pochodzi z powłok elektronowych. Liczba nukleonów się nie zmienia.
 
   - id: fiz-jadro-012
     type: mcq
+    cke: XII.12
     difficulty: 2
     question: Jaka część jąder izotopu promieniotwórczego pozostanie w próbce po czasie równym trzem okresom połowicznego rozpadu?
     options:
@@ -146,6 +158,7 @@ items:
 
   - id: fiz-jadro-013
     type: mcq
+    cke: XII.7
     difficulty: 3
     question: Dlaczego zarówno rozszczepienie ciężkich jąder, jak i synteza lekkich wydzielają energię?
     options:
@@ -158,6 +171,7 @@ items:
 
   - id: fiz-jadro-014
     type: mcq
+    cke: XII.1
     difficulty: 3
     question: Statek kosmiczny zbliża się do obserwatora z prędkością $0{,}5c$ i świeci w jego stronę reflektorem. Jaką prędkość światła z reflektora zmierzy obserwator?
     options:
@@ -170,13 +184,15 @@ items:
 
   - id: fiz-jadro-015
     type: tf
+    cke: XII.12
     difficulty: 1
     statement: Czas połowicznego rozpadu izotopu zależy od liczby jąder w próbce.
     answer: false
-    explanation: To stała cecha danego izotopu. Od liczby jąder zależy tylko aktywność próbki — liczba rozpadów w jednostce czasu.
+    explanation: To stała cecha danego izotopu. Od liczby jąder zależy tylko aktywność próbki, czyli liczba rozpadów w jednostce czasu.
 
   - id: fiz-jadro-016
     type: tf
+    cke: XII.11
     difficulty: 2
     statement: Znając czas połowicznego rozpadu, można przewidzieć, kiedy rozpadnie się konkretne jądro.
     answer: false
@@ -184,19 +200,22 @@ items:
 
   - id: fiz-jadro-017
     type: tf
+    cke: XII.2
     difficulty: 3
     statement: Ciało o niezerowej masie można rozpędzić do prędkości światła, jeśli dostarczy się mu odpowiednio dużo energii.
     answer: false
-    explanation: 'Energia całkowita $mc^2/\sqrt{1-v^2/c^2}$ rośnie nieograniczenie, gdy $v$ zbliża się do $c$ — potrzebna byłaby nieskończona energia.'
+    explanation: 'Energia całkowita $mc^2/\sqrt{1-v^2/c^2}$ rośnie nieograniczenie, gdy $v$ zbliża się do $c$, więc potrzebna byłaby nieskończona energia.'
 
   - id: fiz-jadro-018
     type: flashcard
+    cke: XII.7
     difficulty: 2
     front: Energia wiązania jądra
     back: 'Energia potrzebna do rozdzielenia jądra na swobodne nukleony (i wydzielana przy jego powstaniu z nich): $E_w = \Delta m\,c^2$.'
 
   - id: fiz-jadro-019
     type: pairs
+    cke: XII.9
     difficulty: 1
     prompt: Dopasuj przemianę jądrową do jej opisu
     pairs:
@@ -207,13 +226,15 @@ items:
 
   - id: fiz-jadro-020
     type: tf
+    cke: XII.10
     difficulty: 2
     statement: Emisja promieniowania γ nie zmienia ani liczby masowej, ani liczby atomowej jądra.
     answer: true
-    explanation: Foton nie ma ładunku i nie jest nukleonem — jądro przechodzi tylko ze stanu wzbudzonego do stanu o niższej energii.
+    explanation: Foton nie ma ładunku i nie jest nukleonem; jądro przechodzi tylko ze stanu wzbudzonego do stanu o niższej energii.
 
   - id: fiz-jadro-021
     type: mcq
+    cke: XII.5
     difficulty: 1
     question: Czym różnią się jądra dwóch izotopów tego samego pierwiastka?
     options:
@@ -222,10 +243,11 @@ items:
       - Liczbą elektronów w obojętnym atomie
       - Rodzajem cząstek tworzących jądro
     answer: 0
-    explanation: 'Izotopy mają to samo $Z$ (liczbę protonów, a więc i liczbę atomową oraz liczbę elektronów w obojętnym atomie), a różną liczbę neutronów — dlatego i różne liczby masowe $A$.'
+    explanation: 'Izotopy mają to samo $Z$ (liczbę protonów, a więc i liczbę atomową oraz liczbę elektronów w obojętnym atomie), a różną liczbę neutronów, dlatego i różne liczby masowe $A$.'
 
   - id: fiz-jadro-022
     type: mcq
+    cke: XII.9
     difficulty: 1
     question: Które promieniowanie najsilniej jonizuje, a jednocześnie ma najmniejszą przenikliwość?
     options:
@@ -234,10 +256,11 @@ items:
       - β⁺
       - γ
     answer: 0
-    explanation: Cząstki α są ciężkie i mają ładunek +2e, więc na krótkiej drodze jonizują bardzo wiele atomów i szybko tracą energię — zatrzymuje je kartka papieru. Promieniowanie γ jest najbardziej przenikliwe.
+    explanation: Cząstki α są ciężkie i mają ładunek +2e, więc na krótkiej drodze jonizują bardzo wiele atomów i szybko tracą energię; zatrzymuje je kartka papieru. Promieniowanie γ jest najbardziej przenikliwe.
 
   - id: fiz-jadro-023
     type: mcq
+    cke: XII.12
     difficulty: 2
     question: Co oznacza symbol $T$ w zapisanym w tablicach CKE prawie rozpadu $N(t) = N_0\left(\tfrac12\right)^{t/T}$?
     options:
@@ -246,10 +269,11 @@ items:
       - Czas, który upłynął od początku obserwacji
       - Czas, po którym rozpadną się wszystkie jądra
     answer: 0
-    explanation: 'Po czasie $t = T$ wykładnik wynosi 1 i zostaje połowa jąder. Czas od początku obserwacji to $t$. Rozpad nie zależy od temperatury, a „czasu rozpadu wszystkich jąder” nie da się podać — rozpad jest statystyczny.'
+    explanation: 'Po czasie $t = T$ wykładnik wynosi 1 i zostaje połowa jąder. Czas od początku obserwacji to $t$. Rozpad nie zależy od temperatury, a „czasu rozpadu wszystkich jąder” nie da się podać, bo rozpad jest statystyczny.'
 
   - id: fiz-jadro-024
     type: mcq
+    cke: XII.5
     difficulty: 1
     question: Co oznacza liczba $A$ w zapisie jądra $^{A}_{Z}\mathrm{X}$?
     options:
@@ -258,17 +282,19 @@ items:
       - Masę atomową pierwiastka w jednostkach u
       - Liczbę protonów w jądrze
     answer: 0
-    explanation: 'Liczba masowa $A$ to łączna liczba protonów i neutronów — liczba całkowita. Masa atomowa w u jest jej bliska, ale nie równa. Protonów jest $Z$, neutronów $A - Z$.'
+    explanation: 'Liczba masowa $A$ to łączna liczba protonów i neutronów, czyli liczba całkowita. Masa atomowa w u jest jej bliska, ale nie równa. Protonów jest $Z$, neutronów $A - Z$.'
 
   - id: fiz-jadro-025
     type: tf
+    cke: XII.2
     difficulty: 3
     statement: We wzorze $E = \dfrac{mc^2}{\sqrt{1 - v^2/c^2}}$ symbol $m$ oznacza masę ciała, która nie zależy od jego prędkości.
     answer: true
-    explanation: 'W tablicach CKE (i we współczesnej fizyce) $m$ to masa mierzona w spoczynku — stała cecha ciała. Z prędkością rośnie energia całkowita i pęd, a nie masa.'
+    explanation: 'W tablicach CKE (i we współczesnej fizyce) $m$ to masa mierzona w spoczynku, czyli stała cecha ciała. Z prędkością rośnie energia całkowita i pęd, a nie masa.'
 
   - id: fiz-jadro-026
     type: pairs
+    cke: XII.5
     difficulty: 2
     prompt: Dopasuj symbol z fizyki jądrowej i relatywistycznej do jego znaczenia
     pairs:
@@ -281,25 +307,28 @@ items:
 
   - id: fiz-jadro-027
     type: flashcard
+    cke: I.2
     difficulty: 2
-    front: Litera $N$ — jakie ma znaczenia?
+    front: Jakie znaczenia ma litera $N$?
     back: |-
-      - $N(t)$, $N_0$ — liczba jąder w prawie rozpadu,
-      - $N = A - Z$ — liczba neutronów w jądrze,
-      - $N$ — liczba zwojów zwojnicy lub uzwojenia transformatora,
-      - $F_N$ — siła nacisku [N],
-      - N (pismo proste) — niuton, jednostka siły.
+      - $N(t)$, $N_0$: liczba jąder w prawie rozpadu,
+      - $N = A - Z$: liczba neutronów w jądrze,
+      - $N$: liczba zwojów zwojnicy lub uzwojenia transformatora,
+      - $F_N$: siła nacisku [N],
+      - N (pismo proste): niuton, jednostka siły.
 
   - id: fiz-jadro-028
     type: tf
+    cke: XII.8
     difficulty: 2
     statement: We wzorze $E_w = \Delta m\,c^2$ symbol $\Delta m$ oznacza masę jądra.
     answer: false
-    explanation: To deficyt masy — różnica między sumą mas swobodnych nukleonów a masą jądra. Masa jądra jest od tej sumy mniejsza właśnie o $\Delta m$.
+    explanation: To deficyt masy, czyli różnica między sumą mas swobodnych nukleonów a masą jądra. Masa jądra jest od tej sumy mniejsza właśnie o $\Delta m$.
 
   - id: fiz-jadro-029
     type: tf
+    cke: XII.6
     difficulty: 1
     statement: W reakcji jądrowej suma liczb masowych substratów jest równa sumie liczb masowych produktów.
     answer: true
-    explanation: 'Zachowana jest liczba nukleonów (a także ładunek, czyli suma liczb atomowych). Nie jest natomiast zachowana suma mas — różnica $\Delta m$ odpowiada wydzielonej lub pochłoniętej energii.'
+    explanation: 'Zachowana jest liczba nukleonów (a także ładunek, czyli suma liczb atomowych). Nie jest natomiast zachowana suma mas; różnica $\Delta m$ odpowiada wydzielonej lub pochłoniętej energii.'

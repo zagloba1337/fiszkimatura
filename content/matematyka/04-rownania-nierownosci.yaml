@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Równania i nierówności wymierne, z wartością bezwzględną, przekształcenia równoważne, układy równań.
+# Matematyka (rozszerzona): Równania i nierówności wymierne, z wartością bezwzględną, przekształcenia równoważne, układy równań.
 id: mat-rownania
 subject: matematyka
 title: Równania, nierówności i układy równań
@@ -7,6 +7,7 @@ order: 40
 items:
   - id: mat-rown-001
     type: card
+    cke: III.2R
     difficulty: 1
     title: Równanie wymierne
     body: |-
@@ -16,6 +17,7 @@ items:
 
   - id: mat-rown-002
     type: card
+    cke: III.2R
     difficulty: 2
     title: Nierówność wymierna
     body: |-
@@ -27,6 +29,7 @@ items:
 
   - id: mat-rown-003
     type: card
+    cke: III.4R
     difficulty: 2
     title: Metoda przedziałów (wartość bezwzględna)
     body: |-
@@ -36,6 +39,7 @@ items:
 
   - id: mat-rown-004
     type: card
+    cke: III.1
     difficulty: 3
     title: Przekształcenia równoważne
     body: |-
@@ -45,17 +49,19 @@ items:
 
   - id: mat-rown-005
     type: card
+    cke: IV.1
     difficulty: 1
     title: Układ dwóch równań liniowych
     body: |-
       Każde równanie opisuje prostą. Układ jest:
 
-      - oznaczony — proste przecinają się, jedno rozwiązanie
-      - nieoznaczony — proste się pokrywają, nieskończenie wiele rozwiązań
-      - sprzeczny — proste są równoległe i różne, brak rozwiązań
+      - oznaczony: proste przecinają się, jedno rozwiązanie
+      - nieoznaczony: proste się pokrywają, nieskończenie wiele rozwiązań
+      - sprzeczny: proste są równoległe i różne, brak rozwiązań
 
   - id: mat-rown-006
     type: card
+    cke: IV.R
     difficulty: 3
     title: Układ równań dwóch okręgów
     body: |-
@@ -64,6 +70,7 @@ items:
 
   - id: mat-rown-007
     type: mcq
+    cke: III.7R
     difficulty: 2
     question: 'Równanie $\frac{V(x)}{W(x)} = 0$ jest równoważne warunkowi:'
     options:
@@ -76,6 +83,7 @@ items:
 
   - id: mat-rown-008
     type: mcq
+    cke: III.2R
     difficulty: 3
     question: 'Nierówność $\frac{V(x)}{W(x)} \ge 0$ jest równoważna warunkowi:'
     options:
@@ -84,10 +92,11 @@ items:
       - $V(x) \ge 0$
       - $V(x) \ge 0$ i $W(x) > 0$
     answer: 0
-    explanation: 'Iloraz i iloczyn mają ten sam znak, ale nierówność iloczynowa „przepuszcza” zera mianownika — trzeba je wykluczyć. Ostatnia opcja gubi przypadek, gdy licznik i mianownik są ujemne.'
+    explanation: 'Iloraz i iloczyn mają ten sam znak, ale nierówność iloczynowa „przepuszcza” zera mianownika, więc trzeba je wykluczyć. Ostatnia opcja gubi przypadek, gdy licznik i mianownik są ujemne.'
 
   - id: mat-rown-009
     type: mcq
+    cke: I.7
     difficulty: 1
     question: 'Ile rozwiązań ma równanie $|x - a| = r$, gdy $r < 0$?'
     options:
@@ -100,6 +109,7 @@ items:
 
   - id: mat-rown-010
     type: mcq
+    cke: IV.1
     difficulty: 1
     question: 'Układ dwóch równań liniowych, których wykresami są dwie różne proste równoległe, jest:'
     options:
@@ -111,6 +121,7 @@ items:
 
   - id: mat-rown-011
     type: mcq
+    cke: III.2R
     difficulty: 3
     question: 'Dlaczego nierówności $\frac{1}{x} > 2$ nie wolno po prostu pomnożyć obustronnie przez $x$?'
     options:
@@ -123,6 +134,7 @@ items:
 
   - id: mat-rown-012
     type: mcq
+    cke: III.4R
     difficulty: 2
     question: 'Zbiorem rozwiązań równania $|x| = x$ jest:'
     options:
@@ -131,31 +143,35 @@ items:
       - $\mathbb{R}$
       - $(0, +\infty)$
     answer: 0
-    explanation: 'Z definicji $|x| = x$ dokładnie dla $x \ge 0$ — łącznie z zerem.'
+    explanation: 'Z definicji $|x| = x$ dokładnie dla $x \ge 0$, łącznie z zerem.'
 
   - id: mat-rown-013
     type: tf
+    cke: III.1
     difficulty: 2
     statement: Podniesienie obu stron równania do kwadratu zawsze daje równanie równoważne.
     answer: false
-    explanation: 'Np. $x = -2$ ma jedno rozwiązanie, a $x^2 = 4$ — dwa. Równoważność jest zapewniona np. wtedy, gdy obie strony są nieujemne.'
+    explanation: 'Np. $x = -2$ ma jedno rozwiązanie, a $x^2 = 4$ ma dwa. Równoważność jest zapewniona np. wtedy, gdy obie strony są nieujemne.'
 
   - id: mat-rown-014
     type: tf
+    cke: III.2
     difficulty: 1
-    statement: 'Równanie $0 \cdot x = 0$ jest tożsamościowe — spełnia je każda liczba rzeczywista.'
+    statement: 'Równanie $0 \cdot x = 0$ jest tożsamościowe: spełnia je każda liczba rzeczywista.'
     answer: true
     explanation: 'Dla każdego $x$ lewa strona wynosi 0. Z kolei $0 \cdot x = 5$ jest sprzeczne.'
 
   - id: mat-rown-015
     type: tf
+    cke: III.4R
     difficulty: 3
     statement: 'Nierówność $|x - 2| > -1$ nie ma rozwiązań.'
     answer: false
-    explanation: 'Wartość bezwzględna jest zawsze nieujemna, więc jest większa od $-1$ dla każdego $x$ — zbiorem rozwiązań jest $\mathbb{R}$.'
+    explanation: 'Wartość bezwzględna jest zawsze nieujemna, więc jest większa od $-1$ dla każdego $x$. Zbiorem rozwiązań jest $\mathbb{R}$.'
 
   - id: mat-rown-016
     type: tf
+    cke: III.7R
     difficulty: 2
     statement: 'Równanie $\frac{x^2-4}{x-2} = 0$ ma dokładnie jedno rozwiązanie.'
     answer: true
@@ -163,23 +179,27 @@ items:
 
   - id: mat-rown-017
     type: flashcard
+    cke: IV.1
     difficulty: 1
     front: Interpretacja geometryczna układu dwóch równań liniowych
-    back: 'Oznaczony — proste się przecinają; nieoznaczony — proste się pokrywają; sprzeczny — proste są równoległe i różne.'
+    back: 'Oznaczony: proste się przecinają; nieoznaczony: proste się pokrywają; sprzeczny: proste są równoległe i różne.'
 
   - id: mat-rown-018
     type: flashcard
+    cke: I.7
     difficulty: 2
     front: 'Co oznacza geometrycznie nierówność $|x - a| \ge r$ (dla $r > 0$)?'
     back: 'Punkt $x$ leży na osi liczbowej w odległości co najmniej $r$ od punktu $a$, czyli poza przedziałem $(a - r, a + r)$.'
 
   - id: mat-rown-019
     type: cloze
+    cke: III.2R
     difficulty: 1
     text: 'Rozwiązanie równania wymiernego, które zeruje mianownik, [[odrzucamy|należy odrzucić]], bo nie należy do dziedziny.'
 
   - id: mat-rown-020
     type: pairs
+    cke: III.4R
     difficulty: 2
     prompt: 'Dopasuj nierówność do jej zbioru rozwiązań (uwaga na znak prawej strony)'
     pairs:
@@ -191,6 +211,7 @@ items:
 
   - id: mat-rown-021
     type: tf
+    cke: III.4R
     difficulty: 2
     statement: 'W metodzie przedziałów rozwiązanie otrzymane po opuszczeniu wartości bezwzględnej w danym przedziale odrzucamy, jeśli do tego przedziału nie należy.'
     answer: true
@@ -198,6 +219,7 @@ items:
 
   - id: mat-rown-022
     type: mcq
+    cke: IX.2R
     difficulty: 3
     question: 'Odejmujemy stronami równania dwóch okręgów o różnych środkach, zapisane w postaci $x^2 + y^2 + ax + by = c$. Co otrzymujemy?'
     options:

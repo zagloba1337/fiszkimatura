@@ -1,22 +1,24 @@
-# Fizyka (rozszerzona) — Dynamika: zasady dynamiki Newtona, pęd, tarcie.
+# Fizyka (rozszerzona), Dynamika: zasady dynamiki Newtona, pęd, tarcie.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-dynamika
 subject: fizyka
-title: Dynamika — zasady Newtona
+title: 'Dynamika: zasady Newtona'
 cke: II. Mechanika
 order: 30
 items:
   - id: fiz-dyn-001
     type: card
+    cke: II.13
     difficulty: 1
     title: I zasada dynamiki
     body: |-
       Jeżeli na ciało **nie działają siły** albo działające siły **się równoważą**, to w inercjalnym układzie odniesienia ciało pozostaje w spoczynku lub porusza się ruchem jednostajnym prostoliniowym.
 
-      To zasada bezwładności — ciało „samo z siebie” nie zmienia prędkości.
+      To zasada bezwładności: ciało „samo z siebie” nie zmienia prędkości.
 
   - id: fiz-dyn-002
     type: card
+    cke: II.14
     difficulty: 1
     title: II zasada dynamiki
     body: |-
@@ -25,26 +27,28 @@ items:
       Ogólniejsza postać, przez pęd $\vec p = m\vec v$:
       $$\vec F_{wyp} = \frac{\Delta \vec p}{\Delta t}$$
       gdzie:
-      - $\vec F_{wyp}$ — siła wypadkowa (suma wektorowa wszystkich sił) [N]
-      - $m$ — masa ciała [kg]
-      - $\vec a$ — przyspieszenie [m/s²]
-      - $\vec p$ — pęd [kg·m/s]; $\Delta\vec p$ — jego zmiana w czasie $\Delta t$ [s]
+      - $\vec F_{wyp}$: siła wypadkowa (suma wektorowa wszystkich sił) [N]
+      - $m$: masa ciała [kg]
+      - $\vec a$: przyspieszenie [m/s²]
+      - $\vec p$: pęd [kg·m/s]; $\Delta\vec p$ to jego zmiana w czasie $\Delta t$ [s]
 
   - id: fiz-dyn-003
     type: card
+    cke: II.13
     difficulty: 1
     title: III zasada dynamiki
     body: |-
       Jeżeli ciało A działa na ciało B siłą $\vec F_{AB}$, to ciało B działa na A siłą $\vec F_{BA} = -\vec F_{AB}$.
 
-      Siły akcji i reakcji mają **równe wartości, przeciwne zwroty** i są przyłożone do **różnych ciał** — dlatego nigdy się nie równoważą.
+      Siły akcji i reakcji mają **równe wartości, przeciwne zwroty** i są przyłożone do **różnych ciał**, dlatego nigdy się nie równoważą.
 
   - id: fiz-dyn-004
     type: card
+    cke: II.18
     difficulty: 2
     title: Układ nieinercjalny i siła bezwładności
     body: |-
-      Układ poruszający się z przyspieszeniem $\vec a_u$ jest nieinercjalny — zasady dynamiki nie działają w nim „wprost”.
+      Układ poruszający się z przyspieszeniem $\vec a_u$ jest nieinercjalny: zasady dynamiki nie działają w nim „wprost”.
 
       Żeby je stosować, dodajemy pozorną siłę bezwładności:
       $$\vec F_b = -m\,\vec a_u$$
@@ -52,6 +56,7 @@ items:
 
   - id: fiz-dyn-005
     type: tf
+    cke: II.13
     difficulty: 1
     statement: Siły akcji i reakcji równoważą się, bo mają równe wartości i przeciwne zwroty.
     answer: false
@@ -59,6 +64,7 @@ items:
 
   - id: fiz-dyn-006
     type: tf
+    cke: II.18
     difficulty: 2
     statement: W układzie nieinercjalnym I zasada dynamiki nie jest spełniona, dopóki nie uwzględnimy sił bezwładności.
     answer: true
@@ -66,6 +72,7 @@ items:
 
   - id: fiz-dyn-007
     type: mcq
+    cke: II.13
     difficulty: 2
     question: Winda rusza w górę i przyspiesza. Co pokazuje waga łazienkowa, na której stoi człowiek o masie $m$?
     options:
@@ -79,6 +86,7 @@ items:
 
   - id: fiz-dyn-008
     type: mcq
+    cke: I.1
     difficulty: 1
     question: Jak wyrazić niuton przez jednostki podstawowe SI?
     options:
@@ -87,10 +95,11 @@ items:
       - $\mathrm{kg\cdot m^2/s^2}$
       - $\mathrm{kg/(m\cdot s^2)}$
     answer: 0
-    explanation: Z II zasady $F = ma$, więc $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to jednostka pędu, trzecia — dżul, czwarta — paskal.
+    explanation: Z II zasady $F = ma$, więc $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to jednostka pędu, trzecia to dżul, czwarta to paskal.
 
   - id: fiz-dyn-009
     type: mcq
+    cke: II.10
     difficulty: 2
     question: Czym jest siła dośrodkowa w ruchu po okręgu?
     options:
@@ -99,10 +108,11 @@ items:
       - Siłą bezwładności działającą od środka okręgu
       - Siłą reakcji na siłę odśrodkową
     answer: 1
-    explanation: 'Dośrodkowa to nazwa „funkcji”, nie nowa siła. Może nią być naciąg nici, grawitacja, tarcie czy siła elektryczna — ważne, że wypadkowa ma wartość $mv^2/r$ i jest skierowana do środka.'
+    explanation: 'Dośrodkowa to nazwa „funkcji”, nie nowa siła. Może nią być naciąg nici, grawitacja, tarcie czy siła elektryczna; ważne, że wypadkowa ma wartość $mv^2/r$ i jest skierowana do środka.'
 
   - id: fiz-dyn-010
     type: mcq
+    cke: II.23
     difficulty: 2
     question: Ciało zsuwa się bez tarcia po równi pochyłej o kącie nachylenia $\alpha$. Jakie ma przyspieszenie?
     options:
@@ -115,18 +125,21 @@ items:
 
   - id: fiz-dyn-011
     type: flashcard
+    cke: II.15
     difficulty: 1
     front: Zasada zachowania pędu
     back: Jeżeli wypadkowa sił **zewnętrznych** działających na układ ciał jest równa zeru, to całkowity pęd układu się nie zmienia.
 
   - id: fiz-dyn-012
     type: flashcard
+    cke: II.17
     difficulty: 1
-    front: Siła tarcia kinetycznego — wzór i kierunek
-    back: '$T_k = \mu_k F_N$ — iloczyn współczynnika tarcia kinetycznego i wartości siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
+    front: 'Siła tarcia kinetycznego: wzór i kierunek'
+    back: '$T_k = \mu_k F_N$, czyli iloczyn współczynnika tarcia kinetycznego i wartości siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
 
   - id: fiz-dyn-013
     type: tf
+    cke: II.17
     difficulty: 2
     statement: Dla danej pary powierzchni współczynnik tarcia statycznego jest zwykle większy od współczynnika tarcia kinetycznego (lub mu równy).
     answer: true
@@ -134,12 +147,14 @@ items:
 
   - id: fiz-dyn-014
     type: cloze
+    cke: II.14
     difficulty: 2
     text: 'Popęd siły $\vec F\,\Delta t$ jest równy [[zmianie pędu]] ciała.'
     explanation: To II zasada dynamiki zapisana jako $\vec F\,\Delta t = \Delta \vec p$.
 
   - id: fiz-dyn-015
     type: pairs
+    cke: II.14
     difficulty: 1
     prompt: Dopasuj wielkość do jednostki
     pairs:
@@ -150,32 +165,35 @@ items:
 
   - id: fiz-dyn-017
     type: card
+    cke: II.17
     difficulty: 2
     title: Opory ruchu
     body: |-
       $$T_s \le \mu_s F_N, \qquad T_k = \mu_k F_N$$
       gdzie:
-      - $T_s$, $T_k$ — siła tarcia statycznego i kinetycznego [N]
-      - $\mu_s$, $\mu_k$ — współczynniki tarcia statycznego i kinetycznego (bez jednostki)
-      - $F_N$ — siła nacisku, prostopadła do podłoża [N]
+      - $T_s$, $T_k$: siła tarcia statycznego i kinetycznego [N]
+      - $\mu_s$, $\mu_k$: współczynniki tarcia statycznego i kinetycznego (bez jednostki)
+      - $F_N$: siła nacisku, prostopadła do podłoża [N]
 
-      **Tarcie statyczne** dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało — od zera do $\mu_s F_N$. **Tarcie kinetyczne** działa podczas poślizgu; w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
+      **Tarcie statyczne** dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało, przyjmując wartości od zera do $\mu_s F_N$. **Tarcie kinetyczne** działa podczas poślizgu; w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
 
       **Opór ośrodka** (powietrza, wody) rośnie wraz z prędkością ciała.
 
   - id: fiz-dyn-018
     type: card
+    cke: II.16
     difficulty: 2
     title: Zderzenia sprężyste i niesprężyste
     body: |-
       W każdym zderzeniu w układzie izolowanym zachowany jest **pęd**.
 
-      **Sprężyste** — zachowana jest też energia kinetyczna.
+      **Sprężyste**: zachowana jest też energia kinetyczna.
 
-      **Niesprężyste** — część energii kinetycznej zamienia się w energię wewnętrzną (ciała się nagrzewają i trwale odkształcają). Gdy ciała po zderzeniu poruszają się razem (zderzenie doskonale niesprężyste), ubytek energii kinetycznej jest największy.
+      **Niesprężyste**: część energii kinetycznej zamienia się w energię wewnętrzną (ciała się nagrzewają i trwale odkształcają). Gdy ciała po zderzeniu poruszają się razem (zderzenie doskonale niesprężyste), ubytek energii kinetycznej jest największy.
 
   - id: fiz-dyn-019
     type: card
+    cke: II.19
     difficulty: 2
     title: Zasada względności Galileusza
     body: |-
@@ -185,6 +203,7 @@ items:
 
   - id: fiz-dyn-020
     type: mcq
+    cke: II.23
     difficulty: 2
     question: Klocek o masie $m$ spoczywa na równi pochyłej o kącie nachylenia $\alpha$. Ile wynosi działająca na niego siła tarcia?
     options:
@@ -197,13 +216,15 @@ items:
 
   - id: fiz-dyn-021
     type: tf
+    cke: II.13
     difficulty: 1
     statement: Jeżeli ciało porusza się względem układu inercjalnego ruchem jednostajnym prostoliniowym, to wypadkowa działających na nie sił jest równa zeru.
     answer: true
-    explanation: To I zasada dynamiki. Do utrzymania stałej prędkości nie jest potrzebna siła wypadkowa — potrzebna jest tylko do zmiany prędkości.
+    explanation: To I zasada dynamiki. Do utrzymania stałej prędkości nie jest potrzebna siła wypadkowa; jest ona potrzebna tylko do zmiany prędkości.
 
   - id: fiz-dyn-022
     type: mcq
+    cke: II.16
     difficulty: 2
     question: W którym rodzaju zderzenia ubytek energii kinetycznej układu jest największy?
     options:
@@ -212,21 +233,23 @@ items:
       - W zderzeniu niesprężystym, po którym ciała odskakują od siebie
       - Ubytek jest w każdym zderzeniu taki sam, bo pęd jest zachowany
     answer: 0
-    explanation: W zderzeniu doskonale niesprężystym ciała poruszają się dalej razem — wtedy w energię wewnętrzną zamienia się największa możliwa część energii kinetycznej. W sprężystym ubytku nie ma. Zachowanie pędu nie przesądza o energii.
+    explanation: W zderzeniu doskonale niesprężystym ciała poruszają się dalej razem; wtedy w energię wewnętrzną zamienia się największa możliwa część energii kinetycznej. W sprężystym ubytku nie ma. Zachowanie pędu nie przesądza o energii.
 
   - id: fiz-dyn-023
     type: tf
+    cke: II.19
     difficulty: 2
     statement: Doświadczeniami mechanicznymi wykonanymi wewnątrz zamkniętego wagonu jadącego ruchem jednostajnym prostoliniowym można wyznaczyć prędkość tego wagonu.
     answer: false
-    explanation: Zgodnie z zasadą względności Galileusza wszystkie układy inercjalne są równoważne — wewnątrz wagonu doświadczenia przebiegają tak samo jak w spoczynku.
+    explanation: Zgodnie z zasadą względności Galileusza wszystkie układy inercjalne są równoważne, więc wewnątrz wagonu doświadczenia przebiegają tak samo jak w spoczynku.
 
   - id: fiz-dyn-024
     type: mcq
+    cke: II.17
     difficulty: 2
     question: Co oznacza symbol $\mu_k$ we wzorze $T_k = \mu_k F_N$?
     options:
-      - Współczynnik tarcia kinetycznego — liczbę bez jednostki
+      - Bezwymiarowy współczynnik tarcia kinetycznego
       - Współczynnik tarcia kinetycznego wyrażony w niutonach
       - Przenikalność magnetyczną ośrodka, w którym porusza się ciało
       - Największą możliwą siłę tarcia statycznego
@@ -235,6 +258,7 @@ items:
 
   - id: fiz-dyn-025
     type: pairs
+    cke: II.14
     difficulty: 2
     prompt: Dopasuj symbol z wzorów dynamiki do wielkości i jej jednostki
     pairs:
@@ -247,12 +271,14 @@ items:
 
   - id: fiz-dyn-026
     type: flashcard
+    cke: II.17
     difficulty: 1
     front: $F_N$ we wzorze na siłę tarcia
-    back: 'Siła nacisku — wartość siły, którą ciało naciska prostopadle na podłoże (równa co do wartości sile reakcji podłoża), w niutonach. Na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$; na równi o kącie $\alpha$: $F_N = mg\cos\alpha$.'
+    back: 'Siła nacisku, czyli wartość siły, którą ciało naciska prostopadle na podłoże (równa co do wartości sile reakcji podłoża), w niutonach. Na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$; na równi o kącie $\alpha$: $F_N = mg\cos\alpha$.'
 
   - id: fiz-dyn-027
     type: mcq
+    cke: II.14
     difficulty: 2
     question: W jakiej jednostce wyraża się zmianę pędu $\Delta p$ we wzorze $\Delta p = F\,\Delta t$?
     options:
@@ -261,4 +287,4 @@ items:
       - $\mathrm{kg\cdot m/s^2}$
       - $\mathrm{J\cdot s}$
     answer: 0
-    explanation: 'Iloczyn siły i czasu ma jednostkę $\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}$ — taką samą jak pęd. $\mathrm{kg\cdot m/s^2}$ to niuton, a $\mathrm{J\cdot s}$ — jednostka momentu pędu i stałej Plancka.'
+    explanation: 'Iloczyn siły i czasu ma jednostkę $\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}$, czyli taką samą jak pęd. $\mathrm{kg\cdot m/s^2}$ to niuton, a $\mathrm{J\cdot s}$ to jednostka momentu pędu i stałej Plancka.'

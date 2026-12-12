@@ -1,0 +1,350 @@
+subject: angielski
+source: 'Podstawa programowa kształcenia ogólnego dla liceum ogólnokształcącego i technikum, język obcy nowożytny, wariant III.1.R (język obcy nowożytny nauczany jako pierwszy, zakres rozszerzony), treści nauczania (wymagania szczegółowe), w brzmieniu nadanym rozporządzeniem Ministra Edukacji z dnia 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019, załącznik nr 1), https://eli.gov.pl/eli/DU/2024/1019/ogl/pol/pdf ; Informator o egzaminie maturalnym z języka angielskiego od roku szkolnego 2024/2025 (CKE), https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/2024/Informator_EM_2024_angielski.pdf : rozdz. 2.1 Zakres środków gramatycznych, poziom rozszerzony (punkty G.*; oznaczenia kategorii: CZ czasownik, RZ rzeczownik, PD przedimek, PM przymiotnik, PS przysłówek, ZA zaimek, LI liczebnik, PI przyimek, SP spójniki, SK składnia; numeracja punktów jak w informatorze) oraz rozdz. 1.3.4, 1.3.5, 1.3.8 i 1.3.9 (wypowiedź pisemna na poziomie rozszerzonym, punkty WP.*). Pominięto wymagania X, XI, XII podstawy (samoocena, praca w grupie, korzystanie ze źródeł informacji), których informator nie wymienia wśród sprawdzanych na egzaminie.'
+requirements:
+  # Podstawa programowa III.1.R, treści nauczania: wymagania szczegółowe
+  - id: I
+    text: 'Uczeń posługuje się dość bogatym zasobem środków językowych (leksykalnych, w tym związków frazeologicznych, gramatycznych, ortograficznych i fonetycznych), umożliwiającym realizację pozostałych wymagań ogólnych w zakresie tematów:'
+  - id: I.1
+    text: 'człowiek (np. dane personalne, okresy życia, wygląd zewnętrzny, cechy charakteru, rzeczy osobiste, uczucia i emocje, umiejętności i zainteresowania, osobisty system wartości, autorytety);'
+  - id: I.2
+    text: 'miejsce zamieszkania (np. dom i jego okolica, pomieszczenia i wyposażenie domu, prace domowe, wynajmowanie, kupno i sprzedaż mieszkania, przeprowadzka);'
+  - id: I.3
+    text: 'edukacja (np. szkoła i jej pomieszczenia, przedmioty nauczania, uczenie się – w tym uczenie się przez całe życie, przybory szkolne, oceny szkolne, życie szkoły, zajęcia pozalekcyjne, system oświaty);'
+  - id: I.4
+    text: 'praca (np. zawody i związane z nimi czynności i obowiązki, miejsce pracy, praca dorywcza, kariera zawodowa, rynek pracy, warunki pracy i zatrudnienia, mobilność zawodowa);'
+  - id: I.5
+    text: 'życie prywatne (np. rodzina, znajomi i przyjaciele, czynności życia codziennego, określanie czasu, formy spędzania czasu wolnego, święta i uroczystości, styl życia, konflikty i problemy);'
+  - id: I.6
+    text: 'żywienie (np. artykuły spożywcze, posiłki i ich przygotowywanie, nawyki żywieniowe – w tym diety, lokale gastronomiczne);'
+  - id: I.7
+    text: 'zakupy i usługi (np. rodzaje sklepów, towary i ich cechy, sprzedawanie i kupowanie, finanse, promocja i reklama, korzystanie z usług – w tym usług bankowych, reklamacja);'
+  - id: I.8
+    text: 'podróżowanie i turystyka (np. środki transportu i korzystanie z nich, orientacja w terenie, baza noclegowa, wycieczki, zwiedzanie, awarie i wypadki w podróży, ruch uliczny, bezpieczeństwo w podróży);'
+  - id: I.9
+    text: 'kultura (np. dziedziny kultury, twórcy i ich dzieła, uczestnictwo w kulturze, tradycje i zwyczaje, media);'
+  - id: I.10
+    text: 'sport (np. dyscypliny sportu, sprzęt sportowy, obiekty sportowe, imprezy sportowe, uprawianie sportu, pozytywne i negatywne skutki uprawiania sportu, problemy współczesnego sportu);'
+  - id: I.11
+    text: 'zdrowie (np. tryb życia, samopoczucie, choroby – w tym choroby cywilizacyjne, ich objawy i leczenie, niepełnosprawność, uzależnienia);'
+  - id: I.12
+    text: 'nauka i technika (np. ludzie nauki, odkrycia naukowe, wynalazki, korzystanie z urządzeń technicznych i technologii informacyjno-komunikacyjnych oraz szanse i zagrożenia z tym związane, korzyści i zagrożenia wynikające z postępu naukowo-technicznego);'
+  - id: I.13
+    text: 'świat przyrody (np. pogoda, pory roku, klimat, rośliny i zwierzęta, krajobraz, zagrożenia i ochrona środowiska naturalnego, katastrofy ekologiczne, klęski żywiołowe, przestrzeń kosmiczna);'
+  - id: I.14
+    text: 'państwo i społeczeństwo (np. wydarzenia i zjawiska społeczne, organizacje społeczne i międzynarodowe, podstawowe zagadnienia związane z polityką i gospodarką, problemy współczesnego świata, prawa człowieka).'
+  - id: II
+    text: 'Uczeń rozumie różnorodne złożone wypowiedzi ustne wypowiadane w naturalnym tempie:'
+  - id: II.1
+    text: 'reaguje na polecenia;'
+  - id: II.2
+    text: 'określa główną myśl wypowiedzi lub fragmentu wypowiedzi;'
+  - id: II.3
+    text: 'określa intencje, nastawienie i postawy nadawcy lub autora wypowiedzi;'
+  - id: II.4
+    text: 'określa kontekst wypowiedzi (np. formę, czas, miejsce, sytuację, uczestników);'
+  - id: II.5
+    text: 'znajduje w wypowiedzi określone informacje;'
+  - id: II.6
+    text: 'układa informacje w określonym porządku;'
+  - id: II.7
+    text: 'wyciąga wnioski wynikające z informacji zawartych w wypowiedzi;'
+  - id: II.8
+    text: 'odróżnia informacje o faktach od opinii;'
+  - id: II.9
+    text: 'rozpoznaje informacje wyrażone pośrednio;'
+  - id: II.10
+    text: 'rozróżnia formalny i nieformalny styl wypowiedzi.'
+  - id: III
+    text: 'Uczeń rozumie różnorodne złożone wypowiedzi pisemne:'
+  - id: III.1
+    text: 'określa główną myśl tekstu lub fragmentu tekstu;'
+  - id: III.2
+    text: 'określa intencje, nastawienie i postawy nadawcy lub autora tekstu;'
+  - id: III.3
+    text: 'określa kontekst wypowiedzi (np. nadawcę, odbiorcę, formę tekstu, czas, miejsce, sytuację);'
+  - id: III.4
+    text: 'znajduje w tekście określone informacje;'
+  - id: III.5
+    text: 'rozpoznaje związki między poszczególnymi częściami tekstu;'
+  - id: III.6
+    text: 'układa informacje w określonym porządku;'
+  - id: III.7
+    text: 'wyciąga wnioski wynikające z informacji zawartych w tekście;'
+  - id: III.8
+    text: 'odróżnia informacje o faktach od opinii;'
+  - id: III.9
+    text: 'rozpoznaje informacje wyrażone pośrednio oraz znaczenia przenośne;'
+  - id: III.10
+    text: 'rozróżnia formalny i nieformalny styl tekstu.'
+  - id: IV
+    text: 'Uczeń tworzy w miarę złożone, spójne i logiczne, płynne wypowiedzi ustne:'
+  - id: IV.1
+    text: 'opisuje ludzi, zwierzęta, przedmioty, miejsca i zjawiska;'
+  - id: IV.2
+    text: 'opowiada o czynnościach, doświadczeniach i wydarzeniach z przeszłości i teraźniejszości;'
+  - id: IV.3
+    text: 'przedstawia fakty z przeszłości i teraźniejszości;'
+  - id: IV.4
+    text: 'przedstawia intencje, marzenia, nadzieje i plany na przyszłość;'
+  - id: IV.5
+    text: 'opisuje upodobania;'
+  - id: IV.6
+    text: 'wyraża i uzasadnia swoje opinie i poglądy, przedstawia opinie i poglądy innych osób i ustosunkowuje się do nich;'
+  - id: IV.7
+    text: 'wyraża i opisuje uczucia i emocje;'
+  - id: IV.8
+    text: 'stawia tezę, przedstawia w logicznym porządku argumenty za daną tezą lub rozwiązaniem i przeciw nim, kończy wypowiedź konkluzją;'
+  - id: IV.9
+    text: 'wyraża pewność, przypuszczenie, wątpliwości dotyczące zdarzeń z przeszłości, teraźniejszości i przyszłości;'
+  - id: IV.10
+    text: 'rozważa sytuacje hipotetyczne;'
+  - id: IV.11
+    text: 'przedstawia sposób postępowania (np. udziela instrukcji, wskazówek, określa zasady);'
+  - id: IV.12
+    text: 'stosuje formalny lub nieformalny styl wypowiedzi adekwatnie do sytuacji.'
+  - id: V
+    text: 'Uczeń tworzy w miarę złożone, bogate pod względem treści, spójne i logiczne wypowiedzi pisemne (np. e-mail, list formalny – w tym list motywacyjny, CV, wpis na blogu, opowiadanie, recenzję, artykuł, rozprawkę):'
+  - id: V.1
+    text: 'opisuje ludzi, zwierzęta, przedmioty, miejsca i zjawiska;'
+  - id: V.2
+    text: 'opowiada o czynnościach, doświadczeniach i wydarzeniach z przeszłości i teraźniejszości;'
+  - id: V.3
+    text: 'przedstawia fakty z przeszłości i teraźniejszości;'
+  - id: V.4
+    text: 'przedstawia intencje, marzenia, nadzieje i plany na przyszłość;'
+  - id: V.5
+    text: 'opisuje upodobania;'
+  - id: V.6
+    text: 'wyraża i uzasadnia swoje opinie i poglądy, przedstawia opinie i poglądy innych osób i ustosunkowuje się do nich;'
+  - id: V.7
+    text: 'wyraża i opisuje uczucia i emocje;'
+  - id: V.8
+    text: 'stawia tezę, przedstawia w logicznym porządku argumenty za daną tezą lub rozwiązaniem i przeciw nim, kończy wypowiedź konkluzją;'
+  - id: V.9
+    text: 'wyraża pewność, przypuszczenie, wątpliwości dotyczące zdarzeń z przeszłości, teraźniejszości i przyszłości;'
+  - id: V.10
+    text: 'rozważa sytuacje hipotetyczne;'
+  - id: V.11
+    text: 'przedstawia sposób postępowania (np. udziela instrukcji, wskazówek, określa zasady);'
+  - id: V.12
+    text: 'stosuje zasady konstruowania tekstów o różnym charakterze;'
+  - id: V.13
+    text: 'stosuje formalny lub nieformalny styl wypowiedzi adekwatnie do sytuacji.'
+  - id: VI
+    text: 'Uczeń reaguje ustnie w różnorodnych, również złożonych i nietypowych sytuacjach:'
+  - id: VI.1
+    text: 'przedstawia siebie i inne osoby;'
+  - id: VI.2
+    text: 'nawiązuje kontakty towarzyskie; rozpoczyna, prowadzi i kończy rozmowę; podtrzymuje rozmowę w przypadku trudności w jej przebiegu (np. prosi o wyjaśnienie, powtórzenie, sprecyzowanie; upewnia się, że rozmówca zrozumiał jego wypowiedź);'
+  - id: VI.3
+    text: 'uzyskuje i przekazuje informacje i wyjaśnienia;'
+  - id: VI.4
+    text: 'wyraża swoje opinie i uzasadnia je, pyta o opinie, zgadza się lub nie zgadza się z opiniami innych osób, komentuje wypowiedzi uczestników dyskusji, wyraża wątpliwość;'
+  - id: VI.5
+    text: 'wyraża i uzasadnia swoje upodobania, preferencje, intencje i pragnienia, pyta o upodobania, preferencje, intencje i pragnienia innych osób;'
+  - id: VI.6
+    text: 'składa życzenia i gratulacje, odpowiada na życzenia i gratulacje;'
+  - id: VI.7
+    text: 'zaprasza i odpowiada na zaproszenie;'
+  - id: VI.8
+    text: 'proponuje, przyjmuje i odrzuca propozycje, zachęca; prowadzi negocjacje;'
+  - id: VI.9
+    text: 'prosi o radę i udziela rady;'
+  - id: VI.10
+    text: 'pyta o pozwolenie, udziela i odmawia pozwolenia;'
+  - id: VI.11
+    text: 'ostrzega, nakazuje, zakazuje, instruuje;'
+  - id: VI.12
+    text: 'wyraża prośbę oraz zgodę na spełnienie prośby lub odmowę spełnienia prośby;'
+  - id: VI.13
+    text: 'wyraża uczucia i emocje (np. radość, smutek, niezadowolenie, złość, zdziwienie, nadzieję, obawę, współczucie);'
+  - id: VI.14
+    text: 'stosuje zwroty i formy grzecznościowe;'
+  - id: VI.15
+    text: 'dostosowuje styl wypowiedzi do sytuacji.'
+  - id: VII
+    text: 'Uczeń reaguje w formie w miarę złożonego tekstu pisanego w różnorodnych sytuacjach:'
+  - id: VII.1
+    text: 'przedstawia siebie i inne osoby;'
+  - id: VII.2
+    text: 'nawiązuje kontakty towarzyskie; rozpoczyna, prowadzi i kończy rozmowę (np. podczas rozmowy na czacie);'
+  - id: VII.3
+    text: 'uzyskuje i przekazuje informacje i wyjaśnienia (np. wypełnia formularz lub ankietę);'
+  - id: VII.4
+    text: 'wyraża swoje opinie i uzasadnia je, pyta o opinie, zgadza się lub nie zgadza się z opiniami innych osób, komentuje wypowiedzi uczestników dyskusji (np. na forum internetowym), wyraża wątpliwość;'
+  - id: VII.5
+    text: 'wyraża i uzasadnia swoje upodobania, preferencje, intencje i pragnienia, pyta o upodobania, preferencje, intencje i pragnienia innych osób;'
+  - id: VII.6
+    text: 'składa życzenia i gratulacje, odpowiada na życzenia i gratulacje;'
+  - id: VII.7
+    text: 'zaprasza i odpowiada na zaproszenie;'
+  - id: VII.8
+    text: 'proponuje, przyjmuje i odrzuca propozycje, zachęca; prowadzi negocjacje;'
+  - id: VII.9
+    text: 'prosi o radę i udziela rady;'
+  - id: VII.10
+    text: 'pyta o pozwolenie, udziela i odmawia pozwolenia;'
+  - id: VII.11
+    text: 'ostrzega, nakazuje, zakazuje, instruuje;'
+  - id: VII.12
+    text: 'wyraża prośbę oraz zgodę na spełnienie prośby lub odmowę spełnienia prośby;'
+  - id: VII.13
+    text: 'wyraża uczucia i emocje (np. radość, smutek, niezadowolenie, złość, zdziwienie, nadzieję, obawę, współczucie);'
+  - id: VII.14
+    text: 'stosuje zwroty i formy grzecznościowe;'
+  - id: VII.15
+    text: 'dostosowuje styl i formę wypowiedzi do odbiorcy.'
+  - id: VIII
+    text: 'Uczeń przetwarza tekst ustnie lub pisemnie:'
+  - id: VIII.1
+    text: 'przekazuje w języku obcym nowożytnym informacje zawarte w materiałach wizualnych (np. wykresach, mapach, symbolach, piktogramach) lub audiowizualnych (np. filmach, reklamach);'
+  - id: VIII.2
+    text: 'przekazuje w języku obcym nowożytnym lub języku polskim informacje sformułowane w tym języku obcym;'
+  - id: VIII.3
+    text: 'przekazuje w języku obcym nowożytnym informacje sformułowane w języku polskim;'
+  - id: VIII.4
+    text: 'przedstawia publicznie w języku obcym wcześniej przygotowany materiał, np. prezentację, film;'
+  - id: VIII.5
+    text: 'przedstawia w syntetyczny sposób informacje z tekstu przeczytanego w języku obcym;'
+  - id: VIII.6
+    text: 'stosuje zmiany stylu lub formy tekstu.'
+  - id: IX
+    text: 'Uczeń posiada:'
+  - id: IX.1
+    text: 'wiedzę o krajach, społeczeństwach i kulturach społeczności, które posługują się danym językiem obcym nowożytnym, oraz o kraju ojczystym, z uwzględnieniem kontekstu lokalnego, europejskiego i globalnego;'
+  - id: IX.2
+    text: 'świadomość związku między kulturą własną i obcą oraz wrażliwość międzykulturową.'
+  - id: XIII
+    text: 'Uczeń stosuje strategie komunikacyjne (np. domyślanie się znaczenia wyrazów z kontekstu, identyfikowanie słów kluczy lub internacjonalizmów) i strategie kompensacyjne, w przypadku gdy nie zna lub nie pamięta wyrazu (np. upraszczanie formy wypowiedzi, zastępowanie innym wyrazem, opis, wykorzystywanie środków niewerbalnych).'
+  - id: XIV
+    text: 'Uczeń posiada świadomość językową (np. podobieństw i różnic między językami).'
+  # Informator CKE 2024/2025, 2.1 Zakres środków gramatycznych, poziom rozszerzony
+  - id: G.CZ.1
+    text: 'Czasownik: Bezokolicznik i formy osobowe, np. to sleep, sleeps, to have slept.'
+  - id: G.CZ.2
+    text: 'Czasownik: Czasowniki posiłkowe, np. be, do, have.'
+  - id: G.CZ.3
+    text: 'Czasownik: Czasowniki modalne i półmodalne: - can, np. I can draw very well. You can go without me if you want. Can you help me with the luggage, please? I can’t hear you. Whoever you saw, it can’t have been John. - could, np. I could read when I was six. I’m sorry but I couldn’t help you yesterday. Could you sing this song for us, please? You could have taken a taxi from the airport. - may, np. May I sit here? My mother may still be at work. You may stay longer if you want. You may not have heard about this place but it’s amazing. - might, np. They might be a little late. Don’t touch it! You might break it. At 5 p.m. John might have been taking a driving test. - must; have to, np. It must be cold outside. I must do this exercise for tomorrow. You mustn’t smoke in here. We have to make the beds every morning. You didn’t have to help them. You must be kidding. He must have done it because there was nobody else there. - will, np. I will study harder this year. Will you do something for me, please? I promise I won’t do that again. - shall, np. Shall we go to the seaside this weekend? Shall I help you? What shall we do? The management shall not be responsible for damage to personal property. - would, np. It would be a good idea. Would you like some tea? I wouldn’t like to be in his place. When at my grandmother’s, I would always have toast with peanut butter for breakfast. - should; ought to, np. We should finish the project this week. I ought to be home by 10 p.m. You shouldn’t play with matches. You ought to have washed the glasses before serving the drinks. - need; need to, np. You needn’t worry about it. You don’t need to go there. You needn’t have come. I’m going to deal with it myself. - used to, np. We used to go to the seaside every weekend when I was a child.'
+  - id: G.CZ.4
+    text: 'Czasownik: Konstrukcje czasownikowe: - going to, np. It’s going to rain. What are you going to do about it? - be able to, np. Will you be able to do it tomorrow? I regret not being able to help them. - would like to, np. What would you like to order?'
+  - id: G.CZ.5
+    text: 'Czasownik: Czasowniki regularne i nieregularne, np. listen-listened-listened; go-went-gone.'
+  - id: G.CZ.6
+    text: 'Czasownik: Imiesłów czynny i bierny, np. writing, written.'
+  - id: G.CZ.7
+    text: 'Czasownik: Czasowniki złożone (phrasal verbs), np. What are you looking for? Turn the radio down, please. My friend came up with a great idea. It took me an hour to figure out how to do the task. My boss looks down on everybody.'
+  - id: G.CZ.8
+    text: 'Czasownik: Czasy gramatyczne: - Present Simple, np. I am from Sweden. The shop is closed on Sundays. I do the shopping here every morning. Their plane lands at 7 p.m. The sun sets in the west. I have a new car. I will call you when the meeting starts. - Present Continuous, np. I’m writing an important email. We’re staying in the Rocamar Hotel. I’m getting tired. My parents are leaving on holiday tomorrow. I’m having lunch at the moment. While you’re getting ready, I’ll look for an umbrella. Why are you always packing at the last moment? - Present Perfect, np. We have just had dinner. I have been here since Monday. It’s the first time I have tried a passion fruit. The show has already finished. I will serve dinner as soon as you have set the table. - Present Perfect Continuous, np. We have been waiting here for ages! How long have you been living in this area? Have you been crying? I’ve been attending these classes every Tuesday since May. - Past Simple, np. We were a little worried about you. I bought this car yesterday. When she was younger, she was really shy. We went for a walk and then we had dinner in a restaurant. - Past Continuous, np. Yesterday at 5 p.m. I was swimming in the ocean. When we arrived, most of the guests were dancing. I wasn’t expecting you today! I was wondering if you could help me with this suitcase. - Past Perfect, np. The train had left before we reached the station. I felt I had been there before. By 1492 Columbus had made many sea voyages. It was the first time the neighbours had seen my new flat. - Past Perfect Continuous, np. I couldn’t believe they had been living here for so many years. - Future Simple, np. We will go on a trip next weekend. I hope it won’t rain tomorrow. I will take the big blue suitcase. When will I see you again? Will you help me? We will get up when we want. - Future Continuous, np. I’ll be working at five. - Future Perfect, np. I hope they will have arrived by the evening. By the time I retire, I hope I will have done many exciting things. - Future Perfect Continuous, np. In September I will have been working here for 20 years.'
+  - id: G.CZ.9
+    text: 'Czasownik: Tryb łączący, np. I suggest that you bring your own towel. I insist that he go home.'
+  - id: G.RZ.1
+    text: 'Rzeczownik: Nazwy rzeczy policzalnych, np. a car, an answer i niepoliczalnych, np. money, flour.'
+  - id: G.RZ.2
+    text: 'Rzeczownik: Liczba mnoga rzeczowników, np. a skirt - skirts, a child - children, a wife - wives, a baby - babies, a box - boxes, a sheep - sheep, a foot - feet, a passer-by - passers-by, an add-on - add-ons.'
+  - id: G.RZ.3
+    text: 'Rzeczownik: Rzeczowniki występujące tylko w formie pojedynczej, np. news, advice lub mnogiej, np. trousers, glasses.'
+  - id: G.RZ.4
+    text: 'Rzeczownik: Sposoby wyrażania posiadania i przynależności, np. the daughter’s wedding, the size of the room.'
+  - id: G.RZ.5
+    text: 'Rzeczownik: Rodzaj, np. an actor - an actress; a nephew - a niece; a cow - a bull.'
+  - id: G.RZ.6
+    text: 'Rzeczownik: Rzeczowniki złożone, np. toothpaste, a mother-in-law, a dance school.'
+  - id: G.PD.1
+    text: 'Przedimek: Przedimek nieokreślony, np. a house / an umbrella, a yellow box, a bar of chocolate; I have a small garden.'
+  - id: G.PD.2
+    text: 'Przedimek: Przedimek określony, np. the house of my dreams, the United States, the Himalayas, the table on the right, the most beautiful girl, play the guitar; I have a small garden. In the garden there are different flowers.'
+  - id: G.PD.3
+    text: 'Przedimek: Przedimek zerowy, np. lunch, furniture, Mount Everest; Dogs and cats are our favourite pets.'
+  - id: G.PM.1
+    text: 'Przymiotnik: Stopniowanie regularne i nieregularne, np. tall - taller - the tallest, elegant - more elegant - the most elegant, good - better - the best, little - less - the least.'
+  - id: G.PM.2
+    text: 'Przymiotnik: Użycie przymiotników z so i such np. She’s so beautiful. They are such nice people.'
+  - id: G.PM.3
+    text: 'Przymiotnik: Przymiotniki dzierżawcze, np. my, your.'
+  - id: G.PM.4
+    text: 'Przymiotnik: Przymiotniki po czasownikach postrzegania, np. It smells great.'
+  - id: G.PM.5
+    text: 'Przymiotnik: Przymiotniki używane w funkcji rzeczownika, np. the rich.'
+  - id: G.PS.1
+    text: 'Przysłówek: Stopniowanie regularne i nieregularne, np. early - earlier - the earliest, much - more - the most.'
+  - id: G.PS.2
+    text: 'Przysłówek: Użycie przysłówków: - o dwóch znaczeniowo różnych formach, np. He works too hard. He hardly sleeps. We arrived too late. She has put on weight lately. - too, np. You’re driving too fast. - enough, np. He’s not old enough to go abroad alone.'
+  - id: G.PS.3
+    text: 'Przysłówek: Miejsce przysłówka w zdaniu, np. You are always hungry! She never does the shopping on Sunday. I have never seen the Himalayas. Do it very carefully. My father works very hard. Little did he know what was going to happen.'
+  - id: G.ZA.1
+    text: 'Zaimek: Zaimki osobowe, np. I, you.'
+  - id: G.ZA.2
+    text: 'Zaimek: Zaimki dzierżawcze, np. mine, yours.'
+  - id: G.ZA.3
+    text: 'Zaimek: Zaimki zwrotne i emfatyczne, np. yourself, themselves.'
+  - id: G.ZA.4
+    text: 'Zaimek: Zaimki wskazujące, np. this, these.'
+  - id: G.ZA.5
+    text: 'Zaimek: Zaimki pytające, np. what, how, why.'
+  - id: G.ZA.6
+    text: 'Zaimek: Zaimki względne, np. who, which, that.'
+  - id: G.ZA.7
+    text: 'Zaimek: Zaimki wzajemne, np. each other, one another.'
+  - id: G.ZA.8
+    text: 'Zaimek: Zaimki nieokreślone, np. - some, any, no, every i złożenia z nimi - none, either, neither - many, much, few, a few, little, a little - another, other, others, the other, the others - every, each - enough - both, all - either - or, neither - nor.'
+  - id: G.ZA.9
+    text: 'Zaimek: Zaimki bezosobowe: you, one.'
+  - id: G.LI
+    text: 'Liczebnik: Liczebniki główne, porządkowe, ułamkowe i dziesiętne.'
+  - id: G.PI.1
+    text: 'Przyimek: Przyimki z określeniami miejsca, czasu, kierunku, odległości, przyczyny, sposobu, np. in London, at 7 p.m., on Sunday, in July, on Saturday evening, by bus, with a pen, look forward to hearing from sb.'
+  - id: G.PI.2
+    text: 'Przyimek: Przyimki po rzeczownikach, czasownikach i przymiotnikach, np. interest in, famous for, think of, objection to, compatible with, refer to.'
+  - id: G.SP
+    text: 'Spójniki: Spójniki, np. and, or, but, if, unless, that, till, until, when, where, while, after, before, as soon as, because, although, however, so, in spite of, despite, on condition that, yet, supposing, providing/provided that, so as, even though, whereas, as if, as though, in case.'
+  - id: G.SK.1
+    text: 'Składnia: Zdania oznajmujące: twierdzące, np. I’m seventeen years old. There’s too little time. I have been here before. I’m going to learn Japanese.; przeczące, np. I don’t know the answer to this question. I haven’t seen you for ages. There is no food in the fridge. I can’t do anything about it. Neither / None of my friends can drive a car.'
+  - id: G.SK.2
+    text: 'Składnia: Zdania pytające, np. How old are you? Where are you going? Who is this cake for? How long does it take to get to the airport? When did the match start? Do you have to do any housework today? What is your room like? What happened? Who invited you to the party? Who made you go there?'
+  - id: G.SK.3
+    text: 'Składnia: Zdania rozkazujące, np. Put the kettle on. Don’t tell me what to do. Let’s go there together.'
+  - id: G.SK.4
+    text: 'Składnia: Zdania wykrzyknikowe, np. How nice of you! What wonderful scenery!'
+  - id: G.SK.5
+    text: 'Składnia: Zdania z podmiotem it, np. It’s half past two. It’s getting cloudy. It’s really great here. It was only last week that he was awarded that prize. It’s worth having a look inside the building. It’s no use trying to convince him.'
+  - id: G.SK.6
+    text: 'Składnia: Zdania z podmiotem there, np. There are too many people in this room. There weren’t any clouds in the sky when we left. There will be over a thousand people at the concert. There are bound to be problems.'
+  - id: G.SK.7
+    text: 'Składnia: Zdania z dwoma dopełnieniami, np. My boyfriend brought me wonderful flowers.'
+  - id: G.SK.8
+    text: 'Składnia: Strona bierna, np. It is made of wood. The building was destroyed by the storm. The parcel has just been delivered. The meal will be served in a moment. It must be finished today. His every step is being watched. He is/was believed to have robbed a bank. I was made to give a speech. The curtains must have been made of special fabric. She likes being admired. The meeting had to be cancelled.'
+  - id: G.SK.9
+    text: 'Składnia: Pytania typu question tags, np. He’s English, isn’t he? Give me the book, will you? i dopowiedzenia, np. So do I. Nor/Neither do I.'
+  - id: G.SK.10
+    text: 'Składnia: Pytania pośrednie, np. Can you tell me what time it is? Could you tell me where I should turn? I don’t know where everybody is.'
+  - id: G.SK.11
+    text: 'Składnia: Mowa zależna, np. My mum said she was tired. The teacher told me to answer the question. The neighbour asked me not to play music too loudly. A doctor wanted to know what was wrong. I wanted to know when the bus would come. I asked mum how many cakes she had bought for the party. The security guard accused me of shoplifting. The policeman denied having heard about the burglary. The man objected to having the meeting interrupted.'
+  - id: G.SK.12
+    text: 'Składnia: Zdania współrzędnie złożone, np. I called my friend and asked him to help me. He came to the meeting but refused to accept our offer.'
+  - id: G.SK.13
+    text: 'Składnia: Zdania podrzędnie złożone: - podmiotowe, np. What I know about it is confidential. - orzecznikowe, np. The problem is that we need help. - dopełnieniowe, np. He promised that he would come soon. He’d like everyone to enjoy the party. All I did was (to) send him an apology. - przydawkowe, np. The train that we wanted to take was delayed. My aunt, who has been helping our family for years, is a rich duchess. - okolicznikowe: celu, np. I phoned him (in order) to tell him the news. The Government passed that law so (that) this new type of crime could be punished. I did it so as to save him time. ; czasu, np. Say your name when they ask you. ; miejsca, np. They found themselves where they had never been before.; porównawcze, np. Sylvia’s garden is not as/so big as Margaret’s (is). I respect him more than words can say. Jake has as much courage as his older brother (has). The older I get, the happier I am. She speaks several languages, as do her parents.; przyczyny, np. I lent him the book because he asked me to. As it was quite late, we went straight home.; przyzwolenia, np. Although he was big and strong, he didn’t want to fight.; skutku, np. I worked till late so I was tired.; sposobu, np. Do as I tell you; stopnia, np. He was so engaged in his work that he didn’t hear anyone.'
+  - id: G.SK.14
+    text: 'Składnia: Zdania warunkowe (typu 0, I, II, III), np. If you enter the room, an alarm goes off. If it rains tomorrow, we will stay at home. If he changed his ways, he’d have more friends. If I had known about your victory, I would have called to congratulate you.'
+  - id: G.SK.15
+    text: 'Składnia: Zdania wyrażające życzenie, preferencje lub przypuszczenie, np. - wish, np. I wish you were here. I wish they would cancel the meeting. I wish we had left earlier. - it’s time, np. It’s (high) time he found a job. - had better, np. You’d better (not) come tomorrow. - would rather, np. I would rather (not) go there. They would rather you didn’t smoke here. - if only, np. If only we could drive faster! If only I had listened to you. - as if / as though, np. She felt as if / as though all of her worries had gone.'
+  - id: G.SK.16
+    text: 'Składnia: Konstrukcje bezokolicznikowe, np. I promise to write every day. It’s difficult for me to decide. I want you to do it. I’m glad to see you. I have many letters to write. I’d prefer to fly rather than travel by bus. Will you let me go there? Don’t make me laugh. When am I supposed to return the books? It was surprising to hear his name mentioned. They were about to leave when I arrived. I saw him do a trick. oraz gerundialne, np. I enjoy swimming and sunbathing. I couldn’t help reading your message. I was excited about getting birthday presents. I prefer skiing to snowboarding. I couldn’t remember writing the letter. I heard him singing. I’m not used to getting up so early. There’s no hope of their winning the match.'
+  - id: G.SK.17
+    text: 'Składnia: Konstrukcje: have/get something done, have sb do sth, get sb to do sth., np. He had his room painted yesterday. I must get it done tomorrow. I will have Mike cook dinner next time we meet.'
+  # Informator CKE 2024/2025, wypowiedź pisemna na poziomie rozszerzonym (rozdz. 1.3.4, 1.3.5, 1.3.8, 1.3.9)
+  - id: WP.1
+    text: 'Formy wypowiedzi (1.3.4, poziom rozszerzony): tekst argumentacyjny (list formalny, rozprawka, artykuł publicystyczny) z elementami np. opisu, relacjonowania, sprawozdania, recenzji, pogłębionej argumentacji. Charakterystyka zadania: jedno zadanie; dwa tematy w języku polskim, zdający wybiera jeden z nich i tworzy tekst; każdy temat zawiera dwa elementy, które zdający powinien omówić w wypowiedzi. Długość wypowiedzi: 200-250 wyrazów.'
+  - id: WP.2
+    text: 'Punktacja (1.3.4, poziom rozszerzony): zgodność z poleceniem: od 0 do 5 punktów, spójność i logika wypowiedzi: od 0 do 2 punktów, zakres środków językowych: od 0 do 3 punktów, poprawność środków językowych: od 0 do 3 punktów. Udział w wyniku sumarycznym: 22%.'
+  - id: WP.3
+    text: 'Rozprawka (1.3.5) to wypowiedź, w której zdający rozważa zagadnienie podane w poleceniu, przedstawiając argumenty, wspierając je dodatkowymi wyjaśnieniami oraz/lub przykładami. Autor rozprawki, zależnie od tematu, powinien wyrazić aprobatę albo dezaprobatę wobec omawianego zagadnienia albo przedstawić argumenty za i przeciw, odpowiednio sygnalizując przyjęty schemat w tezie. Dobrze napisana rozprawka: zawiera we wstępie zgodną z tematem, jasno sformułowaną tezę, która zapowiada oczekiwaną strukturę rozprawki; w rozwinięciu omawia zagadnienie w sposób przejrzysty, logiczny; wszystkie argumenty przedstawione w rozwinięciu konsekwentnie wspierają postawioną tezę; zawiera podsumowanie zgodne z tezą oraz argumentacją przedstawioną w rozwinięciu; charakteryzuje się stylem formalnym.'
+  - id: WP.4
+    text: 'Artykuł publicystyczny (1.3.5): zdający wyraża swoje stanowisko wobec problemu/zjawiska społecznego wskazanego w poleceniu. Celem artykułu jest rzeczowe przedstawienie omawianej kwestii. Artykuł może zawierać elementy opisu, sprawozdania, recenzji, komentarze odautorskie, ocenę faktów, elementy opinii oraz może także podejmować próbę kształtowania opinii czytelników. Dobrze napisany artykuł: ma tytuł przyciągający uwagę czytelnika; zawiera wstęp, w którym autor stara się zachęcić czytelnika do przeczytania tekstu, np. przywołując fakt lub anegdotę, sygnalizując temat artykułu w formie pytania, używając barwnego języka; może zawierać pytania zachęcające czytelnika do dalszych rozważań na temat poruszany w tekście; zawiera zakończenie, zgodne z treścią artykułu.'
+  - id: WP.5
+    text: 'List formalny (1.3.5) jest napisany w odpowiedzi na sytuację określoną w zadaniu egzaminacyjnym. Może to być np. list czytelnika do gazety/czasopisma lub list mieszkańca do władz miasta. List może zawierać elementy opisu, sprawozdania, recenzji itp. Dobrze napisany list formalny: zawiera we wstępie określenie celu, w jakim został napisany; omawia dane zagadnienie w sposób przejrzysty i logiczny; zawiera elementy typowe dla formy, w tym odpowiedni zwrot rozpoczynający i odpowiedni zwrot kończący.'
+  - id: WP.6
+    text: 'Zgodność z poleceniem (1.3.8): ocenia się elementy treści (wstęp, pierwszy i drugi element tematu, podsumowanie, fragmenty odbiegające od tematu i/lub nie na temat; każdy na skali 2-1-0) oraz elementy formy (elementy charakterystyczne dla formy: rozprawka, teza umiejscowiona we wstępie; artykuł, wypowiedź zatytułowana; list formalny, odpowiedni zwrot rozpoczynający i kończący; kompozycja; segmentacja; długość pracy w granicach 180-280 wyrazów; każdy na skali 1-0). Teza musi zapowiadać oczekiwaną strukturę rozprawki. Realizacja elementu tematu na 2 punkty: wieloaspektowa oraz/lub pogłębiona (np. wsparta przykładami, szczegółowo omówiona).'
+  - id: WP.7
+    text: 'Spójność i logika wypowiedzi, zakres i poprawność środków językowych (1.3.8): spójność i logika 2 pkt, gdy wypowiedź zawiera najwyżej 2 usterki w spójności oraz/lub w logice; zakres środków językowych ocenia zróżnicowanie i precyzję środków leksykalnych oraz struktur gramatycznych (unikanie wyrazów o wysokim stopniu pospolitości, takich jak nice, great, interesting); rażące/liczne uchybienia w stosowności i/lub jednolitości stylu obniżają punktację za zakres o 1 punkt; poprawność środków językowych uwzględnia błędy gramatyczne, leksykalne, ortograficzne i interpunkcyjne.'
+  - id: WP.8
+    text: 'Uwagi dodatkowe i liczenie wyrazów (1.3.8, 1.3.9): jeżeli wypowiedź zawiera mniej niż 160 wyrazów, jest oceniana wyłącznie w kryterium zgodności z poleceniem; jeżeli za zgodność z poleceniem przyznano 0 punktów, we wszystkich pozostałych kryteriach przyznaje się 0 punktów; jeżeli przyznano 1 punkt, w pozostałych kryteriach można przyznać maksymalnie po 1 punkcie. Liczone są wyrazy oddzielone spacją; formy skrócone (don’t, can’t) i wyrazy łączone dywizem liczone są jako jeden wyraz; podpis nie jest uwzględniany w liczbie wyrazów.'

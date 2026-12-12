@@ -57,7 +57,7 @@ export function ClozeGame({ item, onAnswered }: { item: Cloze; onAnswered?: (ok:
         </button>
       ) : (
         <div className={`feedback ${allOk ? 'is-correct' : 'is-wrong'}`} role="status">
-          <FeedbackTitle correct={!!allOk}>{allOk ? (anyLoose ? 'Dobrze — uważaj na polskie znaki' : 'Dobrze!') : 'Nie tym razem'}</FeedbackTitle>
+          <FeedbackTitle correct={!!allOk}>{allOk ? (anyLoose ? 'Dobrze, ale uważaj na polskie znaki' : 'Dobrze!') : 'Nie tym razem'}</FeedbackTitle>
           {!allOk || anyLoose ? (
             <p>
               Poprawnie:{' '}

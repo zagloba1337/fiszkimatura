@@ -1,4 +1,4 @@
-# Matematyka (rozszerzona) — Stereometria: położenie prostych, prostopadłość prostej i płaszczyzny, trzy prostopadłe, kąty, przekroje, objętości, bryły podobne.
+# Matematyka (rozszerzona): Stereometria: położenie prostych, prostopadłość prostej i płaszczyzny, trzy prostopadłe, kąty, przekroje, objętości, bryły podobne.
 id: mat-stereometria
 subject: matematyka
 title: Stereometria
@@ -7,24 +7,27 @@ order: 120
 items:
   - id: mat-stereo-001
     type: card
+    cke: X.1
     difficulty: 1
     title: Proste w przestrzeni
     body: |-
-      Dwie różne proste w przestrzeni mogą się przecinać, być równoległe albo być **skośne** — nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie.
+      Dwie różne proste w przestrzeni mogą się przecinać, być równoległe albo być **skośne**, czyli nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie.
 
       Proste skośne mogą być prostopadłe, np. krawędź podstawy i nieprzecinająca jej pionowa krawędź boczna sześcianu.
 
   - id: mat-stereo-002
     type: card
+    cke: X.1R
     difficulty: 2
     title: Prosta prostopadła do płaszczyzny
     body: |-
-      Jeśli prosta jest prostopadła do dwóch **przecinających się** prostych płaszczyzny, to jest prostopadła do tej płaszczyzny — czyli do każdej prostej w niej leżącej.
+      Jeśli prosta jest prostopadła do dwóch **przecinających się** prostych płaszczyzny, to jest prostopadła do tej płaszczyzny, czyli do każdej prostej w niej leżącej.
 
       Prostopadłość do dwóch prostych równoległych nie wystarcza.
 
   - id: mat-stereo-003
     type: card
+    cke: X.1R
     difficulty: 3
     title: Twierdzenie o trzech prostych prostopadłych
     body: |-
@@ -32,10 +35,11 @@ items:
 
   - id: mat-stereo-004
     type: card
+    cke: X.2
     difficulty: 2
     title: Kąty w bryłach
     body: |-
-      **Kąt między prostą a płaszczyzną** — kąt między prostą a jej rzutem prostokątnym na płaszczyznę.
+      **Kąt między prostą a płaszczyzną** to kąt między prostą a jej rzutem prostokątnym na płaszczyznę.
 
       **Kąt dwuścienny** mierzymy kątem liniowym: z punktu krawędzi prowadzimy w obu ścianach półproste prostopadłe do krawędzi.
 
@@ -43,27 +47,30 @@ items:
 
   - id: mat-stereo-005
     type: card
+    cke: X.5
     difficulty: 1
-    title: Objętości brył — związki
+    title: 'Objętości brył: związki'
     body: |-
       Wzory są na karcie; warto rozumieć ich budowę:
 
       - ostrosłup ma $\frac{1}{3}$ objętości graniastosłupa o tej samej podstawie i wysokości; tak samo stożek względem walca
       - walec i stożek to „graniastosłup” i „ostrosłup” o podstawie będącej kołem
-      - objętość walca i stożka zależy od $r^2$ i od $H$: podwojenie promienia zwiększa ją 4 razy, a podwojenie wysokości — 2 razy
+      - objętość walca i stożka zależy od $r^2$ i od $H$: podwojenie promienia zwiększa ją 4 razy, a podwojenie wysokości 2 razy
       - objętość kuli zależy od $r^3$, a pole jej powierzchni od $r^2$
 
   - id: mat-stereo-006
     type: card
+    cke: X.6
     difficulty: 2
     title: Bryły podobne i przekroje
     body: |-
       Dla brył podobnych w skali $k$: pola powierzchni są w stosunku $k^2$, objętości w stosunku $k^3$.
 
-      Przekrój sześcianu płaszczyzną może być trójkątem, czworokątem, pięciokątem lub sześciokątem. Przekrój osiowy walca to prostokąt, a stożka — trójkąt równoramienny.
+      Przekrój sześcianu płaszczyzną może być trójkątem, czworokątem, pięciokątem lub sześciokątem. Przekrój osiowy walca to prostokąt, a przekrój osiowy stożka to trójkąt równoramienny.
 
   - id: mat-stereo-007
     type: mcq
+    cke: X.5
     difficulty: 1
     question: 'Stożek i walec mają podstawy o tym samym promieniu i równe objętości. Jak wysokość stożka ma się do wysokości walca?'
     options:
@@ -76,6 +83,7 @@ items:
 
   - id: mat-stereo-008
     type: mcq
+    cke: X.6
     difficulty: 2
     question: 'Bryły są podobne w skali $k$. Stosunek ich objętości wynosi:'
     options:
@@ -88,6 +96,7 @@ items:
 
   - id: mat-stereo-009
     type: mcq
+    cke: X.3
     difficulty: 3
     question: 'Kąt nachylenia ściany bocznej ostrosłupa prawidłowego czworokątnego do płaszczyzny podstawy to kąt między:'
     options:
@@ -100,6 +109,7 @@ items:
 
   - id: mat-stereo-010
     type: mcq
+    cke: X.2R
     difficulty: 3
     question: 'Który wielokąt NIE może być przekrojem sześcianu płaszczyzną?'
     options:
@@ -108,10 +118,11 @@ items:
       - pięciokąt
       - trójkąt
     answer: 0
-    explanation: 'Sześcian ma 6 ścian, a każdy bok przekroju leży w innej ścianie — więc przekrój ma najwyżej 6 boków.'
+    explanation: 'Sześcian ma 6 ścian, a każdy bok przekroju leży w innej ścianie, więc przekrój ma najwyżej 6 boków.'
 
   - id: mat-stereo-011
     type: mcq
+    cke: X.3
     difficulty: 2
     question: 'Kąt nachylenia krawędzi bocznej ostrosłupa prawidłowego do płaszczyzny podstawy to kąt między tą krawędzią a:'
     options:
@@ -124,6 +135,7 @@ items:
 
   - id: mat-stereo-012
     type: tf
+    cke: X.1
     difficulty: 2
     statement: Dwie proste prostopadłe w przestrzeni zawsze mają punkt wspólny.
     answer: false
@@ -131,6 +143,7 @@ items:
 
   - id: mat-stereo-013
     type: tf
+    cke: X.1R
     difficulty: 2
     statement: 'Jeśli prosta jest prostopadła do dwóch przecinających się prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
     answer: true
@@ -138,20 +151,23 @@ items:
 
   - id: mat-stereo-014
     type: tf
+    cke: X.1R
     difficulty: 3
     statement: 'Jeśli prosta jest prostopadła do dwóch równoległych prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
     answer: false
-    explanation: 'Proste muszą się przecinać. Prosta prostopadła do dwóch prostych równoległych nie musi być prostopadła do płaszczyzny — może nawet w niej leżeć.'
+    explanation: 'Proste muszą się przecinać. Prosta prostopadła do dwóch prostych równoległych nie musi być prostopadła do płaszczyzny; może nawet w niej leżeć.'
 
   - id: mat-stereo-015
     type: tf
+    cke: X.4
     difficulty: 1
     statement: Przekrój osiowy stożka jest trójkątem równoramiennym.
     answer: true
-    explanation: 'Ramionami są dwie tworzące stożka, a podstawą — średnica podstawy stożka.'
+    explanation: 'Ramionami są dwie tworzące stożka, a podstawą jest średnica podstawy stożka.'
 
   - id: mat-stereo-016
     type: tf
+    cke: X.6
     difficulty: 2
     statement: Podwojenie wszystkich wymiarów bryły podwaja jej objętość.
     answer: false
@@ -159,23 +175,27 @@ items:
 
   - id: mat-stereo-017
     type: flashcard
+    cke: X.1R
     difficulty: 3
     front: Twierdzenie o trzech prostych prostopadłych
     back: 'Prosta leżąca w płaszczyźnie jest prostopadła do prostej przebijającej tę płaszczyznę (nie prostopadłej do niej) wtedy i tylko wtedy, gdy jest prostopadła do rzutu prostokątnego tej prostej na płaszczyznę.'
 
   - id: mat-stereo-018
     type: flashcard
+    cke: X.5
     difficulty: 1
     front: Jak zmienią się objętość i pole powierzchni kuli, gdy promień wzrośnie 3 razy?
     back: 'Objętość wzrośnie $3^3 = 27$ razy, a pole powierzchni $3^2 = 9$ razy (objętość zależy od $r^3$, pole od $r^2$).'
 
   - id: mat-stereo-019
     type: cloze
+    cke: X.1
     difficulty: 1
     text: 'Proste, które nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie, nazywamy [[skośnymi]].'
 
   - id: mat-stereo-020
     type: pairs
+    cke: X.5
     difficulty: 1
     prompt: Dopasuj zmianę wymiarów walca do zmiany jego objętości
     pairs:

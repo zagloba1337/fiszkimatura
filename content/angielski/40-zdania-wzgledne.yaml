@@ -1,30 +1,33 @@
-# Język angielski (rozszerzony) — zdania względne (przydawkowe) i imiesłowowe.
+# Język angielski (rozszerzony): zdania względne (przydawkowe) i imiesłowowe.
 id: ang-zdania-wzgledne
 subject: angielski
 title: Zdania względne
-cke: I. Znajomość środków językowych — gramatyka (zaimki względne, zdania przydawkowe)
+cke: I. Znajomość środków językowych, gramatyka (zaimki względne, zdania przydawkowe)
 order: 40
 items:
   - id: ang-rel-001
+    cke: G.ZA.6
     type: card
     difficulty: 1
     title: Zaimki względne
     body: |-
-      - **who** — ludzie; **which** — rzeczy i zwierzęta
-      - **that** — ludzie i rzeczy (tylko w zdaniach definiujących)
-      - **whose** — czyj: *the girl whose father is a pilot*
-      - **where** — miejsce; **when** — czas; **why** — przyczyna (*the reason why*)
+      - **who**: ludzie; **which**: rzeczy i zwierzęta
+      - **that**: ludzie i rzeczy (tylko w zdaniach definiujących)
+      - **whose** (czyj): *the girl whose father is a pilot*
+      - **where**: miejsce; **when**: czas; **why**: przyczyna (*the reason why*)
 
   - id: ang-rel-002
+    cke: G.SK.13
     type: card
     difficulty: 2
     title: Defining i non-defining
     body: |-
-      **Defining** — wskazuje, o kogo/co chodzi; bez przecinków: *The train that we wanted to take was delayed.*
+      **Defining**: wskazuje, o kogo/co chodzi; bez przecinków, np. *The train that we wanted to take was delayed.*
 
-      **Non-defining** — dodatkowa informacja, w przecinkach; nie używamy *that* i nie pomijamy zaimka: *My aunt, who has been helping our family for years, is a rich duchess.*
+      **Non-defining**: dodatkowa informacja, w przecinkach; nie używamy *that* i nie pomijamy zaimka, np. *My aunt, who has been helping our family for years, is a rich duchess.*
 
   - id: ang-rel-003
+    cke: G.SK.13
     type: card
     difficulty: 2
     title: Pomijanie zaimka
@@ -34,17 +37,19 @@ items:
       Nie można, gdy jest **podmiotem**: *The man who called you is my uncle.*
 
   - id: ang-rel-004
+    cke: G.SK.13
     type: card
     difficulty: 3
     title: Przyimek w zdaniu względnym
     body: |-
-      Styl formalny — przyimek przed zaimkiem, wtedy tylko **whom / which**: *the person to whom I spoke*, *the company for which she works*.
+      Styl formalny: przyimek przed zaimkiem, wtedy tylko **whom / which**: *the person to whom I spoke*, *the company for which she works*.
 
-      Styl nieformalny — przyimek na końcu: *the person (who) I spoke to*.
+      Styl nieformalny: przyimek na końcu: *the person (who) I spoke to*.
 
       Po przyimku nie stawiamy *that* ani *who*.
 
   - id: ang-rel-005
+    cke: G.SK.13
     type: card
     difficulty: 3
     title: which o całym zdaniu i kwantyfikatory
@@ -54,6 +59,7 @@ items:
       Kwantyfikator + *of whom / of which*: *I have two brothers, both of whom live abroad.* *She bought ten books, most of which were novels.*
 
   - id: ang-rel-006
+    cke: G.CZ.6
     type: card
     difficulty: 3
     title: Skrócone zdania względne
@@ -64,6 +70,7 @@ items:
       - biernie, **III forma**: *The house built in 1900 is a museum now.* (= which was built)
 
   - id: ang-rel-007
+    cke: G.ZA.6
     type: mcq
     difficulty: 1
     question: "That's the woman ___ son plays for Chelsea."
@@ -76,6 +83,7 @@ items:
     explanation: "Przynależność (jej syn) → *whose*. *Who's* = *who is/who has*."
 
   - id: ang-rel-008
+    cke: G.SK.13
     type: mcq
     difficulty: 1
     question: "Kraków, ___ I spent my childhood, is my favourite city."
@@ -88,6 +96,7 @@ items:
     explanation: "Miejsce, w którym coś się działo → *where* (= *in which*). *That* nie występuje w zdaniach z przecinkami."
 
   - id: ang-rel-009
+    cke: G.SK.13
     type: mcq
     difficulty: 2
     question: "He failed his driving test again, ___ upset him a lot."
@@ -100,6 +109,7 @@ items:
     explanation: "Odniesienie do całego wcześniejszego zdania → *, which*."
 
   - id: ang-rel-010
+    cke: G.SK.13
     type: mcq
     difficulty: 3
     question: "I have two brothers, both of ___ live abroad."
@@ -112,6 +122,7 @@ items:
     explanation: "Po *of* w zdaniu względnym o osobach → *whom*. *Both of them* wymagałoby nowego zdania lub spójnika."
 
   - id: ang-rel-011
+    cke: G.SK.13
     type: tf
     difficulty: 1
     statement: "W zdaniach względnych typu non-defining (w przecinkach) można użyć *that*."
@@ -119,6 +130,7 @@ items:
     explanation: "W non-defining używamy *who / which*, nigdy *that*."
 
   - id: ang-rel-012
+    cke: G.SK.13
     type: tf
     difficulty: 2
     statement: "Zdanie *The film what we saw was boring* jest poprawne."
@@ -126,6 +138,7 @@ items:
     explanation: "Po rzeczowniku używamy *that/which* (lub pomijamy zaimek). *What* = *the thing that*: *What I need is a holiday.*"
 
   - id: ang-rel-013
+    cke: G.CZ.6
     type: tf
     difficulty: 2
     statement: "*The girl talking to Tom is my cousin* znaczy to samo co *The girl who is talking to Tom is my cousin*."
@@ -133,36 +146,42 @@ items:
     explanation: "Imiesłów czynny *-ing* skraca zdanie względne w stronie czynnej."
 
   - id: ang-rel-014
+    cke: G.SK.13
     type: flashcard
     difficulty: 2
     front: "the reason why / the day when"
     back: "*why* po *reason*, *when* po rzeczownikach określających czas: *That's the reason why I left.* *I remember the day (when) we met.*"
 
   - id: ang-rel-015
+    cke: G.SK.13
     type: flashcard
     difficulty: 3
     front: "Zaimek względny po przyimku (styl formalny)"
     back: "*whom* (osoby) / *which* (rzeczy): *the committee to which I applied*; nigdy *to that* ani *to who*."
 
   - id: ang-rel-016
+    cke: G.SK.13
     type: cloze
     difficulty: 2
     text: "The hotel [[where|in which|at which]] we stayed was right on the beach."
     explanation: "Miejsce → *where*, w stylu formalnym *in/at which*."
 
   - id: ang-rel-017
+    cke: G.ZA.6
     type: cloze
     difficulty: 1
     text: "My brother, [[who]] lives in Leeds, is a doctor."
     explanation: "Non-defining o osobie → tylko *who* (nie *that*)."
 
   - id: ang-rel-018
+    cke: G.CZ.6
     type: cloze
     difficulty: 3
-    text: "The car [[stolen]] from our street last night has been found. (steal — jedno słowo)"
+    text: "The car [[stolen]] from our street last night has been found. (steal, jedno słowo)"
     explanation: "Skrócone zdanie względne w stronie biernej: *stolen* = *which was stolen*."
 
   - id: ang-rel-019
+    cke: G.ZA.6
     type: pairs
     difficulty: 1
     prompt: Dopasuj zaimek względny do jego użycia
@@ -175,6 +194,7 @@ items:
       - ["why", "przyczyna (po *reason*)"]
 
   - id: ang-rel-020
+    cke: G.SK.13
     type: tf
     difficulty: 2
     statement: "W zdaniu *The man called you yesterday is my uncle* poprawnie pominięto zaimek względny."

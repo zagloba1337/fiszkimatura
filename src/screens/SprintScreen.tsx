@@ -106,7 +106,7 @@ function Sprint({ scope }: { scope: Scope }) {
       <main className="page center quiz-end">
         <p className="eyebrow">Sprint · {scopeLabel(scope)}</p>
         <h1 className="page-title">{SPRINT_SECONDS} sekund</h1>
-        <p className="muted">Odpowiadaj jak najszybciej. Trzy trafienia z rzędu podbijają mnożnik punktów — pomyłka go zeruje.</p>
+        <p className="muted">Odpowiadaj jak najszybciej. Trzy trafienia z rzędu podbijają mnożnik punktów, a pomyłka go zeruje.</p>
         {best > 0 && <p>Twój rekord: <strong>{best}</strong></p>}
         <div className="actions">
           <button type="button" className="btn btn--primary btn--lg" onClick={start}>Start</button>

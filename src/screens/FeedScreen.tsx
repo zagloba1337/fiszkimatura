@@ -76,7 +76,7 @@ function Feed({ scope }: { scope: Scope }) {
           <p className="muted">Tu jeszcze nic nie ma.</p>
         </div>
       ) : (
-        <div className="feed" ref={container} tabIndex={0} aria-label="Feed z teorią — przewijaj w dół">
+        <div className="feed" ref={container} tabIndex={0} aria-label="Feed z teorią, przewijaj w dół">
           {queue.slice(0, Math.min(rendered, queue.length)).map((entry, i) => (
             <section key={`${entry.item.id}-${i}`} className="slide" data-index={i}>
               <ItemView

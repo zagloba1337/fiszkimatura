@@ -1,4 +1,4 @@
-# Fizyka (rozszerzona) — Optyka: odbicie, załamanie, całkowite wewnętrzne odbicie, siatka dyfrakcyjna, soczewki.
+# Fizyka (rozszerzona), Optyka: odbicie, załamanie, całkowite wewnętrzne odbicie, siatka dyfrakcyjna, soczewki.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
 id: fiz-optyka
 subject: fizyka
@@ -8,6 +8,7 @@ order: 150
 items:
   - id: fiz-opt-001
     type: card
+    cke: X.6
     difficulty: 1
     title: Prawo odbicia
     body: |-
@@ -17,87 +18,95 @@ items:
 
   - id: fiz-opt-002
     type: card
+    cke: X.6
     difficulty: 1
     title: Prawo załamania
     body: |-
       $$\frac{\sin\alpha}{\sin\beta} = \frac{v_1}{v_2} = \frac{n_2}{n_1}$$
       gdzie:
-      - $\alpha$ — kąt padania, $\beta$ — kąt załamania (mierzone od normalnej)
-      - $v_1$, $v_2$ — prędkości światła w ośrodku 1 i 2 [m/s]
-      - $n_1$, $n_2$ — współczynniki załamania ośrodków (bez jednostki); $n = c/v$
+      - $\alpha$: kąt padania, $\beta$: kąt załamania (mierzone od normalnej)
+      - $v_1$, $v_2$: prędkości światła w ośrodku 1 i 2 [m/s]
+      - $n_1$, $n_2$: współczynniki załamania ośrodków (bez jednostki); $n = c/v$
 
       Przy przejściu do ośrodka o większym $n$ (optycznie gęstszego) światło zwalnia, a promień załamuje się **ku normalnej**. Częstotliwość się nie zmienia, długość fali maleje.
 
   - id: fiz-opt-003
     type: card
+    cke: X.7
     difficulty: 2
     title: Całkowite wewnętrzne odbicie i światłowód
     body: |-
       Gdy światło przechodzi z ośrodka o większym $n_1$ do ośrodka o mniejszym $n_2$, a kąt padania jest nie mniejszy od **kąta granicznego**, całe światło się odbija:
       $$\sin\alpha_{gr} = \frac{n_2}{n_1}$$
-      ($\alpha_{gr}$ — kąt graniczny, $n_1 > n_2$.)
+      ($\alpha_{gr}$ to kąt graniczny, $n_1 > n_2$.)
       Światłowód: rdzeń ma większy współczynnik załamania niż płaszcz, więc światło biegnie wewnątrz, odbijając się całkowicie od ich granicy.
 
   - id: fiz-opt-004
     type: card
+    cke: X.4
     difficulty: 2
     title: Światło białe i rozszczepienie
     body: |-
       Światło białe jest mieszaniną fal elektromagnetycznych o różnych częstotliwościach (światło widzialne: ok. 380–780 nm).
 
-      Współczynnik załamania szkła zależy od długości fali — jest największy dla fioletu. Dlatego pryzmat rozszczepia światło białe, a światło fioletowe załamuje się najsilniej.
+      Współczynnik załamania szkła zależy od długości fali: jest największy dla fioletu. Dlatego pryzmat rozszczepia światło białe, a światło fioletowe załamuje się najsilniej.
 
   - id: fiz-opt-005
     type: card
+    cke: X.5
     difficulty: 2
     title: Światło laserowe
     body: |-
       Wiązka lasera jest:
 
-      - **monochromatyczna** — ma jedną, ściśle określoną długość fali,
-      - **spójna** — fale mają zgodne fazy,
-      - **skolimowana** — wąska i prawie równoległa, słabo się rozbiega.
+      - **monochromatyczna**: ma jedną, ściśle określoną długość fali,
+      - **spójna**: fale mają zgodne fazy,
+      - **skolimowana**: wąska i prawie równoległa, słabo się rozbiega.
 
   - id: fiz-opt-006
     type: card
+    cke: X.14
     difficulty: 2
     title: Siatka dyfrakcyjna
     body: |-
       Kierunki jasnych prążków spełniają warunek:
       $$d\sin\alpha_n = n\lambda$$
       gdzie:
-      - $d$ — stała siatki, odległość między sąsiednimi szczelinami [m]
-      - $\alpha_n$ — kąt między kierunkiem prążka a kierunkiem wiązki padającej
-      - $n = 0, 1, 2, \ldots$ — rząd widma (prążka)
-      - $\lambda$ — długość fali [m]
+      - $d$: stała siatki, odległość między sąsiednimi szczelinami [m]
+      - $\alpha_n$: kąt między kierunkiem prążka a kierunkiem wiązki padającej
+      - $n = 0, 1, 2, \ldots$: rząd widma (prążka)
+      - $\lambda$: długość fali [m]
 
       Większa długość fali daje większy kąt odchylenia: światło czerwone jest odchylane bardziej niż fioletowe. W świetle białym prążek zerowy jest biały, a w kolejnych rzędach powstają barwne widma.
 
   - id: fiz-opt-007
     type: card
+    cke: X.15
     difficulty: 2
     title: Ogniskowa i zdolność skupiająca soczewki
     body: |-
       Ogniskowa zależy od promieni krzywizny powierzchni i od współczynnika załamania soczewki względem otoczenia:
       $$\frac1f = \left(\frac{n_s}{n_o} - 1\right)\left(\pm\frac1{R_1} \pm \frac1{R_2}\right)$$
-      $n_s$ — współczynnik załamania materiału soczewki, $n_o$ — otoczenia, $R_1$, $R_2$ — promienie krzywizny powierzchni [m]; znak „+” dla powierzchni wypukłej, „−” dla wklęsłej (jak w tablicach CKE). Zdolność skupiająca $Z = 1/f$ ($f$ w metrach), jednostka dioptria ($1\,\mathrm{D} = 1\,\mathrm{m^{-1}}$). Dla soczewki rozpraszającej $f$ i $Z$ są ujemne.
+      gdzie $n_s$ to współczynnik załamania materiału soczewki, $n_o$ to współczynnik załamania otoczenia, a $R_1$, $R_2$ to promienie krzywizny powierzchni [m]; znak „+” dla powierzchni wypukłej, „−” dla wklęsłej (jak w tablicach CKE). Zdolność skupiająca $Z = 1/f$ ($f$ w metrach), jednostka dioptria ($1\,\mathrm{D} = 1\,\mathrm{m^{-1}}$). Dla soczewki rozpraszającej $f$ i $Z$ są ujemne.
 
   - id: fiz-opt-008
     type: card
+    cke: X.16
     difficulty: 2
     title: Obrazy w soczewce skupiającej
     body: |-
       $$\frac1f = \frac1x + \frac1y, \qquad p = \frac{|y|}{x}$$
-      $f$ — ogniskowa, $x$ — odległość przedmiotu od soczewki, $y$ — odległość obrazu ($y < 0$ — obraz pozorny), $p$ — powiększenie (bez jednostki).
+      gdzie $f$ to ogniskowa, $x$ to odległość przedmiotu od soczewki, $y$ to odległość obrazu ($y < 0$ oznacza obraz pozorny), a $p$ to powiększenie (bez jednostki).
 
-      - $x > 2f$ — obraz rzeczywisty, odwrócony, pomniejszony,
-      - $f < x < 2f$ — rzeczywisty, odwrócony, powiększony,
-      - $x < f$ — pozorny, prosty, powiększony (lupa).
+      - $x > 2f$: obraz rzeczywisty, odwrócony, pomniejszony,
+      - $f < x < 2f$: rzeczywisty, odwrócony, powiększony,
+      - $x < f$: pozorny, prosty, powiększony (lupa).
 
       Soczewka rozpraszająca daje zawsze obraz pozorny, prosty i pomniejszony.
 
   - id: fiz-opt-009
     type: mcq
+    cke: X.6
     difficulty: 2
     question: Kiedy może zajść całkowite wewnętrzne odbicie?
     options:
@@ -110,6 +119,7 @@ items:
 
   - id: fiz-opt-010
     type: mcq
+    cke: X.16
     difficulty: 2
     question: Przedmiot stoi przed soczewką skupiającą w odległości większej od $f$, ale mniejszej od $2f$. Jaki powstaje obraz?
     options:
@@ -118,10 +128,11 @@ items:
       - Pozorny, prosty, powiększony
       - Pozorny, prosty, pomniejszony
     answer: 0
-    explanation: Tak działa rzutnik. Obraz pomniejszony daje przedmiot dalej niż $2f$ (aparat fotograficzny), a pozorny i powiększony — przedmiot bliżej niż $f$ (lupa).
+    explanation: Tak działa rzutnik. Obraz pomniejszony daje przedmiot dalej niż $2f$ (aparat fotograficzny), a pozorny i powiększony przedmiot bliżej niż $f$ (lupa).
 
   - id: fiz-opt-011
     type: mcq
+    cke: X.15
     difficulty: 3
     question: Szklaną soczewkę skupiającą przeniesiono z powietrza do wody. Co się stanie z jej ogniskową?
     options:
@@ -134,6 +145,7 @@ items:
 
   - id: fiz-opt-012
     type: mcq
+    cke: X.14
     difficulty: 2
     question: Siatkę dyfrakcyjną oświetlono światłem białym. Które światło w widmie pierwszego rzędu jest odchylone od kierunku pierwotnego najbardziej?
     options:
@@ -142,44 +154,50 @@ items:
       - Zielone
       - Wszystkie barwy jednakowo
     answer: 0
-    explanation: 'Z $d\sin\alpha = n\lambda$ — większa długość fali daje większy kąt. W pryzmacie jest odwrotnie: najbardziej odchylony jest fiolet.'
+    explanation: 'Z $d\sin\alpha = n\lambda$ wynika, że większa długość fali daje większy kąt. W pryzmacie jest odwrotnie: najbardziej odchylony jest fiolet.'
 
   - id: fiz-opt-013
     type: tf
+    cke: X.16
     difficulty: 2
     statement: Lupa daje obraz rzeczywisty, który można uzyskać na ekranie.
     answer: false
-    explanation: Przedmiot oglądany przez lupę jest bliżej niż ogniskowa — obraz jest pozorny (prosty, powiększony) i nie da się go zebrać na ekranie.
+    explanation: Przedmiot oglądany przez lupę jest bliżej niż ogniskowa, więc obraz jest pozorny (prosty, powiększony) i nie da się go zebrać na ekranie.
 
   - id: fiz-opt-014
     type: tf
+    cke: X.4
     difficulty: 3
     statement: Współczynnik załamania szkła jest nieco większy dla światła fioletowego niż dla czerwonego.
     answer: true
-    explanation: Dlatego w pryzmacie fiolet załamuje się najsilniej, a czerwień najsłabiej — to rozszczepienie (dyspersja) światła.
+    explanation: Dlatego w pryzmacie fiolet załamuje się najsilniej, a czerwień najsłabiej; to rozszczepienie (dyspersja) światła.
 
   - id: fiz-opt-015
     type: tf
+    cke: X.16
     difficulty: 2
     statement: Soczewka rozpraszająca może dać rzeczywisty obraz przedmiotu rzeczywistego.
     answer: false
-    explanation: Promienie po przejściu przez soczewkę rozpraszającą się rozbiegają, więc przecinają się tylko ich przedłużenia — obraz jest zawsze pozorny.
+    explanation: Promienie po przejściu przez soczewkę rozpraszającą się rozbiegają, więc przecinają się tylko ich przedłużenia, więc obraz jest zawsze pozorny.
 
   - id: fiz-opt-016
     type: flashcard
+    cke: X.6
     difficulty: 2
     front: Kąt graniczny
     back: 'Najmniejszy kąt padania (przy przejściu do ośrodka o mniejszym $n$), przy którym zachodzi całkowite wewnętrzne odbicie. Kąt załamania wynosi wtedy 90°, a $\sin\alpha_{gr} = n_2/n_1$.'
 
   - id: fiz-opt-017
     type: cloze
+    cke: X.7
     difficulty: 1
     text: 'Działanie światłowodu opiera się na zjawisku [[całkowitego wewnętrznego odbicia|całkowitego odbicia wewnętrznego|całkowitego odbicia]].'
 
   - id: fiz-opt-018
     type: pairs
+    cke: X.16
     difficulty: 2
-    prompt: Soczewka skupiająca — dopasuj położenie przedmiotu do cech obrazu
+    prompt: 'Soczewka skupiająca: dopasuj położenie przedmiotu do cech obrazu'
     pairs:
       - [x > 2f, Rzeczywisty odwrócony i pomniejszony]
       - [x = 2f, Rzeczywisty odwrócony tej samej wielkości]
@@ -188,6 +206,7 @@ items:
 
   - id: fiz-opt-019
     type: tf
+    cke: X.6
     difficulty: 1
     statement: Przy przejściu z powietrza do wody promień światła załamuje się w stronę normalnej.
     answer: true
@@ -195,13 +214,15 @@ items:
 
   - id: fiz-opt-020
     type: tf
+    cke: X.6
     difficulty: 1
     statement: Kąt padania promienia na zwierciadło mierzy się między promieniem a powierzchnią zwierciadła.
     answer: false
-    explanation: Kąty padania, odbicia i załamania mierzy się od normalnej — prostej prostopadłej do powierzchni w punkcie padania.
+    explanation: Kąty padania, odbicia i załamania mierzy się od normalnej, czyli prostej prostopadłej do powierzchni w punkcie padania.
 
   - id: fiz-opt-021
     type: mcq
+    cke: X.5
     difficulty: 2
     question: Która cecha odróżnia światło lasera od światła zwykłej żarówki?
     options:
@@ -214,6 +235,7 @@ items:
 
   - id: fiz-opt-022
     type: mcq
+    cke: X.14
     difficulty: 2
     question: Co oznacza symbol $n$ we wzorze na siatkę dyfrakcyjną $d\sin\alpha_n = n\lambda$?
     options:
@@ -226,6 +248,7 @@ items:
 
   - id: fiz-opt-023
     type: mcq
+    cke: X.14
     difficulty: 2
     question: Co oznacza symbol $d$ we wzorze na siatkę dyfrakcyjną $d\sin\alpha_n = n\lambda$?
     options:
@@ -238,13 +261,15 @@ items:
 
   - id: fiz-opt-024
     type: tf
+    cke: X.16
     difficulty: 2
     statement: W równaniu soczewki $\dfrac1x + \dfrac1y = \dfrac1f$ ujemna wartość $y$ oznacza, że obraz jest pozorny.
     answer: true
-    explanation: Tak umówiono się w tablicach CKE — $y > 0$ to obraz rzeczywisty, $y < 0$ — pozorny (po tej samej stronie soczewki co przedmiot).
+    explanation: 'Tak umówiono się w tablicach CKE: $y > 0$ to obraz rzeczywisty, a $y < 0$ to obraz pozorny (po tej samej stronie soczewki co przedmiot).'
 
   - id: fiz-opt-025
     type: tf
+    cke: X.15
     difficulty: 2
     statement: Zdolność skupiająca soczewki w dioptriach jest odwrotnością jej ogniskowej wyrażonej w centymetrach.
     answer: false
@@ -252,6 +277,7 @@ items:
 
   - id: fiz-opt-026
     type: pairs
+    cke: X.16
     difficulty: 2
     prompt: Dopasuj symbol z optyki do wielkości i jej jednostki
     pairs:
@@ -264,6 +290,7 @@ items:
 
   - id: fiz-opt-027
     type: flashcard
+    cke: I.2
     difficulty: 2
-    front: Litera $f$ — ogniskowa czy częstotliwość?
+    front: Litera $f$ oznacza ogniskową czy częstotliwość?
     back: 'W optyce geometrycznej $f$ to ogniskowa [m]: $\dfrac1x + \dfrac1y = \dfrac1f$. W falach i fizyce kwantowej $f$ to częstotliwość [Hz]: $v = \lambda f$, $E = hf$.'
