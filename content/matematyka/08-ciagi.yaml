@@ -23,7 +23,7 @@ items:
     body: |-
       Każdy wyraz powstaje z poprzedniego przez pomnożenie przez stały iloraz: $a_{n+1} = a_n \cdot q$.
 
-      Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$; przy $0 < q < 1$ jest odwrotnie (np. dla $a_1 > 0$ maleje, zbliżając się do 0). Przy $q < 0$ znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
+      Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$; przy $0 < q < 1$ jest odwrotnie (np. dla $a_1 > 0$ maleje, zbliżając się do 0). Przy $q < 0$ (i $a_1 \neq 0$) znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
 
       Wzór na sumę $n$ wyrazów (z karty) ma mianownik $1 - q$, więc nie działa dla $q = 1$; wtedy $S_n = n\,a_1$.
 

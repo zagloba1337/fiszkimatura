@@ -23,7 +23,7 @@ items:
     body: |-
       Granica lewostronna $\lim\limits_{x \to x_0^-} f(x)$ opisuje zachowanie $f$, gdy $x$ zbliża się do $x_0$ z lewej strony, a prawostronna $\lim\limits_{x \to x_0^+} f(x)$, gdy zbliża się z prawej.
 
-      Granica w punkcie istnieje wtedy i tylko wtedy, gdy obie granice jednostronne istnieją i są równe.
+      Jeśli funkcja jest określona po obu stronach $x_0$ (w jego sąsiedztwie), to granica w punkcie istnieje wtedy i tylko wtedy, gdy obie granice jednostronne istnieją i są równe.
 
   - id: mat-gran-003
     type: card
@@ -71,7 +71,7 @@ items:
     cke: XIII.1R
     info: mat-gran-002
     difficulty: 2
-    question: 'Granica $\lim\limits_{x \to x_0} f(x)$ (właściwa lub niewłaściwa) istnieje wtedy i tylko wtedy, gdy:'
+    question: 'Funkcja $f$ jest określona w sąsiedztwie punktu $x_0$ (po obu jego stronach). Granica $\lim\limits_{x \to x_0} f(x)$ (właściwa lub niewłaściwa) istnieje wtedy i tylko wtedy, gdy:'
     options:
       - obie granice jednostronne w $x_0$ istnieją i są równe
       - funkcja jest określona w punkcie $x_0$
@@ -152,7 +152,7 @@ items:
     difficulty: 2
     statement: 'Jeśli granice jednostronne funkcji w punkcie $x_0$ są różne, to funkcja nie ma granicy w $x_0$.'
     answer: true
-    explanation: 'Granica w punkcie istnieje tylko wtedy, gdy obie granice jednostronne istnieją i są równe.'
+    explanation: 'Gdy obie granice jednostronne istnieją, granica w punkcie istnieje tylko wtedy, gdy są one równe.'
 
   - id: mat-gran-014
     type: tf
