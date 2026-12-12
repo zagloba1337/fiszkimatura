@@ -1,6 +1,6 @@
 import { infoKey, type ItemRef } from '../content';
 import type { ProgressState } from './progress';
-import { shuffle } from './random';
+import { shuffle, weightedShuffle } from './random';
 
 /**
  * Algorytm feedu i quizów. Każda pozycja ma harmonogram w przewinięciach (schedule.ts)
@@ -11,7 +11,8 @@ import { shuffle } from './random';
  *  - later — termin jeszcze nie minął: bierzemy dopiero, gdy nic innego nie zostało
  *            (najpierw te z najbliższym terminem), żeby feed się nie kończył.
  * Pytanie należy do informacji (karty, pole `info`): pojawia się dopiero 15–40 przewinięć po jej karcie
- * (albo po innym pytaniu do niej), żeby sprawdzało pamięć z zaskoczenia. Kolejność jest losowa.
+ * (albo po innym pytaniu do niej), żeby sprawdzało pamięć z zaskoczenia. Kolejność jest losowa,
+ * ale działy, w których ostatnio częściej są pomyłki, wypadają częściej (topicWeights).
  */
 export type Bucket = 'weak' | 'due' | 'fresh' | 'later';
 
@@ -70,8 +71,29 @@ function heldBack(r: ItemRef, touched: Map<string, number>, unseenCards: Set<str
   return (touched.get(r.item.info) ?? -Infinity) + gapFor(r.item.id) > tick;
 }
 
+/**
+ * Waga działu: im większa część jego pytań ma ostatnio złą odpowiedź, tym częściej dział
+ * pojawia się w feedzie (i nowe informacje z niego, i powtórki). Wygładzone tak, że dział bez
+ * odpowiedzi ma wagę 1, z samymi pomyłkami dąży do 2, a opanowany do 0,5: słabe działy
+ * wracają ok. 4 razy częściej niż opanowane, ale żaden nie znika z feedu.
+ */
+export function topicWeights(items: ItemRef[], p: Progress): Map<string, number> {
+  const stat = new Map<string, { n: number; bad: number }>();
+  for (const r of items) {
+    const st = stat.get(r.topic.id) ?? { n: 0, bad: 0 };
+    stat.set(r.topic.id, st);
+    const s = p.rep[r.item.id];
+    if (r.item.type === 'card' || !s) continue;
+    st.n++;
+    if (!s.ok) st.bad++;
+  }
+  return new Map([...stat].map(([id, { n, bad }]) => [id, 0.5 + 1.5 * ((bad + 1) / (n + 3))]));
+}
+
+type Order = (list: ItemRef[]) => ItemRef[];
+
 /** Powtórki losowo; z jednej informacji najwyżej jedna pozycja na porcję (karta ma pierwszeństwo). */
-function reviewStream(weak: ItemRef[], due: ItemRef[]): ItemRef[] {
+function reviewStream(weak: ItemRef[], due: ItemRef[], order: Order): ItemRef[] {
   const onePerInfo = (list: ItemRef[]) => {
     const pick = new Map<string, ItemRef>();
     for (const r of shuffle(list)) {
@@ -79,7 +101,7 @@ function reviewStream(weak: ItemRef[], due: ItemRef[]): ItemRef[] {
       const had = pick.get(k);
       if (!had || (r.item.type === 'card' && had.item.type !== 'card')) pick.set(k, r);
     }
-    return [...pick.values()];
+    return order([...pick.values()]);
   };
   return [...onePerInfo(weak), ...onePerInfo(due)];
 }
@@ -88,11 +110,11 @@ function reviewStream(weak: ItemRef[], due: ItemRef[]): ItemRef[] {
  * Nowości: losowe informacje przeplatane losowymi pytaniami do informacji poznanych wcześniej
  * (najwyżej jedno pytanie na informację w porcji).
  */
-function freshStream(fresh: ItemRef[]): ItemRef[] {
-  const cards = shuffle(fresh.filter((r) => r.item.type === 'card'));
+function freshStream(fresh: ItemRef[], order: Order): ItemRef[] {
+  const cards = order(fresh.filter((r) => r.item.type === 'card'));
   const byInfo = new Map<string, ItemRef>();
   for (const r of shuffle(fresh.filter((r) => r.item.type !== 'card'))) if (!byInfo.has(infoKey(r.item))) byInfo.set(infoKey(r.item), r);
-  const questions = [...byInfo.values()];
+  const questions = order([...byInfo.values()]);
   const out: ItemRef[] = [];
   for (let i = 0; cards.length + questions.length > 0; i++) {
     const want = i % 2 === 0 ? cards : questions;
@@ -122,7 +144,10 @@ export function buildQueue(items: ItemRef[], p: Progress, { exclude = new Set(),
   const held = pool.filter((r) => heldBack(r, touched, unseenCards, p.tick));
   const heldIds = new Set(held.map((r) => r.item.id));
   const b = sortIntoBuckets(pool.filter((r) => !heldIds.has(r.item.id)), p);
-  const lists = { review: reviewStream(b.weak, b.due), fresh: freshStream(b.fresh) };
+  // słabsze działy częściej na początku porcji
+  const w = topicWeights(items, p);
+  const order: Order = (list) => weightedShuffle(list, (r) => w.get(r.topic.id) ?? 1);
+  const lists = { review: reviewStream(b.weak, b.due, order), fresh: freshStream(b.fresh, order) };
   const out: ItemRef[] = [];
   const usedInfo = new Set<string>();
   for (let i = 0; out.length < limit && lists.review.length + lists.fresh.length > 0; i++) {
@@ -155,6 +180,7 @@ export function pickByNeed(items: ItemRef[], p: Progress, n: number): ItemRef[] 
   const qs = items.filter((r) => r.item.type !== 'card');
   const b = sortIntoBuckets(qs, p);
   const infoSeen = (r: ItemRef) => !!p.rep[infoKey(r.item)];
-  const fresh = shuffle(b.fresh);
+  const w = topicWeights(items, p);
+  const fresh = weightedShuffle(b.fresh, (r) => w.get(r.topic.id) ?? 1);
   return [...shuffle(b.weak), ...shuffle(b.due), ...fresh.filter(infoSeen), ...fresh.filter((r) => !infoSeen(r)), ...soonest(b.later, p)].slice(0, n);
 }

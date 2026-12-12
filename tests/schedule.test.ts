@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { afterAnswer, afterInfoSeen, fromLegacy, infoAfterQuestion } from '../src/lib/schedule';
-import { buildQueue, gapFor, pickByNeed, sortIntoBuckets } from '../src/lib/queue';
+import { buildQueue, gapFor, pickByNeed, sortIntoBuckets, topicWeights } from '../src/lib/queue';
 import { planReview } from '../src/lib/review';
 import type { ItemRef } from '../src/content';
 
@@ -85,6 +85,28 @@ describe('kolejka feedu', () => {
     const items = Array.from({ length: 30 }, (_, i) => ref(`c${i}`, 'card'));
     const orders = new Set(Array.from({ length: 5 }, () => buildQueue(items, { rep: {}, tick: T }).map((r) => r.item.id).join()));
     expect(orders.size).toBeGreaterThan(1);
+  });
+
+  it('działy z pomyłkami pojawiają się częściej, ale opanowane nie znikają', () => {
+    const tA = { ...(topic as object), id: 'A' } as never;
+    const tB = { ...(topic as object), id: 'B' } as never;
+    const inT = (t: never, id: string, type = 'card'): ItemRef => ({ item: { id, type } as never, topic: t });
+    // w dziale A ostatnie odpowiedzi złe, w B dobre (pytania czekają na później, nie wchodzą do porcji)
+    const answered = [...Array.from({ length: 8 }, (_, i) => inT(tA, `qa${i}`, 'tf')), ...Array.from({ length: 8 }, (_, i) => inT(tB, `qb${i}`, 'tf'))];
+    const rep = Object.fromEntries(answered.map((r) => [r.item.id, at(T + 999, r.topic.id === 'A' ? false : true)]));
+    const w = topicWeights(answered, { rep, tick: T });
+    expect(w.get('A')).toBeGreaterThan(1.5);
+    expect(w.get('B')).toBeLessThan(0.75);
+    // nowe informacje: po 40 z każdego działu, porcja 12
+    const cards = [...Array.from({ length: 40 }, (_, i) => inT(tA, `a${i}`)), ...Array.from({ length: 40 }, (_, i) => inT(tB, `b${i}`))];
+    let a = 0;
+    let b = 0;
+    for (let n = 0; n < 200; n++)
+      for (const r of buildQueue([...cards, ...answered], { rep, tick: T }, { limit: 12 })) r.topic.id === 'A' ? a++ : b++;
+    expect(a / (a + b)).toBeGreaterThan(0.65);
+    expect(b).toBeGreaterThan(0);
+    // bez odpowiedzi oba działy po równo
+    expect([...topicWeights(cards, { rep: {}, tick: T }).values()]).toEqual([1, 1]);
   });
 
   it('quiz: pomylone, zaległe, nowe, a na końcu najbliższe odłożone', () => {
