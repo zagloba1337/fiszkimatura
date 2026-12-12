@@ -49,7 +49,7 @@ items:
       - $F$: wartość siły elektrostatycznej [N]
       - $q_1$, $q_2$: ładunki [C]
       - $r$: odległość ładunków [m]
-      - $k \approx 9\cdot10^9\,\mathrm{N\cdot m^2/C^2}$: stała elektryczna z prawa Coulomba
+      - $k \approx 9\cdot10^9\,\mathrm{N\cdot m^2/C^2}$: stała z prawa Coulomba
       - $\varepsilon_0$: przenikalność elektryczna próżni [C²/(N·m²)]
 
       Ładunki jednoimienne się odpychają, różnoimienne się przyciągają. Siły wzajemne mają równe wartości, nawet gdy ładunki są różne.
@@ -293,11 +293,11 @@ items:
     difficulty: 2
     title: Napięcie i praca sił pola
     body: |-
-      **Napięcie** między punktami A i B to różnica potencjałów: $U_{AB} = V_A - V_B$ [V].
+      **Napięcie** między punktami A i B to różnica potencjałów; w karcie wzorów CKE:
+      $$U_{AB} = \frac{W_{AB}}{q} = V_B - V_A$$
+      gdzie $W_{AB}$ to praca wykonana **przeciw** sile elektrycznej przy przesunięciu ładunku $q$ z A do B [J], równa przyrostowi energii potencjalnej ładunku.
 
-      Praca sił pola przy przesunięciu ładunku $q$ z A do B:
-      $$W = qU_{AB}$$
-      i jest równa ubytkowi energii potencjalnej ładunku. Stąd $1\,\mathrm{V} = 1\,\mathrm{J/C}$: napięcie 1 V oznacza pracę 1 J na każdy kulomb przesuniętego ładunku.
+      Praca sił pola ma przeciwny znak i jest równa ubytkowi energii potencjalnej ładunku. Stąd $1\,\mathrm{V} = 1\,\mathrm{J/C}$: napięcie 1 V oznacza pracę 1 J na każdy kulomb przesuniętego ładunku.
 
   - id: fiz-elst-040
     type: mcq
@@ -311,7 +311,7 @@ items:
       - 1 N/C
       - 1 J·C
     answer: 0
-    explanation: 'Napięcie to praca sił pola na jednostkę przesuniętego ładunku, $U = W/q$. Jednostka N/C to jednostka natężenia pola.'
+    explanation: 'Napięcie to praca przy przesuwaniu ładunku w polu przypadająca na jednostkę tego ładunku, $U = W/q$. Jednostka N/C to jednostka natężenia pola.'
 
   - id: fiz-elst-049
     type: tf

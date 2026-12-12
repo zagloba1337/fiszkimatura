@@ -129,7 +129,7 @@ items:
     info: mat-ciagi-001
     difficulty: 1
     front: Dlaczego suma $n$ wyrazów ciągu arytmetycznego to $n$ razy średnia pierwszego i ostatniego wyrazu?
-    back: 'Wyrazy równo oddalone od końców mają tę samą sumę: $a_2 + a_{n-1} = a_1 + a_n$ itd. Takich par jest $\frac{n}{2}$, więc $S_n = \frac{a_1 + a_n}{2} \cdot n$.'
+    back: 'Wyrazy równo oddalone od końców mają tę samą sumę: $a_2 + a_{n-1} = a_1 + a_n$ itd. Dodając sumę do niej samej zapisanej od końca, dostajemy $n$ par o sumie $a_1 + a_n$, więc $2S_n = (a_1 + a_n) \cdot n$, czyli $S_n = \frac{a_1 + a_n}{2} \cdot n$.'
 
   - id: mat-ciagi-013
     type: flashcard
