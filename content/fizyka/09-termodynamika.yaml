@@ -1,0 +1,208 @@
+# Fizyka (rozszerzona) — Termodynamika: energia wewnętrzna, zasady termodynamiki, gaz doskonały, silniki.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-termodynamika
+subject: fizyka
+title: Termodynamika
+cke: VI. Termodynamika
+order: 90
+items:
+  - id: fiz-term-001
+    type: card
+    difficulty: 1
+    title: Energia wewnętrzna, ciepło i praca
+    body: |-
+      **Energia wewnętrzna** $U$ — suma energii kinetycznych chaotycznego ruchu cząsteczek i energii ich wzajemnych oddziaływań.
+
+      Energię wewnętrzną można zmienić na dwa sposoby:
+
+      - przez **ciepło** — przekaz energii wywołany różnicą temperatur,
+      - przez **pracę** — np. gdy tłok spręża gaz.
+
+      Ciało nie „zawiera ciepła” — ma energię wewnętrzną.
+
+  - id: fiz-term-002
+    type: card
+    difficulty: 1
+    title: I zasada termodynamiki
+    body: |-
+      $$\Delta U = Q + W$$
+      $Q$ — ciepło dostarczone do układu, $W$ — praca wykonana **nad** układem.
+
+      Sprężanie gazu: $W > 0$. Rozprężanie (gaz wykonuje pracę): $W < 0$. Gaz oddaje ciepło: $Q < 0$.
+
+      To zasada zachowania energii dla procesów cieplnych.
+
+  - id: fiz-term-003
+    type: card
+    difficulty: 2
+    title: Bilans cieplny i przemiany fazowe
+    body: |-
+      Ogrzewanie bez zmiany fazy: $Q = c\,m\,\Delta T$ ($c$ — ciepło właściwe).
+
+      Przemiana fazowa (topnienie, wrzenie): $Q = L\,m$ ($L$ — ciepło przemiany). Zachodzi w **stałej temperaturze**, a energia wewnętrzna zmienia się skokowo.
+
+      W układzie izolowanym ciepło oddane przez ciała cieplejsze jest równe ciepłu pobranemu przez chłodniejsze.
+
+  - id: fiz-term-004
+    type: card
+    difficulty: 2
+    title: Model gazu doskonałego
+    body: |-
+      Cząsteczki traktujemy jak punkty poruszające się chaotycznie, oddziałujące tylko podczas sprężystych zderzeń.
+
+      Średnia energia kinetyczna ruchu postępowego cząsteczki jest proporcjonalna do temperatury bezwzględnej:
+      $$\bar E_k = \tfrac32 k_B T$$
+      ($k_B$ — stała Boltzmanna; w tablicach CKE ogólnie $E_{śr} = \tfrac{s}{2}k_B T$, dla ruchu postępowego $s = 3$). Dlatego energia wewnętrzna danej ilości gazu doskonałego zależy **tylko od temperatury**.
+
+  - id: fiz-term-005
+    type: card
+    difficulty: 2
+    title: Równanie Clapeyrona i przemiany gazowe
+    body: |-
+      $$pV = nRT$$
+      ($T$ zawsze w kelwinach.) Dla stałej ilości gazu:
+
+      - **izotermiczna** ($T$ = const): $pV$ = const, $\Delta U = 0$, więc $Q = -W$,
+      - **izobaryczna** ($p$ = const): $V/T$ = const,
+      - **izochoryczna** ($V$ = const): $p/T$ = const, $W = 0$, więc $\Delta U = Q$,
+      - **adiabatyczna** ($Q = 0$): $\Delta U = W$ — sprężanie ogrzewa gaz, rozprężanie go ochładza.
+
+  - id: fiz-term-006
+    type: card
+    difficulty: 2
+    title: Praca gazu na wykresie p(V)
+    body: |-
+      Pole pod wykresem $p(V)$ jest równe wartości pracy wykonanej przez gaz (lub nad gazem).
+
+      W przemianie izochorycznej pole jest zerowe — brak pracy.
+
+      W cyklu zamkniętym praca netto jest równa **polu wewnątrz cyklu**. Gdy cykl biegnie zgodnie z ruchem wskazówek zegara, gaz wykonuje dodatnią pracę netto (silnik).
+
+  - id: fiz-term-007
+    type: card
+    difficulty: 2
+    title: Silnik cieplny i pompa ciepła
+    body: |-
+      **Silnik** w każdym cyklu pobiera ciepło $Q_{pob}$ z grzejnika, oddaje ciepło $Q_{odd}$ chłodnicy i wykonuje pracę $|W| = |Q_{pob}| - |Q_{odd}|$:
+      $$\eta = \frac{|W|}{|Q_{pob}|} < 1$$
+      Sprawność jest mniejsza od 1, bo silnik musi oddać część ciepła chłodnicy (II zasada termodynamiki).
+
+      **Pompa ciepła** (i lodówka) dzięki dostarczonej pracy przenosi ciepło z ciała chłodniejszego do cieplejszego.
+
+  - id: fiz-term-008
+    type: card
+    difficulty: 2
+    title: II zasada termodynamiki
+    body: |-
+      Ciepło przepływa **samorzutnie** tylko od ciała cieplejszego do chłodniejszego.
+
+      Nie da się zbudować silnika, który całe pobrane ciepło zamieniałby na pracę.
+
+      Procesy rzeczywiste — tarcie, wyrównywanie się temperatur, mieszanie się gazów — są **nieodwracalne**: nie cofają się samorzutnie.
+
+  - id: fiz-term-009
+    type: card
+    difficulty: 1
+    title: Rozszerzalność cieplna i własności wody
+    body: |-
+      Ciała stałe rozszerzają się liniowo ($\Delta l \sim l_0\,\Delta T$), ciecze i gazy — objętościowo.
+
+      Woda jest wyjątkiem: ma największą gęstość w ok. 4 °C, a lód ma mniejszą gęstość niż woda i pływa. Zbiorniki zamarzają od góry, a życie przetrwa pod lodem.
+
+      Duże ciepło właściwe wody łagodzi wahania temperatury klimatu.
+
+  - id: fiz-term-010
+    type: mcq
+    difficulty: 1
+    question: Co jest prawdą dla przemiany izochorycznej gazu?
+    options:
+      - Gaz nie wykonuje pracy
+      - Energia wewnętrzna gazu się nie zmienia
+      - Gaz nie wymienia ciepła z otoczeniem
+      - Ciśnienie gazu jest stałe
+    answer: 0
+    explanation: Objętość się nie zmienia, więc $W = 0$, a całe dostarczone ciepło zmienia energię wewnętrzną. Stała energia wewnętrzna to izoterma, brak wymiany ciepła — adiabata.
+
+  - id: fiz-term-011
+    type: mcq
+    difficulty: 2
+    question: Gaz doskonały rozpręża się izotermicznie. Co można o nim powiedzieć?
+    options:
+      - Pobiera ciepło równe pracy, którą wykonuje
+      - Jego energia wewnętrzna rośnie
+      - Nie wymienia ciepła z otoczeniem
+      - Jego temperatura spada
+    answer: 0
+    explanation: 'Przy stałej temperaturze $\Delta U = 0$, więc $Q = -W$: ciepło pobrane jest w całości zamieniane na pracę wykonaną przez gaz.'
+
+  - id: fiz-term-012
+    type: mcq
+    difficulty: 2
+    question: Co dzieje się z temperaturą gazu sprężanego adiabatycznie?
+    options:
+      - Rośnie
+      - Maleje
+      - Pozostaje stała
+      - Nie da się tego określić bez znajomości ciepła
+    answer: 0
+    explanation: 'Przy $Q = 0$ mamy $\Delta U = W$. Przy sprężaniu praca nad gazem jest dodatnia, więc energia wewnętrzna i temperatura rosną (tak działa zapłon w silniku Diesla).'
+
+  - id: fiz-term-013
+    type: mcq
+    difficulty: 3
+    question: Temperatura bezwzględna gazu doskonałego wzrosła 2 razy. Jak zmieniła się średnia energia kinetyczna ruchu postępowego jego cząsteczek?
+    options:
+      - Wzrosła 2 razy
+      - Wzrosła 4 razy
+      - Wzrosła $\sqrt2$ razy
+      - Nie zmieniła się
+    answer: 0
+    explanation: 'Średnia energia kinetyczna jest wprost proporcjonalna do $T$ (w kelwinach). Średnia prędkość cząsteczek rośnie wolniej — $\sqrt2$ razy.'
+
+  - id: fiz-term-014
+    type: mcq
+    difficulty: 2
+    question: Dlaczego ciepło molowe gazu przy stałym ciśnieniu jest większe niż przy stałej objętości?
+    options:
+      - Bo przy stałym ciśnieniu część ciepła zostaje zużyta na pracę rozprężania gazu
+      - Bo przy stałym ciśnieniu cząsteczki zderzają się częściej
+      - Bo przy stałej objętości gaz oddaje część ciepła ściankom
+      - Bo ciśnienie samo zwiększa energię wewnętrzną gazu
+    answer: 0
+    explanation: 'Przy $V$ = const całe ciepło zwiększa energię wewnętrzną. Przy $p$ = const gaz się rozpręża i wykonuje pracę, więc na ten sam wzrost temperatury potrzeba więcej ciepła: $C_p = C_V + R$.'
+
+  - id: fiz-term-015
+    type: tf
+    difficulty: 1
+    statement: Podczas topnienia lodu w stałej temperaturze energia wewnętrzna układu się nie zmienia.
+    answer: false
+    explanation: Dostarczane ciepło zwiększa energię wewnętrzną (rośnie energia oddziaływań cząsteczek), choć temperatura się nie zmienia.
+
+  - id: fiz-term-016
+    type: tf
+    difficulty: 2
+    statement: Gdyby całkowicie wyeliminować tarcie, sprawność silnika cieplnego mogłaby wynosić 100%.
+    answer: false
+    explanation: Z II zasady termodynamiki silnik cieplny musi oddać część pobranego ciepła chłodnicy — nawet idealny, bez tarcia. Dlatego zawsze $\eta < 1$.
+
+  - id: fiz-term-017
+    type: tf
+    difficulty: 3
+    statement: Ciepło może przepływać od ciała chłodniejszego do cieplejszego, jeśli kosztem tego wykonywana jest praca.
+    answer: true
+    explanation: Tak działają lodówka i pompa ciepła. II zasada zabrania tylko samorzutnego przepływu w tę stronę.
+
+  - id: fiz-term-018
+    type: cloze
+    difficulty: 1
+    text: 'Podczas wrzenia wody pod stałym ciśnieniem jej temperatura [[nie zmienia się|pozostaje stała|jest stała]], mimo że dostarczamy ciepło.'
+
+  - id: fiz-term-019
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj przemianę gazową do wielkości, która się w niej nie zmienia (albo do warunku przemiany)
+    pairs:
+      - [Izotermiczna, Temperatura]
+      - [Izobaryczna, Ciśnienie]
+      - [Izochoryczna, Objętość]
+      - [Adiabatyczna, Brak wymiany ciepła z otoczeniem]

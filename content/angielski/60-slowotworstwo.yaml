@@ -1,0 +1,182 @@
+# Język angielski (rozszerzony) — słowotwórstwo: przedrostki i przyrostki.
+id: ang-slowotworstwo
+subject: angielski
+title: Słowotwórstwo
+cke: I. Znajomość środków językowych — słownictwo (słowotwórstwo)
+order: 60
+items:
+  - id: ang-wf-001
+    type: card
+    difficulty: 1
+    title: Przyrostki rzeczownikowe
+    body: |-
+      - **-tion / -sion**: inform → information, decide → decision
+      - **-ment**: develop → development
+      - **-ness**: happy → happiness, rude → rudeness
+      - **-ity**: able → ability, possible → possibility
+      - **-ance / -ence**: perform → performance, depend → dependence
+      - **-ship / -hood**: friend → friendship, child → childhood
+
+  - id: ang-wf-002
+    type: card
+    difficulty: 1
+    title: Rzeczowniki oznaczające osoby
+    body: |-
+      - **-er / -or**: employ → employer, act → actor, visit → visitor
+      - **-ist**: science → scientist, art → artist
+      - **-ant / -ent**: assist → assistant, reside → resident
+      - **-ee** — osoba, wobec której ktoś działa: employ → employee (pracownik), interview → interviewee
+
+  - id: ang-wf-003
+    type: card
+    difficulty: 1
+    title: Przyrostki przymiotnikowe
+    body: |-
+      - **-ful / -less**: care → careful / careless
+      - **-ous**: danger → dangerous, fame → famous
+      - **-al**: nation → national, environment → environmental
+      - **-ive**: attract → attractive, create → creative
+      - **-able / -ible**: rely → reliable, access → accessible
+      - **-ic**: science → scientific; **-y**: sun → sunny
+
+  - id: ang-wf-004
+    type: card
+    difficulty: 1
+    title: Przedrostki przeczące
+    body: |-
+      - **un-**: unhappy, unusual
+      - **in-**: incorrect, independent
+      - **im-** (przed m, p): impossible, immature
+      - **il-** (przed l): illegal, illogical
+      - **ir-** (przed r): irregular, irresponsible
+      - **dis-**: dishonest, disagree; **mis-** (błędnie): misunderstand
+
+  - id: ang-wf-005
+    type: card
+    difficulty: 2
+    title: Przedrostki znaczeniowe i czasowniki
+    body: |-
+      **Przedrostki:** *over-* (za dużo: overestimate), *under-* (za mało: underpaid), *re-* (ponownie: rewrite), *co-* (współ-: co-worker), *pre-* (przed: prehistoric), *out-* (prześcignąć: outnumber).
+
+      **Czasowniki:** *-ise/-ize* (modernise), *-en* (wide → widen, strength → strengthen), *en-* (danger → endanger, able → enable), *-ify* (simple → simplify).
+
+  - id: ang-wf-006
+    type: card
+    difficulty: 3
+    title: Pułapki znaczeniowe i ortograficzne
+    body: |-
+      **Znaczenie:** *economic* (gospodarczy) / *economical* (oszczędny); *historic* (doniosły) / *historical* (dotyczący historii); *childish* (dziecinny) / *childlike* (jak dziecko, niewinny).
+
+      **Pisownia:** argue → argument, true → truly, maintain → maintenance, explain → explanation, pronounce → pronunciation.
+
+  - id: ang-wf-007
+    type: mcq
+    difficulty: 3
+    question: "Rzeczownik utworzony od *maintain* to:"
+    options:
+      - maintenance
+      - maintainance
+      - maintainment
+      - maintention
+    answer: 0
+    explanation: "*Maintain → maintenance* — zmiana pisowni rdzenia (ai → e)."
+
+  - id: ang-wf-008
+    type: mcq
+    difficulty: 3
+    question: "We need a more ___ car — petrol is so expensive these days."
+    options:
+      - economical
+      - economic
+      - economy
+      - economist
+    answer: 0
+    explanation: "*Economical* = oszczędny (zużywający mało). *Economic* = gospodarczy (*economic growth*)."
+
+  - id: ang-wf-009
+    type: mcq
+    difficulty: 2
+    question: "Czasownik utworzony od przymiotnika *strong* to:"
+    options:
+      - strengthen
+      - strongen
+      - enstrong
+      - strongify
+    answer: 0
+    explanation: "Od rzeczownika *strength* + *-en* → *strengthen* (wzmacniać). Podobnie *length → lengthen*."
+
+  - id: ang-wf-010
+    type: tf
+    difficulty: 1
+    statement: "Przed wyrazami zaczynającymi się na *r* przeczący przedrostek *in-* przybiera formę *ir-* (*irresponsible*)."
+    answer: true
+    explanation: "Analogicznie *il-* przed *l* (*illegal*) i *im-* przed *m, p* (*immature, impatient*)."
+
+  - id: ang-wf-011
+    type: tf
+    difficulty: 2
+    statement: "Rzeczownik od *pronounce* to *pronounciation*."
+    answer: false
+    explanation: "Poprawnie: *pronunciation* — w rzeczowniku znika *o*."
+
+  - id: ang-wf-012
+    type: tf
+    difficulty: 3
+    statement: "*Historic* oznacza „doniosły, mający znaczenie historyczne” (*a historic moment*), a *historical* — „dotyczący historii” (*historical documents*)."
+    answer: true
+    explanation: "To częsta pułapka w zadaniach słowotwórczych."
+
+  - id: ang-wf-013
+    type: tf
+    difficulty: 2
+    statement: "*Employee* to osoba zatrudniająca innych."
+    answer: false
+    explanation: "*Employer* — pracodawca; *employee* — pracownik (przyrostek *-ee* oznacza osobę, wobec której wykonuje się czynność)."
+
+  - id: ang-wf-014
+    type: flashcard
+    difficulty: 2
+    front: "-ise czy -ize?"
+    back: "W BrE poprawne są oba warianty (*organise / organize*), w AmE — *-ize*. Wyjątki zawsze z *-ise* (także w AmE): *advise, surprise, exercise, revise, supervise*."
+
+  - id: ang-wf-015
+    type: cloze
+    difficulty: 1
+    text: "Her [[performance]] in the final was outstanding. (PERFORM)"
+    explanation: "Czasownik → rzeczownik z przyrostkiem *-ance*."
+
+  - id: ang-wf-016
+    type: cloze
+    difficulty: 1
+    text: "It's completely [[impossible]] to finish all this work today. (POSSIBLE)"
+    explanation: "Przed *p* przedrostek przeczący ma formę *im-*."
+
+  - id: ang-wf-017
+    type: cloze
+    difficulty: 2
+    text: "Youth [[unemployment]] is a serious problem — many young people can't find a job. (EMPLOY)"
+    explanation: "Przedrostek *un-* + rdzeń + *-ment*: bezrobocie."
+
+  - id: ang-wf-018
+    type: cloze
+    difficulty: 2
+    text: "Climate change could [[endanger]] hundreds of species. (DANGER)"
+    explanation: "Przedrostek *en-* tworzy czasownik: *endanger* = zagrażać."
+
+  - id: ang-wf-019
+    type: cloze
+    difficulty: 2
+    text: "There seems to be no logical [[explanation]] for his behaviour. (EXPLAIN)"
+    explanation: "*Explain → explanation* — uwaga na pisownię (bez *i*)."
+
+  - id: ang-wf-020
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj przymiotnik do jego zaprzeczenia
+    pairs:
+      - ["responsible", "irresponsible"]
+      - ["mature", "immature"]
+      - ["logical", "illogical"]
+      - ["honest", "dishonest"]
+      - ["correct", "incorrect"]
+      - ["usual", "unusual"]

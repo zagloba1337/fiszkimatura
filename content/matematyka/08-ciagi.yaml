@@ -2,8 +2,8 @@
 id: mat-ciagi
 subject: matematyka
 title: Ciągi i granice
-cke: Ciągi
-order: 50
+cke: VI. Ciągi
+order: 80
 items:
   - id: mat-ciagi-001
     type: card
@@ -31,7 +31,7 @@ items:
     difficulty: 2
     title: Szereg geometryczny
     body: |-
-      Szereg $a_1 + a_1q + a_1q^2 + \dots$ jest zbieżny, gdy $|q| < 1$ (albo $a_1 = 0$). Jego suma:
+      Jeśli $|q| < 1$, to szereg $a_1 + a_1q + a_1q^2 + \dots$ jest zbieżny, a jego suma (granica ciągu sum częściowych $S_n$) wynosi:
       $$S = \frac{a_1}{1-q}$$
       Dla $|q| \ge 1$ i $a_1 \neq 0$ szereg jest rozbieżny.
 
@@ -71,12 +71,12 @@ items:
   - id: mat-ciagi-007
     type: mcq
     difficulty: 2
-    question: Ile wynosi granica ilorazu dwóch wielomianów zmiennej $n$ tego samego stopnia?
+    question: 'Granica ilorazu dwóch wielomianów zmiennej $n$ tego samego stopnia jest równa:'
     options:
-      - Ilorazowi współczynników przy najwyższych potęgach
-      - Ilorazowi wyrazów wolnych
-      - Zawsze 1
-      - Zawsze $+\infty$
+      - ilorazowi współczynników przy najwyższych potęgach $n$
+      - ilorazowi wyrazów wolnych
+      - zawsze 1
+      - zawsze $+\infty$
     answer: 0
     explanation: 'Dzielimy licznik i mianownik przez najwyższą potęgę $n$, np. $\lim\frac{3n^2+1}{n^2-5} = \frac{3}{1} = 3$.'
 
@@ -95,9 +95,9 @@ items:
   - id: mat-ciagi-009
     type: tf
     difficulty: 2
-    statement: Każdy ciąg monotoniczny i ograniczony jest zbieżny.
-    answer: true
-    explanation: To twierdzenie o ciągu monotonicznym i ograniczonym. Przykład — ciąg $1 - \frac1n$ rośnie, jest ograniczony z góry przez 1 i do 1 zmierza.
+    statement: 'Wzór $S = \frac{a_1}{1-q}$ na sumę szeregu geometrycznego można stosować dla każdego ilorazu $q \neq 1$.'
+    answer: false
+    explanation: 'Wzór obowiązuje tylko dla $|q| < 1$. Np. dla $a_1 = 1$, $q = 2$ dałby $-1$, a szereg $1 + 2 + 4 + \dots$ jest rozbieżny.'
 
   - id: mat-ciagi-010
     type: tf
@@ -105,13 +105,6 @@ items:
     statement: Szereg geometryczny o $a_1 = 1$ i $q = 1$ jest zbieżny.
     answer: false
     explanation: Suma $1 + 1 + 1 + \dots$ rośnie nieograniczenie. Warunkiem zbieżności (przy $a_1 \neq 0$) jest $|q| < 1$.
-
-  - id: mat-ciagi-011
-    type: tf
-    difficulty: 2
-    statement: Każdy ciąg zbieżny jest ograniczony.
-    answer: true
-    explanation: 'Prawie wszystkie wyrazy leżą blisko granicy, a pozostałych jest skończenie wiele. Odwrotnie nie działa: $(-1)^n$ jest ograniczony, ale rozbieżny.'
 
   - id: mat-ciagi-012
     type: flashcard
@@ -139,5 +132,62 @@ items:
     pairs:
       - ['$a_1 + (n-1)r$', 'wyraz ogólny ciągu arytmetycznego']
       - ['$a_1 q^{n-1}$', 'wyraz ogólny ciągu geometrycznego']
-      - ['$\frac{a_1}{1-q}$', 'suma szeregu geometrycznego']
-      - ['$a_1\frac{1-q^n}{1-q}$', 'suma $n$ wyrazów ciągu geometrycznego']
+      - ['$\frac{a_1}{1-q}$', 'suma szeregu geometrycznego ($|q| < 1$)']
+      - ['$a_1\frac{1-q^n}{1-q}$', 'suma $n$ początkowych wyrazów ciągu geometrycznego ($q \neq 1$)']
+
+  - id: mat-ciagi-016
+    type: card
+    difficulty: 2
+    title: Twierdzenie o trzech ciągach
+    body: |-
+      Jeśli $a_n \le b_n \le c_n$ dla każdego $n$ oraz $\lim\limits_{n\to\infty} a_n = \lim\limits_{n\to\infty} c_n = g$, to ciąg $(b_n)$ jest zbieżny i $\lim\limits_{n\to\infty} b_n = g$.
+
+      Np. $-\frac{1}{n} \le \frac{(-1)^n}{n} \le \frac{1}{n}$, więc $\frac{(-1)^n}{n} \to 0$.
+
+  - id: mat-ciagi-017
+    type: card
+    difficulty: 2
+    title: Ważne granice ciągów
+    body: |-
+      - $\lim \frac{1}{n^a} = 0$ dla $a > 0$, w szczególności $\lim \frac{1}{n} = 0$
+      - $\lim \sqrt[n]{a} = 1$ dla $a > 0$ oraz $\lim \sqrt[n]{n} = 1$
+      - $\lim q^n = 0$ dla $|q| < 1$
+      - $\lim n^a = +\infty$ dla $a > 0$
+      - $\lim \left(1 + \frac{1}{n}\right)^n = e \approx 2{,}72$
+
+  - id: mat-ciagi-018
+    type: mcq
+    difficulty: 2
+    question: 'Ile wynosi $\lim\limits_{n\to\infty} \sqrt[n]{a}$ dla $a > 0$?'
+    options:
+      - '1'
+      - '0'
+      - $a$
+      - $+\infty$
+    answer: 0
+    explanation: 'Pierwiastek coraz wyższego stopnia z ustalonej liczby dodatniej zbliża się do 1 — zarówno dla $a > 1$ (z góry), jak i dla $0 < a < 1$ (z dołu).'
+
+  - id: mat-ciagi-019
+    type: tf
+    difficulty: 3
+    statement: 'Jeśli ciągi $(a_n)$ i $(b_n)$ są rozbieżne, to ciąg $(a_n + b_n)$ też jest rozbieżny.'
+    answer: false
+    explanation: 'Np. $a_n = n$ i $b_n = -n$ są rozbieżne, a $a_n + b_n = 0$ jest zbieżny. Twierdzenie o granicy sumy wymaga zbieżności obu ciągów.'
+
+  - id: mat-ciagi-020
+    type: tf
+    difficulty: 2
+    statement: 'Granica ilorazu dwóch wielomianów zmiennej $n$, gdy stopień licznika jest mniejszy od stopnia mianownika, jest równa 0.'
+    answer: true
+    explanation: 'Po podzieleniu licznika i mianownika przez najwyższą potęgę $n$ z mianownika licznik dąży do 0, a mianownik do liczby różnej od zera.'
+
+  - id: mat-ciagi-021
+    type: flashcard
+    difficulty: 2
+    front: Twierdzenie o trzech ciągach
+    back: 'Jeśli $a_n \le b_n \le c_n$ dla każdego $n$, a $(a_n)$ i $(c_n)$ zbiegają do tej samej granicy $g$, to $(b_n)$ też zbiega do $g$.'
+
+  - id: mat-ciagi-022
+    type: cloze
+    difficulty: 2
+    text: 'Szereg geometryczny o pierwszym wyrazie różnym od zera jest zbieżny wtedy i tylko wtedy, gdy wartość bezwzględna ilorazu jest [[mniejsza od 1|mniejsza od jedności|mniejsza niż 1|mniejsza od jeden]].'

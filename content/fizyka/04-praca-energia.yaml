@@ -1,0 +1,177 @@
+# Fizyka (rozszerzona) — Praca, energia mechaniczna, moc, sprawność.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-praca-energia
+subject: fizyka
+title: Praca, energia, moc
+cke: II. Mechanika
+order: 40
+items:
+  - id: fiz-ener-001
+    type: card
+    difficulty: 1
+    title: Praca mechaniczna
+    body: |-
+      Praca stałej siły:
+      $$W = F\,s\cos\alpha$$
+      gdzie $\alpha$ — kąt między siłą a przemieszczeniem. Jednostka: dżul (J).
+
+      Gdy siła jest prostopadła do przemieszczenia, praca jest równa zeru. Gdy $\alpha > 90^\circ$, praca jest ujemna.
+
+  - id: fiz-ener-002
+    type: card
+    difficulty: 1
+    title: Energia kinetyczna i potencjalna
+    body: |-
+      Energia kinetyczna: $E_k = \dfrac{mv^2}{2}$
+
+      Energia potencjalna grawitacji w pobliżu powierzchni Ziemi: $E_p = mgh$, gdzie $h$ to wysokość nad wybranym poziomem zerowym.
+
+      Sens fizyczny mają **zmiany** energii potencjalnej — nie zależą od wyboru poziomu zerowego.
+
+  - id: fiz-ener-003
+    type: card
+    difficulty: 2
+    title: Praca siły wypadkowej a energia kinetyczna
+    body: |-
+      Praca wykonana przez siłę wypadkową jest równa zmianie energii kinetycznej ciała:
+      $$W_{wyp} = \Delta E_k$$
+      Dodatnia praca wypadkowej — ciało przyspiesza; ujemna — zwalnia; zerowa — wartość prędkości się nie zmienia.
+
+  - id: fiz-ener-004
+    type: card
+    difficulty: 2
+    title: Zasada zachowania energii mechanicznej
+    body: |-
+      Gdy pracę wykonują tylko siły zachowawcze (grawitacji, sprężystości), energia mechaniczna jest stała:
+      $$E_k + E_p = \text{const}$$
+      Gdy działa tarcie lub opór ośrodka, energia mechaniczna maleje — o wartość bezwzględną (ujemnej) pracy tych sił. Ubytek zamienia się w energię wewnętrzną.
+
+  - id: fiz-ener-005
+    type: card
+    difficulty: 1
+    title: Moc i sprawność
+    body: |-
+      Moc — szybkość wykonywania pracy: $P = \dfrac{W}{t}$, jednostka wat (W).
+
+      Dla siły równoległej do prędkości: $P = F v$.
+
+      Sprawność urządzenia: $\eta = \dfrac{W_{\text{użyteczna}}}{W_{\text{włożona}}}$ — zawsze mniejsza od 1 (100%), bo część energii jest tracona, głównie jako ciepło.
+
+  - id: fiz-ener-006
+    type: card
+    difficulty: 2
+    title: Praca jako pole pod wykresem
+    body: |-
+      - pole pod wykresem siły od drogi $F(s)$ — praca tej siły (także dla siły zmiennej),
+      - pole pod wykresem mocy od czasu $P(t)$ — praca wykonana w tym czasie.
+
+      Przykład: praca rozciągania sprężyny to pole trójkąta pod wykresem $F = kx$, czyli $kx^2/2$.
+
+  - id: fiz-ener-007
+    type: mcq
+    difficulty: 1
+    question: W jakiej sytuacji stała siła działająca na poruszające się ciało nie wykonuje pracy?
+    options:
+      - Gdy jest prostopadła do przemieszczenia
+      - Gdy jest równoległa do przemieszczenia
+      - Gdy ciało porusza się ruchem przyspieszonym
+      - Gdy wartość siły jest stała
+    answer: 0
+    explanation: '$W = Fs\cos\alpha$, a dla $\alpha = 90^\circ$ cosinus jest równy zeru.'
+
+  - id: fiz-ener-008
+    type: mcq
+    difficulty: 1
+    question: Prędkość ciała wzrosła 2 razy. Ile razy wzrosła jego energia kinetyczna?
+    options:
+      - 4 razy
+      - 2 razy
+      - 8 razy
+      - $\sqrt 2$ razy
+    answer: 0
+    explanation: Energia kinetyczna jest proporcjonalna do kwadratu prędkości.
+
+  - id: fiz-ener-009
+    type: mcq
+    difficulty: 2
+    question: Ciało spada swobodnie z wysokości $h$ bez oporu powietrza. Od czego zależy wartość jego prędkości tuż przed uderzeniem w ziemię?
+    options:
+      - Tylko od wysokości $h$ (i przyspieszenia $g$)
+      - Od masy ciała i wysokości $h$
+      - Tylko od masy ciała
+      - Od kształtu ciała i wysokości $h$
+    answer: 0
+    explanation: 'Z zasady zachowania energii $mgh = mv^2/2$, więc $v = \sqrt{2gh}$ — masa się skraca.'
+
+  - id: fiz-ener-010
+    type: mcq
+    difficulty: 3
+    question: Samochód jedzie po poziomej drodze ze stałą prędkością $v$, a jego silnik rozwija moc użyteczną $P$. Ile wynosi łączna siła oporów ruchu?
+    options:
+      - $P/v$
+      - $P\,v$
+      - $P/v^2$
+      - Zero, bo prędkość jest stała
+    answer: 0
+    explanation: 'Przy stałej prędkości siła napędowa równoważy opory. Z $P = Fv$ wynika $F = P/v$.'
+
+  - id: fiz-ener-011
+    type: mcq
+    difficulty: 2
+    question: Sanki zjeżdżają z górki, a między płozami a śniegiem działa tarcie. Co dzieje się z energią mechaniczną sanek?
+    options:
+      - Maleje
+      - Rośnie
+      - Pozostaje stała
+      - Najpierw rośnie, potem maleje
+    answer: 0
+    explanation: Praca siły tarcia jest ujemna — część energii mechanicznej zamienia się w energię wewnętrzną sanek i śniegu.
+
+  - id: fiz-ener-012
+    type: tf
+    difficulty: 2
+    statement: Gdy niesiemy walizkę poziomo ze stałą prędkością, pionowa siła, którą ją podtrzymujemy, nie wykonuje pracy.
+    answer: true
+    explanation: Siła jest pionowa, a przemieszczenie poziome — kąt między nimi wynosi $90^\circ$, więc praca tej siły jest zerowa.
+
+  - id: fiz-ener-013
+    type: tf
+    difficulty: 1
+    statement: Sprawność bardzo dobrego silnika może przekraczać 100%.
+    answer: false
+    explanation: Byłoby to sprzeczne z zasadą zachowania energii — energia użyteczna nie może być większa od włożonej.
+
+  - id: fiz-ener-014
+    type: tf
+    difficulty: 2
+    statement: Jeżeli praca siły wypadkowej działającej na ciało jest ujemna, to energia kinetyczna ciała maleje.
+    answer: true
+    explanation: 'Z twierdzenia o pracy i energii: $W_{wyp} = \Delta E_k < 0$.'
+
+  - id: fiz-ener-015
+    type: flashcard
+    difficulty: 2
+    front: Siła zachowawcza
+    back: Siła, której praca nie zależy od toru, tylko od położenia początkowego i końcowego; po torze zamkniętym praca jest zerowa. Np. grawitacja, sprężystość, siła elektrostatyczna. Tarcie nie jest siłą zachowawczą.
+
+  - id: fiz-ener-016
+    type: flashcard
+    difficulty: 1
+    front: Kilowatogodzina (kWh)
+    back: 'Jednostka energii (pracy), nie mocy: $1\,\mathrm{kWh} = 1000\,\mathrm{W}\cdot 3600\,\mathrm{s} = 3{,}6\cdot 10^6\,\mathrm{J}$.'
+
+  - id: fiz-ener-017
+    type: cloze
+    difficulty: 2
+    text: 'Praca siły wypadkowej działającej na ciało jest równa [[zmianie energii kinetycznej|przyrostowi energii kinetycznej]] tego ciała.'
+
+  - id: fiz-ener-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj wielkość do jednostki
+    pairs:
+      - [Praca, dżul (J)]
+      - [Moc, wat (W)]
+      - [Siła, niuton (N)]
+      - [Sprawność, wielkość bezwymiarowa]
+      - [Energia w rachunku za prąd, kilowatogodzina (kWh)]

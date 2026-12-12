@@ -1,0 +1,182 @@
+# Matematyka (rozszerzona) — Planimetria: kąty w okręgu, czworokąty wpisane i opisane, punkty szczególne trójkąta, Tales, podobieństwo, pola.
+id: mat-planimetria
+subject: matematyka
+title: Planimetria
+cke: VIII. Planimetria
+order: 100
+items:
+  - id: mat-plan-001
+    type: card
+    difficulty: 1
+    title: Kąty wpisane i środkowe
+    body: |-
+      - kąt wpisany ma miarę równą połowie kąta środkowego opartego na tym samym łuku
+      - kąty wpisane oparte na tym samym łuku są równe
+      - kąt wpisany oparty na półokręgu jest prosty
+
+  - id: mat-plan-002
+    type: card
+    difficulty: 2
+    title: Czworokąt wpisany w okrąg
+    body: |-
+      Na czworokącie można opisać okrąg wtedy i tylko wtedy, gdy sumy miar jego przeciwległych kątów są równe $180^\circ$: $$\alpha + \gamma = \beta + \delta = 180^\circ$$
+      Dlatego okrąg można opisać na każdym prostokącie i trapezie równoramiennym, ale nie na rombie, który nie jest kwadratem.
+
+  - id: mat-plan-003
+    type: card
+    difficulty: 2
+    title: Czworokąt opisany na okręgu
+    body: |-
+      W czworokąt wypukły można wpisać okrąg wtedy i tylko wtedy, gdy sumy długości jego przeciwległych boków są równe: $$a + c = b + d$$
+      Dlatego okrąg można wpisać w każdy romb (w tym kwadrat), ale nie w prostokąt, który nie jest kwadratem.
+
+  - id: mat-plan-004
+    type: card
+    difficulty: 1
+    title: Punkty szczególne trójkąta
+    body: |-
+      - środek okręgu opisanego — przecięcie symetralnych boków
+      - środek okręgu wpisanego — przecięcie dwusiecznych kątów
+      - ortocentrum — przecięcie prostych zawierających wysokości
+      - środek ciężkości — przecięcie środkowych; dzieli każdą środkową w stosunku $2 : 1$, licząc od wierzchołka
+
+  - id: mat-plan-005
+    type: card
+    difficulty: 2
+    title: Twierdzenie Talesa i odwrotne
+    body: |-
+      Jeśli ramiona kąta przetniemy prostymi równoległymi, to odcinki wyznaczone przez te proste na jednym ramieniu są proporcjonalne do odpowiednich odcinków na drugim ramieniu.
+
+      Twierdzenie odwrotne: jeśli na jednym ramieniu kąta o wierzchołku $O$ leżą punkty $A$ i $A'$, na drugim — $B$ i $B'$, oraz $\frac{|OA|}{|OA'|} = \frac{|OB|}{|OB'|}$, to proste $AB$ i $A'B'$ są równoległe.
+
+  - id: mat-plan-006
+    type: card
+    difficulty: 2
+    title: Podobieństwo
+    body: |-
+      Cechy podobieństwa trójkątów: bok–bok–bok (boki proporcjonalne), bok–kąt–bok (dwa boki proporcjonalne i kąt między nimi równy), kąt–kąt–kąt (wystarczą dwa równe kąty).
+
+      Dla figur podobnych w skali $k$: obwody są w stosunku $k$, a pola w stosunku $k^2$.
+
+  - id: mat-plan-007
+    type: card
+    difficulty: 2
+    title: Wzory na pole trójkąta
+    body: |-
+      $$P = \frac{1}{2}a h_a = \frac{1}{2}ab\sin\gamma = \frac{abc}{4R} = r \cdot p$$
+      gdzie $R$, $r$ — promienie okręgów opisanego i wpisanego, $p$ — połowa obwodu. Wzór Herona: $P = \sqrt{p(p-a)(p-b)(p-c)}$.
+
+  - id: mat-plan-008
+    type: mcq
+    difficulty: 1
+    question: 'Kąt wpisany oparty na półokręgu ma miarę:'
+    options:
+      - $90^\circ$
+      - $180^\circ$
+      - $45^\circ$
+      - zależną od promienia okręgu
+    answer: 0
+    explanation: 'Odpowiadający mu kąt środkowy to kąt półpełny $180^\circ$, a kąt wpisany jest jego połową.'
+
+  - id: mat-plan-009
+    type: mcq
+    difficulty: 2
+    question: 'Na którym z czworokątów zawsze można opisać okrąg?'
+    options:
+      - na prostokącie
+      - na rombie
+      - na równoległoboku
+      - na trapezie
+    answer: 0
+    explanation: 'W prostokącie przeciwległe kąty sumują się do $180^\circ$. Romb i równoległobok spełniają to tylko, gdy są prostokątami; trapez — tylko gdy jest równoramienny.'
+
+  - id: mat-plan-010
+    type: mcq
+    difficulty: 2
+    question: 'W który z czworokątów zawsze można wpisać okrąg?'
+    options:
+      - w romb
+      - w prostokąt
+      - w trapez równoramienny
+      - w równoległobok
+    answer: 0
+    explanation: 'W rombie wszystkie boki są równe, więc sumy przeciwległych boków są równe. W prostokąt okrąg da się wpisać tylko wtedy, gdy jest kwadratem.'
+
+  - id: mat-plan-011
+    type: mcq
+    difficulty: 2
+    question: 'Figury są podobne w skali $k$. Stosunek ich pól wynosi:'
+    options:
+      - $k^2$
+      - $k$
+      - $2k$
+      - $k^3$
+    answer: 0
+    explanation: 'Pole zależy od iloczynu dwóch wymiarów liniowych, z których każdy zmienia się $k$ razy. $k^3$ dotyczy objętości brył podobnych.'
+
+  - id: mat-plan-012
+    type: mcq
+    difficulty: 3
+    question: 'Gdzie leży środek okręgu opisanego na trójkącie rozwartokątnym?'
+    options:
+      - poza trójkątem
+      - wewnątrz trójkąta
+      - na najdłuższym boku
+      - w środku ciężkości trójkąta
+    answer: 0
+    explanation: 'Wewnątrz trójkąta leży on dla trójkąta ostrokątnego, a w środku przeciwprostokątnej — dla prostokątnego.'
+
+  - id: mat-plan-013
+    type: tf
+    difficulty: 1
+    statement: Środek okręgu wpisanego w trójkąt jest punktem przecięcia dwusiecznych jego kątów.
+    answer: true
+    explanation: 'Punkty dwusiecznej są równo odległe od ramion kąta, a środek okręgu wpisanego jest równo odległy od wszystkich boków.'
+
+  - id: mat-plan-014
+    type: tf
+    difficulty: 2
+    statement: Na każdym trapezie można opisać okrąg.
+    answer: false
+    explanation: 'Okrąg można opisać tylko na trapezie równoramiennym — tylko wtedy sumy przeciwległych kątów wynoszą $180^\circ$.'
+
+  - id: mat-plan-015
+    type: tf
+    difficulty: 2
+    statement: Środek okręgu opisanego na trójkącie prostokątnym leży w środku przeciwprostokątnej.
+    answer: true
+    explanation: 'Kąt prosty jest kątem wpisanym opartym na półokręgu, więc przeciwprostokątna jest średnicą.'
+
+  - id: mat-plan-016
+    type: tf
+    difficulty: 3
+    statement: 'Jeśli w czworokącie wypukłym sumy przeciwległych kątów są równe $180^\circ$, to można w niego wpisać okrąg.'
+    answer: false
+    explanation: 'Ten warunek pozwala okrąg **opisać**. Do wpisania okręgu potrzeba równych sum przeciwległych boków.'
+
+  - id: mat-plan-017
+    type: flashcard
+    difficulty: 1
+    front: Warunek opisania okręgu na czworokącie
+    back: 'Sumy przeciwległych kątów równe $180^\circ$: $\alpha + \gamma = \beta + \delta = 180^\circ$.'
+
+  - id: mat-plan-018
+    type: flashcard
+    difficulty: 2
+    front: Warunek wpisania okręgu w czworokąt wypukły
+    back: 'Sumy przeciwległych boków równe: $a + c = b + d$.'
+
+  - id: mat-plan-019
+    type: cloze
+    difficulty: 2
+    text: 'Środek okręgu opisanego na trójkącie to punkt przecięcia [[symetralnych]] boków.'
+
+  - id: mat-plan-020
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj punkt szczególny trójkąta do linii, które się w nim przecinają
+    pairs:
+      - ['środek okręgu opisanego', 'symetralne boków']
+      - ['środek okręgu wpisanego', 'dwusieczne kątów']
+      - ['ortocentrum', 'proste zawierające wysokości']
+      - ['środek ciężkości', 'środkowe']

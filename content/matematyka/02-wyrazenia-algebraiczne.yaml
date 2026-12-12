@@ -1,0 +1,191 @@
+# Matematyka (rozszerzona) — Wyrażenia algebraiczne: wzory skróconego mnożenia, symbol Newtona, dwumian Newtona, wyrażenia wymierne.
+id: mat-wyrazenia
+subject: matematyka
+title: Wyrażenia algebraiczne i dwumian Newtona
+cke: II. Wyrażenia algebraiczne
+order: 20
+items:
+  - id: mat-wyr-001
+    type: card
+    difficulty: 1
+    title: Wzory skróconego mnożenia — kwadraty
+    body: |-
+      $$(a+b)^2 = a^2 + 2ab + b^2$$
+      $$(a-b)^2 = a^2 - 2ab + b^2$$
+      $$a^2 - b^2 = (a-b)(a+b)$$
+      Suma kwadratów $a^2 + b^2$ nie ma analogicznego rozkładu na czynniki o współczynnikach rzeczywistych.
+
+  - id: mat-wyr-002
+    type: card
+    difficulty: 2
+    title: Wzory skróconego mnożenia — sześciany
+    body: |-
+      $$(a+b)^3 = a^3 + 3a^2b + 3ab^2 + b^3$$
+      $$(a-b)^3 = a^3 - 3a^2b + 3ab^2 - b^3$$
+      $$a^3 - b^3 = (a-b)(a^2 + ab + b^2)$$
+      $$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$$
+
+  - id: mat-wyr-003
+    type: card
+    difficulty: 2
+    title: Różnica n-tych potęg
+    body: |-
+      Dla całkowitego $n \ge 1$:
+      $$a^n - b^n = (a-b)(a^{n-1} + a^{n-2}b + \dots + ab^{n-2} + b^{n-1})$$
+      W szczególności $x^n - 1 = (x-1)(x^{n-1} + x^{n-2} + \dots + x + 1)$, więc wielomian $x^n - 1$ jest podzielny przez $x - 1$.
+
+  - id: mat-wyr-004
+    type: card
+    difficulty: 1
+    title: Symbol Newtona
+    body: |-
+      Dla liczb całkowitych $0 \le k \le n$:
+      $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}, \qquad 0! = 1$$
+      Własności: $\binom{n}{0} = \binom{n}{n} = 1$, $\binom{n}{1} = \binom{n}{n-1} = n$, $\binom{n}{k} = \binom{n}{n-k}$.
+
+  - id: mat-wyr-005
+    type: card
+    difficulty: 2
+    title: Trójkąt Pascala
+    body: |-
+      W wierszu o numerze $n$ (licząc od zera) stoją liczby $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$. Każdy wiersz jest symetryczny.
+
+      Każda liczba wewnątrz trójkąta jest sumą dwóch liczb stojących nad nią:
+      $$\binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1}$$
+
+  - id: mat-wyr-006
+    type: card
+    difficulty: 2
+    title: Wzór dwumianowy Newtona
+    body: |-
+      $$(a+b)^n = \binom{n}{0}a^n + \binom{n}{1}a^{n-1}b + \dots + \binom{n}{n}b^n$$
+      Rozwinięcie ma $n+1$ składników, ogólny składnik to $\binom{n}{k}a^{n-k}b^k$.
+
+      W $(a-b)^n$ znaki się przeplatają: składnik ma postać $(-1)^k\binom{n}{k}a^{n-k}b^k$.
+
+  - id: mat-wyr-007
+    type: card
+    difficulty: 2
+    title: Wyrażenia wymierne
+    body: |-
+      Najpierw ustal dziedzinę: wszystkie mianowniki muszą być różne od zera.
+
+      Dodając i odejmując, sprowadzaj do wspólnego mianownika. Skracać wolno tylko przez wspólny **czynnik** licznika i mianownika, nigdy przez składnik.
+
+      Np. $\frac{x^2-1}{x-1} = x+1$, ale tylko dla $x \neq 1$.
+
+  - id: mat-wyr-008
+    type: mcq
+    difficulty: 1
+    question: 'Wyrażenie $a^3 - b^3$ jest równe:'
+    options:
+      - $(a-b)(a^2+ab+b^2)$
+      - $(a-b)(a^2-ab+b^2)$
+      - $(a-b)^3$
+      - $(a-b)(a^2+2ab+b^2)$
+    answer: 0
+    explanation: 'W drugim nawiasie jest „niepełny kwadrat” $a^2 + ab + b^2$ (bez dwójki). Znak minus przy $ab$ występuje we wzorze na sumę sześcianów.'
+
+  - id: mat-wyr-009
+    type: mcq
+    difficulty: 1
+    question: Ile składników ma rozwinięcie $(a+b)^n$ ze wzoru dwumianowego Newtona?
+    options:
+      - $n+1$
+      - $n$
+      - $2n$
+      - $2^n$
+    answer: 0
+    explanation: 'Wykładnik przy $b$ przebiega wartości $0, 1, \dots, n$, czyli $n+1$ możliwości. Liczba $2^n$ to suma współczynników, a nie liczba składników.'
+
+  - id: mat-wyr-010
+    type: mcq
+    difficulty: 2
+    question: 'Która równość jest prawdziwa dla wszystkich liczb całkowitych $0 \le k < n$?'
+    options:
+      - $\binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1}$
+      - $\binom{n}{k} + \binom{n}{k+1} = \binom{n}{k+2}$
+      - $\binom{n}{k} + \binom{n}{k+1} = \binom{2n}{2k+1}$
+      - $\binom{n}{k} \cdot \binom{n}{1} = \binom{n}{k+1}$
+    answer: 0
+    explanation: 'To reguła trójkąta Pascala: dwie sąsiednie liczby w wierszu $n$ dają liczbę w wierszu $n+1$ pod nimi.'
+
+  - id: mat-wyr-011
+    type: mcq
+    difficulty: 3
+    question: 'Współczynnik przy $a^{n-k}b^k$ w rozwinięciu $(a-b)^n$ jest równy:'
+    options:
+      - $(-1)^k\binom{n}{k}$
+      - $\binom{n}{k}$
+      - $-\binom{n}{k}$
+      - $(-1)^n\binom{n}{k}$
+    answer: 0
+    explanation: 'Składnik ma postać $\binom{n}{k}a^{n-k}(-b)^k = (-1)^k\binom{n}{k}a^{n-k}b^k$ — znak zależy od potęgi przy $b$.'
+
+  - id: mat-wyr-012
+    type: mcq
+    difficulty: 2
+    question: 'Dla jakich $x$ zachodzi równość $\frac{x^2-1}{x-1} = x+1$?'
+    options:
+      - dla $x \neq 1$
+      - dla każdego $x \in \mathbb{R}$
+      - dla $x \neq -1$
+      - dla $x \neq 1$ i $x \neq -1$
+    answer: 0
+    explanation: 'Lewa strona nie istnieje dla $x = 1$. Dla pozostałych $x$ skracamy przez czynnik $x - 1$. Dla $x = -1$ obie strony są równe 0.'
+
+  - id: mat-wyr-013
+    type: tf
+    difficulty: 1
+    statement: 'Dla dowolnych $a$, $b$ zachodzi $(a+b)^2 = a^2 + b^2$.'
+    answer: false
+    explanation: 'Brakuje składnika $2ab$: $(a+b)^2 = a^2 + 2ab + b^2$.'
+
+  - id: mat-wyr-014
+    type: tf
+    difficulty: 2
+    statement: 'Wielomian $x^n - 1$ jest podzielny przez $x - 1$ dla każdej liczby całkowitej dodatniej $n$.'
+    answer: true
+    explanation: 'Wynika to ze wzoru $x^n - 1 = (x-1)(x^{n-1} + \dots + x + 1)$. Inaczej: liczba 1 jest pierwiastkiem tego wielomianu.'
+
+  - id: mat-wyr-015
+    type: tf
+    difficulty: 2
+    statement: 'Ułamek $\frac{x+2}{x+5}$ można skrócić przez $x$ i otrzymać $\frac{2}{5}$.'
+    answer: false
+    explanation: 'Skracać można tylko przez wspólny czynnik, a $x$ jest tu składnikiem sumy. Np. dla $x = 1$: $\frac{3}{6} \neq \frac{2}{5}$.'
+
+  - id: mat-wyr-016
+    type: tf
+    difficulty: 3
+    statement: 'Suma wszystkich współczynników $\binom{n}{0} + \binom{n}{1} + \dots + \binom{n}{n}$ w rozwinięciu $(a+b)^n$ jest równa $2^n$.'
+    answer: true
+    explanation: 'Wystarczy we wzorze dwumianowym Newtona podstawić $a = b = 1$: lewa strona to $(1+1)^n = 2^n$, a prawa — suma wszystkich współczynników.'
+
+  - id: mat-wyr-017
+    type: flashcard
+    difficulty: 1
+    front: 'Wzór na $\binom{n}{k}$'
+    back: '$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$ dla całkowitych $0 \le k \le n$; przyjmujemy $0! = 1$.'
+
+  - id: mat-wyr-018
+    type: flashcard
+    difficulty: 2
+    front: 'Rozkład $a^3 + b^3$'
+    back: '$a^3 + b^3 = (a+b)(a^2 - ab + b^2)$'
+
+  - id: mat-wyr-019
+    type: cloze
+    difficulty: 2
+    text: 'Każda liczba wewnątrz trójkąta Pascala jest [[sumą]] dwóch liczb stojących bezpośrednio nad nią.'
+
+  - id: mat-wyr-020
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj wyrażenie do jego postaci iloczynowej
+    pairs:
+      - ['$a^2 - b^2$', '$(a-b)(a+b)$']
+      - ['$a^3 - b^3$', '$(a-b)(a^2+ab+b^2)$']
+      - ['$a^3 + b^3$', '$(a+b)(a^2-ab+b^2)$']
+      - ['$a^2 + 2ab + b^2$', '$(a+b)^2$']
+      - ['$a^2 - 2ab + b^2$', '$(a-b)^2$']

@@ -1,0 +1,185 @@
+# Matematyka (rozszerzona) — Wielomiany: dzielenie, twierdzenie Bézouta, pierwiastki całkowite, krotność, równania i nierówności wielomianowe.
+id: mat-wielomiany
+subject: matematyka
+title: Wielomiany
+cke: II. Wyrażenia algebraiczne; III. Równania i nierówności
+order: 30
+items:
+  - id: mat-wiel-001
+    type: card
+    difficulty: 1
+    title: Wielomian i jego stopień
+    body: |-
+      Wielomian stopnia $n$: $$W(x) = a_nx^n + a_{n-1}x^{n-1} + \dots + a_1x + a_0, \quad a_n \neq 0$$
+      $a_0$ to wyraz wolny.
+
+      Stopień iloczynu dwóch niezerowych wielomianów jest sumą ich stopni. Niezerowy wielomian stopnia $n$ ma co najwyżej $n$ pierwiastków.
+
+  - id: mat-wiel-002
+    type: card
+    difficulty: 1
+    title: Twierdzenie Bézouta
+    body: |-
+      Liczba $a$ jest pierwiastkiem wielomianu $W$, gdy $W(a) = 0$.
+
+      **Twierdzenie Bézouta:** $W(a) = 0$ wtedy i tylko wtedy, gdy $W(x)$ jest podzielny przez dwumian $(x - a)$, czyli $W(x) = (x-a)\cdot Q(x)$.
+
+  - id: mat-wiel-003
+    type: card
+    difficulty: 2
+    title: Twierdzenie o reszcie
+    body: |-
+      Dzieląc $W(x)$ przez $(x - a)$, otrzymujemy $$W(x) = (x-a)\cdot Q(x) + r,$$ gdzie reszta $r$ jest liczbą (stałą).
+
+      Podstawiając $x = a$: $r = W(a)$. Reszta z dzielenia przez $(x + 2)$ to więc $W(-2)$.
+
+  - id: mat-wiel-004
+    type: card
+    difficulty: 2
+    title: Pierwiastki całkowite
+    body: |-
+      Jeśli liczba całkowita $p$ jest pierwiastkiem wielomianu o współczynnikach całkowitych, to $p$ jest dzielnikiem wyrazu wolnego $a_0$.
+
+      Gdy $a_0 \neq 0$, pierwiastków całkowitych szukamy więc wśród dzielników $a_0$ — dodatnich i ujemnych. Po znalezieniu pierwiastka $p$ dzielimy wielomian przez $(x - p)$.
+
+  - id: mat-wiel-005
+    type: card
+    difficulty: 2
+    title: Krotność pierwiastka
+    body: |-
+      $a$ jest pierwiastkiem $k$-krotnym, gdy $W(x)$ dzieli się przez $(x-a)^k$, ale nie przez $(x-a)^{k+1}$.
+
+      - krotność nieparzysta — wykres przecina oś $Ox$, znak wartości się zmienia
+      - krotność parzysta — wykres dotyka osi i „odbija się”, znak się nie zmienia
+
+  - id: mat-wiel-006
+    type: card
+    difficulty: 2
+    title: Nierówności wielomianowe
+    body: |-
+      Przenieś wszystko na jedną stronę i rozłóż $W(x)$ na czynniki. Zaznacz pierwiastki na osi.
+
+      Szkic znaku zaczynamy z prawej strony: nad osią, gdy $a_n > 0$, pod osią, gdy $a_n < 0$. Przy pierwiastkach o krotności parzystej wykres się odbija.
+
+      Przy $\ge$ i $\le$ dołącz pierwiastki do rozwiązania.
+
+  - id: mat-wiel-007
+    type: card
+    difficulty: 1
+    title: Metody rozkładu na czynniki
+    body: |-
+      - wyłączanie wspólnego czynnika przed nawias
+      - grupowanie wyrazów, np. $x^3 - 2x^2 + x - 2 = (x-2)(x^2+1)$
+      - wzory skróconego mnożenia
+      - dzielenie przez $(x - p)$, gdy znamy pierwiastek $p$
+      - równanie dwukwadratowe $ax^4 + bx^2 + c = 0$: podstawienie $t = x^2$, $t \ge 0$
+
+  - id: mat-wiel-008
+    type: mcq
+    difficulty: 2
+    question: 'Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x + 2$ jest równa:'
+    options:
+      - $W(-2)$
+      - $W(2)$
+      - $-W(2)$
+      - $W(0) + 2$
+    answer: 0
+    explanation: 'Reszta z dzielenia przez $x - a$ to $W(a)$. Tutaj $x + 2 = x - (-2)$, więc $a = -2$.'
+
+  - id: mat-wiel-009
+    type: mcq
+    difficulty: 2
+    question: 'Wielomian o współczynnikach całkowitych ma wyraz wolny równy 6. Która liczba NIE może być jego pierwiastkiem całkowitym?'
+    options:
+      - '4'
+      - '-6'
+      - '3'
+      - '-1'
+    answer: 0
+    explanation: 'Pierwiastek całkowity musi dzielić wyraz wolny. Dzielniki liczby 6 to $\pm1, \pm2, \pm3, \pm6$ — liczby 4 wśród nich nie ma.'
+
+  - id: mat-wiel-010
+    type: mcq
+    difficulty: 3
+    question: 'Liczba $a$ jest dwukrotnym pierwiastkiem wielomianu $W$. Co dzieje się z wykresem $W$ w punkcie $(a, 0)$?'
+    options:
+      - Wykres dotyka osi $Ox$, a znak wartości $W$ się nie zmienia
+      - Wykres przecina oś $Ox$, a znak wartości $W$ się zmienia
+      - Wykres ma tam przerwę
+      - Zależy to wyłącznie od znaku wyrazu wolnego
+    answer: 0
+    explanation: 'Czynnik $(x-a)^2$ jest nieujemny po obu stronach $a$, więc w pobliżu $a$ znak $W$ zależy od pozostałych czynników, które się tam nie zerują.'
+
+  - id: mat-wiel-011
+    type: mcq
+    difficulty: 2
+    question: 'Równanie dwukwadratowe $x^4 - 5x^2 + 4 = 0$ rozwiązujemy, stosując podstawienie:'
+    options:
+      - $t = x^2$, przy czym $t \ge 0$
+      - $t = x^2$, przy czym $t \in \mathbb{R}$
+      - $t = x^4$
+      - $t = x - 2$
+    answer: 0
+    explanation: 'Kwadrat liczby rzeczywistej jest nieujemny, więc ujemne rozwiązania równania z $t$ odrzucamy — nie dają żadnego $x$.'
+
+  - id: mat-wiel-012
+    type: tf
+    difficulty: 1
+    statement: 'Jeśli $W(3) = 0$, to wielomian $W(x)$ jest podzielny przez $(x - 3)$.'
+    answer: true
+    explanation: To bezpośrednio twierdzenie Bézouta.
+
+  - id: mat-wiel-013
+    type: tf
+    difficulty: 2
+    statement: 'Niezerowy wielomian stopnia $n$ może mieć więcej niż $n$ różnych pierwiastków rzeczywistych.'
+    answer: false
+    explanation: 'Każdy pierwiastek daje czynnik $(x - a)$, a stopnie czynników sumują się do $n$. Dlatego różnych pierwiastków jest najwyżej $n$.'
+
+  - id: mat-wiel-014
+    type: tf
+    difficulty: 2
+    statement: 'Wielomian stopnia nieparzystego ma co najmniej jeden pierwiastek rzeczywisty.'
+    answer: true
+    explanation: 'Dla $x$ o dostatecznie dużej wartości bezwzględnej znak wielomianu jest taki jak znak $a_nx^n$, a przy nieparzystym $n$ jest on różny dla dodatnich i ujemnych $x$. Wielomian jest funkcją ciągłą, więc z własności Darboux ma miejsce zerowe.'
+
+  - id: mat-wiel-015
+    type: tf
+    difficulty: 3
+    statement: 'Nierówność $(x-1)^2(x+3) > 0$ można podzielić obustronnie przez $(x-1)^2$ i rozwiązać $x + 3 > 0$ bez zmiany zbioru rozwiązań.'
+    answer: false
+    explanation: 'Dla $x = 1$ lewa strona wynosi 0, więc $x = 1$ nie jest rozwiązaniem, choć spełnia $x + 3 > 0$. Dzielić wolno tylko przy założeniu $x \neq 1$.'
+
+  - id: mat-wiel-016
+    type: flashcard
+    difficulty: 1
+    front: Twierdzenie Bézouta
+    back: 'Liczba $a$ jest pierwiastkiem wielomianu $W$ wtedy i tylko wtedy, gdy $W(x)$ jest podzielny przez $(x - a)$.'
+
+  - id: mat-wiel-017
+    type: flashcard
+    difficulty: 2
+    front: 'Reszta z dzielenia $W(x)$ przez $(x - a)$'
+    back: '$W(a)$ — reszta jest stałą, bo dzielnik ma stopień 1.'
+
+  - id: mat-wiel-018
+    type: cloze
+    difficulty: 2
+    text: 'Pierwiastek całkowity wielomianu o współczynnikach całkowitych jest [[dzielnikiem]] wyrazu wolnego.'
+
+  - id: mat-wiel-019
+    type: cloze
+    difficulty: 2
+    text: 'Przy pierwiastku o krotności [[parzystej]] wykres wielomianu dotyka osi $Ox$ i znak wartości się nie zmienia.'
+
+  - id: mat-wiel-020
+    type: order
+    difficulty: 2
+    prompt: 'Ułóż kroki rozwiązywania nierówności wielomianowej'
+    items:
+      - Przenieś wszystkie wyrazy na jedną stronę, by po drugiej zostało 0
+      - Rozłóż wielomian na czynniki
+      - Wyznacz pierwiastki i ich krotności
+      - Zaznacz pierwiastki na osi i naszkicuj przebieg znaku
+      - Odczytaj zbiór rozwiązań ze szkicu
+    explanation: Bez postaci iloczynowej nie widać pierwiastków, a bez pierwiastków nie da się ustalić znaku.

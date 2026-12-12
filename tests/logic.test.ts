@@ -72,3 +72,10 @@ describe('renderRich — wzory blokowe', () => {
     expect(html).not.toMatch(/katex-display">[\s\S]*?<\/span><br>/);
   });
 });
+
+describe('renderRich — lista w środku akapitu', () => {
+  it('rozpoznaje listę także bez pustej linii przed nią', () => {
+    const html = renderRich('Rodzaje:\n- a\n- b\nKoniec', { block: true });
+    expect(html).toBe('<p>Rodzaje:</p><ul><li>a</li><li>b</li></ul><p>Koniec</p>');
+  });
+});

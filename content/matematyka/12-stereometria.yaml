@@ -1,0 +1,185 @@
+# Matematyka (rozszerzona) — Stereometria: położenie prostych, prostopadłość prostej i płaszczyzny, trzy prostopadłe, kąty, przekroje, objętości, bryły podobne.
+id: mat-stereometria
+subject: matematyka
+title: Stereometria
+cke: X. Stereometria
+order: 120
+items:
+  - id: mat-stereo-001
+    type: card
+    difficulty: 1
+    title: Proste w przestrzeni
+    body: |-
+      Dwie różne proste w przestrzeni mogą się przecinać, być równoległe albo być **skośne** — nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie.
+
+      Proste skośne mogą być prostopadłe, np. krawędź podstawy i nieprzecinająca jej pionowa krawędź boczna sześcianu.
+
+  - id: mat-stereo-002
+    type: card
+    difficulty: 2
+    title: Prosta prostopadła do płaszczyzny
+    body: |-
+      Jeśli prosta jest prostopadła do dwóch **przecinających się** prostych płaszczyzny, to jest prostopadła do tej płaszczyzny — czyli do każdej prostej w niej leżącej.
+
+      Prostopadłość do dwóch prostych równoległych nie wystarcza.
+
+  - id: mat-stereo-003
+    type: card
+    difficulty: 3
+    title: Twierdzenie o trzech prostych prostopadłych
+    body: |-
+      Niech prosta $k$ przebija płaszczyznę $\pi$, ale nie jest do niej prostopadła, a $k'$ będzie jej rzutem prostokątnym na $\pi$. Prosta $l$ leżąca w $\pi$ jest prostopadła do $k$ wtedy i tylko wtedy, gdy jest prostopadła do $k'$.
+
+  - id: mat-stereo-004
+    type: card
+    difficulty: 2
+    title: Kąty w bryłach
+    body: |-
+      **Kąt między prostą a płaszczyzną** — kąt między prostą a jej rzutem prostokątnym na płaszczyznę.
+
+      **Kąt dwuścienny** mierzymy kątem liniowym: z punktu krawędzi prowadzimy w obu ścianach półproste prostopadłe do krawędzi.
+
+      W ostrosłupie prawidłowym kąt ściany bocznej z podstawą leży w trójkącie: wysokość ostrosłupa, wysokość ściany bocznej, odcinek od spodka wysokości do środka krawędzi podstawy.
+
+  - id: mat-stereo-005
+    type: card
+    difficulty: 1
+    title: Objętości brył
+    body: |-
+      - graniastosłup: $V = P_p \cdot H$
+      - ostrosłup: $V = \frac{1}{3}P_p \cdot H$
+      - walec: $V = \pi r^2 H$
+      - stożek: $V = \frac{1}{3}\pi r^2 H$
+      - kula: $V = \frac{4}{3}\pi r^3$, pole powierzchni $P = 4\pi r^2$
+
+  - id: mat-stereo-006
+    type: card
+    difficulty: 2
+    title: Bryły podobne i przekroje
+    body: |-
+      Dla brył podobnych w skali $k$: pola powierzchni są w stosunku $k^2$, objętości w stosunku $k^3$.
+
+      Przekrój sześcianu płaszczyzną może być trójkątem, czworokątem, pięciokątem lub sześciokątem. Przekrój osiowy walca to prostokąt, a stożka — trójkąt równoramienny.
+
+  - id: mat-stereo-007
+    type: mcq
+    difficulty: 1
+    question: 'Objętość ostrosłupa o polu podstawy $P_p$ i wysokości $H$ wynosi:'
+    options:
+      - $\frac{1}{3}P_p H$
+      - $P_p H$
+      - $\frac{1}{2}P_p H$
+      - $\frac{2}{3}P_p H$
+    answer: 0
+    explanation: 'Ostrosłup ma trzy razy mniejszą objętość niż graniastosłup o tej samej podstawie i wysokości.'
+
+  - id: mat-stereo-008
+    type: mcq
+    difficulty: 2
+    question: 'Bryły są podobne w skali $k$. Stosunek ich objętości wynosi:'
+    options:
+      - $k^3$
+      - $k^2$
+      - $k$
+      - $3k$
+    answer: 0
+    explanation: 'Objętość zależy od trzech wymiarów liniowych, z których każdy zmienia się $k$ razy. $k^2$ to stosunek pól powierzchni.'
+
+  - id: mat-stereo-009
+    type: mcq
+    difficulty: 3
+    question: 'Kąt nachylenia ściany bocznej ostrosłupa prawidłowego czworokątnego do płaszczyzny podstawy to kąt między:'
+    options:
+      - wysokością ściany bocznej a odcinkiem łączącym spodek wysokości ostrosłupa ze środkiem krawędzi podstawy
+      - krawędzią boczną a przekątną podstawy
+      - krawędzią boczną a krawędzią podstawy
+      - wysokością ostrosłupa a krawędzią boczną
+    answer: 0
+    explanation: 'Oba ramiona tego kąta są prostopadłe do krawędzi podstawy, więc jest to kąt liniowy kąta dwuściennego. Kąt krawędzi bocznej z przekątną podstawy to nachylenie krawędzi bocznej.'
+
+  - id: mat-stereo-010
+    type: mcq
+    difficulty: 3
+    question: 'Który wielokąt NIE może być przekrojem sześcianu płaszczyzną?'
+    options:
+      - siedmiokąt
+      - sześciokąt
+      - pięciokąt
+      - trójkąt
+    answer: 0
+    explanation: 'Sześcian ma 6 ścian, a każdy bok przekroju leży w innej ścianie — więc przekrój ma najwyżej 6 boków.'
+
+  - id: mat-stereo-011
+    type: mcq
+    difficulty: 2
+    question: 'Kąt nachylenia krawędzi bocznej ostrosłupa prawidłowego do płaszczyzny podstawy to kąt między tą krawędzią a:'
+    options:
+      - odcinkiem łączącym spodek wysokości ostrosłupa z wierzchołkiem podstawy
+      - wysokością ściany bocznej
+      - krawędzią podstawy
+      - wysokością ostrosłupa
+    answer: 0
+    explanation: 'Ten odcinek jest rzutem prostokątnym krawędzi bocznej na płaszczyznę podstawy.'
+
+  - id: mat-stereo-012
+    type: tf
+    difficulty: 2
+    statement: Dwie proste prostopadłe w przestrzeni zawsze mają punkt wspólny.
+    answer: false
+    explanation: 'Proste prostopadłe mogą być skośne, np. odpowiednio wybrane krawędzie sześcianu.'
+
+  - id: mat-stereo-013
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli prosta jest prostopadła do dwóch przecinających się prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
+    answer: true
+    explanation: To twierdzenie o prostej prostopadłej do płaszczyzny.
+
+  - id: mat-stereo-014
+    type: tf
+    difficulty: 3
+    statement: 'Jeśli prosta jest prostopadła do dwóch równoległych prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
+    answer: false
+    explanation: 'Proste muszą się przecinać. Prosta prostopadła do dwóch prostych równoległych nie musi być prostopadła do płaszczyzny — może nawet w niej leżeć.'
+
+  - id: mat-stereo-015
+    type: tf
+    difficulty: 1
+    statement: Przekrój osiowy stożka jest trójkątem równoramiennym.
+    answer: true
+    explanation: 'Ramionami są dwie tworzące stożka, a podstawą — średnica podstawy stożka.'
+
+  - id: mat-stereo-016
+    type: tf
+    difficulty: 2
+    statement: Podwojenie wszystkich wymiarów bryły podwaja jej objętość.
+    answer: false
+    explanation: 'To podobieństwo w skali 2, więc objętość rośnie $2^3 = 8$ razy, a pole powierzchni $2^2 = 4$ razy.'
+
+  - id: mat-stereo-017
+    type: flashcard
+    difficulty: 3
+    front: Twierdzenie o trzech prostych prostopadłych
+    back: 'Prosta leżąca w płaszczyźnie jest prostopadła do prostej przebijającej tę płaszczyznę (nie prostopadłej do niej) wtedy i tylko wtedy, gdy jest prostopadła do rzutu prostokątnego tej prostej na płaszczyznę.'
+
+  - id: mat-stereo-018
+    type: flashcard
+    difficulty: 1
+    front: Objętość i pole powierzchni kuli
+    back: '$V = \frac{4}{3}\pi r^3$, $\ P = 4\pi r^2$'
+
+  - id: mat-stereo-019
+    type: cloze
+    difficulty: 1
+    text: 'Proste, które nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie, nazywamy [[skośnymi]].'
+
+  - id: mat-stereo-020
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj bryłę do wzoru na jej objętość
+    pairs:
+      - ['walec', '$\pi r^2 H$']
+      - ['stożek', '$\frac{1}{3}\pi r^2 H$']
+      - ['kula', '$\frac{4}{3}\pi r^3$']
+      - ['graniastosłup', '$P_p \cdot H$']
+      - ['ostrosłup', '$\frac{1}{3}P_p \cdot H$']

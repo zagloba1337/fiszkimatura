@@ -33,22 +33,13 @@ items:
   - id: pol-srodki-004
     type: card
     difficulty: 2
-    title: Anafora i epifora
+    title: Powtórzenie i anafora
     body: |-
-      **Anafora** — powtórzenie tego samego słowa lub zwrotu **na początku** kolejnych wersów lub zdań.
+      **Powtórzenie** — ponowne użycie tego samego słowa lub zwrotu w bliskim sąsiedztwie.
 
-      **Epifora** — powtórzenie **na końcu** kolejnych wersów lub zdań.
+      **Anafora** — szczególny rodzaj powtórzenia: to samo słowo lub zwrot **na początku** kolejnych wersów, zdań lub strof.
 
-      Obie budują rytm i podkreślają najważniejszą myśl.
-
-  - id: pol-srodki-005
-    type: card
-    difficulty: 2
-    title: Metonimia i synekdocha
-    body: |-
-      **Metonimia** — zastąpienie nazwy inną, pozostającą z nią w związku logicznym: „czytać Szekspira” (autor zamiast dzieła), „cała sala biła brawo” (miejsce zamiast ludzi).
-
-      **Synekdocha** — część zamiast całości lub całość zamiast części: „dach nad głową” (zamiast domu).
+      Oba środki budują rytm i podkreślają najważniejszą myśl.
 
   - id: pol-srodki-006
     type: mcq
@@ -70,7 +61,7 @@ items:
       - Apostrofa
       - Pytanie retoryczne
       - Inwersja
-      - Elipsa
+      - Peryfraza
     answer: 0
     explanation: 'Klasyczny przykład to początek „Pana Tadeusza”: „Litwo! Ojczyzno moja!”.'
 
@@ -91,7 +82,7 @@ items:
     difficulty: 1
     statement: Anafora to powtórzenie tych samych słów na końcu kolejnych wersów.
     answer: false
-    explanation: To epifora. Anafora to powtórzenie na początku wersów.
+    explanation: Anafora to powtórzenie na początku kolejnych wersów lub zdań, a nie na ich końcu.
 
   - id: pol-srodki-010
     type: tf
@@ -133,3 +124,140 @@ items:
       - [Personifikacja, Las szepcze o dawnych dziejach]
       - [Hiperbola, morze łez]
       - [Onomatopeja, plum]
+
+  - id: pol-srodki-016
+    type: card
+    difficulty: 2
+    title: Antyteza
+    body: |-
+      Zestawienie **przeciwstawnych** pojęć, obrazów lub sądów, np. „Ty się śmiejesz, ja płaczę”, „wczoraj władca, dziś żebrak”.
+
+      Buduje kontrast i wyostrza różnicę. Od oksymoronu różni się tym, że przeciwieństwa stoją obok siebie w zdaniach lub obrazach — oksymoron stapia sprzeczne słowa w **jedno** wyrażenie („gorący lód”).
+
+  - id: pol-srodki-017
+    type: card
+    difficulty: 2
+    title: Paralelizm
+    body: |-
+      Powtórzenie **tej samej konstrukcji składniowej** w sąsiednich zdaniach lub wersach, np. „Słońce wschodzi nad polem, księżyc zachodzi nad lasem”.
+
+      Porządkuje tekst, rytmizuje go i zestawia treści (podobne albo przeciwstawne). Jest charakterystyczny dla biblijnych **psalmów** i dla przemówień.
+
+  - id: pol-srodki-018
+    type: card
+    difficulty: 1
+    title: Wyliczenie (enumeracja)
+    body: |-
+      Wymienienie po kolei wielu elementów tej samej kategorii, np. „Na stole leżały książki, zeszyty, długopisy, okruchy i stare bilety”.
+
+      Funkcje: oddaje bogactwo lub chaos świata, nagromadzenie emocji, dynamizuje tekst; w przemówieniu wzmacnia argument.
+
+  - id: pol-srodki-019
+    type: card
+    difficulty: 1
+    title: Epitet
+    body: |-
+      Określenie rzeczownika (najczęściej przymiotnik), które uwydatnia jakąś cechę: „ciemna noc”, „srebrny księżyc”.
+
+      **Epitet stały** powtarza się przy tej samej postaci lub rzeczy — typowy dla eposu („szybkonogi Achilles”). **Epitet metaforyczny** ma znaczenie przenośne („złote serce”).
+
+  - id: pol-srodki-020
+    type: card
+    difficulty: 2
+    title: Porównanie homeryckie
+    body: |-
+      Rozbudowane porównanie, w którym druga część (to, do czego porównujemy) rozrasta się w **samodzielny obraz**, często na kilka wersów.
+
+      Typowe dla eposu (Homer, „Iliada”). Spowalnia akcję (retardacja) i nadaje opowieści podniosły ton.
+
+  - id: pol-srodki-021
+    type: card
+    difficulty: 1
+    title: Apostrofa i inwokacja
+    body: |-
+      **Apostrofa** — bezpośredni zwrot do osoby, bóstwa, przedmiotu lub idei.
+
+      **Inwokacja** — apostrofa otwierająca utwór (zwłaszcza epos), zwykle z prośbą o natchnienie lub pomoc; w eposach antycznych skierowana do Muzy, w „Panu Tadeuszu” — do Litwy i Matki Boskiej.
+
+  - id: pol-srodki-022
+    type: card
+    difficulty: 1
+    title: Eufemizm
+    body: |-
+      Zastąpienie wyrazu drastycznego, przykrego lub nietaktownego łagodniejszym określeniem: „odszedł” zamiast „umarł”, „puszysty” zamiast „gruby”.
+
+      Łagodzi wypowiedź, wyraża takt; bywa też narzędziem manipulacji, gdy ukrywa niewygodną prawdę.
+
+  - id: pol-srodki-023
+    type: mcq
+    difficulty: 2
+    question: Zestawienie przeciwstawnych obrazów, np. „Wczoraj władca, dziś żebrak”, to…
+    options:
+      - Antyteza
+      - Oksymoron
+      - Paralelizm
+      - Peryfraza
+    answer: 0
+    explanation: Antyteza buduje kontrast między obrazami lub sądami. Oksymoron łączy sprzeczne słowa w jedno wyrażenie („żywy trup”).
+
+  - id: pol-srodki-024
+    type: mcq
+    difficulty: 2
+    question: Który środek polega na powtórzeniu tej samej konstrukcji składniowej w sąsiednich wersach i jest typowy dla psalmów?
+    options:
+      - Paralelizm
+      - Anafora
+      - Wyliczenie
+      - Inwersja
+    answer: 0
+    explanation: Paralelizm to powtórzenie układu zdania. Anafora powtarza konkretne słowo na początku wersów, a nie całą konstrukcję.
+
+  - id: pol-srodki-025
+    type: mcq
+    difficulty: 1
+    question: Apostrofa otwierająca epos, zawierająca prośbę o natchnienie lub pomoc, to…
+    options:
+      - Inwokacja
+      - Prolog
+      - Motto
+      - Dedykacja
+    answer: 0
+    explanation: Inwokacja to szczególny rodzaj apostrofy na początku utworu, np. zwrot do Muzy w „Iliadzie” lub do Litwy w „Panu Tadeuszu”.
+
+  - id: pol-srodki-026
+    type: mcq
+    difficulty: 2
+    question: Jaką funkcję pełni zwykle wyliczenie w tekście?
+    options:
+      - Oddaje nagromadzenie, bogactwo lub chaos opisywanych elementów
+      - Łagodzi drastyczną treść wypowiedzi
+      - Zastępuje nazwę przedmiotu jego opisem
+      - Łączy w jednym wyrażeniu słowa o sprzecznych znaczeniach
+    answer: 0
+    explanation: Wyliczenie gromadzi wiele elementów. Pozostałe opisy dotyczą kolejno eufemizmu, peryfrazy i oksymoronu.
+
+  - id: pol-srodki-027
+    type: tf
+    difficulty: 1
+    statement: Oksymoron i antyteza to dwie nazwy tego samego środka stylistycznego.
+    answer: false
+    explanation: Oba budują kontrast, ale oksymoron łączy sprzeczne słowa w jedno wyrażenie („gorący lód”), a antyteza zestawia przeciwstawne obrazy lub sądy.
+
+  - id: pol-srodki-028
+    type: tf
+    difficulty: 2
+    statement: Porównanie homeryckie to krótkie, dwuwyrazowe porównanie typu „biały jak śnieg”.
+    answer: false
+    explanation: Porównanie homeryckie jest rozbudowane — jego druga część rozwija się w samodzielny, wielowersowy obraz.
+
+  - id: pol-srodki-029
+    type: tf
+    difficulty: 1
+    statement: Eufemizm łagodzi wypowiedź, zastępując słowo drastyczne lub przykre określeniem łagodniejszym.
+    answer: true
+    explanation: Na przykład „zasnął na wieki” zamiast „umarł”.
+
+  - id: pol-srodki-030
+    type: cloze
+    difficulty: 2
+    text: "Powtórzenie tej samej konstrukcji składniowej w sąsiednich wersach to [[paralelizm]], a zestawienie przeciwstawnych obrazów lub sądów to [[antyteza]]."

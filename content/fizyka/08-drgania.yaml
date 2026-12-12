@@ -1,0 +1,195 @@
+# Fizyka (rozszerzona) — Drgania: ruch harmoniczny, wahadło, sprężyna, energia, rezonans.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-drgania
+subject: fizyka
+title: Drgania i ruch harmoniczny
+cke: V. Drgania
+order: 80
+items:
+  - id: fiz-drg-001
+    type: card
+    difficulty: 1
+    title: Siła sprężystości
+    body: |-
+      Siła sprężystości jest proporcjonalna do wydłużenia (ściśnięcia) i skierowana przeciwnie do niego:
+      $$F = -kx$$
+      $k$ — współczynnik sprężystości, jednostka N/m. Im większe $k$, tym „sztywniejsza” sprężyna.
+
+  - id: fiz-drg-002
+    type: card
+    difficulty: 1
+    title: Ruch harmoniczny
+    body: |-
+      Ruch pod wpływem siły proporcjonalnej do wychylenia i skierowanej do położenia równowagi. Przyspieszenie:
+      $$a = -\omega^2 x$$
+      Wychylenie zmienia się sinusoidalnie:
+      $$x(t) = A\sin(\omega t + \varphi_0)$$
+      $A$ — amplituda, $\omega = 2\pi/T$ — częstość kołowa, $\varphi_0$ — faza początkowa.
+
+  - id: fiz-drg-003
+    type: card
+    difficulty: 2
+    title: Prędkość i przyspieszenie w ruchu harmonicznym
+    body: |-
+      - **położenie równowagi** ($x = 0$): prędkość największa, $v_{max} = A\omega$; przyspieszenie równe zeru,
+      - **skrajne położenie** ($x = \pm A$): prędkość równa zeru; przyspieszenie największe, $a_{max} = A\omega^2$.
+
+      Przyspieszenie jest zawsze skierowane do położenia równowagi.
+
+  - id: fiz-drg-004
+    type: card
+    difficulty: 2
+    title: Okres wahadła i ciężarka na sprężynie
+    body: |-
+      Wahadło matematyczne (małe wychylenia):
+      $$T = 2\pi\sqrt{\frac{l}{g}}$$
+      Nie zależy od masy ani od amplitudy.
+
+      Ciężarek na sprężynie:
+      $$T = 2\pi\sqrt{\frac{m}{k}}$$
+      Nie zależy od $g$ ani od amplitudy.
+
+  - id: fiz-drg-005
+    type: card
+    difficulty: 2
+    title: Energia w ruchu harmonicznym
+    body: |-
+      Energia potencjalna sprężystości: $E_p = \dfrac{kx^2}{2}$.
+
+      Bez tłumienia energia całkowita jest stała:
+      $$E = \frac{kA^2}{2}$$
+      Energia przechodzi cyklicznie z potencjalnej w kinetyczną i z powrotem. Energia drgań jest proporcjonalna do **kwadratu amplitudy**.
+
+  - id: fiz-drg-006
+    type: card
+    difficulty: 2
+    title: Rezonans mechaniczny
+    body: |-
+      Gdy na układ działa okresowa siła wymuszająca o częstotliwości bliskiej **częstotliwości drgań własnych**, amplituda drgań gwałtownie rośnie — to rezonans.
+
+      Przykłady: rozhuśtywanie huśtawki w rytm jej drgań, drgania obudowy pralki przy określonych obrotach bębna, pękanie kieliszka od dźwięku o odpowiedniej częstotliwości.
+
+  - id: fiz-drg-007
+    type: card
+    difficulty: 3
+    title: Drgania zgodne i przeciwne w fazie
+    body: |-
+      Dwa drgania o tym samym okresie:
+
+      - **zgodne w fazie** (przesunięcie fazowe 0) — oba ciała jednocześnie osiągają maksymalne wychylenie w tę samą stronę,
+      - **w przeciwnych fazach** (przesunięcie fazowe $\pi$) — gdy jedno ma maksymalne wychylenie w górę, drugie ma maksymalne wychylenie w dół.
+
+  - id: fiz-drg-008
+    type: mcq
+    difficulty: 1
+    question: W którym miejscu ciało wykonujące ruch harmoniczny ma największą wartość prędkości?
+    options:
+      - W położeniu równowagi
+      - W skrajnym położeniu
+      - W połowie odległości między położeniem równowagi a skrajnym
+      - Wartość prędkości jest wszędzie jednakowa
+    answer: 0
+    explanation: W położeniu równowagi cała energia drgań jest energią kinetyczną, a w skrajnym położeniu — potencjalną (prędkość zerowa).
+
+  - id: fiz-drg-009
+    type: mcq
+    difficulty: 2
+    question: Długość wahadła matematycznego zwiększono 4 razy. Jak zmienił się okres jego małych drgań?
+    options:
+      - Wzrósł 2 razy
+      - Wzrósł 4 razy
+      - Wzrósł 16 razy
+      - Nie zmienił się
+    answer: 0
+    explanation: '$T \sim \sqrt l$, a $\sqrt4 = 2$.'
+
+  - id: fiz-drg-010
+    type: mcq
+    difficulty: 3
+    question: Ciężarek drgający na sprężynie przeniesiono z Ziemi na Księżyc. Jak zmieni się okres jego drgań?
+    options:
+      - Nie zmieni się
+      - Wzrośnie
+      - Zmaleje
+      - Na Księżycu ciężarek nie będzie drgał
+    answer: 0
+    explanation: '$T = 2\pi\sqrt{m/k}$ nie zawiera $g$. Grawitacja przesuwa tylko położenie równowagi. Okres wahadła matematycznego na Księżycu by wzrósł.'
+
+  - id: fiz-drg-011
+    type: mcq
+    difficulty: 2
+    question: Amplitudę drgań ciężarka na sprężynie zwiększono 2 razy. Jak zmieniła się energia całkowita drgań?
+    options:
+      - Wzrosła 4 razy
+      - Wzrosła 2 razy
+      - Nie zmieniła się
+      - Wzrosła $\sqrt 2$ razy
+    answer: 0
+    explanation: '$E = kA^2/2$ — energia jest proporcjonalna do kwadratu amplitudy.'
+
+  - id: fiz-drg-012
+    type: mcq
+    difficulty: 2
+    question: Jak jest skierowane przyspieszenie ciała w ruchu harmonicznym?
+    options:
+      - Zawsze do położenia równowagi
+      - Zawsze zgodnie z prędkością ciała
+      - Zawsze przeciwnie do prędkości ciała
+      - Ma stały kierunek i zwrot
+    answer: 0
+    explanation: Z $a = -\omega^2 x$ wynika, że przyspieszenie ma zwrot przeciwny do wychylenia, czyli do położenia równowagi. Względem prędkości bywa zgodne (ciało zbliża się do równowagi) albo przeciwne (oddala się).
+
+  - id: fiz-drg-013
+    type: mcq
+    difficulty: 3
+    question: Jak wygląda wykres zależności przyspieszenia od wychylenia, $a(x)$, dla ruchu harmonicznego?
+    options:
+      - Prosta przechodząca przez początek układu, o ujemnym nachyleniu
+      - Prosta przechodząca przez początek układu, o dodatnim nachyleniu
+      - Sinusoida
+      - Parabola
+    answer: 0
+    explanation: '$a = -\omega^2 x$ to proporcjonalność prosta ze współczynnikiem ujemnym $-\omega^2$. Sinusoidami są wykresy $x(t)$, $v(t)$ i $a(t)$.'
+
+  - id: fiz-drg-014
+    type: tf
+    difficulty: 1
+    statement: Okres małych drgań wahadła matematycznego zależy od masy ciężarka.
+    answer: false
+    explanation: '$T = 2\pi\sqrt{l/g}$ — zależy tylko od długości wahadła i przyspieszenia grawitacyjnego.'
+
+  - id: fiz-drg-015
+    type: tf
+    difficulty: 3
+    statement: Do rezonansu dochodzi zawsze wtedy, gdy amplituda siły wymuszającej jest bardzo duża.
+    answer: false
+    explanation: O rezonansie decyduje częstotliwość, a nie amplituda siły — musi być bliska częstotliwości drgań własnych układu.
+
+  - id: fiz-drg-016
+    type: flashcard
+    difficulty: 2
+    front: Drgania wymuszone
+    back: Drgania pod wpływem okresowej siły zewnętrznej. Po ustaleniu się odbywają się z częstotliwością siły wymuszającej, a ich amplituda jest największa w rezonansie.
+
+  - id: fiz-drg-017
+    type: cloze
+    difficulty: 2
+    text: 'Gdy częstotliwość siły wymuszającej jest bliska częstotliwości drgań własnych układu, zachodzi [[rezonans|rezonans mechaniczny]].'
+
+  - id: fiz-drg-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj pojęcie do opisu
+    pairs:
+      - [Amplituda, Największe wychylenie z położenia równowagi]
+      - [Okres, Czas jednego pełnego drgania]
+      - [Częstotliwość, Liczba drgań w jednostce czasu]
+      - [Wychylenie, Chwilowe położenie względem położenia równowagi]
+      - [Położenie równowagi, 'Miejsce, w którym siła wypadkowa jest zerowa']
+
+  - id: fiz-drg-019
+    type: tf
+    difficulty: 2
+    statement: W skrajnym położeniu ciało w ruchu harmonicznym ma prędkość równą zeru i przyspieszenie o największej wartości.
+    answer: true
+    explanation: Wychylenie jest wtedy największe, a przyspieszenie jest do niego proporcjonalne ($a = -\omega^2 x$).

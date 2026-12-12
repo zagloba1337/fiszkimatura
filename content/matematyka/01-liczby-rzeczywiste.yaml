@@ -1,0 +1,186 @@
+# Matematyka (rozszerzona) — Liczby rzeczywiste: wartość bezwzględna, potęgi, pierwiastki, logarytmy.
+id: mat-liczby
+subject: matematyka
+title: Liczby rzeczywiste i logarytmy
+cke: I. Liczby rzeczywiste
+order: 10
+items:
+  - id: mat-licz-001
+    type: card
+    difficulty: 1
+    title: Wartość bezwzględna
+    body: |-
+      $$|a| = \begin{cases} a & \text{dla } a \ge 0 \\ -a & \text{dla } a < 0 \end{cases}$$
+      Geometrycznie $|a|$ to odległość punktu $a$ od zera na osi liczbowej, a $|a-b|$ — odległość punktów $a$ i $b$.
+
+      Zawsze $|a| \ge 0$ oraz $|a+b| \le |a| + |b|$.
+
+  - id: mat-licz-002
+    type: card
+    difficulty: 2
+    title: Nierówności z wartością bezwzględną
+    body: |-
+      Dla $r \ge 0$:
+      $$|x-a| \le r \iff a-r \le x \le a+r$$
+      $$|x-a| \ge r \iff x \le a-r \ \text{ lub } \ x \ge a+r$$
+      Pułapka: dla $r < 0$ nierówność $|x-a| < r$ nie ma rozwiązań, a $|x-a| > r$ spełnia każda liczba rzeczywista.
+
+  - id: mat-licz-003
+    type: card
+    difficulty: 1
+    title: Pierwiastki
+    body: |-
+      Pierwiastek arytmetyczny $\sqrt[n]{a}$ z liczby $a \ge 0$ to taka liczba $b \ge 0$, że $b^n = a$.
+
+      Dla nieparzystego $n$ istnieje też pierwiastek z liczby ujemnej, np. $\sqrt[3]{-8} = -2$. Pierwiastki stopni parzystych z liczb ujemnych nie istnieją w zbiorze $\mathbb{R}$.
+
+      Dla każdego $a \in \mathbb{R}$: $\sqrt{a^2} = |a|$.
+
+  - id: mat-licz-004
+    type: card
+    difficulty: 2
+    title: Potęgi i ich monotoniczność
+    body: |-
+      Dla $a \ge 0$ i całkowitych dodatnich $m, n$: $a^{\frac{m}{n}} = \sqrt[n]{a^m}$; dla $a > 0$: $a^{-\frac{m}{n}} = \frac{1}{\sqrt[n]{a^m}}$.
+
+      Prawa działań ($a^x a^y = a^{x+y}$, $(a^x)^y = a^{xy}$ itd.) dla dowolnych wykładników rzeczywistych stosujemy przy dodatnich podstawach.
+
+      Jeśli $x < y$: dla $a > 1$ jest $a^x < a^y$, a dla $0 < a < 1$ jest $a^x > a^y$.
+
+  - id: mat-licz-005
+    type: card
+    difficulty: 1
+    title: Logarytm
+    body: |-
+      Dla $a > 0$, $a \neq 1$ i $b > 0$:
+      $$\log_a b = c \iff a^c = b$$
+      Stąd $a^{\log_a b} = b$, $\log_a 1 = 0$, $\log_a a = 1$.
+
+      Zapis $\log b$ oznacza $\log_{10} b$.
+
+  - id: mat-licz-006
+    type: card
+    difficulty: 2
+    title: Działania na logarytmach
+    body: |-
+      Dla $a > 0$, $a \neq 1$, $x > 0$, $y > 0$ i dowolnego $r$:
+      $$\log_a(xy) = \log_a x + \log_a y \qquad \log_a\frac{x}{y} = \log_a x - \log_a y \qquad \log_a x^r = r\log_a x$$
+      Zamiana podstawy (gdy też $c > 0$, $c \neq 1$, $b > 0$): $$\log_a b = \frac{\log_c b}{\log_c a}$$
+
+  - id: mat-licz-007
+    type: mcq
+    difficulty: 2
+    question: Dla jakich liczb rzeczywistych $x$ zachodzi równość $\sqrt{x^2} = x$?
+    options:
+      - Dla $x \ge 0$
+      - Dla każdej liczby rzeczywistej
+      - Tylko dla $x > 0$
+      - Dla $x \le 0$
+    answer: 0
+    explanation: 'Zawsze $\sqrt{x^2} = |x|$, a $|x| = x$ dokładnie wtedy, gdy $x \ge 0$. Dla $x = 0$ równość też zachodzi.'
+
+  - id: mat-licz-008
+    type: mcq
+    difficulty: 2
+    question: 'Nierówność $|x-a| < r$, gdzie $r > 0$, jest równoważna nierówności:'
+    options:
+      - $a - r < x < a + r$
+      - $x < a - r$ lub $x > a + r$
+      - $x - a < r$
+      - $-a - r < x < -a + r$
+    answer: 0
+    explanation: 'Odległość $x$ od $a$ jest mniejsza niż $r$, więc $x$ leży w przedziale $(a-r, a+r)$. Sama nierówność $x - a < r$ gubi ograniczenie z dołu.'
+
+  - id: mat-licz-009
+    type: mcq
+    difficulty: 1
+    question: 'Wzór na zamianę podstawy logarytmu ma postać:'
+    options:
+      - $\log_a b = \frac{\log_c b}{\log_c a}$
+      - $\log_a b = \frac{\log_c a}{\log_c b}$
+      - $\log_a b = \log_c b - \log_c a$
+      - $\log_a b = \log_c \frac{b}{a}$
+    answer: 0
+    explanation: 'Logarytm liczby logarytmowanej dzielimy przez logarytm starej podstawy (oba przy nowej podstawie $c > 0$, $c \neq 1$).'
+
+  - id: mat-licz-010
+    type: mcq
+    difficulty: 3
+    question: 'Równość $\log_a x^2 = 2\log_a x$ (gdzie $a > 0$, $a \neq 1$) jest prawdziwa:'
+    options:
+      - tylko dla $x > 0$
+      - dla każdego $x \neq 0$
+      - dla każdego $x \in \mathbb{R}$
+      - tylko dla $x > 1$
+    answer: 0
+    explanation: 'Dla $x < 0$ lewa strona istnieje, a prawa nie. Dla $x \neq 0$ poprawny jest wzór $\log_a x^2 = 2\log_a |x|$.'
+
+  - id: mat-licz-011
+    type: tf
+    difficulty: 1
+    statement: Pierwiastek stopnia trzeciego z liczby ujemnej istnieje w zbiorze liczb rzeczywistych.
+    answer: true
+    explanation: 'Dla nieparzystego stopnia pierwiastek z liczby ujemnej jest liczbą ujemną, np. $\sqrt[3]{-27} = -3$.'
+
+  - id: mat-licz-012
+    type: tf
+    difficulty: 2
+    statement: 'Dla każdej liczby rzeczywistej $a$ zachodzi $\sqrt{a^2} = a$.'
+    answer: false
+    explanation: 'Prawdziwa jest równość $\sqrt{a^2} = |a|$. Dla $a = -3$: $\sqrt{9} = 3 \neq -3$.'
+
+  - id: mat-licz-013
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli $0 < a < 1$ i $x < y$, to $a^x < a^y$.'
+    answer: false
+    explanation: 'Przy podstawie z przedziału $(0, 1)$ potęgowanie odwraca nierówność: $a^x > a^y$.'
+
+  - id: mat-licz-014
+    type: tf
+    difficulty: 2
+    statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $|a+b| \le |a| + |b|$.'
+    answer: true
+    explanation: 'To nierówność trójkąta. Równość zachodzi, gdy $ab \ge 0$; np. dla $a = 1$, $b = -1$ nierówność jest ostra: $0 < 2$.'
+
+  - id: mat-licz-015
+    type: tf
+    difficulty: 3
+    statement: Iloczyn czterech kolejnych liczb naturalnych jest podzielny przez 24.
+    answer: true
+    explanation: 'Wśród czterech kolejnych liczb są dwie parzyste, z których jedna dzieli się przez 4 (czynnik 8), oraz co najmniej jedna podzielna przez 3. Ponieważ $8 \cdot 3 = 24$, iloczyn dzieli się przez 24.'
+
+  - id: mat-licz-016
+    type: tf
+    difficulty: 3
+    statement: Kwadrat liczby całkowitej może przy dzieleniu przez 4 dawać resztę 3.
+    answer: false
+    explanation: 'Dla $n = 2k$: $n^2 = 4k^2$ (reszta 0); dla $n = 2k+1$: $n^2 = 4(k^2+k)+1$ (reszta 1). Reszty 2 i 3 są niemożliwe.'
+
+  - id: mat-licz-017
+    type: flashcard
+    difficulty: 1
+    front: Definicja logarytmu (z założeniami)
+    back: 'Dla $a > 0$, $a \neq 1$, $b > 0$: $\log_a b = c \iff a^c = b$.'
+
+  - id: mat-licz-018
+    type: flashcard
+    difficulty: 2
+    front: 'Ile wynosi $\log_a b \cdot \log_b a$?'
+    back: '$1$ (dla $a, b > 0$, $a \neq 1$, $b \neq 1$) — bo ze wzoru na zamianę podstawy $\log_a b = \frac{1}{\log_b a}$.'
+
+  - id: mat-licz-019
+    type: cloze
+    difficulty: 1
+    text: 'Logarytm $\log_a b$ jest określony, gdy podstawa $a$ jest [[dodatnia|większa od zera|większa od 0]] i różna od [[1|jeden|jedności|jedynki]], a liczba logarytmowana $b$ jest [[dodatnia|większa od zera|większa od 0]].'
+
+  - id: mat-licz-020
+    type: pairs
+    difficulty: 2
+    prompt: 'Dopasuj wyrażenia równe (zakładamy $a > 0$, $a \neq 1$, $b, x, y > 0$, $r \in \mathbb{R}$)'
+    pairs:
+      - ['$\log_a(xy)$', '$\log_a x + \log_a y$']
+      - ['$\log_a \frac{x}{y}$', '$\log_a x - \log_a y$']
+      - ['$\log_a x^r$', '$r \log_a x$']
+      - ['$a^{\log_a b}$', '$b$']
+      - ['$\log_a a$', '$1$']

@@ -1,0 +1,189 @@
+# Matematyka (rozszerzona) — Trygonometria: miara łukowa, definicje, wykresy, okresowość, wzory redukcyjne, sumy kątów, kąt podwojony, równania, twierdzenie sinusów.
+id: mat-trygonometria
+subject: matematyka
+title: Trygonometria
+cke: VII. Trygonometria
+order: 90
+items:
+  - id: mat-tryg-001
+    type: card
+    difficulty: 1
+    title: Miara łukowa
+    body: |-
+      $1$ radian to miara kąta środkowego opartego na łuku o długości równej promieniowi.
+
+      $$180^\circ = \pi \text{ rad}, \qquad \alpha_{\text{rad}} = \alpha^\circ \cdot \frac{\pi}{180^\circ}$$
+      Np. $90^\circ = \frac{\pi}{2}$, $60^\circ = \frac{\pi}{3}$, $45^\circ = \frac{\pi}{4}$.
+
+  - id: mat-tryg-002
+    type: card
+    difficulty: 1
+    title: Funkcje trygonometryczne dowolnego kąta
+    body: |-
+      Jeśli $P = (x, y)$ leży na końcowym ramieniu kąta $\alpha$ (ramię początkowe — dodatnia półoś $Ox$) i $r = \sqrt{x^2 + y^2} > 0$, to
+      $$\sin\alpha = \frac{y}{r}, \quad \cos\alpha = \frac{x}{r}, \quad \operatorname{tg}\alpha = \frac{y}{x} \ (x \neq 0)$$
+
+  - id: mat-tryg-003
+    type: card
+    difficulty: 2
+    title: Znaki i okresowość
+    body: |-
+      Znaki: w I ćwiartce wszystkie funkcje dodatnie, w II — tylko sinus, w III — tylko tangens, w IV — tylko cosinus.
+
+      Sinus i cosinus mają okres podstawowy $2\pi$ i zbiór wartości $\langle -1, 1 \rangle$. Tangens ma okres $\pi$, zbiór wartości $\mathbb{R}$ i nie istnieje dla $x = \frac{\pi}{2} + k\pi$, $k \in \mathbb{Z}$.
+
+  - id: mat-tryg-004
+    type: card
+    difficulty: 3
+    title: Wzory redukcyjne — reguła
+    body: |-
+      Dla kątów $90^\circ \pm \alpha$ i $270^\circ \pm \alpha$ funkcja zmienia się na „kofunkcję”: sinus na cosinus i odwrotnie, a tangens na $\frac{1}{\operatorname{tg}\alpha}$ (np. $\operatorname{tg}(90^\circ + \alpha) = -\frac{1}{\operatorname{tg}\alpha}$). Dla $180^\circ \pm \alpha$ i $360^\circ - \alpha$ funkcja się nie zmienia.
+
+      Znak wyniku to znak funkcji wyjściowej w ćwiartce, w której leżałby kąt, gdyby $\alpha$ był ostry.
+
+  - id: mat-tryg-005
+    type: card
+    difficulty: 2
+    title: Sinus i cosinus sumy i różnicy
+    body: |-
+      $$\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta$$
+      $$\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta$$
+      Uwaga na znak w cosinusie: dla sumy jest minus, dla różnicy plus.
+
+  - id: mat-tryg-006
+    type: card
+    difficulty: 2
+    title: Funkcje kąta podwojonego
+    body: |-
+      $$\sin 2\alpha = 2\sin\alpha\cos\alpha$$
+      $$\cos 2\alpha = \cos^2\alpha - \sin^2\alpha = 2\cos^2\alpha - 1 = 1 - 2\sin^2\alpha$$
+      Trzy postacie $\cos 2\alpha$ wybieramy tak, by w równaniu została jedna funkcja.
+
+  - id: mat-tryg-007
+    type: card
+    difficulty: 3
+    title: Rozwiązania ogólne równań trygonometrycznych
+    body: |-
+      Dla $k \in \mathbb{Z}$:
+
+      - $\sin x = \sin\alpha \iff x = \alpha + 2k\pi$ lub $x = \pi - \alpha + 2k\pi$
+      - $\cos x = \cos\alpha \iff x = \alpha + 2k\pi$ lub $x = -\alpha + 2k\pi$
+      - $\operatorname{tg} x = \operatorname{tg}\alpha \iff x = \alpha + k\pi$
+
+  - id: mat-tryg-008
+    type: card
+    difficulty: 2
+    title: Twierdzenie sinusów
+    body: |-
+      W dowolnym trójkącie o bokach $a, b, c$, kątach $\alpha, \beta, \gamma$ (naprzeciw tych boków) i promieniu okręgu opisanego $R$:
+      $$\frac{a}{\sin\alpha} = \frac{b}{\sin\beta} = \frac{c}{\sin\gamma} = 2R$$
+
+  - id: mat-tryg-009
+    type: mcq
+    difficulty: 1
+    question: 'Okres podstawowy funkcji $y = \operatorname{tg} x$ to:'
+    options:
+      - $\pi$
+      - $2\pi$
+      - $\frac{\pi}{2}$
+      - funkcja ta nie jest okresowa
+    answer: 0
+    explanation: 'Dla każdego $x$ z dziedziny $\operatorname{tg}(x + \pi) = \operatorname{tg} x$. Okres $2\pi$ mają sinus i cosinus.'
+
+  - id: mat-tryg-010
+    type: mcq
+    difficulty: 2
+    question: 'Które wyrażenie NIE jest równe $\cos 2\alpha$?'
+    options:
+      - $2\sin\alpha\cos\alpha$
+      - $\cos^2\alpha - \sin^2\alpha$
+      - $1 - 2\sin^2\alpha$
+      - $2\cos^2\alpha - 1$
+    answer: 0
+    explanation: '$2\sin\alpha\cos\alpha$ to $\sin 2\alpha$. Pozostałe trzy wyrażenia są równoważne dzięki jedynce trygonometrycznej.'
+
+  - id: mat-tryg-011
+    type: mcq
+    difficulty: 1
+    question: 'Wyrażenie $\sin(180^\circ - \alpha)$ jest równe:'
+    options:
+      - $\sin\alpha$
+      - $-\sin\alpha$
+      - $\cos\alpha$
+      - $-\cos\alpha$
+    answer: 0
+    explanation: 'Przy $180^\circ$ funkcja się nie zmienia, a kąt $180^\circ - \alpha$ (dla ostrego $\alpha$) leży w II ćwiartce, gdzie sinus jest dodatni.'
+
+  - id: mat-tryg-012
+    type: mcq
+    difficulty: 3
+    question: 'Wszystkie rozwiązania równania $\sin x = \sin\alpha$ ($k \in \mathbb{Z}$) to:'
+    options:
+      - $x = \alpha + 2k\pi$ lub $x = \pi - \alpha + 2k\pi$
+      - $x = \alpha + k\pi$
+      - $x = \alpha + 2k\pi$ lub $x = -\alpha + 2k\pi$
+      - $x = \alpha + 2k\pi$
+    answer: 0
+    explanation: 'Sinus przyjmuje tę samą wartość dla kątów $\alpha$ i $\pi - \alpha$ (symetria względem osi $Oy$ na okręgu). Wersja z $-\alpha$ dotyczy cosinusa.'
+
+  - id: mat-tryg-013
+    type: mcq
+    difficulty: 2
+    question: 'W twierdzeniu sinusów $\frac{a}{\sin\alpha} = 2R$ litera $R$ oznacza:'
+    options:
+      - promień okręgu opisanego na trójkącie
+      - promień okręgu wpisanego w trójkąt
+      - połowę obwodu trójkąta
+      - wysokość opuszczoną na bok $a$
+    answer: 0
+    explanation: 'Stosunek boku do sinusa przeciwległego kąta to średnica okręgu opisanego. Promień okręgu wpisanego oznacza się małą literą $r$.'
+
+  - id: mat-tryg-014
+    type: tf
+    difficulty: 1
+    statement: 'Równość $\sin^2\alpha + \cos^2\alpha = 1$ jest prawdziwa dla każdego kąta $\alpha$.'
+    answer: true
+    explanation: 'Wynika z definicji: $\frac{y^2}{r^2} + \frac{x^2}{r^2} = \frac{x^2+y^2}{r^2} = 1$.'
+
+  - id: mat-tryg-015
+    type: tf
+    difficulty: 2
+    statement: 'Dla dowolnych kątów $\sin(\alpha + \beta) = \sin\alpha + \sin\beta$.'
+    answer: false
+    explanation: 'Poprawny wzór to $\sin\alpha\cos\beta + \cos\alpha\sin\beta$. Np. $\sin 90^\circ = 1$, a $\sin 45^\circ + \sin 45^\circ = \sqrt{2}$.'
+
+  - id: mat-tryg-016
+    type: tf
+    difficulty: 2
+    statement: 'Równanie $\cos x = a$ ma rozwiązania wtedy i tylko wtedy, gdy $a \in \langle -1, 1 \rangle$.'
+    answer: true
+    explanation: 'Zbiorem wartości cosinusa jest przedział $\langle -1, 1 \rangle$, a każdą wartość z tego przedziału cosinus przyjmuje.'
+
+  - id: mat-tryg-017
+    type: tf
+    difficulty: 3
+    statement: 'Jeśli $\alpha$ jest kątem trójkąta i $\sin\alpha = \frac{1}{2}$, to $\alpha = 30^\circ$.'
+    answer: false
+    explanation: 'Także $\sin 150^\circ = \frac{1}{2}$, a kąt $150^\circ$ może być kątem trójkąta. Przy rozwiązywaniu trójkątów z sinusa trzeba rozważyć oba przypadki.'
+
+  - id: mat-tryg-018
+    type: flashcard
+    difficulty: 2
+    front: 'Wzór na $\operatorname{tg}(\alpha + \beta)$'
+    back: '$\frac{\operatorname{tg}\alpha + \operatorname{tg}\beta}{1 - \operatorname{tg}\alpha \operatorname{tg}\beta}$ — gdy $\operatorname{tg}\alpha$, $\operatorname{tg}\beta$ i $\operatorname{tg}(\alpha+\beta)$ istnieją.'
+
+  - id: mat-tryg-019
+    type: cloze
+    difficulty: 2
+    text: 'Okres podstawowy tangensa jest dwa razy [[mniejszy|krótszy]] niż okres podstawowy sinusa.'
+
+  - id: mat-tryg-020
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj wyrażenie do równego mu wyrażenia
+    pairs:
+      - ['$\sin(90^\circ - \alpha)$', '$\cos\alpha$']
+      - ['$\cos(180^\circ - \alpha)$', '$-\cos\alpha$']
+      - ['$\sin(180^\circ + \alpha)$', '$-\sin\alpha$']
+      - ['$\operatorname{tg}(180^\circ - \alpha)$', '$-\operatorname{tg}\alpha$']
+      - ['$\sin(180^\circ - \alpha)$', '$\sin\alpha$']

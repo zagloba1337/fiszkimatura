@@ -1,0 +1,186 @@
+# Język angielski (rozszerzony) — inwersja, zdania rozszczepione, emfaza, tryb łączący.
+id: ang-inwersja-emfaza
+subject: angielski
+title: Inwersja i konstrukcje emfatyczne
+cke: I. Znajomość środków językowych — gramatyka (składnia, miejsce przysłówka, tryb łączący)
+order: 50
+items:
+  - id: ang-inv-001
+    type: card
+    difficulty: 2
+    title: Inwersja po wyrażeniach przeczących
+    body: |-
+      W stylu formalnym lub literackim po wyrażeniu przeczącym/ograniczającym na początku zdania stawiamy **operator przed podmiotem**:
+
+      *Never have I seen such a mess.* *Rarely / Seldom do we meet such people.* *Little did he know what was going to happen.*
+
+      Także: *Under no circumstances, On no account, At no time, Not once*.
+
+  - id: ang-inv-002
+    type: card
+    difficulty: 3
+    title: Only… / Not until…
+    body: |-
+      Po *Only when, Only after, Only then, Only by, Not until* inwersja występuje w **zdaniu głównym**, nie w zdaniu z *when/until*:
+
+      *Only when I got home did I realise I had lost my wallet.*
+
+      *Not until midnight did they arrive.*
+
+  - id: ang-inv-003
+    type: card
+    difficulty: 3
+    title: No sooner… than, Hardly… when
+    body: |-
+      Jedna czynność nastąpiła tuż po drugiej; zwykle z Past Perfect:
+
+      *No sooner had I arrived than it started to rain.*
+
+      *Hardly / Scarcely had we sat down when the phone rang.*
+
+      Pary są stałe: *no sooner — than*, *hardly / scarcely — when*.
+
+  - id: ang-inv-004
+    type: card
+    difficulty: 2
+    title: Not only… but also
+    body: |-
+      Na początku zdania *Not only* wymaga inwersji: *Not only was he late, but he also forgot the tickets.*
+
+      W środku zdania inwersji nie ma: *He was not only late but also rude.*
+
+  - id: ang-inv-005
+    type: card
+    difficulty: 2
+    title: Zdania rozszczepione (cleft)
+    body: |-
+      **It is/was … that/who** — wyróżnia jeden element: *It was only last week that he was awarded the prize.*
+
+      **What-cleft** — *What I need is a holiday.* *What annoys me is his attitude.*
+
+      **All** — *All I did was (to) send him an apology.*
+
+  - id: ang-inv-006
+    type: card
+    difficulty: 3
+    title: Emfatyczne do i tryb łączący
+    body: |-
+      **do / does / did** w zdaniu twierdzącym wzmacnia wypowiedź: *I do like your haircut!* *She did call you.*
+
+      **Tryb łączący** (subjunctive) po *suggest, insist, recommend, demand, propose that* — bezokolicznik bez *to* i bez *-s*: *I insist that he go home.* W BrE częściej: *that he should go*.
+
+  - id: ang-inv-007
+    type: mcq
+    difficulty: 1
+    question: "Never ___ such a beautiful sunset."
+    options:
+      - have I seen
+      - I have seen
+      - I saw
+      - seen I have
+    answer: 0
+    explanation: "Po *Never* na początku zdania — inwersja: operator (*have*) + podmiot + III forma."
+
+  - id: ang-inv-008
+    type: mcq
+    difficulty: 3
+    question: "No sooner ___ the house than the phone rang."
+    options:
+      - had I left
+      - I had left
+      - have I left
+      - I left
+    answer: 0
+    explanation: "*No sooner* + inwersja z Past Perfect + *than*. *I had left / I left* — brak inwersji; *have I left* — zły czas (zdarzenie przeszłe)."
+
+  - id: ang-inv-009
+    type: mcq
+    difficulty: 2
+    question: "Not only ___ late, but he also forgot the tickets."
+    options:
+      - was he
+      - he was
+      - he did
+      - did he be
+    answer: 0
+    explanation: "*Not only* na początku → inwersja; przy *be* operatorem jest sam czasownik: *was he*."
+
+  - id: ang-inv-010
+    type: mcq
+    difficulty: 3
+    question: "The doctor recommended that he ___ smoking immediately."
+    options:
+      - stop
+      - stops
+      - to stop
+      - stopping
+    answer: 0
+    explanation: "Tryb łączący po *recommend that*: bezokolicznik bez *to* i bez *-s* (lub *should stop*)."
+
+  - id: ang-inv-011
+    type: tf
+    difficulty: 3
+    statement: "Po *Only when…* inwersja występuje w zdaniu głównym, a nie w zdaniu z *when*."
+    answer: true
+    explanation: "*Only when the film ended did we leave.* — w części z *when* szyk jest zwykły."
+
+  - id: ang-inv-012
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *No sooner had I left when it started to rain* jest poprawne."
+    answer: false
+    explanation: "*No sooner* łączy się z *than*; *when* stosujemy po *hardly / scarcely*."
+
+  - id: ang-inv-013
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *Little he knew about the plan* jest poprawną formą emfatyczną."
+    answer: false
+    explanation: "Po *Little* (= wcale) na początku potrzebna jest inwersja: *Little did he know about the plan.*"
+
+  - id: ang-inv-014
+    type: flashcard
+    difficulty: 2
+    front: "Under no circumstances / On no account"
+    back: "W żadnym wypadku + inwersja: *Under no circumstances should you open this door.* *On no account must you tell her.*"
+
+  - id: ang-inv-015
+    type: flashcard
+    difficulty: 1
+    front: "So / Neither / Nor + operator + podmiot"
+    back: "Dopowiedzenia: *„I love jazz.” „So do I.”* *„I can't swim.” „Neither can I.”* Formalnie także: *She speaks several languages, as do her parents.*"
+
+  - id: ang-inv-016
+    type: cloze
+    difficulty: 2
+    text: "[[Rarely|Seldom]] have I met such a kind and generous person. (rzadko)"
+    explanation: "Przysłówek o znaczeniu ograniczającym na początku → inwersja *have I met*."
+
+  - id: ang-inv-017
+    type: cloze
+    difficulty: 3
+    text: "Not until I got home [[did I realise|did I realize]] that I had lost my wallet. (realise)"
+    explanation: "Po *Not until…* inwersja w zdaniu głównym: *did* + podmiot + bezokolicznik."
+
+  - id: ang-inv-018
+    type: cloze
+    difficulty: 2
+    text: "It [[was|is]] Tom [[who|that]] broke the window, not me."
+    explanation: "Zdanie rozszczepione *It was … who/that …* wyróżnia wykonawcę."
+
+  - id: ang-inv-019
+    type: cloze
+    difficulty: 2
+    text: "Under no circumstances [[should you|must you|can you]] give your password to anyone."
+    explanation: "Po *Under no circumstances* — inwersja z operatorem modalnym."
+
+  - id: ang-inv-020
+    type: pairs
+    difficulty: 3
+    prompt: Dopasuj początek zdania do zakończenia
+    pairs:
+      - ["No sooner had I left", "than it started to rain."]
+      - ["Hardly had I left", "when it started to rain."]
+      - ["Not only did he lie,", "but he also stole money."]
+      - ["Only after the match", "did they announce the results."]
+      - ["So tired was she", "that she fell asleep at once."]

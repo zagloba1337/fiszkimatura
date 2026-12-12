@@ -1,0 +1,183 @@
+# Matematyka (rozszerzona) — Rachunek prawdopodobieństwa i statystyka: model klasyczny, własności, warunkowe, całkowite, Bayes, Bernoulli, średnie i mediana.
+id: mat-prawdopodobienstwo
+subject: matematyka
+title: Prawdopodobieństwo i statystyka
+cke: XII. Rachunek prawdopodobieństwa i statystyka
+order: 140
+items:
+  - id: mat-prawd-001
+    type: card
+    difficulty: 1
+    title: Model klasyczny
+    body: |-
+      Jeśli zbiór zdarzeń elementarnych $\Omega$ jest skończony, a wszystkie zdarzenia elementarne są jednakowo prawdopodobne, to $$P(A) = \frac{|A|}{|\Omega|}$$
+      gdzie $|A|$ to liczba zdarzeń elementarnych sprzyjających zdarzeniu $A$.
+
+  - id: mat-prawd-002
+    type: card
+    difficulty: 1
+    title: Własności prawdopodobieństwa
+    body: |-
+      - $0 \le P(A) \le 1$, $P(\Omega) = 1$, $P(\varnothing) = 0$
+      - $P(A') = 1 - P(A)$ — zdarzenie przeciwne
+      - $P(A \cup B) = P(A) + P(B) - P(A \cap B)$
+      - jeśli $A \subset B$, to $P(A) \le P(B)$
+
+  - id: mat-prawd-003
+    type: card
+    difficulty: 2
+    title: Prawdopodobieństwo warunkowe
+    body: |-
+      Dla $P(B) > 0$: $$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$
+      To prawdopodobieństwo $A$, gdy wiemy, że zaszło $B$ — „zawężamy” $\Omega$ do zdarzenia $B$. Na ogół $P(A \mid B) \neq P(B \mid A)$.
+
+  - id: mat-prawd-004
+    type: card
+    difficulty: 2
+    title: Prawdopodobieństwo całkowite
+    body: |-
+      Jeśli zdarzenia $B_1, \dots, B_n$ są parami rozłączne, mają dodatnie prawdopodobieństwa i w sumie dają $\Omega$, to dla każdego zdarzenia $A$:
+      $$P(A) = P(A \mid B_1)P(B_1) + \dots + P(A \mid B_n)P(B_n)$$
+      W drzewku: mnożymy wzdłuż gałęzi, dodajemy gałęzie prowadzące do $A$.
+
+  - id: mat-prawd-005
+    type: card
+    difficulty: 3
+    title: Wzór Bayesa
+    body: |-
+      Przy założeniach twierdzenia o prawdopodobieństwie całkowitym i $P(A) > 0$:
+      $$P(B_k \mid A) = \frac{P(A \mid B_k)\,P(B_k)}{P(A)}$$
+      Stosujemy, gdy znamy skutek $A$ i pytamy o prawdopodobieństwo „przyczyny” $B_k$.
+
+  - id: mat-prawd-006
+    type: card
+    difficulty: 2
+    title: Schemat Bernoullego
+    body: |-
+      $n$ niezależnych prób, w każdej sukces z tym samym prawdopodobieństwem $p$, porażka z $q = 1 - p$. Prawdopodobieństwo dokładnie $k$ sukcesów: $$P(S_n = k) = \binom{n}{k}p^k q^{n-k}$$
+
+  - id: mat-prawd-007
+    type: card
+    difficulty: 1
+    title: Średnie i mediana
+    body: |-
+      - średnia ważona (wagi $w_i > 0$): $\frac{w_1x_1 + \dots + w_nx_n}{w_1 + \dots + w_n}$
+      - mediana: po uporządkowaniu danych — wyraz środkowy (nieparzysta liczba danych) albo średnia arytmetyczna dwóch środkowych (parzysta)
+      - dominanta: wartość występująca najczęściej
+
+  - id: mat-prawd-008
+    type: mcq
+    difficulty: 1
+    question: 'Zdarzenia $A$ i $B$ są rozłączne. Wtedy $P(A \cup B)$ jest równe:'
+    options:
+      - $P(A) + P(B)$
+      - $P(A) + P(B) - P(A)P(B)$
+      - $P(A) \cdot P(B)$
+      - $1 - P(A) - P(B)$
+    answer: 0
+    explanation: 'Dla zdarzeń rozłącznych $P(A \cap B) = 0$, więc ogólny wzór na sumę upraszcza się do $P(A) + P(B)$.'
+
+  - id: mat-prawd-009
+    type: mcq
+    difficulty: 2
+    question: 'Prawdopodobieństwo warunkowe $P(A \mid B)$, gdzie $P(B) > 0$, wyraża się wzorem:'
+    options:
+      - $\frac{P(A \cap B)}{P(B)}$
+      - $\frac{P(A \cap B)}{P(A)}$
+      - $P(A) \cdot P(B)$
+      - $\frac{P(A)}{P(B)}$
+    answer: 0
+    explanation: 'Dzielimy przez prawdopodobieństwo warunku, czyli zdarzenia, o którym wiemy, że zaszło. Wzór z $P(A)$ w mianowniku daje $P(B \mid A)$.'
+
+  - id: mat-prawd-010
+    type: mcq
+    difficulty: 2
+    question: 'W schemacie Bernoullego prawdopodobieństwo dokładnie $k$ sukcesów w $n$ próbach to:'
+    options:
+      - $\binom{n}{k}p^k(1-p)^{n-k}$
+      - $p^k(1-p)^{n-k}$
+      - $\binom{n}{k}p^k$
+      - $\binom{n}{k}p^{n-k}(1-p)^k$
+    answer: 0
+    explanation: 'Wyrażenie $p^k(1-p)^{n-k}$ to prawdopodobieństwo jednego konkretnego układu sukcesów; takich układów jest $\binom{n}{k}$.'
+
+  - id: mat-prawd-011
+    type: mcq
+    difficulty: 2
+    question: 'Medianą zestawu o parzystej liczbie danych jest:'
+    options:
+      - średnia arytmetyczna dwóch środkowych wyrazów uporządkowanego zestawu
+      - większy z dwóch środkowych wyrazów
+      - średnia arytmetyczna wszystkich danych
+      - wartość występująca najczęściej
+    answer: 0
+    explanation: 'Dane trzeba najpierw uporządkować. Wartość najczęstsza to dominanta.'
+
+  - id: mat-prawd-012
+    type: mcq
+    difficulty: 3
+    question: 'W której sytuacji stosujemy wzór Bayesa?'
+    options:
+      - Znamy $P(A \mid B_i)$ i $P(B_i)$, a szukamy $P(B_k \mid A)$
+      - Szukamy prawdopodobieństwa sumy dwóch zdarzeń
+      - Liczymy prawdopodobieństwo $k$ sukcesów w $n$ próbach
+      - Zbiór $\Omega$ jest nieskończony
+    answer: 0
+    explanation: 'Wzór Bayesa „odwraca” warunek: z prawdopodobieństw skutku przy danych przyczynach wyznacza prawdopodobieństwo przyczyny przy znanym skutku.'
+
+  - id: mat-prawd-013
+    type: tf
+    difficulty: 1
+    statement: 'Dla każdego zdarzenia $A$ zachodzi $P(A'') = 1 - P(A)$, gdzie $A''$ to zdarzenie przeciwne.'
+    answer: true
+    explanation: 'Zdarzenia $A$ i $A''$ są rozłączne i w sumie dają $\Omega$, więc $P(A) + P(A'') = 1$.'
+
+  - id: mat-prawd-014
+    type: tf
+    difficulty: 3
+    statement: 'Dla dowolnych zdarzeń o dodatnich prawdopodobieństwach $P(A \mid B) = P(B \mid A)$.'
+    answer: false
+    explanation: 'Licznik jest ten sam, $P(A \cap B)$, ale mianowniki różne: $P(B)$ i $P(A)$. Równość zachodzi tylko, gdy $P(A) = P(B)$ lub $P(A \cap B) = 0$.'
+
+  - id: mat-prawd-015
+    type: tf
+    difficulty: 2
+    statement: 'W schemacie Bernoullego próby muszą być niezależne, a prawdopodobieństwo sukcesu w każdej próbie — takie samo.'
+    answer: true
+    explanation: 'Np. losowanie kul bez zwracania nie jest schematem Bernoullego, bo skład urny zmienia się po każdym losowaniu.'
+
+  - id: mat-prawd-016
+    type: tf
+    difficulty: 2
+    statement: 'Dla dowolnych zdarzeń $A$ i $B$ zachodzi $P(A \cup B) = P(A) + P(B)$.'
+    answer: false
+    explanation: 'Ogólnie $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. Prosta suma jest poprawna tylko wtedy, gdy $P(A \cap B) = 0$, np. dla zdarzeń rozłącznych.'
+
+  - id: mat-prawd-017
+    type: tf
+    difficulty: 2
+    statement: Średnia arytmetyczna zestawu danych jest zawsze równa jego medianie.
+    answer: false
+    explanation: 'Np. dla danych 1, 2, 9 mediana to 2, a średnia 4. Jedna skrajna wartość mocno zmienia średnią, a medianę — nie.'
+
+  - id: mat-prawd-018
+    type: flashcard
+    difficulty: 2
+    front: Założenia twierdzenia o prawdopodobieństwie całkowitym
+    back: 'Zdarzenia $B_1, \dots, B_n$ parami rozłączne, o dodatnich prawdopodobieństwach, w sumie dające $\Omega$.'
+
+  - id: mat-prawd-019
+    type: cloze
+    difficulty: 2
+    text: 'Prawdopodobieństwo warunkowe $P(A \mid B)$ jest określone tylko wtedy, gdy $P(B)$ jest [[dodatnie|większe od zera|większe od 0|większe niż 0]].'
+
+  - id: mat-prawd-020
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj wzór do jego nazwy
+    pairs:
+      - ['$\frac{P(A \cap B)}{P(B)}$', 'prawdopodobieństwo warunkowe']
+      - ['$\frac{|A|}{|\Omega|}$', 'model klasyczny']
+      - ['$\binom{n}{k}p^k q^{n-k}$', 'schemat Bernoullego']
+      - ['$P(A \mid B_1)P(B_1) + \dots + P(A \mid B_n)P(B_n)$', 'prawdopodobieństwo całkowite']
+      - ['$P(A) + P(B) - P(A \cap B)$', 'prawdopodobieństwo sumy zdarzeń']

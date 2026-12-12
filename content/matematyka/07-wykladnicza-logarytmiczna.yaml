@@ -1,0 +1,181 @@
+# Matematyka (rozszerzona) — Funkcja wykładnicza i logarytmiczna: własności, wykresy, nierówności, dziedzina, zastosowania.
+id: mat-wykladnicza
+subject: matematyka
+title: Funkcja wykładnicza i logarytmiczna
+cke: V. Funkcje; I. Liczby rzeczywiste
+order: 70
+items:
+  - id: mat-wykl-001
+    type: card
+    difficulty: 1
+    title: Funkcja wykładnicza
+    body: |-
+      $f(x) = a^x$, gdzie $a > 0$ i $a \neq 1$.
+
+      Dziedzina $\mathbb{R}$, zbiór wartości $(0, +\infty)$. Wykres przechodzi przez punkt $(0, 1)$ i zbliża się do osi $Ox$, ale jej nie przecina.
+
+      Dla $a > 1$ funkcja jest rosnąca, dla $0 < a < 1$ — malejąca.
+
+  - id: mat-wykl-002
+    type: card
+    difficulty: 1
+    title: Funkcja logarytmiczna
+    body: |-
+      $f(x) = \log_a x$, gdzie $a > 0$ i $a \neq 1$.
+
+      Dziedzina $(0, +\infty)$, zbiór wartości $\mathbb{R}$. Wykres przechodzi przez punkt $(1, 0)$.
+
+      Dla $a > 1$ funkcja jest rosnąca, dla $0 < a < 1$ — malejąca.
+
+  - id: mat-wykl-003
+    type: card
+    difficulty: 2
+    title: Wykresy $a^x$ i $\log_a x$
+    body: |-
+      Wykresy funkcji $y = a^x$ i $y = \log_a x$ (przy tej samej podstawie) są symetryczne względem prostej $y = x$, bo logarytmowanie „odwraca” potęgowanie: $\log_a a^x = x$ oraz $a^{\log_a x} = x$ dla $x > 0$.
+
+  - id: mat-wykl-004
+    type: card
+    difficulty: 2
+    title: Nierówności wykładnicze i logarytmiczne
+    body: |-
+      - dla $a > 1$: $a^x < a^y \iff x < y$ oraz $\log_a x < \log_a y \iff 0 < x < y$
+      - dla $0 < a < 1$: $a^x < a^y \iff x > y$ oraz $\log_a x < \log_a y \iff x > y > 0$
+
+  - id: mat-wykl-005
+    type: card
+    difficulty: 3
+    title: Dziedzina przy logarytmach
+    body: |-
+      Przed rozwiązaniem równania lub nierówności z logarytmem wyznacz dziedzinę: wyrażenia logarytmowane dodatnie, podstawa dodatnia i różna od 1.
+
+      Przekształcenia mogą ją zmienić: $\log x + \log(x-1)$ ma sens dla $x > 1$, a $\log[x(x-1)]$ — także dla $x < 0$.
+
+  - id: mat-wykl-006
+    type: card
+    difficulty: 2
+    title: Wzrost i spadek o stały procent
+    body: |-
+      Wielkość, która w równych odstępach czasu zmienia się o ten sam procent, opisuje funkcja wykładnicza: $N(t) = N_0 \cdot q^t$ ($q > 1$ — wzrost, $0 < q < 1$ — zanik).
+
+      Procent składany: kapitał $K_0$ po $n$ latach przy $p\%$ rocznie (kapitalizacja roczna) $$K_n = K_0\left(1 + \frac{p}{100}\right)^n$$
+
+  - id: mat-wykl-007
+    type: mcq
+    difficulty: 1
+    question: 'Zbiór wartości funkcji $f(x) = a^x$ ($a > 0$, $a \neq 1$) to:'
+    options:
+      - $(0, +\infty)$
+      - $\mathbb{R}$
+      - $\langle 0, +\infty)$
+      - $(1, +\infty)$
+    answer: 0
+    explanation: 'Potęga o dodatniej podstawie jest zawsze dodatnia, ale może być dowolnie bliska zeru — wartości 0 nie przyjmuje.'
+
+  - id: mat-wykl-008
+    type: mcq
+    difficulty: 1
+    question: 'Dziedzina funkcji $f(x) = \log_a x$ to:'
+    options:
+      - $(0, +\infty)$
+      - $\mathbb{R}$
+      - $\langle 0, +\infty)$
+      - $\mathbb{R} \setminus \{0\}$
+    answer: 0
+    explanation: 'Logarytmować można tylko liczby dodatnie; $\log_a 0$ nie istnieje.'
+
+  - id: mat-wykl-009
+    type: mcq
+    difficulty: 3
+    question: 'Dla $0 < a < 1$ nierówność $\log_a x > \log_a y$ jest równoważna warunkowi:'
+    options:
+      - $0 < x < y$
+      - $x > y > 0$
+      - $x < y$
+      - $x > y$
+    answer: 0
+    explanation: 'Przy podstawie z $(0,1)$ logarytm jest malejący, więc większy logarytm ma liczba mniejsza. Nie wolno zgubić warunku dodatniości.'
+
+  - id: mat-wykl-010
+    type: mcq
+    difficulty: 1
+    question: 'Przez który punkt przechodzi wykres każdej funkcji $y = \log_a x$?'
+    options:
+      - $(1, 0)$
+      - $(0, 1)$
+      - $(a, 0)$
+      - $(0, 0)$
+    answer: 0
+    explanation: '$\log_a 1 = 0$ dla każdej podstawy. Punkt $(0, 1)$ leży na wykresach funkcji wykładniczych.'
+
+  - id: mat-wykl-011
+    type: mcq
+    difficulty: 3
+    question: 'Dla jakich $x$ prawdziwa jest równość $\log x + \log(x-1) = \log[x(x-1)]$?'
+    options:
+      - dla $x > 1$
+      - dla $x \neq 0$ i $x \neq 1$
+      - dla $x < 0$ lub $x > 1$
+      - dla każdego $x \in \mathbb{R}$
+    answer: 0
+    explanation: 'Prawa strona istnieje dla $x < 0$ lub $x > 1$, ale lewa wymaga jednocześnie $x > 0$ i $x > 1$. Równość zachodzi tam, gdzie istnieją obie strony.'
+
+  - id: mat-wykl-012
+    type: tf
+    difficulty: 2
+    statement: 'Wykres funkcji $y = a^x$ ($a > 0$, $a \neq 1$) przecina oś $Ox$.'
+    answer: false
+    explanation: 'Wszystkie wartości $a^x$ są dodatnie, więc wykres leży nad osią $Ox$.'
+
+  - id: mat-wykl-013
+    type: tf
+    difficulty: 2
+    statement: 'Wykresy funkcji $y = 2^x$ i $y = \log_2 x$ są symetryczne względem prostej $y = x$.'
+    answer: true
+    explanation: 'Punkt $(t, 2^t)$ leży na pierwszym wykresie, a punkt $(2^t, t)$ — na drugim; to obrazy w symetrii względem $y = x$.'
+
+  - id: mat-wykl-014
+    type: tf
+    difficulty: 3
+    statement: 'Jeśli $a > 1$ i $x < y$, to $\log_a x < \log_a y$ dla dowolnych liczb rzeczywistych $x$, $y$.'
+    answer: false
+    explanation: 'Logarytmy muszą istnieć, więc potrzeba $0 < x < y$. Dla $x \le 0$ wyrażenie $\log_a x$ nie ma sensu.'
+
+  - id: mat-wykl-015
+    type: tf
+    difficulty: 2
+    statement: 'Dla $a > 1$ funkcja $y = \log_a x$ przyjmuje wartości ujemne dla $x \in (0, 1)$.'
+    answer: true
+    explanation: 'Funkcja jest rosnąca i $\log_a 1 = 0$, więc dla argumentów mniejszych od 1 wartości są ujemne.'
+
+  - id: mat-wykl-016
+    type: flashcard
+    difficulty: 1
+    front: 'Kiedy $y = a^x$ jest rosnąca, a kiedy malejąca?'
+    back: 'Rosnąca dla $a > 1$, malejąca dla $0 < a < 1$ (tak samo $y = \log_a x$).'
+
+  - id: mat-wykl-017
+    type: flashcard
+    difficulty: 2
+    front: Wzór na procent składany (kapitalizacja roczna)
+    back: '$K_n = K_0\left(1 + \frac{p}{100}\right)^n$ — kolejne kapitały tworzą ciąg geometryczny o ilorazie $1 + \frac{p}{100}$.'
+
+  - id: mat-wykl-018
+    type: cloze
+    difficulty: 2
+    text: 'Przy rozwiązywaniu nierówności $a^{f(x)} < a^{g(x)}$ z podstawą $0 < a < 1$ zwrot nierówności między wykładnikami [[zmieniamy|odwracamy|zmienia się]].'
+
+  - id: mat-wykl-019
+    type: cloze
+    difficulty: 1
+    text: 'Wykres każdej funkcji $y = a^x$ przecina oś [[Oy|y|OY]] w punkcie o rzędnej 1.'
+
+  - id: mat-wykl-020
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj funkcję do jej własności
+    pairs:
+      - ['$y = 2^x$', 'rosnąca, wykres przechodzi przez $(0, 1)$']
+      - ['$y = \left(\frac{1}{2}\right)^x$', 'malejąca, wykres przechodzi przez $(0, 1)$']
+      - ['$y = \log_2 x$', 'rosnąca, wykres przechodzi przez $(1, 0)$']
+      - ['$y = \log_{\frac{1}{2}} x$', 'malejąca, wykres przechodzi przez $(1, 0)$']

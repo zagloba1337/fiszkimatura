@@ -1,0 +1,169 @@
+# Matematyka (rozszerzona) — Kombinatoryka: reguła mnożenia i dodawania, permutacje, wariacje, kombinacje.
+id: mat-kombinatoryka
+subject: matematyka
+title: Kombinatoryka
+cke: XI. Kombinatoryka
+order: 130
+items:
+  - id: mat-komb-001
+    type: card
+    difficulty: 1
+    title: Reguła mnożenia i reguła dodawania
+    body: |-
+      **Mnożenia:** jeśli wybór przebiega w etapach i w kolejnych etapach mamy $n_1, n_2, \dots, n_k$ możliwości (niezależnie od tego, co wybrano wcześniej), to wszystkich możliwości jest $n_1 \cdot n_2 \cdot \ldots \cdot n_k$.
+
+      **Dodawania:** jeśli dzielimy sytuacje na rozłączne przypadki, liczby możliwości w przypadkach dodajemy. Przypadki nie mogą się nakładać.
+
+  - id: mat-komb-002
+    type: card
+    difficulty: 1
+    title: Permutacje
+    body: |-
+      Liczba sposobów ustawienia $n$ różnych elementów w ciąg (permutacji zbioru $n$-elementowego) to $$n! = 1 \cdot 2 \cdot \ldots \cdot n, \qquad 0! = 1$$
+
+  - id: mat-komb-003
+    type: card
+    difficulty: 2
+    title: Wariacje
+    body: |-
+      Wariacje to $k$-wyrazowe ciągi elementów zbioru $n$-elementowego — **kolejność ma znaczenie**.
+
+      - bez powtórzeń ($k \le n$): $\frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$
+      - z powtórzeniami: $n^k$
+
+  - id: mat-komb-004
+    type: card
+    difficulty: 2
+    title: Kombinacje
+    body: |-
+      Kombinacje to $k$-elementowe podzbiory zbioru $n$-elementowego — **kolejność nie ma znaczenia**. Ich liczba to $$\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$$
+      Każdy $k$-elementowy podzbiór można uporządkować na $k!$ sposobów, dlatego wariacji bez powtórzeń jest $k!$ razy więcej niż kombinacji.
+
+  - id: mat-komb-005
+    type: card
+    difficulty: 3
+    title: Zliczanie przez dopełnienie
+    body: |-
+      Gdy pytanie brzmi „co najmniej jeden”, często łatwiej policzyć wszystkie możliwości i odjąć te, w których nie ma żadnego wymaganego elementu.
+
+      Przykład: liczby czterocyfrowe zawierające cyfrę 5 = wszystkie czterocyfrowe − czterocyfrowe bez piątki.
+
+  - id: mat-komb-006
+    type: mcq
+    difficulty: 1
+    question: 'Liczba wszystkich $k$-elementowych podzbiorów zbioru $n$-elementowego to:'
+    options:
+      - $\binom{n}{k}$
+      - $n^k$
+      - $\frac{n!}{(n-k)!}$
+      - $k!$
+    answer: 0
+    explanation: 'Podzbiór to wybór bez kolejności, czyli kombinacja. $\frac{n!}{(n-k)!}$ liczy ciągi (wariacje bez powtórzeń).'
+
+  - id: mat-komb-007
+    type: mcq
+    difficulty: 2
+    question: 'Kod PIN składa się z 4 cyfr, które mogą się powtarzać. Który model opisuje liczbę takich kodów?'
+    options:
+      - wariacje z powtórzeniami
+      - wariacje bez powtórzeń
+      - kombinacje
+      - permutacje
+    answer: 0
+    explanation: 'Kolejność cyfr ma znaczenie (1234 to inny kod niż 4321), a cyfry mogą się powtarzać — stąd $10^4$ kodów.'
+
+  - id: mat-komb-008
+    type: mcq
+    difficulty: 2
+    question: 'Wybór 3-osobowej delegacji (bez podziału na funkcje) z klasy liczącej 25 osób opisują:'
+    options:
+      - kombinacje
+      - wariacje bez powtórzeń
+      - wariacje z powtórzeniami
+      - permutacje
+    answer: 0
+    explanation: 'Liczy się tylko skład delegacji, a nie kolejność wyboru — to 3-elementowy podzbiór.'
+
+  - id: mat-komb-009
+    type: mcq
+    difficulty: 2
+    question: 'Wybór przewodniczącego, zastępcy i skarbnika (trzy różne osoby) z klasy liczącej 25 osób opisują:'
+    options:
+      - wariacje bez powtórzeń
+      - kombinacje
+      - wariacje z powtórzeniami
+      - permutacje
+    answer: 0
+    explanation: 'Funkcje są różne, więc kolejność (przypisanie funkcji) ma znaczenie, a jedna osoba nie pełni dwóch funkcji.'
+
+  - id: mat-komb-010
+    type: mcq
+    difficulty: 3
+    question: 'Jak liczba wariacji bez powtórzeń $\frac{n!}{(n-k)!}$ ma się do liczby kombinacji $\binom{n}{k}$?'
+    options:
+      - jest $k!$ razy większa
+      - jest równa
+      - jest $n!$ razy większa
+      - jest $(n-k)!$ razy większa
+    answer: 0
+    explanation: '$\frac{n!}{(n-k)!} = k! \cdot \frac{n!}{k!\,(n-k)!}$ — każdy podzbiór $k$-elementowy daje $k!$ różnych ciągów.'
+
+  - id: mat-komb-011
+    type: tf
+    difficulty: 1
+    statement: 'Przyjmuje się, że $0! = 1$.'
+    answer: true
+    explanation: 'Dzięki tej umowie wzory działają też dla skrajnych przypadków, np. $\binom{n}{0} = \binom{n}{n} = 1$.'
+
+  - id: mat-komb-012
+    type: tf
+    difficulty: 1
+    statement: W kombinacjach kolejność wybranych elementów ma znaczenie.
+    answer: false
+    explanation: 'Kombinacje to podzbiory — kolejność nie ma znaczenia. Kolejność uwzględniają wariacje.'
+
+  - id: mat-komb-013
+    type: tf
+    difficulty: 2
+    statement: 'Liczba $k$-wyrazowych ciągów o wyrazach ze zbioru $n$-elementowego, w których wyrazy mogą się powtarzać, wynosi $n^k$.'
+    answer: true
+    explanation: 'Na każde z $k$ miejsc wybieramy dowolny z $n$ elementów — reguła mnożenia daje $n \cdot n \cdot \ldots \cdot n = n^k$.'
+
+  - id: mat-komb-014
+    type: tf
+    difficulty: 3
+    statement: 'Reguły dodawania można użyć bez żadnej poprawki, nawet gdy rozpatrywane przypadki się nakładają.'
+    answer: false
+    explanation: 'Wspólne sytuacje byłyby policzone dwa razy. Przypadki muszą być rozłączne albo trzeba odjąć część wspólną.'
+
+  - id: mat-komb-015
+    type: flashcard
+    difficulty: 1
+    front: Liczba wariacji bez powtórzeń ($k$ z $n$)
+    back: '$\frac{n!}{(n-k)!} = n(n-1)\cdots(n-k+1)$ — liczba $k$-wyrazowych ciągów o różnych wyrazach z $n$ elementów.'
+
+  - id: mat-komb-016
+    type: flashcard
+    difficulty: 2
+    front: Kombinacje czy wariacje — jak rozpoznać?
+    back: 'Kombinacje — kolejność nie ma znaczenia (wybieramy podzbiór). Wariacje — kolejność ma znaczenie (tworzymy ciąg).'
+
+  - id: mat-komb-017
+    type: cloze
+    difficulty: 1
+    text: 'Liczba permutacji zbioru $n$-elementowego to [[n!|n silnia]].'
+
+  - id: mat-komb-018
+    type: cloze
+    difficulty: 2
+    text: 'Gdy kolejność wybranych elementów nie ma znaczenia, zliczamy [[kombinacje]].'
+
+  - id: mat-komb-019
+    type: pairs
+    difficulty: 2
+    prompt: 'Dopasuj sytuację do wzoru ($n$ elementów, wybieramy $k$)'
+    pairs:
+      - ['ustawienie wszystkich $n$ elementów w kolejce', '$n!$']
+      - ['$k$-elementowy podzbiór', '$\binom{n}{k}$']
+      - ['$k$-wyrazowy ciąg różnych elementów', '$\frac{n!}{(n-k)!}$']
+      - ['$k$-wyrazowy ciąg, elementy mogą się powtarzać', '$n^k$']

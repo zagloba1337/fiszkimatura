@@ -1,0 +1,178 @@
+# Język angielski (rozszerzony) — mowa zależna i czasowniki wprowadzające.
+id: ang-mowa-zalezna
+subject: angielski
+title: Mowa zależna
+cke: I. Znajomość środków językowych — gramatyka (mowa zależna, pytania pośrednie)
+order: 30
+items:
+  - id: ang-rep-001
+    type: card
+    difficulty: 1
+    title: Następstwo czasów
+    body: |-
+      Gdy czasownik wprowadzający jest w przeszłości (*said, told*), cofamy czas:
+
+      - Present Simple → Past Simple; Present Continuous → Past Continuous
+      - Present Perfect / Past Simple → Past Perfect
+      - will → would; can → could; may → might; must → had to (lub must)
+
+      *„I'm tired.” → My mum said she was tired.*
+
+  - id: ang-rep-002
+    type: card
+    difficulty: 2
+    title: Kiedy nie cofamy czasu?
+    body: |-
+      - gdy czasownik wprowadzający jest w teraźniejszości: *She says she is tired.*
+      - gdy informacja nadal jest prawdziwa (cofnięcie też jest poprawne): *He said he lives in Paris.*
+      - przy Past Perfect oraz *would, could, should, might, ought to* — zostają bez zmian.
+
+  - id: ang-rep-003
+    type: card
+    difficulty: 1
+    title: Zmiany określeń czasu i miejsca
+    body: |-
+      - now → then; today → that day
+      - yesterday → the day before / the previous day
+      - tomorrow → the next day / the following day
+      - ago → before; next week → the following week
+      - here → there; this → that
+
+  - id: ang-rep-004
+    type: card
+    difficulty: 1
+    title: Pytania w mowie zależnej
+    body: |-
+      Szyk jak w zdaniu oznajmującym, bez *do/does/did* i bez znaku zapytania:
+
+      *„Where do you live?” → She asked me where I lived.*
+
+      Pytania ogólne (tak/nie) wprowadzamy przez **if / whether**: *He asked if I was ready.*
+
+      Ten sam szyk mają pytania pośrednie: *Could you tell me where I should turn?*
+
+  - id: ang-rep-005
+    type: card
+    difficulty: 1
+    title: Polecenia i prośby
+    body: |-
+      **tell / ask / order + osoba + (not) to + bezokolicznik**:
+
+      *The teacher told me to answer the question.*
+
+      *The neighbour asked me not to play music too loudly.*
+
+  - id: ang-rep-006
+    type: card
+    difficulty: 2
+    title: Czasowniki wprowadzające
+    body: |-
+      - + to: *agree, offer, promise, refuse, threaten*
+      - + osoba + to: *advise, encourage, remind, warn, persuade*
+      - + -ing: *admit, deny, suggest* (też *suggest that sb (should) do*)
+      - + przyimek + -ing: *accuse sb of, apologise for, blame sb for, insist on, object to*
+
+  - id: ang-rep-007
+    type: mcq
+    difficulty: 1
+    question: "He asked me what time ___."
+    options:
+      - it was
+      - was it
+      - is it
+      - did it be
+    answer: 0
+    explanation: "W pytaniu zależnym szyk jest oznajmujący (podmiot + orzeczenie), a czas cofamy."
+
+  - id: ang-rep-008
+    type: mcq
+    difficulty: 2
+    question: "My friend suggested ___ to the cinema."
+    options:
+      - going
+      - to go
+      - us to go
+      - that we going
+    answer: 0
+    explanation: "*Suggest* + -ing albo *suggest that we (should) go*. Konstrukcja *suggest sb to do* jest błędna."
+
+  - id: ang-rep-009
+    type: mcq
+    difficulty: 2
+    question: "„You should see a doctor,” she told me. → She ___ me to see a doctor."
+    options:
+      - advised
+      - suggested
+      - said
+      - insisted
+    answer: 0
+    explanation: "*Advise somebody to do something*. *Suggest* i *say* nie łączą się z konstrukcją osoba + to; *insist* wymaga *on* + -ing."
+
+  - id: ang-rep-010
+    type: tf
+    difficulty: 1
+    statement: "W pytaniach zależnych zachowujemy szyk pytający: *She asked where was the station.*"
+    answer: false
+    explanation: "Poprawnie: *She asked where the station was.*"
+
+  - id: ang-rep-011
+    type: tf
+    difficulty: 2
+    statement: "Konstrukcja *He suggested me to apply for the job* jest poprawna."
+    answer: false
+    explanation: "Poprawnie: *He suggested (that) I (should) apply for the job* albo *He suggested applying…*"
+
+  - id: ang-rep-012
+    type: tf
+    difficulty: 3
+    statement: "*Must* w mowie zależnej może pozostać *must* albo zmienić się w *had to*."
+    answer: true
+    explanation: "Oba warianty są poprawne; *had to* podkreśla obowiązek w przeszłości."
+
+  - id: ang-rep-013
+    type: flashcard
+    difficulty: 2
+    front: "deny / admit + ?"
+    back: "+ -ing (też perfect gerund): *The policeman denied having heard about the burglary.* *He admitted taking the money.*"
+
+  - id: ang-rep-014
+    type: flashcard
+    difficulty: 2
+    front: "apologise / insist / object + ?"
+    back: "*apologise for* + -ing; *insist on* + -ing; *object to* + -ing: *The man objected to having the meeting interrupted.*"
+
+  - id: ang-rep-015
+    type: cloze
+    difficulty: 2
+    text: "„Where have you been?” he asked me. → He asked me where I [[had been|'d been]]."
+    explanation: "Present Perfect → Past Perfect; szyk oznajmujący."
+
+  - id: ang-rep-016
+    type: cloze
+    difficulty: 1
+    text: "„Don't touch it!” she told the children. → She told the children [[not to touch]] it."
+    explanation: "Zakaz w mowie zależnej: *tell sb not to do sth*."
+
+  - id: ang-rep-017
+    type: cloze
+    difficulty: 2
+    text: "„Will you help me?” Tom asked. → Tom asked [[if I would|whether I would|if I'd|whether I'd]] help him."
+    explanation: "Pytanie ogólne → *if/whether*; *will* → *would*; szyk oznajmujący."
+
+  - id: ang-rep-018
+    type: cloze
+    difficulty: 2
+    text: "„I'm sorry I'm late,” said Tom. → Tom apologised [[for being]] late."
+    explanation: "*Apologise for* + -ing."
+
+  - id: ang-rep-019
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj czasownik wprowadzający do konstrukcji
+    pairs:
+      - ["admit", "+ -ing"]
+      - ["refuse", "+ to + bezokolicznik"]
+      - ["warn", "+ osoba + (not) to + bezokolicznik"]
+      - ["accuse", "+ osoba + of + -ing"]
+      - ["blame", "+ osoba + for + -ing"]
+      - ["insist", "+ on + -ing"]

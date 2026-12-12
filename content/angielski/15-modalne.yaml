@@ -1,0 +1,186 @@
+# Język angielski (rozszerzony) — czasowniki modalne, w tym modal perfect.
+id: ang-modalne
+subject: angielski
+title: Czasowniki modalne
+cke: I. Znajomość środków językowych — gramatyka (czasowniki modalne i półmodalne)
+order: 15
+items:
+  - id: ang-mod-001
+    type: card
+    difficulty: 1
+    title: Dedukcja o teraźniejszości
+    body: |-
+      - **must** — jestem pewien, że tak jest: *It must be cold outside.*
+      - **can't** — jestem pewien, że tak nie jest: *He can't be at home — I've just seen him in town.*
+      - **may / might / could** — możliwe, że: *They might be a little late.*
+
+      W dedukcji przeczącej używamy *can't*, a nie *mustn't*.
+
+  - id: ang-mod-002
+    type: card
+    difficulty: 2
+    title: Modal perfect — dedukcja o przeszłości
+    body: |-
+      Modal + *have* + III forma:
+
+      - **must have done** — na pewno: *He must have done it because there was nobody else there.*
+      - **can't / couldn't have done** — na pewno nie: *Whoever you saw, it can't have been John.*
+      - **may / might / could have done** — możliwe, że: *At 5 p.m. John might have been taking a driving test.*
+
+  - id: ang-mod-003
+    type: card
+    difficulty: 3
+    title: Krytyka, żal, niewykorzystana możliwość
+    body: |-
+      - **should / ought to have done** — należało (a nie zrobiono): *You ought to have washed the glasses.*
+      - **shouldn't have done** — nie należało (a zrobiono).
+      - **could have done** — była możliwość, nie skorzystano: *You could have taken a taxi.*
+      - **needn't have done** — zrobiono niepotrzebnie: *You needn't have come.*
+
+  - id: ang-mod-004
+    type: card
+    difficulty: 1
+    title: Obowiązek, zakaz, brak konieczności
+    body: |-
+      **must** — obowiązek odczuwany przez mówiącego lub zapisany w przepisach; **have to** — obowiązek z zewnątrz; w przeszłości tylko *had to*.
+
+      **mustn't** — zakaz: *You mustn't smoke in here.*
+
+      **don't have to / don't need to / needn't** — nie ma potrzeby: *You needn't worry about it.*
+
+  - id: ang-mod-005
+    type: card
+    difficulty: 2
+    title: Umiejętność w przeszłości
+    body: |-
+      **could** — ogólna umiejętność: *I could read when I was six.*
+
+      **was able to / managed to** — udało się w konkretnej sytuacji: *Despite the fog, the pilot was able to land safely.* W tym znaczeniu w zdaniach twierdzących nie używamy *could*.
+
+      W przeczeniu oba są poprawne: *I couldn't / wasn't able to help you yesterday.*
+
+  - id: ang-mod-006
+    type: card
+    difficulty: 2
+    title: had better, be supposed to, be bound to
+    body: |-
+      - **had better (not)** + bezokolicznik bez *to* — rada z ostrzeżeniem: *You'd better not come tomorrow.*
+      - **be supposed to** — mieć coś zrobić (zgodnie z ustaleniami): *When am I supposed to return the books?*
+      - **be bound to** — na pewno (coś się stanie): *There are bound to be problems.*
+      - **shall** w tekstach formalnych — obowiązek/regulamin: *The management shall not be responsible for damage.*
+
+  - id: ang-mod-007
+    type: mcq
+    difficulty: 1
+    question: "You ___ smoke here — it's strictly forbidden."
+    options:
+      - mustn't
+      - don't have to
+      - needn't
+      - might not
+    answer: 0
+    explanation: "Zakaz → *mustn't*. *Don't have to* i *needn't* oznaczają brak konieczności."
+
+  - id: ang-mod-008
+    type: mcq
+    difficulty: 2
+    question: "All the lights are off. They ___ gone to bed."
+    options:
+      - must have
+      - can't have
+      - need have
+      - had to
+    answer: 0
+    explanation: "Logiczny wniosek o przeszłości z dużą pewnością → *must have* + III forma. *Can't have* przeczyłoby faktom (światła są zgaszone)."
+
+  - id: ang-mod-009
+    type: mcq
+    difficulty: 2
+    question: "Whoever you saw, it ___ been John — he's in Spain this week."
+    options:
+      - can't have
+      - mustn't have
+      - needn't have
+      - shouldn't have
+    answer: 0
+    explanation: "Pewność, że coś nie było prawdą → *can't have / couldn't have*. *Mustn't* nie wyraża dedukcji."
+
+  - id: ang-mod-010
+    type: mcq
+    difficulty: 3
+    question: "I ___ bought so much food — only three guests came."
+    options:
+      - needn't have
+      - mustn't have
+      - couldn't have
+      - didn't need
+    answer: 0
+    explanation: "Kupiłem, ale niepotrzebnie → *needn't have* + III forma. *Didn't need* wymagałoby *to buy* i sugerowałoby raczej, że nie kupiłem."
+
+  - id: ang-mod-011
+    type: mcq
+    difficulty: 3
+    question: "Despite the storm last night, the pilot ___ land the plane safely."
+    options:
+      - was able to
+      - could
+      - can
+      - must
+    answer: 0
+    explanation: "Jednorazowy sukces w konkretnej sytuacji w przeszłości → *was able to / managed to*, nie *could*."
+
+  - id: ang-mod-012
+    type: tf
+    difficulty: 1
+    statement: "*You should have told me* wyraża krytykę: należało mi powiedzieć, a tego nie zrobiłeś."
+    answer: true
+    explanation: "*Should have* + III forma = coś było wskazane w przeszłości, ale się nie wydarzyło."
+
+  - id: ang-mod-013
+    type: tf
+    difficulty: 2
+    statement: "Po *had better* używamy bezokolicznika z *to*: *You'd better to leave now.*"
+    answer: false
+    explanation: "*Had better* łączy się z bezokolicznikiem bez *to*: *You'd better leave now.*"
+
+  - id: ang-mod-014
+    type: flashcard
+    difficulty: 3
+    front: "needn't have done vs didn't need to do"
+    back: "*I needn't have cooked* — ugotowałem, ale niepotrzebnie. *I didn't need to cook* — nie było takiej potrzeby (zwykle: więc nie gotowałem)."
+
+  - id: ang-mod-015
+    type: cloze
+    difficulty: 1
+    text: "You [[don't have to|don't need to|needn't|do not have to|do not need to|need not]] come if you don't want to. (nie musisz)"
+    explanation: "Brak konieczności: *don't have to / don't need to / needn't*."
+
+  - id: ang-mod-016
+    type: cloze
+    difficulty: 2
+    text: "You [[should have|ought to have|should've]] asked me before borrowing my car! (należało)"
+    explanation: "Krytyka przeszłego zachowania → *should / ought to have* + III forma."
+
+  - id: ang-mod-017
+    type: cloze
+    difficulty: 2
+    text: "She [[can't have|cannot have|couldn't have|could not have]] seen me — she wasn't even there. (to niemożliwe)"
+    explanation: "Pewność, że coś się nie wydarzyło → *can't / couldn't have* + III forma."
+
+  - id: ang-mod-018
+    type: cloze
+    difficulty: 2
+    text: "Take an umbrella — it's [[bound to|sure to|certain to]] rain later. (na pewno)"
+    explanation: "*Be bound / sure / certain to* + bezokolicznik = coś na pewno się stanie."
+
+  - id: ang-mod-019
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj czasownik modalny do jego funkcji
+    pairs:
+      - ["must (dedukcja)", "pewność, że coś jest prawdą"]
+      - ["can't (dedukcja)", "pewność, że coś nie jest prawdą"]
+      - ["might", "możliwość"]
+      - ["mustn't", "zakaz"]
+      - ["needn't", "brak konieczności"]
+      - ["should", "rada"]

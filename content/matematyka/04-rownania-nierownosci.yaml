@@ -1,0 +1,190 @@
+# Matematyka (rozszerzona) — Równania i nierówności wymierne, z wartością bezwzględną, przekształcenia równoważne, układy równań.
+id: mat-rownania
+subject: matematyka
+title: Równania, nierówności i układy równań
+cke: III. Równania i nierówności; IV. Układy równań
+order: 40
+items:
+  - id: mat-rown-001
+    type: card
+    difficulty: 1
+    title: Równanie wymierne
+    body: |-
+      Zaczynamy od dziedziny: wszystkie mianowniki muszą być różne od zera. Rozwiązania spoza dziedziny odrzucamy.
+
+      $$\frac{V(x)}{W(x)} = 0 \iff V(x) = 0 \ \text{ i } \ W(x) \neq 0$$
+
+  - id: mat-rown-002
+    type: card
+    difficulty: 2
+    title: Nierówność wymierna
+    body: |-
+      Nie mnożymy przez mianownik, którego znaku nie znamy. Przenosimy wszystko na jedną stronę i sprowadzamy do wspólnego mianownika.
+
+      Iloraz ma ten sam znak co iloczyn, więc:
+      $$\frac{V(x)}{W(x)} > 0 \iff V(x)\cdot W(x) > 0$$
+      $$\frac{V(x)}{W(x)} \ge 0 \iff V(x)\cdot W(x) \ge 0 \ \text{ i } \ W(x) \neq 0$$
+
+  - id: mat-rown-003
+    type: card
+    difficulty: 2
+    title: Metoda przedziałów (wartość bezwzględna)
+    body: |-
+      Wyznacz punkty, w których wyrażenia pod wartością bezwzględną zmieniają znak, i podziel nimi oś na przedziały.
+
+      W każdym przedziale opuść wartość bezwzględną z odpowiednim znakiem ($|w| = w$ lub $|w| = -w$), rozwiąż i sprawdź, czy wynik należy do tego przedziału.
+
+  - id: mat-rown-004
+    type: card
+    difficulty: 3
+    title: Przekształcenia równoważne
+    body: |-
+      Równoważne: dodanie do obu stron tej samej liczby (lub wyrażenia określonego w całej dziedzinie), mnożenie obu stron przez liczbę różną od zera.
+
+      Podniesienie obu stron do kwadratu daje równanie równoważne, gdy obie strony są nieujemne (ogólniej: tego samego znaku). Gdy tego nie wiemy, mogą pojawić się „obce” rozwiązania. Wtedy stosujemy metodę wnioskowania: rozwiązujemy, a potem **sprawdzamy** kandydatów.
+
+  - id: mat-rown-005
+    type: card
+    difficulty: 1
+    title: Układ dwóch równań liniowych
+    body: |-
+      Każde równanie opisuje prostą. Układ jest:
+
+      - oznaczony — proste przecinają się, jedno rozwiązanie
+      - nieoznaczony — proste się pokrywają, nieskończenie wiele rozwiązań
+      - sprzeczny — proste są równoległe i różne, brak rozwiązań
+
+  - id: mat-rown-006
+    type: card
+    difficulty: 3
+    title: Układ równań dwóch okręgów
+    body: |-
+      $$\begin{cases} x^2 + y^2 + ax + by = c \\ x^2 + y^2 + dx + ey = f \end{cases}$$
+      Odejmując równania stronami, eliminujemy $x^2 + y^2$ i (gdy środki okręgów są różne) dostajemy równanie liniowe. Wyznaczamy z niego jedną niewiadomą i podstawiamy do równania okręgu, co daje równanie kwadratowe.
+
+  - id: mat-rown-007
+    type: mcq
+    difficulty: 2
+    question: 'Równanie $\frac{V(x)}{W(x)} = 0$ jest równoważne warunkowi:'
+    options:
+      - $V(x) = 0$ i $W(x) \neq 0$
+      - $V(x) = 0$
+      - $V(x) = 0$ lub $W(x) = 0$
+      - $V(x) \cdot W(x) = 0$
+    answer: 0
+    explanation: 'Ułamek jest zerem, gdy licznik jest zerem, a mianownik nie. Bez warunku $W(x) \neq 0$ można przyjąć rozwiązanie spoza dziedziny.'
+
+  - id: mat-rown-008
+    type: mcq
+    difficulty: 3
+    question: 'Nierówność $\frac{V(x)}{W(x)} \ge 0$ jest równoważna warunkowi:'
+    options:
+      - $V(x)\cdot W(x) \ge 0$ i $W(x) \neq 0$
+      - $V(x)\cdot W(x) \ge 0$
+      - $V(x) \ge 0$
+      - $V(x) \ge 0$ i $W(x) > 0$
+    answer: 0
+    explanation: 'Iloraz i iloczyn mają ten sam znak, ale nierówność iloczynowa „przepuszcza” zera mianownika — trzeba je wykluczyć. Ostatnia opcja gubi przypadek, gdy licznik i mianownik są ujemne.'
+
+  - id: mat-rown-009
+    type: mcq
+    difficulty: 1
+    question: 'Ile rozwiązań ma równanie $|x - a| = r$, gdy $r < 0$?'
+    options:
+      - zero
+      - jedno
+      - dwa
+      - nieskończenie wiele
+    answer: 0
+    explanation: Wartość bezwzględna jest zawsze nieujemna, więc nie może być równa liczbie ujemnej.
+
+  - id: mat-rown-010
+    type: mcq
+    difficulty: 1
+    question: 'Układ dwóch równań liniowych, których wykresami są dwie różne proste równoległe, jest:'
+    options:
+      - sprzeczny
+      - oznaczony
+      - nieoznaczony
+      - spełniony przez dokładnie dwie pary liczb
+    answer: 0
+    explanation: Różne proste równoległe nie mają punktów wspólnych, więc układ nie ma rozwiązań.
+
+  - id: mat-rown-011
+    type: mcq
+    difficulty: 3
+    question: 'Dlaczego nierówności $\frac{1}{x} > 2$ nie wolno po prostu pomnożyć obustronnie przez $x$?'
+    options:
+      - Bo znak $x$ jest nieznany, a mnożenie przez liczbę ujemną zmienia zwrot nierówności
+      - Bo $x$ może nie być liczbą całkowitą
+      - Bo nierówności nigdy nie wolno mnożyć przez wyrażenie z niewiadomą
+      - Bo po pomnożeniu zmienia się dziedzina na $x > 0$
+    answer: 0
+    explanation: 'Można mnożyć, ale osobno rozważając $x > 0$ i $x < 0$ (albo pomnożyć przez $x^2 > 0$). Bezpieczniej przenieść wszystko na jedną stronę.'
+
+  - id: mat-rown-012
+    type: mcq
+    difficulty: 2
+    question: 'Zbiorem rozwiązań równania $|x| = x$ jest:'
+    options:
+      - $\langle 0, +\infty)$
+      - $\{0\}$
+      - $\mathbb{R}$
+      - $(0, +\infty)$
+    answer: 0
+    explanation: 'Z definicji $|x| = x$ dokładnie dla $x \ge 0$ — łącznie z zerem.'
+
+  - id: mat-rown-013
+    type: tf
+    difficulty: 2
+    statement: Podniesienie obu stron równania do kwadratu zawsze daje równanie równoważne.
+    answer: false
+    explanation: 'Np. $x = -2$ ma jedno rozwiązanie, a $x^2 = 4$ — dwa. Równoważność jest zapewniona np. wtedy, gdy obie strony są nieujemne.'
+
+  - id: mat-rown-014
+    type: tf
+    difficulty: 1
+    statement: 'Równanie $0 \cdot x = 0$ jest tożsamościowe — spełnia je każda liczba rzeczywista.'
+    answer: true
+    explanation: 'Dla każdego $x$ lewa strona wynosi 0. Z kolei $0 \cdot x = 5$ jest sprzeczne.'
+
+  - id: mat-rown-015
+    type: tf
+    difficulty: 3
+    statement: 'Nierówność $|x - 2| > -1$ nie ma rozwiązań.'
+    answer: false
+    explanation: 'Wartość bezwzględna jest zawsze nieujemna, więc jest większa od $-1$ dla każdego $x$ — zbiorem rozwiązań jest $\mathbb{R}$.'
+
+  - id: mat-rown-016
+    type: tf
+    difficulty: 2
+    statement: 'Równanie $\frac{x^2-4}{x-2} = 0$ ma dokładnie jedno rozwiązanie.'
+    answer: true
+    explanation: 'Licznik zeruje się dla $x = 2$ i $x = -2$, ale $x = 2$ zeruje też mianownik i leży poza dziedziną. Zostaje tylko $x = -2$.'
+
+  - id: mat-rown-017
+    type: flashcard
+    difficulty: 1
+    front: Interpretacja geometryczna układu dwóch równań liniowych
+    back: 'Oznaczony — proste się przecinają; nieoznaczony — proste się pokrywają; sprzeczny — proste są równoległe i różne.'
+
+  - id: mat-rown-018
+    type: flashcard
+    difficulty: 2
+    front: '$|x - a| \ge r$ dla $r \ge 0$'
+    back: '$x \le a - r$ lub $x \ge a + r$'
+
+  - id: mat-rown-019
+    type: cloze
+    difficulty: 1
+    text: 'Rozwiązanie równania wymiernego, które zeruje mianownik, [[odrzucamy|należy odrzucić]], bo nie należy do dziedziny.'
+
+  - id: mat-rown-020
+    type: pairs
+    difficulty: 2
+    prompt: 'Dopasuj nierówność do zbioru rozwiązań (zakładamy $r > 0$)'
+    pairs:
+      - ['$|x| < r$', '$(-r, r)$']
+      - ['$|x| \le r$', '$\langle -r, r \rangle$']
+      - ['$|x| > r$', '$(-\infty, -r) \cup (r, +\infty)$']
+      - ['$|x| = r$', '$\{-r, r\}$']

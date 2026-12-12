@@ -1,0 +1,190 @@
+# Fizyka (rozszerzona) — Prąd elektryczny: prawo Ohma, opór, prawa Kirchhoffa, SEM, moc, dioda.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-prad-elektryczny
+subject: fizyka
+title: Prąd elektryczny
+cke: VIII. Prąd elektryczny
+order: 110
+items:
+  - id: fiz-prad-001
+    type: card
+    difficulty: 1
+    title: Natężenie prądu i nośniki ładunku
+    body: |-
+      $$I = \frac{\Delta q}{\Delta t}$$
+      Jednostka: amper. Umowny kierunek prądu — w obwodzie zewnętrznym od bieguna dodatniego do ujemnego, czyli **przeciwnie** do ruchu elektronów.
+
+      Nośniki ładunku:
+
+      - metale — elektrony swobodne,
+      - elektrolity — jony dodatnie i ujemne,
+      - gazy — jony i elektrony powstałe w wyniku jonizacji.
+
+  - id: fiz-prad-002
+    type: card
+    difficulty: 1
+    title: Prawo Ohma i opór przewodnika
+    body: |-
+      Dla przewodnika metalowego w stałej temperaturze natężenie prądu jest wprost proporcjonalne do napięcia. Opór:
+      $$R = \frac{U}{I}$$
+      Jednostka: om ($\Omega$).
+
+      Opór drutu: $R = \rho\dfrac{l}{S}$ — rośnie z długością, maleje z polem przekroju. $\rho$ — opór właściwy materiału.
+
+  - id: fiz-prad-003
+    type: card
+    difficulty: 2
+    title: Opór a temperatura
+    body: |-
+      **Metale** — opór rośnie ze wzrostem temperatury: silniejsze drgania sieci krystalicznej utrudniają ruch elektronów.
+
+      **Półprzewodniki** — opór maleje ze wzrostem temperatury, bo szybko rośnie liczba nośników ładunku.
+
+  - id: fiz-prad-004
+    type: card
+    difficulty: 2
+    title: Charakterystyka prądowo-napięciowa
+    body: |-
+      Wykres $I(U)$ elementu obwodu:
+
+      - **prosta przez początek układu** — element spełnia prawo Ohma (np. opornik w stałej temperaturze),
+      - **krzywa** — element nie spełnia prawa Ohma, np. żarówka (opór włókna rośnie, gdy się nagrzewa) albo dioda.
+
+  - id: fiz-prad-005
+    type: card
+    difficulty: 2
+    title: Łączenie oporników
+    body: |-
+      **Szeregowo** — przez wszystkie płynie ten sam prąd:
+      $$R = R_1 + R_2 + \ldots$$
+      **Równolegle** — na wszystkich jest to samo napięcie:
+      $$\frac1R = \frac1{R_1} + \frac1{R_2} + \ldots$$
+      Opór zastępczy połączenia równoległego jest mniejszy od najmniejszego z oporów.
+
+  - id: fiz-prad-006
+    type: card
+    difficulty: 2
+    title: Prawa Kirchhoffa
+    body: |-
+      **I prawo** — suma natężeń prądów wpływających do węzła jest równa sumie natężeń prądów z niego wypływających. To zasada zachowania ładunku.
+
+      **II prawo** — w zamkniętym oczku suma sił elektromotorycznych jest równa sumie spadków napięć na oporach (z uwzględnieniem znaków). To zasada zachowania energii.
+
+  - id: fiz-prad-007
+    type: card
+    difficulty: 2
+    title: Siła elektromotoryczna i opór wewnętrzny
+    body: |-
+      Źródło ma SEM $\mathcal E$ i opór wewnętrzny $r$. Napięcie na zaciskach:
+      $$U = \mathcal E - Ir$$
+      Wykres $U(I)$ to prosta malejąca: przecięcie z osią napięcia to $\mathcal E$, nachylenie to $-r$. Gdy prąd nie płynie, $U = \mathcal E$.
+
+  - id: fiz-prad-008
+    type: card
+    difficulty: 2
+    title: Moc prądu i ciepło Joule’a-Lenza
+    body: |-
+      $$P = UI = I^2R = \frac{U^2}{R}$$
+      Ciepło wydzielone na oporniku w czasie $t$: $Q = I^2Rt$.
+
+      Dane znamionowe, np. „230 V, 60 W”, oznaczają moc pobieraną przy napięciu znamionowym — z nich można wyznaczyć opór i prąd urządzenia.
+
+  - id: fiz-prad-009
+    type: card
+    difficulty: 2
+    title: Dioda półprzewodnikowa
+    body: |-
+      Dioda przewodzi prąd praktycznie tylko w jednym kierunku (kierunek przewodzenia), a w kierunku zaporowym prawie go nie przepuszcza.
+
+      Zastosowania: **prostowniki** — z prądu przemiennego robią prąd płynący w jednym kierunku; **diody LED** — źródła światła.
+
+  - id: fiz-prad-010
+    type: mcq
+    difficulty: 2
+    question: Drut zastąpiono drutem z tego samego materiału, 2 razy dłuższym i o 2 razy większym polu przekroju. Jak zmienił się opór?
+    options:
+      - Nie zmienił się
+      - Wzrósł 4 razy
+      - Wzrósł 2 razy
+      - Zmalał 4 razy
+    answer: 0
+    explanation: '$R = \rho l/S$ — dwukrotny wzrost długości podwaja opór, a dwukrotny wzrost przekroju go połowi.'
+
+  - id: fiz-prad-011
+    type: mcq
+    difficulty: 2
+    question: Jak zmienia się opór półprzewodnika, gdy rośnie jego temperatura?
+    options:
+      - Maleje
+      - Rośnie
+      - Nie zmienia się
+      - Rośnie, a potem gwałtownie spada do zera
+    answer: 0
+    explanation: W wyższej temperaturze więcej elektronów uzyskuje energię potrzebną do przewodzenia — przybywa nośników ładunku. Opór metali zachowuje się odwrotnie.
+
+  - id: fiz-prad-012
+    type: mcq
+    difficulty: 3
+    question: Wykonano wykres napięcia na zaciskach baterii w zależności od natężenia pobieranego prądu. Co odpowiada punktowi przecięcia prostej z osią napięcia?
+    options:
+      - Siła elektromotoryczna baterii
+      - Opór wewnętrzny baterii
+      - Natężenie prądu zwarcia
+      - Moc maksymalna baterii
+    answer: 0
+    explanation: 'Z $U = \mathcal E - Ir$ dla $I = 0$ mamy $U = \mathcal E$. Opór wewnętrzny to wartość bezwzględna nachylenia prostej, a prąd zwarcia — punkt przecięcia z osią natężenia.'
+
+  - id: fiz-prad-013
+    type: mcq
+    difficulty: 2
+    question: Z której zasady wynika I prawo Kirchhoffa?
+    options:
+      - Z zasady zachowania ładunku
+      - Z zasady zachowania energii
+      - Z zasady zachowania pędu
+      - Z prawa Ohma
+    answer: 0
+    explanation: Ładunek nie gromadzi się w węźle ani w nim nie znika, więc ile wpływa, tyle wypływa. Z zasady zachowania energii wynika II prawo Kirchhoffa.
+
+  - id: fiz-prad-014
+    type: tf
+    difficulty: 2
+    statement: Napięcie na zaciskach źródła jest zawsze równe jego sile elektromotorycznej.
+    answer: false
+    explanation: Gdy płynie prąd, część napięcia „odkłada się” na oporze wewnętrznym — $U = \mathcal E - Ir$. Równość zachodzi tylko przy $I = 0$.
+
+  - id: fiz-prad-015
+    type: tf
+    difficulty: 3
+    statement: W połączeniu szeregowym większa moc wydziela się na oporniku o większym oporze.
+    answer: true
+    explanation: 'Przez oba oporniki płynie ten sam prąd, a $P = I^2R$. W połączeniu równoległym jest odwrotnie — $P = U^2/R$.'
+
+  - id: fiz-prad-016
+    type: flashcard
+    difficulty: 1
+    front: Siła elektromotoryczna (SEM) źródła
+    back: Energia przekazywana przez źródło na jednostkę ładunku przepływającego przez nie. Jednostka — wolt. Jest równa napięciu na zaciskach źródła, gdy nie płynie prąd.
+
+  - id: fiz-prad-017
+    type: cloze
+    difficulty: 2
+    text: 'Gdy ze źródła pobierany jest prąd, napięcie na jego zaciskach jest mniejsze od SEM, bo część napięcia odkłada się na [[oporze wewnętrznym]] źródła.'
+
+  - id: fiz-prad-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj wielkość do jednostki
+    pairs:
+      - [Natężenie prądu, A]
+      - [Opór, Ω]
+      - [Opór właściwy, Ω·m]
+      - [Moc, W]
+      - [Siła elektromotoryczna, V]
+
+  - id: fiz-prad-019
+    type: tf
+    difficulty: 2
+    statement: Opór zastępczy kilku oporników połączonych równolegle jest mniejszy od najmniejszego z ich oporów.
+    answer: true
+    explanation: Każda dodatkowa gałąź to dodatkowa droga dla prądu, więc przy tym samym napięciu płynie większy prąd całkowity.

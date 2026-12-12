@@ -1,0 +1,182 @@
+# Matematyka (rozszerzona) — Funkcja kwadratowa, wzory Viète'a, równania i nierówności z parametrem.
+id: mat-kwadratowa
+subject: matematyka
+title: Funkcja kwadratowa i parametry
+cke: V. Funkcje; III. Równania i nierówności
+order: 50
+items:
+  - id: mat-kwadr-001
+    type: card
+    difficulty: 1
+    title: Trzy postacie funkcji kwadratowej
+    body: |-
+      - ogólna: $f(x) = ax^2 + bx + c$, $a \neq 0$
+      - kanoniczna: $f(x) = a(x-p)^2 + q$, wierzchołek $W = (p, q)$
+      - iloczynowa: $f(x) = a(x-x_1)(x-x_2)$ — istnieje tylko, gdy $\Delta \ge 0$
+
+  - id: mat-kwadr-002
+    type: card
+    difficulty: 1
+    title: Wierzchołek i wyróżnik
+    body: |-
+      $$\Delta = b^2 - 4ac, \qquad p = -\frac{b}{2a}, \qquad q = -\frac{\Delta}{4a} = f(p)$$
+      $\Delta > 0$ — dwa miejsca zerowe, $\Delta = 0$ — jedno ($x_0 = -\frac{b}{2a}$), $\Delta < 0$ — brak.
+
+      Prosta $x = p$ jest osią symetrii paraboli. Dla $a > 0$ ramiona są skierowane w górę, dla $a < 0$ — w dół.
+
+  - id: mat-kwadr-003
+    type: card
+    difficulty: 2
+    title: Wzory Viète'a
+    body: |-
+      Jeśli $\Delta \ge 0$, to pierwiastki równania $ax^2 + bx + c = 0$ spełniają:
+      $$x_1 + x_2 = -\frac{b}{a}, \qquad x_1 \cdot x_2 = \frac{c}{a}$$
+      Warunek $\Delta \ge 0$ trzeba sprawdzić zawsze — bez niego pierwiastków rzeczywistych może nie być.
+
+  - id: mat-kwadr-004
+    type: card
+    difficulty: 3
+    title: Znaki pierwiastków
+    body: |-
+      - dwa różne pierwiastki dodatnie: $\Delta > 0$, $x_1x_2 > 0$, $x_1 + x_2 > 0$
+      - dwa różne pierwiastki ujemne: $\Delta > 0$, $x_1x_2 > 0$, $x_1 + x_2 < 0$
+      - pierwiastki różnych znaków: $x_1x_2 = \frac{c}{a} < 0$ (wtedy $\Delta > 0$ automatycznie)
+
+  - id: mat-kwadr-005
+    type: card
+    difficulty: 2
+    title: Wartość największa i najmniejsza w przedziale
+    body: |-
+      W przedziale domkniętym $\langle m, n \rangle$ porównujemy $f(m)$, $f(n)$ oraz $f(p)$ — ale wartość w wierzchołku bierzemy pod uwagę tylko wtedy, gdy $p \in \langle m, n \rangle$.
+
+      Gdy wierzchołek leży poza przedziałem, funkcja jest w nim monotoniczna i wartości skrajne są na końcach.
+
+  - id: mat-kwadr-006
+    type: card
+    difficulty: 3
+    title: Parametr przy najwyższej potędze
+    body: |-
+      Jeśli współczynnik przy $x^2$ zależy od parametru, np. $(m-1)x^2 + 2x + 3 = 0$, osobno rozważ przypadek, gdy jest on równy 0.
+
+      Wtedy równanie jest liniowe, a nie kwadratowe — nie ma $\Delta$ ani wzorów Viète'a, a liczba rozwiązań może być inna.
+
+  - id: mat-kwadr-007
+    type: mcq
+    difficulty: 1
+    question: 'Wierzchołek paraboli $y = a(x-p)^2 + q$ ma współrzędne:'
+    options:
+      - $(p, q)$
+      - $(-p, q)$
+      - $(p, -q)$
+      - $(q, p)$
+    answer: 0
+    explanation: 'Wyrażenie $a(x-p)^2$ zeruje się dla $x = p$, a wtedy $y = q$. Częsty błąd to zmiana znaku $p$.'
+
+  - id: mat-kwadr-008
+    type: mcq
+    difficulty: 3
+    question: 'Równanie $ax^2 + bx + c = 0$ ($a \neq 0$) ma dwa pierwiastki różnych znaków wtedy i tylko wtedy, gdy:'
+    options:
+      - $\frac{c}{a} < 0$
+      - $\Delta > 0$ i $\frac{c}{a} > 0$
+      - $\Delta > 0$ i $-\frac{b}{a} < 0$
+      - $\Delta < 0$
+    answer: 0
+    explanation: 'Iloczyn pierwiastków jest ujemny. Jeśli $\frac{c}{a} < 0$, to $ac < 0$, więc $\Delta = b^2 - 4ac > 0$ — dodatkowy warunek na $\Delta$ jest zbędny.'
+
+  - id: mat-kwadr-009
+    type: mcq
+    difficulty: 2
+    question: 'Przy jakim warunku dla równania $ax^2 + bx + c = 0$ ($a \neq 0$) obowiązują wzory Viète''a w zbiorze liczb rzeczywistych?'
+    options:
+      - $\Delta \ge 0$
+      - tylko gdy $\Delta < 0$
+      - zawsze, niezależnie od $\Delta$
+      - tylko gdy $a > 0$
+    answer: 0
+    explanation: 'Wzory dotyczą pierwiastków rzeczywistych, a te istnieją dla $\Delta \ge 0$. Przy $\Delta = 0$ przyjmujemy $x_1 = x_2$.'
+
+  - id: mat-kwadr-010
+    type: mcq
+    difficulty: 2
+    question: 'Funkcja $f(x) = ax^2 + bx + c$ przyjmuje wyłącznie wartości dodatnie wtedy i tylko wtedy, gdy:'
+    options:
+      - $a > 0$ i $\Delta < 0$
+      - $a > 0$ i $\Delta > 0$
+      - $a < 0$ i $\Delta < 0$
+      - $a > 0$ i $\Delta \le 0$
+    answer: 0
+    explanation: 'Ramiona w górę i brak miejsc zerowych. Przy $\Delta = 0$ funkcja przyjmuje w wierzchołku wartość 0, która nie jest dodatnia.'
+
+  - id: mat-kwadr-011
+    type: mcq
+    difficulty: 3
+    question: 'Suma kwadratów pierwiastków $x_1^2 + x_2^2$ wyrażona przez sumę i iloczyn pierwiastków to:'
+    options:
+      - $(x_1 + x_2)^2 - 2x_1x_2$
+      - $(x_1 + x_2)^2 + 2x_1x_2$
+      - $(x_1 + x_2)^2 - x_1x_2$
+      - $(x_1x_2)^2 - 2(x_1 + x_2)$
+    answer: 0
+    explanation: 'Ze wzoru $(x_1+x_2)^2 = x_1^2 + 2x_1x_2 + x_2^2$ odejmujemy $2x_1x_2$. Potem podstawiamy wzory Viète''a.'
+
+  - id: mat-kwadr-012
+    type: tf
+    difficulty: 2
+    statement: Każdą funkcję kwadratową można zapisać w postaci iloczynowej.
+    answer: false
+    explanation: 'Postać iloczynowa (o współczynnikach rzeczywistych) istnieje tylko, gdy $\Delta \ge 0$. Np. $x^2 + 1$ jej nie ma.'
+
+  - id: mat-kwadr-013
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli $\Delta < 0$ i $a > 0$, to nierówność $ax^2 + bx + c > 0$ spełnia każda liczba rzeczywista.'
+    answer: true
+    explanation: Parabola ma ramiona w górę i nie przecina osi $Ox$, więc leży cała nad osią.
+
+  - id: mat-kwadr-014
+    type: tf
+    difficulty: 3
+    statement: 'Równanie $(m-2)x^2 + 4x + 1 = 0$ ma dokładnie jedno rozwiązanie wtedy i tylko wtedy, gdy $\Delta = 0$.'
+    answer: false
+    explanation: 'Dla $m = 2$ równanie jest liniowe ($4x + 1 = 0$) i też ma dokładnie jedno rozwiązanie. Warunek z $\Delta$ dotyczy tylko $m \neq 2$.'
+
+  - id: mat-kwadr-015
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli $a > 0$, a pierwsza współrzędna $p$ wierzchołka $W = (p, q)$ należy do przedziału domkniętego, to najmniejszą wartością funkcji kwadratowej w tym przedziale jest $q$.'
+    answer: true
+    explanation: 'Dla $a > 0$ liczba $q$ jest najmniejszą wartością funkcji w całej dziedzinie, więc także w każdym przedziale zawierającym $p$. Gdy $p$ leży poza przedziałem, minimum jest na jednym z końców.'
+
+  - id: mat-kwadr-016
+    type: flashcard
+    difficulty: 1
+    front: Wzory Viète'a
+    back: '$x_1 + x_2 = -\frac{b}{a}$, $\ x_1 x_2 = \frac{c}{a}$ (gdy $\Delta \ge 0$)'
+
+  - id: mat-kwadr-017
+    type: flashcard
+    difficulty: 2
+    front: '$\frac{1}{x_1} + \frac{1}{x_2}$ przez wzory Viète''a'
+    back: '$\frac{x_1 + x_2}{x_1x_2} = -\frac{b}{c}$ (gdy $\Delta \ge 0$ i $c \neq 0$)'
+
+  - id: mat-kwadr-018
+    type: cloze
+    difficulty: 1
+    text: 'Parabola jest symetryczna względem prostej $x = p$, która przechodzi przez jej [[wierzchołek]].'
+
+  - id: mat-kwadr-019
+    type: cloze
+    difficulty: 2
+    text: 'Gdy $\Delta = 0$, wierzchołek paraboli leży na osi [[Ox|x|OX|odciętych]].'
+
+  - id: mat-kwadr-020
+    type: pairs
+    difficulty: 2
+    prompt: 'Dopasuj warunki do własności pierwiastków równania $ax^2 + bx + c = 0$'
+    pairs:
+      - ['$\Delta < 0$', 'brak pierwiastków rzeczywistych']
+      - ['$\Delta = 0$', 'jeden pierwiastek (podwójny)']
+      - ['$\frac{c}{a} < 0$', 'dwa pierwiastki różnych znaków']
+      - ['$\Delta > 0$, $\frac{c}{a} > 0$, $-\frac{b}{a} > 0$', 'dwa różne pierwiastki dodatnie']
+      - ['$\Delta > 0$, $\frac{c}{a} > 0$, $-\frac{b}{a} < 0$', 'dwa różne pierwiastki ujemne']

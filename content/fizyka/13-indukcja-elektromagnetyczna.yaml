@@ -1,0 +1,175 @@
+# Fizyka (rozszerzona) — Indukcja elektromagnetyczna, prąd przemienny, transformator, fale EM.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-indukcja
+subject: fizyka
+title: Indukcja elektromagnetyczna i prąd przemienny
+cke: IX. Magnetyzm
+order: 130
+items:
+  - id: fiz-ind-001
+    type: card
+    difficulty: 1
+    title: Strumień pola magnetycznego
+    body: |-
+      $$\Phi = B S \cos\alpha$$
+      $\alpha$ — kąt między wektorem $\vec B$ a prostą prostopadłą do powierzchni. Jednostka: weber, $1\,\mathrm{Wb} = 1\,\mathrm{T\cdot m^2}$.
+
+      Strumień jest największy, gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy — gdy biegną równolegle do niej.
+
+  - id: fiz-ind-002
+    type: card
+    difficulty: 1
+    title: Zjawisko indukcji elektromagnetycznej
+    body: |-
+      Gdy zmienia się strumień pola magnetycznego przez obwód, powstaje w nim siła elektromotoryczna indukcji, a w obwodzie zamkniętym płynie prąd indukcyjny.
+
+      Strumień można zmienić np. przez ruch magnesu względem zwojnicy, zmianę natężenia prądu w pobliskim elektromagnesie lub obrót ramki w polu.
+
+  - id: fiz-ind-003
+    type: card
+    difficulty: 2
+    title: Prawo Faradaya
+    body: |-
+      SEM indukcji jest równa szybkości zmiany strumienia:
+      $$\mathcal E = -\frac{\Delta\Phi}{\Delta t}$$
+      Dla zwojnicy o $N$ zwojach — $N$ razy więcej. Znak minus wyraża regułę Lenza.
+
+      Liczy się **szybkość zmian** strumienia, a nie jego wartość.
+
+  - id: fiz-ind-004
+    type: card
+    difficulty: 2
+    title: Reguła Lenza
+    body: |-
+      Prąd indukcyjny ma taki kierunek, że wytworzone przez niego pole magnetyczne **przeciwdziała zmianie strumienia**, która ten prąd wywołała.
+
+      Zbliżany magnes jest odpychany, a oddalany — przyciągany. Trzeba więc wykonać pracę, by wytworzyć prąd — reguła Lenza wynika z zasady zachowania energii.
+
+  - id: fiz-ind-005
+    type: card
+    difficulty: 2
+    title: Prądnica
+    body: |-
+      Ramka (zwojnica) obraca się w polu magnetycznym, więc zmienia się strumień przez nią i indukuje się zmienna SEM:
+      $$\mathcal E = N B S \omega \sin(\omega t)$$
+      Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
+
+  - id: fiz-ind-006
+    type: card
+    difficulty: 2
+    title: Prąd przemienny i wartości skuteczne
+    body: |-
+      Wartość skuteczna to wartość prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc. Dla przebiegu sinusoidalnego:
+      $$U_{sk} = \frac{U_0}{\sqrt2}, \qquad I_{sk} = \frac{I_0}{\sqrt2}$$
+      Napięcie sieci 230 V to wartość skuteczna — amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
+
+  - id: fiz-ind-007
+    type: card
+    difficulty: 2
+    title: Transformator
+    body: |-
+      Dwie zwojnice na wspólnym rdzeniu ferromagnetycznym. Zmienny prąd w uzwojeniu pierwotnym wywołuje zmienny strumień, który indukuje napięcie we wtórnym. Działa tylko przy prądzie **przemiennym**.
+
+      Transformator idealny:
+      $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad \frac{I_2}{I_1} = \frac{N_1}{N_2}$$
+      Energię przesyła się pod wysokim napięciem, bo mniejszy prąd oznacza mniejsze straty ciepła w liniach.
+
+  - id: fiz-ind-008
+    type: card
+    difficulty: 2
+    title: Fale elektromagnetyczne
+    body: |-
+      Zmienne pole magnetyczne wytwarza pole elektryczne, a zmienne pole elektryczne — pole magnetyczne. Wzajemnie się podtrzymując, rozchodzą się jako **fala elektromagnetyczna** — także w próżni, z prędkością $c$.
+
+      Wektory $\vec E$ i $\vec B$ są prostopadłe do siebie i do kierunku rozchodzenia się fali — fala jest poprzeczna.
+
+  - id: fiz-ind-009
+    type: mcq
+    difficulty: 2
+    question: Zwojnicę podłączono do czułego amperomierza. W której sytuacji amperomierz wskaże prąd?
+    options:
+      - Gdy magnes porusza się względem zwojnicy
+      - Gdy silny magnes spoczywa wewnątrz zwojnicy
+      - Tylko gdy magnes jest bardzo silny, nawet nieruchomy
+      - Zawsze, gdy magnes znajduje się w pobliżu
+    answer: 0
+    explanation: Prąd indukcyjny płynie tylko podczas zmiany strumienia. Nieruchomy magnes, nawet silny, daje stały strumień.
+
+  - id: fiz-ind-010
+    type: mcq
+    difficulty: 2
+    question: Do zawieszonego aluminiowego pierścienia szybko zbliżamy biegun N magnesu. Jak zachowa się pierścień?
+    options:
+      - Zostanie odepchnięty
+      - Zostanie przyciągnięty
+      - Pozostanie w spoczynku, bo aluminium nie jest ferromagnetykiem
+      - Zacznie się obracać wokół osi magnesu
+    answer: 0
+    explanation: Zgodnie z regułą Lenza prąd indukowany w pierścieniu wytwarza pole przeciwdziałające wzrostowi strumienia — od strony magnesu powstaje biegun N i pierścień jest odpychany.
+
+  - id: fiz-ind-011
+    type: mcq
+    difficulty: 3
+    question: Uzwojenie pierwotne transformatora podłączono do baterii. Jakie napięcie jest na uzwojeniu wtórnym, gdy prąd w uzwojeniu pierwotnym już się ustalił?
+    options:
+      - Zero — pojawia się tylko krótko przy włączaniu i wyłączaniu
+      - Napięcie baterii pomnożone przez $N_2/N_1$
+      - Napięcie równe napięciu baterii
+      - Napięcie dwa razy większe od napięcia baterii
+    answer: 0
+    explanation: Prąd stały daje stały strumień, a SEM indukuje się tylko przy zmianach strumienia.
+
+  - id: fiz-ind-012
+    type: mcq
+    difficulty: 2
+    question: Dlaczego energię elektryczną przesyła się liniami wysokiego napięcia?
+    options:
+      - Przy tej samej mocy płynie mniejszy prąd, więc straty ciepła w przewodach są mniejsze
+      - Przy wysokim napięciu prąd płynie szybciej
+      - Wysokie napięcie zmniejsza opór przewodów
+      - Tylko przy wysokim napięciu prąd może być przemienny
+    answer: 0
+    explanation: 'Moc przesyłana $P = UI$, a straty w liniach $I^2R$. Zwiększając napięcie, zmniejszamy natężenie i straty.'
+
+  - id: fiz-ind-013
+    type: tf
+    difficulty: 2
+    statement: Transformator podwyższający napięcie zwiększa też moc dostarczaną do odbiornika.
+    answer: false
+    explanation: Transformator nie wytwarza energii. Napięcie rośnie, ale natężenie prądu maleje — w idealnym transformatorze moc wtórna jest równa pierwotnej, a w rzeczywistym mniejsza.
+
+  - id: fiz-ind-014
+    type: tf
+    difficulty: 2
+    statement: Reguła Lenza jest konsekwencją zasady zachowania energii.
+    answer: true
+    explanation: Gdyby prąd indukcyjny wspomagał zmianę strumienia, energia elektryczna powstawałaby bez pracy — co przeczy zasadzie zachowania energii.
+
+  - id: fiz-ind-015
+    type: tf
+    difficulty: 1
+    statement: Napięcie 230 V w domowym gniazdku to amplituda napięcia sieci.
+    answer: false
+    explanation: To wartość skuteczna. Amplituda jest $\sqrt2$ razy większa — ok. 325 V.
+
+  - id: fiz-ind-016
+    type: tf
+    difficulty: 3
+    statement: W fali elektromagnetycznej wektory $\vec E$ i $\vec B$ są równoległe do kierunku rozchodzenia się fali.
+    answer: false
+    explanation: Oba są prostopadłe do kierunku rozchodzenia się fali i do siebie nawzajem — fala elektromagnetyczna jest poprzeczna.
+
+  - id: fiz-ind-017
+    type: cloze
+    difficulty: 2
+    text: 'Prąd indukcyjny ma taki kierunek, że jego pole magnetyczne [[przeciwdziała|przeciwstawia się]] zmianie strumienia, która go wywołała.'
+
+  - id: fiz-ind-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj urządzenie do jego funkcji
+    pairs:
+      - [Prądnica, Zamienia energię mechaniczną na elektryczną]
+      - [Silnik elektryczny, Zamienia energię elektryczną na mechaniczną]
+      - [Transformator, Zmienia wartość napięcia przemiennego]
+      - [Prostownik z diodami, Zamienia prąd przemienny na jednokierunkowy]

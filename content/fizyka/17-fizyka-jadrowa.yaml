@@ -1,0 +1,209 @@
+# Fizyka (rozszerzona) — Elementy fizyki relatywistycznej i fizyka jądrowa.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-fizyka-jadrowa
+subject: fizyka
+title: Relatywistyka i fizyka jądrowa
+cke: XII. Elementy fizyki relatywistycznej i fizyka jądrowa
+order: 170
+items:
+  - id: fiz-jadro-001
+    type: card
+    difficulty: 1
+    title: Prędkość światła w próżni
+    body: |-
+      Prędkość światła w próżni $c$ jest jednakowa dla wszystkich obserwatorów — **nie zależy od ruchu źródła ani obserwatora**. Prędkości światła nie dodaje się do prędkości źródła, jak w mechanice klasycznej.
+
+      $c$ jest największą możliwą prędkością przekazu energii i informacji.
+
+  - id: fiz-jadro-002
+    type: card
+    difficulty: 2
+    title: Energia całkowita i spoczynkowa
+    body: |-
+      Energia całkowita cząstki o masie $m$ poruszającej się z prędkością $v$:
+      $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}$$
+      Energia spoczynkowa: $E_0 = mc^2$, a energia kinetyczna: $E_k = E - E_0$.
+
+      Gdy $v \to c$, energia rośnie nieograniczenie — ciała o niezerowej masie nie da się rozpędzić do prędkości światła.
+
+  - id: fiz-jadro-003
+    type: card
+    difficulty: 1
+    title: Budowa jądra atomowego
+    body: |-
+      Zapis $^{A}_{Z}\mathrm{X}$:
+
+      - $Z$ — liczba atomowa = liczba protonów,
+      - $A$ — liczba masowa = liczba nukleonów (protonów i neutronów),
+      - $N = A - Z$ — liczba neutronów.
+
+      **Izotopy** — jądra tego samego pierwiastka (to samo $Z$) o różnej liczbie neutronów.
+
+  - id: fiz-jadro-004
+    type: card
+    difficulty: 2
+    title: Deficyt masy i energia wiązania
+    body: |-
+      Masa jądra jest mniejsza od sumy mas swobodnych nukleonów:
+      $$\Delta m = Z m_p + (A-Z) m_n - m_j$$
+      Energia wiązania $E_w = \Delta m\,c^2$ to energia potrzebna do rozbicia jądra na swobodne nukleony.
+
+      Miarą trwałości jądra jest energia wiązania **na nukleon** — największa dla jąder w okolicy żelaza.
+
+  - id: fiz-jadro-005
+    type: card
+    difficulty: 2
+    title: Reakcje jądrowe — zasady zachowania
+    body: |-
+      W reakcji jądrowej zachowane są:
+
+      - liczba nukleonów (suma liczb masowych),
+      - ładunek elektryczny (suma liczb atomowych),
+      - energia całkowita (razem z energią spoczynkową).
+
+      Gdy masa produktów jest mniejsza od masy substratów, reakcja wydziela energię $\Delta m\,c^2$.
+
+  - id: fiz-jadro-006
+    type: card
+    difficulty: 1
+    title: Rozpady promieniotwórcze
+    body: |-
+      - **α** — jądro emituje jądro helu $^4_2\mathrm{He}$: $A$ maleje o 4, $Z$ o 2.
+      - **β⁻** — neutron zamienia się w proton, emitowane są elektron i antyneutrino: $Z$ rośnie o 1, $A$ bez zmian.
+      - **β⁺** — proton zamienia się w neutron, emitowane są pozyton i neutrino: $Z$ maleje o 1, $A$ bez zmian.
+      - **γ** — wzbudzone jądro emituje foton: $A$ i $Z$ bez zmian.
+
+  - id: fiz-jadro-007
+    type: card
+    difficulty: 2
+    title: Właściwości promieniowania jądrowego
+    body: |-
+      **Przenikliwość**: α zatrzymuje kartka papieru, β — kilka milimetrów aluminium, γ osłabia dopiero gruba warstwa ołowiu lub betonu.
+
+      **Jonizacja**: najsilniej jonizuje promieniowanie α.
+
+      W polu magnetycznym cząstki α i β⁻ odchylają się w przeciwne strony, a γ się nie odchyla.
+
+      Promieniowanie jonizujące uszkadza komórki i DNA organizmów żywych.
+
+  - id: fiz-jadro-008
+    type: card
+    difficulty: 2
+    title: Czas połowicznego rozpadu
+    body: |-
+      Rozpad jest **przypadkowy** — nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie $T_{1/2}$ rozpada się połowa jąder:
+      $$N = N_0\left(\tfrac12\right)^{t/T_{1/2}}$$
+      **Datowanie $^{14}$C**: w żywym organizmie udział $^{14}$C jest stały; po śmierci maleje ($T_{1/2} \approx 5730$ lat), co pozwala wyznaczyć wiek próbki.
+
+  - id: fiz-jadro-009
+    type: card
+    difficulty: 2
+    title: Rozszczepienie i synteza jąder
+    body: |-
+      **Rozszczepienie**: jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra, emitując 2–3 neutrony i energię. **Reakcja łańcuchowa** zachodzi, gdy uwolnione neutrony wywołują kolejne rozszczepienia — potrzebna jest co najmniej masa krytyczna materiału.
+
+      **Synteza termojądrowa**: łączenie lekkich jąder; w gwiazdach wodór przemienia się w hel. Wymaga bardzo wysokiej temperatury.
+
+  - id: fiz-jadro-010
+    type: mcq
+    difficulty: 1
+    question: Jak zmieniają się liczba masowa $A$ i liczba atomowa $Z$ jądra w rozpadzie α?
+    options:
+      - $A$ maleje o 4, $Z$ maleje o 2
+      - $A$ maleje o 2, $Z$ maleje o 4
+      - $A$ się nie zmienia, $Z$ rośnie o 1
+      - $A$ maleje o 4, $Z$ rośnie o 2
+    answer: 0
+    explanation: 'Cząstka α to jądro helu $^4_2\mathrm{He}$ — unosi 2 protony i 2 neutrony.'
+
+  - id: fiz-jadro-011
+    type: mcq
+    difficulty: 2
+    question: Co dzieje się w jądrze podczas rozpadu β⁻?
+    options:
+      - Neutron zamienia się w proton, a liczba atomowa rośnie o 1
+      - Proton zamienia się w neutron, a liczba atomowa maleje o 1
+      - Liczba masowa maleje o 1
+      - Jądro wyrzuca jeden z elektronów krążących wokół niego
+    answer: 0
+    explanation: Elektron β⁻ powstaje w jądrze przy przemianie neutronu w proton — nie pochodzi z powłok elektronowych. Liczba nukleonów się nie zmienia.
+
+  - id: fiz-jadro-012
+    type: mcq
+    difficulty: 2
+    question: Jaka część jąder izotopu promieniotwórczego pozostanie w próbce po czasie równym trzem okresom połowicznego rozpadu?
+    options:
+      - 1/8
+      - 1/3
+      - 1/6
+      - Nie pozostanie żadne
+    answer: 0
+    explanation: 'Po każdym okresie połowicznego rozpadu zostaje połowa jąder: $\tfrac12\cdot\tfrac12\cdot\tfrac12 = \tfrac18$.'
+
+  - id: fiz-jadro-013
+    type: mcq
+    difficulty: 3
+    question: Dlaczego zarówno rozszczepienie ciężkich jąder, jak i synteza lekkich wydzielają energię?
+    options:
+      - Bo produkty mają większą energię wiązania na nukleon, a więc mniejszą łączną masę
+      - Bo produkty mają większą łączną masę niż substraty
+      - Bo podczas reakcji część nukleonów znika
+      - Bo energię dostarczają neutrony z zewnątrz
+    answer: 0
+    explanation: Energia wiązania na nukleon rośnie w stronę jąder średnich (okolice żelaza). Przejście do silniej związanych jąder oznacza ubytek masy, który wydziela się jako energia $\Delta m\,c^2$.
+
+  - id: fiz-jadro-014
+    type: mcq
+    difficulty: 3
+    question: Statek kosmiczny zbliża się do obserwatora z prędkością $0{,}5c$ i świeci w jego stronę reflektorem. Jaką prędkość światła z reflektora zmierzy obserwator?
+    options:
+      - $c$
+      - $1{,}5c$
+      - $0{,}5c$
+      - Zależy to od barwy światła
+    answer: 0
+    explanation: Prędkość światła w próżni jest jednakowa dla wszystkich obserwatorów i nie zależy od ruchu źródła. Zmieni się częstotliwość (efekt Dopplera), ale nie prędkość.
+
+  - id: fiz-jadro-015
+    type: tf
+    difficulty: 1
+    statement: Czas połowicznego rozpadu izotopu zależy od liczby jąder w próbce.
+    answer: false
+    explanation: To stała cecha danego izotopu. Od liczby jąder zależy tylko aktywność próbki — liczba rozpadów w jednostce czasu.
+
+  - id: fiz-jadro-016
+    type: tf
+    difficulty: 2
+    statement: Znając czas połowicznego rozpadu, można przewidzieć, kiedy rozpadnie się konkretne jądro.
+    answer: false
+    explanation: Rozpad jest procesem przypadkowym. Czas połowicznego rozpadu opisuje tylko statystyczne zachowanie dużej liczby jąder.
+
+  - id: fiz-jadro-017
+    type: tf
+    difficulty: 3
+    statement: Ciało o niezerowej masie można rozpędzić do prędkości światła, jeśli dostarczy się mu odpowiednio dużo energii.
+    answer: false
+    explanation: 'Energia całkowita $mc^2/\sqrt{1-v^2/c^2}$ rośnie nieograniczenie, gdy $v$ zbliża się do $c$ — potrzebna byłaby nieskończona energia.'
+
+  - id: fiz-jadro-018
+    type: flashcard
+    difficulty: 2
+    front: Energia wiązania jądra
+    back: 'Energia potrzebna do rozdzielenia jądra na swobodne nukleony (i wydzielana przy jego powstaniu z nich): $E_w = \Delta m\,c^2$.'
+
+  - id: fiz-jadro-019
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj przemianę jądrową do jej opisu
+    pairs:
+      - [Rozpad α, Emisja jądra helu]
+      - [Rozpad β⁻, Neutron zamienia się w proton]
+      - [Rozpad β⁺, Proton zamienia się w neutron]
+      - [Emisja γ, Wzbudzone jądro emituje foton]
+
+  - id: fiz-jadro-020
+    type: tf
+    difficulty: 2
+    statement: Emisja promieniowania γ nie zmienia ani liczby masowej, ani liczby atomowej jądra.
+    answer: true
+    explanation: Foton nie ma ładunku i nie jest nukleonem — jądro przechodzi tylko ze stanu wzbudzonego do stanu o niższej energii.

@@ -1,0 +1,181 @@
+# Fizyka (rozszerzona) — wymagania przekrojowe: jednostki, wektory, niepewności, wykresy.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-przekrojowe
+subject: fizyka
+title: Jednostki, pomiary i wykresy
+cke: I. Wymagania przekrojowe
+order: 10
+items:
+  - id: fiz-przekr-001
+    type: card
+    difficulty: 1
+    title: Jednostki podstawowe SI
+    body: |-
+      Siedem jednostek podstawowych: **metr** (m), **kilogram** (kg), **sekunda** (s), **amper** (A), **kelwin** (K), **mol** (mol), **kandela** (cd).
+
+      Pozostałe jednostki są pochodne — wyrażamy je przez podstawowe, np.
+      $$1\,\mathrm{J} = 1\,\mathrm{N\cdot m} = 1\,\mathrm{kg\cdot m^2/s^2}$$
+
+  - id: fiz-przekr-002
+    type: card
+    difficulty: 1
+    title: Skalary i wektory
+    body: |-
+      **Skalar** ma tylko wartość: masa, czas, droga, energia, praca, moc, temperatura, ładunek.
+
+      **Wektor** ma wartość, kierunek i zwrot: przemieszczenie, prędkość, przyspieszenie, siła, pęd, natężenie pola.
+
+      Wektory dodajemy geometrycznie (reguła równoległoboku lub trójkąta), a nie przez dodanie samych wartości.
+
+  - id: fiz-przekr-003
+    type: card
+    difficulty: 2
+    title: Niepewność pomiaru
+    body: |-
+      Przy pojedynczym pomiarze niepewność szacujemy na poziomie **rozdzielczości przyrządu** (najmniejszej działki).
+
+      Przy serii pomiarów wynikiem jest **średnia arytmetyczna**, a niepewność szacujemy z rozrzutu wyników — w szkole najczęściej (w uproszczeniu) jako największe odchylenie pojedynczego wyniku od średniej.
+
+      Zapis: $l = (12{,}4 \pm 0{,}2)\,\mathrm{cm}$ — wynik i niepewność w tych samych jednostkach i z tą samą liczbą miejsc po przecinku.
+
+  - id: fiz-przekr-004
+    type: card
+    difficulty: 2
+    title: Cyfry znaczące
+    body: |-
+      Cyfry znaczące to wszystkie cyfry liczby z wyjątkiem zer stojących **na jej początku**. Liczba 0,00450 ma trzy cyfry znaczące: 4, 5 i końcowe 0.
+
+      Wynik obliczeń zaokrąglamy zwykle do tylu cyfr znaczących, ile ma najmniej dokładna dana — chyba że polecenie mówi inaczej.
+
+  - id: fiz-przekr-005
+    type: card
+    difficulty: 2
+    title: Wykres z punktów pomiarowych
+    body: |-
+      Punkty pomiarowe zaznaczamy razem z **odcinkami niepewności**. Nie łączymy ich łamaną.
+
+      Prostą najlepszego dopasowania prowadzimy tak, by przechodziła przez obszary niepewności możliwie wielu punktów i aby punkty rozkładały się po obu jej stronach.
+
+      **Nachylenie** prostej i **punkty przecięcia z osiami** mają zwykle sens fizyczny — z nich wyznacza się szukane wielkości.
+
+  - id: fiz-przekr-006
+    type: card
+    difficulty: 3
+    title: Linearyzacja zależności
+    body: |-
+      Gdy zależność nie jest liniowa, dobieramy takie zmienne na osiach, żeby wykres stał się prostą.
+
+      Przykład — wahadło: $T = 2\pi\sqrt{l/g}$, więc
+      $$T^2 = \frac{4\pi^2}{g}\,l$$
+      Wykres $T^2(l)$ to prosta przez początek układu o nachyleniu $a = 4\pi^2/g$, skąd $g = 4\pi^2/a$.
+
+  - id: fiz-przekr-007
+    type: mcq
+    difficulty: 1
+    question: Która z wielkości jest wektorowa?
+    options:
+      - Pęd
+      - Energia kinetyczna
+      - Praca
+      - Moc
+    answer: 0
+    explanation: Pęd $\vec p = m\vec v$ ma kierunek i zwrot prędkości. Energia, praca i moc są skalarami.
+
+  - id: fiz-przekr-008
+    type: mcq
+    difficulty: 2
+    question: Jak wyrazić dżul przez jednostki podstawowe SI?
+    options:
+      - $\mathrm{kg\cdot m^2/s^2}$
+      - $\mathrm{kg\cdot m/s^2}$
+      - $\mathrm{kg\cdot m^2/s^3}$
+      - $\mathrm{kg\cdot m^2/s}$
+    answer: 0
+    explanation: '$1\,\mathrm{J} = 1\,\mathrm{N}\cdot 1\,\mathrm{m}$, a $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to niuton, trzecia — wat, czwarta — jednostka momentu pędu ($\mathrm{J\cdot s}$).'
+
+  - id: fiz-przekr-009
+    type: mcq
+    difficulty: 2
+    question: Ile cyfr znaczących ma liczba 0,04050?
+    options:
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+    answer: 2
+    explanation: Zera na początku (0,0) nie są znaczące. Znaczące są 4, 0, 5 i końcowe 0 — razem cztery.
+
+  - id: fiz-przekr-010
+    type: mcq
+    difficulty: 1
+    question: Po czym na wykresie $y(x)$ poznać, że $y$ jest wprost proporcjonalne do $x$?
+    options:
+      - Wykres jest prostą przechodzącą przez początek układu współrzędnych
+      - Wykres jest dowolną prostą rosnącą
+      - Wykres jest gałęzią hiperboli
+      - Wykres jest parabolą o wierzchołku w początku układu
+    answer: 0
+    explanation: 'Proporcjonalność prosta to $y = ax$ — prosta przez $(0,0)$. Prosta, która nie przechodzi przez początek układu ($y = ax + b$, $b \neq 0$), oznacza zależność liniową, ale nie proporcjonalność.'
+
+  - id: fiz-przekr-011
+    type: mcq
+    difficulty: 3
+    question: Mierzono okres $T$ wahadła matematycznego dla różnych długości $l$. Jaki wykres najwygodniej narysować, żeby z nachylenia prostej wyznaczyć $g$?
+    options:
+      - $T^2$ w zależności od $l$
+      - $T$ w zależności od $l$
+      - $T$ w zależności od $l^2$
+      - $T$ w zależności od $1/l$
+    answer: 0
+    explanation: 'Z $T = 2\pi\sqrt{l/g}$ wynika $T^2 = (4\pi^2/g)\,l$ — to prosta przez początek układu o nachyleniu $4\pi^2/g$. Wykres $T(l)$ nie jest prostą.'
+
+  - id: fiz-przekr-012
+    type: tf
+    difficulty: 1
+    statement: Jako wynik pomiaru wielokrotnego podaje się średnią arytmetyczną wyników pojedynczych pomiarów.
+    answer: true
+    explanation: Średnia zmniejsza wpływ przypadkowych odchyleń poszczególnych pomiarów.
+
+  - id: fiz-przekr-013
+    type: tf
+    difficulty: 2
+    statement: Prosta najlepszego dopasowania powinna przechodzić dokładnie przez wszystkie punkty pomiarowe.
+    answer: false
+    explanation: Punkty są obarczone niepewnością, więc zwykle nie leżą idealnie na prostej. Prosta ma przechodzić przez ich obszary niepewności i „uśredniać” rozrzut.
+
+  - id: fiz-przekr-014
+    type: tf
+    difficulty: 1
+    statement: Niepewność pojedynczego pomiaru długości linijką z podziałką milimetrową można przyjąć równą 1 mm.
+    answer: true
+    explanation: Niepewność pomiaru pojedynczego szacuje się na poziomie rozdzielczości przyrządu, czyli najmniejszej działki skali.
+
+  - id: fiz-przekr-015
+    type: flashcard
+    difficulty: 1
+    front: Rozdzielczość przyrządu pomiarowego
+    back: Najmniejsza zmiana mierzonej wielkości, jaką przyrząd potrafi wskazać — zwykle wartość najmniejszej działki skali lub ostatniej cyfry wyświetlacza.
+
+  - id: fiz-przekr-016
+    type: flashcard
+    difficulty: 2
+    front: Niepewność względna
+    back: 'Stosunek niepewności do zmierzonej wartości, $\Delta x / x$, często podawany w procentach. Pozwala porównać dokładność pomiarów różnych wielkości.'
+
+  - id: fiz-przekr-017
+    type: cloze
+    difficulty: 1
+    text: 'Wielkość fizyczną, którą opisuje wartość, kierunek i zwrot, nazywamy wielkością [[wektorową]].'
+
+  - id: fiz-przekr-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj przedrostek do mnożnika
+    pairs:
+      - [piko (p), 10⁻¹²]
+      - [nano (n), 10⁻⁹]
+      - [mikro (µ), 10⁻⁶]
+      - [mili (m), 10⁻³]
+      - [kilo (k), 10³]
+      - [mega (M), 10⁶]
+      - [giga (G), 10⁹]

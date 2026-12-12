@@ -41,12 +41,20 @@ export function renderRich(src: string, opts: { block?: boolean } = {}): string 
     html = withPh
       .trim()
       .split(/\n\s*\n/)
-      .map((para) => {
-        const lines = para.split('\n');
-        if (lines.every((l) => /^\s*-\s+/.test(l))) {
-          return `<ul>${lines.map((l) => `<li>${inline(escapeHtml(l.replace(/^\s*-\s+/, '')))}</li>`).join('')}</ul>`;
+      .flatMap((para) => {
+        // Akapit może mieszać zwykłe linie i listę ("- …") — grupujemy kolejne linie tego samego rodzaju.
+        const blocks: { list: boolean; lines: string[] }[] = [];
+        for (const line of para.split('\n')) {
+          const list = /^\s*-\s+/.test(line);
+          const last = blocks.at(-1);
+          if (last && last.list === list) last.lines.push(line);
+          else blocks.push({ list, lines: [line] });
         }
-        return `<p>${lines.map((l) => inline(escapeHtml(l))).join('<br>')}</p>`;
+        return blocks.map((b) =>
+          b.list
+            ? `<ul>${b.lines.map((l) => `<li>${inline(escapeHtml(l.replace(/^\s*-\s+/, '')))}</li>`).join('')}</ul>`
+            : `<p>${b.lines.map((l) => inline(escapeHtml(l))).join('<br>')}</p>`,
+        );
       })
       .join('');
   }

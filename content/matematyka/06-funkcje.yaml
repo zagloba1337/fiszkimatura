@@ -1,0 +1,191 @@
+# Matematyka (rozszerzona) — Funkcje: pojęcie, monotoniczność i jej dowodzenie, przekształcenia wykresów, złożenie, f(x) = a/x.
+id: mat-funkcje
+subject: matematyka
+title: Funkcje — własności i przekształcenia
+cke: V. Funkcje
+order: 60
+items:
+  - id: mat-funk-001
+    type: card
+    difficulty: 1
+    title: Funkcja
+    body: |-
+      Funkcja przyporządkowuje każdemu elementowi dziedziny **dokładnie jeden** element zbioru wartości.
+
+      Miejsce zerowe to argument $x$, dla którego $f(x) = 0$ — liczba na osi $Ox$, a nie punkt.
+
+  - id: mat-funk-002
+    type: card
+    difficulty: 1
+    title: Monotoniczność
+    body: |-
+      Funkcja $f$ jest w zbiorze $A$ (warunek dla dowolnych $x_1 < x_2$ z $A$):
+
+      - rosnąca: $f(x_1) < f(x_2)$
+      - niemalejąca: $f(x_1) \le f(x_2)$
+      - malejąca: $f(x_1) > f(x_2)$
+      - nierosnąca: $f(x_1) \ge f(x_2)$
+
+  - id: mat-funk-003
+    type: card
+    difficulty: 2
+    title: Dowód monotoniczności
+    body: |-
+      Bierzemy **dowolne** $x_1 < x_2$ z przedziału i badamy znak różnicy $f(x_2) - f(x_1)$.
+
+      Np. dla $f(x) = \frac{x-1}{x+2}$: $$f(x_2) - f(x_1) = \frac{3(x_2 - x_1)}{(x_1+2)(x_2+2)}$$
+      W przedziale $(-\infty, -2)$ oba czynniki mianownika są ujemne, więc różnica jest dodatnia — funkcja jest tam rosnąca.
+
+  - id: mat-funk-004
+    type: card
+    difficulty: 1
+    title: Przesunięcia wykresu
+    body: |-
+      - $y = f(x - a)$ — przesunięcie o $a$ wzdłuż osi $Ox$ (dla $a > 0$ w prawo)
+      - $y = f(x) + b$ — przesunięcie o $b$ wzdłuż osi $Oy$ (dla $b > 0$ w górę)
+      - $y = f(x - a) + b$ — przesunięcie o wektor $[a, b]$
+
+  - id: mat-funk-005
+    type: card
+    difficulty: 2
+    title: Symetrie wykresu
+    body: |-
+      - $y = -f(x)$ — symetria względem osi $Ox$
+      - $y = f(-x)$ — symetria względem osi $Oy$
+      - $y = -f(-x)$ — symetria względem początku układu współrzędnych
+
+  - id: mat-funk-006
+    type: card
+    difficulty: 2
+    title: Złożenie funkcji
+    body: |-
+      $(f \circ g)(x) = f(g(x))$ — najpierw działa $g$, potem $f$.
+
+      Dziedzina złożenia: te $x \in D_g$, dla których $g(x) \in D_f$.
+
+      Na ogół $f \circ g \neq g \circ f$, np. dla $f(x) = x^2$, $g(x) = x + 1$: $f(g(x)) = (x+1)^2$, a $g(f(x)) = x^2 + 1$.
+
+  - id: mat-funk-007
+    type: card
+    difficulty: 2
+    title: 'Funkcja $f(x) = \frac{a}{x}$'
+    body: |-
+      Dla $a \neq 0$: dziedzina $\mathbb{R} \setminus \{0\}$, wykres — hiperbola. Opisuje wielkości odwrotnie proporcjonalne: $x \cdot y = a$.
+
+      Dla $a > 0$ funkcja jest malejąca w przedziale $(-\infty, 0)$ i osobno w przedziale $(0, +\infty)$, ale **nie** w całej dziedzinie.
+
+  - id: mat-funk-008
+    type: mcq
+    difficulty: 1
+    question: 'Wykres funkcji $y = f(x + 3)$ powstaje z wykresu $y = f(x)$ przez przesunięcie:'
+    options:
+      - o 3 jednostki w lewo
+      - o 3 jednostki w prawo
+      - o 3 jednostki w górę
+      - o 3 jednostki w dół
+    answer: 0
+    explanation: '$f(x+3) = f(x - (-3))$, więc to przesunięcie o $-3$ wzdłuż osi $Ox$, czyli w lewo.'
+
+  - id: mat-funk-009
+    type: mcq
+    difficulty: 2
+    question: 'Wykres funkcji $y = f(-x)$ jest symetryczny do wykresu $y = f(x)$ względem:'
+    options:
+      - osi $Oy$
+      - osi $Ox$
+      - początku układu współrzędnych
+      - prostej $y = x$
+    answer: 0
+    explanation: 'Punkt $(x, y)$ przechodzi na $(-x, y)$ — zmienia się tylko pierwsza współrzędna, co jest odbiciem względem osi $Oy$.'
+
+  - id: mat-funk-010
+    type: mcq
+    difficulty: 2
+    question: 'Funkcja $f$ jest rosnąca w przedziale $I$, gdy dla dowolnych $x_1, x_2 \in I$:'
+    options:
+      - z $x_1 < x_2$ wynika $f(x_1) < f(x_2)$
+      - z $x_1 < x_2$ wynika $f(x_1) \le f(x_2)$
+      - istnieją $x_1 < x_2$, dla których $f(x_1) < f(x_2)$
+      - $f(x_1) > 0$ i $f(x_2) > 0$
+    answer: 0
+    explanation: 'Warunek z $\le$ definiuje funkcję niemalejącą. Istnienie jednej pary punktów to za mało — warunek ma dotyczyć każdej pary.'
+
+  - id: mat-funk-011
+    type: mcq
+    difficulty: 2
+    question: 'Dla $f(x) = x^2$ i $g(x) = x + 1$ złożenie $(f \circ g)(x)$ jest równe:'
+    options:
+      - $(x+1)^2$
+      - $x^2 + 1$
+      - $x^2(x+1)$
+      - $x^2 + x + 1$
+    answer: 0
+    explanation: '$(f \circ g)(x) = f(g(x))$: najpierw $g$, potem $f$. Wynik $x^2 + 1$ to złożenie w odwrotnej kolejności, $g(f(x))$.'
+
+  - id: mat-funk-012
+    type: mcq
+    difficulty: 3
+    question: 'Dziedziną funkcji $h(x) = f(g(x))$, gdzie $f(x) = \sqrt{x}$ i $g(x) = x - 2$, jest:'
+    options:
+      - $\langle 2, +\infty)$
+      - $\mathbb{R}$
+      - $\langle 0, +\infty)$
+      - $(2, +\infty)$
+    answer: 0
+    explanation: 'Potrzeba, by $g(x) = x - 2$ należało do dziedziny $f$, czyli $x - 2 \ge 0$. Liczba 2 należy do dziedziny, bo $\sqrt{0} = 0$.'
+
+  - id: mat-funk-013
+    type: tf
+    difficulty: 2
+    statement: 'Funkcja $f(x) = \frac{1}{x}$ jest malejąca w całej swojej dziedzinie.'
+    answer: false
+    explanation: 'Dla $x_1 = -1 < x_2 = 1$ mamy $f(-1) = -1 < 1 = f(1)$. Funkcja maleje osobno w $(-\infty, 0)$ i w $(0, +\infty)$.'
+
+  - id: mat-funk-014
+    type: tf
+    difficulty: 2
+    statement: 'Dla dowolnych funkcji $f$ i $g$ zachodzi $f \circ g = g \circ f$.'
+    answer: false
+    explanation: 'Złożenie nie jest przemienne: dla $f(x) = x^2$, $g(x) = x + 1$ mamy $(x+1)^2 \neq x^2 + 1$.'
+
+  - id: mat-funk-015
+    type: tf
+    difficulty: 3
+    statement: 'Aby udowodnić, że funkcja jest rosnąca w przedziale, wystarczy sprawdzić, że $f(1) < f(2) < f(3)$.'
+    answer: false
+    explanation: 'Kilka przykładów nie jest dowodem — funkcja może między tymi punktami maleć. Trzeba rozważyć dowolne $x_1 < x_2$ z przedziału.'
+
+  - id: mat-funk-016
+    type: flashcard
+    difficulty: 1
+    front: 'Wektor przesunięcia wykresu $y = f(x - a) + b$ względem $y = f(x)$'
+    back: '$[a, b]$ — o $a$ w poziomie i o $b$ w pionie.'
+
+  - id: mat-funk-017
+    type: flashcard
+    difficulty: 2
+    front: 'Dziedzina złożenia $f \circ g$'
+    back: 'Zbiór tych $x \in D_g$, dla których $g(x) \in D_f$.'
+
+  - id: mat-funk-018
+    type: cloze
+    difficulty: 2
+    text: 'Wykres funkcji $y = -f(x)$ jest symetryczny do wykresu $y = f(x)$ względem osi [[Ox|x|OX]].'
+
+  - id: mat-funk-019
+    type: pairs
+    difficulty: 2
+    prompt: 'Dopasuj wzór do przekształcenia wykresu $y = f(x)$'
+    pairs:
+      - ['$y = f(x) + 3$', 'przesunięcie o 3 w górę']
+      - ['$y = f(x - 3)$', 'przesunięcie o 3 w prawo']
+      - ['$y = -f(x)$', 'symetria względem osi $Ox$']
+      - ['$y = f(-x)$', 'symetria względem osi $Oy$']
+      - ['$y = -f(-x)$', 'symetria względem początku układu']
+
+  - id: mat-funk-020
+    type: tf
+    difficulty: 2
+    statement: 'Funkcja $f(x) = \frac{x-1}{x+2}$ jest rosnąca w przedziale $(-\infty, -2)$.'
+    answer: true
+    explanation: 'Dla $x_1 < x_2 < -2$ różnica $f(x_2) - f(x_1) = \frac{3(x_2 - x_1)}{(x_1+2)(x_2+2)}$ jest dodatnia: licznik dodatni, a mianownik jest iloczynem dwóch liczb ujemnych.'

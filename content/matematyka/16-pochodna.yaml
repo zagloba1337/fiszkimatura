@@ -1,0 +1,191 @@
+# Matematyka (rozszerzona) — Pochodna: definicja, interpretacje, reguły różniczkowania, monotoniczność, ekstrema, optymalizacja.
+id: mat-pochodna
+subject: matematyka
+title: Pochodna i optymalizacja
+cke: XIII. Optymalizacja i rachunek różniczkowy
+order: 160
+items:
+  - id: mat-poch-001
+    type: card
+    difficulty: 1
+    title: Definicja pochodnej
+    body: |-
+      $$f'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h}$$
+      o ile ta granica istnieje i jest liczbą. Ułamek pod granicą to iloraz różnicowy — średnie tempo zmian funkcji na odcinku od $x_0$ do $x_0 + h$.
+
+  - id: mat-poch-002
+    type: card
+    difficulty: 1
+    title: Interpretacja geometryczna
+    body: |-
+      $f'(x_0)$ to współczynnik kierunkowy stycznej do wykresu $f$ w punkcie $(x_0, f(x_0))$, czyli tangens kąta nachylenia tej stycznej do osi $Ox$.
+
+      Równanie stycznej: $$y = f'(x_0)(x - x_0) + f(x_0)$$
+
+  - id: mat-poch-003
+    type: card
+    difficulty: 2
+    title: Interpretacja fizyczna
+    body: |-
+      Pochodna to chwilowe tempo zmian. Jeśli $s(t)$ to położenie ciała w chwili $t$, to $s'(t)$ jest prędkością chwilową, a pochodna prędkości $v'(t)$ — przyspieszeniem.
+
+  - id: mat-poch-004
+    type: card
+    difficulty: 1
+    title: Pochodne podstawowych funkcji
+    body: |-
+      - $(c)' = 0$ dla stałej $c$
+      - $(x^a)' = a x^{a-1}$ dla $a \in \mathbb{R}$, $x > 0$ (dla całkowitych dodatnich $a$ — dla każdego $x$)
+      - $(\sqrt{x})' = \frac{1}{2\sqrt{x}}$ dla $x > 0$
+      - $\left(\frac{1}{x}\right)' = -\frac{1}{x^2}$ dla $x \neq 0$
+
+  - id: mat-poch-005
+    type: card
+    difficulty: 2
+    title: Reguły różniczkowania
+    body: |-
+      - $(f \pm g)' = f' \pm g'$, $(c \cdot f)' = c \cdot f'$
+      - $(f \cdot g)' = f'g + fg'$
+      - $\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}$, gdy $g(x) \neq 0$
+      - $[f(g(x))]' = f'(g(x)) \cdot g'(x)$
+
+  - id: mat-poch-006
+    type: card
+    difficulty: 2
+    title: Pochodna a monotoniczność
+    body: |-
+      Jeśli $f'(x) > 0$ dla każdego $x$ z przedziału, to $f$ jest w tym przedziale rosnąca. Jeśli $f'(x) < 0$ — malejąca.
+
+      Przedziały monotoniczności odczytujemy więc ze znaku pochodnej.
+
+  - id: mat-poch-007
+    type: card
+    difficulty: 2
+    title: Ekstrema lokalne
+    body: |-
+      **Warunek konieczny:** jeśli $f$ ma ekstremum w $x_0$ i jest tam różniczkowalna, to $f'(x_0) = 0$.
+
+      **Warunek wystarczający:** $f'(x_0) = 0$ i pochodna zmienia znak przy przejściu przez $x_0$: z $+$ na $-$ — maksimum, z $-$ na $+$ — minimum.
+
+      Samo $f'(x_0) = 0$ nie wystarcza: dla $f(x) = x^3$ jest $f'(0) = 0$, a ekstremum nie ma.
+
+  - id: mat-poch-008
+    type: card
+    difficulty: 2
+    title: Zadanie optymalizacyjne
+    body: |-
+      Wielkość optymalizowaną zapisz jako funkcję jednej zmiennej i ustal jej dziedzinę z warunków zadania. Zbadaj znak pochodnej i wyznacz wartość największą lub najmniejszą.
+
+      W przedziale domkniętym porównaj wartości w punktach ekstremalnych z wartościami na końcach przedziału.
+
+  - id: mat-poch-009
+    type: mcq
+    difficulty: 1
+    question: 'Pochodna funkcji $f(x) = x^a$ ($a \in \mathbb{R}$, $x > 0$) to:'
+    options:
+      - $a x^{a-1}$
+      - $x^{a-1}$
+      - $a x^{a+1}$
+      - $(a-1)x^a$
+    answer: 0
+    explanation: 'Wykładnik „schodzi” przed potęgę jako współczynnik, a nowy wykładnik jest o 1 mniejszy.'
+
+  - id: mat-poch-010
+    type: mcq
+    difficulty: 2
+    question: 'Pochodna iloczynu $(f \cdot g)$ jest równa:'
+    options:
+      - $f'g + fg'$
+      - $f' \cdot g'$
+      - $f'g - fg'$
+      - $\frac{f'g - fg'}{g^2}$
+    answer: 0
+    explanation: 'Pochodna iloczynu nie jest iloczynem pochodnych. Wyrażenie z ułamkiem to pochodna ilorazu.'
+
+  - id: mat-poch-011
+    type: mcq
+    difficulty: 3
+    question: 'Pochodna funkcji złożonej $[f(g(x))]''$ jest równa:'
+    options:
+      - $f'(g(x)) \cdot g'(x)$
+      - $f'(g'(x))$
+      - $f'(x) \cdot g'(x)$
+      - $f(g'(x))$
+    answer: 0
+    explanation: 'Pochodną funkcji zewnętrznej liczymy w punkcie $g(x)$ i mnożymy przez pochodną funkcji wewnętrznej.'
+
+  - id: mat-poch-012
+    type: mcq
+    difficulty: 1
+    question: 'Współczynnik kierunkowy stycznej do wykresu $f$ w punkcie $(x_0, f(x_0))$ jest równy:'
+    options:
+      - $f'(x_0)$
+      - $f(x_0)$
+      - $-\frac{1}{f'(x_0)}$
+      - $x_0 \cdot f'(x_0)$
+    answer: 0
+    explanation: 'To interpretacja geometryczna pochodnej. Liczba $-\frac{1}{f''(x_0)}$ byłaby współczynnikiem prostej prostopadłej do stycznej.'
+
+  - id: mat-poch-013
+    type: mcq
+    difficulty: 3
+    question: 'Dla $f(x) = x^3$ mamy $f''(0) = 0$. Co z tego wynika?'
+    options:
+      - Nic o ekstremum — pochodna $3x^2$ nie zmienia znaku w 0, więc ekstremum tam nie ma
+      - $f$ ma w 0 minimum lokalne
+      - $f$ ma w 0 maksimum lokalne
+      - $f$ jest stała w pobliżu 0
+    answer: 0
+    explanation: 'Zerowanie się pochodnej to tylko warunek konieczny. Funkcja $x^3$ jest rosnąca w całej dziedzinie.'
+
+  - id: mat-poch-014
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli $f''(x_0) = 0$, to funkcja $f$ ma ekstremum w punkcie $x_0$.'
+    answer: false
+    explanation: 'Potrzebna jest jeszcze zmiana znaku pochodnej. Kontrprzykład: $f(x) = x^3$ w punkcie 0.'
+
+  - id: mat-poch-015
+    type: tf
+    difficulty: 2
+    statement: 'Jeśli $f''(x) > 0$ dla każdego $x \in (a, b)$, to $f$ jest rosnąca w przedziale $(a, b)$.'
+    answer: true
+    explanation: 'To podstawowe twierdzenie łączące znak pochodnej z monotonicznością.'
+
+  - id: mat-poch-016
+    type: tf
+    difficulty: 3
+    statement: 'Największą wartość funkcji ciągłej w przedziale domkniętym zawsze przyjmuje ona w punkcie, w którym pochodna jest równa 0.'
+    answer: false
+    explanation: 'Wartość największa może być na końcu przedziału, np. $f(x) = x$ w $\langle 0, 1 \rangle$ — pochodna nigdzie się nie zeruje, a maksimum to $f(1)$.'
+
+  - id: mat-poch-017
+    type: tf
+    difficulty: 2
+    statement: Prędkość chwilowa jest pochodną położenia względem czasu.
+    answer: true
+    explanation: 'To fizyczna interpretacja pochodnej: $v(t) = s''(t)$.'
+
+  - id: mat-poch-018
+    type: flashcard
+    difficulty: 1
+    front: 'Równanie stycznej do wykresu $f$ w punkcie $(x_0, f(x_0))$'
+    back: |-
+      $y = f'(x_0)(x - x_0) + f(x_0)$
+
+  - id: mat-poch-019
+    type: cloze
+    difficulty: 2
+    text: 'Jeśli pochodna zmienia znak z dodatniego na ujemny, to funkcja ma w tym punkcie [[maksimum]] lokalne.'
+
+  - id: mat-poch-020
+    type: order
+    difficulty: 2
+    prompt: Ułóż etapy rozwiązania zadania optymalizacyjnego
+    items:
+      - Zapisz wielkość optymalizowaną jako funkcję jednej zmiennej
+      - Wyznacz dziedzinę tej funkcji z warunków zadania
+      - Oblicz pochodną i jej miejsca zerowe
+      - Zbadaj znak pochodnej i monotoniczność funkcji
+      - Wskaż argument, dla którego funkcja osiąga wartość największą lub najmniejszą
+    explanation: 'Bez dziedziny nie wiadomo, które miejsca zerowe pochodnej mają sens w zadaniu.'

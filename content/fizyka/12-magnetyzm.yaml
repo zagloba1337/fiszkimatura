@@ -1,0 +1,192 @@
+# Fizyka (rozszerzona) — Magnetyzm: pole magnetyczne, siła elektrodynamiczna, siła Lorentza, ferromagnetyki.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-magnetyzm
+subject: fizyka
+title: Pole magnetyczne
+cke: IX. Magnetyzm
+order: 120
+items:
+  - id: fiz-magn-001
+    type: card
+    difficulty: 1
+    title: Linie pola magnetycznego
+    body: |-
+      Na zewnątrz magnesu linie pola wychodzą z bieguna **N** i wchodzą do **S**. Są krzywymi zamkniętymi.
+
+      **Przewodnik prostoliniowy** — linie to współśrodkowe okręgi wokół przewodu; zwrot wyznacza reguła prawej dłoni.
+
+      **Zwojnica** — wewnątrz pole prawie jednorodne, na zewnątrz podobne do pola magnesu sztabkowego.
+
+  - id: fiz-magn-002
+    type: card
+    difficulty: 1
+    title: Indukcja magnetyczna
+    body: |-
+      Pole magnetyczne opisuje wektor indukcji $\vec B$, jednostka tesla (T).
+
+      Długi przewodnik prostoliniowy, w odległości $r$:
+      $$B = \frac{\mu_0 I}{2\pi r}$$
+      Długa zwojnica ($N$ zwojów, długość $l$), wewnątrz:
+      $$B = \frac{\mu_0 N I}{l}$$
+
+  - id: fiz-magn-003
+    type: card
+    difficulty: 2
+    title: Siła elektrodynamiczna
+    body: |-
+      Na przewodnik z prądem w polu magnetycznym działa siła
+      $$F = B I l \sin\alpha$$
+      $\alpha$ — kąt między przewodnikiem (kierunkiem prądu) a $\vec B$. Siła jest prostopadła do przewodnika i do linii pola.
+
+      Gdy przewodnik jest równoległy do linii pola, siła jest zerowa.
+
+  - id: fiz-magn-004
+    type: card
+    difficulty: 2
+    title: Siła Lorentza
+    body: |-
+      Na ładunek poruszający się w polu magnetycznym działa siła
+      $$F = q v B \sin\alpha$$
+      Jest prostopadła do prędkości, więc **nie wykonuje pracy** — zmienia kierunek prędkości, a nie jej wartość.
+
+      Na ładunek nieruchomy lub poruszający się wzdłuż linii pola siła Lorentza nie działa.
+
+  - id: fiz-magn-005
+    type: card
+    difficulty: 2
+    title: Tor cząstki w jednorodnym polu magnetycznym
+    body: |-
+      Gdy $\vec v \perp \vec B$, cząstka porusza się po okręgu — siła Lorentza jest siłą dośrodkową:
+      $$r = \frac{mv}{qB}, \qquad T = \frac{2\pi m}{qB}$$
+      Okres obiegu nie zależy od prędkości.
+
+      Gdy prędkość jest ukośna do linii pola, torem jest linia śrubowa.
+
+  - id: fiz-magn-006
+    type: card
+    difficulty: 2
+    title: Oddziaływanie przewodników i silnik elektryczny
+    body: |-
+      Dwa równoległe przewody: prądy **zgodne — przyciągają się**, przeciwne — odpychają. Siła na odcinek długości $l$: $F = \dfrac{\mu_0 I_1 I_2\, l}{2\pi d}$.
+
+      **Silnik**: na boki ramki z prądem w polu magnetycznym działa para sił elektrodynamicznych, która obraca ramkę. Komutator co pół obrotu zmienia kierunek prądu w ramce, więc obrót trwa w jedną stronę.
+
+  - id: fiz-magn-007
+    type: card
+    difficulty: 2
+    title: Ferromagnetyki
+    body: |-
+      Żelazo, nikiel, kobalt i ich stopy silnie wzmacniają pole magnetyczne — w polu zewnętrznym porządkują się ich domeny magnetyczne.
+
+      Po przekroczeniu temperatury Curie tracą własności ferromagnetyczne.
+
+      Zastosowania: rdzenie elektromagnesów i transformatorów, magnesy trwałe, zapis magnetyczny.
+
+  - id: fiz-magn-008
+    type: mcq
+    difficulty: 2
+    question: Elektron wpada do jednorodnego pola magnetycznego prostopadle do jego linii. Jakim ruchem będzie się poruszał?
+    options:
+      - Po okręgu ze stałą wartością prędkości
+      - Prostoliniowym jednostajnie przyspieszonym
+      - Prostoliniowym jednostajnym, bez zmiany kierunku
+      - Po paraboli, jak w rzucie poziomym
+    answer: 0
+    explanation: Siła Lorentza jest stale prostopadła do prędkości i ma stałą wartość, więc pełni rolę siły dośrodkowej. Tor paraboliczny to cecha jednorodnego pola elektrycznego.
+
+  - id: fiz-magn-009
+    type: mcq
+    difficulty: 1
+    question: Przez dwa długie, równoległe przewody płyną prądy w tę samą stronę. Jak przewody na siebie działają?
+    options:
+      - Przyciągają się
+      - Odpychają się
+      - Nie oddziałują na siebie
+      - Zależy to od tego, który prąd jest większy
+    answer: 0
+    explanation: Każdy przewód znajduje się w polu magnetycznym drugiego. Dla prądów zgodnych siły elektrodynamiczne są skierowane do siebie.
+
+  - id: fiz-magn-010
+    type: mcq
+    difficulty: 2
+    question: Jak zmieni się indukcja pola magnetycznego długiego prostoliniowego przewodnika z prądem, gdy odległość od niego wzrośnie 2 razy?
+    options:
+      - Zmaleje 2 razy
+      - Zmaleje 4 razy
+      - Nie zmieni się
+      - Wzrośnie 2 razy
+    answer: 0
+    explanation: '$B = \mu_0 I/(2\pi r)$ — indukcja jest odwrotnie proporcjonalna do odległości (nie do jej kwadratu).'
+
+  - id: fiz-magn-011
+    type: mcq
+    difficulty: 3
+    question: Cząstka naładowana krąży w jednorodnym polu magnetycznym. Co się stanie, jeśli będzie miała 2 razy większą prędkość?
+    options:
+      - Promień toru wzrośnie 2 razy, a okres obiegu się nie zmieni
+      - Promień toru i okres obiegu wzrosną 2 razy
+      - Promień toru się nie zmieni, a okres obiegu zmaleje 2 razy
+      - Promień toru wzrośnie 4 razy, a okres obiegu 2 razy
+    answer: 0
+    explanation: '$r = mv/(qB)$ rośnie proporcjonalnie do $v$, a $T = 2\pi m/(qB)$ nie zależy od prędkości — dłuższa droga jest pokonywana szybciej.'
+
+  - id: fiz-magn-012
+    type: mcq
+    difficulty: 2
+    question: Prostoliniowy przewodnik z prądem ułożono równolegle do linii jednorodnego pola magnetycznego. Jaka siła elektrodynamiczna na niego działa?
+    options:
+      - Zerowa
+      - Największa możliwa, $BIl$
+      - Równa $BIl/2$
+      - Zależy tylko od natężenia prądu
+    answer: 0
+    explanation: '$F = BIl\sin\alpha$, a dla $\alpha = 0$ sinus jest równy zeru.'
+
+  - id: fiz-magn-013
+    type: tf
+    difficulty: 2
+    statement: Linie pola magnetycznego są krzywymi zamkniętymi — nie mają początku ani końca.
+    answer: true
+    explanation: Nie zaobserwowano pojedynczych biegunów magnetycznych. Wewnątrz magnesu linie biegną od S do N i zamykają się na zewnątrz.
+
+  - id: fiz-magn-014
+    type: tf
+    difficulty: 2
+    statement: Siła Lorentza może zwiększyć wartość prędkości cząstki naładowanej.
+    answer: false
+    explanation: Jest zawsze prostopadła do prędkości, więc nie wykonuje pracy i nie zmienia energii kinetycznej cząstki.
+
+  - id: fiz-magn-015
+    type: tf
+    difficulty: 3
+    statement: Wsunięcie żelaznego rdzenia do zwojnicy z prądem osłabia jej pole magnetyczne.
+    answer: false
+    explanation: Żelazo jest ferromagnetykiem — porządkujące się domeny wielokrotnie wzmacniają pole. Na tym polega działanie elektromagnesu.
+
+  - id: fiz-magn-016
+    type: flashcard
+    difficulty: 1
+    front: Reguła prawej dłoni dla przewodnika prostoliniowego
+    back: Kciuk prawej dłoni ustawiamy zgodnie z kierunkiem prądu — zgięte palce obejmujące przewód wskazują zwrot linii pola magnetycznego.
+
+  - id: fiz-magn-017
+    type: cloze
+    difficulty: 2
+    text: 'Siła Lorentza jest zawsze prostopadła do prędkości cząstki, dlatego nie wykonuje [[pracy]].'
+
+  - id: fiz-magn-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj źródło pola lub sytuację do opisu
+    pairs:
+      - [Przewodnik prostoliniowy z prądem, Linie pola to współśrodkowe okręgi]
+      - [Długa zwojnica z prądem, Wewnątrz pole prawie jednorodne]
+      - [Magnes sztabkowy, Linie wychodzą z N i wchodzą do S]
+      - [Dwa przewody z prądami zgodnymi, Przewody się przyciągają]
+
+  - id: fiz-magn-019
+    type: tf
+    difficulty: 1
+    statement: Pole magnetyczne wewnątrz długiej zwojnicy z prądem jest w przybliżeniu jednorodne.
+    answer: true
+    explanation: Linie pola w środku zwojnicy są równoległe i równomiernie rozmieszczone; niejednorodność pojawia się przy jej końcach.

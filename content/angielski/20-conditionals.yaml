@@ -2,7 +2,7 @@
 id: ang-conditionals
 subject: angielski
 title: Conditionals i tryb nierzeczywisty
-cke: Środki językowe — gramatyka
+cke: I. Znajomość środków językowych — gramatyka (zdania warunkowe, wyrażanie życzeń i preferencji)
 order: 20
 items:
   - id: ang-cond-001
@@ -88,7 +88,7 @@ items:
     options:
       - didn't smoke
       - don't smoke
-      - not smoke
+      - not to smoke
       - won't smoke
     answer: 0
     explanation: "*Would rather* + inna osoba + Past Simple dla teraźniejszości/przyszłości."
@@ -128,7 +128,7 @@ items:
   - id: ang-cond-014
     type: cloze
     difficulty: 2
-    text: "[[Had]] I known about the problem, I [[would have helped|would've helped]] you."
+    text: "[[Had]] I known about the problem, I would have helped you."
     explanation: "Inwersja w third conditional: Had + podmiot + III forma."
 
   - id: ang-cond-015
@@ -160,3 +160,49 @@ items:
       - I
       - would
       - apologise.
+
+  - id: ang-cond-018
+    type: card
+    difficulty: 2
+    title: It's time, would rather, as if
+    body: |-
+      **It's (high) time** + Past Simple — najwyższy czas, żeby: *It's high time he found a job.*
+
+      **would rather** + inna osoba + Past Simple: *They would rather you didn't smoke here.* Ta sama osoba — bezokolicznik bez *to*: *I'd rather stay at home.*
+
+      **as if / as though** — jak gdyby: *She felt as if all her worries had gone.*
+
+  - id: ang-cond-019
+    type: card
+    difficulty: 2
+    title: Inne spójniki warunkowe
+    body: |-
+      - **unless** = if… not: *Unless you hurry, you'll miss the bus.*
+      - **provided / providing (that), as long as, on condition that** — pod warunkiem, że.
+      - **supposing** — przypuśćmy, że: *Supposing you lost your job, what would you do?*
+      - **in case** — na wypadek, gdyby (środek ostrożności, nie warunek): *Take a coat in case it gets cold.*
+
+  - id: ang-cond-020
+    type: mcq
+    difficulty: 2
+    question: "It's high time we ___ home — it's almost midnight."
+    options:
+      - went
+      - go
+      - will go
+      - have gone
+    answer: 0
+    explanation: "Po *It's (high) time* + podmiot stosujemy Past Simple, choć mowa o teraźniejszości."
+
+  - id: ang-cond-021
+    type: tf
+    difficulty: 3
+    statement: "*Take a coat in case it gets cold* znaczy: weź płaszcz tylko wtedy, gdy zrobi się zimno."
+    answer: false
+    explanation: "*In case* = na wypadek, gdyby — płaszcz bierzemy teraz, zapobiegawczo. Znaczenie „tylko jeśli” ma *if*."
+
+  - id: ang-cond-022
+    type: cloze
+    difficulty: 2
+    text: "If it [[hadn't been|had not been]] for your help, I would have failed the exam."
+    explanation: "*If it hadn't been for…* = gdyby nie… (w przeszłości); odpowiednik: *But for your help…*"

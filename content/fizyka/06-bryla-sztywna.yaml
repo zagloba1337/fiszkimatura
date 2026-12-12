@@ -1,0 +1,179 @@
+# Fizyka (rozszerzona) — Mechanika bryły sztywnej: moment siły, moment bezwładności, moment pędu.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-bryla-sztywna
+subject: fizyka
+title: Bryła sztywna
+cke: III. Mechanika bryły sztywnej
+order: 60
+items:
+  - id: fiz-bryla-001
+    type: card
+    difficulty: 1
+    title: Bryła sztywna i środek masy
+    body: |-
+      **Bryła sztywna** — model ciała, w którym odległości między dowolnymi punktami się nie zmieniają (ciało się nie odkształca).
+
+      **Środek masy** układu ciał (dla jednej osi):
+      $$x_{sm} = \frac{m_1x_1 + m_2x_2 + \ldots}{m_1 + m_2 + \ldots}$$
+      Leży bliżej ciała o większej masie.
+
+  - id: fiz-bryla-002
+    type: card
+    difficulty: 1
+    title: Moment siły
+    body: |-
+      $$M = r\,F\sin\alpha$$
+      $r$ — odległość punktu przyłożenia siły od osi obrotu, $\alpha$ — kąt między $\vec r$ a $\vec F$. Równoważnie: $M = F\cdot d$, gdzie $d$ to ramię siły (odległość osi od linii działania siły).
+
+      Jednostka: N·m. Gdy linia działania siły przechodzi przez oś, moment jest zerowy.
+
+  - id: fiz-bryla-003
+    type: card
+    difficulty: 2
+    title: Warunki równowagi bryły sztywnej
+    body: |-
+      Bryła pozostaje w spoczynku (lub zachowuje stan ruchu), gdy:
+
+      - wypadkowa wszystkich sił jest równa zeru — brak przyspieszenia środka masy,
+      - wypadkowy moment sił względem dowolnej osi jest równy zeru — brak przyspieszenia kątowego.
+
+      Sam pierwszy warunek nie wystarcza: para sił ma zerową wypadkową, ale obraca ciało.
+
+  - id: fiz-bryla-004
+    type: card
+    difficulty: 2
+    title: Moment bezwładności
+    body: |-
+      Miara „bezwładności” bryły w ruchu obrotowym:
+      $$I = \sum m_i r_i^2$$
+      Zależy od masy, jej **rozkładu** względem osi i od położenia osi. Jednostka: kg·m².
+
+      Przy tej samej masie i promieniu obręcz (cała masa na brzegu, $I = mR^2$) ma większy moment bezwładności niż pełny walec ($I = \tfrac12 mR^2$). Takich wzorów nie ma w tablicach CKE — podaje się je w treści zadania.
+
+  - id: fiz-bryla-005
+    type: card
+    difficulty: 2
+    title: II zasada dynamiki dla ruchu obrotowego
+    body: |-
+      $$\varepsilon = \frac{M_{wyp}}{I}$$
+      Przyspieszenie kątowe $\varepsilon$ (rad/s²) jest wprost proporcjonalne do wypadkowego momentu sił i odwrotnie proporcjonalne do momentu bezwładności.
+
+      Odpowiedniki: siła → moment siły, masa → moment bezwładności, przyspieszenie → przyspieszenie kątowe.
+
+  - id: fiz-bryla-006
+    type: card
+    difficulty: 2
+    title: Energia kinetyczna bryły
+    body: |-
+      Obrót wokół nieruchomej osi: $E_{obr} = \dfrac{I\omega^2}{2}$
+
+      Toczenie: energia ruchu postępowego środka masy plus energia obrotu wokół osi przez środek masy:
+      $$E_k = \frac{m v_{sm}^2}{2} + \frac{I_{sm}\,\omega^2}{2}$$
+      Przy toczeniu bez poślizgu $v_{sm} = \omega R$.
+
+  - id: fiz-bryla-007
+    type: card
+    difficulty: 2
+    title: Moment pędu i jego zachowanie
+    body: |-
+      Bryła obracająca się wokół osi: $L = I\omega$. Punkt materialny poruszający się po okręgu: $L = m v r$.
+
+      Jeżeli wypadkowy moment sił zewnętrznych jest równy zeru, **moment pędu jest stały**.
+
+      Łyżwiarka przyciągająca ręce zmniejsza moment bezwładności, więc jej prędkość kątowa rośnie.
+
+  - id: fiz-bryla-008
+    type: mcq
+    difficulty: 2
+    question: Od czego zależy moment bezwładności bryły?
+    options:
+      - Od masy, jej rozkładu i położenia osi obrotu
+      - Tylko od masy bryły
+      - Od prędkości kątowej bryły
+      - Od momentu siły działającego na bryłę
+    answer: 0
+    explanation: '$I = \sum m_i r_i^2$ — liczą się masy i ich odległości od osi. Moment bezwładności nie zależy od stanu ruchu ani od działających sił.'
+
+  - id: fiz-bryla-009
+    type: mcq
+    difficulty: 2
+    question: Obracająca się łyżwiarka przyciąga ręce do tułowia. Co się dzieje (tarcie pomijamy)?
+    options:
+      - Prędkość kątowa rośnie, a moment pędu się nie zmienia
+      - Prędkość kątowa maleje, a moment pędu się nie zmienia
+      - Moment pędu rośnie, a prędkość kątowa się nie zmienia
+      - Prędkość kątowa i moment pędu się nie zmieniają
+    answer: 0
+    explanation: 'Brak zewnętrznego momentu sił, więc $L = I\omega$ jest stałe. Moment bezwładności maleje, więc prędkość kątowa rośnie.'
+
+  - id: fiz-bryla-010
+    type: mcq
+    difficulty: 3
+    question: Obręcz i pełny walec o tych samych masach i promieniach staczają się bez poślizgu z tej samej równi, startując z jednakowej wysokości. Które ciało pierwsze dotrze na dół?
+    options:
+      - Pełny walec
+      - Obręcz
+      - Dotrą jednocześnie
+      - Zależy to od wspólnej masy ciał
+    answer: 0
+    explanation: Walec ma mniejszy moment bezwładności, więc mniejsza część energii potencjalnej przechodzi w energię obrotu, a większa — w energię ruchu postępowego. Walec ma więc większą prędkość środka masy.
+
+  - id: fiz-bryla-011
+    type: mcq
+    difficulty: 3
+    question: Jaki warunek musi być spełniony, żeby moment pędu bryły był zachowany?
+    options:
+      - Wypadkowy moment sił zewnętrznych musi być równy zeru
+      - Wypadkowa sił zewnętrznych musi być równa zeru
+      - Bryła musi się obracać ze stałą prędkością kątową
+      - Na bryłę nie może działać siła ciężkości
+    answer: 0
+    explanation: Zerowa wypadkowa sił nie wystarczy — para sił ma zerową wypadkową, a zmienia moment pędu. Prędkość kątowa może się zmieniać przy stałym $L$, jeśli zmienia się moment bezwładności.
+
+  - id: fiz-bryla-012
+    type: tf
+    difficulty: 2
+    statement: Jeżeli wypadkowa sił działających na spoczywającą bryłę jest równa zeru, to bryła na pewno nie zacznie się obracać.
+    answer: false
+    explanation: Para sił (równe wartości, przeciwne zwroty, różne linie działania) ma zerową wypadkową, ale niezerowy moment — wprawia bryłę w obrót.
+
+  - id: fiz-bryla-013
+    type: tf
+    difficulty: 2
+    statement: Przy toczeniu bez poślizgu prędkość środka koła jest równa iloczynowi jego prędkości kątowej i promienia.
+    answer: true
+    explanation: 'To warunek toczenia bez poślizgu: $v_{sm} = \omega R$ — punkt styku z podłożem chwilowo spoczywa.'
+
+  - id: fiz-bryla-014
+    type: tf
+    difficulty: 3
+    statement: Moment bezwładności danego ciała ma taką samą wartość względem każdej osi obrotu.
+    answer: false
+    explanation: Zależy od położenia osi — np. pręt obracany wokół osi przechodzącej przez jego koniec ma większy moment bezwładności niż obracany wokół osi przez środek.
+
+  - id: fiz-bryla-015
+    type: flashcard
+    difficulty: 2
+    front: Przyspieszenie kątowe
+    back: '$\varepsilon = \Delta\omega / \Delta t$, jednostka rad/s². Punkt odległy o $r$ od osi ma przyspieszenie styczne $a_s = \varepsilon r$.'
+
+  - id: fiz-bryla-016
+    type: cloze
+    difficulty: 2
+    text: 'Bryła sztywna jest w równowadze, gdy równe zeru są wypadkowa sił oraz wypadkowy [[moment sił|moment siły]] działających na nią.'
+
+  - id: fiz-bryla-017
+    type: cloze
+    difficulty: 2
+    text: 'Moment bezwładności ciała zależy nie tylko od jego masy, ale także od [[rozkładu masy|rozmieszczenia masy]] względem osi obrotu.'
+
+  - id: fiz-bryla-018
+    type: pairs
+    difficulty: 2
+    prompt: Dopasuj wielkość z ruchu postępowego do jej odpowiednika w ruchu obrotowym
+    pairs:
+      - [Masa, Moment bezwładności]
+      - [Siła, Moment siły]
+      - [Przyspieszenie, Przyspieszenie kątowe]
+      - [Pęd, Moment pędu]
+      - [Prędkość, Prędkość kątowa]

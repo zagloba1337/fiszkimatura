@@ -1,0 +1,185 @@
+# Fizyka (rozszerzona) — Grawitacja i elementy astronomii.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-grawitacja
+subject: fizyka
+title: Grawitacja i astronomia
+cke: IV. Grawitacja i elementy astronomii
+order: 70
+items:
+  - id: fiz-graw-001
+    type: card
+    difficulty: 1
+    title: Prawo powszechnego ciążenia
+    body: |-
+      Każde dwa ciała przyciągają się siłą
+      $$F = G\frac{m_1 m_2}{r^2}$$
+      Dla jednorodnych kul $r$ to odległość ich środków.
+
+      Siły, którymi ciała działają na siebie nawzajem, mają **równe wartości** i przeciwne zwroty (III zasada dynamiki) — także gdy masy są bardzo różne.
+
+  - id: fiz-graw-002
+    type: card
+    difficulty: 1
+    title: Przyspieszenie grawitacyjne
+    body: |-
+      Na powierzchni planety o masie $M$ i promieniu $R$:
+      $$g = \frac{GM}{R^2}$$
+      W odległości $r$ od środka planety (nad jej powierzchnią) $g = GM/r^2$ — maleje z kwadratem odległości od środka.
+
+  - id: fiz-graw-003
+    type: card
+    difficulty: 2
+    title: Ruch po orbicie kołowej
+    body: |-
+      Siła grawitacji pełni rolę siły dośrodkowej:
+      $$\frac{GMm}{r^2} = \frac{mv^2}{r} \;\Rightarrow\; v = \sqrt{\frac{GM}{r}}$$
+      Prędkość orbitalna **nie zależy od masy satelity**. Im większy promień orbity, tym mniejsza prędkość i dłuższy okres obiegu.
+
+  - id: fiz-graw-004
+    type: card
+    difficulty: 2
+    title: Prawa Keplera
+    body: |-
+      - **I** — planety krążą po elipsach, a Słońce jest w jednym z ognisk.
+      - **II** — promień wodzący planety zakreśla w równych czasach równe pola. Wynika z zasady zachowania momentu pędu: planeta porusza się najszybciej w peryhelium.
+      - **III** — dla ciał krążących wokół tego samego ciała centralnego $T^2/a^3$ jest stałe ($a$ — półoś wielka). Wynika z prawa powszechnego ciążenia.
+
+  - id: fiz-graw-005
+    type: card
+    difficulty: 2
+    title: Energia potencjalna grawitacji i prędkość ucieczki
+    body: |-
+      W odległości $r$ od środka planety (na jej powierzchni lub nad nią):
+      $$E_p = -\frac{GMm}{r}$$
+      (zero przyjęte w nieskończoności, więc energia jest ujemna). Blisko powierzchni zmianę energii liczymy prościej: $\Delta E_p = mg\Delta h$.
+
+      **Druga prędkość kosmiczna** (prędkość ucieczki): $v_{II} = \sqrt{2GM/R} = \sqrt2\, v_I$; dla Ziemi ok. 11,2 km/s.
+
+  - id: fiz-graw-006
+    type: card
+    difficulty: 2
+    title: Nieważkość i przeciążenie
+    body: |-
+      **Nieważkość** — ciało i jego podpora poruszają się tylko pod wpływem grawitacji (swobodny spadek, lot po orbicie), więc nacisk na podporę jest zerowy. Grawitacja wciąż działa!
+
+      **Przeciążenie** — nacisk na podporę jest większy niż $mg$, np. gdy rakieta lub winda przyspiesza w górę.
+
+  - id: fiz-graw-007
+    type: card
+    difficulty: 1
+    title: Odległości w astronomii
+    body: |-
+      **Jednostka astronomiczna** (au) — średnia odległość Ziemi od Słońca, ok. $1{,}5\cdot10^{11}$ m.
+
+      **Rok świetlny** — odległość, jaką światło przebywa w próżni w ciągu roku, ok. $9{,}46\cdot10^{15}$ m. To jednostka długości, nie czasu.
+
+      Słońce jest jedną z miliardów gwiazd naszej Galaktyki, a Galaktyka — jedną z wielu galaktyk we Wszechświecie.
+
+  - id: fiz-graw-008
+    type: card
+    difficulty: 2
+    title: Wielki Wybuch i prawo Hubble’a
+    body: |-
+      Znany nam Wszechświat zaczął się od Wielkiego Wybuchu około 13,8 mld lat temu i nadal się rozszerza.
+
+      **Prawo Hubble’a**: dalekie galaktyki oddalają się od nas z prędkością proporcjonalną do odległości $d$:
+      $$v = H\,d$$
+      Świadczy o tym przesunięcie linii w ich widmach ku czerwieni.
+
+  - id: fiz-graw-009
+    type: mcq
+    difficulty: 2
+    question: Dwa satelity krążą wokół Ziemi po orbitach kołowych o różnych promieniach. Który ma większą wartość prędkości?
+    options:
+      - Ten na niższej orbicie
+      - Ten na wyższej orbicie
+      - Oba mają taką samą prędkość
+      - Ten, który ma większą masę
+    answer: 0
+    explanation: '$v = \sqrt{GM/r}$ — prędkość maleje ze wzrostem promienia orbity i nie zależy od masy satelity.'
+
+  - id: fiz-graw-010
+    type: mcq
+    difficulty: 2
+    question: Z jakiej zasady wynika II prawo Keplera (prawo równych pól)?
+    options:
+      - Z zasady zachowania momentu pędu
+      - Z zasady zachowania pędu
+      - Z III zasady dynamiki
+      - Z zasady względności Galileusza
+    answer: 0
+    explanation: Siła grawitacji Słońca jest skierowana wzdłuż promienia wodzącego, więc jej moment względem Słońca jest zerowy i moment pędu planety pozostaje stały.
+
+  - id: fiz-graw-011
+    type: mcq
+    difficulty: 2
+    question: Dlaczego astronauci na stacji kosmicznej krążącej wokół Ziemi są w stanie nieważkości?
+    options:
+      - Bo stacja i astronauci poruszają się tylko pod wpływem grawitacji, „spadając” razem
+      - Bo na tej wysokości przyciąganie Ziemi praktycznie zanika
+      - Bo przyciąganie Księżyca równoważy przyciąganie Ziemi
+      - Bo w próżni nie działa siła ciężkości
+    answer: 0
+    explanation: Na wysokości stacji przyspieszenie grawitacyjne to wciąż około 90% wartości przy powierzchni. Nieważkość wynika z tego, że wszystko porusza się z tym samym przyspieszeniem, więc nic nie naciska na podłogę.
+
+  - id: fiz-graw-012
+    type: mcq
+    difficulty: 3
+    question: Półoś wielka orbity planety A jest 4 razy większa niż planety B (obie krążą wokół tej samej gwiazdy). Ile razy dłuższy jest okres obiegu planety A?
+    options:
+      - 8 razy
+      - 4 razy
+      - 16 razy
+      - 2 razy
+    answer: 0
+    explanation: 'Z III prawa Keplera $T^2 \sim a^3$, więc $T \sim a^{3/2}$, a $4^{3/2} = 8$.'
+
+  - id: fiz-graw-013
+    type: tf
+    difficulty: 1
+    statement: Na Międzynarodowej Stacji Kosmicznej siła grawitacji Ziemi działająca na astronautę jest równa zeru.
+    answer: false
+    explanation: Stacja jest zaledwie około 400 km nad Ziemią — siła grawitacji jest tylko nieco mniejsza niż przy powierzchni. To właśnie ona utrzymuje stację na orbicie.
+
+  - id: fiz-graw-014
+    type: tf
+    difficulty: 1
+    statement: Rok świetlny jest jednostką czasu.
+    answer: false
+    explanation: To jednostka długości — droga, jaką światło przebywa w próżni w ciągu roku.
+
+  - id: fiz-graw-015
+    type: tf
+    difficulty: 3
+    statement: Dla danej planety druga prędkość kosmiczna jest $\sqrt 2$ razy większa od pierwszej.
+    answer: true
+    explanation: '$v_I = \sqrt{GM/R}$, a $v_{II} = \sqrt{2GM/R}$.'
+
+  - id: fiz-graw-016
+    type: flashcard
+    difficulty: 1
+    front: Pierwsza prędkość kosmiczna
+    back: 'Prędkość ruchu po orbicie kołowej tuż nad powierzchnią planety: $v_I = \sqrt{GM/R}$. Dla Ziemi ok. 7,9 km/s.'
+
+  - id: fiz-graw-017
+    type: cloze
+    difficulty: 1
+    text: 'Według II prawa Keplera promień wodzący planety zakreśla w równych odstępach czasu [[równe pola|jednakowe pola]].'
+
+  - id: fiz-graw-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj pojęcie do opisu
+    pairs:
+      - [Jednostka astronomiczna, Średnia odległość Ziemi od Słońca]
+      - [Rok świetlny, Droga światła w próżni w ciągu roku]
+      - [Galaktyka, Układ miliardów gwiazd z naszym Słońcem]
+      - [Wielki Wybuch, Początek znanego nam Wszechświata]
+      - [Peryhelium, Punkt orbity najbliższy Słońcu]
+
+  - id: fiz-graw-019
+    type: tf
+    difficulty: 2
+    statement: Prędkość satelity na orbicie kołowej o danym promieniu nie zależy od masy satelity.
+    answer: true
+    explanation: 'Masa satelity skraca się w równaniu $GMm/r^2 = mv^2/r$, więc $v = \sqrt{GM/r}$.'

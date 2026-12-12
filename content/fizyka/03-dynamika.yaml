@@ -3,8 +3,8 @@
 id: fiz-dynamika
 subject: fizyka
 title: Dynamika — zasady Newtona
-cke: Mechanika
-order: 20
+cke: II. Mechanika
+order: 30
 items:
   - id: fiz-dyn-001
     type: card
@@ -118,12 +118,12 @@ items:
     type: flashcard
     difficulty: 1
     front: Siła tarcia kinetycznego — wzór i kierunek
-    back: '$T = \mu N$ — iloczyn współczynnika tarcia i siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
+    back: '$T_k = \mu_k F_N$ — iloczyn współczynnika tarcia kinetycznego i wartości siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
 
   - id: fiz-dyn-013
     type: tf
     difficulty: 2
-    statement: Dla danej pary powierzchni współczynnik tarcia statycznego jest zwykle większy (albo równy) od współczynnika tarcia kinetycznego.
+    statement: Dla danej pary powierzchni współczynnik tarcia statycznego jest zwykle większy od współczynnika tarcia kinetycznego (lub mu równy).
     answer: true
     explanation: Dlatego trudniej ruszyć szafę z miejsca niż potem ją przesuwać.
 
@@ -143,13 +143,45 @@ items:
       - [Przyspieszenie, m/s²]
       - [Popęd siły, N·s]
 
-  - id: fiz-dyn-016
-    type: order
+  - id: fiz-dyn-017
+    type: card
     difficulty: 2
-    prompt: Ułóż kroki rozwiązywania zadania z dynamiki
-    items:
-      - Wybierz ciało i układ odniesienia
-      - Narysuj wszystkie siły działające na ciało
-      - Rozłóż siły na składowe wzdłuż osi
-      - Zapisz II zasadę dynamiki dla każdej osi
-      - Rozwiąż układ równań
+    title: Opory ruchu
+    body: |-
+      **Tarcie statyczne** ma wartość od zera do $\mu_s F_N$ ($T_s \le \mu_s F_N$) — dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało.
+
+      **Tarcie kinetyczne** $T_k = \mu_k F_N$ działa podczas poślizgu ($F_N$ — siła nacisku); w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
+
+      **Opór ośrodka** (powietrza, wody) rośnie wraz z prędkością ciała.
+
+  - id: fiz-dyn-018
+    type: card
+    difficulty: 2
+    title: Zderzenia sprężyste i niesprężyste
+    body: |-
+      W każdym zderzeniu w układzie izolowanym zachowany jest **pęd**.
+
+      **Sprężyste** — zachowana jest też energia kinetyczna.
+
+      **Niesprężyste** — część energii kinetycznej zamienia się w energię wewnętrzną (ciała się nagrzewają i trwale odkształcają). Gdy ciała po zderzeniu poruszają się razem (zderzenie doskonale niesprężyste), ubytek energii kinetycznej jest największy.
+
+  - id: fiz-dyn-019
+    type: card
+    difficulty: 2
+    title: Zasada względności Galileusza
+    body: |-
+      We wszystkich układach inercjalnych prawa mechaniki mają tę samą postać.
+
+      Żadnym doświadczeniem mechanicznym przeprowadzonym wewnątrz układu nie da się stwierdzić, czy układ spoczywa, czy porusza się ruchem jednostajnym prostoliniowym.
+
+  - id: fiz-dyn-020
+    type: mcq
+    difficulty: 2
+    question: Klocek o masie $m$ spoczywa na równi pochyłej o kącie nachylenia $\alpha$. Ile wynosi działająca na niego siła tarcia?
+    options:
+      - $mg\sin\alpha$
+      - $\mu mg\cos\alpha$
+      - $mg\cos\alpha$
+      - $mg$
+    answer: 0
+    explanation: Tarcie statyczne równoważy składową ciężaru wzdłuż równi, czyli $mg\sin\alpha$. Wyrażenie $\mu mg\cos\alpha$ opisuje tarcie kinetyczne albo maksymalne tarcie statyczne.

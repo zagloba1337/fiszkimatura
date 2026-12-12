@@ -1,0 +1,182 @@
+# Fizyka (rozszerzona) — Elektrostatyka: ładunek, prawo Coulomba, pole, potencjał, kondensator.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: fiz-elektrostatyka
+subject: fizyka
+title: Elektrostatyka
+cke: VII. Elektrostatyka
+order: 100
+items:
+  - id: fiz-elst-001
+    type: card
+    difficulty: 1
+    title: Ładunek elektryczny i jego zachowanie
+    body: |-
+      Ładunek jest skwantowany — jest wielokrotnością ładunku elementarnego $e \approx 1{,}6\cdot10^{-19}$ C.
+
+      **Zasada zachowania ładunku**: w układzie izolowanym suma algebraiczna ładunków jest stała.
+
+      Elektryzowanie (tarcie, dotyk, indukcja) to przemieszczanie elektronów, a nie wytwarzanie ładunku.
+
+  - id: fiz-elst-002
+    type: card
+    difficulty: 1
+    title: Prawo Coulomba
+    body: |-
+      Dwa ładunki punktowe oddziałują siłą
+      $$F = k\frac{|q_1 q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0} \approx 9\cdot10^9\,\mathrm{\frac{N\cdot m^2}{C^2}}$$
+      Ładunki jednoimienne się odpychają, różnoimienne — przyciągają. Siły wzajemne mają równe wartości.
+
+  - id: fiz-elst-003
+    type: card
+    difficulty: 2
+    title: Natężenie pola elektrycznego
+    body: |-
+      $$\vec E = \frac{\vec F}{q}$$
+      — siła działająca na dodatni ładunek próbny, podzielona przez ten ładunek. Jednostka: N/C = V/m.
+
+      Ładunek punktowy: $E = kQ/r^2$ (pole centralne). Między okładkami kondensatora płaskiego pole jest jednorodne.
+
+      Pola od wielu ładunków dodajemy **wektorowo** (zasada superpozycji).
+
+  - id: fiz-elst-004
+    type: card
+    difficulty: 2
+    title: Linie pola i przewodniki
+    body: |-
+      Linie pola zaczynają się na ładunkach dodatnich, a kończą na ujemnych; ich zagęszczenie pokazuje wartość natężenia.
+
+      W przewodniku w równowadze ładunek gromadzi się na powierzchni, a **wewnątrz natężenie pola jest zerowe** (klatka Faradaya). Przy ostrzach natężenie pola jest największe.
+
+      Na zewnątrz jednorodnie naładowanej kuli pole jest takie jak od ładunku punktowego w jej środku.
+
+  - id: fiz-elst-005
+    type: card
+    difficulty: 2
+    title: Potencjał i napięcie
+    body: |-
+      Potencjał — energia potencjalna ładunku próbnego podzielona przez ten ładunek: $V = E_p/q$, jednostka wolt. Dla ładunku punktowego $V = kQ/r$.
+
+      Praca sił pola przy przesunięciu ładunku $q$ z A do B: $W = q(V_A - V_B)$. W tablicach CKE napięcie zapisano przez pracę **przeciw** sile elektrycznej: $U_{AB} = W_{AB}/q = V_B - V_A$.
+
+      W polu jednorodnym: $E = U/d$.
+
+  - id: fiz-elst-006
+    type: card
+    difficulty: 2
+    title: Cząstka naładowana w polu elektrycznym
+    body: |-
+      W polu jednorodnym na cząstkę działa stała siła $qE$, więc jej przyspieszenie jest stałe.
+
+      Cząstka wpadająca prostopadle do linii pola porusza się po paraboli — jak w rzucie poziomym.
+
+      Cząstka przyspieszana ze spoczynku napięciem $U$ uzyskuje energię kinetyczną
+      $$E_k = qU$$
+
+  - id: fiz-elst-007
+    type: card
+    difficulty: 2
+    title: Kondensator
+    body: |-
+      Dwa przewodniki (okładki) z ładunkami $+Q$ i $-Q$; między nimi jest napięcie $U$.
+
+      Pojemność: $C = Q/U$, jednostka farad (F). Kondensator płaski: $C = \varepsilon_0\varepsilon_r S/d$.
+
+      Kondensator magazynuje energię:
+      $$W = \frac{QU}{2} = \frac{CU^2}{2} = \frac{Q^2}{2C}$$
+
+  - id: fiz-elst-008
+    type: mcq
+    difficulty: 2
+    question: Jakie jest natężenie pola elektrycznego wewnątrz zamkniętej metalowej puszki, którą naelektryzowano z zewnątrz?
+    options:
+      - Równe zeru
+      - Największe w środku puszki
+      - Takie samo jak tuż przy jej zewnętrznej powierzchni
+      - Proporcjonalne do ładunku puszki
+    answer: 0
+    explanation: Ładunek rozkłada się na zewnętrznej powierzchni przewodnika tak, że wewnątrz pole się znosi — to zasada klatki Faradaya.
+
+  - id: fiz-elst-009
+    type: mcq
+    difficulty: 2
+    question: W którym miejscu powierzchni naładowanego przewodnika natężenie pola elektrycznego jest największe?
+    options:
+      - Przy ostrzach
+      - Na płaskich fragmentach
+      - Wszędzie jednakowe
+      - W zagłębieniach powierzchni
+    answer: 0
+    explanation: Na ostrzach gęstość ładunku jest największa, więc i natężenie pola. Wykorzystuje to piorunochron.
+
+  - id: fiz-elst-010
+    type: mcq
+    difficulty: 3
+    question: Naładowany kondensator płaski odłączono od źródła, a potem odsunięto jego okładki na 2 razy większą odległość. Jak zmieniło się napięcie między okładkami?
+    options:
+      - Wzrosło 2 razy
+      - Zmalało 2 razy
+      - Nie zmieniło się
+      - Wzrosło 4 razy
+    answer: 0
+    explanation: 'Ładunek się nie zmienia (kondensator odłączony), a pojemność $C = \varepsilon_0 S/d$ maleje 2 razy. Z $U = Q/C$ napięcie rośnie 2 razy; natężenie $E = U/d$ pozostaje stałe.'
+
+  - id: fiz-elst-011
+    type: mcq
+    difficulty: 2
+    question: Elektron, początkowo w spoczynku, przyspieszono napięciem $U$. Jaką energię kinetyczną uzyskał?
+    options:
+      - $eU$
+      - $U/e$
+      - $eU^2$
+      - $e/U$
+    answer: 0
+    explanation: Praca sił pola $W = qU$ zamienia się w energię kinetyczną. Dla $U = 1\,\mathrm{V}$ to właśnie 1 eV.
+
+  - id: fiz-elst-012
+    type: tf
+    difficulty: 1
+    statement: Podczas elektryzowania przez tarcie powstaje nowy ładunek elektryczny.
+    answer: false
+    explanation: Elektrony przechodzą z jednego ciała na drugie; suma ładunków się nie zmienia (zasada zachowania ładunku).
+
+  - id: fiz-elst-013
+    type: tf
+    difficulty: 2
+    statement: Elektron puszczony swobodnie w polu elektrycznym zaczyna się poruszać zgodnie ze zwrotem linii pola.
+    answer: false
+    explanation: Elektron ma ładunek ujemny, więc działa na niego siła przeciwna do zwrotu natężenia pola.
+
+  - id: fiz-elst-014
+    type: tf
+    difficulty: 3
+    statement: W jednorodnym polu elektrycznym potencjał ma jednakową wartość we wszystkich punktach.
+    answer: false
+    explanation: Stałe jest natężenie pola. Potencjał maleje wzdłuż linii pola — między punktami odległymi o $d$ wzdłuż linii pola napięcie wynosi $Ed$.
+
+  - id: fiz-elst-015
+    type: flashcard
+    difficulty: 1
+    front: Elektronowolt (eV)
+    back: 'Energia, jaką uzyskuje cząstka o ładunku $e$ przyspieszona napięciem 1 V: $1\,\mathrm{eV} \approx 1{,}6\cdot10^{-19}$ J. To jednostka energii, nie napięcia.'
+
+  - id: fiz-elst-016
+    type: flashcard
+    difficulty: 2
+    front: Pojemność kondensatora
+    back: '$C = Q/U$, jednostka farad: $1\,\mathrm{F} = 1\,\mathrm{C/V}$. Zależy od budowy kondensatora (dla płaskiego $C = \varepsilon_0\varepsilon_r S/d$), a nie od jego ładunku.'
+
+  - id: fiz-elst-017
+    type: cloze
+    difficulty: 1
+    text: 'Wewnątrz przewodnika w równowadze elektrostatycznej natężenie pola elektrycznego jest równe [[zeru|zero]].'
+
+  - id: fiz-elst-018
+    type: pairs
+    difficulty: 1
+    prompt: Dopasuj wielkość do jednostki
+    pairs:
+      - [Natężenie pola elektrycznego, V/m]
+      - [Potencjał, V]
+      - [Ładunek, C]
+      - [Pojemność, F]
+      - [Energia kondensatora, J]

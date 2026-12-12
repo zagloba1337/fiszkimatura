@@ -53,12 +53,16 @@ export default defineConfig({
     }),
   ],
   build: {
+    // ~1500 pozycji treści to osobny chunk ok. 170 kB gzip — świadomie, bez ostrzeżenia.
+    chunkSizeWarningLimit: 800,
     rolldownOptions: {
       output: {
         codeSplitting: {
           groups: [
             { name: 'katex', test: /node_modules[\\/]katex[\\/]/ },
             { name: 'react', test: /node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler)[\\/]/ },
+            // Baza treści osobno: zmiana pytań nie unieważnia w cache kodu aplikacji (i odwrotnie).
+            { name: 'content', test: /[\\/]content[\\/].+\.ya?ml$/ },
           ],
         },
       },

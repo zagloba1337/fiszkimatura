@@ -89,7 +89,13 @@ export const pairsSchema = z.object({
   ...base,
   type: z.literal('pairs'),
   prompt: text,
-  pairs: z.array(z.tuple([text, text])).min(3).max(8),
+  pairs: z
+    .array(z.tuple([text, text]))
+    .min(3)
+    .max(8)
+    // Gra dopasowuje po pozycji — powtórzony tekst w kolumnie dałby „błąd” za poprawny wybór.
+    .refine((p) => new Set(p.map((x) => x[0])).size === p.length, 'powtórzony tekst w lewej kolumnie par')
+    .refine((p) => new Set(p.map((x) => x[1])).size === p.length, 'powtórzony tekst w prawej kolumnie par'),
 });
 
 /** Układanie w poprawnej kolejności — `items` podajemy w kolejności poprawnej. */
