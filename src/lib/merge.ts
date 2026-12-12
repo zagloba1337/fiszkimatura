@@ -1,4 +1,5 @@
 import type { ItemStat, ProgressState } from './progress';
+import type { Sched } from './schedule';
 import type { StoredCard } from './srs';
 
 /**
@@ -11,6 +12,8 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
   return {
     version: 2,
     items: pickNewer(a.items, b.items, (s: ItemStat) => s.last),
+    rep: pickNewer(a.rep ?? {}, b.rep ?? {}, (s: Sched) => s.last),
+    tick: Math.max(a.tick ?? 0, b.tick ?? 0),
     srs: pickNewer(a.srs, b.srs, (s: StoredCard) => s.last_review ?? 0),
     days: maxOf(a.days, b.days),
     newCards: maxOf(a.newCards, b.newCards),

@@ -1,19 +1,16 @@
 import { CircleUser, Flame, Layers, Target, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { activeSubjects, itemsIn, topicsOf } from '../content';
+import { activeSubjects } from '../content';
 import { SUBJECTS } from '../content/subjects';
 import { SubjectIcon } from '../components/icons';
 import { useAccount } from '../lib/account';
 import { dayKey, streakOf, useProgress } from '../lib/progress';
-import { planReview } from '../lib/review';
 
 export function Home() {
   const progress = useProgress();
   const account = useAccount();
   const streak = streakOf(progress.days);
   const today = progress.days[dayKey()] ?? 0;
-  const plan = planReview(itemsIn({ kind: 'all' }), progress);
-  const toReview = plan.due.length + plan.fresh.length;
 
   return (
     <main className="page">
@@ -53,7 +50,6 @@ export function Home() {
           <Link to="/review/all" className="btn btn--ghost">
             <Layers aria-hidden size={18} strokeWidth={2.5} />
             Powtórki
-            {toReview > 0 && <span className="count-badge">{toReview}</span>}
           </Link>
           <Link to="/sprint/all" className="btn btn--ghost">
             <Zap aria-hidden size={18} strokeWidth={2.5} />
@@ -74,9 +70,6 @@ export function Home() {
         <ul className="subject-grid">
           {activeSubjects(progress.subjects?.ids).map((id) => {
             const s = SUBJECTS[id];
-            const items = itemsIn({ kind: 'subject', subject: s.id });
-            const seen = items.filter(({ item }) => progress.items[item.id]?.seen).length;
-            const pct = items.length ? Math.round((seen / items.length) * 100) : 0;
             return (
               <li key={s.id}>
                 <Link to={`/s/${s.id}`} className="subject-card">
@@ -84,12 +77,7 @@ export function Home() {
                     <SubjectIcon subject={s.id} size={26} />
                   </span>
                   <span className="subject-card__name">{s.name}</span>
-                  <span className="subject-card__meta">
-                    poziom {s.level} · {topicsOf(s.id).length} dz. · {items.length} poz.
-                  </span>
-                  <span className="meter" aria-label={`Przerobione ${pct}%`}>
-                    <span style={{ width: `${pct}%` }} />
-                  </span>
+                  <span className="subject-card__meta">poziom {s.level}</span>
                 </Link>
               </li>
             );

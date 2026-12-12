@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { itemsIn, type Scope } from '../content';
 import { countTypes, SESSION_MODES, sessionLink, type SessionMode } from '../lib/modes';
 import { useProgress } from '../lib/progress';
-import { planReview } from '../lib/review';
 import { scopeParam } from '../lib/scope';
 
 interface Mode {
@@ -11,7 +10,6 @@ interface Mode {
   name: string;
   desc: string;
   primary?: boolean;
-  badge?: string;
   icon: LucideIcon;
 }
 
@@ -22,7 +20,6 @@ export function ModeList({ scope }: { scope: Scope }) {
   const progress = useProgress();
   const items = itemsIn(scope);
   const param = scopeParam(scope);
-  const plan = planReview(items, progress);
   const flashcards = countTypes(items, ['flashcard']);
   const quizQs = countTypes(items, ['mcq', 'tf']);
 
@@ -30,14 +27,7 @@ export function ModeList({ scope }: { scope: Scope }) {
     { to: `/feed/${param}`, name: 'Feed', desc: 'Teoria i pytania. Częściej to, czego jeszcze nie umiesz', primary: true, icon: GalleryVerticalEnd },
   ];
   if (flashcards > 0) {
-    const todo = plan.due.length + plan.fresh.length;
-    modes.push({
-      to: `/review/${param}`,
-      name: 'Powtórki fiszek',
-      desc: todo > 0 ? `${plan.due.length} do powtórki · ${plan.fresh.length} nowych` : 'Na dziś wszystko powtórzone',
-      badge: todo > 0 ? String(todo) : undefined,
-      icon: Layers,
-    });
+    modes.push({ to: `/review/${param}`, name: 'Powtórki fiszek', desc: 'To, co sprawia kłopot, wraca szybciej', icon: Layers });
   }
   if (quizQs >= 4) {
     const best = progress.best[`sprint:${param}`];
@@ -46,7 +36,7 @@ export function ModeList({ scope }: { scope: Scope }) {
   for (const m of Object.keys(SESSION_MODES) as SessionMode[]) {
     const meta = SESSION_MODES[m];
     const n = countTypes(items, meta.types);
-    if (n > 0) modes.push({ to: sessionLink(m, scope), name: meta.title, desc: `${meta.desc} · ${n}`, icon: SESSION_ICONS[m] });
+    if (n > 0) modes.push({ to: sessionLink(m, scope), name: meta.title, desc: meta.desc, icon: SESSION_ICONS[m] });
   }
 
   return (
@@ -58,10 +48,7 @@ export function ModeList({ scope }: { scope: Scope }) {
               <m.icon aria-hidden size={22} strokeWidth={2.25} />
             </span>
             <span className="mode__text">
-              <span className="mode__name">
-                {m.name}
-                {m.badge && <span className="count-badge" aria-label={`${m.badge} do zrobienia`}>{m.badge}</span>}
-              </span>
+              <span className="mode__name">{m.name}</span>
               <span className="mode__desc">{m.desc}</span>
             </span>
             <ChevronRight className="mode__chevron" aria-hidden size={20} strokeWidth={2.5} />

@@ -5,21 +5,15 @@ import { itemsIn, type ItemRef, type Scope } from '../content';
 import { FlipCard } from '../components/Cards';
 import { ItemFooter } from '../components/ItemFooter';
 import { SubjectChip, subjectStyle } from '../components/SubjectChip';
-import { getProgress, gradeCard } from '../lib/progress';
+import { advance, getProgress, recordAnswer } from '../lib/progress';
 import { planReview } from '../lib/review';
-import { formatIn, previewDue, Rating, type Grade } from '../lib/srs';
 import { parseScope, scopeBackLink, scopeLabel } from '../lib/scope';
 import { NotFound } from './NotFound';
 
-const GRADES: { grade: Grade; label: string; cls: string }[] = [
-  { grade: Rating.Again, label: 'Nie pamiętam', cls: 'grade--again' },
-  { grade: Rating.Hard, label: 'Trudne', cls: 'grade--hard' },
-  { grade: Rating.Good, label: 'Dobrze', cls: 'grade--good' },
-  { grade: Rating.Easy, label: 'Łatwe', cls: 'grade--easy' },
+const GRADES: { known: boolean; label: string; when: string; cls: string }[] = [
+  { known: false, label: 'Nie pamiętam', when: 'wróci niedługo', cls: 'grade--again' },
+  { known: true, label: 'Pamiętam', when: 'wróci później', cls: 'grade--good' },
 ];
-
-/** Karta, która po ocenie wraca w ciągu tylu minut, zostaje w bieżącej sesji. */
-const REQUEUE_WINDOW = 20 * 60 * 1000;
 
 export function ReviewScreen() {
   const { scope: raw } = useParams();
@@ -37,34 +31,26 @@ function Review({ scope }: { scope: Scope }) {
   const back = scopeBackLink(scope);
   const current = queue[0];
 
-  function grade(g: Grade) {
-    const id = current.item.id;
-    gradeCard(id, g);
+  // Ocena ustawia termin powtórki; w tej sesji fiszka już nie wraca.
+  function grade(known: boolean) {
+    advance();
+    recordAnswer(current.item.id, known);
     done.current++;
-    const due = getProgress().srs[id]?.due ?? 0;
-    setQueue((q) => {
-      const rest = q.slice(1);
-      return due - Date.now() < REQUEUE_WINDOW ? [...rest, q[0]] : rest;
-    });
+    setQueue((q) => q.slice(1));
     setFlipped(false);
   }
 
   if (!current) {
-    const nextDue = planReview(itemsIn(scope), getProgress()).nextDue;
     return (
       <main className="page center quiz-end">
         <p className="eyebrow">{scopeLabel(scope)}</p>
         <h1 className="page-title">{done.current > 0 ? 'Na dziś koniec powtórek' : 'Nic do powtórki'}</h1>
-        <p className="muted">
-          {done.current > 0 && `Ocenione fiszki: ${done.current}. `}
-          {nextDue ? `Następne powtórki za ${formatIn(nextDue - Date.now())}.` : 'Nowe fiszki pojawią się, gdy dojdą treści.'}
-        </p>
+        <p className="muted">Fiszki wrócą same, kiedy przyjdzie na nie pora. W międzyczasie możesz przewijać feed.</p>
         <Link to={back} className="btn btn--primary">Wróć</Link>
       </main>
     );
   }
 
-  const previews = previewDue(getProgress().srs[current.item.id]);
   const item = current.item;
   if (item.type !== 'flashcard') return null;
 
@@ -73,7 +59,7 @@ function Review({ scope }: { scope: Scope }) {
       <div className="quiz-top">
         <Link to={back} className="icon-btn" aria-label="Zakończ powtórki"><X aria-hidden strokeWidth={2.5} /></Link>
         <span className="feed-bar__title">Powtórki · {scopeLabel(scope)}</span>
-        <span className="muted" aria-label="Zostało w tej sesji">{queue.length}</span>
+        <span aria-hidden />
       </div>
       <article className="item">
         <header className="item__head">
@@ -90,10 +76,10 @@ function Review({ scope }: { scope: Scope }) {
           </button>
         ) : (
           <div className="grades" role="group" aria-label="Jak dobrze pamiętasz?">
-            {GRADES.map(({ grade: g, label, cls }) => (
-              <button key={g} type="button" className={`grade ${cls}`} onClick={() => grade(g)}>
+            {GRADES.map(({ known, label, when, cls }) => (
+              <button key={label} type="button" className={`grade ${cls}`} onClick={() => grade(known)}>
                 <span className="grade__label">{label}</span>
-                <span className="grade__when">{formatIn(previews[g] - Date.now())}</span>
+                <span className="grade__when">{when}</span>
               </button>
             ))}
           </div>

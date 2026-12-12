@@ -44,11 +44,21 @@ items:
     type: card
     difficulty: 2
     cke: I.1.3
-    title: Oda i hymn
+    title: Oda
     body: |-
-      **Oda**: utwór liryczny o **podniosłym** stylu, wysławiający osobę, ideę, wartość lub wydarzenie; częste apostrofy i wykrzyknienia. Tradycja sięga Pindara i Horacego; przykład: „Oda do młodości” Mickiewicza.
+      Utwór liryczny o **podniosłym** stylu, wysławiający osobę, ideę, wartość lub wydarzenie; częste apostrofy i wykrzyknienia.
 
-      **Hymn**: uroczysta pieśń pochwalna o tematyce religijnej lub patriotycznej, np. „Hymn do miłości ojczyzny” Krasickiego.
+      Tradycja sięga Pindara i Horacego; przykład: „Oda do młodości” Mickiewicza.
+
+  - id: pol-gat-033
+    type: card
+    difficulty: 1
+    cke: I.1.3
+    title: Hymn
+    body: |-
+      Uroczysta **pieśń pochwalna** o tematyce religijnej lub patriotycznej.
+
+      Przykład: „Hymn do miłości ojczyzny” Krasickiego, który sławi miłość ojczyzny jako świętą wartość: dla niej warto znosić więzy, kalectwo, nędzę, a nawet śmierć.
 
   - id: pol-gat-005
     type: card
@@ -70,6 +80,8 @@ items:
 
       Zwykle czterowiersze są opisowe lub narracyjne, a tercety refleksyjne. W polskiej literaturze sztandarowy przykład to „Sonety krymskie” Mickiewicza.
 
+      Odmiana angielska (szekspirowska) ma inny układ: trzy czterowiersze i końcowy dwuwiersz.
+
   - id: pol-gat-007
     type: card
     difficulty: 1
@@ -88,7 +100,9 @@ items:
     body: |-
       Gatunek **synkretyczny**: ma fabułę (epika), formę wierszowaną i nastrój (liryka), często dialogi (dramat).
 
-      Cechy: fantastyka, tajemniczość, ludowość, motyw winy i kary, przyroda jako siła sprawcza. W Polsce symbol początku romantyzmu: „Ballady i romanse” Mickiewicza (1822), w tym „Romantyczność”.
+      Cechy: fantastyka, tajemniczość, ludowość, motyw winy i kary, przyroda jako siła sprawcza.
+
+      Wywodzi się z poezji ludowej; przed polskimi romantykami uprawiali ją m.in. poeci niemieccy i angielscy. W Polsce symbol początku romantyzmu: „Ballady i romanse” Mickiewicza (1822), w tym „Romantyczność”.
 
   - id: pol-gat-009
     type: card
@@ -99,8 +113,8 @@ items:
       - **historyczna**: fabuła osadzona w przeszłości, np. „Potop” Sienkiewicza
       - **realistyczna**: wierny obraz społeczeństwa epoki, np. „Lalka” Prusa
       - **psychologiczna**: wnikliwa analiza przeżyć bohatera, np. „Zbrodnia i kara” Dostojewskiego
-      - **parabola**: fabuła o ukrytym, uniwersalnym sensie, np. „Dżuma” Camusa
-      - **antyutopia (dystopia)**: przerażająca wizja społeczeństwa przyszłości, np. państwa totalitarnego w „Roku 1984” Orwella
+      - **paraboliczna (parabola)**: fabuła ma dwa poziomy, dosłowny i przenośny; konkretna historia ilustruje uniwersalną prawdę o człowieku, np. „Dżuma” Camusa
+      - **antyutopia (dystopia)**: przerażająca wizja społeczeństwa przyszłości, np. państwa totalitarnego w „Roku 1984” Orwella; odwrotność utopii, czyli wizji społeczeństwa idealnego
 
   - id: pol-gat-010
     type: card
@@ -109,7 +123,7 @@ items:
     title: Odmiany dramatu
     body: |-
       - **tragedia**: konflikt prowadzi bohatera do nieuchronnej klęski (np. tragedia antyczna, szekspirowska)
-      - **komedia**: wywołuje śmiech, ośmiesza wady, kończy się pomyślnie (np. „Skąpiec” Moliera, komedia charakterów)
+      - **komedia**: wywołuje śmiech, ośmiesza wady, kończy się pomyślnie; w **komedii charakterów** źródłem komizmu jest przerysowana wada głównej postaci (np. skąpstwo Harpagona w „Skąpcu” Moliera)
       - **dramat romantyczny**: łamie klasyczne zasady, łączy realizm z fantastyką i tragizm z komizmem
       - **dramat symboliczny**: znaczenia ukryte w symbolach (np. „Wesele” Wyspiańskiego)
 
@@ -117,6 +131,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-002
     question: Który gatunek łączy cechy liryki, epiki i dramatu?
     options:
       - Ballada
@@ -130,6 +145,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-006
     question: Ile wersów ma sonet?
     options:
       - '14'
@@ -143,6 +159,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-004
     question: Utwór liryczny o podniosłym stylu, wysławiający osobę, ideę lub wydarzenie, to…
     options:
       - Oda
@@ -156,6 +173,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-003
     question: Która cecha jest typowa dla eposu?
     options:
       - Inwokacja i udział bogów w losach bohaterów
@@ -169,6 +187,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-009
     question: „Rok 1984” George’a Orwella to przykład…
     options:
       - Antyutopii (dystopii)
@@ -182,6 +201,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-001
     question: Która z cech NIE należy do dramatu?
     options:
       - Narrator opowiadający o zdarzeniach
@@ -195,6 +215,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-001
     statement: Dramat jest przeznaczony do wystawienia na scenie, a jego tekst dzieli się na tekst główny i poboczny.
     answer: true
     explanation: Tekst główny to wypowiedzi postaci, tekst poboczny to didaskalia (uwagi autora).
@@ -203,6 +224,7 @@ items:
     type: tf
     difficulty: 3
     cke: I.1.3
+    info: pol-gat-006
     statement: Sonet włoski składa się z trzech czterowierszy i końcowego dwuwiersza.
     answer: false
     explanation: Taki układ ma sonet angielski (szekspirowski). Sonet włoski to dwa czterowiersze i dwa tercety.
@@ -211,6 +233,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-001
     statement: Utwór epicki zawsze jest pisany prozą.
     answer: false
     explanation: Epika bywa wierszowana; „Iliada” czy „Pan Tadeusz” to utwory epickie pisane wierszem.
@@ -219,6 +242,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-007
     statement: Satyra ośmiesza wady ludzi lub społeczeństwa i ma cel dydaktyczny.
     answer: true
     explanation: Satyryk krytykuje, by skłonić odbiorcę do refleksji i poprawy.
@@ -227,6 +251,7 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-005
     statement: Charakterystycznym środkiem psalmów biblijnych jest paralelizm.
     answer: true
     explanation: W psalmach kolejne wersy często powtarzają budowę poprzednich, rozwijając lub przeciwstawiając ich treść.
@@ -235,6 +260,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-034
     front: Tren
     back: Utwór żałobny opłakujący zmarłego, wychwalający jego zalety i wyrażający żal. Najsłynniejszy polski cykl to „Treny” Jana Kochanowskiego.
 
@@ -242,6 +268,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-009
     front: Parabola (powieść paraboliczna)
     back: 'Utwór, w którym fabuła ma dwa poziomy, dosłowny i przenośny; konkretna historia ilustruje uniwersalną prawdę o człowieku. Przykład: „Dżuma” Camusa.'
 
@@ -249,6 +276,7 @@ items:
     type: flashcard
     difficulty: 3
     cke: I.1.3
+    info: pol-gat-035
     front: Powieść polifoniczna
     back: Powieść „wielogłosowa”, w której racje różnych bohaterów brzmią równorzędnie, a narrator nie narzuca jedynej prawdy. Termin Michaiła Bachtina, opisujący prozę Dostojewskiego.
 
@@ -256,6 +284,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-010
     front: Komedia charakterów
     back: Komedia, której źródłem komizmu jest przerysowana wada głównej postaci (np. skąpstwo Harpagona w „Skąpcu” Moliera).
 
@@ -263,31 +292,34 @@ items:
     type: cloze
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-002
     text: "Łączenie w jednym utworze cech liryki, epiki i dramatu nazywamy [[synkretyzmem]] rodzajowym."
 
   - id: pol-gat-027
     type: cloze
     difficulty: 1
     cke: I.1.3
+    info: pol-gat-006
     text: "Sonet włoski składa się z dwóch czterowierszy i dwóch [[tercetów|trójwierszy]]."
 
   - id: pol-gat-028
     type: pairs
     difficulty: 2
     cke: I.1.3
-    prompt: Dopasuj gatunek do przykładu
+    info: pol-gat-009
+    prompt: Dopasuj odmianę powieści do przykładu
     pairs:
-      - [Epos, „Iliada” Homera]
-      - [Sonet, „Sonety krymskie” Mickiewicza]
-      - [Ballada, „Romantyczność” Mickiewicza]
-      - [Oda, „Oda do młodości” Mickiewicza]
-      - [Hymn, „Hymn do miłości ojczyzny” Krasickiego]
-      - [Tren, utwory Kochanowskiego po śmierci Urszulki]
+      - [powieść historyczna, „Potop” Sienkiewicza]
+      - [powieść realistyczna, „Lalka” Prusa]
+      - [powieść psychologiczna, „Zbrodnia i kara” Dostojewskiego]
+      - [powieść paraboliczna, „Dżuma” Camusa]
+      - [antyutopia, „Rok 1984” Orwella]
 
   - id: pol-gat-029
     type: mcq
     difficulty: 3
     cke: I.1.3
+    info: pol-gat-008
     question: Dlaczego „Romantyczność” Mickiewicza uznaje się za utwór synkretyczny?
     options:
       - Ma fabułę i dialogi, a jednocześnie wierszowaną formę i liryczny nastrój
@@ -301,6 +333,7 @@ items:
     type: tf
     difficulty: 3
     cke: I.1.3
+    info: pol-gat-008
     statement: Ballada jako gatunek została wymyślona przez polskich romantyków.
     answer: false
     explanation: Ballada wywodzi się z ludowej poezji; przed Mickiewiczem uprawiali ją m.in. poeci niemieccy i angielscy. Polscy romantycy uczynili ją swoim sztandarowym gatunkiem.
@@ -309,6 +342,7 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-010
     statement: Dramat romantyczny przestrzega klasycznej zasady oddzielania tragizmu od komizmu i nie wprowadza fantastyki.
     answer: false
     explanation: Dramat romantyczny świadomie łamie klasyczne reguły, łącząc realizm z fantastyką oraz tragizm z komizmem.
@@ -317,6 +351,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-gat-010
     question: Do której odmiany dramatu zalicza się „Wesele” Wyspiańskiego?
     options:
       - dramatu symbolicznego
@@ -325,3 +360,69 @@ items:
       - tragedii szekspirowskiej
     answer: 0
     explanation: „Wesele” to dramat symboliczny, bo sens utworu odczytujemy z symboli (złoty róg, chochoł, osoby dramatu z drugiej części).
+
+  - id: pol-gat-034
+    type: card
+    difficulty: 1
+    cke: I.1.3
+    title: Tren
+    body: |-
+      Utwór żałobny, wywodzący się z antyku: **opłakuje zmarłego**, wychwala jego zalety i wyraża żal po stracie.
+
+      Najsłynniejszy polski cykl to „Treny” Jana Kochanowskiego (1580), 19 utworów po śmierci córki Urszulki. Kochanowski przełamał konwencję: tren poświęcano dotąd osobom wybitnym, a on opłakiwał małe dziecko.
+
+  - id: pol-gat-035
+    type: card
+    difficulty: 3
+    cke: I.1.3
+    title: Powieść polifoniczna
+    body: |-
+      Powieść „wielogłosowa”: racje różnych bohaterów brzmią **równorzędnie**, a narrator nie narzuca jedynej prawdy.
+
+      Termin Michaiła Bachtina, który tak opisał prozę Dostojewskiego, w tym „Zbrodnię i karę”.
+
+  - id: pol-gat-036
+    type: mcq
+    difficulty: 2
+    cke: I.1.3
+    info: pol-gat-033
+    question: Co wysławia Krasicki w „Hymnie do miłości ojczyzny”?
+    options:
+      - Miłość ojczyzny jako świętą wartość, dla której warto cierpieć i umrzeć
+      - Piękno przyrody ojczystej i spokój życia na wsi
+      - Mądrość i zasługi panującego króla
+      - Dawną świetność rycerstwa i jego zwycięstwa
+    answer: 0
+    explanation: Hymn to uroczysta pieśń pochwalna. Krasicki sławi w nim samą miłość ojczyzny, dla której warto znosić więzy, kalectwo, nędzę, a nawet śmierć.
+
+  - id: pol-gat-037
+    type: mcq
+    difficulty: 2
+    cke: I.1.3
+    info: pol-gat-034
+    question: Czym Jan Kochanowski przełamał konwencję trenu?
+    options:
+      - Opłakiwał małe dziecko, a nie osobę wybitną
+      - Napisał treny prozą, a nie wierszem
+      - Pominął w nich wyrażanie żalu po zmarłej
+      - Zwracał się w nich wyłącznie do bóstw antycznych
+    answer: 0
+    explanation: Tren poświęcano tradycyjnie osobom zasłużonym i wybitnym. Kochanowski poświęcił cykl 19 trenów swojej małej córce Urszulce.
+
+  - id: pol-gat-038
+    type: tf
+    difficulty: 3
+    cke: I.1.3
+    info: pol-gat-035
+    statement: W powieści polifonicznej narrator rozstrzyga, który z bohaterów ma rację.
+    answer: false
+    explanation: W powieści polifonicznej racje bohaterów brzmią równorzędnie, a narrator nie narzuca jedynej prawdy.
+
+  - id: pol-gat-039
+    type: tf
+    difficulty: 2
+    cke: I.1.3
+    info: pol-gat-009
+    statement: W powieści parabolicznej fabuła ma dwa poziomy znaczeń, dosłowny i przenośny.
+    answer: true
+    explanation: Konkretna historia (np. epidemia w Oranie w „Dżumie” Camusa) ilustruje uniwersalną prawdę o człowieku.

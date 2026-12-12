@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Elementy fizyki relatywistycznej i fizyka jądrowa.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-fizyka-jadrowa
 subject: fizyka
 title: Relatywistyka i fizyka jądrowa
@@ -10,26 +11,131 @@ items:
     type: card
     cke: XII.1
     difficulty: 1
-    title: Prędkość światła w próżni
+    title: Stałość prędkości światła
     body: |-
-      Prędkość światła w próżni $c$ jest jednakowa dla wszystkich obserwatorów: **nie zależy od ruchu źródła ani obserwatora**. Prędkości światła nie dodaje się do prędkości źródła, jak w mechanice klasycznej.
+      Prędkość światła w próżni $c \approx 3\cdot10^8\,\mathrm{m/s}$ jest jednakowa dla wszystkich obserwatorów: **nie zależy od ruchu źródła ani obserwatora**.
 
-      $c$ jest największą możliwą prędkością przekazu energii i informacji.
+      Prędkości światła nie dodaje się do prędkości źródła, jak w mechanice klasycznej. Ruch źródła zmienia tylko częstotliwość odbieranego światła (efekt Dopplera), a nie jego prędkość.
+
+  - id: fiz-jadro-014
+    type: mcq
+    cke: XII.1
+    info: fiz-jadro-001
+    difficulty: 3
+    question: Statek kosmiczny zbliża się do obserwatora z prędkością $0{,}5c$ i świeci w jego stronę reflektorem. Jaką prędkość światła z reflektora zmierzy obserwator?
+    options:
+      - $c$
+      - $1{,}5c$
+      - $0{,}5c$
+      - Zależy to od barwy światła
+    answer: 0
+    explanation: Prędkość światła w próżni jest jednakowa dla wszystkich obserwatorów i nie zależy od ruchu źródła. Zmieni się częstotliwość (efekt Dopplera), ale nie prędkość.
+
+  - id: fiz-jadro-037
+    type: tf
+    cke: XII.1
+    info: fiz-jadro-001
+    difficulty: 2
+    statement: Obserwator, który oddala się od źródła światła, zmierzy prędkość tego światła w próżni mniejszą niż $c$.
+    answer: false
+    explanation: Prędkość światła w próżni nie zależy od ruchu obserwatora ani źródła; zmienia się tylko odbierana częstotliwość.
+
+  - id: fiz-jadro-030
+    type: card
+    cke: XII.4
+    difficulty: 1
+    title: Prędkość graniczna
+    body: |-
+      Prędkość światła w próżni $c$ jest **największą możliwą prędkością przekazu energii i informacji**. Żaden sygnał ani ciało nie może poruszać się względem obserwatora szybciej niż $c$.
+
+  - id: fiz-jadro-038
+    type: tf
+    cke: XII.4
+    info: fiz-jadro-030
+    difficulty: 1
+    statement: Informację można przesłać szybciej niż z prędkością światła w próżni, jeśli użyje się odpowiednio silnego sygnału.
+    answer: false
+    explanation: Prędkość światła w próżni jest maksymalną prędkością przekazu energii i informacji, niezależnie od mocy sygnału.
 
   - id: fiz-jadro-002
     type: card
     cke: XII.2
     difficulty: 2
-    title: Energia całkowita i spoczynkowa
+    title: Energia całkowita cząstki
     body: |-
       Energia całkowita cząstki o masie $m$ poruszającej się z prędkością $v$:
-      $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}, \qquad E_0 = mc^2, \qquad E_k = E - E_0$$
+      $$E = \frac{mc^2}{\sqrt{1 - v^2/c^2}}, \qquad E_k = E - E_0$$
       gdzie:
-      - $E$: energia całkowita [J]; $E_0$: energia spoczynkowa [J]; $E_k$: energia kinetyczna [J]
-      - $m$: masa ciała (ta sama, którą zmierzymy w spoczynku) [kg]
+      - $E$: energia całkowita [J]; $E_0 = mc^2$: energia spoczynkowa [J]; $E_k$: energia kinetyczna [J]
+      - $m$: masa ciała [kg], ta sama, którą zmierzymy w spoczynku; nie zależy od prędkości (z prędkością rosną energia i pęd)
       - $v$: prędkość ciała [m/s]; $c$: prędkość światła w próżni [m/s]
 
       Gdy $v \to c$, energia rośnie nieograniczenie, więc ciała o niezerowej masie nie da się rozpędzić do prędkości światła.
+
+  - id: fiz-jadro-017
+    type: tf
+    cke: XII.2
+    info: fiz-jadro-002
+    difficulty: 3
+    statement: Ciało o niezerowej masie można rozpędzić do prędkości światła, jeśli dostarczy się mu odpowiednio dużo energii.
+    answer: false
+    explanation: 'Energia całkowita $mc^2/\sqrt{1-v^2/c^2}$ rośnie nieograniczenie, gdy $v$ zbliża się do $c$, więc potrzebna byłaby nieskończona energia.'
+
+  - id: fiz-jadro-025
+    type: tf
+    cke: XII.2
+    info: fiz-jadro-002
+    difficulty: 3
+    statement: We wzorze $E = \dfrac{mc^2}{\sqrt{1 - v^2/c^2}}$ symbol $m$ oznacza masę ciała, która nie zależy od jego prędkości.
+    answer: true
+    explanation: '$m$ to masa mierzona w spoczynku, czyli stała cecha ciała. Z prędkością rośnie energia całkowita i pęd, a nie masa.'
+
+  - id: fiz-jadro-039
+    type: mcq
+    cke: XII.2
+    info: fiz-jadro-002
+    difficulty: 2
+    question: Jak wyrazić relatywistyczną energię kinetyczną cząstki?
+    options:
+      - 'Jako różnicę energii całkowitej i energii spoczynkowej, $E - E_0$'
+      - 'Jako sumę energii całkowitej i energii spoczynkowej, $E + E_0$'
+      - 'Wzorem $\tfrac12 mv^2$ dla każdej prędkości'
+      - 'Jako energię spoczynkową $mc^2$'
+    answer: 0
+    explanation: 'Energia kinetyczna to nadwyżka energii całkowitej nad energią spoczynkową: $E_k = E - E_0$. Wzór $\tfrac12 mv^2$ jest tylko przybliżeniem dla prędkości dużo mniejszych od $c$.'
+
+  - id: fiz-jadro-031
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Równoważność masy i energii
+    body: |-
+      Każde ciało o masie $m$ ma **energię spoczynkową** $E_0 = mc^2$, także gdy się nie porusza.
+
+      Zmiana energii układu oznacza zmianę jego masy: $\Delta E = \Delta m\,c^2$, gdzie $\Delta E$ to energia pochłonięta lub wysłana przez układ [J], a $\Delta m$ to zmiana masy [kg]. Układ, który wysyła energię (np. w reakcji jądrowej), traci masę.
+
+  - id: fiz-jadro-040
+    type: mcq
+    cke: XII.3
+    info: fiz-jadro-031
+    difficulty: 2
+    question: Co oznacza $E_0$ we wzorze $E_0 = mc^2$?
+    options:
+      - Energię spoczynkową ciała
+      - Energię kinetyczną ciała
+      - Energię wiązania jądra
+      - Energię całkowitą ciała poruszającego się z prędkością $c$
+    answer: 0
+    explanation: 'Energię spoczynkową ma każde ciało o masie $m$, także nieruchome. Energię wiązania jądra opisuje $\Delta m\,c^2$, gdzie $\Delta m$ to deficyt masy.'
+
+  - id: fiz-jadro-041
+    type: tf
+    cke: XII.3
+    info: fiz-jadro-031
+    difficulty: 2
+    statement: Układ, który wysyła energię, nie zmienia swojej masy.
+    answer: false
+    explanation: 'Z $\Delta E = \Delta m\,c^2$ wynika, że wysłaniu energii towarzyszy ubytek masy układu; w zjawiskach codziennych jest on jednak niemierzalnie mały.'
 
   - id: fiz-jadro-003
     type: card
@@ -37,13 +143,52 @@ items:
     difficulty: 1
     title: Budowa jądra atomowego
     body: |-
-      Zapis $^{A}_{Z}\mathrm{X}$:
+      Jądro składa się z protonów i neutronów (nukleonów), a w obojętnym atomie wokół jądra jest tyle elektronów, ile protonów w jądrze. Zapis $^{A}_{Z}\mathrm{X}$:
 
-      - $Z$: liczba atomowa = liczba protonów,
+      - $Z$: liczba atomowa = liczba protonów (wyznacza pierwiastek),
       - $A$: liczba masowa = liczba nukleonów (protonów i neutronów),
-      - $N = A - Z$: liczba neutronów.
+      - $A - Z$: liczba neutronów.
 
       **Izotopy**: jądra tego samego pierwiastka (to samo $Z$) o różnej liczbie neutronów.
+
+  - id: fiz-jadro-021
+    type: mcq
+    cke: XII.5
+    info: fiz-jadro-003
+    difficulty: 1
+    question: Czym różnią się jądra dwóch izotopów tego samego pierwiastka?
+    options:
+      - Liczbą neutronów
+      - Liczbą protonów
+      - Liczbą elektronów w obojętnym atomie
+      - Rodzajem cząstek tworzących jądro
+    answer: 0
+    explanation: 'Izotopy mają to samo $Z$ (liczbę protonów, a więc i liczbę elektronów w obojętnym atomie), a różną liczbę neutronów, dlatego i różne liczby masowe $A$.'
+
+  - id: fiz-jadro-024
+    type: mcq
+    cke: XII.5
+    info: fiz-jadro-003
+    difficulty: 1
+    question: Co oznacza liczba $A$ w zapisie jądra $^{A}_{Z}\mathrm{X}$?
+    options:
+      - Liczbę nukleonów w jądrze
+      - Liczbę neutronów w jądrze
+      - Liczbę elektronów w obojętnym atomie
+      - Liczbę protonów w jądrze
+    answer: 0
+    explanation: 'Liczba masowa $A$ to łączna liczba protonów i neutronów. Protonów (i elektronów w obojętnym atomie) jest $Z$, neutronów $A - Z$.'
+
+  - id: fiz-jadro-042
+    type: pairs
+    cke: XII.5
+    info: fiz-jadro-003
+    difficulty: 1
+    prompt: 'Zapis jądra $^{A}_{Z}\mathrm{X}$: dopasuj wyrażenie do znaczenia'
+    pairs:
+      - ['$Z$', liczba protonów]
+      - ['$A$', liczba nukleonów]
+      - ['$A - Z$', liczba neutronów]
 
   - id: fiz-jadro-004
     type: card
@@ -53,9 +198,68 @@ items:
     body: |-
       Masa jądra jest mniejsza od sumy mas swobodnych nukleonów:
       $$\Delta m = Z m_p + (A-Z) m_n - m_j, \qquad E_w = \Delta m\,c^2$$
-      gdzie $\Delta m$ to deficyt masy [kg lub u], $m_p$, $m_n$ to masy protonu i neutronu, $m_j$ to masa jądra, a $E_w$ to energia wiązania [J lub MeV], czyli energia potrzebna do rozbicia jądra na swobodne nukleony.
+      gdzie $\Delta m$ to deficyt masy [kg lub u], $m_p$, $m_n$ to masy protonu i neutronu, $m_j$ to masa jądra, a $E_w$ to energia wiązania [J lub MeV].
 
-      Miarą trwałości jądra jest energia wiązania **na nukleon**, największa dla jąder w okolicy żelaza.
+      **Energia wiązania** to energia potrzebna do rozbicia jądra na swobodne nukleony; tyle samo energii wydziela się przy powstaniu jądra z nukleonów.
+
+  - id: fiz-jadro-018
+    type: flashcard
+    cke: XII.7
+    info: fiz-jadro-004
+    difficulty: 2
+    front: Energia wiązania jądra
+    back: 'Energia potrzebna do rozdzielenia jądra na swobodne nukleony (i wydzielana przy jego powstaniu z nich): $E_w = \Delta m\,c^2$.'
+
+  - id: fiz-jadro-028
+    type: tf
+    cke: XII.8
+    info: fiz-jadro-004
+    difficulty: 2
+    statement: We wzorze $E_w = \Delta m\,c^2$ symbol $\Delta m$ oznacza masę jądra.
+    answer: false
+    explanation: To deficyt masy, czyli różnica między sumą mas swobodnych nukleonów a masą jądra. Masa jądra jest od tej sumy mniejsza właśnie o $\Delta m$.
+
+  - id: fiz-jadro-043
+    type: tf
+    cke: XII.8
+    info: fiz-jadro-004
+    difficulty: 2
+    statement: Masa jądra atomowego jest większa od sumy mas swobodnych protonów i neutronów, z których się składa.
+    answer: false
+    explanation: 'Jest mniejsza o deficyt masy $\Delta m$, który odpowiada energii wiązania $\Delta m\,c^2$.'
+
+  - id: fiz-jadro-032
+    type: card
+    cke: XII.7
+    difficulty: 3
+    title: Energia wiązania na nukleon
+    body: |-
+      Miarą trwałości jądra jest energia wiązania **przypadająca na jeden nukleon**. Jest największa dla jąder średnich, w okolicy żelaza, a mniejsza dla jąder lekkich i ciężkich.
+
+      Dlatego energię wydzielają dwa procesy: **rozszczepienie** ciężkich jąder i **synteza** lekkich. W obu produkty są silniej związane (większa energia wiązania na nukleon), więc mają mniejszą łączną masę, a ubytek masy wydziela się jako energia $\Delta m\,c^2$.
+
+  - id: fiz-jadro-013
+    type: mcq
+    cke: XII.7
+    info: fiz-jadro-032
+    difficulty: 3
+    question: Dlaczego zarówno rozszczepienie ciężkich jąder, jak i synteza lekkich wydzielają energię?
+    options:
+      - Bo produkty mają większą energię wiązania na nukleon, a więc mniejszą łączną masę
+      - Bo produkty mają większą łączną masę niż substraty
+      - Bo podczas reakcji część nukleonów znika
+      - Bo energię dostarczają neutrony z zewnątrz
+    answer: 0
+    explanation: Energia wiązania na nukleon rośnie w stronę jąder średnich (okolice żelaza). Przejście do silniej związanych jąder oznacza ubytek masy, który wydziela się jako energia $\Delta m\,c^2$. Liczba nukleonów jest zachowana.
+
+  - id: fiz-jadro-044
+    type: tf
+    cke: XII.7
+    info: fiz-jadro-032
+    difficulty: 2
+    statement: Energia wiązania przypadająca na jeden nukleon jest największa dla najcięższych jąder, np. uranu.
+    answer: false
+    explanation: Jest największa dla jąder średnich, w okolicy żelaza. Dlatego rozszczepienie ciężkiego jądra uranu wydziela energię.
 
   - id: fiz-jadro-005
     type: card
@@ -69,7 +273,38 @@ items:
       - ładunek elektryczny (suma liczb atomowych),
       - energia całkowita (razem z energią spoczynkową).
 
-      Gdy masa produktów jest mniejsza od masy substratów, reakcja wydziela energię $\Delta m\,c^2$.
+      Suma mas spoczynkowych **nie** jest zachowana. Gdy masa produktów jest mniejsza od masy substratów, reakcja wydziela energię $\Delta m\,c^2$.
+
+  - id: fiz-jadro-029
+    type: tf
+    cke: XII.6
+    info: fiz-jadro-005
+    difficulty: 1
+    statement: W reakcji jądrowej suma liczb masowych substratów jest równa sumie liczb masowych produktów.
+    answer: true
+    explanation: 'Zachowana jest liczba nukleonów (a także ładunek, czyli suma liczb atomowych). Nie jest natomiast zachowana suma mas; różnica $\Delta m$ odpowiada wydzielonej lub pochłoniętej energii.'
+
+  - id: fiz-jadro-045
+    type: mcq
+    cke: XII.6
+    info: fiz-jadro-005
+    difficulty: 2
+    question: Która wielkość NIE jest zachowana w reakcji jądrowej?
+    options:
+      - Suma mas spoczynkowych cząstek
+      - Liczba nukleonów
+      - Ładunek elektryczny
+      - Energia całkowita
+    answer: 0
+    explanation: 'Masa spoczynkowa produktów może być mniejsza lub większa od masy substratów; różnica odpowiada energii wydzielonej lub pochłoniętej ($\Delta m\,c^2$).'
+
+  - id: fiz-jadro-046
+    type: cloze
+    cke: XII.6
+    info: fiz-jadro-005
+    difficulty: 2
+    text: 'W reakcji $^{14}_{7}\mathrm{N} + {}^{4}_{2}\mathrm{He} \to {}^{17}_{8}\mathrm{O} + {}^{1}_{1}\mathrm{X}$ cząstką X jest [[proton]].'
+    explanation: 'Liczby masowe: $14 + 4 = 17 + 1$, liczby atomowe: $7 + 2 = 8 + 1$. Cząstka o $A = 1$ i $Z = 1$ to proton.'
 
   - id: fiz-jadro-006
     type: card
@@ -78,48 +313,14 @@ items:
     title: Rozpady promieniotwórcze
     body: |-
       - **α**: jądro emituje jądro helu $^4_2\mathrm{He}$, więc $A$ maleje o 4, a $Z$ o 2.
-      - **β⁻**: neutron zamienia się w proton, emitowane są elektron i antyneutrino; $Z$ rośnie o 1, $A$ bez zmian.
+      - **β⁻**: w jądrze neutron zamienia się w proton, emitowane są elektron i antyneutrino; $Z$ rośnie o 1, $A$ bez zmian. Elektron nie pochodzi z powłok atomu.
       - **β⁺**: proton zamienia się w neutron, emitowane są pozyton i neutrino; $Z$ maleje o 1, $A$ bez zmian.
       - **γ**: wzbudzone jądro emituje foton; $A$ i $Z$ bez zmian.
-
-  - id: fiz-jadro-007
-    type: card
-    cke: XII.9
-    difficulty: 2
-    title: Właściwości promieniowania jądrowego
-    body: |-
-      **Przenikliwość**: α zatrzymuje kartka papieru, β kilka milimetrów aluminium, γ osłabia dopiero gruba warstwa ołowiu lub betonu.
-
-      **Jonizacja**: najsilniej jonizuje promieniowanie α.
-
-      W polu magnetycznym cząstki α i β⁻ odchylają się w przeciwne strony, a γ się nie odchyla.
-
-      Promieniowanie jonizujące uszkadza komórki i DNA organizmów żywych.
-
-  - id: fiz-jadro-008
-    type: card
-    cke: XII.12
-    difficulty: 2
-    title: Czas połowicznego rozpadu
-    body: |-
-      Rozpad jest **przypadkowy**: nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie $T_{1/2}$ rozpada się połowa jąder:
-      $$N(t) = N_0\left(\tfrac12\right)^{t/T_{1/2}}$$
-      gdzie $N_0$ to początkowa liczba jąder, $N(t)$ to liczba jąder nierozpadniętych po czasie $t$, a $T_{1/2}$ to czas połowicznego rozpadu (w tablicach CKE oznaczony po prostu $T$).
-      **Datowanie $^{14}$C**: w żywym organizmie udział $^{14}$C jest stały; po śmierci maleje ($T_{1/2} \approx 5730$ lat), co pozwala wyznaczyć wiek próbki.
-
-  - id: fiz-jadro-009
-    type: card
-    cke: XII.15
-    difficulty: 2
-    title: Rozszczepienie i synteza jąder
-    body: |-
-      **Rozszczepienie**: jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra, emitując 2–3 neutrony i energię. **Reakcja łańcuchowa** zachodzi, gdy uwolnione neutrony wywołują kolejne rozszczepienia; potrzebna jest co najmniej masa krytyczna materiału.
-
-      **Synteza termojądrowa**: łączenie lekkich jąder; w gwiazdach wodór przemienia się w hel. Wymaga bardzo wysokiej temperatury.
 
   - id: fiz-jadro-010
     type: mcq
     cke: XII.9
+    info: fiz-jadro-006
     difficulty: 1
     question: Jak zmieniają się liczba masowa $A$ i liczba atomowa $Z$ jądra w rozpadzie α?
     options:
@@ -133,6 +334,7 @@ items:
   - id: fiz-jadro-011
     type: mcq
     cke: XII.9
+    info: fiz-jadro-006
     difficulty: 2
     question: Co dzieje się w jądrze podczas rozpadu β⁻?
     options:
@@ -143,79 +345,10 @@ items:
     answer: 0
     explanation: Elektron β⁻ powstaje w jądrze przy przemianie neutronu w proton, a nie pochodzi z powłok elektronowych. Liczba nukleonów się nie zmienia.
 
-  - id: fiz-jadro-012
-    type: mcq
-    cke: XII.12
-    difficulty: 2
-    question: Jaka część jąder izotopu promieniotwórczego pozostanie w próbce po czasie równym trzem okresom połowicznego rozpadu?
-    options:
-      - 1/8
-      - 1/3
-      - 1/6
-      - Nie pozostanie żadne
-    answer: 0
-    explanation: 'Po każdym okresie połowicznego rozpadu zostaje połowa jąder: $\tfrac12\cdot\tfrac12\cdot\tfrac12 = \tfrac18$.'
-
-  - id: fiz-jadro-013
-    type: mcq
-    cke: XII.7
-    difficulty: 3
-    question: Dlaczego zarówno rozszczepienie ciężkich jąder, jak i synteza lekkich wydzielają energię?
-    options:
-      - Bo produkty mają większą energię wiązania na nukleon, a więc mniejszą łączną masę
-      - Bo produkty mają większą łączną masę niż substraty
-      - Bo podczas reakcji część nukleonów znika
-      - Bo energię dostarczają neutrony z zewnątrz
-    answer: 0
-    explanation: Energia wiązania na nukleon rośnie w stronę jąder średnich (okolice żelaza). Przejście do silniej związanych jąder oznacza ubytek masy, który wydziela się jako energia $\Delta m\,c^2$.
-
-  - id: fiz-jadro-014
-    type: mcq
-    cke: XII.1
-    difficulty: 3
-    question: Statek kosmiczny zbliża się do obserwatora z prędkością $0{,}5c$ i świeci w jego stronę reflektorem. Jaką prędkość światła z reflektora zmierzy obserwator?
-    options:
-      - $c$
-      - $1{,}5c$
-      - $0{,}5c$
-      - Zależy to od barwy światła
-    answer: 0
-    explanation: Prędkość światła w próżni jest jednakowa dla wszystkich obserwatorów i nie zależy od ruchu źródła. Zmieni się częstotliwość (efekt Dopplera), ale nie prędkość.
-
-  - id: fiz-jadro-015
-    type: tf
-    cke: XII.12
-    difficulty: 1
-    statement: Czas połowicznego rozpadu izotopu zależy od liczby jąder w próbce.
-    answer: false
-    explanation: To stała cecha danego izotopu. Od liczby jąder zależy tylko aktywność próbki, czyli liczba rozpadów w jednostce czasu.
-
-  - id: fiz-jadro-016
-    type: tf
-    cke: XII.11
-    difficulty: 2
-    statement: Znając czas połowicznego rozpadu, można przewidzieć, kiedy rozpadnie się konkretne jądro.
-    answer: false
-    explanation: Rozpad jest procesem przypadkowym. Czas połowicznego rozpadu opisuje tylko statystyczne zachowanie dużej liczby jąder.
-
-  - id: fiz-jadro-017
-    type: tf
-    cke: XII.2
-    difficulty: 3
-    statement: Ciało o niezerowej masie można rozpędzić do prędkości światła, jeśli dostarczy się mu odpowiednio dużo energii.
-    answer: false
-    explanation: 'Energia całkowita $mc^2/\sqrt{1-v^2/c^2}$ rośnie nieograniczenie, gdy $v$ zbliża się do $c$, więc potrzebna byłaby nieskończona energia.'
-
-  - id: fiz-jadro-018
-    type: flashcard
-    cke: XII.7
-    difficulty: 2
-    front: Energia wiązania jądra
-    back: 'Energia potrzebna do rozdzielenia jądra na swobodne nukleony (i wydzielana przy jego powstaniu z nich): $E_w = \Delta m\,c^2$.'
-
   - id: fiz-jadro-019
     type: pairs
     cke: XII.9
+    info: fiz-jadro-006
     difficulty: 1
     prompt: Dopasuj przemianę jądrową do jej opisu
     pairs:
@@ -224,30 +357,55 @@ items:
       - [Rozpad β⁺, Proton zamienia się w neutron]
       - [Emisja γ, Wzbudzone jądro emituje foton]
 
+  - id: fiz-jadro-033
+    type: card
+    cke: XII.10
+    difficulty: 2
+    title: Jądra stabilne i niestabilne, promieniowanie γ
+    body: |-
+      Jądro **stabilne** nie ulega samorzutnym przemianom. Jądro **niestabilne** (promieniotwórcze) samorzutnie się rozpada, emitując promieniowanie.
+
+      Po rozpadzie α lub β nowe jądro często zostaje w **stanie wzbudzonym**. Przechodząc do stanu o niższej energii, emituje foton o dużej energii: to promieniowanie γ. Liczby $A$ i $Z$ się przy tym nie zmieniają.
+
   - id: fiz-jadro-020
     type: tf
     cke: XII.10
+    info: fiz-jadro-033
     difficulty: 2
     statement: Emisja promieniowania γ nie zmienia ani liczby masowej, ani liczby atomowej jądra.
     answer: true
     explanation: Foton nie ma ładunku i nie jest nukleonem; jądro przechodzi tylko ze stanu wzbudzonego do stanu o niższej energii.
 
-  - id: fiz-jadro-021
+  - id: fiz-jadro-047
     type: mcq
-    cke: XII.5
-    difficulty: 1
-    question: Czym różnią się jądra dwóch izotopów tego samego pierwiastka?
+    cke: XII.10
+    info: fiz-jadro-033
+    difficulty: 2
+    question: Jak powstaje promieniowanie γ?
     options:
-      - Liczbą neutronów
-      - Liczbą protonów
-      - Liczbą elektronów w obojętnym atomie
-      - Rodzajem cząstek tworzących jądro
+      - Jądro w stanie wzbudzonym przechodzi do stanu o niższej energii
+      - Elektron w atomie przechodzi na niższy poziom energetyczny
+      - Neutron w jądrze zamienia się w proton
+      - Jądro emituje jądro helu
     answer: 0
-    explanation: 'Izotopy mają to samo $Z$ (liczbę protonów, a więc i liczbę atomową oraz liczbę elektronów w obojętnym atomie), a różną liczbę neutronów, dlatego i różne liczby masowe $A$.'
+    explanation: 'Promieniowanie γ to fotony emitowane przez wzbudzone jądra. Przejścia elektronów w atomie dają fotony o znacznie mniejszych energiach (np. światło), a przemiana neutronu w proton i emisja jądra helu to rozpady β⁻ i α.'
+
+  - id: fiz-jadro-007
+    type: card
+    cke: XII.9
+    difficulty: 2
+    title: Właściwości promieniowania jądrowego
+    body: |-
+      **Przenikliwość**: α zatrzymuje kartka papieru, β kilka milimetrów aluminium, γ osłabia dopiero gruba warstwa ołowiu lub betonu.
+
+      **Jonizacja**: najsilniej jonizuje promieniowanie α (ciężkie cząstki o ładunku $+2e$ szybko tracą energię na jonizację), najsłabiej γ.
+
+      W polu magnetycznym cząstki α i β⁻ odchylają się w przeciwne strony, a γ (fotony bez ładunku) się nie odchyla.
 
   - id: fiz-jadro-022
     type: mcq
     cke: XII.9
+    info: fiz-jadro-007
     difficulty: 1
     question: Które promieniowanie najsilniej jonizuje, a jednocześnie ma najmniejszą przenikliwość?
     options:
@@ -258,77 +416,213 @@ items:
     answer: 0
     explanation: Cząstki α są ciężkie i mają ładunek +2e, więc na krótkiej drodze jonizują bardzo wiele atomów i szybko tracą energię; zatrzymuje je kartka papieru. Promieniowanie γ jest najbardziej przenikliwe.
 
+  - id: fiz-jadro-048
+    type: tf
+    cke: XII.9
+    info: fiz-jadro-007
+    difficulty: 2
+    statement: Promieniowanie γ odchyla się w polu magnetycznym w tę samą stronę co cząstki β⁻.
+    answer: false
+    explanation: Promieniowanie γ to fotony bez ładunku, więc pole magnetyczne go nie odchyla. Cząstki α i β⁻ odchylają się w przeciwne strony.
+
+  - id: fiz-jadro-034
+    type: card
+    cke: XII.13
+    difficulty: 1
+    title: Promieniowanie jonizujące a organizmy
+    body: |-
+      Promieniowanie jonizujące jonizuje cząsteczki w komórkach i może uszkodzić je oraz DNA. Skutki zależą od **dawki**, rodzaju promieniowania i napromienionych narządów.
+
+      Źródło promieniowania α jest groźne głównie wtedy, gdy dostanie się do wnętrza organizmu (np. z wdychanym powietrzem), bo z zewnątrz zatrzymuje je naskórek. Kontrolowane dawki wykorzystuje medycyna, np. w radioterapii nowotworów.
+
+  - id: fiz-jadro-049
+    type: tf
+    cke: XII.13
+    info: fiz-jadro-034
+    difficulty: 2
+    statement: Źródło promieniowania α jest szczególnie groźne, gdy dostanie się do wnętrza organizmu.
+    answer: true
+    explanation: Z zewnątrz cząstki α zatrzymuje naskórek, ale wewnątrz organizmu silnie jonizują pobliskie komórki.
+
+  - id: fiz-jadro-050
+    type: mcq
+    cke: XII.13
+    info: fiz-jadro-034
+    difficulty: 1
+    question: Dlaczego promieniowanie jonizujące jest szkodliwe dla organizmów żywych?
+    options:
+      - Jonizuje cząsteczki w komórkach i może uszkodzić DNA
+      - Zawsze podgrzewa tkanki do wysokiej temperatury
+      - Zamienia wodę w organizmie w ciężką wodę
+      - Wywołuje rozszczepienie jąder węgla w tkankach
+    answer: 0
+    explanation: Szkodliwość wynika z jonizacji cząsteczek w komórkach. Skutki zależą od dawki, rodzaju promieniowania i napromienionych narządów.
+
+  - id: fiz-jadro-008
+    type: card
+    cke: XII.12
+    difficulty: 2
+    title: Czas połowicznego rozpadu
+    body: |-
+      Rozpad jest **przypadkowy**: nie da się przewidzieć, kiedy rozpadnie się konkretne jądro. Statystycznie po czasie połowicznego rozpadu $T$ rozpada się połowa jąder:
+      $$N(t) = N_0\left(\tfrac12\right)^{t/T}$$
+      gdzie $N_0$ to początkowa liczba jąder, $N(t)$ to liczba jąder nierozpadniętych po czasie $t$, a $T$ to czas połowicznego rozpadu (w podręcznikach także $T_{1/2}$).
+
+      $T$ jest stałą cechą izotopu: nie zależy od liczby jąder w próbce. Od liczby jąder zależy aktywność, czyli liczba rozpadów w jednostce czasu.
+
+  - id: fiz-jadro-012
+    type: mcq
+    cke: XII.12
+    info: fiz-jadro-008
+    difficulty: 2
+    question: Jaka część jąder izotopu promieniotwórczego pozostanie w próbce po czasie równym trzem okresom połowicznego rozpadu?
+    options:
+      - 1/8
+      - 1/3
+      - 1/6
+      - Nie pozostanie żadne
+    answer: 0
+    explanation: 'Po każdym okresie połowicznego rozpadu zostaje połowa jąder: $\tfrac12\cdot\tfrac12\cdot\tfrac12 = \tfrac18$.'
+
+  - id: fiz-jadro-015
+    type: tf
+    cke: XII.12
+    info: fiz-jadro-008
+    difficulty: 1
+    statement: Czas połowicznego rozpadu izotopu zależy od liczby jąder w próbce.
+    answer: false
+    explanation: To stała cecha danego izotopu. Od liczby jąder zależy tylko aktywność próbki, czyli liczba rozpadów w jednostce czasu.
+
+  - id: fiz-jadro-016
+    type: tf
+    cke: XII.11
+    info: fiz-jadro-008
+    difficulty: 2
+    statement: Znając czas połowicznego rozpadu, można przewidzieć, kiedy rozpadnie się konkretne jądro.
+    answer: false
+    explanation: Rozpad jest procesem przypadkowym. Czas połowicznego rozpadu opisuje tylko statystyczne zachowanie dużej liczby jąder.
+
   - id: fiz-jadro-023
     type: mcq
     cke: XII.12
+    info: fiz-jadro-008
     difficulty: 2
-    question: Co oznacza symbol $T$ w zapisanym w tablicach CKE prawie rozpadu $N(t) = N_0\left(\tfrac12\right)^{t/T}$?
+    question: Co oznacza symbol $T$ w prawie rozpadu $N(t) = N_0\left(\tfrac12\right)^{t/T}$?
     options:
       - Czas połowicznego rozpadu
       - Temperaturę bezwzględną próbki
       - Czas, który upłynął od początku obserwacji
       - Czas, po którym rozpadną się wszystkie jądra
     answer: 0
-    explanation: 'Po czasie $t = T$ wykładnik wynosi 1 i zostaje połowa jąder. Czas od początku obserwacji to $t$. Rozpad nie zależy od temperatury, a „czasu rozpadu wszystkich jąder” nie da się podać, bo rozpad jest statystyczny.'
-
-  - id: fiz-jadro-024
-    type: mcq
-    cke: XII.5
-    difficulty: 1
-    question: Co oznacza liczba $A$ w zapisie jądra $^{A}_{Z}\mathrm{X}$?
-    options:
-      - Liczbę nukleonów w jądrze
-      - Liczbę neutronów w jądrze
-      - Masę atomową pierwiastka w jednostkach u
-      - Liczbę protonów w jądrze
-    answer: 0
-    explanation: 'Liczba masowa $A$ to łączna liczba protonów i neutronów, czyli liczba całkowita. Masa atomowa w u jest jej bliska, ale nie równa. Protonów jest $Z$, neutronów $A - Z$.'
-
-  - id: fiz-jadro-025
-    type: tf
-    cke: XII.2
-    difficulty: 3
-    statement: We wzorze $E = \dfrac{mc^2}{\sqrt{1 - v^2/c^2}}$ symbol $m$ oznacza masę ciała, która nie zależy od jego prędkości.
-    answer: true
-    explanation: 'W tablicach CKE (i we współczesnej fizyce) $m$ to masa mierzona w spoczynku, czyli stała cecha ciała. Z prędkością rośnie energia całkowita i pęd, a nie masa.'
+    explanation: 'Po czasie $t = T$ wykładnik wynosi 1 i zostaje połowa jąder. Czas od początku obserwacji to $t$. Czasu rozpadu wszystkich jąder nie da się podać, bo rozpad jest statystyczny.'
 
   - id: fiz-jadro-026
     type: pairs
-    cke: XII.5
+    cke: XII.12
+    info: fiz-jadro-008
     difficulty: 2
-    prompt: Dopasuj symbol z fizyki jądrowej i relatywistycznej do jego znaczenia
+    prompt: 'Prawo rozpadu: dopasuj symbol do znaczenia'
     pairs:
       - ['$N_0$', początkowa liczba jąder]
       - ['$N(t)$', liczba jąder nierozpadniętych po czasie t]
-      - ['$Z$', liczba protonów w jądrze]
-      - ['$A$', liczba nukleonów w jądrze]
-      - ['$\Delta m$', deficyt masy (kg lub u)]
-      - ['$E_0$', energia spoczynkowa (J)]
+      - ['$T$', czas połowicznego rozpadu]
+      - ['$t$', 'czas, który upłynął']
 
-  - id: fiz-jadro-027
-    type: flashcard
-    cke: I.2
+  - id: fiz-jadro-035
+    type: card
+    cke: XII.12
     difficulty: 2
-    front: Jakie znaczenia ma litera $N$?
-    back: |-
-      - $N(t)$, $N_0$: liczba jąder w prawie rozpadu,
-      - $N = A - Z$: liczba neutronów w jądrze,
-      - $N$: liczba zwojów zwojnicy lub uzwojenia transformatora,
-      - $F_N$: siła nacisku [N],
-      - N (pismo proste): niuton, jednostka siły.
+    title: Datowanie izotopem węgla 14C
+    body: |-
+      Żywy organizm wymienia węgiel z otoczeniem, więc udział promieniotwórczego $^{14}$C w jego węglu jest stały, taki jak w atmosferze.
 
-  - id: fiz-jadro-028
-    type: tf
-    cke: XII.8
+      Po śmierci wymiana ustaje, a $^{14}$C rozpada się (rozpad β⁻ do $^{14}$N) z czasem połowicznego rozpadu ok. 5730 lat. Porównując udział $^{14}$C w próbce z udziałem w żywych organizmach, wyznacza się czas od śmierci organizmu.
+
+  - id: fiz-jadro-051
+    type: mcq
+    cke: XII.12
+    info: fiz-jadro-035
     difficulty: 2
-    statement: We wzorze $E_w = \Delta m\,c^2$ symbol $\Delta m$ oznacza masę jądra.
-    answer: false
-    explanation: To deficyt masy, czyli różnica między sumą mas swobodnych nukleonów a masą jądra. Masa jądra jest od tej sumy mniejsza właśnie o $\Delta m$.
+    question: Dlaczego po śmierci organizmu udział izotopu $^{14}$C w jego szczątkach maleje?
+    options:
+      - Organizm przestaje pobierać węgiel z otoczenia, a $^{14}$C się rozpada
+      - Po śmierci $^{14}$C rozpada się szybciej niż w żywym organizmie
+      - $^{14}$C zamienia się w trwały izotop $^{12}$C
+      - $^{14}$C ulatnia się z martwych tkanek w postaci gazu
+    answer: 0
+    explanation: 'Rozpad zachodzi zawsze w tym samym tempie, ale za życia ubytek jest uzupełniany przez wymianę węgla z otoczeniem. $^{14}$C rozpada się (β⁻) do $^{14}$N, a nie do $^{12}$C.'
 
-  - id: fiz-jadro-029
+  - id: fiz-jadro-052
     type: tf
-    cke: XII.6
+    cke: XII.12
+    info: fiz-jadro-035
     difficulty: 1
-    statement: W reakcji jądrowej suma liczb masowych substratów jest równa sumie liczb masowych produktów.
+    statement: Metodą $^{14}$C określa się czas, jaki upłynął od śmierci organizmu, z którego pochodzi próbka.
     answer: true
-    explanation: 'Zachowana jest liczba nukleonów (a także ładunek, czyli suma liczb atomowych). Nie jest natomiast zachowana suma mas; różnica $\Delta m$ odpowiada wydzielonej lub pochłoniętej energii.'
+    explanation: Od śmierci udział $^{14}$C maleje zgodnie z prawem rozpadu, więc z jego wartości wyznacza się czas od śmierci.
+
+  - id: fiz-jadro-009
+    type: card
+    cke: XII.15
+    difficulty: 2
+    title: Rozszczepienie uranu i reakcja łańcuchowa
+    body: |-
+      **Rozszczepienie**: jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra, emitując 2 lub 3 neutrony i energię.
+
+      **Reakcja łańcuchowa** zachodzi, gdy uwolnione neutrony wywołują kolejne rozszczepienia. Potrzebna jest co najmniej **masa krytyczna** materiału: w mniejszej próbce zbyt wiele neutronów ucieka na zewnątrz i reakcja wygasa.
+
+  - id: fiz-jadro-053
+    type: mcq
+    cke: XII.15
+    info: fiz-jadro-009
+    difficulty: 1
+    question: Co wywołuje rozszczepienie jądra $^{235}$U w reaktorze jądrowym?
+    options:
+      - Pochłonięcie neutronu
+      - Pochłonięcie protonu
+      - Pochłonięcie elektronu
+      - Samorzutna emisja cząstki α
+    answer: 0
+    explanation: 'Jądro $^{235}$U po pochłonięciu neutronu rozpada się na dwa lżejsze jądra i kilka neutronów, które mogą wywołać kolejne rozszczepienia.'
+
+  - id: fiz-jadro-054
+    type: tf
+    cke: XII.15
+    info: fiz-jadro-009
+    difficulty: 2
+    statement: Reakcja łańcuchowa może się podtrzymywać w dowolnie małej próbce uranu $^{235}$U.
+    answer: false
+    explanation: Potrzebna jest co najmniej masa krytyczna. W mniejszej próbce zbyt wiele neutronów ucieka na zewnątrz, zanim wywoła kolejne rozszczepienia.
+
+  - id: fiz-jadro-036
+    type: card
+    cke: XII.17
+    difficulty: 2
+    title: Synteza termojądrowa w gwiazdach
+    body: |-
+      **Synteza termojądrowa** to łączenie lekkich jąder w cięższe. Źródłem energii Słońca i innych gwiazd jest przemiana wodoru w hel.
+
+      Wymaga bardzo wysokiej temperatury (miliony kelwinów): jądra muszą mieć dużą energię kinetyczną, żeby zbliżyć się mimo odpychania elektrycznego. Masa produktów jest mniejsza od masy substratów, a różnica wydziela się jako energia.
+
+  - id: fiz-jadro-055
+    type: tf
+    cke: XII.17
+    info: fiz-jadro-036
+    difficulty: 1
+    statement: Źródłem energii Słońca jest rozszczepienie ciężkich jąder.
+    answer: false
+    explanation: Słońce czerpie energię z syntezy termojądrowej, czyli przemiany wodoru w hel.
+
+  - id: fiz-jadro-056
+    type: mcq
+    cke: XII.17
+    info: fiz-jadro-036
+    difficulty: 2
+    question: Dlaczego synteza termojądrowa wymaga bardzo wysokiej temperatury?
+    options:
+      - Jądra muszą mieć dużą energię kinetyczną, żeby zbliżyć się mimo odpychania elektrycznego
+      - Wysoka temperatura rozbija jądra helu na protony
+      - W wysokiej temperaturze jądra wodoru pochłaniają neutrony
+      - Wysoka temperatura zwiększa masę jąder wodoru
+    answer: 0
+    explanation: 'Dodatnio naładowane jądra się odpychają. Dopiero przy bardzo dużych energiach ruchu cieplnego zbliżają się na tyle, by mogło dojść do syntezy.'

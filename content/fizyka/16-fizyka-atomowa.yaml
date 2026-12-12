@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Fizyka atomowa: foton, zjawisko fotoelektryczne, widma, atom wodoru, fale de Broglie'a.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-fizyka-atomowa
 subject: fizyka
 title: Fizyka atomowa i kwantowa
@@ -10,26 +11,212 @@ items:
     type: card
     cke: XI.2
     difficulty: 1
-    title: Foton i dualizm światła
+    title: Energia i pęd fotonu
     body: |-
       Światło jest strumieniem fotonów o energii i pędzie:
       $$E = hf = \frac{hc}{\lambda}, \qquad p = \frac{h}{\lambda} = \frac{E}{c}$$
       gdzie:
-      - $E$: energia fotonu [J lub eV]; $p$: pęd fotonu [kg·m/s]
+      - $E$: energia fotonu [J lub eV], $1\,\mathrm{eV} \approx 1{,}6\cdot10^{-19}\,\mathrm{J}$; $p$: pęd fotonu [kg·m/s]
       - $h \approx 6{,}63\cdot10^{-34}\,\mathrm{J\cdot s}$: stała Plancka
-      - $f$: częstotliwość [Hz]; $\lambda$: długość fali [m]; $c$: prędkość światła [m/s]
-      **Dualizm korpuskularno-falowy**: interferencja, dyfrakcja i polaryzacja pokazują falową naturę światła, a zjawisko fotoelektryczne i odrzut atomu przy emisji pokazują korpuskularną.
+      - $f$: częstotliwość [Hz]; $\lambda$: długość fali [m]; $c$: prędkość światła w próżni [m/s]
+
+      Energia fotonu rośnie z częstotliwością i maleje z długością fali.
+
+  - id: fiz-atom-022
+    type: mcq
+    cke: XI.2
+    info: fiz-atom-001
+    difficulty: 1
+    question: Co oznacza symbol $h$ we wzorze na energię fotonu $E = hf$?
+    options:
+      - Stałą Plancka, w J·s
+      - Stałą Boltzmanna, w J/K
+      - Ładunek elementarny, w C
+      - Pracę wyjścia elektronu, w J
+    answer: 0
+    explanation: 'Stała Plancka $h \approx 6{,}63\cdot10^{-34}\,\mathrm{J\cdot s}$; iloczyn J·s i Hz (1/s) daje dżule. Stała Boltzmanna, ładunek elementarny ani praca wyjścia nie występują w tym wzorze.'
+
+  - id: fiz-atom-025
+    type: pairs
+    cke: XI.2
+    info: fiz-atom-001
+    difficulty: 2
+    prompt: 'Foton: dopasuj symbol do wielkości i jej jednostki'
+    pairs:
+      - ['$h$', stała Plancka (J·s)]
+      - ['$f$', częstotliwość (Hz)]
+      - ['$\lambda$', długość fali (m)]
+      - ['$p$', pęd fotonu (kg·m/s)]
+      - ['$c$', prędkość światła w próżni (m/s)]
+
+  - id: fiz-atom-031
+    type: mcq
+    cke: XI.2
+    info: fiz-atom-001
+    difficulty: 2
+    question: Jak zmieni się energia fotonu, gdy długość fali światła wzrośnie 2 razy?
+    options:
+      - Zmaleje 2 razy
+      - Wzrośnie 2 razy
+      - Zmaleje 4 razy
+      - Nie zmieni się
+    answer: 0
+    explanation: '$E = hc/\lambda$, więc energia fotonu jest odwrotnie proporcjonalna do długości fali.'
+
+  - id: fiz-atom-028
+    type: card
+    cke: XI.2
+    difficulty: 1
+    title: Dualizm korpuskularno-falowy światła
+    body: |-
+      Światło ma naturę falową i korpuskularną (cząstkową).
+
+      O **falowej** naturze świadczą interferencja, dyfrakcja i polaryzacja.
+
+      O **korpuskularnej** świadczą zjawisko fotoelektryczne (energię przekazują pojedyncze fotony) i odrzut atomu przy emisji fotonu.
+
+  - id: fiz-atom-021
+    type: tf
+    cke: XI.2
+    info: fiz-atom-028
+    difficulty: 1
+    statement: Zjawisko fotoelektryczne świadczy o falowej naturze światła.
+    answer: false
+    explanation: 'Świadczy o naturze korpuskularnej: energię przekazują pojedyncze fotony. O falowej naturze świadczą interferencja, dyfrakcja i polaryzacja.'
+
+  - id: fiz-atom-032
+    type: mcq
+    cke: XI.2
+    info: fiz-atom-028
+    difficulty: 1
+    question: Które zjawisko świadczy o korpuskularnej naturze światła?
+    options:
+      - Zjawisko fotoelektryczne
+      - Interferencja
+      - Dyfrakcja
+      - Polaryzacja
+    answer: 0
+    explanation: 'W zjawisku fotoelektrycznym energię przekazują pojedyncze fotony. Interferencja, dyfrakcja i polaryzacja świadczą o naturze falowej.'
 
   - id: fiz-atom-002
     type: card
     cke: XI.6
     difficulty: 2
-    title: Zjawisko fotoelektryczne
+    title: Warunek zajścia zjawiska fotoelektrycznego
     body: |-
-      Światło wybija elektrony z metalu tylko wtedy, gdy jego częstotliwość jest nie mniejsza od **częstotliwości granicznej** (energia fotonu ≥ praca wyjścia $W$):
+      Światło wybija elektrony z metalu tylko wtedy, gdy energia pojedynczego fotonu jest nie mniejsza od **pracy wyjścia** $W$, czyli najmniejszej energii potrzebnej do uwolnienia elektronu z danego metalu. Częstotliwość musi więc być nie mniejsza od **częstotliwości granicznej**: $W = hf_{gr}$.
+
+      Jeden foton oddaje energię jednemu elektronowi, a elektron nie gromadzi energii z wielu fotonów. Poniżej częstotliwości granicznej zjawisko nie zachodzi, niezależnie od natężenia światła i czasu oświetlania.
+
+  - id: fiz-atom-009
+    type: mcq
+    cke: XI.6
+    info: fiz-atom-002
+    difficulty: 2
+    question: Metal oświetlamy coraz jaśniejszym światłem o częstotliwości mniejszej od granicznej. Co się dzieje?
+    options:
+      - Elektrony nie są wybijane, niezależnie od natężenia
+      - Elektrony zaczynają być wybijane, gdy natężenie jest odpowiednio duże
+      - Elektrony są wybijane po dostatecznie długim czasie oświetlania
+      - Elektrony są wybijane, ale z bardzo małą prędkością
+    answer: 0
+    explanation: Pojedynczy foton ma za małą energię, by pokonać pracę wyjścia, a elektron nie „gromadzi” energii z wielu fotonów. To jeden z dowodów kwantowej natury światła.
+
+  - id: fiz-atom-017
+    type: cloze
+    cke: XI.6
+    info: fiz-atom-002
+    difficulty: 2
+    text: 'Zjawisko fotoelektryczne zachodzi tylko wtedy, gdy częstotliwość światła jest nie mniejsza od częstotliwości [[granicznej]] dla danego metalu.'
+
+  - id: fiz-atom-015
+    type: flashcard
+    cke: XI.6
+    info: fiz-atom-002
+    difficulty: 1
+    front: Praca wyjścia
+    back: 'Najmniejsza energia potrzebna do uwolnienia elektronu z powierzchni danego metalu. Zależy od rodzaju metalu; $W = hf_{gr}$.'
+
+  - id: fiz-atom-029
+    type: card
+    cke: XI.6
+    difficulty: 2
+    title: Wzór Einsteina na zjawisko fotoelektryczne
+    body: |-
       $$hf = W + E_{k\,max}$$
-      gdzie $hf$ to energia fotonu, $W$ to praca wyjścia elektronu z danego metalu, a $E_{k\,max}$ to maksymalna energia kinetyczna wybitego elektronu (wszystko w J lub eV; w tablicach CKE: $E_f = W_{el} + E_{kin\,el\,max}$).
-      Maksymalna energia kinetyczna elektronów zależy od częstotliwości światła, a nie od jego natężenia. Natężenie decyduje o **liczbie** wybitych elektronów.
+      gdzie $hf$ to energia fotonu, $W$ to praca wyjścia elektronu z metalu, a $E_{k\,max}$ to maksymalna energia kinetyczna wybitego elektronu (wszystko w J lub eV). W tablicach CKE: $E_f = W_{el} + E_{kin\,el\,max}$.
+
+      Maksymalna energia kinetyczna elektronów zależy od **częstotliwości** światła, a nie od jego natężenia. Natężenie (liczba fotonów) decyduje o **liczbie** wybitych elektronów w jednostce czasu.
+
+  - id: fiz-atom-008
+    type: mcq
+    cke: XI.6
+    info: fiz-atom-029
+    difficulty: 2
+    question: Metal oświetlamy światłem o częstotliwości większej od granicznej i zwiększamy natężenie tego światła. Co rośnie?
+    options:
+      - Liczba wybijanych elektronów w jednostce czasu
+      - Maksymalna energia kinetyczna wybijanych elektronów
+      - Praca wyjścia metalu
+      - Częstotliwość graniczna metalu
+    answer: 0
+    explanation: Więcej fotonów to więcej wybitych elektronów. Energia każdego fotonu się nie zmienia, więc maksymalna energia kinetyczna elektronów też nie. Praca wyjścia i częstotliwość graniczna zależą tylko od metalu.
+
+  - id: fiz-atom-012
+    type: tf
+    cke: XI.6
+    info: fiz-atom-029
+    difficulty: 2
+    statement: Maksymalna energia kinetyczna fotoelektronów rośnie, gdy zwiększamy natężenie światła o stałej częstotliwości.
+    answer: false
+    explanation: 'Zależy tylko od częstotliwości: $E_{k\,max} = hf - W$. Natężenie wpływa na liczbę fotoelektronów.'
+
+  - id: fiz-atom-023
+    type: mcq
+    cke: XI.6
+    info: fiz-atom-029
+    difficulty: 2
+    question: Co oznacza symbol $W$ we wzorze Einsteina $hf = W + E_{k\,max}$?
+    options:
+      - Pracę wyjścia elektronu z metalu
+      - Moc światła padającego na metal
+      - Energię jonizacji atomu wodoru
+      - Pracę wykonaną przez pole elektryczne nad wybitym elektronem
+    answer: 0
+    explanation: 'Praca wyjścia (w tablicach $W_{el}$) to energia potrzebna do uwolnienia elektronu z danego metalu. Moc oznacza się $P$; wat (W) to tylko jej jednostka.'
+
+  - id: fiz-atom-007
+    type: card
+    cke: XI.6
+    difficulty: 2
+    title: Jonizacja przez promieniowanie
+    body: |-
+      Jonizacja to oderwanie elektronu od atomu. Pojedynczy foton musi mieć energię co najmniej równą energii jonizacji, czyli częstotliwość nie mniejszą od granicznej.
+
+      Promieniowanie o zbyt małej częstotliwości nie jonizuje, **niezależnie od natężenia**. Dlatego jonizuje np. nadfiolet o dużej częstotliwości i promieniowanie rentgenowskie, a światło czerwone nie, nawet bardzo silne.
+
+  - id: fiz-atom-033
+    type: tf
+    cke: XI.6
+    info: fiz-atom-007
+    difficulty: 2
+    statement: Promieniowanie o częstotliwości mniejszej od granicznej zjonizuje atom, jeśli ma dostatecznie duże natężenie.
+    answer: false
+    explanation: O jonizacji decyduje energia pojedynczego fotonu, czyli częstotliwość. Zwiększenie natężenia zwiększa tylko liczbę fotonów o za małej energii.
+
+  - id: fiz-atom-034
+    type: mcq
+    cke: XI.6
+    info: fiz-atom-007
+    difficulty: 2
+    question: Od czego zależy, czy promieniowanie elektromagnetyczne może zjonizować dany atom?
+    options:
+      - Od częstotliwości promieniowania
+      - Od natężenia promieniowania
+      - Od czasu naświetlania
+      - Od mocy źródła promieniowania
+    answer: 0
+    explanation: Foton musi mieć energię $hf$ co najmniej równą energii jonizacji. Natężenie, moc i czas wpływają na liczbę fotonów, a nie na energię pojedynczego fotonu.
 
   - id: fiz-atom-003
     type: card
@@ -43,6 +230,56 @@ items:
 
       Linie odpowiadają przejściom między poziomami energetycznymi atomu: $hf = E_m - E_n$. Dla danego pierwiastka linie emisyjne i absorpcyjne leżą w tych samych miejscach widma.
 
+  - id: fiz-atom-035
+    type: mcq
+    cke: XI.3
+    info: fiz-atom-003
+    difficulty: 1
+    question: Jak wygląda widmo absorpcyjne gazu?
+    options:
+      - Ciemne linie na tle widma ciągłego
+      - Jasne linie na ciemnym tle
+      - Ciągłe pasmo barw bez linii
+      - Jasne linie na tle widma ciągłego
+    answer: 0
+    explanation: Gaz pochłania z widma ciągłego tylko fotony o energiach równych różnicom jego poziomów, więc w tych miejscach pojawiają się ciemne linie. Jasne linie na ciemnym tle to widmo emisyjne.
+
+  - id: fiz-atom-036
+    type: tf
+    cke: XI.3
+    info: fiz-atom-003
+    difficulty: 2
+    statement: Linie absorpcyjne danego pierwiastka leżą w tych samych miejscach widma co jego linie emisyjne.
+    answer: true
+    explanation: Oba rodzaje linii odpowiadają przejściom między tymi samymi poziomami energetycznymi, tylko w przeciwnych kierunkach.
+
+  - id: fiz-atom-030
+    type: card
+    cke: XI.3
+    difficulty: 1
+    title: Stan podstawowy i stany wzbudzone
+    body: |-
+      **Stan podstawowy** to najniższy poziom energetyczny atomu; atom może w nim trwać dowolnie długo.
+
+      **Stany wzbudzone** to poziomy wyższe. Atom przechodzi do nich, pochłaniając energię (np. foton o energii równej różnicy poziomów), a potem samorzutnie wraca na niższy poziom, emitując foton.
+
+  - id: fiz-atom-016
+    type: flashcard
+    cke: XI.3
+    info: fiz-atom-030
+    difficulty: 2
+    front: Stan podstawowy i stan wzbudzony atomu
+    back: Stan podstawowy to najniższy poziom energetyczny, w którym atom może trwać dowolnie długo. Stan wzbudzony to poziom wyższy; atom samorzutnie przechodzi z niego na niższy, emitując foton.
+
+  - id: fiz-atom-037
+    type: tf
+    cke: XI.3
+    info: fiz-atom-030
+    difficulty: 1
+    statement: Atom emituje foton przy przejściu ze stanu podstawowego do stanu wzbudzonego.
+    answer: false
+    explanation: Przejście do stanu wzbudzonego wymaga pochłonięcia energii. Foton jest emitowany przy przejściu z poziomu wyższego na niższy.
+
   - id: fiz-atom-004
     type: card
     cke: XI.4
@@ -50,83 +287,53 @@ items:
     title: Poziomy energetyczne atomu wodoru
     body: |-
       $$E_n = -\frac{13{,}6\,\mathrm{eV}}{n^2}$$
-      gdzie $E_n$ to energia elektronu w atomie na $n$-tym poziomie [eV], a $n = 1, 2, 3, \ldots$ to numer poziomu. Poziom $n = 1$ to stan podstawowy, a $n \geq 2$ to stany wzbudzone. Energia jonizacji ze stanu podstawowego: 13,6 eV.
+      gdzie $E_n$ to energia elektronu w atomie na $n$-tym poziomie [eV], a $n = 1, 2, 3, \ldots$ to numer poziomu (atom wodoru ma jeden elektron). Poziom $n = 1$ to stan podstawowy, a $n \geq 2$ to stany wzbudzone.
 
-      Serie widmowe: **Lymana**, czyli przejścia na $n = 1$ (nadfiolet), **Balmera**, czyli przejścia na $n = 2$ (m.in. linie widzialne), i **Paschena**, czyli przejścia na $n = 3$ (podczerwień).
+      Atom pochłania tylko fotony o energiach równych różnicom poziomów (np. 10,2 eV dla przejścia z $n = 1$ na $n = 2$). Energia jonizacji ze stanu podstawowego: 13,6 eV; foton o większej energii też jonizuje, a nadwyżka przechodzi w energię kinetyczną elektronu.
 
-  - id: fiz-atom-005
+  - id: fiz-atom-013
+    type: tf
+    cke: XI.4
+    info: fiz-atom-004
+    difficulty: 2
+    statement: Atom wodoru w stanie podstawowym może pochłonąć foton o dowolnej energii mniejszej od 13,6 eV.
+    answer: false
+    explanation: Pochłania tylko fotony o energiach równych różnicom poziomów energetycznych (np. 10,2 eV dla przejścia na $n = 2$). Fotony o energii co najmniej 13,6 eV mogą go zjonizować.
+
+  - id: fiz-atom-024
+    type: tf
+    cke: XI.4
+    info: fiz-atom-004
+    difficulty: 2
+    statement: We wzorze $E_n = -\dfrac{13{,}6\,\mathrm{eV}}{n^2}$ symbol $n$ oznacza liczbę elektronów w atomie.
+    answer: false
+    explanation: 'Atom wodoru ma jeden elektron; $n = 1, 2, 3, \ldots$ to numer poziomu energetycznego, na którym ten elektron się znajduje.'
+
+  - id: fiz-atom-027
+    type: tf
+    cke: XI.4
+    info: fiz-atom-004
+    difficulty: 2
+    statement: Atom wodoru w stanie podstawowym może zostać zjonizowany przez pojedynczy foton o energii co najmniej 13,6 eV.
+    answer: true
+    explanation: 'Energia jonizacji ze stanu podstawowego to $0 - E_1 = 13{,}6\,\mathrm{eV}$. Nadwyżka energii fotonu przechodzi w energię kinetyczną uwolnionego elektronu.'
+
+  - id: fiz-atom-038
     type: card
-    cke: XI.5
+    cke: XI.4
     difficulty: 2
-    title: Pęd fotonu i odrzut atomu
+    title: Serie widmowe wodoru
     body: |-
-      Foton ma pęd $p = h/\lambda$. Z zasady zachowania pędu atom, który emituje foton, doznaje **odrzutu** w przeciwną stronę, a atom pochłaniający foton przejmuje jego pęd.
+      Linie widma wodoru układają się w serie według poziomu, na który przechodzi elektron:
 
-      Część energii przejścia przypada więc na energię kinetyczną atomu, w praktyce bardzo małą.
-
-  - id: fiz-atom-006
-    type: card
-    cke: XI.7
-    difficulty: 2
-    title: Fale materii de Broglie’a
-    body: |-
-      Każdej cząstce o pędzie $p$ odpowiada fala o długości
-      $$\lambda = \frac{h}{p} = \frac{h}{mv}$$
-      ($\lambda$ to długość fali materii [m], $p$ to pęd cząstki [kg·m/s], $m$ to masa [kg], $v$ to prędkość [m/s]; wzór $p = mv$ dla prędkości dużo mniejszych od $c$.)
-      Dyfrakcja i interferencja elektronów (np. na krysztale) potwierdzają falową naturę cząstek. Im większy pęd, tym krótsza fala; wykorzystuje to mikroskop elektronowy.
-
-  - id: fiz-atom-007
-    type: card
-    cke: XI.6
-    difficulty: 2
-    title: Jonizacja przez promieniowanie
-    body: |-
-      Jonizacja to oderwanie elektronu od atomu. Pojedynczy foton musi mieć energię co najmniej równą energii jonizacji, czyli częstotliwość nie mniejszą od granicznej.
-
-      Promieniowanie o zbyt małej częstotliwości nie jonizuje, **niezależnie od natężenia**.
-
-  - id: fiz-atom-008
-    type: mcq
-    cke: XI.6
-    difficulty: 2
-    question: Metal oświetlamy światłem o częstotliwości większej od granicznej i zwiększamy natężenie tego światła. Co rośnie?
-    options:
-      - Liczba wybijanych elektronów w jednostce czasu
-      - Maksymalna energia kinetyczna wybijanych elektronów
-      - Praca wyjścia metalu
-      - Częstotliwość graniczna metalu
-    answer: 0
-    explanation: Więcej fotonów to więcej wybitych elektronów. Energia każdego fotonu się nie zmienia, więc maksymalna energia kinetyczna elektronów też nie.
-
-  - id: fiz-atom-009
-    type: mcq
-    cke: XI.6
-    difficulty: 2
-    question: Metal oświetlamy coraz jaśniejszym światłem o częstotliwości mniejszej od granicznej. Co się dzieje?
-    options:
-      - Elektrony nie są wybijane, niezależnie od natężenia
-      - Elektrony zaczynają być wybijane, gdy natężenie jest odpowiednio duże
-      - Elektrony są wybijane po dostatecznie długim czasie oświetlania
-      - Elektrony są wybijane, ale z bardzo małą prędkością
-    answer: 0
-    explanation: Pojedynczy foton ma za małą energię, by pokonać pracę wyjścia, a elektron nie „gromadzi” energii z wielu fotonów. To jeden z dowodów kwantowej natury światła.
-
-  - id: fiz-atom-010
-    type: mcq
-    cke: XI.7
-    difficulty: 3
-    question: Elektron i proton poruszają się z taką samą prędkością. Która cząstka ma dłuższą falę de Broglie’a?
-    options:
-      - Elektron
-      - Proton
-      - Mają jednakowe długości fal
-      - Zależy to od znaku ładunku cząstki
-    answer: 0
-    explanation: '$\lambda = h/(mv)$, więc przy tej samej prędkości mniejsza masa elektronu daje mniejszy pęd, a więc dłuższą falę.'
+      - **Lymana**: przejścia na $n = 1$ (nadfiolet),
+      - **Balmera**: przejścia na $n = 2$ (m.in. linie widzialne),
+      - **Paschena**: przejścia na $n = 3$ (podczerwień).
 
   - id: fiz-atom-011
     type: mcq
     cke: XI.4
+    info: fiz-atom-038
     difficulty: 2
     question: Którym przejściom w atomie wodoru odpowiadają linie serii Balmera?
     options:
@@ -137,53 +344,10 @@ items:
     answer: 0
     explanation: Seria Balmera to emisja przy przejściach na drugi poziom; część jej linii leży w zakresie widzialnym. Przejścia na $n = 1$ to seria Lymana, a na $n = 3$ seria Paschena.
 
-  - id: fiz-atom-012
-    type: tf
-    cke: XI.6
-    difficulty: 2
-    statement: Maksymalna energia kinetyczna fotoelektronów rośnie, gdy zwiększamy natężenie światła o stałej częstotliwości.
-    answer: false
-    explanation: 'Zależy tylko od częstotliwości: $E_{k\,max} = hf - W$. Natężenie wpływa na liczbę fotoelektronów.'
-
-  - id: fiz-atom-013
-    type: tf
-    cke: XI.4
-    difficulty: 2
-    statement: Atom wodoru w stanie podstawowym może pochłonąć foton o dowolnej energii mniejszej od 13,6 eV.
-    answer: false
-    explanation: Pochłania tylko fotony o energiach równych różnicom poziomów energetycznych (np. 10,2 eV dla przejścia na $n = 2$). Fotony o energii co najmniej 13,6 eV mogą go zjonizować.
-
-  - id: fiz-atom-014
-    type: tf
-    cke: XI.5
-    difficulty: 3
-    statement: Atom, który emituje foton, doznaje odrzutu.
-    answer: true
-    explanation: Foton unosi pęd $h/\lambda$, więc z zasady zachowania pędu atom uzyskuje pęd o tej samej wartości i przeciwnym zwrocie.
-
-  - id: fiz-atom-015
-    type: flashcard
-    cke: XI.6
-    difficulty: 1
-    front: Praca wyjścia
-    back: 'Najmniejsza energia potrzebna do uwolnienia elektronu z powierzchni danego metalu. Zależy od rodzaju metalu; $W = hf_{gr}$.'
-
-  - id: fiz-atom-016
-    type: flashcard
-    cke: XI.3
-    difficulty: 2
-    front: Stan podstawowy i stan wzbudzony atomu
-    back: Stan podstawowy to najniższy poziom energetyczny, w którym atom może trwać dowolnie długo. Stan wzbudzony to poziom wyższy; atom samorzutnie przechodzi z niego na niższy, emitując foton.
-
-  - id: fiz-atom-017
-    type: cloze
-    cke: XI.6
-    difficulty: 2
-    text: 'Zjawisko fotoelektryczne zachodzi tylko wtedy, gdy częstotliwość światła jest nie mniejsza od częstotliwości [[granicznej]] dla danego metalu.'
-
   - id: fiz-atom-018
     type: pairs
     cke: XI.4
+    info: fiz-atom-038
     difficulty: 2
     prompt: Dopasuj serię widmową wodoru do przejść i zakresu widma
     pairs:
@@ -191,70 +355,92 @@ items:
       - [Seria Balmera, Przejścia na poziom n = 2 (m.in. światło widzialne)]
       - [Seria Paschena, Przejścia na poziom n = 3 (podczerwień)]
 
-  - id: fiz-atom-021
+  - id: fiz-atom-005
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Pęd fotonu i odrzut atomu
+    body: |-
+      Foton ma pęd $p = h/\lambda$. Z zasady zachowania pędu swobodny atom, który emituje foton, doznaje **odrzutu** w przeciwną stronę, a atom pochłaniający foton przejmuje jego pęd.
+
+      Z zasady zachowania energii: $E_m - E_n = hf + E_{odrzutu}$, gdzie $E_m - E_n$ to różnica poziomów atomu. Energia fotonu jest więc nieco mniejsza od różnicy poziomów, ale energia odrzutu jest w praktyce bardzo mała.
+
+  - id: fiz-atom-014
     type: tf
-    cke: XI.2
-    difficulty: 1
-    statement: Zjawisko fotoelektryczne świadczy o falowej naturze światła.
-    answer: false
-    explanation: 'Świadczy o naturze korpuskularnej: energię przekazują pojedyncze fotony. O falowej naturze świadczą interferencja, dyfrakcja i polaryzacja.'
+    cke: XI.5
+    info: fiz-atom-005
+    difficulty: 3
+    statement: Atom, który emituje foton, doznaje odrzutu.
+    answer: true
+    explanation: Foton unosi pęd $h/\lambda$, więc z zasady zachowania pędu atom uzyskuje pęd o tej samej wartości i przeciwnym zwrocie.
 
-  - id: fiz-atom-022
+  - id: fiz-atom-039
     type: mcq
-    cke: XI.2
-    difficulty: 1
-    question: Co oznacza symbol $h$ we wzorze na energię fotonu $E = hf$?
+    cke: XI.5
+    info: fiz-atom-005
+    difficulty: 3
+    question: Swobodny atom przechodzi z poziomu o energii $E_m$ na niższy poziom $E_n$ i emituje foton. Jaka jest energia fotonu?
     options:
-      - Stałą Plancka, w J·s
-      - Stałą Boltzmanna, w J/K
-      - Ładunek elementarny, w C
-      - Pracę wyjścia elektronu, w J
+      - Nieco mniejsza od $E_m - E_n$
+      - Dokładnie równa $E_m - E_n$
+      - Nieco większa od $E_m - E_n$
+      - Równa $E_m + E_n$
     answer: 0
-    explanation: 'Stała Plancka $h \approx 6{,}63\cdot10^{-34}\,\mathrm{J\cdot s}$; iloczyn J·s i Hz (1/s) daje dżule. Stała Boltzmanna $k_B$ występuje w termodynamice, ładunek elementarny $e$ w elektryczności, a praca wyjścia to $W$ we wzorze Einsteina.'
+    explanation: 'Część energii przejścia przypada na energię kinetyczną odrzutu atomu: $E_m - E_n = hf + E_{odrzutu}$.'
 
-  - id: fiz-atom-023
+  - id: fiz-atom-006
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: Fale materii de Broglie’a
+    body: |-
+      Każdej cząstce o pędzie $p$ odpowiada fala o długości
+      $$\lambda = \frac{h}{p} = \frac{h}{mv}$$
+      ($\lambda$ to długość fali materii [m], $p$ to pęd cząstki [kg·m/s], $m$ to masa [kg], $v$ to prędkość [m/s]; wzór $p = mv$ dla prędkości dużo mniejszych od $c$.)
+
+      Dyfrakcja i interferencja elektronów (np. na krysztale) potwierdzają falową naturę cząstek. Im większy pęd, tym krótsza fala; wykorzystuje to mikroskop elektronowy.
+
+  - id: fiz-atom-010
     type: mcq
-    cke: XI.6
-    difficulty: 2
-    question: Co oznacza symbol $W$ we wzorze Einsteina $hf = W + E_{k\,max}$?
+    cke: XI.7
+    info: fiz-atom-006
+    difficulty: 3
+    question: Elektron i proton poruszają się z taką samą prędkością. Która cząstka ma dłuższą falę de Broglie’a?
     options:
-      - Pracę wyjścia elektronu z metalu
-      - Moc światła padającego na metal
-      - Energię jonizacji atomu wodoru
-      - Pracę wykonaną przez pole elektryczne nad wybitym elektronem
+      - Elektron
+      - Proton
+      - Mają jednakowe długości fal
+      - Zależy to od znaku ładunku cząstki
     answer: 0
-    explanation: 'Praca wyjścia (w tablicach $W_{el}$) to najmniejsza energia potrzebna do uwolnienia elektronu z danego metalu, $W = hf_{gr}$. Moc mierzy się w watach; to inna wielkość, choć jednostka ma ten sam symbol W.'
-
-  - id: fiz-atom-024
-    type: tf
-    cke: XI.4
-    difficulty: 2
-    statement: We wzorze $E_n = -\dfrac{13{,}6\,\mathrm{eV}}{n^2}$ symbol $n$ oznacza liczbę elektronów w atomie.
-    answer: false
-    explanation: 'Atom wodoru ma jeden elektron; $n = 1, 2, 3, \ldots$ to numer poziomu energetycznego, na którym ten elektron się znajduje.'
-
-  - id: fiz-atom-025
-    type: pairs
-    cke: XI.2
-    difficulty: 2
-    prompt: Dopasuj symbol z fizyki atomowej do wielkości i jej jednostki
-    pairs:
-      - ['$h$', stała Plancka (J·s)]
-      - ['$f$', częstotliwość fotonu (Hz)]
-      - ['$W$', praca wyjścia (J lub eV)]
-      - ['$E_n$', energia elektronu na n-tym poziomie (eV)]
+    explanation: '$\lambda = h/(mv)$, więc przy tej samej prędkości mniejsza masa elektronu daje mniejszy pęd, a więc dłuższą falę. Ładunek nie występuje we wzorze.'
 
   - id: fiz-atom-026
     type: flashcard
     cke: XI.7
+    info: fiz-atom-006
     difficulty: 2
     front: Symbol $p$ we wzorze de Broglie’a $\lambda = h/p$
-    back: 'Pęd cząstki [kg·m/s]; dla cząstki poruszającej się wolno w porównaniu ze światłem $p = mv$. W innych działach małe $p$ oznacza ciśnienie [Pa] (hydrostatyka, gazy) albo powiększenie obrazu (optyka).'
+    back: 'Pęd cząstki [kg·m/s]; dla cząstki poruszającej się wolno w porównaniu ze światłem $p = mv$.'
 
-  - id: fiz-atom-027
-    type: tf
-    cke: XI.4
+  - id: fiz-atom-040
+    type: mcq
+    cke: XI.7
+    info: fiz-atom-006
     difficulty: 2
-    statement: Atom wodoru w stanie podstawowym może zostać zjonizowany przez pojedynczy foton o energii co najmniej 13,6 eV.
+    question: Prędkość elektronu (dużo mniejsza od $c$) wzrosła 2 razy. Jak zmieniła się długość jego fali de Broglie’a?
+    options:
+      - Zmalała 2 razy
+      - Wzrosła 2 razy
+      - Zmalała 4 razy
+      - Nie zmieniła się
+    answer: 0
+    explanation: '$\lambda = h/(mv)$: pęd wzrósł 2 razy, więc długość fali zmalała 2 razy.'
+
+  - id: fiz-atom-041
+    type: tf
+    cke: XI.7
+    info: fiz-atom-006
+    difficulty: 1
+    statement: Dyfrakcja elektronów na krysztale potwierdza falową naturę cząstek.
     answer: true
-    explanation: 'Energia jonizacji ze stanu podstawowego to $0 - E_1 = 13{,}6\,\mathrm{eV}$. Nadwyżka energii fotonu przechodzi w energię kinetyczną uwolnionego elektronu.'
+    explanation: Dyfrakcja i interferencja to zjawiska falowe, więc ich obserwacja dla elektronów potwierdza hipotezę de Broglie’a.

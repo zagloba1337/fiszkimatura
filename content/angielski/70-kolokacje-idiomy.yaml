@@ -77,6 +77,7 @@ items:
 
   - id: ang-col-007
     cke: I
+    info: ang-col-001
     type: mcq
     difficulty: 1
     question: "Could you ___ me a favour and post this letter?"
@@ -90,6 +91,7 @@ items:
 
   - id: ang-col-008
     cke: I
+    info: ang-col-001
     type: mcq
     difficulty: 1
     question: "I need to ___ a decision by Monday."
@@ -103,6 +105,7 @@ items:
 
   - id: ang-col-009
     cke: I
+    info: ang-col-003
     type: mcq
     difficulty: 2
     question: "It's ___ unlikely that he will win the election."
@@ -116,6 +119,7 @@ items:
 
   - id: ang-col-010
     cke: I
+    info: ang-col-005
     type: mcq
     difficulty: 3
     question: "He was going to propose, but he ___ cold feet at the last minute."
@@ -129,6 +133,7 @@ items:
 
   - id: ang-col-011
     cke: I
+    info: ang-col-005
     type: tf
     difficulty: 1
     statement: "*Once in a blue moon* znaczy „bardzo rzadko”."
@@ -137,6 +142,7 @@ items:
 
   - id: ang-col-012
     cke: I
+    info: ang-col-001
     type: tf
     difficulty: 1
     statement: "Poprawna kolokacja to *do a mistake*."
@@ -145,6 +151,7 @@ items:
 
   - id: ang-col-013
     cke: I
+    info: ang-col-005
     type: tf
     difficulty: 2
     statement: "*To feel under the weather* znaczy „być w złym humorze z powodu pogody”."
@@ -153,6 +160,7 @@ items:
 
   - id: ang-col-014
     cke: I
+    info: ang-col-002
     type: flashcard
     difficulty: 2
     front: "take something into account"
@@ -160,6 +168,7 @@ items:
 
   - id: ang-col-015
     cke: I
+    info: ang-col-006
     type: flashcard
     difficulty: 2
     front: "make ends meet"
@@ -167,6 +176,7 @@ items:
 
   - id: ang-col-016
     cke: G.PI.2
+    info: ang-col-004
     type: cloze
     difficulty: 2
     text: "Unfortunately, this charger isn't compatible [[with]] my phone."
@@ -174,6 +184,7 @@ items:
 
   - id: ang-col-017
     cke: G.PI.2
+    info: ang-col-004
     type: cloze
     difficulty: 1
     text: "You can always rely [[on|upon]] me. I'll never let you down."
@@ -181,6 +192,7 @@ items:
 
   - id: ang-col-018
     cke: I
+    info: ang-col-002
     type: cloze
     difficulty: 1
     text: "Please [[pay]] attention to every detail in the instructions."
@@ -188,13 +200,138 @@ items:
 
   - id: ang-col-019
     cke: I
+    info: ang-col-006
     type: pairs
     difficulty: 2
     prompt: Dopasuj idiom do znaczenia
     pairs:
-      - ["break the ice", "przełamać lody"]
-      - ["hit the nail on the head", "trafić w sedno"]
-      - ["cost an arm and a leg", "kosztować majątek"]
+      - ["keep an eye on", "mieć na oku, pilnować"]
       - ["the last straw", "kropla, która przepełniła czarę"]
+      - ["in the long run", "na dłuższą metę"]
+      - ["on the spur of the moment", "pod wpływem chwili"]
       - ["a blessing in disguise", "szczęście w nieszczęściu"]
       - ["let the cat out of the bag", "wygadać się z sekretem"]
+
+  - id: ang-col-020
+    cke: I
+    info: ang-col-005
+    type: mcq
+    difficulty: 2
+    question: "Nobody knew anyone at the party, so the host told a funny story to ___."
+    options:
+      - break the ice
+      - hit the nail on the head
+      - get cold feet
+      - be under the weather
+    answer: 0
+    explanation: "*Break the ice* = przełamać lody (rozładować skrępowanie). *Hit the nail on the head* = trafić w sedno, *get cold feet* = stchórzyć, *be under the weather* = źle się czuć."
+
+  - id: ang-col-021
+    cke: I
+    info: ang-col-003
+    type: tf
+    difficulty: 1
+    statement: "*There was strong rain last night* to poprawna kolokacja."
+    answer: false
+    explanation: "O intensywnym deszczu mówimy *heavy rain*. *Strong* łączy się np. z *coffee, accent, wind*."
+
+  - id: ang-col-022
+    cke: G.PI.1
+    type: card
+    difficulty: 1
+    title: at, on, in z określeniami czasu
+    body: |-
+      - **at**: godziny i pory dnia (*at 7 p.m., at noon, at night*), święta (*at Christmas*), *at the weekend* (BrE)
+      - **on**: dni i daty (*on Sunday, on 3rd May, on my birthday*), także dzień + pora dnia: *on Saturday evening*
+      - **in**: miesiące, lata, pory roku, części dnia (*in July, in 2010, in winter, in the morning*)
+
+  - id: ang-col-023
+    cke: G.PI.1
+    type: card
+    difficulty: 1
+    title: by bus, on foot, in my car
+    body: |-
+      Środek transportu ogólnie: **by** bez przedimka: *by bus, by car, by train, by plane*; pieszo: **on foot**.
+
+      Gdy przed rzeczownikiem stoi określnik, używamy **in** (samochód, taksówka) albo **on** (autobus, pociąg, samolot): *in my dad's car, on the 8.15 train*.
+
+      Narzędzie: **with**: *write with a pen*.
+
+  - id: ang-col-024
+    cke: G.PI.1
+    info: ang-col-022
+    type: mcq
+    difficulty: 1
+    question: "Let's meet ___ Saturday evening in front of the cinema."
+    options:
+      - on
+      - in
+      - at
+      - by
+    answer: 0
+    explanation: "Dzień tygodnia (także z porą dnia) → *on*: *on Saturday evening*. Sama pora dnia: *in the evening*."
+
+  - id: ang-col-025
+    cke: G.PI.1
+    info: ang-col-022
+    type: tf
+    difficulty: 1
+    statement: "Zdanie *I have an appointment in Monday morning* jest poprawne."
+    answer: false
+    explanation: "Przed nazwą dnia (także z porą dnia) stoi *on*: *on Monday morning*."
+
+  - id: ang-col-026
+    cke: G.PI.1
+    info: ang-col-023
+    type: mcq
+    difficulty: 1
+    question: "It's only a short distance, so we usually go to school ___."
+    options:
+      - on foot
+      - by foot
+      - with foot
+      - in foot
+    answer: 0
+    explanation: "Pieszo = *on foot*. *By* stosujemy przy pojazdach: *by bus, by car*."
+
+  - id: ang-col-027
+    cke: G.PI.1
+    info: ang-col-023
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *We came here by my dad's car* jest poprawne."
+    answer: false
+    explanation: "*By* stoi tylko przed samą nazwą pojazdu (*by car*). Z określnikiem: *in my dad's car*."
+
+  - id: ang-col-028
+    cke: I
+    type: card
+    difficulty: 1
+    title: say czy tell?
+    body: |-
+      **tell** + osoba: *tell me, tell your parents*; także stałe połączenia *tell the truth, tell a lie, tell a story, tell a joke*.
+
+      **say** + to, co ktoś mówi (osoba tylko z *to*): *She said (that) she was tired.* *What did he say to you?*; także *say hello, say goodbye, say sorry*.
+
+  - id: ang-col-029
+    cke: I
+    info: ang-col-028
+    type: mcq
+    difficulty: 1
+    question: "Excuse me, could you ___ me the way to the station?"
+    options:
+      - tell
+      - say
+      - speak
+      - talk
+    answer: 0
+    explanation: "Osoba bezpośrednio po czasowniku → *tell* (*tell me the way*). *Say* wymagałoby *to me*, a *speak / talk* nie łączą się z takim dopełnieniem."
+
+  - id: ang-col-030
+    cke: I
+    info: ang-col-028
+    type: tf
+    difficulty: 1
+    statement: "Zdanie *She said me that she was tired* jest poprawne."
+    answer: false
+    explanation: "*Say* nie łączy się bezpośrednio z osobą: *She told me that she was tired* albo *She said (to me) that she was tired.*"

@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Praca, energia mechaniczna, moc, sprawność.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-praca-energia
 subject: fizyka
 title: Praca, energia, moc
@@ -17,25 +18,114 @@ items:
       gdzie:
       - $W$: praca [J]
       - $F$: wartość siły [N]
-      - $s$: wartość przemieszczenia (w tablicach CKE $\Delta r$) [m]
-      - $\alpha$: kąt między wektorem siły a wektorem przemieszczenia
+      - $s$: wartość przemieszczenia [m]
+      - $\alpha$: kąt między wektorem siły a wektorem przemieszczenia (nie między siłą a podłożem)
 
       Gdy siła jest prostopadła do przemieszczenia, praca jest równa zeru. Gdy $\alpha > 90^\circ$, praca jest ujemna.
+
+  - id: fiz-ener-007
+    type: mcq
+    cke: II.20
+    info: fiz-ener-001
+    difficulty: 1
+    question: W jakiej sytuacji stała siła działająca na poruszające się ciało nie wykonuje pracy?
+    options:
+      - Gdy jest prostopadła do przemieszczenia
+      - Gdy jest równoległa do przemieszczenia
+      - Gdy ciało porusza się ruchem przyspieszonym
+      - Gdy wartość siły jest stała
+    answer: 0
+    explanation: '$W = Fs\cos\alpha$, a dla $\alpha = 90^\circ$ cosinus jest równy zeru.'
+
+  - id: fiz-ener-012
+    type: tf
+    cke: II.20
+    info: fiz-ener-001
+    difficulty: 2
+    statement: Gdy niesiemy walizkę poziomo ze stałą prędkością, pionowa siła, którą ją podtrzymujemy, nie wykonuje pracy.
+    answer: true
+    explanation: Siła jest pionowa, a przemieszczenie poziome; kąt między nimi wynosi $90^\circ$, więc praca tej siły jest zerowa.
+
+  - id: fiz-ener-021
+    type: tf
+    cke: II.20
+    info: fiz-ener-001
+    difficulty: 2
+    statement: We wzorze $W = Fs\cos\alpha$ kąt $\alpha$ to kąt między wektorem siły a powierzchnią, po której porusza się ciało.
+    answer: false
+    explanation: To kąt między wektorem siły a wektorem przemieszczenia. Gdy ciało przesuwa się po poziomej podłodze, oba kąty bywają równe, ale np. na równi już nie.
 
   - id: fiz-ener-002
     type: card
     cke: II.20
     difficulty: 1
-    title: Energia kinetyczna i potencjalna
+    title: Energia kinetyczna
     body: |-
-      $$E_k = \frac{mv^2}{2}, \qquad E_p = mgh$$
+      $$E_k = \frac{mv^2}{2}$$
+      gdzie $E_k$ to energia kinetyczna [J], $m$ masa [kg], $v$ wartość prędkości [m/s].
+
+      Energia kinetyczna jest skalarem: zależy od wartości prędkości, a nie od jej kierunku i zwrotu. Rośnie z **kwadratem** prędkości: dwa razy większa prędkość to cztery razy większa energia.
+
+  - id: fiz-ener-008
+    type: mcq
+    cke: II.20
+    info: fiz-ener-002
+    difficulty: 1
+    question: Prędkość ciała wzrosła 2 razy. Ile razy wzrosła jego energia kinetyczna?
+    options:
+      - 4 razy
+      - 2 razy
+      - 8 razy
+      - $\sqrt 2$ razy
+    answer: 0
+    explanation: Energia kinetyczna jest proporcjonalna do kwadratu prędkości.
+
+  - id: fiz-ener-029
+    type: tf
+    cke: II.20
+    info: fiz-ener-002
+    difficulty: 2
+    statement: Dwa jednakowe samochody jadą z prędkościami o tej samej wartości, ale w przeciwne strony. Mają różne energie kinetyczne.
+    answer: false
+    explanation: 'Energia kinetyczna zależy od masy i wartości prędkości, a nie od zwrotu ruchu. Różne (przeciwne) są pędy samochodów.'
+
+  - id: fiz-ener-025
+    type: card
+    cke: II.20
+    difficulty: 1
+    title: Energia potencjalna grawitacji przy powierzchni Ziemi
+    body: |-
+      $$E_p = mgh$$
       gdzie:
-      - $E_k$, $E_p$: energia kinetyczna i potencjalna grawitacji (przy powierzchni Ziemi) [J]
-      - $m$: masa [kg], $v$: wartość prędkości [m/s]
+      - $E_p$: energia potencjalna grawitacji [J]
+      - $m$: masa [kg]
       - $g$: przyspieszenie ziemskie [m/s²]
       - $h$: wysokość nad wybranym poziomem zerowym [m]
 
-      Sens fizyczny mają **zmiany** energii potencjalnej, bo nie zależą od wyboru poziomu zerowego.
+      Wzór obowiązuje blisko powierzchni Ziemi. Wartość $E_p$ zależy od wyboru poziomu zerowego, ale sens fizyczny mają **zmiany** energii potencjalnej, które od tego wyboru nie zależą.
+
+  - id: fiz-ener-022
+    type: mcq
+    cke: II.20
+    info: fiz-ener-025
+    difficulty: 2
+    question: Co oznacza symbol $h$ we wzorze $E_p = mgh$?
+    options:
+      - Wysokość ciała nad przyjętym poziomem zerowym
+      - Drogę przebytą przez ciało
+      - Odległość ciała od środka Ziemi
+      - Stałą Plancka
+    answer: 0
+    explanation: 'W $E_p = mgh$ liczy się wysokość nad wybranym poziomem zerowym (wzór obowiązuje blisko powierzchni Ziemi). Odległość od środka Ziemi występuje we wzorze $E_p = -GMm/r$, a stała Plancka w fizyce kwantowej ($E = hf$).'
+
+  - id: fiz-ener-030
+    type: tf
+    cke: II.20
+    info: fiz-ener-025
+    difficulty: 2
+    statement: Zmiana energii potencjalnej grawitacji ciała podniesionego o 2 m zależy od tego, jaki poziom przyjmiemy za zerowy.
+    answer: false
+    explanation: 'Od wyboru poziomu zerowego zależy sama wartość $E_p$, ale jej zmiana $mg\Delta h$ już nie.'
 
   - id: fiz-ener-003
     type: card
@@ -47,6 +137,22 @@ items:
       $$W_{wyp} = \Delta E_k$$
       Gdy praca wypadkowej jest dodatnia, ciało przyspiesza; gdy ujemna, zwalnia; gdy zerowa, wartość prędkości się nie zmienia.
 
+  - id: fiz-ener-014
+    type: tf
+    cke: II.20
+    info: fiz-ener-003
+    difficulty: 2
+    statement: Jeżeli praca siły wypadkowej działającej na ciało jest ujemna, to energia kinetyczna ciała maleje.
+    answer: true
+    explanation: 'Z twierdzenia o pracy i energii: $W_{wyp} = \Delta E_k < 0$.'
+
+  - id: fiz-ener-017
+    type: cloze
+    cke: II.20
+    info: fiz-ener-003
+    difficulty: 2
+    text: 'Praca siły wypadkowej działającej na ciało jest równa [[zmianie energii kinetycznej|przyrostowi energii kinetycznej]] tego ciała.'
+
   - id: fiz-ener-004
     type: card
     cke: II.20
@@ -55,62 +161,14 @@ items:
     body: |-
       Gdy pracę wykonują tylko siły zachowawcze (grawitacji, sprężystości), energia mechaniczna jest stała:
       $$E_k + E_p = \text{const}$$
+      Np. ciało spadające swobodnie z wysokości $h$: $mgh = mv^2/2$, więc $v = \sqrt{2gh}$, niezależnie od masy.
+
       Gdy działa tarcie lub opór ośrodka, energia mechaniczna maleje o wartość bezwzględną (ujemnej) pracy tych sił. Ubytek zamienia się w energię wewnętrzną.
-
-  - id: fiz-ener-005
-    type: card
-    cke: II.21
-    difficulty: 1
-    title: Moc i sprawność
-    body: |-
-      $$P = \frac{W}{\Delta t}, \qquad \eta = \frac{W_{\text{użyteczna}}}{W_{\text{włożona}}}$$
-      gdzie:
-      - $P$: moc, czyli szybkość wykonywania pracy [W = J/s]
-      - $W$: praca wykonana w czasie $\Delta t$ [J]
-      - $\eta$: sprawność (bez jednostki, często w %)
-
-      Dla siły równoległej do prędkości $P = Fv$. Sprawność rzeczywistych urządzeń jest mniejsza od 1 (100%), bo część energii jest tracona, głównie jako ciepło.
-
-  - id: fiz-ener-006
-    type: card
-    cke: II.22
-    difficulty: 2
-    title: Praca jako pole pod wykresem
-    body: |-
-      - pole pod wykresem siły od drogi $F(s)$: praca tej siły (także dla siły zmiennej),
-      - pole pod wykresem mocy od czasu $P(t)$: praca wykonana w tym czasie.
-
-      Przykład: praca rozciągania sprężyny to pole trójkąta pod wykresem $F = kx$, czyli $kx^2/2$.
-
-  - id: fiz-ener-007
-    type: mcq
-    cke: II.20
-    difficulty: 1
-    question: W jakiej sytuacji stała siła działająca na poruszające się ciało nie wykonuje pracy?
-    options:
-      - Gdy jest prostopadła do przemieszczenia
-      - Gdy jest równoległa do przemieszczenia
-      - Gdy ciało porusza się ruchem przyspieszonym
-      - Gdy wartość siły jest stała
-    answer: 0
-    explanation: '$W = Fs\cos\alpha$, a dla $\alpha = 90^\circ$ cosinus jest równy zeru.'
-
-  - id: fiz-ener-008
-    type: mcq
-    cke: II.20
-    difficulty: 1
-    question: Prędkość ciała wzrosła 2 razy. Ile razy wzrosła jego energia kinetyczna?
-    options:
-      - 4 razy
-      - 2 razy
-      - 8 razy
-      - $\sqrt 2$ razy
-    answer: 0
-    explanation: Energia kinetyczna jest proporcjonalna do kwadratu prędkości.
 
   - id: fiz-ener-009
     type: mcq
     cke: II.20
+    info: fiz-ener-004
     difficulty: 2
     question: Ciało spada swobodnie z wysokości $h$ bez oporu powietrza. Od czego zależy wartość jego prędkości tuż przed uderzeniem w ziemię?
     options:
@@ -121,22 +179,10 @@ items:
     answer: 0
     explanation: 'Z zasady zachowania energii $mgh = mv^2/2$, więc $v = \sqrt{2gh}$; masa się skraca.'
 
-  - id: fiz-ener-010
-    type: mcq
-    cke: II.20
-    difficulty: 3
-    question: Samochód jedzie po poziomej drodze ze stałą prędkością $v$, a jego silnik rozwija moc użyteczną $P$. Ile wynosi łączna siła oporów ruchu?
-    options:
-      - $P/v$
-      - $P\,v$
-      - $P/v^2$
-      - Zero, bo prędkość jest stała
-    answer: 0
-    explanation: 'Przy stałej prędkości siła napędowa równoważy opory. Z $P = Fv$ wynika $F = P/v$.'
-
   - id: fiz-ener-011
     type: mcq
     cke: II.20
+    info: fiz-ener-004
     difficulty: 2
     question: Sanki zjeżdżają z górki, a między płozami a śniegiem działa tarcie. Co dzieje się z energią mechaniczną sanek?
     options:
@@ -147,73 +193,65 @@ items:
     answer: 0
     explanation: 'Praca siły tarcia jest ujemna: część energii mechanicznej zamienia się w energię wewnętrzną sanek i śniegu.'
 
-  - id: fiz-ener-012
-    type: tf
+  - id: fiz-ener-026
+    type: card
     cke: II.20
     difficulty: 2
-    statement: Gdy niesiemy walizkę poziomo ze stałą prędkością, pionowa siła, którą ją podtrzymujemy, nie wykonuje pracy.
-    answer: true
-    explanation: Siła jest pionowa, a przemieszczenie poziome; kąt między nimi wynosi $90^\circ$, więc praca tej siły jest zerowa.
+    title: Siła zachowawcza
+    body: |-
+      Siła jest **zachowawcza**, gdy jej praca nie zależy od toru, tylko od położenia początkowego i końcowego. Po torze zamkniętym praca takiej siły jest równa zeru.
 
-  - id: fiz-ener-013
-    type: tf
-    cke: II.21
-    difficulty: 1
-    statement: Sprawność bardzo dobrego silnika może przekraczać 100%.
-    answer: false
-    explanation: Byłoby to sprzeczne z zasadą zachowania energii, bo energia użyteczna nie może być większa od włożonej.
-
-  - id: fiz-ener-014
-    type: tf
-    cke: II.20
-    difficulty: 2
-    statement: Jeżeli praca siły wypadkowej działającej na ciało jest ujemna, to energia kinetyczna ciała maleje.
-    answer: true
-    explanation: 'Z twierdzenia o pracy i energii: $W_{wyp} = \Delta E_k < 0$.'
+      Zachowawcze są np. siła grawitacji, siła sprężystości i siła elektrostatyczna. Tarcie i opór ośrodka nie są zachowawcze: ich praca zależy od długości toru i jest ujemna także po torze zamkniętym.
 
   - id: fiz-ener-015
     type: flashcard
     cke: II.20
+    info: fiz-ener-026
     difficulty: 2
     front: Siła zachowawcza
     back: Siła, której praca nie zależy od toru, tylko od położenia początkowego i końcowego; po torze zamkniętym praca jest zerowa. Np. grawitacja, sprężystość, siła elektrostatyczna. Tarcie nie jest siłą zachowawczą.
 
-  - id: fiz-ener-016
-    type: flashcard
-    cke: I.1
-    difficulty: 1
-    front: Kilowatogodzina (kWh)
-    back: 'Jednostka energii (pracy), nie mocy: $1\,\mathrm{kWh} = 1000\,\mathrm{W}\cdot 3600\,\mathrm{s} = 3{,}6\cdot 10^6\,\mathrm{J}$.'
-
-  - id: fiz-ener-017
-    type: cloze
-    cke: II.20
-    difficulty: 2
-    text: 'Praca siły wypadkowej działającej na ciało jest równa [[zmianie energii kinetycznej|przyrostowi energii kinetycznej]] tego ciała.'
-
-  - id: fiz-ener-018
-    type: pairs
-    cke: II.20
-    difficulty: 1
-    prompt: Dopasuj wielkość do jednostki
-    pairs:
-      - [Praca, dżul (J)]
-      - [Moc, wat (W)]
-      - [Siła, niuton (N)]
-      - [Sprawność, wielkość bezwymiarowa]
-      - [Energia w rachunku za prąd, kilowatogodzina (kWh)]
-
-  - id: fiz-ener-019
+  - id: fiz-ener-031
     type: tf
-    cke: II.22
+    cke: II.20
+    info: fiz-ener-026
     difficulty: 2
-    statement: Pole pod wykresem zależności mocy od czasu, $P(t)$, jest równe pracy wykonanej w tym przedziale czasu.
-    answer: true
-    explanation: 'Iloczyn mocy i czasu to praca ($W = P\,\Delta t$), więc pole pod wykresem $P(t)$ (także dla zmiennej mocy) jest równe pracy.'
+    statement: Praca siły tarcia działającej na klocek przesunięty po stole tam i z powrotem do punktu startu jest równa zeru.
+    answer: false
+    explanation: 'Tarcie nie jest siłą zachowawczą. Na każdym odcinku działa przeciwnie do ruchu, więc jego praca jest ujemna także po torze zamkniętym.'
+
+  - id: fiz-ener-005
+    type: card
+    cke: II.20
+    difficulty: 1
+    title: Moc
+    body: |-
+      $$P = \frac{W}{\Delta t}$$
+      gdzie:
+      - $P$: moc, czyli szybkość wykonywania pracy [W = J/s]; dużą literą $P$, bo małe $p$ to pęd lub ciśnienie
+      - $W$: praca wykonana w czasie $\Delta t$ [J]
+      - $\Delta t$: czas [s]
+
+      Dla stałej siły $F$ [N] równoległej do prędkości $v$ [m/s]: $P = Fv$. Gdy pojazd jedzie ze stałą prędkością, siła napędu równoważy opory ruchu, więc moc użyteczna silnika to iloczyn siły oporów i prędkości.
+
+  - id: fiz-ener-010
+    type: mcq
+    cke: II.20
+    info: fiz-ener-005
+    difficulty: 3
+    question: Samochód jedzie po poziomej drodze ze stałą prędkością $v$, a jego silnik rozwija moc użyteczną $P$. Ile wynosi łączna siła oporów ruchu?
+    options:
+      - $P/v$
+      - $P\,v$
+      - $P/v^2$
+      - Zero, bo prędkość jest stała
+    answer: 0
+    explanation: 'Przy stałej prędkości siła napędowa równoważy opory. Z $P = Fv$ wynika $F = P/v$.'
 
   - id: fiz-ener-020
     type: mcq
     cke: II.20
+    info: fiz-ener-005
     difficulty: 1
     question: Co oznacza symbol $P$ we wzorze $P = \dfrac{W}{\Delta t}$?
     options:
@@ -224,43 +262,104 @@ items:
     answer: 0
     explanation: 'Duże $P$ to moc [W]. Pęd i ciśnienie oznacza się małą literą $p$, a pracę literą $W$.'
 
-  - id: fiz-ener-021
-    type: tf
-    cke: II.20
-    difficulty: 2
-    statement: We wzorze $W = Fs\cos\alpha$ kąt $\alpha$ to kąt między wektorem siły a powierzchnią, po której porusza się ciało.
-    answer: false
-    explanation: To kąt między wektorem siły a wektorem przemieszczenia. Gdy ciało przesuwa się po poziomej podłodze, oba kąty bywają równe, ale np. na równi już nie.
-
-  - id: fiz-ener-022
-    type: mcq
-    cke: II.20
-    difficulty: 2
-    question: Co oznacza symbol $h$ we wzorze $E_p = mgh$?
-    options:
-      - Wysokość ciała nad przyjętym poziomem zerowym
-      - Drogę przebytą przez ciało
-      - Odległość ciała od środka Ziemi
-      - Stałą Plancka
-    answer: 0
-    explanation: 'W $E_p = mgh$ liczy się wysokość nad wybranym poziomem zerowym (wzór obowiązuje blisko powierzchni Ziemi). Odległość od środka Ziemi występuje we wzorze $E_p = -GMm/r$, a stała Plancka występuje w fizyce kwantowej ($E = hf$).'
-
   - id: fiz-ener-023
     type: pairs
     cke: II.20
+    info: fiz-ener-005
     difficulty: 1
-    prompt: Dopasuj symbol do wielkości i jej jednostki
+    prompt: Dopasuj symbol ze wzorów na moc do wielkości i jej jednostki
     pairs:
-      - ['$W$', praca (J)]
       - ['$P$', moc (W)]
-      - ['$E_k$', energia kinetyczna (J)]
-      - ['$\eta$', sprawność (bez jednostki)]
-      - ['$h$', wysokość nad poziomem zerowym (m)]
-      - ['$g$', przyspieszenie ziemskie (m/s²)]
+      - ['$W$', praca (J)]
+      - ['$\Delta t$', czas wykonywania pracy (s)]
+      - ['$F$', siła równoległa do prędkości (N)]
+      - ['$v$', prędkość (m/s)]
+
+  - id: fiz-ener-027
+    type: card
+    cke: II.21
+    difficulty: 1
+    title: Sprawność
+    body: |-
+      $$\eta = \frac{W_{\text{użyteczna}}}{W_{\text{włożona}}}$$
+      gdzie $\eta$ (eta) to sprawność, a $W$ to praca (energia) użyteczna i włożona [J]. Tak samo można dzielić moc użyteczną przez moc pobraną.
+
+      Sprawność jest bezwymiarowa, często podawana w procentach. W rzeczywistych urządzeniach jest mniejsza od 1 (100%), bo część energii jest tracona, głównie jako ciepło. Sprawność większa od 100% łamałaby zasadę zachowania energii.
+
+  - id: fiz-ener-013
+    type: tf
+    cke: II.21
+    info: fiz-ener-027
+    difficulty: 1
+    statement: Sprawność bardzo dobrego silnika może przekraczać 100%.
+    answer: false
+    explanation: Byłoby to sprzeczne z zasadą zachowania energii, bo energia użyteczna nie może być większa od włożonej.
 
   - id: fiz-ener-024
     type: flashcard
     cke: II.21
+    info: fiz-ener-027
     difficulty: 1
     front: Symbol $\eta$ (eta)
-    back: 'Sprawność, czyli stosunek pracy (energii) użytecznej do włożonej: $\eta = W_{\text{użyteczna}}/W_{\text{włożona}}$. Wielkość bezwymiarowa, często podawana w procentach; zawsze mniejsza od 1.'
+    back: 'Sprawność, czyli stosunek pracy (energii) użytecznej do włożonej: $\eta = W_{\text{użyteczna}}/W_{\text{włożona}}$. Wielkość bezwymiarowa, często podawana w procentach; w rzeczywistych urządzeniach mniejsza od 1.'
+
+  - id: fiz-ener-028
+    type: card
+    cke: I.1
+    difficulty: 1
+    title: Kilowatogodzina
+    body: |-
+      Kilowatogodzina (kWh) to jednostka **energii** (pracy), a nie mocy: tyle energii pobiera urządzenie o mocy 1 kW w ciągu 1 godziny.
+      $$1\,\mathrm{kWh} = 1000\,\mathrm{W}\cdot 3600\,\mathrm{s} = 3{,}6\cdot 10^6\,\mathrm{J}$$
+      W kilowatogodzinach rozlicza się zużycie energii elektrycznej.
+
+  - id: fiz-ener-016
+    type: flashcard
+    cke: I.1
+    info: fiz-ener-028
+    difficulty: 1
+    front: Kilowatogodzina (kWh)
+    back: 'Jednostka energii (pracy), nie mocy: $1\,\mathrm{kWh} = 1000\,\mathrm{W}\cdot 3600\,\mathrm{s} = 3{,}6\cdot 10^6\,\mathrm{J}$.'
+
+  - id: fiz-ener-018
+    type: tf
+    cke: I.1
+    info: fiz-ener-028
+    difficulty: 1
+    statement: Kilowatogodzina jest jednostką mocy urządzeń elektrycznych.
+    answer: false
+    explanation: 'Kilowatogodzina to iloczyn mocy i czasu, czyli jednostka energii: $1\,\mathrm{kWh} = 3{,}6\cdot 10^6\,\mathrm{J}$. Moc wyraża się w watach.'
+
+  - id: fiz-ener-006
+    type: card
+    cke: II.22
+    difficulty: 2
+    title: Praca jako pole pod wykresem
+    body: |-
+      - pole pod wykresem siły od drogi $F(s)$: praca tej siły (także dla siły zmiennej),
+      - pole pod wykresem mocy od czasu $P(t)$: praca wykonana w tym czasie (także dla zmiennej mocy).
+
+      Przykład: siła potrzebna do rozciągania sprężyny rośnie liniowo, $F = kx$ ($k$: współczynnik sprężystości [N/m], $x$: wydłużenie [m]). Praca rozciągnięcia od zera do $x$ to pole trójkąta pod wykresem, czyli $\tfrac12 Fx = kx^2/2$.
+
+  - id: fiz-ener-019
+    type: tf
+    cke: II.22
+    info: fiz-ener-006
+    difficulty: 2
+    statement: Pole pod wykresem zależności mocy od czasu, $P(t)$, jest równe pracy wykonanej w tym przedziale czasu.
+    answer: true
+    explanation: 'Iloczyn mocy i czasu to praca ($W = P\,\Delta t$), więc pole pod wykresem $P(t)$ (także dla zmiennej mocy) jest równe pracy.'
+
+  - id: fiz-ener-032
+    type: mcq
+    cke: II.22
+    info: fiz-ener-006
+    difficulty: 2
+    question: Siła równoległa do przemieszczenia rośnie liniowo od zera do wartości $F$ na drodze $s$. Jaką pracę wykonuje?
+    options:
+      - $\tfrac12 Fs$
+      - $Fs$
+      - $2Fs$
+      - $\tfrac14 Fs$
+    answer: 0
+    explanation: 'Praca to pole pod wykresem $F(s)$. Dla siły rosnącej liniowo od zera jest to trójkąt o podstawie $s$ i wysokości $F$, czyli $\tfrac12 Fs$.'

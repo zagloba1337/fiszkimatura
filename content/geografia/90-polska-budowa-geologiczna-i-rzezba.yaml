@@ -21,11 +21,29 @@ items:
       - **kotliny podkarpackie** (Sandomierska, Oświęcimska),
       - **góry**: Sudety z Przedgórzem Sudeckim oraz Karpaty.
 
-      Ponad 90% powierzchni Polski leży poniżej 300 m n.p.m. Najwyżej: Rysy (2499 m n.p.m.), najniżej: depresja na Żuławach Wiślanych (Raczki Elbląskie, ok. 2 m p.p.m.).
+  - id: geo-pgr-042
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Ukształtowanie pionowe Polski
+    body: |-
+      Polska jest krajem nizinnym: ponad 90% powierzchni leży poniżej 300 m n.p.m., a obszary górskie zajmują tylko skrajne południe (Sudety i Karpaty).
+
+      Najwyższy punkt: **Rysy** w Tatrach (2499 m n.p.m.). Najniższy: depresja w **Raczkach Elbląskich** na Żuławach Wiślanych (ok. 2 m p.p.m.).
+
+  - id: geo-pgr-043
+    type: tf
+    cke: XIV.1
+    info: geo-pgr-042
+    difficulty: 1
+    statement: 'Najniżej położony punkt Polski leży w depresji na Żuławach Wiślanych, poniżej poziomu morza.'
+    answer: true
+    explanation: 'Depresja w Raczkach Elbląskich sięga ok. 2 m p.p.m. Ponad 90% kraju leży poniżej 300 m n.p.m., a najwyżej położone są Rysy (2499 m n.p.m.).'
 
   - id: geo-pgr-002
     type: order
     cke: XIV.1
+    info: geo-pgr-001
     difficulty: 1
     prompt: 'Ułóż pasy rzeźby Polski od północy na południe.'
     items:
@@ -40,6 +58,7 @@ items:
   - id: geo-pgr-003
     type: mcq
     cke: XIV.1
+    info: geo-pgr-001
     difficulty: 2
     question: 'Która kraina leży w pasie wyżyn, między Nizinami Środkowopolskimi a Kotliną Sandomierską?'
     options:
@@ -57,7 +76,7 @@ items:
     difficulty: 2
     title: Główne jednostki geologiczne Polski
     body: |-
-      - **platforma (kraton) wschodnioeuropejska**: północno-wschodnia Polska, stare prekambryjskie podłoże przykryte grubą pokrywą osadów,
+      - **platforma (kraton) wschodnioeuropejska**: północno-wschodnia Polska, najstarsze w kraju prekambryjskie podłoże krystaliczne (sfałdowane w orogenezach prekambryjskich) przykryte grubą pokrywą osadów,
       - **platforma zachodnioeuropejska (paleozoiczna)**: zachodnia i środkowa Polska,
       - granica między nimi to **strefa Teisseyre’a-Tornquista**, biegnąca z północnego zachodu na południowy wschód,
       - **Sudety i Góry Świętokrzyskie**: struktury sfałdowane w orogenezach kaledońskiej i hercyńskiej, później wydźwignięte,
@@ -67,6 +86,7 @@ items:
   - id: geo-pgr-005
     type: pairs
     cke: XIV.2
+    info: geo-pgr-004
     difficulty: 2
     prompt: 'Dopasuj jednostkę geologiczną do orogenezy, która ją ukształtowała (sfałdowała).'
     pairs:
@@ -77,6 +97,7 @@ items:
   - id: geo-pgr-006
     type: tf
     cke: XIV.2
+    info: geo-pgr-004
     difficulty: 2
     statement: 'Platforma wschodnioeuropejska obejmuje południowo-zachodnią część Polski, a jej podłoże jest najmłodsze w kraju.'
     answer: false
@@ -94,12 +115,48 @@ items:
       - **rudy miedzi ze srebrem** (perm, cechsztyn): monoklina przedsudecka, Legnicko-Głogowski Okręg Miedziowy,
       - **sól kamienna**: z miocenu w zapadlisku przedkarpackim (Wieliczka, Bochnia) i z cechsztynu w wysadach solnych (Kłodawa, Inowrocław),
       - **siarka rodzima** (miocen): okolice Tarnobrzega i Staszowa,
-      - **rudy cynku i ołowiu** (trias): okolice Olkusza i Bytomia,
-      - **gaz ziemny i ropa**: Podkarpacie, Niż Polski, szelf Bałtyku.
+      - **rudy cynku i ołowiu** (trias): okolice Olkusza i Bytomia, złoża w dużej mierze wyczerpane,
+      - **gaz ziemny i ropa**: Podkarpacie, Niż Polski, szelf Bałtyku,
+      - **rudy żelaza, tytanu i wanadu**: Suwalszczyzna, bardzo głęboko w podłożu, niewydobywane (hutnictwo korzysta z rudy importowanej i złomu).
+
+  - id: geo-pgr-044
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Miedź i srebro z Dolnego Śląska
+    body: |-
+      Złoża **rud miedzi** w monoklinie przedsudeckiej (Legnicko-Głogowski Okręg Miedziowy, kopalnie głębinowe) zawierają domieszkę **srebra**, które odzyskuje się przy przeróbce rud w hutach miedzi. Samodzielnych złóż srebra Polska nie eksploatuje.
+
+      Dzięki temu Polska jest znaczącym w Europie producentem miedzi i jednym z czołowych na świecie producentów srebra.
+
+  - id: geo-pgr-045
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Znaczenie węgla w gospodarce Polski
+    body: |-
+      Węgiel kamienny i brunatny wciąż dostarczają ponad połowę energii elektrycznej wytwarzanej w Polsce (2024), choć ich udział szybko maleje na rzecz odnawialnych źródeł energii.
+
+      **Węgiel brunatny** ma dużo wody i małą wartość opałową, więc jego transport się nie opłaca: spala się go w elektrowniach zbudowanych tuż przy kopalniach odkrywkowych (Bełchatów, Turów).
+
+  - id: geo-pgr-054
+    type: mcq
+    cke: XIV.3
+    info: geo-pgr-045
+    difficulty: 2
+    question: 'Dlaczego elektrownie opalane węglem brunatnym, np. Bełchatów i Turów, zbudowano tuż przy kopalniach?'
+    options:
+      - 'Węgiel brunatny zawiera dużo wody i ma małą wartość opałową, więc jego przewóz na duże odległości się nie opłaca'
+      - 'Węgiel brunatny ma większą wartość opałową niż kamienny, więc elektrownia potrzebuje go niewiele'
+      - 'Węgiel brunatny wydobywa się metodą głębinową, a szyby kopalni zasila prąd z elektrowni'
+      - 'Węgiel brunatny występuje w Polsce tylko w jednym złożu, więc nie ma innych lokalizacji'
+    answer: 0
+    explanation: 'Przewożenie paliwa z dużą zawartością wody i niską kalorycznością byłoby drogie, więc elektrownie stoją przy odkrywkach. Węgiel brunatny ma mniejszą wartość opałową niż kamienny, wydobywa się go odkrywkowo i ma kilka złóż.'
 
   - id: geo-pgr-008
     type: pairs
     cke: XIV.3
+    info: geo-pgr-007
     difficulty: 2
     prompt: 'Dopasuj surowiec do obszaru jego występowania.'
     pairs:
@@ -113,6 +170,7 @@ items:
   - id: geo-pgr-009
     type: mcq
     cke: XIV.3
+    info: geo-pgr-044
     difficulty: 3
     question: 'Polska jest w Europie znaczącym producentem miedzi i jednym z czołowych na świecie producentów srebra. Z czego to wynika?'
     options:
@@ -126,6 +184,7 @@ items:
   - id: geo-pgr-010
     type: tf
     cke: XIV.3
+    info: geo-pgr-007
     difficulty: 2
     statement: 'Złoża rud żelaza, tytanu i wanadu na Suwalszczyźnie są obecnie podstawą krajowego hutnictwa żelaza.'
     answer: false
@@ -147,6 +206,7 @@ items:
   - id: geo-pgr-012
     type: mcq
     cke: XIV.4
+    info: geo-pgr-011
     difficulty: 2
     question: 'Dlaczego Sudety mają charakter gór zrębowych z licznymi kotlinami śródgórskimi?'
     options:
@@ -168,15 +228,17 @@ items:
 
       **Procesy zewnętrzne**:
       - **lądolód**: rzeźba pojezierzy i nizin (moreny, sandry, pradoliny),
-      - **lodowce górskie**: kotły i doliny U-kształtne w Tatrach i Karkonoszach,
+      - **lodowce górskie** (erozja lodowcowa): kotły i doliny U-kształtne w Tatrach i Karkonoszach,
       - **wietrzenie mrozowe** w klimacie peryglacjalnym: gołoborza,
-      - **wiatr**: wydmy nadmorskie i śródlądowe, pokrywy lessowe,
-      - **kras**: Wyżyna Krakowsko-Częstochowska,
-      - **morze**: klify i mierzeje.
+      - **wody płynące**: doliny rzeczne, wąwozy w lessach (erozja wód spływających po stoku),
+      - **wiatr** (akumulacja eoliczna): wydmy nadmorskie i śródlądowe, pokrywy lessowe,
+      - **kras**: jaskinie Wyżyny Krakowsko-Częstochowskiej,
+      - **morze**: klify (abrazja) i mierzeje (akumulacja morska).
 
   - id: geo-pgr-014
     type: pairs
     cke: XIII.1R
+    info: geo-pgr-013
     difficulty: 2
     prompt: 'Dopasuj formę rzeźby do procesu, który ją utworzył.'
     pairs:
@@ -196,9 +258,9 @@ items:
     body: |-
       Granicę w Polsce wyznacza przełęcz Liliowe.
 
-      **Tatry Wysokie**: zbudowane głównie z **granitoidów**, ostre granie i turnie, głębokie doliny U-kształtne, liczne **stawy polodowcowe** (Morskie Oko, Dolina Pięciu Stawów Polskich), uboga, kwasolubna roślinność.
+      **Tatry Wysokie**: zbudowane głównie z nieprzepuszczalnych **granitoidów**, silniej zlodowacone w plejstocenie; ostre granie i turnie, głębokie doliny U-kształtne, liczne **stawy polodowcowe** (Morskie Oko, Dolina Pięciu Stawów Polskich), uboga, kwasolubna roślinność.
 
-      **Tatry Zachodnie**: w szczytowych partiach skały metamorficzne, na północy dużo **skał osadowych (wapienie, dolomity)**; łagodniejsze, kopulaste szczyty, rozległe hale, mało stawów, **zjawiska krasowe** (jaskinie, wywierzyska), bogatsza flora wapieniolubna, gleby typu rędzin.
+      **Tatry Zachodnie**: w szczytowych partiach skały metamorficzne, na północy dużo **skał osadowych (wapienie, dolomity)**; łagodniejsze, kopulaste szczyty, rozległe hale, mało stawów, **zjawiska krasowe** (wywierzyska, najdłuższa i najgłębsza jaskinia Polski: Wielka Śnieżna), bogatsza flora wapieniolubna, rędziny.
 
   - id: geo-pgr-016
     type: card
@@ -217,6 +279,7 @@ items:
   - id: geo-pgr-017
     type: mcq
     cke: XIII.2R
+    info: geo-pgr-015
     difficulty: 2
     question: 'Dlaczego najdłuższe i najgłębsze jaskinie Polski znajdują się w Tatrach Zachodnich, a nie w Wysokich?'
     options:
@@ -230,6 +293,7 @@ items:
   - id: geo-pgr-018
     type: order
     cke: XIII.2R
+    info: geo-pgr-016
     difficulty: 1
     prompt: 'Ułóż piętra roślinne Tatr od najniższego do najwyższego.'
     items:
@@ -239,9 +303,19 @@ items:
       - hale
       - turnie
 
+  - id: geo-pgr-046
+    type: tf
+    cke: XIII.2R
+    info: geo-pgr-016
+    difficulty: 2
+    statement: 'Piętro turni jest dobrze wykształcone w Tatrach Zachodnich, bo ich szczyty są wyższe niż szczyty Tatr Wysokich.'
+    answer: false
+    explanation: 'Jest odwrotnie: szczyty Tatr Zachodnich są niższe, więc piętro turni występuje praktycznie tylko w Tatrach Wysokich. W Tatrach Zachodnich najwyższe partie zajmują hale.'
+
   - id: geo-pgr-019
     type: tf
     cke: XIII.2R
+    info: geo-pgr-015
     difficulty: 2
     statement: 'Tatry Wysokie mają więcej jezior polodowcowych niż Tatry Zachodnie, m.in. dlatego, że były silniej zlodowacone, a nieprzepuszczalne granitoidy sprzyjają utrzymaniu wody.'
     answer: true
@@ -252,28 +326,61 @@ items:
     type: card
     cke: XIII.3R
     difficulty: 2
-    title: Sudety, Góry Świętokrzyskie, Bieszczady
+    title: Sudety
     body: |-
-      **Sudety**: stare góry zrębowe, bardzo zróżnicowane skały: granit Karkonoszy (Śnieżka), kotły polodowcowe (Śnieżne Kotły, Mały i Wielki Staw), piaskowce Gór Stołowych tworzące skalne labirynty (Błędne Skały, Szczeliniec Wielki), skały wulkaniczne (bazalty).
-
-      **Góry Świętokrzyskie**: niskie, bardzo stare, odmłodzone; Łysogóry z kwarcytów, **gołoborza**, Puszcza Jodłowa.
-
-      **Bieszczady**: część Karpat Zewnętrznych zbudowana z **fliszu** (warstwy piaskowców i łupków); równoległe pasma i doliny (**rzeźba rusztowa**), **połoniny** powyżej obniżonej górnej granicy lasu, buczyna karpacka, brak regla górnego.
+      Stare góry zrębowe o bardzo zróżnicowanej budowie, bo w orogenezie alpejskiej rozbiły się na bloki:
+      - **Karkonosze**: granit (Śnieżka), kotły polodowcowe ze stawami (Śnieżne Kotły, Mały i Wielki Staw),
+      - **Góry Stołowe**: płyty piaskowców tworzące skalne labirynty (Błędne Skały, Szczeliniec Wielki),
+      - **Kotlina Kłodzka**: obniżenie tektoniczne (rów) otoczone pasmami górskimi,
+      - **Pogórze Kaczawskie**: ślady dawnego wulkanizmu, wzgórza z bazaltów (np. Ostrzyca).
 
   - id: geo-pgr-021
     type: pairs
     cke: XIII.3R
+    info: geo-pgr-020
     difficulty: 2
-    prompt: 'Dopasuj cechę środowiska do pasma górskiego.'
+    prompt: 'Dopasuj cechę środowiska do części Sudetów.'
     pairs:
-      - ['połoniny i rzeźba rusztowa', 'Bieszczady']
-      - ['gołoborza kwarcytowe', 'Góry Świętokrzyskie']
-      - ['skalne labirynty z piaskowców', 'Góry Stołowe']
       - ['granitowe kotły polodowcowe ze stawami', 'Karkonosze']
+      - ['skalne labirynty z piaskowców', 'Góry Stołowe']
+      - ['obniżenie tektoniczne otoczone pasmami górskimi', 'Kotlina Kłodzka']
+      - ['wzgórza z bazaltów, ślady dawnego wulkanizmu', 'Pogórze Kaczawskie']
+
+  - id: geo-pgr-047
+    type: card
+    cke: XIII.3R
+    difficulty: 2
+    title: Góry Świętokrzyskie
+    body: |-
+      Niskie (najwyższa Łysica nie przekracza 615 m n.p.m.), bardzo stare góry: sfałdowane w orogenezach kaledońskiej i hercyńskiej, zrównane, a w orogenezie alpejskiej ponownie wydźwignięte (**odmłodzone**).
+
+      Najwyższe pasmo, **Łysogóry**, budują odporne **kwarcyty**. W zimnym klimacie plejstocenu woda zamarzająca w szczelinach rozsadzała je na bloki, które tworzą **gołoborza**; gleba tworzy się na nich bardzo wolno, więc są odsłonięte do dziś. Lasy to m.in. **Puszcza Jodłowa** (Świętokrzyski Park Narodowy).
+
+  - id: geo-pgr-049
+    type: tf
+    cke: XIII.3R
+    info: geo-pgr-047
+    difficulty: 2
+    statement: 'Góry Świętokrzyskie zostały sfałdowane w orogenezie alpejskiej, podobnie jak Karpaty.'
+    answer: false
+    explanation: 'Góry Świętokrzyskie sfałdowały orogenezy kaledońska i hercyńska. W orogenezie alpejskiej zostały tylko ponownie wydźwignięte (odmłodzone), dlatego są niskie i mają łagodne formy.'
+
+  - id: geo-pgr-048
+    type: card
+    cke: XIII.3R
+    difficulty: 2
+    title: Bieszczady
+    body: |-
+      Część Karpat Zewnętrznych zbudowana z **fliszu**: naprzemianległych warstw piaskowców i łupków osadzonych w morzu, a potem sfałdowanych w orogenezie alpejskiej. Flisz buduje też Beskidy i pogórza karpackie.
+
+      - równoległe pasma i doliny wypreparowane w skałach o różnej odporności (**rzeźba rusztowa**),
+      - **buczyna karpacka** sięga górnej granicy lasu, **brak regla górnego** (boru świerkowego),
+      - powyżej obniżonej granicy lasu rozciągają się **połoniny** (zbiorowiska trawiaste i krzewinkowe).
 
   - id: geo-pgr-022
     type: mcq
     cke: XIII.3R
+    info: geo-pgr-047
     difficulty: 3
     question: 'Czym są gołoborza w Górach Świętokrzyskich?'
     options:
@@ -287,6 +394,7 @@ items:
   - id: geo-pgr-023
     type: tf
     cke: XIII.3R
+    info: geo-pgr-048
     difficulty: 3
     statement: 'W Bieszczadach powyżej lasów bukowych występuje szeroki pas boru świerkowego (regiel górny), a dopiero nad nim połoniny.'
     answer: false
@@ -295,24 +403,28 @@ items:
   - id: geo-pgr-024
     type: flashcard
     cke: XIII.3R
+    info: geo-pgr-048
     difficulty: 2
     front: Flisz karpacki
-    back: 'Seria naprzemianległych warstw piaskowców, łupków i zlepieńców osadzonych w morzu przez prądy zawiesinowe, później sfałdowana w orogenezie alpejskiej. Buduje Karpaty Zewnętrzne (Beskidy, Bieszczady, pogórza).'
+    back: 'Seria naprzemianległych warstw piaskowców i łupków osadzonych w morzu, później sfałdowana w orogenezie alpejskiej. Buduje Karpaty Zewnętrzne (Beskidy, Bieszczady, pogórza).'
 
   # ---------- XIII.4R skały węglanowe i lessy ----------
   - id: geo-pgr-025
     type: card
     cke: XIII.4R
     difficulty: 2
-    title: Wyżyny wapienne i lessowe
+    title: Wyżyny zbudowane z wapieni
     body: |-
-      **Wapienie** (np. jurajskie na Wyżynie Krakowsko-Częstochowskiej): **kras**, czyli jaskinie, ostańce (Maczuga Herkulesa), suche doliny, wywierzyska; woda szybko wsiąka, więc sieć rzeczna jest rzadka; gleby to płytkie **rędziny**.
+      Na Wyżynie Krakowsko-Częstochowskiej dominują **jurajskie wapienie**, w których rozwija się **kras**: jaskinie, ostańce (Maczuga Herkulesa), suche doliny, wywierzyska.
 
-      **Lessy** (np. Wyżyna Lubelska z Płaskowyżem Nałęczowskim, Wyżyna Sandomierska): pył naniesiony przez wiatr w plejstocenie; tworzy **żyzne gleby** (czarnoziemy, gleby płowe i brunatne), ale łatwo ulega **erozji wąwozowej** (wąwozy wokół Kazimierza Dolnego). Lesistość niska, przewaga pól uprawnych.
+      Spękane i skrasowiałe podłoże szybko pochłania wodę, która krąży pod ziemią, więc mimo przeciętnych opadów **sieć rzeczna jest rzadka**.
+
+      Gleby to płytkie, kamieniste **rędziny** wytworzone ze skał węglanowych (wapieni, margli, dolomitów), o odczynie obojętnym lub zasadowym.
 
   - id: geo-pgr-026
     type: mcq
     cke: XIII.4R
+    info: geo-pgr-025
     difficulty: 2
     question: 'Dlaczego na Wyżynie Krakowsko-Częstochowskiej sieć rzeczna jest rzadka mimo przeciętnych opadów?'
     options:
@@ -326,6 +438,7 @@ items:
   - id: geo-pgr-027
     type: tf
     cke: XIII.4R
+    info: geo-pgr-050
     difficulty: 2
     statement: 'Lessy są podatne na erozję, a na wylesionych stokach szybko powstają w nich wąwozy o stromych ścianach.'
     answer: true
@@ -334,9 +447,35 @@ items:
   - id: geo-pgr-028
     type: flashcard
     cke: XIII.4R
+    info: geo-pgr-025
     difficulty: 1
     front: Rędzina
     back: 'Gleba wytworzona ze skał węglanowych (wapieni, margli, dolomitów); zwykle płytka i kamienista, o odczynie obojętnym lub zasadowym. Typowa dla Wyżyny Krakowsko-Częstochowskiej.'
+
+  - id: geo-pgr-050
+    type: card
+    cke: XIII.4R
+    difficulty: 2
+    title: Wyżyny lessowe
+    body: |-
+      **Less** to drobny pył naniesiony przez wiatr w plejstoceńskim klimacie peryglacjalnym (np. Wyżyna Lubelska z Płaskowyżem Nałęczowskim, Wyżyna Sandomierska).
+
+      - tworzy **żyzne gleby** (czarnoziemy, gleby płowe i brunatne), więc przeważają pola uprawne, a lesistość jest niska,
+      - jest słabo zwięzły i łatwo rozmywany, ale utrzymuje pionowe ściany: na wylesionych stokach szybko powstają **wąwozy** (np. wokół Kazimierza Dolnego).
+
+  - id: geo-pgr-051
+    type: mcq
+    cke: XIII.4R
+    info: geo-pgr-050
+    difficulty: 2
+    question: 'Dlaczego lesistość wyżyn lessowych, np. Wyżyny Lubelskiej, jest niska?'
+    options:
+      - 'Na lessach powstały żyzne gleby, więc lasy dawno wycięto pod uprawy'
+      - 'Less jest przepuszczalny jak piasek, więc drzewa usychają z braku wody'
+      - 'Na lessach powstają płytkie rędziny, na których drzewa nie rosną'
+      - 'Wyżyny lessowe leżą powyżej górnej granicy lasu'
+    answer: 0
+    explanation: 'Żyzne czarnoziemy, gleby płowe i brunatne na lessach sprzyjały rolnictwu, więc większość lasów zamieniono w pola. Rędziny powstają ze skał węglanowych, a wyżyny leżą znacznie poniżej granicy lasu.'
 
   # ---------- XIII.5R rzeźba glacjalna ----------
   - id: geo-pgr-029
@@ -353,19 +492,27 @@ items:
     type: card
     cke: XIII.5R
     difficulty: 2
-    title: Formy polodowcowe
+    title: 'Formy polodowcowe: moreny, ozy, kemy'
     body: |-
       - **morena denna**: płaska lub falista wysoczyzna z gliny zwałowej,
       - **morena czołowa**: wał na czole lądolodu z nieposortowanego materiału,
       - **oz**: długi, wąski, kręty wał z piasków i żwirów osadzony przez wody płynące w szczelinach i tunelach lodu,
-      - **kem**: pagórek z osadów warstwowanych, osadzony w zagłębieniu wśród martwego lodu,
-      - **sandr**: równina z piasków i żwirów usypana przez wody roztopowe przed czołem lądolodu (np. Równina Tucholska),
+      - **kem**: pagórek z osadów warstwowanych, osadzony w zagłębieniu wśród martwego lodu.
+
+  - id: geo-pgr-055
+    type: card
+    cke: XIII.5R
+    difficulty: 2
+    title: Sandry, rynny i pradoliny
+    body: |-
+      - **sandr**: równina z piasków i żwirów usypana przez wody roztopowe przed czołem lądolodu, na przedpolu moren czołowych; ubogie gleby porastają bory sosnowe (np. Równina Tucholska),
       - **rynna**: wydłużone obniżenie wyżłobione przez wody podlodowcowe, często z jeziorem (Gopło, Hańcza),
-      - **pradolina**: szeroka dolina, którą wody roztopowe płynęły równolegle do czoła lądolodu ku zachodowi.
+      - **pradolina**: szeroka dolina o przebiegu zbliżonym do równoleżnikowego; lądolód blokował odpływ na północ, więc wody płynęły wzdłuż jego czoła ku zachodowi.
 
   - id: geo-pgr-031
     type: mcq
     cke: XIII.5R
+    info: geo-pgr-055
     difficulty: 2
     question: 'Rozległa, płaska równina zbudowana z piasków i żwirów, porośnięta borami sosnowymi, leżąca na przedpolu moren czołowych, to:'
     options:
@@ -379,6 +526,7 @@ items:
   - id: geo-pgr-032
     type: mcq
     cke: XIII.5R
+    info: geo-pgr-029
     difficulty: 3
     question: 'Który zestaw cech wskazuje na rzeźbę staroglacjalną?'
     options:
@@ -392,6 +540,7 @@ items:
   - id: geo-pgr-033
     type: tf
     cke: XIII.5R
+    info: geo-pgr-055
     difficulty: 2
     statement: 'Pradoliny w Polsce mają przebieg zbliżony do równoleżnikowego, bo wody roztopowe płynęły wzdłuż czoła lądolodu ku zachodowi.'
     answer: true
@@ -400,8 +549,9 @@ items:
   - id: geo-pgr-034
     type: cloze
     cke: XIII.5R
+    info: geo-pgr-030
     difficulty: 2
-    text: 'Długi, wąski i kręty wał z warstwowanych piasków i żwirów, osadzony przez wody płynące w szczelinach lądolodu, to [[oz]]. Wydłużone obniżenie wyżłobione przez wody podlodowcowe, często wypełnione jeziorem, to [[rynna]].'
+    text: 'Długi, wąski i kręty wał z warstwowanych piasków i żwirów, osadzony przez wody płynące w szczelinach lądolodu, to [[oz]]. Pagórek z osadów warstwowanych, osadzony w zagłębieniu wśród martwego lodu, to [[kem]].'
 
   # ---------- XIII.6R Żuławy Wiślane ----------
   - id: geo-pgr-035
@@ -419,6 +569,7 @@ items:
   - id: geo-pgr-036
     type: mcq
     cke: XIII.6R
+    info: geo-pgr-035
     difficulty: 2
     question: 'Dlaczego istnienie rolnictwa na dużej części Żuław zależy od pracy pompowni?'
     options:
@@ -432,6 +583,7 @@ items:
   - id: geo-pgr-037
     type: tf
     cke: XIII.6R
+    info: geo-pgr-035
     difficulty: 1
     statement: 'Żuławy Wiślane są jednym z najbardziej zalesionych regionów Polski.'
     answer: false
@@ -442,15 +594,26 @@ items:
     type: card
     cke: XIII.7R
     difficulty: 2
-    title: Wybrzeże niskie i wysokie
+    title: Wybrzeże wysokie (klifowe)
     body: |-
-      **Wybrzeże wysokie (klifowe)**: tam, gdzie morze dociera do wysoczyzn morenowych (Rozewie, Jastrzębia Góra, Gdynia Orłowo, Trzęsacz, wyspa Wolin). Fale podcinają podstawę (**abrazja**), powstaje nisza, a wyższe partie się obrywają, więc klif się cofa. Klif czynny jest stale niszczony, martwy oddzielony od morza plażą.
+      Powstaje tam, gdzie morze dociera do wysoczyzn morenowych (Rozewie, Jastrzębia Góra, Gdynia Orłowo, Trzęsacz, wyspa Wolin).
 
-      **Wybrzeże niskie (mierzejowe)**: piaszczyste **mierzeje** z wydmami (Mierzeja Łebska, Wiślana, Półwysep Helski) odcinające dawne zatoki, które stały się **jeziorami przybrzeżnymi** (Łebsko, Gardno, Jamno). Piasek przenoszą fale i prądy przybrzeżne. Mierzeja i wyspy oddzielają od morza także **zalewy** (Wiślany, Szczeciński).
+      Fale podcinają podstawę brzegu (**abrazja**), powstaje nisza, a wyższe partie się obrywają, więc **klif cofa się w głąb lądu** (np. w Trzęsaczu z kościoła zostały ruiny na krawędzi klifu). Klif czynny jest stale niszczony, martwy oddziela od morza plaża.
+
+  - id: geo-pgr-052
+    type: card
+    cke: XIII.7R
+    difficulty: 2
+    title: Wybrzeże niskie (mierzejowe)
+    body: |-
+      Fale i prądy przybrzeżne przenoszą piasek i usypują wały, czyli **mierzeje** z wydmami (Mierzeja Łebska, Wiślana, Półwysep Helski). Mierzeje odcięły dawne zatoki morskie, które stały się **jeziorami przybrzeżnymi** (Łebsko, Gardno, Jamno); ich woda wysładza się dzięki dopływom rzek.
+
+      Mierzeja i wyspy oddzielają od morza także **zalewy** (Wiślany, Szczeciński).
 
   - id: geo-pgr-039
     type: mcq
     cke: XIII.7R
+    info: geo-pgr-038
     difficulty: 2
     question: 'Ruiny kościoła w Trzęsaczu stoją na samej krawędzi brzegu, choć kościół budowano daleko od morza. Jaki proces za to odpowiada?'
     options:
@@ -464,14 +627,27 @@ items:
   - id: geo-pgr-040
     type: tf
     cke: XIII.7R
+    info: geo-pgr-052
     difficulty: 2
     statement: 'Jeziora przybrzeżne, takie jak Łebsko i Gardno, to dawne zatoki morskie odcięte od Bałtyku przez mierzeje.'
     answer: true
     explanation: 'Fale i prądy przybrzeżne usypały wały piasku, które oddzieliły zatoki od morza. Woda w jeziorach wysładza się dzięki dopływom rzek.'
 
+  - id: geo-pgr-053
+    type: card
+    cke: XIII.7R
+    difficulty: 2
+    title: Ochrona brzegu morskiego
+    body: |-
+      - **opaski brzegowe** i umocnienia u podstawy klifu chronią go przed podcinaniem przez fale,
+      - **ostrogi** (budowle prostopadłe do brzegu) zatrzymują piasek przenoszony wzdłuż brzegu,
+      - **sztuczne zasilanie plaż** piaskiem uzupełnia materiał zabierany przez morze,
+      - wydmy umacnia się roślinnością i płotkami.
+
   - id: geo-pgr-041
     type: flashcard
     cke: XIII.7R
+    info: geo-pgr-053
     difficulty: 2
     front: Sposoby ochrony brzegu morskiego
-    back: 'Opaski brzegowe i umocnienia u podstawy klifu, ostrogi (prostopadłe do brzegu, zatrzymują piasek), falochrony, sztuczne zasilanie plaż piaskiem, umacnianie wydm roślinnością.'
+    back: 'Opaski brzegowe i umocnienia u podstawy klifu, ostrogi (prostopadłe do brzegu, zatrzymują piasek), sztuczne zasilanie plaż piaskiem, umacnianie wydm roślinnością.'

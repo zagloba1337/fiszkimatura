@@ -4,7 +4,8 @@ import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { Rich } from '../components/Rich';
 import { SubjectChip, subjectStyle } from '../components/SubjectChip';
-import { recordAnswer, saveBest, useProgress } from '../lib/progress';
+import { advance, getProgress, recordAnswer, saveBest, useProgress } from '../lib/progress';
+import { pickByNeed } from '../lib/queue';
 import { shuffle, shuffledIndices } from '../lib/random';
 import { parseScope, scopeBackLink, scopeLabel, scopeParam } from '../lib/scope';
 import { multiplierFor, scoreAnswer, SPRINT_SECONDS } from '../lib/sprint';
@@ -46,7 +47,10 @@ function Sprint({ scope }: { scope: Scope }) {
   finalScore.current = game.score;
 
   function start() {
-    setDeck(shuffle(pool));
+    // Najpierw to, co nowe albo do powtórki; reszta (już umiana) dopiero gdy tamtego zabraknie.
+    const first = pickByNeed(pool, getProgress(), pool.length);
+    const firstIds = new Set(first.map((r) => r.item.id));
+    setDeck([...first, ...shuffle(pool.filter((r) => !firstIds.has(r.item.id)))]);
     setPos(0);
     setGame({ score: 0, streak: 0 });
     setCounts({ ok: 0, all: 0 });
@@ -77,6 +81,7 @@ function Sprint({ scope }: { scope: Scope }) {
   function answer(choice: number | boolean, correct: boolean, given: string) {
     if (flash || phase !== 'run') return;
     setFlash({ choice, correct });
+    advance();
     recordAnswer(entry.item.id, correct);
     setGame((g) => scoreAnswer(g, correct));
     setCounts((c) => ({ ok: c.ok + (correct ? 1 : 0), all: c.all + 1 }));

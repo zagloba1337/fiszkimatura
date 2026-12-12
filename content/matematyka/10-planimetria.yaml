@@ -60,9 +60,9 @@ items:
     difficulty: 2
     title: Podobieństwo
     body: |-
-      Cechy podobieństwa trójkątów: bbb (trzy boki proporcjonalne), bkb (dwa boki proporcjonalne i równy kąt między nimi), kkk (wystarczą dwa równe kąty).
+      Cechy podobieństwa trójkątów: bbb (trzy boki proporcjonalne), bkb (dwa boki proporcjonalne i równy kąt między nimi), kkk (wystarczą dwa równe kąty, bo trzeci wynika z sumy kątów $180^\circ$).
 
-      Dla figur podobnych w skali $k$: obwody są w stosunku $k$, a pola w stosunku $k^2$.
+      W cesze bkb równy kąt musi leżeć **między** proporcjonalnymi bokami; równość innego kąta nie wystarcza.
 
   - id: mat-plan-007
     type: card
@@ -80,6 +80,7 @@ items:
   - id: mat-plan-008
     type: mcq
     cke: VIII.5
+    info: mat-plan-001
     difficulty: 1
     question: 'Kąt wpisany oparty na półokręgu ma miarę:'
     options:
@@ -93,6 +94,7 @@ items:
   - id: mat-plan-009
     type: mcq
     cke: VIII.1R
+    info: mat-plan-002
     difficulty: 2
     question: 'Na którym z czworokątów zawsze można opisać okrąg?'
     options:
@@ -106,6 +108,7 @@ items:
   - id: mat-plan-010
     type: mcq
     cke: VIII.1R
+    info: mat-plan-003
     difficulty: 2
     question: 'W który z czworokątów zawsze można wpisać okrąg?'
     options:
@@ -119,6 +122,7 @@ items:
   - id: mat-plan-011
     type: mcq
     cke: VIII.9
+    info: mat-plan-026
     difficulty: 2
     question: 'Figury są podobne w skali $k$. Stosunek ich pól wynosi:'
     options:
@@ -132,6 +136,7 @@ items:
   - id: mat-plan-012
     type: mcq
     cke: VIII.10
+    info: mat-plan-025
     difficulty: 3
     question: 'Gdzie leży środek okręgu opisanego na trójkącie rozwartokątnym?'
     options:
@@ -145,6 +150,7 @@ items:
   - id: mat-plan-013
     type: tf
     cke: VIII.10
+    info: mat-plan-004
     difficulty: 1
     statement: Środek okręgu wpisanego w trójkąt jest punktem przecięcia dwusiecznych jego kątów.
     answer: true
@@ -153,6 +159,7 @@ items:
   - id: mat-plan-014
     type: tf
     cke: VIII.1R
+    info: mat-plan-002
     difficulty: 2
     statement: Na każdym trapezie można opisać okrąg.
     answer: false
@@ -161,6 +168,7 @@ items:
   - id: mat-plan-015
     type: tf
     cke: VIII.10
+    info: mat-plan-025
     difficulty: 2
     statement: Środek okręgu opisanego na trójkącie prostokątnym leży w środku przeciwprostokątnej.
     answer: true
@@ -169,6 +177,7 @@ items:
   - id: mat-plan-016
     type: tf
     cke: VIII.1R
+    info: mat-plan-003
     difficulty: 3
     statement: 'Jeśli w czworokącie wypukłym sumy przeciwległych kątów są równe $180^\circ$, to można w niego wpisać okrąg.'
     answer: false
@@ -177,6 +186,7 @@ items:
   - id: mat-plan-017
     type: flashcard
     cke: VIII.1R
+    info: mat-plan-002
     difficulty: 1
     front: Warunek opisania okręgu na czworokącie
     back: 'Sumy przeciwległych kątów równe $180^\circ$: $\alpha + \gamma = \beta + \delta = 180^\circ$.'
@@ -184,6 +194,7 @@ items:
   - id: mat-plan-018
     type: flashcard
     cke: VIII.1R
+    info: mat-plan-003
     difficulty: 2
     front: Warunek wpisania okręgu w czworokąt wypukły
     back: 'Sumy przeciwległych boków równe: $a + c = b + d$.'
@@ -191,12 +202,14 @@ items:
   - id: mat-plan-019
     type: cloze
     cke: VIII.10
+    info: mat-plan-004
     difficulty: 2
     text: 'Środek okręgu opisanego na trójkącie to punkt przecięcia [[symetralnych]] boków.'
 
   - id: mat-plan-020
     type: pairs
     cke: VIII.10
+    info: mat-plan-004
     difficulty: 1
     prompt: Dopasuj punkt szczególny trójkąta do linii, które się w nim przecinają
     pairs:
@@ -208,6 +221,7 @@ items:
   - id: mat-plan-021
     type: mcq
     cke: VIII.10
+    info: mat-plan-007
     difficulty: 3
     question: 'Dlaczego pole trójkąta jest równe $r \cdot p$, gdzie $r$ to promień okręgu wpisanego, a $p$ to połowa obwodu?'
     options:
@@ -221,6 +235,7 @@ items:
   - id: mat-plan-022
     type: tf
     cke: VII.3
+    info: mat-plan-007
     difficulty: 2
     statement: 'Trójkąt o bokach $a$, $b$ i kącie $30^\circ$ między nimi ma takie samo pole jak trójkąt o tych samych bokach i kącie $150^\circ$ między nimi.'
     answer: true
@@ -229,6 +244,7 @@ items:
   - id: mat-plan-023
     type: mcq
     cke: VIII.2R
+    info: mat-plan-005
     difficulty: 2
     question: 'Do czego służy twierdzenie odwrotne do twierdzenia Talesa?'
     options:
@@ -242,7 +258,227 @@ items:
   - id: mat-plan-024
     type: tf
     cke: VIII.8
+    info: mat-plan-006
     difficulty: 3
     statement: 'Dwa trójkąty są podobne, jeśli dwa boki jednego są proporcjonalne do dwóch boków drugiego, a któreś z kątów (niekoniecznie między tymi bokami) są równe.'
     answer: false
     explanation: 'Cecha bkb (bok, kąt, bok) wymaga równości kątów zawartych **między** proporcjonalnymi bokami. Przy kącie leżącym naprzeciw jednego z boków trójkąty nie muszą być podobne.'
+
+  - id: mat-plan-025
+    type: card
+    cke: VIII.10
+    difficulty: 2
+    title: Gdzie leży środek okręgu opisanego
+    body: |-
+      - trójkąt ostrokątny: wewnątrz trójkąta,
+      - trójkąt prostokątny: w środku przeciwprostokątnej (kąt prosty jest kątem wpisanym opartym na półokręgu, więc przeciwprostokątna jest średnicą),
+      - trójkąt rozwartokątny: poza trójkątem.
+
+      Środek okręgu wpisanego leży zawsze wewnątrz trójkąta.
+
+  - id: mat-plan-026
+    type: card
+    cke: VIII.9
+    difficulty: 1
+    title: Obwody i pola figur podobnych
+    body: |-
+      Jeśli figury są podobne w skali $k$, to wszystkie odpowiadające sobie odcinki (boki, wysokości, przekątne) i obwody są w stosunku $k$, a pola w stosunku $k^2$, bo pole zależy od iloczynu dwóch wymiarów. Kąty się nie zmieniają.
+
+      Np. w skali 2 obwód jest 2 razy większy, a pole 4 razy większe.
+
+  - id: mat-plan-027
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Styczna do okręgu
+    body: |-
+      Styczna ma z okręgiem dokładnie jeden punkt wspólny i jest prostopadła do promienia poprowadzonego do punktu styczności.
+
+      Odcinki stycznych poprowadzonych z jednego punktu zewnętrznego do okręgu mają równe długości. Stąd warunek $a + c = b + d$ dla czworokąta opisanego na okręgu: każdy bok składa się z dwóch odcinków stycznych, a odcinki wychodzące z tego samego wierzchołka są równe.
+
+  - id: mat-plan-028
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Rodzaj trójkąta z długości boków
+    body: |-
+      Niech $c$ będzie najdłuższym bokiem. Trójkąt jest:
+      - ostrokątny, gdy $c^2 < a^2 + b^2$,
+      - prostokątny, gdy $c^2 = a^2 + b^2$ (twierdzenie odwrotne do twierdzenia Pitagorasa),
+      - rozwartokątny, gdy $c^2 > a^2 + b^2$.
+
+      Wynika to z twierdzenia cosinusów: znak $\cos\gamma$ jest taki jak znak $a^2 + b^2 - c^2$. Badamy najdłuższy bok, bo w trójkącie naprzeciw większego kąta leży dłuższy bok (i odwrotnie).
+
+  - id: mat-plan-029
+    type: card
+    cke: VIII.3
+    difficulty: 2
+    title: Wielokąty foremne i suma kątów
+    body: |-
+      Suma kątów wewnętrznych $n$-kąta wypukłego to $(n-2) \cdot 180^\circ$: przekątne wychodzące z jednego wierzchołka dzielą go na $n - 2$ trójkąty.
+
+      Wielokąt foremny ma wszystkie boki równe **i** wszystkie kąty równe. Same równe boki nie wystarczą (romb), same równe kąty też nie (prostokąt). Na każdym wielokącie foremnym można opisać okrąg i można w niego wpisać okrąg; oba mają ten sam środek.
+
+  - id: mat-plan-030
+    type: card
+    cke: VIII.4
+    difficulty: 1
+    title: Przekątne i kąty czworokątów
+    body: |-
+      - równoległobok: przekątne dzielą się na połowy; przeciwległe kąty są równe, a sąsiednie sumują się do $180^\circ$,
+      - prostokąt: przekątne dodatkowo są równe,
+      - romb: przekątne dodatkowo są prostopadłe i zawierają się w dwusiecznych kątów,
+      - kwadrat: ma wszystkie te własności,
+      - trapez: kąty przy tym samym ramieniu sumują się do $180^\circ$; w trapezie równoramiennym przekątne są równe.
+
+  - id: mat-plan-031
+    type: card
+    cke: VIII.6
+    difficulty: 1
+    title: Długość łuku i pole wycinka
+    body: |-
+      Długość łuku i pole wycinka są wprost proporcjonalne do kąta środkowego $\alpha$: stanowią $\frac{\alpha}{360^\circ}$ obwodu i pola koła (wzory są na karcie).
+
+      Przy stałym kącie długość łuku jest proporcjonalna do promienia $r$, a pole wycinka do $r^2$.
+
+  - id: mat-plan-032
+    type: tf
+    cke: VIII.9
+    info: mat-plan-026
+    difficulty: 1
+    statement: Jeśli dwa wielokąty są podobne w skali 3, to obwód większego jest 9 razy większy od obwodu mniejszego.
+    answer: false
+    explanation: 'Obwody są w stosunku skali, czyli 3. Stosunek 9 dotyczy pól.'
+
+  - id: mat-plan-033
+    type: tf
+    cke: VIII.8
+    info: mat-plan-006
+    difficulty: 2
+    statement: 'Aby wykazać podobieństwo dwóch trójkątów cechą kkk, trzeba sprawdzić równość wszystkich trzech par kątów.'
+    answer: false
+    explanation: 'Wystarczą dwie pary równych kątów: trzecie kąty są wtedy równe, bo w obu trójkątach suma kątów wynosi $180^\circ$.'
+
+  - id: mat-plan-034
+    type: mcq
+    cke: VIII.1R
+    info: mat-plan-027
+    difficulty: 3
+    question: 'Z czego wynika, że w czworokącie opisanym na okręgu $a + c = b + d$?'
+    options:
+      - Z równości odcinków stycznych poprowadzonych z jednego wierzchołka do okręgu
+      - Z tego, że przeciwległe kąty czworokąta sumują się do $180^\circ$
+      - Z tego, że przekątne czworokąta przecinają się w środku okręgu
+      - Z tego, że środek okręgu leży na symetralnych boków
+    answer: 0
+    explanation: 'Każdy bok to suma dwóch odcinków stycznych, a z każdego wierzchołka wychodzą dwa równe odcinki. Suma $a + c$ i suma $b + d$ zawierają te same cztery pary. Kąty sumujące się do $180^\circ$ to warunek opisania okręgu na czworokącie.'
+
+  - id: mat-plan-035
+    type: tf
+    cke: VIII.1
+    info: mat-plan-027
+    difficulty: 1
+    statement: 'Jeśli z punktu $P$ leżącego poza okręgiem poprowadzono dwie styczne, które dotykają okręgu w punktach $A$ i $B$, to $|PA| = |PB|$.'
+    answer: true
+    explanation: 'Odcinki stycznych poprowadzonych z jednego punktu do okręgu są równe; trójkąt $PAB$ jest więc równoramienny.'
+
+  - id: mat-plan-036
+    type: mcq
+    cke: VIII.2
+    info: mat-plan-028
+    difficulty: 2
+    question: 'W trójkącie o bokach $a \le b \le c$ zachodzi $c^2 > a^2 + b^2$. Jaki to trójkąt?'
+    options:
+      - rozwartokątny
+      - ostrokątny
+      - prostokątny
+      - Nie da się tego ustalić bez znajomości kątów
+    answer: 0
+    explanation: 'Z twierdzenia cosinusów $\cos\gamma$ ma znak liczby $a^2 + b^2 - c^2$, tu ujemny, więc kąt naprzeciw najdłuższego boku jest rozwarty.'
+
+  - id: mat-plan-037
+    type: tf
+    cke: VIII.2
+    info: mat-plan-028
+    difficulty: 1
+    statement: 'W trójkącie o kątach $50^\circ$, $60^\circ$ i $70^\circ$ najdłuższy bok leży naprzeciw kąta $50^\circ$.'
+    answer: false
+    explanation: 'Naprzeciw większego kąta leży dłuższy bok, więc najdłuższy bok leży naprzeciw kąta $70^\circ$.'
+
+  - id: mat-plan-038
+    type: mcq
+    cke: VIII.3
+    info: mat-plan-029
+    difficulty: 2
+    question: 'Dlaczego suma kątów wewnętrznych $n$-kąta wypukłego wynosi $(n-2) \cdot 180^\circ$?'
+    options:
+      - Przekątne z jednego wierzchołka dzielą go na $n-2$ trójkąty
+      - Przekątne z jednego wierzchołka dzielą go na $n$ trójkątów
+      - Każdy kąt wewnętrzny $n$-kąta ma miarę $180^\circ - \frac{360^\circ}{n}$
+      - Środek $n$-kąta dzieli go na $n-2$ trójkąty równoramienne
+    answer: 0
+    explanation: 'Z jednego wierzchołka wychodzi $n - 3$ przekątnych, które tworzą $n - 2$ trójkąty, a kąty tych trójkątów składają się na kąty wielokąta. Wzór na pojedynczy kąt dotyczy tylko wielokąta foremnego.'
+
+  - id: mat-plan-039
+    type: tf
+    cke: VIII.3
+    info: mat-plan-029
+    difficulty: 2
+    statement: Każdy wielokąt, którego wszystkie boki mają równe długości, jest wielokątem foremnym.
+    answer: false
+    explanation: 'Potrzebne są też równe kąty. Romb, który nie jest kwadratem, ma równe boki, ale nie jest foremny.'
+
+  - id: mat-plan-040
+    type: mcq
+    cke: VIII.4
+    info: mat-plan-030
+    difficulty: 1
+    question: W którym czworokącie przekątne są zawsze prostopadłe?
+    options:
+      - w rombie
+      - w prostokącie
+      - w trapezie równoramiennym
+      - w równoległoboku
+    answer: 0
+    explanation: 'Prostopadłe przekątne ma każdy romb (także kwadrat). W prostokącie i trapezie równoramiennym przekątne są równe, ale na ogół nie są prostopadłe.'
+
+  - id: mat-plan-041
+    type: tf
+    cke: VIII.4
+    info: mat-plan-030
+    difficulty: 2
+    statement: Przekątne każdego rombu mają równe długości.
+    answer: false
+    explanation: 'Równe przekątne ma prostokąt. Romb ma równe przekątne tylko wtedy, gdy jest kwadratem; w ogólnym przypadku są one prostopadłe i różnej długości.'
+
+  - id: mat-plan-042
+    type: tf
+    cke: VIII.6
+    info: mat-plan-031
+    difficulty: 2
+    statement: Jeśli przy tym samym promieniu kąt środkowy wzrośnie 2 razy, to pole wycinka koła wzrośnie 4 razy.
+    answer: false
+    explanation: 'Pole wycinka jest wprost proporcjonalne do kąta, więc wzrośnie 2 razy. Czterokrotny wzrost nastąpiłby przy dwukrotnym zwiększeniu promienia.'
+
+  - id: mat-plan-043
+    type: mcq
+    cke: VIII.6
+    info: mat-plan-031
+    difficulty: 2
+    question: Jak zmieni się długość łuku okręgu, gdy promień wzrośnie 3 razy, a kąt środkowy się nie zmieni?
+    options:
+      - wzrośnie 3 razy
+      - wzrośnie 9 razy
+      - nie zmieni się
+      - wzrośnie $\sqrt{3}$ razy
+    answer: 0
+    explanation: 'Długość łuku to ułamek $\frac{\alpha}{360^\circ}$ obwodu $2\pi r$, więc jest proporcjonalna do $r$. Dziewięciokrotnie wzrosłoby pole wycinka.'
+
+  - id: mat-plan-044
+    type: tf
+    cke: VIII.5
+    info: mat-plan-001
+    difficulty: 1
+    statement: Kąt wpisany jest dwa razy większy od kąta środkowego opartego na tym samym łuku.
+    answer: false
+    explanation: 'Jest odwrotnie: kąt wpisany ma miarę równą połowie kąta środkowego opartego na tym samym łuku.'

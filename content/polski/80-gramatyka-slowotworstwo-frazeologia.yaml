@@ -84,13 +84,15 @@ items:
     type: card
     difficulty: 2
     cke: II.2.6
-    title: Przysłowie, sentencja, aforyzm
+    title: Przysłowie, sentencja, aforyzm, skrzydlate słowa
     body: |-
       **Przysłowie**: krótkie, ludowe, anonimowe zdanie wyrażające mądrość życiową, np. „Gdzie kucharek sześć, tam nie ma co jeść”.
 
       **Sentencja**: zwięzła myśl o charakterze ogólnym, często pochodząca od znanego autora, nierzadko łacińska, np. „Carpe diem” (Horacy).
 
-      **Aforyzm**: krótka, błyskotliwa, często paradoksalna myśl autorska.
+      **Aforyzm**: krótka, błyskotliwa, często paradoksalna myśl autorska (np. aforyzmy Stanisława Jerzego Leca).
+
+      **Skrzydlate słowa**: cytaty z utworów lub wypowiedzi znanych ludzi, które weszły do języka ogólnego, np. „Polacy nie gęsi, iż swój język mają” (Mikołaj Rej).
 
   - id: pol-gram-008
     type: card
@@ -113,6 +115,8 @@ items:
       - **rozłączne**: lub, albo, czy, np. „Zostaniesz albo pójdziesz.”
       - **przeciwstawne**: ale, lecz, jednak, natomiast, np. „Chciałem, ale nie zdążyłem.”
       - **wynikowe**: więc, zatem, dlatego, toteż, np. „Padało, więc zostaliśmy.”
+
+      Uwaga: „bo”, „ponieważ”, „gdyż” nie łączą zdań współrzędnych, tylko wprowadzają zdanie podrzędne przyczyny („Zostaliśmy, ponieważ padało”).
 
   - id: pol-gram-010
     type: card
@@ -153,6 +157,7 @@ items:
     type: mcq
     difficulty: 1
     cke: II.2.6
+    info: pol-gram-006
     question: Co oznacza frazeologizm „syzyfowa praca”?
     options:
       - Pracę daremną, której nie da się ukończyć
@@ -166,6 +171,7 @@ items:
     type: mcq
     difficulty: 1
     cke: II.2.6
+    info: pol-gram-005
     question: Co oznacza „hiobowa wieść”?
     options:
       - Bardzo złą wiadomość
@@ -179,6 +185,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.1
+    info: pol-gram-003
     question: Wyraz „długopis” to…
     options:
       - Złożenie
@@ -191,6 +198,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.3
+    info: pol-gram-036
     question: Jakie to zdanie, „Choć padał deszcz, poszliśmy na spacer”?
     options:
       - Złożone podrzędnie okolicznikowe przyzwolenia
@@ -204,6 +212,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.1
+    info: pol-gram-012
     question: Które zdanie zawiera błędnie użyty imiesłowowy równoważnik zdania?
     options:
       - Wchodząc do klasy, zadzwonił dzwonek.
@@ -217,6 +226,7 @@ items:
     type: mcq
     difficulty: 3
     cke: II.1.1
+    info: pol-gram-008
     question: Jaki efekt daje zwykle użycie strony biernej, np. „Decyzja została podjęta”?
     options:
       - Ukrywa wykonawcę czynności i nadaje wypowiedzi bezosobowy ton
@@ -230,6 +240,7 @@ items:
     type: tf
     difficulty: 1
     cke: II.1.1
+    info: pol-gram-004
     statement: Znaczenie związku frazeologicznego zawsze wynika wprost ze znaczeń tworzących go wyrazów.
     answer: false
     explanation: Frazeologizmy mają zwykle znaczenie przenośne, np. „mieć muchy w nosie” nie dotyczy much.
@@ -238,6 +249,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.2.6
+    info: pol-gram-038
     statement: Wyrażenie „pyrrusowe zwycięstwo” ma pochodzenie mitologiczne.
     answer: false
     explanation: Pochodzi z historii, od Pyrrusa, króla Epiru, który odniósł zwycięstwo okupione ogromnymi stratami.
@@ -246,6 +258,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.2.6
+    info: pol-gram-005
     statement: Zwrot „umywać ręce” pochodzi z Biblii i nawiązuje do gestu Piłata.
     answer: true
     explanation: Piłat umył ręce, chcąc pokazać, że nie bierze odpowiedzialności za skazanie Jezusa.
@@ -254,6 +267,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.1.1
+    info: pol-gram-008
     statement: Czas teraźniejszy użyty w opowiadaniu o przeszłości dynamizuje narrację i daje efekt naoczności.
     answer: true
     explanation: Czytelnik ma wrażenie, że zdarzenia rozgrywają się na jego oczach.
@@ -262,6 +276,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: II.2.6
+    info: pol-gram-006
     front: Puszka Pandory
     back: Źródło wielu nieszczęść (z mitu o Pandorze, która otworzyła naczynie z ludzkimi niedolami).
 
@@ -269,6 +284,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: II.1.1
+    info: pol-gram-038
     front: Przekroczyć Rubikon
     back: Podjąć nieodwracalną, ryzykowną decyzję (od przekroczenia rzeki Rubikon przez Juliusza Cezara). Frazeologizm pochodzenia historycznego.
 
@@ -276,6 +292,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: II.2.6
+    info: pol-gram-007
     front: Skrzydlate słowa
     back: Cytaty z utworów lub wypowiedzi znanych ludzi, które weszły do języka ogólnego, np. „Polacy nie gęsi, iż swój język mają” (Mikołaj Rej).
 
@@ -283,25 +300,28 @@ items:
     type: cloze
     difficulty: 1
     cke: II.1.1
+    info: pol-gram-001
     text: "Wyraz „pisarz” pochodzi od wyrazu [[pisać]], a jego formantem jest przyrostek [[-arz|arz]]."
 
   - id: pol-gram-027
     type: pairs
     difficulty: 2
     cke: II.2.6
+    info: pol-gram-006
     prompt: Dopasuj frazeologizm do znaczenia
     pairs:
       - [pięta achillesowa, słaby punkt]
       - [nić Ariadny, sposób wyjścia z kłopotów]
       - [koń trojański, podstęp ukryty w darze]
       - [stajnia Augiasza, miejsce skrajnie zaniedbane]
-      - [wieża Babel, zamęt i brak porozumienia]
-      - [syn marnotrawny, ktoś wracający po latach błędów]
+      - [jabłko niezgody, przyczyna sporu]
+      - [puszka Pandory, źródło nieszczęść]
 
   - id: pol-gram-028
     type: mcq
     difficulty: 3
     cke: II.1.1
+    info: pol-gram-004
     question: Do którego typu związków frazeologicznych należy „Klamka zapadła”?
     options:
       - Fraza
@@ -315,6 +335,7 @@ items:
     type: tf
     difficulty: 3
     cke: II.2.6
+    info: pol-gram-006
     statement: Frazeologizm „jabłko niezgody” ma pochodzenie mitologiczne.
     answer: true
     explanation: Nawiązuje do złotego jabłka bogini Eris, które wywołało spór bogiń, a w konsekwencji wojnę trojańską.
@@ -323,6 +344,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.1
+    info: pol-gram-002
     question: Przyrostki w wyrazach „przebieralnia” i „czytelnia” tworzą…
     options:
       - nazwy miejsc
@@ -336,6 +358,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.2.6
+    info: pol-gram-007
     question: Anonimowe zdanie „Gdzie kucharek sześć, tam nie ma co jeść”, utrwalone w tradycji ludowej, to…
     options:
       - przysłowie
@@ -349,6 +372,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.2
+    info: pol-gram-009
     question: Jakie to zdanie, „Padało, więc zostaliśmy w domu”?
     options:
       - Złożone współrzędnie wynikowe
@@ -362,6 +386,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.1.3
+    info: pol-gram-010
     statement: W tekście argumentacyjnym spójniki „choć” i „mimo że” służą przede wszystkim do wprowadzenia wniosku.
     answer: false
     explanation: „Choć”, „mimo że”, „wprawdzie…, ale…” wyrażają ustępstwo wobec kontrargumentu. Wniosek wprowadzają np. „więc”, „zatem”, „dlatego”.
@@ -370,6 +395,80 @@ items:
     type: tf
     difficulty: 3
     cke: II.1.4
+    info: pol-gram-011
     statement: W polskim zdaniu informacja nowa i najważniejsza trafia zwykle na jego początek.
     answer: false
     explanation: Zwykle trafia na koniec zdania. Dlatego w zdaniu „Książkę czyta Ania” wyróżnione jest to, kto czyta.
+
+  - id: pol-gram-036
+    type: card
+    difficulty: 2
+    cke: II.1.2
+    title: Zdania podrzędne okolicznikowe
+    body: |-
+      Określają okoliczności czynności ze zdania nadrzędnego:
+
+      - **czasu** (kiedy?): gdy, kiedy, zanim
+      - **przyczyny** (dlaczego?): bo, ponieważ, gdyż
+      - **celu** (po co?): żeby, aby
+      - **warunku** (pod jakim warunkiem?): jeśli, jeżeli, gdyby
+      - **przyzwolenia** (mimo czego?): choć, chociaż, mimo że
+
+      „Choć padało, wyszliśmy” to zdanie podrzędne przyzwolenia, a „Padało, ale wyszliśmy” to zdanie współrzędne przeciwstawne.
+
+  - id: pol-gram-037
+    type: card
+    difficulty: 2
+    cke: II.1.2
+    title: Zdanie wielokrotnie złożone
+    body: |-
+      Zdanie złożone z **co najmniej trzech** zdań składowych. Może łączyć współrzędność i podrzędność, np. „Gdy wróciłem, mama spała, a tata czytał”.
+
+      Oddaje złożone zależności między myślami (przyczynę, warunek, ustępstwo), dlatego jest typowe dla stylu naukowego i tekstów argumentacyjnych. Nadmiar takich zdań utrudnia jednak odbiór.
+
+  - id: pol-gram-038
+    type: card
+    difficulty: 2
+    cke: II.1.1
+    title: Frazeologizmy z historii
+    body: |-
+      - **pyrrusowe zwycięstwo**: zwycięstwo okupione tak wielkimi stratami, że równa się klęsce (od Pyrrusa, króla Epiru)
+      - **przekroczyć Rubikon**: podjąć nieodwracalną, ryzykowną decyzję (od Juliusza Cezara, który w 49 r. p.n.e. przekroczył z wojskiem rzekę Rubikon)
+
+      Oba związki mają pochodzenie historyczne, a nie mitologiczne.
+
+  - id: pol-gram-039
+    type: pairs
+    difficulty: 2
+    cke: II.2.6
+    info: pol-gram-005
+    prompt: Dopasuj frazeologizm biblijny do znaczenia
+    pairs:
+      - [hiobowa wieść, bardzo zła wiadomość]
+      - [syn marnotrawny, ktoś wracający do domu po latach błędów]
+      - [wieża Babel, zamęt i brak porozumienia]
+      - [manna z nieba, "niespodziewany, darmowy dar"]
+      - [kainowe znamię, piętno zbrodni]
+
+  - id: pol-gram-040
+    type: tf
+    difficulty: 2
+    cke: II.1.2
+    info: pol-gram-037
+    statement: Zdanie wielokrotnie złożone może zawierać jednocześnie zdania połączone współrzędnie i podrzędnie.
+    answer: true
+    explanation: Np. w zdaniu „Gdy wróciłem, mama spała, a tata czytał” zdanie czasu jest podrzędne, a dwa pozostałe łączy współrzędnie spójnik „a”.
+
+  - id: pol-gram-041
+    type: mcq
+    difficulty: 2
+    cke: II.1.2
+    info: pol-gram-036
+    question: Jakie to zdanie, „Wyszedłem wcześniej, żeby zdążyć na pociąg”?
+    options:
+      - Złożone podrzędnie okolicznikowe celu
+      - Złożone podrzędnie okolicznikowe przyczyny
+      - Złożone podrzędnie okolicznikowe warunku
+      - Złożone współrzędnie wynikowe
+    answer: 0
+    explanation: Spójnik „żeby” wprowadza zdanie celu (po co wyszedłem?). Zdanie przyczyny miałoby spójnik „bo”, „ponieważ”, „gdyż”, a warunku „jeśli”, „gdyby”.

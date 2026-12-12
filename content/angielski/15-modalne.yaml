@@ -29,6 +29,8 @@ items:
       - **can't / couldn't have done**: na pewno nie, np. *Whoever you saw, it can't have been John.*
       - **may / might / could have done**: możliwe, że tak było, np. *At 5 p.m. John might have been taking a driving test.*
 
+      W dedukcji przeczącej używamy *can't / couldn't have*, nie *mustn't have*. *Needn't have done* to nie dedukcja, tylko „zrobiono niepotrzebnie”.
+
   - id: ang-mod-003
     cke: G.CZ.3
     type: card
@@ -39,6 +41,8 @@ items:
       - **shouldn't have done**: nie należało (a zrobiono).
       - **could have done**: była możliwość, nie skorzystano, np. *You could have taken a taxi.*
       - **needn't have done**: zrobiono niepotrzebnie, np. *You needn't have come.*
+
+      Por. **didn't need to do**: nie było potrzeby (zwykle więc tego nie zrobiono), np. *I didn't need to cook.*
 
   - id: ang-mod-004
     cke: G.CZ.3
@@ -60,7 +64,7 @@ items:
     body: |-
       **could**: ogólna umiejętność, np. *I could read when I was six.*
 
-      **was able to / managed to**: udało się w konkretnej sytuacji, np. *Despite the fog, the pilot was able to land safely.* W tym znaczeniu w zdaniach twierdzących nie używamy *could*.
+      **was able to / managed to**: udało się w konkretnej sytuacji, np. *Despite the fog, the pilot was able to land safely.* W tym znaczeniu w zdaniach twierdzących nie używamy *could* (wyjątek: czasowniki zmysłów, np. *I could see the sea*).
 
       W przeczeniu oba są poprawne: *I couldn't / wasn't able to help you yesterday.*
 
@@ -68,15 +72,15 @@ items:
     cke: G.CZ.3
     type: card
     difficulty: 2
-    title: had better, be supposed to, be bound to
+    title: had better
     body: |-
-      - **had better (not)** + bezokolicznik bez *to*: rada z ostrzeżeniem, np. *You'd better not come tomorrow.*
-      - **be supposed to**: mieć coś zrobić (zgodnie z ustaleniami), np. *When am I supposed to return the books?*
-      - **be bound to**: na pewno (coś się stanie), np. *There are bound to be problems.*
-      - **shall** w tekstach formalnych: obowiązek, regulamin, np. *The management shall not be responsible for damage.*
+      **had better (not)** + bezokolicznik **bez to**: mocna rada, często z ostrzeżeniem, co się stanie w przeciwnym razie, np. *You'd better leave now or you'll miss the bus.* *You'd better not come tomorrow.*
+
+      Mimo formy *had* dotyczy teraźniejszości lub przyszłości.
 
   - id: ang-mod-007
     cke: G.CZ.3
+    info: ang-mod-004
     type: mcq
     difficulty: 1
     question: "You ___ smoke here. It's strictly forbidden."
@@ -90,6 +94,7 @@ items:
 
   - id: ang-mod-008
     cke: G.CZ.3
+    info: ang-mod-002
     type: mcq
     difficulty: 2
     question: "All the lights are off. They ___ gone to bed."
@@ -103,6 +108,7 @@ items:
 
   - id: ang-mod-009
     cke: G.CZ.3
+    info: ang-mod-002
     type: mcq
     difficulty: 2
     question: "Whoever you saw, it ___ been John. He's in Spain this week."
@@ -116,6 +122,7 @@ items:
 
   - id: ang-mod-010
     cke: G.CZ.3
+    info: ang-mod-003
     type: mcq
     difficulty: 3
     question: "I ___ bought so much food. Only three guests came."
@@ -129,6 +136,7 @@ items:
 
   - id: ang-mod-011
     cke: G.CZ.4
+    info: ang-mod-005
     type: mcq
     difficulty: 3
     question: "Despite the storm last night, the pilot ___ land the plane safely."
@@ -142,6 +150,7 @@ items:
 
   - id: ang-mod-012
     cke: G.CZ.3
+    info: ang-mod-003
     type: tf
     difficulty: 1
     statement: "*You should have told me* wyraża krytykę: należało mi powiedzieć, a tego nie zrobiłeś."
@@ -150,6 +159,7 @@ items:
 
   - id: ang-mod-013
     cke: G.SK.15
+    info: ang-mod-006
     type: tf
     difficulty: 2
     statement: "Po *had better* używamy bezokolicznika z *to*: *You'd better to leave now.*"
@@ -158,6 +168,7 @@ items:
 
   - id: ang-mod-014
     cke: G.CZ.3
+    info: ang-mod-003
     type: flashcard
     difficulty: 3
     front: "needn't have done vs didn't need to do"
@@ -165,6 +176,7 @@ items:
 
   - id: ang-mod-015
     cke: G.CZ.3
+    info: ang-mod-004
     type: cloze
     difficulty: 1
     text: "You [[don't have to|don't need to|needn't|do not have to|do not need to|need not]] come if you don't want to. (nie musisz)"
@@ -172,6 +184,7 @@ items:
 
   - id: ang-mod-016
     cke: G.CZ.3
+    info: ang-mod-003
     type: cloze
     difficulty: 2
     text: "You [[should have|ought to have|should've]] asked me before borrowing my car! (należało)"
@@ -179,6 +192,7 @@ items:
 
   - id: ang-mod-017
     cke: G.CZ.3
+    info: ang-mod-002
     type: cloze
     difficulty: 2
     text: "She [[can't have|cannot have|couldn't have|could not have]] seen me. She wasn't even there. (to niemożliwe)"
@@ -186,6 +200,7 @@ items:
 
   - id: ang-mod-018
     cke: G.SK.6
+    info: ang-mod-020
     type: cloze
     difficulty: 2
     text: "Take an umbrella; it's [[bound to]] rain later. (na pewno; użyj słowa bound)"
@@ -193,13 +208,162 @@ items:
 
   - id: ang-mod-019
     cke: G.CZ.3
+    info: ang-mod-004
     type: pairs
     difficulty: 1
-    prompt: Dopasuj czasownik modalny do jego funkcji
+    prompt: Dopasuj czasownik do znaczenia
     pairs:
-      - ["must (dedukcja)", "pewność, że coś jest prawdą"]
-      - ["can't (dedukcja)", "pewność, że coś nie jest prawdą"]
-      - ["might", "możliwość"]
       - ["mustn't", "zakaz"]
-      - ["needn't", "brak konieczności"]
-      - ["should", "rada"]
+      - ["don't have to", "brak konieczności"]
+      - ["had to", "obowiązek w przeszłości"]
+      - ["must", "obowiązek odczuwany przez mówiącego"]
+
+  - id: ang-mod-020
+    cke: G.SK.6
+    type: card
+    difficulty: 2
+    title: be bound to
+    body: |-
+      **be bound to** + bezokolicznik: coś na pewno się stanie (przewidywanie mówiącego), np. *There are bound to be problems.* *Take an umbrella; it's bound to rain.*
+
+      Podobne znaczenie: *be sure to, be certain to*.
+
+  - id: ang-mod-021
+    cke: G.SK.16
+    type: card
+    difficulty: 2
+    title: be supposed to
+    body: |-
+      **be supposed to** + bezokolicznik: mieć coś zrobić zgodnie z zasadami, ustaleniami lub oczekiwaniami, np. *When am I supposed to return the books?* *You're supposed to switch off your phone during the exam.*
+
+      W przeszłości często znaczy, że coś miało się stać, ale się nie stało: *The train was supposed to arrive at 8.*
+
+  - id: ang-mod-022
+    cke: G.CZ.3
+    type: card
+    difficulty: 2
+    title: shall
+    body: |-
+      **Shall I / we…?**: propozycja, oferta pomocy, pytanie o radę, np. *Shall we go to the seaside this weekend? Shall I help you? What shall we do?*
+
+      W tekstach formalnych (regulaminy, umowy) *shall* wyraża obowiązek lub zasadę, np. *The management shall not be responsible for damage to personal property.*
+
+  - id: ang-mod-023
+    cke: G.CZ.3
+    type: card
+    difficulty: 1
+    title: should i ought to
+    body: |-
+      **should / ought to**: rada, powinność, np. *We should finish the project this week. I ought to be home by 10 p.m.*
+
+      *Should* łączy się z bezokolicznikiem bez *to*, a *ought* z *to*: *You should apologise. / You ought to apologise.*
+
+      Przeczenie: *You shouldn't play with matches.*
+
+  - id: ang-mod-024
+    cke: G.CZ.3
+    type: card
+    difficulty: 1
+    title: Prośby i pozwolenie
+    body: |-
+      - prośba: *Can you help me?* / grzeczniej: *Could you help me, please?*
+      - pytanie o pozwolenie: *Can I…?* / grzeczniej i bardziej formalnie: *May I sit here?*
+      - udzielenie pozwolenia: *You can / may stay longer if you want.*
+      - odmowa: *You can't / may not* (formalnie).
+
+  - id: ang-mod-025
+    cke: G.CZ.3
+    info: ang-mod-001
+    type: mcq
+    difficulty: 1
+    question: "He ___ be at home now. I've just seen him in town."
+    options:
+      - can't
+      - mustn't
+      - needn't
+      - doesn't have to
+    answer: 0
+    explanation: "Pewność, że coś nie jest prawdą → *can't*. *Mustn't* wyraża zakaz, a *needn't / doesn't have to* brak konieczności."
+
+  - id: ang-mod-026
+    cke: G.CZ.3
+    info: ang-mod-001
+    type: tf
+    difficulty: 1
+    statement: "*She might be at the library* wyraża pewność mówiącego, że ona jest w bibliotece."
+    answer: false
+    explanation: "*Might* (podobnie *may, could*) wyraża tylko możliwość. Pewność wyraziłoby *She must be at the library.*"
+
+  - id: ang-mod-027
+    cke: G.SK.16
+    info: ang-mod-021
+    type: mcq
+    difficulty: 2
+    question: "Co znaczy zdanie *You're supposed to switch off your phone during the exam*?"
+    options:
+      - Zgodnie z zasadami należy wyłączyć telefon.
+      - Na pewno wyłączysz telefon.
+      - Lepiej wyłącz telefon, bo będą kłopoty.
+      - Na pewno wyłączyłeś już telefon.
+    answer: 0
+    explanation: "*Be supposed to* = mieć coś zrobić zgodnie z zasadami. Pewność co do przyszłości to *be bound to*, rada z ostrzeżeniem to *had better*, a pewność co do przeszłości to *must have done*."
+
+  - id: ang-mod-028
+    cke: G.CZ.3
+    info: ang-mod-022
+    type: mcq
+    difficulty: 1
+    question: "It's really hot in here. ___ I open the window?"
+    options:
+      - Shall
+      - Will
+      - Do
+      - Would
+    answer: 0
+    explanation: "Propozycja pomocy w 1. osobie → *Shall I…?* *Will I / Would I / Do I* nie wyrażają oferty."
+
+  - id: ang-mod-029
+    cke: G.CZ.3
+    info: ang-mod-022
+    type: tf
+    difficulty: 2
+    statement: "W zdaniu z regulaminu *The tenant shall pay the rent by the 5th of each month* czasownik *shall* wyraża obowiązek."
+    answer: true
+    explanation: "W tekstach formalnych (umowy, regulaminy) *shall* oznacza obowiązek lub zasadę."
+
+  - id: ang-mod-030
+    cke: G.CZ.3
+    info: ang-mod-023
+    type: mcq
+    difficulty: 1
+    question: "Które zdanie jest poprawne?"
+    options:
+      - You ought to apologise to her.
+      - You ought apologise to her.
+      - You should to apologise to her.
+      - You must to apologise to her.
+    answer: 0
+    explanation: "*Ought* łączy się z *to*, a *should* i *must* z bezokolicznikiem bez *to*."
+
+  - id: ang-mod-031
+    cke: G.CZ.3
+    info: ang-mod-024
+    type: mcq
+    difficulty: 1
+    question: "Wybierz najbardziej formalną prośbę o pozwolenie."
+    options:
+      - May I leave a few minutes early?
+      - Can I leave a few minutes early?
+      - Will I leave a few minutes early?
+      - Do I leave a few minutes early?
+    answer: 0
+    explanation: "*May I…?* to najbardziej formalny sposób pytania o pozwolenie. *Can I…?* jest poprawne, ale mniej formalne; *Will I / Do I* nie wyrażają prośby."
+
+  - id: ang-mod-032
+    cke: G.CZ.3
+    info: ang-mod-024
+    type: tf
+    difficulty: 1
+    statement: "*Could you help me, please?* jest grzeczniejszą formą prośby niż *Can you help me?*"
+    answer: true
+    explanation: "W prośbach *could* brzmi uprzejmiej niż *can* i nie odnosi się tu do przeszłości."

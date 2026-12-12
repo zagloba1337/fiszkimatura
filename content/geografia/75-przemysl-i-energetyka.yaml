@@ -30,18 +30,19 @@ items:
     difficulty: 2
     title: Orientacja lokalizacji zakładów
     body: |-
-      - **surowcowa**: surowiec jest ciężki i traci masę w przetwórstwie (cukrownie, cementownie, dawne huty),
+      - **surowcowa**: surowiec jest ciężki, nietrwały lub traci masę w przetwórstwie (cukrownie: z dużej masy buraków, które szybko tracą cukier, powstaje niewiele lekkiego i trwałego cukru; cementownie, dawne huty),
       - **rynkowa**: wyrób jest cięższy, objętościowy lub nietrwały (piekarnie, browary, rozlewnie napojów),
       - **energetyczna**: huty aluminium przy taniej energii (Norwegia, Islandia, Kanada),
       - **wodochłonna**: papiernie, zakłady chemiczne,
       - **transportowa**: huty i rafinerie w portach, korzystające z importowanych surowców,
-      - **na siłę roboczą**: tanią (szwalnie, montaż elektroniki) lub wykwalifikowaną (przemysł zaawansowanych technologii).
+      - **na siłę roboczą**: tanią (szwalnie, montaż elektroniki) lub wykwalifikowaną (przemysł zaawansowanych technologii, np. produkcja półprzewodników).
 
-      Z czasem maleje rola surowców i energii (tani transport), a rośnie rola kwalifikacji, infrastruktury, rynku i polityki państwa.
+      Z czasem maleje rola surowców i energii (tani transport, np. masowce), a rośnie rola kwalifikacji, infrastruktury, rynku i polityki państwa.
 
   - id: geo-przem-003
     type: pairs
     cke: XI.1
+    info: geo-przem-002
     difficulty: 2
     prompt: Dopasuj zakład do czynnika, który najsilniej decyduje o jego lokalizacji.
     pairs:
@@ -54,6 +55,7 @@ items:
   - id: geo-przem-004
     type: mcq
     cke: XI.1
+    info: geo-przem-002
     difficulty: 2
     question: Dlaczego cukrownie lokalizuje się w pobliżu upraw buraków cukrowych?
     options:
@@ -67,6 +69,7 @@ items:
   - id: geo-przem-005
     type: tf
     cke: XI.1
+    info: geo-przem-002
     difficulty: 2
     statement: Wraz z rozwojem transportu i technologii rośnie znaczenie bliskości złóż surowców jako czynnika lokalizacji przemysłu.
     answer: false
@@ -78,9 +81,9 @@ items:
     difficulty: 2
     title: Przemysł tradycyjny a zaawansowanych technologii
     body: |-
-      **Tradycyjny** (np. górnictwo węgla, hutnictwo, włókiennictwo, przemysł stoczniowy): duże zakłady, duże zużycie surowców i energii, liczni pracownicy o niższych kwalifikacjach, duże obciążenie środowiska, powolne zmiany technologii.
+      **Tradycyjny** (np. górnictwo węgla, hutnictwo, włókiennictwo, przemysł stoczniowy, cementowy): duże zakłady, duże zużycie surowców i energii, liczni pracownicy o niższych kwalifikacjach, duże obciążenie środowiska, powolne zmiany technologii.
 
-      **Zaawansowanych technologii** (np. farmaceutyczny, lotniczy i kosmiczny, elektroniczny, półprzewodników, biotechnologia): wysokie nakłady na badania i rozwój, wysoko wykwalifikowana kadra, krótki cykl życia produktów, wysoka wartość dodana, małe zużycie surowców, mała uciążliwość dla otoczenia.
+      **Zaawansowanych technologii** (np. farmaceutyczny, lotniczy i kosmiczny, elektroniczny, półprzewodników, biotechnologia): wysokie nakłady na badania i rozwój, wysoko wykwalifikowana kadra, krótki cykl życia produktów, wysoka wartość dodana, małe zużycie surowców i energii, mała uciążliwość dla otoczenia.
 
   - id: geo-przem-007
     type: card
@@ -90,13 +93,14 @@ items:
     body: |-
       **Gospodarcze**: wysoka wartość dodana i eksport, wzrost wydajności, innowacje przenoszone do innych działów, rozwój usług badawczych, koncentracja firm w technopoliach.
 
-      **Społeczne**: rosnący popyt na wykształconych specjalistów i wysokie płace, ale trudniejsza sytuacja osób o niskich kwalifikacjach, napływ młodych do metropolii, wzrost cen mieszkań.
+      **Społeczne**: rosnący popyt na wykształconych specjalistów i wysokie płace, ale trudniejsza sytuacja osób o niskich kwalifikacjach, napływ młodych ludzi do metropolii, wzrost cen mieszkań.
 
       Problemy: elektroodpady, duże zużycie wody przy produkcji półprzewodników, zależność od rzadkich surowców.
 
   - id: geo-przem-008
     type: mcq
     cke: XI.2
+    info: geo-przem-006
     difficulty: 1
     question: Który dział należy do przemysłu zaawansowanych technologii?
     options:
@@ -110,6 +114,7 @@ items:
   - id: geo-przem-009
     type: mcq
     cke: XI.2
+    info: geo-przem-006
     difficulty: 1
     question: Która cecha jest typowa dla przemysłu zaawansowanych technologii?
     options:
@@ -123,6 +128,7 @@ items:
   - id: geo-przem-010
     type: tf
     cke: XI.2
+    info: geo-przem-006
     difficulty: 1
     statement: Przemysł zaawansowanych technologii jest zwykle bardziej materiałochłonny i energochłonny niż przemysł tradycyjny.
     answer: false
@@ -136,11 +142,9 @@ items:
     body: |-
       **Dezindustrializacja**: spadek znaczenia przemysłu w zatrudnieniu i PKB oraz likwidacja zakładów, głównie przemysłu tradycyjnego.
 
-      Przykłady: Zagłębie Ruhry, Midlands w Wielkiej Brytanii, Lotaryngia, Pas Rdzy w USA (Detroit, Pittsburgh); w Polsce po 1989 r. Górny Śląsk (górnictwo, hutnictwo), Łódź (włókiennictwo), Wałbrzych (kopalnie węgla).
+      Przykłady: Zagłębie Ruhry, Midlands w Wielkiej Brytanii, Lotaryngia, Pas Rdzy w USA (m.in. Detroit, Pittsburgh); w Polsce po 1989 r. Górny Śląsk (górnictwo, hutnictwo), Łódź (włókiennictwo), Wałbrzych (kopalnie węgla).
 
       **Przyczyny**: konkurencja tańszych producentów z Azji, wyczerpanie złóż, spadek popytu na węgiel i stal, automatyzacja, przenoszenie produkcji za granicę.
-
-      **Skutki**: bezrobocie strukturalne, odpływ ludności, ubóstwo, opuszczone tereny poprzemysłowe; ale też poprawa stanu środowiska i **rewitalizacja** (np. Manufaktura w Łodzi, Muzeum Śląskie na terenie dawnej kopalni w Katowicach).
 
   - id: geo-przem-012
     type: card
@@ -148,15 +152,16 @@ items:
     difficulty: 2
     title: Reindustrializacja
     body: |-
-      **Reindustrializacja**: odbudowa przemysłu na nowych zasadach: nowoczesne technologie, automatyzacja (Przemysł 4.0), mniejsze obciążenie środowiska.
+      **Reindustrializacja**: odbudowa przemysłu na nowych zasadach: nowoczesne działy (półprzewodniki, baterie, odnawialne źródła energii), automatyzacja (Przemysł 4.0), mniejsze obciążenie środowiska. Nie chodzi o powrót kopalń i hut.
 
-      Formy: **reshoring** (powrót produkcji do kraju macierzystego) i **nearshoring** (przenoszenie bliżej rynków, np. z Azji do Europy Środkowej lub Meksyku).
+      Formy: **reshoring** (powrót produkcji z zagranicy do kraju macierzystego) i **nearshoring** (przenoszenie produkcji bliżej rynków zbytu, np. z Azji do Europy Środkowej lub Meksyku), w przeciwieństwie do **offshoringu**, czyli przenoszenia jej do odległych krajów o niskich kosztach pracy.
 
-      Uzasadnienie: bezpieczeństwo łańcuchów dostaw (doświadczenia pandemii COVID-19 i wojny w Ukrainie), niezależność UE w strategicznych produktach (półprzewodniki, baterie, leki), miejsca pracy, transformacja energetyczna. W Polsce np. fabryki baterii do samochodów elektrycznych i rozwój elektromobilności.
+      Uzasadnienie: bezpieczeństwo łańcuchów dostaw (doświadczenia pandemii COVID-19 i wojny w Ukrainie), niezależność UE w strategicznych produktach (półprzewodniki, baterie, leki), miejsca pracy, transformacja energetyczna. W Polsce np. fabryki baterii do samochodów elektrycznych.
 
   - id: geo-przem-013
     type: mcq
     cke: XI.3
+    info: geo-przem-011
     difficulty: 2
     question: Który region USA jest klasycznym przykładem dezindustrializacji?
     options:
@@ -170,6 +175,7 @@ items:
   - id: geo-przem-014
     type: mcq
     cke: XI.3
+    info: geo-przem-012
     difficulty: 2
     question: Co oznacza nearshoring?
     options:
@@ -183,6 +189,7 @@ items:
   - id: geo-przem-015
     type: tf
     cke: XI.3
+    info: geo-przem-068
     difficulty: 1
     statement: Jednym ze skutków dezindustrializacji jest bezrobocie strukturalne w dawnych okręgach przemysłowych.
     answer: true
@@ -191,6 +198,7 @@ items:
   - id: geo-przem-016
     type: tf
     cke: XI.3
+    info: geo-przem-012
     difficulty: 2
     statement: Reindustrializacja w Europie polega głównie na ponownym otwieraniu kopalń węgla i hut w dawnych okręgach przemysłowych.
     answer: false
@@ -199,6 +207,7 @@ items:
   - id: geo-przem-017
     type: flashcard
     cke: XI.3
+    info: geo-przem-068
     difficulty: 1
     front: Rewitalizacja
     back: Przywracanie do życia zdegradowanych obszarów (np. poprzemysłowych lub starych dzielnic) przez zmiany przestrzenne, gospodarcze i społeczne, np. łódzka Manufaktura w dawnej fabryce włókienniczej.
@@ -217,17 +226,18 @@ items:
     type: card
     cke: XI.4
     difficulty: 2
-    title: Produkcja energii elektrycznej w Polsce i na świecie
+    title: Energia elektryczna i bezpieczeństwo energetyczne Polski
     body: |-
-      **Polska**: węgiel kamienny i brunatny dają wciąż ponad połowę energii elektrycznej, ale szybko rośnie udział OZE (fotowoltaika, wiatr; ok. 30% w 2024 r.) i gazu.
+      Węgiel kamienny i brunatny dają wciąż ponad połowę energii elektrycznej w Polsce, ale szybko rośnie udział OZE (fotowoltaika, wiatr; ok. 30% w 2024 r.) i gazu.
 
-      Inne kraje: **Francja**: energetyka jądrowa (ok. dwóch trzecich); **Norwegia**: elektrownie wodne (ok. 90%); **Islandia**: woda i geotermia (prawie 100% OZE); **Dania**: wiatr (ponad połowa); **Niemcy**: wycofanie energetyki jądrowej (2023) i rozwój OZE.
+      **Bezpieczeństwo energetyczne**: dywersyfikacja dostaw gazu, która uniezależniła Polskę od Rosji: terminal LNG w Świnoujściu (gaz skroplony z różnych państw drogą morską) i gazociąg Baltic Pipe z Norwegii (od 2022 r.).
 
-      **Bezpieczeństwo energetyczne** Polski: dywersyfikacja dostaw gazu (terminal LNG w Świnoujściu, gazociąg Baltic Pipe z Norwegii od 2022 r.). Wpływ na środowisko: emisje CO2, SO2 i pyłów, smog, odkrywki węgla brunatnego (np. Bełchatów).
+      Wpływ na środowisko: emisje CO2, SO2 i pyłów, smog, odkrywki węgla brunatnego (np. Bełchatów).
 
   - id: geo-przem-020
     type: mcq
     cke: XI.4
+    info: geo-przem-067
     difficulty: 1
     question: W którym państwie zdecydowaną większość energii elektrycznej wytwarzają elektrownie wodne?
     options:
@@ -241,6 +251,7 @@ items:
   - id: geo-przem-021
     type: mcq
     cke: XI.4
+    info: geo-przem-067
     difficulty: 2
     question: W którym państwie elektrownie wiatrowe wytwarzają ponad połowę energii elektrycznej?
     options:
@@ -254,6 +265,7 @@ items:
   - id: geo-przem-022
     type: tf
     cke: XI.4
+    info: geo-przem-019
     difficulty: 2
     statement: Terminal LNG w Świnoujściu i gazociąg Baltic Pipe zwiększyły bezpieczeństwo energetyczne Polski dzięki dywersyfikacji dostaw gazu.
     answer: true
@@ -262,6 +274,7 @@ items:
   - id: geo-przem-023
     type: tf
     cke: XI.4
+    info: geo-przem-018
     difficulty: 1
     statement: Odnawialne źródła energii dostarczają obecnie ponad połowę energii pierwotnej zużywanej na świecie.
     answer: false
@@ -275,25 +288,26 @@ items:
     body: |-
       **Bilans energetyczny**: zestawienie pozyskania (produkcji), importu, eksportu i zużycia energii; wszystkie nośniki przelicza się na wspólną jednostkę (np. tonę ekwiwalentu ropy).
 
-      **Dodatni**: kraj jest eksporterem netto (np. Rosja, Arabia Saudyjska, Norwegia, Katar, Australia). **Ujemny**: kraj musi importować (np. Japonia, Korea Południowa, Niemcy, Włochy, Polska, która importuje prawie całą ropę i większość gazu).
+      **Dodatni**: kraj pozyskuje więcej, niż zużywa, i jest eksporterem netto (np. Rosja, Arabia Saudyjska, Norwegia, Katar, Australia). **Ujemny**: kraj zużywa więcej, niż pozyskuje, i musi importować (np. Japonia, Korea Południowa, Niemcy, Włochy; Polska importuje prawie całą ropę i większość gazu).
 
-      Zapotrzebowanie rośnie wraz z liczbą ludności i rozwojem gospodarczym, zwłaszcza w Chinach (największy konsument energii) i Indiach.
+      Zapotrzebowanie rośnie wraz z liczbą ludności i rozwojem gospodarczym, zwłaszcza w Chinach (największy konsument energii na świecie) i Indiach.
 
   - id: geo-przem-025
     type: card
     cke: XI.5
     difficulty: 2
-    title: Skutki rosnącego zużycia energii i jego ograniczanie
+    title: Skutki rosnącego zapotrzebowania na energię
     body: |-
-      **Skutki**: emisje gazów cieplarnianych i zmiany klimatu, zanieczyszczenie powietrza, wyczerpywanie złóż, wzrost cen, rywalizacja i konflikty o surowce, degradacja terenów górniczych.
-
-      **Działania**: termomodernizacja budynków, energooszczędne urządzenia i oświetlenie LED, pompy ciepła, skojarzone wytwarzanie prądu i ciepła (kogeneracja), transport publiczny, rozwój OZE, inteligentne sieci energetyczne.
-
-      W krajach rozwiniętych maleje **energochłonność** gospodarki: na wytworzenie jednostki PKB zużywa się coraz mniej energii.
+      - wzrost emisji gazów cieplarnianych i zmiany klimatu,
+      - zanieczyszczenie powietrza (smog, kwaśne deszcze),
+      - wyczerpywanie się złóż i wzrost cen surowców energetycznych,
+      - rywalizacja i konflikty o złoża,
+      - degradacja terenów górniczych.
 
   - id: geo-przem-026
     type: mcq
     cke: XI.5
+    info: geo-przem-024
     difficulty: 1
     question: Co oznacza, że państwo ma ujemny bilans energetyczny?
     options:
@@ -307,6 +321,7 @@ items:
   - id: geo-przem-027
     type: mcq
     cke: XI.5
+    info: geo-przem-024
     difficulty: 1
     question: Które państwo ma silnie dodatni bilans energetyczny?
     options:
@@ -320,6 +335,7 @@ items:
   - id: geo-przem-028
     type: flashcard
     cke: XI.5
+    info: geo-przem-069
     difficulty: 2
     front: Energochłonność gospodarki
     back: Ilość energii zużywanej na wytworzenie jednostki PKB. Spada dzięki modernizacji przemysłu, wzrostowi udziału usług i oszczędzaniu energii.
@@ -327,6 +343,7 @@ items:
   - id: geo-przem-029
     type: tf
     cke: XI.5
+    info: geo-przem-069
     difficulty: 1
     statement: Termomodernizacja budynków (ocieplenie ścian, wymiana okien) ogranicza wzrost zużycia energii.
     answer: true
@@ -335,6 +352,7 @@ items:
   - id: geo-przem-030
     type: mcq
     cke: XI.5
+    info: geo-przem-024
     difficulty: 2
     question: Które państwo jest największym konsumentem energii na świecie?
     options:
@@ -343,7 +361,7 @@ items:
       - Indie
       - Rosja
     answer: 0
-    explanation: 'Chiny wyprzedziły USA ok. 2009–2010 r. dzięki szybkiemu rozwojowi przemysłu. Indie szybko zwiększają zużycie, ale wciąż zużywają znacznie mniej niż Chiny i USA.'
+    explanation: 'Chiny wyprzedziły USA ok. 2009 r. dzięki szybkiemu rozwojowi przemysłu. Indie szybko zwiększają zużycie, ale wciąż zużywają znacznie mniej niż Chiny i USA.'
 
   - id: geo-przem-031
     type: card
@@ -351,7 +369,7 @@ items:
     difficulty: 2
     title: Skutki korzystania z paliw kopalnych
     body: |-
-      **Węgiel**: własne złoża (np. Polska) dają tanią i stabilną energię; ale najwięcej CO2, SO2 i pyłów, smog, kwaśne deszcze, szkody górnicze, odkrywki.
+      **Węgiel**: własne złoża (np. Polska) dają tanią i stabilną energię; ale najwięcej CO2, SO2 i pyłów, smog, kwaśne deszcze, szkody górnicze; odkrywki węgla brunatnego niszczą krajobraz i obniżają poziom wód gruntowych.
 
       **Ropa naftowa**: wysoka wartość energetyczna, podstawowe paliwo transportu; ale emisje i katastrofalne wycieki (np. platforma Deepwater Horizon w Zatoce Meksykańskiej, 2010).
 
@@ -363,15 +381,18 @@ items:
     difficulty: 2
     title: Skutki korzystania z odnawialnych źródeł energii
     body: |-
-      - **woda**: stabilna i regulowana produkcja, elektrownie szczytowo-pompowe magazynują energię; ale zalewanie dolin, przesiedlenia, bariera dla ryb (np. Zapora Trzech Przełomów),
-      - **wiatr**: brak emisji podczas pracy; ale zmienność produkcji, hałas, wpływ na krajobraz i ptaki,
+      - **woda**: stabilna i regulowana produkcja, elektrownie szczytowo-pompowe magazynują energię; ale zalewanie dolin, przesiedlenia, zmiana reżimu rzek, bariera dla ryb (np. Zapora Trzech Przełomów),
+      - **wiatr**: brak emisji podczas pracy; ale produkcja zależna od pogody, hałas, wpływ na krajobraz i ptaki,
       - **słońce**: brak emisji, panele na dachach; ale brak produkcji nocą, mniej zimą, recykling paneli,
       - **geotermia**: stabilna, ale dostępna tylko w niektórych miejscach (Islandia, Nowa Zelandia, Kenia),
       - **biomasa**: wykorzystanie odpadów; ale konkurencja z uprawami żywności, ryzyko wylesiania, emisje pyłów.
 
+      Zmienność produkcji wiatraków i paneli wymaga magazynów energii i elektrowni rezerwowych.
+
   - id: geo-przem-033
     type: mcq
     cke: XI.6
+    info: geo-przem-032
     difficulty: 1
     question: Która wada jest wspólna dla elektrowni wiatrowych i słonecznych?
     options:
@@ -385,6 +406,7 @@ items:
   - id: geo-przem-034
     type: mcq
     cke: XI.6
+    info: geo-przem-031
     difficulty: 3
     question: Spalanie którego paliwa kopalnego w elektrowni daje najmniejszą emisję CO2 na jednostkę wytworzonej energii elektrycznej?
     options:
@@ -398,6 +420,7 @@ items:
   - id: geo-przem-035
     type: tf
     cke: XI.6
+    info: geo-przem-032
     difficulty: 1
     statement: Duże elektrownie wodne nie mają negatywnego wpływu na środowisko, ponieważ nie emitują gazów cieplarnianych.
     answer: false
@@ -406,32 +429,32 @@ items:
   - id: geo-przem-036
     type: pairs
     cke: XI.6
+    info: geo-przem-032
     difficulty: 2
-    prompt: Dopasuj źródło energii do jego typowego negatywnego skutku.
+    prompt: Dopasuj odnawialne źródło energii do jego typowego problemu.
     pairs:
-      - [węgiel brunatny, odkrywki i obniżanie poziomu wód gruntowych]
       - [duża elektrownia wodna, zalanie dolin i przesiedlenia ludności]
       - [biomasa z upraw energetycznych, konkurencja z uprawami żywności]
-      - [ropa naftowa, ryzyko wycieków przy wydobyciu i transporcie]
-      - [energia jądrowa, odpady promieniotwórcze wymagające składowania]
+      - [elektrownia słoneczna, brak produkcji nocą]
+      - [elektrownia geotermalna, dostępność tylko w niektórych miejscach]
+      - [elektrownia wiatrowa, hałas i zagrożenie dla ptaków]
 
   - id: geo-przem-037
     type: card
     cke: XI.7
     difficulty: 2
-    title: Energetyka jądrowa
+    title: 'Energetyka jądrowa: zalety i problemy'
     body: |-
       W reaktorze rozszczepiają się jądra uranu; ciepło zamienia wodę w parę, która napędza turbinę.
 
-      **Zalety**: brak emisji CO2 i pyłów podczas pracy, stabilna i duża moc, małe ilości paliwa, mała zajmowana powierzchnia.
+      **Zalety**: brak emisji CO2 i pyłów podczas pracy, stabilna i duża moc niezależna od pogody (reaktory pracują najlepiej ze stałą mocą), małe ilości paliwa, mała zajmowana powierzchnia.
 
-      **Problemy**: odpady promieniotwórcze (pierwsze głębokie składowisko powstaje w Finlandii), ryzyko awarii (Czarnobyl 1986, Fukushima 2011 po trzęsieniu ziemi i tsunami), wysokie koszty i długa budowa, sprzeciw społeczny.
-
-      Najwięcej energii jądrowej wytwarzają USA, największy udział ma Francja, najszybciej buduje Chiny; Niemcy wyłączyły ostatnie reaktory w 2023 r. W Polsce budowę w Żarnowcu przerwano w 1990 r.; pierwsza elektrownia jest planowana na Pomorzu (Lubiatowo-Kopalino w gminie Choczewo).
+      **Problemy**: odpady promieniotwórcze (pierwsze na świecie głębokie składowisko buduje Finlandia), ryzyko awarii (Czarnobyl 1986; Fukushima 2011, gdy tsunami po trzęsieniu ziemi odcięło zasilanie chłodzenia), wysokie koszty i długa budowa, sprzeciw społeczny.
 
   - id: geo-przem-038
     type: mcq
-    cke: XI.7
+    cke: XI.4
+    info: geo-przem-067
     difficulty: 1
     question: W którym państwie energetyka jądrowa ma największy udział w produkcji energii elektrycznej?
     options:
@@ -440,11 +463,12 @@ items:
       - we Włoszech
       - w Norwegii
     answer: 0
-    explanation: 'Francja wytwarza w elektrowniach jądrowych ok. dwóch trzecich energii elektrycznej. Niemcy wycofały się z atomu, a Włochy i Norwegia nie mają czynnych elektrowni jądrowych.'
+    explanation: 'Francja wytwarza w elektrowniach jądrowych ok. dwóch trzecich energii elektrycznej. Niemcy wycofały się z atomu w 2023 r., w Norwegii dominuje woda, a Włochy nie mają czynnych elektrowni jądrowych.'
 
   - id: geo-przem-039
     type: tf
     cke: XI.7
+    info: geo-przem-037
     difficulty: 1
     statement: Awaria elektrowni jądrowej Fukushima w 2011 r. była skutkiem silnego trzęsienia ziemi i fali tsunami.
     answer: true
@@ -453,6 +477,7 @@ items:
   - id: geo-przem-040
     type: tf
     cke: XI.7
+    info: geo-przem-070
     difficulty: 2
     statement: Pierwsza polska elektrownia jądrowa jest planowana w województwie śląskim, w pobliżu kopalń węgla.
     answer: false
@@ -461,6 +486,7 @@ items:
   - id: geo-przem-041
     type: mcq
     cke: XI.7
+    info: geo-przem-037
     difficulty: 2
     question: Który argument przemawia za rozwojem energetyki jądrowej w Polsce?
     options:
@@ -475,17 +501,16 @@ items:
     type: card
     cke: XI.1R
     difficulty: 2
-    title: Zmiana czynników lokalizacji
+    title: Zmiana lokalizacji hutnictwa
     body: |-
-      **Przemysł tradycyjny**: huty żelaza powstawały przy złożach węgla i rudy (Zagłębie Ruhry, Górny Śląsk). Od drugiej połowy XX w. nowe huty budowano nad morzem, bo surowce importuje się tanio statkami (np. Dunkierka, huty Japonii i Korei Południowej).
+      Huty żelaza powstawały dawniej przy złożach węgla i rudy (Zagłębie Ruhry, Górny Śląsk), bo transport ciężkich surowców był drogi.
 
-      **Przemysł zaawansowanych technologii**: bliskość uczelni i ośrodków badawczych, wykwalifikowana kadra, kapitał wysokiego ryzyka, lotnisko i szybka łączność, atrakcyjne warunki życia, współpraca firm (Dolina Krzemowa wokół Uniwersytetu Stanforda).
-
-      W rozwoju cywilizacyjnym znaczenie tracą czynniki „twarde” (surowce, energia), a zyskują „miękkie”: kwalifikacje, innowacyjność, jakość życia, powiązania sieciowe.
+      Od drugiej połowy XX w. nowe huty budowano nad morzem, bo masowce obniżyły koszt przewozu surowców na duże odległości: huta w porcie korzysta z najtańszych złóż świata (np. Dunkierka, huty Japonii i Korei Południowej). To orientacja transportowa.
 
   - id: geo-przem-043
     type: mcq
     cke: XI.1R
+    info: geo-przem-042
     difficulty: 3
     question: Dlaczego od drugiej połowy XX w. nowe huty żelaza budowano często na wybrzeżach morskich?
     options:
@@ -499,6 +524,7 @@ items:
   - id: geo-przem-044
     type: tf
     cke: XI.1R
+    info: geo-przem-071
     difficulty: 1
     statement: W przemyśle zaawansowanych technologii najważniejszym czynnikiem lokalizacji jest bliskość złóż surowców mineralnych.
     answer: false
@@ -507,6 +533,7 @@ items:
   - id: geo-przem-045
     type: flashcard
     cke: XI.1R
+    info: geo-przem-071
     difficulty: 2
     front: Miękkie czynniki lokalizacji
     back: Trudno mierzalne cechy miejsca, np. jakość życia, środowisko akademickie, oferta kulturalna, wizerunek regionu, klimat dla przedsiębiorczości; ważne zwłaszcza dla przemysłu zaawansowanych technologii.
@@ -515,13 +542,15 @@ items:
     type: card
     cke: XI.2R
     difficulty: 2
-    title: Obszary koncentracji przemysłu
+    title: Tradycyjne okręgi przemysłowe
     body: |-
-      **Tradycyjne okręgi przemysłowe**: Zagłębie Ruhry (Niemcy), Górnośląski Okręg Przemysłowy, Donbas (Ukraina), Midlands (Wielka Brytania), Kuzbas (Rosja), dawny pas przemysłowy na północnym wschodzie USA.
-
-      **Technopolie** (ośrodki przemysłu zaawansowanych technologii): Dolina Krzemowa (Kalifornia), Droga 128 (Boston), Research Triangle (Karolina Północna), Sophia Antipolis (Francja), Cambridge (Wielka Brytania), Tsukuba (Japonia), Bengaluru (Indie), Shenzhen (Chiny), Hsinchu (Tajwan).
-
-      W Polsce: parki naukowo-technologiczne m.in. w Krakowie, Wrocławiu, Gdańsku i Poznaniu.
+      Okręgi przemysłu tradycyjnego (górnictwo węgla, hutnictwo, przemysł maszynowy) powstawały przy złożach węgla:
+      - Zagłębie Ruhry (Niemcy),
+      - Górnośląski Okręg Przemysłowy (Polska),
+      - Donbas (Ukraina),
+      - Midlands (Wielka Brytania),
+      - Kuzbas (Rosja, zachodnia Syberia),
+      - dawny pas przemysłowy na północnym wschodzie USA (Pas Rdzy).
 
   - id: geo-przem-047
     type: card
@@ -529,15 +558,16 @@ items:
     difficulty: 2
     title: Klastry
     body: |-
-      **Klaster**: skupisko powiązanych firm jednej branży w danym regionie, wraz z dostawcami, uczelniami, instytutami badawczymi i instytucjami wsparcia biznesu. Firmy jednocześnie **konkurują i współpracują**.
+      **Klaster**: skupisko powiązanych firm jednej branży w danym regionie, wraz z dostawcami, uczelniami, instytutami badawczymi i instytucjami wsparcia biznesu. Firmy jednocześnie **konkurują i współpracują**. To nie to samo co jeden wielki zakład, sieć fabryk jednej korporacji czy specjalna strefa ekonomiczna.
 
       Rola w gospodarce opartej na wiedzy: przepływ wiedzy i pracowników, wspólne projekty badawcze i szkolenia, innowacje, specjalizacja regionu, łatwiejsze przyciąganie inwestorów.
 
-      Przykład w Polsce: **Dolina Lotnicza** na Podkarpaciu (m.in. Rzeszów, Mielec).
+      Przykład w Polsce: **Dolina Lotnicza** na Podkarpaciu (m.in. Rzeszów, Mielec), skupiająca firmy lotnicze, ich dostawców i uczelnie, np. Politechnikę Rzeszowską.
 
   - id: geo-przem-048
     type: mcq
     cke: XI.2R
+    info: geo-przem-072
     difficulty: 2
     question: Która technopolia rozwinęła się wokół Uniwersytetu Stanforda w Kalifornii?
     options:
@@ -551,6 +581,7 @@ items:
   - id: geo-przem-049
     type: pairs
     cke: XI.2R
+    info: geo-przem-072
     difficulty: 2
     prompt: Dopasuj ośrodek przemysłu zaawansowanych technologii do jego położenia.
     pairs:
@@ -563,6 +594,7 @@ items:
   - id: geo-przem-050
     type: mcq
     cke: XI.2R
+    info: geo-przem-047
     difficulty: 2
     question: Czym jest klaster przemysłowy?
     options:
@@ -576,6 +608,7 @@ items:
   - id: geo-przem-051
     type: tf
     cke: XI.2R
+    info: geo-przem-047
     difficulty: 2
     statement: Dolina Lotnicza na Podkarpaciu jest przykładem klastra przemysłowego w Polsce.
     answer: true
@@ -585,15 +618,16 @@ items:
     type: card
     cke: XI.3R
     difficulty: 2
-    title: Zmiany rozmieszczenia przemysłu
+    title: Zmiany rozmieszczenia przemysłu na świecie
     body: |-
-      **Świat**: przemysł tradycyjny przesunął się z Europy i Ameryki Północnej do Azji (Chiny wytwarzają ponad połowę światowej stali, 2023), a w krajach rozwiniętych z okręgów węglowych na wybrzeża. Przemysł zaawansowanych technologii także rozwija się szybko w Azji Wschodniej (Tajwan, Korea Południowa, Chiny), a w krajach bogatych lokuje się w strefach podmiejskich i przy autostradach.
+      Przemysł tradycyjny przesunął się z Europy i Ameryki Północnej do Azji: Chiny wytwarzają ponad połowę światowej stali (ok. 2023), wielokrotnie więcej niż Indie, Japonia czy USA. W krajach rozwiniętych przemysł przenosił się z okręgów węglowych na wybrzeża.
 
-      **Polska po 1989 r.**: maleje znaczenie Górnego Śląska i Łodzi jako ośrodków przemysłu tradycyjnego. Nowe zakłady (np. motoryzacja w Gliwicach i Tychach, sprzęt AGD we Wrocławiu i Łodzi) powstają przy autostradach, w dużych aglomeracjach i specjalnych strefach ekonomicznych, częściej w zachodniej i południowej części kraju.
+      Przemysł zaawansowanych technologii także rozwija się szybko w Azji Wschodniej: Tajwan i Korea Południowa są czołowymi producentami półprzewodników. W krajach bogatych lokuje się on w strefach podmiejskich, przy autostradach i lotniskach.
 
   - id: geo-przem-053
     type: mcq
     cke: XI.3R
+    info: geo-przem-052
     difficulty: 1
     question: Które państwo wytwarza ponad połowę światowej stali?
     options:
@@ -607,6 +641,7 @@ items:
   - id: geo-przem-054
     type: tf
     cke: XI.3R
+    info: geo-przem-073
     difficulty: 1
     statement: Po 1989 r. nowe zakłady przemysłowe w Polsce powstawały głównie we wschodniej części kraju, z dala od autostrad.
     answer: false
@@ -615,6 +650,7 @@ items:
   - id: geo-przem-055
     type: mcq
     cke: XI.3R
+    info: geo-przem-052
     difficulty: 3
     question: Która zmiana w rozmieszczeniu przemysłu zaawansowanych technologii zaszła w ostatnich dekadach?
     options:
@@ -631,15 +667,16 @@ items:
     difficulty: 2
     title: Rola budownictwa w gospodarce
     body: |-
-      Budownictwo tworzy infrastrukturę (drogi, koleje, mosty, sieci) i mieszkania, daje wiele miejsc pracy i pobudza inne działy: produkcję cementu, stali, szkła, drewna, mebli oraz usługi projektowe i kredytowe (**efekt mnożnikowy**).
+      Budownictwo tworzy infrastrukturę (drogi, koleje, mosty, sieci) i mieszkania oraz daje wiele miejsc pracy.
 
-      Jest bardzo wrażliwe na koniunkturę: pęknięcie bańki na rynku nieruchomości w USA zapoczątkowało kryzys finansowy 2008 r., kryzys dotknął też Hiszpanię i Irlandię, a od 2021 r. Chiny (problemy deweloperów). Boom budowlany przeżywają państwa Zatoki Perskiej.
+      Pobudza inne działy (**efekt mnożnikowy**): budowy zwiększają popyt na cement, stal, szkło i drewno oraz usługi projektowe, a nowe mieszkania trzeba wyposażyć (meble, AGD) i sfinansować kredytem hipotecznym.
 
       W Polsce budowę autostrad, dróg ekspresowych i kolei współfinansują fundusze UE.
 
   - id: geo-przem-057
     type: mcq
     cke: XI.4R
+    info: geo-przem-056
     difficulty: 1
     question: Jaki skutek ma ożywienie w budownictwie dla innych działów gospodarki?
     options:
@@ -653,6 +690,7 @@ items:
   - id: geo-przem-058
     type: tf
     cke: XI.4R
+    info: geo-przem-074
     difficulty: 1
     statement: Budownictwo jest działem gospodarki mało wrażliwym na wahania koniunktury.
     answer: false
@@ -661,6 +699,7 @@ items:
   - id: geo-przem-059
     type: tf
     cke: XI.4R
+    info: geo-przem-074
     difficulty: 2
     statement: Pęknięcie bańki na rynku nieruchomości w USA zapoczątkowało światowy kryzys finansowy 2008 r.
     answer: true
@@ -670,17 +709,20 @@ items:
     type: card
     cke: XI.5R
     difficulty: 2
-    title: Budownictwo a krajobraz
+    title: Dlaczego zabudowa powinna pasować do krajobrazu
     body: |-
-      **Argumenty za harmonizacją zabudowy z krajobrazem**: zachowanie tożsamości regionu i **ładu przestrzennego**, wartość krajobrazu dla turystyki, ochrona przyrody, wyższa jakość życia i wartość nieruchomości, niższe koszty infrastruktury przy zwartej zabudowie, unikanie chaosu przestrzennego i rozlewania się miast.
+      Argumenty za harmonizacją zabudowy z krajobrazem przyrodniczym i kulturowym:
+      - zachowanie tożsamości i niepowtarzalnego charakteru miejsca, który przyciąga turystów,
+      - ochrona przyrody i panoram,
+      - wyższa jakość życia i wartość nieruchomości,
+      - unikanie chaosu przestrzennego i rozlewania się miast: zwarta zabudowa wymaga krótszych dróg i sieci (wodociągów, kanalizacji) na mieszkańca, więc jest tańsza.
 
-      **Zasady**: skala i wysokość dopasowane do otoczenia, nawiązanie do lokalnych form i materiałów (np. architektura regionalna Podhala), stonowana kolorystyka, zachowanie panoram i osi widokowych, ograniczenie reklam.
-
-      **Instrumenty w Polsce**: miejscowe plany zagospodarowania przestrzennego, ustawa krajobrazowa z 2015 r. (audyt krajobrazowy, uchwały krajobrazowe gmin), parki kulturowe.
+      Celem jest **ład przestrzenny**: takie ukształtowanie przestrzeni, które tworzy harmonijną całość i uwzględnia uwarunkowania funkcjonalne, społeczno-gospodarcze, środowiskowe, kulturowe i estetyczne.
 
   - id: geo-przem-061
     type: mcq
     cke: XI.5R
+    info: geo-przem-060
     difficulty: 1
     question: Który argument przemawia za dopasowaniem nowej zabudowy do krajobrazu kulturowego miejscowości turystycznej?
     options:
@@ -694,6 +736,7 @@ items:
   - id: geo-przem-062
     type: flashcard
     cke: XI.5R
+    info: geo-przem-060
     difficulty: 2
     front: Ład przestrzenny
     back: Takie ukształtowanie przestrzeni, które tworzy harmonijną całość i uwzględnia uwarunkowania funkcjonalne, społeczno-gospodarcze, środowiskowe, kulturowe i estetyczne.
@@ -701,6 +744,7 @@ items:
   - id: geo-przem-063
     type: tf
     cke: XI.5R
+    info: geo-przem-060
     difficulty: 2
     statement: Rozlewanie się zabudowy miast na tereny wiejskie obniża koszty budowy dróg, wodociągów i kanalizacji w przeliczeniu na mieszkańca.
     answer: false
@@ -709,6 +753,7 @@ items:
   - id: geo-przem-064
     type: mcq
     cke: XI.5R
+    info: geo-przem-076
     difficulty: 3
     question: Jakie narzędzia ochrony krajobrazu wprowadziła tzw. ustawa krajobrazowa z 2015 r.?
     options:
@@ -722,6 +767,7 @@ items:
   - id: geo-przem-065
     type: cloze
     cke: XI.2R
+    info: geo-przem-047
     difficulty: 2
     text: 'Skupisko współpracujących i konkurujących ze sobą firm jednej branży, wraz z uczelniami i instytucjami wsparcia w danym regionie, to [[klaster]].'
     explanation: 'Przykładem w Polsce jest Dolina Lotnicza na Podkarpaciu.'
@@ -729,6 +775,223 @@ items:
   - id: geo-przem-066
     type: cloze
     cke: XI.3
+    info: geo-przem-012
     difficulty: 2
     text: 'Powrót produkcji z zagranicy do kraju macierzystego firmy to [[reshoring]].'
     explanation: 'Przenoszenie produkcji do krajów bliższych rynkom zbytu to z kolei nearshoring.'
+
+  - id: geo-przem-067
+    type: card
+    cke: XI.4
+    difficulty: 2
+    title: Struktura produkcji energii elektrycznej w wybranych krajach
+    body: |-
+      - **Francja**: energetyka jądrowa, ok. dwóch trzecich produkcji (największy udział na świecie),
+      - **Norwegia**: elektrownie wodne, ok. 90% (górzysty kraj z obfitymi opadami),
+      - **Islandia**: woda i geotermia, prawie 100% OZE,
+      - **Dania**: wiatr, ponad połowa produkcji (nizinny kraj z silnymi wiatrami znad Morza Północnego),
+      - **Niemcy**: wyłączyły ostatnie reaktory jądrowe w 2023 r. i rozwijają OZE,
+      - **Polska**: wciąż przewaga węgla.
+
+      Dane ok. 2023 r.
+
+  - id: geo-przem-068
+    type: card
+    cke: XI.3
+    difficulty: 2
+    title: Skutki dezindustrializacji i rewitalizacja
+    body: |-
+      **Skutki**: bezrobocie strukturalne (górnicy czy hutnicy nie mają kwalifikacji potrzebnych w nowych miejscach pracy), odpływ ludności, ubóstwo, opuszczone tereny poprzemysłowe; ale też poprawa stanu środowiska.
+
+      **Rewitalizacja**: przywracanie do życia zdegradowanych obszarów przez zmiany przestrzenne, gospodarcze i społeczne, np. Manufaktura w dawnej fabryce włókienniczej w Łodzi, Muzeum Śląskie na terenie dawnej kopalni w Katowicach.
+
+  - id: geo-przem-069
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Ograniczanie wzrostu zużycia energii
+    body: |-
+      Działania: termomodernizacja budynków (ocieplenie ścian, wymiana okien zmniejsza straty ciepła), energooszczędne urządzenia i oświetlenie LED, pompy ciepła, skojarzone wytwarzanie prądu i ciepła (kogeneracja), transport publiczny, rozwój OZE, inteligentne sieci energetyczne.
+
+      **Energochłonność gospodarki**: ilość energii zużywanej na wytworzenie jednostki PKB. W krajach rozwiniętych maleje dzięki modernizacji przemysłu, wzrostowi udziału usług i oszczędzaniu energii.
+
+  - id: geo-przem-070
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: Energetyka jądrowa na świecie i w Polsce
+    body: |-
+      Najwięcej energii jądrowej wytwarzają **USA**, największy udział w produkcji prądu ma **Francja**, a najwięcej nowych reaktorów buduje **Chiny**. **Niemcy** wyłączyły ostatnie reaktory w 2023 r.
+
+      W Polsce budowę elektrowni w **Żarnowcu** przerwano w 1990 r. Pierwsza elektrownia jądrowa jest planowana na **Pomorzu**, nad Bałtykiem (lokalizacja Lubiatowo-Kopalino w gminie Choczewo), gdzie jest dostęp do wody do chłodzenia.
+
+  - id: geo-przem-071
+    type: card
+    cke: XI.1R
+    difficulty: 2
+    title: Lokalizacja przemysłu zaawansowanych technologii
+    body: |-
+      Decydują: bliskość uczelni i ośrodków badawczych, wykwalifikowana kadra, kapitał wysokiego ryzyka, lotnisko i szybka łączność, atrakcyjne warunki życia, współpraca firm (np. Dolina Krzemowa wokół Uniwersytetu Stanforda). Surowce stanowią niewielką część wartości wyrobów.
+
+      W rozwoju cywilizacyjnym znaczenie tracą czynniki „twarde” (surowce, energia), a zyskują **miękkie**: trudno mierzalne cechy miejsca, np. jakość życia, środowisko akademickie, oferta kulturalna, wizerunek regionu, klimat dla przedsiębiorczości.
+
+  - id: geo-przem-072
+    type: card
+    cke: XI.2R
+    difficulty: 2
+    title: Technopolie
+    body: |-
+      **Technopolie** to ośrodki przemysłu zaawansowanych technologii powiązane z uczelniami i ośrodkami badawczymi:
+      - Dolina Krzemowa (Kalifornia, między San Francisco a San Jose, wokół Uniwersytetu Stanforda),
+      - Droga 128 (okolice Bostonu), Research Triangle (Karolina Północna),
+      - Sophia Antipolis (południowo-wschodnia Francja), Cambridge (Wielka Brytania),
+      - Tsukuba (okolice Tokio), Bengaluru (południowe Indie), Shenzhen (Chiny), Hsinchu (Tajwan).
+
+      W Polsce: parki naukowo-technologiczne m.in. w Krakowie, Wrocławiu, Gdańsku i Poznaniu.
+
+  - id: geo-przem-073
+    type: card
+    cke: XI.3R
+    difficulty: 2
+    title: Zmiany rozmieszczenia przemysłu w Polsce po 1989 r.
+    body: |-
+      Maleje znaczenie Górnego Śląska i Łodzi jako ośrodków przemysłu tradycyjnego (górnictwo, hutnictwo, włókiennictwo).
+
+      Nowe zakłady (np. motoryzacja w Gliwicach i Tychach, sprzęt AGD we Wrocławiu i Łodzi) powstają głównie w zachodniej i południowej Polsce, w dużych aglomeracjach, przy autostradach i w specjalnych strefach ekonomicznych, z dobrym dostępem do rynków Europy Zachodniej.
+
+  - id: geo-przem-074
+    type: card
+    cke: XI.4R
+    difficulty: 2
+    title: Budownictwo a koniunktura
+    body: |-
+      Budownictwo jest bardzo wrażliwe na koniunkturę: w kryzysie firmy i gospodarstwa domowe szybko wstrzymują inwestycje.
+
+      Przykłady: pęknięcie bańki na rynku nieruchomości w USA (spadek cen domów, niespłacane kredyty hipoteczne, straty banków) zapoczątkowało światowy kryzys finansowy 2008 r.; kryzys budowlany dotknął wtedy też Hiszpanię i Irlandię, a od 2021 r. Chiny (problemy deweloperów). Boom budowlany przeżywają państwa Zatoki Perskiej.
+
+  - id: geo-przem-075
+    type: card
+    cke: XI.5R
+    difficulty: 2
+    title: Zasady harmonizacji zabudowy z krajobrazem
+    body: |-
+      - skala i wysokość budynków dopasowane do otoczenia,
+      - nawiązanie do lokalnych form i materiałów (np. architektura regionalna Podhala),
+      - stonowana kolorystyka,
+      - zachowanie panoram i osi widokowych,
+      - ograniczenie reklam.
+
+  - id: geo-przem-076
+    type: card
+    cke: XI.5R
+    difficulty: 2
+    title: Narzędzia ochrony krajobrazu w Polsce
+    body: |-
+      - **miejscowe plany zagospodarowania przestrzennego** gmin,
+      - **ustawa krajobrazowa** z 2015 r.: **audyt krajobrazowy** (wskazuje cenne krajobrazy w województwie) i **uchwały krajobrazowe** gmin (zasady umieszczania reklam i ogrodzeń),
+      - **parki kulturowe**.
+
+  - id: geo-przem-077
+    type: mcq
+    cke: XI.1
+    info: geo-przem-001
+    difficulty: 1
+    question: Który czynnik lokalizacji przemysłu jest czynnikiem przyrodniczym?
+    options:
+      - dostęp do wody
+      - rynek zbytu
+      - ulgi podatkowe w specjalnej strefie ekonomicznej
+      - kwalifikacje siły roboczej
+    answer: 0
+    explanation: 'Woda należy do zasobów środowiska przyrodniczego. Rynek zbytu, polityka państwa i siła robocza to czynniki pozaprzyrodnicze.'
+
+  - id: geo-przem-078
+    type: mcq
+    cke: XI.2
+    info: geo-przem-007
+    difficulty: 2
+    question: Który społeczny skutek rozwoju przemysłu zaawansowanych technologii jest typowy?
+    options:
+      - rosnący popyt na wykształconych specjalistów i trudniejsza sytuacja osób o niskich kwalifikacjach
+      - spadek płac specjalistów w technopoliach
+      - odpływ młodych ludzi z metropolii na tereny wiejskie
+      - spadek cen mieszkań w ośrodkach high-tech
+    answer: 0
+    explanation: 'Firmy high-tech poszukują specjalistów i dobrze im płacą, co przyciąga młodych do metropolii i podnosi ceny mieszkań. Pozostałe opcje opisują zjawiska odwrotne.'
+
+  - id: geo-przem-079
+    type: mcq
+    cke: XI.4
+    info: geo-przem-018
+    difficulty: 2
+    question: Które źródło ma największy udział w światowym zużyciu energii pierwotnej?
+    options:
+      - ropa naftowa
+      - węgiel
+      - gaz ziemny
+      - energia wodna
+    answer: 0
+    explanation: 'Ropa naftowa dostarcza ok. 30% energii pierwotnej, dalej są węgiel i gaz ziemny. Hydroenergetyka ma znacznie mniejszy udział.'
+
+  - id: geo-przem-080
+    type: mcq
+    cke: XI.5
+    info: geo-przem-025
+    difficulty: 1
+    question: Który skutek wynika z rosnącego zapotrzebowania na energię opartą na paliwach kopalnych?
+    options:
+      - wzrost emisji gazów cieplarnianych
+      - powiększanie się zasobów złóż
+      - spadek cen surowców energetycznych
+      - zanik konkurencji o złoża
+    answer: 0
+    explanation: 'Spalanie coraz większych ilości paliw zwiększa emisje i przyspiesza zmiany klimatu, a jednocześnie wyczerpuje złoża, podnosi ceny i nasila rywalizację o surowce.'
+
+  - id: geo-przem-081
+    type: tf
+    cke: XI.6
+    info: geo-przem-031
+    difficulty: 2
+    statement: Odkrywkowe kopalnie węgla brunatnego obniżają poziom wód gruntowych w swoim otoczeniu.
+    answer: true
+    explanation: 'Aby wydobywać węgiel z odkrywki, trzeba odpompowywać wodę, co obniża jej poziom na rozległym obszarze wokół kopalni.'
+
+  - id: geo-przem-082
+    type: pairs
+    cke: XI.2R
+    info: geo-przem-046
+    difficulty: 2
+    prompt: Dopasuj tradycyjny okręg przemysłowy do państwa, w którym leży.
+    pairs:
+      - [Zagłębie Ruhry, Niemcy]
+      - [Donbas, Ukraina]
+      - [Midlands, Wielka Brytania]
+      - [Kuzbas, Rosja]
+
+  - id: geo-przem-083
+    type: mcq
+    cke: XI.5R
+    info: geo-przem-075
+    difficulty: 2
+    question: Która zasada sprzyja harmonizacji nowego domu z krajobrazem wsi na Podhalu?
+    options:
+      - nawiązanie do lokalnych form architektury i materiałów
+      - wysokość wyraźnie przewyższająca okoliczne budynki
+      - jaskrawa kolorystyka elewacji wyróżniająca budynek
+      - typowy projekt stosowany w całym kraju bez zmian
+    answer: 0
+    explanation: 'Harmonijna zabudowa nawiązuje do architektury regionalnej, ma skalę dopasowaną do otoczenia i stonowane kolory. Pozostałe rozwiązania zaburzają krajobraz kulturowy.'
+
+  - id: geo-przem-084
+    type: mcq
+    cke: XI.7
+    info: geo-przem-070
+    difficulty: 3
+    question: Które państwo wytwarza w elektrowniach jądrowych najwięcej energii elektrycznej w liczbach bezwzględnych?
+    options:
+      - USA
+      - Francja
+      - Chiny
+      - Japonia
+    answer: 0
+    explanation: 'USA mają najwięcej czynnych reaktorów i wytwarzają najwięcej energii jądrowej. Francja ma największy udział atomu w produkcji prądu, a Chiny budują najwięcej nowych reaktorów.'

@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Dynamika: zasady dynamiki Newtona, pęd, tarcie.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-dynamika
 subject: fizyka
 title: 'Dynamika: zasady Newtona'
@@ -14,79 +15,36 @@ items:
     body: |-
       Jeżeli na ciało **nie działają siły** albo działające siły **się równoważą**, to w inercjalnym układzie odniesienia ciało pozostaje w spoczynku lub porusza się ruchem jednostajnym prostoliniowym.
 
-      To zasada bezwładności: ciało „samo z siebie” nie zmienia prędkości.
+      To zasada bezwładności: ciało „samo z siebie” nie zmienia prędkości. Siła wypadkowa jest potrzebna do zmiany prędkości, a nie do jej utrzymania.
+
+  - id: fiz-dyn-021
+    type: tf
+    cke: II.13
+    info: fiz-dyn-001
+    difficulty: 1
+    statement: Jeżeli ciało porusza się względem układu inercjalnego ruchem jednostajnym prostoliniowym, to wypadkowa działających na nie sił jest równa zeru.
+    answer: true
+    explanation: To I zasada dynamiki. Do utrzymania stałej prędkości nie jest potrzebna siła wypadkowa; jest ona potrzebna tylko do zmiany prędkości.
 
   - id: fiz-dyn-002
     type: card
-    cke: II.14
+    cke: II.13
     difficulty: 1
     title: II zasada dynamiki
     body: |-
       Przyspieszenie ciała jest wprost proporcjonalne do siły wypadkowej i odwrotnie proporcjonalne do masy:
       $$\vec a = \frac{\vec F_{wyp}}{m}$$
-      Ogólniejsza postać, przez pęd $\vec p = m\vec v$:
-      $$\vec F_{wyp} = \frac{\Delta \vec p}{\Delta t}$$
       gdzie:
       - $\vec F_{wyp}$: siła wypadkowa (suma wektorowa wszystkich sił) [N]
       - $m$: masa ciała [kg]
-      - $\vec a$: przyspieszenie [m/s²]
-      - $\vec p$: pęd [kg·m/s]; $\Delta\vec p$ to jego zmiana w czasie $\Delta t$ [s]
+      - $\vec a$: przyspieszenie [m/s²], o kierunku i zwrocie siły wypadkowej
 
-  - id: fiz-dyn-003
-    type: card
-    cke: II.13
-    difficulty: 1
-    title: III zasada dynamiki
-    body: |-
-      Jeżeli ciało A działa na ciało B siłą $\vec F_{AB}$, to ciało B działa na A siłą $\vec F_{BA} = -\vec F_{AB}$.
-
-      Siły akcji i reakcji mają **równe wartości, przeciwne zwroty** i są przyłożone do **różnych ciał**, dlatego nigdy się nie równoważą.
-
-  - id: fiz-dyn-004
-    type: card
-    cke: II.18
-    difficulty: 2
-    title: Układ nieinercjalny i siła bezwładności
-    body: |-
-      Układ poruszający się z przyspieszeniem $\vec a_u$ jest nieinercjalny: zasady dynamiki nie działają w nim „wprost”.
-
-      Żeby je stosować, dodajemy pozorną siłę bezwładności:
-      $$\vec F_b = -m\,\vec a_u$$
-      Ma zwrot przeciwny do przyspieszenia układu i nie ma dla niej siły reakcji.
-
-  - id: fiz-dyn-005
-    type: tf
-    cke: II.13
-    difficulty: 1
-    statement: Siły akcji i reakcji równoważą się, bo mają równe wartości i przeciwne zwroty.
-    answer: false
-    explanation: Są przyłożone do dwóch różnych ciał, więc nie mogą się równoważyć. Równoważą się tylko siły działające na to samo ciało.
-
-  - id: fiz-dyn-006
-    type: tf
-    cke: II.18
-    difficulty: 2
-    statement: W układzie nieinercjalnym I zasada dynamiki nie jest spełniona, dopóki nie uwzględnimy sił bezwładności.
-    answer: true
-    explanation: 'Ciało, na które nic nie działa, w układzie przyspieszającym „samo” przyspiesza. Pozorne siły bezwładności przywracają zgodność z zasadami Newtona.'
-
-  - id: fiz-dyn-007
-    type: mcq
-    cke: II.13
-    difficulty: 2
-    question: Winda rusza w górę i przyspiesza. Co pokazuje waga łazienkowa, na której stoi człowiek o masie $m$?
-    options:
-      - Więcej niż $mg$
-      - Dokładnie $mg$
-      - Mniej niż $mg$
-      - Zależy od prędkości windy, a nie od jej przyspieszenia
-    answer: 0
-    explanation: |-
-      Podłoga musi nadać człowiekowi przyspieszenie w górę, więc $N - mg = ma$, czyli $N = m(g+a) > mg$. Waga pokazuje nacisk $N$.
+      Stąd $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$: to siła, która ciału o masie 1 kg nadaje przyspieszenie 1 m/s².
 
   - id: fiz-dyn-008
     type: mcq
     cke: I.1
+    info: fiz-dyn-002
     difficulty: 1
     question: Jak wyrazić niuton przez jednostki podstawowe SI?
     options:
@@ -97,9 +55,178 @@ items:
     answer: 0
     explanation: Z II zasady $F = ma$, więc $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to jednostka pędu, trzecia to dżul, czwarta to paskal.
 
+  - id: fiz-dyn-035
+    type: mcq
+    cke: II.13
+    info: fiz-dyn-002
+    difficulty: 2
+    question: Siła wypadkowa działająca na ciało wzrosła 2 razy, a masa ciała wzrosła 4 razy. Jak zmieniło się przyspieszenie ciała?
+    options:
+      - Zmalało 2 razy
+      - Wzrosło 2 razy
+      - Nie zmieniło się
+      - Wzrosło 8 razy
+    answer: 0
+    explanation: 'Przyspieszenie $a = F_{wyp}/m$ rośnie proporcjonalnie do siły i maleje proporcjonalnie do masy: $2/4 = 1/2$.'
+
+  - id: fiz-dyn-028
+    type: card
+    cke: II.14
+    difficulty: 2
+    title: Pęd i popęd siły
+    body: |-
+      **Pęd** $\vec p = m\vec v$ [kg·m/s] ma kierunek i zwrot prędkości ($m$: masa [kg], $\vec v$: prędkość [m/s]).
+
+      Ogólna postać II zasady dynamiki:
+      $$\vec F_{wyp} = \frac{\Delta \vec p}{\Delta t}, \qquad \text{czyli} \qquad \vec F_{wyp}\,\Delta t = \Delta\vec p$$
+      gdzie $\Delta\vec p$ to zmiana pędu w czasie $\Delta t$ [s]. Iloczyn $\vec F\,\Delta t$ to **popęd siły** [N·s]; $1\,\mathrm{N\cdot s} = 1\,\mathrm{kg\cdot m/s}$.
+
+      Tę samą zmianę pędu daje duża siła w krótkim czasie albo mała siła w długim, dlatego wydłużenie czasu hamowania (poduszka powietrzna) zmniejsza siłę.
+
+  - id: fiz-dyn-014
+    type: cloze
+    cke: II.14
+    info: fiz-dyn-028
+    difficulty: 2
+    text: 'Popęd siły $\vec F\,\Delta t$ jest równy [[zmianie pędu]] ciała.'
+    explanation: To II zasada dynamiki zapisana jako $\vec F\,\Delta t = \Delta \vec p$.
+
+  - id: fiz-dyn-027
+    type: mcq
+    cke: II.14
+    info: fiz-dyn-028
+    difficulty: 2
+    question: W jakiej jednostce wyraża się zmianę pędu $\Delta p$ we wzorze $\Delta p = F\,\Delta t$?
+    options:
+      - $\mathrm{N\cdot s}$
+      - $\mathrm{N/s}$
+      - $\mathrm{kg\cdot m/s^2}$
+      - $\mathrm{J\cdot s}$
+    answer: 0
+    explanation: 'Iloczyn siły i czasu ma jednostkę $\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}$, czyli taką samą jak pęd. $\mathrm{kg\cdot m/s^2}$ to niuton, a $\mathrm{J\cdot s}$ to jednostka momentu pędu i stałej Plancka.'
+
+  - id: fiz-dyn-025
+    type: pairs
+    cke: II.14
+    info: fiz-dyn-028
+    difficulty: 2
+    prompt: Dopasuj symbol z II zasady dynamiki w postaci pędowej do wielkości i jej jednostki
+    pairs:
+      - ['$\vec p$', pęd (kg·m/s)]
+      - ['$\Delta\vec p$', zmiana pędu (N·s)]
+      - ['$\vec F_{wyp}$', siła wypadkowa (N)]
+      - ['$\Delta t$', czas działania siły (s)]
+      - ['$m$', masa (kg)]
+      - ['$\vec v$', prędkość (m/s)]
+
+  - id: fiz-dyn-003
+    type: card
+    cke: II.13
+    difficulty: 1
+    title: III zasada dynamiki
+    body: |-
+      Jeżeli ciało A działa na ciało B siłą $\vec F_{AB}$, to ciało B działa na A siłą $\vec F_{BA} = -\vec F_{AB}$.
+
+      Siły akcji i reakcji mają **równe wartości, przeciwne zwroty** i są przyłożone do **różnych ciał**, dlatego nigdy się nie równoważą. Są to siły tego samego rodzaju, działające między tą samą parą ciał: Ziemia przyciąga jabłko, a jabłko przyciąga Ziemię.
+
+  - id: fiz-dyn-005
+    type: tf
+    cke: II.13
+    info: fiz-dyn-003
+    difficulty: 1
+    statement: Siły akcji i reakcji równoważą się, bo mają równe wartości i przeciwne zwroty.
+    answer: false
+    explanation: Są przyłożone do dwóch różnych ciał, więc nie mogą się równoważyć. Równoważą się tylko siły działające na to samo ciało.
+
+  - id: fiz-dyn-036
+    type: mcq
+    cke: II.13
+    info: fiz-dyn-003
+    difficulty: 2
+    question: Ziemia przyciąga spadające jabłko. Która siła jest reakcją na tę siłę w sensie III zasady dynamiki?
+    options:
+      - Siła, którą jabłko przyciąga Ziemię
+      - Siła oporu powietrza działająca na jabłko
+      - Siła, którą podłoże działa na jabłko po upadku
+      - Siła wyporu powietrza działająca na jabłko
+    answer: 0
+    explanation: 'Reakcja działa między tą samą parą ciał (Ziemia i jabłko) i jest siłą tego samego rodzaju (grawitacja), przyłożoną do drugiego ciała, czyli do Ziemi. Pozostałe siły działają na jabłko i pochodzą od powietrza lub podłoża.'
+
+  - id: fiz-dyn-034
+    type: card
+    cke: II.12
+    difficulty: 2
+    title: Siła wypadkowa wyznaczana graficznie
+    body: |-
+      Siła wypadkowa to **suma wektorowa** wszystkich sił działających na ciało. Dwie siły dodajemy metodą równoległoboku, więcej sił metodą wieloboku: każdy kolejny wektor przykładamy początkiem do końca poprzedniego, a wypadkowa łączy początek pierwszego z końcem ostatniego.
+
+      Wartość wypadkowej dwóch sił $F_1$ i $F_2$ mieści się między $|F_1 - F_2|$ (siły o przeciwnych zwrotach) a $F_1 + F_2$ (siły o zgodnych zwrotach).
+
+  - id: fiz-dyn-037
+    type: tf
+    cke: II.12
+    info: fiz-dyn-034
+    difficulty: 2
+    statement: Wypadkowa dwóch sił o wartościach 3 N i 4 N może mieć wartość 8 N, jeśli siły działają pod odpowiednim kątem.
+    answer: false
+    explanation: 'Wartość wypadkowej nie przekracza sumy wartości sił, czyli 7 N (siły o zgodnych zwrotach), i nie jest mniejsza niż 1 N (zwroty przeciwne).'
+
+  - id: fiz-dyn-004
+    type: card
+    cke: II.18
+    difficulty: 2
+    title: Układ nieinercjalny i siła bezwładności
+    body: |-
+      **Układ inercjalny** to taki, w którym spełniona jest I zasada dynamiki (w przybliżeniu układ związany z Ziemią). Układ poruszający się względem niego z przyspieszeniem $\vec a_u$ jest **nieinercjalny**: zasady dynamiki nie działają w nim „wprost”.
+
+      Żeby je stosować, dodajemy pozorną siłę bezwładności:
+      $$\vec F_b = -m\,\vec a_u$$
+      gdzie $m$ to masa ciała [kg], a $\vec a_u$ przyspieszenie układu [m/s²]. Siła bezwładności ma zwrot przeciwny do przyspieszenia układu i nie ma dla niej siły reakcji.
+
+      Przykład: w windzie przyspieszającej w górę siła bezwładności działa w dół, więc nacisk człowieka na podłogę (wskazanie wagi) rośnie do $m(g + a)$.
+
+  - id: fiz-dyn-006
+    type: tf
+    cke: II.18
+    info: fiz-dyn-004
+    difficulty: 2
+    statement: W układzie nieinercjalnym I zasada dynamiki nie jest spełniona, dopóki nie uwzględnimy sił bezwładności.
+    answer: true
+    explanation: 'Ciało, na które nic nie działa, w układzie przyspieszającym „samo” przyspiesza. Pozorne siły bezwładności przywracają zgodność z zasadami Newtona.'
+
+  - id: fiz-dyn-007
+    type: mcq
+    cke: II.18
+    info: fiz-dyn-004
+    difficulty: 2
+    question: Winda rusza w górę i przyspiesza. Co pokazuje waga łazienkowa, na której stoi człowiek o masie $m$?
+    options:
+      - Więcej niż $mg$
+      - Dokładnie $mg$
+      - Mniej niż $mg$
+      - Zależy od prędkości windy, a nie od jej przyspieszenia
+    answer: 0
+    explanation: |-
+      W układzie windy na człowieka działa dodatkowo siła bezwładności $ma$ w dół, więc nacisk na wagę wynosi $m(g+a) > mg$. Liczy się przyspieszenie windy, a nie jej prędkość.
+
+  - id: fiz-dyn-029
+    type: card
+    cke: II.10
+    difficulty: 2
+    title: Siła dośrodkowa
+    body: |-
+      W ruchu jednostajnym po okręgu wypadkowa sił działających na ciało jest skierowana do środka okręgu. Nazywamy ją siłą dośrodkową:
+      $$F_d = \frac{mv^2}{r} = m\omega^2 r$$
+      gdzie $m$ to masa [kg], $v$ prędkość liniowa [m/s], $r$ promień [m], $\omega$ prędkość kątowa [rad/s].
+
+      To nie osobny rodzaj siły, lecz **rola**, którą pełni np. naciąg nici, grawitacja albo tarcie statyczne opon o jezdnię na zakręcie. Siła odśrodkowa jest siłą bezwładności: pojawia się tylko w opisie z obracającego się (nieinercjalnego) układu.
+
+      Przy stałym promieniu siła dośrodkowa rośnie z kwadratem prędkości.
+
   - id: fiz-dyn-009
     type: mcq
     cke: II.10
+    info: fiz-dyn-029
     difficulty: 2
     question: Czym jest siła dośrodkowa w ruchu po okręgu?
     options:
@@ -110,9 +237,45 @@ items:
     answer: 1
     explanation: 'Dośrodkowa to nazwa „funkcji”, nie nowa siła. Może nią być naciąg nici, grawitacja, tarcie czy siła elektryczna; ważne, że wypadkowa ma wartość $mv^2/r$ i jest skierowana do środka.'
 
+  - id: fiz-dyn-038
+    type: mcq
+    cke: II.26
+    info: fiz-dyn-029
+    difficulty: 2
+    question: Kamień na nici krąży po okręgu o stałym promieniu. Jak zmieni się potrzebna siła dośrodkowa, gdy prędkość kamienia wzrośnie 2 razy?
+    options:
+      - Wzrośnie 4 razy
+      - Wzrośnie 2 razy
+      - Nie zmieni się
+      - Zmaleje 2 razy
+    answer: 0
+    explanation: 'Z $F_d = mv^2/r$ przy stałych $m$ i $r$ siła jest proporcjonalna do kwadratu prędkości, więc rośnie $2^2 = 4$ razy.'
+
+  - id: fiz-dyn-039
+    type: tf
+    cke: II.10
+    info: fiz-dyn-029
+    difficulty: 2
+    statement: Gdy samochód pokonuje płaski zakręt bez poślizgu, rolę siły dośrodkowej pełni siła tarcia statycznego między oponami a jezdnią.
+    answer: true
+    explanation: 'Na płaskiej jezdni tylko tarcie ma składową poziomą skierowaną do środka zakrętu. Opony nie ślizgają się względem drogi, więc jest to tarcie statyczne.'
+
+  - id: fiz-dyn-030
+    type: card
+    cke: II.23
+    difficulty: 2
+    title: Ruch na równi pochyłej
+    body: |-
+      Ciężar $mg$ ciała na równi o kącie nachylenia $\alpha$ rozkładamy na składowe: **wzdłuż równi** $mg\sin\alpha$ (ściąga ciało w dół) i **prostopadle** $mg\cos\alpha$ (równoważona przez reakcję podłoża, więc nacisk $F_N = mg\cos\alpha$). Tu $m$ to masa [kg], $g$ przyspieszenie ziemskie [m/s²].
+
+      - bez tarcia: $a = g\sin\alpha$, niezależnie od masy,
+      - ciało spoczywa: tarcie statyczne równoważy składową wzdłuż równi, $T_s = mg\sin\alpha$ (nie musi to być maksymalna wartość $\mu_s mg\cos\alpha$),
+      - ciało zaczyna się zsuwać przy kącie granicznym, dla którego $\mu_s = \tan\alpha_{gr}$; tak wyznacza się współczynnik tarcia statycznego.
+
   - id: fiz-dyn-010
     type: mcq
     cke: II.23
+    info: fiz-dyn-030
     difficulty: 2
     question: Ciało zsuwa się bez tarcia po równi pochyłej o kącie nachylenia $\alpha$. Jakie ma przyspieszenie?
     options:
@@ -123,16 +286,52 @@ items:
     answer: 0
     explanation: Wzdłuż równi działa tylko składowa ciężaru $mg\sin\alpha$, a składowa $mg\cos\alpha$ jest zrównoważona przez reakcję podłoża. Masa się skraca.
 
-  - id: fiz-dyn-011
-    type: flashcard
-    cke: II.15
-    difficulty: 1
-    front: Zasada zachowania pędu
-    back: Jeżeli wypadkowa sił **zewnętrznych** działających na układ ciał jest równa zeru, to całkowity pęd układu się nie zmienia.
+  - id: fiz-dyn-020
+    type: mcq
+    cke: II.23
+    info: fiz-dyn-030
+    difficulty: 2
+    question: Klocek o masie $m$ spoczywa na równi pochyłej o kącie nachylenia $\alpha$. Ile wynosi działająca na niego siła tarcia?
+    options:
+      - $mg\sin\alpha$
+      - $\mu mg\cos\alpha$
+      - $mg\cos\alpha$
+      - $mg$
+    answer: 0
+    explanation: Tarcie statyczne równoważy składową ciężaru wzdłuż równi, czyli $mg\sin\alpha$. Wyrażenie $\mu mg\cos\alpha$ opisuje tarcie kinetyczne albo maksymalne tarcie statyczne.
+
+  - id: fiz-dyn-040
+    type: mcq
+    cke: II.26
+    info: fiz-dyn-030
+    difficulty: 3
+    question: Nachylenie równi stopniowo zwiększano. Klocek zaczął się zsuwać przy kącie $\alpha_{gr}$. Jak wyznaczyć współczynnik tarcia statycznego?
+    options:
+      - $\mu_s = \tan\alpha_{gr}$
+      - $\mu_s = \sin\alpha_{gr}$
+      - $\mu_s = \cos\alpha_{gr}$
+      - $\mu_s = 1/\tan\alpha_{gr}$
+    answer: 0
+    explanation: 'Przy kącie granicznym składowa ciężaru wzdłuż równi zrównuje się z maksymalnym tarciem statycznym: $mg\sin\alpha_{gr} = \mu_s mg\cos\alpha_{gr}$, skąd $\mu_s = \tan\alpha_{gr}$.'
+
+  - id: fiz-dyn-017
+    type: card
+    cke: II.17
+    difficulty: 2
+    title: Tarcie statyczne i kinetyczne
+    body: |-
+      $$T_s \le \mu_s F_N, \qquad T_k = \mu_k F_N$$
+      gdzie:
+      - $T_s$, $T_k$: siła tarcia statycznego i kinetycznego [N]
+      - $\mu_s$, $\mu_k$: współczynniki tarcia statycznego i kinetycznego (bez jednostki)
+      - $F_N$: siła nacisku, prostopadła do podłoża [N]; na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$
+
+      **Tarcie statyczne** dopasowuje się do siły próbującej ruszyć ciało, od zera do $\mu_s F_N$. **Tarcie kinetyczne** działa podczas poślizgu, przeciwnie do prędkości ciała względem podłoża; w modelu szkolnym nie zależy od pola styku ani od prędkości. Zwykle $\mu_s \ge \mu_k$.
 
   - id: fiz-dyn-012
     type: flashcard
     cke: II.17
+    info: fiz-dyn-017
     difficulty: 1
     front: 'Siła tarcia kinetycznego: wzór i kierunek'
     back: '$T_k = \mu_k F_N$, czyli iloczyn współczynnika tarcia kinetycznego i wartości siły nacisku. Skierowana przeciwnie do prędkości ciała względem podłoża.'
@@ -140,44 +339,113 @@ items:
   - id: fiz-dyn-013
     type: tf
     cke: II.17
+    info: fiz-dyn-017
     difficulty: 2
     statement: Dla danej pary powierzchni współczynnik tarcia statycznego jest zwykle większy od współczynnika tarcia kinetycznego (lub mu równy).
     answer: true
     explanation: Dlatego trudniej ruszyć szafę z miejsca niż potem ją przesuwać.
 
-  - id: fiz-dyn-014
-    type: cloze
-    cke: II.14
+  - id: fiz-dyn-024
+    type: mcq
+    cke: II.17
+    info: fiz-dyn-017
     difficulty: 2
-    text: 'Popęd siły $\vec F\,\Delta t$ jest równy [[zmianie pędu]] ciała.'
-    explanation: To II zasada dynamiki zapisana jako $\vec F\,\Delta t = \Delta \vec p$.
+    question: Co oznacza symbol $\mu_k$ we wzorze $T_k = \mu_k F_N$?
+    options:
+      - Bezwymiarowy współczynnik tarcia kinetycznego
+      - Współczynnik tarcia kinetycznego wyrażony w niutonach
+      - Przenikalność magnetyczną ośrodka, w którym porusza się ciało
+      - Największą możliwą siłę tarcia statycznego
+    answer: 0
+    explanation: '$\mu_k$ jest stosunkiem dwóch sił ($T_k/F_N$), więc nie ma jednostki. Największa siła tarcia statycznego to $\mu_s F_N$, a przenikalność magnetyczna nie występuje we wzorach na tarcie.'
 
-  - id: fiz-dyn-015
-    type: pairs
-    cke: II.14
+  - id: fiz-dyn-026
+    type: flashcard
+    cke: II.17
+    info: fiz-dyn-017
     difficulty: 1
-    prompt: Dopasuj wielkość do jednostki
-    pairs:
-      - [Siła, N]
-      - [Pęd, kg·m/s]
-      - [Przyspieszenie, m/s²]
-      - [Popęd siły, N·s]
+    front: $F_N$ we wzorze na siłę tarcia
+    back: 'Siła nacisku, czyli wartość siły, którą ciało naciska prostopadle na podłoże, w niutonach. Na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$.'
 
-  - id: fiz-dyn-017
+  - id: fiz-dyn-031
     type: card
     cke: II.17
     difficulty: 2
-    title: Opory ruchu
+    title: Opór ośrodka
     body: |-
-      $$T_s \le \mu_s F_N, \qquad T_k = \mu_k F_N$$
-      gdzie:
-      - $T_s$, $T_k$: siła tarcia statycznego i kinetycznego [N]
-      - $\mu_s$, $\mu_k$: współczynniki tarcia statycznego i kinetycznego (bez jednostki)
-      - $F_N$: siła nacisku, prostopadła do podłoża [N]
+      **Opór ośrodka** (powietrza, wody) działa przeciwnie do prędkości ciała względem ośrodka i rośnie wraz z tą prędkością; zależy też od kształtu i pola przekroju ciała.
 
-      **Tarcie statyczne** dopasowuje się tak, by zrównoważyć siłę próbującą ruszyć ciało, przyjmując wartości od zera do $\mu_s F_N$. **Tarcie kinetyczne** działa podczas poślizgu; w modelu szkolnym nie zależy od pola powierzchni styku ani od prędkości.
+      Ciało spadające w powietrzu przyspiesza coraz wolniej. Gdy opór zrówna się z ciężarem, wypadkowa jest zerowa i ciało spada ze stałą prędkością (np. spadochroniarz).
 
-      **Opór ośrodka** (powietrza, wody) rośnie wraz z prędkością ciała.
+  - id: fiz-dyn-041
+    type: mcq
+    cke: II.17
+    info: fiz-dyn-031
+    difficulty: 2
+    question: Spadochroniarz z otwartym spadochronem opada ze stałą prędkością. Co z tego wynika?
+    options:
+      - Siła oporu powietrza ma wartość równą jego ciężarowi
+      - Siła oporu powietrza jest mniejsza od ciężaru, ale niezerowa
+      - Siła oporu powietrza jest większa od ciężaru
+      - Na spadochroniarza nie działa żadna siła
+    answer: 0
+    explanation: 'Stała prędkość oznacza zerową siłę wypadkową, więc opór równoważy ciężar. Siły działają, ale się równoważą.'
+
+  - id: fiz-dyn-032
+    type: card
+    cke: II.17
+    difficulty: 1
+    title: Rola tarcia
+    body: |-
+      Tarcie bywa **niezbędne**: tarcie statyczne między podeszwą a podłożem umożliwia chodzenie, a między oponami a jezdnią ruszanie, hamowanie bez poślizgu i jazdę po zakręcie.
+
+      Bywa też **szkodliwe**: zamienia energię mechaniczną w wewnętrzną (nagrzewanie) i zużywa części maszyn; zmniejsza się je smarowaniem i łożyskami.
+
+  - id: fiz-dyn-042
+    type: mcq
+    cke: II.17
+    info: fiz-dyn-032
+    difficulty: 2
+    question: Samochód rusza z miejsca bez poślizgu kół. Która siła zewnętrzna nadaje mu przyspieszenie?
+    options:
+      - Siła tarcia statycznego między oponami a jezdnią
+      - Siła tarcia kinetycznego między oponami a jezdnią
+      - Siła reakcji jezdni prostopadła do jej powierzchni
+      - Siła oporu powietrza
+    answer: 0
+    explanation: 'Silnik obraca koła, ale samochód przyspiesza dzięki poziomej sile od jezdni. Opony się nie ślizgają, więc jest to tarcie statyczne. Reakcja prostopadła jest pionowa, a opór powietrza hamuje.'
+
+  - id: fiz-dyn-033
+    type: card
+    cke: II.15
+    difficulty: 2
+    title: Zasada zachowania pędu
+    body: |-
+      Pęd układu ciał to suma wektorowa pędów wszystkich ciał. Jeżeli wypadkowa sił **zewnętrznych** działających na układ jest równa zeru (układ izolowany), całkowity pęd układu się nie zmienia. Siły wewnętrzne zmieniają pędy poszczególnych ciał, ale nie pęd całości.
+
+      Gdy dwa spoczywające ciała się odpychają (odrzut działa, wyskok z łódki), uzyskują pędy o równych wartościach i przeciwnych zwrotach; lżejsze ciało ma większą prędkość.
+
+  - id: fiz-dyn-011
+    type: flashcard
+    cke: II.15
+    info: fiz-dyn-033
+    difficulty: 1
+    front: Zasada zachowania pędu
+    back: Jeżeli wypadkowa sił **zewnętrznych** działających na układ ciał jest równa zeru, to całkowity pęd układu się nie zmienia.
+
+  - id: fiz-dyn-043
+    type: mcq
+    cke: II.15
+    info: fiz-dyn-033
+    difficulty: 2
+    question: Łyżwiarz stojący nieruchomo na lodzie odpycha od siebie ciężką piłkę lekarską. Tarcie pomijamy. Co dzieje się z łyżwiarzem?
+    options:
+      - Odjeżdża przeciwnie do piłki, z pędem o takiej samej wartości jak pęd piłki
+      - Pozostaje w spoczynku, bo to on działał siłą na piłkę
+      - Odjeżdża przeciwnie do piłki, z prędkością równą prędkości piłki
+      - Jedzie w tę samą stronę co piłka, ale wolniej
+    answer: 0
+    explanation: 'Pęd układu był zerowy i taki pozostaje, więc pędy łyżwiarza i piłki mają równe wartości i przeciwne zwroty. Prędkości są równe tylko przy równych masach; lżejsza piłka ma większą prędkość.'
 
   - id: fiz-dyn-018
     type: card
@@ -191,40 +459,10 @@ items:
 
       **Niesprężyste**: część energii kinetycznej zamienia się w energię wewnętrzną (ciała się nagrzewają i trwale odkształcają). Gdy ciała po zderzeniu poruszają się razem (zderzenie doskonale niesprężyste), ubytek energii kinetycznej jest największy.
 
-  - id: fiz-dyn-019
-    type: card
-    cke: II.19
-    difficulty: 2
-    title: Zasada względności Galileusza
-    body: |-
-      We wszystkich układach inercjalnych prawa mechaniki mają tę samą postać.
-
-      Żadnym doświadczeniem mechanicznym przeprowadzonym wewnątrz układu nie da się stwierdzić, czy układ spoczywa, czy porusza się ruchem jednostajnym prostoliniowym.
-
-  - id: fiz-dyn-020
-    type: mcq
-    cke: II.23
-    difficulty: 2
-    question: Klocek o masie $m$ spoczywa na równi pochyłej o kącie nachylenia $\alpha$. Ile wynosi działająca na niego siła tarcia?
-    options:
-      - $mg\sin\alpha$
-      - $\mu mg\cos\alpha$
-      - $mg\cos\alpha$
-      - $mg$
-    answer: 0
-    explanation: Tarcie statyczne równoważy składową ciężaru wzdłuż równi, czyli $mg\sin\alpha$. Wyrażenie $\mu mg\cos\alpha$ opisuje tarcie kinetyczne albo maksymalne tarcie statyczne.
-
-  - id: fiz-dyn-021
-    type: tf
-    cke: II.13
-    difficulty: 1
-    statement: Jeżeli ciało porusza się względem układu inercjalnego ruchem jednostajnym prostoliniowym, to wypadkowa działających na nie sił jest równa zeru.
-    answer: true
-    explanation: To I zasada dynamiki. Do utrzymania stałej prędkości nie jest potrzebna siła wypadkowa; jest ona potrzebna tylko do zmiany prędkości.
-
   - id: fiz-dyn-022
     type: mcq
     cke: II.16
+    info: fiz-dyn-018
     difficulty: 2
     question: W którym rodzaju zderzenia ubytek energii kinetycznej układu jest największy?
     options:
@@ -235,56 +473,30 @@ items:
     answer: 0
     explanation: W zderzeniu doskonale niesprężystym ciała poruszają się dalej razem; wtedy w energię wewnętrzną zamienia się największa możliwa część energii kinetycznej. W sprężystym ubytku nie ma. Zachowanie pędu nie przesądza o energii.
 
+  - id: fiz-dyn-044
+    type: tf
+    cke: II.16
+    info: fiz-dyn-018
+    difficulty: 2
+    statement: W zderzeniu niesprężystym dwóch ciał tworzących układ izolowany pęd układu nie jest zachowany.
+    answer: false
+    explanation: 'Pęd układu izolowanego jest zachowany w każdym zderzeniu. W zderzeniu niesprężystym nie jest zachowana energia kinetyczna.'
+
+  - id: fiz-dyn-019
+    type: card
+    cke: II.19
+    difficulty: 2
+    title: Zasada względności Galileusza
+    body: |-
+      We wszystkich układach inercjalnych prawa mechaniki mają tę samą postać.
+
+      Żadnym doświadczeniem mechanicznym przeprowadzonym wewnątrz układu nie da się stwierdzić, czy układ spoczywa, czy porusza się ruchem jednostajnym prostoliniowym.
+
   - id: fiz-dyn-023
     type: tf
     cke: II.19
+    info: fiz-dyn-019
     difficulty: 2
     statement: Doświadczeniami mechanicznymi wykonanymi wewnątrz zamkniętego wagonu jadącego ruchem jednostajnym prostoliniowym można wyznaczyć prędkość tego wagonu.
     answer: false
     explanation: Zgodnie z zasadą względności Galileusza wszystkie układy inercjalne są równoważne, więc wewnątrz wagonu doświadczenia przebiegają tak samo jak w spoczynku.
-
-  - id: fiz-dyn-024
-    type: mcq
-    cke: II.17
-    difficulty: 2
-    question: Co oznacza symbol $\mu_k$ we wzorze $T_k = \mu_k F_N$?
-    options:
-      - Bezwymiarowy współczynnik tarcia kinetycznego
-      - Współczynnik tarcia kinetycznego wyrażony w niutonach
-      - Przenikalność magnetyczną ośrodka, w którym porusza się ciało
-      - Największą możliwą siłę tarcia statycznego
-    answer: 0
-    explanation: '$\mu_k$ jest stosunkiem dwóch sił ($T_k/F_N$), więc nie ma jednostki. Litera $\mu$ z indeksem 0 ($\mu_0$) oznacza w tablicach przenikalność magnetyczną próżni, a największa siła tarcia statycznego to $\mu_s F_N$.'
-
-  - id: fiz-dyn-025
-    type: pairs
-    cke: II.14
-    difficulty: 2
-    prompt: Dopasuj symbol z wzorów dynamiki do wielkości i jej jednostki
-    pairs:
-      - ['$\vec p$', pęd (kg·m/s)]
-      - ['$F_N$', siła nacisku (N)]
-      - ['$T_s$', siła tarcia statycznego (N)]
-      - ['$\mu_s$', współczynnik tarcia statycznego (bez jednostki)]
-      - ['$\vec F_{wyp}$', siła wypadkowa (N)]
-      - ['$\Delta t$', czas działania siły (s)]
-
-  - id: fiz-dyn-026
-    type: flashcard
-    cke: II.17
-    difficulty: 1
-    front: $F_N$ we wzorze na siłę tarcia
-    back: 'Siła nacisku, czyli wartość siły, którą ciało naciska prostopadle na podłoże (równa co do wartości sile reakcji podłoża), w niutonach. Na poziomym podłożu, gdy inne siły nie działają pionowo, $F_N = mg$; na równi o kącie $\alpha$: $F_N = mg\cos\alpha$.'
-
-  - id: fiz-dyn-027
-    type: mcq
-    cke: II.14
-    difficulty: 2
-    question: W jakiej jednostce wyraża się zmianę pędu $\Delta p$ we wzorze $\Delta p = F\,\Delta t$?
-    options:
-      - $\mathrm{N\cdot s}$
-      - $\mathrm{N/s}$
-      - $\mathrm{kg\cdot m/s^2}$
-      - $\mathrm{J\cdot s}$
-    answer: 0
-    explanation: 'Iloczyn siły i czasu ma jednostkę $\mathrm{N\cdot s} = \mathrm{kg\cdot m/s}$, czyli taką samą jak pęd. $\mathrm{kg\cdot m/s^2}$ to niuton, a $\mathrm{J\cdot s}$ to jednostka momentu pędu i stałej Plancka.'

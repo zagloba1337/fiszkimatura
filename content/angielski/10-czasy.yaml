@@ -21,7 +21,7 @@ items:
     difficulty: 2
     title: Czasowniki statyczne
     body: |-
-      Czasowniki opisujące stany (*know, believe, belong, own, prefer, seem, understand*) zwykle nie występują w formach ciągłych: *I know him* (nie: *I'm knowing*).
+      Czasowniki opisujące stany (*know, believe, belong, own, prefer, seem, understand*) zwykle nie występują w formach ciągłych: *I know him* (nie: *I'm knowing*). Także w czasach perfect zostaje forma prosta: *I've known him for years* (nie: *I've been knowing*).
 
       Niektóre zmieniają znaczenie: *I think it's true* (opinia) / *I'm thinking about it* (rozważam); *I have a car* / *I'm having lunch*; *I see* (widzę, rozumiem) / *I'm seeing the doctor tomorrow* (umówiona wizyta).
 
@@ -82,6 +82,7 @@ items:
 
   - id: ang-tns-008
     cke: G.CZ.8
+    info: ang-tns-002
     type: mcq
     difficulty: 1
     question: "I ___ him since we were at primary school."
@@ -95,6 +96,7 @@ items:
 
   - id: ang-tns-009
     cke: G.CZ.3
+    info: ang-tns-024
     type: mcq
     difficulty: 2
     question: "When I was a child, I ___ have very long hair."
@@ -108,6 +110,7 @@ items:
 
   - id: ang-tns-010
     cke: G.CZ.8
+    info: ang-tns-025
     type: mcq
     difficulty: 2
     question: "It's the first time I ___ sushi."
@@ -121,6 +124,7 @@ items:
 
   - id: ang-tns-011
     cke: G.CZ.8
+    info: ang-tns-007
     type: tf
     difficulty: 1
     statement: "Zdanie *I'll call you when I will arrive* jest poprawne."
@@ -129,6 +133,7 @@ items:
 
   - id: ang-tns-012
     cke: G.CZ.8
+    info: ang-tns-002
     type: tf
     difficulty: 2
     statement: "*I'm seeing the doctor tomorrow* jest poprawne, bo *see* w znaczeniu „spotykać się, mieć umówioną wizytę” może występować w formie ciągłej."
@@ -137,6 +142,7 @@ items:
 
   - id: ang-tns-013
     cke: G.SK.16
+    info: ang-tns-024
     type: flashcard
     difficulty: 2
     front: "be used to / get used to + ?"
@@ -144,6 +150,7 @@ items:
 
   - id: ang-tns-014
     cke: G.CZ.8
+    info: ang-tns-026
     type: flashcard
     difficulty: 2
     front: "always + Present Continuous"
@@ -151,6 +158,7 @@ items:
 
   - id: ang-tns-015
     cke: G.CZ.8
+    info: ang-tns-001
     type: cloze
     difficulty: 1
     text: "We [[have lived|'ve lived|have been living|'ve been living]] in this flat since 2019. (live)"
@@ -158,6 +166,7 @@ items:
 
   - id: ang-tns-016
     cke: G.CZ.8
+    info: ang-tns-004
     type: cloze
     difficulty: 2
     text: "When we got to the party, most of the guests [[had left|'d left]]. (leave)"
@@ -165,6 +174,7 @@ items:
 
   - id: ang-tns-017
     cke: G.CZ.8
+    info: ang-tns-006
     type: cloze
     difficulty: 2
     text: "By the end of this year, I [[will have saved|'ll have saved]] enough money for a car. (save)"
@@ -172,6 +182,7 @@ items:
 
   - id: ang-tns-018
     cke: G.CZ.8
+    info: ang-tns-004
     type: cloze
     difficulty: 3
     text: "She was exhausted because she [[had been running|'d been running]] for over an hour. (run, forma ciągła)"
@@ -179,19 +190,19 @@ items:
 
   - id: ang-tns-019
     cke: G.CZ.8
+    info: ang-tns-005
     type: pairs
     difficulty: 1
-    prompt: Dopasuj określenie czasu do typowego czasu gramatycznego
+    prompt: Dopasuj zdanie o przyszłości do funkcji użytej formy
     pairs:
-      - ["two days ago", "Past Simple"]
-      - ["already / yet / just", "Present Perfect"]
-      - ["this time tomorrow", "Future Continuous"]
-      - ["by the time + Past Simple", "Past Perfect"]
-      - ["by next year", "Future Perfect"]
-      - ["at the moment", "Present Continuous"]
+      - ["Someone's at the door. I'll get it.", "decyzja podjęta w chwili mówienia"]
+      - ["Look at the sky! It's going to snow.", "przewidywanie na podstawie widocznych oznak"]
+      - ["We're flying to Rome on Friday; the tickets are booked.", "ustalony plan"]
+      - ["The last train leaves at 11.40 p.m.", "rozkład jazdy"]
 
   - id: ang-tns-020
     cke: G.SK.2
+    info: ang-tns-001
     type: order
     difficulty: 1
     prompt: Ułóż zdanie
@@ -205,6 +216,7 @@ items:
 
   - id: ang-tns-021
     cke: G.CZ.8
+    info: ang-tns-003
     type: mcq
     difficulty: 2
     question: "I ___ three chapters of this book since lunch, so I'm almost halfway through."
@@ -218,6 +230,7 @@ items:
 
   - id: ang-tns-022
     cke: G.CZ.8
+    info: ang-tns-005
     type: mcq
     difficulty: 1
     question: "W zdaniu *Look at those black clouds! It's going to rain.* konstrukcja *going to* wyraża:"
@@ -231,8 +244,149 @@ items:
 
   - id: ang-tns-023
     cke: G.CZ.8
+    info: ang-tns-001
     type: tf
     difficulty: 2
     statement: "Zdanie *I have lost my keys yesterday* jest poprawne, bo skutek (brak kluczy) jest widoczny teraz."
     answer: false
     explanation: "Określony czas przeszły (*yesterday*) wymusza Past Simple: *I lost my keys yesterday.* Bez okolicznika czasu: *I have lost my keys.*"
+
+  - id: ang-tns-024
+    cke: G.CZ.3
+    type: card
+    difficulty: 2
+    title: used to, would, be used to
+    body: |-
+      **used to** + bezokolicznik: dawne nawyki **i stany**, których już nie ma, np. *We used to go to the seaside every weekend. I used to have long hair.*
+
+      **would** + bezokolicznik: tylko dawne **powtarzające się czynności**, nie stany, np. *At my grandmother's I would always have toast for breakfast.*
+
+      **be / get used to** + -ing lub rzeczownik: być / przyzwyczajać się do czegoś, np. *I'm not used to getting up so early.*
+
+  - id: ang-tns-025
+    cke: G.CZ.8
+    type: card
+    difficulty: 2
+    title: It's the first time…
+    body: |-
+      Po *It's / This is the first (second, third…) time* używamy **Present Perfect**: *It's the first time I have tried a passion fruit.*
+
+      Gdy całe zdanie dotyczy przeszłości (*It was the first time*), używamy **Past Perfect**: *It was the first time the neighbours had seen my new flat.*
+
+  - id: ang-tns-026
+    cke: G.CZ.8
+    type: card
+    difficulty: 1
+    title: Present Simple czy Present Continuous?
+    body: |-
+      **Present Simple**: fakty, stałe sytuacje i nawyki, np. *The sun sets in the west. I do the shopping here every morning.*
+
+      **Present Continuous**: czynność w trakcie (*I'm having lunch at the moment*), sytuacja tymczasowa (*We're staying in the Rocamar Hotel*), zmiana w toku (*I'm getting tired*), a z *always* irytujący, często powtarzający się zwyczaj (*Why are you always packing at the last moment?*).
+
+  - id: ang-tns-027
+    cke: G.CZ.8
+    type: card
+    difficulty: 1
+    title: Past Continuous a Past Simple
+    body: |-
+      **Past Continuous** (*was/were + -ing*): czynność w trakcie w danym momencie przeszłości lub tło wydarzeń, np. *Yesterday at 5 p.m. I was swimming in the ocean.*
+
+      **Past Simple**: krótkie, zakończone zdarzenie, często przerywające czynność w tle, np. *When we arrived, most of the guests were dancing.* Kolejne zdarzenia po sobie: *We went for a walk and then we had dinner.*
+
+  - id: ang-tns-028
+    cke: G.CZ.5
+    type: card
+    difficulty: 3
+    title: Mylone czasowniki nieregularne
+    body: |-
+      - **lie, lay, lain**: leżeć (bez dopełnienia): *He lay in bed all day.*
+      - **lay, laid, laid**: kłaść coś (z dopełnieniem): *She laid the baby on the bed.*
+      - **rise, rose, risen**: wznosić się, rosnąć (samo): *Prices have risen.*
+      - **raise, raised, raised**: podnosić coś: *They raised taxes.*
+
+      Uwaga: *lay* jest też II formą od *lie*.
+
+  - id: ang-tns-029
+    cke: G.CZ.8
+    info: ang-tns-026
+    type: mcq
+    difficulty: 1
+    question: "I ___ with my aunt this month, until I find a flat of my own."
+    options:
+      - am staying
+      - stay
+      - have stayed
+      - was staying
+    answer: 0
+    explanation: "Sytuacja tymczasowa w teraźniejszości → Present Continuous. Present Simple opisywałby stały stan, a *was staying* przeszłość."
+
+  - id: ang-tns-030
+    cke: G.CZ.8
+    info: ang-tns-027
+    type: mcq
+    difficulty: 1
+    question: "I ___ a shower when the phone rang."
+    options:
+      - was having
+      - had
+      - have had
+      - am having
+    answer: 0
+    explanation: "Czynność w tle (trwała) przerwana krótkim zdarzeniem (*rang*) → Past Continuous. *I had a shower when the phone rang* znaczyłoby, że prysznic nastąpił po telefonie."
+
+  - id: ang-tns-031
+    cke: G.CZ.8
+    info: ang-tns-027
+    type: tf
+    difficulty: 2
+    statement: "W zdaniu *When we arrived, most of the guests were dancing* goście zaczęli tańczyć dopiero po naszym przyjściu."
+    answer: false
+    explanation: "Past Continuous opisuje czynność, która już trwała w chwili naszego przyjścia (tło). Kolejność „najpierw przyszliśmy, potem zaczęli tańczyć” wyraziłby Past Simple: *When we arrived, they danced.*"
+
+  - id: ang-tns-032
+    cke: G.CZ.5
+    info: ang-tns-028
+    type: mcq
+    difficulty: 3
+    question: "I felt so ill yesterday that I ___ in bed all day."
+    options:
+      - lay
+      - laid
+      - lied
+      - lain
+    answer: 0
+    explanation: "Leżeć → *lie, lay, lain*, więc w Past Simple *lay*. *Laid* to forma od *lay* (kłaść coś), *lied* od *lie* (kłamać), a *lain* to III forma."
+
+  - id: ang-tns-033
+    cke: G.CZ.5
+    info: ang-tns-028
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *The government has risen taxes again* jest poprawne."
+    answer: false
+    explanation: "Podnosić coś (z dopełnieniem) → *raise*: *The government has raised taxes again.* *Rise* nie ma dopełnienia: *Taxes have risen.*"
+
+  - id: ang-tns-034
+    cke: G.CZ.8
+    info: ang-tns-007
+    type: cloze
+    difficulty: 1
+    text: "I'll text you as soon as I [[get]] home. (get)"
+    explanation: "Po *as soon as* w znaczeniu przyszłym używamy Present Simple, nie *will*."
+
+  - id: ang-tns-035
+    cke: G.CZ.8
+    info: ang-tns-025
+    type: cloze
+    difficulty: 2
+    text: "It was the first time she [[had flown|'d flown]] in a plane. (fly)"
+    explanation: "*It was the first time* (przeszłość) → Past Perfect."
+
+  - id: ang-tns-036
+    cke: G.CZ.3
+    info: ang-tns-024
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *When I was little, I would go fishing with my grandad every Sunday* jest poprawne."
+    answer: true
+    explanation: "*Would* może opisywać dawne powtarzające się czynności (tu: co niedzielę). Nie użyjemy go do stanów: *I used to have* (nie: *would have*) *a dog*."

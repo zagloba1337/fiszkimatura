@@ -50,7 +50,7 @@ items:
     body: |-
       - **symptoms**: objawy, np. *a high temperature, a sore throat, a rash*
       - **injury**: uraz (np. w wypadku); **wound**: rana (np. cięta)
-      - **prescription**: recepta; **recover from**: wracać do zdrowia po
+      - **prescription**: recepta; **recover from**: wracać do zdrowia po (o pacjencie); **treat / cure**: leczyć / wyleczyć (o lekarzu)
       - **be addicted to**: być uzależnionym od; **addiction**: uzależnienie
       - **lifestyle diseases**: choroby cywilizacyjne
 
@@ -64,7 +64,7 @@ items:
       - **score a goal**, **draw**: remis, zremisować
       - sędzia: **referee** (piłka nożna, boks) / **umpire** (tenis, krykiet)
       - **spectators**: widzowie na stadionie
-      - miejsca: **pitch, court, track, rink, course, ring**
+      - miejsca: **pitch** (piłka nożna), **court** (tenis, koszykówka), **track** (lekkoatletyka), **rink** (hokej na lodzie, łyżwiarstwo), **course** (golf), **ring** (boks)
 
   - id: ang-sc-006
     cke: I.6
@@ -72,7 +72,7 @@ items:
     difficulty: 2
     title: Żywienie
     body: |-
-      - **recipe**: przepis; **receipt**: paragon
+      - **recipe**: przepis; **receipt**: paragon; **the bill** (BrE) / **the check** (AmE): rachunek w restauracji
       - **cook**: kucharz, gotować; **cooker**: kuchenka
       - **dish**: potrawa, danie; **meal**: posiłek
       - **raw**: surowy; **processed food**: żywność przetworzona
@@ -81,6 +81,7 @@ items:
 
   - id: ang-sc-007
     cke: I.10
+    info: ang-sc-005
     type: mcq
     difficulty: 1
     question: "Our team ___ Spain 3–1 in the semi-final."
@@ -94,6 +95,7 @@ items:
 
   - id: ang-sc-008
     cke: I.6
+    info: ang-sc-006
     type: mcq
     difficulty: 1
     question: "Excuse me, can we have the ___, please? We'd like to pay. (BrE)"
@@ -107,6 +109,7 @@ items:
 
   - id: ang-sc-009
     cke: I.1
+    info: ang-sc-001
     type: mcq
     difficulty: 2
     question: "She's very ___. She always thinks about how others feel and never makes too much noise at night."
@@ -120,6 +123,7 @@ items:
 
   - id: ang-sc-010
     cke: I.11
+    info: ang-sc-004
     type: mcq
     difficulty: 2
     question: "He's been off work for a month, but he's slowly ___ from the operation."
@@ -133,6 +137,7 @@ items:
 
   - id: ang-sc-011
     cke: I.6
+    info: ang-sc-006
     type: tf
     difficulty: 1
     statement: "*Cooker* oznacza kucharza."
@@ -141,6 +146,7 @@ items:
 
   - id: ang-sc-012
     cke: I.1
+    info: ang-sc-001
     type: tf
     difficulty: 2
     statement: "W BrE przymiotnik *mean* opisujący osobę może znaczyć „skąpy”."
@@ -149,6 +155,7 @@ items:
 
   - id: ang-sc-013
     cke: I.5
+    info: ang-sc-002
     type: tf
     difficulty: 1
     statement: "Zdanie *She got married with a doctor* jest poprawne."
@@ -157,6 +164,7 @@ items:
 
   - id: ang-sc-014
     cke: I.11
+    info: ang-sc-004
     type: flashcard
     difficulty: 3
     front: "injury vs wound"
@@ -164,6 +172,7 @@ items:
 
   - id: ang-sc-015
     cke: I.11
+    info: ang-sc-004
     type: cloze
     difficulty: 1
     text: "My little brother is [[addicted]] to computer games. (uzależniony)"
@@ -171,6 +180,7 @@ items:
 
   - id: ang-sc-016
     cke: I.6
+    info: ang-sc-006
     type: cloze
     difficulty: 1
     text: "I'm trying to eat a [[balanced|well-balanced]] diet with lots of fruit and vegetables. (zbilansowany)"
@@ -178,6 +188,7 @@ items:
 
   - id: ang-sc-017
     cke: I.6
+    info: ang-sc-006
     type: cloze
     difficulty: 2
     text: "Can you give me the [[recipe]] for this cake? It's delicious! (przepis)"
@@ -185,6 +196,7 @@ items:
 
   - id: ang-sc-018
     cke: I.10
+    info: ang-sc-005
     type: pairs
     difficulty: 1
     prompt: Dopasuj miejsce do dyscypliny sportu
@@ -198,6 +210,7 @@ items:
 
   - id: ang-sc-019
     cke: I.2
+    info: ang-sc-003
     type: mcq
     difficulty: 2
     question: "Our ___ has raised the rent again, so we're looking for a cheaper flat."
@@ -208,3 +221,39 @@ items:
       - flatmate
     answer: 0
     explanation: "Czynsz podnosi wynajmujący, czyli *landlord*. *Tenant* i *lodger* to najemcy (lokatorzy), *flatmate* to współlokator."
+
+  - id: ang-sc-020
+    cke: I.1
+    type: card
+    difficulty: 2
+    title: Uczucia i emocje
+    body: |-
+      - **upset**: zmartwiony, przykro mu
+      - **relieved**: odczuwający ulgę
+      - **anxious**: zaniepokojony, pełen obaw
+      - **embarrassed**: zakłopotany (np. po gafie); **ashamed**: zawstydzony własnym złym postępkiem
+      - **jealous**: zazdrosny (np. o partnera); **envious**: zazdroszczący komuś czegoś
+      - **frustrated**: sfrustrowany
+
+  - id: ang-sc-021
+    cke: I.1
+    info: ang-sc-020
+    type: mcq
+    difficulty: 1
+    question: "I was so ___ when the doctor said it was nothing serious."
+    options:
+      - relieved
+      - anxious
+      - ashamed
+      - jealous
+    answer: 0
+    explanation: "Dobra wiadomość po niepokoju → ulga: *relieved*. *Anxious* = zaniepokojony, *ashamed* = zawstydzony złym postępkiem, *jealous* = zazdrosny."
+
+  - id: ang-sc-022
+    cke: I.1
+    info: ang-sc-020
+    type: tf
+    difficulty: 2
+    statement: "Gdy potknęliśmy się na scenie przy całej szkole, najlepiej opisuje nas przymiotnik *ashamed*."
+    answer: false
+    explanation: "Zakłopotanie po gafie to *embarrassed*. *Ashamed* oznacza wstyd z powodu własnego złego postępku (np. kłamstwa)."

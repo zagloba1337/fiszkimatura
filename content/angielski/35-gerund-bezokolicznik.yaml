@@ -25,6 +25,8 @@ items:
 
       Także po przymiotnikach: *I'm glad to see you.* *It's difficult for me to decide.*
 
+      *want, would like, expect* + osoba + **to**: *I want you to do it.* *He'd like everyone to enjoy the party.* (nie: *I want that you do it*)
+
   - id: ang-ger-003
     cke: G.SK.16
     type: card
@@ -35,6 +37,8 @@ items:
       - **stop doing**: przestać; **stop to do**: zatrzymać się, żeby coś zrobić
       - **try doing**: spróbować (jako sposobu); **try to do**: usiłować
       - **regret doing**: żałować; **regret to inform**: z przykrością informować
+      - **go on doing**: dalej coś robić; **go on to do**: przejść do kolejnej czynności
+      - **mean doing**: oznaczać, wiązać się z; **mean to do**: zamierzać
 
   - id: ang-ger-004
     cke: G.SK.16
@@ -62,15 +66,16 @@ items:
     cke: G.SK.16
     type: card
     difficulty: 3
-    title: Formy złożone
+    title: Formy perfect (having done, to have done)
     body: |-
-      - perfect gerund (*having done*): czynność wcześniejsza, np. *He denied having heard about the burglary.*
-      - perfect infinitive (*to have done*): *I'm sorry to have kept you waiting.*
-      - gerund bierny: *She likes being admired.*
-      - podmiot gerundu: *There's no hope of their winning the match.*
+      Gdy czynność była wcześniejsza niż czasownik główny, możemy użyć formy perfect:
+
+      - **having** + III forma: *He denied having heard about the burglary.* (po *deny, admit* zwykła forma -ing też jest poprawna: *He denied hearing…*)
+      - **to have** + III forma: *I'm sorry to have kept you waiting.*
 
   - id: ang-ger-007
     cke: G.SK.16
+    info: ang-ger-005
     type: mcq
     difficulty: 1
     question: "I'm looking forward to ___ from you."
@@ -84,6 +89,7 @@ items:
 
   - id: ang-ger-008
     cke: G.SK.16
+    info: ang-ger-003
     type: mcq
     difficulty: 2
     question: "I definitely remember ___ the door, but now it's open!"
@@ -97,6 +103,7 @@ items:
 
   - id: ang-ger-009
     cke: G.SK.16
+    info: ang-ger-003
     type: mcq
     difficulty: 2
     question: "On the way home we stopped ___ some bread."
@@ -110,6 +117,7 @@ items:
 
   - id: ang-ger-010
     cke: G.SK.16
+    info: ang-ger-004
     type: mcq
     difficulty: 1
     question: "My parents let me ___ to the concert on my own."
@@ -123,6 +131,7 @@ items:
 
   - id: ang-ger-011
     cke: G.SK.16
+    info: ang-ger-003
     type: tf
     difficulty: 2
     statement: "*Try opening the window* to rada, żeby sprawdzić ten sposób, a *I tried to open the window* oznacza próbę zrobienia czegoś trudnego."
@@ -131,6 +140,7 @@ items:
 
   - id: ang-ger-012
     cke: G.SK.16
+    info: ang-ger-003
     type: tf
     difficulty: 2
     statement: "*We regret to inform you that…* znaczy „żałujemy, że was poinformowaliśmy”."
@@ -139,6 +149,7 @@ items:
 
   - id: ang-ger-013
     cke: G.SK.16
+    info: ang-ger-022
     type: flashcard
     difficulty: 2
     front: "It's worth / It's no use / There's no point + ?"
@@ -146,6 +157,7 @@ items:
 
   - id: ang-ger-014
     cke: G.SK.16
+    info: ang-ger-023
     type: flashcard
     difficulty: 2
     front: "be about to"
@@ -153,6 +165,7 @@ items:
 
   - id: ang-ger-015
     cke: G.SK.16
+    info: ang-ger-003
     type: cloze
     difficulty: 2
     text: "I'll never forget [[seeing]] the Eiffel Tower for the first time. (see)"
@@ -160,6 +173,7 @@ items:
 
   - id: ang-ger-016
     cke: G.SK.16
+    info: ang-ger-002
     type: cloze
     difficulty: 1
     text: "Despite the problems, he managed [[to finish]] the project on time. (finish)"
@@ -167,6 +181,7 @@ items:
 
   - id: ang-ger-017
     cke: G.SK.16
+    info: ang-ger-006
     type: cloze
     difficulty: 2
     text: "She denied [[having taken|taking]] the money. (take)"
@@ -174,6 +189,7 @@ items:
 
   - id: ang-ger-018
     cke: G.SK.16
+    info: ang-ger-005
     type: cloze
     difficulty: 2
     text: "I'm not used to [[getting]] up so early. (get)"
@@ -181,6 +197,7 @@ items:
 
   - id: ang-ger-019
     cke: G.SK.16
+    info: ang-ger-003
     type: pairs
     difficulty: 2
     prompt: Dopasuj konstrukcję do znaczenia
@@ -196,6 +213,7 @@ items:
 
   - id: ang-ger-020
     cke: G.SK.16
+    info: ang-ger-001
     type: mcq
     difficulty: 1
     question: "She carefully avoided ___ the accident during the interview."
@@ -206,3 +224,119 @@ items:
       - to mentioning
     answer: 0
     explanation: "*Avoid* łączy się wyłącznie z formą -ing (podobnie *enjoy, mind, finish, risk, deny*)."
+
+  - id: ang-ger-021
+    cke: G.SK.16
+    type: card
+    difficulty: 3
+    title: Kto wykonuje czynność wyrażoną -ing?
+    body: |-
+      Wykonawcę czynności wyrażonej formą -ing wskazuje przymiotnik dzierżawczy (formalnie) albo zaimek w formie dopełnienia (potocznie):
+
+      *There's no hope of their winning the match.*
+
+      *Do you mind my / me opening the window?* (= czy nie masz nic przeciwko temu, że ja otworzę okno)
+
+  - id: ang-ger-022
+    cke: G.SK.5
+    type: card
+    difficulty: 2
+    title: It's worth, It's no use, There's no point
+    body: |-
+      Po tych wyrażeniach stoi forma **-ing**:
+
+      - **It's worth** + -ing: warto, np. *It's worth having a look inside the building.*
+      - **It's no use** + -ing: nie ma sensu, na nic się nie zda, np. *It's no use trying to convince him.*
+      - **There's no point (in)** + -ing: nie ma sensu, np. *There's no point waiting.*
+
+  - id: ang-ger-023
+    cke: G.SK.16
+    type: card
+    difficulty: 2
+    title: be about to
+    body: |-
+      **be about to** + bezokolicznik: właśnie mieć coś zrobić, być o krok od czegoś.
+
+      *They were about to leave when I arrived.* (już wychodzili, gdy przyszedłem)
+
+  - id: ang-ger-024
+    cke: G.SK.16
+    type: card
+    difficulty: 2
+    title: prefer i would prefer
+    body: |-
+      - **prefer doing X to doing Y**: ogólna preferencja, np. *I prefer skiing to snowboarding.*
+      - **would prefer to do X rather than (do) Y**: konkretna sytuacja, np. *I'd prefer to fly rather than travel by bus.*
+
+  - id: ang-ger-025
+    cke: G.SK.16
+    info: ang-ger-002
+    type: mcq
+    difficulty: 1
+    question: "My parents want ___ a doctor, but I'd like to be an actor."
+    options:
+      - me to become
+      - that I become
+      - me becoming
+      - me become
+    answer: 0
+    explanation: "*Want* + osoba + *to* + bezokolicznik. Konstrukcja *want that…* jest w angielskim błędna."
+
+  - id: ang-ger-026
+    cke: G.SK.16
+    info: ang-ger-004
+    type: tf
+    difficulty: 2
+    statement: "Zdanie *I heard him singing* znaczy, że słyszałem fragment jego śpiewu, gdy czynność trwała."
+    answer: true
+    explanation: "Po czasownikach percepcji forma *-ing* opisuje fragment trwającej czynności, a bezokolicznik bez *to* całą czynność: *I saw him do a trick.*"
+
+  - id: ang-ger-027
+    cke: G.SK.16
+    info: ang-ger-021
+    type: mcq
+    difficulty: 3
+    question: "Do you mind ___ the window? It's really stuffy in here."
+    options:
+      - my opening
+      - me to open
+      - that I open
+      - I opening
+    answer: 0
+    explanation: "*Mind* + -ing; wykonawcę czynności wskazuje *my* (lub potocznie *me*) przed formą -ing. *Mind sb to do* ani *mind that I…* nie są poprawne."
+
+  - id: ang-ger-028
+    cke: G.SK.5
+    info: ang-ger-022
+    type: mcq
+    difficulty: 1
+    question: "If you go to Kraków, it's worth ___ the Wawel Castle."
+    options:
+      - visiting
+      - to visit
+      - visit
+      - visited
+    answer: 0
+    explanation: "*It's worth* + -ing: warto coś zrobić."
+
+  - id: ang-ger-029
+    cke: G.SK.16
+    info: ang-ger-024
+    type: mcq
+    difficulty: 2
+    question: "I prefer cycling ___ driving to school."
+    options:
+      - to
+      - than
+      - rather
+      - from
+    answer: 0
+    explanation: "*Prefer doing X to doing Y*. *Than* pojawia się w konstrukcji *would prefer to do X rather than (do) Y*."
+
+  - id: ang-ger-030
+    cke: G.SK.16
+    info: ang-ger-006
+    type: cloze
+    difficulty: 3
+    text: "I'm sorry [[to have kept]] you waiting so long. (keep; czekanie już się skończyło)"
+    explanation: "Przeprosiny za czynność wcześniejszą niż teraz → perfect infinitive: *to have* + III forma."

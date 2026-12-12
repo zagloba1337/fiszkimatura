@@ -3,22 +3,14 @@ import { Link } from 'react-router-dom';
 import { BackLink } from '../components/BackLink';
 import { SyncBadge } from './AccountScreen';
 import { useAccount } from '../lib/account';
-import { sortIntoBuckets } from '../lib/queue';
-import { itemsIn, TOPICS } from '../content';
 import { dayKey, exportProgress, importProgress, resetProgress, streakOf, useProgress } from '../lib/progress';
-
-const TOTAL = TOPICS.reduce((n, t) => n + t.items.length, 0);
 
 export function ProgressScreen() {
   const p = useProgress();
   const fileInput = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState<string | null>(null);
-  const seen = Object.values(p.items).filter((s) => s.seen > 0).length;
   const answers = Object.values(p.days).reduce((a, b) => a + b, 0);
   const account = useAccount();
-  const buckets = sortIntoBuckets(itemsIn({ kind: 'all' }), p);
-  const mastered = buckets.known.filter((r) => r.item.type !== 'card').length;
-  const toFix = buckets.weak.length + buckets.due.filter((r) => r.item.type !== 'card').length;
 
   function download() {
     const blob = new Blob([exportProgress()], { type: 'application/json' });
@@ -53,9 +45,6 @@ export function ProgressScreen() {
         <div><dt>Seria</dt><dd>{streakOf(p.days) === 1 ? "1 dzień" : `${streakOf(p.days)} dni`}</dd></div>
         <div><dt>Odpowiedzi</dt><dd>{answers}</dd></div>
         <div><dt>Dziś</dt><dd>{p.days[dayKey()] ?? 0}</dd></div>
-        <div><dt>Przerobione</dt><dd>{seen}/{TOTAL}</dd></div>
-        <div><dt>Opanowane</dt><dd>{mastered}</dd></div>
-        <div><dt>Do powtórki</dt><dd>{toFix}</dd></div>
       </dl>
 
       {account.status === 'signed-in' ? (

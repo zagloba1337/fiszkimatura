@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import type { Item } from '../content/schema';
-import { gradeCard } from '../lib/progress';
-import { Rating } from '../lib/srs';
+import { recordAnswer } from '../lib/progress';
 import { Rich } from './Rich';
 
 type Card = Extract<Item, { type: 'card' }>;
@@ -46,7 +45,7 @@ export function FlashcardView({ item, onGraded }: { item: Flashcard; onGraded?: 
 
   function grade(known: boolean) {
     setGraded(known);
-    gradeCard(item.id, known ? Rating.Good : Rating.Again);
+    recordAnswer(item.id, known);
     onGraded?.(known);
   }
 
@@ -65,7 +64,7 @@ export function FlashcardView({ item, onGraded }: { item: Flashcard; onGraded?: 
       )}
       {graded !== null && (
         <p className="muted center" role="status">
-          {graded ? 'Super, trafi do powtórek za kilka dni.' : 'Zapisane. Wróci w powtórkach jeszcze dziś.'}
+          {graded ? 'Super. Wróci kiedyś jako powtórka.' : 'Zapisane. Wróci niedługo, żeby się utrwaliło.'}
         </p>
       )}
     </div>

@@ -62,11 +62,14 @@ items:
     body: |-
       Jeśli funkcja $f$ jest **ciągła** w przedziale $\langle a, b \rangle$ i $f(a) \cdot f(b) < 0$, to istnieje $c \in (a, b)$, dla którego $f(c) = 0$.
 
-      Twierdzenie gwarantuje istnienie co najmniej jednego miejsca zerowego, ale nie mówi, ile ich jest ani gdzie dokładnie leżą.
+      Twierdzenie gwarantuje istnienie co najmniej jednego miejsca zerowego, ale nie mówi, ile ich jest ani gdzie dokładnie leżą (jedyność wymaga np. monotoniczności).
+
+      Bez ciągłości teza nie musi zachodzić: funkcja równa $-1$ dla $x < 0$ i $1$ dla $x \ge 0$ zmienia znak, ale miejsca zerowego nie ma.
 
   - id: mat-gran-007
     type: mcq
     cke: XIII.1R
+    info: mat-gran-002
     difficulty: 2
     question: 'Granica $\lim\limits_{x \to x_0} f(x)$ (właściwa lub niewłaściwa) istnieje wtedy i tylko wtedy, gdy:'
     options:
@@ -80,6 +83,7 @@ items:
   - id: mat-gran-008
     type: mcq
     cke: XIII.2R
+    info: mat-gran-005
     difficulty: 3
     question: 'Funkcja $f$ jest ciągła w punkcie $x_0$ swojej dziedziny, gdy:'
     options:
@@ -93,6 +97,7 @@ items:
   - id: mat-gran-009
     type: mcq
     cke: XIII.2R
+    info: mat-gran-006
     difficulty: 3
     question: 'Własność Darboux pozwala stwierdzić, że $f$ ma miejsce zerowe w przedziale $(a, b)$, jeśli:'
     options:
@@ -106,6 +111,7 @@ items:
   - id: mat-gran-010
     type: mcq
     cke: XIII.1R
+    info: mat-gran-003
     difficulty: 2
     question: 'Ile wynosi $\lim\limits_{x \to 0^-} \frac{1}{x}$?'
     options:
@@ -119,6 +125,7 @@ items:
   - id: mat-gran-011
     type: mcq
     cke: XIII.1R
+    info: mat-gran-004
     difficulty: 3
     question: 'Jak poprawnie wyznaczyć $\lim\limits_{x \to 2} \frac{x^2 - 4}{x - 2}$?'
     options:
@@ -132,6 +139,7 @@ items:
   - id: mat-gran-012
     type: tf
     cke: XIII.1R
+    info: mat-gran-001
     difficulty: 1
     statement: 'Aby istniała granica funkcji w punkcie $x_0$, funkcja musi być określona w $x_0$.'
     answer: false
@@ -140,6 +148,7 @@ items:
   - id: mat-gran-013
     type: tf
     cke: XIII.1R
+    info: mat-gran-002
     difficulty: 2
     statement: 'Jeśli granice jednostronne funkcji w punkcie $x_0$ są różne, to funkcja nie ma granicy w $x_0$.'
     answer: true
@@ -148,6 +157,7 @@ items:
   - id: mat-gran-014
     type: tf
     cke: XIII.2R
+    info: mat-gran-005
     difficulty: 2
     statement: Każda funkcja wymierna jest ciągła w swojej dziedzinie.
     answer: true
@@ -156,6 +166,7 @@ items:
   - id: mat-gran-015
     type: tf
     cke: XIII.2R
+    info: mat-gran-006
     difficulty: 3
     statement: 'Jeśli $f(a) \cdot f(b) < 0$, to funkcja $f$ ma miejsce zerowe w przedziale $(a, b)$.'
     answer: false
@@ -164,6 +175,7 @@ items:
   - id: mat-gran-016
     type: tf
     cke: XIII.2R
+    info: mat-gran-006
     difficulty: 3
     statement: 'Jeśli $f$ jest ciągła w $\langle a, b \rangle$ i $f(a) \cdot f(b) < 0$, to $f$ ma w $(a, b)$ dokładnie jedno miejsce zerowe.'
     answer: false
@@ -172,6 +184,7 @@ items:
   - id: mat-gran-017
     type: flashcard
     cke: XIII.2R
+    info: mat-gran-005
     difficulty: 1
     front: Ciągłość funkcji w punkcie $x_0$
     back: '$x_0$ należy do dziedziny i $\lim\limits_{x \to x_0} f(x) = f(x_0)$.'
@@ -179,6 +192,7 @@ items:
   - id: mat-gran-018
     type: flashcard
     cke: XIII.2R
+    info: mat-gran-006
     difficulty: 2
     front: Własność Darboux (wersja o miejscu zerowym)
     back: 'Jeśli $f$ jest ciągła w $\langle a, b \rangle$ i $f(a) \cdot f(b) < 0$, to istnieje $c \in (a, b)$ takie, że $f(c) = 0$.'
@@ -186,12 +200,14 @@ items:
   - id: mat-gran-019
     type: cloze
     cke: XIII.1R
+    info: mat-gran-004
     difficulty: 2
     text: 'Wyrażenie typu $\frac{0}{0}$ to symbol [[nieoznaczony]]: jego granicy nie da się ustalić bez przekształceń.'
 
   - id: mat-gran-020
     type: pairs
     cke: XIII.1R
+    info: mat-gran-021
     difficulty: 2
     prompt: Dopasuj granicę do jej wartości
     pairs:
@@ -199,3 +215,22 @@ items:
       - ['$\lim\limits_{x \to 0^-} \frac{1}{x}$', '$-\infty$']
       - ['$\lim\limits_{x \to +\infty} \frac{1}{x}$', '$0$']
       - ['$\lim\limits_{x \to +\infty} \frac{2x^2 + 1}{x^2}$', '$2$']
+
+  - id: mat-gran-021
+    type: card
+    cke: XIII.1R
+    difficulty: 2
+    title: Granica funkcji w nieskończoności
+    body: |-
+      $\lim\limits_{x \to +\infty} \frac{1}{x} = 0$ i $\lim\limits_{x \to -\infty} \frac{1}{x} = 0$ (dla porównania przy $x \to 0^+$ granica wynosi $+\infty$, a przy $x \to 0^-$ wynosi $-\infty$).
+
+      Granicę ilorazu wielomianów przy $x \to \pm\infty$ liczymy jak przy ciągach: dzielimy licznik i mianownik przez najwyższą potęgę $x$ z mianownika. Przy równych stopniach granica to iloraz współczynników przy najwyższych potęgach, a gdy stopień licznika jest mniejszy, granica wynosi 0.
+
+  - id: mat-gran-022
+    type: tf
+    cke: XIII.1R
+    info: mat-gran-021
+    difficulty: 2
+    statement: '$\lim\limits_{x \to +\infty} \frac{3x^2 + 1}{x^3 - 2} = 3$'
+    answer: false
+    explanation: 'Stopień licznika (2) jest mniejszy od stopnia mianownika (3), więc granica wynosi 0. Iloraz współczynników przy najwyższych potęgach daje granicę tylko przy równych stopniach.'

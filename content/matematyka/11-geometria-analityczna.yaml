@@ -81,11 +81,14 @@ items:
     body: |-
       $\overrightarrow{AB} = [x_B - x_A, \ y_B - y_A]$, długość $|\vec{v}| = \sqrt{v_x^2 + v_y^2}$.
 
-      Dodawanie i mnożenie przez liczbę wykonujemy na współrzędnych: $[a, b] + [c, d] = [a+c, b+d]$, $k[a, b] = [ka, kb]$. Dla $k > 0$ wektor $k\vec{v}$ ma ten sam zwrot co $\vec{v}$, a dla $k < 0$ przeciwny.
+      Dodawanie i mnożenie przez liczbę wykonujemy na współrzędnych: $[a, b] + [c, d] = [a+c, b+d]$, $k[a, b] = [ka, kb]$. Wektor $k\vec{v}$ ma długość $|k| \cdot |\vec{v}|$; dla $k > 0$ ma ten sam zwrot co $\vec{v}$, a dla $k < 0$ przeciwny. Geometrycznie wektory dodajemy, zaczepiając drugi w końcu pierwszego.
+
+      Wektory są równe, gdy mają równe współrzędne (tę samą długość, kierunek i zwrot). Np. $\overrightarrow{AB} = \overrightarrow{DC}$ dla punktów niewspółliniowych oznacza, że $ABCD$ jest równoległobokiem.
 
   - id: mat-geoan-008
     type: mcq
     cke: IX.4R
+    info: mat-geoan-002
     difficulty: 1
     question: 'Dlaczego prostopadłości prostych $x = 2$ i $y = 5$ nie da się sprawdzić warunkiem $a_1 \cdot a_2 = -1$?'
     options:
@@ -99,6 +102,7 @@ items:
   - id: mat-geoan-009
     type: mcq
     cke: IX.4R
+    info: mat-geoan-002
     difficulty: 3
     question: 'Proste $A_1x + B_1y + C_1 = 0$ i $A_2x + B_2y + C_2 = 0$ są prostopadłe wtedy i tylko wtedy, gdy:'
     options:
@@ -112,6 +116,7 @@ items:
   - id: mat-geoan-010
     type: mcq
     cke: IX.1R
+    info: mat-geoan-005
     difficulty: 2
     question: 'Prosta jest styczna do okręgu o promieniu $r$, gdy odległość $d$ środka okręgu od tej prostej spełnia warunek:'
     options:
@@ -125,6 +130,7 @@ items:
   - id: mat-geoan-011
     type: mcq
     cke: IX.2R
+    info: mat-geoan-006
     difficulty: 2
     question: 'Okręgi o promieniach $r_1 > r_2$ i odległości środków $d$ są styczne wewnętrznie, gdy:'
     options:
@@ -138,6 +144,7 @@ items:
   - id: mat-geoan-012
     type: mcq
     cke: IX.4
+    info: mat-geoan-004
     difficulty: 3
     question: 'Równanie $x^2 + y^2 - 2ax - 2by + c = 0$ opisuje okrąg wtedy i tylko wtedy, gdy:'
     options:
@@ -151,6 +158,7 @@ items:
   - id: mat-geoan-013
     type: tf
     cke: IX.2
+    info: mat-geoan-001
     difficulty: 2
     statement: 'Każdą prostą na płaszczyźnie można zapisać w postaci kierunkowej $y = ax + b$.'
     answer: false
@@ -159,6 +167,7 @@ items:
   - id: mat-geoan-014
     type: tf
     cke: IX.4R
+    info: mat-geoan-005
     difficulty: 2
     statement: Styczna do okręgu jest prostopadła do promienia poprowadzonego do punktu styczności.
     answer: true
@@ -167,6 +176,7 @@ items:
   - id: mat-geoan-015
     type: tf
     cke: IX.2R
+    info: mat-geoan-006
     difficulty: 3
     statement: 'Jeśli odległość środków dwóch okręgów jest mniejsza od sumy ich promieni, to okręgi mają dwa punkty wspólne.'
     answer: false
@@ -175,6 +185,7 @@ items:
   - id: mat-geoan-016
     type: tf
     cke: IX.5
+    info: mat-geoan-022
     difficulty: 2
     statement: 'Obrazem punktu $(x, y)$ w symetrii względem osi $Oy$ jest punkt $(-x, y)$.'
     answer: true
@@ -183,6 +194,7 @@ items:
   - id: mat-geoan-017
     type: flashcard
     cke: IX.1R
+    info: mat-geoan-005
     difficulty: 2
     front: 'Jak analitycznie ustalić, ile punktów wspólnych ma prosta $y = ax + b$ z okręgiem?'
     back: 'Podstawić $y = ax + b$ do równania okręgu i zbadać znak $\Delta$ otrzymanego równania kwadratowego: $\Delta > 0$ oznacza dwa punkty, $\Delta = 0$ jeden (styczna), $\Delta < 0$ brak punktów wspólnych.'
@@ -190,6 +202,7 @@ items:
   - id: mat-geoan-018
     type: flashcard
     cke: IX.3R
+    info: mat-geoan-007
     difficulty: 1
     front: 'Jak za pomocą wektorów sprawdzić, że czworokąt $ABCD$ jest równoległobokiem?'
     back: 'Wystarczy $\overrightarrow{AB} = \overrightarrow{DC}$ (równe współrzędne, czyli ta sama długość, kierunek i zwrot). Współrzędne wektora: „koniec minus początek”.'
@@ -197,12 +210,14 @@ items:
   - id: mat-geoan-019
     type: cloze
     cke: IX.1R
+    info: mat-geoan-005
     difficulty: 1
     text: 'Prosta mająca z okręgiem dwa punkty wspólne to [[sieczna]], a prosta mająca z nim dokładnie jeden punkt wspólny to [[styczna]].'
 
   - id: mat-geoan-020
     type: pairs
     cke: IX.2R
+    info: mat-geoan-006
     difficulty: 2
     prompt: 'Dopasuj warunek do położenia dwóch okręgów ($d$ to odległość środków, $r_1 > r_2$)'
     pairs:
@@ -215,6 +230,7 @@ items:
   - id: mat-geoan-021
     type: mcq
     cke: IX.3R
+    info: mat-geoan-003
     difficulty: 2
     question: 'Znamy wierzchołki $A$, $B$, $C$ równoległoboku $ABCD$. Która własność pozwala wyznaczyć $D$ samymi średnimi współrzędnych?'
     options:
@@ -224,3 +240,39 @@ items:
       - Przekątne równoległoboku są dwusiecznymi kątów
     answer: 0
     explanation: 'Środek $AC$ jest środkiem $BD$, więc $D$ wyznaczamy z tego warunku. Równe przekątne ma prostokąt, a prostopadłe i będące dwusiecznymi kątów ma romb.'
+
+  - id: mat-geoan-022
+    type: card
+    cke: IX.5
+    difficulty: 1
+    title: Symetrie w układzie współrzędnych
+    body: |-
+      Obraz punktu $(x, y)$:
+      - w symetrii względem osi $Ox$: $(x, -y)$,
+      - w symetrii względem osi $Oy$: $(-x, y)$,
+      - w symetrii względem początku układu: $(-x, -y)$.
+
+      Symetria nie zmienia odległości, więc obrazem okręgu jest okrąg o tym samym promieniu, a jego środek to obraz środka. Obraz wielokąta wyznaczamy, przekształcając wierzchołki.
+
+  - id: mat-geoan-023
+    type: mcq
+    cke: IX.5
+    info: mat-geoan-022
+    difficulty: 2
+    question: 'Obrazem okręgu $(x-2)^2 + (y+1)^2 = 9$ w symetrii względem osi $Ox$ jest okrąg:'
+    options:
+      - '$(x-2)^2 + (y-1)^2 = 9$'
+      - '$(x+2)^2 + (y+1)^2 = 9$'
+      - '$(x+2)^2 + (y-1)^2 = 9$'
+      - '$(x-2)^2 + (y+1)^2 = -9$'
+    answer: 0
+    explanation: 'Środek $(2, -1)$ przechodzi na $(2, 1)$, a promień 3 się nie zmienia. Zmiana obu znaków to symetria względem początku układu, a zmiana tylko pierwszej współrzędnej to symetria względem osi $Oy$.'
+
+  - id: mat-geoan-024
+    type: tf
+    cke: IX.3R
+    info: mat-geoan-007
+    difficulty: 2
+    statement: 'Wektor $-2\vec{v}$ (dla $\vec{v} \neq \vec{0}$) ma ten sam zwrot co $\vec{v}$ i dwa razy większą długość.'
+    answer: false
+    explanation: 'Długość jest rzeczywiście dwa razy większa ($|-2| = 2$), ale mnożenie przez liczbę ujemną odwraca zwrot.'

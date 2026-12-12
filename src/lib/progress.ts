@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
-import { review, Rating, type Grade, type StoredCard } from './srs';
+import { afterAnswer, afterInfoSeen, fromLegacy, infoAfterQuestion, type Sched } from './schedule';
+import type { StoredCard } from './srs';
 
 /**
  * Postęp trzymany lokalnie w przeglądarce (localStorage): statystyki pozycji, dni nauki,
@@ -21,9 +22,12 @@ export interface ProgressState {
   items: Record<string, ItemStat>;
   /** liczba odpowiedzi w danym dniu, klucz YYYY-MM-DD (czas lokalny) */
   days: Record<string, number>;
-  /** stan pamięci FSRS każdej pozycji, na którą odpowiadałeś (fiszki, quizy, minigry, sprint) */
+  /** harmonogram powtórek każdej pozycji (pytania i informacje), w przewinięciach; patrz schedule.ts */
+  rep: Record<string, Sched>;
+  /** licznik przewinięć (obejrzanych slajdów i odpowiedzi): „zegar” powtórek */
+  tick: number;
+  /** dawny zapis FSRS i limit nowych fiszek: tylko do migracji i zgodności, już nieaktualizowane */
   srs: Record<string, StoredCard>;
-  /** ile nowych fiszek wprowadzono danego dnia */
   newCards: Record<string, number>;
   /** najlepsze wyniki sprintu, klucz = zakres */
   best: Record<string, number>;
@@ -37,7 +41,7 @@ export interface SubjectChoice {
 }
 
 const KEY = 'fiszkimatura:progress';
-const EMPTY: ProgressState = { version: 2, items: {}, days: {}, srs: {}, newCards: {}, best: {} };
+const EMPTY: ProgressState = { version: 2, items: {}, days: {}, rep: {}, tick: 0, srs: {}, newCards: {}, best: {} };
 
 /** Przyjmuje zapis w wersji 1 lub 2 (np. z importu) i zwraca wersję 2; null = śmieci. */
 export function migrate(raw: unknown): ProgressState | null {
@@ -48,6 +52,8 @@ export function migrate(raw: unknown): ProgressState | null {
     version: 2,
     items: p.items ?? {},
     days: p.days ?? {},
+    rep: p.rep && typeof p.rep === 'object' ? p.rep : fromLegacy(p.srs ?? {}, p.items ?? {}),
+    tick: typeof p.tick === 'number' && p.tick >= 0 ? p.tick : 0,
     srs: p.srs ?? {},
     newCards: p.newCards ?? {},
     best: p.best ?? {},
@@ -117,27 +123,38 @@ const answerPatch = (correct: boolean) => (s: ItemStat) => ({
   lastOk: correct,
 });
 
-export const markSeen = (id: string) => commit(withStat(state, id, (s) => ({ ...s, seen: s.seen + 1 }), false));
-
-/**
- * Odpowiedź w dowolnym trybie (feed, quiz, minigra, sprint) aktualizuje statystyki i pamięć FSRS
- * tej pozycji: trafienie = „dobrze”, pomyłka = „nie pamiętam”. Z tego korzysta algorytm feedu.
- */
-export function recordAnswer(id: string, correct: boolean, now = new Date()) {
-  const next = withStat(state, id, answerPatch(correct), true);
-  commit({ ...next, srs: { ...next.srs, [id]: review(state.srs[id], correct ? Rating.Good : Rating.Again, now) } });
+/** Skąd wiadomo, do której informacji należy pytanie (rejestruje to moduł treści). */
+let infoOf: (id: string) => string | undefined = () => undefined;
+export function setInfoResolver(fn: (id: string) => string | undefined) {
+  infoOf = fn;
 }
 
-/** Ocena fiszki: aktualizuje harmonogram FSRS i statystyki. „Trudne” liczy się jako trafienie. */
-export function gradeCard(id: string, grade: Grade, now = new Date()) {
-  const isNew = !state.srs[id];
-  const today = dayKey(now);
-  const next = withStat(state, id, answerPatch(grade !== Rating.Again), true);
-  commit({
-    ...next,
-    srs: { ...next.srs, [id]: review(state.srs[id], grade, now) },
-    newCards: isNew ? { ...next.newCards, [today]: (next.newCards[today] ?? 0) + 1 } : next.newCards,
-  });
+/** Jedno przewinięcie (slajd w feedzie, pytanie w quizie lub sprincie, fiszka w powtórkach). */
+export function advance() {
+  commit({ ...state, tick: state.tick + 1 });
+}
+
+/** Informacja (karta) obejrzana: wraca po 300–500 przewinięciach (albo po ok. 100, gdy „wisi”). Liczy się jako przewinięcie. */
+export function markSeen(id: string) {
+  const next = withStat(state, id, (s) => ({ ...s, seen: s.seen + 1 }), false);
+  const tick = next.tick + 1;
+  commit({ ...next, tick, rep: { ...next.rep, [id]: afterInfoSeen(next.rep[id], tick) } });
+}
+
+/**
+ * Odpowiedź w dowolnym trybie (feed, quiz, minigra, sprint, fiszka) aktualizuje statystyki
+ * i harmonogram pytania oraz jego informacji: błąd = wraca po ok. 100 przewinięciach, trafienie = po 300–500.
+ */
+export function recordAnswer(id: string, correct: boolean) {
+  const next = withStat(state, id, answerPatch(correct), true);
+  const tick = next.tick;
+  const rep = { ...next.rep, [id]: afterAnswer(next.rep[id], correct, tick) };
+  const info = infoOf(id);
+  if (info) {
+    const s = infoAfterQuestion(rep[info], correct, tick);
+    if (s) rep[info] = s;
+  }
+  commit({ ...next, rep });
 }
 
 /** Wybór przedmiotów w profilu (co najmniej jeden). */

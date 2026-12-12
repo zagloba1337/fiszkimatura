@@ -14,7 +14,7 @@ items:
       - **who**: ludzie; **which**: rzeczy i zwierzęta
       - **that**: ludzie i rzeczy (tylko w zdaniach definiujących)
       - **whose** (czyj): *the girl whose father is a pilot*
-      - **where**: miejsce; **when**: czas; **why**: przyczyna (*the reason why*)
+      - **where** (= *in / at which*): miejsce, np. *the hotel where we stayed*; **when**: czas (*the day when we met*); **why**: przyczyna (*the reason why*)
 
   - id: ang-rel-002
     cke: G.SK.13
@@ -36,6 +36,8 @@ items:
 
       Nie można, gdy jest **podmiotem**: *The man who called you is my uncle.*
 
+      W zdaniach non-defining (w przecinkach) zaimka nie pomijamy nigdy.
+
   - id: ang-rel-004
     cke: G.SK.13
     type: card
@@ -52,11 +54,11 @@ items:
     cke: G.SK.13
     type: card
     difficulty: 3
-    title: which o całym zdaniu i kwantyfikatory
+    title: which o całym zdaniu
     body: |-
-      **which** może odnosić się do całej wcześniejszej wypowiedzi: *He passed the exam, which surprised everyone.* (nie: *what*)
+      **, which** może odnosić się do całej wcześniejszej wypowiedzi, a nie do jednego rzeczownika: *He passed the exam, which surprised everyone.*
 
-      Kwantyfikator + *of whom / of which*: *I have two brothers, both of whom live abroad.* *She bought ten books, most of which were novels.*
+      W tej funkcji nie używamy *what* ani *that*, a przed *which* stawiamy przecinek.
 
   - id: ang-rel-006
     cke: G.CZ.6
@@ -71,6 +73,7 @@ items:
 
   - id: ang-rel-007
     cke: G.ZA.6
+    info: ang-rel-001
     type: mcq
     difficulty: 1
     question: "That's the woman ___ son plays for Chelsea."
@@ -84,6 +87,7 @@ items:
 
   - id: ang-rel-008
     cke: G.SK.13
+    info: ang-rel-001
     type: mcq
     difficulty: 1
     question: "Kraków, ___ I spent my childhood, is my favourite city."
@@ -97,6 +101,7 @@ items:
 
   - id: ang-rel-009
     cke: G.SK.13
+    info: ang-rel-005
     type: mcq
     difficulty: 2
     question: "He failed his driving test again, ___ upset him a lot."
@@ -110,6 +115,7 @@ items:
 
   - id: ang-rel-010
     cke: G.SK.13
+    info: ang-rel-021
     type: mcq
     difficulty: 3
     question: "I have two brothers, both of ___ live abroad."
@@ -123,6 +129,7 @@ items:
 
   - id: ang-rel-011
     cke: G.SK.13
+    info: ang-rel-002
     type: tf
     difficulty: 1
     statement: "W zdaniach względnych typu non-defining (w przecinkach) można użyć *that*."
@@ -131,6 +138,7 @@ items:
 
   - id: ang-rel-012
     cke: G.SK.13
+    info: ang-rel-022
     type: tf
     difficulty: 2
     statement: "Zdanie *The film what we saw was boring* jest poprawne."
@@ -139,6 +147,7 @@ items:
 
   - id: ang-rel-013
     cke: G.CZ.6
+    info: ang-rel-006
     type: tf
     difficulty: 2
     statement: "*The girl talking to Tom is my cousin* znaczy to samo co *The girl who is talking to Tom is my cousin*."
@@ -147,6 +156,7 @@ items:
 
   - id: ang-rel-014
     cke: G.SK.13
+    info: ang-rel-001
     type: flashcard
     difficulty: 2
     front: "the reason why / the day when"
@@ -154,6 +164,7 @@ items:
 
   - id: ang-rel-015
     cke: G.SK.13
+    info: ang-rel-004
     type: flashcard
     difficulty: 3
     front: "Zaimek względny po przyimku (styl formalny)"
@@ -161,6 +172,7 @@ items:
 
   - id: ang-rel-016
     cke: G.SK.13
+    info: ang-rel-001
     type: cloze
     difficulty: 2
     text: "The hotel [[where|in which|at which]] we stayed was right on the beach."
@@ -168,6 +180,7 @@ items:
 
   - id: ang-rel-017
     cke: G.ZA.6
+    info: ang-rel-002
     type: cloze
     difficulty: 1
     text: "My brother, [[who]] lives in Leeds, is a doctor."
@@ -175,6 +188,7 @@ items:
 
   - id: ang-rel-018
     cke: G.CZ.6
+    info: ang-rel-006
     type: cloze
     difficulty: 3
     text: "The car [[stolen]] from our street last night has been found. (steal, jedno słowo)"
@@ -182,6 +196,7 @@ items:
 
   - id: ang-rel-019
     cke: G.ZA.6
+    info: ang-rel-001
     type: pairs
     difficulty: 1
     prompt: Dopasuj zaimek względny do jego użycia
@@ -195,8 +210,59 @@ items:
 
   - id: ang-rel-020
     cke: G.SK.13
+    info: ang-rel-003
     type: tf
     difficulty: 2
     statement: "W zdaniu *The man called you yesterday is my uncle* poprawnie pominięto zaimek względny."
     answer: false
     explanation: "Zaimek jest tu podmiotem zdania względnego (*who called you*), więc nie można go pominąć. Pomijamy go tylko jako dopełnienie: *The man (who) you called is my uncle.*"
+
+  - id: ang-rel-021
+    cke: G.SK.13
+    type: card
+    difficulty: 3
+    title: both of whom, most of which
+    body: |-
+      Po kwantyfikatorze (*some, many, most, all, both, none, one, two…*) + *of* w zdaniu względnym stawiamy **whom** (osoby) albo **which** (rzeczy):
+
+      *I have two brothers, both of whom live abroad.* *She bought ten books, most of which were novels.*
+
+      Nie: *both of them* (to tworzy osobne zdanie, które trzeba połączyć spójnikiem).
+
+  - id: ang-rel-022
+    cke: G.SK.13
+    type: card
+    difficulty: 2
+    title: what czy that / which?
+    body: |-
+      **what** = *the thing(s) that* (to, co). Nie stoi po rzeczowniku, bo zawiera go w sobie: *What I know about it is confidential.* *What I need is a holiday.*
+
+      Po rzeczowniku używamy *that / which* albo pomijamy zaimek: *The film (that) we saw was boring.*
+
+  - id: ang-rel-023
+    cke: G.SK.13
+    info: ang-rel-003
+    type: mcq
+    difficulty: 2
+    question: "W którym zdaniu można pominąć zaimek względny?"
+    options:
+      - The book that you lent me was great.
+      - The man that called you is my uncle.
+      - My sister, who lives in York, is a nurse.
+      - The dog that bit me was huge.
+    answer: 0
+    explanation: "Zaimek pomijamy tylko w zdaniu definiującym, gdy jest dopełnieniem (*you lent me the book*). W zdaniach o człowieku, który dzwonił, i o psie zaimek jest podmiotem, a w zdaniu z przecinkami (non-defining) zaimka nie pomijamy nigdy."
+
+  - id: ang-rel-024
+    cke: G.SK.13
+    info: ang-rel-022
+    type: mcq
+    difficulty: 2
+    question: "___ surprised me most was his calm reaction."
+    options:
+      - What
+      - That
+      - Which
+      - It
+    answer: 0
+    explanation: "Brak rzeczownika, do którego odnosiłby się zaimek; potrzebne *what* = *the thing that*. *That / which* wymagałyby rzeczownika przed sobą."

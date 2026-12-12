@@ -3,7 +3,7 @@ import { mergeProgress } from '../src/lib/merge';
 import { nickToEmail, validateNick } from '../src/lib/nick';
 import type { ProgressState } from '../src/lib/progress';
 
-const base = (): ProgressState => ({ version: 2, items: {}, days: {}, srs: {}, newCards: {}, best: {} });
+const base = (): ProgressState => ({ version: 2, items: {}, days: {}, rep: {}, tick: 0, srs: {}, newCards: {}, best: {} });
 const card = (t: number) => ({ due: t + 1, stability: 1, difficulty: 5, scheduled_days: 1, reps: 1, lapses: 0, learning_steps: 0, state: 2 as const, last_review: t });
 
 describe('łączenie postępu z urządzenia i z konta', () => {
@@ -25,6 +25,16 @@ describe('łączenie postępu z urządzenia i z konta', () => {
     expect(m.srs.a.last_review).toBe(200);
     expect(m.days).toEqual({ '2026-12-11': 7, '2026-12-10': 2 });
     expect(m.best['sprint:all']).toBe(120);
+  });
+
+  it('harmonogram powtórek: wygrywa nowszy zapis każdej pozycji', () => {
+    const phone = base();
+    phone.rep = { a: { due: 900, ivl: 7, ok: true, last: 200 } };
+    const cloud = base();
+    cloud.rep = { a: { due: 500, ivl: 2, ok: false, last: 100 }, b: { due: 1, ivl: 3, ok: false, last: 5 } };
+    const m = mergeProgress(phone, cloud);
+    expect(m.rep.a.last).toBe(200);
+    expect(m.rep.b.ivl).toBe(3);
   });
 
   it('jest przemienne i idempotentne', () => {

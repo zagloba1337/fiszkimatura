@@ -1,4 +1,4 @@
-import { getProgress } from '../lib/progress';
+import { getProgress, setInfoResolver } from '../lib/progress';
 import { SUBJECT_IDS, type Item, type SubjectId, type Topic } from './schema';
 
 /**
@@ -24,6 +24,12 @@ export interface ItemRef {
 }
 
 const ALL_ITEMS: ItemRef[] = TOPICS.flatMap((topic) => topic.items.map((item) => ({ item, topic })));
+
+const infoById = new Map(ALL_ITEMS.flatMap(({ item }) => (item.type !== 'card' && item.info ? [[item.id, item.info] as const] : [])));
+setInfoResolver((id) => infoById.get(id));
+
+/** Klucz informacji: dla karty jej id, dla pytania id karty z pola `info` (albo własne id, gdy brak). */
+export const infoKey = (item: Item): string => (item.type === 'card' ? item.id : (item.info ?? item.id));
 
 export function getTopic(id: string): Topic | undefined {
   return topicById.get(id);

@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), wymagania przekrojowe: jednostki, wektory, niepewności, wykresy.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-przekrojowe
 subject: fizyka
 title: Jednostki, pomiary i wykresy
@@ -15,7 +16,67 @@ items:
       Siedem jednostek podstawowych: **metr** (m), **kilogram** (kg), **sekunda** (s), **amper** (A), **kelwin** (K), **mol** (mol), **kandela** (cd).
 
       Pozostałe jednostki są pochodne: wyrażamy je przez podstawowe, np.
-      $$1\,\mathrm{J} = 1\,\mathrm{N\cdot m} = 1\,\mathrm{kg\cdot m^2/s^2}$$
+      $$1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}, \qquad 1\,\mathrm{J} = 1\,\mathrm{N\cdot m} = 1\,\mathrm{kg\cdot m^2/s^2}$$
+
+  - id: fiz-przekr-008
+    type: mcq
+    cke: I.1
+    info: fiz-przekr-001
+    difficulty: 2
+    question: Jak wyrazić dżul przez jednostki podstawowe SI?
+    options:
+      - $\mathrm{kg\cdot m^2/s^2}$
+      - $\mathrm{kg\cdot m/s^2}$
+      - $\mathrm{kg\cdot m^2/s^3}$
+      - $\mathrm{kg\cdot m^2/s}$
+    answer: 0
+    explanation: '$1\,\mathrm{J} = 1\,\mathrm{N}\cdot 1\,\mathrm{m}$, a $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to sam niuton, trzecia to wat (dżul na sekundę), czwarta to dżulosekunda.'
+
+  - id: fiz-przekr-028
+    type: tf
+    cke: I.1
+    info: fiz-przekr-001
+    difficulty: 1
+    statement: Niuton jest jedną z siedmiu jednostek podstawowych układu SI.
+    answer: false
+    explanation: 'Niuton jest jednostką pochodną: $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Jednostki podstawowe to metr, kilogram, sekunda, amper, kelwin, mol i kandela.'
+
+  - id: fiz-przekr-024
+    type: card
+    cke: I.1
+    difficulty: 1
+    title: Przedrostki jednostek
+    body: |-
+      Przedrostek stoi tuż przed symbolem jednostki i mnoży ją przez potęgę dziesięciu:
+
+      - piko (p): $10^{-12}$, nano (n): $10^{-9}$, mikro (µ): $10^{-6}$, mili (m): $10^{-3}$,
+      - kilo (k): $10^{3}$, mega (M): $10^{6}$, giga (G): $10^{9}$.
+
+      Zapis „mN” to milinewton. Iloczyn jednostek zapisuje się z kropką lub odstępem, np. N·m (niutonometr).
+
+  - id: fiz-przekr-018
+    type: pairs
+    cke: I.1
+    info: fiz-przekr-024
+    difficulty: 1
+    prompt: Dopasuj przedrostek do mnożnika
+    pairs:
+      - [piko (p), 10⁻¹²]
+      - [nano (n), 10⁻⁹]
+      - [mikro (µ), 10⁻⁶]
+      - [mili (m), 10⁻³]
+      - [kilo (k), 10³]
+      - [mega (M), 10⁶]
+      - [giga (G), 10⁹]
+
+  - id: fiz-przekr-022
+    type: tf
+    cke: I.1
+    info: fiz-przekr-024
+    difficulty: 2
+    statement: Zapis „5 mN” oznacza 5 milinewtonów, a nie iloczyn metra i niutona.
+    answer: true
+    explanation: 'Litera m stojąca tuż przed symbolem jednostki to przedrostek mili- ($10^{-3}$). Iloczyn jednostek zapisuje się z kropką lub odstępem, zwykle jako N·m.'
 
   - id: fiz-przekr-002
     type: card
@@ -29,17 +90,103 @@ items:
 
       Wektory dodajemy geometrycznie (reguła równoległoboku lub trójkąta), a nie przez dodanie samych wartości.
 
+  - id: fiz-przekr-007
+    type: mcq
+    cke: I.5
+    info: fiz-przekr-002
+    difficulty: 1
+    question: Która z wielkości jest wektorowa?
+    options:
+      - Pęd
+      - Energia kinetyczna
+      - Praca
+      - Moc
+    answer: 0
+    explanation: Pęd $\vec p = m\vec v$ ma kierunek i zwrot prędkości. Energia, praca i moc są skalarami.
+
+  - id: fiz-przekr-017
+    type: cloze
+    cke: I.5
+    info: fiz-przekr-002
+    difficulty: 1
+    text: 'Wielkość fizyczną, którą opisuje wartość, kierunek i zwrot, nazywamy wielkością [[wektorową]].'
+
+  - id: fiz-przekr-029
+    type: tf
+    cke: I.5
+    info: fiz-przekr-002
+    difficulty: 2
+    statement: Wartość sumy dwóch wektorów jest zawsze równa sumie ich wartości.
+    answer: false
+    explanation: 'Wektory dodaje się geometrycznie. Suma wartości wychodzi tylko wtedy, gdy wektory mają ten sam kierunek i zwrot; w innych przypadkach wartość wypadkowej jest mniejsza.'
+
   - id: fiz-przekr-003
     type: card
     cke: I.14
     difficulty: 2
     title: Niepewność pomiaru
     body: |-
-      Przy pojedynczym pomiarze niepewność szacujemy na poziomie **rozdzielczości przyrządu** (najmniejszej działki).
+      **Rozdzielczość** przyrządu to najmniejsza zmiana wielkości, jaką przyrząd wskazuje: wartość najmniejszej działki skali albo ostatniej cyfry wyświetlacza. Niepewność pojedynczego pomiaru szacujemy na jej poziomie.
 
       Przy serii pomiarów wynikiem jest **średnia arytmetyczna**, a niepewność szacujemy z rozrzutu wyników, w szkole najczęściej (w uproszczeniu) jako największe odchylenie pojedynczego wyniku od średniej.
 
-      Zapis: $l = (12{,}4 \pm 0{,}2)\,\mathrm{cm}$, czyli wynik i niepewność w tych samych jednostkach i z tą samą liczbą miejsc po przecinku.
+  - id: fiz-przekr-012
+    type: tf
+    cke: I.13
+    info: fiz-przekr-003
+    difficulty: 1
+    statement: Jako wynik pomiaru wielokrotnego podaje się średnią arytmetyczną wyników pojedynczych pomiarów.
+    answer: true
+    explanation: Średnia zmniejsza wpływ przypadkowych odchyleń poszczególnych pomiarów.
+
+  - id: fiz-przekr-014
+    type: tf
+    cke: I.14
+    info: fiz-przekr-003
+    difficulty: 1
+    statement: Niepewność pojedynczego pomiaru długości linijką z podziałką milimetrową można przyjąć równą 1 mm.
+    answer: true
+    explanation: Niepewność pomiaru pojedynczego szacuje się na poziomie rozdzielczości przyrządu, czyli najmniejszej działki skali.
+
+  - id: fiz-przekr-015
+    type: flashcard
+    cke: I.11
+    info: fiz-przekr-003
+    difficulty: 1
+    front: Rozdzielczość przyrządu pomiarowego
+    back: Najmniejsza zmiana mierzonej wielkości, jaką przyrząd potrafi wskazać; zwykle jest to wartość najmniejszej działki skali lub ostatniej cyfry wyświetlacza.
+
+  - id: fiz-przekr-025
+    type: card
+    cke: I.14
+    difficulty: 2
+    title: Zapis wyniku z niepewnością
+    body: |-
+      Wynik zapisujemy z jednostką i niepewnością, np. $l = (12{,}4 \pm 0{,}2)\,\mathrm{cm}$. Wartość i niepewność podajemy w tych samych jednostkach i z tą samą liczbą miejsc po przecinku.
+
+      **Niepewność względna** to stosunek niepewności do zmierzonej wartości, $\Delta x / x$, często w procentach. Pozwala porównać dokładność pomiarów różnych wielkości.
+
+  - id: fiz-przekr-016
+    type: flashcard
+    cke: I.14
+    info: fiz-przekr-025
+    difficulty: 2
+    front: Niepewność względna
+    back: 'Stosunek niepewności do zmierzonej wartości, $\Delta x / x$, często podawany w procentach. Pozwala porównać dokładność pomiarów różnych wielkości.'
+
+  - id: fiz-przekr-030
+    type: mcq
+    cke: I.14
+    info: fiz-przekr-025
+    difficulty: 2
+    question: Który zapis wyniku pomiaru długości jest poprawny?
+    options:
+      - '$l = (12{,}4 \pm 0{,}2)\,\mathrm{cm}$'
+      - '$l = (12{,}43 \pm 0{,}2)\,\mathrm{cm}$'
+      - '$l = 12{,}4 \pm 0{,}2$'
+      - '$l = 12{,}4\,\mathrm{cm} \pm 2\,\mathrm{mm}$'
+    answer: 0
+    explanation: 'Wartość i niepewność mają tę samą liczbę miejsc po przecinku, te same jednostki i jednostkę w zapisie. W drugiej opcji wartość ma więcej miejsc po przecinku niż niepewność, w trzeciej brak jednostki, w czwartej jednostki są różne.'
 
   - id: fiz-przekr-004
     type: card
@@ -50,6 +197,62 @@ items:
       Cyfry znaczące to wszystkie cyfry liczby z wyjątkiem zer stojących **na jej początku**. Liczba 0,00450 ma trzy cyfry znaczące: 4, 5 i końcowe 0.
 
       Wynik obliczeń zaokrąglamy zwykle do tylu cyfr znaczących, ile ma najmniej dokładna dana, chyba że polecenie mówi inaczej.
+
+  - id: fiz-przekr-009
+    type: mcq
+    cke: I.15
+    info: fiz-przekr-004
+    difficulty: 2
+    question: Ile cyfr znaczących ma liczba 0,04050?
+    options:
+      - '2'
+      - '3'
+      - '4'
+      - '5'
+    answer: 2
+    explanation: Zera na początku (0,0) nie są znaczące. Znaczące są 4, 0, 5 i końcowe 0, razem cztery.
+
+  - id: fiz-przekr-031
+    type: tf
+    cke: I.15
+    info: fiz-przekr-004
+    difficulty: 2
+    statement: Końcowe zero w liczbie 2,50 jest cyfrą znaczącą.
+    answer: true
+    explanation: 'Nieznaczące są tylko zera na początku liczby. Zapis 2,50 ma trzy cyfry znaczące i mówi, że wynik znamy z dokładnością do setnych.'
+
+  - id: fiz-przekr-026
+    type: card
+    cke: I.8
+    difficulty: 1
+    title: Proporcjonalność prosta na wykresie
+    body: |-
+      Wielkość $y$ jest **wprost proporcjonalna** do $x$, gdy $y = ax$. Wykres takiej zależności to prosta przechodząca przez początek układu współrzędnych.
+
+      Prosta, która nie przechodzi przez początek układu ($y = ax + b$, $b \neq 0$), oznacza zależność liniową, ale nie proporcjonalność. Zależność jest rosnąca, gdy $y$ rośnie razem z $x$, a malejąca, gdy $y$ maleje przy wzroście $x$.
+
+  - id: fiz-przekr-010
+    type: mcq
+    cke: I.8
+    info: fiz-przekr-026
+    difficulty: 1
+    question: Po czym na wykresie $y(x)$ poznać, że $y$ jest wprost proporcjonalne do $x$?
+    options:
+      - Wykres jest prostą przechodzącą przez początek układu współrzędnych
+      - Wykres jest dowolną prostą rosnącą
+      - Wykres jest gałęzią hiperboli
+      - Wykres jest parabolą o wierzchołku w początku układu
+    answer: 0
+    explanation: 'Proporcjonalność prosta to $y = ax$, czyli prosta przez $(0,0)$. Prosta, która nie przechodzi przez początek układu ($y = ax + b$, $b \neq 0$), oznacza zależność liniową, ale nie proporcjonalność.'
+
+  - id: fiz-przekr-032
+    type: tf
+    cke: I.8
+    info: fiz-przekr-026
+    difficulty: 2
+    statement: 'Jeśli wykres $y(x)$ jest prostą rosnącą, która przecina oś $y$ powyżej zera, to $y$ jest wprost proporcjonalne do $x$.'
+    answer: false
+    explanation: 'Taka prosta opisuje zależność liniową $y = ax + b$ z $b \neq 0$. Przy proporcjonalności prostej podwojenie $x$ podwaja $y$, a tu tak nie jest.'
 
   - id: fiz-przekr-005
     type: card
@@ -63,6 +266,48 @@ items:
 
       **Nachylenie** prostej i **punkty przecięcia z osiami** mają zwykle sens fizyczny: z nich wyznacza się szukane wielkości.
 
+  - id: fiz-przekr-013
+    type: tf
+    cke: I.9
+    info: fiz-przekr-005
+    difficulty: 2
+    statement: Prosta najlepszego dopasowania powinna przechodzić dokładnie przez wszystkie punkty pomiarowe.
+    answer: false
+    explanation: Punkty są obarczone niepewnością, więc zwykle nie leżą idealnie na prostej. Prosta ma przechodzić przez ich obszary niepewności i „uśredniać” rozrzut.
+
+  - id: fiz-przekr-033
+    type: tf
+    cke: I.14
+    info: fiz-przekr-005
+    difficulty: 1
+    statement: Punkty pomiarowe na wykresie łączy się łamaną, żeby pokazać przebieg zależności.
+    answer: false
+    explanation: 'Punkty zaznacza się z odcinkami niepewności i prowadzi przez nie gładką linię (np. prostą najlepszego dopasowania), a nie łamaną.'
+
+  - id: fiz-przekr-027
+    type: card
+    cke: I.6
+    difficulty: 1
+    title: Osie wykresu
+    body: |-
+      Każdą oś opisujemy **symbolem wielkości i jej jednostką**, np. $t\,[\mathrm{s}]$.
+
+      Skala na osi jest **równomierna**: równe odcinki odpowiadają równym przyrostom wielkości. Zakres osi dobieramy do danych, tak aby punkty zajmowały większą część wykresu.
+
+  - id: fiz-przekr-034
+    type: mcq
+    cke: I.6
+    info: fiz-przekr-027
+    difficulty: 1
+    question: Który opis osi wykresu jest poprawny?
+    options:
+      - 'Symbol wielkości z jednostką, np. $t\,[\mathrm{s}]$, i skala równomierna'
+      - 'Sama jednostka, np. $[\mathrm{s}]$, i skala równomierna'
+      - 'Symbol wielkości z jednostką, a na osi tylko wartości zmierzone'
+      - 'Sam symbol wielkości, np. $t$, i skala dobrana do punktów'
+    answer: 0
+    explanation: 'Oś opisuje się symbolem wielkości i jednostką, a skala musi być równomierna. Podpisanie na osi tylko zmierzonych wartości daje skalę nierównomierną.'
+
   - id: fiz-przekr-006
     type: card
     cke: I.9
@@ -71,65 +316,14 @@ items:
     body: |-
       Gdy zależność nie jest liniowa, dobieramy takie zmienne na osiach, żeby wykres stał się prostą.
 
-      Przykład (wahadło): $T = 2\pi\sqrt{l/g}$, więc
+      Przykład: okres wahadła matematycznego $T = 2\pi\sqrt{l/g}$, gdzie $T$ to okres [s], $l$ to długość wahadła [m], a $g$ to przyspieszenie ziemskie [m/s²]. Stąd
       $$T^2 = \frac{4\pi^2}{g}\,l$$
       Wykres $T^2(l)$ to prosta przez początek układu o nachyleniu $a = 4\pi^2/g$, skąd $g = 4\pi^2/a$.
-
-  - id: fiz-przekr-007
-    type: mcq
-    cke: I.5
-    difficulty: 1
-    question: Która z wielkości jest wektorowa?
-    options:
-      - Pęd
-      - Energia kinetyczna
-      - Praca
-      - Moc
-    answer: 0
-    explanation: Pęd $\vec p = m\vec v$ ma kierunek i zwrot prędkości. Energia, praca i moc są skalarami.
-
-  - id: fiz-przekr-008
-    type: mcq
-    cke: I.1
-    difficulty: 2
-    question: Jak wyrazić dżul przez jednostki podstawowe SI?
-    options:
-      - $\mathrm{kg\cdot m^2/s^2}$
-      - $\mathrm{kg\cdot m/s^2}$
-      - $\mathrm{kg\cdot m^2/s^3}$
-      - $\mathrm{kg\cdot m^2/s}$
-    answer: 0
-    explanation: '$1\,\mathrm{J} = 1\,\mathrm{N}\cdot 1\,\mathrm{m}$, a $1\,\mathrm{N} = 1\,\mathrm{kg\cdot m/s^2}$. Druga opcja to niuton, trzecia to wat, czwarta to jednostka momentu pędu ($\mathrm{J\cdot s}$).'
-
-  - id: fiz-przekr-009
-    type: mcq
-    cke: I.15
-    difficulty: 2
-    question: Ile cyfr znaczących ma liczba 0,04050?
-    options:
-      - '2'
-      - '3'
-      - '4'
-      - '5'
-    answer: 2
-    explanation: Zera na początku (0,0) nie są znaczące. Znaczące są 4, 0, 5 i końcowe 0, razem cztery.
-
-  - id: fiz-przekr-010
-    type: mcq
-    cke: I.8
-    difficulty: 1
-    question: Po czym na wykresie $y(x)$ poznać, że $y$ jest wprost proporcjonalne do $x$?
-    options:
-      - Wykres jest prostą przechodzącą przez początek układu współrzędnych
-      - Wykres jest dowolną prostą rosnącą
-      - Wykres jest gałęzią hiperboli
-      - Wykres jest parabolą o wierzchołku w początku układu
-    answer: 0
-    explanation: 'Proporcjonalność prosta to $y = ax$, czyli prosta przez $(0,0)$. Prosta, która nie przechodzi przez początek układu ($y = ax + b$, $b \neq 0$), oznacza zależność liniową, ale nie proporcjonalność.'
 
   - id: fiz-przekr-011
     type: mcq
     cke: I.9
+    info: fiz-przekr-006
     difficulty: 3
     question: Mierzono okres $T$ wahadła matematycznego dla różnych długości $l$. Jaki wykres najwygodniej narysować, żeby z nachylenia prostej wyznaczyć $g$?
     options:
@@ -140,63 +334,80 @@ items:
     answer: 0
     explanation: 'Z $T = 2\pi\sqrt{l/g}$ wynika $T^2 = (4\pi^2/g)\,l$, a to prosta przez początek układu o nachyleniu $4\pi^2/g$. Wykres $T(l)$ nie jest prostą.'
 
-  - id: fiz-przekr-012
-    type: tf
-    cke: I.13
-    difficulty: 1
-    statement: Jako wynik pomiaru wielokrotnego podaje się średnią arytmetyczną wyników pojedynczych pomiarów.
-    answer: true
-    explanation: Średnia zmniejsza wpływ przypadkowych odchyleń poszczególnych pomiarów.
-
-  - id: fiz-przekr-013
-    type: tf
+  - id: fiz-przekr-035
+    type: mcq
     cke: I.9
+    info: fiz-przekr-006
+    difficulty: 3
+    question: 'Nachylenie prostej $T^2(l)$ dla wahadła matematycznego wynosi $a$. Jak wyrazić przez nie przyspieszenie ziemskie?'
+    options:
+      - '$g = \dfrac{4\pi^2}{a}$'
+      - '$g = \dfrac{a}{4\pi^2}$'
+      - '$g = 4\pi^2 a$'
+      - '$g = \dfrac{2\pi}{a}$'
+    answer: 0
+    explanation: 'Nachylenie to $a = 4\pi^2/g$, więc $g = 4\pi^2/a$. Im większe nachylenie, tym mniejsze $g$.'
+
+  - id: fiz-przekr-036
+    type: card
+    cke: I.10
+    difficulty: 1
+    title: Planowanie doświadczenia
+    body: |-
+      **Hipoteza** to przypuszczenie, które doświadczenie ma potwierdzić albo obalić.
+
+      Badając zależność jednej wielkości od drugiej, zmieniamy tylko jedną wielkość (np. długość wahadła) i mierzymy, jak zmienia się druga (okres). Wszystkie pozostałe warunki, które mogłyby wpłynąć na wynik, utrzymujemy stałe.
+
+  - id: fiz-przekr-037
+    type: mcq
+    cke: I.10
+    info: fiz-przekr-036
+    difficulty: 1
+    question: Uczeń bada, jak okres wahadła zależy od długości nici. Jak powinien postępować?
+    options:
+      - Zmieniać długość nici, a masę ciężarka i małą amplitudę zostawić bez zmian
+      - Przy każdym pomiarze zmieniać jednocześnie długość nici i masę ciężarka
+      - Zmieniać masę ciężarka, a długość nici zostawić bez zmian
+      - Przy każdym pomiarze zmieniać długość nici i amplitudę wychylenia
+    answer: 0
+    explanation: 'Zmienia się tylko badaną wielkość (długość), a inne warunki utrzymuje stałe. Gdy zmieni się kilka wielkości naraz, nie wiadomo, która spowodowała zmianę okresu.'
+
+  - id: fiz-przekr-038
+    type: card
+    cke: I.19
     difficulty: 2
-    statement: Prosta najlepszego dopasowania powinna przechodzić dokładnie przez wszystkie punkty pomiarowe.
-    answer: false
-    explanation: Punkty są obarczone niepewnością, więc zwykle nie leżą idealnie na prostej. Prosta ma przechodzić przez ich obszary niepewności i „uśredniać” rozrzut.
+    title: Model fizyczny
+    body: |-
+      Model upraszcza zjawisko, pomijając czynniki nieistotne. Ważne są jego **założenia**:
 
-  - id: fiz-przekr-014
-    type: tf
-    cke: I.14
-    difficulty: 1
-    statement: Niepewność pojedynczego pomiaru długości linijką z podziałką milimetrową można przyjąć równą 1 mm.
-    answer: true
-    explanation: Niepewność pomiaru pojedynczego szacuje się na poziomie rozdzielczości przyrządu, czyli najmniejszej działki skali.
+      - **punkt materialny**: pomijamy rozmiary ciała, gdy są małe w porównaniu z przebytymi odległościami,
+      - **wahadło matematyczne**: punktowy ciężarek na nieważkiej i nierozciągliwej nici,
+      - **gaz doskonały**: cząsteczki traktujemy jak punkty, które oddziałują tylko podczas zderzeń.
 
-  - id: fiz-przekr-015
-    type: flashcard
-    cke: I.11
-    difficulty: 1
-    front: Rozdzielczość przyrządu pomiarowego
-    back: Najmniejsza zmiana mierzonej wielkości, jaką przyrząd potrafi wskazać; zwykle jest to wartość najmniejszej działki skali lub ostatniej cyfry wyświetlacza.
-
-  - id: fiz-przekr-016
-    type: flashcard
-    cke: I.14
+  - id: fiz-przekr-039
+    type: mcq
+    cke: I.19
+    info: fiz-przekr-038
     difficulty: 2
-    front: Niepewność względna
-    back: 'Stosunek niepewności do zmierzonej wartości, $\Delta x / x$, często podawany w procentach. Pozwala porównać dokładność pomiarów różnych wielkości.'
+    question: Kiedy ciało można opisywać jako punkt materialny?
+    options:
+      - Gdy jego rozmiary są małe w porównaniu z przebytymi odległościami
+      - Gdy jego masa jest mała w porównaniu z masą Ziemi
+      - Gdy porusza się ruchem jednostajnym prostoliniowym
+      - Gdy działające na nie siły się równoważą
+    answer: 0
+    explanation: 'O zastosowaniu modelu punktu materialnego decyduje stosunek rozmiarów ciała do skali ruchu, a nie masa ciała ani rodzaj ruchu.'
 
-  - id: fiz-przekr-017
-    type: cloze
-    cke: I.5
-    difficulty: 1
-    text: 'Wielkość fizyczną, którą opisuje wartość, kierunek i zwrot, nazywamy wielkością [[wektorową]].'
-
-  - id: fiz-przekr-018
+  - id: fiz-przekr-040
     type: pairs
-    cke: I.1
-    difficulty: 1
-    prompt: Dopasuj przedrostek do mnożnika
+    cke: I.19
+    info: fiz-przekr-038
+    difficulty: 2
+    prompt: Dopasuj model do jego założenia
     pairs:
-      - [piko (p), 10⁻¹²]
-      - [nano (n), 10⁻⁹]
-      - [mikro (µ), 10⁻⁶]
-      - [mili (m), 10⁻³]
-      - [kilo (k), 10³]
-      - [mega (M), 10⁶]
-      - [giga (G), 10⁹]
+      - [punkt materialny, pomijamy rozmiary ciała]
+      - [wahadło matematyczne, nić nieważka i nierozciągliwa]
+      - [gaz doskonały, cząsteczki oddziałują tylko przy zderzeniach]
 
   - id: fiz-przekr-019
     type: card
@@ -209,14 +420,13 @@ items:
       - $m$ to masa, a $\mathrm{m}$ to metr (albo przedrostek mili-),
       - $W$ to praca, a $\mathrm{W}$ to wat,
       - $V$ to objętość lub potencjał, a $\mathrm{V}$ to wolt,
-      - $C$ to ciepło molowe, a $\mathrm{C}$ to kulomb,
+      - $C$ to pojemność lub ciepło molowe, a $\mathrm{C}$ to kulomb,
       - $T$ to okres lub temperatura, a $\mathrm{T}$ to tesla.
-
-      Tablice CKE nie objaśniają symboli we wzorach, więc trzeba je znać.
 
   - id: fiz-przekr-020
     type: mcq
     cke: I.2
+    info: fiz-przekr-019
     difficulty: 1
     question: Co oznacza litera $W$ we wzorze na moc $P = \dfrac{W}{\Delta t}$?
     options:
@@ -225,11 +435,12 @@ items:
       - Moc, wyrażoną w watach
       - Ciężar ciała, wyrażony w niutonach
     answer: 0
-    explanation: 'We wzorze kursywą $W$ to praca [J]. Wat ($\mathrm{W}$, pismo proste) to jednostka, którą wychodzi wynik: $1\,\mathrm{W} = 1\,\mathrm{J/s}$. Moc oznacza $P$.'
+    explanation: 'We wzorze kursywą $W$ to praca [J]. Wat ($\mathrm{W}$, pismo proste) to jednostka, w której wychodzi wynik: $1\,\mathrm{W} = 1\,\mathrm{J/s}$. Moc oznacza $P$.'
 
   - id: fiz-przekr-021
     type: pairs
     cke: I.2
+    info: fiz-przekr-019
     difficulty: 1
     prompt: Dopasuj zapis do jego znaczenia
     pairs:
@@ -240,21 +451,27 @@ items:
       - ['$T$ (kursywa, ruch po okręgu)', okres]
       - ['$\mathrm{T}$ (pismo proste)', tesla]
 
-  - id: fiz-przekr-022
-    type: tf
-    cke: I.1
+  - id: fiz-przekr-041
+    type: card
+    cke: I.2
     difficulty: 2
-    statement: Zapis „5 mN” oznacza 5 milinewtonów, a nie iloczyn metra i niutona.
-    answer: true
-    explanation: 'Litera m stojąca tuż przed jednostką to przedrostek mili- ($10^{-3}$). Iloczyn jednostek zapisuje się z kropką lub spacją, zwykle jako N·m.'
+    title: Litera T we wzorach
+    body: |-
+      Kursywą $T$ oznacza się w fizyce kilka wielkości, rozpoznawanych z kontekstu wzoru:
+
+      - okres ruchu po okręgu, drgań lub fali [s],
+      - temperaturę bezwzględną [K],
+      - z indeksem: siłę tarcia ($T_k$ kinetycznego, $T_s$ statycznego) [N],
+      - czas połowicznego rozpadu [s], np. w prawie rozpadu $N(t) = N_0\left(\tfrac12\right)^{t/T}$ (w podręcznikach także $T_{1/2}$).
 
   - id: fiz-przekr-023
     type: flashcard
     cke: I.2
+    info: fiz-przekr-041
     difficulty: 2
-    front: Jakie znaczenia ma litera $T$ we wzorach z tablic CKE?
+    front: Jakie znaczenia ma litera $T$ (kursywa) we wzorach fizycznych?
     back: |-
-      - $T$: okres ruchu po okręgu, drgań lub fali [s],
-      - $T$: temperatura bezwzględna [K],
-      - $T_k$, $T_s$: siła tarcia kinetycznego i statycznego [N],
-      - $T$ w prawie rozpadu $N(t) = N_0(\tfrac12)^{t/T}$: czas połowicznego rozpadu [s].
+      - okres ruchu po okręgu, drgań lub fali [s],
+      - temperatura bezwzględna [K],
+      - z indeksem: siła tarcia $T_k$, $T_s$ [N],
+      - czas połowicznego rozpadu [s], np. w $N(t) = N_0\left(\tfrac12\right)^{t/T}$.

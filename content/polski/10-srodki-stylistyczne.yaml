@@ -15,6 +15,8 @@ items:
 
       Nie ma w niej słów „jak”, „niby”, „jakby”, i tym różni się od porównania.
 
+      Funkcja: tworzy nowe, zaskakujące obrazy i skojarzenia, uplastycznia opis.
+
   - id: pol-srodki-002
     type: card
     difficulty: 1
@@ -33,6 +35,8 @@ items:
     body: |-
       Zestawienie wyrazów o **sprzecznych znaczeniach**, które razem tworzą nowy sens: „gorący lód”, „żywy trup”, „wymowne milczenie”.
 
+      Funkcja: zaskakuje odbiorcę i oddaje złożoność lub wewnętrzną sprzeczność przeżyć i zjawisk (np. jednoczesną radość i ból).
+
   - id: pol-srodki-004
     type: card
     difficulty: 2
@@ -49,6 +53,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-035
     question: Którym środkiem jest sformułowanie „oczy jak gwiazdy”?
     options:
       - Porównanie
@@ -62,6 +67,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-021
     question: Bezpośredni zwrot do osoby, bóstwa, przedmiotu lub idei to…
     options:
       - Apostrofa
@@ -75,6 +81,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-036
     question: Celowe wyolbrzymienie, np. „Mówiłem ci to już tysiąc razy!”, to…
     options:
       - Hiperbola
@@ -88,6 +95,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-004
     statement: Anafora to powtórzenie tych samych słów na końcu kolejnych wersów.
     answer: false
     explanation: Anafora to powtórzenie na początku kolejnych wersów lub zdań, a nie na ich końcu.
@@ -96,6 +104,7 @@ items:
     type: tf
     difficulty: 2
     cke: III.1.4
+    info: pol-srodki-038
     statement: Pytanie retoryczne nie oczekuje odpowiedzi, lecz służy wzmocnieniu wypowiedzi.
     answer: true
     explanation: Odpowiedź jest oczywista albo w ogóle niepotrzebna; pytanie ma poruszyć odbiorcę.
@@ -104,6 +113,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: III.1.4
+    info: pol-srodki-039
     front: Inwersja
     back: Przestawny, nienaturalny szyk wyrazów, np. „gór szczyty” zamiast „szczyty gór”. Podkreśla wybrane słowa i rytmizuje tekst.
 
@@ -111,6 +121,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-040
     front: Onomatopeja (wyraz dźwiękonaśladowczy)
     back: Wyraz lub układ głosek naśladujący dźwięki, np. „plum”, „szum”, „kukać”.
 
@@ -118,6 +129,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-037
     front: Peryfraza (omówienie)
     back: Zastąpienie nazwy opisem, np. „król zwierząt” zamiast „lew”.
 
@@ -125,19 +137,22 @@ items:
     type: cloze
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-003
     text: Wyrażenie „żywy trup” zestawia słowa o sprzecznych znaczeniach, dlatego jest to [[oksymoron]].
 
   - id: pol-srodki-015
-    type: pairs
-    difficulty: 1
+    type: mcq
+    difficulty: 2
     cke: I.1.4
-    prompt: Dopasuj środek do przykładu
-    pairs:
-      - [Oksymoron, wymowne milczenie]
-      - [Porównanie, biały jak śnieg]
-      - [Personifikacja, Las szepcze o dawnych dziejach]
-      - [Hiperbola, tysiąc razy ci mówiłem]
-      - [Onomatopeja, plum]
+    info: pol-srodki-035
+    question: Czym porównanie różni się od metafory?
+    options:
+      - Zestawia dwa elementy za pomocą wyrazu porównującego, np. „jak”
+      - Łączy w jednym wyrażeniu wyrazy o sprzecznych znaczeniach
+      - Zastępuje nazwę przedmiotu jego opisem
+      - Nadaje przedmiotom i zjawiskom cechy ludzkie
+    answer: 0
+    explanation: W porównaniu oba elementy są nazwane i połączone wyrazem „jak”, „niby”, „jakby”, „podobny do”. Metafora takiego wyrazu nie ma („morze traw”). Pozostałe opisy dotyczą oksymoronu, peryfrazy i personifikacji.
 
   - id: pol-srodki-016
     type: card
@@ -193,6 +208,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-016
     question: Zestawienie przeciwstawnych obrazów, np. „Wczoraj władca, dziś żebrak”, to…
     options:
       - Antyteza
@@ -206,6 +222,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-017
     question: Który środek polega na powtórzeniu tej samej konstrukcji składniowej w sąsiednich wersach i jest typowy dla psalmów?
     options:
       - Paralelizm
@@ -219,6 +236,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-021
     question: Apostrofa otwierająca epos, zawierająca prośbę o natchnienie lub pomoc, to…
     options:
       - Inwokacja
@@ -232,6 +250,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-018
     question: Jaką funkcję pełni zwykle wyliczenie w tekście?
     options:
       - Oddaje nagromadzenie, bogactwo lub chaos opisywanych elementów
@@ -245,6 +264,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-016
     statement: Oksymoron i antyteza to dwie nazwy tego samego środka stylistycznego.
     answer: false
     explanation: Oba budują kontrast, ale oksymoron łączy sprzeczne słowa w jedno wyrażenie („gorący lód”), a antyteza zestawia przeciwstawne obrazy lub sądy.
@@ -253,12 +273,14 @@ items:
     type: cloze
     difficulty: 2
     cke: I.1.4
-    text: "Powtórzenie tej samej konstrukcji składniowej w sąsiednich wersach to [[paralelizm]], a zestawienie przeciwstawnych obrazów lub sądów to [[antyteza]]."
+    info: pol-srodki-017
+    text: "Powtórzenie tej samej konstrukcji składniowej w sąsiednich wersach to [[paralelizm]]; środek ten jest charakterystyczny dla biblijnych [[psalmów]]."
 
   - id: pol-srodki-031
     type: tf
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-002
     statement: Animizacja polega na nadawaniu przedmiotom i zjawiskom cech wyłącznie ludzkich, a personifikacja nadaje im cechy istot żywych w ogóle.
     answer: false
     explanation: Jest odwrotnie. Personifikacja (uosobienie) nadaje cechy ludzkie („Las szepcze o dawnych dziejach”), animizacja (ożywienie) nadaje cechy istot żywych w ogóle („rzeka biegnie”).
@@ -267,6 +289,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-001
     question: Które wyrażenie jest metaforą?
     options:
       - morze traw
@@ -280,6 +303,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.4
+    info: pol-srodki-019
     question: Którym środkiem jest przymiotnik „srebrny” w wyrażeniu „srebrny księżyc”?
     options:
       - epitet
@@ -293,6 +317,129 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.4
+    info: pol-srodki-004
     statement: Anafora jest odmianą powtórzenia, w której to samo słowo lub zwrot pojawia się na początku kolejnych wersów, zdań lub strof.
     answer: true
     explanation: Każda anafora jest powtórzeniem, ale nie każde powtórzenie jest anaforą; decyduje miejsce (początek wersu lub zdania).
+
+  - id: pol-srodki-035
+    type: card
+    difficulty: 1
+    cke: I.1.4
+    title: Porównanie
+    body: |-
+      Zestawienie dwóch elementów (przedmiotów, zjawisk, osób) ze względu na wspólną cechę, połączonych **wyrazem porównującym**: „jak”, „niby”, „jakby”, „podobny do”, np. „oczy jak gwiazdy”, „biały jak śnieg”.
+
+      Funkcja: uplastycznia opis i wyróżnia cechę. W odróżnieniu od metafory oba człony są nazwane wprost.
+
+  - id: pol-srodki-036
+    type: card
+    difficulty: 1
+    cke: I.1.4
+    title: Hiperbola
+    body: |-
+      **Celowe wyolbrzymienie**, przesadne powiększenie cechy, liczby lub zjawiska, np. „Mówiłem ci to już tysiąc razy!”, „czekam całą wieczność”.
+
+      Funkcja: wzmacnia ekspresję i emocje wypowiedzi, podkreśla wagę sprawy; bywa też źródłem komizmu.
+
+  - id: pol-srodki-037
+    type: card
+    difficulty: 2
+    cke: I.1.4
+    title: Peryfraza (omówienie)
+    body: |-
+      Zastąpienie nazwy przedmiotu, osoby lub zjawiska **opisem**, np. „król zwierząt” zamiast „lew”, „najlepszy przyjaciel człowieka” zamiast „pies”.
+
+      Funkcja: pozwala uniknąć powtórzeń, wyeksponować cechę nazywanego przedmiotu, nadać wypowiedzi podniosły lub poetycki charakter.
+
+  - id: pol-srodki-038
+    type: card
+    difficulty: 1
+    cke: III.1.4
+    title: Pytanie retoryczne
+    body: |-
+      Pytanie, które **nie oczekuje odpowiedzi**, bo odpowiedź jest oczywista albo w ogóle niepotrzebna, np. „Czyż można nie kochać ojczyzny?”.
+
+      Funkcja: angażuje odbiorcę, skłania go do refleksji, wzmacnia emocje i siłę przekonywania; częste w przemówieniach i poezji.
+
+  - id: pol-srodki-039
+    type: card
+    difficulty: 2
+    cke: III.1.4
+    title: Inwersja
+    body: |-
+      **Przestawny, nienaturalny szyk wyrazów** w zdaniu, np. „gór szczyty” zamiast „szczyty gór”.
+
+      Funkcja: wyróżnia wybrane słowa, rytmizuje tekst, nadaje mu podniosły lub archaiczny charakter.
+
+      Nie mylić z przerzutnią, która przenosi część zdania do następnego wersu.
+
+  - id: pol-srodki-040
+    type: card
+    difficulty: 1
+    cke: I.1.4
+    title: Wyrazy dźwiękonaśladowcze (onomatopeje)
+    body: |-
+      Wyrazy lub układy głosek **naśladujące dźwięki**, np. „plum”, „szum”, „kukać”, „bzyczeć”.
+
+      Funkcja: oddają brzmienie świata, ożywiają opis i budują nastrój.
+
+  - id: pol-srodki-041
+    type: mcq
+    difficulty: 2
+    cke: I.1.4
+    info: pol-srodki-037
+    question: Którym środkiem jest określenie „najlepszy przyjaciel człowieka” użyte zamiast słowa „pies”?
+    options:
+      - peryfrazą
+      - hiperbolą
+      - epitetem
+      - porównaniem
+    answer: 0
+    explanation: Peryfraza zastępuje nazwę opisem. Hiperbola wyolbrzymia, epitet tylko określa rzeczownik, a porównanie wymaga wyrazu „jak”, „niby”, „jakby”.
+
+  - id: pol-srodki-042
+    type: mcq
+    difficulty: 1
+    cke: III.1.4
+    info: pol-srodki-038
+    question: Które zdanie jest pytaniem retorycznym?
+    options:
+      - Czyż można nie kochać ojczyzny?
+      - O której godzinie odjeżdża pociąg?
+      - Czy pożyczysz mi swój zeszyt?
+      - Kto napisał „Lalkę”?
+    answer: 0
+    explanation: Pytanie retoryczne nie oczekuje odpowiedzi, bo jest ona oczywista; ma poruszyć odbiorcę. Pozostałe pytania naprawdę czekają na informację albo na zgodę rozmówcy.
+
+  - id: pol-srodki-043
+    type: tf
+    difficulty: 2
+    cke: III.1.4
+    info: pol-srodki-039
+    statement: Inwersja polega na przeniesieniu części zdania do następnego wersu.
+    answer: false
+    explanation: To przerzutnia. Inwersja to przestawny szyk wyrazów w zdaniu, np. „gór szczyty” zamiast „szczyty gór”.
+
+  - id: pol-srodki-044
+    type: tf
+    difficulty: 2
+    cke: I.1.4
+    info: pol-srodki-003
+    statement: Oksymoron może oddawać wewnętrzną sprzeczność przeżyć, np. jednoczesną radość i ból.
+    answer: true
+    explanation: Zestawienie słów o sprzecznych znaczeniach zaskakuje i pokazuje złożoność uczuć lub zjawisk.
+
+  - id: pol-srodki-045
+    type: mcq
+    difficulty: 2
+    cke: I.1.4
+    info: pol-srodki-036
+    question: Jaką funkcję pełni zwykle hiperbola?
+    options:
+      - Wzmacnia ekspresję i emocje przez wyolbrzymienie
+      - Łagodzi wypowiedź, pomniejszając jej wagę
+      - Naśladuje dźwięki opisywanego świata
+      - Pozwala uniknąć powtórzenia nazwy przedmiotu
+    answer: 0
+    explanation: Hiperbola przesadnie powiększa cechę lub zjawisko, by wzmocnić przekaz. Naśladowanie dźwięków to funkcja wyrazów dźwiękonaśladowczych, a unikanie powtórzeń nazwy to jedna z funkcji peryfrazy.

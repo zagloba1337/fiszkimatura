@@ -22,18 +22,18 @@ items:
     title: Rodzaje narratora
     body: |-
       - **trzecioosobowy wszechwiedzący**: stoi poza światem przedstawionym, zna przeszłość, przyszłość i myśli bohaterów
-      - **trzecioosobowy o ograniczonej wiedzy**: wie tyle, ile widzi lub ile wie jedna z postaci
+      - **trzecioosobowy o ograniczonej wiedzy**: wie tyle, ile widzi lub ile wie jedna z postaci; gdy przyjmuje perspektywę bohatera i widzimy świat jego oczami, mówimy o **narracji personalnej**
       - **pierwszoosobowy**: sam jest bohaterem lub świadkiem zdarzeń (np. „Pamiętnik starego subiekta” Rzeckiego w „Lalce”)
 
   - id: pol-epik-003
     type: card
     difficulty: 3
     cke: I.1.9
-    title: Narracja personalna i mowa pozornie zależna
+    title: Mowa pozornie zależna
     body: |-
-      **Narracja personalna**: narrator przyjmuje perspektywę bohatera, więc widzimy świat jego oczami.
+      Myśli i słowa postaci wplecione w tekst narratora, w 3. osobie, **bez cudzysłowu i bez spójnika „że”**, ale z językiem i emocjami bohatera: „Spojrzał na zegar. Znowu się spóźni! Co ona sobie pomyśli?”
 
-      **Mowa pozornie zależna**: myśli i słowa postaci wplecione w tekst narratora, w 3. osobie, bez cudzysłowu, ale z językiem i emocjami bohatera: „Spojrzał na zegar. Znowu się spóźni! Co ona sobie pomyśli?”
+      Różni się od mowy niezależnej (dosłowne przytoczenie w cudzysłowie) i od mowy zależnej (zdanie podrzędne, np. „pomyślał, że się spóźni”).
 
   - id: pol-epik-004
     type: card
@@ -53,7 +53,17 @@ items:
     body: |-
       Wszystko, co zostało przedstawione w utworze: **bohaterowie, czas i miejsce akcji, zdarzenia** (fabuła, akcja, wątki).
 
-      Bohaterowie bywają główni i drugoplanowi, indywidualni lub **zbiorowi** (np. społeczność wsi), statyczni albo dynamiczni (przechodzą przemianę).
+      Do świata przedstawionego nie należy autor: to realny człowiek, który utwór napisał.
+
+  - id: pol-epik-034
+    type: card
+    difficulty: 1
+    cke: I.1.9
+    title: Rodzaje bohaterów
+    body: |-
+      - **główni i drugoplanowi** (epizodyczni)
+      - **indywidualni i zbiorowi**: bohaterem zbiorowym jest grupa, np. społeczność wsi
+      - **statyczni i dynamiczni**: bohater dynamiczny przechodzi w toku utworu wyraźną przemianę wewnętrzną, statyczny pozostaje taki sam
 
   - id: pol-epik-006
     type: card
@@ -85,7 +95,7 @@ items:
     cke: I.1.3
     title: Tekst główny i poboczny dramatu
     body: |-
-      **Tekst główny**: wypowiedzi postaci, czyli dialogi, monologi, kwestie chóru.
+      **Tekst główny**: wypowiedzi postaci, czyli dialogi, monologi, kwestie chóru. **Monolog** to dłuższa wypowiedź jednej postaci, często wygłaszana w samotności; odsłania jej myśli i uczucia (np. Wielka Improwizacja w „Dziadach” cz. III).
 
       **Tekst poboczny (didaskalia)**: uwagi autora, czyli lista osób, opis miejsca, wskazówki dotyczące ruchu, gestów i sposobu mówienia.
 
@@ -123,7 +133,7 @@ items:
     body: |-
       **Konflikt tragiczny**: starcie dwóch **równorzędnych racji**, w którym każdy wybór bohatera prowadzi do klęski (np. prawo boskie i prawo państwowe w „Antygonie”).
 
-      **Fatum**: nieuchronne przeznaczenie. **Wina tragiczna**: błąd lub czyn bohatera, który uruchamia katastrofę.
+      **Fatum**: nieuchronne przeznaczenie. **Wina tragiczna**: błąd lub czyn bohatera, który uruchamia katastrofę; często jest nią **hybris**, czyli pycha, przekroczenie miary wobec bogów lub praw.
 
       **Katharsis**: według Arystotelesa oczyszczenie widza przez przeżycie litości i trwogi.
 
@@ -147,6 +157,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-009
     question: Jak nazywa się pieśń chóru wykonywana między epejsodionami w tragedii antycznej?
     options:
       - Stasimon
@@ -160,6 +171,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.3
+    info: pol-epik-008
     question: Czym są didaskalia?
     options:
       - Uwagami autora dotyczącymi miejsca, ruchu i zachowania postaci
@@ -173,6 +185,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.6
+    info: pol-epik-011
     question: Na czym polega konflikt tragiczny?
     options:
       - Na starciu dwóch równorzędnych racji, gdy każdy wybór prowadzi do klęski
@@ -186,6 +199,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-012
     question: Która cecha odróżnia dramat romantyczny od tragedii antycznej?
     options:
       - Łączenie tragizmu z komizmem i realizmu z fantastyką
@@ -199,6 +213,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.1.1
+    info: pol-epik-004
     question: Który fragment zawiera mowę zależną?
     options:
       - Matka powiedziała, że wróci wieczorem.
@@ -212,6 +227,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.9
+    info: pol-epik-001
     statement: Narrator utworu epickiego jest zawsze tą samą osobą co autor.
     answer: false
     explanation: Narrator to kreacja literacka, czyli „głos” opowiadający historię, wymyślony przez autora.
@@ -220,6 +236,7 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-010
     statement: W tragedii antycznej sceny śmierci i przemocy rozgrywały się zwykle na oczach widzów.
     answer: false
     explanation: Zgodnie z konwencją działy się poza sceną, a widzowie dowiadywali się o nich z relacji posłańca.
@@ -228,6 +245,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.9
+    info: pol-epik-007
     statement: Retrospekcja to przywołanie w utworze wydarzeń, które miały miejsce wcześniej niż główna akcja.
     answer: true
     explanation: Np. wspomnienia bohatera przerywające chronologiczny tok opowieści.
@@ -236,6 +254,7 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.9
+    info: pol-epik-002
     statement: Narrator wszechwiedzący zna myśli i uczucia bohaterów.
     answer: true
     explanation: Wie więcej niż którakolwiek z postaci, bo zna ich przeszłość, motywacje i przyszłość.
@@ -244,6 +263,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-010
     front: Koryfeusz
     back: Przewodnik chóru w tragedii antycznej; w imieniu chóru prowadzi dialog z postaciami.
 
@@ -251,6 +271,7 @@ items:
     type: flashcard
     difficulty: 3
     cke: I.1.6
+    info: pol-epik-035
     front: Ironia tragiczna
     back: Sytuacja, w której bohater, nie znając prawdy, działa tak, że sam przybliża swoją klęskę, choć sądzi, że jej unika (np. Edyp w micie tebańskim).
 
@@ -258,6 +279,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-011
     front: Hybris
     back: Pycha, zuchwałość bohatera tragedii, przekroczenie miary wobec bogów lub praw, które sprowadza karę.
 
@@ -265,6 +287,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.3
+    info: pol-epik-008
     front: Monolog
     back: Dłuższa wypowiedź jednej postaci, często wygłaszana w samotności; odsłania jej myśli i uczucia (np. Wielka Improwizacja w „Dziadach” cz. III).
 
@@ -272,12 +295,14 @@ items:
     type: cloze
     difficulty: 1
     cke: I.1.9
+    info: pol-epik-006
     text: "Moment największego napięcia w rozwoju akcji to [[punkt kulminacyjny|kulminacja]]."
 
   - id: pol-epik-027
     type: order
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-009
     prompt: Ułóż części tragedii antycznej w kolejności
     items:
       - Prolog
@@ -291,17 +316,19 @@ items:
     type: pairs
     difficulty: 2
     cke: I.1.3
+    info: pol-epik-011
     prompt: Dopasuj pojęcie do definicji
     pairs:
       - [Fatum, nieuchronne przeznaczenie]
       - [Katharsis, oczyszczenie widza przez litość i trwogę]
       - [Wina tragiczna, czyn bohatera uruchamiający katastrofę]
-      - [Decorum, dostosowanie stylu do tematu i gatunku]
+      - [Hybris, pycha i przekroczenie miary wobec bogów]
 
   - id: pol-epik-029
     type: mcq
     difficulty: 3
     cke: I.1.9
+    info: pol-epik-003
     question: Który fragment jest przykładem mowy pozornie zależnej?
     options:
       - Zamknęła list. Jak on mógł tak postąpić? Nigdy mu tego nie wybaczy!
@@ -315,6 +342,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.9
+    info: pol-epik-034
     question: Postać, która w toku utworu przechodzi wyraźną przemianę wewnętrzną, to bohater…
     options:
       - dynamiczny
@@ -327,6 +355,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.9
+    info: pol-epik-006
     question: Ciąg zdarzeń związanych z jedną postacią lub jedną sprawą to…
     options:
       - wątek
@@ -340,6 +369,40 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.9
+    info: pol-epik-007
     statement: Kompozycja otwarta polega na tym, że początek i koniec utworu odpowiadają sobie.
     answer: false
     explanation: To kompozycja klamrowa. Kompozycja otwarta pozostawia zakończenie niedopowiedziane, bo losy bohaterów nie zostają rozstrzygnięte.
+
+  - id: pol-epik-035
+    type: card
+    difficulty: 3
+    cke: I.1.6
+    title: Ironia tragiczna
+    body: |-
+      Bohater, nie znając prawdy, działa tak, że **sam przybliża swoją klęskę**, choć sądzi, że jej unika. Widz wie więcej niż bohater i dostrzega dwuznaczność jego słów i czynów.
+
+      Wzorcowy przykład: Edyp z mitu tebańskiego, który ścigając zabójcę Lajosa, odkrywa, że jest nim on sam.
+
+  - id: pol-epik-036
+    type: mcq
+    difficulty: 1
+    cke: I.1.9
+    info: pol-epik-005
+    question: Który element NIE należy do świata przedstawionego utworu?
+    options:
+      - autor utworu
+      - czas i miejsce akcji
+      - bohaterowie
+      - zdarzenia
+    answer: 0
+    explanation: Świat przedstawiony to bohaterowie, czas i miejsce akcji oraz zdarzenia. Autor jest realnym człowiekiem spoza tego świata.
+
+  - id: pol-epik-037
+    type: tf
+    difficulty: 1
+    cke: I.1.3
+    info: pol-epik-010
+    statement: Zasada trzech jedności dotyczy jedności czasu, miejsca i akcji.
+    answer: true
+    explanation: Teatr antyczny zachowywał jedność akcji i zwykle jednolity czas (doba) i miejsce; teoretycy klasycyzmu ujęli to w zasadę trzech jedności, którą potem łamali romantycy.

@@ -13,9 +13,7 @@ items:
     body: |-
       Jedno zadanie: **dwa tematy do wyboru** (polecenie po polsku), każdy z **dwoma elementami** do omówienia. Długość: **200–250 wyrazów**.
 
-      Formy: **rozprawka, artykuł publicystyczny, list formalny**.
-
-      Kryteria: zgodność z poleceniem (0–5 pkt), spójność i logika (0–2), zakres środków językowych (0–3), poprawność środków językowych (0–3).
+      Formy (tekst argumentacyjny): **rozprawka, artykuł publicystyczny, list formalny**.
 
   - id: ang-wyp-002
     cke: WP.3
@@ -53,6 +51,8 @@ items:
       - przejrzyste i logiczne omówienie sprawy
       - zwroty typowe dla formy: *Dear Sir or Madam,* → *Yours faithfully,*; *Dear Mr Brown,* → *Yours sincerely,* (zasada brytyjska)
 
+      Kolejność: zwrot rozpoczynający, cel listu, omówienie elementów z polecenia, zdanie końcowe (np. *I look forward to hearing from you.*), zwrot kończący, podpis.
+
   - id: ang-wyp-005
     cke: V.13
     type: card
@@ -60,7 +60,7 @@ items:
     title: Styl formalny
     body: |-
       - bez form skróconych: *I am, do not* zamiast *I'm, don't*
-      - słownictwo neutralne i formalne: *receive* zamiast *get*, *request* zamiast *ask for*, *inform* zamiast *tell*
+      - słownictwo neutralne i formalne: *receive* zamiast *get*, *request* zamiast *ask for*, *inform* zamiast *tell*, *require* zamiast *need*, *assist* zamiast *help*, *purchase* zamiast *buy*
       - konstrukcje bezosobowe i strona bierna: *It is often argued that…*
       - bez wykrzykników, emotikonów i slangu
 
@@ -83,7 +83,7 @@ items:
     difficulty: 1
     title: Przydatne zwroty do listu formalnego
     body: |-
-      - *I am writing with regard to / in connection with…*
+      - *I am writing with regard to / with reference to / in connection with…*
       - *I am writing to express my concern about…*
       - *I would like to draw your attention to…*
       - *I would be grateful if you could…*
@@ -91,6 +91,7 @@ items:
 
   - id: ang-wyp-008
     cke: WP.5
+    info: ang-wyp-004
     type: mcq
     difficulty: 1
     question: "Jaką formułą zakończysz list formalny, który zaczyna się od *Dear Sir or Madam*? (konwencja brytyjska)"
@@ -104,6 +105,7 @@ items:
 
   - id: ang-wyp-009
     cke: WP.1
+    info: ang-wyp-001
     type: mcq
     difficulty: 1
     question: "Która forma NIE należy do form wypowiedzi pisemnej na poziomie rozszerzonym (formuła 2023)?"
@@ -117,6 +119,7 @@ items:
 
   - id: ang-wyp-010
     cke: WP.1
+    info: ang-wyp-001
     type: mcq
     difficulty: 1
     question: "Jaka jest wymagana długość wypowiedzi pisemnej na poziomie rozszerzonym?"
@@ -130,6 +133,7 @@ items:
 
   - id: ang-wyp-011
     cke: V.13
+    info: ang-wyp-007
     type: mcq
     difficulty: 1
     question: "Który zwrot najlepiej pasuje do listu formalnego?"
@@ -143,6 +147,7 @@ items:
 
   - id: ang-wyp-012
     cke: WP.3
+    info: ang-wyp-002
     type: mcq
     difficulty: 2
     question: "Które zdanie jest dobrą tezą rozprawki typu „za i przeciw” o mundurkach szkolnych?"
@@ -156,6 +161,7 @@ items:
 
   - id: ang-wyp-013
     cke: V.13
+    info: ang-wyp-005
     type: tf
     difficulty: 1
     statement: "W liście formalnym dopuszczalne są formy skrócone, np. *I'm* i *don't*."
@@ -164,6 +170,7 @@ items:
 
   - id: ang-wyp-014
     cke: WP.3
+    info: ang-wyp-002
     type: tf
     difficulty: 2
     statement: "W rozprawce teza powinna zapowiadać, czy autor przedstawi swoją opinię, czy argumenty za i przeciw."
@@ -172,6 +179,7 @@ items:
 
   - id: ang-wyp-015
     cke: WP.5
+    info: ang-wyp-004
     type: flashcard
     difficulty: 1
     front: "Yours faithfully vs Yours sincerely"
@@ -179,6 +187,7 @@ items:
 
   - id: ang-wyp-016
     cke: G.PI.1
+    info: ang-wyp-007
     type: cloze
     difficulty: 1
     text: "I look forward [[to hearing]] from you."
@@ -186,6 +195,7 @@ items:
 
   - id: ang-wyp-017
     cke: V.13
+    info: ang-wyp-007
     type: cloze
     difficulty: 1
     text: "I would be [[grateful|thankful]] if you could reply as soon as possible. (wdzięczny)"
@@ -193,6 +203,7 @@ items:
 
   - id: ang-wyp-018
     cke: V.13
+    info: ang-wyp-007
     type: cloze
     difficulty: 2
     text: "I am writing with [[regard|reference|respect]] to your article about the new shopping centre."
@@ -200,6 +211,7 @@ items:
 
   - id: ang-wyp-019
     cke: V.13
+    info: ang-wyp-005
     type: pairs
     difficulty: 2
     prompt: Dopasuj słowo potoczne do formalnego odpowiednika
@@ -213,6 +225,7 @@ items:
 
   - id: ang-wyp-020
     cke: WP.5
+    info: ang-wyp-004
     type: order
     difficulty: 1
     prompt: Ułóż elementy listu formalnego we właściwej kolejności
@@ -226,6 +239,7 @@ items:
 
   - id: ang-wyp-021
     cke: WP.4
+    info: ang-wyp-003
     type: mcq
     difficulty: 1
     question: "Który element jest charakterystyczny dla artykułu publicystycznego, a nie dla listu formalnego?"
@@ -236,3 +250,93 @@ items:
       - formuła pożegnalna przed podpisem
     answer: 0
     explanation: "Artykuł ma tytuł i wstęp zachęcający do lektury (fakt, anegdota, pytanie). Zwrot do adresata, cel pisania na wstępie i formuła pożegnalna to elementy listu formalnego."
+
+  - id: ang-wyp-022
+    cke: WP.2
+    type: card
+    difficulty: 1
+    title: Kryteria oceny wypowiedzi pisemnej
+    body: |-
+      Za wypowiedź na poziomie rozszerzonym można dostać **13 punktów**:
+
+      - zgodność z poleceniem: 0–5 pkt
+      - spójność i logika wypowiedzi: 0–2 pkt
+      - zakres środków językowych: 0–3 pkt
+      - poprawność środków językowych: 0–3 pkt
+
+  - id: ang-wyp-023
+    cke: WP.8
+    type: card
+    difficulty: 2
+    title: Liczenie wyrazów i progi
+    body: |-
+      - Liczy się wyrazy oddzielone spacją; formy skrócone (*don't, can't*) i wyrazy z dywizem to **jeden** wyraz; podpisu nie liczy się.
+      - Wypowiedź krótsza niż **160 wyrazów** jest oceniana tylko w kryterium zgodności z poleceniem.
+      - 0 pkt za zgodność z poleceniem oznacza 0 pkt we wszystkich kryteriach; 1 pkt oznacza najwyżej po 1 pkt w pozostałych.
+
+  - id: ang-wyp-024
+    cke: WP.7
+    type: card
+    difficulty: 2
+    title: Zakres środków językowych
+    body: |-
+      W kryterium zakresu ocenia się zróżnicowanie i precyzję słownictwa oraz struktur gramatycznych.
+
+      Warto unikać wyrazów bardzo pospolitych, takich jak *nice, great, interesting*, i zastępować je precyzyjnymi (np. *rewarding, remarkable, thought-provoking*).
+
+      Rażące lub liczne uchybienia w stosowności lub jednolitości stylu obniżają ocenę zakresu o 1 punkt.
+
+  - id: ang-wyp-025
+    cke: V.8
+    info: ang-wyp-006
+    type: mcq
+    difficulty: 1
+    question: "Który zwrot najlepiej rozpoczyna zakończenie rozprawki?"
+    options:
+      - All things considered,
+      - Another argument in favour of this is
+      - For instance,
+      - On the other hand,
+    answer: 0
+    explanation: "*All things considered / To sum up / Taking everything into account* wprowadzają podsumowanie. Pozostałe zwroty dodają argument, przykład albo kontrargument."
+
+  - id: ang-wyp-026
+    cke: WP.2
+    info: ang-wyp-022
+    type: mcq
+    difficulty: 2
+    question: "Za które kryterium można dostać najwięcej punktów w wypowiedzi pisemnej na poziomie rozszerzonym?"
+    options:
+      - zgodność z poleceniem
+      - spójność i logika wypowiedzi
+      - zakres środków językowych
+      - poprawność środków językowych
+    answer: 0
+    explanation: "Zgodność z poleceniem: do 5 pkt; zakres i poprawność środków językowych: po 3 pkt; spójność i logika: 2 pkt."
+
+  - id: ang-wyp-027
+    cke: WP.8
+    info: ang-wyp-023
+    type: tf
+    difficulty: 2
+    statement: "Jeśli wypowiedź ma mniej niż 160 wyrazów, ocenia się ją wyłącznie w kryterium zgodności z poleceniem."
+    answer: true
+    explanation: "Tak stanowią zasady oceniania: przy mniej niż 160 wyrazach pozostałych kryteriów się nie przyznaje."
+
+  - id: ang-wyp-028
+    cke: WP.8
+    info: ang-wyp-023
+    type: tf
+    difficulty: 1
+    statement: "Forma skrócona *don't* liczy się jako dwa wyrazy."
+    answer: false
+    explanation: "Formy skrócone (*don't, can't*) i wyrazy łączone dywizem liczy się jako jeden wyraz."
+
+  - id: ang-wyp-029
+    cke: WP.7
+    info: ang-wyp-024
+    type: tf
+    difficulty: 1
+    statement: "Częste używanie słów *nice, great* i *interesting* podnosi ocenę zakresu środków językowych."
+    answer: false
+    explanation: "Zakres ocenia różnorodność i precyzję słownictwa; wyrazy o wysokim stopniu pospolitości (*nice, great, interesting*) warto zastępować precyzyjniejszymi."

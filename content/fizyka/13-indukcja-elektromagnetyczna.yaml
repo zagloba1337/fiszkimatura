@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Indukcja elektromagnetyczna, prąd przemienny, transformator, fale EM.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-indukcja
 subject: fizyka
 title: Indukcja elektromagnetyczna i prąd przemienny
@@ -17,9 +18,32 @@ items:
       - $\Phi$ (duże fi): strumień pola magnetycznego [Wb = T·m²]
       - $B$: indukcja magnetyczna [T]
       - $S$: pole powierzchni [m²]
-      - $\alpha$: kąt między $\vec B$ a prostą **prostopadłą** do powierzchni (w tablicach: kąt między wektorem $\vec S$ a $\vec B$)
+      - $\alpha$: kąt między $\vec B$ a prostą **prostopadłą** do powierzchni (nie kąt między liniami pola a płaszczyzną)
 
-      Strumień jest największy, gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy, gdy biegną równolegle do niej.
+      Strumień jest największy ($\Phi = BS$), gdy linie pola przechodzą prostopadle przez powierzchnię, a zerowy, gdy biegną równolegle do niej.
+
+  - id: fiz-ind-022
+    type: tf
+    cke: IX.9
+    info: fiz-ind-001
+    difficulty: 2
+    statement: We wzorze $\Phi = BS\cos\alpha$ kąt $\alpha$ to kąt między liniami pola a płaszczyzną ramki.
+    answer: false
+    explanation: 'To kąt między $\vec B$ a prostą prostopadłą do powierzchni. Gdy linie pola są prostopadłe do płaszczyzny ramki, $\alpha = 0$ i strumień jest największy, równy $BS$.'
+
+  - id: fiz-ind-028
+    type: mcq
+    cke: IX.9
+    info: fiz-ind-001
+    difficulty: 1
+    question: Któremu wyrażeniu jest równy 1 weber, jednostka strumienia pola magnetycznego?
+    options:
+      - 1 T·m²
+      - 1 T/m²
+      - 1 T·m
+      - 1 T/m
+    answer: 0
+    explanation: 'Strumień to iloczyn indukcji [T] i pola powierzchni [m²], więc $1\,\mathrm{Wb} = 1\,\mathrm{T\cdot m^2}$.'
 
   - id: fiz-ind-002
     type: card
@@ -27,9 +51,32 @@ items:
     difficulty: 1
     title: Zjawisko indukcji elektromagnetycznej
     body: |-
-      Gdy zmienia się strumień pola magnetycznego przez obwód, powstaje w nim siła elektromotoryczna indukcji, a w obwodzie zamkniętym płynie prąd indukcyjny.
+      Gdy zmienia się strumień pola magnetycznego przez obwód, powstaje w nim siła elektromotoryczna indukcji, a w obwodzie zamkniętym płynie prąd indukcyjny. Przy stałym strumieniu, nawet dużym, prąd nie płynie.
 
       Strumień można zmienić np. przez ruch magnesu względem zwojnicy, zmianę natężenia prądu w pobliskim elektromagnesie lub obrót ramki w polu.
+
+  - id: fiz-ind-009
+    type: mcq
+    cke: IX.10
+    info: fiz-ind-002
+    difficulty: 2
+    question: Zwojnicę podłączono do czułego amperomierza. W której sytuacji amperomierz wskaże prąd?
+    options:
+      - Gdy magnes porusza się względem zwojnicy
+      - Gdy silny magnes spoczywa wewnątrz zwojnicy
+      - Tylko gdy magnes jest bardzo silny, nawet nieruchomy
+      - Zawsze, gdy magnes znajduje się w pobliżu
+    answer: 0
+    explanation: Prąd indukcyjny płynie tylko podczas zmiany strumienia. Nieruchomy magnes, nawet silny, daje stały strumień.
+
+  - id: fiz-ind-029
+    type: tf
+    cke: IX.15
+    info: fiz-ind-002
+    difficulty: 2
+    statement: W zwojnicy leżącej obok nieruchomego elektromagnesu indukuje się prąd, gdy zmienia się natężenie prądu w elektromagnesie.
+    answer: true
+    explanation: 'Zmiana natężenia prądu w elektromagnesie zmienia jego pole, a więc strumień przez zwojnicę. Ruch nie jest potrzebny.'
 
   - id: fiz-ind-003
     type: card
@@ -41,7 +88,35 @@ items:
       $$\mathcal E = -\frac{\Delta\Phi}{\Delta t}$$
       gdzie $\mathcal E$ to SEM indukcji [V], a $\Delta\Phi$ to zmiana strumienia [Wb] w czasie $\Delta t$ [s]. Dla zwojnicy o $N$ zwojach SEM jest $N$ razy większa. Znak minus wyraża regułę Lenza.
 
-      Liczy się **szybkość zmian** strumienia, a nie jego wartość.
+      Liczy się **szybkość zmian** strumienia, a nie jego wartość: ta sama zmiana strumienia w krótszym czasie daje większą SEM.
+
+  - id: fiz-ind-019
+    type: mcq
+    cke: IX.11
+    info: fiz-ind-003
+    difficulty: 1
+    question: Co oznacza symbol $\Phi$ we wzorze $\mathcal E = -\dfrac{\Delta\Phi}{\Delta t}$?
+    options:
+      - Strumień pola magnetycznego, w Wb
+      - Indukcję magnetyczną, w T
+      - Fazę napięcia przemiennego, w radianach
+      - Pole powierzchni obwodu, w m²
+    answer: 0
+    explanation: 'Duże $\Phi$ to strumień pola magnetycznego, a $\Delta\Phi$ jego zmiana. Indukcję oznacza $B$, a pole powierzchni $S$.'
+
+  - id: fiz-ind-030
+    type: mcq
+    cke: IX.11
+    info: fiz-ind-003
+    difficulty: 2
+    question: Magnes wsunięto do zwojnicy na tę samą głębokość, ale 2 razy szybciej. Jak zmieniła się średnia SEM indukcji?
+    options:
+      - Wzrosła 2 razy
+      - Nie zmieniła się, bo zmiana strumienia jest taka sama
+      - Wzrosła 4 razy
+      - Zmalała 2 razy
+    answer: 0
+    explanation: 'Ta sama zmiana strumienia $\Delta\Phi$ zachodzi w 2 razy krótszym czasie, a SEM to $\Delta\Phi/\Delta t$.'
 
   - id: fiz-ind-004
     type: card
@@ -51,68 +126,12 @@ items:
     body: |-
       Prąd indukcyjny ma taki kierunek, że wytworzone przez niego pole magnetyczne **przeciwdziała zmianie strumienia**, która ten prąd wywołała.
 
-      Zbliżany magnes jest odpychany, a oddalany przyciągany. Trzeba więc wykonać pracę, by wytworzyć prąd; reguła Lenza wynika z zasady zachowania energii.
-
-  - id: fiz-ind-005
-    type: card
-    cke: IX.10
-    difficulty: 2
-    title: Prądnica
-    body: |-
-      Ramka (zwojnica) obraca się w polu magnetycznym, więc zmienia się strumień przez nią i indukuje się zmienna SEM:
-      $$\mathcal E = N B S \omega \sin(\omega t)$$
-      gdzie $N$ to liczba zwojów ramki, $B$ to indukcja [T], $S$ to pole powierzchni ramki [m²], $\omega$ to prędkość kątowa obrotu ramki [rad/s], a $t$ to czas [s]. Amplituda SEM: $\mathcal E_0 = NBS\omega$. Prądnica zamienia energię mechaniczną na elektryczną i wytwarza prąd przemienny.
-
-  - id: fiz-ind-006
-    type: card
-    cke: IX.12
-    difficulty: 2
-    title: Prąd przemienny i wartości skuteczne
-    body: |-
-      Wartość skuteczna to wartość prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc. Dla przebiegu sinusoidalnego:
-      $$U_{sk} = \frac{U_0}{\sqrt2}, \qquad I_{sk} = \frac{I_0}{\sqrt2}$$
-      ($U_0$, $I_0$ to amplitudy, czyli wartości maksymalne napięcia i natężenia.)
-      Napięcie sieci 230 V to wartość skuteczna; amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
-
-  - id: fiz-ind-007
-    type: card
-    cke: IX.13
-    difficulty: 2
-    title: Transformator
-    body: |-
-      Dwie zwojnice na wspólnym rdzeniu ferromagnetycznym. Zmienny prąd w uzwojeniu pierwotnym wywołuje zmienny strumień, który indukuje napięcie we wtórnym. Działa tylko przy prądzie **przemiennym**.
-
-      Transformator idealny:
-      $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad U_1 I_1 = U_2 I_2$$
-      ($N_1$, $N_2$ to liczby zwojów uzwojenia pierwotnego i wtórnego; $U$, $I$ to napięcia i natężenia w uzwojeniach.) Ile razy rośnie napięcie, tyle razy maleje natężenie.
-      Energię przesyła się pod wysokim napięciem, bo mniejszy prąd oznacza mniejsze straty ciepła w liniach.
-
-  - id: fiz-ind-008
-    type: card
-    cke: IX.14
-    difficulty: 2
-    title: Fale elektromagnetyczne
-    body: |-
-      Zmienne pole magnetyczne wytwarza pole elektryczne, a zmienne pole elektryczne wytwarza pole magnetyczne. Wzajemnie się podtrzymując, rozchodzą się jako **fala elektromagnetyczna**, także w próżni, z prędkością $c$.
-
-      Wektory $\vec E$ i $\vec B$ są prostopadłe do siebie i do kierunku rozchodzenia się fali, więc fala jest poprzeczna.
-
-  - id: fiz-ind-009
-    type: mcq
-    cke: IX.10
-    difficulty: 2
-    question: Zwojnicę podłączono do czułego amperomierza. W której sytuacji amperomierz wskaże prąd?
-    options:
-      - Gdy magnes porusza się względem zwojnicy
-      - Gdy silny magnes spoczywa wewnątrz zwojnicy
-      - Tylko gdy magnes jest bardzo silny, nawet nieruchomy
-      - Zawsze, gdy magnes znajduje się w pobliżu
-    answer: 0
-    explanation: Prąd indukcyjny płynie tylko podczas zmiany strumienia. Nieruchomy magnes, nawet silny, daje stały strumień.
+      Zbliżany magnes jest odpychany przez obwód, a oddalany przyciągany. Trzeba więc wykonać pracę, by wytworzyć prąd; reguła Lenza wynika z zasady zachowania energii.
 
   - id: fiz-ind-010
     type: mcq
     cke: IX.10
+    info: fiz-ind-004
     difficulty: 2
     question: Do zawieszonego aluminiowego pierścienia szybko zbliżamy biegun N magnesu. Jak zachowa się pierścień?
     options:
@@ -123,97 +142,38 @@ items:
     answer: 0
     explanation: 'Zgodnie z regułą Lenza prąd indukowany w pierścieniu wytwarza pole przeciwdziałające wzrostowi strumienia: od strony magnesu powstaje biegun N i pierścień jest odpychany.'
 
-  - id: fiz-ind-011
-    type: mcq
-    cke: IX.13
-    difficulty: 3
-    question: Uzwojenie pierwotne transformatora podłączono do baterii. Jakie napięcie jest na uzwojeniu wtórnym, gdy prąd w uzwojeniu pierwotnym już się ustalił?
-    options:
-      - Zero (poza krótkimi chwilami włączania i wyłączania)
-      - Napięcie baterii pomnożone przez $N_2/N_1$
-      - Napięcie równe napięciu baterii
-      - Napięcie dwa razy większe od napięcia baterii
-    answer: 0
-    explanation: Prąd stały daje stały strumień, a SEM indukuje się tylko przy zmianach strumienia.
-
-  - id: fiz-ind-012
-    type: mcq
-    cke: IX.13
-    difficulty: 2
-    question: Dlaczego energię elektryczną przesyła się liniami wysokiego napięcia?
-    options:
-      - Przy tej samej mocy płynie mniejszy prąd, więc straty ciepła w przewodach są mniejsze
-      - Przy wysokim napięciu prąd płynie szybciej
-      - Wysokie napięcie zmniejsza opór przewodów
-      - Przy tej samej mocy płynie większy prąd, więc linia przesyła więcej energii
-    answer: 0
-    explanation: 'Moc przesyłana $P = UI$, a straty w liniach $I^2R$. Zwiększając napięcie, zmniejszamy natężenie i straty.'
-
-  - id: fiz-ind-013
-    type: tf
-    cke: IX.13
-    difficulty: 2
-    statement: Transformator podwyższający napięcie zwiększa też moc dostarczaną do odbiornika.
-    answer: false
-    explanation: Transformator nie wytwarza energii. Napięcie rośnie, ale natężenie prądu maleje; w idealnym transformatorze moc wtórna jest równa pierwotnej, a w rzeczywistym mniejsza.
-
   - id: fiz-ind-014
     type: tf
     cke: IX.10
+    info: fiz-ind-004
     difficulty: 2
     statement: Reguła Lenza jest konsekwencją zasady zachowania energii.
     answer: true
     explanation: Gdyby prąd indukcyjny wspomagał zmianę strumienia, energia elektryczna powstawałaby bez pracy, co przeczy zasadzie zachowania energii.
 
-  - id: fiz-ind-015
-    type: tf
-    cke: IX.12
-    difficulty: 1
-    statement: Napięcie 230 V w domowym gniazdku to amplituda napięcia sieci.
-    answer: false
-    explanation: To wartość skuteczna. Amplituda jest $\sqrt2$ razy większa i wynosi ok. 325 V.
-
-  - id: fiz-ind-016
-    type: tf
-    cke: IX.14
-    difficulty: 3
-    statement: W fali elektromagnetycznej wektory $\vec E$ i $\vec B$ są równoległe do kierunku rozchodzenia się fali.
-    answer: false
-    explanation: Oba są prostopadłe do kierunku rozchodzenia się fali i do siebie nawzajem, więc fala elektromagnetyczna jest poprzeczna.
-
   - id: fiz-ind-017
     type: cloze
     cke: IX.10
+    info: fiz-ind-004
     difficulty: 2
     text: 'Prąd indukcyjny ma taki kierunek, że jego pole magnetyczne [[przeciwdziała|przeciwstawia się]] zmianie strumienia, która go wywołała.'
 
-  - id: fiz-ind-018
-    type: pairs
+  - id: fiz-ind-005
+    type: card
     cke: IX.10
-    difficulty: 1
-    prompt: Dopasuj urządzenie do jego funkcji
-    pairs:
-      - [Prądnica, Zamienia energię mechaniczną na elektryczną]
-      - [Silnik elektryczny, Zamienia energię elektryczną na mechaniczną]
-      - [Transformator, Zmienia wartość napięcia przemiennego]
-      - [Prostownik z diodami, Zamienia prąd przemienny na jednokierunkowy]
+    difficulty: 2
+    title: Prądnica
+    body: |-
+      Ramka (zwojnica) obraca się w polu magnetycznym, więc zmienia się strumień przez nią i indukuje się zmienna SEM:
+      $$\mathcal E = N B S \omega \sin(\omega t)$$
+      gdzie $N$ to liczba zwojów ramki, $B$ to indukcja [T], $S$ to pole powierzchni ramki [m²], $\omega$ to prędkość kątowa obrotu ramki [rad/s], a $t$ to czas [s]. Amplituda SEM $\mathcal E_0 = NBS\omega$ rośnie proporcjonalnie do szybkości obrotu.
 
-  - id: fiz-ind-019
-    type: mcq
-    cke: IX.11
-    difficulty: 1
-    question: Co oznacza symbol $\Phi$ we wzorze $\mathcal E = -\dfrac{\Delta\Phi}{\Delta t}$?
-    options:
-      - Strumień pola magnetycznego, w Wb
-      - Indukcję magnetyczną, w T
-      - Fazę napięcia przemiennego, w radianach
-      - Pole powierzchni obwodu, w m²
-    answer: 0
-    explanation: 'Duże $\Phi$ to strumień, $\Phi = BS\cos\alpha$, który łączy w sobie indukcję i pole powierzchni. Faza oznaczana jest małą literą $\varphi$.'
+      Prądnica zamienia **energię mechaniczną na elektryczną** i wytwarza prąd przemienny.
 
   - id: fiz-ind-020
     type: mcq
     cke: IX.10
+    info: fiz-ind-005
     difficulty: 2
     question: Co oznacza symbol $\omega$ we wzorze na SEM prądnicy $\mathcal E = NBS\omega\sin(\omega t)$?
     options:
@@ -224,25 +184,216 @@ items:
     answer: 0
     explanation: '$\omega = 2\pi f$, gdzie $f$ to liczba obrotów na sekundę (i częstotliwość prądu). Kąt obrotu ramki to $\omega t$, a okres $T = 2\pi/\omega$.'
 
+  - id: fiz-ind-018
+    type: mcq
+    cke: IX.10
+    info: fiz-ind-005
+    difficulty: 1
+    question: Jaką przemianę energii realizuje prądnica?
+    options:
+      - Energii mechanicznej w elektryczną
+      - Energii elektrycznej w mechaniczną
+      - Energii elektrycznej w elektryczną o innym napięciu
+      - Energii chemicznej w elektryczną
+    answer: 0
+    explanation: 'Praca wykonana przy obracaniu ramki zamienia się w energię prądu indukcyjnego. Odwrotną przemianę realizuje silnik, zmianę napięcia transformator, a energię chemiczną zamienia ogniwo.'
+
+  - id: fiz-ind-031
+    type: tf
+    cke: IX.10
+    info: fiz-ind-005
+    difficulty: 2
+    statement: Gdy ramka prądnicy obraca się 2 razy szybciej, amplituda indukowanej SEM wzrasta 2 razy.
+    answer: true
+    explanation: 'Amplituda SEM $\mathcal E_0 = NBS\omega$ jest proporcjonalna do prędkości kątowej ramki.'
+
+  - id: fiz-ind-006
+    type: card
+    cke: IX.12
+    difficulty: 2
+    title: Prąd przemienny i wartości skuteczne
+    body: |-
+      Wartość skuteczna to wartość prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc. Dla przebiegu sinusoidalnego:
+      $$U_{sk} = \frac{U_0}{\sqrt2}, \qquad I_{sk} = \frac{I_0}{\sqrt2}$$
+      gdzie $U_0$, $I_0$ to amplitudy, czyli największe wartości napięcia i natężenia.
+
+      Napięcie sieci 230 V to wartość skuteczna; amplituda wynosi ok. 325 V. Częstotliwość sieci w Polsce: 50 Hz.
+
+  - id: fiz-ind-015
+    type: tf
+    cke: IX.12
+    info: fiz-ind-006
+    difficulty: 1
+    statement: Napięcie 230 V w domowym gniazdku to amplituda napięcia sieci.
+    answer: false
+    explanation: To wartość skuteczna. Amplituda jest $\sqrt2$ razy większa i wynosi ok. 325 V.
+
   - id: fiz-ind-021
     type: tf
     cke: IX.12
+    info: fiz-ind-006
     difficulty: 1
     statement: Symbol $U_0$ we wzorze $U_{sk} = U_0/\sqrt2$ oznacza amplitudę, czyli największą wartość napięcia przemiennego.
     answer: true
     explanation: 'Dla sieci 230 V: $U_{sk} = 230\,\mathrm{V}$, a $U_0 = 230\,\mathrm{V}\cdot\sqrt2 \approx 325\,\mathrm{V}$.'
 
-  - id: fiz-ind-022
-    type: tf
-    cke: IX.9
+  - id: fiz-ind-032
+    type: mcq
+    cke: IX.12
+    info: fiz-ind-006
     difficulty: 2
-    statement: We wzorze $\Phi = BS\cos\alpha$ kąt $\alpha$ to kąt między liniami pola a płaszczyzną ramki.
+    question: Co oznacza natężenie skuteczne prądu przemiennego?
+    options:
+      - Natężenie prądu stałego, który w tym samym oporniku wydziela taką samą średnią moc
+      - Największą wartość natężenia prądu przemiennego
+      - Średnią arytmetyczną natężenia w ciągu jednego okresu
+      - Natężenie prądu w chwili, gdy napięcie jest równe zeru
+    answer: 0
+    explanation: 'Wartość skuteczna jest zdefiniowana przez równoważność cieplną. Największa wartość to amplituda, a średnia natężenia sinusoidalnego w okresie wynosi zero.'
+
+  - id: fiz-ind-007
+    type: card
+    cke: IX.13
+    difficulty: 2
+    title: Zasada działania transformatora
+    body: |-
+      Transformator to dwie zwojnice (uzwojenie pierwotne i wtórne) na wspólnym rdzeniu ferromagnetycznym. Zmienny prąd w uzwojeniu pierwotnym wywołuje zmienny strumień w rdzeniu, który indukuje napięcie w uzwojeniu wtórnym.
+
+      Działa tylko przy prądzie **przemiennym**. Prąd stały daje stały strumień, więc po ustaleniu się prądu napięcie wtórne jest zerowe.
+
+  - id: fiz-ind-011
+    type: mcq
+    cke: IX.13
+    info: fiz-ind-007
+    difficulty: 3
+    question: Uzwojenie pierwotne transformatora podłączono do baterii. Jakie napięcie jest na uzwojeniu wtórnym, gdy prąd w uzwojeniu pierwotnym już się ustalił?
+    options:
+      - Zero (poza krótkimi chwilami włączania i wyłączania)
+      - Napięcie baterii pomnożone przez $N_2/N_1$
+      - Napięcie równe napięciu baterii
+      - Napięcie dwa razy większe od napięcia baterii
+    answer: 0
+    explanation: Prąd stały daje stały strumień, a SEM indukuje się tylko przy zmianach strumienia.
+
+  - id: fiz-ind-025
+    type: card
+    cke: IX.13
+    difficulty: 2
+    title: Przekładnia transformatora
+    body: |-
+      W uproszczonym modelu (transformator idealny):
+      $$\frac{U_2}{U_1} = \frac{N_2}{N_1}, \qquad U_1 I_1 = U_2 I_2$$
+      gdzie $N_1$, $N_2$ to liczby zwojów uzwojenia pierwotnego i wtórnego, $U_1$, $U_2$ to napięcia [V], a $I_1$, $I_2$ to natężenia prądów [A] w tych uzwojeniach.
+
+      Ile razy rośnie napięcie, tyle razy maleje natężenie. Transformator nie wytwarza energii: moc wtórna jest równa pierwotnej (w rzeczywistym transformatorze mniejsza).
+
+  - id: fiz-ind-013
+    type: tf
+    cke: IX.13
+    info: fiz-ind-025
+    difficulty: 2
+    statement: Transformator podwyższający napięcie zwiększa też moc dostarczaną do odbiornika.
     answer: false
-    explanation: 'To kąt między $\vec B$ a prostą prostopadłą do powierzchni. Gdy linie pola są prostopadłe do płaszczyzny ramki, $\alpha = 0$ i strumień jest największy, równy $BS$.'
+    explanation: Transformator nie wytwarza energii. Napięcie rośnie, ale natężenie prądu maleje; w idealnym transformatorze moc wtórna jest równa pierwotnej, a w rzeczywistym mniejsza.
+
+  - id: fiz-ind-033
+    type: mcq
+    cke: IX.13
+    info: fiz-ind-025
+    difficulty: 2
+    question: Uzwojenie wtórne idealnego transformatora ma 10 razy więcej zwojów niż pierwotne. Jak napięcie i natężenie prądu w uzwojeniu wtórnym mają się do wartości w pierwotnym?
+    options:
+      - Napięcie 10 razy większe, natężenie 10 razy mniejsze
+      - Napięcie i natężenie 10 razy większe
+      - Napięcie 10 razy mniejsze, natężenie 10 razy większe
+      - Napięcie 10 razy większe, natężenie bez zmian
+    answer: 0
+    explanation: '$U_2/U_1 = N_2/N_1 = 10$, a z równości mocy $U_1I_1 = U_2I_2$ natężenie maleje tyle razy, ile rośnie napięcie.'
+
+  - id: fiz-ind-026
+    type: card
+    cke: IX.13
+    difficulty: 2
+    title: Przesył energii i transformatory
+    body: |-
+      Moc przesyłana linią to $P = UI$, a moc tracona na ciepło w przewodach to $I^2R$ ($R$ to opór przewodów).
+
+      Dlatego przy elektrowni transformator podwyższa napięcie: przy tej samej mocy płynie mniejszy prąd, więc straty są mniejsze. Przy odbiorcach transformatory obniżają napięcie do wartości sieci domowej.
+
+  - id: fiz-ind-012
+    type: mcq
+    cke: IX.13
+    info: fiz-ind-026
+    difficulty: 2
+    question: Dlaczego energię elektryczną przesyła się liniami wysokiego napięcia?
+    options:
+      - Przy tej samej mocy płynie mniejszy prąd, więc straty ciepła w przewodach są mniejsze
+      - Przy wysokim napięciu prąd płynie szybciej
+      - Wysokie napięcie zmniejsza opór przewodów
+      - Przy tej samej mocy płynie większy prąd, więc linia przesyła więcej energii
+    answer: 0
+    explanation: 'Moc przesyłana $P = UI$, a straty w liniach $I^2R$. Zwiększając napięcie, zmniejszamy natężenie i straty.'
+
+  - id: fiz-ind-034
+    type: tf
+    cke: IX.13
+    info: fiz-ind-026
+    difficulty: 2
+    statement: Przy przesyle tej samej mocy dwukrotne zwiększenie napięcia linii zmniejsza straty ciepła w przewodach 4 razy.
+    answer: true
+    explanation: 'Natężenie maleje 2 razy ($I = P/U$), a straty $I^2R$ zależą od kwadratu natężenia.'
+
+  - id: fiz-ind-008
+    type: card
+    cke: IX.14
+    difficulty: 2
+    title: Fale elektromagnetyczne
+    body: |-
+      Zmienne pole magnetyczne wytwarza pole elektryczne, a zmienne pole elektryczne wytwarza pole magnetyczne. Wzajemnie się podtrzymując, rozchodzą się jako **fala elektromagnetyczna**, także w próżni (nie potrzebuje ośrodka), z prędkością światła $c$.
+
+      Wektory $\vec E$ i $\vec B$ są prostopadłe do siebie i do kierunku rozchodzenia się fali, więc fala jest poprzeczna.
+
+  - id: fiz-ind-016
+    type: tf
+    cke: IX.14
+    info: fiz-ind-008
+    difficulty: 3
+    statement: W fali elektromagnetycznej wektory $\vec E$ i $\vec B$ są równoległe do kierunku rozchodzenia się fali.
+    answer: false
+    explanation: Oba są prostopadłe do kierunku rozchodzenia się fali i do siebie nawzajem, więc fala elektromagnetyczna jest poprzeczna.
+
+  - id: fiz-ind-035
+    type: mcq
+    cke: IX.14
+    info: fiz-ind-008
+    difficulty: 2
+    question: Co wytwarza pole magnetyczne w rozchodzącej się fali elektromagnetycznej?
+    options:
+      - Zmienne pole elektryczne
+      - Stałe pole elektryczne
+      - Ośrodek, w którym biegnie fala
+      - Nieruchome ładunki elektryczne
+    answer: 0
+    explanation: 'Zmienne pole elektryczne wytwarza pole magnetyczne i odwrotnie; dzięki temu fala biegnie także w próżni, bez ośrodka.'
+
+  - id: fiz-ind-027
+    type: card
+    cke: IX.11
+    difficulty: 1
+    title: Oznaczenia w indukcji i prądzie przemiennym
+    body: |-
+      - $\Phi$ (duże fi): strumień pola magnetycznego [Wb]
+      - $\mathcal E$: siła elektromotoryczna indukcji [V]
+      - $U_{sk}$: napięcie skuteczne [V]; $U_0$: amplituda napięcia [V]
+      - $N_1$, $N_2$: liczby zwojów uzwojeń pierwotnego i wtórnego
+      - $S$: pole powierzchni ramki [m²]
+
+      Małe $\varphi$ to faza drgań lub fali [rad], np. $\varphi_0$ to faza początkowa w $x(t) = A\sin(\omega t + \varphi_0)$.
 
   - id: fiz-ind-023
     type: pairs
     cke: IX.11
+    info: fiz-ind-027
     difficulty: 2
     prompt: Dopasuj symbol do wielkości i jej jednostki
     pairs:
@@ -256,6 +407,7 @@ items:
   - id: fiz-ind-024
     type: flashcard
     cke: IX.9
+    info: fiz-ind-027
     difficulty: 2
     front: $\Phi$ czy $\varphi$?
     back: 'Duże $\Phi$ to strumień pola magnetycznego [Wb], np. $\mathcal E = -\Delta\Phi/\Delta t$. Małe $\varphi$ to faza drgań lub fali [rad], np. $\varphi_0$ to faza początkowa w $x(t) = A\sin(\omega t + \varphi_0)$.'

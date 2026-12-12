@@ -13,9 +13,9 @@ items:
     body: |-
       Same wzory są na karcie; na maturze liczy się rozpoznanie ich „od tyłu”: $x^2 - 6x + 9$ to $(x-3)^2$, a $x^2 - 5$ to $(x-\sqrt{5})(x+\sqrt{5})$.
 
-      Suma kwadratów $x^2 + c$ przy $c > 0$ nie rozkłada się na czynniki liniowe o współczynnikach rzeczywistych.
+      Rozkład od razu pokazuje pierwiastki: $(x-3)^2$ ma jeden pierwiastek $3$, a $(x-\sqrt{5})(x+\sqrt{5})$ dwa: $\pm\sqrt{5}$.
 
-      Z $(a-b)^2 \ge 0$ wynika nierówność $a^2 + b^2 \ge 2ab$, prawdziwa dla wszystkich $a, b \in \mathbb{R}$; równość zachodzi tylko dla $a = b$.
+      Suma kwadratów $x^2 + c$ przy $c > 0$ nie rozkłada się na czynniki liniowe o współczynnikach rzeczywistych i nie ma pierwiastków rzeczywistych, bo $x^2 + c > 0$.
 
   - id: mat-wyr-002
     type: card
@@ -81,13 +81,16 @@ items:
     body: |-
       Najpierw ustal dziedzinę: wszystkie mianowniki muszą być różne od zera.
 
-      Dodając i odejmując, sprowadzaj do wspólnego mianownika. Skracać wolno tylko przez wspólny **czynnik** licznika i mianownika, nigdy przez składnik.
+      Dodając i odejmując, sprowadzaj do wspólnego mianownika. Nie musi to być iloczyn mianowników: wystarczy ich najmniejsza wspólna wielokrotność, np. dla $\frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3}$ jest to $x^3$.
+
+      Skracać wolno tylko przez wspólny **czynnik** licznika i mianownika, nigdy przez składnik.
 
       Np. $\frac{x^2-1}{x-1} = x+1$, ale tylko dla $x \neq 1$.
 
   - id: mat-wyr-008
     type: mcq
     cke: II.5R
+    info: mat-wyr-002
     difficulty: 1
     question: 'Dlaczego dla liczb rzeczywistych równość $a^3 = b^3$ jest równoważna równości $a = b$?'
     options:
@@ -101,6 +104,7 @@ items:
   - id: mat-wyr-009
     type: mcq
     cke: II.5R
+    info: mat-wyr-006
     difficulty: 1
     question: Ile składników ma rozwinięcie $(a+b)^n$ ze wzoru dwumianowego Newtona?
     options:
@@ -114,6 +118,7 @@ items:
   - id: mat-wyr-010
     type: mcq
     cke: II.4R
+    info: mat-wyr-004
     difficulty: 2
     question: 'Które uzasadnienie równości $\binom{n}{k} = \binom{n}{n-k}$ jest poprawne?'
     options:
@@ -127,6 +132,7 @@ items:
   - id: mat-wyr-011
     type: mcq
     cke: II.5R
+    info: mat-wyr-006
     difficulty: 3
     question: 'Od czego zależy znak składnika zawierającego $a^{n-k}b^k$ w rozwinięciu $(a-b)^n$ (dla $a, b > 0$)?'
     options:
@@ -140,6 +146,7 @@ items:
   - id: mat-wyr-012
     type: mcq
     cke: II.4
+    info: mat-wyr-007
     difficulty: 2
     question: 'Dla jakich $x$ zachodzi równość $\frac{x^2-1}{x-1} = x+1$?'
     options:
@@ -153,6 +160,7 @@ items:
   - id: mat-wyr-013
     type: tf
     cke: II.1
+    info: mat-wyr-021
     difficulty: 1
     statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $a^2 + b^2 \ge 2ab$.'
     answer: true
@@ -161,6 +169,7 @@ items:
   - id: mat-wyr-014
     type: tf
     cke: II.5R
+    info: mat-wyr-003
     difficulty: 2
     statement: 'Wielomian $x^n - 1$ jest podzielny przez $x - 1$ dla każdej liczby całkowitej dodatniej $n$.'
     answer: true
@@ -169,6 +178,7 @@ items:
   - id: mat-wyr-015
     type: tf
     cke: II.4
+    info: mat-wyr-007
     difficulty: 2
     statement: 'Ułamek $\frac{x+2}{x+5}$ można skrócić przez $x$ i otrzymać $\frac{2}{5}$.'
     answer: false
@@ -177,6 +187,7 @@ items:
   - id: mat-wyr-016
     type: tf
     cke: II.5R
+    info: mat-wyr-006
     difficulty: 3
     statement: 'Suma wszystkich współczynników $\binom{n}{0} + \binom{n}{1} + \dots + \binom{n}{n}$ w rozwinięciu $(a+b)^n$ jest równa $2^n$.'
     answer: true
@@ -185,6 +196,7 @@ items:
   - id: mat-wyr-017
     type: flashcard
     cke: II.4R
+    info: mat-wyr-004
     difficulty: 1
     front: 'Co liczy symbol Newtona $\binom{n}{k}$?'
     back: 'Liczbę $k$-elementowych podzbiorów zbioru $n$-elementowego (kombinacji: kolejność wyboru nie ma znaczenia, elementy się nie powtarzają).'
@@ -192,6 +204,7 @@ items:
   - id: mat-wyr-018
     type: flashcard
     cke: II.5R
+    info: mat-wyr-002
     difficulty: 2
     front: 'Ile pierwiastków rzeczywistych ma wielomian $x^3 + 8$ i dlaczego?'
     back: 'Jeden: $-2$. Ze wzoru na sumę sześcianów $x^3 + 8 = (x+2)(x^2 - 2x + 4)$, a trójmian $x^2 - 2x + 4$ ma $\Delta < 0$.'
@@ -199,17 +212,61 @@ items:
   - id: mat-wyr-019
     type: cloze
     cke: II.4R
+    info: mat-wyr-005
     difficulty: 2
     text: 'Każda liczba wewnątrz trójkąta Pascala jest [[sumą]] dwóch liczb stojących bezpośrednio nad nią.'
 
   - id: mat-wyr-020
     type: pairs
     cke: II.1
+    info: mat-wyr-001
     difficulty: 2
     prompt: Dopasuj wielomian do zbioru jego pierwiastków rzeczywistych (rozpoznaj wzór skróconego mnożenia)
     pairs:
       - ['$x^2 - 9$', '$\{-3, 3\}$']
       - ['$x^2 - 6x + 9$', '$\{3\}$']
-      - ['$x^3 + 27$', '$\{-3\}$']
+      - ['$x^2 + 6x + 9$', '$\{-3\}$']
       - ['$x^2 + 9$', '$\varnothing$']
-      - ['$x^3 - 9x$', '$\{-3, 0, 3\}$']
+      - ['$x^2 - 5$', '$\{-\sqrt{5}, \sqrt{5}\}$']
+
+  - id: mat-wyr-021
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: 'Nierówność $a^2 + b^2 \ge 2ab$'
+    body: |-
+      Ze wzoru $(a-b)^2 = a^2 - 2ab + b^2$ i z tego, że kwadrat liczby rzeczywistej jest nieujemny, wynika:
+      $$a^2 + b^2 \ge 2ab \quad \text{dla wszystkich } a, b \in \mathbb{R}$$
+      Równość zachodzi dokładnie wtedy, gdy $(a-b)^2 = 0$, czyli dla $a = b$. To typowy pierwszy krok w dowodach nierówności.
+
+  - id: mat-wyr-022
+    type: tf
+    cke: II.4R
+    info: mat-wyr-005
+    difficulty: 1
+    statement: 'W wierszu trójkąta Pascala o numerze $n$ (licząc wiersze od zera) stoi dokładnie $n$ liczb.'
+    answer: false
+    explanation: 'W wierszu $n$ stoją liczby $\binom{n}{0}, \binom{n}{1}, \dots, \binom{n}{n}$, czyli $n+1$ liczb.'
+
+  - id: mat-wyr-023
+    type: mcq
+    cke: II.6R
+    info: mat-wyr-007
+    difficulty: 2
+    question: 'Jaki jest najprostszy wspólny mianownik przy dodawaniu $\frac{1}{x} + \frac{1}{x^2} + \frac{1}{x^3}$?'
+    options:
+      - '$x^3$'
+      - '$x^6$'
+      - '$x^5$'
+      - '$x + x^2 + x^3$'
+    answer: 0
+    explanation: 'Wspólny mianownik to najmniejsza wspólna wielokrotność mianowników: $x^3$ dzieli się przez $x$ i przez $x^2$. Iloczyn mianowników $x^6$ też by zadziałał, ale niepotrzebnie komplikuje rachunki.'
+
+  - id: mat-wyr-024
+    type: tf
+    cke: II.1
+    info: mat-wyr-021
+    difficulty: 2
+    statement: 'Równość $a^2 + b^2 = 2ab$ zachodzi tylko dla $a = b = 0$.'
+    answer: false
+    explanation: 'Równość jest równoważna $(a-b)^2 = 0$, czyli $a = b$, np. $a = b = 5$: $25 + 25 = 50 = 2 \cdot 25$.'

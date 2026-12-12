@@ -11,7 +11,7 @@ items:
     difficulty: 1
     title: Reguła mnożenia i reguła dodawania
     body: |-
-      **Mnożenia:** jeśli wybór przebiega w etapach i w kolejnych etapach mamy $n_1, n_2, \dots, n_k$ możliwości (niezależnie od tego, co wybrano wcześniej), to wszystkich możliwości jest $n_1 \cdot n_2 \cdot \ldots \cdot n_k$.
+      **Mnożenia:** jeśli wybór przebiega w etapach i w kolejnych etapach mamy $n_1, n_2, \dots, n_k$ możliwości (niezależnie od tego, co wybrano wcześniej), to wszystkich możliwości jest $n_1 \cdot n_2 \cdot \ldots \cdot n_k$. Ograniczenia uwzględniamy w etapie, którego dotyczą, np. pierwsza cyfra liczby nie może być zerem.
 
       **Dodawania:** jeśli dzielimy sytuacje na rozłączne przypadki, liczby możliwości w przypadkach dodajemy. Przypadki nie mogą się nakładać.
 
@@ -46,6 +46,8 @@ items:
 
       Każdy $k$-elementowy podzbiór można uporządkować na $k!$ sposobów, dlatego wariacji bez powtórzeń jest $k!$ razy więcej niż kombinacji.
 
+      Podsumowanie: ustawienie wszystkich elementów to permutacja, wybór z uwzględnieniem kolejności to wariacja (bez powtórzeń albo z powtórzeniami), wybór bez kolejności to kombinacja.
+
   - id: mat-komb-005
     type: card
     cke: XI.2
@@ -59,6 +61,7 @@ items:
   - id: mat-komb-006
     type: mcq
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 1
     question: 'Na płaszczyźnie jest 10 punktów, z których żadne trzy nie są współliniowe. Dlaczego odcinków o końcach w tych punktach jest $\binom{10}{2}$, a nie $10 \cdot 9$?'
     options:
@@ -72,6 +75,7 @@ items:
   - id: mat-komb-007
     type: mcq
     cke: XI.1R
+    info: mat-komb-003
     difficulty: 2
     question: 'Kod PIN składa się z 4 cyfr, które mogą się powtarzać. Który model opisuje liczbę takich kodów?'
     options:
@@ -85,6 +89,7 @@ items:
   - id: mat-komb-008
     type: mcq
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 2
     question: 'Wybór 3-osobowej delegacji (bez podziału na funkcje) z klasy liczącej 25 osób opisują:'
     options:
@@ -98,6 +103,7 @@ items:
   - id: mat-komb-009
     type: mcq
     cke: XI.1R
+    info: mat-komb-003
     difficulty: 2
     question: 'Wybór przewodniczącego, zastępcy i skarbnika (trzy różne osoby) z klasy liczącej 25 osób opisują:'
     options:
@@ -111,6 +117,7 @@ items:
   - id: mat-komb-010
     type: mcq
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 3
     question: 'Jak liczba wariacji bez powtórzeń $\frac{n!}{(n-k)!}$ ma się do liczby kombinacji $\binom{n}{k}$?'
     options:
@@ -124,6 +131,7 @@ items:
   - id: mat-komb-011
     type: tf
     cke: XI.1R
+    info: mat-komb-002
     difficulty: 1
     statement: 'Przyjmuje się, że $0! = 1$.'
     answer: true
@@ -132,6 +140,7 @@ items:
   - id: mat-komb-012
     type: tf
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 1
     statement: W kombinacjach kolejność wybranych elementów ma znaczenie.
     answer: false
@@ -140,6 +149,7 @@ items:
   - id: mat-komb-013
     type: tf
     cke: XI.1R
+    info: mat-komb-003
     difficulty: 2
     statement: 'Liczba $k$-wyrazowych ciągów o wyrazach ze zbioru $n$-elementowego, w których wyrazy mogą się powtarzać, wynosi $n^k$.'
     answer: true
@@ -148,6 +158,7 @@ items:
   - id: mat-komb-014
     type: tf
     cke: XI.2
+    info: mat-komb-001
     difficulty: 3
     statement: 'Reguły dodawania można użyć bez żadnej poprawki, nawet gdy rozpatrywane przypadki się nakładają.'
     answer: false
@@ -156,6 +167,7 @@ items:
   - id: mat-komb-015
     type: flashcard
     cke: XI.1R
+    info: mat-komb-003
     difficulty: 1
     front: Dlaczego wariacji bez powtórzeń ($k$ z $n$) jest $n(n-1)\cdots(n-k+1)$?
     back: 'Reguła mnożenia: na pierwsze miejsce $n$ możliwości, na drugie $n - 1$ (użyty element odpada), …, na $k$-te $n - k + 1$.'
@@ -163,6 +175,7 @@ items:
   - id: mat-komb-016
     type: flashcard
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 2
     front: 'Kombinacje czy wariacje: jak rozpoznać?'
     back: 'Kombinacje: kolejność nie ma znaczenia (wybieramy podzbiór). Wariacje: kolejność ma znaczenie (tworzymy ciąg).'
@@ -170,18 +183,21 @@ items:
   - id: mat-komb-017
     type: cloze
     cke: XI.1R
+    info: mat-komb-002
     difficulty: 1
     text: 'Każde ustawienie wszystkich $n$ różnych książek na półce to [[permutacja|permutacją]] zbioru $n$-elementowego.'
 
   - id: mat-komb-018
     type: cloze
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 2
     text: 'Gdy kolejność wybranych elementów nie ma znaczenia, zliczamy [[kombinacje]].'
 
   - id: mat-komb-019
     type: pairs
     cke: XI.1R
+    info: mat-komb-004
     difficulty: 2
     prompt: 'Dopasuj sytuację do modelu kombinatorycznego'
     pairs:
@@ -193,6 +209,7 @@ items:
   - id: mat-komb-020
     type: mcq
     cke: XI.2
+    info: mat-komb-005
     difficulty: 3
     question: 'Jak poprawnie policzyć liczby czterocyfrowe zawierające co najmniej jedną cyfrę 5?'
     options:
@@ -202,3 +219,17 @@ items:
       - Dodać liczby tych, w których piątka stoi na 1., 2., 3. i 4. miejscu
     answer: 0
     explanation: 'Dopełnienie zdarzenia „co najmniej jedna piątka” to „żadnej piątki”. Wybór miejsca dla piątki i suma po miejscach liczą liczby z kilkoma piątkami wielokrotnie (np. 5505).'
+
+  - id: mat-komb-021
+    type: mcq
+    cke: XI.2
+    info: mat-komb-001
+    difficulty: 2
+    question: 'Dlaczego liczb czterocyfrowych o różnych cyfrach jest $9 \cdot 9 \cdot 8 \cdot 7$, a nie $10 \cdot 9 \cdot 8 \cdot 7$?'
+    options:
+      - Pierwsza cyfra nie może być zerem, a na drugim miejscu zero już może stać
+      - Cyfra 9 nie może wystąpić na pierwszym miejscu
+      - Pierwsza cyfra nie może być zerem, więc zero nie może wystąpić w ogóle
+      - Kolejność cyfr nie ma znaczenia, więc dzielimy przez liczbę ustawień
+    answer: 0
+    explanation: 'Na pierwsze miejsce jest 9 cyfr (bez zera), na drugie znów 9 (zero wraca, odpada cyfra pierwsza), potem 8 i 7. Kolejność cyfr ma znaczenie, bo 1234 i 4321 to różne liczby.'

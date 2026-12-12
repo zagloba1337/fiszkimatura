@@ -28,7 +28,7 @@ items:
     body: |-
       Obieg wody napędza energia słoneczna: parowanie i transpiracja, kondensacja, opad, spływ powierzchniowy, wsiąkanie (infiltracja) i odpływ podziemny.
 
-      Nad oceanami parowanie przewyższa opady; nad lądami opady przewyższają parowanie, a nadwyżka wraca do oceanu rzekami. Ok. 1/5 lądów to **obszary bezodpływowe**, z których woda nie spływa do oceanu (np. dorzecze Morza Kaspijskiego).
+      Nad oceanami parowanie przewyższa opady; nad lądami opady przewyższają parowanie, a nadwyżka wraca do oceanu rzekami. Ok. 1/5 lądów to **obszary bezodpływowe**, z których woda nie spływa do oceanu, lecz zasila jeziora bez odpływu albo wsiąka i paruje (np. dorzecze Morza Kaspijskiego, wnętrze Australii).
 
       Zasoby wodne regionu zależą głównie od klimatu (opady i parowanie), a także od budowy geologicznej i rzeźby.
 
@@ -36,13 +36,13 @@ items:
     type: card
     cke: IV.2
     difficulty: 1
-    title: Zasolenie i temperatura wód morskich
+    title: Zasolenie wód morskich
     body: |-
-      Średnie **zasolenie** wód oceanicznych to ok. 35‰ (35 g soli w 1 kg wody); przeważa chlorek sodu.
+      Średnie **zasolenie** wód oceanicznych to ok. 35‰ (promil oznacza tu gramy soli rozpuszczonej w 1 kg wody); przeważa chlorek sodu. Zasolenie wód powierzchniowych zależy głównie od bilansu parowania i opadów:
       - wyższe: w strefie zwrotnikowej i w morzach śródlądowych gorącego klimatu (Morze Czerwone ok. 40‰), gdzie parowanie przewyższa opady,
-      - niższe: w strefie równikowej (duże opady), przy ujściach rzek i w obszarach polarnych (topnienie lodu); Bałtyk średnio ok. 7‰.
+      - niższe: w strefie równikowej (duże opady), przy ujściach rzek i w obszarach polarnych (topnienie lodu).
 
-      **Temperatura** wód powierzchniowych maleje od równika ku biegunom i spada z głębokością; w głębinach wynosi od ok. 0 do 4°C. Woda o zasoleniu 35‰ zamarza w ok. -1,9°C.
+      Bałtyk ma średnio ok. 7‰: zasila go wiele rzek, parowanie jest małe, a wymiana wody z oceanem przez wąskie cieśniny duńskie słaba.
 
   - id: geo-hyd-004
     type: card
@@ -76,7 +76,7 @@ items:
     body: |-
       **Prądy ciepłe**: łagodzą klimat i zwiększają opady; dzięki Prądowi Północnoatlantyckiemu Europa Zachodnia ma łagodne zimy, a port w Murmańsku nie zamarza.
 
-      **Prądy zimne**: ochładzają i osuszają klimat wybrzeży (pustynie nadbrzeżne Atakama i Namib), sprzyjają mgłom. Tam, gdzie towarzyszy im wynoszenie wód głębinowych, powstają bardzo zasobne łowiska (np. u wybrzeży Peru).
+      **Prądy zimne**: ochładzają i osuszają klimat wybrzeży (pustynie nadbrzeżne: Atakama przy Prądzie Peruwiańskim, Namib przy Benguelskim), sprzyjają mgłom. Tam, gdzie towarzyszy im wynoszenie wód głębinowych, powstają bardzo zasobne łowiska (np. u wybrzeży Peru).
 
       Prąd Labradorski niesie góry lodowe, groźne dla żeglugi; prądy wykorzystuje się w planowaniu tras statków.
 
@@ -127,20 +127,18 @@ items:
       - **podłoża**: na skałach nieprzepuszczalnych sieć jest gęsta, na przepuszczalnych (piaski, skały krasowe) rzadka,
       - **rzeźby i roślinności**.
 
-      Rzeki dzielimy na **stałe**, **okresowe** (płyną w porze deszczowej) i **epizodyczne** (po rzadkich ulewach, np. wadi na pustyniach). **Rzeki tranzytowe** przepływają przez obszary suche, a zasilane są poza nimi (np. Nil, Niger).
+      W obszarach krasowych spękane wapienie są przepuszczalne: woda wsiąka i płynie podziemnymi kanałami, a na powierzchni jest wiele suchych dolin.
+
+      Rzeki dzielimy na **stałe**, **okresowe** (płyną w porze deszczowej) i **epizodyczne** (po rzadkich ulewach, np. wadi na pustyniach). **Rzeki tranzytowe** przepływają przez obszary suche, a zasilane są poza nimi (np. Niger; Nil, który ma źródła w wilgotnej Afryce Wschodniej i otrzymuje wodę z Wyżyny Abisyńskiej w porze deszczowej, a na Saharze nie ma stałych dopływów).
 
   - id: geo-hyd-011
     type: card
     cke: IV.4
     difficulty: 2
-    title: Ujścia rzek, dorzecze, zlewisko
+    title: Delta i estuarium
     body: |-
-      **Dorzecze**: obszar, z którego wody spływają do jednej rzeki głównej. **Zlewisko**: obszar, z którego wody spływają do jednego morza lub oceanu. Granicą jest **dział wodny**.
-
       - **delta**: ujście rozdzielone na wiele odnóg, budowane z osadów; powstaje, gdy rzeka niesie dużo materiału, a morze jest płytkie i ma słabe pływy (np. Nil, Wisła),
-      - **estuarium**: lejkowate ujście, z którego pływy i prądy wynoszą osady (np. Tamiza, Łaba, Rzeka Świętego Wawrzyńca).
-
-      Największe dorzecze i największy przepływ ma Amazonka.
+      - **estuarium**: lejkowate ujście, z którego pływy i prądy wynoszą osady (np. Tamiza, Łaba, Rzeka Świętego Wawrzyńca); powstaje przy silnych pływach i prądach przybrzeżnych.
 
   - id: geo-hyd-012
     type: card
@@ -148,9 +146,9 @@ items:
     difficulty: 1
     title: Powstawanie lodowców
     body: |-
-      Lodowiec powstaje powyżej **granicy wiecznego śniegu**, gdzie w ciągu roku spada więcej śniegu, niż zdąży stopnieć. Śnieg pod naciskiem kolejnych warstw przekrystalizowuje się w **firn**, a potem w zbity **lód lodowcowy**, który pod własnym ciężarem powoli spływa.
+      Lodowiec powstaje powyżej **granicy wiecznego śniegu**, gdzie w ciągu roku spada więcej śniegu, niż zdąży stopnieć. Śnieg pod naciskiem kolejnych warstw przekrystalizowuje się w **firn** (ziarnisty, zbity śnieg, który przetrwał co najmniej jeden sezon topnienia), a potem w zbity **lód lodowcowy**, który pod własnym ciężarem powoli spływa.
 
-      Granica wiecznego śniegu leży najwyżej w suchych obszarach strefy zwrotnikowej (ok. 5 do 6 km), niżej na równiku (więcej opadów i chmur), a w obszarach polarnych schodzi do poziomu morza.
+      Granica wiecznego śniegu leży najwyżej w suchych obszarach strefy zwrotnikowej (ok. 5 do 6 km), bo opady są tam małe, a zachmurzenie słabe; niżej leży na równiku (więcej opadów i chmur), a w obszarach polarnych schodzi do poziomu morza.
 
   - id: geo-hyd-013
     type: card
@@ -158,7 +156,7 @@ items:
     difficulty: 2
     title: Rodzaje i rozmieszczenie lodowców
     body: |-
-      - **lądolody** (pokrywy lodowe): Antarktyda (ok. 90% lodu na Ziemi) i Grenlandia; ich części wysunięte na morze to **lodowce szelfowe** (np. Lodowiec Szelfowy Rossa), od których odrywają się góry lodowe,
+      - **lądolody** (pokrywy lodowe): Antarktyda (ok. 90% lodu na Ziemi) i na drugim miejscu Grenlandia; ich części wysunięte na morze to **lodowce szelfowe** (np. Lodowiec Szelfowy Rossa), od których odrywają się góry lodowe,
       - **lodowce górskie**: dolinne (alpejskie) z polem firnowym i jęzorem, karowe (wypełniające cyrki) oraz piedmontowe, których jęzory łączą się u podnóża gór (np. Malaspina na Alasce).
 
       Lód pokrywa ok. 10% powierzchni lądów. Duże lodowce górskie są w Himalajach i Karakorum, Andach, na Alasce, w Alpach, na Islandii.
@@ -192,28 +190,22 @@ items:
     type: card
     cke: IV.2R
     difficulty: 2
-    title: Wody artezyjskie i źródła
+    title: Wody artezyjskie
     body: |-
-      **Wody artezyjskie** to wody wgłębne w warstwie wodonośnej ułożonej nieckowato między warstwami nieprzepuszczalnymi. Ciśnienie sprawia, że po nawierceniu woda sama wypływa na powierzchnię. Gdy podnosi się tylko powyżej stropu warstwy wodonośnej, mówimy o wodach subartezyjskich.
+      **Wody artezyjskie** to wody wgłębne w warstwie wodonośnej ułożonej nieckowato między warstwami nieprzepuszczalnymi. Obszar zasilania warstwy (jej wychodnie na brzegach niecki) leży wyżej niż środek niecki, więc woda jest pod ciśnieniem hydrostatycznym i po nawierceniu sama wypływa na powierzchnię.
 
-      **Źródło** to naturalny wypływ wody podziemnej na powierzchnię, np. tam, gdzie warstwa wodonośna styka się ze stokiem:
-      - **zstępujące**: woda spływa grawitacyjnie w dół,
-      - **wstępujące**: woda wypływa pod ciśnieniem z głębi,
-      - **wywierzyska**: wydajne źródła krasowe.
-
-      **Gejzery** okresowo wyrzucają gorącą wodę i parę; występują na obszarach wulkanicznych (Islandia, Yellowstone, Nowa Zelandia).
+      Gdy woda podnosi się w odwiercie tylko powyżej stropu warstwy wodonośnej, ale nie wypływa, mówimy o wodach subartezyjskich.
 
   - id: geo-hyd-017
     type: card
     cke: IV.3R
     difficulty: 2
-    title: Uwarunkowania i znaczenie wód podziemnych
+    title: Od czego zależy występowanie wód podziemnych
     body: |-
-      Występowanie wód podziemnych zależy od **przepuszczalności skał** (wodonośne są piaski, żwiry, spękane wapienie i piaskowce; iły i gliny je izolują), od **układu warstw** (niecki sprzyjają wodom artezyjskim), od **klimatu** (zasilanie opadami) oraz od rzeźby i roślinności.
-
-      Znaczenie: źródło wody pitnej dobrej jakości, nawadnianie i pojenie zwierząt (oazy, Wielki Basen Artezyjski w Australii), lecznictwo i uzdrowiska (wody mineralne i termalne), energetyka geotermalna (Islandia, Podhale).
-
-      Nadmierny pobór tworzy **leje depresji**, osusza studnie, powoduje osiadanie terenu, a na wybrzeżach napływ słonej wody.
+      Występowanie wód podziemnych zależy od:
+      - **przepuszczalności skał**: wodonośne (przepuszczalne i magazynujące wodę) są piaski, żwiry, spękane wapienie i piaskowce; iły, gliny i lite, niespękane skały słabo przepuszczają wodę i ją izolują,
+      - **układu warstw**: woda gromadzi się w warstwie przepuszczalnej leżącej na nieprzepuszczalnej; niecki sprzyjają wodom artezyjskim,
+      - **klimatu** (zasilanie opadami) oraz rzeźby i roślinności.
 
   - id: geo-hyd-018
     type: card
@@ -238,15 +230,16 @@ items:
     body: |-
       - **tektoniczne**: w rowach i zapadliskach, często bardzo głębokie (Bajkał, najgłębsze na Ziemi, Tanganika),
       - **wulkaniczne**: w kraterach i kalderach,
-      - **polodowcowe**: rynnowe (długie, wąskie, głębokie, np. Hańcza, najgłębsze w Polsce), morenowe (rozległe, płytkie, o urozmaiconej linii brzegowej, np. Śniardwy), cyrkowe w górach (np. Czarny Staw pod Rysami), wytopiskowe (po bryłach martwego lodu),
+      - **polodowcowe**: rynnowe, morenowe, cyrkowe, wytopiskowe (najliczniejsze w Polsce),
       - **krasowe**: w lejach i zapadliskach krasowych,
       - **przybrzeżne**: zatoki odcięte mierzeją (np. Łebsko, Gardno),
-      - **starorzecza**: odcięte zakola rzek,
+      - **starorzecza**: zakola meandrującej rzeki odcięte od głównego koryta, gdy rzeka przerwie wąską szyję zakola i popłynie krótszą drogą,
       - **reliktowe**: pozostałości dawnych mórz (np. Morze Kaspijskie).
 
   - id: geo-hyd-020
     type: flashcard
     cke: IV.1
+    info: geo-hyd-002
     difficulty: 1
     front: Obszar bezodpływowy
     back: Obszar, z którego wody nie spływają do oceanu, lecz zasilają jeziora bez odpływu lub wsiąkają i parują (np. dorzecze Morza Kaspijskiego, wnętrze Australii).
@@ -254,6 +247,7 @@ items:
   - id: geo-hyd-021
     type: flashcard
     cke: IV.2
+    info: geo-hyd-003
     difficulty: 1
     front: Promil (‰) w opisie zasolenia
     back: Liczba gramów soli rozpuszczonych w 1 kg wody morskiej; średnio w oceanie ok. 35‰.
@@ -261,6 +255,7 @@ items:
   - id: geo-hyd-022
     type: flashcard
     cke: IV.5
+    info: geo-hyd-012
     difficulty: 2
     front: Firn
     back: Ziarnisty, zbity śnieg, który przetrwał co najmniej jeden sezon topnienia; etap pośredni między śniegiem a lodem lodowcowym.
@@ -268,6 +263,7 @@ items:
   - id: geo-hyd-023
     type: flashcard
     cke: IV.3R
+    info: geo-hyd-058
     difficulty: 2
     front: Lej depresji
     back: Obniżenie zwierciadła wód podziemnych wokół miejsca intensywnego poboru wody (studni, kopalni), w kształcie odwróconego stożka.
@@ -275,6 +271,7 @@ items:
   - id: geo-hyd-024
     type: mcq
     cke: IV.1
+    info: geo-hyd-001
     difficulty: 1
     question: Gdzie znajduje się największa część zasobów wód słodkich na Ziemi?
     options:
@@ -288,6 +285,7 @@ items:
   - id: geo-hyd-025
     type: tf
     cke: IV.1
+    info: geo-hyd-002
     difficulty: 2
     statement: Nad oceanami opady przewyższają parowanie, a nadwyżka wody przemieszcza się nad lądy.
     answer: false
@@ -296,6 +294,7 @@ items:
   - id: geo-hyd-026
     type: mcq
     cke: IV.2
+    info: geo-hyd-003
     difficulty: 2
     question: Dlaczego zasolenie powierzchniowych wód oceanu jest wyższe w strefie zwrotnikowej niż w strefie równikowej?
     options:
@@ -309,6 +308,7 @@ items:
   - id: geo-hyd-027
     type: tf
     cke: IV.2
+    info: geo-hyd-003
     difficulty: 2
     statement: Niskie zasolenie Bałtyku wynika z dużego dopływu wód rzecznych, niewielkiego parowania i słabej wymiany wody z oceanem.
     answer: true
@@ -317,6 +317,7 @@ items:
   - id: geo-hyd-028
     type: mcq
     cke: IV.2
+    info: geo-hyd-004
     difficulty: 2
     question: Jak eutrofizacja prowadzi do powstawania stref beztlenowych w morzu?
     options:
@@ -330,6 +331,7 @@ items:
   - id: geo-hyd-029
     type: mcq
     cke: IV.3
+    info: geo-hyd-005
     difficulty: 2
     question: Który prąd morski jest zimny?
     options:
@@ -343,6 +345,7 @@ items:
   - id: geo-hyd-030
     type: tf
     cke: IV.3
+    info: geo-hyd-005
     difficulty: 2
     statement: Na półkuli południowej wielkie kręgi prądów morskich krążą zgodnie z ruchem wskazówek zegara.
     answer: false
@@ -351,6 +354,7 @@ items:
   - id: geo-hyd-031
     type: pairs
     cke: IV.3
+    info: geo-hyd-006
     difficulty: 2
     prompt: Dopasuj prąd morski do jego wpływu na środowisko lub gospodarkę.
     pairs:
@@ -362,6 +366,7 @@ items:
   - id: geo-hyd-032
     type: mcq
     cke: IV.1R
+    info: geo-hyd-007
     difficulty: 2
     question: Jak poruszają się cząstki wody w fali wiatrowej na otwartym morzu?
     options:
@@ -375,6 +380,7 @@ items:
   - id: geo-hyd-033
     type: tf
     cke: IV.1R
+    info: geo-hyd-007
     difficulty: 2
     statement: Wysokość fal wiatrowych zależy od prędkości wiatru, czasu jego działania i długości odcinka, na którym wiatr wieje nad wodą.
     answer: true
@@ -383,6 +389,7 @@ items:
   - id: geo-hyd-034
     type: mcq
     cke: IV.1R
+    info: geo-hyd-008
     difficulty: 2
     question: Dlaczego obszary upwellingu należą do najbogatszych łowisk świata?
     options:
@@ -396,6 +403,7 @@ items:
   - id: geo-hyd-035
     type: mcq
     cke: IV.1R
+    info: geo-hyd-009
     difficulty: 3
     question: Który skutek jest typowy dla zjawiska El Niño?
     options:
@@ -409,6 +417,7 @@ items:
   - id: geo-hyd-036
     type: mcq
     cke: IV.4
+    info: geo-hyd-010
     difficulty: 2
     question: Dlaczego Nil płynie przez Saharę i nie wysycha?
     options:
@@ -422,6 +431,7 @@ items:
   - id: geo-hyd-037
     type: tf
     cke: IV.4
+    info: geo-hyd-010
     difficulty: 2
     statement: Na obszarach zbudowanych ze skał krasowych sieć rzeczna jest zwykle gęsta, bo wapienie łatwo ulegają rozpuszczaniu.
     answer: false
@@ -430,6 +440,7 @@ items:
   - id: geo-hyd-038
     type: mcq
     cke: IV.4
+    info: geo-hyd-011
     difficulty: 2
     question: Który warunek sprzyja powstaniu delty, a nie estuarium?
     options:
@@ -443,12 +454,14 @@ items:
   - id: geo-hyd-039
     type: cloze
     cke: IV.5
+    info: geo-hyd-012
     difficulty: 2
     text: 'Lodowiec powstaje powyżej granicy [[wiecznego śniegu]], gdzie śnieg przekształca się najpierw w [[firn]], a potem w lód lodowcowy.'
 
   - id: geo-hyd-040
     type: mcq
     cke: IV.5
+    info: geo-hyd-012
     difficulty: 3
     question: Dlaczego granica wiecznego śniegu leży wyżej w suchych obszarach strefy zwrotnikowej niż na równiku?
     options:
@@ -462,6 +475,7 @@ items:
   - id: geo-hyd-041
     type: tf
     cke: IV.5
+    info: geo-hyd-013
     difficulty: 1
     statement: Największą masę lodu na Ziemi zawiera lądolód Grenlandii.
     answer: false
@@ -470,6 +484,7 @@ items:
   - id: geo-hyd-042
     type: mcq
     cke: IV.6
+    info: geo-hyd-014
     difficulty: 2
     question: Który skutek zanikania lodu w Arktyce wynika bezpośrednio z rozmarzania wieloletniej zmarzliny?
     options:
@@ -483,6 +498,7 @@ items:
   - id: geo-hyd-043
     type: tf
     cke: IV.6
+    info: geo-hyd-014
     difficulty: 2
     statement: Całkowite stopienie lodu morskiego Oceanu Arktycznego podniosłoby poziom oceanu światowego o kilka metrów.
     answer: false
@@ -491,6 +507,7 @@ items:
   - id: geo-hyd-044
     type: mcq
     cke: IV.2R
+    info: geo-hyd-015
     difficulty: 2
     question: Czym wody wgłębne różnią się od wód gruntowych?
     options:
@@ -504,6 +521,7 @@ items:
   - id: geo-hyd-045
     type: tf
     cke: IV.2R
+    info: geo-hyd-016
     difficulty: 2
     statement: Woda artezyjska wypływa samoczynnie z odwiertu, ponieważ warstwa wodonośna ułożona nieckowato między warstwami nieprzepuszczalnymi jest pod ciśnieniem.
     answer: true
@@ -512,6 +530,7 @@ items:
   - id: geo-hyd-046
     type: pairs
     cke: IV.2R
+    info: geo-hyd-057
     difficulty: 2
     prompt: Dopasuj pojęcie do jego opisu.
     pairs:
@@ -523,6 +542,7 @@ items:
   - id: geo-hyd-047
     type: mcq
     cke: IV.3R
+    info: geo-hyd-017
     difficulty: 2
     question: Który układ skał najbardziej sprzyja gromadzeniu się wód podziemnych?
     options:
@@ -536,6 +556,7 @@ items:
   - id: geo-hyd-048
     type: tf
     cke: IV.3R
+    info: geo-hyd-058
     difficulty: 2
     statement: Nadmierny pobór wód podziemnych na wybrzeżach morskich może powodować napływ wody słonej do warstw wodonośnych.
     answer: true
@@ -544,6 +565,7 @@ items:
   - id: geo-hyd-049
     type: mcq
     cke: IV.4R
+    info: geo-hyd-018
     difficulty: 2
     question: Rzeka wypływająca z wysokich gór strefy umiarkowanej ma najwyższe stany wody w lipcu i sierpniu, a najniższe zimą. Jaki to ustrój?
     options:
@@ -557,6 +579,7 @@ items:
   - id: geo-hyd-050
     type: mcq
     cke: IV.4R
+    info: geo-hyd-018
     difficulty: 2
     question: Kiedy rzeki o ustroju deszczowym śródziemnomorskim mają najwyższe stany wody?
     options:
@@ -570,6 +593,7 @@ items:
   - id: geo-hyd-051
     type: tf
     cke: IV.4R
+    info: geo-hyd-018
     difficulty: 2
     statement: Główne wezbranie rzek nizinnych w Polsce występuje zwykle wiosną i jest związane z roztopami.
     answer: true
@@ -578,6 +602,7 @@ items:
   - id: geo-hyd-052
     type: mcq
     cke: IV.5R
+    info: geo-hyd-059
     difficulty: 2
     question: Jezioro jest długie, wąskie i głębokie, ma strome brzegi i leży na obszarze dawnego zlodowacenia. Jaki to typ jeziora?
     options:
@@ -591,19 +616,120 @@ items:
   - id: geo-hyd-053
     type: pairs
     cke: IV.5R
+    info: geo-hyd-019
     difficulty: 2
     prompt: Dopasuj jezioro do jego typu genetycznego.
     pairs:
       - [Bajkał, Tektoniczne]
-      - [Śniardwy, Morenowe]
       - [Łebsko, Przybrzeżne]
-      - [Czarny Staw pod Rysami, Cyrkowe]
       - [Morze Kaspijskie, Reliktowe]
+      - [Odcięte zakole Wisły, Starorzecze]
 
   - id: geo-hyd-054
     type: tf
     cke: IV.5R
+    info: geo-hyd-019
     difficulty: 1
     statement: Starorzecza to jeziora powstałe z zakoli rzecznych odciętych od głównego koryta.
     answer: true
     explanation: Meandrująca rzeka przerywa wąską szyję zakola, płynie krótszą drogą, a odcięte zakole staje się jeziorem.
+
+  - id: geo-hyd-055
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Temperatura wód morskich
+    body: |-
+      Temperatura powierzchniowych wód oceanu maleje od równika ku biegunom i spada z głębokością; w głębinach wynosi od ok. 0 do 4°C.
+
+      Sól obniża temperaturę zamarzania: woda o zasoleniu 35‰ zamarza w ok. -1,9°C, a nie w 0°C jak woda słodka.
+
+  - id: geo-hyd-056
+    type: card
+    cke: IV.4
+    difficulty: 1
+    title: Dorzecze, zlewisko, dział wodny
+    body: |-
+      - **Dorzecze**: obszar, z którego wody spływają do jednej rzeki głównej.
+      - **Zlewisko**: obszar, z którego wody spływają do jednego morza lub oceanu.
+      - **Dział wodny**: granica między dorzeczami lub zlewiskami.
+
+      Największe dorzecze i największy przepływ na świecie ma Amazonka.
+
+  - id: geo-hyd-057
+    type: card
+    cke: IV.2R
+    difficulty: 2
+    title: Źródła i gejzery
+    body: |-
+      **Źródło** to naturalny wypływ wody podziemnej na powierzchnię, np. tam, gdzie warstwa wodonośna styka się ze stokiem:
+      - **zstępujące**: woda spływa grawitacyjnie w dół warstwy wodonośnej,
+      - **wstępujące**: woda wypływa pod ciśnieniem z głębi ku górze,
+      - **wywierzyska**: wydajne źródła krasowe.
+
+      **Gejzery** okresowo wyrzucają gorącą wodę i parę; występują na obszarach wulkanicznych (Islandia, Yellowstone, Nowa Zelandia).
+
+  - id: geo-hyd-058
+    type: card
+    cke: IV.3R
+    difficulty: 2
+    title: Znaczenie wód podziemnych i skutki nadmiernego poboru
+    body: |-
+      Znaczenie: źródło wody pitnej dobrej jakości, nawadnianie i pojenie zwierząt (oazy, Wielki Basen Artezyjski w Australii), lecznictwo i uzdrowiska (wody mineralne i termalne), energetyka geotermalna (Islandia, Podhale).
+
+      Nadmierny pobór tworzy **lej depresji** (obniżenie zwierciadła wód podziemnych wokół miejsca poboru, np. studni lub kopalni, w kształcie odwróconego stożka), osusza studnie i powoduje osiadanie terenu. Na wybrzeżach obniżenie zwierciadła wód słodkich sprawia, że cięższa woda morska wnika w głąb lądu i zasala studnie.
+
+  - id: geo-hyd-059
+    type: card
+    cke: IV.5R
+    difficulty: 2
+    title: Jeziora polodowcowe
+    body: |-
+      - **rynnowe**: długie, wąskie i głębokie, o stromych brzegach; rynny wyżłobiły wody płynące pod lądolodem (np. Hańcza, najgłębsze jezioro w Polsce),
+      - **morenowe**: rozległe, płytkie, o urozmaiconej linii brzegowej, w zagłębieniach moreny dennej (np. Śniardwy),
+      - **cyrkowe** (karowe): w górach, w zagłębieniach wyżłobionych przez lodowce górskie (np. Czarny Staw pod Rysami),
+      - **wytopiskowe**: małe, w zagłębieniach po wytopieniu brył martwego lodu.
+
+  - id: geo-hyd-060
+    type: tf
+    cke: IV.2
+    info: geo-hyd-055
+    difficulty: 2
+    statement: Woda morska o średnim zasoleniu zamarza w tej samej temperaturze co woda słodka, czyli w 0°C.
+    answer: false
+    explanation: Sól obniża temperaturę zamarzania. Woda o zasoleniu ok. 35‰ zamarza w ok. -1,9°C.
+
+  - id: geo-hyd-061
+    type: tf
+    cke: IV.2
+    info: geo-hyd-004
+    difficulty: 2
+    statement: Odpady z tworzyw sztucznych gromadzą się w oceanach przede wszystkim w centrach wielkich wirów prądów morskich.
+    answer: true
+    explanation: Krążące prądy zbierają unoszące się odpady ku środkowi wirów, np. na Pacyfiku. Tam plastik rozpada się na mikroplastik.
+
+  - id: geo-hyd-062
+    type: mcq
+    cke: IV.4
+    info: geo-hyd-056
+    difficulty: 1
+    question: Jak nazywa się obszar, z którego wody spływają do jednego morza lub oceanu?
+    options:
+      - Zlewisko
+      - Dorzecze
+      - Dział wodny
+      - Obszar bezodpływowy
+    answer: 0
+    explanation: Dorzecze obejmuje obszar odwadniany przez jedną rzekę główną, dział wodny to granica między dorzeczami lub zlewiskami, a z obszaru bezodpływowego woda nie dociera do oceanu.
+
+  - id: geo-hyd-063
+    type: pairs
+    cke: IV.5R
+    info: geo-hyd-059
+    difficulty: 2
+    prompt: Dopasuj jezioro polodowcowe do jego typu.
+    pairs:
+      - [Hańcza, Rynnowe]
+      - [Śniardwy, Morenowe]
+      - [Czarny Staw pod Rysami, Cyrkowe]
+      - [Małe oczko po bryle martwego lodu, Wytopiskowe]

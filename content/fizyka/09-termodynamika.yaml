@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Termodynamika: energia wewnętrzna, zasady termodynamiki, gaz doskonały, silniki.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-termodynamika
 subject: fizyka
 title: Termodynamika
@@ -8,7 +9,7 @@ order: 90
 items:
   - id: fiz-term-001
     type: card
-    cke: VI.3
+    cke: VI.2
     difficulty: 1
     title: Energia wewnętrzna, ciepło i praca
     body: |-
@@ -19,7 +20,25 @@ items:
       - przez **ciepło**: przekaz energii wywołany różnicą temperatur,
       - przez **pracę**: np. gdy tłok spręża gaz.
 
-      Ciało nie „zawiera ciepła”, tylko ma energię wewnętrzną.
+      Ciało nie „zawiera ciepła”, tylko ma energię wewnętrzną. Ciepło istnieje tylko jako przekaz energii.
+
+  - id: fiz-term-020
+    type: tf
+    cke: VI.2
+    info: fiz-term-001
+    difficulty: 1
+    statement: 'Ciepło jest formą energii zawartą w ciele: im cieplejsze ciało, tym więcej ciepła zawiera.'
+    answer: false
+    explanation: Ciało ma energię wewnętrzną. Ciepło to sposób przekazywania energii wywołany różnicą temperatur; istnieje tylko podczas przepływu.
+
+  - id: fiz-term-035
+    type: tf
+    cke: VI.2
+    info: fiz-term-001
+    difficulty: 1
+    statement: Energię wewnętrzną gazu można zwiększyć bez dostarczania mu ciepła.
+    answer: true
+    explanation: 'Wystarczy wykonać nad gazem pracę, np. szybko sprężyć go tłokiem. Ciepło i praca to dwa sposoby zmiany energii wewnętrznej.'
 
   - id: fiz-term-002
     type: card
@@ -37,99 +56,283 @@ items:
 
       To zasada zachowania energii dla procesów cieplnych.
 
+  - id: fiz-term-036
+    type: mcq
+    cke: VI.3
+    info: fiz-term-002
+    difficulty: 2
+    question: Co oznacza $W$ w I zasadzie termodynamiki zapisanej jako $\Delta U = Q + W$?
+    options:
+      - Pracę wykonaną nad układem przez siły zewnętrzne
+      - Pracę wykonaną przez układ nad otoczeniem
+      - Ciepło oddane przez układ do otoczenia
+      - Energię wewnętrzną układu w stanie końcowym
+    answer: 0
+    explanation: 'W tym zapisie $W$ to praca wykonana nad układem: dodatnia przy sprężaniu, ujemna, gdy gaz się rozpręża i sam wykonuje pracę.'
+
+  - id: fiz-term-037
+    type: tf
+    cke: VI.3
+    info: fiz-term-002
+    difficulty: 2
+    statement: W zapisie $\Delta U = Q + W$ praca $W$ jest ujemna, gdy gaz się rozpręża.
+    answer: true
+    explanation: 'Przy rozprężaniu to gaz wykonuje pracę nad otoczeniem, więc praca wykonana nad gazem jest ujemna.'
+
   - id: fiz-term-003
     type: card
     cke: VI.5
     difficulty: 2
-    title: Bilans cieplny i przemiany fazowe
+    title: Ciepło właściwe i bilans cieplny
     body: |-
-      $$Q = c_w\,m\,\Delta T, \qquad Q = L\,m$$
+      Ciepło potrzebne do zmiany temperatury ciała:
+      $$Q = c_w\,m\,\Delta T$$
       gdzie:
-      - $Q$: ciepło [J]; $m$: masa [kg]; $\Delta T$: zmiana temperatury [K]
-      - $c_w$: ciepło właściwe [J/(kg·K)]
-      - $L$: ciepło przemiany fazowej, np. topnienia, parowania [J/kg]
+      - $Q$: ciepło [J]
+      - $c_w$: ciepło właściwe [J/(kg·K)], ciepło potrzebne do ogrzania 1 kg substancji o 1 K
+      - $m$: masa [kg]
+      - $\Delta T$: zmiana temperatury [K]
 
-      Przemiana fazowa zachodzi w **stałej temperaturze**, a energia wewnętrzna zmienia się skokowo. Ciepło molowe $C = Q/(n\Delta T)$ [J/(mol·K)] odnosi ciepło do liczby moli $n$.
+      **Bilans cieplny**: w układzie izolowanym ciepło oddane przez ciała cieplejsze jest równe ciepłu pobranemu przez chłodniejsze.
 
-      W układzie izolowanym ciepło oddane przez ciała cieplejsze jest równe ciepłu pobranemu przez chłodniejsze.
+  - id: fiz-term-025
+    type: mcq
+    cke: VI.5
+    info: fiz-term-003
+    difficulty: 2
+    question: W jakiej jednostce wyraża się ciepło właściwe $c_w$?
+    options:
+      - $\mathrm{J/(kg\cdot K)}$
+      - $\mathrm{J/(mol\cdot K)}$
+      - $\mathrm{J/kg}$
+      - $\mathrm{J/K}$
+    answer: 0
+    explanation: '$c_w = Q/(m\Delta T)$. W J/(mol·K) wyraża się ciepło molowe $C$, a w J/kg ciepło przemiany fazowej $L$.'
+
+  - id: fiz-term-026
+    type: pairs
+    cke: VI.5
+    info: fiz-term-003
+    difficulty: 1
+    prompt: Dopasuj symbol ze wzoru $Q = c_w m \Delta T$ do wielkości i jej jednostki
+    pairs:
+      - ['$Q$', ciepło (J)]
+      - ['$c_w$', ciepło właściwe (J/(kg·K))]
+      - ['$m$', masa (kg)]
+      - ['$\Delta T$', zmiana temperatury (K)]
+
+  - id: fiz-term-038
+    type: tf
+    cke: VI.17
+    info: fiz-term-003
+    difficulty: 2
+    statement: Gdy w izolowanym naczyniu miesza się gorącą i zimną wodę, ciepło oddane przez wodę gorącą jest równe ciepłu pobranemu przez zimną.
+    answer: true
+    explanation: 'To bilans cieplny: w układzie izolowanym energia nie ucieka na zewnątrz, więc ile oddała woda gorąca, tyle pobrała zimna.'
+
+  - id: fiz-term-029
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Przemiany fazowe
+    body: |-
+      Ciepło przemiany fazowej (np. topnienia, parowania):
+      $$Q = L\,m$$
+      gdzie $Q$ to ciepło [J], $L$ to ciepło przemiany fazowej [J/kg], a $m$ to masa [kg].
+
+      Przemiana fazowa zachodzi w **stałej temperaturze** (np. wrzenie pod stałym ciśnieniem). Dostarczane ciepło zwiększa energię oddziaływań cząsteczek, więc energia wewnętrzna zmienia się skokowo, choć temperatura stoi. W tej temperaturze obie fazy mogą współistnieć w równowadze, np. lód z wodą w 0 °C pod ciśnieniem normalnym.
+
+  - id: fiz-term-015
+    type: tf
+    cke: VI.6
+    info: fiz-term-029
+    difficulty: 1
+    statement: Podczas topnienia lodu w stałej temperaturze energia wewnętrzna układu się nie zmienia.
+    answer: false
+    explanation: Dostarczane ciepło zwiększa energię wewnętrzną (rośnie energia oddziaływań cząsteczek), choć temperatura się nie zmienia.
+
+  - id: fiz-term-018
+    type: cloze
+    cke: VI.6
+    info: fiz-term-029
+    difficulty: 1
+    text: 'Podczas wrzenia wody pod stałym ciśnieniem jej temperatura [[nie zmienia się|pozostaje stała|jest stała]], mimo że dostarczamy ciepło.'
+
+  - id: fiz-term-039
+    type: mcq
+    cke: VI.4
+    info: fiz-term-029
+    difficulty: 2
+    question: W jakich warunkach lód i woda mogą współistnieć w równowadze pod ciśnieniem normalnym?
+    options:
+      - W temperaturze 0 °C
+      - W temperaturze 4 °C
+      - W każdej temperaturze od 0 °C do 4 °C
+      - W żadnej temperaturze, bo lód zawsze się topi
+    answer: 0
+    explanation: 'Przy ciśnieniu normalnym temperatura topnienia lodu to 0 °C i tylko w niej obie fazy pozostają w równowadze. 4 °C to temperatura największej gęstości wody.'
+
+  - id: fiz-term-040
+    type: mcq
+    cke: VI.5
+    info: fiz-term-029
+    difficulty: 2
+    question: Co oznacza symbol $L$ we wzorze $Q = Lm$?
+    options:
+      - Ciepło przemiany fazowej, w J/kg
+      - Ciepło właściwe, w J/(kg·K)
+      - Ciepło molowe, w J/(mol·K)
+      - Energię wewnętrzną, w J
+    answer: 0
+    explanation: '$L$ to ciepło przemiany fazowej (topnienia, parowania): energia potrzebna do zmiany fazy 1 kg substancji. Nie ma w nim zmiany temperatury, bo przemiana zachodzi w stałej temperaturze.'
 
   - id: fiz-term-004
     type: card
-    cke: VI.10
+    cke: VI.9
     difficulty: 2
     title: Model gazu doskonałego
     body: |-
-      Cząsteczki traktujemy jak punkty poruszające się chaotycznie, oddziałujące tylko podczas sprężystych zderzeń.
+      Założenia teorii kinetyczno-molekularnej gazu doskonałego:
 
-      Średnia energia kinetyczna ruchu postępowego cząsteczki jest proporcjonalna do temperatury bezwzględnej:
-      $$\bar E_k = \tfrac32 k_B T$$
-      ($k_B$ to stała Boltzmanna [J/K], $T$ to temperatura bezwzględna [K]; w tablicach CKE ogólnie $E_{śr} = \tfrac{s}{2}k_B T$, gdzie $s$ to liczba współrzędnych opisujących położenie cząsteczki, dla ruchu postępowego $s = 3$). Dlatego energia wewnętrzna danej ilości gazu doskonałego zależy **tylko od temperatury**.
+      - cząsteczki traktujemy jak punkty materialne (ich objętość pomijamy),
+      - poruszają się chaotycznie we wszystkich kierunkach,
+      - nie oddziałują ze sobą poza chwilami zderzeń,
+      - zderzenia (ze sobą i ze ściankami) są sprężyste.
+
+      Ciśnienie gazu wynika z uderzeń cząsteczek o ścianki naczynia.
+
+  - id: fiz-term-041
+    type: tf
+    cke: VI.9
+    info: fiz-term-004
+    difficulty: 1
+    statement: W modelu gazu doskonałego cząsteczki przyciągają się, gdy są blisko siebie.
+    answer: false
+    explanation: 'W modelu gazu doskonałego cząsteczki nie oddziałują ze sobą poza zderzeniami, które są sprężyste.'
+
+  - id: fiz-term-042
+    type: mcq
+    cke: VI.9
+    info: fiz-term-004
+    difficulty: 2
+    question: Skąd według teorii kinetyczno-molekularnej bierze się ciśnienie gazu?
+    options:
+      - Z uderzeń cząsteczek o ścianki naczynia
+      - Z przyciągania cząsteczek przez ścianki naczynia
+      - Z odpychania się cząsteczek od siebie nawzajem
+      - Z ciężaru cząsteczek naciskających na dno
+    answer: 0
+    explanation: 'Cząsteczki w chaotycznym ruchu uderzają w ścianki i odbijają się od nich sprężyście, a suma tych uderzeń daje siłę parcia na ścianki.'
+
+  - id: fiz-term-030
+    type: card
+    cke: VI.10
+    difficulty: 2
+    title: Temperatura a energia cząsteczek
+    body: |-
+      Średnia energia ruchu cząsteczki gazu doskonałego jest proporcjonalna do temperatury bezwzględnej:
+      $$E_{śr} = \frac{s}{2}k_B T$$
+      gdzie $E_{śr}$ to średnia energia [J], $k_B$ to stała Boltzmanna [J/K], $T$ to temperatura bezwzględna [K], a $s$ to liczba współrzędnych opisujących położenie cząsteczki w przestrzeni. Dla samego ruchu postępowego $s = 3$, więc $\bar E_k = \tfrac32 k_B T$.
+
+      Dlatego energia wewnętrzna danej ilości gazu doskonałego zależy **tylko od temperatury**.
+
+  - id: fiz-term-013
+    type: mcq
+    cke: VI.10
+    info: fiz-term-030
+    difficulty: 3
+    question: Temperatura bezwzględna gazu doskonałego wzrosła 2 razy. Jak zmieniła się średnia energia kinetyczna ruchu postępowego jego cząsteczek?
+    options:
+      - Wzrosła 2 razy
+      - Wzrosła 4 razy
+      - Wzrosła $\sqrt2$ razy
+      - Nie zmieniła się
+    answer: 0
+    explanation: 'Średnia energia kinetyczna jest wprost proporcjonalna do $T$ (w kelwinach): $\bar E_k = \tfrac32 k_B T$.'
+
+  - id: fiz-term-027
+    type: mcq
+    cke: VI.10
+    info: fiz-term-030
+    difficulty: 3
+    question: Co oznacza symbol $s$ we wzorze z tablic CKE $E_{śr} = \dfrac{s}{2}k_B T$?
+    options:
+      - Liczbę współrzędnych opisujących położenie cząsteczki
+      - Liczbę atomów w cząsteczce
+      - Średnią drogę cząsteczki między zderzeniami
+      - Liczbę moli gazu
+    answer: 0
+    explanation: 'Dla ruchu postępowego $s = 3$, stąd $\bar E_k = \tfrac32 k_B T$. To nie jest droga ani liczba atomów, choć od budowy cząsteczki zależy, ile współrzędnych trzeba uwzględnić.'
+
+  - id: fiz-term-043
+    type: tf
+    cke: VI.10
+    info: fiz-term-030
+    difficulty: 2
+    statement: Energia wewnętrzna danej ilości gazu doskonałego zależy tylko od jego temperatury.
+    answer: true
+    explanation: 'Cząsteczki gazu doskonałego nie oddziałują, więc energia wewnętrzna to suma energii ich ruchu, a ta jest proporcjonalna do temperatury.'
 
   - id: fiz-term-005
     type: card
     cke: VI.12
     difficulty: 2
-    title: Równanie Clapeyrona i przemiany gazowe
+    title: Równanie Clapeyrona
     body: |-
       $$pV = nRT$$
-      gdzie $p$ to ciśnienie [Pa], $V$ to objętość [m³], $n$ to liczba moli [mol], $R \approx 8{,}31\,\mathrm{J/(mol\cdot K)}$ to stała gazowa, a $T$ to temperatura **w kelwinach**. Dla stałej ilości gazu:
+      gdzie $p$ to ciśnienie [Pa], $V$ to objętość [m³], $n$ to liczba moli [mol], $R \approx 8{,}31\,\mathrm{J/(mol\cdot K)}$ to stała gazowa, a $T$ to temperatura **w kelwinach**.
 
-      - **izotermiczna** ($T$ = const): $pV$ = const, $\Delta U = 0$, więc $Q = -W$,
+      Temperatura bezwzględna: $T = t + 273{,}15$, gdzie $t$ to temperatura w °C. Kelwin i stopień Celsjusza mają tę samą działkę, więc zmiana temperatury o 1 K to zmiana o 1 °C.
+
+  - id: fiz-term-023
+    type: mcq
+    cke: VI.12
+    info: fiz-term-005
+    difficulty: 2
+    question: Co oznacza symbol $n$ w równaniu Clapeyrona $pV = nRT$?
+    options:
+      - Liczbę moli gazu
+      - Liczbę cząsteczek gazu
+      - Liczbę cząsteczek w jednostce objętości
+      - Ciśnienie gazu wyrażone w atmosferach
+    answer: 0
+    explanation: '$n$ to liczność materii w molach, dlatego stała $R$ ma jednostkę J/(mol·K).'
+
+  - id: fiz-term-024
+    type: tf
+    cke: VI.12
+    info: fiz-term-005
+    difficulty: 2
+    statement: W równaniu $pV = nRT$ można podstawiać temperaturę w stopniach Celsjusza, jeśli ciśnienie podano w paskalach.
+    answer: false
+    explanation: 'W równaniu Clapeyrona $T$ to zawsze temperatura bezwzględna w kelwinach: $T = t + 273{,}15$. W skali Celsjusza dla 0 °C wyszłoby zerowe ciśnienie.'
+
+  - id: fiz-term-028
+    type: tf
+    cke: SP-IV.2
+    info: fiz-term-005
+    difficulty: 1
+    statement: Zmiana temperatury o 10 K jest równa zmianie temperatury o 10 °C.
+    answer: true
+    explanation: 'Stopień Celsjusza i kelwin mają tę samą działkę; skale różnią się tylko przesunięciem o 273,15. Dlatego we wzorze $Q = c_w m \Delta T$ można użyć różnicy temperatur w °C.'
+
+  - id: fiz-term-031
+    type: card
+    cke: VI.8
+    difficulty: 2
+    title: Przemiany gazowe
+    body: |-
+      Dla stałej ilości gazu doskonałego:
+
+      - **izotermiczna** ($T$ = const): $pV$ = const, $\Delta U = 0$, więc $Q = -W$ (ciepło pobrane zamienia się w pracę gazu),
       - **izobaryczna** ($p$ = const): $V/T$ = const,
       - **izochoryczna** ($V$ = const): $p/T$ = const, $W = 0$, więc $\Delta U = Q$,
-      - **adiabatyczna** ($Q = 0$): $\Delta U = W$, więc sprężanie ogrzewa gaz, rozprężanie go ochładza.
-
-  - id: fiz-term-006
-    type: card
-    cke: VI.11
-    difficulty: 2
-    title: Praca gazu na wykresie p(V)
-    body: |-
-      Pole pod wykresem $p(V)$ jest równe wartości pracy wykonanej przez gaz (lub nad gazem).
-
-      W przemianie izochorycznej pole jest zerowe, bo gaz nie wykonuje pracy.
-
-      W cyklu zamkniętym praca netto jest równa **polu wewnątrz cyklu**. Gdy cykl biegnie zgodnie z ruchem wskazówek zegara, gaz wykonuje dodatnią pracę netto (silnik).
-
-  - id: fiz-term-007
-    type: card
-    cke: VI.14
-    difficulty: 2
-    title: Silnik cieplny i pompa ciepła
-    body: |-
-      **Silnik** w każdym cyklu pobiera ciepło $Q_{pob}$ z grzejnika, oddaje ciepło $Q_{odd}$ chłodnicy i wykonuje pracę $|W| = |Q_{pob}| - |Q_{odd}|$:
-      $$\eta = \frac{|W|}{|Q_{pob}|} < 1$$
-      Sprawność jest mniejsza od 1, bo silnik musi oddać część ciepła chłodnicy (II zasada termodynamiki).
-
-      **Pompa ciepła** (i lodówka) dzięki dostarczonej pracy przenosi ciepło z ciała chłodniejszego do cieplejszego.
-
-  - id: fiz-term-008
-    type: card
-    cke: VI.16
-    difficulty: 2
-    title: II zasada termodynamiki
-    body: |-
-      Ciepło przepływa **samorzutnie** tylko od ciała cieplejszego do chłodniejszego.
-
-      Nie da się zbudować silnika, który całe pobrane ciepło zamieniałby na pracę.
-
-      Procesy rzeczywiste, takie jak tarcie, wyrównywanie się temperatur czy mieszanie się gazów, są **nieodwracalne**: nie cofają się samorzutnie.
-
-  - id: fiz-term-009
-    type: card
-    cke: VI.1
-    difficulty: 1
-    title: Rozszerzalność cieplna i własności wody
-    body: |-
-      Ciała stałe rozszerzają się liniowo ($\Delta l \sim l_0\,\Delta T$), a ciecze i gazy objętościowo.
-
-      Woda jest wyjątkiem: ma największą gęstość w ok. 4 °C, a lód ma mniejszą gęstość niż woda i pływa. Zbiorniki zamarzają od góry, a życie przetrwa pod lodem.
-
-      Duże ciepło właściwe wody łagodzi wahania temperatury klimatu.
+      - **adiabatyczna** ($Q = 0$, brak wymiany ciepła): $\Delta U = W$, więc sprężanie ogrzewa gaz, a rozprężanie go ochładza.
 
   - id: fiz-term-010
     type: mcq
     cke: VI.8
+    info: fiz-term-031
     difficulty: 1
     question: Co jest prawdą dla przemiany izochorycznej gazu?
     options:
@@ -143,6 +346,7 @@ items:
   - id: fiz-term-011
     type: mcq
     cke: VI.8
+    info: fiz-term-031
     difficulty: 2
     question: Gaz doskonały rozpręża się izotermicznie. Co można o nim powiedzieć?
     options:
@@ -156,6 +360,7 @@ items:
   - id: fiz-term-012
     type: mcq
     cke: VI.8
+    info: fiz-term-031
     difficulty: 2
     question: Co dzieje się z temperaturą gazu sprężanego adiabatycznie?
     options:
@@ -164,24 +369,36 @@ items:
       - Pozostaje stała
       - Nie da się tego określić bez znajomości ciepła
     answer: 0
-    explanation: 'Przy $Q = 0$ mamy $\Delta U = W$. Przy sprężaniu praca nad gazem jest dodatnia, więc energia wewnętrzna i temperatura rosną (tak działa zapłon w silniku Diesla).'
+    explanation: 'Przy $Q = 0$ mamy $\Delta U = W$. Przy sprężaniu praca nad gazem jest dodatnia, więc energia wewnętrzna i temperatura rosną.'
 
-  - id: fiz-term-013
-    type: mcq
-    cke: VI.10
+  - id: fiz-term-019
+    type: pairs
+    cke: VI.8
+    info: fiz-term-031
+    difficulty: 1
+    prompt: Dopasuj przemianę gazową do wielkości, która się w niej nie zmienia (albo do warunku przemiany)
+    pairs:
+      - [Izotermiczna, Temperatura]
+      - [Izobaryczna, Ciśnienie]
+      - [Izochoryczna, Objętość]
+      - [Adiabatyczna, Brak wymiany ciepła z otoczeniem]
+
+  - id: fiz-term-032
+    type: card
+    cke: VI.13
     difficulty: 3
-    question: Temperatura bezwzględna gazu doskonałego wzrosła 2 razy. Jak zmieniła się średnia energia kinetyczna ruchu postępowego jego cząsteczek?
-    options:
-      - Wzrosła 2 razy
-      - Wzrosła 4 razy
-      - Wzrosła $\sqrt2$ razy
-      - Nie zmieniła się
-    answer: 0
-    explanation: 'Średnia energia kinetyczna jest wprost proporcjonalna do $T$ (w kelwinach). Średnia prędkość cząsteczek rośnie wolniej, $\sqrt2$ razy.'
+    title: Ciepło molowe gazu
+    body: |-
+      Ciepło molowe $C = \dfrac{Q}{n\,\Delta T}$ [J/(mol·K)] to ciepło potrzebne do ogrzania 1 mola substancji o 1 K ($n$ to liczba moli).
+
+      Dla gazu doskonałego:
+      $$C_p = C_V + R$$
+      gdzie $C_p$ to ciepło molowe przy stałym ciśnieniu, $C_V$ przy stałej objętości, a $R$ to stała gazowa. Przy stałej objętości całe ciepło zwiększa energię wewnętrzną. Przy stałym ciśnieniu gaz się rozpręża i część ciepła idzie na pracę, więc na ten sam wzrost temperatury trzeba go więcej.
 
   - id: fiz-term-014
     type: mcq
     cke: VI.13
+    info: fiz-term-032
     difficulty: 2
     question: Dlaczego ciepło molowe gazu przy stałym ciśnieniu jest większe niż przy stałej objętości?
     options:
@@ -192,58 +409,29 @@ items:
     answer: 0
     explanation: 'Przy $V$ = const całe ciepło zwiększa energię wewnętrzną. Przy $p$ = const gaz się rozpręża i wykonuje pracę, więc na ten sam wzrost temperatury potrzeba więcej ciepła: $C_p = C_V + R$.'
 
-  - id: fiz-term-015
+  - id: fiz-term-044
     type: tf
-    cke: VI.6
-    difficulty: 1
-    statement: Podczas topnienia lodu w stałej temperaturze energia wewnętrzna układu się nie zmienia.
-    answer: false
-    explanation: Dostarczane ciepło zwiększa energię wewnętrzną (rośnie energia oddziaływań cząsteczek), choć temperatura się nie zmienia.
-
-  - id: fiz-term-016
-    type: tf
-    cke: VI.16
+    cke: VI.13
+    info: fiz-term-032
     difficulty: 2
-    statement: Gdyby całkowicie wyeliminować tarcie, sprawność silnika cieplnego mogłaby wynosić 100%.
-    answer: false
-    explanation: Z II zasady termodynamiki silnik cieplny musi oddać część pobranego ciepła chłodnicy, nawet idealny, bez tarcia. Dlatego zawsze $\eta < 1$.
-
-  - id: fiz-term-017
-    type: tf
-    cke: VI.16
-    difficulty: 3
-    statement: Ciepło może przepływać od ciała chłodniejszego do cieplejszego, jeśli kosztem tego wykonywana jest praca.
+    statement: Dla gazu doskonałego różnica ciepeł molowych $C_p - C_V$ jest równa stałej gazowej $R$.
     answer: true
-    explanation: Tak działają lodówka i pompa ciepła. II zasada zabrania tylko samorzutnego przepływu w tę stronę.
+    explanation: 'Wynika to z zależności $C_p = C_V + R$: nadwyżka ciepła przy stałym ciśnieniu idzie na pracę rozprężania.'
 
-  - id: fiz-term-018
-    type: cloze
-    cke: VI.6
-    difficulty: 1
-    text: 'Podczas wrzenia wody pod stałym ciśnieniem jej temperatura [[nie zmienia się|pozostaje stała|jest stała]], mimo że dostarczamy ciepło.'
+  - id: fiz-term-006
+    type: card
+    cke: VI.11
+    difficulty: 2
+    title: Praca gazu na wykresie p(V)
+    body: |-
+      Pole pod wykresem $p(V)$ jest równe wartości pracy wykonanej przez gaz (lub nad gazem). W przemianie izobarycznej $|W| = p\,|\Delta V|$, czyli pole prostokąta. W przemianie izochorycznej pole jest zerowe, bo gaz nie wykonuje pracy.
 
-  - id: fiz-term-019
-    type: pairs
-    cke: VI.8
-    difficulty: 1
-    prompt: Dopasuj przemianę gazową do wielkości, która się w niej nie zmienia (albo do warunku przemiany)
-    pairs:
-      - [Izotermiczna, Temperatura]
-      - [Izobaryczna, Ciśnienie]
-      - [Izochoryczna, Objętość]
-      - [Adiabatyczna, Brak wymiany ciepła z otoczeniem]
-
-  - id: fiz-term-020
-    type: tf
-    cke: VI.2
-    difficulty: 1
-    statement: 'Ciepło jest formą energii zawartą w ciele: im cieplejsze ciało, tym więcej ciepła zawiera.'
-    answer: false
-    explanation: Ciało ma energię wewnętrzną. Ciepło to sposób przekazywania energii wywołany różnicą temperatur; istnieje tylko podczas przepływu.
+      W cyklu zamkniętym praca netto jest równa **polu wewnątrz cyklu**: prace przy rozprężaniu i sprężaniu mają przeciwne znaki. Gdy cykl biegnie zgodnie z ruchem wskazówek zegara, gaz wykonuje dodatnią pracę netto (silnik).
 
   - id: fiz-term-021
     type: mcq
     cke: VI.15
+    info: fiz-term-006
     difficulty: 2
     question: Gaz wykonuje cykl zamknięty przedstawiony na wykresie $p(V)$. Czemu jest równa wartość pracy netto wykonanej przez gaz w jednym cyklu?
     options:
@@ -252,80 +440,182 @@ items:
       - Zeru, bo gaz wraca do stanu początkowego
       - Sumie pól pod wszystkimi odcinkami wykresu
     answer: 0
-    explanation: 'Praca przy rozprężaniu (pole pod górną częścią) i przy sprężaniu (pole pod dolną) mają przeciwne znaki. Po odjęciu zostaje pole wewnątrz cyklu. Do stanu początkowego wraca energia wewnętrzna ($\Delta U = 0$), a nie praca.'
+    explanation: 'Praca przy rozprężaniu (pole pod górną częścią) i przy sprężaniu (pole pod dolną) mają przeciwne znaki. Po odjęciu zostaje pole wewnątrz cyklu. Do stanu początkowego wraca energia wewnętrzna, a nie praca.'
+
+  - id: fiz-term-045
+    type: tf
+    cke: VI.11
+    info: fiz-term-006
+    difficulty: 1
+    statement: Na wykresie $p(V)$ przemiana izochoryczna to odcinek pionowy, a pole pod nim, czyli praca, jest równe zeru.
+    answer: true
+    explanation: 'Objętość się nie zmienia, więc odcinek jest pionowy, pole pod nim jest zerowe i gaz nie wykonuje pracy.'
+
+  - id: fiz-term-007
+    type: card
+    cke: VI.14
+    difficulty: 2
+    title: Silnik cieplny
+    body: |-
+      Silnik w każdym cyklu pobiera ciepło $Q_{pob}$ z grzejnika, oddaje ciepło $Q_{odd}$ chłodnicy i wykonuje pracę $|W| = |Q_{pob}| - |Q_{odd}|$. Sprawność:
+      $$\eta = \frac{|W|}{|Q_{pob}|}$$
+      gdzie $\eta$ to sprawność (liczba bez jednostki, często w %), $W$ praca w cyklu [J], $Q_{pob}$ ciepło pobrane [J].
+
+      Sprawność jest zawsze mniejsza od 1, nawet bez tarcia, bo silnik musi oddać część ciepła chłodnicy (II zasada termodynamiki).
+
+  - id: fiz-term-016
+    type: tf
+    cke: VI.16
+    info: fiz-term-007
+    difficulty: 2
+    statement: Gdyby całkowicie wyeliminować tarcie, sprawność silnika cieplnego mogłaby wynosić 100%.
+    answer: false
+    explanation: Z II zasady termodynamiki silnik cieplny musi oddać część pobranego ciepła chłodnicy, nawet idealny, bez tarcia. Dlatego zawsze $\eta < 1$.
+
+  - id: fiz-term-046
+    type: mcq
+    cke: VI.15
+    info: fiz-term-007
+    difficulty: 2
+    question: Jak definiuje się sprawność silnika cieplnego?
+    options:
+      - 'Jako stosunek pracy wykonanej w cyklu do ciepła pobranego z grzejnika'
+      - 'Jako stosunek pracy wykonanej w cyklu do ciepła oddanego chłodnicy'
+      - 'Jako stosunek ciepła oddanego chłodnicy do ciepła pobranego z grzejnika'
+      - 'Jako stosunek ciepła pobranego z grzejnika do pracy wykonanej w cyklu'
+    answer: 0
+    explanation: '$\eta = |W|/|Q_{pob}|$. Stosunek ciepła oddanego do pobranego to część energii tracona w chłodnicy, czyli $1 - \eta$.'
+
+  - id: fiz-term-033
+    type: card
+    cke: VI.14
+    difficulty: 2
+    title: Pompa ciepła i lodówka
+    body: |-
+      Pompa ciepła (i lodówka) działa odwrotnie niż silnik: dzięki dostarczonej pracy $W$ pobiera ciepło $Q_{pob}$ z ciała chłodniejszego i oddaje ciepło $Q_{odd}$ ciału cieplejszemu.
+
+      Z zasady zachowania energii $|Q_{odd}| = |Q_{pob}| + |W|$: do cieplejszego ciała trafia więcej energii, niż pobrano z chłodniejszego. Lodówka chłodzi wnętrze, a ogrzewa kuchnię.
+
+  - id: fiz-term-047
+    type: mcq
+    cke: VI.14
+    info: fiz-term-033
+    difficulty: 2
+    question: Jak ma się ciepło oddawane przez lodówkę do kuchni do ciepła pobieranego z jej wnętrza (w tym samym czasie)?
+    options:
+      - Jest większe o pracę wykonaną przez sprężarkę
+      - Jest mniejsze o pracę wykonaną przez sprężarkę
+      - Jest dokładnie takie samo
+      - Jest równe pracy wykonanej przez sprężarkę
+    answer: 0
+    explanation: 'Z zasady zachowania energii $|Q_{odd}| = |Q_{pob}| + |W|$: do kuchni trafia ciepło pobrane z wnętrza i energia dostarczona jako praca.'
+
+  - id: fiz-term-048
+    type: tf
+    cke: VI.14
+    info: fiz-term-033
+    difficulty: 2
+    statement: Lodówka z otwartymi drzwiami, pracująca w zamkniętej kuchni, schładza całą kuchnię.
+    answer: false
+    explanation: 'Lodówka oddaje do kuchni więcej energii, niż z niej pobiera (dochodzi praca sprężarki), więc kuchnia się ogrzewa.'
+
+  - id: fiz-term-008
+    type: card
+    cke: VI.16
+    difficulty: 2
+    title: II zasada termodynamiki
+    body: |-
+      Ciepło przepływa **samorzutnie** tylko od ciała cieplejszego do chłodniejszego. Przepływ w drugą stronę jest możliwy tylko kosztem pracy (lodówka, pompa ciepła).
+
+      Nie da się zbudować silnika, który całe pobrane ciepło zamieniałby na pracę.
+
+      Procesy rzeczywiste, takie jak tarcie, wyrównywanie się temperatur czy mieszanie się gazów, są **nieodwracalne**: nie cofają się samorzutnie. Odwracalne są tylko procesy wyidealizowane, np. bardzo powolne sprężanie gazu bez tarcia.
+
+  - id: fiz-term-017
+    type: tf
+    cke: VI.16
+    info: fiz-term-008
+    difficulty: 3
+    statement: Ciepło może przepływać od ciała chłodniejszego do cieplejszego, jeśli kosztem tego wykonywana jest praca.
+    answer: true
+    explanation: Tak działają lodówka i pompa ciepła. II zasada zabrania tylko samorzutnego przepływu w tę stronę.
+
+  - id: fiz-term-049
+    type: mcq
+    cke: VI.16
+    info: fiz-term-008
+    difficulty: 2
+    question: Który proces jest nieodwracalny?
+    options:
+      - Wyrównywanie się temperatur gorącej i zimnej wody po zmieszaniu
+      - Bardzo powolne sprężanie gazu bez tarcia
+      - Bardzo powolne rozprężanie gazu bez tarcia
+    answer: 0
+    explanation: 'Zmieszana woda nie rozdzieli się samorzutnie z powrotem na gorącą i zimną. Bardzo powolne procesy bez tarcia to wyidealizowane przykłady procesów odwracalnych.'
+
+  - id: fiz-term-009
+    type: card
+    cke: VI.1
+    difficulty: 1
+    title: Rozszerzalność cieplna
+    body: |-
+      Ciała stałe przy ogrzewaniu wydłużają się:
+      $$\Delta l = \alpha\, l_0\, \Delta T$$
+      gdzie $\Delta l$ to przyrost długości [m], $l_0$ to długość początkowa [m], $\Delta T$ to przyrost temperatury [K], a $\alpha$ to współczynnik rozszerzalności liniowej [1/K], zależny od materiału.
+
+      Ciecze i gazy rozszerzają się objętościowo. Dlatego w mostach i torach zostawia się szczeliny dylatacyjne, a termometr cieczowy pokazuje temperaturę wysokością słupka.
+
+  - id: fiz-term-050
+    type: mcq
+    cke: VI.1
+    info: fiz-term-009
+    difficulty: 1
+    question: Dwa pręty z tego samego materiału ogrzano o tyle samo stopni. Pierwszy był 2 razy dłuższy. Jak mają się ich przyrosty długości?
+    options:
+      - Pierwszy wydłużył się 2 razy bardziej
+      - Oba wydłużyły się tak samo
+      - Pierwszy wydłużył się 4 razy bardziej
+      - Pierwszy wydłużył się 2 razy mniej
+    answer: 0
+    explanation: '$\Delta l = \alpha l_0 \Delta T$: przy tym samym materiale i tym samym $\Delta T$ przyrost długości jest proporcjonalny do długości początkowej.'
+
+  - id: fiz-term-051
+    type: tf
+    cke: VI.17
+    info: fiz-term-009
+    difficulty: 1
+    statement: Szczeliny dylatacyjne w mostach zostawia się po to, żeby konstrukcja mogła się swobodnie wydłużać przy wzroście temperatury.
+    answer: true
+    explanation: 'Ciała stałe rozszerzają się przy ogrzewaniu. Bez szczelin rozszerzające się elementy mogłyby się wyginać lub pękać.'
+
+  - id: fiz-term-034
+    type: card
+    cke: VI.7
+    difficulty: 1
+    title: Szczególne własności wody
+    body: |-
+      - Woda ma największą gęstość w ok. 4 °C, a lód ma mniejszą gęstość niż woda i pływa po niej. Zimą przy dnie zbiornika zalega woda o ok. 4 °C, a lód tworzy się od góry i izoluje wodę pod spodem, więc życie przetrwa pod lodem.
+      - Woda ma duże ciepło właściwe, więc wolno się nagrzewa i wolno stygnie. Morza i oceany łagodzą wahania temperatury klimatu.
 
   - id: fiz-term-022
     type: tf
     cke: VI.7
+    info: fiz-term-034
     difficulty: 1
     statement: Woda ma największą gęstość w temperaturze około 4 °C.
     answer: true
     explanation: Dlatego zimą przy dnie zbiornika zalega woda o temperaturze ok. 4 °C, a lód tworzy się od góry.
 
-  - id: fiz-term-023
+  - id: fiz-term-052
     type: mcq
-    cke: VI.12
+    cke: VI.7
+    info: fiz-term-034
     difficulty: 2
-    question: Co oznacza symbol $n$ w równaniu Clapeyrona $pV = nRT$?
+    question: Która własność wody sprawia, że klimat nadmorski ma mniejsze wahania temperatury niż klimat w głębi lądu?
     options:
-      - Liczbę moli gazu
-      - Liczbę cząsteczek gazu
-      - Liczbę cząsteczek w jednostce objętości
-      - Liczbę współrzędnych opisujących położenie cząsteczki
+      - Duże ciepło właściwe wody
+      - Największa gęstość wody w ok. 4 °C
+      - Mniejsza gęstość lodu niż wody
+      - Stała temperatura wody podczas wrzenia
     answer: 0
-    explanation: '$n$ to liczność materii w molach, dlatego stała $R$ ma jednostkę J/(mol·K). Liczbę cząsteczek oznacza się zwykle $N$ ($N = nN_A$), a liczbę współrzędnych w tablicach CKE literą $s$.'
-
-  - id: fiz-term-024
-    type: tf
-    cke: VI.12
-    difficulty: 2
-    statement: W równaniu $pV = nRT$ można podstawiać temperaturę w stopniach Celsjusza, jeśli ciśnienie podano w paskalach.
-    answer: false
-    explanation: 'W równaniu Clapeyrona $T$ to zawsze temperatura bezwzględna w kelwinach: $T = t + 273{,}15$. W skali Celsjusza dla 0 °C wyszłoby zerowe ciśnienie.'
-
-  - id: fiz-term-025
-    type: mcq
-    cke: VI.5
-    difficulty: 2
-    question: W jakiej jednostce wyraża się ciepło właściwe $c_w$?
-    options:
-      - $\mathrm{J/(kg\cdot K)}$
-      - $\mathrm{J/(mol\cdot K)}$
-      - $\mathrm{J/kg}$
-      - $\mathrm{J/K}$
-    answer: 0
-    explanation: '$c_w = Q/(m\Delta T)$. W J/(mol·K) wyraża się ciepło molowe $C$, w J/kg ciepło przemiany fazowej $L$, a w J/K stałą Boltzmanna.'
-
-  - id: fiz-term-026
-    type: pairs
-    cke: I.2
-    difficulty: 2
-    prompt: Dopasuj symbol z termodynamiki do wielkości i jej jednostki
-    pairs:
-      - ['$c_w$', ciepło właściwe (J/(kg·K))]
-      - ['$C$', ciepło molowe (J/(mol·K))]
-      - ['$L$', ciepło przemiany fazowej (J/kg)]
-      - ['$R$', stała gazowa (J/(mol·K))]
-      - ['$k_B$', stała Boltzmanna (J/K)]
-      - ['$\Delta U$', zmiana energii wewnętrznej (J)]
-
-  - id: fiz-term-027
-    type: mcq
-    cke: VI.10
-    difficulty: 3
-    question: Co oznacza symbol $s$ we wzorze z tablic CKE $E_{śr} = \dfrac{s}{2}k_B T$?
-    options:
-      - Liczbę współrzędnych opisujących położenie cząsteczki
-      - Liczbę atomów w cząsteczce
-      - Średnią drogę cząsteczki między zderzeniami
-      - Liczbę moli gazu
-    answer: 0
-    explanation: 'Na każdą współrzędną przypada średnio energia $\tfrac12 k_B T$. Dla ruchu postępowego $s = 3$, stąd $\bar E_k = \tfrac32 k_B T$. To nie jest droga ani liczba atomów, choć od budowy cząsteczki zależy, ile współrzędnych trzeba uwzględnić.'
-
-  - id: fiz-term-028
-    type: tf
-    cke: SP-IV.2
-    difficulty: 1
-    statement: Zmiana temperatury o 10 K jest równa zmianie temperatury o 10 °C.
-    answer: true
-    explanation: 'Stopień Celsjusza i kelwin mają tę samą „wielkość” działki; skale różnią się tylko przesunięciem o 273,15. Dlatego we wzorze $Q = c_w m \Delta T$ można użyć różnicy temperatur w °C.'
+    explanation: 'Woda o dużym cieple właściwym wolno się nagrzewa latem i wolno stygnie zimą, więc łagodzi wahania temperatury. Gęstość wody i lodu tłumaczy co innego: zamarzanie zbiorników od góry.'

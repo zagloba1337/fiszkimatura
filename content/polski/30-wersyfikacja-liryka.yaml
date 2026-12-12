@@ -77,6 +77,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.1.4
+    info: pol-wers-005
     question: Układ rymów abab to rym…
     options:
       - Krzyżowy
@@ -89,6 +90,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-003
     question: Wiersz, w którym mówi postać wyraźnie różna od autora (np. żołnierz, starzec, przedmiot), to przykład liryki…
     options:
       - Maski (roli)
@@ -102,6 +104,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.4
+    info: pol-wers-010
     question: Jak nazywa się przeniesienie części zdania do następnego wersu?
     options:
       - Przerzutnia
@@ -115,6 +118,7 @@ items:
     type: tf
     difficulty: 1
     cke: I.1.9
+    info: pol-wers-001
     statement: Podmiot liryczny należy zawsze utożsamiać z autorem wiersza.
     answer: false
     explanation: Podmiot liryczny to kreacja literacka; bywa bliski autorowi, ale może być zupełnie inną postacią (liryka maski).
@@ -123,6 +127,7 @@ items:
     type: tf
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-003
     statement: W liryce pośredniej podmiot liryczny nie mówi wprost o swoich uczuciach, lecz wyraża je np. przez opis krajobrazu lub sceny.
     answer: true
     explanation: Odmiany liryki pośredniej to m.in. liryka opisowa, sytuacyjna i liryka maski.
@@ -131,6 +136,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.4
+    info: pol-wers-033
     front: Refren
     back: Wers lub kilka wersów powtarzanych regularnie, np. na końcu każdej strofy. Podkreśla główną myśl i rytmizuje utwór.
 
@@ -138,6 +144,7 @@ items:
     type: flashcard
     difficulty: 1
     cke: I.1.4
+    info: pol-wers-033
     front: Strofa (zwrotka)
     back: Grupa wersów wyodrębniona w wierszu, często o powtarzalnej budowie, np. dystych (2 wersy), tercet (3 wersy), czterowiersz (4 wersy).
 
@@ -145,6 +152,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-034
     front: Puenta (pointa)
     back: Zaskakujące, błyskotliwe zakończenie utworu, które zamyka jego myśl lub odwraca dotychczasowy sens.
 
@@ -152,18 +160,21 @@ items:
     type: cloze
     difficulty: 1
     cke: I.1.4
+    info: pol-wers-005
     text: "Układ rymów abba nazywamy rymem [[okalającym]], a układ aabb rymem [[parzystym]]."
 
   - id: pol-wers-026
     type: cloze
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-001
     text: "„Ja” mówiące w wierszu to [[podmiot liryczny]], a osoba, do której się zwraca, to [[adresat]] liryczny."
 
   - id: pol-wers-028
     type: mcq
     difficulty: 3
     cke: I.1.4
+    info: pol-wers-010
     question: Jaką funkcję pełni zwykle przerzutnia?
     options:
       - Wyróżnia przeniesione słowo i oddaje napięcie lub wzruszenie
@@ -177,6 +188,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-002
     question: Opisanie, kto mówi w wierszu, do kogo, gdzie, kiedy i w jakich okolicznościach, to określenie…
     options:
       - sytuacji lirycznej
@@ -190,6 +202,7 @@ items:
     type: mcq
     difficulty: 2
     cke: I.1.9
+    info: pol-wers-004
     question: Wiersz zbudowany z apostrof i wezwań w trybie rozkazującym, skierowanych do konkretnego „ty”, to przykład liryki…
     options:
       - zwrotu do adresata
@@ -198,3 +211,51 @@ items:
       - sytuacyjnej
     answer: 0
     explanation: Liryka zwrotu do adresata (apelatywna) to wypowiedź skierowana do kogoś. W liryce podmiotu zbiorowego mówi „my”, a liryka opisowa i sytuacyjna to odmiany liryki pośredniej.
+
+  - id: pol-wers-033
+    type: card
+    difficulty: 1
+    cke: I.1.4
+    title: Wers, strofa, refren
+    body: |-
+      **Wers**: pojedyncza linijka wiersza.
+
+      **Strofa (zwrotka)**: grupa wersów wyodrębniona w wierszu, często o powtarzalnej budowie, np. dystych (2 wersy), tercet (3 wersy), czterowiersz (4 wersy).
+
+      **Refren**: wers lub kilka wersów powtarzanych regularnie, np. na końcu każdej strofy. Podkreśla główną myśl i rytmizuje utwór.
+
+  - id: pol-wers-034
+    type: card
+    difficulty: 2
+    cke: I.1.9
+    title: Puenta (pointa)
+    body: |-
+      Zaskakujące, błyskotliwe **zakończenie** utworu, które zamyka jego myśl albo odwraca dotychczasowy sens.
+
+      Typowa dla krótkich form, np. fraszki i bajki, a także dla felietonu i przemówienia.
+
+  - id: pol-wers-035
+    type: pairs
+    difficulty: 2
+    cke: I.1.9
+    info: pol-wers-003
+    prompt: Dopasuj odmianę liryki do sposobu wyrażania przeżyć
+    pairs:
+      - [liryka bezpośrednia, podmiot wprost mówi o swoich uczuciach]
+      - [liryka opisowa, przeżycia wyrażone przez opis krajobrazu lub przedmiotu]
+      - [liryka sytuacyjna, przeżycia wyrażone przez przedstawienie sceny lub zdarzenia]
+      - [liryka maski (roli), mówi postać wyraźnie różna od autora]
+
+  - id: pol-wers-036
+    type: mcq
+    difficulty: 1
+    cke: I.1.4
+    info: pol-wers-033
+    question: Wers lub grupa wersów powtarzana regularnie, np. na końcu każdej strofy, to…
+    options:
+      - refren
+      - dystych
+      - tercet
+      - przerzutnia
+    answer: 0
+    explanation: Refren powtarza się w utworze i podkreśla główną myśl. Dystych i tercet to strofy dwu- i trzywersowe, a przerzutnia przenosi część zdania do następnego wersu.

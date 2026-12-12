@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Magnetyzm: pole magnetyczne, siła elektrodynamiczna, siła Lorentza, ferromagnetyki.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-magnetyzm
 subject: fizyka
 title: Pole magnetyczne
@@ -12,28 +13,130 @@ items:
     difficulty: 1
     title: Linie pola magnetycznego
     body: |-
-      Na zewnątrz magnesu linie pola wychodzą z bieguna **N** i wchodzą do **S**. Są krzywymi zamkniętymi.
+      Linie pola magnetycznego są **krzywymi zamkniętymi**. Na zewnątrz magnesu wychodzą z bieguna **N** i wchodzą do **S**, a wewnątrz magnesu biegną od S do N.
 
-      **Przewodnik prostoliniowy**: linie to współśrodkowe okręgi wokół przewodu; zwrot wyznacza reguła prawej dłoni.
+      **Przewodnik prostoliniowy**: linie to współśrodkowe okręgi wokół przewodu. Reguła prawej dłoni: kciuk wzdłuż prądu, zgięte palce wskazują zwrot linii.
 
-      **Zwojnica**: wewnątrz pole prawie jednorodne, na zewnątrz podobne do pola magnesu sztabkowego.
+      **Długa zwojnica**: wewnątrz pole prawie jednorodne (linie równoległe, równomiernie rozmieszczone), na zewnątrz podobne do pola magnesu sztabkowego.
+
+  - id: fiz-magn-013
+    type: tf
+    cke: IX.1
+    info: fiz-magn-001
+    difficulty: 2
+    statement: Linie pola magnetycznego są krzywymi zamkniętymi, czyli nie mają początku ani końca.
+    answer: true
+    explanation: Wewnątrz magnesu linie biegną od S do N i zamykają się na zewnątrz, gdzie biegną od N do S.
+
+  - id: fiz-magn-016
+    type: flashcard
+    cke: IX.1
+    info: fiz-magn-001
+    difficulty: 1
+    front: Reguła prawej dłoni dla przewodnika prostoliniowego
+    back: Kciuk prawej dłoni ustawiamy zgodnie z kierunkiem prądu, a zgięte palce obejmujące przewód wskazują zwrot linii pola magnetycznego.
+
+  - id: fiz-magn-018
+    type: pairs
+    cke: IX.1
+    info: fiz-magn-001
+    difficulty: 1
+    prompt: Dopasuj źródło pola lub miejsce do opisu linii pola
+    pairs:
+      - [Przewodnik prostoliniowy z prądem, Linie pola to współśrodkowe okręgi]
+      - [Wnętrze długiej zwojnicy z prądem, Linie równoległe i równomiernie rozmieszczone]
+      - [Otoczenie magnesu sztabkowego, Linie wychodzą z N i wchodzą do S]
+      - [Wnętrze magnesu sztabkowego, Linie biegną od S do N]
+
+  - id: fiz-magn-019
+    type: tf
+    cke: IX.1
+    info: fiz-magn-001
+    difficulty: 1
+    statement: Pole magnetyczne wewnątrz długiej zwojnicy z prądem jest w przybliżeniu jednorodne.
+    answer: true
+    explanation: Linie pola w środku zwojnicy są równoległe i równomiernie rozmieszczone; niejednorodność pojawia się przy jej końcach.
 
   - id: fiz-magn-002
     type: card
     cke: IX.6
     difficulty: 1
-    title: Indukcja magnetyczna
+    title: Pole przewodnika prostoliniowego
     body: |-
       Pole magnetyczne opisuje wektor indukcji $\vec B$, jednostka tesla (T).
 
-      Długi przewodnik prostoliniowy i wnętrze długiej zwojnicy (w próżni):
-      $$B = \frac{\mu_0 I}{2\pi r}, \qquad B = \frac{\mu_0 N I}{l}$$
+      Wokół długiego prostoliniowego przewodnika (w próżni):
+      $$B = \frac{\mu_0 I}{2\pi r}$$
       gdzie:
       - $B$: indukcja magnetyczna [T]
-      - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$: przenikalność magnetyczna próżni
+      - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$: przenikalność magnetyczna próżni (stała przyrody, nie cecha materiału)
       - $I$: natężenie prądu [A]
       - $r$: odległość od przewodnika [m]
-      - $N$: liczba zwojów; $l$: długość zwojnicy (w tablicach CKE $L$) [m]
+
+      Indukcja maleje odwrotnie proporcjonalnie do odległości, a nie do jej kwadratu.
+
+  - id: fiz-magn-010
+    type: mcq
+    cke: IX.6
+    info: fiz-magn-002
+    difficulty: 2
+    question: Jak zmieni się indukcja pola magnetycznego długiego prostoliniowego przewodnika z prądem, gdy odległość od niego wzrośnie 2 razy?
+    options:
+      - Zmaleje 2 razy
+      - Zmaleje 4 razy
+      - Nie zmieni się
+      - Wzrośnie 2 razy
+    answer: 0
+    explanation: '$B = \mu_0 I/(2\pi r)$, więc indukcja jest odwrotnie proporcjonalna do odległości (nie do jej kwadratu).'
+
+  - id: fiz-magn-020
+    type: mcq
+    cke: IX.6
+    info: fiz-magn-002
+    difficulty: 2
+    question: Co oznacza symbol $\mu_0$ we wzorze $B = \dfrac{\mu_0 I}{2\pi r}$?
+    options:
+      - Przenikalność magnetyczną próżni, $4\pi\cdot10^{-7}\,\mathrm{N/A^2}$
+      - Względną przenikalność magnetyczną materiału (bez jednostki)
+      - Współczynnik tarcia między przewodem a podłożem
+      - Indukcję magnetyczną tuż przy powierzchni przewodu, w T
+    answer: 0
+    explanation: '$\mu_0$ to stała przyrody, a nie cecha materiału. Indukcję oznacza $B$, a współczynniki tarcia mają indeksy $k$ lub $s$.'
+
+  - id: fiz-magn-026
+    type: card
+    cke: IX.6
+    difficulty: 2
+    title: Pole wewnątrz długiej zwojnicy
+    body: |-
+      Wewnątrz długiej zwojnicy (w próżni):
+      $$B = \frac{\mu_0 N I}{l}$$
+      gdzie $B$ to indukcja [T], $N$ to liczba zwojów, $I$ to natężenie prądu [A], a $l$ to **długość zwojnicy** [m] (bywa oznaczana $L$).
+
+      Liczy się liczba zwojów na jednostkę długości $N/l$; średnica zwojnicy ani długość drutu nie występują we wzorze.
+
+  - id: fiz-magn-021
+    type: mcq
+    cke: IX.6
+    info: fiz-magn-026
+    difficulty: 3
+    question: Co oznacza $l$ we wzorze na indukcję pola wewnątrz długiej zwojnicy $B = \mu_0\dfrac{NI}{l}$?
+    options:
+      - Długość zwojnicy
+      - Długość drutu, z którego nawinięto zwojnicę
+      - Promień pojedynczego zwoju
+      - Średnicę zwojnicy
+    answer: 0
+    explanation: '$N/l$ to liczba zwojów przypadająca na jednostkę długości zwojnicy. Ani długość drutu, ani średnica zwojnicy nie występują we wzorze: ten sam drut nawinięty gęściej da silniejsze pole.'
+
+  - id: fiz-magn-027
+    type: tf
+    cke: IX.6
+    info: fiz-magn-026
+    difficulty: 2
+    statement: Jeśli na zwojnicę o tej samej długości nawinie się 2 razy więcej zwojów, a natężenie prądu się nie zmieni, indukcja pola w jej wnętrzu wzrośnie 2 razy.
+    answer: true
+    explanation: 'Indukcja $B = \mu_0 NI/l$ jest proporcjonalna do liczby zwojów przypadającej na jednostkę długości.'
 
   - id: fiz-magn-003
     type: card
@@ -45,7 +148,30 @@ items:
       $$F = B I l \sin\alpha$$
       gdzie $F$ to siła [N], $B$ to indukcja [T], $I$ to natężenie prądu [A], $l$ to długość odcinka przewodnika w polu [m], a $\alpha$ to kąt między przewodnikiem (kierunkiem prądu) a $\vec B$. Siła jest prostopadła do przewodnika i do linii pola.
 
-      Gdy przewodnik jest równoległy do linii pola, siła jest zerowa.
+      Gdy przewodnik jest równoległy do linii pola, siła jest zerowa. Ze wzoru $B = F/(Il)$ wynika jednostka: $1\,\mathrm{T} = 1\,\mathrm{N/(A\cdot m)}$.
+
+  - id: fiz-magn-012
+    type: mcq
+    cke: IX.2
+    info: fiz-magn-003
+    difficulty: 2
+    question: Prostoliniowy przewodnik z prądem ułożono równolegle do linii jednorodnego pola magnetycznego. Jaka siła elektrodynamiczna na niego działa?
+    options:
+      - Zerowa
+      - Największa możliwa, $BIl$
+      - Równa $BIl/2$
+      - Zależy tylko od natężenia prądu
+    answer: 0
+    explanation: '$F = BIl\sin\alpha$, a dla $\alpha = 0$ sinus jest równy zeru.'
+
+  - id: fiz-magn-022
+    type: tf
+    cke: IX.2
+    info: fiz-magn-003
+    difficulty: 2
+    statement: 'Jednostkę indukcji magnetycznej, teslę, można zapisać jako $1\,\mathrm{T} = 1\,\mathrm{N/(A\cdot m)}$.'
+    answer: true
+    explanation: 'Z wzoru na siłę elektrodynamiczną $F = BIl$ wynika $B = F/(Il)$, czyli niuton podzielony przez amper i metr.'
 
   - id: fiz-magn-004
     type: card
@@ -57,7 +183,32 @@ items:
       $$F = q v B \sin\alpha$$
       gdzie $q$ to ładunek [C], $v$ to prędkość [m/s], $B$ to indukcja [T], a $\alpha$ to kąt między $\vec v$ a $\vec B$. Siła jest prostopadła do prędkości, więc **nie wykonuje pracy**: zmienia kierunek prędkości, a nie jej wartość.
 
-      Na ładunek nieruchomy lub poruszający się wzdłuż linii pola siła Lorentza nie działa.
+      Na ładunek nieruchomy lub poruszający się wzdłuż linii pola siła Lorentza nie działa; dla ruchu prostopadłego do linii pola jest największa.
+
+  - id: fiz-magn-014
+    type: tf
+    cke: IX.2
+    info: fiz-magn-004
+    difficulty: 2
+    statement: Siła Lorentza może zwiększyć wartość prędkości cząstki naładowanej.
+    answer: false
+    explanation: Jest zawsze prostopadła do prędkości, więc nie wykonuje pracy i nie zmienia energii kinetycznej cząstki.
+
+  - id: fiz-magn-017
+    type: cloze
+    cke: IX.2
+    info: fiz-magn-004
+    difficulty: 2
+    text: 'Siła Lorentza jest zawsze prostopadła do prędkości cząstki, dlatego nie wykonuje [[pracy]].'
+
+  - id: fiz-magn-025
+    type: tf
+    cke: IX.2
+    info: fiz-magn-004
+    difficulty: 2
+    statement: We wzorze na siłę Lorentza $F = qvB\sin\alpha$ kąt $\alpha$ to kąt między wektorem prędkości cząstki a wektorem indukcji magnetycznej.
+    answer: true
+    explanation: 'Dlatego dla cząstki poruszającej się wzdłuż linii pola ($\alpha = 0$) siła jest zerowa, a dla prostopadłej ($\alpha = 90^\circ$) największa.'
 
   - id: fiz-magn-005
     type: card
@@ -65,37 +216,16 @@ items:
     difficulty: 2
     title: Tor cząstki w jednorodnym polu magnetycznym
     body: |-
-      Gdy $\vec v \perp \vec B$, cząstka porusza się po okręgu, a siła Lorentza jest siłą dośrodkową:
+      Gdy $\vec v \perp \vec B$, cząstka porusza się po okręgu ze stałą wartością prędkości, a siła Lorentza jest siłą dośrodkową:
       $$r = \frac{mv}{qB}, \qquad T = \frac{2\pi m}{qB}$$
-      ($r$ to promień toru [m], $T$ to okres obiegu [s], $m$ to masa cząstki [kg].) Okres obiegu nie zależy od prędkości.
+      gdzie $r$ to promień toru [m], $T$ to okres obiegu [s], $m$ to masa cząstki [kg]. Promień rośnie proporcjonalnie do prędkości, a okres obiegu od prędkości nie zależy.
 
       Gdy prędkość jest ukośna do linii pola, torem jest linia śrubowa.
-
-  - id: fiz-magn-006
-    type: card
-    cke: IX.7
-    difficulty: 2
-    title: Oddziaływanie przewodników i silnik elektryczny
-    body: |-
-      Dwa równoległe przewody: prądy **zgodne się przyciągają**, a przeciwne się odpychają. Siła na odcinek długości $l$: $F = \dfrac{\mu_0 I_1 I_2\, l}{2\pi d}$.
-
-      **Silnik**: na boki ramki z prądem w polu magnetycznym działa para sił elektrodynamicznych, która obraca ramkę. Komutator co pół obrotu zmienia kierunek prądu w ramce, więc obrót trwa w jedną stronę.
-
-  - id: fiz-magn-007
-    type: card
-    cke: IX.8
-    difficulty: 2
-    title: Ferromagnetyki
-    body: |-
-      Żelazo, nikiel, kobalt i ich stopy silnie wzmacniają pole magnetyczne, bo w polu zewnętrznym porządkują się ich domeny magnetyczne.
-
-      Po przekroczeniu temperatury Curie tracą własności ferromagnetyczne.
-
-      Zastosowania: rdzenie elektromagnesów i transformatorów, magnesy trwałe, zapis magnetyczny.
 
   - id: fiz-magn-008
     type: mcq
     cke: IX.4
+    info: fiz-magn-005
     difficulty: 2
     question: Elektron wpada do jednorodnego pola magnetycznego prostopadle do jego linii. Jakim ruchem będzie się poruszał?
     options:
@@ -106,35 +236,10 @@ items:
     answer: 0
     explanation: Siła Lorentza jest stale prostopadła do prędkości i ma stałą wartość, więc pełni rolę siły dośrodkowej. Tor paraboliczny to cecha jednorodnego pola elektrycznego.
 
-  - id: fiz-magn-009
-    type: mcq
-    cke: IX.7
-    difficulty: 1
-    question: Przez dwa długie, równoległe przewody płyną prądy w tę samą stronę. Jak przewody na siebie działają?
-    options:
-      - Przyciągają się
-      - Odpychają się
-      - Nie oddziałują na siebie
-      - Zależy to od tego, który prąd jest większy
-    answer: 0
-    explanation: Każdy przewód znajduje się w polu magnetycznym drugiego. Dla prądów zgodnych siły elektrodynamiczne są skierowane do siebie.
-
-  - id: fiz-magn-010
-    type: mcq
-    cke: IX.6
-    difficulty: 2
-    question: Jak zmieni się indukcja pola magnetycznego długiego prostoliniowego przewodnika z prądem, gdy odległość od niego wzrośnie 2 razy?
-    options:
-      - Zmaleje 2 razy
-      - Zmaleje 4 razy
-      - Nie zmieni się
-      - Wzrośnie 2 razy
-    answer: 0
-    explanation: '$B = \mu_0 I/(2\pi r)$, więc indukcja jest odwrotnie proporcjonalna do odległości (nie do jej kwadratu).'
-
   - id: fiz-magn-011
     type: mcq
     cke: IX.4
+    info: fiz-magn-005
     difficulty: 3
     question: Cząstka naładowana krąży w jednorodnym polu magnetycznym. Co się stanie, jeśli będzie miała 2 razy większą prędkość?
     options:
@@ -145,112 +250,141 @@ items:
     answer: 0
     explanation: '$r = mv/(qB)$ rośnie proporcjonalnie do $v$, a $T = 2\pi m/(qB)$ nie zależy od prędkości: dłuższa droga jest pokonywana szybciej.'
 
-  - id: fiz-magn-012
-    type: mcq
-    cke: IX.2
-    difficulty: 2
-    question: Prostoliniowy przewodnik z prądem ułożono równolegle do linii jednorodnego pola magnetycznego. Jaka siła elektrodynamiczna na niego działa?
-    options:
-      - Zerowa
-      - Największa możliwa, $BIl$
-      - Równa $BIl/2$
-      - Zależy tylko od natężenia prądu
-    answer: 0
-    explanation: '$F = BIl\sin\alpha$, a dla $\alpha = 0$ sinus jest równy zeru.'
-
-  - id: fiz-magn-013
+  - id: fiz-magn-028
     type: tf
-    cke: IX.1
-    difficulty: 2
-    statement: Linie pola magnetycznego są krzywymi zamkniętymi, czyli nie mają początku ani końca.
+    cke: IX.4
+    info: fiz-magn-005
+    difficulty: 3
+    statement: Cząstka naładowana wpadająca w jednorodne pole magnetyczne ukośnie do linii pola porusza się po linii śrubowej.
     answer: true
-    explanation: Nie zaobserwowano pojedynczych biegunów magnetycznych. Wewnątrz magnesu linie biegną od S do N i zamykają się na zewnątrz.
+    explanation: 'Składowa prędkości wzdłuż linii pola się nie zmienia, a składowa prostopadła daje ruch po okręgu; razem tworzą linię śrubową.'
 
-  - id: fiz-magn-014
-    type: tf
-    cke: IX.2
+  - id: fiz-magn-006
+    type: card
+    cke: IX.7
     difficulty: 2
-    statement: Siła Lorentza może zwiększyć wartość prędkości cząstki naładowanej.
+    title: Oddziaływanie dwóch przewodników z prądem
+    body: |-
+      Każdy z dwóch równoległych przewodów jest w polu magnetycznym drugiego. Prądy **zgodne się przyciągają**, a przeciwne się odpychają.
+
+      Siła działająca na odcinek długości $l$:
+      $$F = \frac{\mu_0 I_1 I_2\, l}{2\pi d}$$
+      gdzie $I_1$, $I_2$ to natężenia prądów [A], $d$ to odległość przewodów [m], $l$ to długość odcinka [m]. Siła maleje odwrotnie proporcjonalnie do odległości przewodów.
+
+  - id: fiz-magn-009
+    type: mcq
+    cke: IX.7
+    info: fiz-magn-006
+    difficulty: 1
+    question: Przez dwa długie, równoległe przewody płyną prądy w tę samą stronę. Jak przewody na siebie działają?
+    options:
+      - Przyciągają się
+      - Odpychają się
+      - Nie oddziałują na siebie
+      - Zależy to od tego, który prąd jest większy
+    answer: 0
+    explanation: Każdy przewód znajduje się w polu magnetycznym drugiego. Dla prądów zgodnych siły elektrodynamiczne są skierowane do siebie.
+
+  - id: fiz-magn-029
+    type: mcq
+    cke: IX.7
+    info: fiz-magn-006
+    difficulty: 2
+    question: Odległość między dwoma długimi równoległymi przewodami z prądem zwiększono 2 razy. Jak zmieniła się siła ich oddziaływania?
+    options:
+      - Zmalała 2 razy
+      - Zmalała 4 razy
+      - Nie zmieniła się
+      - Wzrosła 2 razy
+    answer: 0
+    explanation: 'Siła $F = \mu_0 I_1 I_2 l/(2\pi d)$ jest odwrotnie proporcjonalna do odległości przewodów, a nie do jej kwadratu.'
+
+  - id: fiz-magn-030
+    type: card
+    cke: IX.5
+    difficulty: 2
+    title: Ramka z prądem i silnik elektryczny
+    body: |-
+      Na dwa boki ramki z prądem, prostopadłe do linii jednorodnego pola magnetycznego, działają siły elektrodynamiczne o przeciwnych zwrotach. Tworzą **parę sił**, która obraca ramkę.
+
+      W silniku prądu stałego **komutator** co pół obrotu zmienia kierunek prądu w ramce, dzięki czemu ramka obraca się stale w jedną stronę. Silnik zamienia energię elektryczną na mechaniczną.
+
+  - id: fiz-magn-031
+    type: mcq
+    cke: IX.5
+    info: fiz-magn-030
+    difficulty: 2
+    question: Jaką rolę pełni komutator w silniku elektrycznym prądu stałego?
+    options:
+      - Co pół obrotu zmienia kierunek prądu w ramce
+      - Wzmacnia pole magnetyczne magnesu
+      - Zamienia prąd stały na prąd o wyższym napięciu
+      - Hamuje ramkę, gdy obraca się za szybko
+    answer: 0
+    explanation: 'Bez zmiany kierunku prądu para sił po minięciu położenia równowagi zaczęłaby obracać ramkę z powrotem. Komutator sprawia, że obrót trwa w jedną stronę.'
+
+  - id: fiz-magn-032
+    type: tf
+    cke: IX.5
+    info: fiz-magn-030
+    difficulty: 2
+    statement: Siły elektrodynamiczne działające na przeciwległe boki ramki z prądem w jednorodnym polu mają zgodne zwroty i przesuwają ramkę.
     answer: false
-    explanation: Jest zawsze prostopadła do prędkości, więc nie wykonuje pracy i nie zmienia energii kinetycznej cząstki.
+    explanation: 'W przeciwległych bokach prąd płynie w przeciwne strony, więc siły mają przeciwne zwroty i tworzą parę sił, która ramkę obraca.'
+
+  - id: fiz-magn-007
+    type: card
+    cke: IX.8
+    difficulty: 2
+    title: Ferromagnetyki
+    body: |-
+      Ferromagnetyki, m.in. żelazo, nikiel, kobalt i ich stopy, silnie wzmacniają pole magnetyczne, bo w polu zewnętrznym porządkują się ich domeny magnetyczne.
+
+      Po przekroczeniu **temperatury Curie** tracą własności ferromagnetyczne.
+
+      Zastosowania: rdzenie elektromagnesów i transformatorów, magnesy trwałe, zapis magnetyczny.
 
   - id: fiz-magn-015
     type: tf
     cke: IX.8
+    info: fiz-magn-007
     difficulty: 3
     statement: Wsunięcie żelaznego rdzenia do zwojnicy z prądem osłabia jej pole magnetyczne.
     answer: false
     explanation: 'Żelazo jest ferromagnetykiem: porządkujące się domeny wielokrotnie wzmacniają pole. Na tym polega działanie elektromagnesu.'
 
-  - id: fiz-magn-016
-    type: flashcard
-    cke: IX.1
-    difficulty: 1
-    front: Reguła prawej dłoni dla przewodnika prostoliniowego
-    back: Kciuk prawej dłoni ustawiamy zgodnie z kierunkiem prądu, a zgięte palce obejmujące przewód wskazują zwrot linii pola magnetycznego.
-
-  - id: fiz-magn-017
-    type: cloze
-    cke: IX.2
-    difficulty: 2
-    text: 'Siła Lorentza jest zawsze prostopadła do prędkości cząstki, dlatego nie wykonuje [[pracy]].'
-
-  - id: fiz-magn-018
-    type: pairs
-    cke: IX.1
-    difficulty: 1
-    prompt: Dopasuj źródło pola lub sytuację do opisu
-    pairs:
-      - [Przewodnik prostoliniowy z prądem, Linie pola to współśrodkowe okręgi]
-      - [Długa zwojnica z prądem, Wewnątrz pole prawie jednorodne]
-      - [Magnes sztabkowy, Linie wychodzą z N i wchodzą do S]
-      - [Dwa przewody z prądami zgodnymi, Przewody się przyciągają]
-
-  - id: fiz-magn-019
-    type: tf
-    cke: IX.1
-    difficulty: 1
-    statement: Pole magnetyczne wewnątrz długiej zwojnicy z prądem jest w przybliżeniu jednorodne.
-    answer: true
-    explanation: Linie pola w środku zwojnicy są równoległe i równomiernie rozmieszczone; niejednorodność pojawia się przy jej końcach.
-
-  - id: fiz-magn-020
+  - id: fiz-magn-033
     type: mcq
-    cke: IX.6
+    cke: IX.8
+    info: fiz-magn-007
     difficulty: 2
-    question: Co oznacza symbol $\mu_0$ we wzorze $B = \dfrac{\mu_0 I}{2\pi r}$?
+    question: Co dzieje się z ferromagnetykiem ogrzanym powyżej temperatury Curie?
     options:
-      - Przenikalność magnetyczną próżni, $4\pi\cdot10^{-7}\,\mathrm{N/A^2}$
-      - Względną przenikalność magnetyczną materiału (bez jednostki)
-      - Współczynnik tarcia między przewodem a podłożem
-      - Indukcję magnetyczną tuż przy powierzchni przewodu, w T
+      - Traci własności ferromagnetyczne
+      - Staje się magnesem trwałym
+      - Zaczyna przewodzić prąd bez oporu
+      - Jego domeny porządkują się samorzutnie
     answer: 0
-    explanation: '$\mu_0$ to stała przyrody (w tablicach CKE). Względna przenikalność $\mu_r$ opisuje materiał, np. rdzeń. Litera $\mu$ z indeksem $k$ lub $s$ oznacza w mechanice współczynnik tarcia.'
+    explanation: 'Powyżej temperatury Curie ruch cieplny niszczy uporządkowanie domen, więc materiał przestaje być ferromagnetykiem.'
 
-  - id: fiz-magn-021
-    type: mcq
-    cke: IX.6
-    difficulty: 3
-    question: Co oznacza $L$ we wzorze z tablic CKE na indukcję pola wewnątrz zwojnicy $B = \mu_0\dfrac{NI}{L}$?
-    options:
-      - Długość zwojnicy
-      - Długość drutu, z którego nawinięto zwojnicę
-      - Promień pojedynczego zwoju
-      - Średnicę zwojnicy
-    answer: 0
-    explanation: '$N/L$ to liczba zwojów przypadająca na jednostkę długości zwojnicy. Ani długość drutu, ani średnica zwojnicy nie występują we wzorze: ten sam drut nawinięty gęściej da silniejsze pole. Litera $L$ oznacza w innych wzorach moment pędu lub ciepło przemiany fazowej.'
-
-  - id: fiz-magn-022
-    type: tf
+  - id: fiz-magn-034
+    type: card
     cke: IX.2
-    difficulty: 2
-    statement: 'Jednostkę indukcji magnetycznej, teslę, można zapisać jako $1\,\mathrm{T} = 1\,\mathrm{N/(A\cdot m)}$.'
-    answer: true
-    explanation: 'Z wzoru na siłę elektrodynamiczną $F = BIl$ wynika $B = F/(Il)$, czyli niuton podzielony przez amper i metr.'
+    difficulty: 1
+    title: Oznaczenia w magnetyzmie
+    body: |-
+      - $B$: indukcja magnetyczna [T]
+      - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$: przenikalność magnetyczna próżni
+      - $N$: liczba zwojów (bez jednostki)
+      - $q$: ładunek cząstki [C]; $v$: jej prędkość [m/s]
+      - $l$: długość przewodnika w polu [m]
+
+      Litera $\mu$ ma też inne znaczenia: $\mu_k$, $\mu_s$ to współczynniki tarcia (bez jednostki), a µ pismem prostym przed jednostką to przedrostek mikro-, $10^{-6}$.
 
   - id: fiz-magn-023
     type: pairs
     cke: IX.2
+    info: fiz-magn-034
     difficulty: 2
     prompt: Dopasuj symbol z działu „magnetyzm” do wielkości i jej jednostki
     pairs:
@@ -264,17 +398,10 @@ items:
   - id: fiz-magn-024
     type: flashcard
     cke: I.2
+    info: fiz-magn-034
     difficulty: 2
     front: Jakie znaczenia ma litera $\mu$?
     back: |-
       - $\mu_k$, $\mu_s$: współczynniki tarcia (bez jednostki),
       - $\mu_0 = 4\pi\cdot10^{-7}\,\mathrm{N/A^2}$: przenikalność magnetyczna próżni,
       - µ (pismo proste) przed jednostką: przedrostek mikro-, $10^{-6}$ (np. µm, µA).
-
-  - id: fiz-magn-025
-    type: tf
-    cke: IX.2
-    difficulty: 2
-    statement: We wzorze na siłę Lorentza $F = qvB\sin\alpha$ kąt $\alpha$ to kąt między wektorem prędkości cząstki a wektorem indukcji magnetycznej.
-    answer: true
-    explanation: 'Dlatego dla cząstki poruszającej się wzdłuż linii pola ($\alpha = 0$) siła jest zerowa, a dla prostopadłej ($\alpha = 90^\circ$) największa.'

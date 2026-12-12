@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Kinematyka: opis ruchu, wykresy, rzut poziomy, ruch po okręgu.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-kinematyka
 subject: fizyka
 title: Kinematyka
@@ -16,7 +17,25 @@ items:
 
       **Droga**: długość odcinka toru przebytego przez ciało; skalar, nigdy nie maleje.
 
-      **Przemieszczenie**: wektor od położenia początkowego do końcowego. Jego wartość jest nie większa od drogi; są równe tylko w ruchu prostoliniowym bez zawracania.
+      **Przemieszczenie**: wektor od położenia początkowego do końcowego. Jego wartość jest nie większa od drogi; są równe tylko w ruchu prostoliniowym bez zawracania. Gdy ciało wraca do punktu startu, przemieszczenie jest zerowe, choć droga nie.
+
+  - id: fiz-kin-013
+    type: tf
+    cke: II.2
+    info: fiz-kin-001
+    difficulty: 2
+    statement: Wartość przemieszczenia ciała nigdy nie jest większa od przebytej przez nie drogi.
+    answer: true
+    explanation: Odcinek prosty łączący dwa punkty jest najkrótszą drogą między nimi. Równość zachodzi tylko w ruchu prostoliniowym bez zawracania.
+
+  - id: fiz-kin-030
+    type: tf
+    cke: II.2
+    info: fiz-kin-001
+    difficulty: 1
+    statement: Biegacz przebiegł jedno pełne okrążenie bieżni i wrócił na linię startu. Przebyta przez niego droga jest równa zeru.
+    answer: false
+    explanation: 'Zerowe jest przemieszczenie, bo położenie końcowe pokrywa się z początkowym. Droga to długość toru, czyli długość okrążenia.'
 
   - id: fiz-kin-002
     type: card
@@ -24,11 +43,104 @@ items:
     difficulty: 1
     title: Względność ruchu
     body: |-
-      Ruch zawsze opisujemy względem wybranego **układu odniesienia**: to samo ciało może spoczywać w jednym układzie, a poruszać się w innym.
+      Ruch zawsze opisujemy względem wybranego **układu odniesienia**: to samo ciało może spoczywać w jednym układzie, a poruszać się w innym. Od układu zależy prędkość, a także **tor**: wentyl jadącego roweru względem osi koła zatacza okrąg, a względem drogi inną krzywą (cykloidę).
 
       Prędkości składamy wektorowo:
       $$\vec v_{\text{wzgl. Ziemi}} = \vec v_{\text{wzgl. układu}} + \vec v_{\text{układu}}$$
-      Np. pasażer idący po pokładzie płynącego statku.
+      Np. dla pasażera idącego po pokładzie płynącego statku zgodnie z kierunkiem rejsu wartości prędkości się dodają, a dla idącego przeciwnie odejmują; wynik ma zwrot prędkości o większej wartości.
+
+  - id: fiz-kin-020
+    type: tf
+    cke: II.1
+    info: fiz-kin-002
+    difficulty: 2
+    statement: Tor ruchu ciała nie zależy od wyboru układu odniesienia; od układu zależy tylko prędkość.
+    answer: false
+    explanation: 'Tor też jest względny. Wentyl jadącego roweru względem osi koła porusza się po okręgu, a względem drogi po zupełnie innej krzywej (cykloidzie).'
+
+  - id: fiz-kin-031
+    type: tf
+    cke: II.1
+    info: fiz-kin-002
+    difficulty: 2
+    statement: Pasażer idzie po pokładzie płynącego statku przeciwnie do kierunku rejsu, wolniej niż płynie statek. Względem brzegu porusza się on w kierunku rejsu.
+    answer: true
+    explanation: 'Prędkości mają przeciwne zwroty, więc ich wartości się odejmują. Wynik ma zwrot prędkości większej, czyli prędkości statku.'
+
+  - id: fiz-kin-026
+    type: card
+    cke: II.4
+    difficulty: 1
+    title: Ruch jednostajny prostoliniowy
+    body: |-
+      Prędkość jest stała (wartość, kierunek i zwrot):
+      $$x = x_0 + vt$$
+      gdzie:
+      - $x$: położenie w chwili $t$ [m]
+      - $x_0$: położenie początkowe [m]
+      - $v$: prędkość [m/s], dodatnia, gdy ciało porusza się zgodnie ze zwrotem osi $x$, ujemna, gdy przeciwnie
+      - $t$: czas [s]
+
+      Wykres $x(t)$ to prosta o nachyleniu $v$, wykres $v(t)$ to linia pozioma, a droga rośnie proporcjonalnie do czasu.
+
+  - id: fiz-kin-032
+    type: tf
+    cke: II.5
+    info: fiz-kin-026
+    difficulty: 1
+    statement: W ruchu jednostajnym prostoliniowym wykres zależności prędkości od czasu jest prostą nachyloną do osi czasu.
+    answer: false
+    explanation: 'Prędkość jest stała, więc wykres $v(t)$ to linia pozioma. Nachyloną prostą jest wykres położenia $x(t)$.'
+
+  - id: fiz-kin-033
+    type: mcq
+    cke: II.4
+    info: fiz-kin-026
+    difficulty: 2
+    question: 'Co oznacza ujemna wartość $v$ w równaniu ruchu jednostajnego $x = x_0 + vt$?'
+    options:
+      - Ciało porusza się przeciwnie do zwrotu osi $x$
+      - Ciało porusza się coraz wolniej
+      - Ciało znajduje się po ujemnej stronie osi $x$
+      - Ciało porusza się z ujemnym przyspieszeniem
+    answer: 0
+    explanation: 'Znak prędkości mówi o zwrocie ruchu względem osi. W ruchu jednostajnym prędkość się nie zmienia, więc ciało nie zwalnia i nie ma przyspieszenia; o położeniu decyduje $x$, a nie znak $v$.'
+
+  - id: fiz-kin-027
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Prędkość i przyspieszenie jako wektory
+    body: |-
+      $$\vec v = \frac{\Delta \vec r}{\Delta t}, \qquad \vec a = \frac{\Delta \vec v}{\Delta t}$$
+      gdzie $\Delta\vec r$ to przemieszczenie [m], $\Delta\vec v$ zmiana prędkości [m/s], $\Delta t$ czas [s]; prędkość mierzymy w m/s, przyspieszenie w m/s².
+
+      Przyspieszenie ma zwrot **zmiany prędkości**: gdy ciało przyspiesza po prostej, zgodny z prędkością, gdy hamuje, przeciwny.
+
+      Przyspieszenie mówi, jak szybko zmienia się prędkość, a nie jaka ona jest. W najwyższym punkcie rzutu pionowego w górę prędkość jest zerowa, a przyspieszenie nadal wynosi $g$ i jest skierowane w dół.
+
+  - id: fiz-kin-015
+    type: tf
+    cke: II.4
+    info: fiz-kin-027
+    difficulty: 3
+    statement: Jeśli w pewnej chwili prędkość ciała jest równa zeru, to jego przyspieszenie w tej chwili też musi być równe zeru.
+    answer: false
+    explanation: W najwyższym punkcie rzutu pionowego w górę prędkość jest zerowa, a przyspieszenie nadal wynosi $g$ i jest skierowane w dół.
+
+  - id: fiz-kin-034
+    type: mcq
+    cke: II.3
+    info: fiz-kin-027
+    difficulty: 2
+    question: Samochód jedzie po prostej drodze na wschód i hamuje. Jaki zwrot ma jego przyspieszenie?
+    options:
+      - Na zachód
+      - Na wschód
+      - Na północ, prostopadle do prędkości
+      - Przyspieszenie jest zerowe, bo samochód zwalnia
+    answer: 0
+    explanation: 'Przyspieszenie ma zwrot zmiany prędkości. Prędkość skierowana na wschód maleje, więc jej zmiana, a z nią przyspieszenie, ma zwrot na zachód.'
 
   - id: fiz-kin-003
     type: card
@@ -45,90 +157,43 @@ items:
       - $t$: czas ruchu [s]
       - $s$: droga przebyta w czasie $t$ (gdy ciało nie zawraca) [m]
 
-      Droga z rozpędzania ze spoczynku rośnie z **kwadratem** czasu. Gdy zwrot przyspieszenia jest przeciwny do prędkości, ruch jest opóźniony.
+      Gdy zwrot przyspieszenia jest przeciwny do prędkości, ruch jest jednostajnie opóźniony.
 
-  - id: fiz-kin-004
-    type: card
-    cke: II.5
-    difficulty: 2
-    title: Co czytać z wykresów ruchu
-    body: |-
-      - nachylenie wykresu $x(t)$: prędkość
-      - nachylenie wykresu $v(t)$: przyspieszenie
-      - pole pod wykresem $v(t)$: przemieszczenie (równe drodze, gdy prędkość nie zmienia znaku)
-      - pole pod wykresem $a(t)$: zmiana prędkości
-
-  - id: fiz-kin-005
-    type: card
-    cke: II.7
-    difficulty: 2
-    title: Rzut poziomy
-    body: |-
-      To ruch złożony (bez oporu powietrza): w poziomie **jednostajny** z prędkością $v_0$, w pionie **swobodny spadek** z przyspieszeniem $g$.
-
-      Czas lotu zależy tylko od wysokości: $t = \sqrt{2h/g}$. Zasięg: $z = v_0 t$.
-
-      Torem jest gałąź paraboli.
-
-  - id: fiz-kin-006
-    type: card
-    cke: II.8
-    difficulty: 2
-    title: Ruch jednostajny po okręgu
-    body: |-
-      $$\omega = \frac{2\pi}{T} = 2\pi f, \qquad v = \omega r, \qquad a_d = \frac{v^2}{r} = \omega^2 r$$
-      gdzie:
-      - $T$: okres, czas jednego obiegu [s]
-      - $f = 1/T$: częstotliwość, liczba obiegów w 1 s [Hz]
-      - $\omega$: prędkość kątowa, kąt zakreślany w 1 s [rad/s]
-      - $r$: promień okręgu [m]
-      - $v$: prędkość liniowa [m/s]
-      - $a_d$: przyspieszenie dośrodkowe [m/s²]
-
-      Prędkość jest styczna do okręgu: ma stałą wartość, ale zmienny kierunek, dlatego istnieje przyspieszenie skierowane do środka okręgu.
-
-  - id: fiz-kin-007
-    type: card
-    cke: II.11
-    difficulty: 3
-    title: Ruch niejednostajny po okręgu
-    body: |-
-      Gdy wartość prędkości się zmienia, przyspieszenie ma dwie składowe:
-
-      - **dośrodkową** $a_d = v^2/r$: zmienia kierunek prędkości,
-      - **styczną** $a_s = \varepsilon r$: zmienia wartość prędkości; $\varepsilon = \Delta\omega/\Delta t$ to przyspieszenie kątowe [rad/s²].
-
-      Wypadkowe przyspieszenie: $a = \sqrt{a_d^2 + a_s^2}$. Nie jest ono już skierowane do środka okręgu.
-
-  - id: fiz-kin-008
+  - id: fiz-kin-023
     type: mcq
-    cke: II.5
-    difficulty: 2
-    question: Co przedstawia pole pod wykresem zależności prędkości od czasu?
+    cke: II.4
+    info: fiz-kin-003
+    difficulty: 1
+    question: Co oznacza symbol $v_0$ we wzorze $s = v_0 t + \frac12 a t^2$?
     options:
-      - Przemieszczenie ciała
-      - Przyspieszenie ciała
-      - Zmianę prędkości ciała
-      - Prędkość średnią ciała
+      - Prędkość w chwili $t = 0$
+      - Prędkość średnią w czasie $t$
+      - Prędkość w chwili $t$
+      - Przyrost prędkości w czasie $t$
     answer: 0
-    explanation: 'Pole pod wykresem $v(t)$ to iloczyn prędkości i czasu, czyli przemieszczenie. Zmianę prędkości daje pole pod wykresem $a(t)$.'
+    explanation: 'Indeks 0 oznacza wartość początkową. Prędkość w chwili $t$ to $v = v_0 + at$, a przyrost prędkości to $at$.'
 
-  - id: fiz-kin-009
-    type: mcq
-    cke: II.7
+  - id: fiz-kin-035
+    type: cloze
+    cke: II.4
+    info: fiz-kin-003
+    difficulty: 1
+    text: 'W ruchu jednostajnie zmiennym prostoliniowym przyspieszenie jest [[stałe]], a prędkość zmienia się [[liniowo|jednostajnie]] z czasem.'
+
+  - id: fiz-kin-028
+    type: card
+    cke: II.4
     difficulty: 2
-    question: Z tej samej wysokości jedną kulkę upuszczono, a drugą w tej samej chwili rzucono poziomo. Opór powietrza pomijamy. Która spadnie pierwsza?
-    options:
-      - Obie spadną jednocześnie
-      - Upuszczona
-      - Rzucona poziomo
-      - Ta, która ma większą masę
-    answer: 0
-    explanation: 'Ruch w pionie obu kulek jest identyczny: swobodny spadek z zerową prędkością pionową. Prędkość pozioma nie wpływa na czas spadania.'
+    title: Droga w ruchu przyspieszonym ze spoczynku
+    body: |-
+      Gdy ciało rusza ze spoczynku ($v_0 = 0$), to $v = at$ i $s = \dfrac{at^2}{2}$: prędkość rośnie proporcjonalnie do czasu, a droga proporcjonalnie do **kwadratu** czasu. W dwa razy dłuższym czasie ciało przebywa cztery razy dłuższą drogę.
+
+      Drogi całkowite po czasach $t, 2t, 3t, 4t$ mają się jak 1 : 4 : 9 : 16, więc drogi przebyte w kolejnych równych odstępach czasu mają się jak 1 : 3 : 5 : 7.
 
   - id: fiz-kin-010
     type: mcq
     cke: II.4
+    info: fiz-kin-028
     difficulty: 2
     question: Ciało rusza z miejsca ruchem jednostajnie przyspieszonym. Ile razy wzrośnie przebyta droga, gdy czas ruchu wzrośnie 2 razy?
     options:
@@ -142,6 +207,7 @@ items:
   - id: fiz-kin-011
     type: mcq
     cke: II.4
+    info: fiz-kin-028
     difficulty: 3
     question: Ciało rusza z miejsca ruchem jednostajnie przyspieszonym. W jakim stosunku są drogi przebyte w kolejnych, równych odstępach czasu?
     options:
@@ -152,9 +218,151 @@ items:
     answer: 0
     explanation: 'Drogi całkowite po czasie $t, 2t, 3t, 4t$ mają się jak 1 : 4 : 9 : 16, więc drogi w kolejnych przedziałach to różnice: 1, 3, 5, 7.'
 
+  - id: fiz-kin-004
+    type: card
+    cke: II.5
+    difficulty: 2
+    title: Co czytać z wykresów ruchu
+    body: |-
+      - nachylenie wykresu $x(t)$: prędkość
+      - nachylenie wykresu $v(t)$: przyspieszenie
+      - pole pod wykresem $v(t)$: przemieszczenie (równe drodze, gdy prędkość nie zmienia znaku)
+      - pole pod wykresem $a(t)$: zmiana prędkości
+
+  - id: fiz-kin-008
+    type: mcq
+    cke: II.5
+    info: fiz-kin-004
+    difficulty: 2
+    question: Co przedstawia pole pod wykresem zależności prędkości od czasu?
+    options:
+      - Przemieszczenie ciała
+      - Przyspieszenie ciała
+      - Zmianę prędkości ciała
+      - Prędkość średnią ciała
+    answer: 0
+    explanation: 'Pole pod wykresem $v(t)$ to iloczyn prędkości i czasu, czyli przemieszczenie. Zmianę prędkości daje pole pod wykresem $a(t)$.'
+
+  - id: fiz-kin-036
+    type: tf
+    cke: II.6
+    info: fiz-kin-004
+    difficulty: 2
+    statement: Nachylenie wykresu zależności położenia od czasu, $x(t)$, jest równe przyspieszeniu ciała.
+    answer: false
+    explanation: 'Nachylenie wykresu $x(t)$ to prędkość. Przyspieszenie odczytuje się z nachylenia wykresu $v(t)$.'
+
+  - id: fiz-kin-005
+    type: card
+    cke: II.7
+    difficulty: 2
+    title: Rzut poziomy
+    body: |-
+      To ruch złożony (bez oporu powietrza): w poziomie **jednostajny** ze stałą prędkością $v_0$, w pionie **swobodny spadek** z przyspieszeniem $g$. Składowa pozioma prędkości się nie zmienia, pionowa rośnie.
+      $$t = \sqrt{\frac{2h}{g}}, \qquad z = v_0 t$$
+      gdzie $t$ to czas lotu [s], $h$ wysokość rzutu [m], $g$ przyspieszenie ziemskie [m/s²], $z$ zasięg [m], $v_0$ prędkość początkowa (pozioma) [m/s].
+
+      Czas lotu zależy tylko od wysokości. Torem jest gałąź paraboli.
+
+  - id: fiz-kin-009
+    type: mcq
+    cke: II.7
+    info: fiz-kin-005
+    difficulty: 2
+    question: Z tej samej wysokości jedną kulkę upuszczono, a drugą w tej samej chwili rzucono poziomo. Opór powietrza pomijamy. Która spadnie pierwsza?
+    options:
+      - Obie spadną jednocześnie
+      - Upuszczona
+      - Rzucona poziomo
+      - Ta, która ma większą masę
+    answer: 0
+    explanation: 'Ruch w pionie obu kulek jest identyczny: swobodny spadek z zerową prędkością pionową. Prędkość pozioma nie wpływa na czas spadania.'
+
+  - id: fiz-kin-014
+    type: tf
+    cke: II.7
+    info: fiz-kin-005
+    difficulty: 2
+    statement: W rzucie poziomym bez oporu powietrza czas lotu zależy tylko od wysokości, a zasięg od wysokości i prędkości początkowej.
+    answer: true
+    explanation: 'Czas lotu $t = \sqrt{2h/g}$ nie zawiera $v_0$, a zasięg $z = v_0\sqrt{2h/g}$ zależy od obu wielkości.'
+
+  - id: fiz-kin-037
+    type: tf
+    cke: II.7
+    info: fiz-kin-005
+    difficulty: 1
+    statement: W rzucie poziomym bez oporu powietrza pozioma składowa prędkości rośnie w czasie lotu.
+    answer: false
+    explanation: 'W poziomie nie działa żadna siła, więc ruch w tym kierunku jest jednostajny. Rośnie tylko składowa pionowa.'
+
+  - id: fiz-kin-006
+    type: card
+    cke: II.8
+    difficulty: 2
+    title: Wielkości opisujące ruch po okręgu
+    body: |-
+      $$\omega = \frac{\Delta\varphi}{\Delta t} = \frac{2\pi}{T} = 2\pi f, \qquad v = \omega r$$
+      gdzie:
+      - $T$: okres, czas jednego obiegu [s]
+      - $f = 1/T$: częstotliwość, liczba obiegów w 1 s [Hz]
+      - $\Delta\varphi$: przemieszczenie kątowe, kąt zakreślony przez promień [rad]
+      - $\omega$: prędkość kątowa, kąt zakreślany w jednostce czasu [rad/s]
+      - $r$: promień okręgu [m]
+      - $v$: prędkość liniowa [m/s], styczna do okręgu
+
+  - id: fiz-kin-016
+    type: flashcard
+    cke: II.8
+    info: fiz-kin-006
+    difficulty: 1
+    front: 'Prędkość kątowa: definicja i jednostka'
+    back: '$\omega = \Delta\varphi / \Delta t$, czyli kąt zakreślony przez promień w jednostce czasu. Jednostka: rad/s. W ruchu jednostajnym $\omega = 2\pi/T = 2\pi f$.'
+
+  - id: fiz-kin-021
+    type: mcq
+    cke: II.8
+    info: fiz-kin-006
+    difficulty: 1
+    question: Co oznacza symbol $\omega$ we wzorze $v = \omega r$?
+    options:
+      - Prędkość kątową, wyrażoną w rad/s
+      - Częstotliwość obiegu, wyrażoną w Hz
+      - Przyspieszenie kątowe, wyrażone w rad/s²
+      - Okres obiegu, wyrażony w sekundach
+    answer: 0
+    explanation: '$\omega$ to prędkość kątowa, czyli kąt zakreślany przez promień w jednostce czasu. Z częstotliwością wiąże ją wzór $\omega = 2\pi f$, więc to nie ta sama wielkość.'
+
+  - id: fiz-kin-024
+    type: pairs
+    cke: II.8
+    info: fiz-kin-006
+    difficulty: 1
+    prompt: Dopasuj symbol z opisu ruchu po okręgu do wielkości i jej jednostki
+    pairs:
+      - ['$\omega$', prędkość kątowa (rad/s)]
+      - ['$\Delta\varphi$', przemieszczenie kątowe (rad)]
+      - ['$f$', częstotliwość (Hz)]
+      - ['$T$', okres (s)]
+      - ['$v$', prędkość liniowa (m/s)]
+      - ['$r$', promień okręgu (m)]
+
+  - id: fiz-kin-029
+    type: card
+    cke: II.9
+    difficulty: 2
+    title: Przyspieszenie dośrodkowe
+    body: |-
+      W ruchu jednostajnym po okręgu prędkość ma stałą wartość, ale zmienny kierunek, dlatego istnieje przyspieszenie skierowane **do środka okręgu**:
+      $$a_d = \frac{v^2}{r} = \omega^2 r$$
+      gdzie $a_d$ to przyspieszenie dośrodkowe [m/s²], $v$ prędkość liniowa [m/s], $r$ promień [m], $\omega$ prędkość kątowa [rad/s] (to nie częstotliwość: $\omega = 2\pi f$).
+
+      Przy stałym promieniu $a_d$ rośnie z kwadratem prędkości.
+
   - id: fiz-kin-012
     type: mcq
     cke: II.8
+    info: fiz-kin-029
     difficulty: 2
     question: Jak skierowany jest wektor przyspieszenia ciała w ruchu jednostajnym po okręgu?
     options:
@@ -165,58 +373,53 @@ items:
     answer: 0
     explanation: Zmienia się kierunek prędkości, więc istnieje przyspieszenie dośrodkowe, prostopadłe do prędkości.
 
-  - id: fiz-kin-013
-    type: tf
-    cke: II.2
-    difficulty: 2
-    statement: Wartość przemieszczenia ciała nigdy nie jest większa od przebytej przez nie drogi.
-    answer: true
-    explanation: Odcinek prosty łączący dwa punkty jest najkrótszą drogą między nimi. Równość zachodzi tylko w ruchu prostoliniowym bez zawracania.
-
-  - id: fiz-kin-014
-    type: tf
-    cke: II.7
-    difficulty: 2
-    statement: W rzucie poziomym bez oporu powietrza czas lotu zależy tylko od wysokości, a zasięg od wysokości i prędkości początkowej.
-    answer: true
-    explanation: 'Czas lotu $t = \sqrt{2h/g}$ nie zawiera $v_0$, a zasięg $z = v_0\sqrt{2h/g}$ zależy od obu wielkości.'
-
-  - id: fiz-kin-015
-    type: tf
-    cke: II.4
-    difficulty: 3
-    statement: Jeśli w pewnej chwili prędkość ciała jest równa zeru, to jego przyspieszenie w tej chwili też musi być równe zeru.
-    answer: false
-    explanation: W najwyższym punkcie rzutu pionowego w górę prędkość jest zerowa, a przyspieszenie nadal wynosi $g$ i jest skierowane w dół.
-
-  - id: fiz-kin-016
-    type: flashcard
-    cke: II.8
-    difficulty: 1
-    front: 'Prędkość kątowa: definicja i jednostka'
-    back: '$\omega = \Delta\varphi / \Delta t$, czyli kąt zakreślony przez promień wodzący w jednostce czasu. Jednostka: rad/s. W ruchu jednostajnym $\omega = 2\pi/T = 2\pi f$.'
-
   - id: fiz-kin-017
     type: cloze
     cke: II.8
+    info: fiz-kin-029
     difficulty: 1
     text: 'W ruchu jednostajnym po okręgu wartość prędkości jest stała, ale zmienia się jej [[kierunek]], dlatego ciało ma przyspieszenie [[dośrodkowe]].'
 
-  - id: fiz-kin-018
-    type: pairs
-    cke: II.8
-    difficulty: 1
-    prompt: Dopasuj wielkość do jednostki
-    pairs:
-      - [Prędkość kątowa, rad/s]
-      - [Przyspieszenie, m/s²]
-      - [Częstotliwość, Hz]
-      - [Okres, s]
-      - [Prędkość liniowa, m/s]
+  - id: fiz-kin-022
+    type: tf
+    cke: II.9
+    info: fiz-kin-029
+    difficulty: 2
+    statement: We wzorze $a_d = \omega^2 r$ można za $\omega$ wstawić częstotliwość obiegu w hercach.
+    answer: false
+    explanation: '$\omega$ to prędkość kątowa w rad/s, a $\omega = 2\pi f$. Wstawienie $f$ zamiast $\omega$ daje wynik $4\pi^2$ razy za mały.'
+
+  - id: fiz-kin-038
+    type: mcq
+    cke: II.9
+    info: fiz-kin-029
+    difficulty: 2
+    question: Ciało krąży ruchem jednostajnym po okręgu o stałym promieniu. Jak zmieni się jego przyspieszenie dośrodkowe, gdy prędkość liniowa wzrośnie 2 razy?
+    options:
+      - Wzrośnie 4 razy
+      - Wzrośnie 2 razy
+      - Wzrośnie $\sqrt 2$ razy
+      - Nie zmieni się
+    answer: 0
+    explanation: 'Z $a_d = v^2/r$ przy stałym $r$ przyspieszenie jest proporcjonalne do kwadratu prędkości, więc rośnie $2^2 = 4$ razy.'
+
+  - id: fiz-kin-007
+    type: card
+    cke: II.11
+    difficulty: 3
+    title: Ruch niejednostajny po okręgu
+    body: |-
+      Gdy wartość prędkości się zmienia, przyspieszenie ma dwie składowe:
+
+      - **dośrodkową** $a_d = v^2/r$: zmienia kierunek prędkości,
+      - **styczną** $a_s = \varepsilon r$: zmienia wartość prędkości; $\varepsilon = \Delta\omega/\Delta t$ to przyspieszenie kątowe [rad/s²].
+
+      Wypadkowe przyspieszenie: $a = \sqrt{a_d^2 + a_s^2}$. Nie jest ono już skierowane do środka okręgu. Gdy ruch przyspiesza, składowa styczna ma zwrot prędkości, gdy zwalnia, przeciwny.
 
   - id: fiz-kin-019
     type: mcq
     cke: II.11
+    info: fiz-kin-007
     difficulty: 2
     question: Ciało porusza się po okręgu coraz szybciej. Jak skierowane jest jego przyspieszenie wypadkowe?
     options:
@@ -227,64 +430,10 @@ items:
     answer: 0
     explanation: 'Składowa dośrodkowa $v^2/r$ zmienia kierunek prędkości, a styczna $a_s$ jej wartość. Wypadkowa jest ich sumą wektorową, więc nie celuje w środek okręgu.'
 
-  - id: fiz-kin-020
-    type: tf
-    cke: II.1
-    difficulty: 2
-    statement: Tor ruchu ciała nie zależy od wyboru układu odniesienia; od układu zależy tylko prędkość.
-    answer: false
-    explanation: 'Tor też jest względny. Wentyl jadącego roweru względem osi koła porusza się po okręgu, a względem drogi po zupełnie innej krzywej (cykloidzie).'
-
-  - id: fiz-kin-021
-    type: mcq
-    cke: II.8
-    difficulty: 1
-    question: Co oznacza symbol $\omega$ we wzorze $v = \omega r$?
-    options:
-      - Prędkość kątową, wyrażoną w rad/s
-      - Częstotliwość obiegu, wyrażoną w Hz
-      - Przyspieszenie kątowe, wyrażone w rad/s²
-      - Okres obiegu, wyrażony w sekundach
-    answer: 0
-    explanation: '$\omega$ to prędkość kątowa, czyli kąt zakreślany przez promień w jednostce czasu. Z częstotliwością wiąże ją wzór $\omega = 2\pi f$, więc to nie ta sama wielkość. Przyspieszenie kątowe oznacza się $\varepsilon$.'
-
-  - id: fiz-kin-022
-    type: tf
-    cke: II.9
-    difficulty: 2
-    statement: We wzorze $a_d = \omega^2 r$ można za $\omega$ wstawić częstotliwość obiegu w hercach.
-    answer: false
-    explanation: '$\omega$ to prędkość kątowa w rad/s, a $\omega = 2\pi f$. Wstawienie $f$ zamiast $\omega$ daje wynik $4\pi^2$ razy za mały.'
-
-  - id: fiz-kin-023
-    type: mcq
-    cke: II.4
-    difficulty: 1
-    question: Co oznacza symbol $v_0$ we wzorze $s = v_0 t + \frac12 a t^2$?
-    options:
-      - Prędkość w chwili $t = 0$
-      - Prędkość średnią w czasie $t$
-      - Prędkość w chwili $t$
-      - Przyrost prędkości w czasie $t$
-    answer: 0
-    explanation: 'Indeks 0 oznacza wartość początkową. Prędkość w chwili $t$ to $v = v_0 + at$, a przyrost prędkości to $at$.'
-
-  - id: fiz-kin-024
-    type: pairs
-    cke: II.8
-    difficulty: 1
-    prompt: Dopasuj symbol z wzorów kinematyki do wielkości i jej jednostki
-    pairs:
-      - ['$\omega$', prędkość kątowa (rad/s)]
-      - ['$\varepsilon$', przyspieszenie kątowe (rad/s²)]
-      - ['$f$', częstotliwość (Hz)]
-      - ['$T$', okres (s)]
-      - ['$a_d$', przyspieszenie dośrodkowe (m/s²)]
-      - ['$v_0$', prędkość początkowa (m/s)]
-
   - id: fiz-kin-025
     type: flashcard
     cke: II.11
+    info: fiz-kin-007
     difficulty: 2
-    front: Symbol $\varepsilon$ w kinematyce
-    back: 'Przyspieszenie kątowe: $\varepsilon = \Delta\omega/\Delta t$, jednostka rad/s²; w ruchu po okręgu $a_s = \varepsilon r$. Nie mylić z przenikalnością elektryczną ($\varepsilon_0$, $\varepsilon_r$) ani z siłą elektromotoryczną $\mathcal E$.'
+    front: Symbol $\varepsilon$ w kinematyce ruchu po okręgu
+    back: 'Przyspieszenie kątowe: $\varepsilon = \Delta\omega/\Delta t$, jednostka rad/s². Wiąże się z przyspieszeniem stycznym wzorem $a_s = \varepsilon r$.'

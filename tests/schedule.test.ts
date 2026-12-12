@@ -1,0 +1,91 @@
+import { describe, expect, it } from 'vitest';
+import { afterAnswer, afterInfoSeen, fromLegacy, infoAfterQuestion } from '../src/lib/schedule';
+import { buildQueue, pickByNeed, sortIntoBuckets } from '../src/lib/queue';
+import { planReview } from '../src/lib/review';
+import type { ItemRef } from '../src/content';
+
+const T = 1000; // obecny licznik przewinięć
+const gap = (s: { due: number }) => s.due - T;
+const lo = () => 0;
+const hi = () => 0.999;
+
+describe('harmonogram w przewinięciach', () => {
+  it('zła odpowiedź: wraca po ok. 100 przewinięciach', () => {
+    expect(gap(afterAnswer(undefined, false, T, lo))).toBe(90);
+    expect(gap(afterAnswer(undefined, false, T, hi))).toBe(120);
+  });
+  it('dobra odpowiedź: po 300–500, kolejne trafienia mniej więcej podwajają odstęp', () => {
+    const first = afterAnswer(undefined, true, T, lo);
+    expect(gap(first)).toBe(300);
+    expect(gap(afterAnswer(undefined, true, T, hi))).toBe(500);
+    const second = afterAnswer(first, true, T, lo);
+    expect(gap(second)).toBe(540);
+    expect(gap(afterAnswer({ ...second, ivl: 3000 }, true, T))).toBe(4000);
+  });
+  it('po pomyłce kolejna dobra odpowiedź znów daje 300–500', () => {
+    const bad = afterAnswer(undefined, false, T, lo);
+    expect(gap(afterAnswer(bad, true, T, lo))).toBe(300);
+  });
+  it('informacja: obejrzana wraca po 300–500, pomyłka w jej pytaniu ściąga ją na ok. 100', () => {
+    const seen = afterInfoSeen(undefined, T, lo);
+    expect(gap(seen)).toBe(300);
+    const hurt = infoAfterQuestion(seen, false, T, lo)!;
+    expect(gap(hurt)).toBe(90);
+    expect(hurt.ok).toBe(false);
+    expect(infoAfterQuestion(hurt, true, T, lo)!.ok).toBe(true);
+    expect(infoAfterQuestion(undefined, true, T)).toBeUndefined();
+  });
+  it('przenosi stary zapis FSRS', () => {
+    const s = fromLegacy({ a: { due: 5, last_review: 3 } }, { a: { lastOk: false, last: 3 } }, lo);
+    expect(s.a).toEqual({ due: 90, ivl: 90, ok: false, last: 3 });
+  });
+});
+
+describe('kolejka feedu', () => {
+  const topic = { id: 't', subject: 'fizyka', title: 'T', order: 1, items: [] } as never;
+  const ref = (id: string, type: string, info?: string): ItemRef => ({ item: { id, type, info } as never, topic });
+  const at = (due: number, ok: boolean) => ({ due, ivl: 100, ok, last: 1 });
+
+  it('dzieli na pomylone, zaległe, nowe i odłożone na później', () => {
+    const items = [ref('later', 'tf'), ref('weak', 'tf'), ref('new', 'tf'), ref('due', 'mcq')];
+    const rep = { later: at(T + 50, true), weak: at(T - 1, false), due: at(T, true) };
+    const b = sortIntoBuckets(items, { rep, tick: T });
+    expect([b.weak, b.due, b.fresh, b.later].map((l) => l.map((r) => r.item.id))).toEqual([['weak'], ['due'], ['new'], ['later']]);
+  });
+
+  it('odłożone tylko na dopełnienie porcji, od najbliższego terminu; wykluczonych nie bierze', () => {
+    const items = [ref('a', 'tf'), ref('b', 'tf'), ref('c', 'tf'), ref('d', 'tf')];
+    const rep = { a: at(T + 300, true), b: at(T + 20, false), d: at(T + 5, true) };
+    const q = buildQueue(items, { rep, tick: T }, { exclude: new Set(['d']), limit: 3 });
+    expect(q.map((r) => r.item.id)).toEqual(['c', 'b', 'a']);
+  });
+
+  it('nowa informacja idzie przed swoimi pytaniami, z odstępem', () => {
+    for (let n = 0; n < 20; n++) {
+      const items = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'mcq', 'c1'), ref('c2', 'card'), ref('q3', 'tf', 'c2')];
+      const ids = buildQueue(items, { rep: {}, tick: T }).map((r) => r.item.id);
+      expect(ids).toHaveLength(5);
+      for (const [q, c] of [['q1', 'c1'], ['q2', 'c1'], ['q3', 'c2']]) expect(ids.indexOf(q)).toBeGreaterThan(ids.indexOf(c) + 1);
+    }
+  });
+
+  it('kolejność jest losowa (różna przy kolejnych wejściach)', () => {
+    const items = Array.from({ length: 30 }, (_, i) => ref(`c${i}`, 'card'));
+    const orders = new Set(Array.from({ length: 5 }, () => buildQueue(items, { rep: {}, tick: T }).map((r) => r.item.id).join()));
+    expect(orders.size).toBeGreaterThan(1);
+  });
+
+  it('quiz: pomylone, zaległe, nowe, a na końcu najbliższe odłożone', () => {
+    const items = [ref('later', 'tf'), ref('new', 'tf'), ref('weak', 'tf'), ref('due', 'tf')];
+    const rep = { later: at(T + 99, true), weak: at(T - 1, false), due: at(T - 1, true) };
+    expect(pickByNeed(items, { rep, tick: T }, 10).map((r) => r.item.id)).toEqual(['weak', 'due', 'new', 'later']);
+  });
+
+  it('powtórki fiszek: termin minął = do powtórki, inaczej licznik do najbliższej', () => {
+    const fc = (id: string) => ref(id, 'flashcard');
+    const plan = planReview([fc('a'), fc('b'), fc('n')], { rep: { a: at(T - 1, true), b: at(T + 40, true) }, tick: T });
+    expect(plan.due.map((r) => r.item.id)).toEqual(['a']);
+    expect(plan.fresh.map((r) => r.item.id)).toEqual(['n']);
+    expect(plan.nextIn).toBe(40);
+  });
+});

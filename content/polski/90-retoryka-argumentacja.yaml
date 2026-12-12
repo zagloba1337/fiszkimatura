@@ -121,9 +121,9 @@ items:
     body: |-
       - wypowiedź argumentacyjna, **co najmniej 300 wyrazów**
       - stanowisko wobec problemu z tematu i jego uzasadnienie
-      - odwołanie do **lektury obowiązkowej**, czyli utworu epickiego albo dramatycznego z listy w arkuszu
-      - odwołanie do **innego utworu literackiego**
-      - wykorzystanie **dwóch kontekstów** (np. historycznego, biograficznego, filozoficznego)
+      - odwołanie do **lektury obowiązkowej**: wskazanej w poleceniu albo wybranej z listy lektur zamieszczonej w arkuszu
+      - odwołanie do **innego utworu literackiego** (może to być także wiersz)
+      - wykorzystanie **dwóch kontekstów** (np. historycznego, biograficznego, filozoficznego); mogą należeć do tej samej kategorii
 
   - id: pol-ret-011
     type: card
@@ -164,6 +164,7 @@ items:
     type: mcq
     difficulty: 1
     cke: III.1.5
+    info: pol-ret-004
     question: „Nie słuchajcie go, przecież on nawet nie skończył studiów”. Jaki to argument?
     options:
       - Ad personam
@@ -177,6 +178,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.5
+    info: pol-ret-004
     question: „Nikt nie udowodnił, że duchy nie istnieją, więc istnieją”. Jaki to argument?
     options:
       - Do niewiedzy
@@ -190,6 +192,7 @@ items:
     type: mcq
     difficulty: 1
     cke: III.2.5
+    info: pol-ret-010
     question: Ile wyrazów musi liczyć co najmniej wypracowanie na maturze z polskiego na poziomie podstawowym?
     options:
       - '300'
@@ -203,6 +206,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.1
+    info: pol-ret-001
     question: Czym hipoteza różni się od tezy?
     options:
       - Jest przypuszczeniem, które weryfikujemy dopiero w toku wywodu
@@ -216,6 +220,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.3
+    info: pol-ret-005
     question: Która część klasycznego przemówienia służy zbiciu argumentów przeciwnika?
     options:
       - Odparcie zarzutów
@@ -229,6 +234,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.7
+    info: pol-ret-009
     question: Która forma rozmowy polega na rzeczowej wymianie poglądów w celu zbliżenia się do prawdy lub porozumienia?
     options:
       - Dyskusja
@@ -242,14 +248,16 @@ items:
     type: tf
     difficulty: 1
     cke: III.2.5
+    info: pol-ret-010
     statement: W wypracowaniu maturalnym na poziomie podstawowym trzeba odwołać się do lektury obowiązkowej.
     answer: true
-    explanation: Wymagany jest utwór epicki albo dramatyczny z listy lektur obowiązkowych zamieszczonej w arkuszu.
+    explanation: Lektura obowiązkowa jest wskazana w poleceniu albo wybierana z listy lektur zamieszczonej w arkuszu. Trzeba też odwołać się do innego utworu literackiego i wykorzystać dwa konteksty.
 
   - id: pol-ret-021
     type: tf
     difficulty: 1
     cke: III.2.5
+    info: pol-ret-012
     statement: W notatce syntetyzującej najlepiej przepisywać dosłownie najważniejsze zdania z obu tekstów.
     answer: false
     explanation: Notatkę redaguje się własnymi słowami, parafrazując i uogólniając treści.
@@ -258,6 +266,7 @@ items:
     type: tf
     difficulty: 2
     cke: III.1.5
+    info: pol-ret-004
     statement: Argument ad personam jest argumentem rzeczowym, bo dotyczy konkretnej osoby.
     answer: false
     explanation: To argument pozamerytoryczny, który atakuje osobę zamiast odnieść się do jej racji.
@@ -266,6 +275,7 @@ items:
     type: tf
     difficulty: 2
     cke: III.2.6
+    info: pol-ret-040
     statement: Streszczenie przedstawia najważniejsze treści tekstu w skrócie, a parafraza omawia tekst własnymi słowami, często go objaśniając.
     answer: true
     explanation: Streszczenie skraca, a parafraza przekształca i może mieć objętość zbliżoną do oryginału.
@@ -274,6 +284,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: III.2.1
+    info: pol-ret-037
     front: Kontrargument
     back: Argument przeciwko tezie. W dobrej wypowiedzi argumentacyjnej warto go przywołać i rzeczowo odeprzeć (np. konstrukcją „wprawdzie…, ale…”).
 
@@ -281,6 +292,7 @@ items:
     type: flashcard
     difficulty: 3
     cke: III.1.8
+    info: pol-ret-038
     front: 'Obietnice w reklamie: wymiar pragmatyczny i etyczny'
     back: 'Wymiar pragmatyczny: obietnica ma skutecznie skłonić odbiorcę do zakupu. Wymiar etyczny: czy obietnica jest uczciwa i możliwa do spełnienia, czy nie wprowadza w błąd (np. gdy produkt „gwarantuje” szczęście, miłość lub sukces).'
 
@@ -288,6 +300,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: I.2.3
+    info: pol-ret-039
     front: Odpowiedź unikowa
     back: Odpowiedź, która formalnie reaguje na pytanie, ale nie udziela na nie odpowiedzi (zmiana tematu, ogólniki, kontrpytanie). Przeciwieństwo odpowiedzi właściwej.
 
@@ -295,12 +308,14 @@ items:
     type: cloze
     difficulty: 1
     cke: III.1.1
+    info: pol-ret-001
     text: "Jednoznaczne stanowisko, którego bronimy w wypracowaniu, to [[teza]], a przypuszczenie weryfikowane w toku wywodu to [[hipoteza]]."
 
   - id: pol-ret-028
     type: order
     difficulty: 2
     cke: III.1.3
+    info: pol-ret-005
     prompt: Ułóż części klasycznego przemówienia w kolejności
     items:
       - Wstęp
@@ -314,17 +329,19 @@ items:
     type: pairs
     difficulty: 2
     cke: III.1.5
-    prompt: Dopasuj argument do jego rodzaju
+    info: pol-ret-004
+    prompt: Dopasuj argument pozamerytoryczny do przykładu
     pairs:
       - [Ad personam, "Jest za młody, żeby mieć rację."]
       - [Do litości, "Proszę o lepszą ocenę, mam ciężki rok."]
       - [Do groźby, "Jeśli się nie zgodzisz, pożałujesz."]
-      - [Rzeczowy, "Badania wykazały spadek liczby czytelników."]
+      - [Do fałszywego autorytetu, "Znany aktor poleca ten lek, więc na pewno jest skuteczny."]
 
   - id: pol-ret-030
     type: mcq
     difficulty: 3
     cke: III.1.9
+    info: pol-ret-008
     question: Na czym polega chwyt erystyczny nazywany fałszywą alternatywą?
     options:
       - Przedstawia się tylko dwie skrajne możliwości, choć istnieją inne
@@ -338,6 +355,7 @@ items:
     type: tf
     difficulty: 1
     cke: III.2.9
+    info: pol-ret-002
     statement: Samo przywołanie postaci z lektury jest już argumentem i nie trzeba wyjaśniać, co z tego przykładu wynika dla tezy.
     answer: false
     explanation: Przykład tylko ilustruje argument. Żeby wspierał tezę, trzeba pokazać, co z niego wynika (odpowiedzieć na pytanie „dlaczego tak uważam?”).
@@ -346,6 +364,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.5
+    info: pol-ret-003
     question: Mówca przekonuje słuchaczy, odwołując się do ich dumy z osiągnięć przodków. Jakiego rodzaju to argument?
     options:
       - emocjonalny
@@ -359,6 +378,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.1.6
+    info: pol-ret-006
     question: Na czym polega gradacyjny (rosnący) układ argumentów?
     options:
       - Argumenty następują od najsłabszego do najmocniejszego
@@ -372,6 +392,7 @@ items:
     type: tf
     difficulty: 2
     cke: III.1.4
+    info: pol-ret-007
     statement: Na maturze, omawiając środek retoryczny, wystarczy go poprawnie nazwać, bez wyjaśniania, jak oddziałuje na odbiorcę.
     answer: false
     explanation: Trzeba umieć także wyjaśnić funkcję środka, np. że pytanie retoryczne angażuje odbiorcę i wzmacnia przekaz.
@@ -380,6 +401,7 @@ items:
     type: tf
     difficulty: 1
     cke: III.2.8
+    info: pol-ret-011
     statement: W wypracowaniu tezę lub hipotezę formułuje się we wstępie, a w zakończeniu podsumowuje się wywód i potwierdza (lub weryfikuje) stanowisko.
     answer: true
     explanation: Wstęp wprowadza w problem i stawia tezę lub hipotezę, rozwinięcie zawiera argumenty z przykładami i kontekstami, zakończenie zbiera wnioski.
@@ -388,6 +410,7 @@ items:
     type: mcq
     difficulty: 3
     cke: III.1.10
+    info: pol-ret-013
     question: Którą cechę nowomowy (wg Michała Głowińskiego) opisuje zjawisko, że władza sama narzuca słowom znaczenia?
     options:
       - arbitralność
@@ -396,3 +419,233 @@ items:
       - wartościowanie
     answer: 0
     explanation: Arbitralność to narzucanie znaczeń przez władzę. Rytualność to powtarzanie gotowych formuł, magiczność to przekonanie, że słowo zastępuje rzeczywistość, a wartościowanie to ostry podział na „my” i „oni”.
+
+  - id: pol-ret-037
+    type: card
+    difficulty: 2
+    cke: III.2.1
+    title: Kontrargument i polemika
+    body: |-
+      **Kontrargument**: argument przeciwko tezie. W dobrej wypowiedzi argumentacyjnej warto go przywołać i rzeczowo odeprzeć, np. konstrukcją „wprawdzie…, ale…”.
+
+      **Polemika**: wypowiedź, w której nie zgadzamy się z cudzym poglądem i rzeczowo uzasadniamy własne zdanie; podważamy racje, a nie atakujemy osobę.
+
+  - id: pol-ret-038
+    type: card
+    difficulty: 3
+    cke: III.1.8
+    title: Obietnice w reklamie
+    body: |-
+      **Wymiar pragmatyczny**: obietnica ma skutecznie skłonić odbiorcę do zakupu.
+
+      **Wymiar etyczny**: czy obietnica jest uczciwa i możliwa do spełnienia, czy nie wprowadza w błąd (np. gdy produkt „gwarantuje” szczęście, miłość lub sukces).
+
+  - id: pol-ret-039
+    type: card
+    difficulty: 2
+    cke: I.2.3
+    title: Odpowiedź właściwa i unikowa
+    body: |-
+      **Odpowiedź właściwa**: odnosi się wprost do pytania i udziela żądanej informacji.
+
+      **Odpowiedź unikowa**: formalnie reaguje na pytanie, ale na nie nie odpowiada: zmienia temat, posługuje się ogólnikami albo odpowiada kontrpytaniem. Często pojawia się w wywiadach i debatach.
+
+  - id: pol-ret-040
+    type: card
+    difficulty: 2
+    cke: III.2.6
+    title: Streszczenie a parafraza
+    body: |-
+      **Streszczenie**: krótkie, rzeczowe przedstawienie najważniejszych treści tekstu, bez własnych ocen; znacznie krótsze od oryginału.
+
+      **Parafraza**: przekształcenie tekstu własnymi słowami z zachowaniem jego sensu, często z objaśnieniem; może mieć objętość zbliżoną do oryginału.
+
+  - id: pol-ret-041
+    type: card
+    difficulty: 2
+    cke: III.2.5
+    title: Definicja
+    body: |-
+      Definicja klasyczna ma trzy części: **wyraz definiowany**, **rodzaj najbliższy** (do jakiej szerszej klasy należy) i **różnicę gatunkową** (co go odróżnia od innych elementów tej klasy).
+
+      Np. „Sonet (wyraz definiowany) to wiersz (rodzaj najbliższy) złożony z czternastu wersów (różnica gatunkowa)”. Definicja nie może objaśniać wyrazu tym samym wyrazem.
+
+  - id: pol-ret-042
+    type: card
+    difficulty: 1
+    cke: III.2.5
+    title: Referat
+    body: |-
+      Wypowiedź ustna lub pisemna, która **rzeczowo przedstawia zagadnienie na podstawie źródeł**.
+
+      Budowa: wstęp (temat, cel), rozwinięcie (uporządkowane informacje i ich omówienie), zakończenie (wnioski); na końcu bibliografia. Styl naukowy lub popularnonaukowy, bez potocyzmów.
+
+  - id: pol-ret-043
+    type: card
+    difficulty: 2
+    cke: III.2.7
+    title: Plan kompozycyjny i dekompozycyjny
+    body: |-
+      **Plan kompozycyjny**: przygotowujemy go **przed napisaniem własnego** tekstu, porządkując tezę, argumenty i wnioski.
+
+      **Plan dekompozycyjny**: odtwarza budowę **cudzego, gotowego** tekstu (wyodrębnia np. tezę, argumenty, przykłady, wnioski) i pomaga zrozumieć tok wywodu.
+
+  - id: pol-ret-044
+    type: card
+    difficulty: 2
+    cke: IV.4
+    title: Bibliografia i przypis
+    body: |-
+      Opis bibliograficzny książki zawiera co najmniej: autora (inicjał imienia i nazwisko), tytuł, miejsce i rok wydania, np. B. Prus, *Lalka*, Warszawa 1890. Opis źródła internetowego podaje też **adres strony i datę dostępu**.
+
+      Bibliografię porządkuje się alfabetycznie według nazwisk autorów. **Przypis** wskazuje źródło konkretnego cytatu lub informacji (z numerem strony).
+
+  - id: pol-ret-045
+    type: card
+    difficulty: 1
+    cke: IV.7
+    title: Rodzaje słowników
+    body: |-
+      - **języka polskiego**: znaczenia wyrazów
+      - **poprawnej polszczyzny**: poprawne formy i połączenia wyrazów
+      - **ortograficzny**: pisownia wyrazów
+      - **frazeologiczny**: związki frazeologiczne i ich znaczenie
+      - **etymologiczny**: pochodzenie wyrazów
+      - **wyrazów obcych**: znaczenie zapożyczeń
+      - **synonimów**: wyrazy bliskoznaczne
+
+  - id: pol-ret-046
+    type: card
+    difficulty: 1
+    cke: IV.10
+    title: Wiarygodność źródeł
+    body: |-
+      Oceniając źródło, zwłaszcza internetowe, sprawdzamy:
+
+      - kto jest autorem i czy jest kompetentny
+      - kto publikuje (instytucja naukowa, redakcja czy anonimowy wpis)
+      - kiedy tekst powstał i czy jest aktualny
+      - czy podaje źródła i czy informacje potwierdzają inne, niezależne źródła
+      - czy jego celem nie jest reklama lub manipulacja
+
+  - id: pol-ret-047
+    type: tf
+    difficulty: 1
+    cke: III.1.9
+    info: pol-ret-008
+    statement: Chwyty erystyczne służą rzeczowemu dochodzeniu do prawdy w dyskusji.
+    answer: false
+    explanation: Erystyka to sztuka wygrywania sporu niezależnie od racji; jej chwyty są nieetyczne.
+
+  - id: pol-ret-048
+    type: tf
+    difficulty: 1
+    cke: III.2.5
+    info: pol-ret-012
+    statement: Notatka syntetyzująca przedstawia stanowiska autorów dwóch tekstów wobec wskazanego zagadnienia.
+    answer: true
+    explanation: Notatka zestawia oba stanowiska i wskazuje ich podobieństwa lub różnice, własnymi słowami.
+
+  - id: pol-ret-049
+    type: mcq
+    difficulty: 2
+    cke: III.2.1
+    info: pol-ret-037
+    question: Jak w wypowiedzi argumentacyjnej najlepiej postąpić z kontrargumentem?
+    options:
+      - Przywołać go i rzeczowo odeprzeć
+      - Pominąć go, żeby nie osłabiać tezy
+      - Ośmieszyć osobę, która go sformułowała
+      - Przedstawić go jako dodatkowy argument za tezą
+    answer: 0
+    explanation: Rzeczowe odparcie kontrargumentu (np. „wprawdzie…, ale…”) wzmacnia wywód. Atak na osobę to argument ad personam.
+
+  - id: pol-ret-050
+    type: mcq
+    difficulty: 2
+    cke: I.2.3
+    info: pol-ret-039
+    question: Dziennikarz pyta o termin otwarcia szpitala, a rozmówca odpowiada, że zdrowie obywateli zawsze było dla niego najważniejsze. Jaka to odpowiedź?
+    options:
+      - unikowa
+      - właściwa
+      - perswazyjna
+      - wyczerpująca
+    answer: 0
+    explanation: Rozmówca reaguje na pytanie, ale nie podaje żądanej informacji (terminu), tylko ogólnik. To odpowiedź unikowa.
+
+  - id: pol-ret-051
+    type: tf
+    difficulty: 3
+    cke: III.1.8
+    info: pol-ret-038
+    statement: Oceniając etyczny wymiar obietnicy reklamowej, sprawdzamy przede wszystkim, czy skutecznie skłoniła odbiorców do zakupu.
+    answer: false
+    explanation: Skuteczność to wymiar pragmatyczny. Wymiar etyczny dotyczy tego, czy obietnica jest uczciwa, możliwa do spełnienia i nie wprowadza w błąd.
+
+  - id: pol-ret-052
+    type: mcq
+    difficulty: 2
+    cke: III.2.5
+    info: pol-ret-041
+    question: Która część definicji „Sonet to wiersz złożony z czternastu wersów” jest różnicą gatunkową?
+    options:
+      - „złożony z czternastu wersów”
+      - „wiersz”
+      - „sonet”
+    answer: 0
+    explanation: Różnica gatunkowa odróżnia sonet od innych wierszy. „Wiersz” to rodzaj najbliższy, a „sonet” to wyraz definiowany.
+
+  - id: pol-ret-053
+    type: tf
+    difficulty: 1
+    cke: III.2.5
+    info: pol-ret-042
+    statement: Referat przedstawia zagadnienie na podstawie źródeł, które wymienia się w bibliografii.
+    answer: true
+    explanation: Referat jest rzeczowy i oparty na źródłach; kończy go bibliografia.
+
+  - id: pol-ret-054
+    type: tf
+    difficulty: 2
+    cke: III.2.7
+    info: pol-ret-043
+    statement: Plan dekompozycyjny sporządza się przed napisaniem własnego tekstu.
+    answer: false
+    explanation: To plan kompozycyjny. Plan dekompozycyjny odtwarza budowę cudzego, gotowego tekstu.
+
+  - id: pol-ret-055
+    type: tf
+    difficulty: 1
+    cke: IV.4
+    info: pol-ret-044
+    statement: W opisie bibliograficznym źródła internetowego podaje się adres strony i datę dostępu.
+    answer: true
+    explanation: Treść stron internetowych się zmienia, dlatego zapisujemy, kiedy z niej korzystaliśmy.
+
+  - id: pol-ret-056
+    type: pairs
+    difficulty: 1
+    cke: IV.7
+    info: pol-ret-045
+    prompt: Dopasuj słownik do tego, co w nim sprawdzisz
+    pairs:
+      - [słownik etymologiczny, pochodzenie wyrazu]
+      - [słownik frazeologiczny, znaczenie związku frazeologicznego]
+      - [słownik ortograficzny, pisownię wyrazu]
+      - [słownik synonimów, wyrazy bliskoznaczne]
+      - [słownik wyrazów obcych, znaczenie zapożyczenia]
+
+  - id: pol-ret-057
+    type: mcq
+    difficulty: 1
+    cke: IV.10
+    info: pol-ret-046
+    question: Które źródło jest zwykle najbardziej wiarygodne przy przygotowywaniu referatu?
+    options:
+      - artykuł naukowy z podanym autorem i bibliografią
+      - anonimowy wpis na forum internetowym
+      - materiał reklamowy producenta
+      - komentarz w mediach społecznościowych
+    answer: 0
+    explanation: Wiarygodne źródło ma znanego, kompetentnego autora, podaje własne źródła i nie służy reklamie.

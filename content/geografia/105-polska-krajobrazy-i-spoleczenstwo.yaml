@@ -18,6 +18,18 @@ items:
       - **bagienno-łąkowy**: Biebrzański Park Narodowy, czyli rozległe torfowiska, turzycowiska i łąki w dolinie rzeki, ptaki wodno-błotne, łoś,
       - **górski ponad granicą lasu**: Karkonosze, czyli kosodrzewina, murawy wysokogórskie, kotły polodowcowe, rumowiska skalne.
 
+  - id: geo-pks-041
+    type: pairs
+    cke: XIV.1R
+    info: geo-pks-001
+    difficulty: 1
+    prompt: 'Dopasuj przykład z podstawy programowej do rodzaju krajobrazu przyrodniczego.'
+    pairs:
+      - ['Wielkie Jeziora Mazurskie', 'krajobraz wód powierzchniowych']
+      - ['Puszcza Białowieska', 'krajobraz leśny']
+      - ['Biebrzański Park Narodowy', 'krajobraz bagienno-łąkowy']
+      - ['Karkonosze', 'krajobraz górski ponad granicą lasu']
+
   - id: geo-pks-002
     type: card
     cke: XIV.1R
@@ -35,11 +47,12 @@ items:
   - id: geo-pks-003
     type: pairs
     cke: XIV.1R
+    info: geo-pks-002
     difficulty: 2
-    prompt: 'Dopasuj przykład z podstawy programowej do rodzaju krajobrazu.'
+    prompt: 'Dopasuj przykład z podstawy programowej do rodzaju krajobrazu kulturowego.'
     pairs:
-      - ['Biebrzański Park Narodowy', 'krajobraz bagienno-łąkowy']
-      - ['Karkonosze', 'krajobraz górski ponad granicą lasu']
+      - ['Poznań', 'krajobraz wielkich miast']
+      - ['węzeł Kraków-Balice', 'krajobraz komunikacyjny']
       - ['Tykocin', 'krajobraz małomiasteczkowy']
       - ['Roztocze', 'krajobraz rolniczy, wiejski']
       - ['obszar kopalni Bełchatów', 'krajobraz górniczy']
@@ -48,6 +61,7 @@ items:
   - id: geo-pks-004
     type: mcq
     cke: XIV.1R
+    info: geo-pks-002
     difficulty: 2
     question: 'Na zdjęciu lotniczym widać szeroki pas startowy, terminal, parkingi, wielopoziomowy węzeł autostrady i tory kolejowe prowadzące pod budynek. Jaki to krajobraz?'
     options:
@@ -61,6 +75,7 @@ items:
   - id: geo-pks-005
     type: mcq
     cke: XIV.1R
+    info: geo-pks-002
     difficulty: 2
     question: 'Na obrazie satelitarnym widać mozaikę wąskich, wydłużonych pól, miedze z zadrzewieniami, wsie wzdłuż dróg i płaty lasów na wzniesieniach. Który przykład z Polski najlepiej pasuje do tego opisu?'
     options:
@@ -74,6 +89,7 @@ items:
   - id: geo-pks-006
     type: tf
     cke: XIV.1R
+    info: geo-pks-002
     difficulty: 2
     statement: 'Krajobraz podmiejski i rezydencjalny cechuje zwarta, wysoka zabudowa śródmiejska z przewagą funkcji biurowych.'
     answer: false
@@ -95,6 +111,7 @@ items:
   - id: geo-pks-008
     type: mcq
     cke: XIV.2R
+    info: geo-pks-007
     difficulty: 2
     question: 'Który czynnik ma decydujące znaczenie dla istnienia krajobrazu bagienno-łąkowego doliny Biebrzy?'
     options:
@@ -121,6 +138,7 @@ items:
   - id: geo-pks-010
     type: mcq
     cke: XIV.3R
+    info: geo-pks-009
     difficulty: 2
     question: 'Teren po kopalni piasku: niezasypane wyrobisko, dzikie wysypisko śmieci, zniszczona pokrywa glebowa, brak roślinności. Jak ocenić ten krajobraz?'
     options:
@@ -134,6 +152,7 @@ items:
   - id: geo-pks-011
     type: tf
     cke: XIV.3R
+    info: geo-pks-009
     difficulty: 3
     statement: 'Krajobraz kulturowy, w którym zabudowa i pola dominują nad przyrodą, zawsze należy ocenić jako zdegradowany.'
     answer: false
@@ -155,6 +174,7 @@ items:
   - id: geo-pks-013
     type: mcq
     cke: XIV.4R
+    info: geo-pks-012
     difficulty: 3
     question: 'Który dokument identyfikuje krajobrazy występujące w województwie i wskazuje krajobrazy priorytetowe?'
     options:
@@ -168,6 +188,7 @@ items:
   - id: geo-pks-014
     type: tf
     cke: XIV.4R
+    info: geo-pks-012
     difficulty: 2
     statement: 'Park kulturowy to forma ochrony zabytków, która pozwala gminie chronić krajobraz kulturowy, np. ograniczając reklamy i nową zabudowę.'
     answer: true
@@ -190,6 +211,7 @@ items:
   - id: geo-pks-016
     type: pairs
     cke: XV.1R
+    info: geo-pks-015
     difficulty: 2
     prompt: 'Dopasuj element kultury ludowej do regionu.'
     pairs:
@@ -202,6 +224,7 @@ items:
   - id: geo-pks-017
     type: tf
     cke: XV.1R
+    info: geo-pks-015
     difficulty: 2
     statement: 'Łemkowie, zamieszkujący dawniej głównie Beskid Niski, są w polskim prawie uznani za mniejszość narodową.'
     answer: false
@@ -214,16 +237,17 @@ items:
     difficulty: 2
     title: Poziom życia w regionach Polski
     body: |-
-      Mierniki: warunki mieszkaniowe (powierzchnia na osobę, wyposażenie), infrastruktura komunalna (wodociąg, **kanalizacja**, gaz), dostęp do lekarzy i szpitali, szkół i przedszkoli, kultury (kina, biblioteki, teatry), stan środowiska, dochody.
+      Mierniki: warunki mieszkaniowe (powierzchnia na osobę, wyposażenie), infrastruktura komunalna (wodociąg, **kanalizacja**, gaz), dostęp do lekarzy i szpitali, szkół i przedszkoli, kultury (kina, biblioteki, teatry), stan środowiska, dochody. Żeby porównywać jednostki różnej wielkości, przelicza się je na liczbę mieszkańców (np. lekarze na 10 tys. mieszkańców).
 
       Prawidłowości:
       - najwyższy poziom w dużych miastach, zwłaszcza w **Warszawie** i jej otoczeniu,
-      - niższy na wsi (zwłaszcza dostęp do kanalizacji, specjalistów, kultury) i w regionach peryferyjnych **wschodniej Polski**,
-      - silne kontrasty wewnątrz województw; dlatego do celów statystycznych UE od 2018 r. wydzielono region **Warszawski stołeczny** z województwa mazowieckiego.
+      - niższy na wsi (zwłaszcza dostęp do kanalizacji, bo przy rozproszonej zabudowie sieć jest droga, a także do specjalistów i kultury) i w regionach peryferyjnych **wschodniej Polski**,
+      - silne kontrasty występują też wewnątrz województw (np. Warszawa i peryferie Mazowsza).
 
   - id: geo-pks-019
     type: mcq
     cke: XV.2R
+    info: geo-pks-018
     difficulty: 2
     question: 'Który wskaźnik najlepiej pokaże różnice w dostępie do ochrony zdrowia między powiatami?'
     options:
@@ -237,6 +261,7 @@ items:
   - id: geo-pks-020
     type: tf
     cke: XV.2R
+    info: geo-pks-018
     difficulty: 2
     statement: 'Dostęp do sieci kanalizacyjnej jest w Polsce wyraźnie gorszy na wsi niż w miastach.'
     answer: true
@@ -249,7 +274,7 @@ items:
     difficulty: 2
     title: Zachowania prokreacyjne Polaków
     body: |-
-      - dzietność jest niska w całym kraju, a kobiety coraz później rodzą pierwsze dziecko (średnio ok. 28–29 lat, 2022),
+      - dzietność jest niska w całym kraju, a kobiety coraz później rodzą pierwsze dziecko (średnio ok. 28–29 lat, 2022); późniejszy start skraca czas na kolejne dzieci, co zmniejsza liczbę urodzeń,
       - stosunkowo wysokim przyrostem naturalnym wyróżniają się m.in. **Kaszuby** (np. powiat kartuski) i strefy podmiejskie dużych miast, do których przenoszą się młode rodziny,
       - niskie wartości mają regiony starzejące się i tracące młodych przez migracje.
 
@@ -258,6 +283,7 @@ items:
   - id: geo-pks-022
     type: mcq
     cke: XV.3R
+    info: geo-pks-021
     difficulty: 3
     question: 'Gminy podmiejskie dużych miast mają wyższy przyrost naturalny niż wiele peryferyjnych gmin wiejskich. Co najlepiej to wyjaśnia?'
     options:
@@ -271,6 +297,7 @@ items:
   - id: geo-pks-023
     type: tf
     cke: XV.3R
+    info: geo-pks-021
     difficulty: 2
     statement: 'Przesuwanie decyzji o pierwszym dziecku na późniejszy wiek sprzyja zmniejszaniu się liczby urodzeń.'
     answer: true
@@ -285,13 +312,31 @@ items:
     body: |-
       **Wyludnianie się wsi** dotyczy głównie obszarów peryferyjnych, z dala od dużych miast, m.in. we wschodniej części Podlasia i Lubelszczyzny. Przyczyny: brak pracy poza rolnictwem, słaba komunikacja zbiorowa, odpływ młodych na studia i do pracy, starzenie się mieszkańców, likwidacja szkół i usług.
 
+      Napływ mieszkańców miast i dobra komunikacja zbiorowa hamują depopulację; przyrost naturalny w wyludniających się wsiach jest zwykle ujemny.
+
+  - id: geo-pks-042
+    type: card
+    cke: XV.4R
+    difficulty: 1
+    title: Życie na wsi i w dużym mieście
+    body: |-
       **Wieś**: zalety: cisza, przestrzeń, przyroda, tańsza ziemia; wady: dojazdy, gorszy dostęp do usług i pracy.
 
-      **Duże miasto**: zalety: rynek pracy, uczelnie, kultura, szpitale; wady: koszty mieszkań, hałas, korki, zanieczyszczenie powietrza.
+      **Duże miasto**: zalety: rynek pracy, uczelnie, kultura, szpitale; wady: wysokie koszty mieszkań, hałas, korki, zanieczyszczenie powietrza.
+
+  - id: geo-pks-043
+    type: tf
+    cke: XV.4R
+    info: geo-pks-042
+    difficulty: 1
+    statement: 'Do typowych wad życia w dużym mieście należą wysokie ceny mieszkań i korki, a do wad życia na wsi dalekie dojazdy do pracy i usług.'
+    answer: true
+    explanation: 'Duże miasto daje rynek pracy, uczelnie i kulturę, ale kosztem cen mieszkań, hałasu i korków. Wieś oferuje ciszę i przestrzeń, ale wymaga dojazdów.'
 
   - id: geo-pks-025
     type: mcq
     cke: XV.4R
+    info: geo-pks-024
     difficulty: 2
     question: 'Która przyczyna najbardziej przyczynia się do wyludniania wsi położonej daleko od miast?'
     options:
@@ -316,11 +361,14 @@ items:
 
       Przyczyny: różnice dochodów i cen mieszkań, polityka mieszkaniowa, potrzeba poczucia bezpieczeństwa i prestiżu.
 
-      Konsekwencje: segregacja społeczna, utrwalanie ubóstwa i gorszych szans edukacyjnych, zawłaszczenie i przerwanie przestrzeni publicznej, spadek zaufania między mieszkańcami.
+      Konsekwencje: segregacja społeczna, utrwalanie ubóstwa i gorszych szans edukacyjnych, przerwanie przestrzeni publicznej, spadek zaufania.
+
+      Przeciwdziałanie: rozpraszanie mieszkań socjalnych w różnych dzielnicach, mieszanie zabudowy o różnym standardzie, rewitalizacja zaniedbanych kwartałów, dobra komunikacja publiczna.
 
   - id: geo-pks-027
     type: tf
     cke: XV.5R
+    info: geo-pks-026
     difficulty: 2
     statement: 'Osiedla grodzone, choć zamieszkują je zamożni ludzie, są również przejawem gettoizacji przestrzeni miasta.'
     answer: true
@@ -329,6 +377,7 @@ items:
   - id: geo-pks-028
     type: mcq
     cke: XV.5R
+    info: geo-pks-026
     difficulty: 2
     question: 'Które działanie najskuteczniej przeciwdziała tworzeniu się gett biedy w mieście?'
     options:
@@ -353,6 +402,7 @@ items:
   - id: geo-pks-030
     type: pairs
     cke: XV.6R
+    info: geo-pks-029
     difficulty: 2
     prompt: 'Dopasuj miasto do elementu jego genius loci.'
     pairs:
@@ -365,6 +415,7 @@ items:
   - id: geo-pks-031
     type: tf
     cke: XV.6R
+    info: geo-pks-029
     difficulty: 1
     statement: 'Genius loci to termin określający wyłącznie wartość przyrodniczą miejsca, np. bogactwo gatunków roślin.'
     answer: false
@@ -386,6 +437,7 @@ items:
   - id: geo-pks-033
     type: mcq
     cke: XV.7R
+    info: geo-pks-032
     difficulty: 2
     question: 'Którą metodą najlepiej przedstawić w GIS odsetek głosów oddanych na komitet w poszczególnych gminach?'
     options:
@@ -399,6 +451,7 @@ items:
   - id: geo-pks-034
     type: tf
     cke: XV.7R
+    info: geo-pks-032
     difficulty: 3
     statement: 'Zbieżność przestrzennego zróżnicowania wyników wyborów z dawnymi granicami zaborów sama w sobie dowodzi, że jedyną przyczyną różnic są wydarzenia z XIX w.'
     answer: false
@@ -420,6 +473,7 @@ items:
   - id: geo-pks-036
     type: mcq
     cke: XV.8R
+    info: geo-pks-035
     difficulty: 2
     question: 'Mieszkańcy zgłosili projekt skweru z ławkami, który wygrał głosowanie i został sfinansowany z części wydatków miasta przeznaczonej na pomysły obywateli. Jaka to forma partycypacji?'
     options:
@@ -435,18 +489,38 @@ items:
     type: card
     cke: XV.9R
     difficulty: 2
-    title: Ubóstwo w Polsce
+    title: Granice ubóstwa (GUS)
     body: |-
       GUS mierzy ubóstwo trzema granicami:
       - **skrajne**: wydatki poniżej **minimum egzystencji** (zagrożenie biologicznego przetrwania),
       - **relatywne**: wydatki poniżej połowy średnich wydatków gospodarstw domowych,
       - **ustawowe**: dochód poniżej progu uprawniającego do świadczeń pomocy społecznej.
 
-      Ubóstwo jest częstsze **na wsi**, w regionach **wschodniej Polski**, w rodzinach wielodzietnych, z osobami z niepełnosprawnością, o niskim wykształceniu i utrzymujących się ze świadczeń. Przeciwdziałanie: aktywizacja zawodowa, edukacja, dostęp do usług, świadczenia, budownictwo społeczne, działania organizacji pozarządowych i **solidarność społeczna** (banki żywności, zbiórki, wolontariat).
+  - id: geo-pks-045
+    type: tf
+    cke: XV.9R
+    info: geo-pks-037
+    difficulty: 2
+    statement: 'Granicą ubóstwa relatywnego w badaniach GUS jest połowa średnich wydatków gospodarstw domowych.'
+    answer: true
+    explanation: 'Ubóstwo relatywne odnosi się do poziomu życia ogółu społeczeństwa: obejmuje gospodarstwa, których wydatki są niższe niż połowa średnich wydatków. Ubóstwo skrajne wyznacza minimum egzystencji.'
+
+  - id: geo-pks-044
+    type: card
+    cke: XV.9R
+    difficulty: 2
+    title: Zróżnicowanie ubóstwa i jego ograniczanie
+    body: |-
+      Ubóstwo jest częstsze **na wsi** niż w dużych miastach (tam jest najniższe), w regionach **wschodniej Polski**, w rodzinach wielodzietnych, z osobami z niepełnosprawnością, o niskim wykształceniu i utrzymujących się ze świadczeń.
+
+      Hipotezy o przyczynach sprawdza się, zestawiając obie zmienne (np. stopę bezrobocia i odsetek ubogich) dla wielu jednostek z tego samego okresu.
+
+      Przeciwdziałanie: aktywizacja zawodowa, edukacja, dostęp do usług, świadczenia, budownictwo społeczne, organizacje pozarządowe i **solidarność społeczna** (banki żywności, zbiórki, wolontariat).
 
   - id: geo-pks-038
     type: flashcard
     cke: XV.9R
+    info: geo-pks-037
     difficulty: 2
     front: Ubóstwo skrajne (definicja GUS)
     back: 'Sytuacja gospodarstwa domowego, którego wydatki są niższe niż minimum egzystencji, czyli poziom pozwalający jedynie zaspokoić najbardziej podstawowe potrzeby. Poniżej tej granicy zagrożone jest biologiczne przetrwanie.'
@@ -454,6 +528,7 @@ items:
   - id: geo-pks-039
     type: mcq
     cke: XV.9R
+    info: geo-pks-044
     difficulty: 3
     question: 'Uczeń postawił hipotezę: „Zasięg ubóstwa w województwach zależy głównie od poziomu bezrobocia”. Które dane najlepiej posłużą do jej sprawdzenia?'
     options:
@@ -467,6 +542,7 @@ items:
   - id: geo-pks-040
     type: tf
     cke: XV.9R
+    info: geo-pks-044
     difficulty: 2
     statement: 'W Polsce zasięg ubóstwa skrajnego jest wyższy na wsi niż w dużych miastach.'
     answer: true

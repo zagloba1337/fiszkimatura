@@ -10,40 +10,56 @@ items:
     type: card
     cke: VIII.9
     difficulty: 1
-    title: Religie świata
+    title: Największe religie świata
     body: |-
-      - **Chrześcijaństwo**: ok. 2,3 mld wyznawców (ok. 29%, 2020); katolicy, protestanci, prawosławni.
-      - **Islam**: ok. 2 mld (2020), najszybciej rosnąca liczba wyznawców. Sunnici stanowią ok. 85–90% muzułmanów; szyici przeważają m.in. w Iranie, Iraku, Azerbejdżanie i Bahrajnie. Najwięcej muzułmanów żyje w Indonezji.
+      - **Chrześcijaństwo**: ok. 2,3 mld wyznawców (ok. 29%, 2020), najliczniejsza religia; katolicy, protestanci, prawosławni.
+      - **Islam**: ok. 2 mld (2020), najszybciej rosnąca liczba wyznawców; Bliski Wschód, Afryka Północna, Azja Środkowa i Południowa, Indonezja.
       - **Hinduizm**: ok. 1,2 mld, głównie Indie i Nepal.
       - **Buddyzm**: Azja Wschodnia i Południowo-Wschodnia (np. Tajlandia, Mjanma, Sri Lanka, Bhutan).
       - **Judaizm**: głównie Izrael i USA.
 
-  - id: geo-kult-002
+  - id: geo-kult-059
     type: card
     cke: VIII.9
     difficulty: 2
-    title: Wpływ religii na życie społeczne i gospodarkę
+    title: 'Islam: sunnici i szyici'
     body: |-
-      - zakazy pokarmowe: wieprzowina w islamie i judaizmie (prawie brak chowu świń w krajach muzułmańskich), krowa uznawana za świętą w hinduizmie,
-      - żywność halal i koszerna jako osobny rynek,
-      - bankowość islamska: zakaz pobierania odsetek,
-      - rytm pracy i świąt: piątek w islamie, szabat w judaizmie, ramadan,
-      - turystyka pielgrzymkowa (np. Mekka, Watykan, Częstochowa),
-      - wpływ na prawo, pozycję kobiet, model rodziny i dzietność, a także na konflikty.
+      Sunnici stanowią ok. 85–90% muzułmanów i przeważają m.in. w Arabii Saudyjskiej, Turcji i Egipcie.
 
-  - id: geo-kult-003
-    type: card
+      Szyici przeważają m.in. w Iranie (największe państwo szyickie), Iraku, Azerbejdżanie i Bahrajnie.
+
+      Najwięcej muzułmanów żyje w Indonezji, bardzo ludnym państwie, w którym stanowią zdecydowaną większość.
+
+  - id: geo-kult-074
+    type: mcq
     cke: VIII.9
+    info: geo-kult-001
     difficulty: 1
-    title: Zróżnicowanie religijne Polski
-    body: |-
-      Większość mieszkańców deklaruje przynależność do Kościoła rzymskokatolickiego (ok. 71% w spisie z 2021 r.).
+    question: Która religia ma najwięcej wyznawców na świecie (2020)?
+    options:
+      - chrześcijaństwo
+      - islam
+      - hinduizm
+      - buddyzm
+    answer: 0
+    explanation: 'Chrześcijan jest ok. 2,3 mld, muzułmanów ok. 2 mld, a hinduistów ok. 1,2 mld. Islam ma jednak najszybciej rosnącą liczbę wyznawców.'
 
-      Mniejszości religijne: **prawosławni** (głównie województwo podlaskie), **luteranie** (zwłaszcza Śląsk Cieszyński), grekokatolicy, świadkowie Jehowy, **muzułmanie** (m.in. Tatarzy polscy z zabytkowymi meczetami w Bohonikach i Kruszynianach), wyznawcy judaizmu.
+  - id: geo-kult-075
+    type: pairs
+    cke: VIII.9
+    info: geo-kult-001
+    difficulty: 1
+    prompt: Dopasuj religię do państw, w których przeważają jej wyznawcy.
+    pairs:
+      - [hinduizm, Indie i Nepal]
+      - [buddyzm, 'Tajlandia, Mjanma i Sri Lanka']
+      - [judaizm, Izrael]
+      - [islam, Indonezja]
 
   - id: geo-kult-004
     type: mcq
     cke: VIII.9
+    info: geo-kult-059
     difficulty: 2
     question: W którym państwie mieszka najwięcej muzułmanów?
     options:
@@ -57,6 +73,7 @@ items:
   - id: geo-kult-005
     type: mcq
     cke: VIII.9
+    info: geo-kult-059
     difficulty: 2
     question: W którym państwie większość muzułmanów stanowią szyici?
     options:
@@ -67,17 +84,74 @@ items:
     answer: 0
     explanation: 'Iran jest największym państwem szyickim. W Arabii Saudyjskiej, Turcji i Egipcie przeważają sunnici.'
 
+  - id: geo-kult-002
+    type: card
+    cke: VIII.9
+    difficulty: 2
+    title: Wpływ religii na gospodarkę
+    body: |-
+      - zakazy pokarmowe: wieprzowina w islamie i judaizmie (prawie brak chowu świń w krajach muzułmańskich, gdzie hoduje się głównie owce, kozy, bydło i drób), krowa uznawana za świętą w hinduizmie,
+      - żywność halal i koszerna jako osobny rynek,
+      - bankowość islamska: zakaz pobierania odsetek,
+      - turystyka pielgrzymkowa (np. Mekka, Watykan, Częstochowa).
+
+  - id: geo-kult-060
+    type: card
+    cke: VIII.9
+    difficulty: 2
+    title: Wpływ religii na życie społeczne
+    body: |-
+      - rytm pracy i świąt: piątek jako dzień modlitwy w islamie, szabat (sobota) w judaizmie, niedziela w chrześcijaństwie, post w miesiącu ramadan,
+      - wpływ na prawo (np. prawo szariatu w części państw muzułmańskich),
+      - wpływ na pozycję kobiet, model rodziny i dzietność,
+      - różnice religijne bywają jedną z przyczyn konfliktów.
+
   - id: geo-kult-006
     type: tf
     cke: VIII.9
+    info: geo-kult-002
     difficulty: 1
     statement: Niewielkie pogłowie trzody chlewnej w państwach Afryki Północnej i Bliskiego Wschodu wynika m.in. z zakazu spożywania wieprzowiny w islamie.
     answer: true
     explanation: 'Zakazy religijne wpływają na strukturę chowu zwierząt: w krajach muzułmańskich hoduje się głównie owce, kozy, bydło i drób.'
 
+  - id: geo-kult-076
+    type: tf
+    cke: VIII.9
+    info: geo-kult-002
+    difficulty: 2
+    statement: Bankowość islamska opiera się na zakazie pobierania odsetek od udzielanych pożyczek.
+    answer: true
+    explanation: 'Zakaz wynika z zasad islamu, dlatego banki islamskie zarabiają np. na udziale w zyskach finansowanych przedsięwzięć, a nie na oprocentowaniu.'
+
+  - id: geo-kult-077
+    type: mcq
+    cke: VIII.9
+    info: geo-kult-060
+    difficulty: 1
+    question: Który dzień tygodnia jest w islamie szczególnym dniem wspólnej modlitwy, co wpływa na rytm pracy w wielu krajach muzułmańskich?
+    options:
+      - piątek
+      - sobota
+      - niedziela
+      - czwartek
+    answer: 0
+    explanation: 'W islamie dniem modlitwy jest piątek. Sobota (szabat) to święty dzień w judaizmie, a niedziela w chrześcijaństwie.'
+
+  - id: geo-kult-003
+    type: card
+    cke: VIII.9
+    difficulty: 1
+    title: Zróżnicowanie religijne Polski
+    body: |-
+      Większość mieszkańców deklaruje przynależność do Kościoła rzymskokatolickiego (ok. 71% w spisie z 2021 r.).
+
+      Mniejszości religijne: **prawosławni** (głównie województwo podlaskie, przy granicy z Białorusią), **luteranie** (zwłaszcza Śląsk Cieszyński), grekokatolicy, świadkowie Jehowy, **muzułmanie** (m.in. Tatarzy polscy z zabytkowymi meczetami w Bohonikach i Kruszynianach na Podlasiu), wyznawcy judaizmu.
+
   - id: geo-kult-007
     type: mcq
     cke: VIII.9
+    info: geo-kult-003
     difficulty: 2
     question: W którym regionie Polski mieszka najwięcej wyznawców prawosławia?
     options:
@@ -88,24 +162,34 @@ items:
     answer: 0
     explanation: 'Prawosławni skupiają się w województwie podlaskim, przy granicy z Białorusią. Śląsk Cieszyński wyróżnia się ewangelikami (luteranami), a Kaszuby i Podhale są w przewadze katolickie.'
 
+  - id: geo-kult-078
+    type: tf
+    cke: VIII.9
+    info: geo-kult-003
+    difficulty: 2
+    statement: Zabytkowe meczety Tatarów polskich w Bohonikach i Kruszynianach leżą na Śląsku Cieszyńskim.
+    answer: false
+    explanation: 'Bohoniki i Kruszyniany leżą na Podlasiu. Śląsk Cieszyński wyróżnia się w Polsce dużym udziałem luteranów.'
+
   - id: geo-kult-008
     type: card
     cke: VIII.10
     difficulty: 2
     title: Główne kręgi kulturowe
     body: |-
-      **Krąg kulturowy**: obszar o wspólnych cechach kultury: religii, języku i piśmie, obyczajach, wartościach.
+      **Krąg kulturowy**: obszar o wspólnych cechach kultury, przede wszystkim religii i piśmie, a także obyczajach i wartościach.
       - **zachodni** (łaciński): chrześcijaństwo zachodnie, alfabet łaciński; Europa Zachodnia i Środkowa (w tym Polska), Ameryka Północna, Australia,
       - **bizantyjsko-słowiański** (prawosławny): prawosławie, cyrylica,
       - **islamski**: islam, pismo arabskie,
       - **indyjski**: hinduizm, pisma indyjskie (np. dewanagari),
       - **chiński** (dalekowschodni): konfucjanizm, pismo chińskie; wpływ na Koreę, Japonię, Wietnam,
-      - **latynoamerykański**: katolicyzm i języki iberyjskie z wpływami kultur indiańskich i afrykańskich,
+      - **latynoamerykański**: katolicyzm i języki iberyjskie (dziedzictwo kolonizacji hiszpańskiej i portugalskiej) z wpływami kultur indiańskich i afrykańskich,
       - **afrykański** (Afryka Subsaharyjska).
 
   - id: geo-kult-009
     type: pairs
     cke: VIII.10
+    info: geo-kult-008
     difficulty: 2
     prompt: Dopasuj zespół cech do kręgu kulturowego.
     pairs:
@@ -118,6 +202,7 @@ items:
   - id: geo-kult-010
     type: mcq
     cke: VIII.10
+    info: geo-kult-008
     difficulty: 2
     question: Który krąg kulturowy łączy dziedzictwo kolonizacji hiszpańskiej i portugalskiej, katolicyzm oraz wpływy kultur indiańskich i afrykańskich?
     options:
@@ -131,6 +216,7 @@ items:
   - id: geo-kult-011
     type: tf
     cke: VIII.10
+    info: geo-kult-008
     difficulty: 2
     statement: Polskę zalicza się do kręgu bizantyjsko-słowiańskiego, ponieważ jest państwem słowiańskim.
     answer: false
@@ -144,25 +230,59 @@ items:
     body: |-
       **Wskaźnik urbanizacji**: odsetek ludności mieszkającej w miastach.
 
-      Od ok. 2007 r. ponad połowa ludzi na świecie mieszka w miastach. Najwyższy wskaźnik ma Ameryka Północna, Ameryka Łacińska (ok. 80%) i Europa, a najniższy Afryka i Azja Południowa. Państwa-miasta (Singapur, Monako) mają 100%. W Polsce ok. 60% i od lat nieznacznie spada.
+      Od ok. 2007 r. ponad połowa ludzi na świecie mieszka w miastach, a udział ludności miejskiej nadal rośnie, najszybciej w Afryce i Azji.
 
-      Porównania utrudnia to, że państwa różnie definiują miasto (np. w Polsce prawa miejskie nadaje się administracyjnie, a w Danii miastem jest już skupisko 200 mieszkańców).
+  - id: geo-kult-061
+    type: card
+    cke: VIII.11
+    difficulty: 1
+    title: Zróżnicowanie wskaźnika urbanizacji na świecie
+    body: |-
+      - najwyższy: Ameryka Północna i Ameryka Łacińska (ok. 80% i więcej) oraz Europa (ok. 75%),
+      - najniższy: Afryka (ponad połowa ludności wciąż mieszka na wsi) i Azja Południowa,
+      - państwa-miasta (Singapur, Monako): 100%.
 
-  - id: geo-kult-013
+  - id: geo-kult-062
     type: card
     cke: VIII.11
     difficulty: 2
-    title: Przyczyny i skutki urbanizacji
+    title: Trudności w porównywaniu urbanizacji
     body: |-
-      **Przyczyny**: industrializacja i rozwój usług, migracje ze wsi (praca, wyższe dochody, dostęp do szkół i szpitali), przeludnienie wsi, wysoki przyrost naturalny w miastach krajów rozwijających się.
+      Państwa różnie definiują miasto. Kryteria bywają **administracyjne** (np. w Polsce prawa miejskie nadaje się decyzją administracyjną), **liczbowe** (minimalna liczba mieszkańców, np. w Danii miastem jest już skupisko 200 mieszkańców) lub **funkcjonalne** (przewaga zajęć pozarolniczych).
 
-      **Skutki pozytywne**: dostęp do usług, wyższe dochody, innowacje, niższa dzietność.
+      Dlatego te same osiedla w różnych krajach bywają różnie klasyfikowane, a porównania wskaźnika urbanizacji są przybliżone.
 
-      **Skutki negatywne**: slumsy (np. favele w Brazylii), bezrobocie i sektor nieformalny, korki, zanieczyszczenie powietrza, miejska wyspa ciepła, zajmowanie terenów rolnych, wyludnianie wsi.
+  - id: geo-kult-073
+    type: card
+    cke: VIII.11
+    difficulty: 2
+    title: Urbanizacja w Polsce
+    body: |-
+      Wskaźnik urbanizacji w Polsce wynosi ok. 60% (2023) i od lat nieznacznie spada, m.in. wskutek przeprowadzek mieszkańców dużych miast do gmin wiejskich w ich sąsiedztwie (suburbanizacja).
+
+      Najwyższy wskaźnik ma województwo śląskie (ok. 76%), a najniższy podkarpackie (ok. 41%).
+
+  - id: geo-kult-057
+    type: cloze
+    cke: VIII.11
+    info: geo-kult-012
+    difficulty: 1
+    text: 'Odsetek ludności mieszkającej w miastach to wskaźnik [[urbanizacji]].'
+    explanation: 'Od ok. 2007 r. ponad połowa ludzi na świecie mieszka w miastach.'
+
+  - id: geo-kult-079
+    type: tf
+    cke: VIII.11
+    info: geo-kult-012
+    difficulty: 1
+    statement: Od ok. 2007 r. ponad połowa ludności świata mieszka w miastach.
+    answer: true
+    explanation: 'Udział ludności miejskiej wciąż rośnie, najszybciej w Afryce i Azji.'
 
   - id: geo-kult-014
     type: mcq
     cke: VIII.11
+    info: geo-kult-061
     difficulty: 1
     question: Który kontynent ma najniższy wskaźnik urbanizacji?
     options:
@@ -176,14 +296,74 @@ items:
   - id: geo-kult-015
     type: tf
     cke: VIII.11
+    info: geo-kult-062
     difficulty: 2
     statement: Porównywanie wskaźnika urbanizacji między państwami jest utrudnione, bo państwa stosują różne kryteria uznawania osiedla za miasto.
     answer: true
     explanation: 'Kryteria są administracyjne, liczbowe (np. minimalna liczba mieszkańców) lub funkcjonalne, więc te same osiedla w różnych krajach bywają różnie klasyfikowane.'
 
+  - id: geo-kult-017
+    type: tf
+    cke: VIII.11
+    info: geo-kult-073
+    difficulty: 3
+    statement: Wskaźnik urbanizacji w Polsce wynosi ok. 60% i w ostatnich latach nieznacznie spada, m.in. wskutek przeprowadzek do wsi podmiejskich.
+    answer: true
+    explanation: 'Mieszkańcy dużych miast przenoszą się do gmin wiejskich w ich sąsiedztwie (suburbanizacja), więc formalnie przybywa ludności wiejskiej.'
+
+  - id: geo-kult-080
+    type: mcq
+    cke: VIII.11
+    info: geo-kult-073
+    difficulty: 2
+    question: Które województwo ma najwyższy wskaźnik urbanizacji w Polsce?
+    options:
+      - śląskie
+      - mazowieckie
+      - podkarpackie
+      - małopolskie
+    answer: 0
+    explanation: 'W śląskim w miastach mieszka ok. 76% ludności, co wiąże się z konurbacją górnośląską. Podkarpackie ma najniższy wskaźnik w kraju (ok. 41%).'
+
+  - id: geo-kult-013
+    type: card
+    cke: VIII.11
+    difficulty: 2
+    title: Przyczyny urbanizacji
+    body: |-
+      - industrializacja i rozwój usług tworzących miejsca pracy w miastach,
+      - migracje ze wsi: praca, wyższe dochody, dostęp do szkół i szpitali,
+      - przeludnienie wsi i mechanizacja rolnictwa zmniejszająca zapotrzebowanie na pracowników rolnych,
+      - wysoki przyrost naturalny w miastach krajów rozwijających się.
+
+  - id: geo-kult-063
+    type: card
+    cke: VIII.11
+    difficulty: 2
+    title: Skutki urbanizacji
+    body: |-
+      **Pozytywne**: łatwiejszy dostęp do usług, wyższe dochody, innowacje, niższa dzietność.
+
+      **Negatywne**: slumsy (np. favele w Brazylii), w których brakuje wodociągów i kanalizacji, bezrobocie i rozrost sektora nieformalnego, korki, zanieczyszczenie powietrza, miejska wyspa ciepła, zajmowanie terenów rolnych, wyludnianie wsi.
+
+  - id: geo-kult-081
+    type: mcq
+    cke: VIII.11
+    info: geo-kult-013
+    difficulty: 2
+    question: Który proces jest przyczyną urbanizacji?
+    options:
+      - mechanizacja rolnictwa zmniejszająca zapotrzebowanie na pracowników rolnych
+      - rozwój agroturystyki i przetwórstwa na wsi
+      - spadek przyrostu naturalnego w miastach krajów rozwijających się
+      - przenoszenie przemysłu z miast na tereny wiejskie
+    answer: 0
+    explanation: 'Gdy maszyny zastępują ludzi w rolnictwie, nadmiar siły roboczej odpływa do miast. Rozwój funkcji pozarolniczych na wsi zatrzymuje ludzi na wsi, a w miastach krajów rozwijających się przyrost naturalny jest wysoki.'
+
   - id: geo-kult-016
     type: mcq
     cke: VIII.11
+    info: geo-kult-063
     difficulty: 2
     question: Które zjawisko jest typowym negatywnym skutkiem szybkiej urbanizacji w krajach słabo rozwiniętych?
     options:
@@ -194,14 +374,6 @@ items:
     answer: 0
     explanation: 'Napływ ludności wyprzedza budowę mieszkań i infrastruktury, więc powstają slumsy. Rozwój przedmieść to typowa suburbanizacja krajów bogatych, a sektor nieformalny w takich miastach rośnie, a nie zanika.'
 
-  - id: geo-kult-017
-    type: tf
-    cke: VIII.11
-    difficulty: 3
-    statement: Wskaźnik urbanizacji w Polsce wynosi ok. 60% i w ostatnich latach nieznacznie spada, m.in. wskutek przeprowadzek do wsi podmiejskich.
-    answer: true
-    explanation: 'Mieszkańcy dużych miast przenoszą się do gmin wiejskich w ich sąsiedztwie (suburbanizacja), więc formalnie przybywa ludności wiejskiej.'
-
   - id: geo-kult-018
     type: card
     cke: VIII.12
@@ -209,30 +381,33 @@ items:
     title: Czynniki rozwoju obszarów wiejskich
     body: |-
       - **infrastruktura**: drogi, wodociągi, kanalizacja, internet szerokopasmowy,
-      - **położenie**: wsie w strefie podmiejskiej rozwijają się szybciej niż peryferyjne,
-      - **wielofunkcyjność**: agroturystyka, przetwórstwo, rzemiosło, usługi, produkcja energii,
+      - **położenie**: wsie w strefie podmiejskiej rozwijają się szybciej niż peryferyjne, z których odpływa młodzież,
+      - **wielofunkcyjność**: obok rolnictwa funkcje turystyczna (agroturystyka), usługowa, przetwórcza, rzemieślnicza, mieszkaniowa i energetyczna,
       - **kapitał ludzki i społeczny**: wykształcenie, organizacje lokalne, liderzy,
-      - **struktura agrarna** i wsparcie publiczne (w UE m.in. fundusze Wspólnej Polityki Rolnej i program LEADER),
-      - w krajach słabo rozwiniętych: dostęp do wody, nawozów, kredytu (mikrokredyty), reformy rolne, telefonia komórkowa.
+      - **struktura agrarna** i wsparcie publiczne (w UE m.in. fundusze Wspólnej Polityki Rolnej i program LEADER).
+
+  - id: geo-kult-064
+    type: card
+    cke: VIII.12
+    difficulty: 2
+    title: Rozwój wsi w krajach słabo rozwiniętych
+    body: |-
+      Kluczowe są dostęp do wody, nawozów i kredytu, reformy rolne oraz telefonia komórkowa (informacje o cenach, płatności).
+
+      **Mikrokredyty** to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności. Spopularyzował je Grameen Bank w Bangladeszu; jego twórca Muhammad Yunus otrzymał Pokojową Nagrodę Nobla (2006).
 
   - id: geo-kult-019
     type: flashcard
     cke: VIII.12
+    info: geo-kult-018
     difficulty: 1
     front: Wielofunkcyjny rozwój obszarów wiejskich
     back: Rozwój na wsi, obok rolnictwa, innych funkcji, np. turystycznej (agroturystyka), usługowej, przetwórczej, rzemieślniczej, mieszkaniowej i energetycznej.
 
-  - id: geo-kult-020
-    type: tf
-    cke: VIII.12
-    difficulty: 2
-    statement: Mikrokredyty to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności; spopularyzował je Grameen Bank w Bangladeszu.
-    answer: true
-    explanation: 'Mikrokredyty pozwalają mieszkańcom wsi bez majątku i historii kredytowej rozpocząć działalność, np. hodowlę czy rzemiosło. Twórca Grameen Bank, Muhammad Yunus, otrzymał za tę ideę Pokojową Nagrodę Nobla (2006).'
-
   - id: geo-kult-021
     type: mcq
     cke: VIII.12
+    info: geo-kult-018
     difficulty: 1
     question: Która wieś ma najkorzystniejsze warunki do rozwoju funkcji pozarolniczych?
     options:
@@ -243,19 +418,29 @@ items:
     answer: 0
     explanation: 'Bliskość rynku pracy i zbytu, dobra dostępność komunikacyjna i infrastruktura przyciągają mieszkańców, firmy i usługi. Peryferyjność i odpływ młodych ograniczają rozwój.'
 
+  - id: geo-kult-020
+    type: tf
+    cke: VIII.12
+    info: geo-kult-064
+    difficulty: 2
+    statement: Mikrokredyty to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności; spopularyzował je Grameen Bank w Bangladeszu.
+    answer: true
+    explanation: 'Mikrokredyty pozwalają mieszkańcom wsi bez majątku i historii kredytowej rozpocząć działalność, np. hodowlę czy rzemiosło. Twórca Grameen Bank, Muhammad Yunus, otrzymał za tę ideę Pokojową Nagrodę Nobla (2006).'
+
   - id: geo-kult-022
     type: card
     cke: VIII.13
     difficulty: 1
     title: Mapy cyfrowe w analizie sieci osadniczej
     body: |-
-      Serwisy takie jak Geoportal, OpenStreetMap czy Google Earth łączą mapy, zdjęcia satelitarne i lotnicze. Pozwalają mierzyć odległości i powierzchnie, włączać warstwy tematyczne i porównywać zdjęcia z różnych lat.
+      Serwisy takie jak Geoportal, OpenStreetMap czy Google Earth łączą mapy, zdjęcia satelitarne i lotnicze. Pozwalają mierzyć odległości i powierzchnie, włączać warstwy tematyczne i porównywać zdjęcia z różnych lat (np. ocenić tempo rozrastania się miast).
 
-      Można w nich ocenić: gęstość sieci osadniczej, rozmieszczenie osiedli (skupione, rozproszone, liniowe wzdłuż rzek, dróg i wybrzeży), wielkość i kształt jednostek, układ ulic oraz tempo rozrastania się miast.
+      Można w nich ocenić gęstość sieci osadniczej, rozmieszczenie osiedli (skupione, rozproszone, liniowe wzdłuż rzek, dróg i wybrzeży), wielkość i kształt jednostek oraz układ ulic. Układ osiedli często odzwierciedla warunki przyrodnicze, np. dostęp do wody i żyznych gleb w dolinach rzek otoczonych pustynią.
 
   - id: geo-kult-023
     type: mcq
     cke: VIII.13
+    info: geo-kult-022
     difficulty: 2
     question: Na zdjęciu satelitarnym Egiptu osiedla tworzą wąski pas wzdłuż rzeki i gęste skupisko w delcie, a poza nimi prawie ich nie ma. Co najlepiej wyjaśnia ten układ?
     options:
@@ -269,6 +454,7 @@ items:
   - id: geo-kult-024
     type: tf
     cke: VIII.13
+    info: geo-kult-022
     difficulty: 1
     statement: Porównanie zdjęć satelitarnych tego samego obszaru z różnych lat pozwala ocenić tempo rozrastania się miasta na tereny podmiejskie.
     answer: true
@@ -278,43 +464,43 @@ items:
     type: card
     cke: VIII.1R
     difficulty: 2
-    title: Struktura narodowościowa i etniczna
+    title: Naród i grupa etniczna
     body: |-
-      **Naród**: wspólnota o poczuciu tożsamości, zwykle wspólnym języku, kulturze i historii. **Grupa etniczna**: wspólnota kulturowa bez rozwiniętej świadomości narodowej lub własnego państwa.
+      **Naród**: wspólnota o poczuciu tożsamości, zwykle wspólnym języku, kulturze i historii.
 
-      Państwa jednolite narodowościowo: np. Polska, Japonia, Islandia. Wielonarodowe: Rosja, Indie, Nigeria (ponad 250 grup etnicznych, największe Hausa, Joruba, Igbo), Belgia, Szwajcaria, Hiszpania.
+      **Grupa etniczna**: wspólnota kulturowa (język, obyczaje) bez rozwiniętej świadomości narodowej lub własnego państwa.
 
-      **Narody bez państwa**: Kurdowie (Turcja, Irak, Iran, Syria), Baskowie, Tamilowie, Ujgurowie.
+      Państwa wielonarodowe to np. Rosja, Indie i Nigeria, w której żyje ponad 250 grup etnicznych (największe: Hausa, Joruba, Igbo).
 
-  - id: geo-kult-026
+  - id: geo-kult-065
     type: card
     cke: VIII.1R
     difficulty: 2
-    title: Mniejszości w Polsce
+    title: Narody bez państwa
     body: |-
-      Ustawa z 2005 r. wyróżnia:
-      - 9 **mniejszości narodowych** (mają własne państwo): białoruska, czeska, litewska, niemiecka, ormiańska, rosyjska, słowacka, ukraińska, żydowska,
-      - 4 **mniejszości etniczne** (bez własnego państwa): karaimska, łemkowska, romska, tatarska,
-      - **język regionalny**: kaszubski.
+      - **Kurdowie**: pogranicze Turcji, Iraku, Iranu i Syrii; jeden z największych narodów bez państwa (w Iraku mają region autonomiczny),
+      - **Baskowie**: Hiszpania i Francja,
+      - **Tamilowie**: Sri Lanka i południe Indii,
+      - **Ujgurowie**: zachodnie Chiny.
 
-      Najliczniejsza jest mniejszość niemiecka (województwa opolskie i śląskie). Ogółem Polska jest państwem jednolitym narodowościowo.
-
-  - id: geo-kult-027
+  - id: geo-kult-082
     type: mcq
     cke: VIII.1R
+    info: geo-kult-025
     difficulty: 2
-    question: Która grupa jest w polskim prawie uznana za mniejszość etniczną, a nie narodową?
+    question: W którym państwie żyje ponad 250 grup etnicznych, a największe z nich to Hausa, Joruba i Igbo?
     options:
-      - Łemkowie
-      - Litwini
-      - Ukraińcy
-      - Niemcy
+      - w Nigerii
+      - w Kenii
+      - w Etiopii
+      - w RPA
     answer: 0
-    explanation: 'Mniejszości etniczne nie utożsamiają się z narodem mającym własne państwo: to Łemkowie, Romowie, Tatarzy i Karaimi. Litwini, Ukraińcy i Niemcy są mniejszościami narodowymi.'
+    explanation: 'Hausa, Joruba i Igbo to trzy największe ludy Nigerii, najludniejszego państwa Afryki.'
 
   - id: geo-kult-028
     type: mcq
     cke: VIII.1R
+    info: geo-kult-065
     difficulty: 1
     question: Który naród nie ma własnego państwa i zamieszkuje pogranicze Turcji, Iraku, Iranu i Syrii?
     options:
@@ -325,9 +511,37 @@ items:
     answer: 0
     explanation: 'Kurdowie są jednym z największych narodów bez państwa (w Iraku mają autonomiczny region). Ormianie, Azerowie i Turkmeni mają własne państwa: Armenię, Azerbejdżan i Turkmenistan.'
 
+  - id: geo-kult-026
+    type: card
+    cke: VIII.1R
+    difficulty: 2
+    title: Mniejszości w Polsce
+    body: |-
+      Ustawa z 2005 r. wyróżnia:
+      - 9 **mniejszości narodowych** (utożsamiają się z narodem mającym własne państwo): białoruska, czeska, litewska, niemiecka, ormiańska, rosyjska, słowacka, ukraińska, żydowska,
+      - 4 **mniejszości etniczne** (bez własnego państwa): karaimska, łemkowska, romska, tatarska,
+      - **język regionalny**: kaszubski.
+
+      Najliczniejsza jest mniejszość niemiecka (województwa opolskie i śląskie). Ogółem Polska jest państwem jednolitym narodowościowo.
+
+  - id: geo-kult-027
+    type: mcq
+    cke: VIII.1R
+    info: geo-kult-026
+    difficulty: 2
+    question: Która grupa jest w polskim prawie uznana za mniejszość etniczną, a nie narodową?
+    options:
+      - Łemkowie
+      - Litwini
+      - Ukraińcy
+      - Niemcy
+    answer: 0
+    explanation: 'Mniejszości etniczne nie utożsamiają się z narodem mającym własne państwo: to Łemkowie, Romowie, Tatarzy i Karaimi. Litwini, Ukraińcy i Niemcy są mniejszościami narodowymi.'
+
   - id: geo-kult-029
     type: tf
     cke: VIII.1R
+    info: geo-kult-026
     difficulty: 1
     statement: Mniejszość niemiecka w Polsce mieszka głównie w województwach opolskim i śląskim.
     answer: true
@@ -337,7 +551,7 @@ items:
     type: card
     cke: VIII.2R
     difficulty: 2
-    title: Rodziny językowe i największe języki
+    title: Rodziny językowe
     body: |-
       - **indoeuropejska** (najwięcej użytkowników): języki słowiańskie, germańskie, romańskie, indoirańskie (np. hindi, perski),
       - **chińsko-tybetańska**: chiński,
@@ -347,36 +561,20 @@ items:
       - **drawidyjska** (południe Indii): tamilski,
       - **uralska**: fiński, estoński, węgierski.
 
-      Najwięcej rodzimych użytkowników ma chiński mandaryński, a najwięcej użytkowników łącznie (z drugim językiem) angielski. Języki urzędowe ONZ: angielski, francuski, hiszpański, rosyjski, chiński, arabski.
-
-  - id: geo-kult-031
+  - id: geo-kult-066
     type: card
     cke: VIII.2R
     difficulty: 2
-    title: Upowszechnianie się języków i jego skutki
+    title: Największe języki świata
     body: |-
-      **Przyczyny**: kolonializm (angielski, hiszpański, portugalski, francuski), dominacja gospodarcza i polityczna (USA), globalizacja handlu, nauka, internet i kultura masowa, migracje.
+      Najwięcej **rodzimych** użytkowników ma chiński mandaryński. Angielski prowadzi dopiero wtedy, gdy liczy się także osoby posługujące się nim jako drugim językiem.
 
-      Języki pośredniczące (lingua franca): angielski na świecie, suahili w Afryce Wschodniej, rosyjski w części dawnego ZSRR.
-
-      **Skutki**: łatwiejsza komunikacja w handlu, nauce i turystyce, ale też zanikanie języków lokalnych (ok. 40% z ok. 7 tys. języków świata jest zagrożonych) i ujednolicanie kultury.
-
-  - id: geo-kult-032
-    type: mcq
-    cke: VIII.2R
-    difficulty: 2
-    question: Który język nie jest językiem urzędowym ONZ?
-    options:
-      - portugalski
-      - arabski
-      - rosyjski
-      - chiński
-    answer: 0
-    explanation: 'Językami urzędowymi ONZ są angielski, francuski, hiszpański, rosyjski, chiński i arabski. Portugalski, choć używany przez ponad 200 mln ludzi, do nich nie należy.'
+      Języki urzędowe ONZ: angielski, francuski, hiszpański, rosyjski, chiński, arabski. Nie należy do nich np. portugalski, choć używa go ponad 200 mln ludzi.
 
   - id: geo-kult-033
     type: pairs
     cke: VIII.2R
+    info: geo-kult-030
     difficulty: 3
     prompt: Dopasuj język do rodziny językowej.
     pairs:
@@ -387,29 +585,96 @@ items:
       - [hindi, indoeuropejska]
       - [tamilski, drawidyjska]
 
+  - id: geo-kult-032
+    type: mcq
+    cke: VIII.2R
+    info: geo-kult-066
+    difficulty: 2
+    question: Który język nie jest językiem urzędowym ONZ?
+    options:
+      - portugalski
+      - arabski
+      - rosyjski
+      - chiński
+    answer: 0
+    explanation: 'Językami urzędowymi ONZ są angielski, francuski, hiszpański, rosyjski, chiński i arabski. Portugalski, choć używany przez ponad 200 mln ludzi, do nich nie należy.'
+
   - id: geo-kult-034
     type: tf
     cke: VIII.2R
+    info: geo-kult-066
     difficulty: 2
     statement: Językiem o największej liczbie rodzimych użytkowników na świecie jest angielski.
     answer: false
     explanation: 'Najwięcej rodzimych użytkowników ma chiński mandaryński. Angielski prowadzi dopiero wtedy, gdy liczy się także osoby posługujące się nim jako drugim językiem.'
 
+  - id: geo-kult-031
+    type: card
+    cke: VIII.2R
+    difficulty: 2
+    title: Przyczyny upowszechniania się języków
+    body: |-
+      Przyczyny: kolonializm (angielski, hiszpański, portugalski, francuski), dominacja gospodarcza i polityczna (USA), globalizacja handlu, nauka, internet i kultura masowa, migracje.
+
+      Języki pośredniczące (**lingua franca**): angielski na świecie, suahili w Afryce Wschodniej, rosyjski w części dawnego ZSRR.
+
+  - id: geo-kult-067
+    type: card
+    cke: VIII.2R
+    difficulty: 2
+    title: Skutki upowszechniania się języków
+    body: |-
+      **Pozytywne**: łatwiejsza komunikacja w handlu, nauce i turystyce.
+
+      **Negatywne**: zanikanie języków lokalnych (ok. 40% z ok. 7 tys. języków świata jest zagrożonych wymarciem) i ujednolicanie kultury.
+
+  - id: geo-kult-083
+    type: mcq
+    cke: VIII.2R
+    info: geo-kult-031
+    difficulty: 2
+    question: Który język pełni rolę języka pośredniczącego (lingua franca) w Afryce Wschodniej?
+    options:
+      - suahili
+      - joruba
+      - hausa
+      - zulu
+    answer: 0
+    explanation: 'Suahili służy do porozumiewania się ludziom różnych narodowości m.in. w Kenii i Tanzanii. Joruba i hausa są językami Afryki Zachodniej, a zulu Afryki Południowej.'
+
+  - id: geo-kult-084
+    type: tf
+    cke: VIII.2R
+    info: geo-kult-067
+    difficulty: 1
+    statement: Upowszechnianie się języków globalnych, takich jak angielski, sprzyja zanikaniu języków lokalnych.
+    answer: true
+    explanation: 'Młode pokolenia przechodzą na języki dające lepsze możliwości edukacji i pracy, więc wiele małych języków traci użytkowników. Ok. 40% języków świata jest zagrożonych.'
+
   - id: geo-kult-035
     type: card
     cke: VIII.3R
     difficulty: 2
-    title: Struktura wykształcenia a poziom rozwoju
+    title: Zróżnicowanie wykształcenia na świecie
     body: |-
-      Mierniki: **wskaźnik alfabetyzacji**, średnia liczba lat nauki dorosłych, odsetek osób z wykształceniem wyższym.
+      Mierniki: **wskaźnik alfabetyzacji** (odsetek osób, zwykle w wieku 15 lat i więcej, które potrafią przeczytać i napisać ze zrozumieniem prosty tekst), średnia liczba lat nauki dorosłych, odsetek osób z wykształceniem wyższym.
 
       Najniższa alfabetyzacja występuje w Afryce Subsaharyjskiej (np. Niger, Czad) i w części Azji Południowej (np. Afganistan); często jest wyraźnie niższa wśród kobiet. Wysoki udział osób z wykształceniem wyższym mają m.in. Kanada, Korea Południowa i Japonia.
 
-      Lepsze wykształcenie podnosi wydajność pracy i dochody, sprzyja innowacjom, obniża dzietność i umieralność niemowląt. Bogatsze państwa mogą z kolei więcej inwestować w edukację.
+  - id: geo-kult-068
+    type: card
+    cke: VIII.3R
+    difficulty: 2
+    title: Wykształcenie a poziom rozwoju
+    body: |-
+      Lepsze wykształcenie podnosi wydajność pracy i dochody oraz sprzyja innowacjom. Wykształcenie kobiet obniża dzietność i umieralność niemowląt: wykształcone kobiety później zakładają rodzinę, częściej pracują zawodowo i lepiej dbają o zdrowie dzieci.
+
+      Bogatsze państwa mogą z kolei więcej inwestować w edukację, więc wykształcenie i poziom rozwoju wzajemnie się wzmacniają.
 
   - id: geo-kult-036
     type: flashcard
     cke: VIII.3R
+    info: geo-kult-035
     difficulty: 1
     front: Wskaźnik alfabetyzacji
     back: Odsetek osób (zwykle w wieku 15 lat i więcej), które potrafią przeczytać i napisać ze zrozumieniem prosty tekst.
@@ -417,6 +682,7 @@ items:
   - id: geo-kult-037
     type: mcq
     cke: VIII.3R
+    info: geo-kult-035
     difficulty: 1
     question: W którym regionie świata wskaźnik alfabetyzacji dorosłych jest najniższy?
     options:
@@ -430,6 +696,7 @@ items:
   - id: geo-kult-038
     type: tf
     cke: VIII.3R
+    info: geo-kult-068
     difficulty: 2
     statement: Wzrost poziomu wykształcenia kobiet w krajach słabo rozwiniętych sprzyja spadkowi dzietności i umieralności niemowląt.
     answer: true
@@ -441,15 +708,57 @@ items:
     difficulty: 2
     title: Zwartość socjoetniczna i jej problemy
     body: |-
-      Państwa **jednolite** (homogeniczne): np. Polska, Japonia, Islandia. **Zróżnicowane** (heterogeniczne): np. Indie, Nigeria, Rosja, Belgia, Hiszpania.
+      Państwa **jednolite** (homogeniczne): np. Polska, Japonia, Islandia. **Zróżnicowane** (heterogeniczne): np. Indie, Nigeria, Rosja, Belgia, Hiszpania, Szwajcaria.
 
-      Problemy: separatyzmy (Katalonia: nielegalne referendum w 2017 r.; Szkocja: referendum w 2014 r., większość przeciw niepodległości; Quebec: przegrane referenda 1980 i 1995), konflikty etniczne (ludobójstwo w Rwandzie w 1994 r., wojna w Bośni 1992–1995), dyskryminacja mniejszości, spory językowe (Flamandowie i Walonowie w Belgii).
+      Problemy państw zróżnicowanych: separatyzmy, konflikty etniczne (ludobójstwo w Rwandzie w 1994 r., wojna w Bośni i Hercegowinie 1992–1995), dyskryminacja mniejszości, spory językowe.
 
-      Rozwiązania: federalizm (Belgia, Szwajcaria), autonomia (Wyspy Alandzkie w Finlandii, Tyrol Południowy we Włoszech), ochrona praw językowych.
+  - id: geo-kult-069
+    type: card
+    cke: VIII.4R
+    difficulty: 2
+    title: Separatyzmy
+    body: |-
+      - **Katalonia**: referendum niepodległościowe w 2017 r., uznane przez władze Hiszpanii za nielegalne,
+      - **Szkocja**: referendum w 2014 r., ok. 55% głosujących było przeciw niepodległości,
+      - **Quebec** (Kanada): przegrane referenda w 1980 i 1995 r.
+
+  - id: geo-kult-070
+    type: card
+    cke: VIII.4R
+    difficulty: 2
+    title: Rozwiązania problemów państw wieloetnicznych
+    body: |-
+      - **federalizm**: np. Belgia, którą spór niderlandzkojęzycznych Flamandów z francuskojęzycznymi Walonami skłonił do stopniowego przekształcenia (od lat 70. XX w.) z państwa unitarnego w federację; Szwajcaria jest federacją od XIX w.,
+      - **autonomia terytorialna**: region zamieszkany przez mniejszość ma własne władze i prawa językowe w granicach państwa (np. Wyspy Alandzkie w Finlandii, Tyrol Południowy we Włoszech),
+      - ochrona praw językowych mniejszości.
+
+  - id: geo-kult-085
+    type: mcq
+    cke: VIII.4R
+    info: geo-kult-039
+    difficulty: 1
+    question: Które z wymienionych państw jest jednolite narodowościowo?
+    options:
+      - Islandia
+      - Belgia
+      - Hiszpania
+      - Szwajcaria
+    answer: 0
+    explanation: 'Islandię zamieszkują niemal wyłącznie Islandczycy. Belgia, Hiszpania i Szwajcaria są zróżnicowane narodowościowo i językowo.'
+
+  - id: geo-kult-041
+    type: tf
+    cke: VIII.4R
+    info: geo-kult-069
+    difficulty: 2
+    statement: W referendum w 2014 r. większość głosujących mieszkańców Szkocji opowiedziała się za niepodległością.
+    answer: false
+    explanation: 'Ok. 55% głosujących było przeciw oderwaniu się od Wielkiej Brytanii, więc Szkocja pozostała w jej składzie.'
 
   - id: geo-kult-040
     type: mcq
     cke: VIII.4R
+    info: geo-kult-070
     difficulty: 1
     question: W którym państwie spór między niderlandzkojęzycznymi Flamandami a francuskojęzycznymi Walonami doprowadził do przekształcenia państwa w federację?
     options:
@@ -460,17 +769,10 @@ items:
     answer: 0
     explanation: 'Belgia stopniowo, od lat 70. XX w., zmieniała się z państwa unitarnego w federalne. Szwajcaria i Kanada są federacjami od XIX w., a ich podziały językowe dotyczą innych grup.'
 
-  - id: geo-kult-041
-    type: tf
-    cke: VIII.4R
-    difficulty: 2
-    statement: W referendum w 2014 r. większość głosujących mieszkańców Szkocji opowiedziała się za niepodległością.
-    answer: false
-    explanation: 'Ok. 55% głosujących było przeciw oderwaniu się od Wielkiej Brytanii, więc Szkocja pozostała w jej składzie.'
-
   - id: geo-kult-042
     type: mcq
     cke: VIII.4R
+    info: geo-kult-070
     difficulty: 3
     question: Jak nazywa się rozwiązanie, w którym region zamieszkany przez mniejszość ma własne władze i prawa językowe w granicach państwa (np. Wyspy Alandzkie w Finlandii)?
     options:
@@ -487,16 +789,25 @@ items:
     difficulty: 2
     title: Fazy urbanizacji
     body: |-
-      - **Urbanizacja**: ludność skupia się w mieście centralnym.
-      - **Suburbanizacja**: strefa podmiejska rośnie szybciej niż miasto centralne, mieszkańcy przenoszą się na przedmieścia.
+      - **Urbanizacja**: ludność napływa (np. ze wsi) i skupia się w mieście centralnym.
+      - **Suburbanizacja**: strefa podmiejska rośnie szybciej niż miasto centralne, mieszkańcy przenoszą się na przedmieścia (osiedla domów jednorodzinnych).
       - **Dezurbanizacja** (kontrurbanizacja): ubywa ludności całej aglomeracji, ludzie przenoszą się do małych miast i na wieś.
-      - **Reurbanizacja**: powrót mieszkańców do odnowionych centrów (rewitalizacja, gentryfikacja).
+      - **Reurbanizacja**: powrót mieszkańców do odnowionych centrów. Towarzyszy jej często **gentryfikacja**: zaniedbana dzielnica staje się obszarem zamożniejszych mieszkańców, a rosnące ceny i czynsze wypierają dotychczasowych, uboższych mieszkańców.
 
-      W krajach słabo rozwiniętych występuje **hiperurbanizacja**: ludność miast rośnie szybciej niż liczba miejsc pracy i infrastruktura.
+  - id: geo-kult-071
+    type: card
+    cke: VIII.5R
+    difficulty: 2
+    title: Hiperurbanizacja
+    body: |-
+      **Hiperurbanizacja**: ludność miast rośnie szybciej niż liczba miejsc pracy, mieszkań i infrastruktura.
+
+      Jest typowa dla krajów słabo rozwiniętych Afryki, Azji i Ameryki Łacińskiej, gdzie migracje ze wsi i wysoki przyrost naturalny szybko zwiększają liczbę mieszkańców miast. Jej przejawami są slumsy i praca w sektorze nieformalnym.
 
   - id: geo-kult-044
     type: order
     cke: VIII.5R
+    info: geo-kult-043
     difficulty: 2
     prompt: Uporządkuj fazy rozwoju miast według modelu cyklu urbanizacji.
     items:
@@ -508,6 +819,7 @@ items:
   - id: geo-kult-045
     type: mcq
     cke: VIII.5R
+    info: geo-kult-043
     difficulty: 3
     question: Które zjawisko jest przejawem suburbanizacji?
     options:
@@ -517,6 +829,23 @@ items:
       - spadek liczby ludności całej aglomeracji na rzecz małych miast i wsi
     answer: 0
     explanation: 'Suburbanizacja to rozwój strefy podmiejskiej kosztem miasta centralnego. Pozostałe opcje opisują reurbanizację, urbanizację i dezurbanizację.'
+
+  - id: geo-kult-047
+    type: flashcard
+    cke: VIII.5R
+    info: geo-kult-043
+    difficulty: 2
+    front: Gentryfikacja
+    back: Przekształcanie zaniedbanej dzielnicy w obszar zamieszkany przez zamożniejszych mieszkańców; rosnące ceny i czynsze wypierają dotychczasowych, uboższych mieszkańców.
+
+  - id: geo-kult-048
+    type: tf
+    cke: VIII.5R
+    info: geo-kult-071
+    difficulty: 2
+    statement: Hiperurbanizacja, czyli wzrost ludności miast szybszy niż wzrost liczby miejsc pracy i infrastruktury, dotyczy głównie państw Europy Zachodniej.
+    answer: false
+    explanation: 'Hiperurbanizacja jest typowa dla krajów słabo rozwiniętych Afryki, Azji i Ameryki Łacińskiej, gdzie migracje ze wsi i wysoki przyrost naturalny szybko zwiększają liczbę mieszkańców miast.'
 
   - id: geo-kult-046
     type: card
@@ -530,30 +859,76 @@ items:
 
       Skutki: napływ wykształconych ludzi i kapitału, wzrost cen mieszkań, rosnące różnice między metropolią a peryferiami.
 
-  - id: geo-kult-047
-    type: flashcard
+  - id: geo-kult-086
+    type: mcq
     cke: VIII.5R
+    info: geo-kult-046
     difficulty: 2
-    front: Gentryfikacja
-    back: Przekształcanie zaniedbanej dzielnicy w obszar zamieszkany przez zamożniejszych mieszkańców; rosnące ceny i czynsze wypierają dotychczasowych, uboższych mieszkańców.
+    question: Czym jest metropolizacja?
+    options:
+      - skupianiem się w największych miastach funkcji wyższego rzędu, np. zarządzania, finansów i nauki
+      - przenoszeniem się mieszkańców miasta centralnego do strefy podmiejskiej
+      - wzrostem liczby ludności miast szybszym niż przyrost miejsc pracy i infrastruktury
+      - powrotem mieszkańców do odnowionych centrów miast
+    answer: 0
+    explanation: 'Metropolizacja dotyczy koncentracji funkcji decyzyjnych i specjalistycznych w największych miastach. Pozostałe opcje opisują suburbanizację, hiperurbanizację i reurbanizację.'
 
-  - id: geo-kult-048
+  - id: geo-kult-087
     type: tf
     cke: VIII.5R
-    difficulty: 2
-    statement: Hiperurbanizacja, czyli wzrost ludności miast szybszy niż wzrost liczby miejsc pracy i infrastruktury, dotyczy głównie państw Europy Zachodniej.
-    answer: false
-    explanation: 'Hiperurbanizacja jest typowa dla krajów słabo rozwiniętych Afryki, Azji i Ameryki Łacińskiej, gdzie migracje ze wsi i wysoki przyrost naturalny szybko zwiększają liczbę mieszkańców miast.'
+    info: geo-kult-046
+    difficulty: 3
+    statement: Metropolie są często silniej powiązane z innymi metropoliami świata niż z otaczającym je regionem.
+    answer: true
+    explanation: 'Przepływy kapitału, informacji i ludzi łączą przede wszystkim wielkie ośrodki, co może pogłębiać różnice między metropolią a peryferiami.'
 
   - id: geo-kult-049
     type: card
     cke: VIII.6R
     difficulty: 2
-    title: Funkcje miast
+    title: Funkcje egzogeniczne i endogeniczne
     body: |-
-      **Funkcje egzogeniczne** (miastotwórcze) obsługują ludność spoza miasta: przemysł, urząd wojewódzki, uczelnia, port, turystyka. **Funkcje endogeniczne** obsługują mieszkańców: sklepy osiedlowe, szkoły podstawowe, komunikacja miejska.
+      **Funkcje egzogeniczne** (miastotwórcze) obsługują ludność spoza miasta i przynoszą mu dochody z zewnątrz: przemysł, urząd wojewódzki, uczelnia, port, turystyka.
 
-      Typy miast według funkcji dominującej: przemysłowe, administracyjne (stolice), handlowe, portowe, turystyczne, uzdrowiskowe, religijne (np. Mekka, Częstochowa), akademickie. Największe miasta są zwykle **wielofunkcyjne**.
+      **Funkcje endogeniczne** obsługują mieszkańców miasta: sklepy osiedlowe, szkoły podstawowe, komunikacja miejska.
+
+  - id: geo-kult-072
+    type: card
+    cke: VIII.6R
+    difficulty: 1
+    title: Typy miast według funkcji
+    body: |-
+      Według funkcji dominującej wyróżnia się miasta: przemysłowe, administracyjne (stolice), handlowe, portowe, turystyczne, uzdrowiskowe, religijne (np. Mekka, Watykan, Częstochowa), akademickie.
+
+      Największe miasta są zwykle **wielofunkcyjne**.
+
+  - id: geo-kult-054
+    type: mcq
+    cke: VIII.6R
+    info: geo-kult-049
+    difficulty: 2
+    question: Która funkcja miasta jest egzogeniczna?
+    options:
+      - kształcenie na uniwersytecie studentów z całego kraju
+      - obsługa mieszkańców przez osiedlowe sklepy spożywcze
+      - nauczanie dzieci z miasta w szkole podstawowej
+      - przewozy pasażerów komunikacją miejską
+    answer: 0
+    explanation: 'Funkcje egzogeniczne obsługują ludność spoza miasta i przynoszą mu dochody z zewnątrz. Pozostałe opcje to funkcje endogeniczne, służące mieszkańcom.'
+
+  - id: geo-kult-088
+    type: mcq
+    cke: VIII.6R
+    info: geo-kult-072
+    difficulty: 1
+    question: 'Mekka i Częstochowa to przykłady miast, w których szczególnie ważną funkcję pełni:'
+    options:
+      - funkcja religijna
+      - funkcja uzdrowiskowa
+      - funkcja akademicka
+      - funkcja portowa
+    answer: 0
+    explanation: 'Oba miasta są wielkimi ośrodkami pielgrzymkowymi: Mekka w islamie, Częstochowa (Jasna Góra) w katolicyzmie.'
 
   - id: geo-kult-050
     type: card
@@ -567,20 +942,10 @@ items:
       - **latynoamerykańskie**: centralny plac (plaza mayor) z katedrą, regularna siatka ulic z czasów kolonialnych, slumsy na obrzeżach,
       - **socjalistyczne**: wielkie osiedla z bloków z wielkiej płyty.
 
-  - id: geo-kult-051
-    type: card
-    cke: VIII.6R
-    difficulty: 2
-    title: Formy zespołów miejskich
-    body: |-
-      - **Aglomeracja monocentryczna**: jedno dominujące miasto i jego strefa podmiejska (np. Warszawa, Paryż).
-      - **Konurbacja** (aglomeracja policentryczna): kilka zrośniętych miast o podobnym znaczeniu (np. konurbacja górnośląska, Zagłębie Ruhry).
-      - **Megalopolis**: pasmo zrośniętych wielkich aglomeracji, np. na wybrzeżu atlantyckim USA od Bostonu przez Nowy Jork i Filadelfię do Waszyngtonu (BosWash) oraz Tokio, Nagoja i Osaka w Japonii.
-      - **Megamiasto**: miasto lub aglomeracja liczące ponad 10 mln mieszkańców.
-
   - id: geo-kult-052
     type: pairs
     cke: VIII.6R
+    info: geo-kult-050
     difficulty: 2
     prompt: Dopasuj typ fizjonomiczny miasta do jego charakterystycznej cechy.
     pairs:
@@ -590,9 +955,21 @@ items:
       - [europejskie, średniowieczny rynek z ratuszem]
       - [socjalistyczne, wielkie osiedla bloków z wielkiej płyty]
 
+  - id: geo-kult-051
+    type: card
+    cke: VIII.6R
+    difficulty: 2
+    title: Formy zespołów miejskich
+    body: |-
+      - **Aglomeracja monocentryczna**: jedno dominujące miasto i jego strefa podmiejska (np. Warszawa, Paryż).
+      - **Konurbacja** (aglomeracja policentryczna): kilka zrośniętych miast o podobnym znaczeniu, bez jednego dominującego (np. konurbacja górnośląska, Zagłębie Ruhry).
+      - **Megalopolis**: pasmo zrośniętych wielkich aglomeracji ciągnące się przez setki kilometrów, np. na wybrzeżu atlantyckim USA od Bostonu przez Nowy Jork, Filadelfię i Baltimore do Waszyngtonu (BosWash) oraz Tokio, Nagoja i Osaka w Japonii.
+      - **Megamiasto**: miasto lub aglomeracja liczące ponad 10 mln mieszkańców.
+
   - id: geo-kult-053
     type: mcq
     cke: VIII.6R
+    info: geo-kult-051
     difficulty: 2
     question: Czym jest konurbacja?
     options:
@@ -603,22 +980,10 @@ items:
     answer: 0
     explanation: 'Konurbacja to aglomeracja policentryczna, np. konurbacja górnośląska. Pozostałe opcje opisują aglomerację monocentryczną, megalopolis i megamiasto.'
 
-  - id: geo-kult-054
-    type: mcq
-    cke: VIII.6R
-    difficulty: 2
-    question: Która funkcja miasta jest egzogeniczna?
-    options:
-      - kształcenie na uniwersytecie studentów z całego kraju
-      - obsługa mieszkańców przez osiedlowe sklepy spożywcze
-      - nauczanie dzieci z miasta w szkole podstawowej
-      - przewozy pasażerów komunikacją miejską
-    answer: 0
-    explanation: 'Funkcje egzogeniczne obsługują ludność spoza miasta i przynoszą mu dochody z zewnątrz. Pozostałe opcje to funkcje endogeniczne, służące mieszkańcom.'
-
   - id: geo-kult-055
     type: tf
     cke: VIII.6R
+    info: geo-kult-051
     difficulty: 2
     statement: Aglomeracja warszawska jest przykładem konurbacji.
     answer: false
@@ -627,6 +992,7 @@ items:
   - id: geo-kult-056
     type: mcq
     cke: VIII.6R
+    info: geo-kult-051
     difficulty: 2
     question: 'Megalopolis BosWash rozciąga się:'
     options:
@@ -637,16 +1003,10 @@ items:
     answer: 0
     explanation: 'Nazwa pochodzi od pierwszych liter Bostonu i Waszyngtonu (Washington); pasmo obejmuje też Nowy Jork, Filadelfię i Baltimore.'
 
-  - id: geo-kult-057
-    type: cloze
-    cke: VIII.11
-    difficulty: 1
-    text: 'Odsetek ludności mieszkającej w miastach to wskaźnik [[urbanizacji]].'
-    explanation: 'W Polsce wynosi on ok. 60%.'
-
   - id: geo-kult-058
     type: cloze
     cke: VIII.6R
+    info: geo-kult-051
     difficulty: 2
     text: 'Zespół kilku zrośniętych miast o podobnym znaczeniu, bez jednego dominującego ośrodka, to [[konurbacja|aglomeracja policentryczna]].'
     explanation: 'Przykładem jest konurbacja górnośląska.'

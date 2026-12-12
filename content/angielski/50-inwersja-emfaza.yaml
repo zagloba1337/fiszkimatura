@@ -57,26 +57,27 @@ items:
     cke: G.SK.5
     type: card
     difficulty: 2
-    title: Zdania rozszczepione (cleft)
+    title: It is / It was … that
     body: |-
-      **It is/was … that/who**: wyróżnia jeden element, np. *It was only last week that he was awarded the prize.*
+      Zdanie rozszczepione **It is / It was** + wyróżniony element + **that / who** + reszta zdania podkreśla jedną informację (osobę, czas, miejsce):
 
-      **What-cleft**: *What I need is a holiday.* *What annoys me is his attitude.*
-
-      **All**: *All I did was (to) send him an apology.*
+      *It was only last week that he was awarded the prize.* *It was Tom who broke the window, not me.*
 
   - id: ang-inv-006
     cke: G.CZ.9
     type: card
     difficulty: 3
-    title: Emfatyczne do i tryb łączący
+    title: Tryb łączący (subjunctive)
     body: |-
-      **do / does / did** w zdaniu twierdzącym wzmacnia wypowiedź: *I do like your haircut!* *She did call you.*
+      Po *suggest, insist, recommend, demand, propose* + **that** czasownik ma formę bezokolicznika bez *to* i bez końcówki *-s* (także w 3. osobie i w przeszłości):
 
-      **Tryb łączący** (subjunctive) po *suggest, insist, recommend, demand, propose that*: bezokolicznik bez *to* i bez *-s*, np. *I insist that he go home.* W BrE częściej: *that he should go*.
+      *I suggest that you bring your own towel.* *I insist that he go home.*
+
+      W BrE częściej: *that he should go*.
 
   - id: ang-inv-007
     cke: G.PS.3
+    info: ang-inv-001
     type: mcq
     difficulty: 1
     question: "Never ___ such a beautiful sunset."
@@ -90,6 +91,7 @@ items:
 
   - id: ang-inv-008
     cke: G.PS.3
+    info: ang-inv-003
     type: mcq
     difficulty: 3
     question: "No sooner ___ the house than the phone rang."
@@ -103,6 +105,7 @@ items:
 
   - id: ang-inv-009
     cke: G.PS.3
+    info: ang-inv-004
     type: mcq
     difficulty: 2
     question: "Not only ___ late, but he also forgot the tickets."
@@ -116,6 +119,7 @@ items:
 
   - id: ang-inv-010
     cke: G.CZ.9
+    info: ang-inv-006
     type: mcq
     difficulty: 3
     question: "The doctor recommended that he ___ smoking immediately."
@@ -129,6 +133,7 @@ items:
 
   - id: ang-inv-011
     cke: G.PS.3
+    info: ang-inv-002
     type: tf
     difficulty: 3
     statement: "Po *Only when…* inwersja występuje w zdaniu głównym, a nie w zdaniu z *when*."
@@ -137,6 +142,7 @@ items:
 
   - id: ang-inv-012
     cke: G.PS.3
+    info: ang-inv-003
     type: tf
     difficulty: 2
     statement: "Zdanie *No sooner had I left when it started to rain* jest poprawne."
@@ -145,6 +151,7 @@ items:
 
   - id: ang-inv-013
     cke: G.PS.3
+    info: ang-inv-001
     type: tf
     difficulty: 2
     statement: "Zdanie *Little he knew about the plan* jest poprawną formą emfatyczną."
@@ -153,6 +160,7 @@ items:
 
   - id: ang-inv-014
     cke: G.PS.3
+    info: ang-inv-001
     type: flashcard
     difficulty: 2
     front: "Under no circumstances / On no account"
@@ -160,6 +168,7 @@ items:
 
   - id: ang-inv-015
     cke: G.SK.9
+    info: ang-inv-023
     type: flashcard
     difficulty: 1
     front: "So / Neither / Nor + operator + podmiot"
@@ -167,6 +176,7 @@ items:
 
   - id: ang-inv-016
     cke: G.PS.3
+    info: ang-inv-001
     type: cloze
     difficulty: 2
     text: "[[Rarely|Seldom]] have I met such a kind and generous person. (rzadko)"
@@ -174,6 +184,7 @@ items:
 
   - id: ang-inv-017
     cke: G.PS.3
+    info: ang-inv-002
     type: cloze
     difficulty: 3
     text: "Not until I got home [[did I realise|did I realize]] that I had lost my wallet. (realise)"
@@ -181,6 +192,7 @@ items:
 
   - id: ang-inv-018
     cke: G.SK.5
+    info: ang-inv-005
     type: cloze
     difficulty: 2
     text: "It [[was|is]] Tom [[who|that]] broke the window, not me."
@@ -188,19 +200,133 @@ items:
 
   - id: ang-inv-019
     cke: G.PS.3
+    info: ang-inv-001
     type: cloze
     difficulty: 2
     text: "Under no circumstances [[should you|must you|can you]] give your password to anyone."
     explanation: "Po *Under no circumstances* następuje inwersja z operatorem modalnym."
 
-  - id: ang-inv-020
-    cke: G.PS.3
-    type: pairs
-    difficulty: 3
-    prompt: Dopasuj początek zdania do zakończenia
-    pairs:
-      - ["No sooner had I left", "than it started to rain."]
-      - ["Hardly had I left", "when it started to rain."]
-      - ["Not only did he lie,", "but he also stole money."]
-      - ["Only after the match", "did they announce the results."]
-      - ["Little did he know", "what was going to happen."]
+  - id: ang-inv-021
+    cke: G.SK.13
+    type: card
+    difficulty: 2
+    title: What… is / All… was
+    body: |-
+      Wyróżnienie przez zdanie podrzędne na początku:
+
+      - **What** (= to, co) + zdanie + **is / was**: *What I need is a holiday.* *What annoys me is his attitude.*
+      - **All** (= jedyne, co) + zdanie + **is / was** + (to) bezokolicznik: *All I did was (to) send him an apology.*
+
+  - id: ang-inv-022
+    cke: G.CZ.2
+    type: card
+    difficulty: 2
+    title: Emfatyczne do / does / did
+    body: |-
+      **do / does / did** + bezokolicznik bez *to* w zdaniu twierdzącym wzmacnia wypowiedź (naprawdę, przecież), często gdy zaprzeczamy czyjejś opinii:
+
+      *I do like your haircut!* *„You didn't call me.” „I did call you! Twice!”*
+
+  - id: ang-inv-023
+    cke: G.SK.9
+    type: card
+    difficulty: 1
+    title: So do I, Neither do I
+    body: |-
+      Dopowiedzenie „ja też” = **So** + operator + podmiot (po zdaniu twierdzącym); „ja też nie” = **Neither / Nor** + operator + podmiot (po zdaniu przeczącym).
+
+      Operator jest taki jak w zdaniu wyjściowym (*do / did / can / have…*): *„I love jazz.” „So do I.”* *„I can't swim.” „Neither can I.”* *„I went there.” „So did I.”*
+
+      Formalnie także: *She speaks several languages, as do her parents.*
+
+  - id: ang-inv-024
+    cke: G.SK.9
+    type: card
+    difficulty: 2
+    title: Question tags
+    body: |-
+      Zdanie twierdzące → tag przeczący; przeczące → twierdzący; operator jak w zdaniu: *He's English, isn't he? You didn't call, did you?*
+
+      - zdanie z *never, hardly, nobody* liczy się jako przeczące: *She has never been there, has she?*
+      - *I am* → **aren't I?**
+      - *Let's…* → **shall we?**
+      - tryb rozkazujący → *will you?*: *Give me the book, will you?*
+
+  - id: ang-inv-025
+    cke: G.SK.13
+    info: ang-inv-021
+    type: mcq
+    difficulty: 2
+    question: "I didn't break it! ___ I did was touch it."
+    options:
+      - All
+      - That
+      - Which
+      - Only
+    answer: 0
+    explanation: "*All I did was (to)…* = jedyne, co zrobiłem, to… *That / Which* nie mogą rozpoczynać takiego zdania bez rzeczownika, a *Only I did* jest niegramatyczne."
+
+  - id: ang-inv-026
+    cke: G.CZ.2
+    info: ang-inv-022
+    type: mcq
+    difficulty: 2
+    question: "„You never listen to me!” „That's not true. I ___ listen to you!”"
+    options:
+      - do
+      - am
+      - have
+      - does
+    answer: 0
+    explanation: "Emfatyczne *do* + bezokolicznik bez *to* wzmacnia twierdzenie i zaprzecza zarzutowi. Dla *I* forma *do*, nie *does*."
+
+  - id: ang-inv-027
+    cke: G.SK.9
+    info: ang-inv-023
+    type: mcq
+    difficulty: 1
+    question: "„I didn't enjoy the film.” „___.”"
+    options:
+      - Neither did I
+      - So did I
+      - Neither didn't I
+      - So didn't I
+    answer: 0
+    explanation: "Po zdaniu przeczącym „ja też nie” = *Neither / Nor* + operator twierdzący (*did*) + podmiot. Po *neither* nie dajemy drugiego przeczenia."
+
+  - id: ang-inv-028
+    cke: G.SK.9
+    info: ang-inv-024
+    type: mcq
+    difficulty: 2
+    question: "I'm next in the queue, ___?"
+    options:
+      - aren't I
+      - am not I
+      - isn't I
+      - don't I
+    answer: 0
+    explanation: "Po *I am* w zdaniu twierdzącym tag ma postać *aren't I?*"
+
+  - id: ang-inv-029
+    cke: G.SK.9
+    info: ang-inv-024
+    type: mcq
+    difficulty: 2
+    question: "Let's take a break, ___?"
+    options:
+      - shall we
+      - don't we
+      - do we
+      - let we
+    answer: 0
+    explanation: "Po propozycji z *Let's* tag ma postać *shall we?*"
+
+  - id: ang-inv-030
+    cke: G.SK.9
+    info: ang-inv-024
+    type: tf
+    difficulty: 2
+    statement: "Poprawny tag do zdania *She has never been to Paris* to *hasn't she?*"
+    answer: false
+    explanation: "*Never* czyni zdanie przeczącym, więc tag jest twierdzący: *She has never been to Paris, has she?*"

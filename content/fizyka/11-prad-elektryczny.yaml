@@ -1,5 +1,6 @@
 # Fizyka (rozszerzona), Prąd elektryczny: prawo Ohma, opór, prawa Kirchhoffa, SEM, moc, dioda.
 # Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
 id: fiz-prad-elektryczny
 subject: fizyka
 title: Prąd elektryczny
@@ -8,31 +9,138 @@ order: 110
 items:
   - id: fiz-prad-001
     type: card
-    cke: VIII.1
+    cke: VIII.2
     difficulty: 1
-    title: Natężenie prądu i nośniki ładunku
+    title: Natężenie prądu
     body: |-
       $$I = \frac{\Delta q}{\Delta t}$$
-      gdzie $I$ to natężenie prądu [A], a $\Delta q$ to ładunek przepływający przez przekrój przewodnika [C] w czasie $\Delta t$ [s]. Umowny kierunek prądu w obwodzie zewnętrznym: od bieguna dodatniego do ujemnego, czyli **przeciwnie** do ruchu elektronów.
+      gdzie $I$ to natężenie prądu [A], a $\Delta q$ to ładunek przepływający przez przekrój przewodnika [C] w czasie $\Delta t$ [s]. Stąd $1\,\mathrm{A} = 1\,\mathrm{C/s}$.
 
+      Umowny kierunek prądu w obwodzie zewnętrznym: od bieguna dodatniego do ujemnego, czyli **przeciwnie** do ruchu elektronów.
+
+  - id: fiz-prad-029
+    type: tf
+    cke: VIII.2
+    info: fiz-prad-001
+    difficulty: 1
+    statement: Umowny kierunek prądu w przewodniku metalowym jest zgodny z kierunkiem ruchu elektronów.
+    answer: false
+    explanation: 'Umowny kierunek prądu to kierunek od bieguna dodatniego do ujemnego, a elektrony płyną w przeciwną stronę.'
+
+  - id: fiz-prad-040
+    type: mcq
+    cke: VIII.2
+    info: fiz-prad-001
+    difficulty: 1
+    question: Któremu wyrażeniu jest równy 1 amper?
+    options:
+      - 1 C/s
+      - 1 C·s
+      - 1 s/C
+      - 1 J/C
+    answer: 0
+    explanation: 'Z $I = \Delta q/\Delta t$ wynika $1\,\mathrm{A} = 1\,\mathrm{C/s}$. Jednostka J/C to wolt.'
+
+  - id: fiz-prad-028
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Przewodnictwo w metalach, elektrolitach i gazach
+    body: |-
       Nośniki ładunku:
 
-      - metale: elektrony swobodne,
-      - elektrolity: jony dodatnie i ujemne,
-      - gazy: jony i elektrony powstałe w wyniku jonizacji.
+      - **metale**: elektrony swobodne,
+      - **elektrolity** (roztwory soli, kwasów, zasad): jony dodatnie i ujemne, poruszające się w przeciwne strony,
+      - **gazy**: jony i elektrony powstałe w wyniku jonizacji gazu.
+
+  - id: fiz-prad-020
+    type: mcq
+    cke: VIII.1
+    info: fiz-prad-028
+    difficulty: 1
+    question: Co jest nośnikiem prądu elektrycznego w elektrolicie?
+    options:
+      - Jony dodatnie i ujemne
+      - Wyłącznie elektrony swobodne
+      - Wyłącznie jony dodatnie
+      - Elektrony swobodne i jony dodatnie
+    answer: 0
+    explanation: W elektrolicie (roztworze soli, kwasu, zasady) poruszają się jony obu znaków, w przeciwne strony. Elektrony swobodne są nośnikami w metalach.
+
+  - id: fiz-prad-030
+    type: tf
+    cke: VIII.1
+    info: fiz-prad-028
+    difficulty: 2
+    statement: W gazie prąd mogą przewodzić jony i elektrony powstałe w wyniku jonizacji.
+    answer: true
+    explanation: Gaz staje się przewodnikiem dopiero wtedy, gdy jonizacja wytworzy w nim swobodne nośniki ładunku.
 
   - id: fiz-prad-002
     type: card
-    cke: VIII.3
+    cke: VIII.5
     difficulty: 1
-    title: Prawo Ohma i opór przewodnika
+    title: Prawo Ohma
     body: |-
       Dla przewodnika metalowego w stałej temperaturze natężenie prądu jest wprost proporcjonalne do napięcia. Opór:
-      $$R = \frac{U}{I}, \qquad R = \rho\frac{l}{S}$$
+      $$R = \frac{U}{I}$$
+      gdzie $R$ to opór [Ω], $U$ to napięcie na przewodniku [V], $I$ to natężenie prądu [A]. $1\,\Omega = 1\,\mathrm{V/A}$.
+
+  - id: fiz-prad-032
+    type: mcq
+    cke: VIII.5
+    info: fiz-prad-002
+    difficulty: 1
+    question: Napięcie na przewodniku spełniającym prawo Ohma zwiększono 3 razy. Jak zmieniło się natężenie prądu?
+    options:
+      - Wzrosło 3 razy
+      - Wzrosło 9 razy
+      - Zmalało 3 razy
+      - Nie zmieniło się
+    answer: 0
+    explanation: 'Przy stałym oporze natężenie jest wprost proporcjonalne do napięcia: $I = U/R$.'
+
+  - id: fiz-prad-031
+    type: card
+    cke: VIII.3
+    difficulty: 1
+    title: Opór przewodnika a jego wymiary
+    body: |-
+      $$R = \rho\frac{l}{S}$$
       gdzie:
-      - $R$: opór [Ω]; $U$: napięcie [V]; $I$: natężenie prądu [A]
+      - $R$: opór przewodnika [Ω]
       - $\rho$: opór właściwy materiału (nie gęstość!) [Ω·m]
       - $l$: długość drutu [m]; $S$: pole przekroju poprzecznego [m²]
+
+      Opór rośnie proporcjonalnie do długości i maleje odwrotnie proporcjonalnie do pola przekroju. Opór właściwy zależy tylko od materiału (i temperatury).
+
+  - id: fiz-prad-010
+    type: mcq
+    cke: VIII.3
+    info: fiz-prad-031
+    difficulty: 2
+    question: Drut zastąpiono drutem z tego samego materiału, 2 razy dłuższym i o 2 razy większym polu przekroju. Jak zmienił się opór?
+    options:
+      - Nie zmienił się
+      - Wzrósł 4 razy
+      - Wzrósł 2 razy
+      - Zmalał 4 razy
+    answer: 0
+    explanation: '$R = \rho l/S$: dwukrotny wzrost długości podwaja opór, a dwukrotny wzrost przekroju go połowi.'
+
+  - id: fiz-prad-023
+    type: mcq
+    cke: VIII.3
+    info: fiz-prad-031
+    difficulty: 2
+    question: Co oznacza symbol $\rho$ we wzorze $R = \rho\dfrac{l}{S}$?
+    options:
+      - Opór właściwy materiału, w Ω·m
+      - Gęstość materiału przewodu, w kg/m³
+      - Opór przypadający na jeden metr przewodu, w Ω/m
+      - Temperaturowy współczynnik oporu, w 1/K
+    answer: 0
+    explanation: 'Opór właściwy to cecha materiału. Litera $\rho$ oznacza też gęstość (w hydrostatyce), ale tu chodzi o własność elektryczną. Opór na metr długości to $\rho/S$, więc zależy jeszcze od przekroju.'
 
   - id: fiz-prad-003
     type: card
@@ -42,9 +150,37 @@ items:
     body: |-
       **Metale**: opór rośnie ze wzrostem temperatury, bo silniejsze drgania sieci krystalicznej utrudniają ruch elektronów. W pewnym zakresie temperatur:
       $$R(T) = R(T_0)\,(1 + \alpha\,\Delta T)$$
-      gdzie $\alpha$ to temperaturowy współczynnik oporu [1/K], $\Delta T = T - T_0$ [K].
+      gdzie $\alpha$ to temperaturowy współczynnik oporu [1/K] (o jaką część oporu początkowego rośnie opór przy ogrzaniu o 1 K), $\Delta T = T - T_0$ [K].
 
       **Półprzewodniki**: opór maleje ze wzrostem temperatury, bo szybko rośnie liczba nośników ładunku.
+
+  - id: fiz-prad-011
+    type: mcq
+    cke: VIII.4
+    info: fiz-prad-003
+    difficulty: 2
+    question: Jak zmienia się opór półprzewodnika, gdy rośnie jego temperatura?
+    options:
+      - Maleje
+      - Rośnie, bo silniej drga sieć krystaliczna
+      - Nie zmienia się, bo liczba nośników jest stała
+      - Maleje tylko w temperaturach poniżej 0 °C
+    answer: 0
+    explanation: W wyższej temperaturze więcej elektronów uzyskuje energię potrzebną do przewodzenia, więc przybywa nośników ładunku. Opór metali zachowuje się odwrotnie.
+
+  - id: fiz-prad-024
+    type: mcq
+    cke: VIII.4
+    info: fiz-prad-003
+    difficulty: 3
+    question: Co oznacza symbol $\alpha$ we wzorze $R(T) = R(T_0)(1 + \alpha\Delta T)$?
+    options:
+      - Temperaturowy współczynnik oporu, w 1/K
+      - Współczynnik rozszerzalności liniowej drutu, w 1/K
+      - Opór właściwy metalu w temperaturze $T_0$, w Ω·m
+      - Przyrost oporu przypadający na 1 K, w Ω/K
+    answer: 0
+    explanation: '$\alpha$ mówi, o jaką część oporu początkowego rośnie opór przy ogrzaniu o 1 K. Przyrost oporu na kelwin w omach to iloczyn $\alpha R(T_0)$, a nie samo $\alpha$. Wzrost oporu metali wynika z drgań sieci, a nie z rozszerzalności drutu.'
 
   - id: fiz-prad-004
     type: card
@@ -54,8 +190,26 @@ items:
     body: |-
       Wykres $I(U)$ elementu obwodu:
 
-      - **prosta przez początek układu**: element spełnia prawo Ohma (np. opornik w stałej temperaturze),
-      - **krzywa**: element nie spełnia prawa Ohma, np. żarówka (opór włókna rośnie, gdy się nagrzewa) albo dioda.
+      - **prosta przez początek układu**: element spełnia prawo Ohma (np. opornik w stałej temperaturze); nachylenie prostej to $1/R$, więc im mniejszy opór, tym prosta bardziej stroma,
+      - **krzywa**: element nie spełnia prawa Ohma, np. żarówka (opór włókna rośnie, gdy się nagrzewa, więc wykres zakrzywia się w stronę osi napięcia) albo dioda.
+
+  - id: fiz-prad-021
+    type: tf
+    cke: VIII.6
+    info: fiz-prad-004
+    difficulty: 2
+    statement: Charakterystyka prądowo-napięciowa żarówki jest prostą przechodzącą przez początek układu.
+    answer: false
+    explanation: Włókno nagrzewa się tym bardziej, im większy płynie prąd, a opór metalu rośnie z temperaturą. Wykres $I(U)$ zakrzywia się więc w stronę osi napięcia.
+
+  - id: fiz-prad-033
+    type: tf
+    cke: VIII.6
+    info: fiz-prad-004
+    difficulty: 2
+    statement: Na wykresie $I(U)$ prosta opornika o mniejszym oporze jest bardziej stroma niż prosta opornika o większym oporze.
+    answer: true
+    explanation: 'Nachylenie prostej $I(U)$ to $1/R$, więc mniejszy opór daje większe nachylenie.'
 
   - id: fiz-prad-005
     type: card
@@ -67,17 +221,87 @@ items:
       $$R = R_1 + R_2 + \ldots$$
       **Równolegle** (na wszystkich jest to samo napięcie):
       $$\frac1R = \frac1{R_1} + \frac1{R_2} + \ldots$$
-      Opór zastępczy połączenia równoległego jest mniejszy od najmniejszego z oporów.
+      gdzie $R$ to opór zastępczy [Ω]. Opór zastępczy połączenia równoległego jest mniejszy od najmniejszego z oporów, bo każda gałąź to dodatkowa droga dla prądu.
+
+  - id: fiz-prad-019
+    type: tf
+    cke: VIII.13
+    info: fiz-prad-005
+    difficulty: 2
+    statement: Opór zastępczy kilku oporników połączonych równolegle jest mniejszy od najmniejszego z ich oporów.
+    answer: true
+    explanation: Każda dodatkowa gałąź to dodatkowa droga dla prądu, więc przy tym samym napięciu płynie większy prąd całkowity.
+
+  - id: fiz-prad-034
+    type: mcq
+    cke: VIII.13
+    info: fiz-prad-005
+    difficulty: 1
+    question: Która wielkość jest jednakowa dla wszystkich oporników połączonych szeregowo?
+    options:
+      - Natężenie prądu
+      - Napięcie
+      - Wydzielana moc
+      - Opór
+    answer: 0
+    explanation: 'W połączeniu szeregowym przez każdy opornik płynie ten sam prąd. Jednakowe napięcie mają oporniki połączone równolegle.'
 
   - id: fiz-prad-006
     type: card
     cke: VIII.10
     difficulty: 2
-    title: Prawa Kirchhoffa
+    title: I prawo Kirchhoffa
     body: |-
-      **I prawo**: suma natężeń prądów wpływających do węzła jest równa sumie natężeń prądów z niego wypływających. To zasada zachowania ładunku.
+      Suma natężeń prądów wpływających do węzła jest równa sumie natężeń prądów z niego wypływających.
 
-      **II prawo**: w zamkniętym oczku suma sił elektromotorycznych jest równa sumie spadków napięć na oporach (z uwzględnieniem znaków). To zasada zachowania energii.
+      To przykład **zasady zachowania ładunku**: ładunek nie gromadzi się w węźle i w nim nie znika.
+
+  - id: fiz-prad-013
+    type: mcq
+    cke: VIII.10
+    info: fiz-prad-006
+    difficulty: 2
+    question: Z której zasady wynika I prawo Kirchhoffa?
+    options:
+      - Z zasady zachowania ładunku
+      - Z zasady zachowania energii
+      - Z zasady zachowania pędu
+      - Z prawa Ohma
+    answer: 0
+    explanation: Ładunek nie gromadzi się w węźle ani w nim nie znika, więc ile wpływa, tyle wypływa.
+
+  - id: fiz-prad-035
+    type: card
+    cke: VIII.12
+    difficulty: 2
+    title: II prawo Kirchhoffa
+    body: |-
+      W zamkniętym oczku suma sił elektromotorycznych źródeł jest równa sumie napięć na odbiornikach (z uwzględnieniem znaków). Wynika to z **zasady zachowania energii**.
+
+      Ogniwa połączone szeregowo zgodnie (biegun dodatni jednego z ujemnym następnego) dodają swoje SEM; połączone przeciwnie odejmują je.
+
+  - id: fiz-prad-036
+    type: mcq
+    cke: VIII.12
+    info: fiz-prad-035
+    difficulty: 2
+    question: Z której zasady wynika II prawo Kirchhoffa?
+    options:
+      - Z zasady zachowania energii
+      - Z zasady zachowania ładunku
+      - Z zasady zachowania pędu
+      - Z zasady względności Galileusza
+    answer: 0
+    explanation: 'Energia dostarczona ładunkom przez źródła w oczku jest równa energii oddanej na odbiornikach. Z zasady zachowania ładunku wynika I prawo Kirchhoffa.'
+
+  - id: fiz-prad-037
+    type: tf
+    cke: VIII.12
+    info: fiz-prad-035
+    difficulty: 2
+    statement: Dwa jednakowe ogniwa połączone szeregowo przeciwnie (biegunami jednoimiennymi do siebie) dają łączną SEM dwa razy większą niż jedno ogniwo.
+    answer: false
+    explanation: 'Przy połączeniu przeciwnym SEM się odejmują, więc dla jednakowych ogniw łączna SEM wynosi zero. Dodają się przy połączeniu zgodnym.'
 
   - id: fiz-prad-007
     type: card
@@ -85,65 +309,20 @@ items:
     difficulty: 2
     title: Siła elektromotoryczna i opór wewnętrzny
     body: |-
+      **SEM** to energia przekazywana przez źródło na jednostkę ładunku, który przez nie przepływa [V].
       $$\mathcal E = U + I R_w$$
       gdzie:
       - $\mathcal E$: siła elektromotoryczna źródła [V]
       - $U$: napięcie na zaciskach źródła [V]
       - $I$: natężenie pobieranego prądu [A]
-      - $R_w$: opór wewnętrzny źródła [Ω] (w wielu podręcznikach $r$)
+      - $R_w$: opór wewnętrzny źródła, a nie odbiornika [Ω] (w wielu podręcznikach $r$)
 
-      Wykres $U(I)$ to prosta malejąca: przecięcie z osią napięcia to $\mathcal E$, nachylenie to $-R_w$. Gdy prąd nie płynie, $U = \mathcal E$.
-
-  - id: fiz-prad-008
-    type: card
-    cke: VIII.8
-    difficulty: 2
-    title: Moc prądu i ciepło Joule’a-Lenza
-    body: |-
-      $$P = UI = I^2R = \frac{U^2}{R}$$
-      gdzie $P$ to moc [W], $U$ to napięcie na oporniku [V], $I$ to natężenie [A], a $R$ to opór [Ω]. Ciepło wydzielone na oporniku w czasie $t$: $Q = I^2Rt$ [J].
-
-      Dane znamionowe, np. „230 V, 60 W”, oznaczają moc pobieraną przy napięciu znamionowym; z nich można wyznaczyć opór i prąd urządzenia.
-
-  - id: fiz-prad-009
-    type: card
-    cke: VIII.14
-    difficulty: 2
-    title: Dioda półprzewodnikowa
-    body: |-
-      Dioda przewodzi prąd praktycznie tylko w jednym kierunku (kierunek przewodzenia), a w kierunku zaporowym prawie go nie przepuszcza.
-
-      Zastosowania: **prostowniki**, które z prądu przemiennego robią prąd płynący w jednym kierunku, oraz **diody LED**, czyli źródła światła.
-
-  - id: fiz-prad-010
-    type: mcq
-    cke: VIII.3
-    difficulty: 2
-    question: Drut zastąpiono drutem z tego samego materiału, 2 razy dłuższym i o 2 razy większym polu przekroju. Jak zmienił się opór?
-    options:
-      - Nie zmienił się
-      - Wzrósł 4 razy
-      - Wzrósł 2 razy
-      - Zmalał 4 razy
-    answer: 0
-    explanation: '$R = \rho l/S$: dwukrotny wzrost długości podwaja opór, a dwukrotny wzrost przekroju go połowi.'
-
-  - id: fiz-prad-011
-    type: mcq
-    cke: VIII.4
-    difficulty: 2
-    question: Jak zmienia się opór półprzewodnika, gdy rośnie jego temperatura?
-    options:
-      - Maleje
-      - Rośnie, bo silniej drga sieć krystaliczna
-      - Nie zmienia się, bo liczba nośników jest stała
-      - Maleje tylko w temperaturach poniżej 0 °C
-    answer: 0
-    explanation: W wyższej temperaturze więcej elektronów uzyskuje energię potrzebną do przewodzenia, więc przybywa nośników ładunku. Opór metali zachowuje się odwrotnie.
+      Wykres $U(I)$ to prosta malejąca: przecięcie z osią napięcia to $\mathcal E$, nachylenie to $-R_w$, a przecięcie z osią natężenia to prąd zwarcia. Gdy prąd nie płynie, $U = \mathcal E$.
 
   - id: fiz-prad-012
     type: mcq
     cke: VIII.7
+    info: fiz-prad-007
     difficulty: 3
     question: Wykonano wykres napięcia na zaciskach baterii w zależności od natężenia pobieranego prądu. Co odpowiada punktowi przecięcia prostej z osią napięcia?
     options:
@@ -154,38 +333,19 @@ items:
     answer: 0
     explanation: 'Z $U = \mathcal E - IR_w$ dla $I = 0$ mamy $U = \mathcal E$. Opór wewnętrzny to wartość bezwzględna nachylenia prostej, a prąd zwarcia odpowiada punktowi przecięcia z osią natężenia.'
 
-  - id: fiz-prad-013
-    type: mcq
-    cke: VIII.10
-    difficulty: 2
-    question: Z której zasady wynika I prawo Kirchhoffa?
-    options:
-      - Z zasady zachowania ładunku
-      - Z zasady zachowania energii
-      - Z zasady zachowania pędu
-      - Z prawa Ohma
-    answer: 0
-    explanation: Ładunek nie gromadzi się w węźle ani w nim nie znika, więc ile wpływa, tyle wypływa. Z zasady zachowania energii wynika II prawo Kirchhoffa.
-
   - id: fiz-prad-014
     type: tf
     cke: VIII.7
+    info: fiz-prad-007
     difficulty: 2
     statement: Napięcie na zaciskach źródła jest zawsze równe jego sile elektromotorycznej.
     answer: false
     explanation: 'Gdy płynie prąd, część napięcia „odkłada się” na oporze wewnętrznym: $U = \mathcal E - IR_w$. Równość zachodzi tylko przy $I = 0$.'
 
-  - id: fiz-prad-015
-    type: tf
-    cke: VIII.8
-    difficulty: 3
-    statement: W połączeniu szeregowym większa moc wydziela się na oporniku o większym oporze.
-    answer: true
-    explanation: 'Przez oba oporniki płynie ten sam prąd, a $P = I^2R$. W połączeniu równoległym jest odwrotnie, bo $P = U^2/R$.'
-
   - id: fiz-prad-016
     type: flashcard
     cke: VIII.7
+    info: fiz-prad-007
     difficulty: 1
     front: Siła elektromotoryczna (SEM) źródła
     back: 'Energia przekazywana przez źródło na jednostkę ładunku przepływającego przez nie. Jednostka: wolt. Jest równa napięciu na zaciskach źródła, gdy nie płynie prąd.'
@@ -193,53 +353,100 @@ items:
   - id: fiz-prad-017
     type: cloze
     cke: VIII.7
+    info: fiz-prad-007
     difficulty: 2
     text: 'Gdy ze źródła pobierany jest prąd, napięcie na jego zaciskach jest mniejsze od SEM, bo część napięcia odkłada się na [[oporze wewnętrznym]] źródła.'
 
-  - id: fiz-prad-018
-    type: pairs
-    cke: VIII.2
-    difficulty: 1
-    prompt: Dopasuj wielkość do jednostki
-    pairs:
-      - [Natężenie prądu, A]
-      - [Opór, Ω]
-      - [Opór właściwy, Ω·m]
-      - [Moc, W]
-      - [Siła elektromotoryczna, V]
-
-  - id: fiz-prad-019
+  - id: fiz-prad-025
     type: tf
-    cke: VIII.13
+    cke: VIII.7
+    info: fiz-prad-007
     difficulty: 2
-    statement: Opór zastępczy kilku oporników połączonych równolegle jest mniejszy od najmniejszego z ich oporów.
-    answer: true
-    explanation: Każda dodatkowa gałąź to dodatkowa droga dla prądu, więc przy tym samym napięciu płynie większy prąd całkowity.
-
-  - id: fiz-prad-020
-    type: mcq
-    cke: VIII.1
-    difficulty: 1
-    question: Co jest nośnikiem prądu elektrycznego w elektrolicie?
-    options:
-      - Jony dodatnie i ujemne
-      - Wyłącznie elektrony swobodne
-      - Wyłącznie jony dodatnie
-      - Elektrony swobodne i jony dodatnie
-    answer: 0
-    explanation: W elektrolicie (roztworze soli, kwasu, zasady) poruszają się jony obu znaków, w przeciwne strony. Elektrony swobodne są nośnikami w metalach.
-
-  - id: fiz-prad-021
-    type: tf
-    cke: VIII.6
-    difficulty: 2
-    statement: Charakterystyka prądowo-napięciowa żarówki jest prostą przechodzącą przez początek układu.
+    statement: We wzorze $\mathcal E = U + IR_w$ symbol $R_w$ oznacza opór odbiornika podłączonego do źródła.
     answer: false
-    explanation: Włókno nagrzewa się tym bardziej, im większy płynie prąd, a opór metalu rośnie z temperaturą. Wykres $I(U)$ zakrzywia się więc w stronę osi napięcia.
+    explanation: '$R_w$ to opór wewnętrzny samego źródła. Iloczyn $IR_w$ to napięcie „tracone” wewnątrz źródła, a $U$ to napięcie na jego zaciskach (i na odbiorniku).'
+
+  - id: fiz-prad-008
+    type: card
+    cke: VIII.8
+    difficulty: 2
+    title: Moc prądu i ciepło Joule’a-Lenza
+    body: |-
+      $$P = UI = I^2R = \frac{U^2}{R}$$
+      gdzie $P$ to moc [W], $U$ to napięcie na oporniku [V], $I$ to natężenie [A], a $R$ to opór [Ω]. Ciepło wydzielone na oporniku w czasie $t$: $Q = I^2Rt$ [J].
+
+      Przy tym samym prądzie (połączenie szeregowe) większa moc wydziela się na większym oporze, a przy tym samym napięciu (połączenie równoległe) na mniejszym.
+
+  - id: fiz-prad-015
+    type: tf
+    cke: VIII.8
+    info: fiz-prad-008
+    difficulty: 3
+    statement: W połączeniu szeregowym większa moc wydziela się na oporniku o większym oporze.
+    answer: true
+    explanation: 'Przez oba oporniki płynie ten sam prąd, a $P = I^2R$. W połączeniu równoległym jest odwrotnie, bo $P = U^2/R$.'
+
+  - id: fiz-prad-038
+    type: mcq
+    cke: VIII.8
+    info: fiz-prad-008
+    difficulty: 2
+    question: Natężenie prądu płynącego przez opornik o stałym oporze wzrosło 2 razy. Jak zmieniła się moc wydzielana na oporniku?
+    options:
+      - Wzrosła 4 razy
+      - Wzrosła 2 razy
+      - Nie zmieniła się
+      - Wzrosła $\sqrt2$ razy
+    answer: 0
+    explanation: '$P = I^2R$, więc przy stałym oporze moc rośnie z kwadratem natężenia: $2^2 = 4$.'
+
+  - id: fiz-prad-039
+    type: card
+    cke: VIII.9
+    difficulty: 1
+    title: Dane znamionowe urządzeń
+    body: |-
+      Dane znamionowe, np. „230 V, 60 W” na żarówce, oznaczają, że przy napięciu znamionowym 230 V urządzenie pobiera moc 60 W.
+
+      Z nich można wyznaczyć prąd ($I = P/U$) i opór ($R = U^2/P$) urządzenia. Przy napięciu niższym od znamionowego urządzenie pobiera mniejszą moc niż znamionowa.
+
+  - id: fiz-prad-041
+    type: mcq
+    cke: VIII.9
+    info: fiz-prad-039
+    difficulty: 1
+    question: Co oznacza napis „230 V, 60 W” na żarówce?
+    options:
+      - Przy napięciu 230 V żarówka pobiera moc 60 W
+      - Żarówka pobiera moc 60 W przy każdym napięciu
+      - Przez żarówkę płynie prąd 60 A przy napięciu 230 V
+      - Żarówka pobiera moc 60 W tylko przy napięciu wyższym niż 230 V
+    answer: 0
+    explanation: 'Moc znamionowa dotyczy napięcia znamionowego. Przy innym napięciu moc jest inna.'
+
+  - id: fiz-prad-042
+    type: tf
+    cke: VIII.9
+    info: fiz-prad-039
+    difficulty: 2
+    statement: Żarówka o danych „230 V, 60 W” podłączona do napięcia 115 V nadal pobiera moc 60 W.
+    answer: false
+    explanation: 'Przy napięciu niższym od znamionowego urządzenie pobiera mniejszą moc, bo $P = U^2/R$ maleje razem z napięciem.'
+
+  - id: fiz-prad-009
+    type: card
+    cke: VIII.14
+    difficulty: 2
+    title: Dioda półprzewodnikowa
+    body: |-
+      Dioda przewodzi prąd praktycznie tylko w jednym kierunku (kierunek przewodzenia), a w kierunku zaporowym prawie go nie przepuszcza. Nie spełnia prawa Ohma.
+
+      Zastosowania: **prostowniki**, które z prądu przemiennego robią prąd płynący w jednym kierunku, oraz **diody LED**, które świecą, gdy płynie przez nie prąd w kierunku przewodzenia.
 
   - id: fiz-prad-022
     type: mcq
     cke: VIII.14
+    info: fiz-prad-009
     difficulty: 1
     question: Jaką rolę pełni dioda w prostowniku?
     options:
@@ -250,43 +457,33 @@ items:
     answer: 0
     explanation: Dlatego z prądu przemiennego powstaje prąd płynący w jednym kierunku. Napięcie podwyższa transformator, ładunek magazynuje kondensator, a prąd ogranicza opornik.
 
-  - id: fiz-prad-023
-    type: mcq
-    cke: VIII.3
-    difficulty: 2
-    question: Co oznacza symbol $\rho$ we wzorze $R = \rho\dfrac{l}{S}$?
-    options:
-      - Opór właściwy materiału, w Ω·m
-      - Gęstość materiału przewodu, w kg/m³
-      - Opór przypadający na jeden metr przewodu, w Ω/m
-      - Temperaturowy współczynnik oporu, w 1/K
-    answer: 0
-    explanation: 'Opór właściwy to cecha materiału. Litera $\rho$ oznacza też gęstość (w hydrostatyce), ale tu chodzi o własność elektryczną. Opór na metr długości to $\rho/S$, więc zależy jeszcze od przekroju.'
-
-  - id: fiz-prad-024
-    type: mcq
-    cke: VIII.4
-    difficulty: 3
-    question: Co oznacza symbol $\alpha$ we wzorze $R(T) = R(T_0)(1 + \alpha\Delta T)$?
-    options:
-      - Temperaturowy współczynnik oporu, w 1/K
-      - Współczynnik rozszerzalności liniowej drutu, w 1/K
-      - Opór właściwy metalu w temperaturze $T_0$, w Ω·m
-      - Przyrost oporu przypadający na 1 K, w Ω/K
-    answer: 0
-    explanation: '$\alpha$ mówi, o jaką część oporu początkowego rośnie opór przy ogrzaniu o 1 K. Przyrost oporu na kelwin w omach to iloczyn $\alpha R(T_0)$, a nie samo $\alpha$. Wzrost oporu metali wynika z drgań sieci, a nie z rozszerzalności drutu.'
-
-  - id: fiz-prad-025
+  - id: fiz-prad-043
     type: tf
-    cke: VIII.7
-    difficulty: 2
-    statement: We wzorze $\mathcal E = U + IR_w$ symbol $R_w$ oznacza opór odbiornika podłączonego do źródła.
+    cke: VIII.14
+    info: fiz-prad-009
+    difficulty: 1
+    statement: Dioda LED świeci, gdy jest podłączona w kierunku zaporowym.
     answer: false
-    explanation: '$R_w$ to opór wewnętrzny samego źródła. Iloczyn $IR_w$ to napięcie „tracone” wewnątrz źródła, a $U$ to napięcie na jego zaciskach (i na odbiorniku).'
+    explanation: W kierunku zaporowym prąd przez diodę praktycznie nie płynie; LED świeci przy przepływie prądu w kierunku przewodzenia.
+
+  - id: fiz-prad-044
+    type: card
+    cke: VIII.2
+    difficulty: 1
+    title: Oznaczenia w obwodach elektrycznych
+    body: |-
+      - $I$: natężenie prądu [A]; $U$: napięcie [V]
+      - $R$: opór [Ω]; $\rho$: opór właściwy [Ω·m]
+      - $\mathcal E$: siła elektromotoryczna [V]; $R_w$: opór wewnętrzny źródła [Ω]
+      - $\alpha$: temperaturowy współczynnik oporu [1/K]
+      - $P$: moc [W]
+
+      Litera $I$ w innych działach oznacza też moment bezwładności [kg·m²] i natężenie fali [W/m²].
 
   - id: fiz-prad-026
     type: pairs
     cke: VIII.2
+    info: fiz-prad-044
     difficulty: 2
     prompt: Dopasuj symbol z działu „prąd elektryczny” do wielkości i jej jednostki
     pairs:
@@ -296,13 +493,15 @@ items:
       - ['$\mathcal E$', siła elektromotoryczna (V)]
       - ['$R_w$', opór wewnętrzny źródła (Ω)]
       - ['$\alpha$', temperaturowy współczynnik oporu (1/K)]
+      - ['$P$', moc (W)]
 
   - id: fiz-prad-027
     type: flashcard
     cke: I.2
+    info: fiz-prad-044
     difficulty: 2
-    front: Jakie znaczenia ma litera $I$ we wzorach z tablic CKE?
+    front: Jakie znaczenia ma litera $I$ we wzorach fizycznych?
     back: |-
-      - natężenie prądu [A]: $I = \Delta Q/\Delta t$,
+      - natężenie prądu [A]: $I = \Delta q/\Delta t$,
       - moment bezwładności [kg·m²]: $L = I\omega$,
-      - natężenie fali [W/m²]: $I \sim A^2$.
+      - natężenie fali [W/m²], proporcjonalne do kwadratu amplitudy.

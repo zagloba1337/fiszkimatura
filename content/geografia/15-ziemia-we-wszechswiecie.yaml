@@ -13,9 +13,7 @@ items:
     difficulty: 1
     title: Ziemia jako planeta
     body: |-
-      Ziemia jest trzecią planetą od Słońca i największą z czterech planet skalistych. Średnia odległość od Słońca to ok. 150 mln km (1 jednostka astronomiczna).
-
-      Kształt: **geoida**, w przybliżeniu elipsoida spłaszczona na biegunach. Promień równikowy ok. 6378 km, biegunowy ok. 6357 km, obwód ok. 40 tys. km.
+      Ziemia jest trzecią planetą od Słońca i największą z czterech planet skalistych (wewnętrznych). Jej średnia odległość od Słońca, ok. 150 mln km, to **jednostka astronomiczna** (j.a.).
 
       Cechy wyjątkowe: woda w trzech stanach skupienia, atmosfera z tlenem, pole magnetyczne osłaniające przed wiatrem słonecznym, jeden naturalny satelita (Księżyc).
 
@@ -27,9 +25,7 @@ items:
     body: |-
       Ziemia obraca się wokół osi z zachodu na wschód (patrząc znad bieguna północnego: przeciwnie do ruchu wskazówek zegara). Doba gwiazdowa trwa ok. 23 h 56 min, doba słoneczna 24 h.
 
-      Prędkość kątowa jest wszędzie jednakowa (15° na godzinę), a prędkość liniowa maleje od ok. 465 m/s na równiku do zera na biegunach.
-
-      Następstwa: dzień i noc, pozorna wędrówka Słońca i gwiazd ze wschodu na zachód, różnica czasu słonecznego między południkami, siła Coriolisa, spłaszczenie Ziemi.
+      Prędkość kątowa jest wszędzie jednakowa (15° na godzinę), a prędkość liniowa maleje od ok. 465 m/s na równiku do zera na biegunach, bo punkty bliżej biegunów zataczają w ciągu doby coraz mniejsze okręgi.
 
   - id: geo-zw-003
     type: card
@@ -53,7 +49,9 @@ items:
 
       Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem 66°33′ i zachowuje stały kierunek w przestrzeni.
 
-      Następstwa ruchu obiegowego przy nachylonej osi: zmiana wysokości górowania Słońca w ciągu roku, zmienna długość dnia i nocy, pory roku, strefy oświetlenia, dzień i noc polarna.
+      Następstwa ruchu obiegowego przy nachylonej osi: zmiana wysokości górowania Słońca w ciągu roku, zmienna długość dnia i nocy, pory roku, strefy oświetlenia, dzień i noc polarna. Dzień i noc, siła Coriolisa i różnice czasu słonecznego wynikają natomiast z ruchu obrotowego.
+
+      Pory roku nie wynikają ze zmian odległości od Słońca: półkula północna ma zimę wtedy, gdy Ziemia jest najbliżej Słońca.
 
   - id: geo-zw-005
     type: card
@@ -80,6 +78,8 @@ items:
 
       (wzory na przesilenia dotyczą miejsc poza strefą międzyzwrotnikową). Im wyżej góruje Słońce, tym większy kąt padania promieni i większy dopływ energii na jednostkę powierzchni.
 
+      Dlatego w Polsce latem dociera więcej energii niż zimą: Słońce góruje wyżej, a dzień jest dłuższy. Odległość od Słońca nie ma tu znaczenia (latem na półkuli północnej Ziemia jest najdalej od Słońca).
+
   - id: geo-zw-007
     type: card
     cke: II.2R
@@ -100,18 +100,16 @@ items:
       - **planety wewnętrzne (skaliste)**: małe, o dużej gęstości, ze stałą powierzchnią, z niewieloma księżycami lub bez nich,
       - **planety zewnętrzne (olbrzymy)**: Jowisz i Saturn (gazowe) oraz Uran i Neptun (lodowe); duże, o małej gęstości, z licznymi księżycami i pierścieniami.
 
-      Największą planetą jest Jowisz, najmniejszą Merkury. Najgorętszą powierzchnię ma Wenus, bo jej gęsta atmosfera z dwutlenku węgla wywołuje silny efekt cieplarniany.
-
   - id: geo-zw-009
     type: card
     cke: II.3
     difficulty: 2
-    title: Małe ciała Układu Słonecznego
+    title: Planety karłowate i planetoidy
     body: |-
-      - **Planety karłowate** (np. Pluton, Ceres): krążą wokół Słońca i są prawie kuliste, ale nie oczyściły otoczenia swojej orbity z innych ciał.
-      - **Planetoidy**: skaliste lub metaliczne bryły, głównie w pasie między orbitami Marsa i Jowisza.
-      - **Komety**: jądra z lodu i pyłu; w pobliżu Słońca tworzą głowę i warkocz skierowany od Słońca. Pochodzą z Pasa Kuipera i obłoku Oorta.
-      - **Meteoroidy**: drobne okruchy skalne. W atmosferze dają świecący ślad (**meteor**), a ich fragment, który spadł na Ziemię, to **meteoryt**.
+      - **Planety karłowate** (np. Pluton, Ceres): krążą wokół Słońca i są prawie kuliste, ale w odróżnieniu od planet nie oczyściły otoczenia swojej orbity z innych ciał.
+      - **Planetoidy**: skaliste lub metaliczne bryły, głównie w pasie między orbitami Marsa i Jowisza (główny pas planetoid).
+
+      Za orbitą Neptuna leży **Pas Kuipera**, pas lodowych ciał, do którego należy m.in. Pluton.
 
   - id: geo-zw-010
     type: card
@@ -129,11 +127,11 @@ items:
     type: card
     cke: II.4
     difficulty: 1
-    title: Droga Mleczna i Słońce
+    title: Droga Mleczna
     body: |-
-      **Droga Mleczna** to galaktyka spiralna z poprzeczką, licząca setki miliardów gwiazd. Układ Słoneczny leży w jednym z jej ramion, ok. 26 tys. lat świetlnych od centrum, w którym znajduje się supermasywna czarna dziura. Droga Mleczna należy do Grupy Lokalnej galaktyk, razem m.in. z Galaktyką Andromedy.
+      **Droga Mleczna** to galaktyka spiralna z poprzeczką, licząca setki miliardów gwiazd. Układ Słoneczny leży nie w centrum, lecz w jednym z jej ramion, ok. 26 tys. lat świetlnych od centrum, w którym znajduje się supermasywna czarna dziura. Droga Mleczna należy do Grupy Lokalnej galaktyk, razem m.in. z Galaktyką Andromedy.
 
-      **Słońce** to przeciętna gwiazda (żółty karzeł) w wieku ok. 4,6 mld lat. Świeci dzięki syntezie termojądrowej, w której wodór przemienia się w hel.
+      **Rok świetlny** to jednostka odległości (nie czasu): droga, jaką światło przebywa w próżni w ciągu roku, ok. 9,46 bln km.
 
   - id: geo-zw-012
     type: card
@@ -156,7 +154,7 @@ items:
       Część gwiazdozbiorów widać w Polsce tylko w niektórych porach roku, bo w ruchu obiegowym Ziemi nocna strona zwraca się ku innym obszarom nieba.
 
       - **Lato**: wysoko na niebie Trójkąt Letni z jasnych gwiazd trzech gwiazdozbiorów: Wega (Lutnia), Deneb (Łabędź), Altair (Orzeł).
-      - **Zima**: **Orion** z charakterystycznym pasem trzech gwiazd ustawionych w linii; obok Byk i Bliźnięta.
+      - **Zima**: **Orion** z charakterystycznym pasem trzech gwiazd ustawionych w linii; obok Byk i Bliźnięta. Orion leży w pobliżu równika niebieskiego, więc nie jest gwiazdozbiorem okołobiegunowym.
 
   - id: geo-zw-014
     type: card
@@ -170,7 +168,7 @@ items:
       - **pełnia**: Księżyc po przeciwnej stronie Ziemi niż Słońce, cała tarcza jasna,
       - **ostatnia kwadra**: znów połowa tarczy, Księżyca ubywa.
 
-      Pełny cykl faz (miesiąc synodyczny) trwa ok. 29,5 doby. Księżyc jest zwrócony do Ziemi stale tą samą stroną.
+      Pełny cykl faz (miesiąc synodyczny) trwa ok. 29,5 doby. Księżyc jest zwrócony do Ziemi stale tą samą stroną. Z półkuli północnej Księżyc przybywający (kilka dni po nowiu) ma oświetloną prawą stronę tarczy, a ubywający lewą; na półkuli południowej jest odwrotnie.
 
   - id: geo-zw-015
     type: card
@@ -216,15 +214,17 @@ items:
     type: card
     cke: II.4R
     difficulty: 2
-    title: Współczesne badania i polscy badacze
+    title: Współczesne metody badań kosmicznych
     body: |-
-      Współczesne metody: teleskopy kosmiczne (np. Hubble'a, Jamesa Webba) obserwujące bez zakłóceń ze strony atmosfery, radioteleskopy, sondy i łaziki (np. na Marsie), Międzynarodowa Stacja Kosmiczna.
-
-      Polacy: **Jan Heweliusz** (XVII w., mapy Księżyca, katalog gwiazd), **Aleksander Wolszczan** (1992, pierwsze odkryte planety pozasłoneczne, krążące wokół pulsara), **Bohdan Paczyński** i **Andrzej Udalski** (mikrosoczewkowanie grawitacyjne, projekt OGLE), **Mirosław Hermaszewski** (1978, pierwszy Polak w kosmosie), **Sławosz Uznański-Wiśniewski** (2025, drugi Polak w kosmosie, misja na ISS).
+      - **Teleskopy kosmiczne** (np. Hubble'a, Jamesa Webba) obserwują bez zakłóceń ze strony atmosfery, która rozmywa obraz i pochłania część promieniowania (m.in. dużą część podczerwieni i ultrafioletu). Największe zwierciadła mają jednak teleskopy naziemne.
+      - **Radioteleskopy** odbierają fale radiowe z kosmosu.
+      - **Sondy i łaziki** badają z bliska inne ciała niebieskie (np. Marsa).
+      - Na **Międzynarodowej Stacji Kosmicznej** (ISS) prowadzi się badania w warunkach nieważkości.
 
   - id: geo-zw-019
     type: mcq
     cke: II.1
+    info: geo-zw-004
     difficulty: 2
     question: W którym okresie roku Ziemia znajduje się najbliżej Słońca?
     options:
@@ -238,6 +238,7 @@ items:
   - id: geo-zw-020
     type: tf
     cke: II.1
+    info: geo-zw-057
     difficulty: 1
     statement: Ziemia jest spłaszczona na biegunach, dlatego jej promień biegunowy jest dłuższy od równikowego.
     answer: false
@@ -246,6 +247,7 @@ items:
   - id: geo-zw-021
     type: mcq
     cke: II.2
+    info: geo-zw-002
     difficulty: 2
     question: Jak zmienia się prędkość liniowa punktu na powierzchni Ziemi w ruchu obrotowym wraz ze wzrostem szerokości geograficznej?
     options:
@@ -259,6 +261,7 @@ items:
   - id: geo-zw-022
     type: tf
     cke: II.2
+    info: geo-zw-003
     difficulty: 1
     statement: Na półkuli południowej siła Coriolisa odchyla poruszające się ciała w lewo względem kierunku ich ruchu.
     answer: true
@@ -267,6 +270,7 @@ items:
   - id: geo-zw-023
     type: mcq
     cke: II.2
+    info: geo-zw-003
     difficulty: 2
     question: Gdzie siła Coriolisa jest równa zeru?
     options:
@@ -280,6 +284,7 @@ items:
   - id: geo-zw-024
     type: mcq
     cke: II.2
+    info: geo-zw-004
     difficulty: 2
     question: Które zjawisko jest następstwem ruchu obiegowego Ziemi przy nachylonej osi, a nie samego ruchu obrotowego?
     options:
@@ -293,6 +298,7 @@ items:
   - id: geo-zw-025
     type: pairs
     cke: II.2
+    info: geo-zw-005
     difficulty: 2
     prompt: Dopasuj równoleżnik lub punkt do zjawiska, które na nim występuje.
     pairs:
@@ -305,6 +311,7 @@ items:
   - id: geo-zw-026
     type: tf
     cke: II.1R
+    info: geo-zw-006
     difficulty: 1
     statement: W dniu równonocy wysokość górowania Słońca jest równa 90° minus szerokość geograficzna miejsca.
     answer: true
@@ -313,6 +320,7 @@ items:
   - id: geo-zw-027
     type: mcq
     cke: II.1R
+    info: geo-zw-006
     difficulty: 2
     question: Jak zmienia się wysokość górowania Słońca w dniu 22 czerwca, gdy przemieszczamy się z Krakowa do Gdańska?
     options:
@@ -326,6 +334,7 @@ items:
   - id: geo-zw-028
     type: tf
     cke: II.1R
+    info: geo-zw-006
     difficulty: 3
     statement: W każdym miejscu położonym między Zwrotnikiem Raka a kołem podbiegunowym północnym różnica wysokości górowania Słońca między 22 czerwca a 22 grudnia wynosi 46°54′.
     answer: true
@@ -334,6 +343,7 @@ items:
   - id: geo-zw-029
     type: mcq
     cke: II.1R
+    info: geo-zw-006
     difficulty: 2
     question: Dlaczego w Polsce latem do powierzchni Ziemi dociera więcej energii słonecznej niż zimą?
     options:
@@ -347,6 +357,7 @@ items:
   - id: geo-zw-030
     type: flashcard
     cke: II.2R
+    info: geo-zw-007
     difficulty: 1
     front: O ile różni się czas słoneczny dwóch miejsc oddalonych o 1° długości geograficznej?
     back: O 4 minuty (360° w 24 h, czyli 15° na godzinę). W miejscu położonym bardziej na wschód czas słoneczny jest późniejszy.
@@ -354,6 +365,7 @@ items:
   - id: geo-zw-031
     type: tf
     cke: II.2R
+    info: geo-zw-007
     difficulty: 2
     statement: Jeśli w danym miejscu jest południe słoneczne, a w Greenwich jest już godzina 14 czasu słonecznego, to miejsce to leży na półkuli wschodniej.
     answer: false
@@ -362,6 +374,7 @@ items:
   - id: geo-zw-032
     type: mcq
     cke: II.2R
+    info: geo-zw-007
     difficulty: 2
     question: Obserwator w dniu równonocy widzi, że Słońce góruje po północnej stronie nieba. Co z tego wynika?
     options:
@@ -375,6 +388,7 @@ items:
   - id: geo-zw-033
     type: mcq
     cke: II.3
+    info: geo-zw-059
     difficulty: 2
     question: Która planeta ma najwyższą średnią temperaturę powierzchni?
     options:
@@ -388,6 +402,7 @@ items:
   - id: geo-zw-034
     type: pairs
     cke: II.3
+    info: geo-zw-059
     difficulty: 2
     prompt: Dopasuj planetę do jej cechy.
     pairs:
@@ -401,6 +416,7 @@ items:
   - id: geo-zw-035
     type: tf
     cke: II.3
+    info: geo-zw-060
     difficulty: 2
     statement: Warkocz komety jest skierowany przeciwnie do kierunku jej ruchu po orbicie.
     answer: false
@@ -409,6 +425,7 @@ items:
   - id: geo-zw-036
     type: mcq
     cke: II.3
+    info: geo-zw-061
     difficulty: 1
     question: Jak nazywa się świecący ślad, który powstaje, gdy drobne ciało wpada w atmosferę Ziemi i spala się w niej?
     options:
@@ -422,6 +439,7 @@ items:
   - id: geo-zw-037
     type: mcq
     cke: II.3
+    info: geo-zw-009
     difficulty: 2
     question: Gdzie znajduje się główny pas planetoid Układu Słonecznego?
     options:
@@ -435,6 +453,7 @@ items:
   - id: geo-zw-038
     type: mcq
     cke: II.4
+    info: geo-zw-010
     difficulty: 2
     question: Na co wskazuje przesunięcie ku czerwieni w widmach odległych galaktyk?
     options:
@@ -448,6 +467,7 @@ items:
   - id: geo-zw-039
     type: tf
     cke: II.4
+    info: geo-zw-011
     difficulty: 1
     statement: Układ Słoneczny znajduje się w centrum Drogi Mlecznej.
     answer: false
@@ -456,6 +476,7 @@ items:
   - id: geo-zw-040
     type: flashcard
     cke: II.4
+    info: geo-zw-011
     difficulty: 1
     front: Rok świetlny
     back: Jednostka odległości (nie czasu); droga, jaką światło przebywa w próżni w ciągu roku, ok. 9,46 bln km.
@@ -463,6 +484,7 @@ items:
   - id: geo-zw-041
     type: mcq
     cke: II.4
+    info: geo-zw-062
     difficulty: 1
     question: Z jakiego procesu pochodzi energia promieniowania Słońca?
     options:
@@ -476,6 +498,7 @@ items:
   - id: geo-zw-042
     type: mcq
     cke: II.5
+    info: geo-zw-012
     difficulty: 2
     question: Jak najłatwiej odnaleźć na niebie Gwiazdę Polarną?
     options:
@@ -489,6 +512,7 @@ items:
   - id: geo-zw-043
     type: tf
     cke: II.5
+    info: geo-zw-012
     difficulty: 2
     statement: Na półkuli północnej wysokość Gwiazdy Polarnej nad horyzontem jest w przybliżeniu równa szerokości geograficznej obserwatora.
     answer: true
@@ -497,6 +521,7 @@ items:
   - id: geo-zw-044
     type: tf
     cke: II.5
+    info: geo-zw-013
     difficulty: 2
     statement: Gwiazdozbiór Oriona jest w Polsce gwiazdozbiorem okołobiegunowym, widocznym przez cały rok.
     answer: false
@@ -505,6 +530,7 @@ items:
   - id: geo-zw-045
     type: order
     cke: II.3R
+    info: geo-zw-014
     difficulty: 1
     prompt: Ułóż fazy Księżyca w kolejności, zaczynając od nowiu.
     items:
@@ -517,6 +543,7 @@ items:
   - id: geo-zw-046
     type: mcq
     cke: II.3R
+    info: geo-zw-015
     difficulty: 1
     question: W której fazie Księżyca może wystąpić zaćmienie Słońca?
     options:
@@ -530,6 +557,7 @@ items:
   - id: geo-zw-047
     type: tf
     cke: II.3R
+    info: geo-zw-015
     difficulty: 2
     statement: Zaćmienia Słońca nie zdarzają się co miesiąc, ponieważ orbita Księżyca jest nachylona do płaszczyzny orbity Ziemi.
     answer: true
@@ -538,6 +566,7 @@ items:
   - id: geo-zw-048
     type: cloze
     cke: II.3R
+    info: geo-zw-015
     difficulty: 1
     text: 'Całkowite zaćmienie Księżyca następuje wtedy, gdy Księżyc w fazie [[pełni]] znajdzie się w cieniu [[Ziemi]].'
     explanation: W pełni Ziemia leży między Słońcem a Księżycem, więc może zasłonić mu światło Słońca.
@@ -545,6 +574,7 @@ items:
   - id: geo-zw-049
     type: mcq
     cke: II.3R
+    info: geo-zw-016
     difficulty: 2
     question: Kiedy występują największe pływy (syzygijne)?
     options:
@@ -558,6 +588,7 @@ items:
   - id: geo-zw-050
     type: tf
     cke: II.3R
+    info: geo-zw-016
     difficulty: 2
     statement: Słońce wpływa na pływy morskie silniej niż Księżyc, bo ma znacznie większą masę.
     answer: false
@@ -566,6 +597,7 @@ items:
   - id: geo-zw-051
     type: tf
     cke: II.3R
+    info: geo-zw-014
     difficulty: 3
     statement: Obserwowany z półkuli północnej Księżyc kilka dni po nowiu ma oświetloną prawą stronę tarczy.
     answer: true
@@ -574,6 +606,7 @@ items:
   - id: geo-zw-052
     type: mcq
     cke: II.4R
+    info: geo-zw-017
     difficulty: 2
     question: Które twierdzenie należało do teorii heliocentrycznej w postaci przedstawionej przez Mikołaja Kopernika?
     options:
@@ -587,12 +620,14 @@ items:
   - id: geo-zw-053
     type: cloze
     cke: II.4R
+    info: geo-zw-017
     difficulty: 1
     text: 'Dzieło Mikołaja Kopernika „O obrotach sfer niebieskich”, przedstawiające teorię [[heliocentryczną]], ukazało się w [[1543]] roku.'
 
   - id: geo-zw-054
     type: pairs
     cke: II.4R
+    info: geo-zw-063
     difficulty: 2
     prompt: Dopasuj polskiego badacza do jego osiągnięcia.
     pairs:
@@ -605,6 +640,7 @@ items:
   - id: geo-zw-055
     type: tf
     cke: II.4R
+    info: geo-zw-063
     difficulty: 3
     statement: Planety odkryte przez Aleksandra Wolszczana w 1992 r. krążą wokół gwiazdy podobnej do Słońca.
     answer: false
@@ -613,6 +649,7 @@ items:
   - id: geo-zw-056
     type: mcq
     cke: II.4R
+    info: geo-zw-018
     difficulty: 2
     question: Jaka jest główna przewaga teleskopów umieszczonych w przestrzeni kosmicznej nad teleskopami naziemnymi?
     options:
@@ -622,3 +659,213 @@ items:
       - Mogą obserwować wyłącznie w świetle widzialnym, które jest najdokładniejsze
     answer: 0
     explanation: Atmosfera rozmywa obraz i pochłania część promieniowania (np. dużą część podczerwieni i ultrafioletu). Odległość kilkuset kilometrów od Ziemi nie ma znaczenia przy odległościach do gwiazd, a największe zwierciadła mają teleskopy naziemne.
+
+  - id: geo-zw-057
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: Kształt i wymiary Ziemi
+    body: |-
+      Kształt Ziemi to **geoida**: bryła, której powierzchnia pokrywa się ze średnim poziomem wód oceanicznych, w myśli przedłużonym pod lądami. W przybliżeniu jest to elipsoida spłaszczona na biegunach.
+
+      Spłaszczenie sprawia, że promień równikowy (ok. 6378 km) jest dłuższy od biegunowego (ok. 6357 km). Obwód Ziemi wynosi ok. 40 tys. km.
+
+  - id: geo-zw-058
+    type: card
+    cke: II.2
+    difficulty: 1
+    title: Następstwa ruchu obrotowego
+    body: |-
+      Ruch obrotowy Ziemi powoduje:
+      - następstwo dnia i nocy,
+      - pozorną wędrówkę Słońca i gwiazd po niebie ze wschodu na zachód,
+      - różnicę czasu słonecznego między południkami,
+      - działanie siły Coriolisa,
+      - spłaszczenie Ziemi przy biegunach (skutek siły odśrodkowej).
+
+  - id: geo-zw-059
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Cechy wybranych planet
+    body: |-
+      - **Merkury**: najmniejsza planeta, najbliżej Słońca; prawie bez atmosfery, więc szybko traci ciepło.
+      - **Wenus**: najgorętsza powierzchnia w Układzie Słonecznym, bo bardzo gęsta atmosfera z dwutlenku węgla wywołuje silny efekt cieplarniany.
+      - **Mars**: czerwonawa powierzchnia, wulkan Olympus Mons, dwa małe księżyce.
+      - **Jowisz**: największa planeta.
+      - **Saturn**: średnia gęstość mniejsza od gęstości wody, wyraźne pierścienie.
+      - **Uran**: oś obrotu prawie leżąca w płaszczyźnie orbity.
+
+  - id: geo-zw-060
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Komety
+    body: |-
+      **Komety** mają jądra z lodu i pyłu. W pobliżu Słońca lód paruje i powstaje głowa (koma) oraz warkocz. Warkocz jest odpychany przez wiatr słoneczny i ciśnienie promieniowania, dlatego zawsze jest skierowany od Słońca, niezależnie od kierunku ruchu komety.
+
+      Komety pochodzą z Pasa Kuipera i z obłoku Oorta na obrzeżach Układu Słonecznego.
+
+  - id: geo-zw-061
+    type: card
+    cke: II.3
+    difficulty: 1
+    title: Meteoroid, meteor, meteoryt
+    body: |-
+      - **Meteoroid**: drobny okruch skalny lub metaliczny w przestrzeni kosmicznej.
+      - **Meteor** („spadająca gwiazda”): świecący ślad, który powstaje, gdy meteoroid wpada w atmosferę i spala się w niej.
+      - **Meteoryt**: fragment, który nie spłonął i spadł na powierzchnię Ziemi.
+
+  - id: geo-zw-062
+    type: card
+    cke: II.4
+    difficulty: 1
+    title: Słońce
+    body: |-
+      **Słońce** to przeciętna gwiazda (żółty karzeł) w wieku ok. 4,6 mld lat. Świeci dzięki syntezie termojądrowej: w jego jądrze, w bardzo wysokiej temperaturze i pod ogromnym ciśnieniem, jądra wodoru łączą się w hel i wydziela się energia.
+
+  - id: geo-zw-063
+    type: card
+    cke: II.4R
+    difficulty: 2
+    title: Polscy badacze Wszechświata
+    body: |-
+      - **Mikołaj Kopernik** (XVI w.): teoria heliocentryczna.
+      - **Jan Heweliusz** (XVII w.): mapy Księżyca, katalog gwiazd.
+      - **Aleksander Wolszczan** (1992): pierwsze odkryte planety pozasłoneczne; krążą wokół pulsara, czyli szybko wirującej gwiazdy neutronowej, a nie gwiazdy podobnej do Słońca.
+      - **Bohdan Paczyński** i **Andrzej Udalski**: wykorzystanie mikrosoczewkowania grawitacyjnego, projekt OGLE.
+      - **Mirosław Hermaszewski** (1978): pierwszy Polak w kosmosie.
+      - **Sławosz Uznański-Wiśniewski** (2025): drugi Polak w kosmosie, misja na ISS.
+
+  - id: geo-zw-064
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Strefy oświetlenia Ziemi
+    body: |-
+      Zwrotniki i koła podbiegunowe wyznaczają strefy oświetlenia:
+      - **międzyzwrotnikowa**: Słońce góruje w zenicie dwa razy w roku (na samych zwrotnikach raz), długość dnia w ciągu roku zmienia się niewiele,
+      - **umiarkowane** (dwie): Słońce nigdy nie góruje w zenicie, nie ma dnia ani nocy polarnej, długość dnia wyraźnie zmienia się w ciągu roku,
+      - **podbiegunowe** (dwie): występują dzień i noc polarna, od jednej doby na kole podbiegunowym do ok. pół roku na biegunie.
+
+  - id: geo-zw-065
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Czas strefowy i linia zmiany daty
+    body: |-
+      Ziemię podzielono na 24 **strefy czasowe** po ok. 15° długości geograficznej. W całej strefie obowiązuje czas słoneczny jej południka środkowego (0°, 15°, 30° itd.), a sąsiednie strefy różnią się o 1 h. Granice stref często dostosowano do granic państw.
+
+      Polska zimą używa czasu środkowoeuropejskiego (strefowego południka 15°E), latem czasu letniego o 1 h późniejszego.
+
+      **Linia zmiany daty** biegnie w przybliżeniu wzdłuż południka 180°, omijając lądy. Przekraczając ją z zachodu na wschód (np. z Japonii na Hawaje), cofamy datę o jeden dzień; ze wschodu na zachód dodajemy jeden dzień.
+
+  - id: geo-zw-066
+    type: tf
+    cke: II.1
+    info: geo-zw-001
+    difficulty: 1
+    statement: Ziemia jest największą z planet skalistych Układu Słonecznego.
+    answer: true
+    explanation: Spośród czterech planet skalistych (Merkury, Wenus, Ziemia, Mars) Ziemia jest największa; Wenus jest od niej nieco mniejsza.
+
+  - id: geo-zw-067
+    type: flashcard
+    cke: II.1
+    info: geo-zw-001
+    difficulty: 1
+    front: Jednostka astronomiczna (j.a.)
+    back: Średnia odległość Ziemi od Słońca, ok. 150 mln km.
+
+  - id: geo-zw-068
+    type: flashcard
+    cke: II.1
+    info: geo-zw-057
+    difficulty: 2
+    front: Geoida
+    back: Bryła, której powierzchnia pokrywa się ze średnim poziomem wód oceanicznych przedłużonym pod lądami; rzeczywisty kształt Ziemi, w przybliżeniu elipsoida spłaszczona na biegunach.
+
+  - id: geo-zw-069
+    type: tf
+    cke: II.2
+    info: geo-zw-058
+    difficulty: 2
+    statement: Spłaszczenie Ziemi przy biegunach jest następstwem ruchu obiegowego Ziemi wokół Słońca.
+    answer: false
+    explanation: Spłaszczenie jest następstwem ruchu obrotowego Ziemi wokół własnej osi (działania siły odśrodkowej), podobnie jak dzień i noc oraz siła Coriolisa.
+
+  - id: geo-zw-070
+    type: order
+    cke: II.3
+    info: geo-zw-008
+    difficulty: 1
+    prompt: Ułóż planety Układu Słonecznego w kolejności od najbliższej Słońcu.
+    items:
+      - Merkury
+      - Wenus
+      - Ziemia
+      - Mars
+      - Jowisz
+      - Saturn
+      - Uran
+      - Neptun
+    explanation: Cztery pierwsze to planety skaliste (wewnętrzne), cztery ostatnie to olbrzymy (zewnętrzne).
+
+  - id: geo-zw-071
+    type: mcq
+    cke: II.3
+    info: geo-zw-009
+    difficulty: 2
+    question: Co odróżnia planetę karłowatą, np. Plutona, od planety?
+    options:
+      - Nie oczyściła otoczenia swojej orbity z innych ciał
+      - Nie ma kształtu zbliżonego do kuli
+      - Nie krąży bezpośrednio wokół Słońca
+      - Nie ma żadnego naturalnego satelity
+    answer: 0
+    explanation: Planeta karłowata krąży wokół Słońca i jest prawie kulista, ale w odróżnieniu od planety nie oczyściła otoczenia orbity z innych ciał. Pluton ma zresztą księżyce, m.in. Charona.
+
+  - id: geo-zw-072
+    type: mcq
+    cke: II.2
+    info: geo-zw-064
+    difficulty: 2
+    question: W której strefie oświetlenia Słońce nigdy nie góruje w zenicie, a jednocześnie nie występuje dzień ani noc polarna?
+    options:
+      - W strefie umiarkowanej
+      - W strefie międzyzwrotnikowej
+      - W strefie podbiegunowej
+    answer: 0
+    explanation: W strefie międzyzwrotnikowej Słońce góruje w zenicie, a w podbiegunowej występują dzień i noc polarna. Strefa umiarkowana nie ma żadnego z tych zjawisk.
+
+  - id: geo-zw-073
+    type: tf
+    cke: II.2
+    info: geo-zw-064
+    difficulty: 2
+    statement: W strefie międzyzwrotnikowej Słońce góruje w zenicie dwa razy w roku, z wyjątkiem samych zwrotników, gdzie zdarza się to raz w roku.
+    answer: true
+    explanation: Między zwrotnikami Słońce dwukrotnie przechodzi przez zenit (w drodze ku zwrotnikowi i z powrotem), a nad zwrotnikiem tylko w dniu przesilenia.
+
+  - id: geo-zw-074
+    type: mcq
+    cke: II.2
+    info: geo-zw-065
+    difficulty: 2
+    question: Statek płynie z Japonii na Hawaje i przekracza linię zmiany daty. Co należy zrobić z datą?
+    options:
+      - Cofnąć ją o jeden dzień
+      - Przesunąć ją o jeden dzień do przodu
+      - Zmienić tylko godzinę o 12 h, bez zmiany daty
+      - Pozostawić bez zmian, bo data zmienia się tylko o północy
+    answer: 0
+    explanation: Przekraczając linię zmiany daty z zachodu na wschód, cofa się datę o jeden dzień (ten sam dzień przeżywa się dwa razy); w przeciwnym kierunku dodaje się dzień.
+
+  - id: geo-zw-075
+    type: tf
+    cke: II.2
+    info: geo-zw-065
+    difficulty: 2
+    statement: Czas środkowoeuropejski, którego Polska używa zimą, jest czasem słonecznym południka 20°E.
+    answer: false
+    explanation: Czas środkowoeuropejski to czas strefowy południka 15°E. W całej strefie obowiązuje czas słoneczny jej południka środkowego.

@@ -9,22 +9,21 @@ items:
     cke: G.SP
     type: card
     difficulty: 1
-    title: Przeciwstawienie
+    title: although czy despite?
     body: |-
-      - **although / even though / though** + zdanie: *Although he was big and strong, he didn't want to fight.*
-      - **despite / in spite of** + rzeczownik lub -ing: *despite the rain*, *in spite of feeling ill*; ze zdaniem: *despite the fact that…*
-      - **however, nevertheless**: zwykle na początku nowego zdania, z przecinkiem
-      - **whereas / while**: zestawienie dwóch kontrastujących faktów
+      **although / even though / though** + zdanie (podmiot + orzeczenie): *Although he was big and strong, he didn't want to fight.*
+
+      **despite / in spite of** + rzeczownik lub forma -ing: *despite the rain*, *in spite of feeling ill*. Ze zdaniem tylko przez *the fact that*: *despite the fact that it was cold*.
 
   - id: ang-lnk-002
     cke: G.SP
     type: card
     difficulty: 2
-    title: Przyczyna i skutek
+    title: because czy because of?
     body: |-
-      **Przyczyna:** *because / as / since* + zdanie; *because of / due to / owing to* + rzeczownik: *The flight was cancelled due to fog.*
+      **because / as / since** + zdanie: *I lent him the book because he asked me to.* *As it was quite late, we went straight home.*
 
-      **Skutek:** *so* (mniej formalne); *therefore, consequently, as a result*: zwykle na początku nowego zdania lub po średniku.
+      **because of / due to / owing to** + rzeczownik: *The flight was cancelled due to fog.* (nie: *due to it was foggy*)
 
   - id: ang-lnk-003
     cke: G.SK.13
@@ -45,6 +44,7 @@ items:
       - wyliczanie: *Firstly, Secondly, Finally*
       - dodawanie: *Moreover, Furthermore, In addition, What is more, Besides*
       - przykład: *for example, for instance, such as*
+      - podobieństwo: *Similarly, Likewise*
       - podsumowanie: *To sum up, In conclusion, All in all, All things considered*
 
   - id: ang-lnk-005
@@ -61,6 +61,7 @@ items:
 
   - id: ang-lnk-006
     cke: G.SP
+    info: ang-lnk-001
     type: mcq
     difficulty: 1
     question: "___ the bad weather, we went for a long walk."
@@ -74,6 +75,7 @@ items:
 
   - id: ang-lnk-007
     cke: G.SP
+    info: ang-lnk-003
     type: mcq
     difficulty: 2
     question: "She saved every penny ___ she could buy a car."
@@ -87,6 +89,7 @@ items:
 
   - id: ang-lnk-008
     cke: G.SP
+    info: ang-cond-019
     type: mcq
     difficulty: 3
     question: "Take an umbrella ___ it rains later."
@@ -100,6 +103,7 @@ items:
 
   - id: ang-lnk-009
     cke: G.SP
+    info: ang-lnk-005
     type: mcq
     difficulty: 3
     question: "„Is your new boss lazy?” „___. He works harder than anyone I know.”"
@@ -113,6 +117,7 @@ items:
 
   - id: ang-lnk-010
     cke: G.SP
+    info: ang-lnk-001
     type: tf
     difficulty: 1
     statement: "Po *despite* może stać bezpośrednio zdanie z podmiotem i orzeczeniem, np. *Despite it was cold, we swam.*"
@@ -121,6 +126,7 @@ items:
 
   - id: ang-lnk-011
     cke: G.SP
+    info: ang-lnk-020
     type: tf
     difficulty: 2
     statement: "*Whereas* służy do zestawienia dwóch kontrastujących faktów, np. *I love tea, whereas my sister prefers coffee.*"
@@ -129,6 +135,7 @@ items:
 
   - id: ang-lnk-012
     cke: G.SP
+    info: ang-lnk-002
     type: tf
     difficulty: 2
     statement: "*Due to* może stać bezpośrednio przed zdaniem z podmiotem: *The match was cancelled due to it rained.*"
@@ -137,6 +144,7 @@ items:
 
   - id: ang-lnk-013
     cke: G.SP
+    info: ang-lnk-001
     type: flashcard
     difficulty: 1
     front: "despite vs although"
@@ -144,6 +152,7 @@ items:
 
   - id: ang-lnk-014
     cke: G.SP
+    info: ang-ger-005
     type: flashcard
     difficulty: 2
     front: "in addition to"
@@ -151,6 +160,7 @@ items:
 
   - id: ang-lnk-015
     cke: G.SK.13
+    info: ang-lnk-003
     type: cloze
     difficulty: 2
     text: "He left home early so as [[not to]] miss the train."
@@ -158,6 +168,7 @@ items:
 
   - id: ang-lnk-016
     cke: G.SP
+    info: ang-cond-019
     type: cloze
     difficulty: 2
     text: "You can borrow my car [[as long as|so long as|provided|providing|provided that|providing that|on condition that]] you drive carefully. (pod warunkiem, że)"
@@ -165,6 +176,7 @@ items:
 
   - id: ang-lnk-017
     cke: G.SP
+    info: ang-lnk-021
     type: cloze
     difficulty: 2
     text: "The company lost a lot of money. [[As a result|As a consequence]], fifty people lost their jobs. (w rezultacie, 3 słowa)"
@@ -172,13 +184,69 @@ items:
 
   - id: ang-lnk-018
     cke: G.SP
+    info: ang-lnk-004
     type: pairs
     difficulty: 1
-    prompt: Dopasuj wyrażenie do jego funkcji
+    prompt: Dopasuj wyrażenie do jego funkcji w tekście
     pairs:
+      - ["Firstly", "wyliczanie argumentów"]
       - ["Moreover", "dodanie argumentu"]
-      - ["Nevertheless", "przeciwstawienie (mimo to)"]
-      - ["Consequently", "skutek"]
       - ["For instance", "przykład"]
-      - ["In conclusion", "podsumowanie"]
       - ["Similarly", "podobieństwo"]
+      - ["In conclusion", "podsumowanie"]
+
+  - id: ang-lnk-019
+    cke: G.SP
+    type: card
+    difficulty: 2
+    title: however, nevertheless, yet
+    body: |-
+      **however, nevertheless** (mimo to, jednak) łączą dwa osobne zdania: stoją zwykle na początku drugiego zdania, z przecinkiem: *The hotel was expensive. However, the service was excellent.*
+
+      **yet** (a jednak) może łączyć części jednego zdania: *He's rich, yet he isn't happy.*
+
+  - id: ang-lnk-020
+    cke: G.SP
+    type: card
+    difficulty: 2
+    title: whereas i while
+    body: |-
+      **whereas** (formalnie) i **while** zestawiają dwa kontrastujące fakty w jednym zdaniu: *I love tea, whereas my sister prefers coffee.* *My brother is tall, while I'm quite short.*
+
+  - id: ang-lnk-021
+    cke: G.SP
+    type: card
+    difficulty: 2
+    title: Wyrażanie skutku
+    body: |-
+      **so** (mniej formalne) łączy dwie części jednego zdania: *I worked till late, so I was tired.*
+
+      **therefore, consequently, as a result** (formalne): zwykle na początku nowego zdania lub po średniku: *The company lost money. As a result, fifty people lost their jobs.*
+
+  - id: ang-lnk-022
+    cke: G.SP
+    info: ang-lnk-019
+    type: mcq
+    difficulty: 2
+    question: "The hotel was rather expensive. ___, the service was excellent."
+    options:
+      - However
+      - Although
+      - Despite
+      - Whereas
+    answer: 0
+    explanation: "Przeciwstawienie na początku nowego zdania, z przecinkiem → *However* (lub *Nevertheless*). *Although* i *whereas* łączą dwie części jednego zdania, a po *despite* stoi rzeczownik."
+
+  - id: ang-lnk-023
+    cke: G.SP
+    info: ang-lnk-021
+    type: mcq
+    difficulty: 2
+    question: "Heavy snow had blocked the roads; ___, the match was postponed."
+    options:
+      - therefore
+      - because
+      - due to
+      - although
+    answer: 0
+    explanation: "Skutek po średniku → *therefore* (lub *consequently, as a result*). *Because* i *due to* wprowadzają przyczynę, a *although* przeciwstawienie."

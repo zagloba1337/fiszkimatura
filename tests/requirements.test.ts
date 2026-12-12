@@ -77,4 +77,28 @@ describe.each(SUBJECT_IDS.map((s) => [s]))('%s: wymagania i styl', (subject) => 
     }
     expect(problems).toEqual([]);
   });
+
+  it('każde pytanie wskazuje swoją informację (kartę), a każda karta ma pytania', () => {
+    const cards = new Set<string>();
+    const items: { id: string; type: string; info?: string }[] = [];
+    for (const file of readdirSync(join(CONTENT_DIR, subject))) {
+      for (const item of parse(readFileSync(join(CONTENT_DIR, subject, file), 'utf8')).items ?? []) {
+        items.push(item);
+        if (item.type === 'card') cards.add(item.id);
+      }
+    }
+    const problems: string[] = [];
+    const asked = new Set<string>();
+    for (const it of items) {
+      if (it.type === 'card') {
+        if (it.info) problems.push(`${it.id}: karta nie ma pola info`);
+        continue;
+      }
+      if (!it.info) problems.push(`${it.id}: brak pola info`);
+      else if (!cards.has(it.info)) problems.push(`${it.id}: info „${it.info}” nie jest kartą tego przedmiotu`);
+      else asked.add(it.info);
+    }
+    for (const c of cards) if (!asked.has(c)) problems.push(`${c}: do tej karty nie ma żadnego pytania`);
+    expect(problems).toEqual([]);
+  });
 });

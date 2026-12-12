@@ -14,11 +14,7 @@ items:
     body: |-
       **PKB** (produkt krajowy brutto): wartość dóbr i usług finalnych wytworzonych w ciągu roku na terenie kraju, niezależnie od tego, czyje są firmy. **PKB per capita** to PKB podzielony przez liczbę ludności.
 
-      Liczony **według parytetu siły nabywczej (PSN)** uwzględnia różnice cen między krajami, więc lepiej oddaje realną zamożność.
-
-      **DNB** (dochód narodowy brutto) uwzględnia dochody rezydentów z zagranicy; według DNB per capita Bank Światowy dzieli kraje na grupy dochodowe.
-
-      Ograniczenia PKB: pomija szarą strefę, pracę w domu, rozkład dochodów i stan środowiska.
+      PKB per capita liczony **według parytetu siły nabywczej (PSN)** uwzględnia różnice cen między krajami: w kraju o niskich cenach za tę samą kwotę kupi się więcej. Dlatego lepiej oddaje realną zamożność, a różnice między krajami są w nim mniejsze niż przy przeliczeniu po kursie walut.
 
   - id: geo-rozw-002
     type: card
@@ -26,16 +22,17 @@ items:
     difficulty: 2
     title: Wskaźnik rozwoju społecznego (HDI)
     body: |-
-      HDI publikuje ONZ (UNDP). Łączy trzy wymiary:
+      HDI publikuje ONZ (Program Narodów Zjednoczonych ds. Rozwoju, UNDP). Łączy trzy wymiary:
       - **długie i zdrowe życie**: oczekiwana długość życia w chwili urodzenia,
       - **wiedza**: średnia liczba lat nauki dorosłych i oczekiwana liczba lat nauki dzieci,
       - **godny poziom życia**: DNB per capita według PSN.
 
-      Przyjmuje wartości od 0 do 1; od 0,800 to poziom bardzo wysoki (m.in. Polska). Najwyższy mają np. Islandia, Norwegia i Szwajcaria, najniższy państwa Afryki Subsaharyjskiej, np. Sudan Południowy, Somalia, Republika Środkowoafrykańska.
+      Przyjmuje wartości od 0 do 1. Nie obejmuje m.in. struktury PKB, urbanizacji, bezrobocia ani powierzchni kraju. Państwo bogate, ale z krótszą nauką lub krótszym życiem niż kraje o podobnym dochodzie, zajmuje w rankingu HDI niższe miejsce niż w rankingu dochodu.
 
   - id: geo-rozw-003
     type: mcq
     cke: VII.4
+    info: geo-rozw-002
     difficulty: 1
     question: Które składniki tworzą wskaźnik rozwoju społecznego (HDI)?
     options:
@@ -49,6 +46,7 @@ items:
   - id: geo-rozw-004
     type: tf
     cke: VII.4
+    info: geo-rozw-001
     difficulty: 2
     statement: PKB per capita wyrażony według parytetu siły nabywczej uwzględnia różnice w poziomie cen między państwami.
     answer: true
@@ -57,6 +55,7 @@ items:
   - id: geo-rozw-005
     type: mcq
     cke: VII.4
+    info: geo-rozw-002
     difficulty: 3
     question: Państwo ma bardzo wysokie DNB per capita, ale zajmuje w rankingu HDI wyraźnie niższe miejsce niż w rankingu dochodu. Co najprawdopodobniej to wyjaśnia?
     options:
@@ -70,6 +69,7 @@ items:
   - id: geo-rozw-006
     type: tf
     cke: VII.4
+    info: geo-rozw-048
     difficulty: 2
     statement: PKB per capita dobrze pokazuje, jak dochody są rozłożone między mieszkańców państwa.
     answer: false
@@ -82,28 +82,28 @@ items:
     title: Struktura PKB a poziom rozwoju
     body: |-
       Struktura PKB to udział rolnictwa, przemysłu (z budownictwem) i usług w jego tworzeniu.
-      - **Kraje wysoko rozwinięte**: usługi ok. 70–80%, rolnictwo 1–2%.
-      - **Kraje słabo rozwinięte**: duży udział rolnictwa (w części państw Afryki ponad 20%).
-      - **Państwa naftowe**: bardzo duży udział przemysłu, głównie wydobycia.
-
-      **Polska** (lata 2020.): usługi ok. 60–65%, przemysł z budownictwem ok. 30–35%, rolnictwo ok. 2–3%. Udział przemysłu jest wyższy niż np. we Francji czy w Wielkiej Brytanii. W rolnictwie pracuje znacznie większy odsetek ludzi, niż wynosi jego udział w PKB, co świadczy o niskiej wydajności.
+      - **Kraje wysoko rozwinięte** (np. Francja, Japonia, Grecja): usługi ok. 70–80%, rolnictwo 1–2%.
+      - **Kraje słabo rozwinięte** (np. Etiopia, Czad): duży udział rolnictwa, w części państw Afryki ponad 20%.
+      - **Państwa naftowe** (np. Katar, Arabia Saudyjska): bardzo duży udział przemysłu, głównie wydobycia ropy i gazu; w Katarze przekracza połowę PKB.
 
   - id: geo-rozw-008
     type: mcq
     cke: VII.5
+    info: geo-rozw-007
     difficulty: 2
     question: 'Które państwo ma najprawdopodobniej następującą strukturę PKB: rolnictwo ok. 2%, przemysł ok. 18%, usługi ok. 80%?'
     options:
       - Francja
       - Etiopia
       - Arabia Saudyjska
-      - Polska
+      - Czad
     answer: 0
-    explanation: 'Tak wygląda struktura bogatego kraju postindustrialnego. Etiopia ma duży udział rolnictwa, Arabia Saudyjska bardzo duży udział przemysłu wydobywczego, a w Polsce przemysł z budownictwem tworzy ok. jednej trzeciej PKB.'
+    explanation: 'Tak wygląda struktura bogatego kraju postindustrialnego. Etiopia i Czad mają duży udział rolnictwa, a Arabia Saudyjska bardzo duży udział przemysłu wydobywczego.'
 
   - id: geo-rozw-009
     type: mcq
     cke: VII.5
+    info: geo-rozw-007
     difficulty: 2
     question: W którym państwie przemysł (głównie wydobywczy) ma największy udział w tworzeniu PKB?
     options:
@@ -117,34 +117,42 @@ items:
   - id: geo-rozw-010
     type: tf
     cke: VII.5
+    info: geo-rozw-050
     difficulty: 2
     statement: W Polsce udział rolnictwa w zatrudnieniu jest wyższy niż jego udział w tworzeniu PKB, co świadczy o niskiej wydajności pracy w tym dziale.
     answer: true
-    explanation: 'W rolnictwie pracuje kilka razy większy odsetek ludności, niż wynosi jego udział w PKB, co wynika m.in. z rozdrobnienia gospodarstw.'
+    explanation: 'W rolnictwie pracuje ok. 8% zatrudnionych, a tworzy ono tylko ok. 2–3% PKB, co wynika m.in. z rozdrobnienia gospodarstw.'
 
   - id: geo-rozw-011
     type: card
     cke: XXII.1R
     difficulty: 2
-    title: Jakość życia
+    title: Jakość życia a poziom życia
     body: |-
-      **Poziom życia** dotyczy głównie warunków materialnych (dochody, mieszkanie, wyposażenie). **Jakość życia** jest pojęciem szerszym: obejmuje też zdrowie, edukację, bezpieczeństwo, stan środowiska, relacje społeczne, czas wolny, prawa i swobody oraz subiektywne zadowolenie z życia.
+      **Poziom życia** dotyczy głównie warunków materialnych (dochody, mieszkanie, wyposażenie gospodarstwa domowego).
 
-      Mierniki: HDI, Better Life Index (OECD), World Happiness Report (od 2018 r. pierwsze miejsce zajmuje Finlandia), wskaźnik ubóstwa wielowymiarowego (MPI).
+      **Jakość życia** jest pojęciem szerszym: obejmuje też zdrowie, edukację, bezpieczeństwo, stan środowiska, relacje społeczne, czas wolny, prawa i swobody oraz subiektywne zadowolenie z życia.
+
+      Wysoki dochód średni (PKB per capita) nie oznacza więc wysokiej jakości życia wszystkich mieszkańców.
 
   - id: geo-rozw-012
     type: card
     cke: XXII.1R
     difficulty: 2
-    title: Przyczyny i skutki zróżnicowania jakości życia
+    title: Przyczyny zróżnicowania jakości życia
     body: |-
-      **Hipotezy o przyczynach**: poziom rozwoju gospodarczego, stabilność polityczna i praworządność, konflikty zbrojne, korupcja, warunki przyrodnicze (klimat, choroby tropikalne, klęski żywiołowe), dziedzictwo kolonialne, nierówności dochodowe.
+      Hipotezy o przyczynach różnic w jakości życia na świecie łączą czynniki:
+      - **gospodarcze**: poziom rozwoju, nierówności dochodowe,
+      - **polityczne**: stabilność, praworządność, korupcja, konflikty zbrojne,
+      - **przyrodnicze**: klimat, choroby tropikalne, klęski żywiołowe,
+      - **historyczne**: dziedzictwo kolonialne.
 
-      **Skutki**: migracje z regionów o niskiej jakości życia, drenaż mózgów, choroby i krótsze życie, napięcia i konflikty społeczne, utrwalanie się ubóstwa.
+      Zwykle działa kilka przyczyn naraz, więc wyjaśnienie jedną (np. tylko klimatem) jest niepełne.
 
   - id: geo-rozw-013
     type: mcq
     cke: XXII.1R
+    info: geo-rozw-011
     difficulty: 2
     question: Czym jakość życia różni się od poziomu życia?
     options:
@@ -158,6 +166,7 @@ items:
   - id: geo-rozw-014
     type: tf
     cke: XXII.1R
+    info: geo-rozw-011
     difficulty: 1
     statement: Wysoki PKB per capita oznacza, że wszyscy mieszkańcy danego państwa mają wysoką jakość życia.
     answer: false
@@ -166,6 +175,7 @@ items:
   - id: geo-rozw-015
     type: mcq
     cke: XXII.1R
+    info: geo-rozw-052
     difficulty: 1
     question: Która konsekwencja wynika bezpośrednio z dużych różnic jakości życia między regionami świata?
     options:
@@ -180,28 +190,24 @@ items:
     type: card
     cke: XXII.2R
     difficulty: 2
-    title: Zaspokojenie potrzeb żywieniowych
+    title: Niedożywienie, ukryty głód, otyłość
     body: |-
-      **Niedożywienie**: zbyt mała liczba kalorii. **Niewłaściwe odżywianie**: niedobór białka, witamin lub składników mineralnych (tzw. ukryty głód).
+      **Niedożywienie**: zbyt mała liczba kalorii w diecie.
 
-      Według FAO głodu chronicznego doświadczało ok. 700 mln ludzi (2023). Najwyższy odsetek głodujących jest w Afryce Subsaharyjskiej, a najwięcej osób w Azji Południowej.
+      **Ukryty głód**: niedobór witamin i składników mineralnych (np. żelaza, jodu, witaminy A) przy wystarczającej liczbie kalorii.
 
-      Przyczyny: ubóstwo, susze, konflikty, szybki przyrost ludności, straty żywności. W krajach bogatych problemem są nadwaga, otyłość i marnowanie żywności; niedożywienie i otyłość mogą występować w tym samym kraju.
+      W krajach bogatych problemem są nadwaga, otyłość i marnowanie żywności. Niedożywienie części ludności i otyłość innej części mogą występować w tym samym kraju (tzw. podwójne obciążenie złym odżywianiem), np. w państwach o średnich dochodach.
 
   - id: geo-rozw-017
     type: card
     cke: XXII.2R
     difficulty: 2
-    title: Zagrożenia życia i choroby
+    title: Choroby zakaźne w krajach biednych
     body: |-
-      - **malaria**: głównie Afryka Subsaharyjska, przenoszą ją komary widliszki; umierają głównie małe dzieci,
-      - **HIV/AIDS**: najwyższy odsetek zakażonych w Afryce Południowej (np. Eswatini, Lesotho, Botswana, RPA),
-      - **cholera i choroby biegunkowe**: brak czystej wody i kanalizacji,
-      - **gruźlica**, choroby zaniedbane, pandemie (COVID-19),
-      - **choroby cywilizacyjne** (układu krążenia, nowotwory, cukrzyca): główne przyczyny zgonów w krajach bogatych,
-      - degradacja środowiska: zanieczyszczenie powietrza w wielkich miastach, skażona woda.
-
-      Miernik ochrony zdrowia: **współczynnik umieralności niemowląt** (zgony dzieci do 1. roku życia na 1000 urodzeń żywych).
+      - **Malaria**: przenoszą ją komary widliszki; co roku zabija setki tysięcy osób, głównie małe dzieci w Afryce Subsaharyjskiej. Denga, też przenoszona przez komary, powoduje znacznie mniej zgonów.
+      - **HIV/AIDS**: najwyższy odsetek zakażonych dorosłych jest w Afryce Południowej (np. Eswatini, Lesotho, Botswana, RPA).
+      - **Cholera i choroby biegunkowe**: skutek braku czystej wody i kanalizacji.
+      - **Gruźlica**: choroba bakteryjna przenoszona drogą kropelkową, częsta w krajach biednych.
 
   - id: geo-rozw-018
     type: card
@@ -209,13 +215,14 @@ items:
     difficulty: 2
     title: Potrzeby edukacyjne
     body: |-
-      Najwięcej dzieci poza szkołą jest w Afryce Subsaharyjskiej. Bariery w dostępie do nauki: ubóstwo i praca dzieci, duże odległości do szkół, brak nauczycieli, konflikty zbrojne, wczesne małżeństwa i dyskryminacja dziewcząt (np. w Afganistanie od 2021 r. zakazano dziewczętom nauki powyżej szkoły podstawowej).
+      Najwięcej dzieci poza szkołą jest w Afryce Subsaharyjskiej. Bariery w dostępie do nauki: ubóstwo i praca dzieci, duże odległości do szkół, brak nauczycieli, konflikty zbrojne, wczesne małżeństwa i dyskryminacja dziewcząt (np. w Afganistanie od 2021 r. dziewczęta nie mogą uczyć się powyżej szóstej klasy).
 
       Skutki: niska alfabetyzacja, mało wykwalifikowanych pracowników, wysoka dzietność, utrwalanie ubóstwa.
 
   - id: geo-rozw-019
     type: mcq
     cke: XXII.2R
+    info: geo-rozw-054
     difficulty: 2
     question: Który wskaźnik najlepiej świadczy o poziomie opieki zdrowotnej nad matką i małym dzieckiem?
     options:
@@ -229,6 +236,7 @@ items:
   - id: geo-rozw-020
     type: mcq
     cke: XXII.2R
+    info: geo-rozw-017
     difficulty: 2
     question: Która choroba zakaźna przenoszona przez komary powoduje najwięcej zgonów w Afryce Subsaharyjskiej, zwłaszcza wśród małych dzieci?
     options:
@@ -237,19 +245,21 @@ items:
       - gruźlica
       - cholera
     answer: 0
-    explanation: 'Malaria zabija co roku setki tysięcy osób, w większości w Afryce. Denga też jest przenoszona przez komary, ale powoduje mniej zgonów i występuje głównie w Azji i Ameryce Łacińskiej. Gruźlica i cholera nie są przenoszone przez komary.'
+    explanation: 'Malaria zabija co roku setki tysięcy osób, w większości w Afryce. Denga też jest przenoszona przez komary, ale powoduje znacznie mniej zgonów. Gruźlica i cholera nie są przenoszone przez komary.'
 
   - id: geo-rozw-021
     type: tf
     cke: XXII.2R
+    info: geo-rozw-016
     difficulty: 2
     statement: Niedożywienie części ludności i otyłość innej części mogą występować jednocześnie w tym samym państwie.
     answer: true
-    explanation: 'To tzw. podwójne obciążenie złym odżywianiem, częste w krajach o średnich dochodach, np. w miastach Azji i Ameryki Łacińskiej.'
+    explanation: 'To tzw. podwójne obciążenie złym odżywianiem, częste w krajach o średnich dochodach.'
 
   - id: geo-rozw-022
     type: tf
     cke: XXII.2R
+    info: geo-rozw-017
     difficulty: 1
     statement: Najwyższy odsetek osób zakażonych wirusem HIV występuje w państwach Ameryki Łacińskiej.
     answer: false
@@ -258,6 +268,7 @@ items:
   - id: geo-rozw-023
     type: flashcard
     cke: XXII.2R
+    info: geo-rozw-016
     difficulty: 2
     front: Ukryty głód
     back: Niedobór witamin i składników mineralnych (np. żelaza, jodu, witaminy A) w diecie, która dostarcza wystarczająco dużo kalorii.
@@ -266,20 +277,19 @@ items:
     type: card
     cke: XXII.3R
     difficulty: 2
-    title: Jak ocenić poczucie bezpieczeństwa
+    title: Kryteria oceny poczucia bezpieczeństwa
     body: |-
-      Możliwe kryteria:
-      - przestępczość, np. liczba zabójstw na 100 tys. mieszkańców (najwyższa w Ameryce Łacińskiej i na Karaibach),
+      Bezpieczeństwo jest wielowymiarowe, więc ocena powinna łączyć kilka kryteriów:
+      - przestępczość, np. liczba zabójstw na 100 tys. mieszkańców (najwyższa w Ameryce Łacińskiej i na Karaibach, m.in. z powodu przestępczości zorganizowanej i handlu narkotykami; wielokrotnie niższa w Europie Zachodniej i Azji Wschodniej),
       - konflikty zbrojne i terroryzm,
       - zagrożenia naturalne (trzęsienia ziemi, cyklony, powodzie),
       - stabilność polityczna, praworządność, korupcja,
       - bezpieczeństwo socjalne i żywnościowe, bezpieczeństwo na drogach.
 
-      Zasady: używać wskaźników względnych (np. na 100 tys. mieszkańców), porównywać dane z tego samego roku i źródła, łączyć kilka kryteriów. Gotowym zestawieniem jest np. Global Peace Index (od 2008 r. na czele Islandia).
-
   - id: geo-rozw-025
     type: mcq
     cke: XXII.3R
+    info: geo-rozw-056
     difficulty: 2
     question: Uczeń porównuje przestępczość w państwach o bardzo różnej liczbie ludności. Którego miernika powinien użyć?
     options:
@@ -293,6 +303,7 @@ items:
   - id: geo-rozw-026
     type: mcq
     cke: XXII.3R
+    info: geo-rozw-024
     difficulty: 2
     question: W którym regionie świata wskaźnik zabójstw w przeliczeniu na liczbę mieszkańców jest najwyższy?
     options:
@@ -301,11 +312,12 @@ items:
       - w Azji Wschodniej
       - w Australii i Oceanii
     answer: 0
-    explanation: 'Wysoki poziom przemocy w części państw Ameryki Łacińskiej i Karaibów wiąże się m.in. z przestępczością zorganizowaną, handlem narkotykami i nierównościami. Europa Zachodnia i Azja Wschodnia mają wskaźniki wielokrotnie niższe.'
+    explanation: 'Wysoki poziom przemocy w części państw Ameryki Łacińskiej i Karaibów wiąże się m.in. z przestępczością zorganizowaną i handlem narkotykami. Europa Zachodnia i Azja Wschodnia mają wskaźniki wielokrotnie niższe.'
 
   - id: geo-rozw-027
     type: tf
     cke: XXII.3R
+    info: geo-rozw-024
     difficulty: 1
     statement: Do oceny poczucia bezpieczeństwa mieszkańców warto obok danych o przestępczości uwzględnić także np. zagrożenia naturalne, konflikty zbrojne i stabilność polityczną.
     answer: true
@@ -315,11 +327,11 @@ items:
     type: card
     cke: XXIII.1R
     difficulty: 1
-    title: Najbogatsze i najbiedniejsze państwa
+    title: Najbogatsze państwa i ich problemy
     body: |-
-      **Najbogatsze** (PKB per capita): np. Luksemburg, Szwajcaria, Norwegia, Irlandia, Singapur, Katar, USA. Ich problemy: starzenie się ludności, wysokie koszty pracy, imigracja, nierówności, wysoki dług publiczny (np. Japonia ponad 200% PKB).
+      Najwyższy PKB per capita mają m.in. Luksemburg, Szwajcaria, Norwegia, Irlandia, Singapur, Katar i USA.
 
-      **Najbiedniejsze**: głównie Afryka Subsaharyjska (np. Burundi, Republika Środkowoafrykańska, Sudan Południowy, Malawi, Niger, Somalia), w Azji Afganistan i Jemen, w Ameryce Haiti. Ich problemy: skrajne ubóstwo, głód, choroby, słaba edukacja, konflikty, zadłużenie zagraniczne.
+      Ich główne problemy społeczno-gospodarcze: starzenie się ludności i niedobór rąk do pracy, wysokie koszty pracy, integracja imigrantów, nierówności dochodowe, wysoki dług publiczny części z nich.
 
   - id: geo-rozw-029
     type: card
@@ -329,13 +341,12 @@ items:
     body: |-
       Państwa zadłużają się, by finansować import, inwestycje lub deficyt budżetowy. **Obsługa długu** (spłata rat i odsetek) pochłania dochody z eksportu i budżetu, przez co brakuje pieniędzy na zdrowie, edukację i inwestycje. Grozi **spirala zadłużenia**: nowe pożyczki na spłatę starych.
 
-      Przykłady kryzysów: Ameryka Łacińska w latach 80. XX w., Grecja od 2010 r.
-
-      **Inicjatywa HIPC** (1996, MFW i Bank Światowy): umorzenie części długów najbiedniejszych, silnie zadłużonych państw pod warunkiem reform.
+      Przykłady kryzysów: Ameryka Łacińska w latach 80. XX w., Grecja od 2010 r. Wysoki dług publiczny mają też państwa bogate, np. Japonia (ponad 200% PKB) i Włochy, ale łatwiej go obsługują, bo pożyczają taniej i często we własnej walucie.
 
   - id: geo-rozw-030
     type: mcq
     cke: XXIII.1R
+    info: geo-rozw-057
     difficulty: 1
     question: Które państwo jest najbiedniejszym państwem obu Ameryk?
     options:
@@ -349,14 +360,16 @@ items:
   - id: geo-rozw-031
     type: tf
     cke: XXIII.1R
+    info: geo-rozw-029
     difficulty: 3
     statement: Bardzo wysoki dług publiczny w stosunku do PKB występuje wyłącznie w państwach słabo rozwiniętych.
     answer: false
-    explanation: 'Wysoki dług mają też państwa bogate, np. Japonia (ponad 200% PKB), Włochy czy Grecja. Kraje bogate łatwiej jednak obsługują dług, bo pożyczają taniej i często we własnej walucie.'
+    explanation: 'Wysoki dług mają też państwa bogate, np. Japonia (ponad 200% PKB) czy Włochy. Kraje bogate łatwiej jednak obsługują dług, bo pożyczają taniej i często we własnej walucie.'
 
   - id: geo-rozw-032
     type: tf
     cke: XXIII.1R
+    info: geo-rozw-058
     difficulty: 2
     statement: Inicjatywa HIPC polegała na umorzeniu części długów najbiedniejszych, silnie zadłużonych państw, pod warunkiem przeprowadzenia reform.
     answer: true
@@ -369,16 +382,17 @@ items:
     title: Przyczyny dysproporcji w rozwoju
     body: |-
       - **przyrodnicze**: susze, choroby tropikalne, brak dostępu do morza, klęski żywiołowe,
-      - **historyczne**: kolonializm, handel niewolnikami, sztuczne granice,
+      - **historyczne**: kolonializm, handel niewolnikami, granice wytyczone w poprzek obszarów etnicznych,
       - **społeczne**: eksplozja demograficzna, niski poziom wykształcenia, konflikty etniczne,
       - **gospodarcze**: monokultura eksportowa, eksport surowców nieprzetworzonych, brak kapitału, niska wydajność, zadłużenie,
-      - **polityczne**: korupcja, niestabilność, wojny, dyktatury.
+      - **polityczne**: korupcja, niestabilność i przewroty wojskowe, wojny, dyktatury.
 
-      **Klątwa surowcowa**: bogactwo surowców może sprzyjać korupcji i konfliktom zamiast rozwojowi (np. DR Konga). Skutki dysproporcji: migracje, konflikty, głód, drenaż mózgów.
+      Skutki dysproporcji: migracje, konflikty, głód, drenaż mózgów.
 
   - id: geo-rozw-034
     type: pairs
     cke: XXIII.2R
+    info: geo-rozw-033
     difficulty: 3
     prompt: Dopasuj przyczynę zacofania gospodarczego do grupy przyczyn.
     pairs:
@@ -391,6 +405,7 @@ items:
   - id: geo-rozw-035
     type: tf
     cke: XXIII.2R
+    info: geo-rozw-059
     difficulty: 2
     statement: Posiadanie bogatych złóż surowców mineralnych w każdym przypadku przyspiesza rozwój gospodarczy państwa.
     answer: false
@@ -399,6 +414,7 @@ items:
   - id: geo-rozw-036
     type: mcq
     cke: XXIII.2R
+    info: geo-rozw-059
     difficulty: 3
     question: Dlaczego oparcie eksportu na jednym produkcie (np. kakao, kawie lub miedzi) czyni gospodarkę niestabilną?
     options:
@@ -413,17 +429,15 @@ items:
     type: card
     cke: XXIII.3R
     difficulty: 2
-    title: Działania na rzecz zmniejszania dysproporcji
+    title: Cele rozwojowe ONZ i pomoc rozwojowa
     body: |-
-      - **Cele Zrównoważonego Rozwoju ONZ** (Agenda 2030, przyjęta w 2015 r.; wcześniej Milenijne Cele Rozwoju na lata 2000–2015),
-      - **oficjalna pomoc rozwojowa**: ONZ zaleca 0,7% DNB państwa-darczyńcy, osiąga to tylko kilka państw (np. Norwegia, Szwecja, Luksemburg, Dania),
-      - umorzenia długów, mikrokredyty, sprawiedliwy handel, polityka spójności UE, pomoc humanitarna, transfer technologii.
-
-      Ocena: pomoc ratuje życie i buduje infrastrukturę, ale bywa marnowana przez korupcję, uzależnia od darczyńców, a **pomoc wiązana** służy też interesom dawcy. Trwały efekt dają inwestycje w edukację, zdrowie i sprawne instytucje.
+      - **Milenijne Cele Rozwoju** (2000–2015), a po nich **Cele Zrównoważonego Rozwoju** (Agenda 2030, przyjęta w 2015 r., 17 celów, m.in. likwidacja skrajnego ubóstwa i głodu).
+      - **Oficjalna pomoc rozwojowa**: ONZ zaleca, by bogate państwa przeznaczały na nią 0,7% DNB. Próg ten od lat osiąga tylko kilka państw (np. Norwegia, Szwecja, Luksemburg, Dania); średnia dla bogatych państw jest wyraźnie niższa.
 
   - id: geo-rozw-038
     type: mcq
     cke: XXIII.3R
+    info: geo-rozw-061
     difficulty: 3
     question: Co oznacza pomoc wiązana?
     options:
@@ -437,6 +451,7 @@ items:
   - id: geo-rozw-039
     type: tf
     cke: XXIII.3R
+    info: geo-rozw-037
     difficulty: 2
     statement: Zalecany przez ONZ poziom oficjalnej pomocy rozwojowej wynosi 0,7% DNB państwa-darczyńcy, ale większość bogatych państw go nie osiąga.
     answer: true
@@ -448,7 +463,7 @@ items:
     difficulty: 2
     title: Korporacje transnarodowe
     body: |-
-      **Korporacja transnarodowa** ma siedzibę w jednym państwie (macierzystym) i filie w wielu innych. Rozwija się przez **bezpośrednie inwestycje zagraniczne**, przenoszenie produkcji (offshoring) i zlecanie zadań innym firmom (outsourcing), tworząc globalne łańcuchy dostaw.
+      **Korporacja transnarodowa** ma siedzibę w jednym państwie (macierzystym) i filie w wielu innych. Rozwija się przez **bezpośrednie inwestycje zagraniczne** (BIZ), czyli obejmowanie trwałej kontroli nad przedsiębiorstwem za granicą (budowa zakładu od podstaw albo zakup znaczącego udziału w istniejącej firmie). Przenosi produkcję (offshoring) i zleca zadania innym firmom (outsourcing), tworząc globalne łańcuchy dostaw.
 
       Przykłady: Walmart, Amazon, Apple, Toyota, Volkswagen, Samsung, Shell. Przychody największych korporacji przewyższają PKB wielu państw.
 
@@ -456,15 +471,19 @@ items:
     type: card
     cke: XXIII.4R
     difficulty: 2
-    title: Wpływ korporacji na państwa i regiony
+    title: Korzyści z korporacji dla państwa przyjmującego
     body: |-
-      **Pozytywny**: kapitał i miejsca pracy, transfer technologii i wiedzy o zarządzaniu, podatki, rozwój lokalnych dostawców, wzrost eksportu.
-
-      **Negatywny**: transfer zysków do kraju macierzystego i rajów podatkowych, wypieranie lokalnych firm, wykorzystywanie taniej siły roboczej, presja na obniżanie podatków i standardów (**wyścig na dno**), szkody w środowisku (np. wycieki ropy w delcie Nigru), wpływ na politykę, uzależnienie gospodarki od decyzji zapadających za granicą.
+      Inwestycje korporacji transnarodowych przynoszą państwu przyjmującemu:
+      - kapitał i nowe miejsca pracy,
+      - transfer nowoczesnych technologii i wiedzy o zarządzaniu (uczą się pracownicy i lokalni dostawcy),
+      - wpływy z podatków,
+      - rozwój lokalnych dostawców i usług,
+      - wzrost eksportu.
 
   - id: geo-rozw-042
     type: mcq
     cke: XXIII.4R
+    info: geo-rozw-041
     difficulty: 1
     question: Który skutek działalności korporacji transnarodowej jest korzystny dla państwa przyjmującego inwestycję?
     options:
@@ -478,6 +497,7 @@ items:
   - id: geo-rozw-043
     type: tf
     cke: XXIII.4R
+    info: geo-rozw-062
     difficulty: 2
     statement: Korporacje transnarodowe mogą zmniejszać podatki płacone w państwie działalności, przenosząc zyski do rajów podatkowych.
     answer: true
@@ -486,6 +506,7 @@ items:
   - id: geo-rozw-044
     type: flashcard
     cke: XXIII.4R
+    info: geo-rozw-040
     difficulty: 2
     front: Bezpośrednie inwestycje zagraniczne (BIZ)
     back: Inwestycje, w których inwestor z zagranicy obejmuje trwałą kontrolę nad przedsiębiorstwem w innym kraju, budując zakład od podstaw lub kupując znaczący udział w istniejącej firmie.
@@ -493,6 +514,7 @@ items:
   - id: geo-rozw-045
     type: mcq
     cke: XXIII.4R
+    info: geo-rozw-062
     difficulty: 3
     question: Co oznacza określenie „wyścig na dno” w kontekście korporacji transnarodowych?
     options:
@@ -506,6 +528,7 @@ items:
   - id: geo-rozw-046
     type: cloze
     cke: VII.4
+    info: geo-rozw-002
     difficulty: 1
     text: 'Wskaźnik rozwoju społecznego, łączący długość życia, edukację i dochód, oznacza się skrótem [[HDI]].'
     explanation: 'Publikuje go Program Narodów Zjednoczonych ds. Rozwoju (UNDP).'
@@ -513,6 +536,344 @@ items:
   - id: geo-rozw-047
     type: cloze
     cke: XXIII.4R
+    info: geo-rozw-040
     difficulty: 2
     text: 'Inwestycja, w której zagraniczny inwestor obejmuje trwałą kontrolę nad przedsiębiorstwem, to bezpośrednia inwestycja [[zagraniczna]].'
     explanation: 'Skrót: BIZ.'
+
+  - id: geo-rozw-048
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: DNB i ograniczenia PKB
+    body: |-
+      **DNB** (dochód narodowy brutto) to PKB powiększony o dochody rezydentów uzyskane za granicą i pomniejszony o dochody wywiezione za granicę przez cudzoziemców (np. zyski zagranicznych firm). W kraju, z którego zagraniczne korporacje wywożą duże zyski (np. Irlandia), DNB jest wyraźnie niższy od PKB. Według DNB per capita Bank Światowy dzieli państwa na grupy dochodowe.
+
+      Ograniczenia PKB per capita: to średnia, więc nie pokazuje rozkładu dochodów między mieszkańców; pomija szarą strefę, pracę w domu i stan środowiska.
+
+  - id: geo-rozw-049
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Zróżnicowanie HDI na świecie
+    body: |-
+      Kategorie HDI: **bardzo wysoki** (od 0,800), wysoki, średni i **niski** (poniżej 0,550).
+
+      Najwyższy HDI mają państwa Europy Północnej i Zachodniej: Islandia (pierwsze miejsce w raportach z 2025 i 2026 r.), pozostałe państwa nordyckie, Szwajcaria. Polska należy do grupy o bardzo wysokim HDI.
+
+      Najniższy mają państwa Afryki Subsaharyjskiej, np. Sudan Południowy, Somalia, Republika Środkowoafrykańska, Czad, Niger.
+
+  - id: geo-rozw-050
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Struktura PKB Polski na tle innych krajów
+    body: |-
+      W Polsce (lata 2020.) usługi tworzą ok. 65% wartości dodanej, przemysł z budownictwem ok. 30%, rolnictwo ok. 2–3%.
+
+      Udział przemysłu jest wyższy niż we Francji czy w Wielkiej Brytanii, a usług niższy, co jest typowe dla kraju, który niedawno przeszedł transformację i ma wiele zakładów produkcyjnych.
+
+      W rolnictwie pracuje ok. 8% zatrudnionych, czyli znacznie więcej, niż wynosi jego udział w PKB: świadczy to o niskiej wydajności pracy, m.in. z powodu rozdrobnienia gospodarstw.
+
+  - id: geo-rozw-051
+    type: card
+    cke: XXII.1R
+    difficulty: 2
+    title: Mierniki jakości życia
+    body: |-
+      - **HDI** (UNDP): zdrowie, edukacja, dochód.
+      - **Better Life Index** (OECD): m.in. mieszkanie, praca, środowisko, bezpieczeństwo, równowaga między pracą a życiem prywatnym.
+      - **World Happiness Report**: opiera się na ankietach, w których ludzie oceniają zadowolenie ze swojego życia; od 2018 r. pierwsze miejsce zajmuje Finlandia.
+      - **Wskaźnik ubóstwa wielowymiarowego (MPI)**: braki w zdrowiu, edukacji i warunkach życia (np. dostęp do wody, elektryczności).
+
+  - id: geo-rozw-052
+    type: card
+    cke: XXII.1R
+    difficulty: 2
+    title: Skutki zróżnicowania jakości życia
+    body: |-
+      Duże różnice jakości życia między regionami świata powodują:
+      - migracje z krajów biednych i niestabilnych do bogatych,
+      - drenaż mózgów, czyli wyjazdy wykształconych specjalistów,
+      - choroby i krótsze życie w regionach biednych,
+      - napięcia i konflikty społeczne,
+      - utrwalanie się ubóstwa z pokolenia na pokolenie.
+
+  - id: geo-rozw-053
+    type: card
+    cke: XXII.2R
+    difficulty: 2
+    title: Głód na świecie
+    body: |-
+      Według FAO głodu chronicznego doświadczało ok. 645 mln ludzi (2025 r.), czyli ok. 8% ludności świata.
+
+      **Najwyższy odsetek** głodujących jest w Afryce (ok. 20% mieszkańców). W latach 2010–2025 liczba głodujących w Afryce wzrosła, a w Azji spadła; w 2025 r. Afryka po raz pierwszy wyprzedziła Azję także pod względem liczby głodujących.
+
+      Przyczyny: ubóstwo, susze i inne klęski, konflikty zbrojne, szybki przyrost ludności, straty żywności.
+
+  - id: geo-rozw-054
+    type: card
+    cke: XXII.2R
+    difficulty: 2
+    title: Umieralność niemowląt jako miernik ochrony zdrowia
+    body: |-
+      **Współczynnik umieralności niemowląt**: liczba zgonów dzieci do 1. roku życia na 1000 urodzeń żywych.
+
+      Zależy w dużej mierze od opieki medycznej nad matką i dzieckiem, higieny, dostępu do czystej wody i odżywiania, dlatego dobrze mierzy poziom ochrony zdrowia. Ogólny współczynnik zgonów nadaje się do tego gorzej, bo silnie zależy od struktury wieku ludności (w starych społeczeństwach jest wysoki mimo dobrej opieki).
+
+  - id: geo-rozw-055
+    type: card
+    cke: XXII.2R
+    difficulty: 2
+    title: Choroby cywilizacyjne i zagrożenia ze strony środowiska
+    body: |-
+      W krajach wysoko rozwiniętych główne przyczyny zgonów to **choroby cywilizacyjne**: choroby układu krążenia, nowotwory, cukrzyca. Sprzyjają im starzenie się ludności, mała aktywność fizyczna, zła dieta, palenie tytoniu.
+
+      Degradacja środowiska też zagraża życiu: zanieczyszczenie powietrza (według WHO ok. 7 mln przedwczesnych zgonów rocznie), skażona woda, a także pandemie, np. COVID-19.
+
+  - id: geo-rozw-056
+    type: card
+    cke: XXII.3R
+    difficulty: 2
+    title: Jak porównywać bezpieczeństwo państw
+    body: |-
+      Zasady samodzielnej oceny:
+      - używać **wskaźników względnych** (np. zabójstwa na 100 tys. mieszkańców), a nie liczb bezwzględnych, które zawsze są większe w krajach ludnych,
+      - porównywać dane z tego samego roku i źródła,
+      - łączyć kilka kryteriów.
+
+      Gotowym zestawieniem jest np. **Global Peace Index**, w którym od 2008 r. pierwsze miejsce zajmuje Islandia.
+
+  - id: geo-rozw-057
+    type: card
+    cke: XXIII.1R
+    difficulty: 1
+    title: Najbiedniejsze państwa i ich problemy
+    body: |-
+      Najniższy PKB per capita mają głównie państwa Afryki Subsaharyjskiej (np. Burundi, Republika Środkowoafrykańska, Sudan Południowy, Malawi, Niger, Somalia). W Azji bardzo biedne są Afganistan i Jemen, a najbiedniejszym państwem obu Ameryk jest **Haiti** (niestabilność polityczna, przemoc gangów, katastrofy naturalne).
+
+      Główne problemy: skrajne ubóstwo, głód, choroby, słaba edukacja, konflikty zbrojne, zadłużenie zagraniczne.
+
+  - id: geo-rozw-058
+    type: card
+    cke: XXIII.1R
+    difficulty: 2
+    title: Inicjatywa HIPC
+    body: |-
+      **HIPC** (ang. Heavily Indebted Poor Countries) to program MFW i Banku Światowego z 1996 r. Polegał na umorzeniu części długów najbiedniejszych, silnie zadłużonych państw, pod warunkiem przeprowadzenia reform. Objął głównie państwa Afryki Subsaharyjskiej, a zaoszczędzone środki miały trafić m.in. na zdrowie i edukację.
+
+  - id: geo-rozw-059
+    type: card
+    cke: XXIII.2R
+    difficulty: 2
+    title: Klątwa surowcowa i monokultura eksportowa
+    body: |-
+      **Monokultura eksportowa**: dochody z eksportu zależą od jednego produktu (np. kakao, kawy, miedzi). Spadek jego ceny na rynkach światowych od razu obniża dochody państwa i mieszkańców.
+
+      **Klątwa surowcowa**: bogactwo surowców przy słabych instytucjach sprzyja korupcji, konfliktom o złoża i zaniedbaniu innych działów gospodarki zamiast rozwojowi (np. DR Konga). Złoża same w sobie nie gwarantują więc rozwoju.
+
+  - id: geo-rozw-060
+    type: card
+    cke: XXIII.3R
+    difficulty: 2
+    title: Formy wyrównywania szans rozwojowych
+    body: |-
+      - **umorzenia długów** (np. inicjatywa HIPC),
+      - **mikrokredyty**: małe pożyczki dla ubogich bez zabezpieczenia, często dla kobiet zakładających drobną działalność; pionierem był Grameen Bank w Bangladeszu (Muhammad Yunus, Pokojowa Nagroda Nobla 2006),
+      - **sprawiedliwy handel**,
+      - **polityka spójności UE** (wyrównywanie różnic między regionami Unii),
+      - **pomoc humanitarna** w czasie klęsk i wojen,
+      - transfer technologii.
+
+  - id: geo-rozw-061
+    type: card
+    cke: XXIII.3R
+    difficulty: 3
+    title: Ocena pomocy rozwojowej
+    body: |-
+      Zalety: pomoc ratuje życie, finansuje szczepienia, szkoły i infrastrukturę.
+
+      Wady: bywa marnowana przez korupcję, uzależnia od darczyńców, a **pomoc wiązana** (udzielana pod warunkiem zakupu towarów lub usług w państwie darczyńcy) zwraca część pieniędzy firmom dawcy i bywa droższa dla odbiorcy niż zakupy na wolnym rynku.
+
+      Najtrwalszy efekt dają inwestycje w edukację, zdrowie i sprawne instytucje.
+
+  - id: geo-rozw-062
+    type: card
+    cke: XXIII.4R
+    difficulty: 2
+    title: Zagrożenia związane z korporacjami
+    body: |-
+      - **transfer zysków** do kraju macierzystego i do rajów podatkowych (np. przez ceny transferowe między spółkami jednej grupy); państwa odpowiadają m.in. minimalnym podatkiem od dużych korporacji,
+      - wypieranie lokalnych firm,
+      - wykorzystywanie taniej siły roboczej,
+      - **wyścig na dno**: państwa konkurują o inwestycje, obniżając podatki oraz standardy pracy i ochrony środowiska,
+      - szkody w środowisku (np. wycieki ropy w delcie Nigru),
+      - uzależnienie gospodarki od decyzji zapadających za granicą.
+
+  - id: geo-rozw-063
+    type: mcq
+    cke: VII.4
+    info: geo-rozw-048
+    difficulty: 3
+    question: W którym przypadku dochód narodowy brutto (DNB) państwa jest wyraźnie niższy od jego PKB?
+    options:
+      - gdy zagraniczne korporacje wywożą z tego kraju duże zyski
+      - gdy wielu obywateli pracuje za granicą i przesyła dochody do kraju
+      - gdy ceny w kraju są niższe niż w państwach sąsiednich
+      - gdy duża część PKB powstaje w sektorze usług
+    answer: 0
+    explanation: 'DNB odejmuje od PKB dochody wywiezione przez cudzoziemców, np. zyski zagranicznych firm (przykład: Irlandia). Dochody obywateli zza granicy podnoszą DNB, a poziom cen i struktura PKB nie decydują o różnicy między PKB a DNB.'
+
+  - id: geo-rozw-064
+    type: tf
+    cke: VII.4
+    info: geo-rozw-049
+    difficulty: 1
+    statement: Polska należy do grupy państw o bardzo wysokim wskaźniku rozwoju społecznego (HDI).
+    answer: true
+    explanation: 'HDI Polski przekracza 0,800, czyli próg poziomu bardzo wysokiego.'
+
+  - id: geo-rozw-065
+    type: mcq
+    cke: VII.4
+    info: geo-rozw-049
+    difficulty: 1
+    question: W którym regionie świata skupia się najwięcej państw o niskim HDI?
+    options:
+      - w Afryce Subsaharyjskiej
+      - w Ameryce Południowej
+      - w Azji Południowo-Wschodniej
+      - w Europie Wschodniej
+    answer: 0
+    explanation: 'Najniższy HDI mają m.in. Sudan Południowy, Somalia, Republika Środkowoafrykańska, Czad i Niger. Państwa Ameryki Południowej, Azji Południowo-Wschodniej i Europy Wschodniej mają zwykle HDI średni, wysoki lub bardzo wysoki.'
+
+  - id: geo-rozw-066
+    type: tf
+    cke: VII.5
+    info: geo-rozw-050
+    difficulty: 2
+    statement: Udział przemysłu w tworzeniu PKB jest w Polsce wyższy niż we Francji.
+    answer: true
+    explanation: 'W Polsce przemysł z budownictwem tworzy ok. 30% wartości dodanej, a we Francji wyraźnie mniej, bo tam przeważają usługi (ok. 80%).'
+
+  - id: geo-rozw-067
+    type: mcq
+    cke: XXII.1R
+    info: geo-rozw-051
+    difficulty: 2
+    question: Który miernik jakości życia opiera się przede wszystkim na ankietach, w których ludzie sami oceniają zadowolenie ze swojego życia?
+    options:
+      - World Happiness Report
+      - wskaźnik rozwoju społecznego (HDI)
+      - wskaźnik ubóstwa wielowymiarowego (MPI)
+      - PKB per capita według PSN
+    answer: 0
+    explanation: 'World Happiness Report mierzy subiektywne zadowolenie z życia. HDI i PKB per capita opierają się na danych statystycznych, a MPI na brakach w zdrowiu, edukacji i warunkach życia.'
+
+  - id: geo-rozw-068
+    type: tf
+    cke: XXII.1R
+    info: geo-rozw-012
+    difficulty: 2
+    statement: Niska jakość życia w państwach Afryki Subsaharyjskiej wynika wyłącznie z niekorzystnych warunków przyrodniczych.
+    answer: false
+    explanation: 'Obok przyczyn przyrodniczych (klimat, choroby tropikalne) działają polityczne (konflikty, korupcja), gospodarcze i historyczne (dziedzictwo kolonialne).'
+
+  - id: geo-rozw-069
+    type: mcq
+    cke: XXII.2R
+    info: geo-rozw-053
+    difficulty: 3
+    question: Jak zmieniała się liczba głodujących w Afryce i w Azji w latach 2010–2025 według FAO?
+    options:
+      - w Afryce wzrosła, a w Azji spadła
+      - w Afryce spadła, a w Azji wzrosła
+      - na obu kontynentach wzrosła
+      - na obu kontynentach spadła
+    answer: 0
+    explanation: 'W Azji głód systematycznie się zmniejsza, a w Afryce liczba głodujących rośnie; w 2025 r. Afryka po raz pierwszy wyprzedziła Azję także pod względem liczby głodujących. Odsetek głodujących jest w Afryce najwyższy na świecie.'
+
+  - id: geo-rozw-070
+    type: mcq
+    cke: XXII.2R
+    info: geo-rozw-018
+    difficulty: 1
+    question: W którym regionie świata jest najwięcej dzieci w wieku szkolnym, które nie chodzą do szkoły?
+    options:
+      - w Afryce Subsaharyjskiej
+      - w Azji Wschodniej
+      - w Ameryce Łacińskiej
+      - w Europie Wschodniej
+    answer: 0
+    explanation: 'W Afryce Subsaharyjskiej nauce przeszkadzają ubóstwo i praca dzieci, odległości do szkół, brak nauczycieli, konflikty i wczesne małżeństwa.'
+
+  - id: geo-rozw-071
+    type: tf
+    cke: XXII.2R
+    info: geo-rozw-018
+    difficulty: 2
+    statement: Słaby dostęp do edukacji, zwłaszcza dziewcząt, sprzyja utrzymywaniu się wysokiej dzietności i ubóstwa.
+    answer: true
+    explanation: 'Niski poziom wykształcenia oznacza mało wykwalifikowanych pracowników i wysoką dzietność, co utrwala ubóstwo.'
+
+  - id: geo-rozw-072
+    type: tf
+    cke: XXII.2R
+    info: geo-rozw-055
+    difficulty: 1
+    statement: W krajach wysoko rozwiniętych główną przyczyną zgonów są choroby zakaźne, np. gruźlica i cholera.
+    answer: false
+    explanation: 'W krajach bogatych przeważają choroby cywilizacyjne: choroby układu krążenia, nowotwory i cukrzyca. Choroby zakaźne są główną przyczyną zgonów w krajach biednych.'
+
+  - id: geo-rozw-073
+    type: mcq
+    cke: XXIII.1R
+    info: geo-rozw-028
+    difficulty: 2
+    question: Który problem społeczno-gospodarczy jest typowy dla najbogatszych państw świata?
+    options:
+      - starzenie się ludności i niedobór rąk do pracy
+      - eksplozja demograficzna i bardzo wysoka dzietność
+      - powszechne niedożywienie i choroby tropikalne
+      - niski odsetek dzieci uczęszczających do szkół
+    answer: 0
+    explanation: 'Bogate państwa, np. Szwajcaria, Norwegia czy Luksemburg, zmagają się ze starzeniem się ludności, wysokimi kosztami pracy i integracją imigrantów. Pozostałe problemy dotyczą głównie państw najbiedniejszych.'
+
+  - id: geo-rozw-074
+    type: mcq
+    cke: XXIII.1R
+    info: geo-rozw-029
+    difficulty: 2
+    question: Dlaczego wysokie zadłużenie zagraniczne hamuje rozwój biednego państwa?
+    options:
+      - spłata rat i odsetek pochłania pieniądze, których brakuje na zdrowie, edukację i inwestycje
+      - zadłużone państwo nie może prowadzić handlu zagranicznego
+      - pożyczki zawsze trzeba spłacać towarami zamiast pieniędzmi
+      - dług automatycznie obniża liczbę ludności w wieku produkcyjnym
+    answer: 0
+    explanation: 'Obsługa długu zabiera dochody z eksportu i budżetu, a nowe pożyczki na spłatę starych grożą spiralą zadłużenia.'
+
+  - id: geo-rozw-075
+    type: cloze
+    cke: XXIII.3R
+    info: geo-rozw-037
+    difficulty: 2
+    text: 'Agenda 2030, przyjęta przez ONZ w 2015 r., zawiera [[17]] Celów Zrównoważonego Rozwoju.'
+    explanation: 'Zastąpiły one Milenijne Cele Rozwoju z lat 2000–2015.'
+
+  - id: geo-rozw-076
+    type: flashcard
+    cke: XXIII.3R
+    info: geo-rozw-060
+    difficulty: 2
+    front: Mikrokredyt
+    back: Mała pożyczka dla ubogich osób bez zabezpieczenia, np. na założenie drobnej działalności; pionierem był Grameen Bank w Bangladeszu (Muhammad Yunus).
+
+  - id: geo-rozw-077
+    type: tf
+    cke: XXIII.3R
+    info: geo-rozw-060
+    difficulty: 2
+    statement: Mikrokredyty to duże pożyczki udzielane rządom najbiedniejszych państw na budowę infrastruktury.
+    answer: false
+    explanation: 'Mikrokredyty to małe pożyczki dla ubogich osób bez zabezpieczenia, np. na drobną działalność. Duże pożyczki dla rządów udzielają m.in. Bank Światowy i MFW.'

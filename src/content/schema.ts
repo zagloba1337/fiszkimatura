@@ -25,6 +25,11 @@ const base = {
   /** draft = wygenerowane, czeka na sprawdzenie; verified = zatwierdzone przez człowieka */
   status: z.enum(['draft', 'verified']).default('draft'),
   tags: z.array(z.string()).default([]),
+  /**
+   * Id karty (type: card) z „informacją”, którą sprawdza to pytanie. Niewidoczne dla użytkownika:
+   * algorytm na tej podstawie ocenia, które informacje już umiesz, a które trzeba powtórzyć.
+   */
+  info: idSchema.optional(),
 };
 
 /** Krótka karta z teorią — „ekran” w feedzie. */

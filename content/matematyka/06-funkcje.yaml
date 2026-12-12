@@ -11,9 +11,9 @@ items:
     difficulty: 1
     title: Funkcja
     body: |-
-      Funkcja przyporządkowuje każdemu elementowi dziedziny **dokładnie jeden** element zbioru wartości.
+      Funkcja przyporządkowuje każdemu elementowi dziedziny **dokładnie jeden** element zbioru wartości. Można ją zadać opisem słownym, tabelą, wykresem albo wzorem, także różnymi wzorami w różnych przedziałach.
 
-      Miejsce zerowe to argument $x$, dla którego $f(x) = 0$, czyli liczba na osi $Ox$, a nie punkt.
+      Na wykresie: każda prosta pionowa przecina wykres funkcji co najwyżej raz. Dlatego np. okrąg nie jest wykresem funkcji $y = f(x)$, a przyporządkowanie „$y$ takie, że $y^2 = x$” nie jest funkcją (dla $x > 0$ są dwa takie $y$).
 
   - id: mat-funk-002
     type: card
@@ -77,13 +77,14 @@ items:
     difficulty: 2
     title: 'Funkcja $f(x) = \frac{a}{x}$'
     body: |-
-      Dla $a \neq 0$: dziedzina $\mathbb{R} \setminus \{0\}$, wykresem jest hiperbola. Opisuje wielkości odwrotnie proporcjonalne: $x \cdot y = a$.
+      Dla $a \neq 0$: dziedzina $\mathbb{R} \setminus \{0\}$, wykresem jest hiperbola. Opisuje wielkości odwrotnie proporcjonalne: $x \cdot y = a$, więc gdy $x$ rośnie $k$ razy, $y$ maleje $k$ razy.
 
       Dla $a > 0$ funkcja jest malejąca w przedziale $(-\infty, 0)$ i osobno w przedziale $(0, +\infty)$, ale **nie** w całej dziedzinie.
 
   - id: mat-funk-008
     type: mcq
     cke: V.12
+    info: mat-funk-004
     difficulty: 1
     question: 'Wykres funkcji $y = f(x + 3)$ powstaje z wykresu $y = f(x)$ przez przesunięcie:'
     options:
@@ -97,6 +98,7 @@ items:
   - id: mat-funk-009
     type: mcq
     cke: V.1R
+    info: mat-funk-005
     difficulty: 2
     question: 'Wykres funkcji $y = f(-x)$ jest symetryczny do wykresu $y = f(x)$ względem:'
     options:
@@ -110,6 +112,7 @@ items:
   - id: mat-funk-010
     type: mcq
     cke: V.3R
+    info: mat-funk-002
     difficulty: 2
     question: 'Funkcja $f$ jest rosnąca w przedziale $I$, gdy dla dowolnych $x_1, x_2 \in I$:'
     options:
@@ -123,6 +126,7 @@ items:
   - id: mat-funk-011
     type: mcq
     cke: V.2R
+    info: mat-funk-006
     difficulty: 2
     question: 'Dla $f(x) = x^2$ i $g(x) = x + 1$ złożenie $(f \circ g)(x)$ jest równe:'
     options:
@@ -136,6 +140,7 @@ items:
   - id: mat-funk-012
     type: mcq
     cke: V.2R
+    info: mat-funk-006
     difficulty: 3
     question: 'Dziedziną funkcji $h(x) = f(g(x))$, gdzie $f(x) = \sqrt{x}$ i $g(x) = x - 2$, jest:'
     options:
@@ -149,6 +154,7 @@ items:
   - id: mat-funk-013
     type: tf
     cke: V.13
+    info: mat-funk-007
     difficulty: 2
     statement: 'Funkcja $f(x) = \frac{1}{x}$ jest malejąca w całej swojej dziedzinie.'
     answer: false
@@ -157,6 +163,7 @@ items:
   - id: mat-funk-014
     type: tf
     cke: V.2R
+    info: mat-funk-006
     difficulty: 2
     statement: 'Dla dowolnych funkcji $f$ i $g$ zachodzi $f \circ g = g \circ f$.'
     answer: false
@@ -165,6 +172,7 @@ items:
   - id: mat-funk-015
     type: tf
     cke: V.3R
+    info: mat-funk-003
     difficulty: 3
     statement: 'Aby udowodnić, że funkcja jest rosnąca w przedziale, wystarczy sprawdzić, że $f(1) < f(2) < f(3)$.'
     answer: false
@@ -173,6 +181,7 @@ items:
   - id: mat-funk-016
     type: flashcard
     cke: V.12
+    info: mat-funk-004
     difficulty: 1
     front: 'Wektor przesunięcia wykresu $y = f(x - a) + b$ względem $y = f(x)$'
     back: '$[a, b]$, czyli o $a$ w poziomie i o $b$ w pionie.'
@@ -180,6 +189,7 @@ items:
   - id: mat-funk-017
     type: flashcard
     cke: V.2R
+    info: mat-funk-006
     difficulty: 2
     front: 'Dziedzina złożenia $f \circ g$'
     back: 'Zbiór tych $x \in D_g$, dla których $g(x) \in D_f$.'
@@ -187,17 +197,17 @@ items:
   - id: mat-funk-018
     type: cloze
     cke: V.1R
+    info: mat-funk-005
     difficulty: 2
     text: 'Wykres funkcji $y = -f(x)$ jest symetryczny do wykresu $y = f(x)$ względem osi [[Ox|x|OX]].'
 
   - id: mat-funk-019
     type: pairs
     cke: V.1R
+    info: mat-funk-005
     difficulty: 2
-    prompt: 'Dopasuj funkcję do przekształcenia, które daje jej wykres z wykresu $y = f(x)$'
+    prompt: 'Dopasuj funkcję do symetrii, która daje jej wykres z wykresu $y = f(x)$'
     pairs:
-      - ['$y = f(x) + 3$', 'przesunięcie o 3 w górę']
-      - ['$y = f(x + 3)$', 'przesunięcie o 3 w lewo']
       - ['$y = -f(x)$', 'symetria względem osi $Ox$']
       - ['$y = f(-x)$', 'symetria względem osi $Oy$']
       - ['$y = -f(-x)$', 'symetria względem początku układu']
@@ -205,6 +215,7 @@ items:
   - id: mat-funk-020
     type: tf
     cke: V.3R
+    info: mat-funk-003
     difficulty: 2
     statement: 'Funkcja $f(x) = \frac{x-1}{x+2}$ jest rosnąca w przedziale $(-\infty, -2)$.'
     answer: true
@@ -213,7 +224,118 @@ items:
   - id: mat-funk-021
     type: tf
     cke: V.1
+    info: mat-funk-022
     difficulty: 1
     statement: 'Miejscem zerowym funkcji $f(x) = x - 2$ jest punkt $(2, 0)$.'
     answer: false
     explanation: 'Miejsce zerowe to argument, czyli liczba $2$. Punkt $(2, 0)$ to punkt przecięcia wykresu z osią $Ox$.'
+
+  - id: mat-funk-022
+    type: card
+    cke: V.4
+    difficulty: 1
+    title: Miejsce zerowe
+    body: |-
+      Miejsce zerowe funkcji $f$ to argument $x$ z dziedziny, dla którego $f(x) = 0$. Jest to **liczba** na osi $Ox$, a nie punkt.
+
+      Punkt $(x_0, 0)$, gdzie $x_0$ jest miejscem zerowym, to punkt przecięcia (albo styczności) wykresu z osią $Ox$.
+
+  - id: mat-funk-023
+    type: card
+    cke: V.4
+    difficulty: 1
+    title: Odczytywanie własności z wykresu
+    body: |-
+      - dziedzina: rzut wykresu na oś $Ox$ (wszystkie pierwsze współrzędne punktów wykresu),
+      - zbiór wartości: rzut wykresu na oś $Oy$ (wszystkie drugie współrzędne),
+      - rozwiązania $f(x) > c$: te $x$, dla których wykres leży powyżej prostej $y = c$.
+
+      Największa i najmniejsza wartość w przedziale domkniętym mogą być osiągnięte na końcach przedziału, a nie tylko w „górce” lub „dołku” wykresu.
+
+  - id: mat-funk-024
+    type: card
+    cke: V.5
+    difficulty: 1
+    title: 'Współczynniki funkcji liniowej $f(x) = ax + b$'
+    body: |-
+      $a$ to zmiana wartości funkcji, gdy argument wzrośnie o 1: dla $a > 0$ funkcja jest rosnąca, dla $a < 0$ malejąca, dla $a = 0$ stała. W zastosowaniach $a$ to stałe tempo zmiany, np. cena za 1 km.
+
+      $b = f(0)$: wykres przecina oś $Oy$ w punkcie $(0, b)$. W zastosowaniach $b$ to wartość początkowa, np. opłata stała.
+
+  - id: mat-funk-025
+    type: mcq
+    cke: V.1
+    info: mat-funk-001
+    difficulty: 2
+    question: 'Które przyporządkowanie NIE jest funkcją (określoną dla $x \ge 0$)?'
+    options:
+      - 'liczbie $x$ przyporządkowujemy każdą liczbę $y$, dla której $y^2 = x$'
+      - 'liczbie $x$ przyporządkowujemy liczbę $y = \sqrt{x}$'
+      - 'liczbie $x$ przyporządkowujemy liczbę $y = -x^2$'
+      - 'liczbie $x$ przyporządkowujemy liczbę $y = |x - 1|$'
+    answer: 0
+    explanation: 'Dla $x > 0$ są dwie liczby o kwadracie $x$, np. dla $x = 4$: $2$ i $-2$. Funkcja musi przyporządkować dokładnie jedną wartość; $\sqrt{x}$ wybiera tylko nieujemną.'
+
+  - id: mat-funk-026
+    type: tf
+    cke: V.1
+    info: mat-funk-001
+    difficulty: 1
+    statement: 'Okrąg $x^2 + y^2 = 1$ jest wykresem pewnej funkcji $y = f(x)$.'
+    answer: false
+    explanation: 'Prosta pionowa $x = 0$ przecina okrąg w dwóch punktach $(0, 1)$ i $(0, -1)$, więc liczbie 0 odpowiadałyby dwie wartości.'
+
+  - id: mat-funk-027
+    type: tf
+    cke: V.13
+    info: mat-funk-007
+    difficulty: 1
+    statement: 'Jeśli wielkości $x$ i $y$ są odwrotnie proporcjonalne, to trzykrotne zwiększenie $x$ powoduje trzykrotne zmniejszenie $y$.'
+    answer: true
+    explanation: 'Iloczyn $x \cdot y = a$ jest stały, więc gdy $x$ rośnie 3 razy, $y$ musi zmaleć 3 razy.'
+
+  - id: mat-funk-028
+    type: mcq
+    cke: V.4
+    info: mat-funk-023
+    difficulty: 1
+    question: Jak odczytać z wykresu zbiór wartości funkcji?
+    options:
+      - Jako rzut wykresu na oś $Oy$
+      - Jako rzut wykresu na oś $Ox$
+      - Jako zbiór punktów przecięcia wykresu z osią $Ox$
+      - Jako zbiór punktów przecięcia wykresu z osią $Oy$
+    answer: 0
+    explanation: 'Zbiór wartości to wszystkie drugie współrzędne punktów wykresu. Rzut na oś $Ox$ daje dziedzinę, a przecięcia z $Ox$ wyznaczają miejsca zerowe.'
+
+  - id: mat-funk-029
+    type: tf
+    cke: V.4
+    info: mat-funk-023
+    difficulty: 2
+    statement: 'Największą wartość funkcji w przedziale domkniętym odczytujemy zawsze w punkcie, w którym wykres ma „górkę” (zmienia się z rosnącego na malejący).'
+    answer: false
+    explanation: 'Wartość największa może być osiągnięta na końcu przedziału, np. dla funkcji rosnącej w całym przedziale jest w jego prawym końcu.'
+
+  - id: mat-funk-030
+    type: mcq
+    cke: V.5
+    info: mat-funk-024
+    difficulty: 1
+    question: 'Koszt przejazdu taksówką (w zł) opisuje wzór $K(x) = 3x + 8$, gdzie $x$ to liczba przejechanych kilometrów. Co oznacza liczba 8?'
+    options:
+      - Opłatę stałą, płaconą niezależnie od liczby kilometrów
+      - Cenę za każdy przejechany kilometr
+      - Liczbę kilometrów, którą można przejechać za 3 zł
+      - Koszt przejazdu pierwszego kilometra
+    answer: 0
+    explanation: '$8 = K(0)$, czyli wartość początkowa. Cenę za 1 km opisuje współczynnik kierunkowy 3; pierwszy kilometr kosztuje łącznie $K(1) = 11$ zł.'
+
+  - id: mat-funk-031
+    type: tf
+    cke: V.5
+    info: mat-funk-024
+    difficulty: 2
+    statement: 'Jeśli $f(x) = -3x + b$, to zwiększenie argumentu o 2 zmniejsza wartość funkcji o 6, niezależnie od $b$.'
+    answer: true
+    explanation: 'Wzrost argumentu o 1 zmienia wartość o $a = -3$, więc wzrost o 2 zmienia ją o $-6$. Wyraz wolny $b$ przesuwa wykres, ale nie wpływa na tempo zmian.'

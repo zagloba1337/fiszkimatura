@@ -12,8 +12,10 @@ items:
     title: 'Trzy postacie: co z której widać'
     body: |-
       - ogólna $ax^2 + bx + c$: znak $a$ (ramiona) i punkt $(0, c)$ przecięcia z osią $Oy$
-      - kanoniczna $a(x-p)^2 + q$: wierzchołek, oś symetrii $x = p$, zbiór wartości, przedziały monotoniczności
+      - kanoniczna $a(x-p)^2 + q$: wierzchołek $(p, q)$, oś symetrii $x = p$, zbiór wartości, przedziały monotoniczności
       - iloczynowa $a(x-x_1)(x-x_2)$: miejsca zerowe i znak funkcji; istnieje tylko, gdy $\Delta \ge 0$
+
+      Z postaci kanonicznej widać też, że wykres to parabola $y = ax^2$ przesunięta o $p$ w poziomie i o $q$ w pionie: zwiększenie $p$ przesuwa ją w prawo, mimo minusa w nawiasie.
 
   - id: mat-kwadr-002
     type: card
@@ -21,9 +23,9 @@ items:
     difficulty: 1
     title: 'Wierzchołek i wyróżnik: interpretacja'
     body: |-
-      Znak $\Delta$ mówi, ile razy parabola przecina oś $Ox$: przy $\Delta > 0$ dwa razy, przy $\Delta = 0$ wierzchołek leży na osi, przy $\Delta < 0$ wcale.
+      Znak $\Delta$ mówi, ile razy parabola przecina oś $Ox$: przy $\Delta > 0$ dwa razy, przy $\Delta = 0$ wierzchołek leży na osi, przy $\Delta < 0$ wcale. Przy $\Delta < 0$ funkcja ma stały znak: dla $a > 0$ cała parabola leży nad osią, dla $a < 0$ pod nią.
 
-      Oś symetrii $x = p$ leży dokładnie w połowie między miejscami zerowymi: $p = \frac{x_1 + x_2}{2}$.
+      Oś symetrii $x = p$ leży w połowie między miejscami zerowymi: $p = \frac{x_1 + x_2}{2}$. Ogólniej: jeśli $f(x_1) = f(x_2)$ dla $x_1 \neq x_2$, to $p = \frac{x_1 + x_2}{2}$.
 
       $q = f(p)$ to wartość najmniejsza funkcji (gdy $a > 0$) albo największa (gdy $a < 0$), stąd zbiór wartości $\langle q, +\infty)$ lub $(-\infty, q\rangle$.
 
@@ -33,9 +35,9 @@ items:
     difficulty: 2
     title: Wzory Viète'a
     body: |-
-      Wzory na sumę i iloczyn pierwiastków są na karcie. Pozwalają badać pierwiastki **bez ich wyznaczania**: ich znaki oraz wyrażenia symetryczne, np. $x_1^2 + x_2^2 = (x_1+x_2)^2 - 2x_1x_2$.
+      $x_1 + x_2 = -\frac{b}{a}$, $x_1x_2 = \frac{c}{a}$ (wzory są na karcie). Pozwalają badać pierwiastki **bez ich wyznaczania**: ich znaki oraz wyrażenia symetryczne, które zapisujemy przez sumę i iloczyn, np. $x_1^2 + x_2^2 = (x_1+x_2)^2 - 2x_1x_2$, $\frac{1}{x_1} + \frac{1}{x_2} = \frac{x_1+x_2}{x_1x_2}$.
 
-      Warunek $\Delta \ge 0$ (albo $\Delta > 0$, gdy pierwiastki mają być różne) trzeba sprawdzić zawsze. Bez niego rachunek da „wynik” także wtedy, gdy pierwiastków rzeczywistych nie ma.
+      Gdy pierwiastki występują w mianowniku, dopisujemy warunek $x_1x_2 \neq 0$, czyli $c \neq 0$ (przy $c = 0$ jeden z pierwiastków jest zerem).
 
   - id: mat-kwadr-004
     type: card
@@ -43,6 +45,7 @@ items:
     difficulty: 3
     title: Znaki pierwiastków
     body: |-
+      Liczba pierwiastków: $\Delta < 0$ brak, $\Delta = 0$ jeden (podwójny), $\Delta > 0$ dwa. Znaki odczytujemy z $x_1x_2 = \frac{c}{a}$ i $x_1 + x_2 = -\frac{b}{a}$:
       - dwa różne pierwiastki dodatnie: $\Delta > 0$, $x_1x_2 > 0$, $x_1 + x_2 > 0$
       - dwa różne pierwiastki ujemne: $\Delta > 0$, $x_1x_2 > 0$, $x_1 + x_2 < 0$
       - pierwiastki różnych znaków: $x_1x_2 = \frac{c}{a} < 0$ (wtedy $\Delta > 0$ automatycznie)
@@ -70,6 +73,7 @@ items:
   - id: mat-kwadr-007
     type: mcq
     cke: V.12
+    info: mat-kwadr-001
     difficulty: 1
     question: 'Jak zmieni się wykres funkcji $y = a(x-p)^2 + q$, gdy $p$ zwiększymy o 2, a $a$ i $q$ pozostaną bez zmian?'
     options:
@@ -83,6 +87,7 @@ items:
   - id: mat-kwadr-008
     type: mcq
     cke: III.5R
+    info: mat-kwadr-004
     difficulty: 3
     question: 'Równanie $ax^2 + bx + c = 0$ ($a \neq 0$) ma dwa pierwiastki różnych znaków wtedy i tylko wtedy, gdy:'
     options:
@@ -96,6 +101,7 @@ items:
   - id: mat-kwadr-009
     type: mcq
     cke: III.3R
+    info: mat-kwadr-021
     difficulty: 2
     question: 'Wzory Viète''a w zbiorze liczb rzeczywistych można stosować do równania $ax^2 + bx + c = 0$ ($a \neq 0$) dokładnie wtedy, gdy:'
     options:
@@ -109,6 +115,7 @@ items:
   - id: mat-kwadr-010
     type: mcq
     cke: V.8
+    info: mat-kwadr-002
     difficulty: 2
     question: 'Funkcja $f(x) = ax^2 + bx + c$ przyjmuje wyłącznie wartości dodatnie wtedy i tylko wtedy, gdy:'
     options:
@@ -122,6 +129,7 @@ items:
   - id: mat-kwadr-011
     type: mcq
     cke: III.3R
+    info: mat-kwadr-021
     difficulty: 3
     question: 'Uczeń wyznaczył ze wzorów Viète''a $x_1^2 + x_2^2 = (x_1+x_2)^2 - 2x_1x_2$ dla równania $x^2 + x + 1 = 0$ i otrzymał $-1$. Co z tego wynika?'
     options:
@@ -135,6 +143,7 @@ items:
   - id: mat-kwadr-012
     type: tf
     cke: V.8
+    info: mat-kwadr-001
     difficulty: 2
     statement: Każdą funkcję kwadratową można zapisać w postaci iloczynowej.
     answer: false
@@ -143,6 +152,7 @@ items:
   - id: mat-kwadr-013
     type: tf
     cke: III.4
+    info: mat-kwadr-002
     difficulty: 2
     statement: 'Jeśli $\Delta < 0$ i $a > 0$, to nierówność $ax^2 + bx + c > 0$ spełnia każda liczba rzeczywista.'
     answer: true
@@ -151,6 +161,7 @@ items:
   - id: mat-kwadr-014
     type: tf
     cke: III.5R
+    info: mat-kwadr-006
     difficulty: 3
     statement: 'Równanie $(m-2)x^2 + 4x + 1 = 0$ ma dokładnie jedno rozwiązanie wtedy i tylko wtedy, gdy $\Delta = 0$.'
     answer: false
@@ -159,6 +170,7 @@ items:
   - id: mat-kwadr-015
     type: tf
     cke: V.10
+    info: mat-kwadr-005
     difficulty: 2
     statement: 'Jeśli $a > 0$, a pierwsza współrzędna $p$ wierzchołka $W = (p, q)$ należy do przedziału domkniętego, to najmniejszą wartością funkcji kwadratowej w tym przedziale jest $q$.'
     answer: true
@@ -167,6 +179,7 @@ items:
   - id: mat-kwadr-016
     type: flashcard
     cke: III.3R
+    info: mat-kwadr-021
     difficulty: 1
     front: 'Co trzeba sprawdzić, zanim użyjesz wzorów Viète''a w zadaniu z parametrem?'
     back: 'Że równanie jest kwadratowe ($a \neq 0$) i ma pierwiastki rzeczywiste: $\Delta \ge 0$, a gdy pierwiastki mają być różne, to $\Delta > 0$.'
@@ -174,6 +187,7 @@ items:
   - id: mat-kwadr-017
     type: flashcard
     cke: III.3R
+    info: mat-kwadr-003
     difficulty: 2
     front: 'Jaki warunek (oprócz $\Delta \ge 0$) trzeba dopisać, gdy w zadaniu występuje $\frac{1}{x_1} + \frac{1}{x_2}$?'
     back: 'Żaden pierwiastek nie może być zerem: $x_1x_2 \neq 0$, czyli $c \neq 0$.'
@@ -181,18 +195,21 @@ items:
   - id: mat-kwadr-018
     type: cloze
     cke: V.8
+    info: mat-kwadr-002
     difficulty: 1
     text: 'Parabola jest symetryczna względem prostej $x = p$, która przechodzi przez jej [[wierzchołek]].'
 
   - id: mat-kwadr-019
     type: cloze
     cke: V.8
+    info: mat-kwadr-002
     difficulty: 2
     text: 'Gdy $\Delta = 0$, wierzchołek paraboli leży na osi [[Ox|x|OX|odciętych]].'
 
   - id: mat-kwadr-020
     type: pairs
     cke: III.5R
+    info: mat-kwadr-004
     difficulty: 2
     prompt: 'Dopasuj warunki do własności pierwiastków równania $ax^2 + bx + c = 0$'
     pairs:
@@ -201,3 +218,90 @@ items:
       - ['$\frac{c}{a} < 0$', 'dwa pierwiastki różnych znaków']
       - ['$\Delta > 0$, $\frac{c}{a} > 0$, $-\frac{b}{a} > 0$', 'dwa różne pierwiastki dodatnie']
       - ['$\Delta > 0$, $\frac{c}{a} > 0$, $-\frac{b}{a} < 0$', 'dwa różne pierwiastki ujemne']
+
+  - id: mat-kwadr-021
+    type: card
+    cke: III.3R
+    difficulty: 2
+    title: 'Wzory Viète''a: najpierw warunek na $\Delta$'
+    body: |-
+      Wzory Viète'a opisują pierwiastki rzeczywiste równania kwadratowego. Przed ich użyciem sprawdzamy, że $a \neq 0$ i $\Delta \ge 0$ (albo $\Delta > 0$, gdy pierwiastki mają być różne; przy $\Delta = 0$ przyjmujemy $x_1 = x_2$).
+
+      Bez tego warunku rachunek da „wynik” także wtedy, gdy pierwiastków rzeczywistych nie ma, np. ujemną sumę kwadratów. Znak $a$ ani wartość $c$ nie decydują o tym, czy wzory wolno stosować.
+
+  - id: mat-kwadr-022
+    type: card
+    cke: XIII.P
+    difficulty: 2
+    title: Optymalizacja z funkcją kwadratową
+    body: |-
+      Wielkość, którą mamy zmaksymalizować lub zminimalizować, zapisujemy jako funkcję jednej zmiennej, a jej dziedzinę ustalamy z warunków zadania (np. długości muszą być dodatnie).
+
+      Dla funkcji kwadratowej z $a < 0$ największa wartość jest w wierzchołku, a z $a > 0$ najmniejsza, ale tylko gdy $p$ należy do dziedziny. W przeciwnym razie wartości skrajnych szukamy na końcach przedziału albo ich nie ma.
+
+      Przykład: prostokąt o obwodzie 20 i boku $x$ ma pole $P(x) = x(10-x)$, gdzie $x \in (0, 10)$.
+
+  - id: mat-kwadr-023
+    type: card
+    cke: V.9
+    difficulty: 2
+    title: Wyznaczanie wzoru funkcji kwadratowej
+    body: |-
+      Wzór ma trzy współczynniki, więc potrzebujemy trzech niezależnych informacji. Wygodna postać zależy od danych:
+      - wierzchołek i jeszcze jeden punkt: postać kanoniczna, z punktu wyznaczamy $a$,
+      - miejsca zerowe i jeszcze jeden punkt: postać iloczynowa, z punktu wyznaczamy $a$,
+      - trzy punkty wykresu: postać ogólna i układ trzech równań z niewiadomymi $a$, $b$, $c$.
+
+      Same miejsca zerowe nie wystarczą: wszystkie funkcje $a(x-x_1)(x-x_2)$ z różnymi $a \neq 0$ mają te same miejsca zerowe.
+
+  - id: mat-kwadr-024
+    type: tf
+    cke: XIII.P
+    info: mat-kwadr-022
+    difficulty: 2
+    statement: W zadaniu optymalizacyjnym opisanym funkcją kwadratową największa wartość jest zawsze osiągana w wierzchołku paraboli.
+    answer: false
+    explanation: 'Tylko gdy $a < 0$ i pierwsza współrzędna wierzchołka należy do dziedziny wynikającej z zadania. Dla $a > 0$ wierzchołek daje najmniejszą wartość, a przy wierzchołku poza dziedziną wartości skrajne są na końcach przedziału (o ile należą do dziedziny).'
+
+  - id: mat-kwadr-025
+    type: mcq
+    cke: XIII.P
+    info: mat-kwadr-022
+    difficulty: 2
+    question: 'Prostokąt ma obwód 40, a jeden z jego boków ma długość $x$. Pole wyraża się wzorem $P(x) = x(20-x)$. Jaka jest dziedzina tej funkcji w zadaniu?'
+    options:
+      - '$(0, 20)$'
+      - '$\langle 0, 20 \rangle$'
+      - '$(0, 40)$'
+      - '$(0, +\infty)$'
+    answer: 0
+    explanation: 'Oba boki, $x$ oraz $20 - x$, muszą być dodatnie, więc $0 < x < 20$. Końce odpadają, bo prostokąt nie może mieć boku długości 0.'
+
+  - id: mat-kwadr-026
+    type: pairs
+    cke: V.9
+    info: mat-kwadr-023
+    difficulty: 2
+    prompt: 'Dopasuj dane o funkcji kwadratowej do postaci wzoru, od której najwygodniej zacząć'
+    pairs:
+      - ['wierzchołek $(2, -1)$ i punkt $(0, 3)$', '$y = a(x-2)^2 - 1$']
+      - ['miejsca zerowe $-1$ i $3$ oraz punkt $(0, 3)$', '$y = a(x+1)(x-3)$']
+      - ['punkty $(0, 1)$, $(1, 2)$, $(2, 5)$', '$y = ax^2 + bx + c$ i układ trzech równań']
+
+  - id: mat-kwadr-027
+    type: tf
+    cke: V.8
+    info: mat-kwadr-002
+    difficulty: 2
+    statement: 'Jeśli funkcja kwadratowa spełnia $f(1) = f(5)$, to osią symetrii jej wykresu jest prosta $x = 3$.'
+    answer: true
+    explanation: 'Punkty paraboli o równych wartościach leżą symetrycznie względem osi, więc $p = \frac{1 + 5}{2} = 3$.'
+
+  - id: mat-kwadr-028
+    type: tf
+    cke: V.9
+    info: mat-kwadr-023
+    difficulty: 2
+    statement: Znajomość obu miejsc zerowych wystarcza do wyznaczenia wzoru funkcji kwadratowej.
+    answer: false
+    explanation: 'Miejsca zerowe ustalają postać $a(x-x_1)(x-x_2)$, ale współczynnik $a$ pozostaje nieznany. Potrzebny jest jeszcze jeden punkt wykresu (albo inna informacja).'

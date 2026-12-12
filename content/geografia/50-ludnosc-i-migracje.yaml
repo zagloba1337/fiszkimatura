@@ -10,32 +10,61 @@ items:
     type: card
     cke: VIII.1
     difficulty: 1
-    title: Rozmieszczenie ludności świata
+    title: Obszary koncentracji ludności
     body: |-
-      Na Ziemi żyje ok. 8,2 mld ludzi (2025). Ok. 60% mieszka w Azji.
+      Na Ziemi żyje ok. 8,2 mld ludzi (2025), z czego ok. 60% w Azji.
 
-      **Obszary koncentracji**: Azja Wschodnia (wschodnie Chiny, Japonia), Azja Południowa (Nizina Hindustańska), Jawa, Europa Zachodnia i Środkowa, północny wschód USA, dolina i delta Nilu.
+      Największe skupiska ludności: Azja Wschodnia (wschodnie Chiny, Japonia), Azja Południowa (Nizina Hindustańska w dorzeczu Gangesu), wyspa Jawa, Europa Zachodnia i Środkowa, północny wschód USA, dolina i delta Nilu.
 
-      **Obszary słabo zaludnione**: pustynie (Sahara, Wielka Pustynia Piaszczysta), obszary polarne i tajga, wilgotne lasy równikowe (Amazonia), wysokie góry i płaskowyże (Tybet).
+  - id: geo-demo-069
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Obszary słabo zaludnione
+    body: |-
+      - **pustynie** (Sahara, Wielka Pustynia Piaszczysta): brak wody,
+      - **obszary polarne, tundra i tajga**: niskie temperatury, wieczna zmarzlina,
+      - **wilgotne lasy równikowe** (Amazonia): gorący i wilgotny klimat, gęsty las i ubogie, wypłukane gleby utrudniające rolnictwo i komunikację,
+      - **wysokie góry i płaskowyże** (Wyżyna Tybetańska): duża wysokość, rozrzedzone powietrze, chłodny klimat.
 
   - id: geo-demo-002
     type: card
     cke: VIII.1
     difficulty: 2
-    title: Czynniki i prawidłowości rozmieszczenia ludności
+    title: Czynniki rozmieszczenia ludności
     body: |-
-      **Czynniki przyrodnicze**: klimat, dostęp do wody, żyzność gleb, ukształtowanie terenu. **Pozaprzyrodnicze**: historia osadnictwa, poziom rozwoju gospodarczego, urbanizacja, sieć transportowa.
+      **Czynniki przyrodnicze**: klimat, dostęp do wody, żyzność gleb, ukształtowanie terenu.
 
-      Prawidłowości:
+      **Czynniki pozaprzyrodnicze**: historia osadnictwa, poziom rozwoju gospodarczego, urbanizacja, sieć transportowa.
+
+      W krajach wysoko rozwiniętych coraz większe znaczenie mają czynniki pozaprzyrodnicze (praca, usługi, transport).
+
+  - id: geo-demo-070
+    type: card
+    cke: VIII.1
+    difficulty: 2
+    title: Prawidłowości rozmieszczenia ludności
+    body: |-
       - ok. 90% ludzi mieszka na półkuli północnej,
-      - większość ludności żyje na nizinach i w pobliżu wybrzeży oraz dużych rzek,
+      - większość ludności żyje na nizinach oraz w pobliżu wybrzeży i dużych rzek,
       - najwięcej ludzi żyje w strefie umiarkowanej i podzwrotnikowej oraz w Azji monsunowej.
 
-      Najludniejsze państwa: Indie (od 2023 r. wyprzedziły Chiny), Chiny, USA, Indonezja, Pakistan.
+      **Gęstość zaludnienia** to liczba mieszkańców przypadająca na 1 km² powierzchni.
+
+  - id: geo-demo-071
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Najludniejsze państwa świata
+    body: |-
+      Kolejność (2024): Indie, Chiny, USA, Indonezja, Pakistan.
+
+      Według szacunków ONZ Indie wyprzedziły Chiny w 2023 r. W Chinach liczba ludności zaczęła maleć wskutek bardzo niskiej dzietności.
 
   - id: geo-demo-003
     type: mcq
     cke: VIII.1
+    info: geo-demo-001
     difficulty: 1
     question: Który obszar należy do największych skupisk ludności świata?
     options:
@@ -49,14 +78,30 @@ items:
   - id: geo-demo-004
     type: tf
     cke: VIII.1
+    info: geo-demo-071
     difficulty: 1
     statement: Według szacunków ONZ od 2023 r. najludniejszym państwem świata są Indie.
     answer: true
     explanation: 'Indie wyprzedziły Chiny, w których liczba ludności zaczęła maleć wskutek bardzo niskiej dzietności.'
 
+  - id: geo-demo-093
+    type: mcq
+    cke: VIII.1
+    info: geo-demo-071
+    difficulty: 1
+    question: Które państwo zajmuje trzecie miejsce na świecie pod względem liczby ludności (2024)?
+    options:
+      - Stany Zjednoczone
+      - Indonezja
+      - Pakistan
+      - Brazylia
+    answer: 0
+    explanation: 'Po Indiach i Chinach trzecie są USA, czwarta Indonezja, a piąty Pakistan. Brazylia ma mniej mieszkańców niż te państwa.'
+
   - id: geo-demo-005
     type: mcq
     cke: VIII.1
+    info: geo-demo-069
     difficulty: 2
     question: Co najlepiej wyjaśnia bardzo małą gęstość zaludnienia w Amazonii?
     options:
@@ -67,6 +112,29 @@ items:
     answer: 0
     explanation: 'Amazonia to nizina z wilgotnym lasem równikowym i wypłukanymi glebami. Wieczna zmarzlina dotyczy tundry i tajgi, brak wody pustyń, a duża wysokość np. Tybetu.'
 
+  - id: geo-demo-091
+    type: mcq
+    cke: VIII.1
+    info: geo-demo-002
+    difficulty: 1
+    question: Który czynnik rozmieszczenia ludności jest czynnikiem pozaprzyrodniczym?
+    options:
+      - historia osadnictwa
+      - żyzność gleb
+      - dostęp do wody
+      - ukształtowanie terenu
+    answer: 0
+    explanation: 'Historia osadnictwa wynika z działalności człowieka. Żyzność gleb, dostęp do wody i ukształtowanie terenu to czynniki przyrodnicze.'
+
+  - id: geo-demo-092
+    type: tf
+    cke: VIII.1
+    info: geo-demo-070
+    difficulty: 1
+    statement: Około 90% ludności świata mieszka na półkuli północnej.
+    answer: true
+    explanation: 'Na półkuli północnej jest znacznie więcej lądów, w tym najludniejsze regiony Azji i Europy.'
+
   - id: geo-demo-006
     type: card
     cke: VIII.2
@@ -75,25 +143,54 @@ items:
     body: |-
       - **Współczynnik urodzeń**: liczba urodzeń żywych w ciągu roku na 1000 mieszkańców (‰).
       - **Współczynnik zgonów**: liczba zgonów w ciągu roku na 1000 mieszkańców (‰).
-      - **Przyrost naturalny**: różnica urodzeń i zgonów; wartość ujemna to **ubytek naturalny**.
+      - **Przyrost naturalny**: różnica między liczbą urodzeń żywych a liczbą zgonów; wartość ujemna to **ubytek naturalny**.
 
-      Najwyższy przyrost: Afryka Subsaharyjska (np. Niger, Czad). Ubytek naturalny: Europa Wschodnia i Południowa, Japonia, Korea Południowa.
-
-      Współczynnik zgonów zależy od **struktury wieku**: w „starych” społeczeństwach bogatej Europy bywa wyższy niż w młodych społeczeństwach krajów rozwijających się.
-
-  - id: geo-demo-007
+  - id: geo-demo-072
     type: card
     cke: VIII.2
-    difficulty: 2
-    title: Zmiany liczby ludności świata
+    difficulty: 1
+    title: Zróżnicowanie przyrostu naturalnego
     body: |-
-      1 mld ludzi było ok. 1800 r., 2 mld ok. 1927 r., 8 mld w 2022 r. Szybki wzrost w XX w. wynikał ze **spadku umieralności** (medycyna, szczepienia, higiena, więcej żywności) przy wciąż wysokiej rozrodczości.
+      Najwyższy przyrost naturalny ma **Afryka Subsaharyjska** (np. Niger, Czad), gdzie współczynnik urodzeń jest bardzo wysoki.
 
-      Tempo wzrostu (w % rocznie) było najwyższe w latach 60. XX w. (ok. 2%), obecnie jest niższe niż 1%. Według prognoz ONZ (2024) liczba ludności osiągnie maksimum ok. 10,3 mld w latach 80. XXI w.
+      **Ubytek naturalny** występuje głównie w Europie (zwłaszcza Wschodniej i Południowej) oraz w Japonii i Korei Południowej.
+
+  - id: geo-demo-073
+    type: card
+    cke: VIII.2
+    difficulty: 3
+    title: Współczynnik zgonów a struktura wieku
+    body: |-
+      Współczynnik zgonów odnosi liczbę zgonów do całej ludności, więc zależy od **struktury wieku**.
+
+      W „starych” społeczeństwach bogatej Europy (np. Niemcy) jest wyższy niż w młodych społeczeństwach krajów rozwijających się lub państw z przewagą młodych imigrantów zarobkowych (np. Katar), mimo lepszej opieki medycznej.
+
+  - id: geo-demo-067
+    type: cloze
+    cke: VIII.2
+    info: geo-demo-006
+    difficulty: 1
+    text: 'Różnica między liczbą urodzeń żywych a liczbą zgonów w danym roku to [[przyrost naturalny]].'
+    explanation: 'Wyrażony na 1000 mieszkańców daje współczynnik przyrostu naturalnego (w promilach).'
+
+  - id: geo-demo-094
+    type: mcq
+    cke: VIII.2
+    info: geo-demo-072
+    difficulty: 1
+    question: W którym regionie świata przyrost naturalny jest najwyższy?
+    options:
+      - w Afryce Subsaharyjskiej
+      - w Azji Południowej
+      - w Ameryce Łacińskiej
+      - w Azji Wschodniej
+    answer: 0
+    explanation: 'Afryka Subsaharyjska ma najwyższe współczynniki urodzeń. W Azji Wschodniej (Japonia, Korea Południowa) występuje już ubytek naturalny.'
 
   - id: geo-demo-008
     type: mcq
     cke: VIII.2
+    info: geo-demo-073
     difficulty: 3
     question: Dlaczego współczynnik zgonów w Niemczech jest wyższy niż w Katarze?
     options:
@@ -104,13 +201,57 @@ items:
     answer: 0
     explanation: 'Współczynnik zgonów odnosi liczbę zgonów do całej ludności. W Katarze przeważają młodzi ludzie (głównie imigranci zarobkowi), więc zgonów jest mało, mimo że opieka medyczna w Niemczech jest na bardzo wysokim poziomie.'
 
+  - id: geo-demo-007
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Wzrost liczby ludności świata
+    body: |-
+      Ok. 1 mld ludzi było ok. 1800 r., 2 mld ok. 1927 r., a 8 mld w 2022 r.
+
+      Szybki wzrost w XX w. wynikał ze **spadku umieralności** (medycyna, szczepienia, higiena, więcej żywności) przy wciąż wysokiej rozrodczości.
+
+  - id: geo-demo-074
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Tempo wzrostu ludności i prognozy
+    body: |-
+      Tempo wzrostu liczby ludności świata (w % rocznie) było najwyższe w latach 60. XX w. (ok. 2%), a obecnie jest niższe niż 1%. Ludność wciąż rośnie, ale coraz wolniej.
+
+      Według prognoz ONZ (2024) liczba ludności osiągnie maksimum ok. 10,3 mld w latach 80. XXI w., a potem zacznie powoli maleć.
+
+  - id: geo-demo-095
+    type: mcq
+    cke: VIII.2
+    info: geo-demo-007
+    difficulty: 2
+    question: Co było główną przyczyną bardzo szybkiego wzrostu liczby ludności świata w XX w.?
+    options:
+      - spadek umieralności przy wciąż wysokiej rozrodczości
+      - wzrost współczynnika urodzeń w krajach wysoko rozwiniętych
+      - migracje ludności do słabo zaludnionych kontynentów
+      - jednoczesny wzrost urodzeń i zgonów w krajach rozwijających się
+    answer: 0
+    explanation: 'Postęp medycyny, szczepienia, higiena i lepsze wyżywienie obniżyły umieralność, a liczba urodzeń długo pozostawała wysoka. Migracje nie zmieniają liczby ludności całego świata, a w krajach bogatych urodzeń ubywało.'
+
   - id: geo-demo-009
     type: tf
     cke: VIII.2
+    info: geo-demo-074
     difficulty: 2
     statement: Tempo wzrostu liczby ludności świata, mierzone w procentach rocznie, jest obecnie najwyższe w historii.
     answer: false
     explanation: 'Tempo wzrostu było najwyższe w latach 60. XX w. (ok. 2% rocznie) i od tego czasu maleje. Liczba ludności wciąż rośnie, ale coraz wolniej.'
+
+  - id: geo-demo-096
+    type: tf
+    cke: VIII.2
+    info: geo-demo-074
+    difficulty: 2
+    statement: Według prognoz ONZ (2024) liczba ludności świata będzie rosła przez cały XXI w.
+    answer: false
+    explanation: 'Prognoza zakłada maksimum ok. 10,3 mld w latach 80. XXI w., a potem powolny spadek.'
 
   - id: geo-demo-010
     type: card
@@ -127,6 +268,7 @@ items:
   - id: geo-demo-011
     type: order
     cke: VIII.3
+    info: geo-demo-010
     difficulty: 2
     prompt: Uporządkuj fazy przejścia demograficznego od pierwszej do ostatniej.
     items:
@@ -139,6 +281,7 @@ items:
   - id: geo-demo-012
     type: mcq
     cke: VIII.3
+    info: geo-demo-010
     difficulty: 2
     question: Które państwo jest typowym przykładem kraju w fazie eksplozji demograficznej?
     options:
@@ -149,19 +292,43 @@ items:
     answer: 0
     explanation: 'Niger ma jeden z najwyższych na świecie współczynników urodzeń i przyrostu naturalnego. W Chinach, Brazylii i Iranie dzietność spadła już poniżej progu zastępowalności pokoleń.'
 
+  - id: geo-demo-015
+    type: tf
+    cke: VIII.3
+    info: geo-demo-072
+    difficulty: 1
+    statement: Regres demograficzny (ubytek naturalny) dotyczy obecnie głównie państw Afryki Subsaharyjskiej.
+    answer: false
+    explanation: 'Afryka Subsaharyjska ma najwyższy na świecie przyrost naturalny. Ubytek naturalny występuje głównie w Europie (zwłaszcza Wschodniej i Południowej) oraz w Japonii i Korei Południowej.'
+
   - id: geo-demo-013
     type: card
     cke: VIII.3
     difficulty: 2
-    title: Skutki eksplozji i regresu demograficznego
+    title: Skutki eksplozji demograficznej
     body: |-
-      **Eksplozja demograficzna**: szybki wzrost liczby młodych wchodzących na rynek pracy, bezrobocie, niedobór szkół i lekarzy, presja na ziemię i wodę, niedożywienie, rozrost slumsów, emigracja.
+      - szybki wzrost liczby młodych wchodzących na rynek pracy i bezrobocie,
+      - niedobór szkół, lekarzy i mieszkań,
+      - presja na ziemię i wodę, niedożywienie,
+      - rozrost slumsów w miastach,
+      - emigracja.
 
-      **Regres demograficzny**: spadek liczby ludności, starzenie się społeczeństwa, niedobór pracowników, obciążenie systemu emerytalnego, zamykanie szkół, wyludnianie się wsi i małych miast.
+  - id: geo-demo-075
+    type: card
+    cke: VIII.3
+    difficulty: 2
+    title: Skutki regresu demograficznego
+    body: |-
+      - spadek liczby ludności i starzenie się społeczeństwa,
+      - niedobór pracowników,
+      - obciążenie systemu emerytalnego i ochrony zdrowia,
+      - zamykanie szkół,
+      - wyludnianie się wsi i małych miast.
 
   - id: geo-demo-014
     type: mcq
     cke: VIII.3
+    info: geo-demo-013
     difficulty: 1
     question: Który skutek jest typowy dla eksplozji demograficznej?
     options:
@@ -172,41 +339,117 @@ items:
     answer: 0
     explanation: 'W fazie eksplozji społeczeństwo jest bardzo młode, więc rośnie liczba osób wchodzących na rynek pracy. Pozostałe skutki są typowe dla regresu demograficznego i starzenia się ludności.'
 
-  - id: geo-demo-015
+  - id: geo-demo-097
     type: tf
     cke: VIII.3
-    difficulty: 1
-    statement: Regres demograficzny (ubytek naturalny) dotyczy obecnie głównie państw Afryki Subsaharyjskiej.
+    info: geo-demo-075
+    difficulty: 2
+    statement: Typowym skutkiem regresu demograficznego jest rozrost slumsów w wielkich miastach.
     answer: false
-    explanation: 'Afryka Subsaharyjska ma najwyższy na świecie przyrost naturalny. Ubytek naturalny występuje głównie w Europie (zwłaszcza Wschodniej i Południowej) oraz w Japonii i Korei Południowej.'
+    explanation: 'Slumsy rosną przy eksplozji demograficznej i szybkim napływie ludności do miast. Regres demograficzny oznacza ubywanie ludności, niedobór pracowników, zamykanie szkół i wyludnianie się wsi.'
 
   - id: geo-demo-016
     type: card
     cke: VIII.4
     difficulty: 2
-    title: Współczynnik dzietności
+    title: Współczynnik dzietności i próg zastępowalności
     body: |-
       **Współczynnik dzietności**: średnia liczba dzieci, które urodziłaby kobieta w ciągu okresu rozrodczego (15–49 lat) przy obecnych wskaźnikach płodności.
 
-      **Próg zastępowalności pokoleń**: ok. 2,1.
+      **Próg zastępowalności pokoleń**: ok. 2,1. Dwoje dzieci zastępuje rodziców, a nadwyżka rekompensuje zgony przed wiekiem rozrodczym i nieco większą liczbę urodzeń chłopców.
 
-      Najwyższa dzietność: Afryka Subsaharyjska (Niger ok. 6, 2023). Najniższa: Azja Wschodnia (Korea Południowa ok. 0,7, 2023) oraz Europa Południowa i Wschodnia. Polska: ok. 1,1 (2024).
+      Na zmiany liczby ludności wpływają też migracje i struktura wieku, więc dzietność na progu zastępowalności nie gwarantuje braku spadku ludności.
+
+  - id: geo-demo-076
+    type: card
+    cke: VIII.4
+    difficulty: 2
+    title: Zróżnicowanie dzietności na świecie
+    body: |-
+      - najwyższa: Afryka Subsaharyjska (Niger ok. 6, 2023),
+      - najniższa: Azja Wschodnia (Korea Południowa ok. 0,7, 2023) oraz Europa Południowa i Wschodnia,
+      - Polska: ok. 1,1 (2024), czyli znacznie poniżej progu zastępowalności.
+
+  - id: geo-demo-019
+    type: flashcard
+    cke: VIII.4
+    info: geo-demo-016
+    difficulty: 1
+    front: Próg zastępowalności pokoleń
+    back: 'Współczynnik dzietności ok. 2,1: dwoje dzieci zastępuje rodziców, a nadwyżka rekompensuje zgony przed wiekiem rozrodczym i nieco większą liczbę urodzeń chłopców.'
+
+  - id: geo-demo-020
+    type: tf
+    cke: VIII.4
+    info: geo-demo-016
+    difficulty: 3
+    statement: Jeśli współczynnik dzietności w kraju wynosi 2,1, to liczba jego ludności na pewno nie będzie w najbliższych latach maleć.
+    answer: false
+    explanation: 'Liczba ludności zależy też od migracji i struktury wieku. Przy dużej emigracji albo starej strukturze wieku (wiele zgonów) ludność może maleć mimo dzietności na progu zastępowalności.'
+
+  - id: geo-demo-098
+    type: mcq
+    cke: VIII.4
+    info: geo-demo-076
+    difficulty: 2
+    question: W którym państwie współczynnik dzietności należy do najniższych na świecie (ok. 0,7 w 2023 r.)?
+    options:
+      - w Korei Południowej
+      - w Japonii
+      - we Włoszech
+      - w Polsce
+    answer: 0
+    explanation: 'Korea Południowa ma najniższą dzietność na świecie. W Japonii, we Włoszech i w Polsce dzietność też jest bardzo niska, ale wyższa, ok. 1,1 do 1,3.'
 
   - id: geo-demo-017
     type: card
     cke: VIII.4
     difficulty: 2
-    title: Społeczno-kulturowe uwarunkowania dzietności
+    title: Co sprzyja wysokiej dzietności
     body: |-
-      **Sprzyjają wysokiej dzietności**: rolnicza gospodarka (dzieci pomagają w pracy), brak systemu emerytalnego (dzieci zabezpieczają starość), wysoka umieralność niemowląt, wczesne małżeństwa, niski poziom wykształcenia kobiet, normy religijne, rodzina wielopokoleniowa.
+      - gospodarka rolnicza: dzieci pomagają w pracy,
+      - brak systemu emerytalnego: dzieci zabezpieczają starość rodziców,
+      - wysoka umieralność niemowląt: rodziny mają więcej dzieci „na zapas”,
+      - wczesne małżeństwa i niski poziom wykształcenia kobiet,
+      - normy religijne i tradycja, rodzina wielopokoleniowa.
 
-      **Obniżają dzietność**: urbanizacja, wykształcenie i praca zawodowa kobiet, wysokie koszty wychowania, późne macierzyństwo, rodzina 2+1, dostęp do antykoncepcji.
+  - id: geo-demo-077
+    type: card
+    cke: VIII.4
+    difficulty: 2
+    title: Co obniża dzietność
+    body: |-
+      - urbanizacja,
+      - wykształcenie i praca zawodowa kobiet,
+      - wysokie koszty wychowania i kształcenia dzieci,
+      - późne macierzyństwo,
+      - dostęp do antykoncepcji.
 
-      Przykład polityki ludnościowej: chińska polityka jednego dziecka (1980–2015).
+      W krajach wysoko rozwiniętych przeważa model rodziny 2+1 (rodzice i jedno dziecko) lub rodziny bezdzietne.
+
+  - id: geo-demo-078
+    type: card
+    cke: VIII.4
+    difficulty: 2
+    title: Polityka ludnościowa
+    body: |-
+      **Polityka antynatalistyczna** ogranicza liczbę urodzeń, np. polityka jednego dziecka w Chinach (1980–2015). Od 2016 r. Chiny pozwalają na dwoje, a od 2021 r. na troje dzieci.
+
+      **Polityka pronatalistyczna** zachęca do posiadania dzieci: zasiłki na dzieci, płatne urlopy rodzicielskie, żłobki i przedszkola, ulgi podatkowe (np. Francja, państwa skandynawskie, Polska).
+
+  - id: geo-demo-099
+    type: tf
+    cke: VIII.4
+    info: geo-demo-017
+    difficulty: 2
+    statement: Wysoka umieralność niemowląt sprzyja utrzymywaniu się wysokiej dzietności.
+    answer: true
+    explanation: 'Gdy wiele dzieci umiera, rodziny mają ich więcej, by część przeżyła i mogła pomagać w pracy oraz zabezpieczyć starość rodziców.'
 
   - id: geo-demo-018
     type: mcq
     cke: VIII.4
+    info: geo-demo-077
     difficulty: 2
     question: Który czynnik najsilniej sprzyja spadkowi dzietności?
     options:
@@ -217,20 +460,19 @@ items:
     answer: 0
     explanation: 'Wykształcone i pracujące kobiety później zakładają rodzinę i mają mniej dzieci. Pozostałe czynniki skłaniają rodziny do posiadania wielu dzieci: na wypadek ich śmierci, jako zabezpieczenie starości lub pomoc w gospodarstwie.'
 
-  - id: geo-demo-019
-    type: flashcard
+  - id: geo-demo-100
+    type: mcq
     cke: VIII.4
-    difficulty: 1
-    front: Próg zastępowalności pokoleń
-    back: 'Współczynnik dzietności ok. 2,1: dwoje dzieci zastępuje rodziców, a nadwyżka rekompensuje zgony przed wiekiem rozrodczym i nieco większą liczbę urodzeń chłopców.'
-
-  - id: geo-demo-020
-    type: tf
-    cke: VIII.4
-    difficulty: 3
-    statement: Jeśli współczynnik dzietności w kraju wynosi 2,1, to liczba jego ludności na pewno nie będzie w najbliższych latach maleć.
-    answer: false
-    explanation: 'Liczba ludności zależy też od migracji i struktury wieku. Przy dużej emigracji albo starej strukturze wieku (wiele zgonów) ludność może maleć mimo dzietności na progu zastępowalności.'
+    info: geo-demo-078
+    difficulty: 2
+    question: Które działanie jest przykładem polityki antynatalistycznej?
+    options:
+      - polityka jednego dziecka w Chinach
+      - wydłużenie płatnych urlopów rodzicielskich
+      - wypłacanie zasiłków na każde dziecko
+      - budowa sieci żłobków i przedszkoli
+    answer: 0
+    explanation: 'Polityka antynatalistyczna ogranicza liczbę urodzeń. Urlopy rodzicielskie, zasiłki i żłobki to narzędzia polityki pronatalistycznej.'
 
   - id: geo-demo-021
     type: card
@@ -238,17 +480,40 @@ items:
     difficulty: 2
     title: Starzenie się ludności
     body: |-
-      **Przyczyny**: spadek dzietności i wydłużanie się trwania życia.
+      **Przyczyny**: spadek dzietności i wydłużanie się przeciętnego trwania życia.
 
-      **Miary**: udział osób w wieku 65 lat i więcej (powyżej 7% to wg ONZ społeczeństwo starzejące się), mediana wieku. Najstarsze społeczeństwa: Japonia (ok. 29% osób 65+, 2023), Włochy, Niemcy, Grecja, Portugalia.
+      **Miary**: udział osób w wieku 65 lat i więcej (powyżej 7% to wg ONZ społeczeństwo starzejące się) oraz mediana wieku.
 
-      Piramida wieku starzejącego się społeczeństwa jest **zwężona u podstawy** (kształt urny). W starszych grupach wiekowych przeważają kobiety, które żyją dłużej.
+      Najstarsze społeczeństwa: Japonia (ok. 29% osób w wieku 65+, 2023), Włochy, Niemcy, Grecja, Portugalia.
 
-      **Skutki**: obciążenie systemu emerytalnego i ochrony zdrowia, niedobór pracowników, potrzeba imigracji.
+  - id: geo-demo-079
+    type: card
+    cke: VIII.5
+    difficulty: 2
+    title: Piramida wieku starzejącego się społeczeństwa
+    body: |-
+      Mała liczba urodzeń zwęża **podstawę** piramidy, a długie trwanie życia poszerza jej **górną część** (kształt urny). Społeczeństwo młode ma piramidę o szerokiej podstawie, szybko zwężającą się ku górze.
+
+      W najstarszych grupach wieku przeważają **kobiety**, bo żyją przeciętnie o kilka lat dłużej niż mężczyźni.
+
+  - id: geo-demo-101
+    type: mcq
+    cke: VIII.5
+    info: geo-demo-021
+    difficulty: 1
+    question: Które państwo ma najwyższy udział osób w wieku 65 lat i więcej w ludności?
+    options:
+      - Japonia
+      - Stany Zjednoczone
+      - Chiny
+      - Brazylia
+    answer: 0
+    explanation: 'W Japonii osoby w wieku 65+ stanowią ok. 29% ludności (2023), najwięcej na świecie. USA, Chiny i Brazylia też się starzeją, ale wolniej.'
 
   - id: geo-demo-022
     type: mcq
     cke: VIII.5
+    info: geo-demo-079
     difficulty: 2
     question: Jak wygląda piramida wieku społeczeństwa o zaawansowanym starzeniu się?
     options:
@@ -262,6 +527,7 @@ items:
   - id: geo-demo-023
     type: tf
     cke: VIII.5
+    info: geo-demo-079
     difficulty: 1
     statement: W najstarszych grupach wiekowych w państwach europejskich przeważają kobiety.
     answer: true
@@ -275,22 +541,67 @@ items:
     body: |-
       - z Meksyku i Ameryki Środkowej do USA,
       - z Afryki Północnej, Bliskiego Wschodu i Azji Południowej do Europy Zachodniej,
-      - z Indii, Pakistanu, Bangladeszu, Nepalu i Filipin do państw Zatoki Perskiej (w Katarze i ZEA imigranci stanowią większość mieszkańców),
+      - z Indii, Pakistanu, Bangladeszu, Nepalu i Filipin do państw Zatoki Perskiej,
       - z Ukrainy do Polski i Niemiec,
       - wewnątrz Afryki, np. do RPA.
 
-      Przyczyny: ekonomiczne (praca, zarobki), polityczne (wojny, prześladowania), rodzinne, edukacyjne, środowiskowe.
+  - id: geo-demo-080
+    type: card
+    cke: VIII.6
+    difficulty: 1
+    title: Przyczyny migracji
+    body: |-
+      Przyczyny migracji są ekonomiczne (praca, zarobki), polityczne (wojny, prześladowania), rodzinne, edukacyjne i środowiskowe.
+
+      **Czynniki wypychające (push)** działają w miejscu pochodzenia: bezrobocie, niskie płace, wojna, prześladowania, klęski żywiołowe.
+
+      **Czynniki przyciągające (pull)** działają w miejscu docelowym: praca, wyższe zarobki, bezpieczeństwo, rodzina, edukacja.
+
+  - id: geo-demo-081
+    type: card
+    cke: VIII.6
+    difficulty: 2
+    title: Imigranci w państwach Zatoki Perskiej
+    body: |-
+      W Katarze i Zjednoczonych Emiratach Arabskich imigranci stanowią większość mieszkańców.
+
+      Bogactwo z eksportu ropy i gazu oraz wielkie inwestycje tworzą popyt na pracowników, a obywateli jest niewielu. Imigranci zarobkowi, głównie z Azji Południowej i Filipin, pracują w budownictwie i usługach. Obywatelstwo jest tam bardzo trudno dostępne.
+
+  - id: geo-demo-102
+    type: mcq
+    cke: VIII.6
+    info: geo-demo-024
+    difficulty: 1
+    question: Który z wymienionych kierunków należy do głównych współczesnych strumieni migracji?
+    options:
+      - z Meksyku i Ameryki Środkowej do USA
+      - z Europy Zachodniej do Afryki Północnej
+      - z państw Zatoki Perskiej do Azji Południowej
+      - z Polski na Ukrainę
+    answer: 0
+    explanation: 'Migranci kierują się zwykle z krajów biedniejszych lub ogarniętych wojną do bogatszych i bezpieczniejszych. Pozostałe kierunki są odwrotnością rzeczywistych strumieni migracji.'
 
   - id: geo-demo-025
     type: flashcard
     cke: VIII.6
+    info: geo-demo-080
     difficulty: 1
     front: Czynniki wypychające (push) i przyciągające (pull) w migracjach
     back: 'Wypychające działają w miejscu pochodzenia (bezrobocie, niskie płace, wojna, prześladowania, klęski). Przyciągające działają w miejscu docelowym (praca, wyższe zarobki, bezpieczeństwo, rodzina, edukacja).'
 
+  - id: geo-demo-027
+    type: tf
+    cke: VIII.6
+    info: geo-demo-080
+    difficulty: 1
+    statement: Wysokie bezrobocie w kraju pochodzenia migranta jest czynnikiem przyciągającym (pull).
+    answer: false
+    explanation: 'Bezrobocie w kraju pochodzenia to czynnik wypychający (push). Czynnikiem przyciągającym byłaby np. łatwość znalezienia pracy w kraju docelowym.'
+
   - id: geo-demo-026
     type: mcq
     cke: VIII.6
+    info: geo-demo-081
     difficulty: 2
     question: Dlaczego w Katarze i Zjednoczonych Emiratach Arabskich imigranci stanowią większość mieszkańców?
     options:
@@ -301,37 +612,30 @@ items:
     answer: 0
     explanation: 'Imigranci zarobkowi, głównie z Azji Południowej, pracują w budownictwie i usługach. Obywatelstwo jest tam bardzo trudno dostępne, a emigracja obywateli nie jest zjawiskiem masowym.'
 
-  - id: geo-demo-027
-    type: tf
-    cke: VIII.6
-    difficulty: 1
-    statement: Wysokie bezrobocie w kraju pochodzenia migranta jest czynnikiem przyciągającym (pull).
-    answer: false
-    explanation: 'Bezrobocie w kraju pochodzenia to czynnik wypychający (push). Czynnikiem przyciągającym byłaby np. łatwość znalezienia pracy w kraju docelowym.'
-
   - id: geo-demo-028
     type: card
     cke: VIII.7
     difficulty: 2
-    title: Skutki wielkich ruchów migracyjnych
+    title: Skutki migracji dla kraju emigracji
     body: |-
-      **Dla kraju emigracji**: przekazy pieniężne od emigrantów, mniejsze bezrobocie, ale **drenaż mózgów** (odpływ wykształconych), starzenie się społeczeństwa, rozbicie rodzin.
+      **Korzystne**: przekazy pieniężne wysyłane rodzinom przez emigrantów, mniejsze bezrobocie.
 
-      **Dla kraju imigracji**: uzupełnienie braków na rynku pracy, młodsza struktura wieku, różnorodność kulturowa, ale koszty integracji, ryzyko tworzenia się gett, napięcia społeczne i ksenofobia.
+      **Niekorzystne**: **drenaż mózgów**, czyli odpływ wykształconych specjalistów, w których edukację kraj zainwestował (utrata kapitału ludzkiego, np. lekarzy), przyspieszone starzenie się społeczeństwa, rozbicie rodzin.
 
-  - id: geo-demo-029
+  - id: geo-demo-082
     type: card
     cke: VIII.7
     difficulty: 2
-    title: Polska w migracjach międzynarodowych
+    title: Skutki migracji dla kraju imigracji
     body: |-
-      Po wejściu do UE (2004) nastąpiła duża emigracja zarobkowa Polaków, głównie do Wielkiej Brytanii, Niemiec, Irlandii i Holandii; liczba osób przebywających czasowo za granicą przekroczyła 2 mln.
+      **Korzystne**: uzupełnienie braków na rynku pracy, młodsza struktura wieku ludności, różnorodność kulturowa.
 
-      Od 2014 r., a zwłaszcza od 2022 r. (wojna w Ukrainie), do Polski napłynęło bardzo wielu Ukraińców, a także imigranci zarobkowi z Białorusi, Gruzji i Azji. Polska z kraju typowo emigracyjnego staje się także krajem imigracji.
+      **Niekorzystne**: koszty integracji, ryzyko tworzenia się gett, napięcia społeczne i ksenofobia.
 
   - id: geo-demo-030
     type: mcq
     cke: VIII.7
+    info: geo-demo-028
     difficulty: 1
     question: Który skutek emigracji jest korzystny dla kraju pochodzenia migrantów?
     options:
@@ -345,14 +649,65 @@ items:
   - id: geo-demo-031
     type: tf
     cke: VIII.7
+    info: geo-demo-028
     difficulty: 3
     statement: Drenaż mózgów jest dla kraju pochodzenia korzystny, bo zmniejsza bezrobocie wśród absolwentów uczelni.
     answer: false
     explanation: 'Kraj traci wykształconych ludzi, w których edukację zainwestował, czyli traci kapitał ludzki. To osłabia jego rozwój, np. w medycynie i nauce.'
 
+  - id: geo-demo-068
+    type: cloze
+    cke: VIII.7
+    info: geo-demo-028
+    difficulty: 2
+    text: 'Emigracja wysoko wykwalifikowanych specjalistów, osłabiająca kapitał ludzki kraju pochodzenia, to [[drenaż mózgów|drenażem mózgów]].'
+    explanation: 'Kraj traci osoby, w których wykształcenie zainwestował.'
+
+  - id: geo-demo-103
+    type: tf
+    cke: VIII.7
+    info: geo-demo-082
+    difficulty: 2
+    statement: Napływ młodych imigrantów zarobkowych odmładza strukturę wieku ludności kraju imigracji.
+    answer: true
+    explanation: 'Imigranci zarobkowi to głównie osoby w wieku produkcyjnym, więc zwiększają udział młodszych grup wieku i uzupełniają braki na rynku pracy.'
+
+  - id: geo-demo-029
+    type: card
+    cke: VIII.7
+    difficulty: 2
+    title: Emigracja z Polski po 2004 roku
+    body: |-
+      Po wejściu Polski do UE (2004) nastąpiła duża emigracja zarobkowa Polaków, głównie do Wielkiej Brytanii i Niemiec, a także do Irlandii i Holandii. Liczba osób przebywających czasowo za granicą przekroczyła 2 mln.
+
+  - id: geo-demo-083
+    type: card
+    cke: VIII.7
+    difficulty: 2
+    title: Polska krajem imigracji
+    body: |-
+      Od 2014 r., a zwłaszcza od 2022 r. (pełnoskalowa wojna w Ukrainie), do Polski napłynęło bardzo wielu Ukraińców, a także imigranci zarobkowi z Białorusi, Gruzji i Azji. Obywatele Ukrainy są największą grupą cudzoziemców w Polsce.
+
+      Polska z kraju typowo emigracyjnego staje się także krajem imigracji, choć emigracja Polaków trwa.
+
+  - id: geo-demo-104
+    type: mcq
+    cke: VIII.7
+    info: geo-demo-029
+    difficulty: 2
+    question: Do których państw wyjechało najwięcej Polaków w ramach emigracji zarobkowej po wejściu Polski do UE?
+    options:
+      - do Wielkiej Brytanii i Niemiec
+      - do Francji i Hiszpanii
+      - do Szwecji i Norwegii
+      - do Austrii i Czech
+    answer: 0
+    explanation: 'Główne kierunki emigracji Polaków po 2004 r. to Wielka Brytania i Niemcy, a w dalszej kolejności Irlandia i Holandia.'
+
   - id: geo-demo-032
     type: mcq
     cke: VIII.7
+    info: geo-demo-083
     difficulty: 1
     question: Które stwierdzenie najlepiej opisuje zmianę roli Polski w migracjach międzynarodowych po 2014 r.?
     options:
@@ -378,6 +733,7 @@ items:
   - id: geo-demo-034
     type: mcq
     cke: VIII.8
+    info: geo-demo-033
     difficulty: 2
     question: Kto jest uchodźcą w rozumieniu konwencji genewskiej z 1951 r.?
     options:
@@ -388,29 +744,43 @@ items:
     answer: 0
     explanation: 'Status uchodźcy wymaga przekroczenia granicy i obawy przed prześladowaniem. Wyjazd za pracą to migracja ekonomiczna, a ucieczka w obrębie kraju to wewnętrzne przesiedlenie.'
 
-  - id: geo-demo-035
-    type: card
-    cke: VIII.8
-    difficulty: 2
-    title: Problemy uchodźców, w tym dzieci
-    body: |-
-      Przykłady: Syryjczycy (najwięcej w Turcji), Afgańczycy (Iran, Pakistan), Ukraińcy (od 2022 r., m.in. Polska i Niemcy), Rohingya z Mjanmy (obozy w Bangladeszu), Sudańczycy (od 2023 r.).
-
-      Problemy: życie w obozach, brak dokumentów i prawa do pracy, trauma, bariera językowa, ubóstwo. **Dzieci**: przerwana edukacja, rozdzielenie z rodziną, a dzieci bez opieki są narażone na handel ludźmi i wyzysk.
-
-      Pomocą zajmuje się m.in. UNHCR (Wysoki Komisarz NZ ds. Uchodźców).
-
   - id: geo-demo-036
     type: tf
     cke: VIII.8
+    info: geo-demo-033
     difficulty: 2
     statement: Zasada non-refoulement zakazuje odsyłania uchodźcy do państwa, w którym grożą mu prześladowania.
     answer: true
     explanation: 'To podstawowa zasada ochrony uchodźców w prawie międzynarodowym, zapisana w konwencji genewskiej.'
 
+  - id: geo-demo-035
+    type: card
+    cke: VIII.8
+    difficulty: 2
+    title: Największe grupy uchodźców
+    body: |-
+      - Syryjczycy: najwięcej w Turcji,
+      - Afgańczycy: głównie w Iranie i Pakistanie,
+      - Ukraińcy (od 2022 r.): m.in. w Polsce i Niemczech,
+      - Rohingya, muzułmańska mniejszość prześladowana w Mjanmie: w 2017 r. większość uciekła do sąsiedniego Bangladeszu, gdzie powstały ogromne obozy,
+      - Sudańczycy (od 2023 r.).
+
+  - id: geo-demo-084
+    type: card
+    cke: VIII.8
+    difficulty: 2
+    title: Problemy uchodźców, w tym dzieci
+    body: |-
+      Uchodźcy często żyją w obozach, nie mają dokumentów ani prawa do pracy, zmagają się z traumą, barierą językową i ubóstwem.
+
+      **Dzieci**: przerwana edukacja, rozdzielenie z rodziną, a dzieci bez opieki dorosłych są szczególnie narażone na handel ludźmi i wyzysk.
+
+      Pomocą zajmuje się m.in. **UNHCR** (Wysoki Komisarz Narodów Zjednoczonych do spraw Uchodźców) i UNICEF.
+
   - id: geo-demo-037
     type: mcq
     cke: VIII.8
+    info: geo-demo-035
     difficulty: 2
     question: Do którego państwa uciekła w 2017 r. większość Rohingya, muzułmańskiej mniejszości prześladowanej w Mjanmie?
     options:
@@ -421,19 +791,53 @@ items:
     answer: 0
     explanation: 'Uchodźcy przekroczyli granicę z sąsiednim Bangladeszem, gdzie w pobliżu granicy powstały jedne z największych obozów uchodźców na świecie.'
 
+  - id: geo-demo-105
+    type: tf
+    cke: VIII.8
+    info: geo-demo-084
+    difficulty: 1
+    statement: Dzieci uchodźców pozostające bez opieki dorosłych są szczególnie narażone na handel ludźmi i wyzysk.
+    answer: true
+    explanation: 'Bez opieki rodziny łatwiej padają ofiarą przemytników i handlarzy ludźmi, a do tego często tracą dostęp do edukacji.'
+
   - id: geo-demo-038
     type: card
     cke: XXI.1R
     difficulty: 2
-    title: Problemy demograficzne świata i Polski
+    title: Problemy demograficzne w skali globalnej
     body: |-
-      **W skali globalnej**: eksplozja ludnościowa w Afryce Subsaharyjskiej, starzenie się ludności Europy i Azji Wschodniej, migracje zarobkowe i fale uchodźców.
+      - **eksplozja ludnościowa**: Afryka Subsaharyjska,
+      - **starzenie się ludności i ubytek naturalny**: Europa oraz Azja Wschodnia (Japonia, Korea Południowa),
+      - **migracje zarobkowe**: m.in. do USA, Europy Zachodniej i państw Zatoki Perskiej,
+      - **uchodźstwo**: odpływ ludności z obszarów wojen, np. z Syrii, Afganistanu, Ukrainy i Sudanu.
 
-      **W Polsce**: dzietność ok. 1,1 (2024), czyli znacznie poniżej progu zastępowalności, utrzymujący się ubytek naturalny, spadek liczby ludności (ok. 37,5 mln, 2024), szybkie starzenie się, emigracja młodych i wyludnianie obszarów peryferyjnych, zwłaszcza na wschodzie kraju.
+  - id: geo-demo-085
+    type: card
+    cke: XXI.1R
+    difficulty: 2
+    title: Problemy demograficzne Polski
+    body: |-
+      - dzietność ok. 1,1 (2024), poniżej progu zastępowalności od końca lat 80. XX w.,
+      - utrzymujący się ubytek naturalny i spadek liczby ludności (ok. 37,5 mln, 2024),
+      - szybkie starzenie się społeczeństwa,
+      - emigracja młodych i wyludnianie się obszarów peryferyjnych, zwłaszcza na wschodzie kraju.
+
+  - id: geo-demo-106
+    type: pairs
+    cke: XXI.1R
+    info: geo-demo-038
+    difficulty: 2
+    prompt: Dopasuj obszar do problemu demograficznego, który jest dla niego najbardziej typowy.
+    pairs:
+      - [Afryka Subsaharyjska, eksplozja ludnościowa]
+      - [Japonia i Korea Południowa, starzenie się ludności i ubytek naturalny]
+      - [państwa Zatoki Perskiej, napływ imigrantów zarobkowych]
+      - [Syria i Afganistan, odpływ uchodźców z obszarów wojen]
 
   - id: geo-demo-039
     type: mcq
     cke: XXI.1R
+    info: geo-demo-085
     difficulty: 1
     question: Który problem demograficzny nie dotyczy obecnie Polski?
     options:
@@ -447,6 +851,7 @@ items:
   - id: geo-demo-040
     type: tf
     cke: XXI.1R
+    info: geo-demo-085
     difficulty: 1
     statement: Współczynnik dzietności w Polsce jest od lat wyższy niż próg zastępowalności pokoleń.
     answer: false
@@ -463,11 +868,12 @@ items:
       - rozwija się **srebrna gospodarka**: usługi opiekuńcze, medyczne, turystyka seniorów,
       - zamyka się szkoły, zwłaszcza na wsiach,
       - rośnie znaczenie seniorów jako wyborców i konsumentów,
-      - rośnie **współczynnik obciążenia demograficznego**.
+      - rośnie **współczynnik obciążenia demograficznego**, czyli liczba osób w wieku nieprodukcyjnym (przedprodukcyjnym i poprodukcyjnym) na 100 osób w wieku produkcyjnym.
 
   - id: geo-demo-042
     type: flashcard
     cke: XXI.2R
+    info: geo-demo-041
     difficulty: 2
     front: Współczynnik obciążenia demograficznego
     back: Liczba osób w wieku nieprodukcyjnym (przedprodukcyjnym i poprodukcyjnym) przypadająca na 100 osób w wieku produkcyjnym.
@@ -475,6 +881,7 @@ items:
   - id: geo-demo-043
     type: mcq
     cke: XXI.2R
+    info: geo-demo-041
     difficulty: 1
     question: Która hipoteza o skutkach starzenia się ludności Europy jest uzasadniona?
     options:
@@ -488,6 +895,7 @@ items:
   - id: geo-demo-044
     type: tf
     cke: XXI.2R
+    info: geo-demo-041
     difficulty: 2
     statement: Starzenie się ludności zwiększa liczbę osób w wieku poprodukcyjnym przypadających na 100 osób w wieku produkcyjnym.
     answer: true
@@ -497,17 +905,37 @@ items:
     type: card
     cke: XXI.3R
     difficulty: 2
-    title: Migracje przymusowe i klimatyczne
+    title: Migracje przymusowe
     body: |-
-      **Przymusowe**: ucieczka przed wojną i prześladowaniami, deportacje, przesiedlenia pod inwestycje (np. ponad milion osób przy budowie Zapory Trzech Przełomów w Chinach).
+      **Migracje przymusowe**: ucieczka przed wojną i prześladowaniami, deportacje, przesiedlenia pod wielkie inwestycje (np. ponad milion osób przy budowie Zapory Trzech Przełomów w Chinach).
 
-      Problemy: przemyt ludzi, niebezpieczne przeprawy przez Morze Śródziemne, instrumentalizacja migracji (np. granica polsko-białoruska od 2021 r.), trudności integracji.
+      Problemy: przemyt ludzi, niebezpieczne przeprawy przez Morze Śródziemne, instrumentalizacja migracji przez państwa (np. granica polsko-białoruska od 2021 r.), trudności integracji.
 
-      **Migracje klimatyczne** (hipotezy): ucieczka z niskich wysp (Tuvalu, Kiribati, Malediwy) i delt (Bangladesz) przy podnoszeniu się poziomu oceanu, odpływ ludności z Sahelu przy suszach i pustynnieniu, migracje po cyklonach i powodziach. Osoby te nie mają statusu uchodźcy według konwencji genewskiej.
+  - id: geo-demo-086
+    type: card
+    cke: XXI.3R
+    difficulty: 2
+    title: Migracje klimatyczne (hipotezy)
+    body: |-
+      - odpływ ludności z niskich wysp (Tuvalu, Kiribati, Malediwy) i gęsto zaludnionych delt (Bangladesz) przy podnoszeniu się poziomu oceanu, zalewaniu i zasoleniu wód i gleb,
+      - odpływ ludności z Sahelu przy suszach i pustynnieniu,
+      - migracje po cyklonach i powodziach.
+
+      Osoby te nie mają statusu uchodźcy według konwencji genewskiej, bo nie obejmuje ona ucieczki przed skutkami zmian klimatu.
+
+  - id: geo-demo-047
+    type: tf
+    cke: XXI.3R
+    info: geo-demo-045
+    difficulty: 1
+    statement: Przesiedlenie mieszkańców z terenów zalanych przez zbiornik Zapory Trzech Przełomów to przykład migracji dobrowolnej.
+    answer: false
+    explanation: 'Ludzie musieli opuścić domy, bo ich tereny miały zostać zalane, więc była to migracja przymusowa.'
 
   - id: geo-demo-046
     type: mcq
     cke: XXI.3R
+    info: geo-demo-086
     difficulty: 3
     question: Która hipoteza najlepiej opisuje możliwy skutek podnoszenia się poziomu oceanu dla migracji?
     options:
@@ -518,17 +946,10 @@ items:
     answer: 0
     explanation: 'Zalewanie, zasolenie wód i gleb oraz sztormy zmuszą część mieszkańców niskich wysp i delt do wyjazdu. Pozostałe hipotezy zakładają ruch w przeciwnym kierunku.'
 
-  - id: geo-demo-047
-    type: tf
-    cke: XXI.3R
-    difficulty: 1
-    statement: Przesiedlenie mieszkańców z terenów zalanych przez zbiornik Zapory Trzech Przełomów to przykład migracji dobrowolnej.
-    answer: false
-    explanation: 'Ludzie musieli opuścić domy, bo ich tereny miały zostać zalane, więc była to migracja przymusowa.'
-
   - id: geo-demo-048
     type: tf
     cke: XXI.3R
+    info: geo-demo-086
     difficulty: 3
     statement: Osoby uciekające przed skutkami zmian klimatu mają status uchodźcy na mocy konwencji genewskiej z 1951 r.
     answer: false
@@ -543,22 +964,13 @@ items:
       - wg **zasięgu**: wewnętrzne (w obrębie kraju, np. ze wsi do miast) i zewnętrzne (międzynarodowe),
       - wg **czasu**: stałe, czasowe, sezonowe, wahadłowe (codzienne dojazdy do pracy lub szkoły),
       - wg **przyczyn**: ekonomiczne, polityczne, religijne, rodzinne, edukacyjne, środowiskowe,
-      - wg **dobrowolności**: dobrowolne i przymusowe,
+      - wg **dobrowolności**: dobrowolne i przymusowe (np. wysiedlenia po zmianie granic),
       - **reemigracja**: powrót do kraju pochodzenia.
-
-  - id: geo-demo-050
-    type: card
-    cke: XXI.4R
-    difficulty: 2
-    title: Ważniejsze fale migracyjne
-    body: |-
-      **Historyczne**: kolonizacja obu Ameryk przez Europejczyków (od XVI w.), przymusowy przewóz niewolników z Afryki do Ameryki (XVI–XIX w.), emigracja z Irlandii po wielkim głodzie (1845–1849), masowa emigracja Europejczyków do USA (przełom XIX i XX w.), przesiedlenia po II wojnie światowej.
-
-      **Współczesne**: pracownicy gościnni (np. Turcy) w RFN od lat 60. XX w., napływ z byłych kolonii do Francji i Wielkiej Brytanii, z Meksyku do USA, z Azji Południowej do Zatoki Perskiej, emigracja z Europy Środkowej po 2004 r., kryzys migracyjny w Europie (2015).
 
   - id: geo-demo-051
     type: pairs
     cke: XXI.4R
+    info: geo-demo-049
     difficulty: 1
     prompt: Dopasuj rodzaj migracji do przykładu.
     pairs:
@@ -568,23 +980,48 @@ items:
       - [przymusowa, wysiedlenie ludności po zmianie granic]
       - [reemigracja, powrót emigranta do kraju pochodzenia]
 
+  - id: geo-demo-050
+    type: card
+    cke: XXI.4R
+    difficulty: 2
+    title: Historyczne fale migracyjne
+    body: |-
+      - kolonizacja obu Ameryk przez Europejczyków (od XVI w.),
+      - przymusowy przewóz niewolników z Afryki do Ameryki (XVI–XIX w.),
+      - emigracja z Irlandii po wielkim głodzie (1845–1849),
+      - masowa emigracja Europejczyków do USA (ok. 1880–1914),
+      - przesiedlenia ludności w Europie po II wojnie światowej (1945–1950).
+
+  - id: geo-demo-087
+    type: card
+    cke: XXI.4R
+    difficulty: 2
+    title: Współczesne fale migracyjne
+    body: |-
+      - pracownicy gościnni w RFN od lat 60. XX w., najliczniej z Turcji,
+      - napływ z byłych kolonii do metropolii: z Algierii do Francji, z Indii i Pakistanu do Wielkiej Brytanii,
+      - z Meksyku do USA i z Azji Południowej do państw Zatoki Perskiej,
+      - emigracja z Europy Środkowej po rozszerzeniu UE w 2004 r.,
+      - kryzys migracyjny w Europie w 2015 r., związany głównie z wojną w Syrii,
+      - uchodźcy z Ukrainy od 2022 r.
+
   - id: geo-demo-052
     type: order
     cke: XXI.4R
+    info: geo-demo-050
     difficulty: 2
-    prompt: Ułóż fale migracyjne w kolejności chronologicznej.
+    prompt: Ułóż historyczne fale migracyjne w kolejności chronologicznej.
     items:
+      - kolonizacja obu Ameryk przez Europejczyków
       - emigracja z Irlandii po wielkim głodzie
       - masowa emigracja Europejczyków do USA na przełomie XIX i XX w.
       - przesiedlenia ludności w Europie po II wojnie światowej
-      - napływ pracowników gościnnych z Turcji do RFN
-      - emigracja zarobkowa z Polski po wejściu do UE
-      - kryzys migracyjny w Europie związany z wojną w Syrii
-    explanation: 'Kolejno: lata 40. XIX w., ok. 1880–1914, 1945–1950, od lat 60. XX w., po 2004 r., 2015 r.'
+    explanation: 'Kolejno: od XVI w., lata 40. XIX w., ok. 1880–1914, 1945–1950.'
 
   - id: geo-demo-053
     type: mcq
     cke: XXI.4R
+    info: geo-demo-087
     difficulty: 3
     question: Skąd pochodziła największa grupa pracowników gościnnych (Gastarbeiterów) przybywających do RFN od lat 60. XX w.?
     options:
@@ -595,6 +1032,15 @@ items:
     answer: 0
     explanation: 'Turcy byli największą grupą pracowników gościnnych w RFN. Algierczycy emigrowali głównie do Francji, Hindusi do Wielkiej Brytanii, a Meksykanie do USA, zgodnie z dawnymi powiązaniami.'
 
+  - id: geo-demo-107
+    type: tf
+    cke: XXI.4R
+    info: geo-demo-087
+    difficulty: 1
+    statement: Kryzys migracyjny w Europie w 2015 r. był związany przede wszystkim z wojną w Syrii.
+    answer: true
+    explanation: 'Do Europy przybyło wtedy ponad milion osób, w dużej części uciekających przed wojną domową w Syrii.'
+
   - id: geo-demo-054
     type: card
     cke: XXI.5R
@@ -604,6 +1050,29 @@ items:
       Według ILO i UNICEF pracowało ok. 160 mln dzieci (2020), najwięcej w Afryce Subsaharyjskiej. Ok. 70% z nich pracuje w **rolnictwie** (np. na plantacjach kakao w Wybrzeżu Kości Słoniowej i Ghanie), inne w kopalniach (np. kobalt w DR Konga), cegielniach, szwalniach i jako pomoc domowa.
 
       Przyczyny: ubóstwo rodzin, brak szkół, popyt na tanie produkty, słabe egzekwowanie prawa. Skutki: brak wykształcenia utrwala ubóstwo, szkody dla zdrowia.
+
+  - id: geo-demo-056
+    type: mcq
+    cke: XXI.5R
+    info: geo-demo-054
+    difficulty: 2
+    question: W którym dziale gospodarki pracuje największa część dzieci wykonujących pracę na świecie?
+    options:
+      - w rolnictwie
+      - w przemyśle odzieżowym
+      - w górnictwie
+      - w handlu i gastronomii
+    answer: 0
+    explanation: 'Według ILO ok. 70% pracujących dzieci pracuje w rolnictwie, często w gospodarstwach rodzinnych i na plantacjach. Pozostałe działy zatrudniają znacznie mniejszą część.'
+
+  - id: geo-demo-108
+    type: tf
+    cke: XXI.5R
+    info: geo-demo-054
+    difficulty: 2
+    statement: Według szacunków ILO i UNICEF (2020) najwięcej pracujących dzieci żyje w Afryce Subsaharyjskiej.
+    answer: true
+    explanation: 'Sprzyja temu ubóstwo, brak szkół i rolnicza gospodarka, w której dzieci pomagają w gospodarstwach i na plantacjach.'
 
   - id: geo-demo-055
     type: card
@@ -617,22 +1086,10 @@ items:
 
       Przeciwdziałanie: kodeksy postępowania korporacji, kontrole dostawców, porozumienia o bezpieczeństwie budynków, certyfikaty sprawiedliwego handlu, świadome wybory konsumentów.
 
-  - id: geo-demo-056
-    type: mcq
-    cke: XXI.5R
-    difficulty: 2
-    question: W którym dziale gospodarki pracuje największa część dzieci wykonujących pracę na świecie?
-    options:
-      - w rolnictwie
-      - w przemyśle odzieżowym
-      - w górnictwie
-      - w handlu i gastronomii
-    answer: 0
-    explanation: 'Według ILO ok. 70% pracujących dzieci pracuje w rolnictwie, często w gospodarstwach rodzinnych i na plantacjach. Pozostałe działy zatrudniają znacznie mniejszą część.'
-
   - id: geo-demo-057
     type: tf
     cke: XXI.5R
+    info: geo-demo-055
     difficulty: 2
     statement: Katastrofa budynku Rana Plaza w 2013 r. pochłonęła ofiary wśród pracowników szwalni w Bangladeszu.
     answer: true
@@ -642,33 +1099,38 @@ items:
     type: card
     cke: XXI.6R
     difficulty: 1
-    title: Bezrobocie i jego rodzaje
+    title: Stopa bezrobocia
     body: |-
-      **Stopa bezrobocia**: odsetek bezrobotnych wśród **aktywnych zawodowo** (pracujących i bezrobotnych szukających pracy).
+      **Ludność aktywna zawodowo** to pracujący oraz bezrobotni, którzy szukają pracy.
 
-      Rodzaje:
-      - **frykcyjne**: krótkie, przy zmianie pracy,
-      - **strukturalne**: kwalifikacje nie pasują do potrzeb rynku (np. po upadku kopalń),
-      - **koniunkturalne**: w okresie recesji,
-      - **sezonowe**: np. w budownictwie i turystyce,
-      - **technologiczne**: wypieranie ludzi przez maszyny,
-      - **ukryte**: nadmiar formalnie zatrudnionych, np. w małych gospodarstwach rolnych.
+      **Stopa bezrobocia** to odsetek bezrobotnych wśród aktywnych zawodowo, a nie wśród całej ludności.
 
-  - id: geo-demo-059
+  - id: geo-demo-088
     type: card
     cke: XXI.6R
     difficulty: 2
-    title: Bezrobocie w regionach bogatych i biednych
+    title: Rodzaje bezrobocia
     body: |-
-      **Regiony wysoko rozwinięte**: przeważa bezrobocie strukturalne i technologiczne (np. po dezindustrializacji). Młodzi mają trudność ze względu na brak doświadczenia i niedopasowanie kwalifikacji; bardzo wysokie bezrobocie młodych notuje się w Hiszpanii, Grecji i Włoszech.
+      - **frykcyjne**: krótkie, przy zmianie pracy,
+      - **strukturalne**: kwalifikacje bezrobotnych nie pasują do potrzeb rynku (np. po upadku kopalń),
+      - **koniunkturalne**: w okresie recesji, gdy spada popyt,
+      - **sezonowe**: np. w budownictwie i turystyce,
+      - **technologiczne**: wypieranie ludzi przez maszyny,
+      - **ukryte**: nadmiar formalnie zatrudnionych, np. wielu członków rodziny w małym gospodarstwie rolnym; ich odejście nie zmniejszyłoby produkcji. Typowe dla krajów słabo rozwiniętych.
 
-      **Regiony słabo rozwinięte**: szybki przyrost liczby młodych, praca w szarej strefie, bezrobocie ukryte na wsi.
-
-      Skutki: emigracja, ubóstwo, przestępczość, frustracja i niepokoje społeczne (bezrobocie młodych było jedną z przyczyn Arabskiej Wiosny 2010–2011).
+  - id: geo-demo-061
+    type: tf
+    cke: XXI.6R
+    info: geo-demo-058
+    difficulty: 1
+    statement: Do ludności aktywnej zawodowo zalicza się zarówno pracujących, jak i bezrobotnych poszukujących pracy.
+    answer: true
+    explanation: 'Dlatego stopa bezrobocia to odsetek bezrobotnych wśród aktywnych zawodowo, a nie wśród całej ludności.'
 
   - id: geo-demo-060
     type: mcq
     cke: XXI.6R
+    info: geo-demo-088
     difficulty: 2
     question: 'Bezrobocie strukturalne wynika przede wszystkim z:'
     options:
@@ -679,36 +1141,83 @@ items:
     answer: 0
     explanation: 'Strukturalne bezrobocie pojawia się np. po upadku przemysłu w regionie: wolne miejsca pracy wymagają innych umiejętności. Pozostałe opcje opisują bezrobocie frykcyjne, koniunkturalne i sezonowe.'
 
-  - id: geo-demo-061
-    type: tf
-    cke: XXI.6R
-    difficulty: 1
-    statement: Do ludności aktywnej zawodowo zalicza się zarówno pracujących, jak i bezrobotnych poszukujących pracy.
-    answer: true
-    explanation: 'Dlatego stopa bezrobocia to odsetek bezrobotnych wśród aktywnych zawodowo, a nie wśród całej ludności.'
-
   - id: geo-demo-062
     type: flashcard
     cke: XXI.6R
+    info: geo-demo-088
     difficulty: 2
     front: Bezrobocie ukryte
     back: Nadmiar formalnie zatrudnionych w stosunku do potrzeb (np. wielu członków rodziny w małym gospodarstwie rolnym); ich odejście nie zmniejszyłoby produkcji. Typowe dla krajów słabo rozwiniętych.
+
+  - id: geo-demo-059
+    type: card
+    cke: XXI.6R
+    difficulty: 2
+    title: Bezrobocie w regionach wysoko rozwiniętych
+    body: |-
+      Przeważa bezrobocie strukturalne i technologiczne (np. po dezindustrializacji).
+
+      Młodzi mają trudność ze znalezieniem pracy z powodu braku doświadczenia i niedopasowania kwalifikacji. Od lat bardzo wysokie bezrobocie młodych notuje się w Hiszpanii i Grecji, wysokie także we Włoszech, a niskie np. w Niemczech, gdzie rozwinięte jest kształcenie zawodowe połączone z praktyką.
+
+  - id: geo-demo-089
+    type: card
+    cke: XXI.6R
+    difficulty: 2
+    title: Bezrobocie w regionach słabo rozwiniętych
+    body: |-
+      Szybki przyrost liczby młodych przewyższa liczbę nowych miejsc pracy. Wielu ludzi pracuje w szarej strefie, a na wsi występuje bezrobocie ukryte.
+
+      Skutki bezrobocia: emigracja, ubóstwo, przestępczość, frustracja i niepokoje społeczne. Wysokie bezrobocie młodych było jedną z przyczyn Arabskiej Wiosny (2010–2011).
+
+  - id: geo-demo-109
+    type: mcq
+    cke: XXI.6R
+    info: geo-demo-059
+    difficulty: 2
+    question: W którym z wymienionych państw UE bezrobocie wśród młodych od lat należy do najwyższych?
+    options:
+      - w Hiszpanii
+      - w Niemczech
+      - w Czechach
+      - w Holandii
+    answer: 0
+    explanation: 'Hiszpania (obok Grecji) od lat ma jedno z najwyższych w UE bezrobocie młodych. Niemcy, Czechy i Holandia mają je znacznie niższe.'
+
+  - id: geo-demo-110
+    type: tf
+    cke: XXI.6R
+    info: geo-demo-089
+    difficulty: 2
+    statement: Wysokie bezrobocie wśród młodych było jedną z przyczyn Arabskiej Wiosny w latach 2010–2011.
+    answer: true
+    explanation: 'Młode społeczeństwa Afryki Północnej i Bliskiego Wschodu nie znajdowały pracy, co wywołało frustrację i masowe protesty.'
 
   - id: geo-demo-063
     type: card
     cke: XXI.7R
     difficulty: 2
-    title: Dyskryminacja i wykluczenie
+    title: Przykłady dyskryminacji i wykluczenia
     body: |-
-      Przykłady: **apartheid** w RPA (1948–1994), segregacja rasowa w USA (do lat 60. XX w.), dyskryminacja dalitów w Indiach (zakazana w konstytucji, ale wciąż obecna), wykluczenie Romów w Europie, prześladowania Rohingya, ksenofobia wobec imigrantów, antysemityzm.
+      - **apartheid** w RPA (1948–1994): oficjalna segregacja rasowa w zamieszkaniu, edukacji i prawach politycznych,
+      - segregacja rasowa w USA (do lat 60. XX w.),
+      - dyskryminacja dalitów w Indiach (zakazana w konstytucji, ale wciąż obecna),
+      - wykluczenie Romów w Europie, prześladowania Rohingya w Mjanmie, antysemityzm,
+      - **ksenofobia**: niechęć, wrogość lub lęk wobec obcych, zwłaszcza cudzoziemców i przedstawicieli innych kultur.
 
-      Skutki wykluczenia: niewykorzystany kapitał ludzki, ubóstwo i getta, napięcia i konflikty, emigracja, koszty społeczne dla całego państwa.
+  - id: geo-demo-090
+    type: card
+    cke: XXI.7R
+    difficulty: 2
+    title: Skutki wykluczenia i przeciwdziałanie
+    body: |-
+      Wykluczanie grup ludności z edukacji i rynku pracy szkodzi całemu państwu: kapitał ludzki pozostaje niewykorzystany, rosną ubóstwo i koszty pomocy społecznej, powstają getta, narastają napięcia i konflikty, a napięcia zniechęcają inwestorów.
 
       Przeciwdziałanie: prawo antydyskryminacyjne, edukacja, ochrona praw człowieka (Powszechna Deklaracja Praw Człowieka, 1948).
 
   - id: geo-demo-064
     type: mcq
     cke: XXI.7R
+    info: geo-demo-063
     difficulty: 1
     question: W którym państwie w latach 1948–1994 obowiązywał system apartheidu, czyli oficjalnej segregacji rasowej?
     options:
@@ -719,31 +1228,19 @@ items:
     answer: 0
     explanation: 'Apartheid w RPA rozdzielał ludność według rasy w zamieszkaniu, edukacji i prawach politycznych. Zakończył się w 1994 r. pierwszymi wolnymi wyborami.'
 
-  - id: geo-demo-065
-    type: tf
-    cke: XXI.7R
-    difficulty: 1
-    statement: Wykluczanie grup ludności z edukacji i rynku pracy obniża potencjał gospodarczy całego państwa, a nie tylko tych grup.
-    answer: true
-    explanation: 'Państwo traci umiejętności i pracę wykluczonych, ponosi wyższe koszty pomocy społecznej, a napięcia społeczne zniechęcają do inwestycji.'
-
   - id: geo-demo-066
     type: flashcard
     cke: XXI.7R
+    info: geo-demo-063
     difficulty: 1
     front: Ksenofobia
     back: Niechęć, wrogość lub lęk wobec obcych, zwłaszcza cudzoziemców i przedstawicieli innych kultur.
 
-  - id: geo-demo-067
-    type: cloze
-    cke: VIII.2
+  - id: geo-demo-065
+    type: tf
+    cke: XXI.7R
+    info: geo-demo-090
     difficulty: 1
-    text: 'Różnica między liczbą urodzeń żywych a liczbą zgonów w danym roku to [[przyrost naturalny]].'
-    explanation: 'Wyrażony na 1000 mieszkańców daje współczynnik przyrostu naturalnego (w promilach).'
-
-  - id: geo-demo-068
-    type: cloze
-    cke: VIII.7
-    difficulty: 2
-    text: 'Emigracja wysoko wykwalifikowanych specjalistów, osłabiająca kapitał ludzki kraju pochodzenia, to [[drenaż mózgów|drenażem mózgów]].'
-    explanation: 'Kraj traci osoby, w których wykształcenie zainwestował.'
+    statement: Wykluczanie grup ludności z edukacji i rynku pracy obniża potencjał gospodarczy całego państwa, a nie tylko tych grup.
+    answer: true
+    explanation: 'Państwo traci umiejętności i pracę wykluczonych, ponosi wyższe koszty pomocy społecznej, a napięcia społeczne zniechęcają do inwestycji.'

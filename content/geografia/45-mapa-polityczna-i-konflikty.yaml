@@ -10,47 +10,54 @@ items:
     type: card
     cke: VII.1
     difficulty: 1
-    title: Mapa polityczna świata
+    title: Ile jest państw na świecie
     body: |-
-      Na świecie jest ok. 195 państw niepodległych: 193 członków ONZ oraz Watykan i Palestyna, które mają w ONZ status państw obserwatorów. Osobno liczy się **terytoria zależne** (np. Grenlandia, autonomiczna część Królestwa Danii) i państwa o **ograniczonym uznaniu** (np. Kosowo, Tajwan).
+      Na świecie jest ok. 195 państw niepodległych: 193 członków ONZ oraz Watykan i Palestyna, które nie są członkami ONZ, tylko mają w niej status państw obserwatorów.
 
-      Granice bywają **naturalne** (wzdłuż rzek, grzbietów gór, np. Pireneje) albo **geometryczne**, poprowadzone wzdłuż równoleżników i południków (np. granica USA z Kanadą na 49°N na zachód od Wielkich Jezior, wiele granic w Afryce).
+      Osobno liczy się **terytoria zależne** (np. Grenlandia, autonomiczna część Królestwa Danii) i państwa o **ograniczonym uznaniu** (np. Kosowo, Tajwan).
+
+  - id: geo-polit-045
+    type: tf
+    cke: VII.1
+    info: geo-polit-001
+    difficulty: 2
+    statement: Watykan jest jednym z państw członkowskich ONZ.
+    answer: false
+    explanation: 'Watykan, podobnie jak Palestyna, ma w ONZ jedynie status państwa obserwatora. Członków ONZ jest 193.'
+
+  - id: geo-polit-046
+    type: card
+    cke: VII.1
+    difficulty: 1
+    title: Granice naturalne i geometryczne
+    body: |-
+      Granice **naturalne** biegną wzdłuż elementów środowiska: rzek, grzbietów gór (np. Pireneje między Francją a Hiszpanią).
+
+      Granice **geometryczne** poprowadzono prostymi liniami, często wzdłuż równoleżników i południków, np. granica USA z Kanadą wzdłuż 49°N na zachód od Wielkich Jezior. Szczególnie dużo jest ich w Afryce: mocarstwa kolonialne dzieliły ją „na mapie”, bez względu na zasięg grup etnicznych i ukształtowanie terenu.
+
+  - id: geo-polit-006
+    type: tf
+    cke: VII.1
+    info: geo-polit-046
+    difficulty: 1
+    statement: Granice geometryczne, wytyczone wzdłuż równoleżników i południków, są szczególnie częste w Afryce, co jest dziedzictwem podziałów kolonialnych.
+    answer: true
+    explanation: 'Mocarstwa kolonialne dzieliły Afrykę często „na mapie”, prostymi liniami, bez względu na zasięg grup etnicznych i ukształtowanie terenu.'
 
   - id: geo-polit-002
     type: card
     cke: VII.1
     difficulty: 2
-    title: Położenie państwa a gospodarka
+    title: Państwa śródlądowe
     body: |-
       **Państwo śródlądowe** nie ma dostępu do morza: płaci więcej za transport w handlu zagranicznym i zależy od tranzytu przez sąsiadów (np. Etiopia korzysta głównie z portu w Dżibuti). Największe państwo śródlądowe to Kazachstan.
 
-      **Enklawa**: państwo całkowicie otoczone terytorium jednego państwa (Lesotho w RPA, San Marino i Watykan we Włoszech).
-
-      **Eksklawa**: część terytorium państwa oddzielona od jego głównej części, np. Obwód Królewiecki (Rosja).
-
-  - id: geo-polit-003
-    type: flashcard
-    cke: VII.1
-    difficulty: 1
-    front: Eksklawa
-    back: Część terytorium państwa oddzielona od jego głównej części obszarem innego państwa (lub państw), np. Obwód Królewiecki należący do Rosji.
-
-  - id: geo-polit-004
-    type: mcq
-    cke: VII.1
-    difficulty: 2
-    question: Które państwo jest enklawą, czyli jest w całości otoczone terytorium jednego państwa?
-    options:
-      - Lesotho
-      - Eswatini
-      - Luksemburg
-      - Andora
-    answer: 0
-    explanation: 'Lesotho leży w całości wewnątrz RPA. Eswatini graniczy z RPA i Mozambikiem, Andora z Francją i Hiszpanią, a Luksemburg z trzema państwami.'
+      W Europie śródlądowe są m.in. Austria, Czechy, Słowacja, Węgry, Szwajcaria, Serbia i Macedonia Północna. Słowenia nie jest śródlądowa: ma krótkie wybrzeże Adriatyku z portem Koper.
 
   - id: geo-polit-005
     type: mcq
     cke: VII.1
+    info: geo-polit-002
     difficulty: 2
     question: Które z wymienionych państw europejskich nie ma dostępu do morza?
     options:
@@ -61,22 +68,77 @@ items:
     answer: 0
     explanation: 'Węgry są państwem śródlądowym. Słowenia ma krótkie wybrzeże nad Morzem Adriatyckim (port Koper), Bułgaria leży nad Morzem Czarnym, a Albania nad Adriatykiem i Morzem Jońskim.'
 
-  - id: geo-polit-006
-    type: tf
+  - id: geo-polit-047
+    type: mcq
     cke: VII.1
+    info: geo-polit-002
+    difficulty: 2
+    question: Które państwo jest największym pod względem powierzchni państwem śródlądowym świata?
+    options:
+      - Kazachstan
+      - Mongolia
+      - Czad
+      - Boliwia
+    answer: 0
+    explanation: 'Kazachstan nie ma dostępu do oceanu (Morze Kaspijskie to jezioro bez połączenia z oceanem) i jest największym państwem śródlądowym. Mongolia, Czad i Boliwia też są śródlądowe, ale mniejsze.'
+
+  - id: geo-polit-048
+    type: card
+    cke: VII.1
+    difficulty: 2
+    title: Enklawa i eksklawa
+    body: |-
+      **Enklawa**: państwo całkowicie otoczone terytorium jednego państwa, np. Lesotho w RPA, San Marino i Watykan we Włoszech. Eswatini, choć niewielkie i wciśnięte w RPA, graniczy też z Mozambikiem, więc enklawą nie jest.
+
+      **Eksklawa**: część terytorium państwa oddzielona od jego głównej części obszarem innego państwa (lub państw), np. Obwód Królewiecki należący do Rosji.
+
+  - id: geo-polit-003
+    type: flashcard
+    cke: VII.1
+    info: geo-polit-048
     difficulty: 1
-    statement: Granice geometryczne, wytyczone wzdłuż równoleżników i południków, są szczególnie częste w Afryce, co jest dziedzictwem podziałów kolonialnych.
+    front: Eksklawa
+    back: Część terytorium państwa oddzielona od jego głównej części obszarem innego państwa (lub państw), np. Obwód Królewiecki należący do Rosji.
+
+  - id: geo-polit-004
+    type: mcq
+    cke: VII.1
+    info: geo-polit-048
+    difficulty: 2
+    question: Które państwo jest enklawą, czyli jest w całości otoczone terytorium jednego państwa?
+    options:
+      - Lesotho
+      - Eswatini
+      - Luksemburg
+      - Andora
+    answer: 0
+    explanation: 'Lesotho leży w całości wewnątrz RPA. Eswatini graniczy z RPA i Mozambikiem, Andora z Francją i Hiszpanią, a Luksemburg z trzema państwami.'
+
+  - id: geo-polit-049
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Przyczyny i skutki integracji
+    body: |-
+      **Przyczyny**: większy rynek zbytu, zniesienie ceł, swobodny przepływ kapitału i pracowników, silniejsza pozycja w negocjacjach z resztą świata, bezpieczeństwo i utrwalenie pokoju.
+
+      **Skutki**: wzrost handlu między członkami, napływ inwestycji, wspólne standardy. Kosztem jest przekazanie części suwerenności wspólnym instytucjom (np. polityki celnej), silniejsza konkurencja dla słabszych firm i odpływ pracowników do bogatszych członków.
+
+  - id: geo-polit-051
+    type: tf
+    cke: VII.2
+    info: geo-polit-049
+    difficulty: 2
+    statement: Przekazanie części uprawnień państwa, np. polityki celnej, wspólnym instytucjom ugrupowania jest jednym z kosztów integracji.
     answer: true
-    explanation: 'Mocarstwa kolonialne dzieliły Afrykę często „na mapie”, prostymi liniami, bez względu na zasięg grup etnicznych i ukształtowanie terenu.'
+    explanation: 'Integracja daje większy rynek i silniejszą pozycję, ale państwo traci część suwerenności: o cłach wobec państw trzecich decyduje już wspólnie z innymi członkami.'
 
   - id: geo-polit-007
     type: card
     cke: VII.2
     difficulty: 2
-    title: Integracja gospodarcza i jej etapy
+    title: Etapy integracji gospodarczej
     body: |-
-      Przyczyny integracji: większy rynek zbytu, zniesienie ceł, swobodny przepływ kapitału i pracowników, a także bezpieczeństwo i silniejsza pozycja w świecie.
-
       Etapy (od najpłytszego):
       - **strefa wolnego handlu**: brak ceł między członkami,
       - **unia celna**: dodatkowo wspólna taryfa celna wobec państw trzecich,
@@ -87,6 +149,7 @@ items:
   - id: geo-polit-008
     type: order
     cke: VII.2
+    info: geo-polit-007
     difficulty: 2
     prompt: Uporządkuj etapy integracji gospodarczej od najpłytszego do najgłębszego.
     items:
@@ -100,6 +163,7 @@ items:
   - id: geo-polit-009
     type: mcq
     cke: VII.2
+    info: geo-polit-007
     difficulty: 2
     question: Czym unia celna różni się od strefy wolnego handlu?
     options:
@@ -110,6 +174,53 @@ items:
     answer: 0
     explanation: 'Zniesienie ceł wewnętrznych jest już cechą strefy wolnego handlu. Swobodny przepływ pracowników to cecha wspólnego rynku, a wspólna waluta to unia walutowa.'
 
+  - id: geo-polit-043
+    type: cloze
+    cke: VII.2
+    info: geo-polit-007
+    difficulty: 2
+    text: 'Po strefie wolnego handlu kolejnym etapem integracji jest [[unia celna]], w której członkowie stosują wspólną taryfę celną wobec państw trzecich.'
+    explanation: 'Unia celna dodaje do zniesienia ceł wewnętrznych wspólną politykę celną wobec reszty świata.'
+
+  - id: geo-polit-050
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Ugrupowania integracyjne na świecie
+    body: |-
+      - **Unia Europejska**: 27 państw, najgłębiej zintegrowana.
+      - **EFTA** (Europejskie Stowarzyszenie Wolnego Handlu): Norwegia, Islandia, Szwajcaria i Liechtenstein, państwa europejskie spoza UE.
+      - **USMCA**: strefa wolnego handlu USA, Kanady i Meksyku, od 2020 r. zastąpiła NAFTA.
+      - **Mercosur**: wspólny rynek Ameryki Południowej (m.in. Brazylia, Argentyna, Paragwaj, Urugwaj).
+      - **ASEAN**: państwa Azji Południowo-Wschodniej (m.in. Indonezja, Tajlandia, Wietnam, Filipiny).
+      - **Unia Afrykańska**: organizacja polityczna niemal wszystkich państw Afryki.
+
+  - id: geo-polit-052
+    type: mcq
+    cke: VII.2
+    info: geo-polit-050
+    difficulty: 2
+    question: Które państwo należy do Europejskiego Stowarzyszenia Wolnego Handlu (EFTA), a nie należy do Unii Europejskiej?
+    options:
+      - Norwegia
+      - Szwecja
+      - Finlandia
+      - Dania
+    answer: 0
+    explanation: 'EFTA tworzą Norwegia, Islandia, Szwajcaria i Liechtenstein. Szwecja, Finlandia i Dania są członkami UE.'
+
+  - id: geo-polit-053
+    type: pairs
+    cke: VII.2
+    info: geo-polit-050
+    difficulty: 2
+    prompt: Dopasuj ugrupowanie integracyjne do regionu świata.
+    pairs:
+      - [USMCA, Ameryka Północna]
+      - [Mercosur, Ameryka Południowa]
+      - [ASEAN, Azja Południowo-Wschodnia]
+      - [EFTA, Europa]
+
   - id: geo-polit-010
     type: card
     cke: VII.2
@@ -119,34 +230,49 @@ items:
       - **ZSRR** rozpadł się w grudniu 1991 r. na 15 państw.
       - **Jugosławia** rozpadała się od 1991 r., w dużej mierze w wyniku wojen.
       - **Czechosłowacja** podzieliła się pokojowo 1 stycznia 1993 r. („aksamitny rozwód”).
-      - **Wielka Brytania** opuściła UE 31 stycznia 2020 r. (brexit) po referendum z 2016 r.
+      - **Wielka Brytania** opuściła Unię Europejską 31 stycznia 2020 r. (brexit) po referendum z 2016 r.
 
       Przyczyny: dążenia narodowościowe, różnice gospodarcze między regionami, kryzys ideologii, chęć odzyskania pełnej suwerenności.
 
   - id: geo-polit-011
     type: tf
     cke: VII.2
+    info: geo-polit-010
     difficulty: 1
     statement: Rozpad Czechosłowacji w 1993 r. nastąpił w wyniku wojny domowej między Czechami a Słowakami.
     answer: false
     explanation: 'Podział był pokojowy i uzgodniony przez polityków obu części kraju, dlatego nazywa się go „aksamitnym rozwodem”. Krwawy przebieg miał rozpad Jugosławii.'
 
+  - id: geo-polit-054
+    type: mcq
+    cke: VII.2
+    info: geo-polit-010
+    difficulty: 2
+    question: Który proces dezintegracyjny dotyczył ugrupowania integracyjnego, a nie rozpadu państwa?
+    options:
+      - brexit
+      - rozpad Jugosławii
+      - rozpad ZSRR
+      - podział Czechosłowacji
+    answer: 0
+    explanation: 'Brexit to wystąpienie Wielkiej Brytanii z Unii Europejskiej. Jugosławia, ZSRR i Czechosłowacja były państwami, które podzieliły się na kilka nowych państw.'
+
   - id: geo-polit-012
     type: card
     cke: VII.3
     difficulty: 1
-    title: Ważniejsze konflikty zbrojne XXI wieku
+    title: Konflikty XXI wieku w Azji Zachodniej i Środkowej
     body: |-
-      - Afganistan (2001–2021, interwencja USA i NATO), Irak (od 2003 r.)
-      - Syria (wojna domowa od 2011 r.), Jemen (od 2014 r.)
-      - Ukraina: aneksja Krymu i walki w Donbasie (od 2014 r.), pełnoskalowa inwazja Rosji (od 24 lutego 2022 r.)
-      - Strefa Gazy: wojna Izraela z Hamasem (od października 2023 r.)
-      - Sudan (od 2023 r.), wschodnia część DR Konga
-      - Górski Karabach: walki Azerbejdżanu z Armenią (2020, 2023)
+      - **Afganistan**: interwencja USA i NATO 2001–2021, zakończona wycofaniem wojsk i przejęciem władzy przez talibów.
+      - **Irak**: inwazja USA i sojuszników w 2003 r., później walki z Państwem Islamskim (2014–2017).
+      - **Syria** (nad Morzem Śródziemnym, między Turcją, Irakiem, Jordanią, Libanem i Izraelem): wojna domowa od 2011 r., reżim Asada upadł w grudniu 2024 r.
+      - **Jemen** (południe Półwyspu Arabskiego): wojna domowa od 2014 r.
+      - **Strefa Gazy** (wąski pas wybrzeża Morza Śródziemnego): wojna Izraela z Hamasem wybuchła w październiku 2023 r.
 
   - id: geo-polit-013
     type: mcq
     cke: VII.3
+    info: geo-polit-012
     difficulty: 2
     question: 'Państwo leży w Azji Zachodniej nad Morzem Śródziemnym, graniczy z Turcją, Irakiem, Jordanią, Libanem i Izraelem, a od 2011 r. toczyła się w nim wojna domowa. To:'
     options:
@@ -157,34 +283,62 @@ items:
     answer: 0
     explanation: 'Opis pasuje tylko do Syrii. Irak i Jordania nie mają wybrzeża nad Morzem Śródziemnym, a Liban nie graniczy z Turcją ani z Irakiem.'
 
+  - id: geo-polit-057
+    type: tf
+    cke: VII.3
+    info: geo-polit-012
+    difficulty: 2
+    statement: Interwencja USA i NATO w Afganistanie zakończyła się w 2021 r. wycofaniem wojsk i przejęciem władzy przez talibów.
+    answer: true
+    explanation: 'Interwencja trwała od 2001 r. Po wycofaniu wojsk zachodnich w sierpniu 2021 r. talibowie szybko przejęli władzę w całym kraju.'
+
+  - id: geo-polit-055
+    type: card
+    cke: VII.3
+    difficulty: 1
+    title: Konflikty XXI wieku w Europie, na Kaukazie i w Afryce
+    body: |-
+      - **Ukraina**: w 2014 r. aneksja Krymu (półwysep na Morzu Czarnym) i walki w Donbasie (wschodnia część kraju); 24 lutego 2022 r. pełnoskalowa inwazja Rosji.
+      - **Górski Karabach** (Kaukaz Południowy): walki Azerbejdżanu z Armenią w 2020 i 2023 r.
+      - **Sudan**: konflikt w Darfurze (zachodnia część kraju) od 2003 r., wojna domowa od 2023 r.
+      - **DR Konga**: walki we wschodniej części kraju, w prowincjach Kiwu.
+
   - id: geo-polit-014
     type: pairs
     cke: VII.3
+    info: geo-polit-055
     difficulty: 2
     prompt: Dopasuj obszar konfliktu zbrojnego do jego położenia.
     pairs:
       - [Górski Karabach, Kaukaz Południowy]
       - [Darfur, zachodnia część Sudanu]
       - [Donbas, wschodnia część Ukrainy]
-      - [Strefa Gazy, wschodnie wybrzeże Morza Śródziemnego]
+      - [Krym, półwysep na Morzu Czarnym]
       - [Kiwu, wschodnia część DR Konga]
+
+  - id: geo-polit-056
+    type: tf
+    cke: VII.3
+    info: geo-polit-055
+    difficulty: 2
+    statement: Pełnoskalowa inwazja Rosji na Ukrainę rozpoczęła się w 2014 r.
+    answer: false
+    explanation: 'W 2014 r. Rosja zaanektowała Krym i rozpoczęły się walki w Donbasie. Pełnoskalowa inwazja zaczęła się 24 lutego 2022 r.'
 
   - id: geo-polit-015
     type: card
     cke: VII.1R
     difficulty: 2
-    title: Dziedzictwo kolonializmu
+    title: Języki i organizacje dawnych imperiów kolonialnych
     body: |-
-      Dawne systemy kolonialne nadal wpływają na powiązania państw:
-      - **języki urzędowe**: angielski w Indiach i Nigerii, francuski w Senegalu, portugalski w Brazylii i Angoli, hiszpański w większości Ameryki Łacińskiej,
-      - **granice** w Afryce wytyczone po konferencji berlińskiej (1884–1885),
-      - **gospodarka** nastawiona na eksport surowców i płodów plantacyjnych,
-      - **migracje** do byłych metropolii (z Algierii do Francji, z Indii i Pakistanu do Wielkiej Brytanii, z Surinamu do Holandii),
-      - **organizacje**: Wspólnota Narodów (Commonwealth), Frankofonia, Wspólnota Państw Języka Portugalskiego.
+      Języki dawnych metropolii są nadal urzędowe w wielu dawnych koloniach: angielski w Indiach i Nigerii, francuski w Senegalu, portugalski w Brazylii i Angoli, hiszpański w większości Ameryki Łacińskiej.
+
+      Łączą je organizacje: **Wspólnota Narodów** (Commonwealth), **Frankofonia**, **Wspólnota Państw Języka Portugalskiego**. Do Wspólnoty Narodów przyjęto też państwa bez brytyjskiej przeszłości kolonialnej, np. Mozambik i Rwandę.
 
   - id: geo-polit-016
     type: tf
     cke: VII.1R
+    info: geo-polit-015
     difficulty: 3
     statement: Do Wspólnoty Narodów (Commonwealth) należą wyłącznie państwa, które były koloniami lub terytoriami zależnymi Wielkiej Brytanii.
     answer: false
@@ -193,6 +347,7 @@ items:
   - id: geo-polit-017
     type: mcq
     cke: VII.1R
+    info: geo-polit-015
     difficulty: 1
     question: Który język jest językiem urzędowym zarówno w Brazylii, jak i w Angoli, co wynika z ich kolonialnej przeszłości?
     options:
@@ -203,34 +358,44 @@ items:
     answer: 0
     explanation: 'Obie były koloniami Portugalii. Hiszpański dominuje w pozostałej części Ameryki Łacińskiej, a francuski i angielski są językami urzędowymi wielu dawnych kolonii Francji i Wielkiej Brytanii w Afryce.'
 
+  - id: geo-polit-058
+    type: card
+    cke: VII.1R
+    difficulty: 2
+    title: Kolonialne dziedzictwo w granicach, gospodarce i migracjach
+    body: |-
+      - **granice** w Afryce wytyczono po konferencji berlińskiej (1884–1885), często bez względu na zasięg ludów,
+      - **gospodarka** wielu dawnych kolonii jest nadal nastawiona na eksport surowców i płodów plantacyjnych,
+      - **migracje** kierują się do byłych metropolii: z Algierii do Francji, z Indii i Pakistanu do Wielkiej Brytanii, z Surinamu do Holandii.
+
+  - id: geo-polit-059
+    type: mcq
+    cke: VII.1R
+    info: geo-polit-058
+    difficulty: 2
+    question: Do którego państwa europejskiego, swojej dawnej metropolii, emigrowało wielu mieszkańców Surinamu?
+    options:
+      - do Holandii
+      - do Portugalii
+      - do Francji
+      - do Belgii
+    answer: 0
+    explanation: 'Surinam był kolonią holenderską, dlatego jego mieszkańcy migrowali głównie do Holandii. Portugalia, Francja i Belgia przyjmowały migrantów ze swoich dawnych kolonii.'
+
   - id: geo-polit-018
     type: card
     cke: VII.2R
     difficulty: 2
-    title: Ważniejsze organizacje międzynarodowe
+    title: Organizacja Narodów Zjednoczonych
     body: |-
-      - **ONZ** (1945, Nowy Jork): utrzymanie pokoju; w Radzie Bezpieczeństwa 5 stałych członków z prawem weta (USA, Rosja, Chiny, Francja, Wielka Brytania).
-      - **NATO** (1949, Bruksela): sojusz obronny, Polska od 1999 r.
-      - **OPEC** (1960, Wiedeń): eksporterzy ropy naftowej.
-      - **WTO** (Genewa): zasady handlu międzynarodowego.
-      - **OECD** (Paryż): państwa wysoko rozwinięte, Polska od 1996 r.
-      - Regionalne: ASEAN (Azja Południowo-Wschodnia), Unia Afrykańska, Mercosur (Ameryka Południowa).
+      **ONZ** powstała w 1945 r., siedziba w Nowym Jorku. Główny cel: utrzymanie międzynarodowego pokoju i bezpieczeństwa.
 
-  - id: geo-polit-019
-    type: pairs
-    cke: VII.2R
-    difficulty: 2
-    prompt: Dopasuj organizację wyspecjalizowaną lub agendę ONZ do jej głównego zadania.
-    pairs:
-      - [FAO, wyżywienie i rolnictwo]
-      - [WHO, ochrona zdrowia]
-      - [UNESCO, 'edukacja, nauka i kultura']
-      - [UNICEF, pomoc dzieciom]
-      - [UNHCR, pomoc uchodźcom]
+      W **Radzie Bezpieczeństwa** zasiada 5 stałych członków z prawem weta (USA, Rosja, Chiny, Francja, Wielka Brytania) oraz członkowie niestali wybierani na dwa lata.
 
   - id: geo-polit-020
     type: mcq
     cke: VII.2R
+    info: geo-polit-018
     difficulty: 1
     question: Które państwo nie jest stałym członkiem Rady Bezpieczeństwa ONZ?
     options:
@@ -241,6 +406,54 @@ items:
     answer: 0
     explanation: 'Stałymi członkami z prawem weta są USA, Rosja, Chiny, Francja i Wielka Brytania. Niemcy bywają wybierane jedynie na członka niestałego.'
 
+  - id: geo-polit-060
+    type: card
+    cke: VII.2R
+    difficulty: 2
+    title: Organizacje wyspecjalizowane i agendy ONZ
+    body: |-
+      - **FAO**: wyżywienie i rolnictwo,
+      - **WHO**: ochrona zdrowia,
+      - **UNESCO**: edukacja, nauka i kultura (prowadzi Listę światowego dziedzictwa),
+      - **UNICEF**: pomoc dzieciom,
+      - **UNHCR**: pomoc uchodźcom.
+
+  - id: geo-polit-019
+    type: pairs
+    cke: VII.2R
+    info: geo-polit-060
+    difficulty: 2
+    prompt: Dopasuj organizację wyspecjalizowaną lub agendę ONZ do jej głównego zadania.
+    pairs:
+      - [FAO, wyżywienie i rolnictwo]
+      - [WHO, ochrona zdrowia]
+      - [UNESCO, 'edukacja, nauka i kultura']
+      - [UNICEF, pomoc dzieciom]
+      - [UNHCR, pomoc uchodźcom]
+
+  - id: geo-polit-061
+    type: card
+    cke: VII.2R
+    difficulty: 2
+    title: NATO, OPEC, WTO i OECD
+    body: |-
+      - **NATO** (1949, siedziba w Brukseli): sojusz obronny, Polska należy od 1999 r.
+      - **OPEC** (1960, siedziba w Wiedniu): organizacja państw eksportujących ropę naftową.
+      - **WTO** (Światowa Organizacja Handlu, Genewa): ustala zasady handlu międzynarodowego i rozstrzyga spory handlowe.
+      - **OECD** (Paryż): państwa wysoko rozwinięte, Polska należy od 1996 r.
+
+  - id: geo-polit-062
+    type: pairs
+    cke: VII.2R
+    info: geo-polit-061
+    difficulty: 1
+    prompt: Dopasuj organizację międzynarodową do jej charakteru.
+    pairs:
+      - [NATO, sojusz obronny]
+      - [OPEC, państwa eksportujące ropę naftową]
+      - [WTO, zasady handlu międzynarodowego]
+      - [OECD, państwa wysoko rozwinięte]
+
   - id: geo-polit-021
     type: card
     cke: VII.2R
@@ -248,34 +461,94 @@ items:
     title: Znaczenie UE dla państw członkowskich
     body: |-
       - jednolity rynek: swobodny przepływ towarów, usług, kapitału i osób,
-      - fundusze **polityki spójności** (drogi, koleje, oczyszczalnie ścieków) i dopłaty w ramach **Wspólnej Polityki Rolnej**,
+      - fundusze **polityki spójności** (drogi, koleje, oczyszczalnie ścieków), które wyrównują różnice między regionami, i dopłaty w ramach **Wspólnej Polityki Rolnej**,
       - napływ inwestycji zagranicznych i wzrost eksportu,
-      - swoboda pracy i nauki w innych państwach (np. program Erasmus+),
-      - przyjęcie wspólnych standardów prawnych i środowiskowych.
+      - swoboda pracy i nauki w innych państwach (np. program Erasmus+).
 
       Polska jest największym beneficjentem polityki spójności w kolejnych budżetach UE od 2007 r.
 
   - id: geo-polit-022
     type: tf
     cke: VII.2R
+    info: geo-polit-021
     difficulty: 2
     statement: Fundusze polityki spójności UE służą przede wszystkim zmniejszaniu różnic w poziomie rozwoju między regionami państw członkowskich.
     answer: true
     explanation: 'Większość środków trafia do regionów słabiej rozwiniętych, by wyrównywać ich szanse, np. przez budowę infrastruktury i wsparcie przedsiębiorczości.'
 
+  - id: geo-polit-063
+    type: mcq
+    cke: VII.2R
+    info: geo-polit-021
+    difficulty: 2
+    question: Które państwo jest największym beneficjentem polityki spójności UE w kolejnych budżetach od 2007 r.?
+    options:
+      - Polska
+      - Hiszpania
+      - Rumunia
+      - Grecja
+    answer: 0
+    explanation: 'Polska otrzymuje najwięcej środków polityki spójności, m.in. na drogi, koleje i ochronę środowiska. Hiszpania, Rumunia i Grecja też są dużymi beneficjentami, ale dostają mniej.'
+
   - id: geo-polit-023
     type: card
     cke: VII.3R
     difficulty: 2
-    title: Przyczyny i skutki konfliktów zbrojnych
+    title: Przyczyny konfliktów zbrojnych
     body: |-
-      **Przyczyny**: etniczne i religijne, spory terytorialne, separatyzmy, walka o surowce (ropa, diamenty, metale) i wodę, sztuczne granice postkolonialne, słabość państwa i rywalizacja mocarstw.
+      - różnice etniczne i religijne,
+      - spory terytorialne i **separatyzmy**, czyli dążenia grupy (zwykle mniejszości narodowej) do oderwania regionu od państwa,
+      - walka o surowce (ropa, diamenty, metale) i wodę,
+      - sztuczne granice postkolonialne,
+      - słabość państwa i rywalizacja mocarstw.
 
-      **Skutki**: zmiany granic (np. powstanie Sudanu Południowego), fale uchodźców (np. z Syrii do Turcji, Libanu, Jordanii i Europy), zniszczenie gospodarki i infrastruktury, zmiany struktury ludności (zgony młodych mężczyzn, ucieczka wykształconych), skażenie i niszczenie środowiska (np. pożary szybów naftowych w Kuwejcie w 1991 r.).
+  - id: geo-polit-067
+    type: tf
+    cke: VII.3R
+    info: geo-polit-023
+    difficulty: 1
+    statement: Separatyzm to dążenie grupy, zwykle mniejszości narodowej, do oderwania zamieszkiwanego regionu od państwa.
+    answer: true
+    explanation: 'Separatyzmy są częstą przyczyną konfliktów zbrojnych, bo państwo zwykle nie godzi się na utratę części terytorium.'
+
+  - id: geo-polit-064
+    type: card
+    cke: VII.3R
+    difficulty: 2
+    title: Skutki konfliktów zbrojnych
+    body: |-
+      - zmiany granic (np. powstanie Sudanu Południowego),
+      - fale uchodźców: z Syrii w latach 2010. najwięcej trafiło do Turcji, wielu także do Libanu, Jordanii i Europy,
+      - zniszczenie gospodarki i infrastruktury,
+      - zmiany struktury ludności: zgony młodych mężczyzn, ucieczka wykształconych,
+      - niszczenie i skażenie środowiska (np. pożary szybów naftowych w Kuwejcie w 1991 r.).
+
+  - id: geo-polit-068
+    type: mcq
+    cke: VII.3R
+    info: geo-polit-064
+    difficulty: 2
+    question: Które państwo przyjęło w latach 2010. najwięcej uchodźców z ogarniętej wojną Syrii?
+    options:
+      - Turcja
+      - Niemcy
+      - Jordania
+      - Liban
+    answer: 0
+    explanation: 'Najwięcej Syryjczyków schroniło się w sąsiedniej Turcji. Liban i Jordania przyjęły ich mniej, choć w stosunku do własnej ludności bardzo dużo, a Niemcy były głównym celem w Europie.'
+
+  - id: geo-polit-065
+    type: card
+    cke: VII.3R
+    difficulty: 3
+    title: Spór o wody Nilu
+    body: |-
+      Etiopia zbudowała w górnym biegu Nilu Błękitnego **Wielką Tamę Odrodzenia**. Egipt (i Sudan), położony w dolnym biegu Nilu i niemal całkowicie zależny od jego wód, obawia się zmniejszenia przepływu. To przykład konfliktu o wodę między państwami leżącymi w górnym i dolnym biegu tej samej rzeki.
 
   - id: geo-polit-024
     type: mcq
     cke: VII.3R
+    info: geo-polit-065
     difficulty: 3
     question: 'Budowa Wielkiej Tamy Odrodzenia na Nilu Błękitnym jest źródłem sporu o wodę przede wszystkim między:'
     options:
@@ -286,9 +559,18 @@ items:
     answer: 0
     explanation: 'Zapora powstała w Etiopii, w górnym biegu Nilu Błękitnego. Egipt (i Sudan), położony w dolnym biegu Nilu i niemal całkowicie zależny od jego wód, obawia się zmniejszenia przepływu.'
 
+  - id: geo-polit-066
+    type: card
+    cke: VII.3R
+    difficulty: 2
+    title: Krwawe diamenty
+    body: |-
+      Kontrola nad złożami diamentów dawała ugrupowaniom zbrojnym pieniądze na broń: sprzedaż tzw. **krwawych diamentów** finansowała wojny domowe m.in. w Sierra Leone i Angoli. Odpowiedzią był **proces z Kimberley**, system certyfikacji pochodzenia diamentów.
+
   - id: geo-polit-025
     type: tf
     cke: VII.3R
+    info: geo-polit-066
     difficulty: 2
     statement: Sprzedaż tzw. krwawych diamentów finansowała wojny domowe m.in. w Sierra Leone i Angoli.
     answer: true
@@ -298,18 +580,18 @@ items:
     type: card
     cke: XX.1R
     difficulty: 2
-    title: Najnowsze zmiany na mapie politycznej
+    title: Nowe państwa po 1990 roku
     body: |-
+      - **Erytrea** (1993): oderwanie od Etiopii.
       - **Timor Wschodni** (2002): niepodległość po okupacji indonezyjskiej.
       - **Czarnogóra** (2006): rozpad państwa Serbia i Czarnogóra.
-      - **Kosowo** (2008): ogłosiło niepodległość, nie uznaje jej m.in. Serbia; nie jest członkiem ONZ.
+      - **Kosowo** (2008): ogłosiło niepodległość, ale nie uznaje jej m.in. Serbia, Rosja i Chiny, więc nie jest członkiem ONZ.
       - **Sudan Południowy** (2011): oderwanie od Sudanu po referendum, najmłodszy członek ONZ.
-      - **Krym** (2014): aneksja przez Rosję, nieuznawana przez większość państw.
-      - Zmiany nazw: **Eswatini** (dawniej Suazi, 2018), **Macedonia Północna** (2019, po porozumieniu z Grecją).
 
   - id: geo-polit-027
     type: mcq
     cke: XX.1R
+    info: geo-polit-026
     difficulty: 2
     question: Które państwo zostało przyjęte do ONZ najpóźniej, w 2011 r.?
     options:
@@ -323,14 +605,33 @@ items:
   - id: geo-polit-028
     type: tf
     cke: XX.1R
+    info: geo-polit-026
     difficulty: 2
     statement: Kosowo, które ogłosiło niepodległość w 2008 r., jest członkiem ONZ.
     answer: false
     explanation: 'Kosowo jest państwem o ograniczonym uznaniu. Nie uznaje go m.in. Serbia, Rosja i Chiny (stali członkowie Rady Bezpieczeństwa), więc nie zostało przyjęte do ONZ.'
 
+  - id: geo-polit-044
+    type: cloze
+    cke: XX.1R
+    info: geo-polit-026
+    difficulty: 1
+    text: 'Najmłodszym państwem członkowskim ONZ, przyjętym w 2011 r., jest [[Sudan Południowy]].'
+    explanation: 'Sudan Południowy oderwał się od Sudanu po referendum niepodległościowym.'
+
+  - id: geo-polit-069
+    type: card
+    cke: XX.1R
+    difficulty: 2
+    title: Zmiany nazw państw
+    body: |-
+      - **Eswatini** (2018): nowa nazwa dawnego Suazi, nadana przez króla.
+      - **Macedonia Północna** (2019): zmiana nazwy była warunkiem porozumienia z Grecją, która sprzeciwiała się nazwie „Macedonia”, bo tak nazywa się także jej region.
+
   - id: geo-polit-029
     type: mcq
     cke: XX.1R
+    info: geo-polit-069
     difficulty: 3
     question: Które państwo zmieniło w 2019 r. nazwę, co było warunkiem porozumienia z Grecją?
     options:
@@ -341,19 +642,59 @@ items:
     answer: 0
     explanation: 'Grecja sprzeciwiała się nazwie „Macedonia”, bo tak nazywa się także jej region. Eswatini zmieniło nazwę w 2018 r. (z Suazi), ale nie w wyniku sporu z sąsiadem.'
 
+  - id: geo-polit-070
+    type: card
+    cke: XX.1R
+    difficulty: 2
+    title: Aneksje i zmiany kontroli nad terytorium
+    body: |-
+      - **Krym** (2014): aneksja przez Rosję, nieuznawana przez większość państw świata.
+      - **Obwody doniecki, ługański, zaporoski i chersoński** (2022): Rosja ogłosiła ich aneksję, także nieuznawaną.
+      - **Górski Karabach** (2023): Azerbejdżan przejął kontrolę nad regionem, ludność ormiańska go opuściła, a nieuznawana republika karabaska przestała istnieć.
+
+  - id: geo-polit-071
+    type: tf
+    cke: XX.1R
+    info: geo-polit-070
+    difficulty: 1
+    statement: Aneksję Krymu przez Rosję w 2014 r. uznała większość państw świata.
+    answer: false
+    explanation: 'Większość państw uznaje Krym za część Ukrainy, a jego aneksję za naruszenie prawa międzynarodowego.'
+
   - id: geo-polit-030
     type: card
     cke: XX.2R
     difficulty: 2
-    title: Przemiany w Europie po 1989 roku
+    title: Transformacja w Europie Środkowo-Wschodniej po 1989 roku
     body: |-
-      Państwa Europy Środkowo-Wschodniej przeszły od gospodarki centralnie planowanej do **rynkowej** i od systemu monopartyjnego do **demokracji**: prywatyzacja, uwolnienie cen, otwarcie na handel i inwestycje.
+      Państwa regionu przeszły od gospodarki **centralnie planowanej** do **rynkowej** i od systemu monopartyjnego do **demokracji**. Główne elementy przemian gospodarczych: prywatyzacja przedsiębiorstw państwowych, uwolnienie cen, otwarcie na handel zagraniczny i inwestycje.
 
-      Skutki krótkookresowe: wysoka inflacja, **bezrobocie** (wcześniej oficjalnie nieistniejące), upadek wielu zakładów i PGR-ów, spadek produkcji. Długookresowe: wzrost PKB i poziomu życia, napływ inwestycji, członkostwo w NATO i UE, ale też emigracja zarobkowa i różnice między regionami.
+  - id: geo-polit-075
+    type: mcq
+    cke: XX.2R
+    info: geo-polit-030
+    difficulty: 1
+    question: Na czym polegała transformacja gospodarcza państw Europy Środkowo-Wschodniej po 1989 r.?
+    options:
+      - na przejściu od gospodarki centralnie planowanej do rynkowej
+      - na upaństwowieniu prywatnych przedsiębiorstw
+      - na kolektywizacji rolnictwa
+      - na zamknięciu gospodarki przed handlem zagranicznym
+    answer: 0
+    explanation: 'Transformacja oznaczała prywatyzację, uwolnienie cen i otwarcie na świat. Upaństwowienie i kolektywizacja to cechy budowy gospodarki socjalistycznej po II wojnie światowej.'
+
+  - id: geo-polit-072
+    type: card
+    cke: XX.2R
+    difficulty: 2
+    title: Krótkookresowe skutki transformacji
+    body: |-
+      Na początku lat 90. XX w.: wysoka **inflacja**, masowe **bezrobocie** (wcześniej oficjalnie nieistniejące), upadek nierentownych zakładów i likwidacja PGR-ów, spadek produkcji. Jednocześnie szybko rosła liczba prywatnych firm.
 
   - id: geo-polit-031
     type: mcq
     cke: XX.2R
+    info: geo-polit-072
     difficulty: 2
     question: Które zjawisko było bezpośrednim skutkiem transformacji gospodarczej w Polsce na początku lat 90. XX w.?
     options:
@@ -364,9 +705,43 @@ items:
     answer: 0
     explanation: 'Upadek nierentownych zakładów i likwidacja PGR-ów spowodowały masowe bezrobocie. Liczba firm prywatnych szybko rosła, a ceny rosły (wysoka inflacja), zamiast spadać.'
 
+  - id: geo-polit-073
+    type: card
+    cke: XX.2R
+    difficulty: 2
+    title: Długookresowe skutki transformacji
+    body: |-
+      - wzrost PKB i poziomu życia, napływ inwestycji zagranicznych,
+      - członkostwo w NATO i Unii Europejskiej,
+      - emigracja zarobkowa, szczególnie po 2004 r. (m.in. do Wielkiej Brytanii, Irlandii i Niemiec),
+      - pogłębienie różnic między regionami: zyskały duże miasta, gorzej radziły sobie obszary popegeerowskie i dawne ośrodki przemysłu.
+
+  - id: geo-polit-076
+    type: tf
+    cke: XX.2R
+    info: geo-polit-073
+    difficulty: 2
+    statement: Przemiany po 1989 r. zmniejszyły różnice w poziomie rozwoju między dużymi miastami a obszarami popegeerowskimi.
+    answer: false
+    explanation: 'Różnice się pogłębiły: duże miasta przyciągnęły inwestycje i usługi, a obszary popegeerowskie i dawne ośrodki przemysłu zmagały się z bezrobociem.'
+
+  - id: geo-polit-074
+    type: card
+    cke: XX.2R
+    difficulty: 2
+    title: Koniec bloku wschodniego i droga na Zachód
+    body: |-
+      - listopad 1989: upadek muru berlińskiego,
+      - październik 1990: zjednoczenie Niemiec,
+      - 1991: rozwiązanie RWPG i Układu Warszawskiego, w grudniu rozpad ZSRR,
+      - 1 stycznia 1993: podział Czechosłowacji,
+      - 1999: wejście Polski do NATO,
+      - 1 maja 2004: wejście Polski do Unii Europejskiej.
+
   - id: geo-polit-032
     type: order
     cke: XX.2R
+    info: geo-polit-074
     difficulty: 2
     prompt: Ułóż wydarzenia w kolejności chronologicznej.
     items:
@@ -381,6 +756,7 @@ items:
   - id: geo-polit-033
     type: tf
     cke: XX.2R
+    info: geo-polit-074
     difficulty: 2
     statement: Układ Warszawski i Rada Wzajemnej Pomocy Gospodarczej (RWPG) zostały rozwiązane w 1991 r.
     answer: true
@@ -393,7 +769,7 @@ items:
     title: Instytucje Unii Europejskiej
     body: |-
       - **Komisja Europejska** (Bruksela): proponuje akty prawne i pilnuje przestrzegania traktatów.
-      - **Parlament Europejski**: wybierany w wyborach bezpośrednich co 5 lat, współdecyduje o prawie i budżecie.
+      - **Parlament Europejski**: wybierany przez obywateli w wyborach bezpośrednich co 5 lat, współdecyduje o prawie i budżecie.
       - **Rada Europejska**: szefowie państw lub rządów wyznaczają kierunki polityki.
       - **Rada UE**: ministrowie państw, współdecyduje o prawie.
       - **Trybunał Sprawiedliwości UE** (Luksemburg): wykładnia prawa UE.
@@ -402,6 +778,7 @@ items:
   - id: geo-polit-035
     type: pairs
     cke: XX.3R
+    info: geo-polit-034
     difficulty: 2
     prompt: Dopasuj instytucję UE do jej roli.
     pairs:
@@ -411,23 +788,54 @@ items:
       - [Trybunał Sprawiedliwości UE, wykładnia prawa unijnego]
       - [Europejski Bank Centralny, polityka pieniężna strefy euro]
 
+  - id: geo-polit-077
+    type: tf
+    cke: XX.3R
+    info: geo-polit-034
+    difficulty: 2
+    statement: Posłów do Parlamentu Europejskiego wybierają parlamenty państw członkowskich.
+    answer: false
+    explanation: 'Parlament Europejski jest wybierany przez obywateli UE w wyborach bezpośrednich co 5 lat. Ministrowie państw zasiadają w Radzie UE.'
+
   - id: geo-polit-036
     type: card
     cke: XX.3R
     difficulty: 2
-    title: Polityki UE w sferze gospodarczej i środowiskowej
+    title: Polityki gospodarcze i społeczne UE
     body: |-
-      - **jednolity rynek** i cztery swobody,
-      - **Wspólna Polityka Rolna** i **polityka spójności**,
-      - **Europejski Zielony Ład**: cel neutralności klimatycznej do 2050 r.,
-      - **system handlu uprawnieniami do emisji** (EU ETS): elektrownie i zakłady płacą za emisję CO2,
-      - **Natura 2000**: sieć obszarów chronionych.
+      - **jednolity rynek** i cztery swobody: przepływ towarów, usług, kapitału i osób (obywatel UE może pracować w innym państwie członkowskim bez pozwolenia na pracę),
+      - **Wspólna Polityka Rolna**: dopłaty dla rolników i wsparcie obszarów wiejskich,
+      - **polityka spójności**: wyrównywanie różnic między regionami,
+      - programy edukacyjne, np. Erasmus+.
 
-      Dyskusje: koszty transformacji energetycznej w państwach opartych na węglu (np. Polska), polityka migracyjna, wysokość składek i podział funduszy.
+  - id: geo-polit-081
+    type: mcq
+    cke: XX.3R
+    info: geo-polit-036
+    difficulty: 2
+    question: Która ze swobód jednolitego rynku UE pozwala obywatelowi Polski podjąć pracę w Hiszpanii bez pozwolenia na pracę?
+    options:
+      - swobodny przepływ osób
+      - swobodny przepływ towarów
+      - swobodny przepływ usług
+      - swobodny przepływ kapitału
+    answer: 0
+    explanation: 'Swoboda przepływu osób obejmuje prawo do zamieszkania i pracy w innym państwie członkowskim. Pozostałe swobody dotyczą handlu towarami, świadczenia usług i inwestowania.'
+
+  - id: geo-polit-078
+    type: card
+    cke: XX.3R
+    difficulty: 2
+    title: Polityka klimatyczna i środowiskowa UE
+    body: |-
+      - **Europejski Zielony Ład**: cel neutralności klimatycznej do 2050 r.,
+      - **system handlu uprawnieniami do emisji** (EU ETS): elektrownie i zakłady przemysłowe muszą mieć uprawnienie na każdą tonę emitowanego CO2, a pula uprawnień maleje,
+      - **Natura 2000**: sieć obszarów chroniących siedliska i gatunki.
 
   - id: geo-polit-037
     type: mcq
     cke: XX.3R
+    info: geo-polit-078
     difficulty: 3
     question: Który instrument UE bezpośrednio skłania elektrownie i zakłady przemysłowe do ograniczania emisji CO2?
     options:
@@ -438,31 +846,68 @@ items:
     answer: 0
     explanation: 'W EU ETS za każdą tonę emitowanego CO2 trzeba mieć uprawnienie, a ich pula maleje. Natura 2000 chroni siedliska i gatunki, WPR wspiera rolnictwo, a Schengen dotyczy kontroli granicznych.'
 
+  - id: geo-polit-079
+    type: card
+    cke: XX.3R
+    difficulty: 2
+    title: Strefa euro i strefa Schengen
+    body: |-
+      **Strefa euro** obejmuje tylko część państw UE (ok. 2026: 21 z 27, od 2026 r. także Bułgaria). Własne waluty mają m.in. Polska, Czechy, Węgry, Rumunia, Szwecja i Dania.
+
+      **Strefa Schengen** (bez kontroli na granicach wewnętrznych) obejmuje większość państw UE, a także państwa spoza UE: Norwegię, Islandię, Szwajcarię i Liechtenstein.
+
   - id: geo-polit-038
     type: tf
     cke: XX.3R
+    info: geo-polit-079
     difficulty: 1
     statement: Wszystkie państwa członkowskie Unii Europejskiej należą do strefy euro.
     answer: false
     explanation: 'Własne waluty mają m.in. Polska, Czechy, Węgry, Szwecja i Dania. Strefę euro tworzy tylko część państw UE.'
 
+  - id: geo-polit-083
+    type: tf
+    cke: XX.3R
+    info: geo-polit-079
+    difficulty: 2
+    statement: Do strefy Schengen należą wyłącznie państwa Unii Europejskiej.
+    answer: false
+    explanation: 'W strefie Schengen są też Norwegia, Islandia, Szwajcaria i Liechtenstein, które nie należą do UE.'
+
+  - id: geo-polit-080
+    type: card
+    cke: XX.3R
+    difficulty: 2
+    title: Spory wokół funkcjonowania UE
+    body: |-
+      - koszty transformacji energetycznej, najwyższe w państwach, których energetyka opiera się na węglu (np. Polska),
+      - polityka migracyjna i podział odpowiedzialności za uchodźców,
+      - wysokość składek i podział funduszy między bogatszych i biedniejszych członków,
+      - zakres uprawnień instytucji UE wobec państw członkowskich.
+
+  - id: geo-polit-082
+    type: tf
+    cke: XX.3R
+    info: geo-polit-080
+    difficulty: 1
+    statement: Koszty polityki klimatycznej UE są szczególnie wysokie dla państw, których energetyka opiera się na węglu, np. dla Polski.
+    answer: true
+    explanation: 'Spalanie węgla daje najwięcej CO2 na jednostkę energii, więc państwa węglowe płacą najwięcej za uprawnienia do emisji i muszą najszybciej przebudować energetykę.'
+
   - id: geo-polit-039
     type: card
     cke: XX.4R
     difficulty: 2
-    title: Terroryzm
+    title: Terroryzm i jego rodzaje
     body: |-
       **Terroryzm**: użycie przemocy lub groźby jej użycia wobec ludności cywilnej, aby zastraszyć społeczeństwo i wymusić cele polityczne, religijne lub ideologiczne.
 
-      Rodzaje: separatystyczny (ETA w Kraju Basków, IRA w Irlandii Północnej), fundamentalistyczny religijny (Al-Kaida, Państwo Islamskie, Boko Haram, Asz-Szabab), cyberterroryzm.
-
-      Głośne zamachy: 11 września 2001 r. (Nowy Jork, Waszyngton), Madryt 2004, Londyn 2005, Paryż 2015.
-
-      Skutki: wojny z terroryzmem, kontrole bezpieczeństwa, spadek ruchu turystycznego, nieufność wobec imigrantów.
+      Rodzaje: **separatystyczny** (np. dawniej ETA, IRA), **fundamentalistyczny religijny** (np. Al-Kaida, Państwo Islamskie), **cyberterroryzm**, czyli ataki na systemy informatyczne (np. sieci energetyczne, banki) w celu zastraszenia.
 
   - id: geo-polit-040
     type: mcq
     cke: XX.4R
+    info: geo-polit-039
     difficulty: 2
     question: Co przede wszystkim odróżnia terroryzm od innych form przemocy zbrojnej?
     options:
@@ -473,9 +918,31 @@ items:
     answer: 0
     explanation: 'Istotą terroryzmu jest zastraszenie społeczeństwa przez ataki na cywilów w celu politycznym lub ideologicznym. Wojna między państwami, przestępczość zorganizowana i walki partyzanckie to inne zjawiska.'
 
+  - id: geo-polit-086
+    type: flashcard
+    cke: XX.4R
+    info: geo-polit-039
+    difficulty: 2
+    front: Cyberterroryzm
+    back: Ataki na systemy informatyczne (np. sieci energetyczne, banki, urzędy) podejmowane, by zastraszyć społeczeństwo i wymusić cele polityczne lub ideologiczne.
+
+  - id: geo-polit-084
+    type: card
+    cke: XX.4R
+    difficulty: 2
+    title: Organizacje terrorystyczne i obszary ich działania
+    body: |-
+      - **Boko Haram**: północno-wschodnia Nigeria,
+      - **Asz-Szabab**: Somalia,
+      - **Państwo Islamskie**: Irak i Syria,
+      - **Al-Kaida**: sieć o zasięgu międzynarodowym, sprawca zamachów z 11 września 2001 r.,
+      - **IRA**: Irlandia Północna (zakończyła walkę zbrojną w 2005 r.),
+      - **ETA**: Kraj Basków (rozwiązała się w 2018 r.).
+
   - id: geo-polit-041
     type: pairs
     cke: XX.4R
+    info: geo-polit-084
     difficulty: 2
     prompt: Dopasuj organizację terrorystyczną do głównego obszaru jej działania.
     pairs:
@@ -485,24 +952,21 @@ items:
       - [ETA, Kraj Basków]
       - [Państwo Islamskie, Irak i Syria]
 
+  - id: geo-polit-085
+    type: card
+    cke: XX.4R
+    difficulty: 2
+    title: Głośne zamachy i skutki terroryzmu
+    body: |-
+      Zamachy: 11 września 2001 r. w Nowym Jorku i Waszyngtonie (Al-Kaida, której schronienia udzielali rządzący Afganistanem talibowie), Madryt 2004, Londyn 2005, Paryż 2015.
+
+      Skutki: interwencja USA i sojuszników w Afganistanie (od października 2001 r.) i tzw. wojna z terroryzmem, zaostrzone kontrole bezpieczeństwa (np. na lotniskach), spadek ruchu turystycznego w zagrożonych krajach, nieufność wobec imigrantów.
+
   - id: geo-polit-042
     type: tf
     cke: XX.4R
+    info: geo-polit-085
     difficulty: 1
     statement: Zamachy z 11 września 2001 r. w USA doprowadziły do interwencji zbrojnej USA i ich sojuszników w Afganistanie.
     answer: true
     explanation: 'Rządzący Afganistanem talibowie udzielali schronienia Al-Kaidzie, która przeprowadziła zamachy. Interwencja rozpoczęła się w październiku 2001 r.'
-
-  - id: geo-polit-043
-    type: cloze
-    cke: VII.2
-    difficulty: 2
-    text: 'Po strefie wolnego handlu kolejnym etapem integracji jest [[unia celna]], w której członkowie stosują wspólną taryfę celną wobec państw trzecich.'
-    explanation: 'Unia celna dodaje do zniesienia ceł wewnętrznych wspólną politykę celną wobec reszty świata.'
-
-  - id: geo-polit-044
-    type: cloze
-    cke: XX.1R
-    difficulty: 1
-    text: 'Najmłodszym państwem członkowskim ONZ, przyjętym w 2011 r., jest [[Sudan Południowy]].'
-    explanation: 'Sudan Południowy oderwał się od Sudanu po referendum niepodległościowym.'

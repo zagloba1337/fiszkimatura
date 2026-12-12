@@ -57,13 +57,31 @@ items:
     type: card
     difficulty: 3
     cke: II.3.4
-    title: Źródła niejednoznaczności
+    title: Homonimia
     body: |-
-      - **homonimia**: wyrazy o tym samym brzmieniu, a różnych znaczeniach, np. „bal” (zabawa) i „bal” (kłoda drewna)
-      - **anakolut**: zdanie zbudowane niespójnie, którego dalsza część nie pasuje gramatycznie do początku
-      - **paradoks**: sąd pozornie sprzeczny, który zawiera głębszą prawdę, np. „Wiem, że nic nie wiem”
+      **Homonimy** to wyrazy o **tym samym brzmieniu**, a różnych znaczeniach, np. „bal” (zabawa) i „bal” (kłoda drewna), „zamek” (budowla, urządzenie w drzwiach, zapięcie).
 
-      Dbając o jasność komunikatu, unikamy przypadkowej dwuznaczności.
+      Homonimia może sprawić, że wypowiedź staje się dwuznaczna, dlatego dbamy, by kontekst rozstrzygał znaczenie. Nie mylić z synonimami, czyli wyrazami o różnym brzmieniu i podobnym znaczeniu.
+
+  - id: pol-kom-035
+    type: card
+    difficulty: 3
+    cke: II.3.4
+    title: Anakolut
+    body: |-
+      Zdanie zbudowane **niespójnie**: jego dalsza część nie pasuje gramatycznie do początku, np. „Ten film, o którym ci mówiłem, jego reżyser dostał nagrodę”.
+
+      Poprawnie: „Reżyser filmu, o którym ci mówiłem, dostał nagrodę”. Anakolut zaciemnia sens wypowiedzi.
+
+  - id: pol-kom-036
+    type: card
+    difficulty: 2
+    cke: II.3.4
+    title: Paradoks
+    body: |-
+      Sąd **pozornie sprzeczny** (wewnętrznie albo ze zdrowym rozsądkiem), który kryje głębszą prawdę, np. Sokratesowe „Wiem, że nic nie wiem”.
+
+      Od oksymoronu różni się tym, że jest całym twierdzeniem, a oksymoron to połączenie dwóch wyrazów („gorący lód”).
 
   - id: pol-kom-006
     type: card
@@ -76,6 +94,8 @@ items:
       **Norma wzorcowa**: staranna; obowiązuje w sytuacjach oficjalnych i publicznych, w tekstach starannych (zwłaszcza pisanych), w wypracowaniu maturalnym.
 
       **Norma użytkowa**: swobodniejsza; dopuszcza w codziennej rozmowie niektóre formy niezgodne z normą wzorcową, np. „Biorę tą książkę” (wzorcowo: „tę książkę”).
+
+      Formy „poszłem”, „wziełem” są błędami w każdej sytuacji; poprawnie: „poszedłem”, „wziąłem”.
 
   - id: pol-kom-007
     type: card
@@ -125,13 +145,21 @@ items:
     type: card
     difficulty: 2
     cke: II.3.8
-    title: Dezinformacja, stereotyp, agresja językowa
+    title: Dezinformacja i stereotyp językowy
     body: |-
       **Dezinformacja**: celowe rozpowszechnianie fałszywych lub wprowadzających w błąd informacji.
 
       **Stereotyp językowy**: uproszczony, uogólniony i często wartościujący obraz grupy ludzi lub zjawiska, utrwalony w języku.
 
-      **Agresja językowa**: wypowiedzi obraźliwe, poniżające lub zastraszające rozmówcę. Reagujemy rzeczowo, a nie agresją.
+  - id: pol-kom-037
+    type: card
+    difficulty: 2
+    cke: III.2.3
+    title: Agresja językowa
+    body: |-
+      Wypowiedzi **obraźliwe, poniżające lub zastraszające** rozmówcę. Nie muszą zawierać wulgaryzmów: agresją bywają też słowa pozornie grzeczne, np. drwina czy insynuacja.
+
+      Reagujemy rzeczowo, a nie agresją: zadajemy pytania, prosimy o rozwinięcie lub uzasadnienie stanowiska, wykazujemy sprzeczność w wypowiedzi rozmówcy.
 
   - id: pol-kom-012
     type: card
@@ -149,6 +177,7 @@ items:
     type: mcq
     difficulty: 1
     cke: II.3.3
+    info: pol-kom-003
     question: Którą funkcję pełni przede wszystkim wypowiedź „Proszę natychmiast wyłączyć telefony”?
     options:
       - Impresywną
@@ -162,6 +191,7 @@ items:
     type: mcq
     difficulty: 1
     cke: II.3.3
+    info: pol-kom-003
     question: Którą funkcję pełni przede wszystkim wypowiedź „Och, jak ja tego nie znoszę!”?
     options:
       - Ekspresywną
@@ -175,6 +205,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.2.10
+    info: pol-kom-008
     question: Jaki błąd popełniono w zdaniu „Wbrew pozorów to łatwe zadanie”?
     options:
       - Składniowy
@@ -188,6 +219,7 @@ items:
     type: mcq
     difficulty: 2
     cke: III.2.10
+    info: pol-kom-008
     question: Wyrażenie „cofnąć się do tyłu” to przykład…
     options:
       - Pleonazmu
@@ -201,6 +233,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.3.8
+    info: pol-kom-010
     question: Czym manipulacja różni się od perswazji?
     options:
       - Działa w sposób ukryty, często wbrew interesowi odbiorcy
@@ -214,6 +247,7 @@ items:
     type: mcq
     difficulty: 3
     cke: II.3.2
+    info: pol-kom-002
     question: Który element aktu komunikacji to „język, którym posługują się nadawca i odbiorca”?
     options:
       - Kod
@@ -227,6 +261,7 @@ items:
     type: tf
     difficulty: 1
     cke: II.3.1
+    info: pol-kom-001
     statement: Związek między brzmieniem wyrazu a jego znaczeniem jest umowny.
     answer: true
     explanation: Dlatego ten sam przedmiot w różnych językach ma różne nazwy.
@@ -235,6 +270,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.3.8
+    info: pol-kom-010
     statement: Perswazja jest zawsze nieetyczna, bo wywiera wpływ na odbiorcę.
     answer: false
     explanation: Perswazja jest jawna i opiera się na argumentach; nieetyczna jest manipulacja.
@@ -243,6 +279,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.3.6
+    info: pol-kom-007
     statement: Innowacja językowa i błąd językowy to dwie nazwy tego samego zjawiska.
     answer: false
     explanation: Innowacja jest świadoma i funkcjonalnie uzasadniona, a błąd jest nieuzasadniony.
@@ -251,6 +288,7 @@ items:
     type: tf
     difficulty: 2
     cke: II.3.5
+    info: pol-kom-006
     statement: W wypracowaniu maturalnym obowiązuje norma wzorcowa.
     answer: true
     explanation: Wypracowanie to wypowiedź pisemna i oficjalna, więc wymaga starannej polszczyzny.
@@ -259,6 +297,7 @@ items:
     type: tf
     difficulty: 1
     cke: III.2.3
+    info: pol-kom-037
     statement: Agresją językową są tylko wypowiedzi zawierające wulgaryzmy.
     answer: false
     explanation: Agresja językowa może przybrać formę słów pozornie grzecznych, np. drwiny, insynuacji, poniżania czy zastraszania rozmówcy.
@@ -267,6 +306,7 @@ items:
     type: flashcard
     difficulty: 3
     cke: III.2.10
+    info: pol-kom-008
     front: Skrzyżowanie dwóch związków frazeologicznych (błąd frazeologiczny)
     back: Połączenie dwóch utartych związków wyrazowych w jeden niepoprawny, np. „odnieść porażkę” (z „odnieść sukces” i „ponieść porażkę”).
 
@@ -274,6 +314,7 @@ items:
     type: flashcard
     difficulty: 2
     cke: III.2.3
+    info: pol-kom-037
     front: 'Agresja językowa: jak reagować?'
     back: 'Rzeczowo: zadać pytanie, poprosić o rozwinięcie lub uzasadnienie stanowiska, wykazać sprzeczność w wypowiedzi rozmówcy; nie odpowiadać agresją.'
 
@@ -281,12 +322,14 @@ items:
     type: cloze
     difficulty: 1
     cke: II.3.5
+    info: pol-kom-006
     text: "Zbiór form uznanych za poprawne to [[norma]] językowa; jej staranna odmiana, obowiązująca w sytuacjach oficjalnych, to norma [[wzorcowa]]."
 
   - id: pol-kom-027
     type: pairs
     difficulty: 1
     cke: II.3.3
+    info: pol-kom-003
     prompt: Dopasuj funkcję tekstu do przykładu
     pairs:
       - [Informatywna, Sklep jest czynny do 20.00.]
@@ -298,6 +341,7 @@ items:
     type: mcq
     difficulty: 3
     cke: III.2.10
+    info: pol-kom-006
     question: Które zdanie jest zgodne z normą wzorcową?
     options:
       - Wziąłem tę książkę z półki.
@@ -311,6 +355,7 @@ items:
     type: tf
     difficulty: 3
     cke: II.3.4
+    info: pol-kom-005
     statement: Homonimy to wyrazy o różnym brzmieniu, ale bardzo podobnym znaczeniu.
     answer: false
     explanation: Tak definiuje się synonimy. Homonimy brzmią tak samo, a znaczą coś innego.
@@ -319,6 +364,7 @@ items:
     type: tf
     difficulty: 1
     cke: III.2.8
+    info: pol-kom-004
     statement: Środki niewerbalne, np. mimika czy ton głosu, mogą przeczyć znaczeniu wypowiadanych słów.
     answer: true
     explanation: Np. „Cieszę się” wypowiedziane ze skrzywioną miną. Gest, mimika i intonacja mogą słowa wzmacniać, osłabiać albo im przeczyć.
@@ -327,6 +373,7 @@ items:
     type: mcq
     difficulty: 2
     cke: II.3.4
+    info: pol-kom-036
     question: Wypowiedź „Wiem, że nic nie wiem” to przykład…
     options:
       - paradoksu
@@ -340,6 +387,7 @@ items:
     type: mcq
     difficulty: 1
     cke: II.3.9
+    info: pol-kom-009
     question: Zwroty „Szanowny Panie”, „dziękuję”, „przepraszam” należą do zasad…
     options:
       - etykiety językowej
@@ -353,6 +401,7 @@ items:
     type: mcq
     difficulty: 1
     cke: I.2.3
+    info: pol-kom-012
     question: Które zdanie wyraża opinię, a nie fakt?
     options:
       - To najciekawsza wystawa w historii muzeum.
@@ -366,6 +415,172 @@ items:
     type: tf
     difficulty: 2
     cke: II.3.8
+    info: pol-kom-011
     statement: Stereotyp językowy to celowe rozpowszechnianie fałszywych informacji w celu wprowadzenia odbiorców w błąd.
     answer: false
     explanation: To definicja dezinformacji. Stereotyp językowy to uproszczony, uogólniony i często wartościujący obraz grupy ludzi lub zjawiska, utrwalony w języku.
+
+  - id: pol-kom-038
+    type: card
+    difficulty: 1
+    cke: I.2.3
+    title: Felieton
+    body: |-
+      Krótki tekst publicystyczny na **aktualny** temat, wyraźnie **subiektywny**, pisany swobodnie, często z humorem, ironią i puentą.
+
+      Ukazuje się zwykle cyklicznie, w stałej rubryce gazety lub portalu; autora rozpoznaje się po indywidualnym stylu.
+
+  - id: pol-kom-039
+    type: card
+    difficulty: 1
+    cke: I.2.3
+    title: Reportaż
+    body: |-
+      Relacja o prawdziwych wydarzeniach, ludziach i miejscach, oparta na **faktach** i bezpośredniej obserwacji lub dokumentacji autora.
+
+      Korzysta z technik literackich (opis, dialog, scena, narracja), dlatego leży na pograniczu publicystyki i literatury. Mistrzami polskiego reportażu są m.in. Ryszard Kapuściński i Hanna Krall.
+
+  - id: pol-kom-040
+    type: card
+    difficulty: 2
+    cke: I.2.3
+    title: Artykuł publicystyczny
+    body: |-
+      Tekst prasowy, który **omawia problem** (społeczny, polityczny, kulturalny): zestawia fakty z ich interpretacją i zwykle przedstawia stanowisko autora z argumentacją.
+
+      Tym różni się od wiadomości, która tylko informuje o wydarzeniu.
+
+  - id: pol-kom-041
+    type: card
+    difficulty: 2
+    cke: I.2.3
+    title: Tekst naukowy a popularnonaukowy
+    body: |-
+      **Tekst naukowy** (np. rozprawa): dla specjalistów; precyzyjna terminologia, obiektywizm, wywód od tezy przez dowody do wniosków, przypisy i bibliografia.
+
+      **Tekst popularnonaukowy**: przybliża wiedzę **niespecjalistom**; przystępny język, objaśnione terminy, przykłady i porównania, czasem elementy ekspresji.
+
+  - id: pol-kom-042
+    type: tf
+    difficulty: 1
+    cke: II.3.1
+    info: pol-kom-001
+    statement: Znak językowy ma dwie strony, formę (brzmienie lub zapis) i znaczenie.
+    answer: true
+    explanation: Forma i znaczenie są ze sobą połączone umownie, dlatego w różnych językach ten sam przedmiot nazywa się inaczej.
+
+  - id: pol-kom-043
+    type: pairs
+    difficulty: 1
+    cke: II.3.2
+    info: pol-kom-002
+    prompt: Dopasuj składnik aktu komunikacji do opisu
+    pairs:
+      - [nadawca, "ten, kto tworzy komunikat"]
+      - [odbiorca, "ten, do kogo komunikat jest skierowany"]
+      - [komunikat, przekazywana wypowiedź]
+      - [kod, język wspólny dla obu stron]
+      - [kontekst, "rzeczywistość, której dotyczy wypowiedź"]
+      - [kontakt, "kanał łączności, np. telefon lub list"]
+
+  - id: pol-kom-044
+    type: mcq
+    difficulty: 2
+    cke: II.3.4
+    info: pol-kom-005
+    question: Z czego wynika niejednoznaczność zdania „Czekam na ciebie przy zamku”?
+    options:
+      - z homonimii
+      - z anakolutu
+      - z paradoksu
+      - z pleonazmu
+    answer: 0
+    explanation: Wyraz „zamek” ma kilka znaczeń przy tym samym brzmieniu (budowla, urządzenie w drzwiach, zapięcie), więc bez kontekstu nie wiadomo, o które chodzi.
+
+  - id: pol-kom-045
+    type: mcq
+    difficulty: 3
+    cke: II.3.4
+    info: pol-kom-035
+    question: Które zdanie jest anakolutem?
+    options:
+      - Ten film, o którym ci mówiłem, jego reżyser dostał nagrodę.
+      - Reżyser filmu, o którym ci mówiłem, dostał nagrodę.
+      - Nagrodę dostał reżyser filmu, o którym ci mówiłem.
+      - Film, o którym ci mówiłem, dostał nagrodę.
+    answer: 0
+    explanation: Zdanie zaczyna się od podmiotu „ten film”, a kończy konstrukcją, która do tego początku gramatycznie nie pasuje. Pozostałe zdania są zbudowane spójnie.
+
+  - id: pol-kom-046
+    type: mcq
+    difficulty: 1
+    cke: II.3.8
+    info: pol-kom-011
+    question: Celowe rozpowszechnianie fałszywych lub wprowadzających w błąd informacji to…
+    options:
+      - dezinformacja
+      - stereotyp językowy
+      - perswazja
+      - agresja językowa
+    answer: 0
+    explanation: Dezinformacja świadomie wprowadza odbiorców w błąd. Stereotyp to uproszczony obraz grupy utrwalony w języku, perswazja to jawne przekonywanie argumentami, a agresja językowa to wypowiedzi obraźliwe lub zastraszające.
+
+  - id: pol-kom-047
+    type: tf
+    difficulty: 1
+    cke: I.2.3
+    info: pol-kom-012
+    statement: Komentarz prasowy ogranicza się do podania faktów, bez oceny autora.
+    answer: false
+    explanation: Tak działa wiadomość. Komentarz zawiera ocenę i interpretację autora.
+
+  - id: pol-kom-048
+    type: mcq
+    difficulty: 1
+    cke: I.2.3
+    info: pol-kom-038
+    question: Krótki, subiektywny tekst na aktualny temat, pisany swobodnie, z humorem i puentą, publikowany zwykle w stałej rubryce, to…
+    options:
+      - felieton
+      - reportaż
+      - wiadomość
+      - rozprawa
+    answer: 0
+    explanation: Felieton jest subiektywny i swobodny. Reportaż relacjonuje prawdziwe wydarzenia na podstawie faktów, wiadomość tylko informuje, a rozprawa to wywód naukowy.
+
+  - id: pol-kom-049
+    type: tf
+    difficulty: 2
+    cke: I.2.3
+    info: pol-kom-039
+    statement: Reportaż opiera się na faktach, ale może korzystać z technik literackich, np. opisu, dialogu i scen.
+    answer: true
+    explanation: Dlatego reportaż leży na pograniczu publicystyki i literatury.
+
+  - id: pol-kom-050
+    type: mcq
+    difficulty: 2
+    cke: I.2.3
+    info: pol-kom-040
+    question: Czym artykuł publicystyczny różni się od wiadomości?
+    options:
+      - Omawia problem i zawiera interpretację faktów oraz stanowisko autora
+      - Podaje wyłącznie fakty o pojedynczym wydarzeniu, bez ocen
+      - Jest krótką, żartobliwą formą zakończoną puentą
+      - Zawsze ma postać rozmowy dziennikarza z bohaterem
+    answer: 0
+    explanation: Wiadomość tylko informuje o wydarzeniu. Artykuł publicystyczny analizuje problem, łączy fakty z ich interpretacją i zwykle broni stanowiska autora.
+
+  - id: pol-kom-051
+    type: mcq
+    difficulty: 2
+    cke: I.2.3
+    info: pol-kom-041
+    question: Która cecha odróżnia tekst popularnonaukowy od naukowego?
+    options:
+      - przystępny język i objaśnianie terminów na przykładach
+      - precyzyjna terminologia bez objaśnień
+      - rozbudowane przypisy i bibliografia
+      - adresowanie do wąskiego grona specjalistów
+    answer: 0
+    explanation: Tekst popularnonaukowy przybliża wiedzę niespecjalistom. Pozostałe cechy są typowe dla tekstu naukowego.

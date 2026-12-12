@@ -24,15 +24,14 @@ items:
     body: |-
       Jeśli $P = (x, y)$ leży na końcowym ramieniu kąta $\alpha$ (ramię początkowe to dodatnia półoś $Ox$) i $r = \sqrt{x^2 + y^2} > 0$, to
       $$\sin\alpha = \frac{y}{r}, \quad \cos\alpha = \frac{x}{r}, \quad \operatorname{tg}\alpha = \frac{y}{x} \ (x \neq 0)$$
+      Na okręgu jednostkowym ($r = 1$) cosinus to odcięta, a sinus rzędna punktu. Kąty $\alpha$ i $180^\circ - \alpha$ dają punkty symetryczne względem osi $Oy$ (ta sama rzędna, przeciwna odcięta), stąd $\sin(180^\circ - \alpha) = \sin\alpha$ i $\cos(180^\circ - \alpha) = -\cos\alpha$.
 
   - id: mat-tryg-003
     type: card
     cke: VII.3R
     difficulty: 2
-    title: Znaki i okresowość
+    title: Okresowość i zbiór wartości
     body: |-
-      Znaki: w I ćwiartce wszystkie funkcje dodatnie, w II tylko sinus, w III tylko tangens, w IV tylko cosinus.
-
       Sinus i cosinus mają okres podstawowy $2\pi$ i zbiór wartości $\langle -1, 1 \rangle$. Tangens ma okres $\pi$, zbiór wartości $\mathbb{R}$ i nie istnieje dla $x = \frac{\pi}{2} + k\pi$, $k \in \mathbb{Z}$.
 
   - id: mat-tryg-004
@@ -96,6 +95,7 @@ items:
   - id: mat-tryg-009
     type: mcq
     cke: VII.3R
+    info: mat-tryg-003
     difficulty: 1
     question: 'Okres podstawowy funkcji $y = \operatorname{tg} x$ to:'
     options:
@@ -109,6 +109,7 @@ items:
   - id: mat-tryg-010
     type: mcq
     cke: VII.6R
+    info: mat-tryg-006
     difficulty: 2
     question: 'Równanie zawiera $\cos 2x$ i $\sin x$. Którą postać $\cos 2x$ trzeba podstawić, by zostało równanie z jedną funkcją $\sin x$?'
     options:
@@ -122,6 +123,7 @@ items:
   - id: mat-tryg-011
     type: mcq
     cke: VII.4R
+    info: mat-tryg-002
     difficulty: 1
     question: 'Dlaczego $\sin(180^\circ - \alpha) = \sin\alpha$?'
     options:
@@ -135,6 +137,7 @@ items:
   - id: mat-tryg-012
     type: mcq
     cke: VII.6R
+    info: mat-tryg-007
     difficulty: 3
     question: 'Dlaczego rozwiązanie ogólne równania $\sin x = \sin\alpha$ ma dwie serie, a nie jedną?'
     options:
@@ -148,6 +151,7 @@ items:
   - id: mat-tryg-013
     type: mcq
     cke: VII.7R
+    info: mat-tryg-008
     difficulty: 2
     question: 'W twierdzeniu sinusów $\frac{a}{\sin\alpha} = 2R$ litera $R$ oznacza:'
     options:
@@ -161,6 +165,7 @@ items:
   - id: mat-tryg-014
     type: tf
     cke: VII.2
+    info: mat-tryg-023
     difficulty: 1
     statement: 'Jeśli $\sin\alpha = \frac{3}{5}$, to z jedynki trygonometrycznej wynika, że $\cos\alpha = \frac{4}{5}$.'
     answer: false
@@ -169,6 +174,7 @@ items:
   - id: mat-tryg-015
     type: tf
     cke: VII.5R
+    info: mat-tryg-005
     difficulty: 2
     statement: 'Dla dowolnych kątów $\sin(\alpha + \beta) = \sin\alpha + \sin\beta$.'
     answer: false
@@ -177,6 +183,7 @@ items:
   - id: mat-tryg-016
     type: tf
     cke: VII.2R
+    info: mat-tryg-003
     difficulty: 2
     statement: 'Równanie $\cos x = a$ ma rozwiązania wtedy i tylko wtedy, gdy $a \in \langle -1, 1 \rangle$.'
     answer: true
@@ -185,6 +192,7 @@ items:
   - id: mat-tryg-017
     type: tf
     cke: VII.8R
+    info: mat-tryg-008
     difficulty: 3
     statement: 'Jeśli $\alpha$ jest kątem trójkąta i $\sin\alpha = \frac{1}{2}$, to $\alpha = 30^\circ$.'
     answer: false
@@ -193,6 +201,7 @@ items:
   - id: mat-tryg-018
     type: flashcard
     cke: VII.5R
+    info: mat-tryg-005
     difficulty: 2
     front: 'Kiedy nie wolno użyć wzoru na $\operatorname{tg}(\alpha + \beta)$?'
     back: 'Gdy nie istnieje $\operatorname{tg}\alpha$, $\operatorname{tg}\beta$ lub $\operatorname{tg}(\alpha+\beta)$, np. dla $\alpha + \beta = 90^\circ$, gdy $\operatorname{tg}\alpha\operatorname{tg}\beta = 1$ i mianownik wzoru się zeruje.'
@@ -200,12 +209,14 @@ items:
   - id: mat-tryg-019
     type: cloze
     cke: VII.3R
+    info: mat-tryg-003
     difficulty: 2
     text: 'Okres podstawowy tangensa jest dwa razy [[mniejszy|krótszy]] niż okres podstawowy sinusa.'
 
   - id: mat-tryg-020
     type: pairs
     cke: VII.2R
+    info: mat-tryg-022
     difficulty: 2
     prompt: Dopasuj kąt do znaków jego sinusa i cosinusa
     pairs:
@@ -219,7 +230,86 @@ items:
   - id: mat-tryg-021
     type: tf
     cke: VII.1R
+    info: mat-tryg-001
     difficulty: 2
     statement: 'Kąt o mierze $1$ radiana jest większy od kąta $60^\circ$.'
     answer: false
     explanation: '$1 \text{ rad} = \frac{180^\circ}{\pi} \approx 57{,}3^\circ$. Łuk równy promieniowi jest nieco krótszy od łuku dla $60^\circ$ (ten ma długość $\frac{\pi}{3}r \approx 1{,}05r$).'
+
+  - id: mat-tryg-022
+    type: card
+    cke: VII.2R
+    difficulty: 1
+    title: Znaki funkcji trygonometrycznych w ćwiartkach
+    body: |-
+      Ćwiartki: I to $\left(0, \frac{\pi}{2}\right)$, II to $\left(\frac{\pi}{2}, \pi\right)$, III to $\left(\pi, \frac{3\pi}{2}\right)$, IV to $\left(\frac{3\pi}{2}, 2\pi\right)$.
+
+      W I ćwiartce wszystkie funkcje są dodatnie, w II tylko sinus, w III tylko tangens, w IV tylko cosinus.
+
+      Dla kątów na osiach odczytujemy współrzędne punktu okręgu jednostkowego: np. kąt $\pi$ to punkt $(-1, 0)$, a kąt $\frac{3\pi}{2}$ to punkt $(0, -1)$.
+
+  - id: mat-tryg-023
+    type: card
+    cke: VII.2
+    difficulty: 1
+    title: Jedynka trygonometryczna a znak
+    body: |-
+      Z równości $\sin^2\alpha + \cos^2\alpha = 1$ wyznaczamy tylko **kwadrat** drugiej funkcji, więc otrzymujemy dwie możliwe wartości różniące się znakiem.
+
+      Właściwy znak wybieramy na podstawie ćwiartki albo rodzaju kąta: dla kąta ostrego cosinus jest dodatni, dla rozwartego ujemny (sinus kąta z przedziału $(0^\circ, 180^\circ)$ jest zawsze dodatni). Potem $\operatorname{tg}\alpha = \frac{\sin\alpha}{\cos\alpha}$.
+
+  - id: mat-tryg-024
+    type: card
+    cke: VII.2R
+    difficulty: 2
+    title: Wykresy sinusa, cosinusa i tangensa
+    body: |-
+      - $y = \sin x$: miejsca zerowe $k\pi$, wykres symetryczny względem początku układu (funkcja nieparzysta).
+      - $y = \cos x$: wykres sinusa przesunięty o $\frac{\pi}{2}$ w lewo, bo $\cos x = \sin\left(x + \frac{\pi}{2}\right)$; symetryczny względem osi $Oy$ (funkcja parzysta), miejsca zerowe $\frac{\pi}{2} + k\pi$.
+      - $y = \operatorname{tg} x$: miejsca zerowe $k\pi$, asymptoty pionowe $x = \frac{\pi}{2} + k\pi$; rośnie w każdym przedziale $\left(-\frac{\pi}{2} + k\pi, \frac{\pi}{2} + k\pi\right)$, ale nie w całej dziedzinie.
+
+  - id: mat-tryg-025
+    type: mcq
+    cke: VII.4R
+    info: mat-tryg-004
+    difficulty: 2
+    question: 'Dla kąta ostrego $\alpha$ wyrażenie $\cos(90^\circ + \alpha)$ jest równe:'
+    options:
+      - '$-\sin\alpha$'
+      - '$\sin\alpha$'
+      - '$-\cos\alpha$'
+      - '$\cos\alpha$'
+    answer: 0
+    explanation: 'Przy $90^\circ + \alpha$ cosinus zmienia się na sinus. Kąt $90^\circ + \alpha$ leży w II ćwiartce, gdzie cosinus jest ujemny, więc wynik ma znak minus.'
+
+  - id: mat-tryg-026
+    type: tf
+    cke: VII.6R
+    info: mat-tryg-006
+    difficulty: 2
+    statement: 'Równanie $2\sin x\cos x = \sin x$ można podzielić obustronnie przez $\sin x$ bez utraty rozwiązań.'
+    answer: false
+    explanation: 'Dzielenie gubi rozwiązania $\sin x = 0$, czyli $x = k\pi$. Poprawnie: $\sin x(2\cos x - 1) = 0$.'
+
+  - id: mat-tryg-027
+    type: tf
+    cke: VII.2R
+    info: mat-tryg-024
+    difficulty: 2
+    statement: Funkcja $y = \operatorname{tg} x$ jest rosnąca w całej swojej dziedzinie.
+    answer: false
+    explanation: 'Tangens rośnie w każdym przedziale między kolejnymi asymptotami, ale np. $\operatorname{tg}\frac{\pi}{4} = 1 > 0 = \operatorname{tg}\pi$, choć $\frac{\pi}{4} < \pi$.'
+
+  - id: mat-tryg-028
+    type: mcq
+    cke: VII.2R
+    info: mat-tryg-024
+    difficulty: 2
+    question: 'Jak otrzymać wykres $y = \cos x$ z wykresu $y = \sin x$?'
+    options:
+      - 'Przesunąć o $\frac{\pi}{2}$ w lewo'
+      - 'Przesunąć o $\frac{\pi}{2}$ w prawo'
+      - 'Przesunąć o $\pi$ w lewo'
+      - 'Odbić symetrycznie względem osi $Ox$'
+    answer: 0
+    explanation: '$\cos x = \sin\left(x + \frac{\pi}{2}\right)$, a dodanie liczby do argumentu przesuwa wykres w lewo. Przesunięcie w prawo daje $\sin\left(x - \frac{\pi}{2}\right) = -\cos x$.'

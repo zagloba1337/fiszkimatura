@@ -21,7 +21,7 @@ items:
     difficulty: 2
     title: Nierówność wymierna
     body: |-
-      Nie mnożymy przez mianownik, którego znaku nie znamy. Przenosimy wszystko na jedną stronę i sprowadzamy do wspólnego mianownika.
+      Nie mnożymy przez mianownik, którego znaku nie znamy: mnożenie nierówności przez liczbę ujemną zmienia jej zwrot. Przenosimy wszystko na jedną stronę i sprowadzamy do wspólnego mianownika.
 
       Iloraz ma ten sam znak co iloczyn, więc:
       $$\frac{V(x)}{W(x)} > 0 \iff V(x)\cdot W(x) > 0$$
@@ -66,11 +66,14 @@ items:
     title: Układ równań dwóch okręgów
     body: |-
       $$\begin{cases} x^2 + y^2 + ax + by = c \\ x^2 + y^2 + dx + ey = f \end{cases}$$
-      Odejmując równania stronami, eliminujemy $x^2 + y^2$ i (gdy środki okręgów są różne) dostajemy równanie liniowe. Wyznaczamy z niego jedną niewiadomą i podstawiamy do równania okręgu, co daje równanie kwadratowe.
+      Odejmując równania stronami, eliminujemy $x^2 + y^2$ i (gdy środki okręgów są różne) dostajemy równanie liniowe, czyli prostą. Każdy punkt wspólny okręgów spełnia oba równania, więc leży na tej prostej; jest ona prostopadła do prostej łączącej środki.
+
+      Wyznaczamy z niego jedną niewiadomą i podstawiamy do równania okręgu, co daje równanie kwadratowe.
 
   - id: mat-rown-007
     type: mcq
     cke: III.7R
+    info: mat-rown-001
     difficulty: 2
     question: 'Równanie $\frac{V(x)}{W(x)} = 0$ jest równoważne warunkowi:'
     options:
@@ -84,6 +87,7 @@ items:
   - id: mat-rown-008
     type: mcq
     cke: III.2R
+    info: mat-rown-002
     difficulty: 3
     question: 'Nierówność $\frac{V(x)}{W(x)} \ge 0$ jest równoważna warunkowi:'
     options:
@@ -97,6 +101,7 @@ items:
   - id: mat-rown-009
     type: mcq
     cke: I.7
+    info: mat-licz-001
     difficulty: 1
     question: 'Ile rozwiązań ma równanie $|x - a| = r$, gdy $r < 0$?'
     options:
@@ -110,6 +115,7 @@ items:
   - id: mat-rown-010
     type: mcq
     cke: IV.1
+    info: mat-rown-005
     difficulty: 1
     question: 'Układ dwóch równań liniowych, których wykresami są dwie różne proste równoległe, jest:'
     options:
@@ -122,6 +128,7 @@ items:
   - id: mat-rown-011
     type: mcq
     cke: III.2R
+    info: mat-rown-002
     difficulty: 3
     question: 'Dlaczego nierówności $\frac{1}{x} > 2$ nie wolno po prostu pomnożyć obustronnie przez $x$?'
     options:
@@ -135,6 +142,7 @@ items:
   - id: mat-rown-012
     type: mcq
     cke: III.4R
+    info: mat-licz-001
     difficulty: 2
     question: 'Zbiorem rozwiązań równania $|x| = x$ jest:'
     options:
@@ -148,6 +156,7 @@ items:
   - id: mat-rown-013
     type: tf
     cke: III.1
+    info: mat-rown-004
     difficulty: 2
     statement: Podniesienie obu stron równania do kwadratu zawsze daje równanie równoważne.
     answer: false
@@ -156,6 +165,7 @@ items:
   - id: mat-rown-014
     type: tf
     cke: III.2
+    info: mat-rown-023
     difficulty: 1
     statement: 'Równanie $0 \cdot x = 0$ jest tożsamościowe: spełnia je każda liczba rzeczywista.'
     answer: true
@@ -164,6 +174,7 @@ items:
   - id: mat-rown-015
     type: tf
     cke: III.4R
+    info: mat-licz-002
     difficulty: 3
     statement: 'Nierówność $|x - 2| > -1$ nie ma rozwiązań.'
     answer: false
@@ -172,6 +183,7 @@ items:
   - id: mat-rown-016
     type: tf
     cke: III.7R
+    info: mat-rown-001
     difficulty: 2
     statement: 'Równanie $\frac{x^2-4}{x-2} = 0$ ma dokładnie jedno rozwiązanie.'
     answer: true
@@ -180,6 +192,7 @@ items:
   - id: mat-rown-017
     type: flashcard
     cke: IV.1
+    info: mat-rown-005
     difficulty: 1
     front: Interpretacja geometryczna układu dwóch równań liniowych
     back: 'Oznaczony: proste się przecinają; nieoznaczony: proste się pokrywają; sprzeczny: proste są równoległe i różne.'
@@ -187,6 +200,7 @@ items:
   - id: mat-rown-018
     type: flashcard
     cke: I.7
+    info: mat-licz-002
     difficulty: 2
     front: 'Co oznacza geometrycznie nierówność $|x - a| \ge r$ (dla $r > 0$)?'
     back: 'Punkt $x$ leży na osi liczbowej w odległości co najmniej $r$ od punktu $a$, czyli poza przedziałem $(a - r, a + r)$.'
@@ -194,12 +208,14 @@ items:
   - id: mat-rown-019
     type: cloze
     cke: III.2R
+    info: mat-rown-001
     difficulty: 1
     text: 'Rozwiązanie równania wymiernego, które zeruje mianownik, [[odrzucamy|należy odrzucić]], bo nie należy do dziedziny.'
 
   - id: mat-rown-020
     type: pairs
     cke: III.4R
+    info: mat-licz-002
     difficulty: 2
     prompt: 'Dopasuj nierówność do jej zbioru rozwiązań (uwaga na znak prawej strony)'
     pairs:
@@ -212,6 +228,7 @@ items:
   - id: mat-rown-021
     type: tf
     cke: III.4R
+    info: mat-rown-003
     difficulty: 2
     statement: 'W metodzie przedziałów rozwiązanie otrzymane po opuszczeniu wartości bezwzględnej w danym przedziale odrzucamy, jeśli do tego przedziału nie należy.'
     answer: true
@@ -220,6 +237,7 @@ items:
   - id: mat-rown-022
     type: mcq
     cke: IX.2R
+    info: mat-rown-006
     difficulty: 3
     question: 'Odejmujemy stronami równania dwóch okręgów o różnych środkach, zapisane w postaci $x^2 + y^2 + ax + by = c$. Co otrzymujemy?'
     options:
@@ -229,3 +247,39 @@ items:
       - Równanie sprzeczne, jeśli okręgi mają punkty wspólne
     answer: 0
     explanation: 'Wyrazy $x^2 + y^2$ się redukują, a przy różnych środkach zostaje równanie liniowe. Każdy punkt spełniający oba równania spełnia też ich różnicę, więc punkty wspólne leżą na tej prostej (jest ona prostopadła do prostej łączącej środki).'
+
+  - id: mat-rown-023
+    type: card
+    cke: III.2
+    difficulty: 1
+    title: Równania liniowe sprzeczne i tożsamościowe
+    body: |-
+      Równanie $ax = b$:
+      - $a \neq 0$: dokładnie jedno rozwiązanie $x = \frac{b}{a}$,
+      - $a = 0$ i $b = 0$: równanie tożsamościowe, spełnia je każda liczba,
+      - $a = 0$ i $b \neq 0$: równanie sprzeczne, brak rozwiązań.
+
+      Tak samo z nierównościami: $0 \cdot x > -3$ spełnia każda liczba, a $0 \cdot x > 3$ żadna. Gdy współczynnik zależy od parametru, przypadek $a = 0$ rozpatrujemy osobno.
+
+  - id: mat-rown-024
+    type: mcq
+    cke: III.5R
+    info: mat-rown-023
+    difficulty: 2
+    question: 'Dla jakiej wartości parametru $m$ równanie $(m-2)x = m+1$ z niewiadomą $x$ jest sprzeczne?'
+    options:
+      - '$m = 2$'
+      - '$m = -1$'
+      - '$m = 2$ lub $m = -1$'
+      - Dla żadnej wartości $m$
+    answer: 0
+    explanation: 'Dla $m = 2$ lewa strona to $0 \cdot x = 0$, a prawa wynosi 3, więc rozwiązań nie ma. Dla $m = -1$ równanie $-3x = 0$ ma jedno rozwiązanie $x = 0$.'
+
+  - id: mat-rown-025
+    type: tf
+    cke: III.2
+    info: mat-rown-023
+    difficulty: 2
+    statement: 'Nierówność $0 \cdot x > -3$ jest sprzeczna.'
+    answer: false
+    explanation: 'Lewa strona jest równa 0 dla każdego $x$, a $0 > -3$ jest prawdą. Nierówność spełnia więc każda liczba rzeczywista.'

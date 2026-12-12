@@ -4,7 +4,7 @@ import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { ItemView } from '../components/ItemView';
 import { isSessionMode, SESSION_MODES, type SessionMode } from '../lib/modes';
-import { getProgress } from '../lib/progress';
+import { advance, getProgress } from '../lib/progress';
 import { pickByNeed } from '../lib/queue';
 import { parseScope, scopeBackLink, scopeLabel } from '../lib/scope';
 import { NotFound } from './NotFound';
@@ -36,7 +36,10 @@ function Session({ mode, scope }: { mode: SessionMode; scope: Scope }) {
   if (questions.length === 0) {
     return (
       <main className="page center">
-        <p className="muted">W tym zakresie nie ma jeszcze zadań typu „{meta.title}”.</p>
+        <h1 className="page-title">Pusto</h1>
+        <p className="muted">
+          W tym zakresie nie ma jeszcze zadań typu „{meta.title}”.
+        </p>
         <Link to={back} className="btn btn--ghost">Wróć</Link>
       </main>
     );
@@ -76,9 +79,11 @@ function Session({ mode, scope }: { mode: SessionMode; scope: Scope }) {
         <div className="quiz-progress" role="progressbar" aria-valuemin={0} aria-valuemax={questions.length} aria-valuenow={index}>
           <span style={{ width: `${(index / questions.length) * 100}%` }} />
         </div>
-        <span className="muted">{index + 1}/{questions.length}</span>
       </div>
-      <ItemView key={`${round}-${index}`} entry={questions[index]} onAnswered={(ok) => setResults((r) => [...r, ok])} />
+      <ItemView key={`${round}-${index}`} entry={questions[index]} onAnswered={(ok) => {
+        advance();
+        setResults((r) => [...r, ok]);
+      }} />
       <div className="quiz-next">
         <button type="button" className="btn btn--primary btn--block" disabled={!answered} onClick={() => setIndex((i) => i + 1)}>
           {index + 1 === questions.length ? 'Wynik' : 'Dalej'}

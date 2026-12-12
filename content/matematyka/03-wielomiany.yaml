@@ -69,6 +69,8 @@ items:
 
       Przy $\ge$ i $\le$ dołącz pierwiastki do rozwiązania.
 
+      Nie dziel nierówności przez czynnik, który może być równy zeru, np. $(x-1)^2$: przy $x = 1$ zmienia to zbiór rozwiązań. Najpierw rozkład na czynniki, potem pierwiastki z krotnościami, szkic znaku i odczyt.
+
   - id: mat-wiel-007
     type: card
     cke: II.2R
@@ -76,14 +78,16 @@ items:
     title: Metody rozkładu na czynniki
     body: |-
       - wyłączanie wspólnego czynnika przed nawias
-      - grupowanie wyrazów, np. $x^3 - 2x^2 + x - 2 = (x-2)(x^2+1)$
+      - grupowanie wyrazów, np. $x^3 - 2x^2 + x - 2 = x^2(x-2) + (x-2) = (x-2)(x^2+1)$
       - wzory skróconego mnożenia
       - dzielenie przez $(x - p)$, gdy znamy pierwiastek $p$
-      - równanie dwukwadratowe $ax^4 + bx^2 + c = 0$: podstawienie $t = x^2$, $t \ge 0$
+
+      Rozkład trzeba doprowadzić do końca i sprawdzić każdy czynnik: w przykładzie czynnik $x^2+1$ nie ma pierwiastków, więc jedynym pierwiastkiem jest 2.
 
   - id: mat-wiel-008
     type: mcq
     cke: II.1R
+    info: mat-wiel-003
     difficulty: 2
     question: 'Reszta z dzielenia wielomianu $W(x)$ przez dwumian $x + 2$ jest równa:'
     options:
@@ -97,6 +101,7 @@ items:
   - id: mat-wiel-009
     type: mcq
     cke: II.3R
+    info: mat-wiel-004
     difficulty: 2
     question: 'Wielomian o współczynnikach całkowitych ma wyraz wolny równy 6. Która liczba NIE może być jego pierwiastkiem całkowitym?'
     options:
@@ -110,6 +115,7 @@ items:
   - id: mat-wiel-010
     type: mcq
     cke: III.1R
+    info: mat-wiel-005
     difficulty: 3
     question: 'Liczba $a$ jest dwukrotnym pierwiastkiem wielomianu $W$. Co dzieje się z wykresem $W$ w punkcie $(a, 0)$?'
     options:
@@ -123,6 +129,7 @@ items:
   - id: mat-wiel-011
     type: mcq
     cke: III.6R
+    info: mat-wiel-021
     difficulty: 2
     question: 'Równanie $ax^4 + bx^2 + c = 0$ rozwiązujemy przez podstawienie $t = x^2$. Które rozwiązania równania z niewiadomą $t$ odrzucamy?'
     options:
@@ -136,6 +143,7 @@ items:
   - id: mat-wiel-012
     type: tf
     cke: II.1R
+    info: mat-wiel-002
     difficulty: 1
     statement: 'Jeśli $W(3) = 0$, to wielomian $W(x)$ jest podzielny przez $(x - 3)$.'
     answer: true
@@ -144,6 +152,7 @@ items:
   - id: mat-wiel-013
     type: tf
     cke: II.1R
+    info: mat-wiel-001
     difficulty: 2
     statement: 'Niezerowy wielomian stopnia $n$ może mieć więcej niż $n$ różnych pierwiastków rzeczywistych.'
     answer: false
@@ -152,6 +161,7 @@ items:
   - id: mat-wiel-014
     type: tf
     cke: XIII.2R
+    info: mat-wiel-022
     difficulty: 2
     statement: 'Wielomian stopnia nieparzystego ma co najmniej jeden pierwiastek rzeczywisty.'
     answer: true
@@ -160,6 +170,7 @@ items:
   - id: mat-wiel-015
     type: tf
     cke: III.1R
+    info: mat-wiel-006
     difficulty: 3
     statement: 'Nierówność $(x-1)^2(x+3) > 0$ można podzielić obustronnie przez $(x-1)^2$ i rozwiązać $x + 3 > 0$ bez zmiany zbioru rozwiązań.'
     answer: false
@@ -168,6 +179,7 @@ items:
   - id: mat-wiel-016
     type: flashcard
     cke: II.1R
+    info: mat-wiel-002
     difficulty: 1
     front: Twierdzenie Bézouta
     back: 'Liczba $a$ jest pierwiastkiem wielomianu $W$ wtedy i tylko wtedy, gdy $W(x)$ jest podzielny przez $(x - a)$.'
@@ -175,6 +187,7 @@ items:
   - id: mat-wiel-017
     type: flashcard
     cke: II.1R
+    info: mat-wiel-003
     difficulty: 2
     front: 'Reszta z dzielenia $W(x)$ przez $(x - a)$'
     back: '$W(a)$; reszta jest stałą, bo dzielnik ma stopień 1.'
@@ -182,18 +195,21 @@ items:
   - id: mat-wiel-018
     type: cloze
     cke: II.3R
+    info: mat-wiel-004
     difficulty: 2
     text: 'Pierwiastek całkowity wielomianu o współczynnikach całkowitych jest [[dzielnikiem]] wyrazu wolnego.'
 
   - id: mat-wiel-019
     type: cloze
     cke: III.1R
+    info: mat-wiel-005
     difficulty: 2
     text: 'Przy pierwiastku o krotności [[parzystej]] wykres wielomianu dotyka osi $Ox$ i znak wartości się nie zmienia.'
 
   - id: mat-wiel-020
     type: order
     cke: III.1R
+    info: mat-wiel-006
     difficulty: 2
     prompt: 'Ułóż kroki rozwiązywania nierówności wielomianowej'
     items:
@@ -203,3 +219,58 @@ items:
       - Zaznacz pierwiastki na osi i naszkicuj przebieg znaku
       - Odczytaj zbiór rozwiązań ze szkicu
     explanation: Bez postaci iloczynowej nie widać pierwiastków, a bez pierwiastków nie da się ustalić znaku.
+
+  - id: mat-wiel-021
+    type: card
+    cke: III.6R
+    difficulty: 2
+    title: Równanie dwukwadratowe
+    body: |-
+      Równanie $ax^4 + bx^2 + c = 0$ ($a \neq 0$) rozwiązujemy przez podstawienie $t = x^2$, z warunkiem $t \ge 0$. Każde rozwiązanie równania $at^2 + bt + c = 0$ dalej daje:
+      - $t > 0$ (także niewymierne): dwa rozwiązania $x = \pm\sqrt{t}$,
+      - $t = 0$: jedno rozwiązanie $x = 0$,
+      - $t < 0$: żadnego rozwiązania (odrzucamy).
+
+      Dlatego równanie dwukwadratowe ma 0, 1, 2, 3 albo 4 rozwiązania.
+
+  - id: mat-wiel-022
+    type: card
+    cke: XIII.2R
+    difficulty: 2
+    title: Wielomian stopnia nieparzystego ma pierwiastek
+    body: |-
+      Dla $x$ o dużej wartości bezwzględnej znak wielomianu jest taki jak znak składnika $a_nx^n$. Przy nieparzystym $n$ ten znak jest różny dla dużych dodatnich i dla dużych ujemnych $x$.
+
+      Wielomian jest funkcją ciągłą, więc z własności Darboux ma co najmniej jedno miejsce zerowe. Dla stopnia parzystego to nie działa: $x^2 + 1$ nie ma pierwiastków rzeczywistych.
+
+  - id: mat-wiel-023
+    type: tf
+    cke: II.2R
+    info: mat-wiel-007
+    difficulty: 2
+    statement: 'Wielomian $x^3 - 2x^2 + x - 2$, który metodą grupowania rozkłada się na $(x-2)(x^2+1)$, ma trzy pierwiastki rzeczywiste.'
+    answer: false
+    explanation: 'Czynnik $x^2+1$ jest dodatni dla każdego $x$, więc nie ma pierwiastków. Jedynym pierwiastkiem rzeczywistym jest 2.'
+
+  - id: mat-wiel-024
+    type: mcq
+    cke: III.6R
+    info: mat-wiel-021
+    difficulty: 2
+    question: 'Po podstawieniu $t = x^2$ w równaniu dwukwadratowym otrzymano równanie kwadratowe, które ma jedno rozwiązanie dodatnie i jedno ujemne. Ile rozwiązań ma równanie wyjściowe?'
+    options:
+      - '2'
+      - '4'
+      - '1'
+      - '3'
+    answer: 0
+    explanation: 'Dodatnie $t$ daje dwa rozwiązania $\pm\sqrt{t}$, a ujemne $t$ żadnego, bo $x^2$ nie może być ujemne.'
+
+  - id: mat-wiel-025
+    type: tf
+    cke: XIII.2R
+    info: mat-wiel-022
+    difficulty: 2
+    statement: Każdy wielomian stopnia parzystego ma co najmniej jeden pierwiastek rzeczywisty.
+    answer: false
+    explanation: 'Kontrprzykład: $x^2 + 1$ (albo $x^4 + 1$) jest zawsze dodatni. Gwarancję pierwiastka daje dopiero stopień nieparzysty.'

@@ -11,7 +11,7 @@ items:
     difficulty: 1
     title: Ciąg arytmetyczny
     body: |-
-      Różnica kolejnych wyrazów jest stała: $a_{n+1} - a_n = r$. Wyraz ogólny jest funkcją liniową zmiennej $n$: punkty $(n, a_n)$ leżą na prostej, a $r$ gra rolę współczynnika kierunkowego. Przy $r > 0$ ciąg jest rosnący, przy $r < 0$ malejący, a przy $r = 0$ stały.
+      Różnica kolejnych wyrazów jest stała (nie zależy od $n$): $a_{n+1} - a_n = r$. Wyraz ogólny jest funkcją liniową zmiennej $n$: punkty $(n, a_n)$ leżą na prostej, a $r$ gra rolę współczynnika kierunkowego. Przy $r > 0$ ciąg jest rosnący, przy $r < 0$ malejący, a przy $r = 0$ stały.
 
       Każdy wyraz (od drugiego) jest średnią arytmetyczną sąsiadów. Suma $n$ wyrazów to $n$ razy średnia pierwszego i ostatniego wyrazu (wzory są na karcie).
 
@@ -23,7 +23,7 @@ items:
     body: |-
       Każdy wyraz powstaje z poprzedniego przez pomnożenie przez stały iloraz: $a_{n+1} = a_n \cdot q$.
 
-      Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$. Przy $q < 0$ znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
+      Monotoniczność zależy od $q$ **i** od znaku $a_1$: przy $q > 1$ ciąg rośnie, gdy $a_1 > 0$, a maleje, gdy $a_1 < 0$; przy $0 < q < 1$ jest odwrotnie (np. dla $a_1 > 0$ maleje, zbliżając się do 0). Przy $q < 0$ znaki wyrazów się przeplatają, więc ciąg nie jest monotoniczny.
 
       Wzór na sumę $n$ wyrazów (z karty) ma mianownik $1 - q$, więc nie działa dla $q = 1$; wtedy $S_n = n\,a_1$.
 
@@ -52,6 +52,7 @@ items:
   - id: mat-ciagi-005
     type: mcq
     cke: VI.4
+    info: mat-ciagi-001
     difficulty: 2
     question: Który warunek (dla każdego $n \ge 2$) charakteryzuje ciąg arytmetyczny?
     options:
@@ -65,6 +66,7 @@ items:
   - id: mat-ciagi-006
     type: mcq
     cke: VI.3
+    info: mat-ciagi-026
     difficulty: 1
     question: Ciąg $(a_n)$ jest rosnący, gdy dla każdego $n$…
     options:
@@ -78,6 +80,7 @@ items:
   - id: mat-ciagi-007
     type: mcq
     cke: VI.1R
+    info: mat-ciagi-024
     difficulty: 2
     question: 'Granica ilorazu dwóch wielomianów zmiennej $n$ tego samego stopnia jest równa:'
     options:
@@ -91,6 +94,7 @@ items:
   - id: mat-ciagi-008
     type: mcq
     cke: VI.1R
+    info: mat-ciagi-017
     difficulty: 1
     question: Ile wynosi $\lim\limits_{n\to\infty} q^n$ dla $|q| < 1$?
     options:
@@ -104,6 +108,7 @@ items:
   - id: mat-ciagi-009
     type: tf
     cke: VI.2R
+    info: mat-ciagi-003
     difficulty: 2
     statement: 'Wzór $S = \frac{a_1}{1-q}$ na sumę szeregu geometrycznego można stosować dla każdego ilorazu $q \neq 1$.'
     answer: false
@@ -112,6 +117,7 @@ items:
   - id: mat-ciagi-010
     type: tf
     cke: VI.2R
+    info: mat-ciagi-003
     difficulty: 1
     statement: Szereg geometryczny o $a_1 = 1$ i $q = 1$ jest zbieżny.
     answer: false
@@ -120,6 +126,7 @@ items:
   - id: mat-ciagi-012
     type: flashcard
     cke: VI.5
+    info: mat-ciagi-001
     difficulty: 1
     front: Dlaczego suma $n$ wyrazów ciągu arytmetycznego to $n$ razy średnia pierwszego i ostatniego wyrazu?
     back: 'Wyrazy równo oddalone od końców mają tę samą sumę: $a_2 + a_{n-1} = a_1 + a_n$ itd. Takich par jest $\frac{n}{2}$, więc $S_n = \frac{a_1 + a_n}{2} \cdot n$.'
@@ -127,6 +134,7 @@ items:
   - id: mat-ciagi-013
     type: flashcard
     cke: VI.1R
+    info: mat-ciagi-025
     difficulty: 2
     front: Granica sumy, iloczynu i ilorazu ciągów zbieżnych
     back: |-
@@ -135,12 +143,14 @@ items:
   - id: mat-ciagi-014
     type: cloze
     cke: VI.1R
+    info: mat-ciagi-004
     difficulty: 1
     text: 'Ciąg, którego granicą jest liczba rzeczywista, nazywamy [[zbieżnym]], a ciąg, który takiej granicy nie ma, nazywamy [[rozbieżnym]].'
 
   - id: mat-ciagi-015
     type: pairs
     cke: VI.4
+    info: mat-ciagi-002
     difficulty: 1
     prompt: Dopasuj ciąg do jego własności
     pairs:
@@ -174,6 +184,7 @@ items:
   - id: mat-ciagi-018
     type: mcq
     cke: VI.1R
+    info: mat-ciagi-017
     difficulty: 2
     question: 'Ile wynosi $\lim\limits_{n\to\infty} \sqrt[n]{a}$ dla $a > 0$?'
     options:
@@ -187,6 +198,7 @@ items:
   - id: mat-ciagi-019
     type: tf
     cke: VI.1R
+    info: mat-ciagi-025
     difficulty: 3
     statement: 'Jeśli ciągi $(a_n)$ i $(b_n)$ są rozbieżne, to ciąg $(a_n + b_n)$ też jest rozbieżny.'
     answer: false
@@ -195,6 +207,7 @@ items:
   - id: mat-ciagi-020
     type: tf
     cke: VI.1R
+    info: mat-ciagi-024
     difficulty: 2
     statement: 'Granica ilorazu dwóch wielomianów zmiennej $n$, gdy stopień licznika jest mniejszy od stopnia mianownika, jest równa 0.'
     answer: true
@@ -203,6 +216,7 @@ items:
   - id: mat-ciagi-021
     type: flashcard
     cke: VI.1R
+    info: mat-ciagi-016
     difficulty: 2
     front: Twierdzenie o trzech ciągach
     back: 'Jeśli $a_n \le b_n \le c_n$ dla każdego $n$, a $(a_n)$ i $(c_n)$ zbiegają do tej samej granicy $g$, to $(b_n)$ też zbiega do $g$.'
@@ -210,13 +224,74 @@ items:
   - id: mat-ciagi-022
     type: cloze
     cke: VI.2R
+    info: mat-ciagi-003
     difficulty: 2
     text: 'Szereg geometryczny o pierwszym wyrazie różnym od zera jest zbieżny wtedy i tylko wtedy, gdy wartość bezwzględna ilorazu jest [[mniejsza od 1|mniejsza od jedności|mniejsza niż 1|mniejsza od jeden]].'
 
   - id: mat-ciagi-023
     type: tf
     cke: VI.3
+    info: mat-ciagi-002
     difficulty: 3
     statement: 'Każdy ciąg geometryczny o ilorazie $q > 1$ jest rosnący.'
     answer: false
     explanation: 'Monotoniczność zależy też od znaku $a_1$. Np. $-1, -2, -4, \dots$ ma $q = 2$, a jest malejący.'
+
+  - id: mat-ciagi-024
+    type: card
+    cke: VI.1R
+    difficulty: 2
+    title: Granica ilorazu wielomianów zmiennej n
+    body: |-
+      Licznik i mianownik dzielimy przez najwyższą potęgę $n$ występującą w mianowniku i korzystamy z tego, że $\frac{1}{n^a} \to 0$ dla $a > 0$:
+      - stopnie równe: granica to iloraz współczynników przy najwyższych potęgach, np. $\frac{3n^2+1}{n^2-5} \to 3$,
+      - stopień licznika mniejszy: granica 0,
+      - stopień licznika większy: ciąg jest rozbieżny do $+\infty$ albo $-\infty$.
+
+  - id: mat-ciagi-025
+    type: card
+    cke: VI.1R
+    difficulty: 2
+    title: Działania na granicach ciągów
+    body: |-
+      Jeśli $a_n \to a$ i $b_n \to b$ (oba ciągi **zbieżne**), to $a_n \pm b_n \to a \pm b$, $a_n b_n \to ab$, a $\frac{a_n}{b_n} \to \frac{a}{b}$, o ile $b_n \neq 0$ i $b \neq 0$.
+
+      Twierdzenia nie mówią nic o ciągach rozbieżnych: np. $a_n = n$ i $b_n = -n$ są rozbieżne, a ich suma $0$ jest zbieżna.
+
+  - id: mat-ciagi-026
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: Monotoniczność ciągu
+    body: |-
+      Ciąg jest rosnący, gdy $a_{n+1} - a_n > 0$ dla każdego $n$, malejący, gdy $a_{n+1} - a_n < 0$, a niemalejący przy $a_{n+1} - a_n \ge 0$. W praktyce badamy znak różnicy $a_{n+1} - a_n$.
+
+      Porównanie ilorazu $\frac{a_{n+1}}{a_n}$ z 1 działa tylko dla ciągów o wyrazach dodatnich, a porównanie kwadratów wyrazów porównuje tylko ich wartości bezwzględne.
+
+  - id: mat-ciagi-027
+    type: card
+    cke: VI.2
+    difficulty: 1
+    title: Ciąg określony rekurencyjnie
+    body: |-
+      Podajemy pierwszy wyraz (albo kilka pierwszych) i wzór, który wyraża kolejny wyraz przez poprzednie, np. $a_1 = 1$, $a_{n+1} = 2a_n + 1$.
+
+      Wyrazy oblicza się po kolei: żeby znać $a_5$, trzeba znać $a_4$. Wzór rekurencyjny nie pozwala od razu podstawić numeru wyrazu, jak wzór ogólny. Przykłady: ciąg arytmetyczny $a_{n+1} = a_n + r$, geometryczny $a_{n+1} = a_n \cdot q$.
+
+  - id: mat-ciagi-028
+    type: tf
+    cke: VI.2
+    info: mat-ciagi-027
+    difficulty: 1
+    statement: 'Aby obliczyć $a_{10}$ ciągu $a_1 = 1$, $a_{n+1} = 2a_n + 1$, wystarczy podstawić $n = 10$ do wzoru $2a_n + 1$.'
+    answer: false
+    explanation: 'Wzór rekurencyjny wyraża wyraz przez poprzedni, więc trzeba kolejno obliczyć $a_2, a_3, \dots, a_9$. Podstawienie $n = 10$ dałoby $a_{11}$ wyrażone przez nieznane $a_{10}$.'
+
+  - id: mat-ciagi-029
+    type: tf
+    cke: VI.4
+    info: mat-ciagi-001
+    difficulty: 2
+    statement: 'Ciąg $a_n = n^2$ jest arytmetyczny, bo różnica kolejnych wyrazów jest zawsze dodatnia.'
+    answer: false
+    explanation: 'Różnica $a_{n+1} - a_n = 2n + 1$ zależy od $n$, a w ciągu arytmetycznym musi być stała. Dodatnia różnica oznacza tylko, że ciąg jest rosnący.'

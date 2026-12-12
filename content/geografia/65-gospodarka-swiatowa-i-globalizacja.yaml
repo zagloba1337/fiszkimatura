@@ -24,18 +24,17 @@ items:
     difficulty: 2
     title: Zmiany roli sektorów wraz z rozwojem
     body: |-
-      Wraz z rozwojem cywilizacyjnym gospodarka przechodzi fazy: **rolniczą** (przedprzemysłową), **przemysłową** i **postindustrialną** (usługową).
-      - udział rolnictwa w zatrudnieniu stale maleje,
+      Wraz z rozwojem cywilizacyjnym gospodarka przechodzi fazy: **rolniczą** (przedprzemysłową), **przemysłową** i **postindustrialną** (usługową). W strukturze zatrudnienia:
+      - udział rolnictwa stale maleje,
       - udział przemysłu najpierw rośnie, potem maleje,
       - udział usług stale rośnie.
 
-      Przyczyny: mechanizacja i chemizacja podnoszą wydajność rolnictwa i uwalniają pracowników, automatyzacja zmniejsza zatrudnienie w przemyśle, a rosnące dochody zwiększają popyt na usługi.
-
-      W Polsce w rolnictwie pracuje ok. 8% zatrudnionych (2023), wyraźnie więcej niż średnio w UE (ok. 4%).
+      W krajach w fazie rolniczej, np. w Czadzie, ponad połowa pracujących utrzymuje się z rolnictwa; w Meksyku, Chinach czy Polsce w rolnictwie pracuje wyraźnie mniej niż połowa.
 
   - id: geo-gosp-003
     type: order
     cke: IX.1
+    info: geo-gosp-002
     difficulty: 1
     prompt: Uporządkuj fazy rozwoju gospodarczego w kolejności, w jakiej następują.
     items:
@@ -46,6 +45,7 @@ items:
   - id: geo-gosp-004
     type: mcq
     cke: IX.1
+    info: geo-gosp-002
     difficulty: 3
     question: Które stwierdzenie o zmianach struktury zatrudnienia wraz z rozwojem gospodarczym jest prawdziwe?
     options:
@@ -59,6 +59,7 @@ items:
   - id: geo-gosp-005
     type: tf
     cke: IX.1
+    info: geo-gosp-046
     difficulty: 1
     statement: Spadek udziału rolnictwa w zatrudnieniu w krajach rozwiniętych wynika m.in. ze wzrostu wydajności pracy dzięki mechanizacji i chemizacji.
     answer: true
@@ -67,6 +68,7 @@ items:
   - id: geo-gosp-006
     type: mcq
     cke: IX.1
+    info: geo-gosp-002
     difficulty: 1
     question: W którym państwie ponad połowa pracujących jest zatrudniona w rolnictwie?
     options:
@@ -93,17 +95,17 @@ items:
     type: card
     cke: IX.2
     difficulty: 2
-    title: Czynniki i skutki globalizacji, także dla Polski
+    title: Czynniki globalizacji
     body: |-
-      **Czynniki**: tani transport (kontenery, tanie linie lotnicze), internet i telekomunikacja, liberalizacja handlu i przepływu kapitału.
-
-      **Dla Polski**: napływ inwestycji zagranicznych (np. motoryzacja, AGD, centra usług biznesowych), wzrost eksportu, tańsze towary, migracje, upowszechnienie angielskiego; ale też silna konkurencja dla rodzimych firm, zależność od zagranicznych łańcuchów dostaw i wrażliwość na kryzysy światowe.
-
-      **Glokalizacja**: dostosowanie globalnych produktów do lokalnych gustów i zwyczajów.
+      Globalizację przyspieszyły:
+      - **tani i szybki transport**: kontenerowce, tanie linie lotnicze,
+      - **internet i telekomunikacja**: natychmiastowy przepływ informacji i pieniędzy,
+      - **liberalizacja** handlu i przepływu kapitału: obniżanie ceł, otwieranie rynków na inwestycje zagraniczne.
 
   - id: geo-gosp-009
     type: pairs
     cke: IX.2
+    info: geo-gosp-007
     difficulty: 2
     prompt: Dopasuj przejaw globalizacji do jej aspektu.
     pairs:
@@ -114,6 +116,7 @@ items:
   - id: geo-gosp-010
     type: mcq
     cke: IX.2
+    info: geo-gosp-049
     difficulty: 3
     question: Międzynarodowa sieć restauracji oferuje w Indiach dania bez wołowiny i wieprzowiny, dostosowane do miejscowych zwyczajów. Jak nazywa się takie zjawisko?
     options:
@@ -127,6 +130,7 @@ items:
   - id: geo-gosp-011
     type: tf
     cke: IX.2
+    info: geo-gosp-007
     difficulty: 1
     statement: Globalizacja dotyczy wyłącznie sfery gospodarczej.
     answer: false
@@ -136,13 +140,13 @@ items:
     type: card
     cke: IX.3
     difficulty: 2
-    title: Międzynarodowa wymiana towarowa
+    title: Struktura i kierunki światowego handlu
     body: |-
-      W światowym handlu przeważają **wyroby przemysłowe** (maszyny, urządzenia, środki transportu, elektronika); ważne są też paliwa i żywność. Kraje słabo rozwinięte eksportują głównie surowce i płody rolne, a importują wyroby przetworzone.
+      W światowym handlu przeważają **wyroby przemysłowe** (maszyny, urządzenia, środki transportu, elektronika); ważne są też paliwa i żywność.
 
-      Najwięcej handlu odbywa się między krajami wysoko rozwiniętymi oraz wewnątrz regionów (UE, Azja Wschodnia, Ameryka Północna). Największym eksporterem towarów są Chiny (od 2009 r.), dalej m.in. USA i Niemcy.
+      Kraje słabo rozwinięte eksportują głównie surowce mineralne i płody rolne, a importują maszyny i inne wyroby przetworzone.
 
-      **Bilans handlowy**: eksport minus import; dodatni oznacza nadwyżkę.
+      Najwięcej handlu odbywa się między krajami wysoko rozwiniętymi oraz wewnątrz regionów (UE, Azja Wschodnia, Ameryka Północna).
 
   - id: geo-gosp-013
     type: card
@@ -150,9 +154,9 @@ items:
     difficulty: 2
     title: Handel zagraniczny Polski
     body: |-
-      - Głównym partnerem są **Niemcy** (ok. jednej czwartej eksportu).
-      - Ok. trzech czwartych eksportu trafia do państw UE.
-      - W eksporcie przeważają wyroby przemysłu elektromaszynowego (maszyny, urządzenia, części samochodowe, pojazdy), a także meble, sprzęt AGD i żywność.
+      - Głównym partnerem są **Niemcy** (ok. 27% eksportu, lata 2020.).
+      - Ok. trzech czwartych eksportu trafia do państw UE; eksport do Chin jest niewielki.
+      - W eksporcie przeważają wyroby przemysłu elektromaszynowego (maszyny, urządzenia, części samochodowe, pojazdy), a także meble, sprzęt AGD i żywność; surowce mają mały udział.
       - W imporcie dużą rolę odgrywają Chiny (drugie po Niemczech źródło importu) oraz paliwa.
 
       Struktura eksportu jest typowa dla kraju średnio wysoko rozwiniętego, powiązanego z łańcuchami dostaw firm zachodnioeuropejskich.
@@ -163,7 +167,7 @@ items:
     difficulty: 2
     title: Sprawiedliwy handel
     body: |-
-      Rolnicy z krajów biednych otrzymują często tylko niewielką część ceny produktu, a ceny skupu mocno się wahają. Bogate państwa chronią też własny rynek cłami i dopłatami.
+      Rolnicy z krajów biednych otrzymują często tylko niewielką część ceny produktu, a ceny skupu mocno się wahają. Bogate państwa chronią też własny rynek cłami i dopłatami dla swoich rolników (protekcjonizm).
 
       Zasady sprawiedliwego handlu (np. Fairtrade):
       - **gwarantowana minimalna cena** skupu i **premia** na rozwój społeczności (szkoły, studnie),
@@ -171,11 +175,12 @@ items:
       - zakaz pracy przymusowej i najgorszych form pracy dzieci,
       - standardy ochrony środowiska.
 
-      Typowe produkty: kawa, kakao, herbata, banany, bawełna, cukier.
+      Produkty Fairtrade (kawa, kakao, herbata, banany, bawełna) są zwykle nieco droższe.
 
   - id: geo-gosp-015
     type: mcq
     cke: IX.3
+    info: geo-gosp-050
     difficulty: 1
     question: Które państwo jest największym eksporterem towarów na świecie?
     options:
@@ -189,6 +194,7 @@ items:
   - id: geo-gosp-016
     type: mcq
     cke: IX.3
+    info: geo-gosp-013
     difficulty: 1
     question: Do którego państwa trafia największa część polskiego eksportu?
     options:
@@ -202,6 +208,7 @@ items:
   - id: geo-gosp-017
     type: tf
     cke: IX.3
+    info: geo-gosp-012
     difficulty: 1
     statement: Państwa słabo rozwinięte eksportują głównie wyroby wysoko przetworzone, a importują głównie surowce.
     answer: false
@@ -210,6 +217,7 @@ items:
   - id: geo-gosp-018
     type: mcq
     cke: IX.3
+    info: geo-gosp-014
     difficulty: 2
     question: Która zasada należy do systemu sprawiedliwego handlu (Fairtrade)?
     options:
@@ -223,6 +231,7 @@ items:
   - id: geo-gosp-019
     type: flashcard
     cke: IX.3
+    info: geo-gosp-050
     difficulty: 1
     front: Bilans handlowy
     back: 'Różnica między wartością eksportu a importu towarów: dodatnia to nadwyżka handlowa, ujemna to deficyt handlowy.'
@@ -233,18 +242,17 @@ items:
     difficulty: 2
     title: Gospodarka oparta na wiedzy
     body: |-
-      Głównym czynnikiem rozwoju jest **wiedza** i jej zastosowanie. Cechy:
-      - wysokie nakłady na **badania i rozwój** (B+R),
+      Głównym czynnikiem rozwoju jest **wiedza** i tworzenie **innowacji**, czyli nowych lub znacząco ulepszonych produktów, procesów produkcji albo metod organizacji czy sprzedaży. Cechy:
+      - wysokie nakłady na **badania i rozwój** (B+R) w relacji do PKB,
       - duży udział przemysłu zaawansowanych technologii i usług wiedzochłonnych,
       - powszechne technologie informacyjno-komunikacyjne,
       - wysokie kwalifikacje i uczenie się przez całe życie,
       - współpraca uczelni z firmami (parki technologiczne, klastry), patenty, kapitał wysokiego ryzyka.
 
-      Liderzy innowacyjności: Szwajcaria, Szwecja, USA, Singapur, Korea Południowa. Polska: nakłady na B+R ok. 1,5% PKB (2023), poniżej średniej UE (ok. 2,2%).
-
   - id: geo-gosp-021
     type: mcq
     cke: IX.4
+    info: geo-gosp-020
     difficulty: 1
     question: Który wskaźnik najlepiej świadczy o rozwoju gospodarki opartej na wiedzy?
     options:
@@ -258,14 +266,16 @@ items:
   - id: geo-gosp-022
     type: tf
     cke: IX.4
+    info: geo-gosp-052
     difficulty: 2
     statement: W Polsce nakłady na badania i rozwój w relacji do PKB są wyższe niż średnio w Unii Europejskiej.
     answer: false
-    explanation: 'Mimo wzrostu w ostatnich latach polskie nakłady (ok. 1,5% PKB) są niższe od średniej UE (ok. 2,2%).'
+    explanation: 'Polskie nakłady (ok. 1,4–1,6% PKB w latach 2023–2024) są wyraźnie niższe od średniej UE (ok. 2,2%).'
 
   - id: geo-gosp-023
     type: flashcard
     cke: IX.4
+    info: geo-gosp-020
     difficulty: 1
     front: Innowacja
     back: Wprowadzenie nowego lub znacząco ulepszonego produktu, procesu produkcji albo metody organizacji czy sprzedaży.
@@ -278,13 +288,12 @@ items:
     body: |-
       **Kapitał ludzki**: wiedza, umiejętności, zdrowie i motywacja ludzi, które pozwalają im tworzyć wartość. Rośnie dzięki inwestycjom w edukację, szkolenia i ochronę zdrowia.
 
-      Przykłady: Korea Południowa, Singapur, Japonia czy Finlandia, ubogie w surowce, osiągnęły wysoki poziom rozwoju dzięki edukacji. Wykształcona kadra przyciąga inwestycje w przemysł zaawansowanych technologii. Drenaż mózgów osłabia kapitał ludzki kraju pochodzenia.
-
-      Odróżnij od **kapitału społecznego**: zaufania i sieci współpracy między ludźmi.
+      Odróżnij od **kapitału społecznego**: zaufania, norm i sieci współpracy między ludźmi.
 
   - id: geo-gosp-025
     type: mcq
     cke: IX.5
+    info: geo-gosp-053
     difficulty: 1
     question: Które państwo jest najczęściej podawanym przykładem szybkiego rozwoju opartego na inwestycjach w edukację, mimo ubogich zasobów surowców?
     options:
@@ -298,6 +307,7 @@ items:
   - id: geo-gosp-026
     type: tf
     cke: IX.5
+    info: geo-gosp-024
     difficulty: 2
     statement: Kapitał ludzki obejmuje nie tylko wykształcenie, ale też zdrowie i praktyczne umiejętności pracowników.
     answer: true
@@ -309,15 +319,14 @@ items:
     difficulty: 2
     title: Społeczeństwo informacyjne
     body: |-
-      Informacja i wiedza są głównymi zasobami, a technologie cyfrowe są powszechne. Przejawy: e-administracja (np. aplikacja mObywatel; w Estonii od 2005 r. można głosować przez internet), e-handel, bankowość internetowa, nauka i praca zdalna, media społecznościowe.
+      W społeczeństwie informacyjnym informacja i wiedza są głównymi zasobami, a technologie cyfrowe są powszechne.
 
-      **Skutki pozytywne**: szybki dostęp do wiedzy i usług, nowe zawody, mniejsze znaczenie odległości.
-
-      **Skutki negatywne**: **wykluczenie cyfrowe**, dezinformacja i bańki informacyjne, cyberprzestępczość, uzależnienie od ekranów, utrata prywatności, zanikanie części zawodów.
+      Przejawy: e-administracja (np. aplikacja mObywatel; w Estonii od 2005 r. można głosować w wyborach przez internet, a większość spraw urzędowych załatwia się elektronicznie), e-handel, bankowość internetowa, nauka i praca zdalna, media społecznościowe.
 
   - id: geo-gosp-028
     type: mcq
     cke: IX.6
+    info: geo-gosp-054
     difficulty: 1
     question: Czym jest wykluczenie cyfrowe (przepaść cyfrowa)?
     options:
@@ -331,6 +340,7 @@ items:
   - id: geo-gosp-029
     type: tf
     cke: IX.6
+    info: geo-gosp-027
     difficulty: 2
     statement: Estonia jest przykładem państwa o bardzo rozwiniętej e-administracji, w którym można głosować w wyborach przez internet.
     answer: true
@@ -339,6 +349,7 @@ items:
   - id: geo-gosp-030
     type: mcq
     cke: IX.6
+    info: geo-gosp-054
     difficulty: 1
     question: Który skutek rozwoju społeczeństwa informacyjnego jest negatywny?
     options:
@@ -357,13 +368,12 @@ items:
     body: |-
       PKD dzieli działalność gospodarczą na **sekcje** oznaczone literami (dalej na działy, grupy, klasy i podklasy); jest zgodna z unijną klasyfikacją NACE. Używa jej GUS i rejestry firm, np. w statystykach zatrudnienia i produkcji.
 
-      Przykłady sekcji: **A** rolnictwo, leśnictwo, łowiectwo i rybactwo; **B** górnictwo i wydobywanie; **C** przetwórstwo przemysłowe; **F** budownictwo; **H** transport i gospodarka magazynowa; **I** zakwaterowanie i gastronomia.
-
-      W statystyce GUS **przemysł** obejmuje sekcje B, C, D (energia, gaz) i E (woda, odpady), bez budownictwa. Od 2025 r. obowiązuje nowa wersja (PKD 2025) ze zmienionymi oznaczeniami części sekcji usługowych, więc porównując dane z różnych lat, trzeba sprawdzić wersję klasyfikacji.
+      Przykłady sekcji: **A** rolnictwo, leśnictwo, łowiectwo i rybactwo (także chów ryb, czyli akwakultura); **B** górnictwo i wydobywanie; **C** przetwórstwo przemysłowe (wytwarzanie wyrobów, np. pojazdów, mebli, konserw rybnych); **F** budownictwo; **H** transport i gospodarka magazynowa; **I** zakwaterowanie i gastronomia.
 
   - id: geo-gosp-032
     type: mcq
     cke: IX.1R
+    info: geo-gosp-031
     difficulty: 1
     question: Do której sekcji PKD należy produkcja samochodów?
     options:
@@ -377,6 +387,7 @@ items:
   - id: geo-gosp-033
     type: mcq
     cke: IX.1R
+    info: geo-gosp-031
     difficulty: 2
     question: Do której sekcji PKD zalicza się chów karpi w stawach hodowlanych?
     options:
@@ -390,6 +401,7 @@ items:
   - id: geo-gosp-034
     type: tf
     cke: IX.1R
+    info: geo-gosp-055
     difficulty: 3
     statement: W statystyce GUS do przemysłu zalicza się m.in. górnictwo i wydobywanie oraz przetwórstwo przemysłowe, ale nie budownictwo.
     answer: true
@@ -398,6 +410,7 @@ items:
   - id: geo-gosp-035
     type: pairs
     cke: IX.1R
+    info: geo-gosp-031
     difficulty: 2
     prompt: Dopasuj działalność do sekcji PKD.
     pairs:
@@ -415,13 +428,12 @@ items:
     body: |-
       Przemysł korzysta z usług: transportu i logistyki, finansów i ubezpieczeń, badań i rozwoju, projektowania, marketingu, informatyki, serwisu. Usługi potrzebują wyrobów przemysłu: komputerów, pojazdów, wyposażenia, infrastruktury.
 
-      **Serwicyzacja przemysłu**: producenci sprzedają wraz z wyrobem usługi (serwis, oprogramowanie, leasing, opłata za czas pracy urządzenia).
-
-      **Outsourcing**: gdy fabryka zleca księgowość czy transport firmie zewnętrznej, statystycznie rośnie zatrudnienie w usługach, choć praca jest ta sama. Nowy zakład przemysłowy zwiększa w regionie popyt na usługi.
+      Nowy zakład przemysłowy zwiększa w regionie popyt na usługi: potrzebuje dostawców usług, a jego pracownicy wydają zarobione pieniądze na miejscu (handel, gastronomia, usługi finansowe).
 
   - id: geo-gosp-037
     type: mcq
     cke: IX.2R
+    info: geo-gosp-057
     difficulty: 3
     question: Fabryka samochodów zwalnia własnych księgowych i magazynierów i zleca te zadania zewnętrznym firmom usługowym. Jak zmieni się statystyczna struktura zatrudnienia?
     options:
@@ -435,6 +447,7 @@ items:
   - id: geo-gosp-038
     type: tf
     cke: IX.2R
+    info: geo-gosp-036
     difficulty: 1
     statement: Budowa nowego zakładu przemysłowego w regionie zwykle zwiększa też popyt na usługi, np. transportowe, gastronomiczne i finansowe.
     answer: true
@@ -443,6 +456,7 @@ items:
   - id: geo-gosp-039
     type: flashcard
     cke: IX.2R
+    info: geo-gosp-056
     difficulty: 2
     front: Serwicyzacja przemysłu
     back: Rosnące znaczenie usług w działalności firm przemysłowych, które sprzedają wraz z wyrobem serwis, oprogramowanie, leasing lub samo korzystanie z urządzenia.
@@ -451,18 +465,16 @@ items:
     type: card
     cke: IX.3R
     difficulty: 2
-    title: Globalizacja, technologie a zatrudnienie
+    title: Globalizacja, technologie a zatrudnienie w sektorach
     body: |-
-      **Zmiany między sektorami**: przenoszenie produkcji do krajów o niskich kosztach pracy zmniejszyło zatrudnienie w przemyśle krajów bogatych, a zwiększyło je w Azji (Chiny, Wietnam, Bangladesz). Automatyzacja i robotyzacja (najwięcej robotów na 10 tys. pracowników przemysłu ma Korea Południowa) ograniczają zapotrzebowanie na pracę prostą.
+      Przenoszenie produkcji do krajów o niskich kosztach pracy zmniejszyło zatrudnienie w przemyśle krajów bogatych, a zwiększyło je w Azji (Chiny, Wietnam, Bangladesz).
 
-      **Przemiany wewnątrzsektorowe**:
-      - rolnictwo: mechanizacja, rolnictwo precyzyjne, koncentracja gospodarstw,
-      - przemysł: spadek działów tradycyjnych (włókienniczy, hutniczy, wydobywczy), wzrost zaawansowanych technologii,
-      - usługi: e-handel i bankowość internetowa zamiast placówek, centra usług biznesowych (w Polsce m.in. Kraków, Wrocław, Warszawa), nowe zawody.
+      **Automatyzacja i robotyzacja** (najwięcej robotów na 10 tys. pracowników przemysłu ma Korea Południowa) zastępują głównie prostą, powtarzalną pracę. Maleje więc zapotrzebowanie na pracowników bez kwalifikacji, a rośnie na techników, programistów i inżynierów.
 
   - id: geo-gosp-041
     type: mcq
     cke: IX.3R
+    info: geo-gosp-058
     difficulty: 3
     question: Które zjawisko jest przykładem przemiany wewnątrzsektorowej w usługach?
     options:
@@ -476,6 +488,7 @@ items:
   - id: geo-gosp-042
     type: tf
     cke: IX.3R
+    info: geo-gosp-040
     difficulty: 2
     statement: Robotyzacja przemysłu zwiększa zapotrzebowanie przede wszystkim na pracowników bez kwalifikacji.
     answer: false
@@ -484,6 +497,7 @@ items:
   - id: geo-gosp-043
     type: mcq
     cke: IX.3R
+    info: geo-gosp-059
     difficulty: 2
     question: Polska stała się ważnym w Europie miejscem lokalizacji centrów usług dla biznesu (np. księgowych i informatycznych). Co było główną przyczyną?
     options:
@@ -497,6 +511,7 @@ items:
   - id: geo-gosp-044
     type: cloze
     cke: IX.2
+    info: geo-gosp-049
     difficulty: 2
     text: 'Dostosowanie globalnych produktów i usług do lokalnych gustów i zwyczajów to [[glokalizacja|glokalizacją]].'
     explanation: 'Nazwa łączy słowa „globalizacja” i „lokalny”.'
@@ -504,6 +519,325 @@ items:
   - id: geo-gosp-045
     type: cloze
     cke: IX.1R
+    info: geo-gosp-031
     difficulty: 1
     text: 'Podział działalności gospodarczej na sekcje oznaczone literami, stosowany w polskiej statystyce, to Polska Klasyfikacja [[Działalności]].'
     explanation: 'Skrót: PKD.'
+
+  - id: geo-gosp-046
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Dlaczego zmienia się struktura zatrudnienia
+    body: |-
+      - **Rolnictwo**: mechanizacja i chemizacja podnoszą wydajność, więc mniej rolników produkuje tyle samo lub więcej żywności; nadwyżka siły roboczej przechodzi do przemysłu i usług.
+      - **Przemysł**: automatyzacja zmniejsza zatrudnienie, a część produkcji przenosi się do krajów o niższych kosztach pracy.
+      - **Usługi**: rosnące dochody i dłuższe życie zwiększają popyt na usługi (edukację, zdrowie, turystykę, finanse).
+
+  - id: geo-gosp-047
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Struktura zatrudnienia Polski na tle UE
+    body: |-
+      W Polsce w rolnictwie pracuje ok. 8% zatrudnionych (lata 2020.), czyli mniej więcej dwa razy więcej niż średnio w UE (ok. 4%). Wynika to z dużej liczby małych gospodarstw rodzinnych, zwłaszcza we wschodniej i południowo-wschodniej Polsce.
+
+      Udział rolnictwa w zatrudnieniu systematycznie spada, a rośnie udział usług, które zatrudniają już ponad połowę pracujących.
+
+  - id: geo-gosp-048
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Skutki globalizacji dla Polski
+    body: |-
+      **Korzystne**: napływ inwestycji zagranicznych (np. motoryzacja, AGD, centra usług biznesowych), wzrost eksportu, tańsze towary, nowe miejsca pracy, upowszechnienie angielskiego, swobodne wyjazdy na studia i do pracy.
+
+      **Niekorzystne**: silna konkurencja dla rodzimych firm, zależność od zagranicznych łańcuchów dostaw (np. braki części w czasie pandemii COVID-19), wrażliwość na kryzysy światowe, odpływ części zysków za granicę.
+
+  - id: geo-gosp-049
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Glokalizacja
+    body: |-
+      **Glokalizacja** to dostosowanie globalnych produktów i usług do lokalnych gustów, zwyczajów i przepisów, np. menu sieci restauracji w Indiach bez wołowiny i wieprzowiny. Nazwa łączy słowa „globalizacja” i „lokalny”.
+
+      Nie mylić z **delokalizacją** (przenoszeniem produkcji za granicę) ani z **protekcjonizmem** (ochroną rynku przed importem).
+
+  - id: geo-gosp-050
+    type: card
+    cke: IX.3
+    difficulty: 1
+    title: Najwięksi eksporterzy i bilans handlowy
+    body: |-
+      Największym eksporterem towarów są **Chiny** (od 2009 r., gdy wyprzedziły Niemcy), dalej m.in. USA i Niemcy. Największym importerem towarów są **USA**.
+
+      **Bilans handlowy**: różnica między wartością eksportu a importu towarów. Dodatni oznacza nadwyżkę handlową (największą mają Chiny), ujemny deficyt (największy mają USA).
+
+  - id: geo-gosp-051
+    type: mcq
+    cke: IX.3
+    info: geo-gosp-012
+    difficulty: 2
+    question: Między którymi państwami odbywa się największa część światowego handlu?
+    options:
+      - między krajami wysoko rozwiniętymi oraz wewnątrz regionów, np. w UE i Azji Wschodniej
+      - między krajami Afryki Subsaharyjskiej a Ameryką Południową
+      - głównie między krajami słabo rozwiniętymi
+      - między krajami śródlądowymi Azji Środkowej
+    answer: 0
+    explanation: 'Kraje wysoko rozwinięte wytwarzają i kupują najwięcej towarów, a bliskość i porozumienia handlowe sprzyjają wymianie wewnątrz regionów.'
+
+  - id: geo-gosp-052
+    type: card
+    cke: IX.4
+    difficulty: 2
+    title: Innowacyjność na świecie i w Polsce
+    body: |-
+      Liderzy innowacyjności: Szwajcaria, Szwecja, USA, Singapur, Korea Południowa.
+
+      Polska: nakłady na B+R ok. 1,4–1,6% PKB (lata 2023–2024), wyraźnie poniżej średniej UE (ok. 2,2%). Sprzyjają innowacjom duże ośrodki akademickie, parki technologiczne, fundusze UE i inwestycje zagranicznych firm. Hamują je m.in. słaba współpraca nauki z biznesem i mała liczba patentów.
+
+  - id: geo-gosp-053
+    type: card
+    cke: IX.5
+    difficulty: 2
+    title: Znaczenie kapitału ludzkiego w rozwoju
+    body: |-
+      Korea Południowa, Singapur, Japonia czy Finlandia, ubogie w surowce, osiągnęły wysoki poziom rozwoju dzięki inwestycjom w edukację. Korea Południowa w kilka dekad przeszła od biedy do gospodarki wysokich technologii.
+
+      Wykształcona kadra przyciąga inwestycje w przemysł zaawansowanych technologii i usługi wiedzochłonne. **Drenaż mózgów** (emigracja specjalistów) osłabia kapitał ludzki kraju pochodzenia.
+
+  - id: geo-gosp-054
+    type: card
+    cke: IX.6
+    difficulty: 2
+    title: Skutki rozwoju społeczeństwa informacyjnego
+    body: |-
+      **Pozytywne**: szybki dostęp do wiedzy i usług (sprawy urzędowe, kursy online), praca zdalna, nowe zawody, mniejsze znaczenie odległości.
+
+      **Negatywne**: **wykluczenie cyfrowe** (przepaść cyfrowa), czyli nierówny dostęp do internetu i umiejętności korzystania z technologii (np. część osób starszych, ubogich, mieszkańców odległych wsi); dezinformacja i bańki informacyjne, cyberprzestępczość, uzależnienie od ekranów, utrata prywatności, zanikanie części zawodów.
+
+  - id: geo-gosp-055
+    type: card
+    cke: IX.1R
+    difficulty: 3
+    title: Przemysł w statystyce i wersje PKD
+    body: |-
+      W statystyce GUS **przemysł** obejmuje sekcje B (górnictwo i wydobywanie), C (przetwórstwo przemysłowe), D (energia, gaz) i E (woda, odpady). **Budownictwo** (F) należy do sektora II, ale jest liczone osobno.
+
+      Od 2025 r. obowiązuje nowa wersja klasyfikacji (PKD 2025) ze zmienionymi oznaczeniami części sekcji usługowych, więc porównując dane z różnych lat, trzeba sprawdzić, według której wersji je zestawiono.
+
+  - id: geo-gosp-056
+    type: card
+    cke: IX.2R
+    difficulty: 2
+    title: Serwicyzacja przemysłu
+    body: |-
+      **Serwicyzacja przemysłu**: firmy przemysłowe coraz częściej sprzedają wraz z wyrobem usługi, np. serwis, oprogramowanie, leasing albo opłatę za czas pracy urządzenia zamiast samego urządzenia. Granica między przemysłem a usługami się zaciera.
+
+      Nie mylić z **delokalizacją** (offshoringiem), czyli przenoszeniem produkcji za granicę.
+
+  - id: geo-gosp-057
+    type: card
+    cke: IX.2R
+    difficulty: 3
+    title: Outsourcing a statystyka zatrudnienia
+    body: |-
+      **Outsourcing**: firma zleca część zadań (np. księgowość, sprzątanie, transport, informatykę) firmom zewnętrznym.
+
+      Gdy fabryka zwalnia własnych księgowych i zatrudnia biuro rachunkowe, ta sama praca jest odtąd liczona w usługach, a nie w przemyśle. Część wzrostu udziału usług w zatrudnieniu wynika więc ze zmian organizacyjnych, a nie z nowej pracy.
+
+  - id: geo-gosp-058
+    type: card
+    cke: IX.3R
+    difficulty: 2
+    title: Przemiany wewnątrzsektorowe
+    body: |-
+      Zmiany zachodzą także wewnątrz sektorów (a nie tylko przepływ pracowników między nimi):
+      - **rolnictwo**: mechanizacja, rolnictwo precyzyjne, koncentracja gospodarstw,
+      - **przemysł**: spadek działów tradycyjnych (włókienniczy, hutniczy, wydobywczy), wzrost zaawansowanych technologii; przenoszenie szwalni z Europy do Azji,
+      - **usługi**: bankowość internetowa zamiast placówek, e-handel, centra usług biznesowych, nowe zawody.
+
+  - id: geo-gosp-059
+    type: card
+    cke: IX.3R
+    difficulty: 2
+    title: Centra usług biznesowych w Polsce
+    body: |-
+      Polska stała się ważnym w Europie miejscem lokalizacji centrów usług dla biznesu (księgowość, informatyka, obsługa klienta), głównie w Krakowie, Wrocławiu i Warszawie.
+
+      Przyczyny: wykształceni pracownicy znający języki obce, duże ośrodki akademickie, dobra łączność i niższe koszty pracy niż w Europie Zachodniej. Takie usługi nie potrzebują surowców ani dużych ilości energii.
+
+  - id: geo-gosp-060
+    type: mcq
+    cke: IX.1
+    info: geo-gosp-001
+    difficulty: 1
+    question: Do którego sektora gospodarki zalicza się budownictwo?
+    options:
+      - do II sektora (przemysłowego)
+      - do I sektora (rolniczego)
+      - do III sektora (usługowego)
+      - do IV sektora (usług opartych na wiedzy)
+    answer: 0
+    explanation: 'Sektor II obejmuje przemysł (z górnictwem) i budownictwo. Sektor III to usługi, a IV wyodrębnia część z nich: usługi oparte na wiedzy.'
+
+  - id: geo-gosp-061
+    type: pairs
+    cke: IX.1
+    info: geo-gosp-001
+    difficulty: 1
+    prompt: Dopasuj działalność do sektora gospodarki.
+    pairs:
+      - [rybołówstwo morskie, I sektor]
+      - [wydobycie rudy miedzi, II sektor]
+      - [obsługa ruchu turystycznego, III sektor]
+      - [prace badawczo-rozwojowe, IV sektor]
+
+  - id: geo-gosp-062
+    type: mcq
+    cke: IX.1
+    info: geo-gosp-046
+    difficulty: 2
+    question: Co jest główną przyczyną wzrostu udziału usług w zatrudnieniu wraz z rozwojem gospodarczym?
+    options:
+      - rosnące dochody i dłuższe życie zwiększają popyt na edukację, zdrowie, turystykę i finanse
+      - spadek wydajności pracy w przemyśle
+      - wzrost zatrudnienia w rolnictwie
+      - zmniejszanie się liczby ludności miejskiej
+    answer: 0
+    explanation: 'Bogatsze społeczeństwa wydają więcej na usługi. Wydajność w przemyśle rośnie (dzięki automatyzacji), zatrudnienie w rolnictwie maleje, a ludność miejska przybywa.'
+
+  - id: geo-gosp-063
+    type: tf
+    cke: IX.1
+    info: geo-gosp-047
+    difficulty: 2
+    statement: Udział rolnictwa w zatrudnieniu jest w Polsce niższy niż średnio w Unii Europejskiej.
+    answer: false
+    explanation: 'W Polsce w rolnictwie pracuje ok. 8% zatrudnionych, a średnio w UE ok. 4%, co wynika z dużej liczby małych gospodarstw rodzinnych.'
+
+  - id: geo-gosp-064
+    type: mcq
+    cke: IX.2
+    info: geo-gosp-008
+    difficulty: 2
+    question: Który czynnik w największym stopniu przyspieszył globalizację?
+    options:
+      - spadek kosztów transportu i rozwój internetu
+      - wzrost ceł w handlu międzynarodowym
+      - ograniczenie przepływu kapitału między państwami
+      - spadek liczby organizacji międzynarodowych
+    answer: 0
+    explanation: 'Tani transport kontenerowy i lotniczy oraz natychmiastowa łączność umożliwiły globalne łańcuchy dostaw. Wzrost ceł i ograniczenia przepływu kapitału działają przeciwnie, hamując globalizację.'
+
+  - id: geo-gosp-065
+    type: tf
+    cke: IX.2
+    info: geo-gosp-048
+    difficulty: 2
+    statement: Pandemia COVID-19 pokazała, że zależność od zagranicznych łańcuchów dostaw może być dla polskich firm niekorzystnym skutkiem globalizacji.
+    answer: true
+    explanation: 'Przerwy w dostawach części z Azji wstrzymywały produkcję w Europie, także w Polsce. To przykład wrażliwości gospodarki na wydarzenia w odległych krajach.'
+
+  - id: geo-gosp-066
+    type: mcq
+    cke: IX.2
+    info: geo-gosp-048
+    difficulty: 2
+    question: Który skutek globalizacji dla Polski jest niekorzystny?
+    options:
+      - silna konkurencja zagranicznych firm dla rodzimych przedsiębiorstw
+      - napływ bezpośrednich inwestycji zagranicznych
+      - wzrost eksportu wyrobów przemysłowych
+      - tańsze towary konsumpcyjne
+    answer: 0
+    explanation: 'Konkurencja z dużymi zagranicznymi firmami bywa dla rodzimych przedsiębiorstw zagrożeniem. Inwestycje, wzrost eksportu i tańsze towary to skutki korzystne.'
+
+  - id: geo-gosp-067
+    type: tf
+    cke: IX.3
+    info: geo-gosp-013
+    difficulty: 2
+    statement: W polskim eksporcie przeważają surowce mineralne, głównie węgiel kamienny.
+    answer: false
+    explanation: 'Przeważają wyroby przemysłu elektromaszynowego (maszyny, urządzenia, części samochodowe, pojazdy), a także meble, sprzęt AGD i żywność. Surowce mają w eksporcie mały udział.'
+
+  - id: geo-gosp-068
+    type: tf
+    cke: IX.3
+    info: geo-gosp-050
+    difficulty: 2
+    statement: Stany Zjednoczone są największym importerem towarów na świecie i mają ujemny bilans handlowy.
+    answer: true
+    explanation: 'USA importują więcej, niż eksportują, i mają największy deficyt handlowy, a Chiny są największym eksporterem z największą nadwyżką.'
+
+  - id: geo-gosp-069
+    type: mcq
+    cke: IX.4
+    info: geo-gosp-052
+    difficulty: 2
+    question: Który czynnik w największym stopniu hamuje innowacyjność polskiej gospodarki?
+    options:
+      - słaba współpraca nauki z biznesem i niskie nakłady na B+R
+      - brak ośrodków akademickich w dużych miastach
+      - brak dostępu do funduszy Unii Europejskiej
+      - zbyt wysoki udział przemysłu zaawansowanych technologii
+    answer: 0
+    explanation: 'Polskie nakłady na B+R są poniżej średniej UE, a wyniki badań rzadko trafiają do firm. Duże ośrodki akademickie i fundusze UE sprzyjają innowacjom.'
+
+  - id: geo-gosp-070
+    type: mcq
+    cke: IX.5
+    info: geo-gosp-024
+    difficulty: 2
+    question: Które zjawisko jest przykładem inwestycji w kapitał ludzki?
+    options:
+      - finansowanie przez firmę kursów i szkoleń dla pracowników
+      - budowa nowej autostrady łączącej dwa miasta
+      - zakup przez fabrykę nowoczesnych robotów
+      - wzrost wzajemnego zaufania mieszkańców gminy
+    answer: 0
+    explanation: 'Szkolenia zwiększają wiedzę i umiejętności ludzi, czyli kapitał ludzki. Autostrada i roboty to kapitał rzeczowy, a zaufanie między ludźmi to kapitał społeczny.'
+
+  - id: geo-gosp-071
+    type: tf
+    cke: IX.5
+    info: geo-gosp-053
+    difficulty: 2
+    statement: Drenaż mózgów zwiększa kapitał ludzki kraju, z którego wyjeżdżają specjaliści.
+    answer: false
+    explanation: 'Emigracja wykształconych specjalistów osłabia kapitał ludzki kraju pochodzenia, a wzmacnia kraj, do którego wyjeżdżają.'
+
+  - id: geo-gosp-072
+    type: mcq
+    cke: IX.1R
+    info: geo-gosp-055
+    difficulty: 3
+    question: Uczeń porównuje zatrudnienie w przemyśle z danych GUS. Które sekcje PKD obejmuje przemysł w tej statystyce?
+    options:
+      - B, C, D i E
+      - A, B i C
+      - B, C i F
+      - C, F i H
+    answer: 0
+    explanation: 'Przemysł to górnictwo i wydobywanie (B), przetwórstwo przemysłowe (C), wytwarzanie energii i gazu (D) oraz gospodarka wodna i odpadowa (E). Budownictwo (F) liczy się osobno, A to rolnictwo, a H transport.'
+
+  - id: geo-gosp-073
+    type: tf
+    cke: IX.2R
+    info: geo-gosp-056
+    difficulty: 2
+    statement: Serwicyzacja przemysłu polega na przenoszeniu fabryk do krajów o niskich kosztach pracy.
+    answer: false
+    explanation: 'Serwicyzacja to sprzedawanie przez firmy przemysłowe usług wraz z wyrobem (serwis, oprogramowanie, leasing). Przenoszenie produkcji za granicę to delokalizacja (offshoring).'
+
+  - id: geo-gosp-074
+    type: tf
+    cke: IX.3R
+    info: geo-gosp-058
+    difficulty: 2
+    statement: Spadek zatrudnienia w hutnictwie i wzrost zatrudnienia w produkcji elektroniki to przykład przemiany wewnątrzsektorowej w przemyśle.
+    answer: true
+    explanation: 'Obie zmiany zachodzą w tym samym sektorze: maleje znaczenie działów tradycyjnych, a rośnie zaawansowanych technologii.'

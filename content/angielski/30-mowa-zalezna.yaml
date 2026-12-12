@@ -51,7 +51,7 @@ items:
 
       *„Where do you live?” → She asked me where I lived.*
 
-      Pytania ogólne (tak/nie) wprowadzamy przez **if / whether**: *He asked if I was ready.*
+      Pytania ogólne (tak/nie) wprowadzamy przez **if / whether**: *„Will you help me?” → He asked if I would help him.*
 
       Ten sam szyk mają pytania pośrednie: *Could you tell me where I should turn?*
 
@@ -75,11 +75,12 @@ items:
     body: |-
       - + to: *agree, offer, promise, refuse, threaten*
       - + osoba + to: *advise, encourage, remind, warn, persuade*
-      - + -ing: *admit, deny, suggest* (też *suggest that sb (should) do*)
+      - + -ing: *admit, deny, suggest* (też *suggest that sb (should) do*; nie: *suggest sb to do*)
       - + przyimek + -ing: *accuse sb of, apologise for, blame sb for, insist on, object to*
 
   - id: ang-rep-007
     cke: G.SK.11
+    info: ang-rep-004
     type: mcq
     difficulty: 1
     question: "He asked me what time ___."
@@ -93,6 +94,7 @@ items:
 
   - id: ang-rep-008
     cke: G.SK.11
+    info: ang-rep-006
     type: mcq
     difficulty: 2
     question: "My friend suggested ___ to the cinema."
@@ -106,6 +108,7 @@ items:
 
   - id: ang-rep-009
     cke: G.SK.11
+    info: ang-rep-006
     type: mcq
     difficulty: 2
     question: "„You should see a doctor,” she told me. → She ___ me to see a doctor."
@@ -119,6 +122,7 @@ items:
 
   - id: ang-rep-010
     cke: G.SK.11
+    info: ang-rep-004
     type: tf
     difficulty: 1
     statement: "W pytaniach zależnych zachowujemy szyk pytający: *She asked where was the station.*"
@@ -127,6 +131,7 @@ items:
 
   - id: ang-rep-011
     cke: G.SK.11
+    info: ang-rep-006
     type: tf
     difficulty: 2
     statement: "Konstrukcja *He suggested me to apply for the job* jest poprawna."
@@ -135,6 +140,7 @@ items:
 
   - id: ang-rep-012
     cke: G.SK.11
+    info: ang-rep-001
     type: tf
     difficulty: 3
     statement: "*Must* w mowie zależnej może pozostać *must* albo zmienić się w *had to*."
@@ -143,6 +149,7 @@ items:
 
   - id: ang-rep-013
     cke: G.SK.11
+    info: ang-rep-006
     type: flashcard
     difficulty: 2
     front: "deny / admit + ?"
@@ -150,6 +157,7 @@ items:
 
   - id: ang-rep-014
     cke: G.SK.11
+    info: ang-rep-006
     type: flashcard
     difficulty: 2
     front: "apologise / insist / object + ?"
@@ -157,6 +165,7 @@ items:
 
   - id: ang-rep-015
     cke: G.SK.11
+    info: ang-rep-001
     type: cloze
     difficulty: 2
     text: "„Where have you been?” he asked me. → He asked me where I [[had been|'d been]]."
@@ -164,6 +173,7 @@ items:
 
   - id: ang-rep-016
     cke: G.SK.11
+    info: ang-rep-005
     type: cloze
     difficulty: 1
     text: "„Don't touch it!” she told the children. → She told the children [[not to touch]] it."
@@ -171,6 +181,7 @@ items:
 
   - id: ang-rep-017
     cke: G.SK.11
+    info: ang-rep-004
     type: cloze
     difficulty: 2
     text: "„Will you help me?” Tom asked. → Tom asked [[if I would|whether I would|if I'd|whether I'd]] help him."
@@ -178,6 +189,7 @@ items:
 
   - id: ang-rep-018
     cke: G.SK.11
+    info: ang-rep-006
     type: cloze
     difficulty: 2
     text: "„I'm sorry I'm late,” said Tom. → Tom apologised [[for being]] late."
@@ -185,6 +197,7 @@ items:
 
   - id: ang-rep-019
     cke: G.SK.11
+    info: ang-rep-006
     type: pairs
     difficulty: 2
     prompt: Dopasuj czasownik wprowadzający do konstrukcji
@@ -198,6 +211,7 @@ items:
 
   - id: ang-rep-020
     cke: G.SK.11
+    info: ang-rep-002
     type: tf
     difficulty: 2
     statement: "Gdy czasownik wprowadzający jest w czasie teraźniejszym (*She says…*), czas w mowie zależnej cofamy o jeden stopień."
@@ -206,6 +220,7 @@ items:
 
   - id: ang-rep-021
     cke: G.SK.11
+    info: ang-rep-003
     type: mcq
     difficulty: 1
     question: "Last month Tom told me: „I'll call you tomorrow.” → Last month Tom said he would call me ___."
@@ -216,3 +231,31 @@ items:
       - the day before
     answer: 0
     explanation: "*Tomorrow* → *the next day / the following day*. *The previous day / the day before* zastępują *yesterday*, a *that day* zastępuje *today*."
+
+  - id: ang-rep-022
+    cke: G.SK.10
+    info: ang-rep-004
+    type: mcq
+    difficulty: 1
+    question: "Excuse me, could you tell me where ___?"
+    options:
+      - the nearest bank is
+      - is the nearest bank
+      - does the nearest bank be
+      - the nearest bank it is
+    answer: 0
+    explanation: "W pytaniu pośrednim (po *Could you tell me…*) szyk jest oznajmujący: podmiot + orzeczenie."
+
+  - id: ang-rep-023
+    cke: G.SK.11
+    info: ang-rep-005
+    type: mcq
+    difficulty: 1
+    question: "„Switch off your phones,” the teacher said. → The teacher ___ us to switch off our phones."
+    options:
+      - told
+      - said
+      - explained
+      - suggested
+    answer: 0
+    explanation: "Polecenie w mowie zależnej: *tell / ask / order* + osoba + *to* + bezokolicznik. *Say, explain, suggest* nie łączą się z konstrukcją osoba + *to*."

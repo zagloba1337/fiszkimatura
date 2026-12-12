@@ -27,6 +27,7 @@ items:
       - **look up to**: podziwiać; **look down on**: patrzeć z góry na
       - **bring up**: wychowywać; poruszyć (temat)
       - **take after**: być podobnym do (rodzica, krewnego)
+      - **look after**: opiekować się
 
   - id: ang-phv-003
     cke: G.CZ.7
@@ -81,6 +82,7 @@ items:
 
   - id: ang-phv-007
     cke: G.CZ.7
+    info: ang-phv-004
     type: mcq
     difficulty: 1
     question: "The meeting was ___ because the manager was ill."
@@ -94,6 +96,7 @@ items:
 
   - id: ang-phv-008
     cke: G.CZ.7
+    info: ang-phv-006
     type: mcq
     difficulty: 1
     question: "I can't ___ this noise any longer!"
@@ -107,6 +110,7 @@ items:
 
   - id: ang-phv-009
     cke: G.CZ.7
+    info: ang-phv-002
     type: mcq
     difficulty: 1
     question: "She really ___ her mother. They have the same eyes and the same sense of humour."
@@ -120,6 +124,7 @@ items:
 
   - id: ang-phv-010
     cke: G.CZ.7
+    info: ang-phv-003
     type: mcq
     difficulty: 2
     question: "Because of falling sales, the factory had to ___ 200 workers."
@@ -133,6 +138,7 @@ items:
 
   - id: ang-phv-011
     cke: G.CZ.7
+    info: ang-phv-004
     type: mcq
     difficulty: 2
     question: "Our team has to ___ a solution to this problem by Friday. The client is waiting."
@@ -146,6 +152,7 @@ items:
 
   - id: ang-phv-012
     cke: G.CZ.7
+    info: ang-phv-001
     type: tf
     difficulty: 1
     statement: "Zdanie *The music is too loud, so please turn down it* jest poprawne."
@@ -154,6 +161,7 @@ items:
 
   - id: ang-phv-013
     cke: G.CZ.7
+    info: ang-phv-004
     type: tf
     difficulty: 1
     statement: "*Turn down* może znaczyć „odrzucić (ofertę, zaproszenie)”."
@@ -162,6 +170,7 @@ items:
 
   - id: ang-phv-014
     cke: G.CZ.7
+    info: ang-phv-002
     type: tf
     difficulty: 1
     statement: "*Look down on somebody* znaczy „podziwiać kogoś”."
@@ -170,6 +179,7 @@ items:
 
   - id: ang-phv-015
     cke: G.CZ.7
+    info: ang-phv-005
     type: flashcard
     difficulty: 2
     front: "make up (3 znaczenia)"
@@ -177,6 +187,7 @@ items:
 
   - id: ang-phv-016
     cke: G.CZ.7
+    info: ang-phv-002
     type: cloze
     difficulty: 1
     text: "Could you [[look after]] my cat while I'm on holiday? (look: opiekować się)"
@@ -184,6 +195,7 @@ items:
 
   - id: ang-phv-017
     cke: G.CZ.7
+    info: ang-phv-004
     type: cloze
     difficulty: 2
     text: "It took me an hour to [[figure out|work out]] how to do the task. (rozgryźć)"
@@ -191,6 +203,7 @@ items:
 
   - id: ang-phv-018
     cke: G.CZ.7
+    info: ang-phv-006
     type: cloze
     difficulty: 2
     text: "My doctor told me to [[cut down on|cut back on]] sugar and salt. (cut: ograniczyć)"
@@ -198,14 +211,96 @@ items:
 
   - id: ang-phv-019
     cke: G.CZ.7
+    info: ang-phv-003
     type: pairs
     difficulty: 2
     prompt: Dopasuj phrasal verb do znaczenia
     pairs:
-      - ["give up", "rzucić (nałóg)"]
-      - ["break down", "zepsuć się (o aucie)"]
-      - ["set up", "założyć (firmę)"]
-      - ["come across", "natknąć się na"]
-      - ["get over", "dojść do siebie po"]
-      - ["drop out", "przerwać naukę"]
-      - ["run out of", "wyczerpać zapas"]
+      - ["take on", "zatrudnić"]
+      - ["lay off", "zwolnić z przyczyn ekonomicznych"]
+      - ["carry out", "przeprowadzić (badanie)"]
+      - ["hand in", "oddać (wypracowanie)"]
+      - ["drop out", "rzucić szkołę"]
+      - ["keep up with", "nadążać za"]
+
+  - id: ang-phv-020
+    cke: G.CZ.7
+    type: card
+    difficulty: 1
+    title: Podróżowanie
+    body: |-
+      - **set off**: wyruszyć (w podróż)
+      - **check in / check out**: zameldować się / wymeldować się (hotel), odprawić się (lotnisko)
+      - **get on / get off**: wsiąść do / wysiąść z (autobusu, pociągu, samolotu)
+      - **see sb off**: odprowadzić kogoś (na dworzec, lotnisko)
+      - **hold up**: opóźnić, zatrzymać (*We were held up in traffic.*)
+
+  - id: ang-phv-021
+    cke: G.CZ.7
+    type: card
+    difficulty: 2
+    title: Zdrowie i emocje
+    body: |-
+      - **come down with**: zachorować na (zwykle lżejszą chorobę), np. *come down with flu*
+      - **pass out**: zemdleć, stracić przytomność
+      - **calm down**: uspokoić się
+      - **cheer up**: rozchmurzyć się, pocieszyć kogoś
+
+  - id: ang-phv-022
+    cke: G.CZ.7
+    info: ang-phv-020
+    type: mcq
+    difficulty: 1
+    question: "We ___ at 5 a.m. to avoid the traffic on the motorway."
+    options:
+      - set off
+      - set up
+      - put off
+      - held up
+    answer: 0
+    explanation: "*Set off* = wyruszyć w podróż. *Set up* = założyć (firmę), *put off* = odłożyć na później, *hold up* = opóźnić (wymaga dopełnienia albo strony biernej)."
+
+  - id: ang-phv-023
+    cke: G.CZ.7
+    info: ang-phv-020
+    type: cloze
+    difficulty: 2
+    text: "Sorry I'm late. I was [[held up]] in a traffic jam. (hold: zatrzymany, opóźniony)"
+    explanation: "*Be held up* = zostać zatrzymanym, opóźnionym (np. przez korek)."
+
+  - id: ang-phv-024
+    cke: G.CZ.7
+    info: ang-phv-021
+    type: mcq
+    difficulty: 2
+    question: "I've got a sore throat and a headache. I think I'm ___ flu."
+    options:
+      - coming down with
+      - coming up with
+      - coming across
+      - passing out
+    answer: 0
+    explanation: "*Come down with* = zachorować na, łapać (chorobę). *Come up with* = wymyślić, *come across* = natknąć się na, *pass out* = zemdleć."
+
+  - id: ang-phv-025
+    cke: G.CZ.7
+    info: ang-phv-021
+    type: tf
+    difficulty: 1
+    statement: "*Pass out* znaczy „zdać egzamin”."
+    answer: false
+    explanation: "*Pass out* = zemdleć, stracić przytomność. Zdać egzamin to *pass an exam*."
+
+  - id: ang-phv-026
+    cke: G.CZ.7
+    info: ang-phv-005
+    type: mcq
+    difficulty: 1
+    question: "Our car ___ on the motorway, so we had to call for help."
+    options:
+      - broke down
+      - broke up
+      - turned up
+      - took off
+    answer: 0
+    explanation: "*Break down* = zepsuć się (o samochodzie, maszynie). *Break up* = zerwać (związek), *turn up* = pojawić się, *take off* = wystartować (samolot)."

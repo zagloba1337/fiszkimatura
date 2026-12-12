@@ -14,7 +14,7 @@ items:
       $$|a| = \begin{cases} a & \text{dla } a \ge 0 \\ -a & \text{dla } a < 0 \end{cases}$$
       Geometrycznie $|a|$ to odległość punktu $a$ od zera na osi liczbowej, a $|a-b|$ to odległość punktów $a$ i $b$.
 
-      Zawsze $|a| \ge 0$ oraz $|a+b| \le |a| + |b|$.
+      Zawsze $|a| \ge 0$ oraz $|a+b| \le |a| + |b|$ (nierówność trójkąta); równość zachodzi dokładnie wtedy, gdy $ab \ge 0$.
 
   - id: mat-licz-002
     type: card
@@ -41,15 +41,15 @@ items:
 
   - id: mat-licz-004
     type: card
-    cke: I.5
+    cke: I.4
     difficulty: 2
-    title: Potęgi i ich monotoniczność
+    title: Potęga o wykładniku wymiernym
     body: |-
       Dla $a \ge 0$ i całkowitych dodatnich $m, n$: $a^{\frac{m}{n}} = \sqrt[n]{a^m}$; dla $a > 0$: $a^{-\frac{m}{n}} = \frac{1}{\sqrt[n]{a^m}}$.
 
-      Prawa działań ($a^x a^y = a^{x+y}$, $(a^x)^y = a^{xy}$ itd.) dla dowolnych wykładników rzeczywistych stosujemy przy dodatnich podstawach.
+      Potęgę o wykładniku wymiernym niecałkowitym określamy tylko dla podstawy nieujemnej (ujemny wykładnik: dodatniej). Dlatego $\sqrt[3]{-8} = -2$ istnieje, ale zapisu $(-8)^{\frac{1}{3}}$ w szkolnej definicji nie używamy.
 
-      Jeśli $x < y$: dla $a > 1$ jest $a^x < a^y$, a dla $0 < a < 1$ jest $a^x > a^y$.
+      Prawa działań ($a^x a^y = a^{x+y}$, $(a^x)^y = a^{xy}$ itd.) dla dowolnych wykładników rzeczywistych stosujemy przy dodatnich podstawach.
 
   - id: mat-licz-005
     type: card
@@ -73,11 +73,14 @@ items:
 
       Pułapka: $\log(xy)$ istnieje też dla $x < 0$, $y < 0$, a $\log x + \log y$ już nie. Zamiana $\log x + \log y$ na $\log(xy)$ **rozszerza dziedzinę** (mogą pojawić się rozwiązania obce), a przejście odwrotne ją **zawęża** (można zgubić rozwiązania).
 
-      Dlatego dziedzinę równania wyznaczamy na początku i z nią porównujemy wyniki.
+      Dlatego dziedzinę równania wyznaczamy na początku i z nią porównujemy wyniki. Przypomnienie: $\log_a b$ wymaga $a > 0$, $a \neq 1$, $b > 0$.
+
+      Podobnie $\log_a x^2 = 2\log_a x$ tylko dla $x > 0$; dla każdego $x \neq 0$ prawdziwe jest $\log_a x^2 = 2\log_a |x|$.
 
   - id: mat-licz-007
     type: mcq
     cke: I.3
+    info: mat-licz-003
     difficulty: 2
     question: Dla jakich liczb rzeczywistych $x$ zachodzi równość $\sqrt{x^2} = x$?
     options:
@@ -91,6 +94,7 @@ items:
   - id: mat-licz-008
     type: mcq
     cke: I.7
+    info: mat-licz-001
     difficulty: 2
     question: 'Co oznacza na osi liczbowej nierówność $|x+a| < r$, gdzie $r > 0$?'
     options:
@@ -104,6 +108,7 @@ items:
   - id: mat-licz-009
     type: mcq
     cke: III.1
+    info: mat-licz-006
     difficulty: 1
     question: 'Równanie $\log_2 x + \log_2(x-3) = 2$ zastąpiono równaniem $\log_2\big(x(x-3)\big) = 2$. Co trzeba wiedzieć o tym przekształceniu?'
     options:
@@ -117,6 +122,7 @@ items:
   - id: mat-licz-010
     type: mcq
     cke: I.9
+    info: mat-licz-006
     difficulty: 3
     question: 'Równość $\log_a x^2 = 2\log_a x$ (gdzie $a > 0$, $a \neq 1$) jest prawdziwa:'
     options:
@@ -130,6 +136,7 @@ items:
   - id: mat-licz-011
     type: tf
     cke: I.3
+    info: mat-licz-003
     difficulty: 1
     statement: Pierwiastek stopnia trzeciego z liczby ujemnej istnieje w zbiorze liczb rzeczywistych.
     answer: true
@@ -138,6 +145,7 @@ items:
   - id: mat-licz-012
     type: tf
     cke: I.3
+    info: mat-licz-003
     difficulty: 2
     statement: 'Dla każdej liczby rzeczywistej $a$ zachodzi $\sqrt{a^2} = a$.'
     answer: false
@@ -146,6 +154,7 @@ items:
   - id: mat-licz-013
     type: tf
     cke: I.5
+    info: mat-licz-021
     difficulty: 2
     statement: 'Jeśli $0 < a < 1$ i $x < y$, to $a^x < a^y$.'
     answer: false
@@ -154,6 +163,7 @@ items:
   - id: mat-licz-014
     type: tf
     cke: I.7
+    info: mat-licz-001
     difficulty: 2
     statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $|a+b| \le |a| + |b|$.'
     answer: true
@@ -162,6 +172,7 @@ items:
   - id: mat-licz-015
     type: tf
     cke: I.2
+    info: mat-licz-022
     difficulty: 3
     statement: Iloczyn czterech kolejnych liczb naturalnych jest podzielny przez 24.
     answer: true
@@ -170,6 +181,7 @@ items:
   - id: mat-licz-016
     type: tf
     cke: I.2
+    info: mat-licz-023
     difficulty: 3
     statement: Kwadrat liczby całkowitej może przy dzieleniu przez 4 dawać resztę 3.
     answer: false
@@ -178,6 +190,7 @@ items:
   - id: mat-licz-017
     type: flashcard
     cke: I.9
+    info: mat-licz-005
     difficulty: 1
     front: Definicja logarytmu (z założeniami)
     back: 'Dla $a > 0$, $a \neq 1$, $b > 0$: $\log_a b = c \iff a^c = b$.'
@@ -185,6 +198,7 @@ items:
   - id: mat-licz-018
     type: flashcard
     cke: I.R
+    info: mat-licz-024
     difficulty: 2
     front: 'Ile wynosi $\log_a b \cdot \log_b a$?'
     back: '$1$ (dla $a, b > 0$, $a \neq 1$, $b \neq 1$), bo ze wzoru na zamianę podstawy $\log_a b = \frac{1}{\log_b a}$.'
@@ -192,12 +206,14 @@ items:
   - id: mat-licz-019
     type: cloze
     cke: I.9
+    info: mat-licz-005
     difficulty: 1
     text: 'Logarytm $\log_a b$ jest określony, gdy podstawa $a$ jest [[dodatnia|większa od zera|większa od 0]] i różna od [[1|jeden|jedności|jedynki]], a liczba logarytmowana $b$ jest [[dodatnia|większa od zera|większa od 0]].'
 
   - id: mat-licz-020
     type: pairs
     cke: I.9
+    info: mat-licz-006
     difficulty: 2
     prompt: 'Dopasuj wyrażenie do zbioru wszystkich $x$, dla których jest określone'
     pairs:
@@ -206,3 +222,187 @@ items:
       - ['$\log_x 2$', '$(0, 1) \cup (1, +\infty)$']
       - ['$\log_2 |x-1|$', '$\mathbb{R} \setminus \{1\}$']
       - ['$\log_2 (x^2+1)$', '$\mathbb{R}$']
+
+  - id: mat-licz-021
+    type: card
+    cke: I.5
+    difficulty: 2
+    title: Monotoniczność potęgowania
+    body: |-
+      Niech $x < y$. Wtedy:
+      - dla $a > 1$: $a^x < a^y$ (kierunek nierówności zostaje),
+      - dla $0 < a < 1$: $a^x > a^y$ (kierunek nierówności się odwraca),
+      - dla $a = 1$: $a^x = a^y = 1$.
+
+      Porównując potęgi o tej samej podstawie albo rozwiązując nierówność wykładniczą, najpierw sprawdzamy, czy podstawa jest większa, czy mniejsza od 1.
+
+  - id: mat-licz-022
+    type: card
+    cke: I.2
+    difficulty: 2
+    title: Podzielność iloczynu kolejnych liczb
+    body: |-
+      Wśród $k$ kolejnych liczb całkowitych dokładnie jedna dzieli się przez $k$. Stąd iloczyn dwóch kolejnych liczb jest parzysty, a trzech kolejnych dzieli się przez 2 i przez 3, czyli przez 6.
+
+      Iloczyn czterech kolejnych liczb dzieli się przez 24: są wśród nich dwie kolejne liczby parzyste, z których jedna dzieli się przez 4 (razem czynnik 8), oraz liczba podzielna przez 3.
+
+      Uwaga: z podzielności przez $a$ i przez $b$ wynika podzielność przez $ab$ tylko wtedy, gdy $a$ i $b$ są względnie pierwsze (12 dzieli się przez 4 i przez 6, ale nie przez 24).
+
+  - id: mat-licz-023
+    type: card
+    cke: I.2
+    difficulty: 2
+    title: Reszty z dzielenia w dowodach
+    body: |-
+      Każdą liczbę całkowitą $n$ można jednoznacznie zapisać jako $n = mk + r$, gdzie $k$ jest całkowite i $0 \le r < m$. Liczba $r$ to reszta z dzielenia przez $m$; jest zawsze nieujemna, np. $-7 = 3 \cdot (-3) + 2$, więc reszta wynosi 2.
+
+      W dowodach rozpatrujemy kolejno wszystkie możliwe reszty. Przykład: dla $n = 2k$ mamy $n^2 = 4k^2$, a dla $n = 2k+1$ mamy $n^2 = 4(k^2+k)+1$. Kwadrat liczby całkowitej daje więc przy dzieleniu przez 4 resztę 0 lub 1, nigdy 2 ani 3.
+
+  - id: mat-licz-024
+    type: card
+    cke: I.R
+    difficulty: 2
+    title: Zamiana podstawy logarytmu
+    body: |-
+      Dla $a > 0$, $a \neq 1$, $c > 0$, $c \neq 1$ i $b > 0$:
+      $$\log_a b = \frac{\log_c b}{\log_c a}$$
+      Pozwala to przejść do dowolnej wygodnej podstawy, np. dziesiętnej.
+
+      Szczególny przypadek ($c = b$): $\log_a b = \frac{1}{\log_b a}$, czyli $\log_a b \cdot \log_b a = 1$. Wymaga to także $b \neq 1$, bo $b$ staje się podstawą logarytmu.
+
+  - id: mat-licz-025
+    type: card
+    cke: I.6
+    difficulty: 1
+    title: Przedziały liczbowe
+    body: |-
+      Przedział domknięty $\langle a, b \rangle$ zawiera oba końce, otwarty $(a, b)$ nie zawiera żadnego; są też przedziały jednostronnie domknięte, np. $\langle a, b)$.
+
+      Przy $-\infty$ i $+\infty$ nawias jest zawsze okrągły, bo nieskończoność nie jest liczbą: $(-\infty, b\rangle$, $(a, +\infty)$.
+
+      Na osi liczbowej koniec należący do przedziału zaznaczamy zamalowanym kółkiem, a nienależący pustym.
+
+  - id: mat-licz-026
+    type: card
+    cke: I.8
+    difficulty: 2
+    title: Procent składany
+    body: |-
+      Przy oprocentowaniu składanym odsetki po każdym okresie dopisuje się do kapitału (kapitalizacja), więc kolejne odsetki liczy się od większej kwoty. Stany konta tworzą ciąg geometryczny o ilorazie $1 + \frac{p}{100}$, gdzie $p\%$ to stopa na jeden okres.
+
+      Jeśli stopa roczna wynosi $p\%$, a kapitalizacja następuje $k$ razy w roku, to stopa jednego okresu to $\frac{p}{k}\%$, a w ciągu $n$ lat jest $nk$ okresów. Przy tej samej stopie rocznej częstsza kapitalizacja daje nieco większy zysk.
+
+  - id: mat-licz-027
+    type: tf
+    cke: I.4
+    info: mat-licz-004
+    difficulty: 3
+    statement: 'Zgodnie ze szkolną definicją potęgi o wykładniku wymiernym zapis $(-8)^{\frac{1}{3}}$ oznacza liczbę $-2$.'
+    answer: false
+    explanation: 'Potęgę o wykładniku wymiernym niecałkowitym określamy tylko dla podstawy nieujemnej. Liczba $-2$ to $\sqrt[3]{-8}$, ale nie zapisujemy jej jako potęgi.'
+
+  - id: mat-licz-030
+    type: mcq
+    cke: I.2
+    info: mat-licz-022
+    difficulty: 2
+    question: Dlaczego iloczyn trzech kolejnych liczb całkowitych zawsze dzieli się przez 6?
+    options:
+      - Jest wśród nich liczba parzysta i liczba podzielna przez 3, a 2 i 3 są względnie pierwsze
+      - Wśród trzech kolejnych liczb zawsze jest liczba podzielna przez 6
+      - Wśród trzech kolejnych liczb zawsze są dwie liczby parzyste
+      - Każda z trzech kolejnych liczb dzieli się przez 2 albo przez 3
+    answer: 0
+    explanation: 'Wśród dwóch kolejnych liczb jedna jest parzysta, a wśród trzech kolejnych jedna dzieli się przez 3. Pozostałe argumenty są fałszywe, np. dla 1, 2, 3 nie ma liczby podzielnej przez 6, a w trójce 5, 6, 7 jest tylko jedna parzysta.'
+
+  - id: mat-licz-031
+    type: mcq
+    cke: I.2
+    info: mat-licz-023
+    difficulty: 3
+    question: 'Jaką resztę daje liczba $-7$ przy dzieleniu przez 3?'
+    options:
+      - '2'
+      - '-1'
+      - '1'
+      - '-2'
+    answer: 0
+    explanation: 'Reszta $r$ spełnia $0 \le r < 3$, a $-7 = 3 \cdot (-3) + 2$. Zapis $-7 = 3 \cdot (-2) - 1$ nie daje reszty, bo reszta nie może być ujemna.'
+
+  - id: mat-licz-032
+    type: tf
+    cke: I.R
+    info: mat-licz-024
+    difficulty: 3
+    statement: 'Równość $\log_a b = \frac{1}{\log_b a}$ (dla $a > 0$, $a \neq 1$) jest prawdziwa dla każdego $b > 0$, także dla $b = 1$.'
+    answer: false
+    explanation: 'Dla $b = 1$ wyrażenie $\log_b a$ nie istnieje, bo podstawa logarytmu nie może być równa 1. Wzór wymaga $b > 0$ i $b \neq 1$.'
+
+  - id: mat-licz-033
+    type: tf
+    cke: I.6
+    info: mat-licz-025
+    difficulty: 1
+    statement: 'Zapis $\langle 2, +\infty \rangle$ poprawnie opisuje zbiór liczb nie mniejszych od 2.'
+    answer: false
+    explanation: 'Przy nieskończoności nawias jest zawsze okrągły: poprawny zapis to $\langle 2, +\infty)$.'
+
+  - id: mat-licz-034
+    type: mcq
+    cke: I.6
+    info: mat-licz-025
+    difficulty: 1
+    question: 'Jak zaznacza się na osi liczbowej przedział $(-1, 4\rangle$?'
+    options:
+      - Puste kółko w $-1$, zamalowane w $4$
+      - Zamalowane kółko w $-1$, puste w $4$
+      - Puste kółka w obu końcach
+      - Zamalowane kółka w obu końcach
+    answer: 0
+    explanation: 'Liczba $-1$ nie należy do przedziału (nawias okrągły), więc ma puste kółko; liczba 4 należy (nawias ostry), więc ma zamalowane.'
+
+  - id: mat-licz-035
+    type: mcq
+    cke: I.8
+    info: mat-licz-026
+    difficulty: 2
+    question: 'Lokata na 2 lata, oprocentowanie 6% w skali roku, kapitalizacja miesięczna. Jakie są stopa procentowa jednego okresu i liczba okresów?'
+    options:
+      - '0,5% i 24 okresy'
+      - '6% i 24 okresy'
+      - '0,5% i 2 okresy'
+      - '6% i 2 okresy'
+    answer: 0
+    explanation: 'Przy kapitalizacji 12 razy w roku stopę roczną dzielimy przez 12 ($6\% : 12 = 0{,}5\%$), a liczbę lat mnożymy przez 12 ($2 \cdot 12 = 24$).'
+
+  - id: mat-licz-036
+    type: tf
+    cke: I.8
+    info: mat-licz-026
+    difficulty: 2
+    statement: 'Przy oprocentowaniu 5% w skali roku i kapitalizacji rocznej kapitał po 2 latach wzrośnie dokładnie o 10%.'
+    answer: false
+    explanation: 'W drugim roku odsetki liczy się od kapitału powiększonego o odsetki z pierwszego roku, więc wzrost jest większy niż 10% (wynosi 10,25%).'
+
+  - id: mat-licz-037
+    type: mcq
+    cke: I.5
+    info: mat-licz-021
+    difficulty: 2
+    question: 'Wiadomo, że $\left(\frac{2}{3}\right)^x > \left(\frac{2}{3}\right)^y$. Co z tego wynika?'
+    options:
+      - '$x < y$'
+      - '$x > y$'
+      - '$|x| > |y|$'
+      - '$x > y > 0$'
+    answer: 0
+    explanation: 'Podstawa $\frac{2}{3}$ należy do przedziału $(0, 1)$, więc potęgowanie odwraca kierunek nierówności: większa potęga odpowiada mniejszemu wykładnikowi.'
+
+  - id: mat-licz-038
+    type: tf
+    cke: I.2
+    info: mat-licz-022
+    difficulty: 2
+    statement: Jeśli liczba całkowita dzieli się przez 4 i przez 6, to dzieli się przez 24.
+    answer: false
+    explanation: 'Kontrprzykład: 12. Iloczyn dzielników wolno brać tylko dla liczb względnie pierwszych, a 4 i 6 mają wspólny dzielnik 2 (wynika jedynie podzielność przez 12).'

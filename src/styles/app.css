@@ -258,7 +258,7 @@ a.subject-card:active, a.topic-row:active, a.mode:active, .option:active:not(:di
 .stat-grid dt { font-size: var(--text-sm); color: var(--color-text-muted); }
 .stat-grid dd { margin: 0; font-size: var(--text-xl); font-weight: 900; font-variant-numeric: tabular-nums; }
 
-.grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-2); }
+.grades { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-2); }
 .grade { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 64px; padding: var(--space-2) var(--space-1); cursor: pointer; }
 .grade__label { font-size: var(--text-sm); font-weight: 800; line-height: 1.2; text-align: center; }
 .grade__when { font-size: var(--text-xs); color: var(--color-text-muted); font-variant-numeric: tabular-nums; }

@@ -37,13 +37,11 @@ items:
     type: card
     cke: X.2
     difficulty: 2
-    title: Kąty w bryłach
+    title: Kąt między prostą a płaszczyzną
     body: |-
-      **Kąt między prostą a płaszczyzną** to kąt między prostą a jej rzutem prostokątnym na płaszczyznę.
+      **Kąt między prostą a płaszczyzną** to kąt między prostą a jej rzutem prostokątnym na płaszczyznę (a nie z dowolną prostą płaszczyzny). Prosta prostopadła do płaszczyzny tworzy z nią kąt $90^\circ$.
 
-      **Kąt dwuścienny** mierzymy kątem liniowym: z punktu krawędzi prowadzimy w obu ścianach półproste prostopadłe do krawędzi.
-
-      W ostrosłupie prawidłowym kąt ściany bocznej z podstawą leży w trójkącie: wysokość ostrosłupa, wysokość ściany bocznej, odcinek od spodka wysokości do środka krawędzi podstawy.
+      Np. w ostrosłupie prawidłowym rzutem krawędzi bocznej na podstawę jest odcinek od spodka wysokości do wierzchołka podstawy, więc nachylenie krawędzi bocznej to kąt między krawędzią a tym odcinkiem.
 
   - id: mat-stereo-005
     type: card
@@ -62,15 +60,16 @@ items:
     type: card
     cke: X.6
     difficulty: 2
-    title: Bryły podobne i przekroje
+    title: Bryły podobne
     body: |-
-      Dla brył podobnych w skali $k$: pola powierzchni są w stosunku $k^2$, objętości w stosunku $k^3$.
+      Dla brył podobnych w skali $k$: długości są w stosunku $k$, pola powierzchni w stosunku $k^2$, a objętości w stosunku $k^3$ (objętość zależy od trzech wymiarów).
 
-      Przekrój sześcianu płaszczyzną może być trójkątem, czworokątem, pięciokątem lub sześciokątem. Przekrój osiowy walca to prostokąt, a przekrój osiowy stożka to trójkąt równoramienny.
+      Np. podwojenie wszystkich wymiarów bryły zwiększa jej pole powierzchni 4 razy, a objętość 8 razy.
 
   - id: mat-stereo-007
     type: mcq
     cke: X.5
+    info: mat-stereo-005
     difficulty: 1
     question: 'Stożek i walec mają podstawy o tym samym promieniu i równe objętości. Jak wysokość stożka ma się do wysokości walca?'
     options:
@@ -84,6 +83,7 @@ items:
   - id: mat-stereo-008
     type: mcq
     cke: X.6
+    info: mat-stereo-006
     difficulty: 2
     question: 'Bryły są podobne w skali $k$. Stosunek ich objętości wynosi:'
     options:
@@ -97,6 +97,7 @@ items:
   - id: mat-stereo-009
     type: mcq
     cke: X.3
+    info: mat-stereo-021
     difficulty: 3
     question: 'Kąt nachylenia ściany bocznej ostrosłupa prawidłowego czworokątnego do płaszczyzny podstawy to kąt między:'
     options:
@@ -110,6 +111,7 @@ items:
   - id: mat-stereo-010
     type: mcq
     cke: X.2R
+    info: mat-stereo-022
     difficulty: 3
     question: 'Który wielokąt NIE może być przekrojem sześcianu płaszczyzną?'
     options:
@@ -123,6 +125,7 @@ items:
   - id: mat-stereo-011
     type: mcq
     cke: X.3
+    info: mat-stereo-004
     difficulty: 2
     question: 'Kąt nachylenia krawędzi bocznej ostrosłupa prawidłowego do płaszczyzny podstawy to kąt między tą krawędzią a:'
     options:
@@ -136,6 +139,7 @@ items:
   - id: mat-stereo-012
     type: tf
     cke: X.1
+    info: mat-stereo-001
     difficulty: 2
     statement: Dwie proste prostopadłe w przestrzeni zawsze mają punkt wspólny.
     answer: false
@@ -144,6 +148,7 @@ items:
   - id: mat-stereo-013
     type: tf
     cke: X.1R
+    info: mat-stereo-002
     difficulty: 2
     statement: 'Jeśli prosta jest prostopadła do dwóch przecinających się prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
     answer: true
@@ -152,6 +157,7 @@ items:
   - id: mat-stereo-014
     type: tf
     cke: X.1R
+    info: mat-stereo-002
     difficulty: 3
     statement: 'Jeśli prosta jest prostopadła do dwóch równoległych prostych płaszczyzny, to jest prostopadła do tej płaszczyzny.'
     answer: false
@@ -160,6 +166,7 @@ items:
   - id: mat-stereo-015
     type: tf
     cke: X.4
+    info: mat-stereo-022
     difficulty: 1
     statement: Przekrój osiowy stożka jest trójkątem równoramiennym.
     answer: true
@@ -168,6 +175,7 @@ items:
   - id: mat-stereo-016
     type: tf
     cke: X.6
+    info: mat-stereo-006
     difficulty: 2
     statement: Podwojenie wszystkich wymiarów bryły podwaja jej objętość.
     answer: false
@@ -176,6 +184,7 @@ items:
   - id: mat-stereo-017
     type: flashcard
     cke: X.1R
+    info: mat-stereo-003
     difficulty: 3
     front: Twierdzenie o trzech prostych prostopadłych
     back: 'Prosta leżąca w płaszczyźnie jest prostopadła do prostej przebijającej tę płaszczyznę (nie prostopadłej do niej) wtedy i tylko wtedy, gdy jest prostopadła do rzutu prostokątnego tej prostej na płaszczyznę.'
@@ -183,6 +192,7 @@ items:
   - id: mat-stereo-018
     type: flashcard
     cke: X.5
+    info: mat-stereo-005
     difficulty: 1
     front: Jak zmienią się objętość i pole powierzchni kuli, gdy promień wzrośnie 3 razy?
     back: 'Objętość wzrośnie $3^3 = 27$ razy, a pole powierzchni $3^2 = 9$ razy (objętość zależy od $r^3$, pole od $r^2$).'
@@ -190,12 +200,14 @@ items:
   - id: mat-stereo-019
     type: cloze
     cke: X.1
+    info: mat-stereo-001
     difficulty: 1
     text: 'Proste, które nie mają punktów wspólnych i nie leżą w jednej płaszczyźnie, nazywamy [[skośnymi]].'
 
   - id: mat-stereo-020
     type: pairs
     cke: X.5
+    info: mat-stereo-005
     difficulty: 1
     prompt: Dopasuj zmianę wymiarów walca do zmiany jego objętości
     pairs:
@@ -204,3 +216,62 @@ items:
       - ['promień i wysokość 2 razy większe', 'objętość 8 razy większa']
       - ['promień 2 razy mniejszy, wysokość 4 razy większa', 'objętość bez zmian']
       - ['promień 3 razy większy, wysokość 3 razy mniejsza', 'objętość 3 razy większa']
+
+  - id: mat-stereo-021
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Kąt dwuścienny i nachylenie ściany do podstawy
+    body: |-
+      **Kąt dwuścienny** mierzymy kątem liniowym: z jednego punktu krawędzi prowadzimy w obu ścianach półproste prostopadłe do krawędzi.
+
+      W ostrosłupie prawidłowym kąt ściany bocznej z podstawą leży w trójkącie prostokątnym: wysokość ostrosłupa, wysokość ściany bocznej i odcinek od spodka wysokości do środka krawędzi podstawy. Ramiona kąta to wysokość ściany bocznej i ten odcinek, bo oba są prostopadłe do krawędzi podstawy.
+
+  - id: mat-stereo-022
+    type: card
+    cke: X.2R
+    difficulty: 2
+    title: Przekroje brył
+    body: |-
+      Przekrój sześcianu płaszczyzną może być trójkątem, czworokątem, pięciokątem lub sześciokątem: każdy bok przekroju leży w innej ścianie, a ścian jest 6.
+
+      Przekrój ostrosłupa płaszczyzną równoległą do podstawy jest wielokątem podobnym do podstawy.
+
+      Przekrój osiowy walca to prostokąt, a stożka trójkąt równoramienny: ramionami są tworzące, a podstawą średnica podstawy stożka.
+
+  - id: mat-stereo-023
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Kąty w stożku
+    body: |-
+      **Kąt rozwarcia stożka** to kąt między dwiema tworzącymi leżącymi w przekroju osiowym, czyli kąt przy wierzchołku trójkąta osiowego. Wysokość stożka dzieli go na połowy.
+
+      **Kąt nachylenia tworzącej do podstawy** $\alpha$ to kąt przy podstawie trójkąta osiowego, więc kąt rozwarcia wynosi $180^\circ - 2\alpha$.
+
+  - id: mat-stereo-024
+    type: tf
+    cke: X.2
+    info: mat-stereo-004
+    difficulty: 2
+    statement: Kąt między prostą a płaszczyzną to kąt między tą prostą a dowolną prostą płaszczyzny przechodzącą przez punkt przebicia.
+    answer: false
+    explanation: 'Takie kąty mogą być różne. Kąt między prostą a płaszczyzną mierzymy względem rzutu prostokątnego prostej na płaszczyznę.'
+
+  - id: mat-stereo-025
+    type: tf
+    cke: X.2R
+    info: mat-stereo-022
+    difficulty: 2
+    statement: Przekrój ostrosłupa prawidłowego sześciokątnego płaszczyzną równoległą do podstawy jest sześciokątem foremnym.
+    answer: true
+    explanation: 'Przekrój równoległy do podstawy jest wielokątem podobnym do podstawy, a figura podobna do sześciokąta foremnego jest sześciokątem foremnym.'
+
+  - id: mat-stereo-026
+    type: tf
+    cke: X.4
+    info: mat-stereo-023
+    difficulty: 2
+    statement: Kąt rozwarcia stożka to kąt między tworzącą a wysokością stożka.
+    answer: false
+    explanation: 'Kąt między tworzącą a wysokością to połowa kąta rozwarcia. Kąt rozwarcia jest zawarty między dwiema tworzącymi z przekroju osiowego.'
