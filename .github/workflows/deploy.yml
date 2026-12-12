@@ -26,9 +26,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      # Strona żyje pod własną domeną (generatormaturalny.pl), więc pod adresem głównym „/”.
       - run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

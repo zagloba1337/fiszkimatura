@@ -25,7 +25,7 @@ function yamlContent(): Plugin {
   };
 }
 
-// Na GitHub Pages strona żyje pod /<nazwa-repo>/ — workflow ustawia BASE_PATH.
+// Domyślnie adres główny (własna domena). Pod /<nazwa-repo>/ na github.io trzeba ustawić BASE_PATH.
 const base = process.env.BASE_PATH ?? '/';
 
 export default defineConfig({
