@@ -1,4 +1,4 @@
-import { CircleUser, Flame, Layers, Target, Zap } from 'lucide-react';
+import { Bookmark, ChevronRight, CircleUser, Flame, Layers, Swords, Target, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { activeSubjects } from '../content';
 import { SUBJECTS } from '../content/subjects';
@@ -57,6 +57,33 @@ export function Home() {
           </Link>
         </div>
       </section>
+
+      <ul className="mode-list" aria-label="Więcej">
+        <li>
+          <Link to="/wyzwanie" className="mode">
+            <span className="icon-tile icon-tile--sm">
+              <Swords aria-hidden size={22} strokeWidth={2.25} />
+            </span>
+            <span className="mode__text">
+              <span className="mode__name">Wyzwanie</span>
+              <span className="mode__desc">Te same pytania dla Ciebie i znajomego, po kodzie</span>
+            </span>
+            <ChevronRight className="mode__chevron" aria-hidden size={20} strokeWidth={2.5} />
+          </Link>
+        </li>
+        <li>
+          <Link to="/zapisane" className="mode">
+            <span className="icon-tile icon-tile--sm">
+              <Bookmark aria-hidden size={22} strokeWidth={2.25} />
+            </span>
+            <span className="mode__text">
+              <span className="mode__name">Zapisane</span>
+              <span className="mode__desc">Karty i pytania, które odłożyłeś na później</span>
+            </span>
+            <ChevronRight className="mode__chevron" aria-hidden size={20} strokeWidth={2.5} />
+          </Link>
+        </li>
+      </ul>
 
       <section aria-labelledby="subjects-h">
         <div className="section-head">

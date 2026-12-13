@@ -1,4 +1,4 @@
-import type { ItemStat, ProgressState } from './progress';
+import type { ItemStat, ProgressState, SavedMark } from './progress';
 import type { Sched } from './schedule';
 import type { StoredCard } from './srs';
 
@@ -19,6 +19,7 @@ export function mergeProgress(a: ProgressState, b: ProgressState): ProgressState
     newCards: maxOf(a.newCards, b.newCards),
     best: maxOf(a.best, b.best),
     ...newerChoice(a, b),
+    ...(a.saved || b.saved ? { saved: pickNewer(a.saved ?? {}, b.saved ?? {}, (m: SavedMark) => m.at) } : {}),
   };
 }
 
@@ -47,4 +48,5 @@ function maxOf(a: Record<string, number>, b: Record<string, number>): Record<str
 }
 
 /** Czy zapis zawiera jakąkolwiek naukę (do decyzji, czy jest co łączyć/wysyłać). */
-export const hasAnyProgress = (p: ProgressState) => Object.keys(p.items).length > 0 || Object.keys(p.days).length > 0;
+export const hasAnyProgress = (p: ProgressState) =>
+  Object.keys(p.items).length > 0 || Object.keys(p.days).length > 0 || Object.keys(p.saved ?? {}).length > 0;

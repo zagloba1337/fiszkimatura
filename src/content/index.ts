@@ -25,6 +25,10 @@ export interface ItemRef {
 
 const ALL_ITEMS: ItemRef[] = TOPICS.flatMap((topic) => topic.items.map((item) => ({ item, topic })));
 
+const refById = new Map(ALL_ITEMS.map((r) => [r.item.id, r]));
+/** Pozycja po id (np. zapisane); undefined, gdy usunięta z treści. */
+export const itemById = (id: string): ItemRef | undefined => refById.get(id);
+
 const infoById = new Map(ALL_ITEMS.flatMap(({ item }) => (item.type !== 'card' && item.info ? [[item.id, item.info] as const] : [])));
 setInfoResolver((id) => infoById.get(id));
 

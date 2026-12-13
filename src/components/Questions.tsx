@@ -32,8 +32,8 @@ function Feedback({ correct, explanation }: { correct: boolean; explanation: str
   );
 }
 
-export function McqQuestion({ item, onAnswered }: QuestionProps<Mcq>) {
-  const order = useMemo(() => shuffledIndices(item.options.length), [item]);
+export function McqQuestion({ item, onAnswered, order: fixed }: QuestionProps<Mcq> & { order?: number[] }) {
+  const order = useMemo(() => fixed ?? shuffledIndices(item.options.length), [item, fixed]);
   const [chosen, setChosen] = useState<number | null>(null);
   const done = chosen !== null;
 

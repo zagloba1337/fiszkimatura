@@ -33,6 +33,13 @@ export interface ProgressState {
   best: Record<string, number>;
   /** przedmioty wybrane w profilu (brak = wszystkie); `at` rozstrzyga przy łączeniu urządzeń */
   subjects?: SubjectChoice;
+  /** zapisane pozycje („zapisz” jak na TikToku); odznaczenie zostaje jako on:false, żeby przy łączeniu urządzeń nie wracało */
+  saved?: Record<string, SavedMark>;
+}
+
+export interface SavedMark {
+  on: boolean;
+  at: number;
 }
 
 export interface SubjectChoice {
@@ -58,7 +65,13 @@ export function migrate(raw: unknown): ProgressState | null {
     newCards: p.newCards ?? {},
     best: p.best ?? {},
     ...(validChoice(p.subjects) ? { subjects: p.subjects } : {}),
+    ...(validSaved(p.saved) ? { saved: p.saved } : {}),
   };
+}
+
+function validSaved(v: unknown): v is Record<string, SavedMark> {
+  if (!v || typeof v !== 'object') return false;
+  return Object.values(v).every((m) => !!m && typeof (m as SavedMark).on === 'boolean' && typeof (m as SavedMark).at === 'number');
 }
 
 function validChoice(v: unknown): v is SubjectChoice {
@@ -162,6 +175,19 @@ export function setSubjects(ids: string[]) {
   if (ids.length === 0) return;
   commit({ ...state, subjects: { ids: [...ids], at: Date.now() } });
 }
+
+/** Zapisz / odznacz pozycję (lista „Zapisane”). */
+export function toggleSaved(id: string) {
+  const on = !state.saved?.[id]?.on;
+  commit({ ...state, saved: { ...state.saved, [id]: { on, at: Date.now() } } });
+}
+
+/** Id zapisanych pozycji, od ostatnio zapisanej. */
+export const savedIds = (p: ProgressState): string[] =>
+  Object.entries(p.saved ?? {})
+    .filter(([, m]) => m.on)
+    .sort((a, b) => b[1].at - a[1].at)
+    .map(([id]) => id);
 
 /** Zapisuje wynik sprintu; zwraca true, jeśli to nowy rekord. */
 export function saveBest(key: string, score: number): boolean {
