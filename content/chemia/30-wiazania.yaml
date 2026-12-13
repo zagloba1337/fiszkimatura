@@ -1,0 +1,999 @@
+# Chemia (rozszerzona), dział III: rodzaje wiązań i elektroujemność, wzory elektronowe, hybrydyzacja, VSEPR,
+# wiązania σ i π, oddziaływania międzycząsteczkowe, polarność, typy kryształów, alotropia węgla.
+# Elektroujemności według tablic CKE („Wybrane wzory i stałe fizykochemiczne…”, 2023).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-wiazania
+subject: chemia
+title: Wiązania i oddziaływania międzycząsteczkowe
+cke: III. Wiązania chemiczne. Oddziaływania międzycząsteczkowe
+order: 30
+items:
+  - id: chem-wiaz-001
+    type: card
+    cke: III.1
+    difficulty: 2
+    title: Elektroujemność a rodzaj wiązania
+    body: |-
+      **Elektroujemność**: zdolność atomu w cząsteczce do przyciągania elektronów wiązania. Wartości w skali Paulinga z tablic CKE, np. F 4,0; O 3,4; Cl 3,2; N 3,0; C 2,6; H 2,2; Na 0,9; K 0,8.
+
+      Umowne kryterium, różnica elektroujemności $\Delta E$:
+      - $\Delta E = 0$ albo bardzo mała (np. $\mathrm{H_2}$, $\mathrm{Cl_2}$, $\mathrm{N_2}$): wiązanie kowalencyjne niespolaryzowane;
+      - $\Delta E$ wyraźnie większa od zera, ale mniejsza od ok. 1,7 (np. HCl: 1,0): kowalencyjne spolaryzowane;
+      - $\Delta E$ powyżej ok. 1,7 (np. NaCl: 2,3): zwykle jonowe.
+
+      Granice są orientacyjne: np. w NaH ($\Delta E$ = 1,3) wiązanie jest jonowe, bo tworzy je aktywny metal z niemetalem.
+
+  - id: chem-wiaz-002
+    type: mcq
+    cke: III.1
+    info: chem-wiaz-001
+    difficulty: 1
+    question: W której substancji występuje wiązanie kowalencyjne niespolaryzowane?
+    options:
+      - '$\mathrm{N_2}$'
+      - '$\mathrm{HCl}$'
+      - '$\mathrm{NH_3}$'
+      - '$\mathrm{H_2O}$'
+    answer: 0
+    explanation: 'W $\mathrm{N_2}$ łączą się dwa jednakowe atomy, więc $\Delta E = 0$. W HCl, $\mathrm{NH_3}$ i $\mathrm{H_2O}$ atomy różnią się elektroujemnością, więc wiązania są spolaryzowane.'
+
+  - id: chem-wiaz-003
+    type: mcq
+    cke: III.1
+    info: chem-wiaz-001
+    difficulty: 1
+    question: 'Jaki rodzaj wiązania występuje w chlorku potasu KCl (elektroujemność: K 0,8; Cl 3,2)?'
+    options:
+      - jonowe
+      - kowalencyjne spolaryzowane
+      - kowalencyjne niespolaryzowane
+      - metaliczne
+    answer: 0
+    explanation: 'Różnica elektroujemności wynosi 3,2 − 0,8 = 2,4, czyli znacznie powyżej ok. 1,7; wiązanie tworzy aktywny metal z niemetalem, więc jest jonowe.'
+
+  - id: chem-wiaz-004
+    type: card
+    cke: III.1
+    difficulty: 1
+    title: Wiązanie kowalencyjne spolaryzowane
+    body: |-
+      W wiązaniu kowalencyjnym spolaryzowanym wspólna para elektronowa jest przesunięta w stronę atomu bardziej elektroujemnego. Na tym atomie powstaje cząstkowy ładunek ujemny $\delta-$, a na drugim cząstkowy ładunek dodatni $\delta+$, np. $\mathrm{H^{\delta+}{-}Cl^{\delta-}}$.
+
+      Im większa różnica elektroujemności, tym silniej spolaryzowane wiązanie. Przykłady (tablice CKE): O-H: $\Delta E$ = 1,2; Cl-H: 1,0; N-H: 0,8; C-H: 0,4.
+
+  - id: chem-wiaz-005
+    type: mcq
+    cke: III.1
+    info: chem-wiaz-004
+    difficulty: 2
+    question: 'Które wiązanie jest najsilniej spolaryzowane? Elektroujemność: H 2,2; C 2,6; N 3,0; Cl 3,2; O 3,4.'
+    options:
+      - O-H
+      - Cl-H
+      - N-H
+      - C-H
+    answer: 0
+    explanation: 'Największa różnica elektroujemności jest w wiązaniu O-H: 3,4 − 2,2 = 1,2. Dla Cl-H wynosi 1,0, dla N-H 0,8, a dla C-H 0,4.'
+
+  - id: chem-wiaz-006
+    type: tf
+    cke: III.1
+    info: chem-wiaz-004
+    difficulty: 1
+    statement: W cząsteczce HCl wspólna para elektronowa jest przesunięta w stronę atomu chloru.
+    answer: true
+    explanation: 'Chlor (3,2) jest bardziej elektroujemny niż wodór (2,2), więc silniej przyciąga parę wiążącą; na chlorze jest ładunek $\delta-$.'
+
+  - id: chem-wiaz-007
+    type: tf
+    cke: III.1
+    info: chem-wiaz-004
+    difficulty: 1
+    statement: W wiązaniu O-H na atomie wodoru gromadzi się cząstkowy ładunek ujemny.
+    answer: false
+    explanation: 'Tlen jest bardziej elektroujemny od wodoru, więc to na tlenie jest ładunek $\delta-$, a na wodorze $\delta+$.'
+
+  - id: chem-wiaz-008
+    type: card
+    cke: III.1
+    difficulty: 1
+    title: Wiązanie jonowe
+    body: |-
+      Wiązanie jonowe to elektrostatyczne przyciąganie kationów i anionów. Jony powstają zwykle przez przejście elektronów od atomów metalu (mała elektroujemność) do atomów niemetalu (duża elektroujemność), np. $\mathrm{Na^+}$ i $\mathrm{Cl^-}$; kationem może być też jon złożony, np. $\mathrm{NH_4^+}$.
+
+      Związek jonowy nie tworzy cząsteczek: w krysztale (np. NaCl) każdy jon jest otoczony jonami o przeciwnym znaku, a wzór podaje tylko stosunek liczby jonów.
+
+  - id: chem-wiaz-009
+    type: tf
+    cke: III.1
+    info: chem-wiaz-008
+    difficulty: 2
+    statement: Kryształ chlorku sodu jest zbudowany z cząsteczek NaCl.
+    answer: false
+    explanation: 'Chlorek sodu jest związkiem jonowym: kryształ tworzą jony $\mathrm{Na^+}$ i $\mathrm{Cl^-}$, a wzór NaCl podaje jedynie ich stosunek 1 : 1.'
+
+  - id: chem-wiaz-010
+    type: flashcard
+    cke: III.1
+    info: chem-wiaz-008
+    difficulty: 1
+    front: Na czym polega wiązanie jonowe?
+    back: Na elektrostatycznym przyciąganiu kationów i anionów (np. powstałych przez przejście elektronów od atomów metalu do atomów niemetalu).
+
+  - id: chem-wiaz-011
+    type: card
+    cke: III.1
+    difficulty: 1
+    title: Wiązanie metaliczne
+    body: |-
+      W metalu elektrony walencyjne odrywają się od atomów i są **zdelokalizowane**: poruszają się swobodnie w całym krysztale („gaz elektronowy”). Wiązanie metaliczne to przyciąganie między dodatnimi rdzeniami atomowymi (kationami metalu) a tą wspólną chmurą elektronów.
+
+  - id: chem-wiaz-012
+    type: tf
+    cke: III.1
+    info: chem-wiaz-011
+    difficulty: 1
+    statement: W metalu elektrony walencyjne są zdelokalizowane i wspólne dla wielu rdzeni atomowych.
+    answer: true
+    explanation: 'Na tym polega wiązanie metaliczne: dodatnie rdzenie atomowe są utrzymywane przez wspólną chmurę elektronów zdelokalizowanych.'
+
+  - id: chem-wiaz-013
+    type: card
+    cke: III.1
+    difficulty: 2
+    title: Wiązanie koordynacyjne
+    body: |-
+      Wiązanie koordynacyjne to odmiana wiązania kowalencyjnego, w której obu elektronów wspólnej pary dostarcza jeden atom (**donor**, ma wolną parę elektronową), a drugi (**akceptor**) ma wolny orbital. Np.:
+      - $\mathrm{NH_3 + H^+ \rightarrow NH_4^+}$: wolna para azotu tworzy wiązanie z jonem $\mathrm{H^+}$;
+      - $\mathrm{H_2O + H^+ \rightarrow H_3O^+}$.
+
+      W $\mathrm{NH_4^+}$ (i w $\mathrm{H_3O^+}$) wiązanie koordynacyjne po utworzeniu nie różni się od pozostałych: wszystkie cztery wiązania N-H są jednakowe.
+
+  - id: chem-wiaz-014
+    type: mcq
+    cke: III.1
+    info: chem-wiaz-013
+    difficulty: 2
+    question: W której drobinie występuje wiązanie koordynacyjne?
+    options:
+      - '$\mathrm{H_3O^+}$'
+      - '$\mathrm{OH^-}$'
+      - '$\mathrm{H_2O}$'
+      - '$\mathrm{NH_3}$'
+    answer: 0
+    explanation: 'W jonie oksoniowym jedno z wiązań powstało z wolnej pary tlenu cząsteczki wody i jonu $\mathrm{H^+}$. W $\mathrm{H_2O}$, $\mathrm{NH_3}$ i $\mathrm{OH^-}$ każde wiązanie tworzą elektrony obu atomów.'
+
+  - id: chem-wiaz-015
+    type: tf
+    cke: III.1
+    info: chem-wiaz-013
+    difficulty: 2
+    statement: 'W jonie amonowym $\mathrm{NH_4^+}$ wiązanie koordynacyjne jest dłuższe od pozostałych trzech wiązań N-H.'
+    answer: false
+    explanation: 'Wiązanie koordynacyjne różni się tylko sposobem powstania. W $\mathrm{NH_4^+}$ wszystkie cztery wiązania N-H są jednakowe.'
+
+  - id: chem-wiaz-016
+    type: cloze
+    cke: III.1
+    info: chem-wiaz-013
+    difficulty: 1
+    text: 'W wiązaniu koordynacyjnym wolną parę elektronową dostarcza [[donor]], a [[akceptor]] ma wolny orbital.'
+
+  - id: chem-wiaz-017
+    type: card
+    cke: III.2
+    difficulty: 1
+    title: Wzory elektronowe cząsteczek
+    body: |-
+      We wzorze elektronowym kreska to para elektronowa: między symbolami wspólna (wiązanie), przy symbolu wolna. Atomy (poza wodorem, który ma 2 elektrony) uzyskują zwykle oktet.
+      - $\mathrm{H_2O}$: 2 wiązania O-H, 2 wolne pary na tlenie;
+      - $\mathrm{NH_3}$: 3 wiązania N-H, 1 wolna para na azocie;
+      - $\mathrm{CH_4}$: 4 wiązania C-H, brak wolnych par;
+      - HCl: 1 wiązanie, 3 wolne pary na chlorze;
+      - $\mathrm{CO_2}$: O=C=O, po 2 wolne pary na każdym tlenie;
+      - $\mathrm{N_2}$: N≡N, po 1 wolnej parze na każdym azocie.
+
+  - id: chem-wiaz-018
+    type: mcq
+    cke: III.2
+    info: chem-wiaz-017
+    difficulty: 2
+    question: 'Ile wolnych par elektronowych jest w cząsteczce chloru $\mathrm{Cl_2}$?'
+    options:
+      - '6'
+      - '3'
+      - '7'
+      - '0'
+    answer: 0
+    explanation: 'Każdy atom chloru ma 7 elektronów walencyjnych: jeden tworzy wspólną parę, a 6 pozostałych to 3 wolne pary. Dwa atomy mają razem 6 wolnych par.'
+
+  - id: chem-wiaz-019
+    type: pairs
+    cke: III.2
+    info: chem-wiaz-017
+    difficulty: 2
+    prompt: Dopasuj cząsteczkę do łącznej liczby wolnych par elektronowych we wzorze elektronowym.
+    pairs:
+      - ['$\mathrm{CO_2}$', '4']
+      - ['HCl', '3']
+      - ['$\mathrm{N_2}$', '2']
+      - ['$\mathrm{NH_3}$', '1']
+      - ['$\mathrm{CH_4}$', '0']
+
+  - id: chem-wiaz-020
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Wzory elektronowe jonów złożonych
+    body: |-
+      We wzorze jonu złożonego uwzględnia się elektron dodatkowy (anion) albo brakujący (kation); wzór zapisuje się w nawiasie kwadratowym z ładunkiem.
+      - $\mathrm{OH^-}$: 1 wiązanie O-H, 3 wolne pary na tlenie;
+      - $\mathrm{H_3O^+}$: 3 wiązania O-H, 1 wolna para na tlenie;
+      - $\mathrm{NH_4^+}$: 4 wiązania N-H, azot nie ma wolnej pary.
+
+  - id: chem-wiaz-021
+    type: tf
+    cke: III.2
+    info: chem-wiaz-020
+    difficulty: 2
+    statement: W jonie amonowym atom azotu ma jedną wolną parę elektronową.
+    answer: false
+    explanation: 'Wolna para azotu z $\mathrm{NH_3}$ utworzyła czwarte wiązanie z jonem $\mathrm{H^+}$, więc w $\mathrm{NH_4^+}$ azot ma 4 wiązania i żadnej wolnej pary.'
+
+  - id: chem-wiaz-022
+    type: tf
+    cke: III.2
+    info: chem-wiaz-020
+    difficulty: 1
+    statement: 'W jonie wodorotlenkowym $\mathrm{OH^-}$ atom tlenu ma trzy wolne pary elektronowe.'
+    answer: true
+    explanation: 'Tlen ma 6 elektronów walencyjnych, jon ma dodatkowy elektron: razem z wodorem 8 elektronów, czyli 1 para wiążąca i 3 wolne pary na tlenie.'
+
+  - id: chem-wiaz-023
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Hybrydyzacja orbitali
+    body: |-
+      **Hybrydyzacja** (model): mieszanie orbitali walencyjnych jednego atomu o zbliżonej energii (np. 2s i 2p), z którego powstają nowe, równocenne orbitale zhybrydyzowane. Ich liczba jest równa liczbie zmieszanych orbitali. Orbitale zhybrydyzowane ustawiają się w przestrzeni jak najdalej od siebie:
+      - **sp** (s + 1 p): 2 orbitale, kąt 180°;
+      - **sp²** (s + 2 p): 3 orbitale w jednej płaszczyźnie, kąt 120°;
+      - **sp³** (s + 3 p): 4 orbitale skierowane ku narożom tetraedru, kąt ok. 109,5°.
+
+  - id: chem-wiaz-024
+    type: mcq
+    cke: III.3
+    info: chem-wiaz-023
+    difficulty: 1
+    question: Jaki kąt tworzą osie orbitali zhybrydyzowanych sp²?
+    options:
+      - 120°
+      - 109,5°
+      - 180°
+      - 90°
+    answer: 0
+    explanation: 'Trzy orbitale sp² leżą w jednej płaszczyźnie i są jak najdalej od siebie, czyli co 120°. 180° to kąt dla sp, a ok. 109,5° dla sp³.'
+
+  - id: chem-wiaz-025
+    type: tf
+    cke: III.3
+    info: chem-wiaz-023
+    difficulty: 1
+    statement: W hybrydyzacji sp³ mieszają się jeden orbital s i trzy orbitale p, a powstają cztery równocenne orbitale zhybrydyzowane.
+    answer: true
+    explanation: 'Liczba orbitali zhybrydyzowanych jest równa liczbie zmieszanych orbitali: 1 + 3 = 4.'
+
+  - id: chem-wiaz-026
+    type: tf
+    cke: III.3
+    info: chem-wiaz-023
+    difficulty: 2
+    statement: W hybrydyzacji mieszają się orbitale należące do różnych atomów cząsteczki.
+    answer: false
+    explanation: 'Hybrydyzacja dotyczy orbitali walencyjnych jednego atomu. Orbitale różnych atomów nakładają się dopiero przy tworzeniu wiązania.'
+
+  - id: chem-wiaz-027
+    type: cloze
+    cke: III.3
+    info: chem-wiaz-023
+    difficulty: 1
+    text: 'Cztery orbitale zhybrydyzowane sp³ są skierowane ku narożom [[tetraedru|czworościanu]].'
+
+  - id: chem-wiaz-028
+    type: card
+    cke: III.3
+    difficulty: 3
+    title: Stan wzbudzony węgla i hybrydyzacja sp³
+    body: |-
+      Atom węgla w stanie podstawowym ($\mathrm{2s^2\,2p^2}$) ma tylko 2 niesparowane elektrony. W stanie wzbudzonym jeden elektron 2s przechodzi na 2p ($\mathrm{2s^1\,2p^3}$) i niesparowane są 4 elektrony.
+
+      Hybrydyzacja sp³ (orbital 2s i trzy 2p) daje 4 równocenne orbitale, dlatego w $\mathrm{CH_4}$ wszystkie cztery wiązania C-H są jednakowe, a kąty H-C-H wynoszą ok. 109,5°.
+
+  - id: chem-wiaz-029
+    type: tf
+    cke: III.3
+    info: chem-wiaz-028
+    difficulty: 2
+    statement: Atom węgla w stanie podstawowym ma cztery niesparowane elektrony.
+    answer: false
+    explanation: 'W stanie podstawowym ($\mathrm{2s^2\,2p^2}$) węgiel ma 2 niesparowane elektrony. Cztery ma w stanie wzbudzonym ($\mathrm{2s^1\,2p^3}$).'
+
+  - id: chem-wiaz-030
+    type: mcq
+    cke: III.3
+    info: chem-wiaz-028
+    difficulty: 2
+    question: 'Dlaczego wszystkie cztery wiązania C-H w cząsteczce metanu są jednakowe?'
+    options:
+      - Każde tworzy jeden z czterech równocennych orbitali zhybrydyzowanych sp³ atomu węgla.
+      - Każde tworzy jeden z orbitali 2p atomu węgla.
+      - Jedno z nich jest koordynacyjne, a trzy pozostałe kowalencyjne.
+      - Węgiel w stanie podstawowym ma cztery niesparowane elektrony 2p.
+    answer: 0
+    explanation: 'Po hybrydyzacji orbitalu 2s i trzech 2p węgiel ma 4 jednakowe orbitale sp³. Gdyby wiązały orbitale 2s i 2p osobno, wiązania nie byłyby równocenne; węgiel ma tylko 3 orbitale 2p.'
+
+  - id: chem-wiaz-031
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: 'Metoda VSEPR: liczba przestrzenna'
+    body: |-
+      Według VSEPR pary elektronowe powłoki walencyjnej atomu centralnego (wiążące i wolne) odpychają się i ustawiają jak najdalej od siebie.
+
+      **Liczba przestrzenna** (LP) = liczba atomów połączonych z atomem centralnym + liczba jego wolnych par. Wiązanie wielokrotne liczy się jak jedno (jeden kierunek).
+      - LP = 2: hybrydyzacja sp,
+      - LP = 3: sp²,
+      - LP = 4: sp³.
+
+  - id: chem-wiaz-032
+    type: flashcard
+    cke: III.4
+    info: chem-wiaz-031
+    difficulty: 2
+    front: Liczba przestrzenna w metodzie VSEPR
+    back: 'Suma liczby atomów połączonych z atomem centralnym i liczby jego wolnych par elektronowych. LP = 2: sp, LP = 3: sp², LP = 4: sp³.'
+
+  - id: chem-wiaz-033
+    type: tf
+    cke: III.4
+    info: chem-wiaz-031
+    difficulty: 2
+    statement: 'W cząsteczce $\mathrm{CO_2}$ (O=C=O) atom węgla ma liczbę przestrzenną 4, bo tworzy cztery wiązania.'
+    answer: false
+    explanation: 'Wiązanie wielokrotne liczy się jak jeden kierunek. Węgiel łączy się z 2 atomami i nie ma wolnych par, więc LP = 2 (hybrydyzacja sp, cząsteczka liniowa).'
+
+  - id: chem-wiaz-034
+    type: card
+    cke: III.4
+    difficulty: 3
+    title: Liczba wolnych par atomu centralnego
+    body: |-
+      Dla drobin $\mathrm{EH_a X_b}$ (E: atom centralny, X: atomy uzupełniające oktet, np. O, F, Cl):
+      $$\text{LWP} = \frac{e_w - 2a - 8b}{2}$$
+      gdzie $e_w$ to łączna liczba elektronów walencyjnych drobiny (dla anionu dodaje się, a dla kationu odejmuje liczbę ładunków).
+
+      Np. $\mathrm{SO_2}$: $\frac{6 + 2\cdot6 - 8\cdot2}{2} = 1$, więc LP = 2 + 1 = 3; $\mathrm{NH_4^+}$: $\frac{5 + 4 - 1 - 2\cdot4}{2} = 0$, LP = 4.
+
+  - id: chem-wiaz-035
+    type: mcq
+    cke: III.4
+    info: chem-wiaz-034
+    difficulty: 3
+    question: 'Ile wolnych par elektronowych ma atom centralny w jonie $\mathrm{H_3O^+}$?'
+    options:
+      - '1'
+      - '0'
+      - '2'
+      - '3'
+    answer: 0
+    explanation: '$e_w = 6 + 3 - 1 = 8$, a LWP = (8 − 2·3) : 2 = 1. Tlen ma więc 3 wiązania i 1 wolną parę (LP = 4).'
+
+  - id: chem-wiaz-036
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: 'Kształty drobin: LP = 2 i LP = 3'
+    body: |-
+      - **LP = 2**, brak wolnych par: drobina **liniowa** (digonalna), kąt 180°, np. $\mathrm{CO_2}$, HCN.
+      - **LP = 3**, brak wolnych par: **trygonalna** (płaska trójkątna), kąty ok. 120°, np. $\mathrm{BF_3}$, $\mathrm{SO_3}$, $\mathrm{HCHO}$.
+      - **LP = 3**, 1 wolna para: **V-kształtna** (kątowa), np. $\mathrm{SO_2}$.
+
+      Kształt opisuje położenie atomów, a nie wolnych par: wolna para zajmuje jeden kierunek, ale nie jest widoczna w kształcie.
+
+  - id: chem-wiaz-037
+    type: tf
+    cke: III.4
+    info: chem-wiaz-036
+    difficulty: 2
+    statement: 'Cząsteczka $\mathrm{BF_3}$ ma kształt piramidy, tak jak cząsteczka $\mathrm{NH_3}$.'
+    answer: false
+    explanation: 'Bor w $\mathrm{BF_3}$ nie ma wolnej pary (LP = 3), więc cząsteczka jest płaska trygonalna. Piramidalny kształt $\mathrm{NH_3}$ wynika z wolnej pary azotu.'
+
+  - id: chem-wiaz-038
+    type: mcq
+    cke: III.4
+    info: chem-wiaz-036
+    difficulty: 2
+    question: Która cząsteczka ma kształt V (kątowy)?
+    options:
+      - '$\mathrm{SO_2}$'
+      - '$\mathrm{CO_2}$'
+      - '$\mathrm{SO_3}$'
+      - '$\mathrm{BF_3}$'
+    answer: 0
+    explanation: 'Siarka w $\mathrm{SO_2}$ ma LP = 3 (2 atomy tlenu i 1 wolna para), więc cząsteczka jest kątowa. $\mathrm{CO_2}$ jest liniowa, a $\mathrm{SO_3}$ i $\mathrm{BF_3}$ trygonalne.'
+
+  - id: chem-wiaz-039
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: 'Kształty drobin: LP = 4'
+    body: |-
+      Przy LP = 4 (hybrydyzacja sp³) cztery pary ustawiają się tetraedrycznie, a kształt zależy od liczby wolnych par:
+      - 0 wolnych par: **tetraedryczna**, kąt ok. 109,5°, np. $\mathrm{CH_4}$, $\mathrm{CCl_4}$, $\mathrm{NH_4^+}$;
+      - 1 wolna para: **piramidalna** (piramida trygonalna), np. $\mathrm{NH_3}$ (kąt ok. 107°), $\mathrm{H_3O^+}$;
+      - 2 wolne pary: **V-kształtna** (kątowa), np. $\mathrm{H_2O}$ (kąt ok. 104,5°).
+
+      Wolne pary odpychają silniej niż pary wiążące, dlatego kąty w $\mathrm{NH_3}$ i $\mathrm{H_2O}$ są mniejsze niż w tetraedrze.
+
+  - id: chem-wiaz-040
+    type: mcq
+    cke: III.4
+    info: chem-wiaz-039
+    difficulty: 1
+    question: 'Jaki kształt ma cząsteczka amoniaku $\mathrm{NH_3}$?'
+    options:
+      - piramidalny
+      - trygonalny płaski
+      - tetraedryczny
+      - V-kształtny
+    answer: 0
+    explanation: 'Azot ma 3 wiązania i 1 wolną parę (LP = 4, sp³). Atomy tworzą piramidę trygonalną, bo wolna para zajmuje czwarty kierunek tetraedru.'
+
+  - id: chem-wiaz-041
+    type: mcq
+    cke: III.4
+    info: chem-wiaz-039
+    difficulty: 3
+    question: Wskaż drobinę, w której atom centralny ma hybrydyzację sp³, a drobina ma kształt tetraedryczny.
+    options:
+      - '$\mathrm{NH_4^+}$'
+      - '$\mathrm{NH_3}$'
+      - '$\mathrm{H_2O}$'
+      - '$\mathrm{H_3O^+}$'
+    answer: 0
+    explanation: 'We wszystkich czterech drobinach atom centralny ma sp³, ale tylko w $\mathrm{NH_4^+}$ nie ma wolnych par, więc tylko ten jon jest tetraedryczny. $\mathrm{NH_3}$ i $\mathrm{H_3O^+}$ są piramidalne, $\mathrm{H_2O}$ kątowa.'
+
+  - id: chem-wiaz-042
+    type: tf
+    cke: III.4
+    info: chem-wiaz-039
+    difficulty: 2
+    statement: Kąt H-O-H w cząsteczce wody jest mniejszy niż kąt H-C-H w metanie, bo wolne pary elektronowe tlenu silniej odpychają pary wiążące.
+    answer: true
+    explanation: 'W wodzie kąt wynosi ok. 104,5°, a w metanie ok. 109,5°. Dwie wolne pary tlenu ściskają kąt między wiązaniami O-H.'
+
+  - id: chem-wiaz-043
+    type: pairs
+    cke: III.4
+    info: chem-wiaz-039
+    difficulty: 1
+    prompt: Dopasuj drobinę do jej kształtu.
+    pairs:
+      - ['$\mathrm{CCl_4}$', 'tetraedryczny']
+      - ['$\mathrm{H_3O^+}$', 'piramidalny']
+      - ['$\mathrm{H_2O}$', 'V-kształtny']
+
+  - id: chem-wiaz-044
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: Hybrydyzacja atomu węgla w związkach organicznych
+    body: |-
+      - Węgiel tylko z wiązaniami pojedynczymi (4 sąsiadów): **sp³**, układ tetraedryczny, np. $\mathrm{CH_4}$, $\mathrm{C_2H_6}$.
+      - Węgiel z jednym wiązaniem podwójnym (3 sąsiadów): **sp²**, układ płaski, kąty ok. 120°, np. $\mathrm{C_2H_4}$, HCHO. Cząsteczka etenu jest płaska.
+      - Węgiel z wiązaniem potrójnym albo dwoma podwójnymi (2 sąsiadów): **sp**, układ liniowy, 180°, np. $\mathrm{C_2H_2}$, HCN, $\mathrm{CO_2}$.
+
+  - id: chem-wiaz-045
+    type: pairs
+    cke: III.4
+    info: chem-wiaz-044
+    difficulty: 1
+    prompt: Dopasuj cząsteczkę do typu hybrydyzacji atomów węgla.
+    pairs:
+      - ['etan $\mathrm{C_2H_6}$', 'sp³']
+      - ['eten $\mathrm{C_2H_4}$', 'sp²']
+      - ['etyn $\mathrm{C_2H_2}$', 'sp']
+
+  - id: chem-wiaz-046
+    type: tf
+    cke: III.4
+    info: chem-wiaz-044
+    difficulty: 2
+    statement: W cząsteczce metanalu (HCHO) atom węgla ma hybrydyzację sp³, bo tworzy cztery wiązania.
+    answer: false
+    explanation: 'Węgiel w HCHO ma 3 sąsiadów (2 H i O) i wiązanie podwójne C=O, więc ma hybrydyzację sp² i płaskie otoczenie z kątami ok. 120°.'
+
+  - id: chem-wiaz-047
+    type: card
+    cke: III.5
+    difficulty: 2
+    title: Wiązania σ i π
+    body: |-
+      - **Wiązanie σ**: orbitale nakładają się wzdłuż osi łączącej jądra (czołowo), np. s-s, s-p, p-p, orbitale zhybrydyzowane.
+      - **Wiązanie π**: boczne nakładanie się niezhybrydyzowanych orbitali p, prostopadłych do osi wiązania. Powstaje tylko obok wiązania σ i jest od niego słabsze.
+
+      Wiązanie pojedyncze to 1 σ, podwójne 1 σ + 1 π, potrójne 1 σ + 2 π.
+
+  - id: chem-wiaz-048
+    type: mcq
+    cke: III.5
+    info: chem-wiaz-047
+    difficulty: 2
+    question: 'Ile wiązań σ i ile wiązań π jest w cząsteczce etenu $\mathrm{CH_2{=}CH_2}$?'
+    options:
+      - 5 σ i 1 π
+      - 4 σ i 2 π
+      - 6 σ i 0 π
+      - 4 σ i 1 π
+    answer: 0
+    explanation: 'Cztery wiązania C-H to 4 σ, a wiązanie podwójne C=C to 1 σ + 1 π. Razem 5 σ i 1 π.'
+
+  - id: chem-wiaz-049
+    type: mcq
+    cke: III.5
+    info: chem-wiaz-047
+    difficulty: 2
+    question: 'Ile wiązań σ i ile wiązań π jest w cząsteczce cyjanowodoru H-C≡N?'
+    options:
+      - 2 σ i 2 π
+      - 1 σ i 3 π
+      - 3 σ i 1 π
+      - 2 σ i 1 π
+    answer: 0
+    explanation: 'Wiązanie H-C to 1 σ, a wiązanie potrójne C≡N to 1 σ + 2 π. Razem 2 σ i 2 π.'
+
+  - id: chem-wiaz-050
+    type: tf
+    cke: III.5
+    info: chem-wiaz-047
+    difficulty: 2
+    statement: Między dwoma atomami może powstać wiązanie π bez wiązania σ.
+    answer: false
+    explanation: 'Wiązanie π powstaje tylko obok wiązania σ: najpierw tworzy się σ, a kolejne wiązania między tymi samymi atomami są typu π.'
+
+  - id: chem-wiaz-051
+    type: tf
+    cke: III.5
+    info: chem-wiaz-047
+    difficulty: 1
+    statement: Wiązanie π powstaje w wyniku bocznego nakładania się orbitali p.
+    answer: true
+    explanation: 'Orbitale p prostopadłe do osi wiązania nakładają się bokiem, nad i pod tą osią; to wiązanie π.'
+
+  - id: chem-wiaz-052
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Siły van der Waalsa i wiązanie wodorowe
+    body: |-
+      **Siły van der Waalsa**: słabe oddziaływania międzycząsteczkowe, m.in. przyciąganie dipoli (cząsteczek polarnych) i oddziaływania dyspersyjne, które występują między wszystkimi cząsteczkami i rosną z ich wielkością.
+
+      **Wiązanie wodorowe**: przyciąganie atomu wodoru związanego z silnie elektroujemnym atomem (F, O, N) przez wolną parę elektronową atomu F, O lub N innej cząsteczki (albo innego fragmentu tej samej cząsteczki). Jest silniejsze od sił van der Waalsa, ale znacznie słabsze od wiązania kowalencyjnego.
+
+  - id: chem-wiaz-053
+    type: mcq
+    cke: III.6
+    info: chem-wiaz-052
+    difficulty: 2
+    question: Między cząsteczkami której substancji tworzą się wiązania wodorowe?
+    options:
+      - '$\mathrm{NH_3}$'
+      - '$\mathrm{CH_4}$'
+      - '$\mathrm{CH_3{-}O{-}CH_3}$'
+      - '$\mathrm{CCl_4}$'
+    answer: 0
+    explanation: 'W amoniaku wodór jest związany z azotem, który ma wolną parę, więc cząsteczki $\mathrm{NH_3}$ łączą się wiązaniami wodorowymi. W eterze dimetylowym i metanie wodór jest związany z węglem, a $\mathrm{CCl_4}$ nie ma wodoru.'
+
+  - id: chem-wiaz-054
+    type: tf
+    cke: III.6
+    info: chem-wiaz-052
+    difficulty: 1
+    statement: Wiązanie wodorowe między cząsteczkami wody jest silniejsze niż wiązanie kowalencyjne O-H w cząsteczce wody.
+    answer: false
+    explanation: 'Wiązanie wodorowe jest oddziaływaniem międzycząsteczkowym: silniejszym od sił van der Waalsa, ale znacznie słabszym od wiązania kowalencyjnego.'
+
+  - id: chem-wiaz-055
+    type: cloze
+    cke: III.6
+    info: chem-wiaz-052
+    difficulty: 1
+    text: 'Wiązanie wodorowe tworzy atom wodoru połączony z atomem fluoru, tlenu albo [[azotu]].'
+
+  - id: chem-wiaz-056
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Wiązania wodorowe a temperatura wrzenia
+    body: |-
+      Substancje, których cząsteczki łączą się wiązaniami wodorowymi, wrą w wyższej temperaturze, niż wynikałoby z masy cząsteczek:
+      - woda wrze w 100 °C, a cięższy siarkowodór $\mathrm{H_2S}$ w ok. −60 °C;
+      - fluorowodór w ok. 20 °C, a chlorowodór w ok. −85 °C.
+
+      Etanol $\mathrm{C_2H_5OH}$ (ok. 78 °C) wrze znacznie wyżej niż eter dimetylowy $\mathrm{CH_3OCH_3}$ (ok. −25 °C) o tym samym wzorze sumarycznym: w eterze wodór nie jest związany z tlenem, więc cząsteczki eteru nie tworzą między sobą wiązań wodorowych.
+
+  - id: chem-wiaz-057
+    type: tf
+    cke: III.6
+    info: chem-wiaz-056
+    difficulty: 1
+    statement: 'Woda wrze w znacznie wyższej temperaturze niż $\mathrm{H_2S}$, bo jej cząsteczki łączą się wiązaniami wodorowymi.'
+    answer: true
+    explanation: 'Cząsteczka $\mathrm{H_2S}$ jest cięższa, a mimo to $\mathrm{H_2S}$ wrze w ok. −60 °C. Do rozerwania wiązań wodorowych między cząsteczkami wody potrzeba więcej energii.'
+
+  - id: chem-wiaz-058
+    type: tf
+    cke: III.6
+    info: chem-wiaz-056
+    difficulty: 2
+    statement: Etanol i eter dimetylowy mają ten sam wzór sumaryczny, więc wrą w podobnej temperaturze.
+    answer: false
+    explanation: 'Etanol wrze w ok. 78 °C, a eter dimetylowy w ok. −25 °C. Cząsteczki etanolu (grupa -OH) łączą się wiązaniami wodorowymi, a cząsteczki eteru nie.'
+
+  - id: chem-wiaz-059
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Polarność cząsteczek
+    body: |-
+      Cząsteczka jest **polarna** (jest dipolem), gdy ma wiązania spolaryzowane, a środki ładunków dodatnich i ujemnych się nie pokrywają. Decyduje kształt:
+      - niepolarne mimo spolaryzowanych wiązań (symetryczne): $\mathrm{CO_2}$ (liniowa), $\mathrm{BF_3}$ (trygonalna), $\mathrm{CH_4}$ i $\mathrm{CCl_4}$ (tetraedryczne);
+      - polarne: $\mathrm{H_2O}$ (kątowa), $\mathrm{NH_3}$ (piramidalna), HCl, $\mathrm{SO_2}$, $\mathrm{CHCl_3}$.
+
+      W cząsteczkach organicznych polarne są np. grupy -OH, -COOH, $\mathrm{-NH_2}$, a łańcuch węglowodorowy jest niepolarny.
+
+  - id: chem-wiaz-060
+    type: mcq
+    cke: III.6
+    info: chem-wiaz-059
+    difficulty: 2
+    question: Która cząsteczka jest polarna?
+    options:
+      - '$\mathrm{CHCl_3}$'
+      - '$\mathrm{CCl_4}$'
+      - '$\mathrm{CO_2}$'
+      - '$\mathrm{BF_3}$'
+    answer: 0
+    explanation: 'W $\mathrm{CHCl_3}$ jeden z czterech atomów wokół węgla (H) różni się od pozostałych (Cl), więc polaryzacje wiązań się nie znoszą. $\mathrm{CCl_4}$, $\mathrm{CO_2}$ i $\mathrm{BF_3}$ są symetryczne i niepolarne.'
+
+  - id: chem-wiaz-061
+    type: tf
+    cke: III.6
+    info: chem-wiaz-059
+    difficulty: 2
+    statement: 'Cząsteczka $\mathrm{CO_2}$ jest niepolarna, choć oba wiązania C=O są spolaryzowane.'
+    answer: true
+    explanation: 'Cząsteczka jest liniowa i symetryczna: polaryzacje obu wiązań mają przeciwne zwroty i się znoszą.'
+
+  - id: chem-wiaz-062
+    type: flashcard
+    cke: III.6
+    info: chem-wiaz-059
+    difficulty: 1
+    front: Który fragment cząsteczki etanolu $\mathrm{CH_3CH_2OH}$ jest polarny, a który niepolarny?
+    back: 'Polarna jest grupa -OH, a niepolarny fragment węglowodorowy $\mathrm{CH_3CH_2{-}}$.'
+
+  - id: chem-wiaz-063
+    type: card
+    cke: III.6
+    difficulty: 1
+    title: Rozpuszczalność a polarność
+    body: |-
+      Substancje polarne i jonowe zwykle dobrze rozpuszczają się w rozpuszczalnikach polarnych (np. w wodzie), a substancje niepolarne w niepolarnych (np. w heksanie): „podobne rozpuszcza się w podobnym”.
+
+      Np. jod $\mathrm{I_2}$ (niepolarny) słabo rozpuszcza się w wodzie, a dobrze w heksanie. Etanol miesza się z wodą (tworzy z nią wiązania wodorowe), a heksan nie.
+
+  - id: chem-wiaz-064
+    type: tf
+    cke: III.6
+    info: chem-wiaz-063
+    difficulty: 1
+    statement: Jod lepiej rozpuszcza się w heksanie niż w wodzie.
+    answer: true
+    explanation: 'Cząsteczki $\mathrm{I_2}$ są niepolarne, więc lepiej rozpuszczają się w niepolarnym heksanie niż w polarnej wodzie.'
+
+  - id: chem-wiaz-065
+    type: tf
+    cke: III.6
+    info: chem-wiaz-063
+    difficulty: 1
+    statement: Heksan miesza się z wodą w każdym stosunku, podobnie jak etanol.
+    answer: false
+    explanation: 'Heksan jest niepolarny i nie miesza się z wodą. Etanol miesza się z wodą, bo jest polarny i tworzy z nią wiązania wodorowe.'
+
+  - id: chem-wiaz-066
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Wielkość i kształt cząsteczek a temperatura wrzenia
+    body: |-
+      Siły van der Waalsa rosną z wielkością cząsteczek, dlatego w szeregu homologicznym (np. alkanów) temperatura wrzenia rośnie ze wzrostem masy cząsteczkowej.
+
+      Liczy się też kształt: izomery rozgałęzione wrą niżej niż nierozgałęzione, bo ich cząsteczki mają mniejszą powierzchnię kontaktu i słabiej się przyciągają. Np. pentan wrze w ok. 36 °C, a jego izomer 2,2-dimetylopropan w ok. 10 °C.
+
+  - id: chem-wiaz-067
+    type: tf
+    cke: III.6
+    info: chem-wiaz-066
+    difficulty: 2
+    statement: Pentan wrze w wyższej temperaturze niż jego rozgałęziony izomer 2,2-dimetylopropan.
+    answer: true
+    explanation: 'Nierozgałęzione cząsteczki pentanu mają większą powierzchnię kontaktu, więc silniej się przyciągają (ok. 36 °C wobec ok. 10 °C).'
+
+  - id: chem-wiaz-068
+    type: tf
+    cke: III.6
+    info: chem-wiaz-066
+    difficulty: 1
+    statement: W szeregu homologicznym alkanów temperatura wrzenia maleje ze wzrostem masy cząsteczkowej.
+    answer: false
+    explanation: 'Rośnie: większe cząsteczki silniej przyciągają się siłami van der Waalsa, więc do wrzenia potrzeba wyższej temperatury.'
+
+  - id: chem-wiaz-069
+    type: card
+    cke: III.7
+    difficulty: 1
+    title: 'Typy kryształów: budowa'
+    body: |-
+      - **Jonowy**: kationy i aniony połączone wiązaniami jonowymi, np. NaCl, CaO.
+      - **Kowalencyjny** (atomowy): atomy połączone wiązaniami kowalencyjnymi w całym krysztale, np. diament, kwarc $\mathrm{SiO_2}$.
+      - **Molekularny**: cząsteczki utrzymywane oddziaływaniami międzycząsteczkowymi (siłami van der Waalsa, wiązaniami wodorowymi), np. lód, jod $\mathrm{I_2}$, suchy lód $\mathrm{CO_2}$.
+      - **Metaliczny**: rdzenie atomowe (kationy metalu) i zdelokalizowane elektrony, np. Cu, Fe.
+
+  - id: chem-wiaz-070
+    type: pairs
+    cke: III.7
+    info: chem-wiaz-069
+    difficulty: 1
+    prompt: Dopasuj substancję do typu kryształu, który tworzy.
+    pairs:
+      - ['chlorek sodu', 'jonowy']
+      - ['diament', 'kowalencyjny']
+      - ['lód', 'molekularny']
+      - ['miedź', 'metaliczny']
+
+  - id: chem-wiaz-071
+    type: tf
+    cke: III.7
+    info: chem-wiaz-069
+    difficulty: 2
+    statement: 'Kwarc ($\mathrm{SiO_2}$) tworzy kryształ molekularny zbudowany z cząsteczek $\mathrm{SiO_2}$.'
+    answer: false
+    explanation: 'Kwarc to kryształ kowalencyjny: atomy krzemu i tlenu są połączone wiązaniami kowalencyjnymi (spolaryzowanymi) w całym krysztale, bez odrębnych cząsteczek.'
+
+  - id: chem-wiaz-072
+    type: card
+    cke: III.7
+    difficulty: 2
+    title: Właściwości kryształów jonowych i kowalencyjnych
+    body: |-
+      **Kryształy jonowe**: wysokie temperatury topnienia, twarde, ale kruche. W stanie stałym nie przewodzą prądu, przewodzą po stopieniu i w roztworze wodnym (jony mogą się poruszać). Wiele z nich rozpuszcza się w wodzie.
+
+      **Kryształy kowalencyjne**: bardzo wysokie temperatury topnienia, nie rozpuszczają się w wodzie; zwykle są bardzo twarde i nie przewodzą prądu (wyjątek: grafit, który jest miękki i przewodzi prąd).
+
+  - id: chem-wiaz-073
+    type: mcq
+    cke: III.7
+    info: chem-wiaz-072
+    difficulty: 2
+    question: 'Substancja ma wysoką temperaturę topnienia i jest krucha. W stanie stałym nie przewodzi prądu, a po stopieniu przewodzi. Jaki kryształ tworzy?'
+    options:
+      - jonowy
+      - kowalencyjny
+      - metaliczny
+      - molekularny
+    answer: 0
+    explanation: 'Przewodnictwo dopiero po stopieniu oznacza jony, które w krysztale są unieruchomione, a w cieczy ruchliwe. Metale przewodzą także w stanie stałym, a kryształy kowalencyjne i molekularne zwykle nie przewodzą wcale.'
+
+  - id: chem-wiaz-074
+    type: tf
+    cke: III.7
+    info: chem-wiaz-072
+    difficulty: 1
+    statement: Stały chlorek sodu dobrze przewodzi prąd elektryczny.
+    answer: false
+    explanation: 'W krysztale jony nie mogą się przemieszczać. Chlorek sodu przewodzi prąd dopiero po stopieniu albo w roztworze wodnym.'
+
+  - id: chem-wiaz-075
+    type: card
+    cke: III.7
+    difficulty: 1
+    title: Właściwości kryształów molekularnych i metalicznych
+    body: |-
+      **Kryształy molekularne**: cząsteczki są utrzymywane słabymi oddziaływaniami międzycząsteczkowymi, dlatego mają niskie temperatury topnienia i wrzenia, są miękkie i nie przewodzą prądu (np. jod, lód, siarka).
+
+      **Kryształy metaliczne**: dzięki zdelokalizowanym elektronom przewodzą prąd i ciepło w stanie stałym, mają połysk, zwykle są kowalne i ciągliwe. Temperatury topnienia są bardzo różne (rtęć jest cieczą, wolfram topi się w ponad 3000 °C).
+
+  - id: chem-wiaz-076
+    type: tf
+    cke: III.7
+    info: chem-wiaz-075
+    difficulty: 2
+    statement: Kryształy molekularne mają zwykle wysokie temperatury topnienia, bo cząsteczki są w nich połączone wiązaniami kowalencyjnymi.
+    answer: false
+    explanation: 'Wiązania kowalencyjne występują wewnątrz cząsteczek, ale cząsteczki łączą ze sobą tylko słabe oddziaływania międzycząsteczkowe, dlatego temperatury topnienia są niskie.'
+
+  - id: chem-wiaz-077
+    type: tf
+    cke: III.7
+    info: chem-wiaz-075
+    difficulty: 1
+    statement: Metale przewodzą prąd elektryczny w stanie stałym dzięki zdelokalizowanym elektronom.
+    answer: true
+    explanation: 'Elektrony zdelokalizowane mogą się swobodnie przemieszczać w całym krysztale metalu, także w stanie stałym.'
+
+  - id: chem-wiaz-078
+    type: card
+    cke: III.8
+    difficulty: 1
+    title: Alotropia
+    body: |-
+      **Alotropia**: występowanie pierwiastka w kilku odmianach (alotropowych) różniących się budową: liczbą atomów w cząsteczce albo ułożeniem atomów w krysztale. Odmiany różnią się właściwościami fizycznymi, a często także aktywnością chemiczną. Przykłady:
+      - węgiel: diament, grafit, grafen, fulereny;
+      - tlen: tlen $\mathrm{O_2}$ i ozon $\mathrm{O_3}$;
+      - fosfor: biały i czerwony.
+
+      Alotropii nie należy mylić z izotopią: izotopy to atomy o różnej liczbie neutronów.
+
+  - id: chem-wiaz-079
+    type: tf
+    cke: III.8
+    info: chem-wiaz-078
+    difficulty: 1
+    statement: Tlen i ozon są izotopami tlenu.
+    answer: false
+    explanation: 'Tlen $\mathrm{O_2}$ i ozon $\mathrm{O_3}$ to odmiany alotropowe: różnią się liczbą atomów w cząsteczce, a nie liczbą neutronów w jądrach.'
+
+  - id: chem-wiaz-080
+    type: mcq
+    cke: III.8
+    info: chem-wiaz-078
+    difficulty: 1
+    question: Która para to odmiany alotropowe tego samego pierwiastka?
+    options:
+      - diament i fuleren
+      - deuter i tryt
+      - tlenek węgla(II) i tlenek węgla(IV)
+      - woda i woda ciężka
+    answer: 0
+    explanation: 'Diament i fuleren to dwie odmiany węgla różniące się budową. Deuter i tryt to izotopy, tlenki węgla to różne związki, a woda ciężka różni się od zwykłej izotopem wodoru.'
+
+  - id: chem-wiaz-081
+    type: card
+    cke: III.8
+    difficulty: 2
+    title: Diament
+    body: |-
+      W diamencie każdy atom węgla (hybrydyzacja sp³) jest połączony wiązaniami kowalencyjnymi z czterema innymi, ułożonymi tetraedrycznie, w przestrzenną sieć obejmującą cały kryształ (kryształ kowalencyjny). Wszystkie elektrony walencyjne tworzą wiązania, więc diament nie przewodzi prądu.
+
+      Jest najtwardszym minerałem naturalnym, ma bardzo wysoką temperaturę topnienia i jest przezroczysty. Zastosowania: wiertła, narzędzia tnące i szlifierskie, jubilerstwo.
+
+  - id: chem-wiaz-082
+    type: tf
+    cke: III.8
+    info: chem-wiaz-081
+    difficulty: 2
+    statement: W diamencie każdy atom węgla ma hybrydyzację sp² i łączy się z trzema innymi atomami.
+    answer: false
+    explanation: 'W diamencie każdy atom węgla ma hybrydyzację sp³ i łączy się z czterema innymi (tetraedrycznie). Hybrydyzację sp² i trzech sąsiadów mają atomy węgla w graficie.'
+
+  - id: chem-wiaz-083
+    type: mcq
+    cke: III.8
+    info: chem-wiaz-081
+    difficulty: 1
+    question: Która właściwość diamentu decyduje o jego zastosowaniu w wiertłach i narzędziach tnących?
+    options:
+      - bardzo duża twardość
+      - dobre przewodnictwo elektryczne
+      - łatwe przesuwanie się warstw atomów
+      - rozpuszczalność w rozpuszczalnikach organicznych
+    answer: 0
+    explanation: 'Przestrzenna sieć silnych wiązań kowalencyjnych czyni diament najtwardszym minerałem naturalnym. Diament nie przewodzi prądu, nie ma warstw i się nie rozpuszcza.'
+
+  - id: chem-wiaz-084
+    type: card
+    cke: III.8
+    difficulty: 2
+    title: Grafit
+    body: |-
+      W graficie atomy węgla (hybrydyzacja sp²) tworzą płaskie warstwy z sześciokątnych pierścieni; każdy atom łączy się z trzema innymi. Czwarty elektron walencyjny każdego atomu jest zdelokalizowany w obrębie warstwy, dlatego grafit, w odróżnieniu od diamentu, przewodzi prąd elektryczny (wzdłuż warstw).
+
+      Warstwy łączą słabe siły van der Waalsa, więc łatwo się przesuwają: grafit jest miękki i śliski. Zastosowania: elektrody, wkłady ołówków, smary.
+
+  - id: chem-wiaz-085
+    type: mcq
+    cke: III.8
+    info: chem-wiaz-084
+    difficulty: 2
+    question: Dlaczego grafit jest miękki i śliski?
+    options:
+      - Jego warstwy łączą słabe siły van der Waalsa, więc łatwo się przesuwają.
+      - Jego warstwy łączą wiązania jonowe, które łatwo pękają.
+      - Jego atomy mają hybrydyzację sp³ i tworzą sieć przestrzenną.
+      - Jego atomy węgla nie są ze sobą połączone wiązaniami kowalencyjnymi.
+    answer: 0
+    explanation: 'Wewnątrz warstw atomy łączą silne wiązania kowalencyjne, ale między warstwami działają tylko słabe siły van der Waalsa. Sieć przestrzenną atomów sp³ ma diament.'
+
+  - id: chem-wiaz-086
+    type: tf
+    cke: III.8
+    info: chem-wiaz-084
+    difficulty: 1
+    statement: Grafit przewodzi prąd elektryczny, a diament nie.
+    answer: true
+    explanation: 'W graficie jeden elektron walencyjny każdego atomu węgla jest zdelokalizowany w warstwie. W diamencie wszystkie elektrony walencyjne tworzą wiązania.'
+
+  - id: chem-wiaz-087
+    type: card
+    cke: III.8
+    difficulty: 2
+    title: Grafen
+    body: |-
+      **Grafen** to pojedyncza warstwa grafitu, o grubości jednego atomu: atomy węgla (sp²) w sześciokątnych pierścieniach. Jest bardzo wytrzymały i elastyczny, bardzo dobrze przewodzi prąd i ciepło i jest prawie przezroczysty. Dzięki temu bada się i wprowadza jego zastosowania m.in. w elektronice (np. czujniki, elastyczne ekrany) i w materiałach kompozytowych.
+
+  - id: chem-wiaz-088
+    type: tf
+    cke: III.8
+    info: chem-wiaz-087
+    difficulty: 1
+    statement: Grafen to pojedyncza warstwa atomów węgla taka jak warstwa w graficie.
+    answer: true
+    explanation: 'Grafen to jedna warstwa grafitu o grubości jednego atomu, zbudowana z sześciokątnych pierścieni atomów węgla.'
+
+  - id: chem-wiaz-089
+    type: mcq
+    cke: III.8
+    info: chem-wiaz-087
+    difficulty: 2
+    question: Które właściwości grafenu sprawiają, że bada się jego zastosowanie w elastycznych ekranach?
+    options:
+      - przewodzi prąd, jest elastyczny i prawie przezroczysty
+      - nie przewodzi prądu i jest bardzo twardy
+      - jest miękki i śliski, bo warstwy łatwo się przesuwają
+      - rozpuszcza się w rozpuszczalnikach organicznych
+    answer: 0
+    explanation: 'Ekran musi przewodzić prąd i przepuszczać światło, a elastyczny także się zginać; grafen ma wszystkie te cechy. Twardość bez przewodnictwa to cechy diamentu, a przesuwanie warstw to cecha grafitu.'
+
+  - id: chem-wiaz-090
+    type: card
+    cke: III.8
+    difficulty: 2
+    title: Fulereny
+    body: |-
+      **Fulereny** to cząsteczki zbudowane z atomów węgla, zamknięte w kształcie klatki, np. $\mathrm{C_{60}}$ z 12 pierścieni pięcioczłonowych i 20 sześcioczłonowych (kształt piłki nożnej). Tworzą kryształy molekularne i, w odróżnieniu od diamentu i grafitu, rozpuszczają się w niektórych rozpuszczalnikach organicznych (np. w toluenie). Bada się ich zastosowania m.in. w nanotechnologii i medycynie (np. jako nośniki leków).
+
+  - id: chem-wiaz-091
+    type: mcq
+    cke: III.8
+    info: chem-wiaz-090
+    difficulty: 2
+    question: 'Jaki rodzaj kryształu tworzy fuleren $\mathrm{C_{60}}$?'
+    options:
+      - molekularny
+      - kowalencyjny
+      - metaliczny
+      - jonowy
+    answer: 0
+    explanation: 'Fuleren $\mathrm{C_{60}}$ składa się z odrębnych cząsteczek, które w krysztale są utrzymywane słabymi oddziaływaniami międzycząsteczkowymi. Kryształy kowalencyjne (sieć atomów) tworzą diament i kwarc.'
+
+  - id: chem-wiaz-092
+    type: tf
+    cke: III.8
+    info: chem-wiaz-090
+    difficulty: 2
+    statement: Fulereny, w odróżnieniu od diamentu i grafitu, rozpuszczają się w niektórych rozpuszczalnikach organicznych.
+    answer: true
+    explanation: 'Fulereny są zbudowane z odrębnych cząsteczek, więc mogą przechodzić do roztworu (np. w toluenie). Diamentu i grafitu nie da się rozpuścić w rozpuszczalnikach, bo trzeba by zerwać wiązania kowalencyjne sieci.'

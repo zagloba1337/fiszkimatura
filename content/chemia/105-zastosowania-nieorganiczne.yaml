@@ -1,0 +1,627 @@
+# Chemia (rozszerzona), Zastosowania wybranych związków nieorganicznych: tlenek krzemu(IV) i jego odmiany, szkło,
+# skały wapienne, wapno i zaprawa wapienna, twardość przemijająca wody, hydraty i gips, nawozy.
+# Punkty XI.1–XI.3, XI.5–XI.6 w części „wyszukuje, prezentuje” nie są egzekwowane jako wiedza faktograficzna:
+# tu tylko podstawowe, pewne fakty i równania reakcji.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-zastosowania-nieorg
+subject: chemia
+title: Zastosowania związków nieorganicznych
+cke: XI. Zastosowania wybranych związków nieorganicznych
+order: 105
+items:
+  - id: chem-zast-001
+    type: card
+    cke: XI.1
+    difficulty: 2
+    title: Budowa i właściwości fizyczne tlenku krzemu(IV)
+    body: |-
+      Tlenek krzemu(IV) $\mathrm{SiO_2}$ (krzemionka) tworzy **kryształ kowalencyjny**: każdy atom krzemu jest połączony wiązaniami kowalencyjnymi spolaryzowanymi z 4 atomami tlenu, a każdy atom tlenu z 2 atomami krzemu. Nie ma w nim oddzielnych cząsteczek $\mathrm{SiO_2}$.
+
+      Dlatego krzemionka jest **twarda** (kwarc ma twardość 7 w skali Mohsa), ma **bardzo wysoką temperaturę topnienia** (ok. 1700 °C), **nie rozpuszcza się w wodzie** i nie przewodzi prądu.
+
+  - id: chem-zast-002
+    type: mcq
+    cke: XI.1
+    info: chem-zast-001
+    difficulty: 2
+    question: Do jakiego typu kryształów należy kwarc ($\mathrm{SiO_2}$)?
+    options:
+      - Kowalencyjnych, bo jest zbudowany z atomów połączonych wiązaniami kowalencyjnymi
+      - Molekularnych, bo jest zbudowany z cząsteczek $\mathrm{SiO_2}$
+      - Jonowych, bo jest zbudowany z jonów $\mathrm{Si^{4+}}$ i $\mathrm{O^{2-}}$
+      - Metalicznych, bo krzem leży w układzie okresowym blisko metali
+    answer: 0
+    explanation: W krysztale kwarcu każdy atom Si łączy się kowalencyjnie z 4 atomami O, a każdy atom O z 2 atomami Si, więc cały kryształ jest siecią atomów; nie ma w nim oddzielnych cząsteczek ani jonów.
+
+  - id: chem-zast-003
+    type: tf
+    cke: XI.1
+    info: chem-zast-001
+    difficulty: 1
+    statement: Tlenek krzemu(IV), podobnie jak tlenek węgla(IV), jest w warunkach normalnych gazem zbudowanym z cząsteczek.
+    answer: false
+    explanation: $\mathrm{SiO_2}$ to twarde ciało stałe o bardzo wysokiej temperaturze topnienia, bo tworzy kryształ kowalencyjny, a nie cząsteczki.
+
+  - id: chem-zast-004
+    type: card
+    cke: XI.1
+    difficulty: 2
+    title: Właściwości chemiczne tlenku krzemu(IV)
+    body: |-
+      $\mathrm{SiO_2}$ to **tlenek kwasowy**, ale **nie reaguje z wodą**. Nie reaguje też z kwasami, z wyjątkiem **kwasu fluorowodorowego** (stąd trawienie szkła tym kwasem):
+      $$\mathrm{SiO_2 + 4HF \rightarrow SiF_4 + 2H_2O}$$
+      Reaguje z zasadami (gorącymi stężonymi roztworami lub stopionymi wodorotlenkami) i ze stopionymi węglanami, tworząc krzemiany:
+      $$\mathrm{SiO_2 + 2NaOH \rightarrow Na_2SiO_3 + H_2O}$$
+      $$\mathrm{SiO_2 + Na_2CO_3 \rightarrow Na_2SiO_3 + CO_2}$$
+      Stężony roztwór wodny krzemianu sodu to **szkło wodne**.
+
+  - id: chem-zast-005
+    type: mcq
+    cke: XI.1
+    info: chem-zast-004
+    difficulty: 2
+    question: Którym kwasem można trawić (roztwarzać) szkło i kwarc?
+    options:
+      - Fluorowodorowym
+      - Solnym
+      - Azotowym(V)
+      - Siarkowym(VI)
+    answer: 0
+    explanation: 'Tlenek krzemu(IV) nie reaguje z kwasami poza kwasem fluorowodorowym: $\mathrm{SiO_2 + 4HF \rightarrow SiF_4 + 2H_2O}$.'
+
+  - id: chem-zast-006
+    type: tf
+    cke: XI.1
+    info: chem-zast-004
+    difficulty: 2
+    statement: Tlenek krzemu(IV) jest tlenkiem kwasowym, więc reaguje z wodą, tworząc kwas krzemowy.
+    answer: false
+    explanation: $\mathrm{SiO_2}$ jest tlenkiem kwasowym (reaguje z zasadami, tworząc krzemiany), ale z wodą nie reaguje.
+
+  - id: chem-zast-007
+    type: cloze
+    cke: XI.1
+    info: chem-zast-004
+    difficulty: 2
+    text: 'W reakcji tlenku krzemu(IV) ze stopionym wodorotlenkiem sodu powstaje krzemian sodu i [[woda]], a jego stężony roztwór wodny to szkło [[wodne]].'
+
+  - id: chem-zast-008
+    type: card
+    cke: XI.1
+    difficulty: 1
+    title: Odmiany tlenku krzemu(IV) w przyrodzie
+    body: |-
+      - **kwarc**: krystaliczny $\mathrm{SiO_2}$, główny składnik piasku kwarcowego; jego odmiany to m.in. bezbarwny **kryształ górski** i fioletowy **ametyst**,
+      - **chalcedon**: drobnokrystaliczna odmiana krzemionki; jego warstwowana, pasiasta odmiana to **agat**,
+      - **krzemień**: skała zbudowana z drobnokrystalicznej krzemionki; w prehistorii surowiec na narzędzia,
+      - **opal**: bezpostaciowa, uwodniona krzemionka.
+
+      Zastosowania: piasek kwarcowy do produkcji szkła i w budownictwie, ametyst, agat i opal jako kamienie ozdobne, kwarc w optyce i elektronice.
+
+  - id: chem-zast-009
+    type: pairs
+    cke: XI.1
+    info: chem-zast-008
+    difficulty: 1
+    prompt: Dopasuj odmianę tlenku krzemu(IV) do jej opisu.
+    pairs:
+      - ['kryształ górski', 'bezbarwna odmiana kwarcu']
+      - ['ametyst', 'fioletowa odmiana kwarcu']
+      - ['agat', 'pasiasta odmiana chalcedonu']
+      - ['opal', 'bezpostaciowa, uwodniona krzemionka']
+      - ['piasek kwarcowy', 'surowiec do produkcji szkła']
+
+  - id: chem-zast-010
+    type: tf
+    cke: XI.1
+    info: chem-zast-008
+    difficulty: 1
+    statement: Głównym składnikiem piasku kwarcowego jest tlenek krzemu(IV).
+    answer: true
+    explanation: Piasek kwarcowy składa się głównie z ziaren kwarcu, czyli krystalicznego $\mathrm{SiO_2}$.
+
+  - id: chem-zast-011
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Produkcja szkła
+    body: |-
+      Zwykłe szkło (**sodowo-wapniowe**) otrzymuje się, stapiając w wysokiej temperaturze **piasek kwarcowy** ($\mathrm{SiO_2}$), **sodę** ($\mathrm{Na_2CO_3}$) i **wapień** ($\mathrm{CaCO_3}$). Soda obniża temperaturę topnienia mieszaniny, a wapień (jako tlenek wapnia) zwiększa trwałość szkła i jego odporność na wodę; z węglanów wydziela się $\mathrm{CO_2}$:
+      $$\mathrm{Na_2CO_3 + SiO_2 \rightarrow Na_2SiO_3 + CO_2}$$
+      $$\mathrm{CaCO_3 + SiO_2 \rightarrow CaSiO_3 + CO_2}$$
+      Do wsadu dodaje się też stłuczkę szklaną (szkło nadaje się do recyklingu).
+
+      Szkło jest substancją **bezpostaciową** (amorficzną): nie ma stałej temperatury topnienia, lecz podczas ogrzewania stopniowo mięknie, dzięki czemu można je formować, np. wydmuchiwać.
+
+  - id: chem-zast-012
+    type: mcq
+    cke: XI.2
+    info: chem-zast-011
+    difficulty: 1
+    question: Jakie surowce stapia się, aby otrzymać zwykłe szkło sodowo-wapniowe?
+    options:
+      - Piasek kwarcowy, sodę i wapień
+      - Piasek kwarcowy, gips i sól kamienną
+      - Glinę, sodę i węgiel
+      - Wapień, gips i tlenek ołowiu(II)
+    answer: 0
+    explanation: Szkło sodowo-wapniowe powstaje ze stopienia $\mathrm{SiO_2}$ (piasek kwarcowy), $\mathrm{Na_2CO_3}$ (soda) i $\mathrm{CaCO_3}$ (wapień).
+
+  - id: chem-zast-013
+    type: tf
+    cke: XI.2
+    info: chem-zast-011
+    difficulty: 2
+    statement: Szkło, podobnie jak kwarc, ma ściśle określoną temperaturę topnienia.
+    answer: false
+    explanation: Szkło jest bezpostaciowe, więc podczas ogrzewania mięknie stopniowo w pewnym zakresie temperatur. Ściśle określoną temperaturę topnienia mają substancje krystaliczne, np. kwarc.
+
+  - id: chem-zast-014
+    type: flashcard
+    cke: XI.2
+    info: chem-zast-011
+    difficulty: 2
+    front: Jaki gaz wydziela się podczas stapiania piasku kwarcowego z sodą i wapieniem i dlaczego?
+    back: 'Tlenek węgla(IV): węglany sodu i wapnia reagują z $\mathrm{SiO_2}$, tworząc krzemiany, a z węglanów uwalnia się $\mathrm{CO_2}$.'
+
+  - id: chem-zast-015
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Rodzaje szkła
+    body: |-
+      - **sodowo-wapniowe** (zwykłe): szyby, butelki, słoiki; to większość produkowanego szkła,
+      - **borokrzemianowe** (z dodatkiem tlenku boru): odporne na nagłe zmiany temperatury i na działanie chemikaliów; szkło laboratoryjne, naczynia żaroodporne,
+      - **ołowiowe** (kryształowe, z dodatkiem tlenku ołowiu(II)): duży współczynnik załamania światła, silny połysk, łatwe do szlifowania; wyroby kryształowe, osłony przed promieniowaniem rentgenowskim,
+      - **kwarcowe** (prawie czysty $\mathrm{SiO_2}$): wytrzymuje bardzo wysokie temperatury i gwałtowne ich zmiany, przepuszcza promieniowanie UV; lampy UV, aparatura do pracy w bardzo wysokiej temperaturze, optyka.
+
+  - id: chem-zast-016
+    type: pairs
+    cke: XI.2
+    info: chem-zast-015
+    difficulty: 2
+    prompt: Dopasuj rodzaj szkła do jego typowego zastosowania.
+    pairs:
+      - ['sodowo-wapniowe', 'szyby okienne i butelki']
+      - ['borokrzemianowe', 'zlewki i kolby laboratoryjne']
+      - ['ołowiowe', 'szlifowane wyroby kryształowe']
+      - ['kwarcowe', 'elementy przepuszczające promieniowanie UV']
+
+  - id: chem-zast-017
+    type: mcq
+    cke: XI.2
+    info: chem-zast-015
+    difficulty: 2
+    question: Dodatek którego tlenku nadaje szkłu duży współczynnik załamania światła i połysk wyrobów kryształowych?
+    options:
+      - Tlenku ołowiu(II)
+      - Tlenku boru
+      - Tlenku wapnia
+      - Tlenku sodu
+    answer: 0
+    explanation: Szkło kryształowe to szkło ołowiowe. Tlenek boru daje szkło borokrzemianowe odporne na zmiany temperatury, a tlenki wapnia i sodu są składnikami zwykłego szkła sodowo-wapniowego.
+
+  - id: chem-zast-018
+    type: tf
+    cke: XI.2
+    info: chem-zast-015
+    difficulty: 2
+    statement: Szkło borokrzemianowe stosuje się na naczynia laboratoryjne, bo jest odporne na nagłe zmiany temperatury.
+    answer: true
+    explanation: Szkło z dodatkiem tlenku boru słabo rozszerza się podczas ogrzewania, więc nie pęka przy gwałtownych zmianach temperatury, i jest odporne chemicznie.
+
+  - id: chem-zast-019
+    type: card
+    cke: XI.3
+    difficulty: 1
+    title: Skały wapienne
+    body: |-
+      Głównym składnikiem **wapienia**, **kredy** i **marmuru** jest **węglan wapnia** $\mathrm{CaCO_3}$.
+
+      - **wapień**: skała osadowa, często powstała z muszli i szkieletów organizmów; surowiec do produkcji wapna, cementu i szkła, kamień budowlany,
+      - **kreda**: miękka, biała, porowata skała osadowa zbudowana z pancerzyków drobnych organizmów morskich,
+      - **marmur**: skała metamorficzna powstała z wapienia pod wpływem wysokiej temperatury i ciśnienia; krystaliczna, dobrze się poleruje; materiał rzeźbiarski i dekoracyjny.
+
+  - id: chem-zast-020
+    type: mcq
+    cke: XI.3
+    info: chem-zast-019
+    difficulty: 1
+    question: Która skała powstaje z wapienia pod wpływem wysokiej temperatury i ciśnienia?
+    options:
+      - Marmur
+      - Kreda
+      - Gips
+      - Krzemień
+    answer: 0
+    explanation: Marmur to skała metamorficzna powstała z przekrystalizowanego wapienia. Kreda jest skałą osadową, gips to uwodniony siarczan(VI) wapnia, a krzemień składa się z krzemionki.
+
+  - id: chem-zast-021
+    type: tf
+    cke: XI.3
+    info: chem-zast-019
+    difficulty: 1
+    statement: Głównym składnikiem kredy, wapienia i marmuru jest ten sam związek, węglan wapnia.
+    answer: true
+    explanation: Wszystkie trzy to skały wapienne zbudowane głównie z $\mathrm{CaCO_3}$; różnią się pochodzeniem i budową.
+
+  - id: chem-zast-022
+    type: card
+    cke: XI.3
+    difficulty: 2
+    title: Odróżnianie skał wapiennych od innych skał
+    body: |-
+      Na skałę wapienną nanosi się kilka kropli **kwasu solnego**. Skała wapienna **burzy się**, bo wydziela się tlenek węgla(IV):
+      $$\mathrm{CaCO_3 + 2HCl \rightarrow CaCl_2 + H_2O + CO_2}$$
+      $$\mathrm{CaCO_3 + 2H^+ \rightarrow Ca^{2+} + H_2O + CO_2}$$
+      Gaz identyfikuje się **wodą wapienną** (nasyconym roztworem $\mathrm{Ca(OH)_2}$), która mętnieje:
+      $$\mathrm{Ca(OH)_2 + CO_2 \rightarrow CaCO_3 + H_2O}$$
+      Skały i minerały niezawierające węglanów (np. gips, kwarc, granit) nie burzą się z kwasem solnym.
+
+  - id: chem-zast-023
+    type: mcq
+    cke: XI.3
+    info: chem-zast-022
+    difficulty: 2
+    question: Którą obserwację da kwas solny naniesiony na marmur?
+    options:
+      - Wydzielanie się pęcherzyków bezbarwnego gazu
+      - Wydzielanie się żółtozielonego gazu
+      - Powstanie białego osadu na powierzchni skały
+      - Brak widocznych zmian
+    answer: 0
+    explanation: Marmur to węglan wapnia; z kwasem solnym wydziela się bezbarwny $\mathrm{CO_2}$, a skała się burzy. Brak zmian obserwuje się dla skał bez węglanów, np. kwarcu.
+
+  - id: chem-zast-024
+    type: mcq
+    cke: XI.3
+    info: chem-zast-022
+    difficulty: 2
+    question: Jak wykazać, że gaz wydzielający się w reakcji wapienia z kwasem solnym to tlenek węgla(IV)?
+    options:
+      - Wprowadzić go do wody wapiennej, która zmętnieje
+      - Zbliżyć tlące się łuczywo, które się zapali
+      - Wprowadzić go do wody z fenoloftaleiną, która zabarwi się na malinowo
+      - Zbliżyć płonące łuczywo, gaz spali się z charakterystycznym hukiem
+    answer: 0
+    explanation: '$\mathrm{CO_2}$ reaguje z $\mathrm{Ca(OH)_2}$, tworząc nierozpuszczalny $\mathrm{CaCO_3}$, który powoduje zmętnienie. Tlące się łuczywo zapala się w tlenie, a huk przy płomieniu świadczy o wodorze.'
+
+  - id: chem-zast-025
+    type: tf
+    cke: XI.3
+    info: chem-zast-022
+    difficulty: 2
+    statement: Kawałek gipsu po naniesieniu kwasu solnego burzy się tak samo jak kawałek wapienia.
+    answer: false
+    explanation: Gips to siarczan(VI) wapnia, nie zawiera węglanów, więc z kwasem solnym nie wydziela gazu. Burzenie się świadczy o obecności węglanu.
+
+  - id: chem-zast-026
+    type: card
+    cke: XI.3
+    difficulty: 2
+    title: Wapno palone, wapno gaszone, zaprawa wapienna
+    body: |-
+      - **wapno palone** $\mathrm{CaO}$ otrzymuje się przez prażenie wapienia: $\mathrm{CaCO_3 \rightarrow CaO + CO_2}$,
+      - **gaszenie wapna** (silnie egzotermiczne) daje **wapno gaszone** $\mathrm{Ca(OH)_2}$: $\mathrm{CaO + H_2O \rightarrow Ca(OH)_2}$,
+      - **zaprawa wapienna** to mieszanina wapna gaszonego, piasku i wody; **twardnieje**, pochłaniając $\mathrm{CO_2}$ z powietrza:
+      $$\mathrm{Ca(OH)_2 + CO_2 \rightarrow CaCO_3 + H_2O}$$
+      Powstający węglan wapnia spaja ziarna piasku.
+
+  - id: chem-zast-027
+    type: order
+    cke: XI.3
+    info: chem-zast-026
+    difficulty: 2
+    prompt: Ułóż w kolejności związki wapnia w cyklu od wapienia do stwardniałej zaprawy wapiennej.
+    items:
+      - '$\mathrm{CaCO_3}$ (wapień)'
+      - '$\mathrm{CaO}$ (wapno palone)'
+      - '$\mathrm{Ca(OH)_2}$ (wapno gaszone)'
+      - '$\mathrm{CaCO_3}$ (w stwardniałej zaprawie)'
+    explanation: Prażenie wapienia daje wapno palone, gaszenie wodą wapno gaszone, a w zaprawie wapno gaszone pochłania $\mathrm{CO_2}$ i znów tworzy węglan wapnia.
+
+  - id: chem-zast-028
+    type: tf
+    cke: XI.3
+    info: chem-zast-026
+    difficulty: 2
+    statement: Zaprawa wapienna twardnieje, bo wodorotlenek wapnia reaguje z tlenkiem węgla(IV) z powietrza.
+    answer: true
+    explanation: 'W zaprawie zachodzi reakcja $\mathrm{Ca(OH)_2 + CO_2 \rightarrow CaCO_3 + H_2O}$; węglan wapnia spaja ziarna piasku.'
+
+  - id: chem-zast-029
+    type: flashcard
+    cke: XI.3
+    info: chem-zast-026
+    difficulty: 1
+    front: Wapno palone i wapno gaszone, wzory
+    back: 'Wapno palone: $\mathrm{CaO}$ (z prażenia wapienia). Wapno gaszone: $\mathrm{Ca(OH)_2}$ (z reakcji CaO z wodą).'
+
+  - id: chem-zast-030
+    type: card
+    cke: XI.4
+    difficulty: 2
+    title: Twardość wody
+    body: |-
+      **Twardość wody** powodują rozpuszczone sole **wapnia** i **magnezu** (jony $\mathrm{Ca^{2+}}$, $\mathrm{Mg^{2+}}$).
+
+      - **twardość przemijająca (węglanowa)**: pochodzi od wodorowęglanów $\mathrm{Ca(HCO_3)_2}$ i $\mathrm{Mg(HCO_3)_2}$; można ją usunąć przez gotowanie,
+      - **twardość stała (niewęglanowa)**: pochodzi głównie od siarczanów(VI) i chlorków wapnia i magnezu; gotowanie jej nie usuwa.
+
+      Wodorowęglan wapnia powstaje, gdy woda zawierająca $\mathrm{CO_2}$ rozpuszcza wapienie: $\mathrm{CaCO_3 + H_2O + CO_2 \rightarrow Ca(HCO_3)_2}$. Twarda woda wymaga więcej mydła i tworzy kamień kotłowy.
+
+  - id: chem-zast-031
+    type: mcq
+    cke: XI.4
+    info: chem-zast-030
+    difficulty: 2
+    question: Obecność której soli w wodzie powoduje twardość przemijającą?
+    options:
+      - '$\mathrm{Ca(HCO_3)_2}$'
+      - '$\mathrm{CaSO_4}$'
+      - '$\mathrm{MgCl_2}$'
+      - '$\mathrm{NaHCO_3}$'
+    answer: 0
+    explanation: Twardość przemijającą powodują wodorowęglany wapnia i magnezu. Siarczany(VI) i chlorki wapnia i magnezu dają twardość stałą, a sole sodu nie powodują twardości.
+
+  - id: chem-zast-032
+    type: tf
+    cke: XI.4
+    info: chem-zast-030
+    difficulty: 2
+    statement: Twardość stałą wody, wywołaną m.in. siarczanem(VI) wapnia, usuwa się przez gotowanie.
+    answer: false
+    explanation: Gotowanie usuwa tylko twardość przemijającą (wodorowęglany). Siarczany(VI) i chlorki wapnia i magnezu pozostają w wodzie po przegotowaniu.
+
+  - id: chem-zast-033
+    type: card
+    cke: XI.4
+    difficulty: 2
+    title: Usuwanie twardości przemijającej
+    body: |-
+      Usunięcie twardości polega na **wytrąceniu jonów $\mathrm{Ca^{2+}}$** (i $\mathrm{Mg^{2+}}$) w postaci trudno rozpuszczalnych związków, np. węglanu wapnia.
+
+      **Gotowanie**: wodorowęglan rozkłada się, a $\mathrm{CO_2}$ ulatnia się z wrzącej wody:
+      $$\mathrm{Ca(HCO_3)_2 \rightarrow CaCO_3 + H_2O + CO_2}$$
+      $$\mathrm{Ca^{2+} + 2HCO_3^- \rightarrow CaCO_3 + H_2O + CO_2}$$
+      Wytrącony $\mathrm{CaCO_3}$ to główny składnik kamienia kotłowego.
+
+      **Dodanie wodorotlenku wapnia**: jony $\mathrm{OH^-}$ przeprowadzają jony $\mathrm{HCO_3^-}$ w jony węglanowe:
+      $$\mathrm{Ca(HCO_3)_2 + Ca(OH)_2 \rightarrow 2CaCO_3 + 2H_2O}$$
+
+  - id: chem-zast-034
+    type: mcq
+    cke: XI.4
+    info: chem-zast-033
+    difficulty: 2
+    question: Które równanie opisuje usuwanie twardości przemijającej wody przez gotowanie?
+    options:
+      - '$\mathrm{Ca(HCO_3)_2 \rightarrow CaCO_3 + H_2O + CO_2}$'
+      - '$\mathrm{CaCO_3 + H_2O + CO_2 \rightarrow Ca(HCO_3)_2}$'
+      - '$\mathrm{CaCO_3 \rightarrow CaO + CO_2}$'
+      - '$\mathrm{Ca(HCO_3)_2 + Ca(OH)_2 \rightarrow 2CaCO_3 + 2H_2O}$'
+    answer: 0
+    explanation: Podczas gotowania wodorowęglan wapnia rozkłada się, a nierozpuszczalny $\mathrm{CaCO_3}$ się wytrąca. Reakcja odwrotna opisuje powstawanie twardości, rozkład $\mathrm{CaCO_3}$ do CaO wymaga prażenia, a reakcja z wodorotlenkiem wapnia to inny sposób usuwania twardości przemijającej (bez gotowania).
+
+  - id: chem-zast-035
+    type: tf
+    cke: XI.4
+    info: chem-zast-033
+    difficulty: 3
+    statement: 'Twardość przemijającą można usunąć, dodając do wody wodorotlenek wapnia, choć wprowadza się w ten sposób dodatkowe jony $\mathrm{Ca^{2+}}$.'
+    answer: true
+    explanation: 'Jony $\mathrm{OH^-}$ przeprowadzają $\mathrm{HCO_3^-}$ w $\mathrm{CO_3^{2-}}$, które wytrącają jako $\mathrm{CaCO_3}$ zarówno wapń obecny w wodzie, jak i wprowadzony: $\mathrm{Ca(HCO_3)_2 + Ca(OH)_2 \rightarrow 2CaCO_3 + 2H_2O}$.'
+
+  - id: chem-zast-036
+    type: cloze
+    cke: XI.4
+    info: chem-zast-033
+    difficulty: 1
+    text: 'Podczas gotowania twardej wody wodorowęglan wapnia rozkłada się, a wytrącony węglan wapnia tworzy kamień [[kotłowy]].'
+
+  - id: chem-zast-037
+    type: card
+    cke: XI.5
+    difficulty: 1
+    title: Hydraty i sole bezwodne
+    body: |-
+      **Hydrat** to związek krystaliczny zawierający w sieci krystalicznej cząsteczki wody (**wodę krystalizacyjną**) w stałym stosunku molowym do soli, np. $\mathrm{CuSO_4\cdot 5H_2O}$.
+
+      Hydraty różnią się od soli bezwodnych właściwościami, np. barwą: $\mathrm{CuSO_4\cdot 5H_2O}$ jest niebieski, a bezwodny $\mathrm{CuSO_4}$ biały. Podczas ogrzewania hydrat traci wodę (na chłodniejszych ściankach probówki skrapla się para wodna), a sól bezwodna, zwilżona wodą, z powrotem tworzy hydrat.
+
+  - id: chem-zast-038
+    type: mcq
+    cke: XI.5
+    info: chem-zast-037
+    difficulty: 2
+    question: Co zaobserwujemy podczas ogrzewania niebieskich kryształów $\mathrm{CuSO_4\cdot 5H_2O}$ w probówce?
+    options:
+      - Kryształy bieleją, a na chłodniejszych ściankach probówki skrapla się woda
+      - Kryształy czernieją i wydziela się bezbarwny gaz
+      - Kryształy topią się w niebieską ciecz bez zmiany barwy
+      - Kryształy zmieniają barwę na fioletową
+    answer: 0
+    explanation: Hydrat traci wodę krystalizacyjną; powstaje biały bezwodny $\mathrm{CuSO_4}$, a uwolniona para wodna skrapla się w chłodniejszej części probówki.
+
+  - id: chem-zast-039
+    type: tf
+    cke: XI.5
+    info: chem-zast-037
+    difficulty: 1
+    statement: Woda krystalizacyjna występuje w hydracie w stałym stosunku molowym do soli.
+    answer: true
+    explanation: Skład hydratu jest stały, np. w $\mathrm{CuSO_4\cdot 5H_2O}$ na 1 mol siarczanu(VI) miedzi(II) przypada 5 moli wody.
+
+  - id: chem-zast-040
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Gips, gips palony, anhydryt
+    body: |-
+      - **gips**: $\mathrm{CaSO_4\cdot 2H_2O}$ (dwuwodny siarczan(VI) wapnia),
+      - **gips palony** (półwodny): $\mathrm{(CaSO_4)_2\cdot H_2O}$, na 2 mole $\mathrm{CaSO_4}$ przypada 1 mol wody,
+      - **anhydryt**: bezwodny $\mathrm{CaSO_4}$.
+
+      Ogrzewanie gipsu w umiarkowanej temperaturze (nieco powyżej 100 °C, np. ok. 120 °C) daje gips palony:
+      $$\mathrm{2CaSO_4\cdot 2H_2O \rightarrow (CaSO_4)_2\cdot H_2O + 3H_2O}$$
+      W wyższej temperaturze (powyżej ok. 180 °C) gips traci całą wodę i powstaje bezwodny $\mathrm{CaSO_4}$.
+
+  - id: chem-zast-041
+    type: pairs
+    cke: XI.5
+    info: chem-zast-040
+    difficulty: 1
+    prompt: Dopasuj nazwę do wzoru.
+    pairs:
+      - ['gips', '$\mathrm{CaSO_4\cdot 2H_2O}$']
+      - ['gips palony', '$\mathrm{(CaSO_4)_2\cdot H_2O}$']
+      - ['anhydryt', '$\mathrm{CaSO_4}$']
+
+  - id: chem-zast-042
+    type: tf
+    cke: XI.5
+    info: chem-zast-040
+    difficulty: 2
+    statement: Wzór gipsu palonego to $\mathrm{CaSO_4\cdot H_2O}$, czyli na 1 mol siarczanu(VI) wapnia przypada w nim 1 mol wody.
+    answer: false
+    explanation: Gips palony to $\mathrm{(CaSO_4)_2\cdot H_2O}$, na 2 mole $\mathrm{CaSO_4}$ przypada 1 mol wody (dlatego nazywa się go półwodnym).
+
+  - id: chem-zast-043
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Twardnienie zaprawy gipsowej
+    body: |-
+      Gips palony zmieszany z wodą tworzy zaprawę, która szybko **twardnieje**: gips półwodny przyłącza wodę i krystalizuje jako gips dwuwodny:
+      $$\mathrm{(CaSO_4)_2\cdot H_2O + 3H_2O \rightarrow 2CaSO_4\cdot 2H_2O}$$
+      Reakcja jest egzotermiczna, a twardniejąca masa nieznacznie **zwiększa objętość**, więc dokładnie wypełnia formę. Dlatego gips palony stosuje się do odlewów, sztukaterii i opatrunków unieruchamiających.
+
+  - id: chem-zast-044
+    type: mcq
+    cke: XI.5
+    info: chem-zast-043
+    difficulty: 2
+    question: Które równanie opisuje twardnienie zaprawy gipsowej?
+    options:
+      - '$\mathrm{(CaSO_4)_2\cdot H_2O + 3H_2O \rightarrow 2CaSO_4\cdot 2H_2O}$'
+      - '$\mathrm{2CaSO_4\cdot 2H_2O \rightarrow (CaSO_4)_2\cdot H_2O + 3H_2O}$'
+      - '$\mathrm{Ca(OH)_2 + CO_2 \rightarrow CaCO_3 + H_2O}$'
+      - '$\mathrm{CaSO_4 + H_2O \rightarrow CaSO_4\cdot H_2O}$'
+    answer: 0
+    explanation: Gips palony przyłącza wodę i przechodzi w gips dwuwodny. Drugie równanie opisuje otrzymywanie gipsu palonego, a trzecie twardnienie zaprawy wapiennej.
+
+  - id: chem-zast-045
+    type: tf
+    cke: XI.5
+    info: chem-zast-043
+    difficulty: 2
+    statement: Twardniejąca zaprawa gipsowa nieznacznie zwiększa objętość, dzięki czemu dokładnie wypełnia formę.
+    answer: true
+    explanation: To dlatego gips palony nadaje się do odlewów i sztukaterii.
+
+  - id: chem-zast-046
+    type: card
+    cke: XI.5
+    difficulty: 1
+    title: Skały gipsowe i ich zastosowania
+    body: |-
+      Gips $\mathrm{CaSO_4\cdot 2H_2O}$ jest minerałem bardzo **miękkim** (twardość 2 w skali Mohsa, można go zarysować paznokciem) i słabo rozpuszczalnym w wodzie. Drobnoziarnista, biała odmiana gipsu to **alabaster** (materiał rzeźbiarski). W Polsce skały gipsowe występują m.in. w Niecce Nidziańskiej.
+
+      Zastosowania: produkcja gipsu palonego (tynki, płyty gipsowo-kartonowe, sztukateria, formy, opatrunki), dodatek do cementu regulujący czas jego wiązania.
+
+  - id: chem-zast-047
+    type: tf
+    cke: XI.5
+    info: chem-zast-046
+    difficulty: 1
+    statement: Gips jest minerałem twardszym od kwarcu.
+    answer: false
+    explanation: Gips ma twardość 2 w skali Mohsa i można go zarysować paznokciem; kwarc ma twardość 7.
+
+  - id: chem-zast-048
+    type: mcq
+    cke: XI.5
+    info: chem-zast-046
+    difficulty: 1
+    question: Jak nazywa się drobnoziarnista, biała odmiana gipsu używana w rzeźbiarstwie?
+    options:
+      - Alabaster
+      - Marmur
+      - Anhydryt
+      - Kreda
+    answer: 0
+    explanation: Alabaster to odmiana gipsu. Marmur i kreda to skały wapienne ($\mathrm{CaCO_3}$), a anhydryt to bezwodny $\mathrm{CaSO_4}$.
+
+  - id: chem-zast-049
+    type: card
+    cke: XI.6
+    difficulty: 1
+    title: Nawozy naturalne i sztuczne
+    body: |-
+      **Nawozy naturalne** to odchody zwierząt gospodarskich: obornik, gnojówka, gnojowica. Zawierają materię organiczną i różne pierwiastki potrzebne roślinom.
+
+      **Nawozy sztuczne (mineralne)** produkuje się przemysłowo; mają określony skład i dostarczają głównie **azotu (N), fosforu (P) i potasu (K)**, a także wapnia czy magnezu.
+
+      Dzielimy je na **jednoskładnikowe** (dostarczają jednego głównego pierwiastka) i **wieloskładnikowe** (kilku, np. nawozy NPK).
+
+  - id: chem-zast-050
+    type: mcq
+    cke: XI.6
+    info: chem-zast-049
+    difficulty: 1
+    question: Który nawóz jest nawozem naturalnym?
+    options:
+      - Obornik
+      - Saletra amonowa
+      - Superfosfat
+      - Sól potasowa
+    answer: 0
+    explanation: Obornik pochodzi z gospodarstwa (odchody zwierząt ze ściółką). Saletra amonowa, superfosfat i sól potasowa to nawozy sztuczne produkowane przemysłowo.
+
+  - id: chem-zast-051
+    type: card
+    cke: XI.6
+    difficulty: 2
+    title: Klasyfikacja nawozów sztucznych według pierwiastków
+    body: |-
+      - **azotowe**: saletra amonowa $\mathrm{NH_4NO_3}$, mocznik $\mathrm{CO(NH_2)_2}$, siarczan(VI) amonu $\mathrm{(NH_4)_2SO_4}$, saletra sodowa $\mathrm{NaNO_3}$,
+      - **fosforowe**: superfosfat (mieszanina $\mathrm{Ca(H_2PO_4)_2}$ i $\mathrm{CaSO_4}$),
+      - **potasowe**: sól potasowa $\mathrm{KCl}$,
+      - **wapniowe**: wapno nawozowe $\mathrm{CaO}$, mielony wapień $\mathrm{CaCO_3}$,
+      - **wieloskładnikowe**: saletra potasowa $\mathrm{KNO_3}$ (N i K), diwodorofosforan(V) amonu $\mathrm{NH_4H_2PO_4}$ (N i P), nawozy NPK.
+
+  - id: chem-zast-052
+    type: pairs
+    cke: XI.6
+    info: chem-zast-051
+    difficulty: 2
+    prompt: Dopasuj nawóz do grupy nawozów.
+    pairs:
+      - ['mocznik', 'azotowy']
+      - ['superfosfat', 'fosforowy']
+      - ['chlorek potasu', 'potasowy']
+      - ['saletra potasowa', 'wieloskładnikowy (N i K)']
+
+  - id: chem-zast-053
+    type: tf
+    cke: XI.6
+    info: chem-zast-051
+    difficulty: 2
+    statement: Saletra amonowa $\mathrm{NH_4NO_3}$ jest nawozem wieloskładnikowym, bo zawiera azot w dwóch jonach.
+    answer: false
+    explanation: Saletra amonowa dostarcza tylko jednego pierwiastka nawozowego, azotu (w jonach $\mathrm{NH_4^+}$ i $\mathrm{NO_3^-}$), więc jest nawozem jednoskładnikowym azotowym.
+
+  - id: chem-zast-054
+    type: mcq
+    cke: XI.6
+    info: chem-zast-051
+    difficulty: 2
+    question: Który nawóz dostarcza roślinom zarówno azotu, jak i fosforu?
+    options:
+      - '$\mathrm{NH_4H_2PO_4}$'
+      - '$\mathrm{KNO_3}$'
+      - '$\mathrm{(NH_4)_2SO_4}$'
+      - '$\mathrm{Ca(H_2PO_4)_2}$'
+    answer: 0
+    explanation: Diwodorofosforan(V) amonu zawiera azot (w jonie amonowym) i fosfor. $\mathrm{KNO_3}$ dostarcza azotu i potasu, siarczan(VI) amonu azotu, a $\mathrm{Ca(H_2PO_4)_2}$ fosforu (i wapnia), lecz nie azotu.

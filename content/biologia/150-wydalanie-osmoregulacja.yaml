@@ -1,0 +1,1300 @@
+# Biologia (rozszerzona), Wydalanie i osmoregulacja: osmoregulacja w różnych środowiskach, istota wydalania,
+# azotowe produkty przemiany materii a środowisko, układy wydalnicze zwierząt, układ moczowy człowieka,
+# tworzenie moczu i jego regulacja hormonalna, badanie ogólne moczu, dializa.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-wydalanie
+subject: biologia
+title: Wydalanie i osmoregulacja
+cke: 'XI. Funkcjonowanie zwierząt: 2.4) Wydalanie i osmoregulacja'
+order: 150
+items:
+  - id: bio-wyd-001
+    type: card
+    cke: XI.2.4.a
+    difficulty: 1
+    title: Dlaczego zwierzęta muszą regulować gospodarkę wodno-solną
+    body: |-
+      Od stężenia płynów ustrojowych zależy, czy woda osmotycznie wnika do komórek, czy z nich ucieka, a więc objętość komórek i działanie enzymów. Środowisko stale zaburza ten stan:
+      - w **wodzie słodkiej** (hipotonicznej względem płynów ciała) woda napływa do organizmu, a jony z niego uciekają,
+      - w **morzu** płyny większości kręgowców (np. ryb kostnoszkieletowych) są hipotoniczne względem wody morskiej, więc woda ucieka z organizmu,
+      - na **lądzie** woda jest tracona przez parowanie i z wydalinami.
+
+      **Osmoregulacja** to aktywne utrzymywanie stałego stężenia płynów ustrojowych mimo tych zmian.
+
+  - id: bio-wyd-002
+    type: card
+    cke: XI.2.4.a
+    difficulty: 2
+    title: Osmokonformiści i osmoregulatorzy
+    body: |-
+      **Osmokonformiści** mają płyny ustrojowe izoosmotyczne z otaczającą wodą i ich stężenie zmienia się razem ze stężeniem otoczenia. Należy do nich większość morskich bezkręgowców.
+
+      **Osmoregulatorzy** utrzymują stężenie płynów ustrojowych niezależne od otoczenia, kosztem energii zużywanej m.in. na aktywny transport jonów. Należą do nich np. ryby kostnoszkieletowe, zarówno słodkowodne, jak i morskie.
+
+  - id: bio-wyd-003
+    type: card
+    cke: XI.2.4.a
+    difficulty: 2
+    title: Osmoregulacja ryb słodkowodnych
+    body: |-
+      Płyny ciała ryby słodkowodnej są **hipertoniczne** względem otaczającej wody. Woda stale wnika osmotycznie (głównie przez skrzela), a jony uciekają do otoczenia.
+
+      Ryba słodkowodna:
+      - prawie **nie pije** wody,
+      - wydala **dużo bardzo rozcieńczonego moczu**,
+      - **aktywnie pobiera jony** z wody przez skrzela (część jonów uzyskuje też z pokarmu).
+
+  - id: bio-wyd-004
+    type: card
+    cke: XI.2.4.a
+    difficulty: 2
+    title: Osmoregulacja ryb morskich
+    body: |-
+      Płyny ciała morskiej ryby **kostnoszkieletowej** są **hipotoniczne** względem wody morskiej, więc ryba traci wodę. Dlatego **pije wodę morską**, nadmiar soli **aktywnie usuwa przez skrzela** (i z moczem), a moczu wydala mało.
+
+      Ryby **chrzęstnoszkieletowe** (np. rekiny) zatrzymują w płynach ustrojowych dużo **mocznika** (oraz związek chroniący białka przed jego działaniem, TMAO). Dzięki temu ich płyny są mniej więcej izoosmotyczne z wodą morską i nie tracą wody osmotycznie. Nadmiar soli usuwa **gruczoł odbytniczy** (rektalny).
+
+  - id: bio-wyd-005
+    type: card
+    cke: XI.2.4.a
+    difficulty: 2
+    title: Zwierzęta lądowe i gruczoły solne
+    body: |-
+      Zwierzęta **lądowe** ograniczają utratę wody: mają mało przepuszczalne pokrycie ciała (zrogowaciały naskórek, oskórek stawonogów), wydalają zagęszczony mocz albo kwas moczowy, wodę uzupełniają piciem, pokarmem i wodą metaboliczną (z oddychania komórkowego).
+
+      Ptaki morskie, żółwie morskie i legwany morskie mają **gruczoły solne** w obrębie głowy (w okolicy oczu lub nozdrzy). Wydzielają one stężony roztwór soli, dzięki czemu zwierzęta te mogą pić wodę morską.
+
+  - id: bio-wyd-006
+    type: card
+    cke: XI.2.4.b
+    difficulty: 1
+    title: Istota wydalania
+    body: |-
+      **Wydalanie** to usuwanie z organizmu zbędnych lub szkodliwych **końcowych produktów przemiany materii** (np. mocznika, dwutlenku węgla) oraz nadmiaru wody i jonów. Wydalanie współtworzy więc homeostazę.
+
+      Wydalaniem **nie jest** usuwanie kału (defekacja): kał to głównie **niestrawione resztki pokarmu**, które nie weszły do środowiska wewnętrznego organizmu. Wyjątek stanowią barwniki żółciowe: powstają w organizmie z rozkładu hemu, trafiają z żółcią do jelita i są wydalane z kałem.
+
+  - id: bio-wyd-007
+    type: card
+    cke: XI.2.4.b
+    difficulty: 1
+    title: Co i jak wydala człowiek
+    body: |-
+      - **nerki** (mocz): woda, **mocznik**, **kwas moczowy**, **kreatynina**, nadmiar jonów (np. $\mathrm{Na^+}$, $\mathrm{K^+}$, $\mathrm{Cl^-}$, $\mathrm{H^+}$),
+      - **płuca**: **dwutlenek węgla** i para wodna,
+      - **skóra** (pot): woda, sole mineralne (głównie NaCl), niewielkie ilości mocznika,
+      - **wątroba** (z żółcią do jelita): barwniki żółciowe, np. bilirubina.
+
+      Mocznik powstaje z amoniaku uwalnianego przy rozkładzie aminokwasów, kwas moczowy z rozkładu zasad purynowych (z kwasów nukleinowych), kreatynina z kreatyny i fosfokreatyny mięśni.
+
+  - id: bio-wyd-008
+    type: card
+    cke: XI.2.4.c
+    difficulty: 1
+    title: Amoniak
+    body: |-
+      Przy rozkładzie aminokwasów powstaje **amoniak**. Jest bardzo **toksyczny** i dobrze rozpuszczalny w wodzie, więc do jego wydalenia potrzeba **dużo wody**, która go rozcieńcza. Jego wydalanie nie wymaga za to energii na przekształcenia.
+
+      Amoniak wydalają głównie **zwierzęta wodne**: większość ryb kostnoszkieletowych i wiele wodnych bezkręgowców (np. parzydełkowce, płazińce, skorupiaki). Wydalają go przez całą powierzchnię ciała albo przez skrzela do otaczającej wody.
+
+  - id: bio-wyd-009
+    type: card
+    cke: XI.2.4.c
+    difficulty: 1
+    title: Mocznik
+    body: |-
+      **Mocznik** jest znacznie mniej toksyczny niż amoniak, więc może być gromadzony w organizmie i wydalany w bardziej zagęszczonym moczu: jego wydalenie wymaga **mniej wody** niż wydalenie amoniaku.
+
+      Powstaje z amoniaku i $\mathrm{CO_2}$ w **wątrobie**, w **cyklu mocznikowym** (ornitynowym), co kosztuje energię (ATP).
+
+      Mocznik wydalają m.in. **ssaki** (w tym człowiek), większość **dorosłych płazów lądowych** i **ryby chrzęstnoszkieletowe**.
+
+  - id: bio-wyd-010
+    type: card
+    cke: XI.2.4.c
+    difficulty: 2
+    title: Kwas moczowy
+    body: |-
+      **Kwas moczowy** jest najmniej toksyczny i prawie **nierozpuszczalny w wodzie**. Wydalany jest jako biała papka (pasta) z **minimalną utratą wody**, ale jego wytworzenie kosztuje najwięcej energii.
+
+      Wydalają go zwierzęta oszczędzające wodę: **owady**, **ślimaki lądowe**, większość **gadów** i **ptaki**.
+
+      Ma to też znaczenie dla zarodka w **jaju ptaków** (z twardą skorupką): odpady nie mogą wydostać się na zewnątrz, a nierozpuszczalny kwas moczowy gromadzi się w omoczni, nie zatruwając zarodka.
+
+  - id: bio-wyd-011
+    type: card
+    cke: XI.2.4.c
+    difficulty: 2
+    title: Zmiana wydalanego związku u płazów
+    body: |-
+      Produkt wydalania zależy od środowiska, w którym żyje dane stadium rozwojowe. **Kijanki** żab, żyjące w wodzie, wydalają azot głównie w postaci **amoniaku**. Po przeobrażeniu większość dorosłych żab, prowadzących **lądowy** tryb życia, wydala głównie **mocznik**, mniej toksyczny i wymagający mniej wody.
+
+      Żaby żyjące stale w wodzie wydalają głównie amoniak także jako osobniki dorosłe.
+
+  - id: bio-wyd-012
+    type: card
+    cke: XI.2.4.d
+    difficulty: 1
+    title: Zwierzęta bez układu wydalniczego
+    body: |-
+      Gąbki i parzydełkowce nie mają wyspecjalizowanego układu wydalniczego. Mają ciało zbudowane z cienkich warstw komórek, z których każda styka się z wodą: zewnętrzną albo wypełniającą jamę gastralną lub kanały. Amoniak usuwają przez **dyfuzję** całą powierzchnią komórek bezpośrednio do otaczającej wody.
+
+  - id: bio-wyd-013
+    type: card
+    cke: XI.2.4.d
+    difficulty: 2
+    title: Protonefrydia płazińców
+    body: |-
+      **Protonefrydia** to system rozgałęzionych kanalików, które wewnątrz ciała są **zakończone ślepo** komórkami **płomykowymi**. Pęczek rzęsek w komórce płomykowej faluje jak płomień i przesuwa płyn wzdłuż kanalików, a ten wypływa na zewnątrz przez **otwory wydalnicze** na powierzchni ciała. W kanalikach odzyskiwane są potrzebne substancje.
+
+      Występują m.in. u **płazińców** (np. wypławek). U płazińców słodkowodnych ważną funkcją protonefrydiów jest usuwanie nadmiaru wody (osmoregulacja).
+
+  - id: bio-wyd-014
+    type: card
+    cke: XI.2.4.d
+    difficulty: 2
+    title: Metanefrydia pierścienic
+    body: |-
+      **Metanefrydia** występują m.in. u **pierścienic** (np. dżdżownicy), po jednej parze w każdym segmencie ciała. Każde zaczyna się **orzęsionym lejkiem** (nefrostomem) **otwartym do jamy ciała**. Rzęski wciągają płyn z jamy ciała do kanalika, który jest oplatany naczyniami krwionośnymi: tu odzyskiwane są potrzebne substancje. Pozostałość wypływa na zewnątrz przez **otwór wydalniczy** w ścianie ciała.
+
+      Różnica: protonefrydia są od wewnątrz zamknięte, metanefrydia otwarte.
+
+  - id: bio-wyd-015
+    type: card
+    cke: XI.2.4.d
+    difficulty: 2
+    title: Cewki Malpighiego owadów
+    body: |-
+      **Cewki Malpighiego** to ślepo zakończone cewki zanurzone w **hemolimfie**. Uchodzą do przewodu pokarmowego na **granicy jelita środkowego i tylnego**. Występują u owadów oraz m.in. u wijów i pajęczaków.
+
+      Ich komórki **aktywnie transportują jony** z hemolimfy do światła cewki, woda wnika za nimi osmotycznie, do cewek przechodzi też kwas moczowy (nie jest to filtracja pod ciśnieniem). W **jelicie tylnym** większość wody i jonów wraca do hemolimfy, a **kwas moczowy** jest usuwany razem z kałem jako prawie suche grudki.
+
+  - id: bio-wyd-016
+    type: card
+    cke: XI.2.4.d
+    difficulty: 2
+    title: Nerki kręgowców
+    body: |-
+      Przegląd narządów wydalniczych: płazińce mają **protonefrydia**, pierścienice **metanefrydia**, owady **cewki Malpighiego**, a kręgowce **nerki**.
+
+      Nerki kręgowców są parzyste i zbudowane z wielu **nefronów**. Mocz powstaje w nich w trzech procesach: **filtracji** krwi pod ciśnieniem, **resorpcji zwrotnej** potrzebnych substancji i **sekrecji** substancji zbędnych do kanalików.
+
+      U ssaków zdolność zagęszczania moczu zależy od długości **pętli nefronu** (Henlego): zwierzęta pustynne (np. pustynne gryzonie, takie jak szczuroskoczki) mają długie pętle i wytwarzają mocz znacznie bardziej stężony niż człowiek.
+
+  - id: bio-wyd-017
+    type: card
+    cke: XI.2.4.e
+    difficulty: 1
+    title: Narządy układu moczowego człowieka
+    body: |-
+      - **nerki**: wytwarzają mocz,
+      - **moczowody**: transportują mocz do pęcherza dzięki **perystaltycznym** skurczom mięśni gładkich swojej ściany,
+      - **pęcherz moczowy**: magazynuje mocz; ma ścianę z mięśni gładkich i wyściółkę z **nabłonka przejściowego**, który się rozciąga, gdy pęcherz się wypełnia,
+      - **cewka moczowa**: wyprowadza mocz na zewnątrz; jej **zwieracz zewnętrzny** zbudowany jest z mięśni szkieletowych, więc oddawanie moczu można kontrolować świadomie.
+
+      Cewka moczowa kobiety jest znacznie krótsza niż mężczyzny, dlatego bakterie łatwiej docierają do pęcherza.
+
+  - id: bio-wyd-018
+    type: card
+    cke: XI.2.4.e
+    difficulty: 1
+    title: Budowa nerki
+    body: |-
+      Nerki leżą przy tylnej ścianie jamy brzusznej, po obu stronach kręgosłupa, w okolicy lędźwiowej. Na przekroju nerki widać:
+      - **korę** (zewnętrzną): leżą w niej ciałka nerkowe i kanaliki kręte,
+      - **rdzeń**: tworzą go **piramidy nerkowe**, w których biegną pętle nefronów i kanaliki zbiorcze,
+      - **miedniczkę nerkową**: zbiera mocz z kielichów nerkowych i przechodzi w moczowód.
+
+      We **wnęce nerki** wchodzi tętnica nerkowa, a wychodzą żyła nerkowa i moczowód.
+
+  - id: bio-wyd-019
+    type: card
+    cke: XI.2.4.e
+    difficulty: 2
+    title: Budowa nefronu
+    body: |-
+      **Nefron** to podstawowa jednostka czynnościowa nerki (w każdej nerce ok. 1 mln). Składa się z:
+      - **ciałka nerkowego**: kłębuszka naczyń włosowatych otoczonego dwuwarstwową **torebką kłębuszka** (Bowmana),
+      - **kanalika krętego I rzędu** (bliższego),
+      - **pętli nefronu** (Henlego) z ramieniem zstępującym i wstępującym,
+      - **kanalika krętego II rzędu** (dalszego), który uchodzi do **kanalika zbiorczego**, wspólnego dla wielu nefronów.
+
+  - id: bio-wyd-020
+    type: card
+    cke: XI.2.4.e
+    difficulty: 2
+    title: Naczynia krwionośne nefronu
+    body: |-
+      Krew dopływa do kłębuszka **tętniczką doprowadzającą** i odpływa **tętniczką odprowadzającą**. Tętniczka doprowadzająca ma większą średnicę niż odprowadzająca, dlatego w kłębuszku utrzymuje się **wysokie ciśnienie krwi**, które napędza filtrację.
+
+      Tętniczka odprowadzająca rozgałęzia się następnie w **sieć naczyń włosowatych oplatających kanaliki** nefronu. Do tych naczyń wracają substancje odzyskiwane w resorpcji zwrotnej i z nich pochodzą substancje wydzielane do kanalików.
+
+  - id: bio-wyd-021
+    type: card
+    cke: XI.2.4.e
+    difficulty: 2
+    title: Funkcje nerek poza wytwarzaniem moczu
+    body: |-
+      Nerki nie tylko usuwają zbędne produkty przemiany materii. Regulują też:
+      - objętość płynów ustrojowych i stężenie jonów (osmoregulacja),
+      - **pH krwi** (wydzielają $\mathrm{H^+}$ do moczu, odzyskują jony wodorowęglanowe),
+      - **ciśnienie krwi** (wydzielają reninę).
+
+      Mają też funkcje hormonalne: wytwarzają **erytropoetynę** (pobudza wytwarzanie krwinek czerwonych) i przekształcają witaminę D w jej **aktywną postać**.
+
+  - id: bio-wyd-022
+    type: card
+    cke: XI.2.4.f
+    difficulty: 1
+    title: Filtracja kłębuszkowa
+    body: |-
+      Wysokie ciśnienie krwi w kłębuszku przepycha przez ściany naczyń i torebki kłębuszka wodę i drobne cząsteczki: glukozę, aminokwasy, witaminy, jony, mocznik. Powstaje **mocz pierwotny** (przesącz kłębuszkowy), ok. 150–180 l na dobę.
+
+      **Białka osocza** (duże cząsteczki) i **komórki krwi** nie przechodzą przez barierę filtracyjną i zostają we krwi. Mocz pierwotny ma więc skład zbliżony do osocza pozbawionego białek.
+
+      Filtracja jest procesem biernym: napędza ją ciśnienie krwi, a nie ATP zużywane przez komórki nefronu.
+
+  - id: bio-wyd-023
+    type: card
+    cke: XI.2.4.f
+    difficulty: 2
+    title: Resorpcja zwrotna
+    body: |-
+      **Resorpcja zwrotna** to odzyskiwanie z kanalików do krwi potrzebnych substancji. Wraca ok. **99%** przesączu, więc z ok. 150–180 l moczu pierwotnego powstaje ok. 1,5 l **moczu ostatecznego** na dobę.
+
+      Najwięcej odzyskuje **kanalik kręty I rzędu**: prawie całą glukozę, aminokwasy i witaminy oraz ok. 2/3 wody i jonów sodu. Jony sodu są transportowane **aktywnie** (kosztem ATP), a woda podąża za nimi **osmotycznie**. Ściany tego kanalika mają liczne mikrokosmki i mitochondria.
+
+  - id: bio-wyd-024
+    type: card
+    cke: XI.2.4.f
+    difficulty: 3
+    title: Pętla nefronu i zagęszczanie moczu
+    body: |-
+      - **ramię zstępujące** pętli jest przepuszczalne dla wody, a słabo dla jonów: woda odpływa z niego do otoczenia,
+      - **ramię wstępujące** jest nieprzepuszczalne dla wody, ale **usuwa jony** $\mathrm{Na^+}$ i $\mathrm{Cl^-}$ do otaczającej tkanki (w jego grubym odcinku **aktywnie**).
+
+      Dzięki temu w **rdzeniu nerki** panuje wysokie stężenie substancji rozpuszczonych, rosnące w głąb rdzenia. Kanaliki zbiorcze biegną przez rdzeń, więc gdy ich ściana jest przepuszczalna dla wody, woda odpływa z nich osmotycznie i mocz się zagęszcza.
+
+  - id: bio-wyd-025
+    type: card
+    cke: XI.2.4.f
+    difficulty: 2
+    title: Sekrecja kanalikowa
+    body: |-
+      **Sekrecja (wydzielanie) kanalikowa** to aktywne przenoszenie substancji z krwi naczyń oplatających kanaliki do światła kanalików. Wydzielane są m.in.:
+      - jony **$\mathrm{H^+}$** (regulacja pH krwi) i **$\mathrm{K^+}$**,
+      - **kreatynina**,
+      - leki i niektóre toksyny.
+
+      Zachodzi głównie w kanalikach krętych. Dzięki niej usuwane są także substancje, które w kłębuszku przefiltrowały się w niewielkim stopniu.
+
+  - id: bio-wyd-026
+    type: card
+    cke: XI.2.4.f
+    difficulty: 2
+    title: Wazopresyna (ADH) a ilość moczu
+    body: |-
+      **Wazopresyna** (hormon antydiuretyczny, ADH) jest wytwarzana w **podwzgórzu** i uwalniana z **tylnego płata przysadki**, gdy rośnie ciśnienie osmotyczne krwi (np. przy odwodnieniu) albo spada objętość krwi.
+
+      ADH zwiększa **przepuszczalność kanalików zbiorczych dla wody**: w błonie ich komórek pojawia się więcej kanałów wodnych (akwaporyn). Więcej wody wraca do krwi, moczu jest **mniej** i jest **bardziej zagęszczony**.
+
+      Alkohol etylowy hamuje wydzielanie ADH, dlatego zwiększa ilość oddawanego moczu.
+
+  - id: bio-wyd-027
+    type: card
+    cke: XI.2.4.f
+    difficulty: 2
+    title: Moczówka prosta
+    body: |-
+      Gdy przysadka uwalnia za mało ADH (np. po uszkodzeniu podwzgórza lub przysadki), kanaliki zbiorcze pozostają słabo przepuszczalne dla wody. Chory wydala **bardzo dużo rozcieńczonego moczu** i odczuwa silne **pragnienie**. Ta choroba to **moczówka prosta**.
+
+      W odróżnieniu od cukrzycy w moczu chorego nie ma glukozy.
+
+  - id: bio-wyd-028
+    type: card
+    cke: XI.2.4.f
+    difficulty: 2
+    title: Aldosteron i układ renina-angiotensyna
+    body: |-
+      **Aldosteron** jest wytwarzany w **korze nadnerczy**. Zwiększa **resorpcję jonów sodu** (i wydzielanie jonów potasu) w kanaliku krętym II rzędu i kanaliku zbiorczym. Za sodem osmotycznie podąża woda, więc rośnie objętość krwi i **ciśnienie krwi**.
+
+      Gdy ciśnienie krwi w nerkach spada, nerki wydzielają **reninę**. Uruchamia ona powstawanie **angiotensyny II**, która zwęża naczynia krwionośne i pobudza korę nadnerczy do wydzielania aldosteronu.
+
+  - id: bio-wyd-029
+    type: card
+    cke: XI.2.4.g
+    difficulty: 1
+    title: Badanie ogólne moczu
+    body: |-
+      Badanie ogólne moczu ocenia:
+      - **cechy fizyczne**: barwę (prawidłowo słomkowożółta), przejrzystość, ciężar właściwy,
+      - **cechy chemiczne**: pH (prawidłowo zwykle lekko kwaśne), obecność białka, glukozy, ciał ketonowych, bilirubiny, azotynów,
+      - **osad**: obecność krwinek, komórek nabłonka, wałeczków, kryształów, bakterii.
+
+      Do badania pobiera się zwykle pierwszy poranny mocz ze środkowego strumienia do czystego pojemnika.
+
+  - id: bio-wyd-030
+    type: card
+    cke: XI.2.4.g
+    difficulty: 2
+    title: Co mogą oznaczać nieprawidłowe wyniki badania moczu
+    body: |-
+      W prawidłowym moczu praktycznie **nie ma** glukozy, białka, ciał ketonowych ani bakterii.
+      - **glukoza**: najczęściej cukrzyca; stężenie glukozy we krwi przekracza wtedy możliwości jej resorpcji w nerkach,
+      - **białko**: najczęściej uszkodzenie kłębuszków nerkowych,
+      - **leukocyty, bakterie, azotyny**: zakażenie układu moczowego,
+      - **krwinki czerwone**: np. kamica, stan zapalny, nowotwór dróg moczowych,
+      - **ciała ketonowe**: niewyrównana cukrzyca lub głodzenie.
+
+  - id: bio-wyd-031
+    type: card
+    cke: XI.2.4.g
+    difficulty: 1
+    title: Znaczenie badania moczu w profilaktyce
+    body: |-
+      Badanie ogólne moczu jest **tanie, proste i nieinwazyjne**, dlatego wykonuje się je okresowo także u osób zdrowych.
+
+      Pozwala wykryć choroby nerek i dróg moczowych (oraz np. cukrzycę) **zanim pojawią się wyraźne objawy**. Wczesne wykrycie umożliwia leczenie, zanim dojdzie do trwałego uszkodzenia nerek. Nieprawidłowy wynik jest wskazaniem do dalszej diagnostyki, a nie gotowym rozpoznaniem.
+
+  - id: bio-wyd-032
+    type: card
+    cke: XI.2.4.h
+    difficulty: 2
+    title: Hemodializa
+    body: |-
+      Przy niewydolności nerek we krwi gromadzą się mocznik, kreatynina, jony potasu i woda. **Dializa** usuwa je sztucznie.
+
+      W **hemodializie** krew płynie przez **dializator** (sztuczną nerkę). Oddziela ją od **płynu dializacyjnego** **błona półprzepuszczalna**. Mocznik i kreatynina, których w płynie nie ma, **dyfundują** do niego zgodnie z gradientem stężeń. **Białka i krwinki** są za duże i zostają we krwi. Nadmiar wody usuwa się przez ultrafiltrację.
+
+      Zabieg trwa zwykle kilka godzin i powtarza się go ok. 3 razy w tygodniu.
+
+  - id: bio-wyd-033
+    type: card
+    cke: XI.2.4.h
+    difficulty: 2
+    title: Płyn dializacyjny
+    body: |-
+      Płyn dializacyjny używany w hemodializie zawiera potrzebne substancje (np. jony sodu, zwykle też glukozę) w **stężeniach zbliżonych do prawidłowego osocza**, ale **nie zawiera** mocznika ani kreatyniny.
+
+      Dzięki temu substancje zbędne dyfundują z krwi do płynu, a substancje potrzebne nie są z krwi wypłukiwane: po obu stronach błony ich stężenia są podobne, więc nie ma gradientu, który by je przemieszczał.
+
+  - id: bio-wyd-034
+    type: card
+    cke: XI.2.4.h
+    difficulty: 2
+    title: Dializa otrzewnowa i ograniczenia dializy
+    body: |-
+      W **dializie otrzewnowej** rolę błony półprzepuszczalnej pełni **otrzewna** chorego. Płyn dializacyjny wprowadza się przez cewnik do jamy otrzewnej, a po kilku godzinach wymienia na świeży (kilka razy na dobę). Chory może ją prowadzić w domu.
+
+      Dializa nie zastępuje **hormonalnych funkcji nerek** (wytwarzania erytropoetyny, aktywacji witaminy D), dlatego chorzy często muszą przyjmować te substancje jako leki. Pełną funkcję nerek może przywrócić tylko **przeszczep nerki**.
+
+  - id: bio-wyd-035
+    type: tf
+    cke: XI.2.4.a
+    info: bio-wyd-001
+    difficulty: 1
+    statement: Zwierzę słodkowodne stale traci wodę na drodze osmozy, ponieważ jego płyny ustrojowe są hipotoniczne względem otoczenia.
+    answer: false
+    explanation: Odwrotnie. Płyny zwierzęcia słodkowodnego są hipertoniczne względem wody słodkiej, więc woda do niego napływa, a jony uciekają.
+
+  - id: bio-wyd-036
+    type: mcq
+    cke: XI.2.4.a
+    info: bio-wyd-001
+    difficulty: 1
+    question: Z jakim problemem osmotycznym musi sobie radzić kręgowiec żyjący w morzu, którego płyny ustrojowe są mniej stężone niż woda morska?
+    options:
+      - Stała utrata wody z organizmu
+      - Stały napływ wody do organizmu
+      - Stała utrata jonów do otoczenia
+      - Pęcznienie komórek nabłonka skrzeli
+    answer: 0
+    explanation: Płyny hipotoniczne względem otoczenia tracą wodę na drodze osmozy. Napływ wody i utrata jonów to problem zwierząt słodkowodnych.
+
+  - id: bio-wyd-037
+    type: flashcard
+    cke: XI.2.4.a
+    info: bio-wyd-001
+    difficulty: 1
+    front: Osmoregulacja
+    back: Aktywne utrzymywanie stałego stężenia płynów ustrojowych (gospodarki wodno-solnej) niezależnie od warunków środowiska.
+
+  - id: bio-wyd-038
+    type: tf
+    cke: XI.2.4.a
+    info: bio-wyd-002
+    difficulty: 2
+    statement: Większość morskich bezkręgowców to osmokonformiści, czyli ich płyny ustrojowe mają stężenie zbliżone do stężenia wody morskiej.
+    answer: true
+    explanation: Osmokonformiści nie regulują aktywnie stężenia płynów ustrojowych; są izoosmotyczni z otoczeniem. Należy do nich większość morskich bezkręgowców.
+
+  - id: bio-wyd-039
+    type: mcq
+    cke: XI.2.4.a
+    info: bio-wyd-002
+    difficulty: 2
+    question: Który opis dotyczy osmoregulatora?
+    options:
+      - Utrzymuje stężenie płynów ustrojowych niezależne od otoczenia, zużywając energię na aktywny transport jonów
+      - Ma płyny ustrojowe zawsze izoosmotyczne z otaczającą wodą
+      - Zmienia stężenie płynów ustrojowych razem ze zmianami stężenia otoczenia
+      - Nie zużywa energii na utrzymanie gospodarki wodno-solnej
+    answer: 0
+    explanation: Osmoregulator aktywnie utrzymuje stałe stężenie płynów ustrojowych kosztem energii. Pozostałe opisy pasują do osmokonformisty.
+
+  - id: bio-wyd-040
+    type: mcq
+    cke: XI.2.4.a
+    info: bio-wyd-003
+    difficulty: 2
+    question: Który zestaw cech opisuje osmoregulację ryby słodkowodnej?
+    options:
+      - Prawie nie pije wody, wydala dużo rozcieńczonego moczu, aktywnie pobiera jony przez skrzela
+      - Pije dużo wody, wydala mało moczu, aktywnie usuwa jony przez skrzela
+      - Prawie nie pije wody, wydala mało zagęszczonego moczu, aktywnie usuwa jony przez skrzela
+      - Pije dużo wody, wydala dużo rozcieńczonego moczu, zatrzymuje mocznik we krwi
+    answer: 0
+    explanation: Do ryby słodkowodnej woda napływa, a jony uciekają, więc ryba nie pije, pozbywa się wody z rozcieńczonym moczem i odzyskuje jony przez skrzela. Picie wody i usuwanie soli przez skrzela to cechy ryby morskiej.
+
+  - id: bio-wyd-041
+    type: cloze
+    cke: XI.2.4.a
+    info: bio-wyd-003
+    difficulty: 2
+    text: 'Płyny ciała ryby słodkowodnej są [[hipertoniczne|hipertoniczny]] względem otaczającej wody, dlatego ryba wydala dużo [[rozcieńczonego]] moczu.'
+
+  - id: bio-wyd-042
+    type: tf
+    cke: XI.2.4.a
+    info: bio-wyd-004
+    difficulty: 1
+    statement: Morskie ryby kostnoszkieletowe piją wodę morską, a nadmiar soli usuwają aktywnie przez skrzela.
+    answer: true
+    explanation: Ryba morska traci wodę osmotycznie, więc ją uzupełnia piciem, a sól, która dostaje się z wodą, usuwa aktywnie przez skrzela.
+
+  - id: bio-wyd-043
+    type: mcq
+    cke: XI.2.4.a
+    info: bio-wyd-004
+    difficulty: 2
+    question: Dzięki czemu rekiny nie tracą wody osmotycznie, mimo że żyją w morzu?
+    options:
+      - Zatrzymują w płynach ustrojowych dużo mocznika, więc są one mniej więcej izoosmotyczne z wodą morską
+      - Wypijają duże ilości wody morskiej i wydalają dużo rozcieńczonego moczu
+      - Mają skórę całkowicie nieprzepuszczalną dla wody dzięki zrogowaciałym łuskom
+      - Wydalają azot głównie w postaci kwasu moczowego, oszczędzając wodę
+    answer: 0
+    explanation: Ryby chrzęstnoszkieletowe zatrzymują mocznik (i TMAO), co podnosi stężenie ich płynów do poziomu zbliżonego do wody morskiej. Nadmiar soli usuwa gruczoł odbytniczy.
+
+  - id: bio-wyd-044
+    type: tf
+    cke: XI.2.4.a
+    info: bio-wyd-004
+    difficulty: 2
+    statement: Morska ryba kostnoszkieletowa wydala duże ilości rozcieńczonego moczu.
+    answer: false
+    explanation: Morska ryba kostnoszkieletowa traci wodę, więc wydala mało moczu. Dużo rozcieńczonego moczu wydalają ryby słodkowodne.
+
+  - id: bio-wyd-045
+    type: mcq
+    cke: XI.2.4.a
+    info: bio-wyd-005
+    difficulty: 2
+    question: Jaką funkcję pełnią gruczoły solne ptaków morskich?
+    options:
+      - Wydzielają stężony roztwór soli, co pozwala ptakom pić wodę morską
+      - Wydzielają łój natłuszczający pióra i chroniący je przed zamoczeniem
+      - Pobierają jony z wody morskiej, gdy ptakowi brakuje soli
+      - Usuwają kwas moczowy powstający przy rozkładzie białek
+    answer: 0
+    explanation: Gruczoły solne w okolicy oczu lub nozdrzy usuwają nadmiar soli w postaci stężonego roztworu. Pióra natłuszcza wydzielina gruczołu kuprowego, a kwas moczowy wydalają nerki.
+
+  - id: bio-wyd-046
+    type: tf
+    cke: XI.2.4.a
+    info: bio-wyd-005
+    difficulty: 2
+    statement: Wydalanie zagęszczonego moczu lub kwasu moczowego jest przystosowaniem zwierząt lądowych do ograniczania utraty wody.
+    answer: true
+    explanation: Na lądzie woda jest tracona m.in. z wydalinami, więc zwierzęta lądowe oszczędzają ją, wydalając zagęszczony mocz albo kwas moczowy.
+
+  - id: bio-wyd-047
+    type: tf
+    cke: XI.2.4.b
+    info: bio-wyd-006
+    difficulty: 1
+    statement: Usuwanie niestrawionych resztek pokarmu w postaci kału jest przykładem wydalania.
+    answer: false
+    explanation: Niestrawione resztki nie weszły do środowiska wewnętrznego i nie są produktami przemiany materii, więc ich usuwanie (defekacja) nie jest wydalaniem.
+
+  - id: bio-wyd-048
+    type: flashcard
+    cke: XI.2.4.b
+    info: bio-wyd-006
+    difficulty: 1
+    front: Wydalanie
+    back: Usuwanie z organizmu zbędnych lub szkodliwych końcowych produktów przemiany materii (np. mocznika, CO₂) oraz nadmiaru wody i jonów.
+
+  - id: bio-wyd-049
+    type: mcq
+    cke: XI.2.4.b
+    info: bio-wyd-006
+    difficulty: 2
+    question: Która substancja usuwana z kałem jest produktem wydalania?
+    options:
+      - Bilirubina pochodząca z rozkładu hemu
+      - Celuloza z niestrawionych ścian komórek roślinnych
+      - Nierozłożone włókna tkanki łącznej z mięsa
+      - Skrobia, która nie została strawiona
+    answer: 0
+    explanation: Barwniki żółciowe (bilirubina) powstają w organizmie z rozkładu hemu i trafiają do jelita z żółcią, więc ich usuwanie to wydalanie. Pozostałe to niestrawione resztki pokarmu.
+
+  - id: bio-wyd-050
+    type: pairs
+    cke: XI.2.4.b
+    info: bio-wyd-007
+    difficulty: 1
+    prompt: Dopasuj narząd człowieka do substancji, która jest głównym produktem wydalanym przez ten narząd.
+    pairs:
+      - [Płuca, Dwutlenek węgla]
+      - [Wątroba, Barwniki żółciowe]
+      - [Nerki, Mocznik w moczu]
+      - [Gruczoły potowe skóry, Woda i chlorek sodu]
+
+  - id: bio-wyd-051
+    type: mcq
+    cke: XI.2.4.b
+    info: bio-wyd-007
+    difficulty: 2
+    question: Z rozkładu jakich związków powstaje u człowieka kwas moczowy?
+    options:
+      - Zasad purynowych z kwasów nukleinowych
+      - Aminokwasów, przez przekształcenie amoniaku
+      - Kreatyny i fosfokreatyny mięśni
+      - Hemu z krwinek czerwonych
+    answer: 0
+    explanation: Kwas moczowy u człowieka to produkt rozkładu puryn. Z amoniaku (z aminokwasów) powstaje mocznik, z kreatyny kreatynina, a z hemu barwniki żółciowe.
+
+  - id: bio-wyd-052
+    type: tf
+    cke: XI.2.4.b
+    info: bio-wyd-007
+    difficulty: 1
+    statement: Kreatynina jest produktem przemian kreatyny i fosfokreatyny w mięśniach i jest wydalana z moczem.
+    answer: true
+    explanation: Kreatynina powstaje z kreatyny i fosfokreatyny mięśni i jest usuwana przez nerki.
+
+  - id: bio-wyd-053
+    type: mcq
+    cke: XI.2.4.c
+    info: bio-wyd-008
+    difficulty: 1
+    question: Dlaczego amoniak jest wydalany głównie przez zwierzęta wodne?
+    options:
+      - Jest bardzo toksyczny i do jego wydalenia potrzeba dużo wody, która go rozcieńcza
+      - Jest prawie nierozpuszczalny w wodzie i nie zatruwa organizmu
+      - Jego wytworzenie z mocznika wymaga dużo energii
+      - Może być długo gromadzony w organizmie bez szkody
+    answer: 0
+    explanation: Amoniak jest silnie toksyczny, więc musi być szybko rozcieńczany i usuwany, co wymaga dużo wody. Zwierzęta wodne mają jej pod dostatkiem.
+
+  - id: bio-wyd-054
+    type: tf
+    cke: XI.2.4.c
+    info: bio-wyd-008
+    difficulty: 2
+    statement: Wydalanie amoniaku jest dla zwierzęcia energetycznie kosztowne, bo amoniak trzeba najpierw zsyntetyzować w wątrobie.
+    answer: false
+    explanation: Amoniak powstaje bezpośrednio przy rozkładzie aminokwasów i nie wymaga dalszych przekształceń. Energii wymaga wytwarzanie mocznika i kwasu moczowego.
+
+  - id: bio-wyd-055
+    type: cloze
+    cke: XI.2.4.c
+    info: bio-wyd-009
+    difficulty: 1
+    text: 'Mocznik powstaje w [[wątrobie]] w cyklu [[mocznikowym|ornitynowym]].'
+
+  - id: bio-wyd-056
+    type: tf
+    cke: XI.2.4.c
+    info: bio-wyd-009
+    difficulty: 2
+    statement: Wydalanie azotu w postaci mocznika wymaga więcej wody niż wydalanie go w postaci amoniaku.
+    answer: false
+    explanation: Mocznik jest mniej toksyczny, więc może być wydalany w zagęszczonym moczu; wymaga mniej wody niż amoniak.
+
+  - id: bio-wyd-057
+    type: mcq
+    cke: XI.2.4.c
+    info: bio-wyd-009
+    difficulty: 2
+    question: Która grupa zwierząt wydala azot głównie w postaci mocznika?
+    options:
+      - Ssaki
+      - Ptaki
+      - Owady
+      - Ryby kostnoszkieletowe
+    answer: 0
+    explanation: Mocznik wydalają ssaki, większość dorosłych płazów lądowych i ryby chrzęstnoszkieletowe. Ptaki i owady wydalają kwas moczowy, a ryby kostnoszkieletowe głównie amoniak.
+
+  - id: bio-wyd-058
+    type: mcq
+    cke: XI.2.4.c
+    info: bio-wyd-010
+    difficulty: 2
+    question: Dlaczego wydalanie kwasu moczowego jest korzystne dla zarodka rozwijającego się w jaju ze skorupką?
+    options:
+      - Kwas moczowy jest nierozpuszczalny i mało toksyczny, więc może się gromadzić w jaju bez zatrucia zarodka
+      - Kwas moczowy łatwo dyfunduje przez skorupkę na zewnątrz jaja
+      - Kwas moczowy jest wykorzystywany przez zarodek jako źródło energii
+      - Do wytworzenia kwasu moczowego zarodek nie zużywa energii
+    answer: 0
+    explanation: Odpady nie mogą opuścić jaja, a nierozpuszczalny kwas moczowy gromadzi się w omoczni bez szkody dla zarodka. Jego synteza kosztuje dużo energii.
+
+  - id: bio-wyd-059
+    type: tf
+    cke: XI.2.4.c
+    info: bio-wyd-010
+    difficulty: 1
+    statement: Kwas moczowy jest najmniej toksycznym z trzech głównych azotowych produktów przemiany materii, ale jego wytworzenie kosztuje najwięcej energii.
+    answer: true
+    explanation: Kwas moczowy jest najmniej toksyczny i wymaga najmniej wody do wydalenia, ale jego synteza jest najbardziej energochłonna.
+
+  - id: bio-wyd-061
+    type: mcq
+    cke: XI.2.4.c
+    info: bio-wyd-011
+    difficulty: 2
+    question: Jak zmienia się główny azotowy produkt przemiany materii żaby w czasie jej rozwoju?
+    options:
+      - Kijanka wydala głównie amoniak, a dorosła żaba lądowa głównie mocznik
+      - Kijanka wydala głównie mocznik, a dorosła żaba lądowa głównie amoniak
+      - Kijanka wydala głównie kwas moczowy, a dorosła żaba lądowa głównie mocznik
+      - Kijanka i dorosła żaba wydalają głównie amoniak
+    answer: 0
+    explanation: Kijanka żyje w wodzie, więc może wydalać toksyczny amoniak. Lądowa dorosła żaba wydala mniej toksyczny mocznik, który wymaga mniej wody.
+
+  - id: bio-wyd-062
+    type: tf
+    cke: XI.2.4.c
+    info: bio-wyd-011
+    difficulty: 2
+    statement: Rodzaj azotowego produktu przemiany materii może się zmieniać w trakcie rozwoju zwierzęcia, gdy zmienia ono środowisko życia.
+    answer: true
+    explanation: 'Przykładem są żaby: wodne kijanki wydalają głównie amoniak, a lądowe osobniki dorosłe głównie mocznik.'
+
+  - id: bio-wyd-063
+    type: tf
+    cke: XI.2.4.d
+    info: bio-wyd-012
+    difficulty: 1
+    statement: Parzydełkowce usuwają amoniak przez dyfuzję z powierzchni komórek do otaczającej wody, bez wyspecjalizowanego układu wydalniczego.
+    answer: true
+    explanation: Ciało parzydełkowców jest zbudowane z cienkich warstw komórek, z których każda ma kontakt z wodą, więc wystarcza dyfuzja.
+
+  - id: bio-wyd-064
+    type: mcq
+    cke: XI.2.4.d
+    info: bio-wyd-012
+    difficulty: 2
+    question: Co umożliwia gąbkom i parzydełkowcom wydalanie bez wyspecjalizowanego układu wydalniczego?
+    options:
+      - Każda komórka ich ciała styka się z wodą, więc amoniak dyfunduje bezpośrednio do otoczenia
+      - Ich komórki przekształcają amoniak w nierozpuszczalny kwas moczowy
+      - Ich komórki płomykowe przesuwają płyn do otworów wydalniczych
+      - Zbędne produkty usuwają cewki uchodzące do jamy gastralnej
+    answer: 0
+    explanation: Cienkie warstwy komórek mają kontakt z wodą zewnętrzną lub wypełniającą jamę gastralną, więc amoniak dyfunduje wprost do wody. Komórki płomykowe mają płazińce.
+
+  - id: bio-wyd-065
+    type: tf
+    cke: XI.2.4.d
+    info: bio-wyd-013
+    difficulty: 2
+    statement: Kanaliki protonefrydiów płazińców są od strony wnętrza ciała otwarte orzęsionym lejkiem do jamy ciała.
+    answer: false
+    explanation: Protonefrydia są od wewnątrz zakończone ślepo komórkami płomykowymi. Orzęsiony lejek otwarty do jamy ciała mają metanefrydia.
+
+  - id: bio-wyd-066
+    type: flashcard
+    cke: XI.2.4.d
+    info: bio-wyd-013
+    difficulty: 2
+    front: Komórka płomykowa
+    back: Komórka zamykająca od wewnątrz kanalik protonefrydium (np. u płazińców); falujący pęczek jej rzęsek przesuwa płyn w kanalikach ku otworom wydalniczym.
+
+  - id: bio-wyd-067
+    type: mcq
+    cke: XI.2.4.d
+    info: bio-wyd-014
+    difficulty: 2
+    question: Którą cechę mają metanefrydia dżdżownicy?
+    options:
+      - Zaczynają się orzęsionym lejkiem otwartym do jamy ciała
+      - Są zakończone ślepo komórkami płomykowymi
+      - Uchodzą do jelita na granicy jelita środkowego i tylnego
+      - Tworzą jeden wspólny narząd dla całego ciała
+    answer: 0
+    explanation: Metanefrydia mają orzęsiony lejek otwarty do jamy ciała i występują parami w każdym segmencie. Komórki płomykowe mają protonefrydia, a do jelita uchodzą cewki Malpighiego.
+
+  - id: bio-wyd-068
+    type: order
+    cke: XI.2.4.d
+    info: bio-wyd-014
+    difficulty: 2
+    prompt: Uporządkuj drogę płynu przez metanefrydium dżdżownicy.
+    items:
+      - Jama ciała
+      - Orzęsiony lejek
+      - Kanalik oplatany naczyniami krwionośnymi
+      - Otwór wydalniczy w ścianie ciała
+    explanation: Rzęski lejka wciągają płyn z jamy ciała do kanalika, gdzie odzyskiwane są potrzebne substancje; pozostałość wypływa na zewnątrz przez otwór wydalniczy.
+
+  - id: bio-wyd-069
+    type: tf
+    cke: XI.2.4.d
+    info: bio-wyd-015
+    difficulty: 2
+    statement: Cewki Malpighiego uchodzą do przewodu pokarmowego na granicy jelita środkowego i tylnego, a woda jest odzyskiwana głównie w jelicie tylnym.
+    answer: true
+    explanation: Płyn z cewek trafia do jelita tylnego, gdzie większość wody i jonów wraca do hemolimfy, a kwas moczowy zostaje usunięty z kałem.
+
+  - id: bio-wyd-070
+    type: mcq
+    cke: XI.2.4.d
+    info: bio-wyd-015
+    difficulty: 3
+    question: Jak powstaje płyn w cewkach Malpighiego owada?
+    options:
+      - Komórki cewek aktywnie transportują jony z hemolimfy, a woda wnika za nimi osmotycznie
+      - Hemolimfa jest filtrowana pod wysokim ciśnieniem przez ściany cewek
+      - Orzęsiony lejek wciąga płyn z jamy ciała do cewki
+      - Komórki płomykowe zasysają płyn z przestrzeni międzykomórkowych
+    answer: 0
+    explanation: W cewkach Malpighiego nie zachodzi filtracja pod ciśnieniem; płyn powstaje dzięki aktywnemu transportowi jonów i osmotycznemu ruchowi wody.
+
+  - id: bio-wyd-071
+    type: pairs
+    cke: XI.2.4.d
+    info: bio-wyd-016
+    difficulty: 1
+    prompt: Dopasuj zwierzę do jego narządów wydalniczych.
+    pairs:
+      - [Wypławek, Protonefrydia]
+      - [Dżdżownica, Metanefrydia]
+      - [Pszczoła, Cewki Malpighiego]
+      - [Jaszczurka, Nerki]
+
+  - id: bio-wyd-072
+    type: tf
+    cke: XI.2.4.d
+    info: bio-wyd-016
+    difficulty: 3
+    statement: Zwierzęta pustynne mają zwykle krótsze pętle nefronu niż zwierzęta żyjące w klimacie wilgotnym.
+    answer: false
+    explanation: Zwierzęta pustynne mają długie pętle nefronu, które pozwalają wytworzyć bardziej zagęszczony mocz i oszczędzać wodę.
+
+  - id: bio-wyd-073
+    type: pairs
+    cke: XI.2.4.e
+    info: bio-wyd-017
+    difficulty: 1
+    prompt: Dopasuj narząd układu moczowego do jego funkcji.
+    pairs:
+      - [Nerka, Wytwarzanie moczu]
+      - [Moczowód, Transport moczu do pęcherza ruchami perystaltycznymi]
+      - [Pęcherz moczowy, Gromadzenie moczu]
+      - [Cewka moczowa, Wyprowadzanie moczu na zewnątrz]
+
+  - id: bio-wyd-074
+    type: mcq
+    cke: XI.2.4.e
+    info: bio-wyd-017
+    difficulty: 2
+    question: Która cecha pęcherza moczowego umożliwia mu zmianę objętości przy gromadzeniu moczu?
+    options:
+      - Wyściółka z nabłonka przejściowego, który się rozciąga
+      - Ściana z mięśni szkieletowych kurczących się rytmicznie
+      - Wyściółka z nabłonka jednowarstwowego płaskiego z mikrokosmkami
+      - Sztywna ściana wzmocniona tkanką chrzęstną
+    answer: 0
+    explanation: Nabłonek przejściowy zmienia kształt i grubość przy rozciąganiu. Ściana pęcherza zbudowana jest z mięśni gładkich.
+
+  - id: bio-wyd-075
+    type: tf
+    cke: XI.2.4.e
+    info: bio-wyd-017
+    difficulty: 2
+    statement: Zakażenia pęcherza moczowego zdarzają się częściej u kobiet, m.in. dlatego, że ich cewka moczowa jest krótsza niż u mężczyzn.
+    answer: true
+    explanation: Krótsza cewka moczowa ułatwia bakteriom dotarcie do pęcherza.
+
+  - id: bio-wyd-076
+    type: tf
+    cke: XI.2.4.e
+    info: bio-wyd-018
+    difficulty: 1
+    statement: Ciałka nerkowe leżą w rdzeniu nerki, a w korze znajdują się głównie kanaliki zbiorcze.
+    answer: false
+    explanation: Ciałka nerkowe i kanaliki kręte leżą w korze nerki. W rdzeniu (piramidach) biegną pętle nefronów i kanaliki zbiorcze.
+
+  - id: bio-wyd-077
+    type: order
+    cke: XI.2.4.e
+    info: bio-wyd-018
+    difficulty: 1
+    prompt: Uporządkuj drogę moczu od nerki do wyjścia z organizmu.
+    items:
+      - Kanaliki zbiorcze w piramidach nerkowych
+      - Kielichy nerkowe
+      - Miedniczka nerkowa
+      - Moczowód
+      - Pęcherz moczowy
+      - Cewka moczowa
+    explanation: Mocz z kanalików zbiorczych spływa przez kielichy do miedniczki nerkowej, dalej moczowodem do pęcherza i cewką na zewnątrz.
+
+  - id: bio-wyd-078
+    type: order
+    cke: XI.2.4.e
+    info: bio-wyd-019
+    difficulty: 2
+    prompt: Uporządkuj odcinki nefronu w kolejności przepływu przesączu.
+    items:
+      - Torebka kłębuszka (Bowmana)
+      - Kanalik kręty I rzędu
+      - Pętla nefronu (Henlego)
+      - Kanalik kręty II rzędu
+      - Kanalik zbiorczy
+    explanation: Przesącz powstaje w torebce kłębuszka, przepływa przez kanalik kręty I rzędu, pętlę nefronu i kanalik kręty II rzędu, a następnie trafia do kanalika zbiorczego.
+
+  - id: bio-wyd-079
+    type: flashcard
+    cke: XI.2.4.e
+    info: bio-wyd-019
+    difficulty: 1
+    front: Ciałko nerkowe
+    back: Początkowa część nefronu, zbudowana z kłębuszka naczyń włosowatych i otaczającej go torebki kłębuszka (Bowmana); zachodzi w nim filtracja krwi.
+
+  - id: bio-wyd-080
+    type: tf
+    cke: XI.2.4.e
+    info: bio-wyd-019
+    difficulty: 2
+    statement: Kanalik zbiorczy jest częścią jednego nefronu i zbiera mocz tylko z jego kanalika krętego II rzędu.
+    answer: false
+    explanation: Kanalik zbiorczy jest wspólny dla wielu nefronów; uchodzą do niego kanaliki kręte II rzędu wielu nefronów.
+
+  - id: bio-wyd-081
+    type: mcq
+    cke: XI.2.4.e
+    info: bio-wyd-020
+    difficulty: 2
+    question: Co powoduje wysokie ciśnienie krwi w kłębuszku nerkowym?
+    options:
+      - Tętniczka doprowadzająca ma większą średnicę niż tętniczka odprowadzająca
+      - Tętniczka odprowadzająca ma większą średnicę niż tętniczka doprowadzająca
+      - Krew do kłębuszka dopływa żyłą nerkową
+      - Naczynia kłębuszka są oplecione mięśniami szkieletowymi
+    answer: 0
+    explanation: Szerszym naczyniem krew wpływa, a węższym wypływa, więc w kłębuszku utrzymuje się wysokie ciśnienie, które napędza filtrację.
+
+  - id: bio-wyd-082
+    type: tf
+    cke: XI.2.4.e
+    info: bio-wyd-020
+    difficulty: 2
+    statement: Krew z kłębuszka odpływa tętniczką odprowadzającą, która rozgałęzia się w sieć naczyń włosowatych oplatających kanaliki nefronu.
+    answer: true
+    explanation: Do tych naczyń wracają substancje odzyskiwane w resorpcji zwrotnej i z nich pochodzą substancje wydzielane do kanalików.
+
+  - id: bio-wyd-083
+    type: mcq
+    cke: XI.2.4.e
+    info: bio-wyd-021
+    difficulty: 2
+    question: Który hormon wytwarzają nerki?
+    options:
+      - Erytropoetynę
+      - Aldosteron
+      - Wazopresynę
+      - Insulinę
+    answer: 0
+    explanation: Nerki wytwarzają erytropoetynę, pobudzającą wytwarzanie krwinek czerwonych. Aldosteron wytwarza kora nadnerczy, wazopresynę podwzgórze, a insulinę trzustka.
+
+  - id: bio-wyd-084
+    type: tf
+    cke: XI.2.4.e
+    info: bio-wyd-021
+    difficulty: 2
+    statement: Nerki uczestniczą w regulacji pH krwi, wydzielając jony wodorowe do moczu.
+    answer: true
+    explanation: Nerki wydzielają $\mathrm{H^+}$ do moczu i odzyskują jony wodorowęglanowe, co pomaga utrzymać stałe pH krwi.
+
+  - id: bio-wyd-085
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-022
+    difficulty: 1
+    question: Którego składnika krwi prawidłowo nie ma w moczu pierwotnym?
+    options:
+      - Białek osocza
+      - Glukozy
+      - Mocznika
+      - Jonów sodu
+    answer: 0
+    explanation: Białka osocza to duże cząsteczki, które nie przechodzą przez barierę filtracyjną kłębuszka. Glukoza, mocznik i jony są w moczu pierwotnym.
+
+  - id: bio-wyd-086
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-022
+    difficulty: 2
+    statement: Filtracja kłębuszkowa wymaga zużycia ATP przez komórki torebki kłębuszka.
+    answer: false
+    explanation: Filtracja jest procesem biernym, napędzanym ciśnieniem krwi w kłębuszku.
+
+  - id: bio-wyd-087
+    type: cloze
+    cke: XI.2.4.f
+    info: bio-wyd-022
+    difficulty: 1
+    text: 'Przesącz powstający w ciałku nerkowym to mocz [[pierwotny]]; człowiek wytwarza go ok. 150–180 [[litrów|l|litry]] na dobę.'
+
+  - id: bio-wyd-088
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-023
+    difficulty: 2
+    question: W którym odcinku nefronu zachodzi resorpcja prawie całej glukozy z przesączu?
+    options:
+      - W kanaliku krętym I rzędu
+      - W ramieniu wstępującym pętli nefronu
+      - W kanaliku krętym II rzędu
+      - W kanaliku zbiorczym
+    answer: 0
+    explanation: Kanalik kręty I rzędu odzyskuje prawie całą glukozę, aminokwasy i witaminy oraz większość wody i jonów sodu.
+
+  - id: bio-wyd-089
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-023
+    difficulty: 2
+    statement: W kanaliku krętym I rzędu jony sodu są resorbowane aktywnie, a woda podąża za nimi na drodze osmozy.
+    answer: true
+    explanation: Aktywny transport sodu wymaga ATP (stąd liczne mitochondria), a woda wraca biernie, osmotycznie.
+
+  - id: bio-wyd-090
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-023
+    difficulty: 2
+    question: Którą cechę komórek kanalika krętego I rzędu można powiązać z intensywną resorpcją?
+    options:
+      - Liczne mikrokosmki i mitochondria
+      - Brak mitochondriów i gładka powierzchnia
+      - Gruba warstwa zrogowaciałych komórek
+      - Nieprzepuszczalność ściany dla wody
+    answer: 0
+    explanation: Mikrokosmki zwiększają powierzchnię wchłaniania, a mitochondria dostarczają ATP do aktywnego transportu.
+
+  - id: bio-wyd-091
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-024
+    difficulty: 3
+    statement: Ramię wstępujące pętli nefronu jest dobrze przepuszczalne dla wody i biernie traci ją do rdzenia nerki.
+    answer: false
+    explanation: Ramię wstępujące jest nieprzepuszczalne dla wody i aktywnie usuwa jony. Wodę traci ramię zstępujące.
+
+  - id: bio-wyd-092
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-024
+    difficulty: 3
+    question: Jakie jest znaczenie wysokiego stężenia substancji rozpuszczonych w rdzeniu nerki?
+    options:
+      - Umożliwia osmotyczne odzyskiwanie wody z kanalików zbiorczych i zagęszczanie moczu
+      - Zwiększa ciśnienie krwi w kłębuszku i nasila filtrację
+      - Umożliwia przejście białek osocza do moczu pierwotnego
+      - Powoduje wydzielanie glukozy do światła kanalików
+    answer: 0
+    explanation: Kanaliki zbiorcze biegną przez rdzeń; gdy ich ściana przepuszcza wodę, woda odpływa z nich osmotycznie do stężonego otoczenia i mocz się zagęszcza.
+
+  - id: bio-wyd-093
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-025
+    difficulty: 2
+    question: Na czym polega sekrecja kanalikowa?
+    options:
+      - Na aktywnym przenoszeniu substancji z krwi do światła kanalików nefronu
+      - Na przechodzeniu wody i drobnych cząsteczek z kłębuszka do torebki
+      - Na odzyskiwaniu glukozy z przesączu do krwi
+      - Na osmotycznym odpływie wody z kanalików zbiorczych
+    answer: 0
+    explanation: Sekrecja przenosi substancje (np. $\mathrm{H^+}$, $\mathrm{K^+}$, kreatyninę, leki) z krwi do kanalików. Pozostałe opisy dotyczą filtracji i resorpcji.
+
+  - id: bio-wyd-095
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-025
+    difficulty: 2
+    statement: Wydzielanie jonów wodorowych do kanalików nerkowych pomaga utrzymać stałe pH krwi.
+    answer: true
+    explanation: Sekrecja $\mathrm{H^+}$ do moczu usuwa nadmiar kwasów z organizmu.
+
+  - id: bio-wyd-097
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-026
+    difficulty: 2
+    statement: Wazopresyna jest wytwarzana w tylnym płacie przysadki.
+    answer: false
+    explanation: Wazopresynę wytwarza podwzgórze; tylny płat przysadki jedynie ją uwalnia do krwi.
+
+  - id: bio-wyd-098
+    type: cloze
+    cke: XI.2.4.f
+    info: bio-wyd-026
+    difficulty: 2
+    text: 'ADH zwiększa przepuszczalność kanalików [[zbiorczych]] dla wody, ponieważ w błonie ich komórek pojawia się więcej [[akwaporyn|kanałów wodnych]].'
+
+  - id: bio-wyd-099
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-026
+    difficulty: 1
+    statement: Spożycie alkoholu zwiększa ilość oddawanego moczu, ponieważ alkohol hamuje wydzielanie ADH.
+    answer: true
+    explanation: Przy mniejszym stężeniu ADH kanaliki zbiorcze odzyskują mniej wody, więc moczu jest więcej.
+
+  - id: bio-wyd-100
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-027
+    difficulty: 2
+    question: Który objaw jest typowy dla moczówki prostej?
+    options:
+      - Wydalanie bardzo dużej ilości rozcieńczonego moczu i silne pragnienie
+      - Obecność glukozy w moczu przy prawidłowej ilości moczu
+      - Wydalanie małej ilości bardzo zagęszczonego moczu
+      - Obecność białka i krwinek czerwonych w moczu
+    answer: 0
+    explanation: Przy niedoborze ADH kanaliki zbiorcze słabo odzyskują wodę, więc moczu jest bardzo dużo i jest rozcieńczony. Glukoza w moczu wskazuje raczej na cukrzycę.
+
+  - id: bio-wyd-101
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-027
+    difficulty: 2
+    statement: Przyczyną moczówki prostej może być niedobór hormonu wydzielanego przez trzustkę.
+    answer: false
+    explanation: Moczówka prosta wynika z niedoboru ADH, wytwarzanego w podwzgórzu i uwalnianego z przysadki. Hormony trzustki dotyczą cukrzycy.
+
+  - id: bio-wyd-102
+    type: mcq
+    cke: XI.2.4.f
+    info: bio-wyd-028
+    difficulty: 2
+    question: Jaki jest bezpośredni efekt działania aldosteronu w nerkach?
+    options:
+      - Wzrost resorpcji jonów sodu w kanaliku krętym II rzędu i kanaliku zbiorczym
+      - Wbudowywanie akwaporyn w błony komórek kanalików zbiorczych
+      - Wzrost resorpcji glukozy w kanaliku krętym I rzędu
+      - Zmniejszenie wydzielania jonów potasu do moczu
+    answer: 0
+    explanation: Aldosteron zwiększa resorpcję sodu (i wydzielanie potasu), a woda podąża za sodem. Akwaporyny w kanalikach zbiorczych to efekt ADH.
+
+  - id: bio-wyd-103
+    type: tf
+    cke: XI.2.4.f
+    info: bio-wyd-028
+    difficulty: 2
+    statement: Spadek ciśnienia krwi w nerkach pobudza wydzielanie reniny, co ostatecznie zwiększa wydzielanie aldosteronu.
+    answer: true
+    explanation: Renina uruchamia powstawanie angiotensyny II, która pobudza korę nadnerczy do wydzielania aldosteronu; to podnosi objętość krwi i ciśnienie.
+
+  - id: bio-wyd-104
+    type: order
+    cke: XI.2.4.f
+    info: bio-wyd-028
+    difficulty: 3
+    prompt: Uporządkuj etapy reakcji organizmu na spadek ciśnienia krwi w nerkach.
+    items:
+      - Nerki wydzielają reninę
+      - Powstaje angiotensyna II
+      - Kora nadnerczy wydziela aldosteron
+      - Rośnie resorpcja jonów sodu i wody w nerkach
+      - Rośnie objętość krwi i ciśnienie krwi
+    explanation: Renina uruchamia powstawanie angiotensyny II, która pobudza wydzielanie aldosteronu; aldosteron zwiększa resorpcję sodu, a za nim wody, więc rośnie objętość krwi.
+
+  - id: bio-wyd-105
+    type: tf
+    cke: XI.2.4.g
+    info: bio-wyd-029
+    difficulty: 1
+    statement: Do badania ogólnego moczu pobiera się zwykle pierwszy poranny mocz ze środkowego strumienia.
+    answer: true
+    explanation: Poranny mocz jest najbardziej zagęszczony, a pobranie ze środkowego strumienia ogranicza zanieczyszczenie próbki bakteriami z cewki i skóry.
+
+  - id: bio-wyd-106
+    type: mcq
+    cke: XI.2.4.g
+    info: bio-wyd-029
+    difficulty: 2
+    question: Który element ocenia się w osadzie moczu, a nie wśród cech fizycznych?
+    options:
+      - Obecność krwinek i wałeczków
+      - Barwę moczu
+      - Przejrzystość moczu
+      - Ciężar właściwy moczu
+    answer: 0
+    explanation: Krwinki, komórki nabłonka, wałeczki, kryształy i bakterie ocenia się w osadzie. Barwa, przejrzystość i ciężar właściwy to cechy fizyczne.
+
+  - id: bio-wyd-107
+    type: mcq
+    cke: XI.2.4.g
+    info: bio-wyd-030
+    difficulty: 2
+    question: W moczu pacjenta wykryto dużo leukocytów, bakterie i azotyny. Na co wskazuje ten wynik?
+    options:
+      - Na zakażenie układu moczowego
+      - Na niewyrównaną cukrzycę
+      - Na niedobór ADH
+      - Na uszkodzenie kłębuszków nerkowych
+    answer: 0
+    explanation: Leukocyty, bakterie i azotyny w moczu wskazują na zakażenie. Cukrzycę sugerują glukoza i ciała ketonowe, a uszkodzenie kłębuszków białko w moczu.
+
+  - id: bio-wyd-108
+    type: tf
+    cke: XI.2.4.g
+    info: bio-wyd-030
+    difficulty: 2
+    statement: W cukrzycy glukoza może pojawić się w moczu, ponieważ jej stężenie we krwi przekracza możliwości resorpcji w kanalikach nerkowych.
+    answer: true
+    explanation: Prawidłowo prawie cała glukoza z przesączu wraca do krwi; gdy jej stężenie we krwi jest za wysokie (np. w cukrzycy), część pozostaje w moczu.
+
+  - id: bio-wyd-109
+    type: pairs
+    cke: XI.2.4.g
+    info: bio-wyd-030
+    difficulty: 2
+    prompt: Dopasuj wynik badania moczu do najbardziej prawdopodobnej przyczyny.
+    pairs:
+      - [Glukoza i ciała ketonowe, Niewyrównana cukrzyca]
+      - [Białko, Uszkodzenie kłębuszków nerkowych]
+      - [Leukocyty i azotyny, Zakażenie dróg moczowych]
+
+  - id: bio-wyd-110
+    type: mcq
+    cke: XI.2.4.g
+    info: bio-wyd-031
+    difficulty: 1
+    question: Dlaczego badanie ogólne moczu zaleca się okresowo także osobom bez objawów chorobowych?
+    options:
+      - Pozwala wykryć choroby nerek i dróg moczowych, zanim pojawią się wyraźne objawy
+      - Pozwala ostatecznie rozpoznać chorobę bez dalszych badań
+      - Zapobiega powstawaniu kamieni nerkowych
+      - Zastępuje badania krwi i USG nerek
+    answer: 0
+    explanation: Badanie jest tanie i nieinwazyjne, a wykrywa zmiany we wczesnym stadium. Nieprawidłowy wynik wymaga dalszej diagnostyki, a samo badanie niczemu nie zapobiega.
+
+  - id: bio-wyd-111
+    type: tf
+    cke: XI.2.4.g
+    info: bio-wyd-031
+    difficulty: 1
+    statement: Nieprawidłowy wynik badania ogólnego moczu jest od razu ostatecznym rozpoznaniem choroby.
+    answer: false
+    explanation: Nieprawidłowy wynik jest wskazaniem do dalszej diagnostyki, a nie gotowym rozpoznaniem.
+
+  - id: bio-wyd-112
+    type: mcq
+    cke: XI.2.4.h
+    info: bio-wyd-032
+    difficulty: 2
+    question: Dlaczego podczas hemodializy białka osocza i krwinki nie przechodzą do płynu dializacyjnego?
+    options:
+      - Są za duże, by przejść przez pory błony półprzepuszczalnej
+      - Ich stężenie w płynie dializacyjnym jest wyższe niż we krwi
+      - Są aktywnie zatrzymywane przez komórki dializatora
+      - Wiążą się z mocznikiem, który zostaje we krwi
+    answer: 0
+    explanation: Błona dializatora przepuszcza tylko małe cząsteczki, takie jak mocznik i kreatynina. Białka i komórki krwi są za duże.
+
+  - id: bio-wyd-113
+    type: tf
+    cke: XI.2.4.h
+    info: bio-wyd-032
+    difficulty: 2
+    statement: W hemodializie mocznik przechodzi z krwi do płynu dializacyjnego na drodze dyfuzji, zgodnie z gradientem stężeń.
+    answer: true
+    explanation: W płynie dializacyjnym nie ma mocznika, więc dyfunduje on do niego z krwi przez błonę półprzepuszczalną.
+
+  - id: bio-wyd-114
+    type: cloze
+    cke: XI.2.4.h
+    info: bio-wyd-032
+    difficulty: 1
+    text: 'W hemodializie krew płynie przez [[dializator|sztuczną nerkę]], w którym od płynu dializacyjnego oddziela ją błona [[półprzepuszczalna]].'
+
+  - id: bio-wyd-115
+    type: mcq
+    cke: XI.2.4.h
+    info: bio-wyd-033
+    difficulty: 3
+    question: Dlaczego płyn dializacyjny w hemodializie zawiera jony sodu w stężeniu zbliżonym do prawidłowego osocza?
+    options:
+      - Aby jony sodu nie były wypłukiwane z krwi do płynu
+      - Aby jony sodu mogły zostać usunięte z krwi chorego
+      - Aby mocznik mógł się wiązać z jonami sodu i przechodzić do płynu
+      - Aby płyn mógł zastąpić osocze wypływające z krwi
+    answer: 0
+    explanation: Gdy stężenia po obu stronach błony są podobne, nie ma gradientu i potrzebne substancje (jak jony sodu) zostają we krwi. Mocznika i kreatyniny w płynie nie ma, więc one dyfundują do niego.
+
+  - id: bio-wyd-116
+    type: tf
+    cke: XI.2.4.h
+    info: bio-wyd-033
+    difficulty: 2
+    statement: Płyn dializacyjny ma takie samo stężenie mocznika jak osocze zdrowego człowieka.
+    answer: false
+    explanation: Płyn dializacyjny nie zawiera mocznika ani kreatyniny, dzięki czemu te substancje dyfundują do niego z krwi.
+
+  - id: bio-wyd-117
+    type: mcq
+    cke: XI.2.4.h
+    info: bio-wyd-034
+    difficulty: 2
+    question: Co pełni funkcję błony półprzepuszczalnej w dializie otrzewnowej?
+    options:
+      - Otrzewna chorego
+      - Błona dializatora
+      - Ściana pęcherza moczowego
+      - Torebki kłębuszków nerkowych chorego
+    answer: 0
+    explanation: W dializie otrzewnowej płyn wprowadza się do jamy otrzewnej, a substancje zbędne przechodzą do niego przez otrzewną. Dializator jest używany w hemodializie.
+
+  - id: bio-wyd-118
+    type: tf
+    cke: XI.2.4.h
+    info: bio-wyd-034
+    difficulty: 2
+    statement: Dializa zastępuje wszystkie funkcje nerek, także wytwarzanie erytropoetyny.
+    answer: false
+    explanation: Dializa usuwa zbędne substancje i wodę, ale nie zastępuje hormonalnych funkcji nerek; chorzy często przyjmują erytropoetynę i aktywną witaminę D jako leki.
+
+  - id: bio-wyd-119
+    type: mcq
+    cke: XI.2.4.h
+    info: bio-wyd-034
+    difficulty: 2
+    question: Która metoda leczenia może przywrócić pełną czynność nerek u chorego z ich trwałą niewydolnością?
+    options:
+      - Przeszczep nerki
+      - Hemodializa
+      - Dializa otrzewnowa
+      - Podawanie erytropoetyny
+    answer: 0
+    explanation: Dializa i leki zastępują tylko część funkcji nerek. Pełną funkcję może przywrócić przeszczep.

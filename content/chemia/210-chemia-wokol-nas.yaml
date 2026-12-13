@@ -1,0 +1,519 @@
+# Chemia (rozszerzona), XXI. Chemia wokół nas: dawka i toksyczność, leki, składniki napojów,
+# fermentacje w produkcji żywności, środki czystości. Punkty działu XXI mają czasowniki „wyszukuje, porządkuje,
+# porównuje, prezentuje”, więc są tu tylko krótkie, pewne fakty potrzebne do zadań maturalnych.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-chemia-wokol-nas
+subject: chemia
+title: Chemia wokół nas
+cke: 'XXI. Chemia wokół nas'
+order: 210
+items:
+  - id: chem-wokol-001
+    type: card
+    cke: XXI.1
+    difficulty: 1
+    title: Dawka, rozpuszczalność, droga wnikania
+    body: |-
+      O tym, czy substancja leczy, czy truje, decyduje przede wszystkim **dawka**: ta sama substancja w małej dawce może być lekiem, a w dużej trucizną.
+
+      Ważna jest też **droga wnikania** do organizmu: przez przewód pokarmowy, drogi oddechowe, skórę albo w zastrzyku.
+
+      Liczy się **rozpuszczalność**: substancje dobrze rozpuszczalne w wodzie są łatwiej usuwane z moczem, a rozpuszczalne w tłuszczach gromadzą się w tkance tłuszczowej i mogą się kumulować (dlatego łatwiej przedawkować witaminy A i D niż witaminę C).
+
+  - id: chem-wokol-002
+    type: cloze
+    cke: XXI.1
+    info: chem-wokol-001
+    difficulty: 1
+    text: 'O tym, czy substancja działa leczniczo, czy toksycznie, decyduje przede wszystkim jej [[dawka]].'
+
+  - id: chem-wokol-003
+    type: tf
+    cke: XXI.1
+    info: chem-wokol-001
+    difficulty: 2
+    statement: 'Substancje dobrze rozpuszczalne w wodzie łatwiej kumulują się w organizmie niż substancje rozpuszczalne w tłuszczach.'
+    answer: false
+    explanation: 'Jest odwrotnie: substancje rozpuszczalne w wodzie są łatwiej usuwane z moczem, a rozpuszczalne w tłuszczach gromadzą się w tkance tłuszczowej.'
+
+  - id: chem-wokol-004
+    type: tf
+    cke: XXI.1
+    info: chem-wokol-001
+    difficulty: 2
+    statement: 'Witaminę D łatwiej przedawkować niż witaminę C, bo rozpuszcza się w tłuszczach i może się gromadzić w organizmie.'
+    answer: true
+    explanation: 'Witaminy rozpuszczalne w tłuszczach (A, D) kumulują się w tkance tłuszczowej; nadmiar witaminy C, rozpuszczalnej w wodzie, jest usuwany z moczem.'
+
+  - id: chem-wokol-005
+    type: card
+    cke: XXI.1
+    difficulty: 2
+    title: Nikotyna i etanol
+    body: |-
+      **Nikotyna** to alkaloid z liści tytoniu: silnie toksyczna i uzależniająca. Łatwo wnika do organizmu przez płuca, błony śluzowe jamy ustnej i przez skórę.
+
+      **Etanol** wchłania się z żołądka i jelita cienkiego i działa depresyjnie na ośrodkowy układ nerwowy. Jest utleniany głównie w wątrobie: etanol $\rightarrow$ etanal (aldehyd octowy, toksyczny) $\rightarrow$ kwas octowy $\rightarrow$ tlenek węgla(IV) i woda.
+
+  - id: chem-wokol-006
+    type: order
+    cke: XXI.1
+    info: chem-wokol-005
+    difficulty: 2
+    prompt: 'Ułóż w kolejności związki powstające podczas przemiany etanolu w organizmie.'
+    items:
+      - etanol
+      - etanal (aldehyd octowy)
+      - kwas octowy
+      - tlenek węgla(IV) i woda
+    explanation: 'Etanol utlenia się w wątrobie do etanalu, ten do kwasu octowego, a reszta octanowa w końcu do CO2 i H2O.'
+
+  - id: chem-wokol-007
+    type: mcq
+    cke: XXI.1
+    info: chem-wokol-005
+    difficulty: 2
+    question: 'Który toksyczny związek powstaje w wątrobie w pierwszym etapie utleniania etanolu?'
+    options:
+      - etanal
+      - kwas etanowy
+      - metanal
+      - etano-1,2-diol
+    answer: 0
+    explanation: 'Etanol utlenia się najpierw do etanalu (aldehydu octowego), a dopiero ten do kwasu octowego (etanowego).'
+
+  - id: chem-wokol-008
+    type: tf
+    cke: XXI.1
+    info: chem-wokol-005
+    difficulty: 1
+    statement: 'Nikotyna może przenikać do organizmu przez skórę.'
+    answer: true
+    explanation: 'Nikotyna wnika przez płuca, błony śluzowe jamy ustnej i przez skórę.'
+
+  - id: chem-wokol-009
+    type: card
+    cke: XXI.2
+    difficulty: 1
+    title: Węgiel aktywny
+    body: |-
+      **Węgiel aktywny** to porowata odmiana węgla o bardzo dużej powierzchni. Na swojej powierzchni zatrzymuje (**adsorbuje**) cząsteczki toksyn, gazów i barwników.
+
+      Podany doustnie przy zatruciach i biegunkach wiąże szkodliwe substancje w przewodzie pokarmowym. Sam nie wchłania się do krwi, tylko jest wydalany razem z zaadsorbowanymi substancjami. Jego działanie to zjawisko fizyczne (adsorpcja), a nie reakcja zobojętniania.
+
+  - id: chem-wokol-010
+    type: mcq
+    cke: XXI.2
+    info: chem-wokol-009
+    difficulty: 1
+    question: 'Na czym polega działanie węgla aktywnego podanego przy zatruciu pokarmowym?'
+    options:
+      - na adsorpcji toksyn na jego powierzchni w przewodzie pokarmowym
+      - na zobojętnianiu toksyn w reakcji kwasu z zasadą
+      - na utlenianiu toksyn do nieszkodliwych produktów
+      - na wiązaniu toksyn we krwi po wchłonięciu węgla
+    answer: 0
+    explanation: 'Węgiel aktywny ma bardzo dużą powierzchnię, na której adsorbuje toksyny; nie wchłania się do krwi i nie zobojętnia ich chemicznie.'
+
+  - id: chem-wokol-011
+    type: tf
+    cke: XXI.2
+    info: chem-wokol-009
+    difficulty: 1
+    statement: 'Węgiel aktywny wchłania się do krwi i unieszkodliwia toksyny w całym organizmie.'
+    answer: false
+    explanation: 'Węgiel aktywny nie wchłania się; wiąże toksyny w przewodzie pokarmowym i jest wydalany razem z nimi.'
+
+  - id: chem-wokol-012
+    type: card
+    cke: XXI.2
+    difficulty: 2
+    title: Kwas acetylosalicylowy (aspiryna)
+    body: |-
+      Kwas acetylosalicylowy ma wolną grupę karboksylową, a fenolowa grupa $\mathrm{-OH}$ kwasu salicylowego jest w nim **zestryfikowana** resztą kwasu octowego (to ester).
+
+      Działa przeciwbólowo, przeciwgorączkowo, przeciwzapalnie i zmniejsza krzepliwość krwi (hamuje zlepianie się płytek krwi); podrażnia błonę śluzową żołądka.
+
+      Ulega hydrolizie do kwasu salicylowego i kwasu octowego. Kwas salicylowy, mający wolną fenolową grupę $\mathrm{-OH}$, daje z $\mathrm{FeCl_3}$ fioletowe zabarwienie; czysty kwas acetylosalicylowy go nie daje.
+
+  - id: chem-wokol-013
+    type: mcq
+    cke: XXI.2
+    info: chem-wokol-012
+    difficulty: 3
+    question: 'Dlaczego czysty kwas acetylosalicylowy nie daje fioletowego zabarwienia z roztworem $\mathrm{FeCl_3}$, a kwas salicylowy je daje?'
+    options:
+      - fenolowa grupa $\mathrm{-OH}$ jest w nim zestryfikowana
+      - nie ma w cząsteczce grupy karboksylowej
+      - nie ma w cząsteczce pierścienia benzenowego
+      - jest solą sodową, a nie kwasem
+    answer: 0
+    explanation: 'Fioletowe zabarwienie z $\mathrm{FeCl_3}$ daje wolna fenolowa grupa $\mathrm{-OH}$. W kwasie acetylosalicylowym jest ona zestryfikowana resztą kwasu octowego; grupa $\mathrm{-COOH}$ i pierścień pozostają.'
+
+  - id: chem-wokol-014
+    type: flashcard
+    cke: XXI.2
+    info: chem-wokol-012
+    difficulty: 2
+    front: 'Jakie są produkty hydrolizy kwasu acetylosalicylowego?'
+    back: 'Kwas salicylowy i kwas octowy (etanowy).'
+
+  - id: chem-wokol-015
+    type: tf
+    cke: XXI.2
+    info: chem-wokol-012
+    difficulty: 1
+    statement: 'Kwas acetylosalicylowy zmniejsza krzepliwość krwi.'
+    answer: true
+    explanation: 'Hamuje zlepianie się płytek krwi, dlatego działa przeciwzakrzepowo.'
+
+  - id: chem-wokol-016
+    type: card
+    cke: XXI.2
+    difficulty: 2
+    title: Środki zobojętniające nadmiar kwasu w żołądku
+    body: |-
+      Sok żołądkowy zawiera **kwas solny**. Przy nadkwasocie i zgadze stosuje się substancje zasadowe, które zobojętniają HCl:
+      $$\mathrm{Mg(OH)_2 + 2HCl \rightarrow MgCl_2 + 2H_2O}$$
+      $$\mathrm{Al(OH)_3 + 3HCl \rightarrow AlCl_3 + 3H_2O}$$
+      Węglan wapnia i wodorowęglan sodu (soda oczyszczona) dodatkowo wydzielają $\mathrm{CO_2}$:
+      $$\mathrm{CaCO_3 + 2HCl \rightarrow CaCl_2 + H_2O + CO_2}$$
+      $$\mathrm{NaHCO_3 + HCl \rightarrow NaCl + H_2O + CO_2}$$
+
+  - id: chem-wokol-017
+    type: pairs
+    cke: XXI.2
+    info: chem-wokol-016
+    difficulty: 2
+    prompt: 'Dopasuj składnik leku zobojętniającego do produktów jego reakcji z kwasem solnym.'
+    pairs:
+      - ['$\mathrm{Mg(OH)_2}$', '$\mathrm{MgCl_2}$ i woda']
+      - ['$\mathrm{Al(OH)_3}$', '$\mathrm{AlCl_3}$ i woda']
+      - ['$\mathrm{CaCO_3}$', '$\mathrm{CaCl_2}$, woda i $\mathrm{CO_2}$']
+      - ['$\mathrm{NaHCO_3}$', '$\mathrm{NaCl}$, woda i $\mathrm{CO_2}$']
+
+  - id: chem-wokol-018
+    type: tf
+    cke: XXI.2
+    info: chem-wokol-016
+    difficulty: 2
+    statement: 'Wodorotlenek magnezu reaguje z kwasem solnym w stosunku molowym 1 : 1.'
+    answer: false
+    explanation: 'Na 1 mol $\mathrm{Mg(OH)_2}$ przypadają 2 mole HCl: $\mathrm{Mg(OH)_2 + 2HCl \rightarrow MgCl_2 + 2H_2O}$.'
+
+  - id: chem-wokol-019
+    type: cloze
+    cke: XXI.2
+    info: chem-wokol-016
+    difficulty: 1
+    text: 'Leki na zgagę zobojętniają nadmiar kwasu [[solnego|chlorowodorowego]] zawartego w soku żołądkowym.'
+
+  - id: chem-wokol-020
+    type: card
+    cke: XXI.3
+    difficulty: 1
+    title: Kawa, herbata, napoje typu cola
+    body: |-
+      Kawa i herbata zawierają **kofeinę** (w herbacie nazywaną dawniej teiną): alkaloid, który pobudza ośrodkowy układ nerwowy i działa moczopędnie. Herbata zawiera też **garbniki**, nadające jej cierpki smak.
+
+      Napoje typu cola zawierają kofeinę, cukier (albo słodziki), rozpuszczony $\mathrm{CO_2}$ oraz **kwas ortofosforowy(V)** $\mathrm{H_3PO_4}$, który nadaje im kwaśny odczyn.
+
+  - id: chem-wokol-021
+    type: mcq
+    cke: XXI.3
+    info: chem-wokol-020
+    difficulty: 1
+    question: 'Który kwas nieorganiczny jest typowym składnikiem napojów typu cola?'
+    options:
+      - kwas ortofosforowy(V)
+      - kwas siarkowy(VI)
+      - kwas azotowy(V)
+      - kwas chlorowodorowy
+    answer: 0
+    explanation: 'Kwaśny odczyn coli nadaje kwas ortofosforowy(V), $\mathrm{H_3PO_4}$ (obok rozpuszczonego $\mathrm{CO_2}$).'
+
+  - id: chem-wokol-022
+    type: tf
+    cke: XXI.3
+    info: chem-wokol-020
+    difficulty: 1
+    statement: 'Teina zawarta w herbacie to ten sam związek co kofeina.'
+    answer: true
+    explanation: 'Teina to dawna nazwa kofeiny występującej w herbacie.'
+
+  - id: chem-wokol-023
+    type: tf
+    cke: XXI.3
+    info: chem-wokol-020
+    difficulty: 1
+    statement: 'Kofeina działa uspokajająco na ośrodkowy układ nerwowy.'
+    answer: false
+    explanation: 'Kofeina pobudza ośrodkowy układ nerwowy i działa moczopędnie.'
+
+  - id: chem-wokol-024
+    type: card
+    cke: XXI.3
+    difficulty: 1
+    title: Mleko i woda mineralna
+    body: |-
+      **Mleko** zawiera białka (głównie **kazeinę**), cukier **laktozę** (disacharyd), tłuszcz w postaci emulsji oraz sole mineralne, zwłaszcza wapnia, potrzebnego do budowy kości i zębów.
+
+      **Woda mineralna** zawiera rozpuszczone jony, m.in. $\mathrm{Ca^{2+}}$, $\mathrm{Mg^{2+}}$, $\mathrm{Na^+}$, $\mathrm{HCO_3^-}$. Woda o dużej zawartości jonów wapnia i magnezu jest **twarda**.
+
+  - id: chem-wokol-025
+    type: mcq
+    cke: XXI.3
+    info: chem-wokol-024
+    difficulty: 1
+    question: 'Które białko jest głównym białkiem mleka?'
+    options:
+      - kazeina
+      - keratyna
+      - kolagen
+      - hemoglobina
+    answer: 0
+    explanation: 'Głównym białkiem mleka jest kazeina.'
+
+  - id: chem-wokol-026
+    type: flashcard
+    cke: XXI.3
+    info: chem-wokol-024
+    difficulty: 1
+    front: 'Jak nazywa się cukier zawarty w mleku i do jakiej grupy cukrów należy?'
+    back: 'Laktoza, disacharyd.'
+
+  - id: chem-wokol-027
+    type: tf
+    cke: XXI.3
+    info: chem-wokol-024
+    difficulty: 1
+    statement: 'Twardość wody wynika głównie z obecności jonów sodu i potasu.'
+    answer: false
+    explanation: 'Twardość wody wynika głównie z obecności jonów wapnia i magnezu.'
+
+  - id: chem-wokol-028
+    type: card
+    cke: XXI.4
+    difficulty: 1
+    title: Ciasto drożdżowe i pieczenie chleba
+    body: |-
+      Drożdże przeprowadzają **fermentację alkoholową** cukrów (dzięki swoim enzymom):
+      $$\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$$
+      Pęcherzyki $\mathrm{CO_2}$ spulchniają ciasto, a etanol w większości odparowuje podczas pieczenia.
+
+      W cieście bez drożdży gazem spulchniającym też jest $\mathrm{CO_2}$: z sody oczyszczonej albo proszku do pieczenia (wodorowęglan sodu ze składnikiem kwasowym). Sam wodorowęglan sodu rozkłada się podczas ogrzewania:
+      $$\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 + H_2O + CO_2}$$
+
+  - id: chem-wokol-029
+    type: cloze
+    cke: XXI.4
+    info: chem-wokol-028
+    difficulty: 1
+    text: 'Drożdże przeprowadzają fermentację [[alkoholową]], w której z glukozy powstają etanol i tlenek węgla(IV).'
+
+  - id: chem-wokol-030
+    type: tf
+    cke: XXI.4
+    info: chem-wokol-028
+    difficulty: 1
+    statement: 'Soda oczyszczona spulchnia ciasto, bo podczas ogrzewania rozkłada się z wydzieleniem tlenu.'
+    answer: false
+    explanation: 'Wodorowęglan sodu rozkłada się z wydzieleniem tlenku węgla(IV): $\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 + H_2O + CO_2}$.'
+
+  - id: chem-wokol-031
+    type: tf
+    cke: XXI.4
+    info: chem-wokol-028
+    difficulty: 1
+    statement: 'Etanol powstający w cieście drożdżowym w większości odparowuje podczas pieczenia.'
+    answer: true
+    explanation: 'W czasie pieczenia etanol odparowuje, a $\mathrm{CO_2}$ rozpręża się i spulchnia ciasto.'
+
+  - id: chem-wokol-032
+    type: card
+    cke: XXI.4
+    difficulty: 2
+    title: Produkcja wina
+    body: |-
+      Wino powstaje w wyniku **fermentacji alkoholowej** cukrów owoców (glukozy, fruktozy) przez drożdże; wydziela się $\mathrm{CO_2}$. Fermentacja ustaje, gdy zabraknie cukru albo gdy stężenie etanolu wzrośnie do kilkunastu procent, bo etanol hamuje działanie drożdży.
+
+      Wino pozostawione z dostępem powietrza kwaśnieje: **bakterie octowe** utleniają etanol do kwasu octowego (fermentacja octowa):
+      $$\mathrm{C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O}$$
+
+  - id: chem-wokol-033
+    type: mcq
+    cke: XXI.4
+    info: chem-wokol-032
+    difficulty: 2
+    question: 'Dlaczego samą fermentacją nie da się otrzymać napoju o zawartości etanolu np. 40%?'
+    options:
+      - etanol w stężeniu kilkunastu procent hamuje działanie drożdży
+      - drożdże przekształcają nadmiar etanolu w kwas octowy
+      - etanol odparowuje z nastawu w miarę jego powstawania
+      - wydzielający się tlenek węgla(IV) utlenia etanol do etanalu
+    answer: 0
+    explanation: 'Fermentacja ustaje, gdy stężenie etanolu dojdzie do kilkunastu procent (albo gdy zabraknie cukru). Kwas octowy z etanolu wytwarzają bakterie octowe, nie drożdże.'
+
+  - id: chem-wokol-034
+    type: tf
+    cke: XXI.4
+    info: chem-wokol-032
+    difficulty: 1
+    statement: 'Kwaśnienie wina na powietrzu to utlenianie etanolu do kwasu octowego przez bakterie octowe.'
+    answer: true
+    explanation: 'To fermentacja octowa: $\mathrm{C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O}$.'
+
+  - id: chem-wokol-035
+    type: card
+    cke: XXI.4
+    difficulty: 2
+    title: Kwaśne mleko, jogurt, sery
+    body: |-
+      Bakterie **fermentacji mlekowej** przekształcają cukier mleka w **kwas mlekowy** (kwas 2-hydroksypropanowy), np. z glukozy:
+      $$\mathrm{C_6H_{12}O_6 \rightarrow 2CH_3CH(OH)COOH}$$
+      Kwas obniża pH, przez co białko **kazeina wytrąca się** (koaguluje) i mleko gęstnieje: tak powstają kwaśne mleko i jogurt (z wybranymi kulturami bakterii).
+
+      Twaróg otrzymuje się przez kwasowe ścinanie mleka, a sery podpuszczkowe przez ścinanie mleka enzymem (podpuszczką).
+
+  - id: chem-wokol-036
+    type: mcq
+    cke: XXI.4
+    info: chem-wokol-035
+    difficulty: 2
+    question: 'Dlaczego mleko podczas kwaśnienia gęstnieje?'
+    options:
+      - kwas mlekowy obniża pH, przez co kazeina się wytrąca
+      - laktoza krystalizuje w miarę spadku temperatury
+      - tłuszcz mleka utlenia się do kwasu mlekowego
+      - wydzielający się tlenek węgla(IV) tworzy w mleku gęstą pianę
+    answer: 0
+    explanation: 'Bakterie fermentacji mlekowej wytwarzają kwas mlekowy; spadek pH powoduje wytrącenie (koagulację) kazeiny.'
+
+  - id: chem-wokol-037
+    type: flashcard
+    cke: XXI.4
+    info: chem-wokol-035
+    difficulty: 1
+    front: 'Wzór półstrukturalny i nazwa systematyczna kwasu mlekowego'
+    back: '$\mathrm{CH_3CH(OH)COOH}$, kwas 2-hydroksypropanowy.'
+
+  - id: chem-wokol-038
+    type: tf
+    cke: XXI.4
+    info: chem-wokol-035
+    difficulty: 2
+    statement: 'Sery podpuszczkowe otrzymuje się przez ścinanie mleka enzymem.'
+    answer: true
+    explanation: 'Podpuszczka to preparat enzymatyczny ścinający mleko; twaróg powstaje natomiast przez kwasowe ścinanie mleka.'
+
+  - id: chem-wokol-039
+    type: card
+    cke: XXI.5
+    difficulty: 2
+    title: Środki do przetykania rur
+    body: |-
+      Środki do udrażniania rur zawierają głównie stały **wodorotlenek sodu**, często z dodatkiem drobin **glinu**. Silna zasada hydrolizuje tłuszcze (zmydla je) i białka (np. włosy); rozpuszczaniu NaOH w wodzie towarzyszy wydzielanie ciepła.
+
+      Glin reaguje z roztworem NaOH, wydzielając wodór, którego pęcherzyki mieszają zawartość rury:
+      $$\mathrm{2Al + 2NaOH + 6H_2O \rightarrow 2Na[Al(OH)_4] + 3H_2}$$
+      Środek jest żrący: pracuje się w rękawicach i okularach ochronnych.
+
+  - id: chem-wokol-040
+    type: mcq
+    cke: XXI.5
+    info: chem-wokol-039
+    difficulty: 2
+    question: 'Jaki gaz wydziela się po zalaniu wodą granulek środka do rur zawierającego NaOH i glin?'
+    options:
+      - wodór
+      - tlen
+      - chlor
+      - amoniak
+    answer: 0
+    explanation: 'Glin reaguje z roztworem NaOH: $\mathrm{2Al + 2NaOH + 6H_2O \rightarrow 2Na[Al(OH)_4] + 3H_2}$.'
+
+  - id: chem-wokol-041
+    type: tf
+    cke: XXI.5
+    info: chem-wokol-039
+    difficulty: 2
+    statement: 'Wodorotlenek sodu usuwa z rur osady tłuszczu, bo powoduje ich hydrolizę zasadową (zmydlanie).'
+    answer: true
+    explanation: 'Silna zasada hydrolizuje tłuszcze do glicerolu i rozpuszczalnych w wodzie mydeł, a także hydrolizuje białka.'
+
+  - id: chem-wokol-042
+    type: tf
+    cke: XXI.5
+    info: chem-wokol-039
+    difficulty: 2
+    statement: 'Rozpuszczanie stałego wodorotlenku sodu w wodzie jest endotermiczne, więc roztwór się ochładza.'
+    answer: false
+    explanation: 'Rozpuszczaniu NaOH towarzyszy wydzielanie ciepła, roztwór się ogrzewa.'
+
+  - id: chem-wokol-043
+    type: card
+    cke: XXI.5
+    difficulty: 2
+    title: Mycie szkła, czyszczenie metali i biżuterii
+    body: |-
+      **Płyny do szyb** to głównie woda z alkoholem (np. etanolem lub propan-2-olem) i środkami powierzchniowo czynnymi, czasem z amoniakiem; szybko odparowują i nie zostawiają smug.
+
+      Ciemny nalot na srebrze to głównie **siarczek srebra** $\mathrm{Ag_2S}$. Srebro zanurzone w gorącym roztworze soli kuchennej lub sody, w kontakcie z folią aluminiową, odzyskuje połysk: glin redukuje jony srebra do metalicznego srebra.
+
+      Tlenki z powierzchni miedzi i mosiądzu usuwa się słabymi kwasami (ocet, kwas cytrynowy).
+
+  - id: chem-wokol-044
+    type: mcq
+    cke: XXI.5
+    info: chem-wokol-043
+    difficulty: 1
+    question: 'Ciemny nalot na srebrnej biżuterii to głównie:'
+    options:
+      - siarczek srebra
+      - tlenek srebra
+      - chlorek srebra
+      - węglan srebra
+    answer: 0
+    explanation: 'Srebro czernieje głównie wskutek powstawania siarczku srebra $\mathrm{Ag_2S}$.'
+
+  - id: chem-wokol-045
+    type: tf
+    cke: XXI.5
+    info: chem-wokol-043
+    difficulty: 2
+    statement: 'Podczas czyszczenia srebra w roztworze z folią aluminiową glin pełni rolę reduktora.'
+    answer: true
+    explanation: 'Glin oddaje elektrony i redukuje jony srebra z nalotu $\mathrm{Ag_2S}$ do metalicznego srebra.'
+
+  - id: chem-wokol-046
+    type: card
+    cke: XXI.5
+    difficulty: 2
+    title: Bezpieczeństwo przy środkach czystości
+    body: |-
+      Wiele wybielaczy zawiera **chloran(I) sodu** $\mathrm{NaClO}$, a niektóre środki do toalet kwas solny. Po ich zmieszaniu wydziela się trujący **chlor**:
+      $$\mathrm{NaClO + 2HCl \rightarrow NaCl + Cl_2 + H_2O}$$
+      Dlatego środków czystości się nie miesza. Środki żrące (zasadowe i kwasowe) stosuje się w rękawicach i okularach, w przewietrzanym pomieszczeniu, zgodnie z piktogramami na opakowaniu.
+
+  - id: chem-wokol-047
+    type: mcq
+    cke: XXI.5
+    info: chem-wokol-046
+    difficulty: 1
+    question: 'Jaki trujący gaz wydziela się po zmieszaniu wybielacza z chloranem(I) sodu ze środkiem zawierającym kwas solny?'
+    options:
+      - chlor
+      - chlorowodór
+      - wodór
+      - tlenek węgla(IV)
+    answer: 0
+    explanation: '$\mathrm{NaClO + 2HCl \rightarrow NaCl + Cl_2 + H_2O}$; wydziela się chlor.'
+
+  - id: chem-wokol-048
+    type: tf
+    cke: XXI.5
+    info: chem-wokol-046
+    difficulty: 1
+    statement: 'Wybielacz z chloranem(I) sodu można bezpiecznie łączyć z kwaśnym środkiem do toalet, by wzmocnić działanie czyszczące.'
+    answer: false
+    explanation: 'Po zmieszaniu wydziela się trujący chlor; środków czystości się nie miesza.'

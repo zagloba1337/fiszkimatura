@@ -1,0 +1,689 @@
+# Biologia (rozszerzona), Protisty: formy, czynności życiowe, związek budowy ze środowiskiem, cykle i fazy jądrowe,
+# choroby (malaria, toksoplazmoza, lamblioza, rzęsistkowica), znaczenie w przyrodzie i dla człowieka.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-protisty
+subject: biologia
+title: Protisty
+cke: VIII. Protisty
+order: 53
+items:
+  - id: bio-prot-001
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Czym są protisty
+    body: |-
+      **Protisty** to eukarionty, których nie zalicza się do zwierząt, grzybów ani roślin. Nie obejmują wszystkich potomków jednego przodka, więc są grupą umowną, a nie naturalną (monofiletyczną). Większość jest jednokomórkowa; formy wielokomórkowe nie mają typowych tkanek ani organów, ich ciało to **plecha**.
+
+      Ze względu na sposób odżywiania tradycyjnie wyróżnia się:
+      - protisty zwierzęce (pierwotniaki), heterotrofy, np. ameba, pantofelek,
+      - protisty roślinopodobne, z chloroplastami, np. okrzemki, brunatnice, eugleniny,
+      - protisty grzybopodobne, np. lęgniowce, śluzowce.
+
+  - id: bio-prot-002
+    type: mcq
+    cke: VIII.1
+    info: bio-prot-001
+    difficulty: 1
+    question: "Które stwierdzenie poprawnie charakteryzuje protisty?"
+    options:
+      - "Są eukariontami, a formy wielokomórkowe mają plechę bez typowych tkanek"
+      - "Wszystkie są jednokomórkowymi heterotrofami"
+      - "Tworzą grupę monofiletyczną, obejmującą wszystkich potomków wspólnego przodka"
+      - "Formy wielokomórkowe mają tkanki przewodzące, podobnie jak rośliny"
+    answer: 0
+    explanation: "Protisty to eukarionty o różnym sposobie odżywiania (heterotrofy i fotoautotrofy). Są grupą umowną, a nie monofiletyczną, a ich wielokomórkowe formy mają plechę bez tkanek."
+
+  - id: bio-prot-003
+    type: tf
+    cke: VIII.1
+    info: bio-prot-001
+    difficulty: 2
+    statement: "Lęgniowce, choć przypominają grzyby, są zaliczane do protistów."
+    answer: true
+    explanation: "Lęgniowce należą do protistów grzybopodobnych."
+
+  - id: bio-prot-004
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Formy morfologiczne protistów
+    body: |-
+      - **jednokomórkowe**: ameboidalne (pełzakowate, bez stałego kształtu, np. ameba), wiciowe (np. euglena), orzęsione (np. pantofelek), okryte pancerzykiem lub skorupką (np. okrzemki, otwornice),
+      - **kolonijne**: skupienia połączonych ze sobą, słabo zróżnicowanych komórek (np. łańcuszkowate kolonie niektórych okrzemek),
+      - **wielokomórkowe**: plechy nitkowate lub duże, rozgałęzione albo listkowate, np. brunatnice; plecha listownicy może mieć kilka metrów długości.
+
+  - id: bio-prot-005
+    type: pairs
+    cke: VIII.1
+    info: bio-prot-004
+    difficulty: 1
+    prompt: "Dopasuj formę morfologiczną do protista."
+    pairs:
+      - ['Forma ameboidalna', 'Ameba']
+      - ['Forma wiciowa', 'Euglena']
+      - ['Forma orzęsiona', 'Pantofelek']
+      - ['Wielokomórkowa plecha', 'Listownica']
+
+  - id: bio-prot-006
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Odżywianie protistów
+    body: |-
+      - **Fotoautotrofy** mają chloroplasty i przeprowadzają fotosyntezę (np. okrzemki, brunatnice).
+      - **Heterotrofy** często pobierają pokarm przez **fagocytozę**: ameba otacza cząstkę nibynóżkami, a pantofelek wprowadza pokarm przez **cytostom** (otwór gębowy komórki). Pokarm jest trawiony w **wodniczkach pokarmowych**; pantofelek usuwa niestrawione resztki przez **cytopyge**. Niektóre, zwłaszcza pasożyty, wchłaniają rozpuszczone związki organiczne powierzchnią komórki.
+      - **Miksotrofy**: euglena zielona na świetle fotosyntetyzuje, a w ciemności odżywia się heterotroficznie, pobierając związki organiczne z wody.
+
+  - id: bio-prot-007
+    type: tf
+    cke: VIII.2
+    info: bio-prot-006
+    difficulty: 1
+    statement: "Euglena zielona jest miksotrofem: w ciemności może odżywiać się heterotroficznie."
+    answer: true
+    explanation: "Na świetle euglena fotosyntetyzuje, a bez światła pobiera z wody związki organiczne."
+
+  - id: bio-prot-008
+    type: mcq
+    cke: VIII.2
+    info: bio-prot-006
+    difficulty: 2
+    question: "Którędy pantofelek usuwa niestrawione resztki pokarmu?"
+    options:
+      - "Przez cytopyge"
+      - "Przez cytostom"
+      - "Przez wodniczkę tętniącą"
+      - "Całą powierzchnią komórki przez pellikulę"
+    answer: 0
+    explanation: "Cytostom służy do pobierania pokarmu, a cytopyge do usuwania niestrawionych resztek. Wodniczki tętniące usuwają nadmiar wody."
+
+  - id: bio-prot-009
+    type: cloze
+    cke: VIII.2
+    info: bio-prot-006
+    difficulty: 1
+    text: "Ameba pobiera pokarm na drodze [[fagocytozy|fagocytoza]], a trawi go w wodniczkach [[pokarmowych]]."
+
+  - id: bio-prot-010
+    type: card
+    cke: VIII.2
+    difficulty: 1
+    title: Poruszanie się protistów
+    body: |-
+      - **ruch pełzakowy**: cytoplazma wlewa się w uwypuklenia komórki, czyli **nibynóżki** (ameba); nibynóżki służą też do chwytania pokarmu,
+      - **wici**: długie, nieliczne wypustki (np. jedna widoczna wić u eugleny),
+      - **rzęski**: krótkie, bardzo liczne, pokrywają całą komórkę i biją skoordynowanie (pantofelek),
+      - **ślizg**: niektóre okrzemki przesuwają się po podłożu, wydzielając śluz.
+
+      Wici i rzęski mają taką samą budowę wewnętrzną (układ mikrotubul 9 × 2 + 2), a różnią się długością i liczbą.
+
+  - id: bio-prot-011
+    type: mcq
+    cke: VIII.2
+    info: bio-prot-010
+    difficulty: 1
+    question: "Który protist porusza się za pomocą nibynóżek?"
+    options:
+      - "Ameba"
+      - "Pantofelek"
+      - "Euglena"
+      - "Okrzemka"
+    answer: 0
+    explanation: "Ameba porusza się ruchem pełzakowym, tworząc nibynóżki. Pantofelek ma rzęski, euglena wić, a niektóre okrzemki przesuwają się ślizgiem."
+
+  - id: bio-prot-012
+    type: tf
+    cke: VIII.2
+    info: bio-prot-010
+    difficulty: 2
+    statement: "Rzęski różnią się od wici budową wewnętrzną: tylko rzęski zawierają mikrotubule."
+    answer: false
+    explanation: "Wici i rzęski mają taką samą budowę wewnętrzną (układ mikrotubul 9 × 2 + 2). Różnią się długością i liczbą."
+
+  - id: bio-prot-013
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Wodniczki tętniące, osmoregulacja i wydalanie
+    body: |-
+      Cytoplazma protistów słodkowodnych ma wyższe stężenie substancji niż otaczająca woda (środowisko hipotoniczne), więc woda stale napływa do komórki przez osmozę. Nadmiar wody zbierają i usuwają na zewnątrz **wodniczki tętniące**, zużywając energię z ATP; bez nich komórka pęczniałaby i mogłaby pęknąć.
+
+      Im wyższe stężenie roztworu wokół komórki, tym mniej wody napływa i tym rzadziej wodniczka się kurczy. Protisty morskie i pasożyty płynów ciała, żyjące w środowisku zbliżonym do izotonicznego, zwykle nie mają wodniczek tętniących.
+
+      Zbędne produkty przemiany azotowej (głównie amoniak) są usuwane przede wszystkim przez dyfuzję przez błonę komórkową.
+
+  - id: bio-prot-014
+    type: mcq
+    cke: VIII.2
+    info: bio-prot-013
+    difficulty: 2
+    question: "Pantofelka przeniesiono z wody stawowej do słabego roztworu soli, nadal hipotonicznego względem jego cytoplazmy. Jak zmieni się praca jego wodniczek tętniących?"
+    options:
+      - "Będą kurczyć się rzadziej"
+      - "Będą kurczyć się częściej"
+      - "Częstość ich skurczów się nie zmieni"
+      - "Zaczną pobierać wodę z otoczenia do komórki"
+    answer: 0
+    explanation: "Im mniejsza różnica stężeń między cytoplazmą a otoczeniem, tym mniej wody napływa do komórki i tym rzadziej wodniczka musi ją usuwać."
+
+  - id: bio-prot-015
+    type: tf
+    cke: VIII.2
+    info: bio-prot-013
+    difficulty: 2
+    statement: "Główną funkcją wodniczek tętniących jest usuwanie amoniaku z komórki."
+    answer: false
+    explanation: "Wodniczki tętniące usuwają nadmiar wody (osmoregulacja). Amoniak jest usuwany głównie przez dyfuzję przez błonę komórkową."
+
+  - id: bio-prot-016
+    type: tf
+    cke: VIII.3
+    info: bio-prot-013
+    difficulty: 2
+    statement: "Protisty morskie zwykle nie mają wodniczek tętniących, ponieważ żyją w środowisku zbliżonym do izotonicznego."
+    answer: true
+    explanation: "Gdy stężenie otoczenia jest podobne do stężenia cytoplazmy, woda nie napływa do komórki w nadmiarze i nie trzeba jej wypompowywać."
+
+  - id: bio-prot-017
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Rozmnażanie bezpłciowe protistów
+    body: |-
+      - **podział podłużny** (wzdłuż osi ciała) u wiciowców, np. eugleny,
+      - **podział poprzeczny** u orzęsków, np. pantofelka,
+      - **podział wielokrotny (schizogonia)**: jądro dzieli się wielokrotnie, a potem komórka rozpada się na wiele komórek potomnych, np. u zarodźca malarii.
+
+      Osobniki powstałe w rozmnażaniu bezpłciowym są genetycznie jednakowe, a liczebność populacji może szybko rosnąć.
+
+  - id: bio-prot-018
+    type: pairs
+    cke: VIII.2
+    info: bio-prot-017
+    difficulty: 2
+    prompt: "Dopasuj sposób rozmnażania bezpłciowego do protista."
+    pairs:
+      - ['Podział podłużny', 'Euglena']
+      - ['Podział poprzeczny', 'Pantofelek']
+      - ['Schizogonia', 'Zarodziec malarii']
+
+  - id: bio-prot-019
+    type: flashcard
+    cke: VIII.2
+    info: bio-prot-017
+    difficulty: 2
+    front: "Schizogonia"
+    back: "Podział wielokrotny: jądro dzieli się wielokrotnie, a następnie komórka rozpada się na wiele komórek potomnych (np. u zarodźca malarii)."
+
+  - id: bio-prot-020
+    type: card
+    cke: VIII.2
+    difficulty: 3
+    title: Pantofelek, dwa jądra i koniugacja
+    body: |-
+      Pantofelek, jak inne orzęski, ma dwa rodzaje jąder:
+      - **makronukleus** (duży, poliploidalny) kieruje bieżącym metabolizmem komórki,
+      - **mikronukleus** (mały, diploidalny) uczestniczy w procesach płciowych.
+
+      **Koniugacja**: dwa osobniki łączą się, ich mikronukleusy przechodzą mejozę, a osobniki wymieniają się jądrami haploidalnymi. Po zespoleniu jąder każdy ma nową kombinację genów; stary makronukleus zanika, a nowy powstaje z jądra powstałego po zespoleniu. Koniugacja zwiększa zmienność genetyczną, ale nie zwiększa liczby osobników.
+
+  - id: bio-prot-021
+    type: mcq
+    cke: VIII.2
+    info: bio-prot-020
+    difficulty: 3
+    question: "Co jest skutkiem koniugacji u pantofelka?"
+    options:
+      - "Nowa kombinacja genów u obu osobników bez wzrostu ich liczby"
+      - "Podwojenie liczby osobników bez zmiany ich genotypu"
+      - "Zlanie się dwóch osobników w jeden organizm diploidalny"
+      - "Wymiana makronukleusów między dwoma osobnikami"
+    answer: 0
+    explanation: "W koniugacji osobniki wymieniają haploidalne jądra pochodzące z mikronukleusów. Rozchodzą się z nowym zestawem genów, a ich liczba się nie zmienia."
+
+  - id: bio-prot-022
+    type: flashcard
+    cke: VIII.2
+    info: bio-prot-020
+    difficulty: 2
+    front: "Makronukleus i mikronukleus pantofelka: funkcje"
+    back: "Makronukleus (poliploidalny) kieruje metabolizmem komórki; mikronukleus (diploidalny) uczestniczy w procesach płciowych (koniugacji)."
+
+  - id: bio-prot-023
+    type: card
+    cke: VIII.3
+    difficulty: 2
+    title: Budowa protistów a środowisko i tryb życia
+    body: |-
+      - **Aparat ruchu** (wici, rzęski, nibynóżki) mają formy swobodnie żyjące, aktywnie szukające pokarmu albo światła; u pasożytów wewnątrzkomórkowych bywa zredukowany (zarodziec w krwince czerwonej nie ma narządów ruchu).
+      - **Okrycie komórki**: sama błona pozwala amebie zmieniać kształt i tworzyć nibynóżki; sprężysta **pellikula** (błona wzmocniona strukturami leżącymi pod nią) nadaje pantofelkowi stały kształt; pancerzyki okrzemek (krzemionkowe) i skorupki otwornic (wapienne) chronią komórkę.
+      - **Chloroplasty** mają formy fotoautotroficzne, żyjące w zasięgu światła; euglena ma fotoreceptor z **plamką oczną** i płynie w stronę światła.
+      - **Wodniczki tętniące** mają głównie formy słodkowodne, np. ameba i pantofelek.
+
+  - id: bio-prot-024
+    type: mcq
+    cke: VIII.3
+    info: bio-prot-023
+    difficulty: 2
+    question: "Pantofelek ma stały kształt komórki, a ameba go nie ma. Z czego to wynika?"
+    options:
+      - "Pantofelek ma sprężystą pellikulę, a ameba tylko błonę komórkową"
+      - "Pantofelek ma celulozową ścianę komórkową, a ameba nie"
+      - "Pantofelek ma wodniczki tętniące, a ameba ich nie ma"
+      - "Pantofelek ma pancerzyk krzemionkowy, a ameba nie"
+    answer: 0
+    explanation: "Pellikula wzmacnia okrycie komórki pantofelka. Ameba ma tylko błonę, dlatego może tworzyć nibynóżki. Obie mają wodniczki tętniące, a pancerzyk krzemionkowy mają okrzemki."
+
+  - id: bio-prot-025
+    type: tf
+    cke: VIII.3
+    info: bio-prot-023
+    difficulty: 3
+    statement: "Brak chloroplastów u protista oznacza, że żyje on w środowisku pozbawionym światła."
+    answer: false
+    explanation: "Heterotroficzne protisty (np. ameba, pantofelek) żyją także w nasłonecznionych wodach. Chloroplasty świadczą o fotoautotrofii, ale ich brak nie oznacza braku światła."
+
+  - id: bio-prot-026
+    type: card
+    cke: VIII.4
+    difficulty: 3
+    title: Fazy jądrowe w cyklach rozwojowych protistów
+    body: |-
+      W cyklu rozwojowym przeplatają się **haplofaza** (komórki haploidalne, n) i **diplofaza** (2n). O typie cyklu decyduje moment mejozy:
+      - **haplont**: dorosłe osobniki są haploidalne, jedyną komórką diploidalną jest zygota, która przechodzi mejozę; np. zarodziec malarii,
+      - **diplont**: osobniki są diploidalne, mejoza zachodzi przy wytwarzaniu gamet; np. okrzemki, orzęski,
+      - **haplodiplont** (przemiana pokoleń): diploidalny sporofit przez mejozę wytwarza zarodniki, z nich wyrasta haploidalny gametofit, który wytwarza gamety przez mitozę; np. brunatnice (u listownicy dominuje sporofit).
+
+  - id: bio-prot-027
+    type: pairs
+    cke: VIII.4
+    info: bio-prot-026
+    difficulty: 3
+    prompt: "Dopasuj typ cyklu rozwojowego do momentu, w którym zachodzi mejoza."
+    pairs:
+      - ['Haplont', 'Mejoza zygoty tuż po zapłodnieniu']
+      - ['Diplont', 'Mejoza przy wytwarzaniu gamet']
+      - ['Haplodiplont', 'Mejoza przy wytwarzaniu zarodników przez sporofit']
+
+  - id: bio-prot-028
+    type: mcq
+    cke: VIII.4
+    info: bio-prot-026
+    difficulty: 3
+    question: "U brunatnic z przemianą pokoleń gamety powstają:"
+    options:
+      - "przez mitozę w haploidalnym gametoficie"
+      - "przez mejozę w diploidalnym gametoficie"
+      - "przez mejozę w diploidalnym sporoficie"
+      - "przez mitozę w diploidalnym sporoficie"
+    answer: 0
+    explanation: "Gametofit jest haploidalny, więc wytwarza gamety przez mitozę. Mejoza zachodzi w sporoficie przy powstawaniu zarodników."
+
+  - id: bio-prot-029
+    type: card
+    cke: VIII.4
+    difficulty: 3
+    title: Cykl rozwojowy zarodźca malarii
+    body: |-
+      - Samica komara widliszka (*Anopheles*) przy ukłuciu wprowadza do krwi człowieka **sporozoity**.
+      - Sporozoity namnażają się w komórkach **wątroby** (schizogonia); powstają **merozoity**.
+      - Merozoity namnażają się w **krwinkach czerwonych**; cykliczny rozpad krwinek wywołuje napady gorączki. Część merozoitów przekształca się w **gametocyty**.
+      - Komar pobiera gametocyty z krwią; w jego jelicie powstają gamety i zachodzi zapłodnienie.
+      - Zygota przechodzi mejozę, a w **oocyście** na ścianie jelita powstają sporozoity, które wędrują do gruczołów ślinowych komara.
+
+  - id: bio-prot-030
+    type: order
+    cke: VIII.4
+    info: bio-prot-029
+    difficulty: 3
+    prompt: "Ułóż etapy cyklu rozwojowego zarodźca malarii, zaczynając od ukłucia człowieka przez komara."
+    items:
+      - "Wprowadzenie sporozoitów do krwi człowieka"
+      - "Namnażanie w komórkach wątroby"
+      - "Namnażanie w krwinkach czerwonych"
+      - "Powstanie gametocytów"
+      - "Zapłodnienie w jelicie komara"
+      - "Powstanie sporozoitów w oocyście"
+
+  - id: bio-prot-031
+    type: mcq
+    cke: VIII.4
+    info: bio-prot-029
+    difficulty: 2
+    question: "W których komórkach człowieka zarodziec malarii namnaża się najpierw po ukłuciu przez komara?"
+    options:
+      - "W komórkach wątroby"
+      - "W krwinkach czerwonych"
+      - "W krwinkach białych"
+      - "W komórkach śródbłonka naczyń"
+    answer: 0
+    explanation: "Sporozoity najpierw wnikają do komórek wątroby. Dopiero uwolnione z nich merozoity atakują krwinki czerwone."
+
+  - id: bio-prot-032
+    type: cloze
+    cke: VIII.4
+    info: bio-prot-029
+    difficulty: 2
+    text: "Napady gorączki w malarii są związane z cyklicznym rozpadem [[krwinek czerwonych|erytrocytów]], z których uwalniają się [[merozoity]]."
+
+  - id: bio-prot-033
+    type: card
+    cke: VIII.4
+    difficulty: 3
+    title: Zarodziec malarii, żywiciele i fazy jądrowe
+    body: |-
+      Żywicielem ostatecznym jest ten, w którym pasożyt rozmnaża się płciowo. Zarodziec malarii rozmnaża się płciowo w komarze widliszku, więc to **komar jest żywicielem ostatecznym**, a **człowiek pośrednim** (u człowieka zachodzi tylko rozmnażanie bezpłciowe, schizogonia).
+
+      Zarodziec jest **haplontem**: wszystkie stadia w organizmie człowieka (sporozoity, merozoity, gametocyty) są haploidalne, a jedynym stadium diploidalnym jest zygota w organizmie komara.
+
+  - id: bio-prot-034
+    type: tf
+    cke: VIII.4
+    info: bio-prot-033
+    difficulty: 2
+    statement: "Człowiek jest żywicielem ostatecznym zarodźca malarii, ponieważ w jego krwi powstają gametocyty."
+    answer: false
+    explanation: "Gametocyty tylko powstają we krwi człowieka; gamety i zapłodnienie są w komarze. Żywicielem ostatecznym jest komar."
+
+  - id: bio-prot-035
+    type: mcq
+    cke: VIII.4
+    info: bio-prot-033
+    difficulty: 3
+    question: "Które stadium zarodźca malarii jest diploidalne?"
+    options:
+      - "Zygota"
+      - "Sporozoit"
+      - "Merozoit"
+      - "Gametocyt"
+    answer: 0
+    explanation: "Zarodziec jest haplontem: jedynie zygota ma diploidalny zestaw chromosomów, a pozostałe stadia są haploidalne."
+
+  - id: bio-prot-036
+    type: card
+    cke: VIII.5
+    difficulty: 1
+    title: Malaria, zarażenie i profilaktyka
+    body: |-
+      Malarią człowiek zaraża się przez ukłucie samicy komara widliszka, który przenosi zarodźca. Choroba występuje głównie w strefie tropikalnej i podzwrotnikowej.
+
+      Profilaktyka:
+      - ochrona przed ukłuciami: moskitiery (najlepiej nasączone środkiem owadobójczym), środki odstraszające owady, odzież zakrywająca ciało, zwłaszcza od zmierzchu do świtu,
+      - leki przeciwmalaryczne przyjmowane profilaktycznie przy wyjazdach w rejony występowania malarii,
+      - zwalczanie komarów i ich larw, np. likwidacja zbiorników stojącej wody.
+
+  - id: bio-prot-037
+    type: mcq
+    cke: VIII.5
+    info: bio-prot-036
+    difficulty: 1
+    question: "Który sposób najskuteczniej chroni przed zarażeniem malarią?"
+    options:
+      - "Spanie pod moskitierą nasączoną środkiem owadobójczym"
+      - "Dokładne mycie owoców i warzyw"
+      - "Unikanie surowego lub niedogotowanego mięsa"
+      - "Picie wyłącznie przegotowanej wody"
+    answer: 0
+    explanation: "Zarodziec malarii przenosi komar widliszek, więc chroni się przed ukłuciami. Pozostałe sposoby dotyczą chorób przenoszonych drogą pokarmową, np. lambliozy i toksoplazmozy."
+
+  - id: bio-prot-038
+    type: tf
+    cke: VIII.5
+    info: bio-prot-036
+    difficulty: 1
+    statement: "Malarią można się zarazić, pijąc wodę zanieczyszczoną zarodźcami."
+    answer: false
+    explanation: "Zarodźca malarii przenosi samica komara widliszka podczas ukłucia, a nie woda."
+
+  - id: bio-prot-039
+    type: card
+    cke: VIII.5
+    difficulty: 2
+    title: Toksoplazmoza
+    body: |-
+      Wywołuje ją *Toxoplasma gondii*. Żywicielem ostatecznym są kotowate: w ich jelicie pasożyt rozmnaża się płciowo, a z kałem wydalane są **oocysty**. Człowiek zaraża się:
+      - jedząc surowe lub niedogotowane mięso z cystami pasożyta,
+      - połykając oocysty z ziemi, piaskownicy, kuwety, z niemytych warzyw i owoców lub brudnymi rękami,
+      - przez łożysko: pierwsze zarażenie kobiety w ciąży grozi uszkodzeniem płodu (m.in. mózgu i oczu).
+
+      Profilaktyka: obróbka termiczna mięsa, mycie rąk, warzyw i owoców, rękawice do prac w ziemi; kobieta w ciąży nie powinna sprzątać kuwety i powinna zbadać się w kierunku toksoplazmozy.
+
+  - id: bio-prot-040
+    type: mcq
+    cke: VIII.5
+    info: bio-prot-039
+    difficulty: 2
+    question: "Kto jest żywicielem ostatecznym *Toxoplasma gondii*?"
+    options:
+      - "Kot"
+      - "Człowiek"
+      - "Świnia"
+      - "Komar"
+    answer: 0
+    explanation: "Rozmnażanie płciowe toksoplazmy zachodzi w jelicie kotowatych, które wydalają oocysty z kałem. Człowiek i świnia są żywicielami pośrednimi."
+
+  - id: bio-prot-041
+    type: tf
+    cke: VIII.5
+    info: bio-prot-039
+    difficulty: 1
+    statement: "Toksoplazmozą można się zarazić, jedząc niedogotowane mięso."
+    answer: true
+    explanation: "W mięsie zarażonych zwierząt mogą być cysty toksoplazmy, które giną podczas właściwej obróbki termicznej."
+
+  - id: bio-prot-042
+    type: tf
+    cke: VIII.5
+    info: bio-prot-039
+    difficulty: 2
+    statement: "Toksoplazmoza jest szczególnie groźna, gdy kobieta zarazi się po raz pierwszy w czasie ciąży."
+    answer: true
+    explanation: "Pasożyt może wtedy przejść przez łożysko i uszkodzić płód, m.in. mózg i oczy."
+
+  - id: bio-prot-043
+    type: card
+    cke: VIII.5
+    difficulty: 2
+    title: Lamblioza
+    body: |-
+      Wywołuje ją wiciowiec *Giardia intestinalis* (lamblia). Żyje w jelicie cienkim człowieka, przyczepiając się do nabłonka krążkiem przyssawkowym; powoduje biegunki, bóle brzucha i zaburzenia wchłaniania.
+
+      Zarażenie następuje drogą pokarmową: przez połknięcie **cyst** wydalanych z kałem zarażonego, z zanieczyszczoną wodą, żywnością albo przez brudne ręce. Cysty długo przeżywają w wodzie.
+
+      Profilaktyka: mycie rąk (zwłaszcza po wyjściu z toalety), picie wody uzdatnionej lub przegotowanej, mycie warzyw i owoców.
+
+  - id: bio-prot-044
+    type: mcq
+    cke: VIII.5
+    info: bio-prot-043
+    difficulty: 2
+    question: "Jaką drogą najczęściej dochodzi do zarażenia lamblią?"
+    options:
+      - "Przez połknięcie cyst z wodą lub pokarmem zanieczyszczonym kałem"
+      - "Przez ukłucie zarażonego komara"
+      - "Przez kontakty płciowe"
+      - "Przez zjedzenie surowego mięsa z cystami tkankowymi"
+    answer: 0
+    explanation: "Lamblioza to choroba brudnych rąk i skażonej wody: zaraża się przez połknięcie cyst wydalanych z kałem."
+
+  - id: bio-prot-045
+    type: cloze
+    cke: VIII.5
+    info: bio-prot-043
+    difficulty: 2
+    text: "Lamblie żyją w jelicie [[cienkim]] człowieka, a do zarażenia dochodzi przez połknięcie ich [[cyst|cysty]]."
+
+  - id: bio-prot-046
+    type: card
+    cke: VIII.5
+    difficulty: 2
+    title: Rzęsistkowica
+    body: |-
+      Wywołuje ją wiciowiec **rzęsistek pochwowy** (*Trichomonas vaginalis*), pasożytujący w drogach moczowo-płciowych kobiet i mężczyzn. Zarażenie następuje głównie przez kontakty płciowe; rzęsistek nie tworzy cyst i słabo przeżywa poza organizmem.
+
+      Zakażenie często przebiega bez objawów (zwłaszcza u mężczyzn), więc łatwo je nieświadomie przekazać; u kobiet może wywołać zapalenie pochwy.
+
+      Profilaktyka: unikanie przypadkowych kontaktów płciowych, prezerwatywy, jednoczesne leczenie obojga partnerów.
+
+  - id: bio-prot-047
+    type: tf
+    cke: VIII.5
+    info: bio-prot-046
+    difficulty: 2
+    statement: "Rzęsistek pochwowy tworzy odporne cysty, dlatego najczęściej zaraża się nim przez skażoną wodę."
+    answer: false
+    explanation: "Rzęsistek nie tworzy cyst i słabo przeżywa poza organizmem; zaraża się nim głównie przez kontakty płciowe."
+
+  - id: bio-prot-048
+    type: mcq
+    cke: VIII.5
+    info: bio-prot-046
+    difficulty: 2
+    question: "Dlaczego przy rzęsistkowicy leczy się jednocześnie oboje partnerów?"
+    options:
+      - "Zakażenie często przebiega bezobjawowo i nieleczony partner mógłby ponownie zarazić leczoną osobę"
+      - "Lek działa tylko wtedy, gdy przyjmą go dwie osoby"
+      - "Rzęsistek przenosi się głównie przez wspólne naczynia i ręczniki"
+      - "Rzęsistek tworzy cysty, które przeżywają na skórze partnera"
+    answer: 0
+    explanation: "Rzęsistkowica szerzy się drogą płciową i często nie daje objawów, dlatego leczenie tylko jednej osoby grozi ponownym zarażeniem."
+
+  - id: bio-prot-049
+    type: card
+    cke: VIII.6
+    difficulty: 1
+    title: Znaczenie protistów w przyrodzie
+    body: |-
+      - Fotosyntetyzujące protisty (np. okrzemki, bruzdnice) są ważnym składnikiem **fitoplanktonu**: jako producenci wytwarzają materię organiczną na początku łańcuchów pokarmowych w wodach i znaczną część tlenu atmosferycznego.
+      - Brunatnice tworzą podwodne „lasy”, dające schronienie i pokarm wielu zwierzętom.
+      - Pierwotniaki zjadają bakterie i inne drobne organizmy, regulując ich liczebność, i uczestniczą w samooczyszczaniu wód.
+      - Po obumarciu skorupki otwornic i pancerzyki okrzemek opadają na dno i tworzą osady, z których powstają skały: wapienie (z otwornic) i ziemia okrzemkowa (z okrzemek).
+
+  - id: bio-prot-050
+    type: mcq
+    cke: VIII.6
+    info: bio-prot-049
+    difficulty: 1
+    question: "Na czym polega główne znaczenie okrzemek i bruzdnic w ekosystemach wodnych?"
+    options:
+      - "Jako składnik fitoplanktonu są producentami materii organicznej i tlenu"
+      - "Są głównymi destruentami martwej materii organicznej"
+      - "Wiążą azot atmosferyczny i udostępniają go innym organizmom"
+      - "Jako pasożyty ryb regulują liczebność ich populacji"
+    answer: 0
+    explanation: "Fotosyntetyzujące protisty fitoplanktonu stoją na początku łańcuchów pokarmowych i wytwarzają tlen. Wiązanie azotu to domena bakterii, a rozkład materii głównie bakterii i grzybów."
+
+  - id: bio-prot-051
+    type: tf
+    cke: VIII.6
+    info: bio-prot-049
+    difficulty: 2
+    statement: "Ziemia okrzemkowa powstała z wapiennych skorupek otwornic."
+    answer: false
+    explanation: "Ziemia okrzemkowa powstała z krzemionkowych pancerzyków okrzemek. Skorupki otwornic tworzą skały wapienne."
+
+  - id: bio-prot-052
+    type: card
+    cke: VIII.6
+    difficulty: 2
+    title: Protisty symbiotyczne
+    body: |-
+      - Wiciowce żyjące w jelicie niektórych termitów rozkładają celulozę z drewna. Termit zapewnia im pokarm i środowisko życia, a sam bez nich nie strawiłby drewna.
+      - **Zooksantelle**, czyli bruzdnice żyjące w komórkach koralowców, oddają gospodarzowi produkty fotosyntezy, a otrzymują dwutlenek węgla, związki azotu i schronienie. Gdy woda zbyt się nagrzewa, koralowce tracą zooksantelle i **bieleją**; długotrwałe bielenie prowadzi do ich śmierci i niszczenia raf.
+
+  - id: bio-prot-053
+    type: tf
+    cke: VIII.6
+    info: bio-prot-052
+    difficulty: 1
+    statement: "Wiciowce w jelicie niektórych termitów rozkładają celulozę, co pozwala termitom odżywiać się drewnem."
+    answer: true
+    explanation: "To przykład mutualizmu: termit zapewnia wiciowcom pokarm i środowisko, a one trawią dla niego celulozę."
+
+  - id: bio-prot-054
+    type: mcq
+    cke: VIII.6
+    info: bio-prot-052
+    difficulty: 2
+    question: "Co dzieje się z koralowcami, gdy z powodu przegrzania wody tracą zooksantelle?"
+    options:
+      - "Bieleją i tracą źródło produktów fotosyntezy, a przy długim bieleniu giną"
+      - "Zaczynają same przeprowadzać fotosyntezę"
+      - "Szybciej rosną, bo nie dzielą się pokarmem z symbiontami"
+      - "Przechodzą na chemosyntezę z udziałem związków siarki"
+    answer: 0
+    explanation: "Zooksantelle dostarczają koralowcom produktów fotosyntezy. Ich utrata to bielenie koralowców, które przy długim trwaniu kończy się śmiercią koralowców."
+
+  - id: bio-prot-055
+    type: card
+    cke: VIII.6
+    difficulty: 2
+    title: Protisty a człowiek
+    body: |-
+      **Pożytki**:
+      - z brunatnic otrzymuje się **alginiany**, substancje zagęszczające i żelujące (żywność, kosmetyki, materiały medyczne),
+      - ziemię okrzemkową wykorzystuje się m.in. do filtrów i środków ściernych,
+      - pierwotniaki pomagają oczyszczać ścieki w oczyszczalniach.
+
+      **Szkody**:
+      - pasożyty człowieka: zarodziec malarii, toksoplazma, lamblia, rzęsistek,
+      - lęgniowiec *Phytophthora infestans* wywołuje zarazę ziemniaka,
+      - zakwity bruzdnic wytwarzających toksyny, które gromadzą się w małżach i mogą zatruć ludzi.
+
+  - id: bio-prot-056
+    type: mcq
+    cke: VIII.6
+    info: bio-prot-055
+    difficulty: 2
+    question: "Z których protistów otrzymuje się alginiany?"
+    options:
+      - "Z brunatnic"
+      - "Z okrzemek"
+      - "Z bruzdnic"
+      - "Z euglenin"
+    answer: 0
+    explanation: "Alginiany pozyskuje się z plech brunatnic. Z okrzemek pochodzi ziemia okrzemkowa."
+
+  - id: bio-prot-057
+    type: tf
+    cke: VIII.6
+    info: bio-prot-055
+    difficulty: 2
+    statement: "Zarazę ziemniaka wywołuje lęgniowiec, czyli protist grzybopodobny, a nie grzyb."
+    answer: true
+    explanation: "*Phytophthora infestans* to lęgniowiec, zaliczany do protistów grzybopodobnych."
+
+  - id: bio-prot-058
+    type: card
+    cke: VIII.2
+    difficulty: 1
+    title: Hodowla i obserwacja protistów słodkowodnych
+    body: |-
+      Prosta hodowla: garść siana zalewa się wodą ze stawu i odstawia w ciepłe miejsce na co najmniej kilka dni (nawet 2–3 tygodnie). Na rozkładającym się sianie rozwijają się bakterie, którymi żywią się pierwotniaki, np. pantofelki, więc ich liczebność rośnie.
+
+      Do obserwacji pobiera się pipetą kilka kropli płynu spod błonki na powierzchni hodowli, gdzie jest najwięcej bakterii i pantofelków. Szybko pływające pantofelki spowalnia się, kładąc na szkiełku kilka włókien waty. Po dodaniu drożdży zabarwionych czerwienią Kongo można obserwować powstawanie wodniczek pokarmowych.
+
+  - id: bio-prot-059
+    type: mcq
+    cke: VIII.2
+    info: bio-prot-058
+    difficulty: 1
+    question: "Po co do kropli z hodowlą pantofelków dodaje się kilka włókien waty?"
+    options:
+      - "Aby ograniczyć ruch pantofelków i ułatwić obserwację"
+      - "Aby dostarczyć pantofelkom pokarmu"
+      - "Aby zabarwić wodniczki pokarmowe"
+      - "Aby zwiększyć stężenie roztworu wokół komórek"
+    answer: 0
+    explanation: "Włókna waty tworzą przeszkody, które spowalniają szybko pływające pantofelki. Wodniczki pokarmowe uwidacznia się drożdżami zabarwionymi czerwienią Kongo."
+
+  - id: bio-prot-060
+    type: tf
+    cke: VIII.2
+    info: bio-prot-058
+    difficulty: 1
+    statement: "W naparze z siana pantofelki żywią się głównie bakteriami rozwijającymi się na rozkładającym się sianie."
+    answer: true
+    explanation: "Siano jest pożywką dla bakterii, a te z kolei pokarmem pierwotniaków."

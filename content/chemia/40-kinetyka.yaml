@@ -1,0 +1,330 @@
+# Chemia (rozszerzona), Kinetyka chemiczna: szybkość reakcji, czynniki wpływające na szybkość, równanie kinetyczne.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-kinetyka
+subject: chemia
+title: Kinetyka chemiczna
+cke: IV. Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych
+order: 40
+items:
+  - id: chem-kin-001
+    type: card
+    cke: IV.1
+    difficulty: 1
+    title: Szybkość reakcji
+    body: |-
+      **Szybkość reakcji** to zmiana stężenia reagenta w jednostce czasu. Stężenie substratu maleje, a produktu rośnie, dlatego:
+      $$v = -\frac{\Delta c_{\text{substratu}}}{\Delta t} = \frac{\Delta c_{\text{produktu}}}{\Delta t}$$
+      Jednostka: $\mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$.
+
+      W miarę postępu reakcji stężenia substratów maleją, więc szybkość reakcji zwykle **maleje w czasie**.
+
+  - id: chem-kin-002
+    type: mcq
+    cke: IV.1
+    info: chem-kin-001
+    difficulty: 1
+    question: Która jednostka jest jednostką szybkości reakcji zdefiniowanej jako zmiana stężenia reagenta w czasie?
+    options:
+      - '$\mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$'
+      - '$\mathrm{mol\cdot dm^{-3}}$'
+      - '$\mathrm{mol\cdot s}$'
+      - '$\mathrm{dm^{3}\cdot mol^{-1}\cdot s^{-1}}$'
+    answer: 0
+    explanation: 'Szybkość to iloraz zmiany stężenia ($\mathrm{mol\cdot dm^{-3}}$) i czasu (s).'
+
+  - id: chem-kin-003
+    type: tf
+    cke: IV.1
+    info: chem-kin-001
+    difficulty: 1
+    statement: Podczas reakcji przebiegającej w zamkniętym naczyniu jej szybkość zwykle pozostaje stała aż do całkowitego zużycia substratów.
+    answer: false
+    explanation: Stężenia substratów maleją w miarę przebiegu reakcji, więc szybkość reakcji zwykle maleje w czasie.
+
+  - id: chem-kin-004
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Szybkość a współczynniki stechiometryczne
+    body: |-
+      Reagenty zużywają się i powstają w stosunku wynikającym ze **współczynników stechiometrycznych**. W reakcji
+      $$\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$$
+      w tym samym czasie stężenie wodoru maleje 3 razy szybciej niż stężenie azotu, a stężenie amoniaku rośnie 2 razy szybciej, niż maleje stężenie azotu.
+
+      Dlatego podając szybkość, trzeba wskazać, którego reagenta dotyczy.
+
+  - id: chem-kin-005
+    type: mcq
+    cke: IV.1
+    info: chem-kin-004
+    difficulty: 2
+    question: 'W reakcji $\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}$ stężenie tlenu maleje z szybkością $0{,}01\ \mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$. Z jaką szybkością rośnie wtedy stężenie $\mathrm{SO_3}$?'
+    options:
+      - '$0{,}02\ \mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$'
+      - '$0{,}01\ \mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$'
+      - '$0{,}005\ \mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$'
+      - '$0{,}04\ \mathrm{mol\cdot dm^{-3}\cdot s^{-1}}$'
+    answer: 0
+    explanation: 'Na 1 mol zużytego $\mathrm{O_2}$ powstają 2 mole $\mathrm{SO_3}$, więc stężenie $\mathrm{SO_3}$ rośnie 2 razy szybciej, niż maleje stężenie tlenu.'
+
+  - id: chem-kin-006
+    type: tf
+    cke: IV.1
+    info: chem-kin-004
+    difficulty: 2
+    statement: 'W reakcji $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$ stężenie wodoru maleje w tym samym czasie 3 razy szybciej niż stężenie azotu.'
+    answer: true
+    explanation: Na każdy zużyty mol azotu przypadają 3 mole zużytego wodoru, więc ubytek stężenia wodoru jest 3 razy większy.
+
+  - id: chem-kin-007
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Zderzenia efektywne
+    body: |-
+      Reakcja zachodzi, gdy drobiny substratów się **zderzają**, ale skuteczne (efektywne) są tylko zderzenia drobin, które mają energię co najmniej równą **energii aktywacji** i są odpowiednio zorientowane.
+
+      Szybkość reakcji rośnie więc, gdy w jednostce czasu jest więcej zderzeń albo gdy większa część zderzeń jest efektywna.
+
+  - id: chem-kin-008
+    type: cloze
+    cke: IV.2
+    info: chem-kin-007
+    difficulty: 1
+    text: 'Zderzenie drobin prowadzi do reakcji, gdy mają one energię co najmniej równą energii [[aktywacji]] i odpowiednią orientację; takie zderzenie nazywamy [[efektywnym|skutecznym]].'
+
+  - id: chem-kin-009
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Wpływ stężenia i ciśnienia na szybkość
+    body: |-
+      Większe **stężenie substratów** to więcej drobin w tej samej objętości, a więc więcej zderzeń w jednostce czasu: szybkość reakcji rośnie (o ile szybkość w ogóle zależy od stężenia danego substratu, patrz równanie kinetyczne).
+
+      W reakcjach gazów wzrost **ciśnienia** (np. przez zmniejszenie objętości naczynia) zwiększa stężenia gazowych reagentów, więc także przyspiesza reakcję.
+
+  - id: chem-kin-010
+    type: tf
+    cke: IV.2
+    info: chem-kin-009
+    difficulty: 2
+    statement: Zmniejszenie objętości naczynia, w którym zachodzi reakcja między gazami, zwiększa stężenia gazowych substratów, a przez to zwykle zwiększa szybkość reakcji.
+    answer: true
+    explanation: Ta sama liczba drobin w mniejszej objętości to większe stężenie (wyższe ciśnienie) i więcej zderzeń w jednostce czasu.
+
+  - id: chem-kin-011
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Wpływ temperatury na szybkość
+    body: |-
+      Wzrost temperatury **zwiększa szybkość** reakcji: drobiny poruszają się szybciej, zderzają się częściej, a przede wszystkim rośnie odsetek drobin o energii co najmniej równej energii aktywacji.
+
+      Dotyczy to zarówno reakcji endoenergetycznych, jak i **egzoenergetycznych**. Spadek temperatury spowalnia reakcje (dlatego żywność przechowuje się w lodówce).
+
+  - id: chem-kin-012
+    type: tf
+    cke: IV.2
+    info: chem-kin-011
+    difficulty: 2
+    statement: Podwyższenie temperatury zwiększa szybkość tylko reakcji endoenergetycznych, a reakcje egzoenergetyczne spowalnia.
+    answer: false
+    explanation: Wzrost temperatury przyspiesza reakcje zarówno endo-, jak i egzoenergetyczne, bo zwiększa odsetek drobin o energii co najmniej równej energii aktywacji. Z położeniem stanu równowagi (reguła przekory) nie należy tego mylić.
+
+  - id: chem-kin-013
+    type: mcq
+    cke: IV.2
+    info: chem-kin-011
+    difficulty: 2
+    question: Jaka jest główna przyczyna wzrostu szybkości reakcji po podwyższeniu temperatury?
+    options:
+      - Rośnie odsetek drobin o energii co najmniej równej energii aktywacji.
+      - Maleje energia aktywacji reakcji.
+      - Rośnie stężenie substratów w roztworze.
+      - Zmienia się efekt energetyczny reakcji.
+    answer: 0
+    explanation: 'Temperatura nie zmienia energii aktywacji (to robi katalizator) ani stężeń. Więcej drobin ma wystarczającą energię, więc więcej zderzeń jest efektywnych.'
+
+  - id: chem-kin-014
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Wpływ rozdrobnienia na szybkość
+    body: |-
+      Gdy w reakcji bierze udział **ciało stałe**, reakcja zachodzi na jego powierzchni. Im bardziej substancja jest **rozdrobniona**, tym większa jest powierzchnia styku reagentów i tym szybciej przebiega reakcja.
+
+      Przykład: sproszkowany cynk reaguje z kwasem solnym szybciej niż granulki cynku o tej samej masie. Podobnie działa mieszanie, które ułatwia kontakt reagentów.
+
+  - id: chem-kin-015
+    type: mcq
+    cke: IV.2
+    info: chem-kin-014
+    difficulty: 1
+    question: 'Do dwóch probówek z jednakowym kwasem solnym wrzucono po 1 g węglanu wapnia: do pierwszej w postaci jednego kawałka, do drugiej w postaci proszku. Co zaobserwowano?'
+    options:
+      - W probówce z proszkiem gaz wydzielał się szybciej.
+      - W probówce z kawałkiem gaz wydzielał się szybciej.
+      - W obu probówkach gaz wydzielał się tak samo szybko.
+      - W probówce z proszkiem gaz się nie wydzielał.
+    answer: 0
+    explanation: Sproszkowanie zwiększa powierzchnię styku ciała stałego z roztworem kwasu, więc reakcja przebiega szybciej.
+
+  - id: chem-kin-016
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Katalizator i inhibitor
+    body: |-
+      **Katalizator** to substancja, która zwiększa szybkość reakcji, a po reakcji pozostaje chemicznie niezmieniona (nie zużywa się). Umożliwia przebieg reakcji inną drogą, o **niższej energii aktywacji**.
+
+      Przykład: rozkład nadtlenku wodoru $\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$ przyspiesza dodatek tlenku manganu(IV), $\mathrm{MnO_2}$.
+
+      **Inhibitor** to substancja, która spowalnia reakcję.
+
+  - id: chem-kin-017
+    type: tf
+    cke: IV.2
+    info: chem-kin-016
+    difficulty: 1
+    statement: Katalizator zużywa się w trakcie reakcji tak jak substraty, dlatego trzeba go dodawać w ilości stechiometrycznej.
+    answer: false
+    explanation: Katalizator po reakcji pozostaje chemicznie niezmieniony; przyspiesza reakcję, bo umożliwia jej przebieg drogą o niższej energii aktywacji.
+
+  - id: chem-kin-018
+    type: flashcard
+    cke: IV.2
+    info: chem-kin-016
+    difficulty: 1
+    front: Inhibitor
+    back: Substancja, która zmniejsza szybkość reakcji chemicznej.
+
+  - id: chem-kin-019
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Badanie wpływu czynnika na szybkość
+    body: |-
+      Planując doświadczenie, zmieniamy **tylko jeden czynnik** (np. stężenie kwasu albo temperaturę), a pozostałe utrzymujemy jednakowe (masa i rozdrobnienie ciała stałego, objętość roztworu itd.). Druga próba to próba porównawcza.
+
+      Szybkość ocenia się po tempie widocznej zmiany: wydzielania pęcherzyków gazu, zaniku ciała stałego, pojawienia się zmętnienia albo zmiany barwy.
+
+  - id: chem-kin-020
+    type: mcq
+    cke: IV.2
+    info: chem-kin-019
+    difficulty: 2
+    question: Uczeń chce zbadać wpływ stężenia kwasu solnego na szybkość jego reakcji z magnezem. Który plan doświadczenia jest poprawny?
+    options:
+      - 'Dwa roztwory HCl o różnych stężeniach, jednakowa objętość i temperatura, jednakowe wiórki magnezu o tej samej masie.'
+      - 'Dwa roztwory HCl o różnych stężeniach, w jednej probówce wiórki, w drugiej proszek magnezu.'
+      - 'Dwa roztwory HCl o różnych stężeniach, jeden ogrzany, drugi w temperaturze pokojowej.'
+      - 'Jeden roztwór HCl, do jednej probówki magnez, do drugiej cynk o tej samej masie.'
+    answer: 0
+    explanation: Zmieniać można tylko badany czynnik (stężenie). W pozostałych planach zmieniają się jednocześnie dwa czynniki albo nie zmienia się stężenie, więc wniosku nie da się wyciągnąć.
+
+  - id: chem-kin-021
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Równanie kinetyczne
+    body: |-
+      Dla reakcji substratów A i B szybkość opisuje **równanie kinetyczne**:
+      $$v = k\cdot [\mathrm{A}]^{a}\cdot [\mathrm{B}]^{b}$$
+      - $k$: stała szybkości reakcji; zależy od temperatury (i od katalizatora), nie zależy od stężeń
+      - $a$, $b$: **rzędy reakcji** względem A i B; ich suma to rząd całkowity
+
+      Wykładniki wyznacza się **doświadczalnie**; nie muszą być równe współczynnikom stechiometrycznym z równania reakcji.
+
+  - id: chem-kin-022
+    type: tf
+    cke: IV.3
+    info: chem-kin-021
+    difficulty: 2
+    statement: Wykładniki w równaniu kinetycznym są zawsze równe współczynnikom stechiometrycznym z równania reakcji.
+    answer: false
+    explanation: Rzędy reakcji wyznacza się doświadczalnie i mogą się różnić od współczynników stechiometrycznych.
+
+  - id: chem-kin-023
+    type: mcq
+    cke: IV.3
+    info: chem-kin-021
+    difficulty: 2
+    question: 'Równanie kinetyczne reakcji ma postać $v = k\cdot[\mathrm{A}]^2\cdot[\mathrm{B}]$. Jaki jest rząd tej reakcji względem A i rząd całkowity?'
+    options:
+      - względem A drugi, całkowity trzeci
+      - względem A drugi, całkowity drugi
+      - względem A pierwszy, całkowity trzeci
+      - względem A trzeci, całkowity trzeci
+    answer: 0
+    explanation: 'Rząd względem A to wykładnik przy $[\mathrm{A}]$, czyli 2; rząd całkowity to suma wykładników: 2 + 1 = 3.'
+
+  - id: chem-kin-024
+    type: tf
+    cke: IV.3
+    info: chem-kin-021
+    difficulty: 2
+    statement: Stała szybkości reakcji k rośnie, gdy zwiększamy stężenia substratów.
+    answer: false
+    explanation: Stała szybkości nie zależy od stężeń; zależy od temperatury (i obecności katalizatora). Od stężeń zależy sama szybkość v.
+
+  - id: chem-kin-025
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Rząd reakcji a zmiana stężenia
+    body: |-
+      Jak zmieni się szybkość, gdy stężenie substratu wzrośnie $n$ razy (pozostałe bez zmian)?
+      - rząd 0 względem tego substratu: szybkość się **nie zmienia**
+      - rząd 1: szybkość rośnie $n$ razy
+      - rząd 2: szybkość rośnie $n^2$ razy
+
+      Z danych doświadczalnych rząd odczytuje się, porównując dwa pomiary, w których zmieniono stężenie tylko jednego substratu: np. podwojenie stężenia i czterokrotny wzrost szybkości oznaczają rząd drugi.
+
+  - id: chem-kin-026
+    type: mcq
+    cke: IV.3
+    info: chem-kin-025
+    difficulty: 2
+    question: 'Dla reakcji $v = k\cdot[\mathrm{A}]^2\cdot[\mathrm{B}]$ jednocześnie podwojono stężenia A i B. Ile razy wzrosła szybkość reakcji?'
+    options:
+      - 8 razy
+      - 4 razy
+      - 6 razy
+      - 2 razy
+    answer: 0
+    explanation: 'Podwojenie [A] daje wzrost $2^2 = 4$ razy, podwojenie [B] dodatkowo 2 razy: łącznie $4\cdot 2 = 8$.'
+
+  - id: chem-kin-027
+    type: mcq
+    cke: IV.3
+    info: chem-kin-025
+    difficulty: 2
+    question: W serii pomiarów zmieniano tylko stężenie substratu A. Po dwukrotnym zwiększeniu stężenia A początkowa szybkość reakcji się nie zmieniła. Jaki jest rząd reakcji względem A?
+    options:
+      - zerowy
+      - pierwszy
+      - drugi
+      - nie da się tego ustalić bez stałej szybkości
+    answer: 0
+    explanation: Szybkość niezależna od stężenia substratu oznacza wykładnik 0 przy tym stężeniu w równaniu kinetycznym.
+
+  - id: chem-kin-028
+    type: pairs
+    cke: IV.3
+    info: chem-kin-025
+    difficulty: 2
+    prompt: 'Stężenie substratu A wzrosło 3 razy (pozostałe bez zmian). Dopasuj rząd reakcji względem A do zmiany szybkości.'
+    pairs:
+      - ['rząd zerowy', 'szybkość bez zmian']
+      - ['rząd pierwszy', 'szybkość wzrasta 3 razy']
+      - ['rząd drugi', 'szybkość wzrasta 9 razy']
+
+  - id: chem-kin-029
+    type: tf
+    cke: IV.2
+    info: chem-kin-014
+    difficulty: 1
+    statement: 'Sproszkowany cynk reaguje z kwasem solnym szybciej niż granulka cynku o tej samej masie, bo ma większą powierzchnię styku z roztworem.'
+    answer: true
+    explanation: 'Reakcja ciała stałego zachodzi na jego powierzchni; rozdrobnienie zwiększa tę powierzchnię.'

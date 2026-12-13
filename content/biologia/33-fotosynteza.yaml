@@ -1,0 +1,508 @@
+# Biologia (rozszerzona), III.4 Fotosynteza: chloroplast, barwniki i fotosystemy, faza zależna od światła,
+# fotoliza wody, fotofosforylacja niecykliczna, chemiosmoza, cykl Calvina i siła asymilacyjna.
+id: bio-fotosynteza
+subject: biologia
+title: Fotosynteza
+cke: III. Energia i metabolizm
+order: 33
+items:
+  - id: bio-fot-001
+    type: card
+    cke: III.4.3
+    difficulty: 1
+    title: Fotosynteza i jej dwie fazy
+    body: |-
+      Fotosynteza to proces anaboliczny, w którym organizmy samożywne zamieniają energię światła na energię chemiczną związków organicznych. Sumarycznie:
+      $\mathrm{6\,CO_2 + 6\,H_2O \rightarrow C_6H_{12}O_6 + 6\,O_2}$ (w obecności światła i chlorofilu).
+
+      U roślin przebiega w chloroplastach w dwóch fazach:
+      - **faza zależna od światła** (jasna): w błonach tylakoidów; powstają ATP i NADPH, wydziela się tlen,
+      - **faza niezależna od światła** (ciemna, cykl Calvina): w stromie; $\mathrm{CO_2}$ zostaje związany i zredukowany do cukru.
+
+  - id: bio-fot-002
+    type: card
+    cke: III.4.1
+    difficulty: 2
+    title: Budowa chloroplastu a przebieg fotosyntezy
+    body: |-
+      - Chloroplast otaczają dwie błony; wewnątrz jest **stroma** i system błon **tylakoidów** (ułożone w stosy tworzą **grana**).
+      - Ogromna powierzchnia błon tylakoidów mieści wiele barwników, fotosystemów, przenośników elektronów i cząsteczek syntazy ATP.
+      - Tylakoid jest zamkniętym przedziałem: w jego wnętrzu gromadzą się protony, więc może powstać gradient potrzebny do syntezy ATP.
+      - Stroma zawiera enzymy cyklu Calvina (m.in. RuBisCO), a także własne DNA i rybosomy chloroplastu.
+
+  - id: bio-fot-003
+    type: card
+    cke: III.4.2
+    difficulty: 2
+    title: Barwniki fotosyntetyczne
+    body: |-
+      - **Chlorofil a**: główny barwnik; tylko on tworzy centra reakcji fotosystemów. Cząsteczka chlorofilu ma pierścień porfirynowy z atomem magnezu w centrum.
+      - **Chlorofil b** i **karotenoidy** (karoteny i ksantofile): barwniki pomocnicze. Pochłaniają światło o innych długościach fal i przekazują energię na chlorofil a, więc roślina wykorzystuje szerszy zakres światła. Karotenoidy chronią też chlorofil przed uszkodzeniem przez nadmiar światła.
+
+      Chlorofile pochłaniają głównie światło czerwone i niebiesko-fioletowe, a zielone słabo pochłaniają i odbijają, stąd zielona barwa liści.
+
+  - id: bio-fot-004
+    type: card
+    cke: III.4.2
+    difficulty: 2
+    title: Budowa fotosystemu
+    body: |-
+      Fotosystem to kompleks barwników i białek w błonie tylakoidu. Składa się z:
+      - **anteny** (kompleksu antenowego): wiele cząsteczek barwników pochłania światło i przekazuje energię wzbudzenia do centrum reakcji,
+      - **centrum reakcji**: para cząsteczek chlorofilu a, która po wzbudzeniu oddaje elektron **pierwotnemu akceptorowi elektronów**.
+
+      Centrum reakcji **fotosystemu II** to **P680**, a **fotosystemu I** to **P700**; liczba oznacza długość fali (w nm), przy której barwnik najsilniej pochłania światło.
+
+  - id: bio-fot-005
+    type: card
+    cke: III.4.5
+    difficulty: 2
+    title: Fotoliza wody
+    body: |-
+      Wzbudzony P680 oddaje elektron, a powstały niedobór uzupełnia rozkład wody, zachodzący przy fotosystemie II po stronie wnętrza tylakoidu:
+      $\mathrm{2\,H_2O \rightarrow 4\,H^+ + 4\,e^- + O_2}$
+      - elektrony uzupełniają braki w P680,
+      - protony zostają we wnętrzu tylakoidu i zwiększają gradient protonów,
+      - tlen jest produktem ubocznym, uwalnianym do atmosfery lub zużywanym w oddychaniu.
+
+      Tlen wydzielany w fotosyntezie pochodzi więc z wody, a nie z $\mathrm{CO_2}$.
+
+  - id: bio-fot-006
+    type: card
+    cke: III.4.5
+    difficulty: 3
+    title: Fotofosforylacja niecykliczna
+    body: |-
+      Światło wzbudza oba fotosystemy, a elektrony płyną w jednym kierunku, od wody do $\mathrm{NADP^+}$, i nie wracają do fotosystemów (stąd nazwa):
+      woda, PSII (P680), przenośniki elektronów w błonie tylakoidu, PSI (P700), kolejne przenośniki (m.in. ferredoksyna), $\mathrm{NADP^+}$.
+
+      Energia elektronów płynących przez przenośniki od PSII do PSI służy do przepompowania protonów do wnętrza tylakoidu (synteza ATP). Na końcu elektrony trafiają na $\mathrm{NADP^+}$, który przechodzi w NADPH. Produkty: ATP, NADPH i $\mathrm{O_2}$.
+
+  - id: bio-fot-007
+    type: card
+    cke: III.4.4
+    difficulty: 3
+    title: Chemiosmoza w chloroplaście
+    body: |-
+      ATP w fazie zależnej od światła powstaje dzięki chemiosmozie. We wnętrzu tylakoidu stężenie $\mathrm{H^+}$ jest wyższe (pH niższe) niż w stromie, bo:
+      - fotoliza wody uwalnia protony do wnętrza tylakoidu,
+      - energia elektronów napędza przepompowanie protonów ze stromy do wnętrza tylakoidu,
+      - redukcja $\mathrm{NADP^+}$ zużywa protony w stromie.
+
+      Protony wracają do stromy zgodnie z gradientem przez kanał **syntazy ATP**, a ich przepływ napędza syntezę ATP z ADP i fosforanu. ATP powstaje w stromie, gdzie zużywa go cykl Calvina.
+
+  - id: bio-fot-008
+    type: card
+    cke: III.4.3
+    difficulty: 2
+    title: Substraty i produkty obu faz fotosyntezy
+    body: |-
+      - **Faza zależna od światła**: substraty to $\mathrm{H_2O}$, ADP i fosforan, $\mathrm{NADP^+}$ (oraz energia światła); produkty to $\mathrm{O_2}$, ATP i NADPH.
+      - **Faza niezależna od światła**: substraty to $\mathrm{CO_2}$, ATP i NADPH (akceptor RuBP jest odtwarzany w cyklu); produkty to cukier trójwęglowy (aldehyd 3-fosfoglicerynowy) oraz ADP, fosforan i $\mathrm{NADP^+}$, które wracają do fazy zależnej od światła.
+
+      ATP i NADPH wytworzone w fazie zależnej od światła i zużywane w cyklu Calvina to **siła asymilacyjna**.
+
+  - id: bio-fot-009
+    type: card
+    cke: III.4.3
+    difficulty: 2
+    title: Etapy cyklu Calvina
+    body: |-
+      1. **Karboksylacja**: enzym RuBisCO przyłącza $\mathrm{CO_2}$ do pięciowęglowego RuBP (rybulozo-1,5-bisfosforanu); powstają 2 cząsteczki trójwęglowego 3-fosfoglicerynianu (PGA).
+      2. **Redukcja**: PGA zostaje zredukowany do aldehydu 3-fosfoglicerynowego (PGAL).
+      3. **Regeneracja**: z większości PGAL odtwarzany jest RuBP.
+
+      Na każde 3 związane cząsteczki $\mathrm{CO_2}$ jedna cząsteczka PGAL opuszcza cykl. To on, a nie glukoza, jest bezpośrednim produktem cyklu; roślina wytwarza z niego glukozę, sacharozę, skrobię i inne związki.
+
+  - id: bio-fot-010
+    type: card
+    cke: III.4.3
+    difficulty: 3
+    title: Rola siły asymilacyjnej w cyklu Calvina
+    body: |-
+      - **Redukcja**: zużywa ATP i NADPH; ATP fosforyluje PGA, a NADPH dostarcza elektronów, dzięki którym powstaje PGAL.
+      - **Regeneracja RuBP**: zużywa ATP (bez NADPH).
+      - **Karboksylacja**: nie zużywa ani ATP, ani NADPH.
+
+      Na 1 związaną cząsteczkę $\mathrm{CO_2}$ cykl zużywa 3 ATP i 2 NADPH, więc na powstanie jednej heksozy (6 $\mathrm{CO_2}$) potrzeba 18 ATP i 12 NADPH.
+
+  - id: bio-fot-011
+    type: card
+    cke: III.4.3
+    difficulty: 3
+    title: Zależność cyklu Calvina od fazy zależnej od światła
+    body: |-
+      Cykl Calvina nie wykorzystuje światła bezpośrednio, ale potrzebuje ATP i NADPH z fazy zależnej od światła.
+      - **Po wyłączeniu światła** zapasy ATP i NADPH szybko się wyczerpują: cykl przebiega jeszcze krótko, potem redukcja PGA i regeneracja RuBP ustają, a karboksylacja trwa, dopóki jest RuBP. Stężenie PGA rośnie, a RuBP spada.
+      - **Po odcięciu $\mathrm{CO_2}$** (przy świetle) ustaje karboksylacja: RuBP się gromadzi, a PGA ubywa, bo nadal jest redukowany.
+
+  # Pytania
+  - id: bio-fot-012
+    type: tf
+    cke: III.4.3
+    info: bio-fot-001
+    difficulty: 1
+    statement: Faza niezależna od światła zachodzi w błonach tylakoidów.
+    answer: false
+    explanation: Cykl Calvina przebiega w stromie chloroplastu. W błonach tylakoidów zachodzi faza zależna od światła.
+
+  - id: bio-fot-013
+    type: cloze
+    cke: III.4.3
+    info: bio-fot-001
+    difficulty: 1
+    text: 'Faza zależna od światła zachodzi w [[błonach tylakoidów|tylakoidach|błonie tylakoidu]], a cykl Calvina w [[stromie|stromie chloroplastu]].'
+    explanation: W błonach tylakoidów powstają ATP i NADPH, a w stromie są enzymy wiążące i redukujące dwutlenek węgla.
+
+  - id: bio-fot-014
+    type: mcq
+    cke: III.4.3
+    info: bio-fot-001
+    difficulty: 1
+    question: Który proces zachodzi w fazie niezależnej od światła?
+    options:
+      - Wiązanie i redukcja dwutlenku węgla do cukru
+      - Wydzielanie tlenu
+      - Wytwarzanie NADPH
+      - Pochłanianie światła przez chlorofil
+    answer: 0
+    explanation: W cyklu Calvina (stroma) dwutlenek węgla zostaje związany i zredukowany. Tlen i NADPH powstają, a światło jest pochłaniane w fazie zależnej od światła.
+
+  - id: bio-fot-015
+    type: mcq
+    cke: III.4.1
+    info: bio-fot-002
+    difficulty: 2
+    question: Która cecha budowy chloroplastu umożliwia powstanie gradientu protonów potrzebnego do syntezy ATP?
+    options:
+      - Tylakoidy tworzą zamknięte przedziały oddzielone błoną od stromy
+      - Chloroplast zawiera własne DNA i rybosomy
+      - Stroma zawiera enzymy cyklu Calvina
+      - Chloroplast otaczają dwie błony oddzielające go od cytozolu
+    answer: 0
+    explanation: Protony gromadzą się we wnętrzu tylakoidu, oddzielonym błoną od stromy. Własne DNA, enzymy stromy i podwójna otoczka nie tworzą tego gradientu.
+
+  - id: bio-fot-016
+    type: tf
+    cke: III.4.1
+    info: bio-fot-002
+    difficulty: 1
+    statement: Duża powierzchnia błon tylakoidów pozwala zmieścić w nich wiele fotosystemów, przenośników elektronów i cząsteczek syntazy ATP.
+    answer: true
+    explanation: Silnie rozbudowany system tylakoidów (także ułożonych w grana) zwiększa powierzchnię, na której zachodzi faza zależna od światła.
+
+  - id: bio-fot-017
+    type: pairs
+    cke: III.4.1
+    info: bio-fot-002
+    difficulty: 2
+    prompt: Dopasuj element chloroplastu do jego roli w fotosyntezie.
+    pairs:
+      - ['Błona tylakoidu', 'Fotosystemy, przenośniki elektronów i syntaza ATP']
+      - ['Wnętrze tylakoidu', 'Gromadzenie protonów']
+      - ['Stroma', 'Enzymy cyklu Calvina, m.in. RuBisCO']
+
+  - id: bio-fot-018
+    type: mcq
+    cke: III.4.2
+    info: bio-fot-003
+    difficulty: 1
+    question: Dlaczego liście większości roślin są zielone?
+    options:
+      - Chlorofile słabo pochłaniają światło zielone i je odbijają
+      - Chlorofile najsilniej pochłaniają światło zielone
+      - Chlorofile odbijają światło czerwone i niebiesko-fioletowe
+      - Światło zielone pochłania wyłącznie chlorofil b
+    answer: 0
+    explanation: Chlorofile pochłaniają głównie światło czerwone i niebiesko-fioletowe. Światło zielone jest w dużej części odbijane, dlatego widzimy liście jako zielone.
+
+  - id: bio-fot-019
+    type: tf
+    cke: III.4.2
+    info: bio-fot-003
+    difficulty: 2
+    statement: Karotenoidy przekazują pochłoniętą energię na chlorofil a i chronią chlorofil przed uszkodzeniem przez nadmiar światła.
+    answer: true
+    explanation: 'Karotenoidy (karoteny i ksantofile) są barwnikami pomocniczymi: poszerzają zakres wykorzystywanego światła i pełnią funkcję ochronną.'
+
+  - id: bio-fot-020
+    type: tf
+    cke: III.4.2
+    info: bio-fot-003
+    difficulty: 2
+    statement: Centrum reakcji fotosystemu II tworzy chlorofil b.
+    answer: false
+    explanation: Centra reakcji obu fotosystemów tworzy chlorofil a. Chlorofil b jest barwnikiem pomocniczym, który przekazuje energię na chlorofil a.
+
+  - id: bio-fot-021
+    type: pairs
+    cke: III.4.2
+    info: bio-fot-004
+    difficulty: 2
+    prompt: Dopasuj element fotosystemu do jego opisu.
+    pairs:
+      - ['P680', 'Centrum reakcji fotosystemu II']
+      - ['P700', 'Centrum reakcji fotosystemu I']
+      - ['Antena', 'Pochłania światło i przekazuje energię do centrum reakcji']
+      - ['Pierwotny akceptor elektronów', 'Przyjmuje elektron od wzbudzonego chlorofilu a']
+
+  - id: bio-fot-022
+    type: mcq
+    cke: III.4.2
+    info: bio-fot-004
+    difficulty: 2
+    question: Co dzieje się w centrum reakcji fotosystemu, gdy dotrze do niego energia wzbudzenia z anteny?
+    options:
+      - Chlorofil a oddaje elektron pierwotnemu akceptorowi
+      - Chlorofil b przekazuje energię na karotenoidy
+      - Syntaza ATP przyłącza fosforan do ADP
+      - Chlorofil a przyjmuje elektron od ferredoksyny
+    answer: 0
+    explanation: Wzbudzona para cząsteczek chlorofilu a w centrum reakcji oddaje elektron pierwotnemu akceptorowi. To początek transportu elektronów w błonie tylakoidu.
+
+  - id: bio-fot-023
+    type: tf
+    cke: III.4.2
+    info: bio-fot-004
+    difficulty: 2
+    statement: Oznaczenie P700 wskazuje, że centrum reakcji fotosystemu I najsilniej pochłania światło o długości fali ok. 700 nm.
+    answer: true
+    explanation: Liczby w nazwach P680 i P700 to długości fali (w nanometrach), przy których barwniki centrów reakcji najsilniej pochłaniają światło.
+
+  - id: bio-fot-024
+    type: mcq
+    cke: III.4.5
+    info: bio-fot-005
+    difficulty: 2
+    question: Skąd pochodzi tlen wydzielany w fotosyntezie?
+    options:
+      - Z wody rozkładanej przy fotosystemie II
+      - Z dwutlenku węgla wiązanego w cyklu Calvina
+      - Z wody rozkładanej przy fotosystemie I
+      - Z cukru powstającego w stromie
+    answer: 0
+    explanation: Tlen jest produktem fotolizy wody, która dostarcza elektronów fotosystemowi II. Węgiel i tlen z dwutlenku węgla zostają wbudowane w cukier.
+
+  - id: bio-fot-025
+    type: cloze
+    cke: III.4.5
+    info: bio-fot-005
+    difficulty: 2
+    text: 'Fotoliza wody dostarcza [[elektronów|elektrony]] dla P680, a uwolnione protony zostają we [[wnętrzu tylakoidu|wnętrzu tylakoidów|świetle tylakoidu]].'
+    explanation: Protony z fotolizy wody zwiększają gradient protonów, który wykorzystuje syntaza ATP.
+
+  - id: bio-fot-026
+    type: tf
+    cke: III.4.5
+    info: bio-fot-005
+    difficulty: 1
+    statement: Fotoliza wody zachodzi przy fotosystemie I w stromie chloroplastu.
+    answer: false
+    explanation: Wodę rozkłada fotosystem II, a reakcja zachodzi po stronie wnętrza tylakoidu, nie w stromie.
+
+  - id: bio-fot-027
+    type: order
+    cke: III.4.5
+    info: bio-fot-006
+    difficulty: 3
+    prompt: Ułóż elementy w kolejności przepływu elektronów w fotofosforylacji niecyklicznej.
+    items:
+      - Woda
+      - Fotosystem II (P680)
+      - Przenośniki elektronów między fotosystemami
+      - Fotosystem I (P700)
+      - '$\mathrm{NADP^+}$'
+    explanation: Elektrony płyną od wody przez PSII i przenośniki do PSI, a stamtąd na NADP+, który przechodzi w NADPH.
+
+  - id: bio-fot-028
+    type: mcq
+    cke: III.4.5
+    info: bio-fot-006
+    difficulty: 2
+    question: Które produkty powstają w fotofosforylacji niecyklicznej?
+    options:
+      - ATP, NADPH i tlen
+      - Tylko ATP
+      - ATP i NADPH, bez wydzielania tlenu
+      - NADPH i tlen, bez syntezy ATP
+    answer: 0
+    explanation: Udział obu fotosystemów i fotoliza wody dają tlen, przepływ elektronów napędza syntezę ATP, a na końcu łańcucha powstaje NADPH.
+
+  - id: bio-fot-029
+    type: tf
+    cke: III.4.5
+    info: bio-fot-006
+    difficulty: 2
+    statement: W fotofosforylacji niecyklicznej elektrony z ferredoksyny wracają do fotosystemu I.
+    answer: false
+    explanation: W fotofosforylacji niecyklicznej elektrony płyną jednokierunkowo od wody do NADP+ i nie wracają do fotosystemów.
+
+  - id: bio-fot-030
+    type: mcq
+    cke: III.4.4
+    info: bio-fot-007
+    difficulty: 2
+    question: W którym kierunku przepływają protony przez syntazę ATP w chloroplaście?
+    options:
+      - Z wnętrza tylakoidu do stromy
+      - Ze stromy do wnętrza tylakoidu
+      - Ze stromy do cytozolu
+      - Z cytozolu do stromy
+    answer: 0
+    explanation: Protony gromadzą się we wnętrzu tylakoidu i wracają zgodnie z gradientem do stromy przez syntazę ATP, dlatego ATP powstaje w stromie.
+
+  - id: bio-fot-031
+    type: tf
+    cke: III.4.4
+    info: bio-fot-007
+    difficulty: 2
+    statement: W czasie fazy zależnej od światła pH we wnętrzu tylakoidu jest niższe niż w stromie.
+    answer: true
+    explanation: Do wnętrza tylakoidu trafiają protony z fotolizy wody i protony przepompowane ze stromy, więc stężenie jonów wodorowych jest tam wyższe, a pH niższe.
+
+  - id: bio-fot-032
+    type: tf
+    cke: III.4.4
+    info: bio-fot-007
+    difficulty: 3
+    statement: Redukcja NADP+ w stromie zmniejsza gradient protonów między wnętrzem tylakoidu a stromą.
+    answer: false
+    explanation: Redukcja NADP+ zużywa protony w stromie, więc obniża tam ich stężenie i zwiększa różnicę stężeń względem wnętrza tylakoidu.
+
+  - id: bio-fot-033
+    type: mcq
+    cke: III.4.3
+    info: bio-fot-008
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie substraty fazy niezależnej od światła?
+    options:
+      - '$\mathrm{CO_2}$, ATP, NADPH'
+      - '$\mathrm{H_2O}$, ADP, $\mathrm{NADP^+}$'
+      - '$\mathrm{CO_2}$, $\mathrm{H_2O}$, $\mathrm{O_2}$'
+      - '$\mathrm{CO_2}$, ADP, $\mathrm{NADP^+}$'
+    answer: 0
+    explanation: Cykl Calvina zużywa dwutlenek węgla oraz ATP i NADPH z fazy zależnej od światła. ADP i NADP+ są jego produktami, a woda i ADP substratami fazy zależnej od światła.
+
+  - id: bio-fot-034
+    type: tf
+    cke: III.4.3
+    info: bio-fot-008
+    difficulty: 2
+    statement: ADP i NADP+ powstające w cyklu Calvina są ponownie wykorzystywane w fazie zależnej od światła.
+    answer: true
+    explanation: ADP i NADP+ wracają do błon tylakoidów, gdzie znów powstają z nich ATP i NADPH. Obie fazy są więc ze sobą sprzężone.
+
+  - id: bio-fot-035
+    type: flashcard
+    cke: III.4.3
+    info: bio-fot-008
+    difficulty: 1
+    front: Siła asymilacyjna
+    back: ATP i NADPH wytworzone w fazie zależnej od światła i zużywane w cyklu Calvina do redukcji związanego dwutlenku węgla.
+
+  - id: bio-fot-036
+    type: order
+    cke: III.4.3
+    info: bio-fot-009
+    difficulty: 1
+    prompt: Ułóż etapy cyklu Calvina, zaczynając od związania dwutlenku węgla.
+    items:
+      - Karboksylacja RuBP
+      - Redukcja PGA do PGAL
+      - Regeneracja RuBP
+    explanation: RuBisCO wiąże dwutlenek węgla z RuBP, powstały PGA jest redukowany do PGAL, a z większości PGAL odtwarzany jest RuBP.
+
+  - id: bio-fot-037
+    type: mcq
+    cke: III.4.3
+    info: bio-fot-009
+    difficulty: 2
+    question: Jaką reakcję katalizuje enzym RuBisCO?
+    options:
+      - Przyłączenie dwutlenku węgla do RuBP
+      - Redukcję PGA do PGAL
+      - Odtworzenie RuBP z PGAL
+      - Przeniesienie elektronów z ferredoksyny na NADP+
+    answer: 0
+    explanation: RuBisCO katalizuje karboksylację, czyli pierwszy etap cyklu Calvina, w którym z RuBP i dwutlenku węgla powstają dwie cząsteczki PGA.
+
+  - id: bio-fot-038
+    type: cloze
+    cke: III.4.3
+    info: bio-fot-009
+    difficulty: 2
+    text: 'Akceptorem dwutlenku węgla w cyklu Calvina jest [[RuBP|rybulozo-1,5-bisfosforan|rybulozobisfosforan]], a bezpośrednim produktem cyklu jest [[PGAL|aldehyd 3-fosfoglicerynowy]].'
+    explanation: Pięciowęglowy RuBP wiąże dwutlenek węgla, a z cyklu wychodzi trójwęglowy PGAL, z którego roślina wytwarza m.in. glukozę.
+
+  - id: bio-fot-039
+    type: tf
+    cke: III.4.3
+    info: bio-fot-009
+    difficulty: 2
+    statement: Bezpośrednim produktem cyklu Calvina jest glukoza.
+    answer: false
+    explanation: Z cyklu wychodzi aldehyd 3-fosfoglicerynowy (PGAL), po jednej cząsteczce na trzy związane cząsteczki dwutlenku węgla. Glukoza, sacharoza i skrobia powstają z niego później.
+
+  - id: bio-fot-040
+    type: mcq
+    cke: III.4.3
+    info: bio-fot-010
+    difficulty: 2
+    question: W którym etapie cyklu Calvina zużywany jest NADPH?
+    options:
+      - W redukcji PGA do PGAL
+      - W karboksylacji RuBP
+      - W regeneracji RuBP
+      - We wszystkich trzech etapach
+    answer: 0
+    explanation: NADPH dostarcza elektronów tylko w etapie redukcji. Regeneracja RuBP zużywa samo ATP, a karboksylacja nie zużywa ani ATP, ani NADPH.
+
+  - id: bio-fot-041
+    type: tf
+    cke: III.4.3
+    info: bio-fot-010
+    difficulty: 2
+    statement: Etap regeneracji RuBP wymaga nakładu ATP.
+    answer: true
+    explanation: Odtworzenie RuBP z PGAL zużywa ATP, ale nie zużywa NADPH.
+
+  - id: bio-fot-042
+    type: tf
+    cke: III.4.3
+    info: bio-fot-010
+    difficulty: 3
+    statement: Do związania 6 cząsteczek dwutlenku węgla i wytworzenia jednej heksozy cykl Calvina zużywa 12 ATP i 18 NADPH.
+    answer: false
+    explanation: Liczby są odwrócone. Na 1 cząsteczkę dwutlenku węgla cykl zużywa 3 ATP i 2 NADPH, czyli na 6 cząsteczek 18 ATP i 12 NADPH.
+
+  - id: bio-fot-043
+    type: mcq
+    cke: III.4.3
+    info: bio-fot-011
+    difficulty: 3
+    question: Jak zmienią się stężenia PGA i RuBP w stromie wkrótce po wyłączeniu światła?
+    options:
+      - PGA wzrośnie, a RuBP spadnie
+      - PGA spadnie, a RuBP wzrośnie
+      - Oba stężenia wzrosną
+      - Oba stężenia spadną
+    answer: 0
+    explanation: Bez ATP i NADPH ustaje redukcja PGA i regeneracja RuBP, a karboksylacja trwa, dopóki jest RuBP. PGA się gromadzi, a RuBP ubywa.
+
+  - id: bio-fot-044
+    type: tf
+    cke: III.4.3
+    info: bio-fot-011
+    difficulty: 3
+    statement: Po odcięciu dopływu dwutlenku węgla do oświetlonych chloroplastów stężenie RuBP w stromie rośnie.
+    answer: true
+    explanation: Bez dwutlenku węgla ustaje karboksylacja, więc RuBP nie jest zużywany, a nadal jest odtwarzany z PGAL dzięki ATP z fazy zależnej od światła.
+
+  - id: bio-fot-045
+    type: tf
+    cke: III.4.3
+    info: bio-fot-011
+    difficulty: 2
+    statement: Cykl Calvina zatrzymuje się natychmiast po wyłączeniu światła.
+    answer: false
+    explanation: Cykl przebiega jeszcze krótko, dopóki są zapasy ATP i NADPH z fazy zależnej od światła. Zatrzymuje się, gdy się wyczerpią.

@@ -1,0 +1,662 @@
+# Biologia (rozszerzona), IX.3 Gospodarka wodna i odżywianie mineralne roślin: potencjał wody, pobieranie
+# i transport wody i jonów, parcie korzeniowe, siła ssąca transpiracji, aparaty szparkowe, transpiracja
+# i jej czynniki, susza fizjologiczna, formy azotu i siarki, rola N, S, P, Mg, K.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-gospodarka-wodna-roslin
+subject: biologia
+title: Gospodarka wodna i mineralna roślin
+cke: 'IX.3. Gospodarka wodna i odżywianie mineralne roślin'
+order: 58
+items:
+  - id: bio-rwod-001
+    type: card
+    cke: IX.3.1
+    difficulty: 2
+    title: Potencjał wody wyznacza kierunek jej przepływu
+    body: |-
+      Woda przemieszcza się biernie z miejsca o **wyższym potencjale wody** do miejsca o **niższym**. Potencjał wody czystej wynosi 0, a roztworów i komórek jest ujemny.
+
+      Substancje rozpuszczone obniżają potencjał wody (składowa osmotyczna), a ciśnienie turgorowe go podwyższa.
+
+      W roślinie z otwartymi szparkami potencjał wody maleje kolejno: roztwór glebowy, komórki korzenia, komórki liścia, powietrze atmosferyczne. Dlatego woda płynie z gleby przez roślinę do atmosfery.
+
+  - id: bio-rwod-002
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-001
+    difficulty: 2
+    question: 'Sąsiadują ze sobą dwie komórki: A o potencjale wody $-0{,}3$ MPa i B o potencjale wody $-0{,}7$ MPa. Jak przemieszcza się między nimi woda?'
+    options:
+      - Z komórki A do komórki B
+      - Z komórki B do komórki A
+      - Nie przemieszcza się, bo obie wartości są ujemne
+      - Z komórki B do A, bo w B jest więcej substancji rozpuszczonych
+    answer: 0
+    explanation: Woda płynie od wyższego potencjału wody do niższego. Wartość $-0{,}3$ MPa jest wyższa (bliższa zeru) niż $-0{,}7$ MPa, więc woda płynie z A do B.
+
+  - id: bio-rwod-003
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-001
+    difficulty: 2
+    statement: Rozpuszczenie soli w wodzie podwyższa potencjał wody tego roztworu.
+    answer: false
+    explanation: Substancje rozpuszczone obniżają potencjał wody (staje się on bardziej ujemny). Potencjał wody podwyższa ciśnienie turgorowe.
+
+  - id: bio-rwod-004
+    type: order
+    cke: IX.3.1
+    info: bio-rwod-001
+    difficulty: 2
+    prompt: Uszereguj miejsca od najwyższego do najniższego potencjału wody (roślina z otwartymi szparkami, wilgotna gleba).
+    items:
+      - Roztwór glebowy
+      - Komórki korzenia
+      - Komórki liścia
+      - Powietrze atmosferyczne
+    explanation: 'Woda płynie w kierunku coraz niższego potencjału: z gleby przez korzeń i liść do atmosfery.'
+
+  - id: bio-rwod-005
+    type: card
+    cke: IX.3.1
+    difficulty: 1
+    title: Włośniki pobierają wodę z gleby
+    body: |-
+      Wodę z gleby pobierają głównie **włośniki**: długie wypustki komórek skórki korzenia w strefie włośnikowej. Bardzo zwiększają powierzchnię chłonną korzenia.
+
+      Woda wnika do nich na drodze **osmozy**, bo potencjał wody w komórkach korzenia jest niższy niż w roztworze glebowym. Ten niski potencjał utrzymuje m.in. gromadzenie jonów pobranych z gleby.
+
+  - id: bio-rwod-006
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-005
+    difficulty: 1
+    question: Jakie znaczenie dla pobierania wody mają włośniki?
+    options:
+      - Zwiększają powierzchnię chłonną korzenia
+      - Aktywnie pompują wodę z użyciem ATP
+      - Uszczelniają korzeń przed utratą wody
+      - Przewodzą wodę w górę do łodygi
+    answer: 0
+    explanation: Włośniki to wypustki komórek skórki korzenia, które zwiększają powierzchnię kontaktu z roztworem glebowym. Woda wnika do nich biernie, przez osmozę.
+
+  - id: bio-rwod-007
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-005
+    difficulty: 1
+    statement: Woda wnika do włośników na drodze osmozy, ponieważ potencjał wody w komórkach korzenia jest niższy niż w roztworze glebowym.
+    answer: true
+    explanation: Woda przepływa biernie w kierunku niższego potencjału wody, a niski potencjał komórek korzenia utrzymują m.in. zgromadzone w nich jony.
+
+  - id: bio-rwod-008
+    type: card
+    cke: IX.3.1
+    difficulty: 2
+    title: Droga apoplastyczna, symplastyczna i pasemka Caspary'ego
+    body: |-
+      Od skórki korzenia do walca osiowego woda płynie dwiema drogami:
+      - **apoplastyczną**: przez ściany komórkowe i przestwory międzykomórkowe, bez przechodzenia przez błony,
+      - **symplastyczną**: przez cytoplazmę komórek połączonych plazmodesmami.
+
+      W **śródskórni** (endodermie) ściany komórek mają **pasemka Caspary'ego**, nasycone suberyną i ligniną, nieprzepuszczalne dla wody. Przerywają drogę apoplastyczną: woda i jony muszą przejść przez błonę i protoplast komórki śródskórni. Dzięki temu roślina kontroluje, które jony trafiają do ksylemu, a roztwór nie cofa się z walca osiowego do kory.
+
+  - id: bio-rwod-009
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-008
+    difficulty: 2
+    question: Jakie znaczenie mają pasemka Caspary'ego w śródskórni korzenia?
+    options:
+      - Zmuszają wodę i jony do przejścia przez protoplasty komórek śródskórni
+      - Zwiększają powierzchnię, przez którą korzeń pobiera wodę
+      - Umożliwiają szybki przepływ wody przez ściany komórkowe do walca osiowego
+      - Przewodzą cukry z kory pierwotnej do walca osiowego
+    answer: 0
+    explanation: Pasemka nasycone suberyną i ligniną blokują drogę apoplastyczną. Woda i jony muszą przejść przez błonę komórek śródskórni, co pozwala roślinie kontrolować pobierane jony.
+
+  - id: bio-rwod-010
+    type: pairs
+    cke: IX.3.1
+    info: bio-rwod-008
+    difficulty: 2
+    prompt: Dopasuj pojęcie do opisu.
+    pairs:
+      - [Droga apoplastyczna, Przez ściany komórkowe i przestwory międzykomórkowe]
+      - [Droga symplastyczna, Przez cytoplazmę komórek połączonych plazmodesmami]
+      - [Pasemka Caspary'ego, Pasma w ścianach komórek śródskórni nasycone suberyną i ligniną]
+      - [Śródskórnia, Warstwa komórek oddzielająca korę pierwotną od walca osiowego]
+
+  - id: bio-rwod-011
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-008
+    difficulty: 2
+    statement: Pasemka Caspary'ego przerywają drogę symplastyczną transportu wody w korzeniu.
+    answer: false
+    explanation: Przerywają drogę apoplastyczną (przez ściany komórkowe). Woda i jony muszą wtedy przejść drogą symplastyczną, przez protoplasty komórek śródskórni.
+
+  - id: bio-rwod-012
+    type: card
+    cke: IX.3.1
+    difficulty: 2
+    title: Pobieranie jonów wymaga energii
+    body: |-
+      Jony soli mineralnych korzeń pobiera wybiórczo, głównie na drodze **transportu aktywnego**: białka błonowe (pompy i przenośniki) komórek korzenia przenoszą je wbrew gradientowi stężeń, zużywając energię z ATP.
+
+      Dlatego pobieranie jonów zależy od oddychania komórkowego korzeni i dostępu tlenu w glebie. W glebie zalanej wodą, ubogiej w tlen, jest ograniczone. Woda wnika natomiast biernie, zgodnie z gradientem potencjału wody.
+
+  - id: bio-rwod-013
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-012
+    difficulty: 2
+    question: Dlaczego w glebie długo zalanej wodą roślina słabo pobiera sole mineralne?
+    options:
+      - Brak tlenu ogranicza oddychanie korzeni i wytwarzanie ATP do transportu aktywnego jonów
+      - Nadmiar wody rozcieńcza jony tak bardzo, że korzeń nie może ich pobrać
+      - Woda wypełnia przestwory międzykomórkowe i zamyka drogę symplastyczną
+      - W zalanej glebie ustaje transpiracja, która wciąga jony do korzenia
+    answer: 0
+    explanation: Jony są pobierane głównie aktywnie, z użyciem ATP z oddychania komórkowego. Bez tlenu korzenie wytwarzają go za mało.
+
+  - id: bio-rwod-014
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-012
+    difficulty: 1
+    statement: Pobieranie jonów przez korzeń jest procesem biernym, niezależnym od oddychania komórkowego korzeni.
+    answer: false
+    explanation: Jony są pobierane głównie przez transport aktywny, który zużywa ATP z oddychania komórkowego. Biernie wnika woda.
+
+  - id: bio-rwod-015
+    type: card
+    cke: IX.3.1
+    difficulty: 2
+    title: Parcie korzeniowe, gutacja i płacz roślin
+    body: |-
+      **Parcie korzeniowe** to dodatnie ciśnienie w ksylemie korzenia. Komórki korzenia aktywnie (z użyciem ATP) transportują jony do naczyń; potencjał wody w ksylemie spada, woda napływa tam osmotycznie i jest wtłaczana w górę.
+
+      Przejawy parcia korzeniowego:
+      - **gutacja**: wydzielanie kropel wody przez hydatody na brzegach i szczytach liści,
+      - **płacz roślin**: wyciek soku z uciętej łodygi lub zranionego pnia (np. brzozy wczesną wiosną).
+
+      Parcie podnosi wodę tylko na niewielką wysokość. Ma znaczenie, gdy transpiracja jest słaba: nocą, przy wilgotnym powietrzu, wczesną wiosną przed rozwojem liści.
+
+  - id: bio-rwod-016
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-015
+    difficulty: 2
+    question: W jakich warunkach najłatwiej zaobserwować gutację?
+    options:
+      - W ciepłą noc przy wysokiej wilgotności powietrza
+      - W słoneczne, suche południe
+      - Podczas silnego, suchego wiatru
+      - W czasie długotrwałej suszy glebowej
+    answer: 0
+    explanation: Gutację wywołuje parcie korzeniowe. Jej krople widać, gdy transpiracja jest słaba (noc, wilgotne powietrze), a gleba dobrze zaopatrzona w wodę.
+
+  - id: bio-rwod-017
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-015
+    difficulty: 2
+    statement: Gutacja i płacz roślin są przejawami parcia korzeniowego.
+    answer: true
+    explanation: Oba zjawiska wynikają z dodatniego ciśnienia w ksylemie, wytwarzanego przez aktywne gromadzenie jonów w naczyniach korzenia.
+
+  - id: bio-rwod-018
+    type: flashcard
+    cke: IX.3.1
+    info: bio-rwod-015
+    difficulty: 1
+    front: Hydatody
+    back: Szparki wodne na brzegach i szczytach liści, przez które roślina wydziela krople wody w czasie gutacji.
+
+  - id: bio-rwod-019
+    type: card
+    cke: IX.3.1
+    difficulty: 2
+    title: Siła ssąca transpiracji, kohezja i adhezja
+    body: |-
+      Głównym mechanizmem transportu wody w ksylemie jest **siła ssąca transpiracji**. Parowanie wody z liści obniża potencjał wody w ich komórkach, a te pobierają wodę z naczyń; w ksylemie powstaje podciśnienie, które zasysa wodę z dołu.
+
+      Słup wody się nie rwie dzięki **kohezji**, czyli przyciąganiu się cząsteczek wody (wiązania wodorowe). **Adhezja**, czyli przyleganie wody do ścian naczyń i cewek, przeciwdziała jej opadaniu.
+
+      Transport ten jest bierny (napędza go parowanie, a nie ATP), więc zachodzi w martwych elementach ksylemu.
+
+  - id: bio-rwod-020
+    type: mcq
+    cke: IX.3.1
+    info: bio-rwod-019
+    difficulty: 2
+    question: Co przede wszystkim podnosi wodę na szczyt wysokiego drzewa?
+    options:
+      - Siła ssąca transpiracji
+      - Parcie korzeniowe
+      - Aktywne pompowanie wody przez komórki naczyń
+      - Ciśnienie w rurkach sitowych łyka
+    answer: 0
+    explanation: Parowanie wody z liści wytwarza w ksylemie podciśnienie, a kohezja utrzymuje ciągły słup wody. Parcie korzeniowe podnosi wodę tylko nisko, a naczynia są martwe.
+
+  - id: bio-rwod-021
+    type: cloze
+    cke: IX.3.1
+    info: bio-rwod-019
+    difficulty: 1
+    text: 'Ciągłość słupa wody w naczyniach zapewnia [[kohezja]], czyli wzajemne przyciąganie się cząsteczek wody, a przyleganie wody do ścian naczyń to [[adhezja]].'
+
+  - id: bio-rwod-022
+    type: tf
+    cke: IX.3.1
+    info: bio-rwod-019
+    difficulty: 2
+    statement: Transport wody w naczyniach ksylemu wymaga ATP wytwarzanego przez komórki naczyń.
+    answer: false
+    explanation: Naczynia i cewki są martwe. Wodę przesuwa podciśnienie wytworzone przez transpirację, a ciągłość słupa wody zapewnia kohezja.
+
+  - id: bio-rwod-023
+    type: card
+    cke: IX.3.2
+    difficulty: 1
+    title: Doświadczenie z barwnikiem pokazuje, którędy płynie woda
+    body: |-
+      Aby zidentyfikować tkankę przewodzącą wodę, pęd rośliny (np. ogonek liściowy selera naciowego) wstawia się do wody z barwnikiem, np. eozyną albo atramentem. Próbą kontrolną jest taki sam pęd w czystej wodzie.
+
+      Po kilku godzinach wykonuje się przekrój poprzeczny i ogląda go pod lupą lub mikroskopem. Barwnik widać w wiązkach przewodzących, w ich części drzewnej, czyli w **ksylemie** (naczyniach i cewkach), bo to nim płynie woda z rozpuszczonym barwnikiem.
+
+  - id: bio-rwod-024
+    type: mcq
+    cke: IX.3.2
+    info: bio-rwod-023
+    difficulty: 1
+    question: Pęd selera stał kilka godzin w roztworze eozyny. Która tkanka będzie zabarwiona na jego przekroju poprzecznym?
+    options:
+      - Drewno (ksylem)
+      - Łyko (floem)
+      - Miękisz kory
+      - Skórka
+    answer: 0
+    explanation: Wodę z rozpuszczonym barwnikiem przewodzą naczynia i cewki drewna, więc to ksylem wiązek przewodzących się zabarwi.
+
+  - id: bio-rwod-025
+    type: tf
+    cke: IX.3.2
+    info: bio-rwod-023
+    difficulty: 1
+    statement: W doświadczeniu z eozyną próbą kontrolną jest taki sam pęd wstawiony do czystej wody.
+    answer: true
+    explanation: Próba kontrolna różni się od badawczej tylko brakiem barwnika, co pozwala porównać przekroje obu pędów.
+
+  - id: bio-rwod-026
+    type: card
+    cke: IX.3.3
+    difficulty: 2
+    title: Budowa aparatu szparkowego
+    body: |-
+      Aparat szparkowy tworzą dwie **komórki szparkowe**, między którymi jest szparka. Mają chloroplasty, których pozostałe komórki skórki zwykle nie mają.
+
+      Ściana komórki szparkowej od strony szparki jest grubsza i mniej rozciągliwa niż ściana zewnętrzna. Gdy turgor rośnie, cieńsza ściana rozciąga się bardziej, komórki wyginają się i szparka się otwiera. Gdy turgor spada, komórki się prostują i szparka się zamyka.
+
+  - id: bio-rwod-027
+    type: mcq
+    cke: IX.3.3
+    info: bio-rwod-026
+    difficulty: 2
+    question: Dlaczego wzrost turgoru komórek szparkowych otwiera szparkę?
+    options:
+      - Ściana od strony szparki jest grubsza i mniej rozciągliwa, więc komórki się wyginają
+      - Ściana od strony szparki jest cieńsza i bardziej się rozciąga
+      - Komórki szparkowe kurczą się, odsuwając się od siebie
+      - Rośnie liczba chloroplastów, które rozpychają komórki
+    answer: 0
+    explanation: Przy wzroście turgoru bardziej rozciąga się cienka ściana zewnętrzna, a gruba ściana od strony szparki mniej, więc komórki się wyginają i między nimi powstaje otwór.
+
+  - id: bio-rwod-028
+    type: tf
+    cke: IX.3.3
+    info: bio-rwod-026
+    difficulty: 1
+    statement: Spadek turgoru komórek szparkowych powoduje zamknięcie szparki.
+    answer: true
+    explanation: Gdy komórki szparkowe tracą wodę, prostują się i przylegają do siebie, zamykając szparkę.
+
+  - id: bio-rwod-029
+    type: card
+    cke: IX.3.3
+    difficulty: 3
+    title: Potencjał wody a otwieranie i zamykanie szparek
+    body: |-
+      Otwieranie szparki:
+      - światło (zwłaszcza niebieskie) pobudza pompy protonowe, które wypompowują jony $\mathrm{H^+}$ z komórek szparkowych,
+      - do komórek napływają jony $\mathrm{K^+}$ (oraz aniony, np. $\mathrm{Cl^-}$),
+      - potencjał osmotyczny, a więc i potencjał wody komórek szparkowych spada,
+      - woda napływa osmotycznie z sąsiednich komórek, turgor rośnie, szparka się otwiera.
+
+      Zamykanie przebiega odwrotnie: jony $\mathrm{K^+}$ wypływają, potencjał wody rośnie, woda odpływa, turgor spada. Szparki zamykają się m.in. w ciemności (nocą) i przy niedoborze wody w roślinie.
+
+  - id: bio-rwod-030
+    type: order
+    cke: IX.3.3
+    info: bio-rwod-029
+    difficulty: 3
+    prompt: Ułóż etapy otwierania szparki po oświetleniu liścia.
+    items:
+      - Pompy protonowe wypompowują jony wodorowe z komórek szparkowych
+      - Do komórek szparkowych napływają jony potasu
+      - Potencjał wody w komórkach szparkowych spada
+      - Woda napływa osmotycznie z sąsiednich komórek
+      - Turgor rośnie i szparka się otwiera
+
+  - id: bio-rwod-031
+    type: mcq
+    cke: IX.3.3
+    info: bio-rwod-029
+    difficulty: 3
+    question: Co bezpośrednio powoduje napływ wody do komórek szparkowych podczas otwierania szparki?
+    options:
+      - Spadek potencjału wody w komórkach szparkowych po nagromadzeniu jonów potasu
+      - Wzrost potencjału wody w komórkach szparkowych po wypłynięciu jonów potasu
+      - Aktywne pompowanie cząsteczek wody przez pompy protonowe
+      - Odpływ wody z komórek szparkowych do sąsiednich komórek skórki
+    answer: 0
+    explanation: Jony $\mathrm{K^+}$ obniżają potencjał osmotyczny i potencjał wody komórek szparkowych, więc woda napływa do nich osmotycznie. Wypływ jonów potasu i odpływ wody prowadzą do zamykania szparki.
+
+  - id: bio-rwod-033
+    type: card
+    cke: IX.3.4
+    difficulty: 1
+    title: Transpiracja i bilans wodny
+    body: |-
+      **Transpiracja** to parowanie wody z nadziemnych części rośliny, głównie przez aparaty szparkowe (transpiracja szparkowa). Przez kutykulę ucieka znacznie mniej wody (transpiracja kutykularna).
+
+      Transpiracja wytwarza siłę ssącą, która podnosi wodę z rozpuszczonymi solami mineralnymi, i chłodzi liście.
+
+      **Bilans wodny** to różnica między ilością wody pobranej a utraconej. Gdy utrata przewyższa pobieranie (bilans ujemny), spada turgor i roślina więdnie.
+
+  - id: bio-rwod-034
+    type: tf
+    cke: IX.3.4
+    info: bio-rwod-033
+    difficulty: 1
+    statement: Większość wody roślina traci przez kutykulę, a nie przez aparaty szparkowe.
+    answer: false
+    explanation: Przeważa transpiracja szparkowa; kutykula ogranicza parowanie, więc transpiracja kutykularna jest znacznie mniejsza.
+
+  - id: bio-rwod-035
+    type: mcq
+    cke: IX.3.4
+    info: bio-rwod-033
+    difficulty: 2
+    question: Kiedy bilans wodny rośliny jest ujemny?
+    options:
+      - Gdy roślina traci więcej wody, niż pobiera
+      - Gdy roślina pobiera więcej wody, niż traci
+      - Gdy transpiracja całkowicie ustaje
+      - Gdy woda płynie od komórek o niższym do komórek o wyższym potencjale wody
+    answer: 0
+    explanation: Bilans wodny to różnica między wodą pobraną a utraconą. Przy bilansie ujemnym spada turgor i roślina więdnie.
+
+  - id: bio-rwod-036
+    type: card
+    cke: IX.3.4
+    difficulty: 2
+    title: Czynniki zewnętrzne a transpiracja
+    body: |-
+      - **temperatura**: jej wzrost przyspiesza parowanie i obniża wilgotność względną powietrza, więc transpiracja rośnie,
+      - **światło**: powoduje otwieranie szparek, więc transpiracja rośnie,
+      - **wilgotność powietrza**: im wyższa, tym mniejsza różnica potencjałów wody między liściem a powietrzem i słabsza transpiracja,
+      - **ruch powietrza** (wiatr): usuwa parę wodną znad liścia, więc transpiracja rośnie,
+      - **niedobór wody w glebie**: szparki się zamykają, więc transpiracja maleje.
+
+  - id: bio-rwod-037
+    type: pairs
+    cke: IX.3.4
+    info: bio-rwod-036
+    difficulty: 2
+    prompt: Dopasuj czynnik do sposobu, w jaki wpływa na transpirację.
+    pairs:
+      - [Wzrost temperatury, Przyspiesza parowanie wody z liści]
+      - [Światło, Powoduje otwieranie aparatów szparkowych]
+      - [Wiatr, Usuwa parę wodną znad powierzchni liścia]
+      - [Wysoka wilgotność powietrza, Zmniejsza różnicę potencjałów wody między liściem a powietrzem]
+      - [Niedobór wody w glebie, Powoduje zamykanie aparatów szparkowych]
+
+  - id: bio-rwod-038
+    type: mcq
+    cke: IX.3.4
+    info: bio-rwod-036
+    difficulty: 1
+    question: W których warunkach transpiracja dobrze zaopatrzonej w wodę rośliny będzie najintensywniejsza?
+    options:
+      - Ciepło, słonecznie, sucho, wietrznie
+      - Ciepło, słonecznie, wilgotno, bezwietrznie
+      - Chłodno, pochmurno, sucho, wietrznie
+      - Ciepło, ciemno, wilgotno, wietrznie
+    answer: 0
+    explanation: Transpirację zwiększają wysoka temperatura, światło (otwarte szparki), niska wilgotność powietrza i wiatr.
+
+  - id: bio-rwod-039
+    type: tf
+    cke: IX.3.4
+    info: bio-rwod-036
+    difficulty: 1
+    statement: Wzrost wilgotności powietrza zwiększa intensywność transpiracji.
+    answer: false
+    explanation: Wilgotne powietrze zmniejsza różnicę potencjałów wody między liściem a atmosferą, więc transpiracja słabnie.
+
+  - id: bio-rwod-040
+    type: card
+    cke: IX.3.4
+    difficulty: 2
+    title: 'Doświadczenie: wpływ ruchu powietrza na transpirację'
+    body: |-
+      - Dwa podobne pędy (tego samego gatunku, z podobną liczbą liści) stawia się w cylindrach miarowych z wodą. Na wodę nalewa się warstwę oleju, by nie parowała z cylindra.
+      - Próba badawcza: pęd owiewany wentylatorem. Próba kontrolna: pęd bez wentylatora. Pozostałe warunki (temperatura, światło, wilgotność) są jednakowe.
+      - Po tym samym czasie odczytuje się ubytek wody (albo masy zestawu). Większy ubytek oznacza intensywniejszą transpirację.
+
+      Zmienna niezależna to badany czynnik (ruch powietrza), zmienna zależna to ubytek wody.
+
+  - id: bio-rwod-041
+    type: mcq
+    cke: IX.3.4
+    info: bio-rwod-040
+    difficulty: 2
+    question: Po co w doświadczeniu z transpiracją na powierzchnię wody w cylindrze nalewa się warstwę oleju?
+    options:
+      - Aby woda ubywała z cylindra tylko przez roślinę
+      - Aby ograniczyć dostęp tlenu do ciętej łodygi
+      - Aby zwiększyć pobieranie wody przez pęd
+      - Aby zahamować rozwój bakterii w wodzie
+    answer: 0
+    explanation: Olej zapobiega parowaniu wody z powierzchni w cylindrze, więc ubytek wody odpowiada wodzie pobranej i wytranspirowanej przez pęd.
+
+  - id: bio-rwod-042
+    type: tf
+    cke: IX.3.4
+    info: bio-rwod-040
+    difficulty: 2
+    statement: W doświadczeniu badającym wpływ wiatru na transpirację zmienną zależną jest ruch powietrza wytwarzany przez wentylator.
+    answer: false
+    explanation: Ruch powietrza to zmienna niezależna (badany czynnik). Zmienna zależna to ubytek wody w cylindrze.
+
+  - id: bio-rwod-043
+    type: card
+    cke: IX.3.5
+    difficulty: 2
+    title: Susza fizjologiczna
+    body: |-
+      **Susza fizjologiczna** to stan, w którym woda jest w glebie, ale roślina nie może jej pobrać. Przyczyny:
+      - zamarznięta lub bardzo zimna gleba (zima, wczesna wiosna),
+      - zasolenie gleby (np. sól drogowa): bardzo niski potencjał wody roztworu glebowego,
+      - brak tlenu w zalanej glebie: korzenie słabo pobierają jony, więc potencjał wody w ich komórkach nie spada dostatecznie.
+
+      Gdy transpiracja trwa, a pobieranie wody jest zahamowane, bilans wodny staje się ujemny i roślina więdnie. Zrzucenie liści przed zimą ogranicza transpirację w okresie, gdy gleba jest zamarznięta.
+
+  - id: bio-rwod-044
+    type: mcq
+    cke: IX.3.5
+    info: bio-rwod-043
+    difficulty: 2
+    question: Dlaczego drzewa przy drogach posypywanych zimą solą mogą usychać, mimo że gleba jest wilgotna?
+    options:
+      - Sól obniża potencjał wody roztworu glebowego, więc woda nie napływa do korzeni
+      - Sól podwyższa potencjał wody gleby, więc woda wypływa z korzeni
+      - Sól zatyka naczynia ksylemu w korzeniach
+      - Sól powoduje stałe otwarcie szparek i nadmierną transpirację
+    answer: 0
+    explanation: 'Zasolenie obniża potencjał wody roztworu glebowego. Gdy nie jest on wyższy niż w komórkach korzenia, woda nie napływa do rośliny: to susza fizjologiczna.'
+
+  - id: bio-rwod-045
+    type: tf
+    cke: IX.3.5
+    info: bio-rwod-043
+    difficulty: 1
+    statement: Susza fizjologiczna występuje wyłącznie wtedy, gdy w glebie brakuje wody.
+    answer: false
+    explanation: W suszy fizjologicznej woda w glebie jest, ale roślina nie może jej pobrać (np. gleba zamarznięta lub zasolona).
+
+  - id: bio-rwod-046
+    type: cloze
+    cke: IX.3.5
+    info: bio-rwod-043
+    difficulty: 2
+    text: 'Gdy zimą gleba jest zamarznięta, roślina nie może pobierać wody, choć ta jest w glebie. Taki stan to susza [[fizjologiczna]]. Drzewa liściaste ograniczają wtedy utratę wody dzięki zrzuceniu [[liści]].'
+
+  - id: bio-rwod-047
+    type: card
+    cke: IX.3.6
+    difficulty: 1
+    title: Formy azotu i siarki pobierane przez rośliny
+    body: |-
+      Rośliny pobierają azot z roztworu glebowego głównie jako jony **azotanowe(V)** $\mathrm{NO_3^-}$ oraz jony **amonowe** $\mathrm{NH_4^+}$.
+
+      Azotu cząsteczkowego $\mathrm{N_2}$ z powietrza same nie wykorzystują; korzystają z niego tylko pośrednio, dzięki bakteriom wiążącym azot.
+
+      Siarkę pobierają głównie jako jony **siarczanowe(VI)** $\mathrm{SO_4^{2-}}$.
+
+  - id: bio-rwod-048
+    type: mcq
+    cke: IX.3.6
+    info: bio-rwod-047
+    difficulty: 1
+    question: W jakiej postaci rośliny pobierają z gleby głównie siarkę?
+    options:
+      - 'Jonów siarczanowych(VI) $\mathrm{SO_4^{2-}}$'
+      - 'Jonów siarczkowych $\mathrm{S^{2-}}$'
+      - 'Jonów siarczanowych(IV) $\mathrm{SO_3^{2-}}$'
+      - Siarki pierwiastkowej
+    answer: 0
+    explanation: Podstawową formą siarki pobieraną przez korzenie są jony siarczanowe(VI) z roztworu glebowego.
+
+  - id: bio-rwod-049
+    type: tf
+    cke: IX.3.6
+    info: bio-rwod-047
+    difficulty: 1
+    statement: Rośliny pobierają azot z gleby m.in. w postaci jonów amonowych.
+    answer: true
+    explanation: 'Główne formy azotu pobierane przez rośliny to jony azotanowe(V) $\mathrm{NO_3^-}$ i amonowe $\mathrm{NH_4^+}$.'
+
+  - id: bio-rwod-050
+    type: tf
+    cke: IX.3.6
+    info: bio-rwod-047
+    difficulty: 2
+    statement: Rośliny same, bez udziału innych organizmów, wykorzystują azot cząsteczkowy z powietrza.
+    answer: false
+    explanation: 'Rośliny nie wiążą $\mathrm{N_2}$. Mogą korzystać z niego tylko pośrednio, dzięki bakteriom wiążącym azot.'
+
+  - id: bio-rwod-051
+    type: card
+    cke: IX.3.7
+    difficulty: 2
+    title: Rola azotu, siarki, fosforu, magnezu i potasu
+    body: |-
+      Wszystkie te pierwiastki to makroelementy:
+      - **azot (N)**: składnik aminokwasów i białek, kwasów nukleinowych, ATP i chlorofilu,
+      - **siarka (S)**: składnik aminokwasów cysteiny i metioniny, a więc białek (mostki disiarczkowe), oraz koenzymu A,
+      - **fosfor (P)**: składnik ATP, kwasów nukleinowych i fosfolipidów błon,
+      - **magnez (Mg)**: atom centralny cząsteczki chlorofilu, aktywator wielu enzymów,
+      - **potas (K)**: nie wchodzi w skład związków organicznych; jako jon $\mathrm{K^+}$ reguluje turgor i ruchy aparatów szparkowych, aktywuje enzymy.
+
+  - id: bio-rwod-052
+    type: pairs
+    cke: IX.3.7
+    info: bio-rwod-051
+    difficulty: 2
+    prompt: Dopasuj pierwiastek do jego charakterystycznej roli w roślinie.
+    pairs:
+      - [Azot, Wchodzi w skład grup aminowych aminokwasów]
+      - [Siarka, Wchodzi w skład cysteiny i metioniny]
+      - [Fosfor, Tworzy reszty fosforanowe w ATP i DNA]
+      - [Magnez, Jest atomem centralnym chlorofilu]
+      - [Potas, Jako jon reguluje turgor komórek szparkowych]
+
+  - id: bio-rwod-053
+    type: mcq
+    cke: IX.3.7
+    info: bio-rwod-051
+    difficulty: 2
+    question: Który pierwiastek występuje w roślinie w postaci jonowej i nie wchodzi w skład związków organicznych?
+    options:
+      - Potas
+      - Magnez
+      - Siarka
+      - Fosfor
+    answer: 0
+    explanation: Potas działa jako jon $\mathrm{K^+}$ (turgor, szparki, enzymy). Magnez wchodzi w skład chlorofilu, siarka w skład aminokwasów, a fosfor w skład ATP i kwasów nukleinowych.
+
+  - id: bio-rwod-054
+    type: tf
+    cke: IX.3.7
+    info: bio-rwod-051
+    difficulty: 1
+    statement: Atomem centralnym cząsteczki chlorofilu jest potas.
+    answer: false
+    explanation: Atomem centralnym chlorofilu jest magnez. Potas nie wchodzi w skład związków organicznych.
+
+  - id: bio-rwod-055
+    type: card
+    cke: IX.3.7
+    difficulty: 3
+    title: Objawy niedoboru makroelementów
+    body: |-
+      - **azot**: równomierne żółknięcie (chloroza) liści, zahamowanie wzrostu,
+      - **magnez**: chloroza między nerwami liści (nerwy pozostają zielone),
+      - **potas**: żółknięcie i brązowienie (zamieranie) brzegów liści,
+      - **fosfor**: zahamowany wzrost, ciemnozielone liście, często z czerwonofioletowym przebarwieniem (antocyjany).
+
+      Azot, fosfor, potas i magnez są w roślinie ruchliwe: przy ich niedoborze roślina przemieszcza je ze starszych liści do młodszych. Dlatego objawy pojawiają się najpierw na **starszych** (dolnych) liściach.
+
+  - id: bio-rwod-056
+    type: mcq
+    cke: IX.3.7
+    info: bio-rwod-055
+    difficulty: 3
+    question: Na starszych liściach rośliny pojawiło się żółknięcie między nerwami, a same nerwy pozostały zielone. Niedobór którego pierwiastka najpewniej to spowodował?
+    options:
+      - Magnezu
+      - Azotu
+      - Potasu
+      - Fosforu
+    answer: 0
+    explanation: Chloroza międzynerwowa to typowy objaw niedoboru magnezu. Przy niedoborze azotu liście żółkną równomiernie, przy niedoborze potasu zamierają brzegi liści, a niedobór fosforu daje ciemnozielone liście z czerwonofioletowym przebarwieniem.
+
+  - id: bio-rwod-057
+    type: tf
+    cke: IX.3.7
+    info: bio-rwod-055
+    difficulty: 2
+    statement: Objawy niedoboru azotu pojawiają się najpierw na najmłodszych liściach rośliny.
+    answer: false
+    explanation: 'Azot jest ruchliwy: roślina przemieszcza go ze starszych liści do młodszych, więc objawy niedoboru widać najpierw na liściach starszych.'
+
+  - id: bio-rwod-058
+    type: cloze
+    cke: IX.3.7
+    info: bio-rwod-055
+    difficulty: 2
+    text: 'Zahamowany wzrost i ciemnozielone liście z czerwonofioletowym przebarwieniem wskazują na niedobór [[fosforu|fosfor]].'

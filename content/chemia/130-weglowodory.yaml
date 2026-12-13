@@ -1,0 +1,1414 @@
+# Chemia (rozszerzona), XIII. Węglowodory: rzędowość, alkany, alkeny, alkiny, polimeryzacja, benzen i toluen,
+# wpływ kierujący podstawników, odróżnianie węglowodorów, ropa naftowa i węgiel, liczba oktanowa, kraking, reforming.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-weglowodory
+subject: chemia
+title: Węglowodory
+cke: 'XIII. Węglowodory'
+order: 130
+items:
+  # --- XIII.1 rzędowość ---
+  - id: chem-wegl-001
+    type: card
+    cke: XIII.1
+    difficulty: 1
+    title: Rzędowość atomów węgla
+    body: |-
+      Rzędowość atomu węgla określa liczba innych atomów węgla, z którymi jest on bezpośrednio połączony:
+      - I-rzędowy: z jednym atomem węgla,
+      - II-rzędowy: z dwoma,
+      - III-rzędowy: z trzema,
+      - IV-rzędowy: z czterema.
+
+      Atomów wodoru się nie liczy. Przykład: w 2-metylobutanie $\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}CH_3}$ są trzy atomy węgla I-rzędowe (grupy $\mathrm{CH_3}$), jeden II-rzędowy ($\mathrm{CH_2}$) i jeden III-rzędowy ($\mathrm{CH}$).
+
+  - id: chem-wegl-002
+    type: mcq
+    cke: XIII.1
+    info: chem-wegl-001
+    difficulty: 2
+    question: 'Ile atomów węgla III-rzędowych jest w cząsteczce 2,3-dimetylobutanu $\mathrm{CH_3{-}CH(CH_3){-}CH(CH_3){-}CH_3}$?'
+    options:
+      - '2'
+      - '1'
+      - '4'
+      - '0'
+    answer: 0
+    explanation: 'Dwa atomy węgla grup $\mathrm{CH}$ są połączone z trzema atomami węgla każdy. Cztery grupy $\mathrm{CH_3}$ to atomy I-rzędowe.'
+
+  - id: chem-wegl-003
+    type: tf
+    cke: XIII.1
+    info: chem-wegl-001
+    difficulty: 1
+    statement: 'W cząsteczce 2,2-dimetylopropanu $\mathrm{C(CH_3)_4}$ centralny atom węgla jest IV-rzędowy.'
+    answer: true
+    explanation: Centralny atom węgla jest połączony z czterema atomami węgla grup metylowych.
+
+  - id: chem-wegl-004
+    type: tf
+    cke: XIII.1
+    info: chem-wegl-001
+    difficulty: 1
+    statement: O rzędowości atomu węgla decyduje liczba atomów wodoru, z którymi jest on połączony.
+    answer: false
+    explanation: Rzędowość zależy od liczby atomów węgla połączonych bezpośrednio z danym atomem węgla, a nie od liczby atomów wodoru.
+
+  - id: chem-wegl-005
+    type: card
+    cke: XIII.1
+    difficulty: 3
+    title: Rzędowość a trwałość karbokationu
+    body: |-
+      **Karbokation** to jon z dodatnio naładowanym atomem węgla, który tworzy tylko trzy wiązania. Powstaje jako produkt pośredni, m.in. w addycji HX do alkenów.
+
+      Karbokation jest tym trwalszy, im wyższa jest rzędowość atomu węgla z ładunkiem dodatnim:
+
+      III-rzędowy > II-rzędowy > I-rzędowy.
+
+      Grupy alkilowe połączone z tym atomem stabilizują ładunek dodatni.
+
+  - id: chem-wegl-006
+    type: mcq
+    cke: XIII.1
+    info: chem-wegl-005
+    difficulty: 2
+    question: Który karbokation jest najtrwalszy?
+    options:
+      - '$\mathrm{(CH_3)_3C^+}$'
+      - '$\mathrm{(CH_3)_2CH^+}$'
+      - '$\mathrm{CH_3CH_2CH_2^+}$'
+      - '$\mathrm{CH_3^+}$'
+    answer: 0
+    explanation: 'W $\mathrm{(CH_3)_3C^+}$ ładunek dodatni jest na atomie węgla III-rzędowym, a trwałość karbokationów rośnie z rzędowością tego atomu.'
+
+  - id: chem-wegl-007
+    type: tf
+    cke: XIII.1
+    info: chem-wegl-005
+    difficulty: 2
+    statement: Karbokation II-rzędowy jest trwalszy od III-rzędowego, bo atom węgla z ładunkiem dodatnim jest w nim połączony z większą liczbą atomów wodoru.
+    answer: false
+    explanation: Odwrotnie, trwalszy jest karbokation III-rzędowy; ładunek stabilizują połączone z tym atomem grupy alkilowe.
+
+  # --- XIII.2 alkany ---
+  - id: chem-wegl-008
+    type: card
+    cke: XIII.2
+    difficulty: 1
+    title: Spalanie alkanów
+    body: |-
+      Alkany spalają się:
+      - całkowicie (dostateczna ilość tlenu): $\mathrm{CH_4 + 2O_2 \rightarrow CO_2 + 2H_2O}$,
+      - niecałkowicie (za mało tlenu) do tlenku węgla(II): $\mathrm{2CH_4 + 3O_2 \rightarrow 2CO + 4H_2O}$,
+      - albo do sadzy (węgla): $\mathrm{CH_4 + O_2 \rightarrow C + 2H_2O}$.
+
+      Spalanie całkowite dowolnego alkanu: $\mathrm{C_nH_{2n+2} + \frac{3n+1}{2}O_2 \rightarrow nCO_2 + (n+1)H_2O}$.
+
+  - id: chem-wegl-009
+    type: mcq
+    cke: XIII.2
+    info: chem-wegl-008
+    difficulty: 2
+    question: Który zapis jest poprawnie zbilansowanym równaniem spalania całkowitego propanu?
+    options:
+      - '$\mathrm{C_3H_8 + 5O_2 \rightarrow 3CO_2 + 4H_2O}$'
+      - '$\mathrm{C_3H_8 + 4O_2 \rightarrow 3CO_2 + 4H_2O}$'
+      - '$\mathrm{2C_3H_8 + 7O_2 \rightarrow 6CO + 8H_2O}$'
+      - '$\mathrm{C_3H_8 + 5O_2 \rightarrow 3CO + 4H_2O}$'
+    answer: 0
+    explanation: 'Spalanie całkowite daje $\mathrm{CO_2}$; bilans tlenu: 10 atomów po obu stronach. Równanie z 7 cząsteczkami tlenu jest zbilansowane, ale opisuje spalanie niecałkowite.'
+
+  - id: chem-wegl-010
+    type: cloze
+    cke: XIII.2
+    info: chem-wegl-008
+    difficulty: 1
+    text: 'Przy niedostatecznej ilości tlenu alkany spalają się niecałkowicie; obok wody powstaje wtedy trujący gaz [[tlenek węgla(II)|tlenek węgla (II)|czad|CO]] albo sadza.'
+
+  - id: chem-wegl-011
+    type: card
+    cke: XIII.2
+    difficulty: 2
+    title: Substytucja w alkanach (chlorowanie metanu)
+    body: |-
+      W obecności światła alkany reagują z chlorem lub bromem: atom fluorowca zastępuje atom wodoru (**substytucja**), a drugim produktem jest chlorowodór (bromowodór):
+
+      $\mathrm{CH_4 + Cl_2 \xrightarrow{h\nu} CH_3Cl + HCl}$, analogicznie $\mathrm{CH_4 + Br_2 \xrightarrow{h\nu} CH_3Br + HBr}$.
+
+      Przy nadmiarze chloru podstawiane są kolejne atomy wodoru: chlorometan $\mathrm{CH_3Cl}$, dichlorometan $\mathrm{CH_2Cl_2}$, trichlorometan $\mathrm{CHCl_3}$, tetrachlorometan $\mathrm{CCl_4}$.
+
+  - id: chem-wegl-012
+    type: order
+    cke: XIII.2
+    info: chem-wegl-011
+    difficulty: 1
+    prompt: Ułóż produkty kolejnych etapów chlorowania metanu w świetle (od pierwszego).
+    items:
+      - chlorometan
+      - dichlorometan
+      - trichlorometan
+      - tetrachlorometan
+
+  - id: chem-wegl-013
+    type: tf
+    cke: XIII.2
+    info: chem-wegl-011
+    difficulty: 1
+    statement: W reakcji metanu z chlorem w obecności światła drugim produktem, obok chlorometanu, jest wodór.
+    answer: false
+    explanation: 'Odszczepiony atom wodoru łączy się z atomem chloru, więc drugim produktem jest chlorowodór $\mathrm{HCl}$.'
+
+  - id: chem-wegl-014
+    type: mcq
+    cke: XIII.2
+    info: chem-wegl-011
+    difficulty: 2
+    question: W jakich warunkach metan reaguje z bromem, tworząc bromometan?
+    options:
+      - naświetlanie (światło)
+      - 'katalizator $\mathrm{FeBr_3}$, bez światła'
+      - 'katalizator niklowy, podwyższona temperatura'
+      - 'obecność stężonego $\mathrm{H_2SO_4}$'
+    answer: 0
+    explanation: 'Substytucja w alkanach zachodzi pod wpływem światła. Katalizator $\mathrm{FeBr_3}$ stosuje się w bromowaniu pierścienia aromatycznego.'
+
+  - id: chem-wegl-015
+    type: card
+    cke: XIII.2
+    difficulty: 3
+    title: Mechanizm rodnikowy chlorowania
+    body: |-
+      Chlorowanie alkanu w świetle to **substytucja rodnikowa** (reakcja łańcuchowa):
+      - **inicjacja**: światło rozbija cząsteczkę $\mathrm{Cl_2}$ homolitycznie na dwa rodniki $\mathrm{Cl^\bullet}$,
+      - **propagacja**: $\mathrm{Cl^\bullet + CH_4 \rightarrow HCl + {}^\bullet CH_3}$, a potem $\mathrm{{}^\bullet CH_3 + Cl_2 \rightarrow CH_3Cl + Cl^\bullet}$; odtworzony rodnik chloru podtrzymuje łańcuch,
+      - **terminacja**: dwa rodniki łączą się, np. $\mathrm{Cl^\bullet + Cl^\bullet \rightarrow Cl_2}$ albo $\mathrm{{}^\bullet CH_3 + {}^\bullet CH_3 \rightarrow C_2H_6}$, i łańcuch się kończy (stąd etan wśród produktów ubocznych).
+
+  - id: chem-wegl-016
+    type: mcq
+    cke: XIII.2
+    info: chem-wegl-015
+    difficulty: 3
+    question: Na którym etapie rodnikowego chlorowania metanu powstaje etan jako produkt uboczny?
+    options:
+      - terminacji
+      - inicjacji
+      - propagacji
+      - na żadnym, etan nie może tu powstać
+    answer: 0
+    explanation: Etan powstaje, gdy łączą się dwa rodniki metylowe, czyli w etapie zakończenia łańcucha (terminacji).
+
+  - id: chem-wegl-017
+    type: tf
+    cke: XIII.2
+    info: chem-wegl-015
+    difficulty: 2
+    statement: W etapie inicjacji chlorowania metanu światło powoduje rozpad cząsteczki metanu na rodnik metylowy i atom wodoru.
+    answer: false
+    explanation: 'W inicjacji światło rozbija homolitycznie cząsteczkę chloru $\mathrm{Cl_2}$ na dwa rodniki chloru.'
+
+  - id: chem-wegl-018
+    type: cloze
+    cke: XIII.2
+    info: chem-wegl-015
+    difficulty: 2
+    text: 'Etap, w którym rodnik chloru reaguje z cząsteczką metanu, a powstały rodnik metylowy z cząsteczką chloru, odtwarzając rodnik chloru, to [[propagacja|propagacji]].'
+
+  - id: chem-wegl-019
+    type: card
+    cke: XIII.2
+    difficulty: 2
+    title: Chlorowanie propanu daje mieszaninę izomerów
+    body: |-
+      Gdy alkan ma nierównocenne atomy wodoru (np. przy atomach węgla o różnej rzędowości), monochlorowanie daje mieszaninę izomerów. Z propanu powstają 1-chloropropan i 2-chloropropan:
+
+      $\mathrm{CH_3{-}CH_2{-}CH_3 + Cl_2 \xrightarrow{h\nu} CH_3{-}CH_2{-}CH_2Cl + HCl}$
+
+      $\mathrm{CH_3{-}CH_2{-}CH_3 + Cl_2 \xrightarrow{h\nu} CH_3{-}CHCl{-}CH_3 + HCl}$
+
+      Liczba możliwych monochloropochodnych (izomerów konstytucyjnych) jest równa liczbie rodzajów nierównocennych atomów wodoru w cząsteczce.
+
+  - id: chem-wegl-020
+    type: mcq
+    cke: XIII.2
+    info: chem-wegl-019
+    difficulty: 3
+    question: Ile izomerów konstytucyjnych monochloropochodnych może powstać w reakcji pentanu z chlorem w świetle?
+    options:
+      - '3'
+      - '2'
+      - '5'
+      - '12'
+    answer: 0
+    explanation: 'Pentan ma trzy rodzaje nierównocennych atomów wodoru (przy C1 i C5, przy C2 i C4, przy C3), więc powstają 1-chloropentan, 2-chloropentan i 3-chloropentan.'
+
+  - id: chem-wegl-021
+    type: tf
+    cke: XIII.2
+    info: chem-wegl-019
+    difficulty: 2
+    statement: Monochlorowanie 2-metylopropanu w świetle może dać dwa izomeryczne produkty, 1-chloro-2-metylopropan i 2-chloro-2-metylopropan.
+    answer: true
+    explanation: 'W 2-metylopropanie są dwa rodzaje atomów wodoru: dziewięć w grupach $\mathrm{CH_3}$ i jeden przy atomie węgla III-rzędowym.'
+
+  # --- XIII.3 alkeny ---
+  - id: chem-wegl-022
+    type: card
+    cke: XIII.3
+    difficulty: 1
+    title: Addycja do alkenów
+    body: |-
+      Alkeny ulegają **addycji** (przyłączeniu): wiązanie podwójne przechodzi w pojedyncze. Przykłady dla etenu:
+      - $\mathrm{H_2}$ (katalizator, np. Ni lub Pt): etan,
+      - $\mathrm{Br_2}$ lub $\mathrm{Cl_2}$: 1,2-dibromoetan lub 1,2-dichloroetan,
+      - $\mathrm{HCl}$ lub $\mathrm{HBr}$: chloroetan lub bromoetan,
+      - $\mathrm{H_2O}$ (w obecności kwasu jako katalizatora): etanol.
+
+      Np. $\mathrm{CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br}$.
+
+  - id: chem-wegl-023
+    type: pairs
+    cke: XIII.3
+    info: chem-wegl-022
+    difficulty: 1
+    prompt: Dopasuj reagent przyłączany do etenu do produktu reakcji.
+    pairs:
+      - ['$\mathrm{H_2}$ (katalizator Ni)', etan]
+      - ['$\mathrm{Br_2}$', '1,2-dibromoetan']
+      - ['$\mathrm{HBr}$', bromoetan]
+      - ['$\mathrm{H_2O}$ (katalizator: kwas)', etanol]
+
+  - id: chem-wegl-024
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-022
+    difficulty: 1
+    statement: W reakcji etenu z bromem powstaje 1,1-dibromoetan.
+    answer: false
+    explanation: 'Atomy bromu przyłączają się do obu atomów węgla dawnego wiązania podwójnego, więc powstaje 1,2-dibromoetan $\mathrm{CH_2Br{-}CH_2Br}$.'
+
+  - id: chem-wegl-025
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-022
+    difficulty: 2
+    question: Jaki jest produkt addycji chlorowodoru do but-2-enu?
+    options:
+      - 2-chlorobutan
+      - 1-chlorobutan
+      - 2,3-dichlorobutan
+      - 2-chlorobut-2-en
+    answer: 0
+    explanation: 'Atom wodoru i atom chloru przyłączają się do atomów C2 i C3; oba ułożenia dają ten sam związek, 2-chlorobutan. Dichloropochodna powstałaby z $\mathrm{Cl_2}$, a nie z HCl.'
+
+  - id: chem-wegl-026
+    type: card
+    cke: XIII.3
+    difficulty: 3
+    title: Mechanizm addycji elektrofilowej
+    body: |-
+      Addycja HCl, HBr, $\mathrm{Cl_2}$, $\mathrm{Br_2}$ i wody (w obecności kwasu) do alkenów przebiega według mechanizmu **elektrofilowego**: bogate w elektrony wiązanie π atakuje cząstka z niedoborem elektronów (elektrofil). Dla HBr:
+      - kation wodoru (elektrofil) przyłącza się do jednego atomu węgla wiązania podwójnego, a drugi atom węgla uzyskuje ładunek dodatni (powstaje karbokation),
+      - anion bromkowy (nukleofil) przyłącza się do karbokationu.
+
+  - id: chem-wegl-027
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-026
+    difficulty: 2
+    question: Jaki jest typ i mechanizm reakcji propenu z bromowodorem?
+    options:
+      - addycja elektrofilowa
+      - addycja nukleofilowa
+      - substytucja rodnikowa
+      - substytucja elektrofilowa
+    answer: 0
+    explanation: Bromowodór przyłącza się do wiązania podwójnego (addycja), a reakcję zaczyna atak elektrofila (kationu wodoru) na elektrony π.
+
+  - id: chem-wegl-028
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-026
+    difficulty: 2
+    statement: W pierwszym etapie addycji HBr do alkenu do wiązania podwójnego przyłącza się anion bromkowy.
+    answer: false
+    explanation: Najpierw przyłącza się elektrofil, czyli kation wodoru; powstaje karbokation, do którego dopiero potem przyłącza się anion bromkowy.
+
+  - id: chem-wegl-029
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Reguła Markownikowa
+    body: |-
+      Przy addycji cząsteczki niesymetrycznej (HCl, HBr, $\mathrm{H_2O}$) do niesymetrycznego alkenu mogą powstać dwa produkty. **Reguła Markownikowa**: w produkcie głównym atom wodoru przyłącza się do tego atomu węgla wiązania podwójnego, który ma więcej atomów wodoru, a atom fluorowca (grupa -OH) do atomu węgla uboższego w wodór. Przyczyna: tak powstaje trwalszy karbokation (o wyższej rzędowości).
+
+      $\mathrm{CH_2{=}CH{-}CH_3 + HBr \rightarrow CH_3{-}CHBr{-}CH_3}$: 2-bromopropan (produkt główny); produkt uboczny to 1-bromopropan.
+
+  - id: chem-wegl-030
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-029
+    difficulty: 2
+    question: 'Jaki jest produkt główny addycji chlorowodoru do 2-metylopropenu $\mathrm{CH_2{=}C(CH_3)_2}$?'
+    options:
+      - 2-chloro-2-metylopropan
+      - 1-chloro-2-metylopropan
+      - 2-chlorobutan
+      - 1,2-dichloro-2-metylopropan
+    answer: 0
+    explanation: 'Atom wodoru przyłącza się do grupy $\mathrm{CH_2}$ (bogatszej w wodór), a atom chloru do atomu węgla, który nie ma atomów wodoru; powstaje trwały karbokation III-rzędowy.'
+
+  - id: chem-wegl-031
+    type: cloze
+    cke: XIII.3
+    info: chem-wegl-029
+    difficulty: 2
+    text: 'W reakcji propenu z HBr produktem głównym jest [[2-bromopropan]], a produktem ubocznym [[1-bromopropan]].'
+
+  - id: chem-wegl-032
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-029
+    difficulty: 3
+    statement: Regułę Markownikowa trzeba stosować, aby ustalić produkt główny addycji HCl do but-2-enu.
+    answer: false
+    explanation: But-2-en jest alkenem symetrycznym, więc addycja HCl daje tylko jeden produkt (2-chlorobutan). Reguła dotyczy alkenów niesymetrycznych.
+
+  - id: chem-wegl-033
+    type: flashcard
+    cke: XIII.3
+    info: chem-wegl-029
+    difficulty: 2
+    front: Reguła Markownikowa
+    back: 'Przy addycji HX lub $\mathrm{H_2O}$ do niesymetrycznego alkenu atom wodoru przyłącza się głównie do tego atomu węgla wiązania podwójnego, który ma więcej atomów wodoru (powstaje trwalszy karbokation).'
+
+  - id: chem-wegl-034
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Addycja wody do alkenów
+    body: |-
+      Woda przyłącza się do alkenów w obecności kwasu (np. $\mathrm{H_2SO_4}$, $\mathrm{H_3PO_4}$) jako katalizatora; powstają alkohole:
+
+      $\mathrm{CH_2{=}CH_2 + H_2O \xrightarrow{H^+} CH_3{-}CH_2{-}OH}$
+
+      Dla alkenów niesymetrycznych obowiązuje reguła Markownikowa: z propenu powstaje głównie propan-2-ol (produkt uboczny: propan-1-ol), a z 2-metylopropenu 2-metylopropan-2-ol.
+
+  - id: chem-wegl-035
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-034
+    difficulty: 2
+    question: Który alkohol jest produktem głównym addycji wody do but-1-enu w obecności kwasu?
+    options:
+      - butan-2-ol
+      - butan-1-ol
+      - 2-metylopropan-2-ol
+      - butano-1,2-diol
+    answer: 0
+    explanation: 'Zgodnie z regułą Markownikowa atom wodoru przyłącza się do grupy $\mathrm{CH_2}$, a grupa -OH do atomu C2. Diol powstaje z alkenu w reakcji z $\mathrm{KMnO_4}$, a nie z wodą.'
+
+  - id: chem-wegl-036
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-034
+    difficulty: 2
+    statement: Produktem głównym addycji wody do propenu jest alkohol drugorzędowy.
+    answer: true
+    explanation: Powstaje głównie propan-2-ol, w którym grupa -OH jest przy atomie węgla połączonym z dwoma innymi atomami węgla.
+
+  - id: chem-wegl-037
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Alkeny i manganian(VII) potasu
+    body: |-
+      Alkeny odbarwiają wodny roztwór manganianu(VII) potasu. W środowisku obojętnym fioletowy roztwór się odbarwia i wytrąca się brunatny osad tlenku manganu(IV), a z alkenu powstaje diol (grupy -OH przy obu atomach dawnego wiązania podwójnego):
+
+      $\mathrm{3CH_2{=}CH_2 + 2MnO_4^- + 4H_2O \rightarrow 3CH_2(OH){-}CH_2(OH) + 2MnO_2 + 2OH^-}$
+
+      Z etenu powstaje etano-1,2-diol. Alkany w tych warunkach nie reagują i roztwór pozostaje fioletowy.
+
+  - id: chem-wegl-038
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-037
+    difficulty: 2
+    question: 'Co zaobserwujemy po wstrząśnięciu heks-1-enu z wodnym roztworem $\mathrm{KMnO_4}$ (środowisko obojętne)?'
+    options:
+      - odbarwienie fioletowego roztworu i wytrącenie brunatnego osadu
+      - odbarwienie fioletowego roztworu bez wytrącenia osadu
+      - zmianę barwy roztworu z fioletowej na pomarańczową
+      - brak zmian, roztwór pozostaje fioletowy
+    answer: 0
+    explanation: 'Alken redukuje jony $\mathrm{MnO_4^-}$ do $\mathrm{MnO_2}$, który w środowisku obojętnym wytrąca się jako brunatny osad.'
+
+  - id: chem-wegl-039
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-037
+    difficulty: 1
+    statement: 'Produktem organicznym reakcji etenu z wodnym roztworem $\mathrm{KMnO_4}$ w środowisku obojętnym jest etano-1,2-diol.'
+    answer: true
+    explanation: Do obu atomów węgla dawnego wiązania podwójnego przyłączają się grupy -OH.
+
+  - id: chem-wegl-040
+    type: cloze
+    cke: XIII.3
+    info: chem-wegl-037
+    difficulty: 2
+    text: 'Brunatny osad, który wytrąca się w reakcji alkenu z wodnym roztworem manganianu(VII) potasu w środowisku obojętnym, to tlenek [[manganu(IV)|manganu (IV)]].'
+
+  - id: chem-wegl-041
+    type: card
+    cke: XIII.3
+    difficulty: 1
+    title: Spalanie alkenów
+    body: |-
+      Alkeny, tak jak alkany, spalają się całkowicie do tlenku węgla(IV) i wody, a przy niedoborze tlenu niecałkowicie:
+      - całkowicie: $\mathrm{C_2H_4 + 3O_2 \rightarrow 2CO_2 + 2H_2O}$,
+      - do tlenku węgla(II): $\mathrm{C_2H_4 + 2O_2 \rightarrow 2CO + 2H_2O}$,
+      - do sadzy: $\mathrm{C_2H_4 + O_2 \rightarrow 2C + 2H_2O}$.
+
+  - id: chem-wegl-042
+    type: tf
+    cke: XIII.3
+    info: chem-wegl-041
+    difficulty: 1
+    statement: 'Równanie $\mathrm{C_2H_4 + 2O_2 \rightarrow 2CO + 2H_2O}$ opisuje spalanie całkowite etenu.'
+    answer: false
+    explanation: 'Produktem jest tlenek węgla(II), więc to spalanie niecałkowite. Spalanie całkowite: $\mathrm{C_2H_4 + 3O_2 \rightarrow 2CO_2 + 2H_2O}$.'
+
+  - id: chem-wegl-043
+    type: mcq
+    cke: XIII.3
+    info: chem-wegl-041
+    difficulty: 1
+    question: Ile cząsteczek tlenu potrzeba do całkowitego spalenia jednej cząsteczki etenu?
+    options:
+      - '3'
+      - '2'
+      - '1'
+      - '4'
+    answer: 0
+    explanation: '$\mathrm{C_2H_4 + 3O_2 \rightarrow 2CO_2 + 2H_2O}$: po prawej stronie jest 6 atomów tlenu.'
+
+  # --- XIII.4 alken z alkanu ---
+  - id: chem-wegl-044
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Eliminacja fluorowcowodoru
+    body: |-
+      Fluorowcoalkan ogrzewany z KOH (lub NaOH) w roztworze **etanolowym** ulega **eliminacji**: odszczepia się atom fluorowca i atom wodoru od sąsiedniego atomu węgla, powstaje alken:
+
+      $\mathrm{CH_3{-}CH_2Cl + KOH \xrightarrow{\text{etanol},\ T} CH_2{=}CH_2 + KCl + H_2O}$
+
+      W roztworze **wodnym** KOH przeważa natomiast substytucja: z chloroetanu powstaje etanol.
+
+  - id: chem-wegl-045
+    type: mcq
+    cke: XIII.4
+    info: chem-wegl-044
+    difficulty: 2
+    question: W jakich warunkach z 2-chloropropanu otrzymuje się propen?
+    options:
+      - ogrzewanie z KOH w etanolu
+      - ogrzewanie z wodnym roztworem KOH
+      - 'reakcja z $\mathrm{Cl_2}$ w świetle'
+      - 'reakcja z $\mathrm{H_2}$ wobec niklu'
+    answer: 0
+    explanation: Zasada w środowisku etanolowym powoduje eliminację HCl. W roztworze wodnym przeważa substytucja i powstaje alkohol (propan-2-ol).
+
+  - id: chem-wegl-046
+    type: tf
+    cke: XIII.4
+    info: chem-wegl-044
+    difficulty: 2
+    statement: Ogrzewanie bromoetanu z wodnym roztworem NaOH prowadzi głównie do etenu.
+    answer: false
+    explanation: W roztworze wodnym zachodzi głównie substytucja i powstaje etanol; eten powstaje przy ogrzewaniu z zasadą w etanolu.
+
+  - id: chem-wegl-047
+    type: card
+    cke: XIII.4
+    difficulty: 3
+    title: Reguła Zajcewa
+    body: |-
+      Gdy atom wodoru może się odszczepić od różnych sąsiednich atomów węgla, eliminacja daje mieszaninę alkenów. **Reguła Zajcewa**: produktem głównym jest alken z wiązaniem podwójnym między atomami węgla o wyższej rzędowości, czyli atom wodoru odszczepia się głównie od sąsiedniego atomu węgla uboższego w wodór.
+
+      Np. z 2-bromobutanu powstaje głównie but-2-en, a ubocznie but-1-en.
+
+  - id: chem-wegl-048
+    type: mcq
+    cke: XIII.4
+    info: chem-wegl-047
+    difficulty: 3
+    question: 'Jaki jest produkt główny eliminacji HCl z 2-chloro-2-metylobutanu $\mathrm{CH_3{-}CCl(CH_3){-}CH_2{-}CH_3}$ (KOH, etanol)?'
+    options:
+      - 2-metylobut-2-en
+      - 2-metylobut-1-en
+      - 3-metylobut-1-en
+      - pent-2-en
+    answer: 0
+    explanation: 'Atom wodoru odszczepia się głównie od grupy $\mathrm{CH_2}$ (sąsiedni atom węgla uboższy w wodór), więc wiązanie podwójne powstaje między C2 i C3. 2-metylobut-1-en to produkt uboczny.'
+
+  - id: chem-wegl-049
+    type: tf
+    cke: XIII.4
+    info: chem-wegl-047
+    difficulty: 2
+    statement: Eliminacja HBr z 2-bromobutanu daje jako produkt główny but-1-en.
+    answer: false
+    explanation: Zgodnie z regułą Zajcewa produktem głównym jest but-2-en; but-1-en jest produktem ubocznym.
+
+  - id: chem-wegl-050
+    type: flashcard
+    cke: XIII.4
+    info: chem-wegl-047
+    difficulty: 2
+    front: Reguła Zajcewa
+    back: W reakcji eliminacji powstaje głównie alken z wiązaniem podwójnym przy atomach węgla o wyższej rzędowości (atom wodoru odszczepia się od sąsiedniego atomu węgla uboższego w wodór).
+
+  - id: chem-wegl-051
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Od alkanu do alkenu przez fluorowcopochodną
+    body: |-
+      Typowy ciąg przemian od alkanu do alkenu ma dwa etapy, a produktem pośrednim jest fluorowcopochodna:
+      - substytucja w świetle: $\mathrm{CH_3{-}CH_3 + Cl_2 \xrightarrow{h\nu} CH_3{-}CH_2Cl + HCl}$,
+      - eliminacja (KOH, etanol): $\mathrm{CH_3{-}CH_2Cl + KOH \rightarrow CH_2{=}CH_2 + KCl + H_2O}$.
+
+      Przemianę odwrotną, alken w alkan, umożliwia addycja wodoru wobec katalizatora (np. Ni).
+
+  - id: chem-wegl-052
+    type: order
+    cke: XIII.4
+    info: chem-wegl-051
+    difficulty: 2
+    prompt: Ułóż związki w kolejności ciągu przemian prowadzącego od etanu do 1,2-dibromoetanu.
+    items:
+      - etan
+      - chloroetan
+      - eten
+      - '1,2-dibromoetan'
+    explanation: 'Etan + $\mathrm{Cl_2}$ (światło) daje chloroetan, eliminacja HCl (KOH, etanol) daje eten, a addycja $\mathrm{Br_2}$ daje 1,2-dibromoetan.'
+
+  - id: chem-wegl-053
+    type: mcq
+    cke: XIII.4
+    info: chem-wegl-051
+    difficulty: 2
+    question: Które odczynniki, użyte w podanej kolejności, pozwolą przeprowadzić propan w propen?
+    options:
+      - '$\mathrm{Cl_2}$ (światło), potem KOH w etanolu'
+      - '$\mathrm{Cl_2}$ (światło), potem wodny roztwór KOH'
+      - '$\mathrm{H_2}$ (Ni), potem KOH w etanolu'
+      - '$\mathrm{Cl_2}$ ($\mathrm{FeCl_3}$), potem $\mathrm{H_2O}$'
+    answer: 0
+    explanation: Najpierw substytucja w świetle daje chloropropan, a eliminacja HCl w etanolowym roztworze KOH daje propen. Wodny roztwór KOH dałby alkohol.
+
+  # --- XIII.5 alkiny ---
+  - id: chem-wegl-054
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Addycja wodoru i fluorowców do alkinów
+    body: |-
+      Wiązanie potrójne może przyłączyć dwie cząsteczki reagenta; addycja przebiega etapami:
+      - $\mathrm{CH{\equiv}CH + H_2 \xrightarrow{kat.} CH_2{=}CH_2}$, dalej $\mathrm{CH_2{=}CH_2 + H_2 \xrightarrow{kat.} CH_3{-}CH_3}$,
+      - $\mathrm{CH{\equiv}CH + Br_2 \rightarrow CHBr{=}CHBr}$ (1,2-dibromoeten), dalej $\mathrm{CHBr{=}CHBr + Br_2 \rightarrow CHBr_2{-}CHBr_2}$ (1,1,2,2-tetrabromoetan).
+
+      Podobnie przyłącza się chlor. Alkiny, tak jak alkeny, odbarwiają wodę bromową i roztwór $\mathrm{KMnO_4}$.
+
+  - id: chem-wegl-055
+    type: mcq
+    cke: XIII.5
+    info: chem-wegl-054
+    difficulty: 2
+    question: Jaki produkt powstaje w reakcji etynu z nadmiarem bromu?
+    options:
+      - '1,1,2,2-tetrabromoetan'
+      - '1,2-dibromoeten'
+      - '1,2-dibromoetan'
+      - '1,1-dibromoetan'
+    answer: 0
+    explanation: 'Przy nadmiarze bromu wiązanie potrójne przyłącza dwie cząsteczki $\mathrm{Br_2}$, po dwa atomy bromu do każdego atomu węgla. 1,2-dibromoeten to produkt przyłączenia jednej cząsteczki.'
+
+  - id: chem-wegl-056
+    type: tf
+    cke: XIII.5
+    info: chem-wegl-054
+    difficulty: 1
+    statement: Całkowite uwodornienie jednego mola etynu do etanu wymaga dwóch moli wodoru.
+    answer: true
+    explanation: Pierwsza cząsteczka wodoru przeprowadza etyn w eten, druga eten w etan.
+
+  - id: chem-wegl-057
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Addycja HCl i HBr do alkinów
+    body: |-
+      Etyn przyłącza chlorowodór, tworząc chloroeten (chlorek winylu), monomer poli(chlorku winylu):
+
+      $\mathrm{CH{\equiv}CH + HCl \xrightarrow{kat.} CH_2{=}CHCl}$
+
+      Dla alkinów niesymetrycznych stosuje się regułę Markownikowa: $\mathrm{CH{\equiv}C{-}CH_3 + HBr \rightarrow CH_2{=}CBr{-}CH_3}$ (2-bromopropen, produkt główny). Druga cząsteczka HBr przyłącza się tak samo i powstaje 2,2-dibromopropan (oba atomy bromu przy tym samym atomie węgla).
+
+  - id: chem-wegl-058
+    type: mcq
+    cke: XIII.5
+    info: chem-wegl-057
+    difficulty: 2
+    question: Jaki jest produkt główny addycji jednej cząsteczki HBr do propynu?
+    options:
+      - 2-bromopropen
+      - 1-bromopropen
+      - 2-bromopropan
+      - '1,2-dibromopropan'
+    answer: 0
+    explanation: Zgodnie z regułą Markownikowa atom wodoru przyłącza się do skrajnego atomu węgla (bogatszego w wodór), a atom bromu do środkowego. Jedna cząsteczka HBr pozostawia wiązanie podwójne.
+
+  - id: chem-wegl-059
+    type: cloze
+    cke: XIII.5
+    info: chem-wegl-057
+    difficulty: 1
+    text: 'Produktem addycji chlorowodoru do etynu jest [[chloroeten|chlorek winylu]], monomer poli(chlorku winylu).'
+
+  - id: chem-wegl-060
+    type: tf
+    cke: XIII.5
+    info: chem-wegl-057
+    difficulty: 3
+    statement: Przyłączenie dwóch cząsteczek HBr do propynu daje jako produkt główny 1,2-dibromopropan.
+    answer: false
+    explanation: Obie cząsteczki HBr przyłączają się zgodnie z regułą Markownikowa, więc powstaje 2,2-dibromopropan.
+
+  - id: chem-wegl-061
+    type: card
+    cke: XIII.5
+    difficulty: 3
+    title: Addycja wody do alkinów
+    body: |-
+      Woda przyłącza się do alkinów w obecności soli rtęci(II) i kwasu siarkowego(VI) (reakcja Kuczerowa). Najpierw powstaje enol (grupa -OH przy atomie węgla wiązania podwójnego), który jest nietrwały i przekształca się w związek karbonylowy:
+      - z etynu powstaje etanal: $\mathrm{CH{\equiv}CH + H_2O \xrightarrow{Hg^{2+},\ H^+} CH_3{-}CHO}$,
+      - z propynu (zgodnie z regułą Markownikowa) powstaje propanon: $\mathrm{CH{\equiv}C{-}CH_3 + H_2O \xrightarrow{Hg^{2+},\ H^+} CH_3{-}CO{-}CH_3}$.
+
+  - id: chem-wegl-062
+    type: mcq
+    cke: XIII.5
+    info: chem-wegl-061
+    difficulty: 2
+    question: 'Jaki jest końcowy produkt organiczny addycji wody do etynu w obecności $\mathrm{Hg^{2+}}$ i $\mathrm{H^+}$?'
+    options:
+      - etanal
+      - etanol
+      - etenol
+      - etano-1,2-diol
+    answer: 0
+    explanation: Etenol (enol) powstaje tylko przejściowo i przekształca się w etanal. Etanol powstałby z etenu, a nie z etynu.
+
+  - id: chem-wegl-063
+    type: tf
+    cke: XIII.5
+    info: chem-wegl-061
+    difficulty: 3
+    statement: Addycja wody do propynu (w obecności soli rtęci(II) i kwasu) prowadzi do propanalu.
+    answer: false
+    explanation: Zgodnie z regułą Markownikowa grupa -OH przyłącza się do środkowego atomu węgla, więc enol przekształca się w keton, propanon.
+
+  - id: chem-wegl-064
+    type: card
+    cke: XIII.5
+    difficulty: 1
+    title: Spalanie etynu
+    body: |-
+      Etyn (acetylen) spala się:
+      - całkowicie: $\mathrm{2C_2H_2 + 5O_2 \rightarrow 4CO_2 + 2H_2O}$,
+      - niecałkowicie: $\mathrm{2C_2H_2 + 3O_2 \rightarrow 4CO + 2H_2O}$ lub $\mathrm{2C_2H_2 + O_2 \rightarrow 4C + 2H_2O}$.
+
+      Spalany w powietrzu daje płomień silnie kopcący, bo ma dużą zawartość procentową węgla.
+
+  - id: chem-wegl-065
+    type: mcq
+    cke: XIII.5
+    info: chem-wegl-064
+    difficulty: 1
+    question: 'Jaki współczynnik powinien stać przed $\mathrm{O_2}$ w równaniu spalania całkowitego $\mathrm{2C_2H_2 + x\,O_2 \rightarrow 4CO_2 + 2H_2O}$?'
+    options:
+      - '5'
+      - '4'
+      - '3'
+      - '6'
+    answer: 0
+    explanation: Po prawej stronie jest 8 + 2 = 10 atomów tlenu, czyli 5 cząsteczek $\mathrm{O_2}$.
+
+  - id: chem-wegl-066
+    type: tf
+    cke: XIII.5
+    info: chem-wegl-064
+    difficulty: 1
+    statement: Etyn spala się w powietrzu płomieniem silnie kopcącym, co wynika z dużej zawartości procentowej węgla w jego cząsteczce.
+    answer: true
+    explanation: Przy dużej zawartości węgla część węgla nie spala się do końca i tworzy sadzę.
+
+  # --- XIII.6 polimeryzacja ---
+  - id: chem-wegl-067
+    type: card
+    cke: XIII.6
+    difficulty: 1
+    title: Polimeryzacja
+    body: |-
+      **Polimeryzacja** to łączenie się wielu cząsteczek monomeru zawierającego wiązanie podwójne w makrocząsteczkę polimeru, bez wydzielania produktów ubocznych. Wiązanie π pęka, a mery łączą się wiązaniami pojedynczymi:
+
+      $\mathrm{nCH_2{=}CH_2 \rightarrow [{-}CH_2{-}CH_2{-}]_n}$ (polietylen)
+
+      Monomer typu etenu ($\mathrm{CH_2{=}CHX}$) odtwarza się ze wzoru polimeru: wyodrębnia się mer (powtarzający się fragment z dwoma atomami węgla łańcucha głównego) i wstawia między te atomy wiązanie podwójne.
+
+  - id: chem-wegl-068
+    type: tf
+    cke: XIII.6
+    info: chem-wegl-067
+    difficulty: 1
+    statement: W polimeryzacji etenu oprócz polietylenu wydziela się woda.
+    answer: false
+    explanation: Polimeryzacja nie daje produktów ubocznych; cząsteczki monomeru łączą się dzięki rozerwaniu wiązań π.
+
+  - id: chem-wegl-069
+    type: mcq
+    cke: XIII.6
+    info: chem-wegl-067
+    difficulty: 2
+    question: 'Fragment łańcucha polimeru ma wzór $\mathrm{{-}CH_2{-}CH(CN){-}CH_2{-}CH(CN){-}}$. Z jakiego monomeru powstał ten polimer?'
+    options:
+      - '$\mathrm{CH_2{=}CH{-}CN}$'
+      - '$\mathrm{CH_3{-}CH_2{-}CN}$'
+      - '$\mathrm{NC{-}CH{=}CH{-}CN}$'
+      - '$\mathrm{CH{\equiv}C{-}CN}$'
+    answer: 0
+    explanation: 'Mer to $\mathrm{{-}CH_2{-}CH(CN){-}}$; po wstawieniu wiązania podwójnego między dwa atomy węgla łańcucha głównego otrzymuje się $\mathrm{CH_2{=}CH{-}CN}$.'
+
+  - id: chem-wegl-070
+    type: flashcard
+    cke: XIII.6
+    info: chem-wegl-067
+    difficulty: 2
+    front: Jak ustalić wzór monomeru typu etenu na podstawie wzoru polimeru powstałego w polimeryzacji?
+    back: Wyodrębnić mer (powtarzający się fragment z dwoma atomami węgla łańcucha głównego) i zastąpić wiązanie pojedyncze między tymi atomami wiązaniem podwójnym.
+
+  - id: chem-wegl-071
+    type: card
+    cke: XIII.6
+    difficulty: 2
+    title: Ważne polimery i ich monomery
+    body: |-
+      - polietylen (PE): eten $\mathrm{CH_2{=}CH_2}$,
+      - polipropylen (PP): propen $\mathrm{CH_2{=}CH{-}CH_3}$; mer $\mathrm{{-}CH_2{-}CH(CH_3){-}}$,
+      - poli(chlorek winylu) (PVC): chloroeten $\mathrm{CH_2{=}CHCl}$,
+      - polistyren (PS): styren (etenylobenzen) $\mathrm{CH_2{=}CH{-}C_6H_5}$,
+      - politetrafluoroetylen (PTFE, teflon): tetrafluoroeten $\mathrm{CF_2{=}CF_2}$.
+
+  - id: chem-wegl-072
+    type: pairs
+    cke: XIII.6
+    info: chem-wegl-071
+    difficulty: 1
+    prompt: Dopasuj polimer do jego monomeru.
+    pairs:
+      - [polietylen, '$\mathrm{CH_2{=}CH_2}$']
+      - [polipropylen, '$\mathrm{CH_2{=}CH{-}CH_3}$']
+      - [poli(chlorek winylu), '$\mathrm{CH_2{=}CHCl}$']
+      - [polistyren, '$\mathrm{CH_2{=}CH{-}C_6H_5}$']
+      - [teflon, '$\mathrm{CF_2{=}CF_2}$']
+
+  - id: chem-wegl-073
+    type: mcq
+    cke: XIII.6
+    info: chem-wegl-071
+    difficulty: 2
+    question: Który wzór przedstawia mer polipropylenu?
+    options:
+      - '$\mathrm{{-}CH_2{-}CH(CH_3){-}}$'
+      - '$\mathrm{{-}CH_2{-}CH_2{-}CH_2{-}}$'
+      - '$\mathrm{{-}CH{=}CH{-}CH_2{-}}$'
+      - '$\mathrm{{-}CH_2{-}CH_2{-}}$'
+    answer: 0
+    explanation: W polimeryzacji propenu do łańcucha głównego wchodzą tylko dwa atomy węgla wiązania podwójnego; grupa metylowa zostaje jako boczny podstawnik.
+
+  # --- XIII.7 tworzywa ---
+  - id: chem-wegl-074
+    type: card
+    cke: XIII.7
+    difficulty: 1
+    title: Zagrożenia przy spalaniu tworzyw
+    body: |-
+      Spalanie tworzyw sztucznych (np. w piecach domowych, na wysypiskach) uwalnia szkodliwe substancje:
+      - przy niedostatecznym dostępie tlenu: tlenek węgla(II) (czad) i sadzę,
+      - z tworzyw zawierających chlor, np. poli(chlorku winylu): chlorowodór $\mathrm{HCl}$, a także bardzo toksyczne dioksyny.
+
+      Dlatego odpady z tworzyw powinno się segregować i przetwarzać, a nie spalać.
+
+  - id: chem-wegl-075
+    type: mcq
+    cke: XIII.7
+    info: chem-wegl-074
+    difficulty: 1
+    question: Który gaz wydziela się przy spalaniu poli(chlorku winylu), a nie wydziela się przy spalaniu polietylenu?
+    options:
+      - chlorowodór
+      - tlenek węgla(IV)
+      - tlenek węgla(II)
+      - para wodna
+    answer: 0
+    explanation: Chlorowodór może powstać tylko z polimeru zawierającego chlor. Tlenki węgla i para wodna powstają przy spalaniu obu polimerów.
+
+  - id: chem-wegl-076
+    type: tf
+    cke: XIII.7
+    info: chem-wegl-074
+    difficulty: 1
+    statement: Spalanie tworzyw zawierających chlor może prowadzić do powstawania dioksyn.
+    answer: true
+    explanation: Dioksyny to bardzo toksyczne chloropochodne powstające m.in. przy spalaniu odpadów z PVC.
+
+  # --- XIII.8 benzen ---
+  - id: chem-wegl-077
+    type: card
+    cke: XIII.8
+    difficulty: 2
+    title: Budowa cząsteczki benzenu
+    body: |-
+      Cząsteczka benzenu $\mathrm{C_6H_6}$ jest płaskim sześciokątem foremnym. Każdy atom węgla ma hybrydyzację $\mathrm{sp^2}$ i tworzy wiązania σ z dwoma atomami węgla i atomem wodoru. Sześć pozostałych elektronów (po jednym z orbitalu p każdego atomu węgla) tworzy wspólną, **zdelokalizowaną** chmurę elektronów π nad i pod płaszczyzną pierścienia.
+
+      Dlatego wszystkie wiązania między atomami węgla mają jednakową długość, pośrednią między długością wiązania pojedynczego i podwójnego. Wzór z naprzemiennymi wiązaniami (wzór Kekulégo) to tylko przybliżenie.
+
+  - id: chem-wegl-078
+    type: tf
+    cke: XIII.8
+    info: chem-wegl-077
+    difficulty: 2
+    statement: W cząsteczce benzenu występują na przemian trzy krótsze wiązania podwójne i trzy dłuższe wiązania pojedyncze.
+    answer: false
+    explanation: Elektrony π są zdelokalizowane, więc wszystkie wiązania między atomami węgla mają tę samą długość.
+
+  - id: chem-wegl-079
+    type: mcq
+    cke: XIII.8
+    info: chem-wegl-077
+    difficulty: 2
+    question: Jaką hybrydyzację mają atomy węgla w cząsteczce benzenu?
+    options:
+      - '$\mathrm{sp^2}$'
+      - '$\mathrm{sp^3}$'
+      - '$\mathrm{sp}$'
+      - 'na przemian $\mathrm{sp^2}$ i $\mathrm{sp^3}$'
+    answer: 0
+    explanation: Wszystkie sześć atomów węgla jest równocennych i ma hybrydyzację sp2; niezhybrydyzowane orbitale p tworzą zdelokalizowany układ π.
+
+  - id: chem-wegl-080
+    type: cloze
+    cke: XIII.8
+    info: chem-wegl-077
+    difficulty: 1
+    text: 'Sześć elektronów π w cząsteczce benzenu nie jest przypisanych do konkretnych wiązań, lecz jest [[zdelokalizowanych|zdelokalizowane]] w całym pierścieniu.'
+
+  - id: chem-wegl-081
+    type: card
+    cke: XIII.8
+    difficulty: 2
+    title: Dlaczego benzen nie odbarwia wody bromowej ani KMnO4
+    body: |-
+      Alkeny i alkiny odbarwiają wodę bromową (addycja bromu) i wodny roztwór manganianu(VII) potasu (utlenienie wiązania wielokrotnego).
+
+      Benzen w tych warunkach nie reaguje. Zdelokalizowany układ elektronów π pierścienia jest szczególnie trwały, a addycja lub utlenienie zniszczyłyby ten układ. Benzen ulega raczej substytucji, która zachowuje pierścień aromatyczny, i to dopiero w obecności katalizatora.
+
+  - id: chem-wegl-082
+    type: mcq
+    cke: XIII.8
+    info: chem-wegl-081
+    difficulty: 2
+    question: Dlaczego benzen, w przeciwieństwie do alkenów, nie odbarwia wody bromowej?
+    options:
+      - ma trwały, zdelokalizowany układ elektronów π, którego addycja by nie zachowała
+      - w jego cząsteczce w ogóle nie ma elektronów π
+      - wszystkie wiązania w jego cząsteczce są pojedyncze, jak w alkanach
+      - brom nie rozpuszcza się w benzenie
+    answer: 0
+    explanation: 'Benzen ma elektrony π, ale tworzą one trwały układ aromatyczny; addycja bromu by go zniszczyła. Wiązania w pierścieniu nie są zwykłymi pojedynczymi.'
+
+  - id: chem-wegl-083
+    type: tf
+    cke: XIII.8
+    info: chem-wegl-081
+    difficulty: 1
+    statement: 'Benzen, podobnie jak alkeny, odbarwia wodny roztwór manganianu(VII) potasu.'
+    answer: false
+    explanation: Benzen w tych warunkach nie reaguje, bo utlenienie zniszczyłoby trwały układ elektronów zdelokalizowanych.
+
+  # --- XIII.9 benzen i toluen ---
+  - id: chem-wegl-084
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: 'Halogenowanie benzenu: katalizator a światło'
+    body: |-
+      - **Z katalizatorem** ($\mathrm{FeCl_3}$, $\mathrm{FeBr_3}$ lub opiłki żelaza), bez światła: substytucja elektrofilowa w pierścieniu, np. $\mathrm{C_6H_6 + Br_2 \xrightarrow{FeBr_3} C_6H_5Br + HBr}$ (bromobenzen).
+      - **W świetle** (UV), bez katalizatora: addycja chloru do pierścienia, $\mathrm{C_6H_6 + 3Cl_2 \xrightarrow{h\nu} C_6H_6Cl_6}$ (1,2,3,4,5,6-heksachlorocykloheksan).
+
+  - id: chem-wegl-085
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-084
+    difficulty: 3
+    question: Jaki produkt organiczny powstaje w reakcji benzenu z chlorem w obecności światła, bez katalizatora?
+    options:
+      - '1,2,3,4,5,6-heksachlorocykloheksan'
+      - chlorobenzen
+      - '1,2-dichlorobenzen'
+      - chlorocykloheksan
+    answer: 0
+    explanation: W świetle zachodzi addycja trzech cząsteczek chloru do pierścienia. Chlorobenzen powstaje w substytucji wobec katalizatora (np. FeCl3).
+
+  - id: chem-wegl-086
+    type: tf
+    cke: XIII.9
+    info: chem-wegl-084
+    difficulty: 1
+    statement: 'W reakcji benzenu z bromem wobec $\mathrm{FeBr_3}$ obok bromobenzenu powstaje bromowodór.'
+    answer: true
+    explanation: To substytucja; atom wodoru odszczepiony od pierścienia łączy się z atomem bromu w HBr.
+
+  - id: chem-wegl-087
+    type: cloze
+    cke: XIII.9
+    info: chem-wegl-084
+    difficulty: 2
+    text: 'Reakcja benzenu z bromem wobec bromku żelaza(III) to substytucja [[elektrofilowa]], a reakcja benzenu z chlorem w świetle to [[addycja|addycja rodnikowa]].'
+
+  - id: chem-wegl-088
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: Chlorowanie toluenu
+    body: |-
+      Toluen (metylobenzen) reaguje z chlorem różnie, zależnie od warunków:
+      - **z katalizatorem** ($\mathrm{FeCl_3}$): podstawienie w pierścieniu w pozycjach orto i para; powstaje mieszanina 1-chloro-2-metylobenzenu i 1-chloro-4-metylobenzenu,
+      - **w świetle**: podstawienie rodnikowe w grupie metylowej (łańcuchu bocznym): $\mathrm{C_6H_5{-}CH_3 + Cl_2 \xrightarrow{h\nu} C_6H_5{-}CH_2Cl + HCl}$.
+
+  - id: chem-wegl-089
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-088
+    difficulty: 2
+    question: Toluen poddano monochlorowaniu w świetle, bez katalizatora. Jaki produkt organiczny powstał?
+    options:
+      - '$\mathrm{C_6H_5{-}CH_2Cl}$'
+      - 1-chloro-4-metylobenzen
+      - 1-chloro-2-metylobenzen
+      - 1-chloro-3-metylobenzen
+    answer: 0
+    explanation: W świetle zachodzi substytucja rodnikowa w grupie metylowej. Produkty z chlorem w pierścieniu (orto i para) powstają wobec katalizatora.
+
+  - id: chem-wegl-090
+    type: tf
+    cke: XIII.9
+    info: chem-wegl-088
+    difficulty: 2
+    statement: 'Chlorowanie toluenu wobec $\mathrm{FeCl_3}$ daje głównie 1-chloro-3-metylobenzen.'
+    answer: false
+    explanation: Grupa metylowa kieruje podstawnik w pozycje orto i para, więc powstają 1-chloro-2-metylobenzen i 1-chloro-4-metylobenzen.
+
+  - id: chem-wegl-091
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: Nitrowanie benzenu i toluenu
+    body: |-
+      **Nitrowanie** to substytucja elektrofilowa, w której grupa nitrowa $\mathrm{{-}NO_2}$ zastępuje atom wodoru pierścienia. Stosuje się **mieszaninę nitrującą**: stężony $\mathrm{HNO_3}$ i stężony $\mathrm{H_2SO_4}$ (katalizator, z jego udziałem powstaje elektrofil $\mathrm{NO_2^+}$):
+
+      $\mathrm{C_6H_6 + HNO_3 \xrightarrow{H_2SO_4} C_6H_5NO_2 + H_2O}$ (nitrobenzen)
+
+      Toluen nitruje się w pozycjach orto i para: powstają 1-metylo-2-nitrobenzen i 1-metylo-4-nitrobenzen.
+
+  - id: chem-wegl-092
+    type: cloze
+    cke: XIII.9
+    info: chem-wegl-091
+    difficulty: 1
+    text: 'Mieszanina nitrująca to stężony kwas azotowy(V) i stężony kwas [[siarkowy(VI)|siarkowy (VI)|siarkowy]].'
+
+  - id: chem-wegl-093
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-091
+    difficulty: 2
+    question: Jakie są główne produkty mononitrowania toluenu?
+    options:
+      - mieszanina 1-metylo-2-nitrobenzenu i 1-metylo-4-nitrobenzenu
+      - wyłącznie 1-metylo-3-nitrobenzen
+      - mieszanina 1-metylo-2-nitrobenzenu i 1-metylo-3-nitrobenzenu
+      - wyłącznie 1-metylo-4-nitrobenzen
+    answer: 0
+    explanation: Grupa metylowa kieruje grupę nitrową w pozycje orto i para, więc powstaje mieszanina obu izomerów.
+
+  - id: chem-wegl-094
+    type: tf
+    cke: XIII.9
+    info: chem-wegl-091
+    difficulty: 2
+    statement: 'W nitrowaniu benzenu elektrofilem atakującym pierścień jest kation $\mathrm{NO_2^+}$.'
+    answer: true
+    explanation: Kation nitroniowy powstaje z kwasu azotowego(V) z udziałem stężonego kwasu siarkowego(VI).
+
+  - id: chem-wegl-095
+    type: card
+    cke: XIII.9
+    difficulty: 3
+    title: Wpływ kierujący podstawników w pierścieniu
+    body: |-
+      Podstawnik obecny w pierścieniu benzenowym decyduje, w które miejsce wejdzie następny:
+      - w pozycje **orto i para** (podstawniki I rodzaju): grupa alkilowa (np. $\mathrm{{-}CH_3}$), atom fluorowca ($\mathrm{{-}Cl}$, $\mathrm{{-}Br}$), grupa hydroksylowa $\mathrm{{-}OH}$,
+      - w pozycję **meta** (podstawniki II rodzaju): grupa nitrowa $\mathrm{{-}NO_2}$, grupa karboksylowa $\mathrm{{-}COOH}$.
+
+      Np. chlorowanie nitrobenzenu wobec $\mathrm{FeCl_3}$ daje 1-chloro-3-nitrobenzen, a nitrowanie chlorobenzenu: 1-chloro-2-nitrobenzen i 1-chloro-4-nitrobenzen.
+
+  - id: chem-wegl-096
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-095
+    difficulty: 2
+    question: Który podstawnik w pierścieniu benzenowym kieruje następny podstawnik w pozycję meta?
+    options:
+      - '$\mathrm{{-}COOH}$'
+      - '$\mathrm{{-}OH}$'
+      - '$\mathrm{{-}Br}$'
+      - '$\mathrm{{-}CH_3}$'
+    answer: 0
+    explanation: Grupa karboksylowa (podobnie jak nitrowa) kieruje w pozycję meta; grupy -OH, alkilowe i atomy fluorowców kierują w pozycje orto i para.
+
+  - id: chem-wegl-097
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-095
+    difficulty: 3
+    question: Jaki jest główny produkt mononitrowania kwasu benzoesowego?
+    options:
+      - kwas 3-nitrobenzoesowy
+      - kwas 2-nitrobenzoesowy
+      - kwas 4-nitrobenzoesowy
+      - nitrobenzen
+    answer: 0
+    explanation: Grupa karboksylowa kieruje grupę nitrową w pozycję meta, czyli do atomu węgla 3.
+
+  - id: chem-wegl-098
+    type: tf
+    cke: XIII.9
+    info: chem-wegl-095
+    difficulty: 2
+    statement: Atom chloru w chlorobenzenie kieruje następny podstawnik w pozycje orto i para.
+    answer: true
+    explanation: Atomy fluorowców są podstawnikami I rodzaju; np. nitrowanie chlorobenzenu daje 1-chloro-2-nitrobenzen i 1-chloro-4-nitrobenzen.
+
+  - id: chem-wegl-099
+    type: tf
+    cke: XIII.9
+    info: chem-wegl-095
+    difficulty: 3
+    statement: 'Bromowanie nitrobenzenu wobec $\mathrm{FeBr_3}$ daje głównie 1-bromo-4-nitrobenzen.'
+    answer: false
+    explanation: Grupa nitrowa kieruje w pozycję meta, więc produktem głównym jest 1-bromo-3-nitrobenzen.
+
+  - id: chem-wegl-100
+    type: card
+    cke: XIII.9
+    difficulty: 1
+    title: Spalanie benzenu
+    body: |-
+      Benzen spala się całkowicie do tlenku węgla(IV) i wody:
+
+      $\mathrm{2C_6H_6 + 15O_2 \rightarrow 12CO_2 + 6H_2O}$
+
+      W powietrzu pali się silnie kopcącym płomieniem, bo ma dużą zawartość procentową węgla (ok. 92% masowych); przy niedoborze tlenu powstają tlenek węgla(II) i sadza.
+
+  - id: chem-wegl-101
+    type: mcq
+    cke: XIII.9
+    info: chem-wegl-100
+    difficulty: 2
+    question: Który zapis jest poprawnie zbilansowanym równaniem spalania całkowitego benzenu?
+    options:
+      - '$\mathrm{2C_6H_6 + 15O_2 \rightarrow 12CO_2 + 6H_2O}$'
+      - '$\mathrm{C_6H_6 + 6O_2 \rightarrow 6CO_2 + 3H_2O}$'
+      - '$\mathrm{2C_6H_6 + 9O_2 \rightarrow 12CO + 6H_2O}$'
+      - '$\mathrm{C_6H_6 + 15O_2 \rightarrow 6CO_2 + 3H_2O}$'
+    answer: 0
+    explanation: 'Po prawej stronie jest 24 + 6 = 30 atomów tlenu, czyli 15 cząsteczek $\mathrm{O_2}$ na 2 cząsteczki benzenu. Zapis z CO jest zbilansowany, ale to spalanie niecałkowite.'
+
+  # --- XIII.10 odróżnianie ---
+  - id: chem-wegl-102
+    type: card
+    cke: XIII.10
+    difficulty: 2
+    title: Odróżnianie węglowodorów
+    body: |-
+      Do odróżniania węglowodorów służą woda bromowa i wodny roztwór $\mathrm{KMnO_4}$:
+      - alkany (np. heksan): nie odbarwiają żadnego z odczynników,
+      - alkeny i alkiny (np. heks-1-en): odbarwiają oba odczynniki,
+      - benzen: nie odbarwia żadnego (jak alkany).
+
+      Odbarwienie świadczy o wiązaniu wielokrotnym między atomami węgla (węglowodór nienasycony). Tymi odczynnikami nie odróżni się alkenu od alkinu ani alkanu od benzenu. Uwaga: toluen ogrzewany z roztworem $\mathrm{KMnO_4}$ też go odbarwia (utlenia się grupa metylowa), choć nie jest węglowodorem nienasyconym.
+
+  - id: chem-wegl-103
+    type: mcq
+    cke: XIII.10
+    info: chem-wegl-102
+    difficulty: 2
+    question: Do trzech probówek zawierających heksan, heks-1-en i benzen dodano wodę bromową. W której probówce (lub probówkach) woda bromowa odbarwiła się w wyniku reakcji?
+    options:
+      - tylko z heks-1-enem
+      - z heks-1-enem i benzenem
+      - we wszystkich trzech
+      - z heksanem i heks-1-enem
+    answer: 0
+    explanation: Tylko heks-1-en ma wiązanie podwójne, do którego przyłącza się brom. Heksan i benzen w tych warunkach nie reagują z bromem.
+
+  - id: chem-wegl-104
+    type: tf
+    cke: XIII.10
+    info: chem-wegl-102
+    difficulty: 2
+    statement: Wodą bromową można odróżnić heks-1-en od heks-1-ynu.
+    answer: false
+    explanation: Zarówno alkeny, jak i alkiny odbarwiają wodę bromową, więc ten odczynnik ich nie odróżnia.
+
+  - id: chem-wegl-105
+    type: tf
+    cke: XIII.10
+    info: chem-wegl-102
+    difficulty: 1
+    statement: 'Spośród heksanu, heks-1-enu i benzenu wodny roztwór $\mathrm{KMnO_4}$ odbarwia tylko heks-1-en.'
+    answer: true
+    explanation: Heks-1-en ma wiązanie podwójne i odbarwia roztwór manganianu(VII) potasu, a alkany (heksan) i benzen nie.
+
+  # --- XIII.11 ropa i węgiel ---
+  - id: chem-wegl-106
+    type: card
+    cke: XIII.11
+    difficulty: 1
+    title: Destylacja ropy naftowej
+    body: |-
+      Ropa naftowa to mieszanina węglowodorów. W **destylacji frakcyjnej** rozdziela się ją na frakcje o różnych zakresach temperatury wrzenia; im dłuższe łańcuchy, tym wyższa temperatura wrzenia. Kolejno: gaz, benzyna, nafta, olej napędowy; pozostałością jest **mazut**.
+
+      Mazut destyluje się pod zmniejszonym ciśnieniem (składniki wrą wtedy w niższej temperaturze i się nie rozkładają). Otrzymuje się oleje smarowe i parafinę, a pozostałością jest asfalt.
+
+  - id: chem-wegl-107
+    type: order
+    cke: XIII.11
+    info: chem-wegl-106
+    difficulty: 1
+    prompt: Ułóż frakcje destylacji ropy naftowej od najniższej do najwyższej temperatury wrzenia.
+    items:
+      - gaz
+      - benzyna
+      - nafta
+      - olej napędowy
+      - mazut
+
+  - id: chem-wegl-108
+    type: mcq
+    cke: XIII.11
+    info: chem-wegl-106
+    difficulty: 1
+    question: Co pozostaje po destylacji mazutu pod zmniejszonym ciśnieniem?
+    options:
+      - asfalt
+      - parafina
+      - nafta
+      - olej napędowy
+    answer: 0
+    explanation: Z mazutu oddestylowują oleje smarowe i parafina, a pozostałością jest asfalt. Nafta i olej napędowy to frakcje lżejsze, oddzielane wcześniej.
+
+  - id: chem-wegl-109
+    type: tf
+    cke: XIII.11
+    info: chem-wegl-106
+    difficulty: 2
+    statement: Mazut destyluje się pod zmniejszonym ciśnieniem, bo jego składniki wrą wtedy w niższej temperaturze i nie ulegają rozkładowi.
+    answer: true
+    explanation: Obniżenie ciśnienia obniża temperaturę wrzenia, dzięki czemu ciężkie węglowodory nie rozkładają się podczas ogrzewania.
+
+  - id: chem-wegl-110
+    type: card
+    cke: XIII.11
+    difficulty: 1
+    title: Piroliza węgla kamiennego
+    body: |-
+      **Piroliza** (koksowanie, sucha destylacja) węgla kamiennego to ogrzewanie go do ok. 1000°C bez dostępu powietrza. Produkty:
+      - koks (stały, głównie węgiel pierwiastkowy): paliwo i reduktor w hutnictwie (wielki piec),
+      - gaz koksowniczy: paliwo gazowe,
+      - smoła węglowa: źródło węglowodorów aromatycznych (np. benzenu, naftalenu),
+      - woda pogazowa, zawierająca amoniak.
+
+  - id: chem-wegl-111
+    type: tf
+    cke: XIII.11
+    info: chem-wegl-110
+    difficulty: 1
+    statement: Koksowanie węgla kamiennego prowadzi się w wysokiej temperaturze przy dobrym dostępie powietrza.
+    answer: false
+    explanation: Piroliza zachodzi bez dostępu powietrza; przy dostępie powietrza węgiel by się po prostu spalił.
+
+  - id: chem-wegl-112
+    type: pairs
+    cke: XIII.11
+    info: chem-wegl-110
+    difficulty: 1
+    prompt: Dopasuj produkt pirolizy węgla kamiennego do jego opisu lub zastosowania.
+    pairs:
+      - [koks, reduktor w wielkim piecu]
+      - [smoła węglowa, źródło węglowodorów aromatycznych]
+      - [gaz koksowniczy, paliwo gazowe]
+      - [woda pogazowa, zawiera amoniak]
+
+  # --- XIII.12 LO, kraking, reforming ---
+  - id: chem-wegl-113
+    type: card
+    cke: XIII.12
+    difficulty: 2
+    title: Liczba oktanowa
+    body: |-
+      **Liczba oktanowa (LO)** określa odporność benzyny na spalanie stukowe (detonacyjne) w silniku. Wzorce: izooktan (2,2,4-trimetylopentan) ma LO 100, heptan ma LO 0. Benzyna o LO 95 zachowuje się w silniku wzorcowym jak mieszanina 95% (objętościowych) izooktanu i 5% heptanu.
+
+      LO rośnie ze stopniem rozgałęzienia łańcucha. Najniższą LO mają alkany nierozgałęzione, wyższą cykloalkany, a wysoką węglowodory aromatyczne.
+
+  - id: chem-wegl-114
+    type: mcq
+    cke: XIII.12
+    info: chem-wegl-113
+    difficulty: 2
+    question: Który węglowodór ma najwyższą liczbę oktanową?
+    options:
+      - '2,2,4-trimetylopentan'
+      - heptan
+      - oktan
+      - 2-metyloheptan
+    answer: 0
+    explanation: 'Izooktan (2,2,4-trimetylopentan) jest wzorcem LO 100. Oktan i 2-metyloheptan mają ten sam wzór sumaryczny, ale mniej rozgałęzione łańcuchy, a heptan ma LO 0.'
+
+  - id: chem-wegl-115
+    type: tf
+    cke: XIII.12
+    info: chem-wegl-113
+    difficulty: 1
+    statement: Benzyna o liczbie oktanowej 98 jest bardziej odporna na spalanie stukowe niż benzyna o liczbie oktanowej 95.
+    answer: true
+    explanation: Im wyższa liczba oktanowa, tym większa odporność paliwa na spalanie stukowe.
+
+  - id: chem-wegl-116
+    type: cloze
+    cke: XIII.12
+    info: chem-wegl-113
+    difficulty: 1
+    text: 'Wzorcem o liczbie oktanowej 0 jest [[heptan|n-heptan]], a wzorcem o liczbie oktanowej 100 jest [[izooktan|2,2,4-trimetylopentan]].'
+
+  - id: chem-wegl-117
+    type: card
+    cke: XIII.12
+    difficulty: 2
+    title: Sposoby zwiększania liczby oktanowej
+    body: |-
+      - **reforming**: przekształcanie alkanów o łańcuchach prostych w węglowodory rozgałęzione, cykliczne i aromatyczne,
+      - **dodatki przeciwstukowe**: obecnie związki tlenowe, np. etery (MTBE, ETBE) i alkohole (etanol, metanol),
+      - dawniej stosowano tetraetyloołów; wycofano go, bo ołów w spalinach jest toksyczny.
+
+  - id: chem-wegl-118
+    type: mcq
+    cke: XIII.12
+    info: chem-wegl-117
+    difficulty: 1
+    question: Który dodatek stosuje się obecnie do podwyższania liczby oktanowej benzyny?
+    options:
+      - ETBE (eter)
+      - tetraetyloołów
+      - heptan
+      - nafta
+    answer: 0
+    explanation: Współcześnie stosuje się związki tlenowe, np. etery i alkohole. Tetraetyloołów wycofano z powodu toksyczności ołowiu.
+
+  - id: chem-wegl-119
+    type: tf
+    cke: XIII.12
+    info: chem-wegl-117
+    difficulty: 2
+    statement: Tetraetyloołów wycofano z benzyn, bo obniżał ich liczbę oktanową.
+    answer: false
+    explanation: Tetraetyloołów podwyższał liczbę oktanową; wycofano go z powodu toksyczności ołowiu w spalinach.
+
+  - id: chem-wegl-120
+    type: card
+    cke: XIII.12
+    difficulty: 2
+    title: Kraking
+    body: |-
+      **Kraking** to rozkład (pękanie) długich łańcuchów węglowych węglowodorów z cięższych frakcji ropy na krótsze. Powstają alkany i alkeny o mniejszych cząsteczkach, np. $\mathrm{C_{16}H_{34} \rightarrow C_8H_{18} + C_8H_{16}}$.
+
+      Kraking termiczny zachodzi w wysokiej temperaturze i pod zwiększonym ciśnieniem, katalityczny w obecności katalizatora (np. glinokrzemianów) w łagodniejszych warunkach. Cel: zwiększenie ilości benzyny otrzymywanej z ropy.
+
+  - id: chem-wegl-121
+    type: mcq
+    cke: XIII.12
+    info: chem-wegl-120
+    difficulty: 1
+    question: Jakie produkty powstają w krakingu alkanu o długim łańcuchu?
+    options:
+      - alkany i alkeny o krótszych łańcuchach
+      - alkany rozgałęzione o tej samej liczbie atomów węgla
+      - wyłącznie alkany o krótszych łańcuchach
+      - alkany o dłuższych łańcuchach
+    answer: 0
+    explanation: 'Z jednej cząsteczki alkanu powstają dwie mniejsze; nie wystarczy dla nich atomów wodoru, żeby obie były nasycone, więc obok alkanu powstaje alken, np. $\mathrm{C_{16}H_{34} \rightarrow C_8H_{18} + C_8H_{16}}$.'
+
+  - id: chem-wegl-122
+    type: tf
+    cke: XIII.12
+    info: chem-wegl-120
+    difficulty: 1
+    statement: Głównym celem krakingu jest otrzymanie większej ilości benzyny z cięższych frakcji ropy naftowej.
+    answer: true
+    explanation: Benzyny z samej destylacji ropy jest za mało, dlatego długie łańcuchy cięższych frakcji rozkłada się na krótsze.
+
+  - id: chem-wegl-123
+    type: card
+    cke: XIII.12
+    difficulty: 2
+    title: Reforming
+    body: |-
+      **Reforming** to przekształcanie składników benzyny (głównie alkanów o łańcuchach prostych) w wysokiej temperaturze, z udziałem katalizatorów, w węglowodory rozgałęzione, cykliczne i aromatyczne. Obejmuje izomeryzację, cyklizację i aromatyzację; przy cyklizacji i aromatyzacji wydziela się wodór, np. $\mathrm{C_7H_{16} \rightarrow C_7H_8 + 4H_2}$ (z heptanu powstaje toluen).
+
+      Reforming nie skraca łańcuchów (jak kraking), tylko zmienia ich budowę, co podwyższa liczbę oktanową benzyny.
+
+  - id: chem-wegl-124
+    type: tf
+    cke: XIII.12
+    info: chem-wegl-123
+    difficulty: 1
+    statement: Reforming polega na rozrywaniu długich łańcuchów węglowych na krótsze.
+    answer: false
+    explanation: To opis krakingu. Reforming zmienia budowę cząsteczek (rozgałęzienia, pierścienie, aromatyzacja), podwyższając liczbę oktanową.
+
+  - id: chem-wegl-125
+    type: mcq
+    cke: XIII.12
+    info: chem-wegl-123
+    difficulty: 2
+    question: Jaki węglowodór powstaje z heptanu w procesie aromatyzacji (obok wodoru)?
+    options:
+      - metylobenzen
+      - hept-1-en
+      - propan i but-1-en
+      - cykloheptan
+    answer: 0
+    explanation: 'Aromatyzacja zamienia łańcuch w pierścień aromatyczny: $\mathrm{C_7H_{16} \rightarrow C_7H_8 + 4H_2}$. Propan i buten to produkty krakingu.'

@@ -1,0 +1,1235 @@
+# Biologia (rozszerzona), IV. Podziały komórkowe: organizacja materiału genetycznego, replikacja DNA,
+# cykl komórkowy, mitoza, mejoza, crossing-over i niezależna segregacja, apoptoza. Status draft.
+id: bio-podzialy
+subject: biologia
+title: Podziały komórkowe
+cke: IV. Podziały komórkowe
+order: 40
+items:
+  - id: bio-podz-001
+    type: card
+    cke: IV.1
+    difficulty: 1
+    title: Chromatyna i nukleosomy
+    body: |-
+      W jądrze komórki eukariotycznej DNA występuje jako **chromatyna**: kompleks DNA z białkami, głównie **histonami**. Histony są białkami zasadowymi o ładunku dodatnim, dlatego silnie wiążą ujemnie naładowane DNA.
+
+      Podstawową jednostką chromatyny jest **nukleosom**: odcinek DNA nawinięty na rdzeń z ośmiu cząsteczek histonów (oktamer histonowy). Nić nukleosomów zwija się i fałduje dalej, dzięki czemu bardzo długie cząsteczki DNA mieszczą się w jądrze.
+
+  - id: bio-podz-002
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Euchromatyna i heterochromatyna
+    body: |-
+      W jądrze komórki, która się nie dzieli, chromatyna występuje w dwóch postaciach:
+      - **euchromatyna**: luźno upakowana, jaśniej się barwi; zawarte w niej geny są dostępne i mogą być aktywnie transkrybowane,
+      - **heterochromatyna**: silnie skondensowana, ciemniej się barwi; jej DNA jest w większości nieaktywne transkrypcyjnie.
+
+      Gdy komórka przystępuje do podziału, chromatyna kondensuje i powstają widoczne w mikroskopie chromosomy.
+
+  - id: bio-podz-003
+    type: card
+    cke: IV.1
+    difficulty: 1
+    title: Budowa chromosomu
+    body: |-
+      Po replikacji chromosom składa się z dwóch identycznych **chromatyd siostrzanych**, połączonych w **centromerze** (przewężeniu pierwotnym), który dzieli chromatydy na ramiona. W rejonie centromeru każda chromatyda ma **kinetochor**: strukturę białkową, do której przyczepiają się mikrotubule wrzeciona podziałowego. Końcowe odcinki chromosomów to **telomery**.
+
+      Chromosomy najlepiej widać w metafazie, gdy chromatyna jest maksymalnie skondensowana.
+
+  - id: bio-podz-004
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Typy chromosomów według położenia centromeru
+    body: |-
+      - **metacentryczne**: centromer w środku, ramiona równej długości,
+      - **submetacentryczne**: centromer nieco poza środkiem, ramiona nierównej długości,
+      - **akrocentryczne**: centromer blisko końca, jedno ramię bardzo krótkie,
+      - **telocentryczne**: centromer na samym końcu, widoczne tylko jedno ramię.
+
+      W kariotypie człowieka chromosomów telocentrycznych nie ma (występują np. u myszy domowej).
+
+  - id: bio-podz-005
+    type: card
+    cke: IV.1
+    difficulty: 1
+    title: Kariotyp i chromosomy homologiczne
+    body: |-
+      **Kariotyp** to zestaw chromosomów komórki opisany ich liczbą, wielkością i kształtem. Komórki somatyczne człowieka mają 46 chromosomów: 22 pary autosomów i parę chromosomów płci.
+
+      **Chromosomy homologiczne** to para chromosomów o tej samej budowie, zawierających te same geny w tych samych miejscach (mogą to być różne allele); jeden pochodzi od matki, drugi od ojca. Wyjątkiem są różniące się chromosomy X i Y. Komórka **diploidalna (2n)** ma dwa zestawy chromosomów, **haploidalna (n)** jeden.
+
+  - id: bio-podz-006
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Materiał genetyczny bakterii i organelli
+    body: |-
+      Komórka bakterii nie ma jądra: jej DNA nie jest oddzielone od cytoplazmy otoczką. Zwykle jest to jeden **kolisty chromosom**, upakowany w obszarze zwanym **nukleoidem** i niezwiązany z histonami. Wiele bakterii ma też **plazmidy**: małe, zwykle koliste cząsteczki DNA poza chromosomem.
+
+      U eukariontów własne DNA mają także **mitochondria** i **plastydy**; jest ono zwykle koliste i niezwiązane z histonami, podobnie jak DNA bakterii.
+
+  - id: bio-podz-007
+    type: card
+    cke: IV.2
+    difficulty: 1
+    title: Replikacja semikonserwatywna
+    body: |-
+      **Replikacja** to powielenie DNA. Jest **semikonserwatywna** (półzachowawcza): nici cząsteczki macierzystej rozchodzą się i każda służy jako **matryca** do syntezy nici komplementarnej. Każda z dwóch cząsteczek potomnych ma więc jedną nić starą i jedną nową, a sekwencję taką samą jak cząsteczka macierzysta.
+
+      Replikacja zaczyna się w miejscach **ori**. Powstaje oczko replikacyjne z dwoma **widełkami replikacyjnymi**, które przesuwają się w przeciwne strony. Kolisty chromosom bakterii ma jedno miejsce ori, chromosom eukariontów wiele.
+
+  - id: bio-podz-008
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Enzymy replikacji DNA
+    body: |-
+      - **helikaza**: rozplata podwójną helisę, rozrywając wiązania wodorowe między zasadami komplementarnymi,
+      - **prymaza**: syntetyzuje krótkie **startery RNA**,
+      - **polimeraza DNA**: dołącza nukleotydy komplementarne do matrycy; nie zaczyna syntezy od zera, tylko wydłuża wolny koniec 3' startera lub nici; buduje nić wyłącznie w kierunku 5'→3' i sprawdza poprawność parowania zasad,
+      - **ligaza**: łączy odcinki nowej nici wiązaniem fosfodiestrowym.
+
+      Startery RNA są później usuwane, a powstałe luki polimeraza DNA wypełnia nukleotydami DNA.
+
+  - id: bio-podz-009
+    type: card
+    cke: IV.2
+    difficulty: 3
+    title: Nić wiodąca i nić opóźniona
+    body: |-
+      Nici DNA są antyrównoległe, a polimeraza DNA buduje nić tylko w kierunku 5'→3'. Dlatego w widełkach replikacyjnych:
+      - **nić wiodąca** jest syntetyzowana w sposób ciągły, w kierunku ruchu widełek,
+      - **nić opóźniona** jest syntetyzowana w kierunku przeciwnym, krótkimi odcinkami zwanymi **fragmentami Okazakiego**; każdy fragment zaczyna się od własnego startera RNA.
+
+      Po usunięciu starterów i wypełnieniu luk **ligaza** łączy fragmenty Okazakiego w ciągłą nić.
+
+  - id: bio-podz-010
+    type: card
+    cke: IV.3
+    difficulty: 1
+    title: Etapy cyklu komórkowego
+    body: |-
+      **Cykl komórkowy** trwa od powstania komórki w wyniku podziału do jej własnego podziału. Składa się z **interfazy** (najdłuższej części cyklu) i **fazy M** (mitoza i cytokineza). Interfaza obejmuje:
+      - **G1**: wzrost komórki, synteza białek i RNA, powstawanie organelli,
+      - **S**: replikacja DNA i synteza histonów,
+      - **G2**: przygotowanie do podziału, m.in. synteza białek wrzeciona podziałowego.
+
+      Komórki, które przestają się dzielić (np. dojrzałe neurony), przechodzą z G1 w stan spoczynku, czyli **fazę G0**.
+
+  - id: bio-podz-011
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Ilość DNA w cyklu komórkowym
+    body: |-
+      **n** to liczba zestawów chromosomów, **c** to ilość DNA w jednym zestawie chromosomów zbudowanych z jednej chromatydy. W komórce diploidalnej:
+      - G1: 2n, 2c (chromosomy z jednej chromatydy),
+      - S: ilość DNA podwaja się z 2c do 4c,
+      - G2 i początek mitozy: 2n, 4c (chromosomy z dwóch chromatyd),
+      - po mitozie i cytokinezie każda komórka potomna: 2n, 2c.
+
+      W fazie S liczba chromosomów się nie zmienia; zmienia się liczba chromatyd w każdym chromosomie.
+
+  - id: bio-podz-012
+    type: card
+    cke: IV.3
+    difficulty: 1
+    title: Dlaczego replikacja musi poprzedzać podział
+    body: |-
+      Podział komórki rozdziela jej materiał genetyczny między dwie komórki potomne. Gdyby DNA nie zostało wcześniej zreplikowane, każda komórka potomna otrzymałaby tylko połowę informacji genetycznej, a w kolejnych pokoleniach komórek DNA by ubywało. Dzięki replikacji obie komórki potomne dostają pełną kopię materiału genetycznego, identyczną z materiałem komórki macierzystej.
+
+  - id: bio-podz-013
+    type: card
+    cke: IV.3
+    difficulty: 3
+    title: Punkty kontrolne cyklu komórkowego
+    body: |-
+      W **punktach kontrolnych** cyklu komórka „sprawdza”, czy może przejść do kolejnego etapu. Najważniejsze z nich to przejście z fazy G1 do S i z fazy G2 do M; często wyróżnia się też punkt kontrolny w metafazie:
+      - w G1 (przed fazą S): czy warunki i wielkość komórki są odpowiednie i czy DNA nie jest uszkodzone,
+      - w G2 (przed mitozą): czy replikacja się zakończyła i czy DNA nie jest uszkodzone,
+      - w metafazie (przed anafazą): czy wszystkie chromosomy są przyczepione do wrzeciona podziałowego.
+
+      Gdy wykryte zostaną nieprawidłowości, cykl jest zatrzymywany. Zaburzenia tej kontroli mogą prowadzić do rozwoju nowotworu.
+
+  - id: bio-podz-014
+    type: card
+    cke: IV.4
+    difficulty: 1
+    title: Profaza i metafaza mitozy
+    body: |-
+      - **Profaza**: chromatyna kondensuje w chromosomy złożone z dwóch chromatyd siostrzanych; zanika jąderko; z mikrotubul tworzy się wrzeciono podziałowe; rozpada się otoczka jądrowa.
+      - **Metafaza**: maksymalnie skondensowane chromosomy ustawiają się w płaszczyźnie równikowej komórki, tworząc **płytkę metafazową**; kinetochory chromatyd siostrzanych są połączone z mikrotubulami biegnącymi od przeciwnych biegunów.
+
+  - id: bio-podz-015
+    type: card
+    cke: IV.4
+    difficulty: 1
+    title: Anafaza i telofaza mitozy
+    body: |-
+      - **Anafaza**: chromatydy siostrzane każdego chromosomu rozdzielają się w rejonie centromeru i jako chromosomy potomne są przyciągane przez skracające się mikrotubule wrzeciona do przeciwnych biegunów komórki.
+      - **Telofaza**: przy biegunach powstają dwie grupy chromosomów; chromosomy ulegają dekondensacji, odtwarzają się otoczki jądrowe i jąderka, wrzeciono zanika.
+
+      Kariokineza daje dwa jądra o identycznym materiale genetycznym i tej samej liczbie chromosomów co jądro macierzyste.
+
+  - id: bio-podz-016
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Podział komórki zwierzęcej i roślinnej
+    body: |-
+      **Cytokineza** to podział cytoplazmy, zwykle rozpoczynający się pod koniec kariokinezy.
+      - Komórka **zwierzęca**: pierścień kurczliwy z aktyny i miozyny przewęża komórkę, tworząc **bruzdę podziałową**.
+      - Komórka **roślinna**: ściana komórkowa uniemożliwia przewężenie. W płaszczyźnie równikowej powstaje **fragmoplast** z mikrotubul i mikrofilamentów, który kieruje tam pęcherzyki z aparatu Golgiego; ich zlewanie się tworzy **przegrodę pierwotną**, rosnącą od środka ku brzegom komórki.
+
+      Komórki roślin okrytonasiennych nie mają centrioli, a wrzeciono podziałowe tworzą bez nich.
+
+  - id: bio-podz-017
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Profaza I mejozy
+    body: |-
+      Mejozę poprzedza replikacja DNA (komórka ma 2n, 4c). W **profazie I**:
+      - chromosomy homologiczne łączą się w pary (**koniugacja**), tworząc **biwalenty**, czyli tetrady z czterech chromatyd,
+      - między chromatydami niesiostrzanymi chromosomów homologicznych zachodzi **crossing-over**, czyli wymiana odcinków,
+      - miejsca, w których chromatydy niesiostrzane są skrzyżowane i połączone, widać jako **chiazmy**,
+      - zanikają jąderko i otoczka jądrowa, tworzy się wrzeciono podziałowe.
+
+  - id: bio-podz-018
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Dalszy przebieg mejozy I
+    body: |-
+      - **Metafaza I**: w płaszczyźnie równikowej ustawiają się biwalenty, czyli pary chromosomów homologicznych, a nie pojedyncze chromosomy.
+      - **Anafaza I**: do przeciwnych biegunów rozchodzą się **chromosomy homologiczne**, każdy nadal złożony z dwóch chromatyd.
+      - **Telofaza I** i cytokineza: powstają dwie komórki haploidalne (n, 2c).
+
+      Mejoza I to **podział redukcyjny**: zmniejsza liczbę chromosomów o połowę. Przed mejozą II DNA nie jest replikowane.
+
+  - id: bio-podz-019
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Mejoza II i bilans mejozy
+    body: |-
+      Mejoza II przebiega podobnie do mitozy, ale w komórkach haploidalnych: w metafazie II pojedyncze chromosomy (z dwóch chromatyd) ustawiają się w płaszczyźnie równikowej, a w anafazie II rozdzielają się **chromatydy siostrzane**. Po telofazie II i cytokinezie z jednej komórki macierzystej powstają **cztery komórki haploidalne**.
+
+      Zmiany liczby chromosomów i ilości DNA:
+      - przed replikacją: 2n, 2c,
+      - po replikacji: 2n, 4c,
+      - po mejozie I: n, 2c,
+      - po mejozie II: n, c.
+
+  - id: bio-podz-020
+    type: card
+    cke: IV.5
+    difficulty: 2
+    title: Jak rozpoznać etapy mitozy
+    body: |-
+      Cechy widoczne na preparacie, zdjęciu lub rysunku:
+      - **interfaza**: jądro z otoczką i jąderkiem, chromatyna rozproszona, chromosomów nie widać,
+      - **profaza**: w jądrze widoczne nitkowate, splątane chromosomy, zanika jąderko,
+      - **metafaza**: chromosomy ustawione w jednym rzędzie w środku komórki,
+      - **anafaza**: dwie grupy chromosomów przesuwające się ku przeciwnym biegunom, chromosomy często w kształcie litery V,
+      - **telofaza**: dwie zwarte grupy chromosomów przy biegunach, tworzą się dwa jądra, między nimi bruzda albo przegroda.
+
+  - id: bio-podz-021
+    type: card
+    cke: IV.5
+    difficulty: 3
+    title: Mitoza czy mejoza, jak je odróżnić
+    body: |-
+      - **metafaza I**: w płaszczyźnie równikowej leżą pary chromosomów homologicznych (biwalenty), często z widocznymi chiazmami,
+      - **metafaza mitozy**: pojedyncze chromosomy, homologi nie tworzą par,
+      - **metafaza II**: pojedyncze chromosomy, ale każdy jest inny (brak homologów, bo komórka jest haploidalna); zwykle dwie komórki dzielą się jednocześnie,
+      - **anafaza I**: ku biegunom przesuwają się chromosomy złożone z dwóch chromatyd,
+      - **anafaza mitozy i anafaza II**: ku biegunom przesuwają się pojedyncze chromatydy.
+
+  - id: bio-podz-022
+    type: card
+    cke: IV.6
+    difficulty: 1
+    title: Znaczenie mitozy
+    body: |-
+      Mitoza daje dwie komórki o takim samym materiale genetycznym i tej samej liczbie chromosomów co komórka macierzysta. Dlatego umożliwia:
+      - wzrost i rozwój organizmów wielokomórkowych,
+      - regenerację i odnawianie tkanek,
+      - rozmnażanie bezpłciowe, np. podział komórki protistów i rozmnażanie wegetatywne roślin.
+
+      Mitoza może zachodzić zarówno w komórkach diploidalnych, jak i haploidalnych.
+
+  - id: bio-podz-023
+    type: card
+    cke: IV.6
+    difficulty: 2
+    title: Znaczenie mejozy
+    body: |-
+      Mejoza zmniejsza liczbę chromosomów o połowę, więc po zapłodnieniu, czyli połączeniu dwóch komórek haploidalnych, liczba chromosomów pozostaje stała z pokolenia na pokolenie. Mejoza daje też komórki zróżnicowane genetycznie, co zwiększa zmienność potomstwa.
+
+      U zwierząt w wyniku mejozy powstają **gamety**, a u roślin i grzybów **zarodniki** (mejospory). Gamety roślin powstają w haploidalnym gametoficie w wyniku mitozy.
+
+  - id: bio-podz-024
+    type: card
+    cke: IV.6
+    difficulty: 1
+    title: Mitoza i mejoza w życiu człowieka
+    body: |-
+      Organizm człowieka rozwija się z **zygoty** (46 chromosomów, 2n) w wyniku wielu podziałów mitotycznych. Mitoza odpowiada też za wzrost oraz odnawianie i regenerację tkanek, np. naskórka i komórek krwi powstających w szpiku kostnym.
+
+      Mejoza zachodzi tylko podczas powstawania gamet i rozpoczyna się w **gonadach** (jądrach i jajnikach). U kobiety mejoza II kończy się dopiero po zapłodnieniu oocytu, zwykle w jajowodzie. Plemnik i komórka jajowa mają po 23 chromosomy (n); zapłodnienie przywraca liczbę 46.
+
+  - id: bio-podz-025
+    type: card
+    cke: IV.7
+    difficulty: 2
+    title: Crossing-over jako źródło zmienności
+    body: |-
+      **Crossing-over** zachodzi w profazie I mejozy: chromatydy niesiostrzane chromosomów homologicznych wymieniają się odpowiadającymi sobie odcinkami. Powstają chromatydy **zrekombinowane**, w których allele pochodzące od matki i od ojca są połączone w nowych układach. Dzięki temu allele genów leżących w tym samym chromosomie mogą trafić do gamet w nowych kombinacjach.
+
+      Nie powstają przy tym nowe allele, tylko nowe ich połączenia: to **zmienność rekombinacyjna**.
+
+  - id: bio-podz-026
+    type: card
+    cke: IV.7
+    difficulty: 2
+    title: Niezależna segregacja chromosomów
+    body: |-
+      W metafazie I każdy biwalent ustawia się losowo, niezależnie od pozostałych: chromosom pochodzący od ojca może być zwrócony ku jednemu albo drugiemu biegunowi. W anafazie I chromosomy homologiczne trafiają więc do komórek potomnych w losowych kombinacjach.
+
+      Liczba możliwych kombinacji chromosomów w gametach to $2^n$, gdzie n to liczba par chromosomów homologicznych. U człowieka to $2^{23}$, czyli ok. 8,4 mln. Razem z crossing-over i losowym łączeniem się gamet daje to ogromną różnorodność potomstwa.
+
+  - id: bio-podz-027
+    type: card
+    cke: IV.8
+    difficulty: 1
+    title: Apoptoza, czyli programowana śmierć komórki
+    body: |-
+      **Apoptoza** to kontrolowana genetycznie, uporządkowana śmierć komórki, przeprowadzana przez samą komórkę. Przebieg:
+      - komórka traci wodę i się kurczy, chromatyna kondensuje,
+      - enzymy (nukleazy) tną DNA na fragmenty, a proteazy (kaspazy) rozkładają białka komórki,
+      - komórka rozpada się na otoczone błoną **ciałka apoptotyczne**,
+      - ciałka pochłaniają komórki żerne (fagocyty), więc zawartość komórki nie wylewa się i nie powstaje stan zapalny.
+
+  - id: bio-podz-028
+    type: card
+    cke: IV.8
+    difficulty: 2
+    title: Apoptoza a nekroza
+    body: |-
+      - **Apoptoza**: proces zaprogramowany genetycznie, zwykle dotyczy pojedynczych komórek; komórka się kurczy i rozpada na ciałka apoptotyczne; brak stanu zapalnego.
+      - **Nekroza (martwica)**: śmierć komórki wywołana jej uszkodzeniem, np. urazem mechanicznym albo toksynami; zwykle obejmuje grupy komórek. Komórka i jej organelle pęcznieją, błona pęka, a zawartość wylewa się na zewnątrz, co wywołuje **stan zapalny** i może uszkodzić sąsiednie komórki.
+
+  - id: bio-podz-029
+    type: card
+    cke: IV.8
+    difficulty: 2
+    title: Znaczenie apoptozy
+    body: |-
+      Apoptoza warunkuje prawidłowy rozwój i funkcjonowanie organizmów wielokomórkowych:
+      - w rozwoju zarodkowym kształtuje narządy, np. usuwa komórki między zawiązkami palców (gdy zawiedzie, palce pozostają zrośnięte, czyli występuje syndaktylia) i nadmiar neuronów w rozwijającym się mózgu,
+      - u płazów bezogonowych (np. żab) usuwa ogon kijanki podczas przeobrażenia,
+      - usuwa komórki uszkodzone i nowotworowe.
+
+      Zbyt słaba apoptoza sprzyja rozwojowi nowotworów, nadmierna prowadzi do zaniku tkanek, np. w chorobach neurodegeneracyjnych.
+
+  # Pytania
+
+  - id: bio-podz-030
+    type: mcq
+    cke: IV.1
+    info: bio-podz-001
+    difficulty: 2
+    question: Dlaczego histony silnie wiążą DNA?
+    options:
+      - Są białkami zasadowymi o ładunku dodatnim, a DNA ma ładunek ujemny
+      - Tworzą z nukleotydami DNA wiązania peptydowe
+      - Są białkami kwasowymi o ładunku ujemnym, tak jak DNA
+      - Tworzą z resztami cukrowymi DNA wiązania fosfodiestrowe
+    answer: 0
+    explanation: Histony są zasadowe i naładowane dodatnio, a grupy fosforanowe nadają DNA ładunek ujemny; przeciwne ładunki się przyciągają. Wiązania peptydowe łączą aminokwasy w białku, a fosfodiestrowe nukleotydy w nici DNA.
+
+  - id: bio-podz-031
+    type: tf
+    cke: IV.1
+    info: bio-podz-001
+    difficulty: 1
+    statement: Rdzeń nukleosomu tworzy jedna duża cząsteczka histonu, na którą nawinięty jest odcinek DNA.
+    answer: false
+    explanation: Rdzeń nukleosomu to oktamer, czyli osiem cząsteczek histonów; nawija się na niego odcinek DNA.
+
+  - id: bio-podz-032
+    type: flashcard
+    cke: IV.1
+    info: bio-podz-001
+    difficulty: 1
+    front: Nukleosom
+    back: Podstawowa jednostka chromatyny; odcinek DNA nawinięty na rdzeń z ośmiu cząsteczek histonów (oktamer histonowy).
+
+  - id: bio-podz-033
+    type: mcq
+    cke: IV.1
+    info: bio-podz-002
+    difficulty: 2
+    question: Która cecha opisuje euchromatynę?
+    options:
+      - Luźne upakowanie i dostępność genów do transkrypcji
+      - Silna kondensacja i ciemne zabarwienie w preparacie
+      - Brak białek histonowych związanych z DNA
+      - Występowanie wyłącznie w chromosomach metafazowych
+    answer: 0
+    explanation: Euchromatyna jest luźno upakowana, więc jej geny mogą być transkrybowane. Silnie skondensowana i ciemno barwiąca się jest heterochromatyna. W metafazie cała chromatyna jest skondensowana.
+
+  - id: bio-podz-035
+    type: cloze
+    cke: IV.1
+    info: bio-podz-002
+    difficulty: 2
+    text: "Silnie skondensowana, ciemno barwiąca się i w większości nieaktywna transkrypcyjnie chromatyna to [[heterochromatyna]]."
+    explanation: Jej przeciwieństwem jest luźno upakowana, aktywna transkrypcyjnie euchromatyna.
+
+  - id: bio-podz-036
+    type: pairs
+    cke: IV.1
+    info: bio-podz-003
+    difficulty: 1
+    prompt: Dopasuj element chromosomu do jego opisu.
+    pairs:
+      - - Centromer
+        - Przewężenie pierwotne łączące chromatydy siostrzane
+      - - Kinetochor
+        - Struktura białkowa, do której przyczepiają się mikrotubule wrzeciona
+      - - Telomery
+        - Końcowe odcinki chromosomu
+      - - Chromatydy siostrzane
+        - Dwie identyczne kopie powstałe w wyniku replikacji
+
+  - id: bio-podz-037
+    type: tf
+    cke: IV.1
+    info: bio-podz-003
+    difficulty: 2
+    statement: Kinetochor to miejsce, w którym chromosom przyczepia się do otoczki jądrowej.
+    answer: false
+    explanation: Kinetochor to struktura białkowa w rejonie centromeru, do której przyczepiają się mikrotubule wrzeciona podziałowego.
+
+  - id: bio-podz-038
+    type: mcq
+    cke: IV.1
+    info: bio-podz-003
+    difficulty: 1
+    question: W której fazie mitozy chromosomy są najlepiej widoczne, bo chromatyna jest maksymalnie skondensowana?
+    options:
+      - W metafazie
+      - W profazie
+      - W anafazie
+      - W telofazie
+    answer: 0
+    explanation: Kondensacja zaczyna się w profazie i osiąga maksimum w metafazie; w telofazie chromosomy już się rozluźniają (dekondensują).
+
+  - id: bio-podz-039
+    type: mcq
+    cke: IV.1
+    info: bio-podz-004
+    difficulty: 2
+    question: Jak nazywa się chromosom, którego centromer leży blisko końca, przez co jedno ramię jest bardzo krótkie?
+    options:
+      - Akrocentryczny
+      - Metacentryczny
+      - Submetacentryczny
+      - Telocentryczny
+    answer: 0
+    explanation: W chromosomie telocentrycznym centromer leży na samym końcu i widać jedno ramię; w submetacentrycznym leży nieco poza środkiem, a w metacentrycznym w środku.
+
+  - id: bio-podz-040
+    type: tf
+    cke: IV.1
+    info: bio-podz-004
+    difficulty: 2
+    statement: W kariotypie człowieka występują chromosomy telocentryczne.
+    answer: false
+    explanation: Człowiek ma chromosomy metacentryczne, submetacentryczne i akrocentryczne. Telocentryczne występują np. u myszy domowej.
+
+  - id: bio-podz-041
+    type: tf
+    cke: IV.1
+    info: bio-podz-005
+    difficulty: 1
+    statement: Chromosomy homologiczne zawierają te same geny w tych samych miejscach, ale mogą mieć różne allele tych genów.
+    answer: true
+    explanation: Jeden chromosom z pary pochodzi od matki, drugi od ojca, więc w danym miejscu mogą mieć różne allele tego samego genu.
+
+  - id: bio-podz-042
+    type: mcq
+    cke: IV.1
+    info: bio-podz-005
+    difficulty: 1
+    question: Ile autosomów zawiera komórka somatyczna człowieka?
+    options:
+      - '44'
+      - '46'
+      - '22'
+      - '23'
+    answer: 0
+    explanation: Komórka somatyczna człowieka ma 46 chromosomów, czyli 22 pary autosomów (44) i parę chromosomów płci.
+
+  - id: bio-podz-043
+    type: flashcard
+    cke: IV.1
+    info: bio-podz-005
+    difficulty: 1
+    front: Kariotyp
+    back: Zestaw chromosomów komórki opisany ich liczbą, wielkością i kształtem.
+
+  - id: bio-podz-044
+    type: mcq
+    cke: IV.1
+    info: bio-podz-006
+    difficulty: 2
+    question: Czym różni się organizacja DNA w komórce bakterii od organizacji DNA w jądrze komórki eukariotycznej?
+    options:
+      - DNA bakterii leży w nukleoidzie, nie jest oddzielone otoczką i nie jest związane z histonami
+      - DNA bakterii jest nawinięte na histony i tworzy nukleosomy
+      - DNA bakterii tworzy wiele liniowych chromosomów otoczonych podwójną błoną
+      - Bakterie mają DNA wyłącznie w plazmidach, bez chromosomu
+    answer: 0
+    explanation: Bakterie nie mają jądra. Ich zwykle kolisty chromosom leży w nukleoidzie, bez histonów; plazmidy są dodatkowymi, małymi cząsteczkami DNA.
+
+  - id: bio-podz-045
+    type: tf
+    cke: IV.1
+    info: bio-podz-006
+    difficulty: 2
+    statement: DNA mitochondriów i plastydów jest zwykle koliste i niezwiązane z histonami, podobnie jak DNA bakterii.
+    answer: true
+    explanation: Pod tym względem DNA tych organelli przypomina DNA bakterii, a nie DNA jądra komórki eukariotycznej.
+
+  - id: bio-podz-046
+    type: flashcard
+    cke: IV.1
+    info: bio-podz-006
+    difficulty: 1
+    front: Plazmid
+    back: Mała, zwykle kolista cząsteczka DNA bakterii, występująca poza chromosomem bakteryjnym.
+
+  - id: bio-podz-047
+    type: mcq
+    cke: IV.2
+    info: bio-podz-007
+    difficulty: 1
+    question: Co oznacza, że replikacja DNA jest semikonserwatywna?
+    options:
+      - Każda cząsteczka potomna ma jedną nić macierzystą i jedną nowo zsyntetyzowaną
+      - Jedna cząsteczka potomna ma obie nici macierzyste, a druga obie nowe
+      - Każda nić potomna składa się na przemian z odcinków starych i nowych
+      - Kopiowana jest tylko połowa genów, a reszta pozostaje bez zmian
+    answer: 0
+    explanation: Nici macierzyste rozchodzą się i każda jest matrycą dla nowej nici, więc każda cząsteczka potomna zachowuje jedną starą nić.
+
+  - id: bio-podz-048
+    type: tf
+    cke: IV.2
+    info: bio-podz-007
+    difficulty: 2
+    statement: Replikacja chromosomu eukariotycznego rozpoczyna się w wielu miejscach ori, a kolistego chromosomu bakterii w jednym.
+    answer: true
+    explanation: Chromosom eukariotyczny ma wiele miejsc ori, więc powstaje wiele oczek replikacyjnych; chromosom bakterii ma jedno miejsce ori.
+
+  - id: bio-podz-049
+    type: cloze
+    cke: IV.2
+    info: bio-podz-007
+    difficulty: 2
+    text: "W miejscu ori tworzy się oczko replikacyjne z dwoma [[widełkami replikacyjnymi|widełkami]], które przesuwają się w przeciwne strony."
+
+  - id: bio-podz-050
+    type: pairs
+    cke: IV.2
+    info: bio-podz-008
+    difficulty: 2
+    prompt: Dopasuj enzym do jego roli w replikacji DNA.
+    pairs:
+      - - Helikaza
+        - Rozrywa wiązania wodorowe między zasadami i rozplata helisę
+      - - Prymaza
+        - Syntetyzuje krótkie startery RNA
+      - - Polimeraza DNA
+        - Dołącza nukleotydy komplementarne do matrycy
+      - - Ligaza
+        - Łączy odcinki nowej nici wiązaniem fosfodiestrowym
+
+  - id: bio-podz-051
+    type: mcq
+    cke: IV.2
+    info: bio-podz-008
+    difficulty: 2
+    question: Dlaczego do replikacji DNA potrzebna jest prymaza?
+    options:
+      - Polimeraza DNA nie zaczyna syntezy od zera, tylko wydłuża wolny koniec 3' startera
+      - Prymaza rozplata podwójną helisę, rozrywając wiązania wodorowe
+      - Prymaza łączy fragmenty Okazakiego w ciągłą nić
+      - Prymaza usuwa błędnie dołączone nukleotydy z nowej nici
+    answer: 0
+    explanation: Prymaza syntetyzuje startery RNA, od których polimeraza DNA zaczyna dobudowywać nukleotydy. Helisę rozplata helikaza, a fragmenty łączy ligaza.
+
+  - id: bio-podz-052
+    type: tf
+    cke: IV.2
+    info: bio-podz-008
+    difficulty: 2
+    statement: "Polimeraza DNA może budować nową nić w obu kierunkach: 5'→3' i 3'→5'."
+    answer: false
+    explanation: Polimeraza DNA buduje nić wyłącznie w kierunku 5'→3', dołączając nukleotydy do wolnego końca 3'.
+
+  - id: bio-podz-053
+    type: mcq
+    cke: IV.2
+    info: bio-podz-009
+    difficulty: 2
+    question: Fragmenty Okazakiego powstają podczas syntezy
+    options:
+      - nici opóźnionej
+      - nici wiodącej
+      - obu nowych nici jednocześnie
+      - starterów RNA przez prymazę
+    answer: 0
+    explanation: Nić opóźniona jest syntetyzowana w kierunku przeciwnym do ruchu widełek, więc powstaje odcinkami. Nić wiodąca powstaje w sposób ciągły.
+
+  - id: bio-podz-054
+    type: tf
+    cke: IV.2
+    info: bio-podz-009
+    difficulty: 3
+    statement: Nić opóźniona powstaje odcinkami, ponieważ nici DNA są antyrównoległe, a polimeraza DNA buduje nić tylko w kierunku 5'→3'.
+    answer: true
+    explanation: Na jednej z nici matrycowych kierunek syntezy jest przeciwny do kierunku ruchu widełek, więc polimeraza musi zaczynać wciąż od nowa, od kolejnych starterów.
+
+  - id: bio-podz-055
+    type: order
+    cke: IV.2
+    info: bio-podz-009
+    difficulty: 3
+    prompt: Ułóż w kolejności zdarzenia prowadzące do powstania ciągłej nici opóźnionej.
+    items:
+      - Helikaza rozplata kolejny odcinek helisy
+      - Prymaza syntetyzuje starter RNA
+      - Polimeraza DNA wydłuża starter, tworząc fragment Okazakiego
+      - Starter RNA zostaje usunięty, a luka wypełniona nukleotydami DNA
+      - Ligaza łączy sąsiednie fragmenty w ciągłą nić
+    explanation: Starter jest potrzebny, bo polimeraza DNA tylko wydłuża istniejący koniec 3'; na końcu ligaza tworzy wiązania fosfodiestrowe między fragmentami.
+
+  - id: bio-podz-056
+    type: order
+    cke: IV.3
+    info: bio-podz-010
+    difficulty: 1
+    prompt: Ułóż etapy cyklu komórkowego, zaczynając od komórki tuż po podziale.
+    items:
+      - Faza G1
+      - Faza S
+      - Faza G2
+      - Mitoza
+      - Cytokineza
+    explanation: Interfaza (G1, S, G2) poprzedza fazę M, w której po podziale jądra następuje podział cytoplazmy.
+
+  - id: bio-podz-057
+    type: mcq
+    cke: IV.3
+    info: bio-podz-010
+    difficulty: 1
+    question: W której fazie cyklu komórkowego zachodzi replikacja DNA?
+    options:
+      - S
+      - G1
+      - G2
+      - M
+    answer: 0
+    explanation: W fazie S zachodzi replikacja DNA i synteza histonów. G1 to wzrost komórki, a G2 przygotowanie do podziału.
+
+  - id: bio-podz-058
+    type: tf
+    cke: IV.3
+    info: bio-podz-010
+    difficulty: 1
+    statement: Komórki w fazie G0 nie dzielą się; są w niej np. dojrzałe neurony.
+    answer: true
+    explanation: G0 to stan spoczynku komórek, które wyszły z cyklu komórkowego po fazie G1.
+
+  - id: bio-podz-059
+    type: flashcard
+    cke: IV.3
+    info: bio-podz-010
+    difficulty: 1
+    front: Interfaza
+    back: Część cyklu komórkowego między podziałami, obejmująca fazy G1, S i G2; najdłuższa część cyklu.
+
+  - id: bio-podz-060
+    type: mcq
+    cke: IV.3
+    info: bio-podz-011
+    difficulty: 2
+    question: Jaką liczbę chromosomów i ilość DNA ma komórka diploidalna w fazie G2?
+    options:
+      - 2n, 4c
+      - 2n, 2c
+      - 4n, 4c
+      - n, 2c
+    answer: 0
+    explanation: W fazie S ilość DNA podwaja się z 2c do 4c, ale liczba chromosomów się nie zmienia (2n); każdy chromosom ma teraz dwie chromatydy.
+
+  - id: bio-podz-061
+    type: tf
+    cke: IV.3
+    info: bio-podz-011
+    difficulty: 2
+    statement: W fazie S podwaja się liczba chromosomów w komórce.
+    answer: false
+    explanation: W fazie S podwaja się ilość DNA (z 2c do 4c), a liczba chromosomów pozostaje taka sama; każdy chromosom składa się teraz z dwóch chromatyd.
+
+  - id: bio-podz-062
+    type: cloze
+    cke: IV.3
+    info: bio-podz-011
+    difficulty: 2
+    text: "Komórka diploidalna ma w fazie G1 [[2c]] DNA, w fazie G2 [[4c]], a każda z komórek potomnych po mitozie i cytokinezie [[2c]]."
+
+  - id: bio-podz-063
+    type: mcq
+    cke: IV.3
+    info: bio-podz-012
+    difficulty: 1
+    question: Dlaczego replikacja DNA musi poprzedzać podział komórki?
+    options:
+      - Aby każda komórka potomna otrzymała pełną kopię materiału genetycznego
+      - Aby komórki potomne miały dwa razy więcej zestawów chromosomów niż macierzysta
+      - Aby w każdej mitozie mógł zajść crossing-over
+      - Aby chromatyna mogła skondensować w chromosomy
+    answer: 0
+    explanation: Podział rozdziela materiał genetyczny na dwie komórki. Bez replikacji każda dostałaby połowę informacji, a w kolejnych pokoleniach DNA by ubywało.
+
+  - id: bio-podz-064
+    type: tf
+    cke: IV.3
+    info: bio-podz-012
+    difficulty: 1
+    statement: Gdyby komórka podzieliła się bez replikacji DNA, każda komórka potomna otrzymałaby tylko połowę informacji genetycznej komórki macierzystej.
+    answer: true
+    explanation: Dlatego replikacja w fazie S zawsze poprzedza podział; zapewnia każdej komórce potomnej pełną, identyczną kopię DNA.
+
+  - id: bio-podz-065
+    type: mcq
+    cke: IV.3
+    info: bio-podz-013
+    difficulty: 3
+    question: Co jest sprawdzane w punkcie kontrolnym w metafazie?
+    options:
+      - Czy wszystkie chromosomy są przyczepione do wrzeciona podziałowego
+      - Czy replikacja DNA całkowicie się zakończyła
+      - Czy komórka osiągnęła odpowiednią wielkość
+      - Czy zakończyła się cytokineza
+    answer: 0
+    explanation: Zakończenie replikacji jest sprawdzane w G2, a wielkość komórki i warunki w G1. Punkt kontrolny w metafazie nie dopuszcza do anafazy, dopóki wszystkie chromosomy nie są połączone z wrzecionem.
+
+  - id: bio-podz-066
+    type: tf
+    cke: IV.3
+    info: bio-podz-013
+    difficulty: 2
+    statement: Wykrycie uszkodzonego DNA w punkcie kontrolnym cyklu powoduje przyspieszenie podziału komórki.
+    answer: false
+    explanation: Gdy w punkcie kontrolnym wykryte zostaną nieprawidłowości, np. uszkodzone DNA, cykl jest zatrzymywany.
+
+  - id: bio-podz-067
+    type: mcq
+    cke: IV.4
+    info: bio-podz-014
+    difficulty: 1
+    question: Która cecha opisuje metafazę mitozy?
+    options:
+      - Chromosomy ustawiają się w płaszczyźnie równikowej, tworząc płytkę metafazową
+      - Chromatydy siostrzane rozchodzą się do przeciwnych biegunów
+      - Wokół grup chromosomów odtwarzają się otoczki jądrowe
+      - Chromosomy ulegają dekondensacji
+    answer: 0
+    explanation: Rozchodzenie się chromatyd to anafaza, a odtwarzanie otoczek i dekondensacja chromosomów to telofaza.
+
+  - id: bio-podz-068
+    type: tf
+    cke: IV.4
+    info: bio-podz-014
+    difficulty: 1
+    statement: W profazie mitozy zanika jąderko, rozpada się otoczka jądrowa i tworzy się wrzeciono podziałowe.
+    answer: true
+    explanation: W profazie chromatyna kondensuje też w chromosomy złożone z dwóch chromatyd siostrzanych.
+
+  - id: bio-podz-069
+    type: flashcard
+    cke: IV.4
+    info: bio-podz-014
+    difficulty: 1
+    front: Płytka metafazowa
+    back: Układ chromosomów ustawionych w płaszczyźnie równikowej komórki w metafazie.
+
+  - id: bio-podz-070
+    type: mcq
+    cke: IV.4
+    info: bio-podz-015
+    difficulty: 2
+    question: Co rozdziela się w anafazie mitozy?
+    options:
+      - Chromatydy siostrzane każdego chromosomu
+      - Chromosomy homologiczne każdej pary
+      - Dwie nici DNA każdej chromatydy
+      - Biwalenty utworzone w profazie
+    answer: 0
+    explanation: W anafazie mitozy chromatydy siostrzane rozdzielają się w rejonie centromeru i stają się chromosomami potomnymi. Nici DNA rozchodzą się w replikacji, a homologi rozchodzą się w anafazie I mejozy.
+
+  - id: bio-podz-071
+    type: tf
+    cke: IV.4
+    info: bio-podz-015
+    difficulty: 1
+    statement: W telofazie mitozy chromosomy ulegają dekondensacji, a wokół obu grup chromosomów odtwarzają się otoczki jądrowe.
+    answer: true
+    explanation: W telofazie odtwarzają się też jąderka, a wrzeciono podziałowe zanika.
+
+  - id: bio-podz-072
+    type: cloze
+    cke: IV.4
+    info: bio-podz-015
+    difficulty: 2
+    text: "W anafazie chromatydy siostrzane są przyciągane do przeciwnych biegunów przez skracające się [[mikrotubule|mikrotubule wrzeciona|włókna wrzeciona]]."
+
+  - id: bio-podz-073
+    type: mcq
+    cke: IV.4
+    info: bio-podz-016
+    difficulty: 2
+    question: Jak przebiega cytokineza w komórce roślinnej?
+    options:
+      - W płaszczyźnie równikowej z pęcherzyków aparatu Golgiego powstaje przegroda pierwotna
+      - Pierścień kurczliwy z aktyny i miozyny tworzy bruzdę podziałową
+      - Ściana komórkowa przewęża się od brzegów ku środkowi komórki
+      - Centriole budują przegrodę między dwoma jądrami potomnymi
+    answer: 0
+    explanation: Sztywna ściana uniemożliwia przewężenie, więc fragmoplast kieruje pęcherzyki do płaszczyzny podziału, a przegroda rośnie od środka ku brzegom. Bruzda podziałowa powstaje w komórce zwierzęcej, a komórki roślin okrytonasiennych nie mają centrioli.
+
+  - id: bio-podz-074
+    type: tf
+    cke: IV.4
+    info: bio-podz-016
+    difficulty: 2
+    statement: Komórki roślin okrytonasiennych nie mają centrioli, a mimo to tworzą wrzeciono podziałowe.
+    answer: true
+    explanation: Centriole występują m.in. w komórkach zwierzęcych; u roślin okrytonasiennych wrzeciono podziałowe powstaje bez nich.
+
+  - id: bio-podz-075
+    type: flashcard
+    cke: IV.4
+    info: bio-podz-016
+    difficulty: 2
+    front: Fragmoplast
+    back: Układ mikrotubul i mikrofilamentów w płaszczyźnie równikowej dzielącej się komórki roślinnej, kierujący pęcherzyki z aparatu Golgiego, z których powstaje przegroda pierwotna.
+
+  - id: bio-podz-076
+    type: mcq
+    cke: IV.4
+    info: bio-podz-017
+    difficulty: 2
+    question: Między którymi chromatydami zachodzi crossing-over?
+    options:
+      - Między chromatydami niesiostrzanymi chromosomów homologicznych
+      - Między chromatydami siostrzanymi jednego chromosomu
+      - Między chromatydami chromosomów niehomologicznych
+      - Między dwiema niciami DNA jednej chromatydy
+    answer: 0
+    explanation: Crossing-over zachodzi w biwalencie, między chromatydą chromosomu pochodzącego od matki a chromatydą chromosomu homologicznego pochodzącego od ojca.
+
+  - id: bio-podz-077
+    type: flashcard
+    cke: IV.4
+    info: bio-podz-017
+    difficulty: 1
+    front: Biwalent
+    back: Para chromosomów homologicznych połączonych w profazie I mejozy; tetrada z czterech chromatyd.
+
+  - id: bio-podz-078
+    type: tf
+    cke: IV.4
+    info: bio-podz-017
+    difficulty: 2
+    statement: Koniugacja chromosomów homologicznych zachodzi w profazie mitozy.
+    answer: false
+    explanation: Chromosomy homologiczne łączą się w pary (biwalenty) w profazie I mejozy; w mitozie homologi nie tworzą par.
+
+  - id: bio-podz-079
+    type: mcq
+    cke: IV.4
+    info: bio-podz-018
+    difficulty: 2
+    question: Co rozchodzi się do przeciwnych biegunów w anafazie I mejozy?
+    options:
+      - Chromosomy homologiczne, każdy złożony z dwóch chromatyd
+      - Chromatydy siostrzane każdego chromosomu
+      - Pojedyncze chromatydy po rozdzieleniu centromerów
+      - Całe biwalenty, bez rozdzielania
+    answer: 0
+    explanation: "W anafazie I biwalenty się rozdzielają: każdy homolog, nadal z dwiema chromatydami, wędruje do innego bieguna. Chromatydy siostrzane rozdzielają się dopiero w anafazie II."
+
+  - id: bio-podz-080
+    type: tf
+    cke: IV.4
+    info: bio-podz-018
+    difficulty: 2
+    statement: Między mejozą I a mejozą II zachodzi replikacja DNA.
+    answer: false
+    explanation: DNA jest replikowane tylko przed mejozą I. Komórki po mejozie I (n, 2c) przechodzą mejozę II bez ponownej replikacji DNA.
+
+  - id: bio-podz-081
+    type: cloze
+    cke: IV.4
+    info: bio-podz-018
+    difficulty: 1
+    text: "Mejoza I to podział [[redukcyjny]], ponieważ zmniejsza liczbę chromosomów o połowę."
+
+  - id: bio-podz-082
+    type: mcq
+    cke: IV.4
+    info: bio-podz-019
+    difficulty: 1
+    question: Co powstaje w wyniku mejozy z jednej komórki diploidalnej?
+    options:
+      - Cztery komórki haploidalne
+      - Dwie komórki haploidalne
+      - Cztery komórki diploidalne
+      - Dwie komórki diploidalne
+    answer: 0
+    explanation: Mejoza I daje dwie komórki haploidalne, a każda z nich dzieli się w mejozie II; razem powstają cztery komórki (n, c).
+
+  - id: bio-podz-083
+    type: order
+    cke: IV.4
+    info: bio-podz-019
+    difficulty: 2
+    prompt: Ułóż stany komórki w kolejności, w jakiej występują podczas mejozy.
+    items:
+      - 2n, 2c (przed replikacją)
+      - 2n, 4c (po replikacji)
+      - n, 2c (po mejozie I)
+      - n, c (po mejozie II)
+    explanation: Replikacja podwaja ilość DNA, mejoza I zmniejsza liczbę chromosomów o połowę, a mejoza II rozdziela chromatydy siostrzane.
+
+  - id: bio-podz-084
+    type: tf
+    cke: IV.4
+    info: bio-podz-019
+    difficulty: 1
+    statement: W anafazie II mejozy rozdzielają się chromatydy siostrzane, podobnie jak w anafazie mitozy.
+    answer: true
+    explanation: Mejoza II przebiega podobnie do mitozy, ale w komórkach haploidalnych.
+
+  - id: bio-podz-085
+    type: order
+    cke: IV.5
+    info: bio-podz-020
+    difficulty: 1
+    prompt: Ułóż obrazy komórki w kolejności, w jakiej występują od interfazy do końca mitozy.
+    items:
+      - Jądro z jąderkiem, chromatyna rozproszona
+      - Nitkowate, splątane chromosomy w jądrze, zanika jąderko
+      - Chromosomy w jednym rzędzie w środku komórki
+      - Dwie grupy chromosomów przesuwające się ku biegunom
+      - Dwa tworzące się jądra przy biegunach komórki
+    explanation: Kolejno interfaza, profaza, metafaza, anafaza i telofaza.
+
+  - id: bio-podz-086
+    type: mcq
+    cke: IV.5
+    info: bio-podz-020
+    difficulty: 1
+    question: Na preparacie widać komórkę, w której dwie grupy chromosomów o kształcie litery V przesuwają się ku przeciwnym biegunom. Jaki to etap mitozy?
+    options:
+      - Anafaza
+      - Metafaza
+      - Profaza
+      - Telofaza
+    answer: 0
+    explanation: W metafazie chromosomy tworzą jeden rząd w środku komórki, a w telofazie leżą już zwartymi grupami przy biegunach, gdzie tworzą się jądra.
+
+  - id: bio-podz-087
+    type: tf
+    cke: IV.5
+    info: bio-podz-020
+    difficulty: 1
+    statement: W komórce w interfazie w mikroskopie świetlnym widać wyraźne, pojedyncze chromosomy.
+    answer: false
+    explanation: W interfazie chromatyna jest rozproszona, widać jądro z jąderkiem; chromosomy stają się widoczne dopiero w profazie.
+
+  - id: bio-podz-088
+    type: mcq
+    cke: IV.5
+    info: bio-podz-021
+    difficulty: 2
+    question: W płaszczyźnie równikowej dzielącej się komórki leżą pary chromosomów homologicznych z widocznymi chiazmami. Jaki to etap?
+    options:
+      - Metafaza I mejozy
+      - Metafaza mitozy
+      - Metafaza II mejozy
+      - Anafaza I mejozy
+    answer: 0
+    explanation: Biwalenty ustawiają się w płaszczyźnie równikowej tylko w metafazie I. W metafazie mitozy i metafazie II leżą tam pojedyncze chromosomy, a w anafazie I homologi już się rozchodzą.
+
+  - id: bio-podz-089
+    type: mcq
+    cke: IV.5
+    info: bio-podz-021
+    difficulty: 3
+    question: Po czym na schemacie odróżnisz metafazę II mejozy od metafazy mitozy?
+    options:
+      - W metafazie II nie ma chromosomów homologicznych, każdy chromosom jest inny
+      - W metafazie II chromosomy tworzą biwalenty
+      - W metafazie II chromosomy składają się z pojedynczych chromatyd
+      - W metafazie II nie tworzy się wrzeciono podziałowe
+    answer: 0
+    explanation: Komórka w mejozie II jest haploidalna, więc nie ma par homologów; jej chromosomy nadal mają po dwie chromatydy. Biwalenty występują w metafazie I.
+
+  - id: bio-podz-090
+    type: tf
+    cke: IV.5
+    info: bio-podz-021
+    difficulty: 2
+    statement: W anafazie I mejozy do biegunów przesuwają się chromosomy złożone z dwóch chromatyd.
+    answer: true
+    explanation: W anafazie I rozdzielają się homologi; pojedyncze chromatydy przesuwają się do biegunów w anafazie mitozy i w anafazie II.
+
+  - id: bio-podz-091
+    type: mcq
+    cke: IV.6
+    info: bio-podz-022
+    difficulty: 1
+    question: Dlaczego potomstwo powstałe przez rozmnażanie wegetatywne roślin jest genetycznie identyczne z rośliną rodzicielską?
+    options:
+      - Jego komórki powstają w wyniku mitozy, która daje komórki o takim samym materiale genetycznym
+      - W mitozie zachodzi crossing-over, który ujednolica allele
+      - Mitoza zmniejsza liczbę chromosomów o połowę
+      - Rozmnażanie wegetatywne wymaga mejozy i zapłodnienia
+    answer: 0
+    explanation: Mitoza daje komórki o materiale genetycznym identycznym z komórką macierzystą, dlatego leży u podstaw rozmnażania bezpłciowego.
+
+  - id: bio-podz-092
+    type: tf
+    cke: IV.6
+    info: bio-podz-022
+    difficulty: 2
+    statement: Mitoza może zachodzić tylko w komórkach diploidalnych.
+    answer: false
+    explanation: Mitoza może zachodzić zarówno w komórkach diploidalnych, jak i haploidalnych; komórki potomne mają tyle chromosomów co komórka macierzysta.
+
+  - id: bio-podz-093
+    type: mcq
+    cke: IV.6
+    info: bio-podz-023
+    difficulty: 2
+    question: Co u roślin powstaje bezpośrednio w wyniku mejozy?
+    options:
+      - Zarodniki (mejospory)
+      - Gamety
+      - Zygota
+      - Gametofit
+    answer: 0
+    explanation: U roślin mejoza daje zarodniki. Gametofit rozwija się z zarodnika, a gamety powstają w nim w wyniku mitozy.
+
+  - id: bio-podz-094
+    type: tf
+    cke: IV.6
+    info: bio-podz-023
+    difficulty: 1
+    statement: Dzięki mejozie liczba chromosomów u organizmów rozmnażających się płciowo pozostaje stała z pokolenia na pokolenie.
+    answer: true
+    explanation: Mejoza zmniejsza liczbę chromosomów o połowę, a zapłodnienie ją przywraca.
+
+  - id: bio-podz-095
+    type: tf
+    cke: IV.6
+    info: bio-podz-023
+    difficulty: 2
+    statement: Gamety roślin, tak jak gamety zwierząt, powstają bezpośrednio w wyniku mejozy.
+    answer: false
+    explanation: U roślin mejoza daje zarodniki; gamety powstają w haploidalnym gametoficie w wyniku mitozy.
+
+  - id: bio-podz-096
+    type: mcq
+    cke: IV.6
+    info: bio-podz-024
+    difficulty: 1
+    question: Gdzie w organizmie człowieka rozpoczyna się mejoza?
+    options:
+      - W gonadach, w komórkach, z których powstają gamety
+      - W szpiku kostnym, podczas powstawania komórek krwi
+      - W naskórku, podczas jego odnawiania
+      - We wszystkich rosnących tkankach
+    answer: 0
+    explanation: Mejoza zachodzi tylko podczas powstawania gamet i rozpoczyna się w jądrach i jajnikach. Komórki krwi i naskórka powstają w wyniku mitozy.
+
+  - id: bio-podz-097
+    type: cloze
+    cke: IV.6
+    info: bio-podz-024
+    difficulty: 1
+    text: "Zygota człowieka ma [[46]] chromosomów, a plemnik i komórka jajowa po [[23]]."
+
+  - id: bio-podz-098
+    type: tf
+    cke: IV.6
+    info: bio-podz-024
+    difficulty: 1
+    statement: Wzrost organizmu człowieka i odnawianie naskórka są możliwe dzięki mejozie.
+    answer: false
+    explanation: Wzrost oraz odnawianie i regeneracja tkanek zachodzą dzięki mitozie; mejoza służy powstawaniu gamet.
+
+  - id: bio-podz-099
+    type: mcq
+    cke: IV.7
+    info: bio-podz-025
+    difficulty: 2
+    question: Jaki jest skutek crossing-over?
+    options:
+      - Powstają chromatydy z nowymi układami alleli pochodzących od obojga rodziców
+      - Liczba chromosomów w komórce zmniejsza się o połowę
+      - Powstają nowe allele genów
+      - Chromatydy siostrzane stają się identyczne
+    answer: 0
+    explanation: Crossing-over tworzy nowe połączenia istniejących alleli (zmienność rekombinacyjna), a nie nowe allele. Liczbę chromosomów zmniejsza rozejście się homologów w anafazie I.
+
+  - id: bio-podz-100
+    type: tf
+    cke: IV.7
+    info: bio-podz-025
+    difficulty: 2
+    statement: Dzięki crossing-over allele genów leżących w tym samym chromosomie mogą trafić do gamety w nowym układzie.
+    answer: true
+    explanation: Wymiana odcinków między chromatydami niesiostrzanymi homologów łączy allele matczyne i ojcowskie w nowe kombinacje.
+
+  - id: bio-podz-101
+    type: flashcard
+    cke: IV.7
+    info: bio-podz-025
+    difficulty: 2
+    front: Zmienność rekombinacyjna
+    back: Zmienność wynikająca z nowych połączeń istniejących alleli (np. dzięki crossing-over i niezależnej segregacji chromosomów), bez powstawania nowych alleli.
+
+  - id: bio-podz-102
+    type: mcq
+    cke: IV.7
+    info: bio-podz-026
+    difficulty: 2
+    question: Z czego wynika liczba ok. 8,4 mln kombinacji chromosomów w gametach człowieka?
+    options:
+      - 'Z liczby $2^{23}$: każda z 23 par homologów rozchodzi się losowo, niezależnie od pozostałych'
+      - 'Z liczby $2^{46}$: każdy z 46 chromosomów rozchodzi się losowo'
+      - 'Z liczby $23^2$: każda para może połączyć się z każdą inną'
+      - 'Z liczby $46 \cdot 2$: każdy chromosom ma dwie chromatydy'
+    answer: 0
+    explanation: Liczba kombinacji to $2^n$, gdzie n to liczba par chromosomów homologicznych. U człowieka n = 23, więc $2^{23}$, czyli ok. 8,4 mln.
+
+  - id: bio-podz-103
+    type: tf
+    cke: IV.7
+    info: bio-podz-026
+    difficulty: 2
+    statement: Niezależna segregacja chromosomów homologicznych zachodzi w anafazie II mejozy.
+    answer: false
+    explanation: Chromosomy homologiczne rozchodzą się w anafazie I; o losowości kombinacji decyduje niezależne ustawienie biwalentów w metafazie I.
+
+  - id: bio-podz-104
+    type: order
+    cke: IV.8
+    info: bio-podz-027
+    difficulty: 2
+    prompt: Ułóż etapy apoptozy w kolejności.
+    items:
+      - Komórka traci wodę i się kurczy, chromatyna kondensuje
+      - Nukleazy tną DNA na fragmenty
+      - Komórka rozpada się na ciałka apoptotyczne
+      - Fagocyty pochłaniają ciałka apoptotyczne
+    explanation: Zawartość komórki pozostaje zamknięta w ciałkach otoczonych błoną aż do ich pochłonięcia, dlatego nie powstaje stan zapalny.
+
+  - id: bio-podz-105
+    type: mcq
+    cke: IV.8
+    info: bio-podz-027
+    difficulty: 2
+    question: Dlaczego apoptoza nie wywołuje stanu zapalnego?
+    options:
+      - Fragmenty komórki zamknięte w ciałkach apoptotycznych są pochłaniane przez fagocyty
+      - Komórka pęcznieje i pęka powoli, więc jej zawartość się nie rozlewa
+      - Apoptoza dotyczy tylko komórek pozbawionych jądra
+      - DNA komórki pozostaje nienaruszone aż do jej pochłonięcia
+    answer: 0
+    explanation: Zawartość komórki nie wylewa się na zewnątrz, bo jest zamknięta w ciałkach otoczonych błoną. Pęcznienie i pękanie to cechy nekrozy, a w apoptozie DNA jest cięte na fragmenty.
+
+  - id: bio-podz-106
+    type: flashcard
+    cke: IV.8
+    info: bio-podz-027
+    difficulty: 1
+    front: Ciałka apoptotyczne
+    back: Otoczone błoną fragmenty komórki ulegającej apoptozie, pochłaniane przez fagocyty.
+
+  - id: bio-podz-107
+    type: mcq
+    cke: IV.8
+    info: bio-podz-028
+    difficulty: 2
+    question: Która cecha dotyczy nekrozy, a nie apoptozy?
+    options:
+      - Komórka pęcznieje, jej błona pęka i powstaje stan zapalny
+      - Komórka rozpada się na ciałka apoptotyczne
+      - Proces jest zaprogramowany genetycznie
+      - Zwykle dotyczy pojedynczych komórek
+    answer: 0
+    explanation: Pozostałe cechy opisują apoptozę. Nekroza jest skutkiem uszkodzenia, zwykle obejmuje grupy komórek, a wylana zawartość wywołuje stan zapalny.
+
+  - id: bio-podz-108
+    type: tf
+    cke: IV.8
+    info: bio-podz-028
+    difficulty: 1
+    statement: Nekroza jest procesem zaprogramowanym genetycznie, a apoptoza jest skutkiem przypadkowego uszkodzenia komórki.
+    answer: false
+    explanation: "Jest odwrotnie: apoptoza to programowana śmierć komórki, a nekroza (martwica) wynika z uszkodzenia, np. urazu lub działania toksyn."
+
+  - id: bio-podz-109
+    type: mcq
+    cke: IV.8
+    info: bio-podz-029
+    difficulty: 2
+    question: Syndaktylia, czyli zrośnięcie palców, wynika z zaburzenia
+    options:
+      - apoptozy komórek między zawiązkami palców
+      - mejozy w gonadach rodziców
+      - nekrozy tkanek dłoni po urodzeniu
+      - nadmiernej apoptozy komórek zawiązków palców
+    answer: 0
+    explanation: W rozwoju zarodkowym apoptoza usuwa komórki między zawiązkami palców. Gdy zawiedzie, tkanka między palcami pozostaje.
+
+  - id: bio-podz-110
+    type: tf
+    cke: IV.8
+    info: bio-podz-029
+    difficulty: 1
+    statement: Zbyt słaba apoptoza może sprzyjać rozwojowi nowotworów.
+    answer: true
+    explanation: Apoptoza usuwa komórki uszkodzone i nowotworowe; gdy jest zbyt słaba, takie komórki mogą przeżyć i się namnażać.
+
+  - id: bio-podz-111
+    type: tf
+    cke: IV.8
+    info: bio-podz-029
+    difficulty: 2
+    statement: Zanik ogona kijanki podczas przeobrażenia jest przykładem nekrozy.
+    answer: false
+    explanation: Ogon kijanki zanika w wyniku apoptozy, czyli zaprogramowanej śmierci komórek, która kształtuje ciało w rozwoju.

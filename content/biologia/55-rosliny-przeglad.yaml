@@ -1,0 +1,472 @@
+# Biologia (rozszerzona), Różnorodność roślin: zielenice i krasnorosty, woda a ląd, przystosowania do życia na lądzie,
+# cechy mchów, widłakowych, skrzypowych, paprociowych i nasiennych, znaczenie roślin dla człowieka.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-rosliny
+subject: biologia
+title: Różnorodność roślin
+cke: 'IX. Różnorodność roślin: glony, rośliny lądowe'
+order: 55
+items:
+  - id: bio-rosl-001
+    type: card
+    cke: IX.1.1
+    difficulty: 1
+    title: Zielenice
+    body: |-
+      **Zielenice** to rośliny pierwotnie wodne; od nich wywodzą się rośliny lądowe. Mają:
+      - chlorofil a i b oraz karotenoidy (barwa zielona),
+      - materiał zapasowy: skrobię gromadzoną w chloroplastach,
+      - ścianę komórkową z celulozą.
+
+      Żyją w wodach słodkich i morskich oraz w wilgotnych miejscach na lądzie. Mają różne formy: jednokomórkowe (zawłotnia), kolonijne (toczek), nitkowate (skrętnica), plechowate (sałata morska).
+
+  - id: bio-rosl-002
+    type: tf
+    cke: IX.1.1
+    info: bio-rosl-001
+    difficulty: 1
+    statement: "Zielenice mają chlorofil a i b, podobnie jak rośliny lądowe."
+    answer: true
+    explanation: "Taki sam zestaw chlorofili i skrobia w chloroplastach to jedne z cech świadczących o pokrewieństwie zielenic z roślinami lądowymi."
+
+  - id: bio-rosl-003
+    type: cloze
+    cke: IX.1.1
+    info: bio-rosl-001
+    difficulty: 1
+    text: "Skrętnica jest zielenicą o plesze [[nitkowatej]], a toczek tworzy [[kolonie|kolonię]]."
+
+  - id: bio-rosl-004
+    type: card
+    cke: IX.1.1
+    difficulty: 2
+    title: Krasnorosty
+    body: |-
+      **Krasnorosty** to głównie morskie organizmy o wielokomórkowych plechach. Od zielenic odróżniają je:
+      - chlorofil a bez chlorofilu b oraz barwniki **fikobiliny**, m.in. czerwona fikoerytryna,
+      - materiał zapasowy: **skrobia krasnorostowa** gromadzona w cytoplazmie (u zielenic skrobia jest w chloroplastach),
+      - brak wici na wszystkich etapach życia.
+
+      Fikoerytryna pochłania światło niebieskie i zielone, które przenika w wodzie najgłębiej, dlatego krasnorosty często rosną głębiej niż inne glony.
+
+  - id: bio-rosl-005
+    type: mcq
+    cke: IX.1.1
+    info: bio-rosl-004
+    difficulty: 2
+    question: "Która cecha występuje u krasnorostów i odróżnia je od zielenic?"
+    options:
+      - "Obecność fikobilin i brak chlorofilu b"
+      - "Obecność chlorofilu a"
+      - "Gromadzenie skrobi w chloroplastach"
+      - "Obecność wici u gamet"
+    answer: 0
+    explanation: "Chlorofil a mają obie grupy. Skrobię w chloroplastach gromadzą zielenice, a krasnorosty skrobię krasnorostową w cytoplazmie. Krasnorosty w ogóle nie mają wici."
+
+  - id: bio-rosl-006
+    type: mcq
+    cke: IX.1.1
+    info: bio-rosl-004
+    difficulty: 3
+    question: "Dlaczego krasnorosty mogą żyć głębiej niż większość innych glonów?"
+    options:
+      - "Fikoerytryna pochłania światło niebieskie i zielone, które przenika najgłębiej"
+      - "Fikoerytryna pochłania światło czerwone, które przenika najgłębiej"
+      - "Mają więcej chlorofilu b niż inne glony"
+      - "Na dużych głębokościach odżywiają się heterotroficznie"
+    answer: 0
+    explanation: "W wodzie najszybciej pochłaniane jest światło czerwone, a najgłębiej docierają fale niebieskie i zielone. Fikoerytryna wykorzystuje właśnie to światło."
+
+  - id: bio-rosl-007
+    type: tf
+    cke: IX.1.1
+    info: bio-rosl-004
+    difficulty: 2
+    statement: "Krasnorosty wytwarzają uwicione gamety, które docierają do komórki jajowej w wodzie."
+    answer: false
+    explanation: "Krasnorosty nie mają wici na żadnym etapie życia."
+
+  - id: bio-rosl-008
+    type: card
+    cke: IX.1.2
+    difficulty: 1
+    title: Znaczenie krasnorostów i zielenic
+    body: |-
+      **Krasnorosty**:
+      - z ich ścian komórkowych otrzymuje się **agar** (podłoża do hodowli mikroorganizmów, środek żelujący w żywności) i **karageny** (zagęstniki),
+      - niektóre są jadalne, np. nori, w którą zawija się sushi,
+      - krasnorosty wapienne współtworzą rafy.
+
+      **Zielenice**:
+      - są producentami w wodach, źródłem tlenu i pokarmu dla zwierząt wodnych,
+      - często są partnerem fotosyntetyzującym w porostach,
+      - niektóre (np. chlorella) spożywa się jako suplement diety,
+      - przy nadmiarze biogenów w wodzie powodują jej zakwity.
+
+  - id: bio-rosl-009
+    type: mcq
+    cke: IX.1.2
+    info: bio-rosl-008
+    difficulty: 1
+    question: "Z jakich organizmów otrzymuje się agar, stosowany do przygotowania podłoży mikrobiologicznych?"
+    options:
+      - "Z krasnorostów"
+      - "Z zielenic"
+      - "Z brunatnic"
+      - "Z okrzemek"
+    answer: 0
+    explanation: "Agar i karageny pozyskuje się ze ścian komórkowych krasnorostów. Z brunatnic otrzymuje się alginiany."
+
+  - id: bio-rosl-010
+    type: tf
+    cke: IX.1.2
+    info: bio-rosl-008
+    difficulty: 1
+    statement: "Zielenice mogą być partnerem fotosyntetyzującym w porostach."
+    answer: true
+    explanation: "W wielu porostach grzyb współżyje właśnie z zielenicą, która dostarcza mu produktów fotosyntezy."
+
+  - id: bio-rosl-011
+    type: card
+    cke: IX.2.1
+    difficulty: 2
+    title: Woda a ląd, różnice warunków życia
+    body: |-
+      W porównaniu z wodą środowisko lądowe:
+      - grozi **utratą wody** i wysychaniem,
+      - nie zapewnia **wyporu**: ciało musi samo utrzymać się wbrew grawitacji,
+      - daje więcej **światła** (w wodzie słabnie ono z głębokością),
+      - ma łatwiej dostępny **tlen**, a gazy dyfundują w powietrzu znacznie szybciej niż w wodzie,
+      - ma większe **wahania temperatury**,
+      - dostarcza wody i soli mineralnych głównie z gleby, a nie z otoczenia całego ciała,
+      - nie umożliwia swobodnego przemieszczania się gamet, jak w wodzie.
+
+  - id: bio-rosl-012
+    type: mcq
+    cke: IX.2.1
+    info: bio-rosl-011
+    difficulty: 2
+    question: "Która cecha środowiska lądowego sprawiła, że rośliny lądowe potrzebują tkanek wzmacniających?"
+    options:
+      - "Brak wyporu, który w wodzie podtrzymuje ciało"
+      - "Większa ilość dostępnego światła"
+      - "Szybsza dyfuzja gazów w powietrzu"
+      - "Większe wahania temperatury"
+    answer: 0
+    explanation: "W wodzie ciało podtrzymuje wypór. Na lądzie roślina musi sama utrzymać ciężar ciała, do czego służą tkanki wzmacniające."
+
+  - id: bio-rosl-013
+    type: tf
+    cke: IX.2.1
+    info: bio-rosl-011
+    difficulty: 2
+    statement: "Gazy dyfundują w wodzie szybciej niż w powietrzu, dlatego rośliny wodne łatwiej wymieniają gazy niż lądowe."
+    answer: false
+    explanation: "Jest odwrotnie: w powietrzu gazy dyfundują znacznie szybciej niż w wodzie, a tlen jest łatwiej dostępny."
+
+  - id: bio-rosl-014
+    type: card
+    cke: IX.2.6
+    difficulty: 2
+    title: Przystosowania roślin do życia na lądzie
+    body: |-
+      - **skórka z kutykulą** ogranicza parowanie, a **aparaty szparkowe** regulują wymianę gazową i transpirację,
+      - **tkanki przewodzące** (drewno i łyko) rozprowadzają wodę i produkty fotosyntezy po dużym ciele,
+      - **tkanki wzmacniające** i ściany wysycone **ligniną** utrzymują ciało w powietrzu,
+      - **korzenie** pobierają wodę i sole z gleby oraz utrzymują roślinę (u mchów chwytniki, głównie przytwierdzające),
+      - zarodniki mają ścianę odporną na wysychanie (ze **sporopoleniną**) i są rozsiewane przez wiatr,
+      - gamety powstają w wielokomórkowych osłoniętych organach, a zarodek rozwija się na roślinie macierzystej; u nasiennych **łagiewka pyłkowa** uniezależnia zapłodnienie od wody, a **nasiono** chroni zarodek.
+
+  - id: bio-rosl-015
+    type: mcq
+    cke: IX.2.6
+    info: bio-rosl-014
+    difficulty: 1
+    question: "Które przystosowanie uniezależniło zapłodnienie roślin od obecności wody?"
+    options:
+      - "Łagiewka pyłkowa"
+      - "Kutykula"
+      - "Sporopolenina w ścianie zarodników"
+      - "Aparaty szparkowe"
+    answer: 0
+    explanation: "Łagiewka pyłkowa doprowadza komórki plemnikowe do komórki jajowej, więc plemniki nie muszą płynąć w wodzie."
+
+  - id: bio-rosl-016
+    type: pairs
+    cke: IX.2.6
+    info: bio-rosl-014
+    difficulty: 2
+    prompt: "Dopasuj cechę roślin lądowych do problemu życia na lądzie, który rozwiązuje."
+    pairs:
+      - ['Kutykula', 'Utrata wody przez parowanie z powierzchni ciała']
+      - ['Tkanki przewodzące', 'Transport wody z gleby do liści']
+      - ['Tkanki wzmacniające', 'Brak wyporu wody podtrzymującego ciało']
+      - ['Łagiewka pyłkowa', 'Brak wody, w której płynęłyby plemniki']
+
+  - id: bio-rosl-017
+    type: card
+    cke: IX.2.2
+    difficulty: 1
+    title: Mchy
+    body: |-
+      - zielona, trwała roślinka (łodyżka z drobnymi listkami i chwytnikami) to **gametofit**; to on dominuje w cyklu życiowym,
+      - **sporofit** to bezlistna **seta** zakończona **puszką** z zarodnikami; wyrasta na gametoficie i jest od niego zależny,
+      - nie mają korzeni ani typowych tkanek przewodzących (drewna i łyka), dlatego są niskie,
+      - do zapłodnienia potrzebują wody.
+
+      Rodzime przykłady: płonnik pospolity (*Polytrichum commune*), torfowce (*Sphagnum*), budujące torfowiska.
+
+  - id: bio-rosl-018
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-017
+    difficulty: 1
+    question: "Które pokolenie dominuje w cyklu życiowym mchu?"
+    options:
+      - "Gametofit, czyli zielona ulistniona roślinka"
+      - "Sporofit, czyli puszka na secie"
+      - "Sporofit, czyli zielona ulistniona roślinka"
+      - "Gametofit, czyli puszka na secie"
+    answer: 0
+    explanation: "U mchów trwałą, zieloną roślinką jest gametofit. Sporofit (seta z puszką) wyrasta na nim i jest od niego zależny."
+
+  - id: bio-rosl-019
+    type: tf
+    cke: IX.2.2
+    info: bio-rosl-017
+    difficulty: 2
+    statement: "Puszka mchu, w której powstają zarodniki, należy do gametofitu."
+    answer: false
+    explanation: "Seta z puszką to sporofit, który wyrasta na gametoficie."
+
+  - id: bio-rosl-020
+    type: card
+    cke: IX.2.2
+    difficulty: 2
+    title: Widłakowe
+    body: |-
+      - dominuje **sporofit** z korzeniami, łodygą i liśćmi; ma tkanki przewodzące,
+      - liście są drobne i wąskie, gęsto ułożone na łodydze,
+      - łodygi rozgałęziają się **widlasto** (dychotomicznie), często płożą się po ziemi,
+      - zarodnie powstają u nasady liści; u widłaka goździstego są zebrane w **kłosy zarodnionośne** na szczytach pędów.
+
+      Rodzime przykłady: widłak goździsty (*Lycopodium clavatum*), widłak jałowcowaty, wroniec widlasty.
+
+  - id: bio-rosl-021
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-020
+    difficulty: 2
+    question: "Który zestaw cech pozwala rozpoznać widłaka?"
+    options:
+      - "Drobne, gęsto ułożone liście, widlaście rozgałęzione pędy, kłosy zarodnionośne"
+      - "Członowana łodyga, liście zrośnięte w pochewki, okółki gałązek"
+      - "Duże pierzaste liście zwinięte za młodu pastorałowato, kupki zarodni na spodzie liści"
+      - "Brak korzeni, zielony gametofit z chwytnikami, puszka na secie"
+    answer: 0
+    explanation: "Pozostałe zestawy opisują kolejno skrzyp, paproć i mech."
+
+  - id: bio-rosl-022
+    type: card
+    cke: IX.2.2
+    difficulty: 2
+    title: Skrzypowe
+    body: |-
+      - dominuje **sporofit**; łodyga wyraźnie **członowana** (węzły i międzywęźla), bruzdowana, sztywna dzięki **krzemionce** w ścianach komórek,
+      - drobne liście są zrośnięte w **pochewki** otaczające węzły, a boczne gałązki wyrastają **okółkami**; fotosyntezę prowadzi głównie zielona łodyga,
+      - zarodnie są zebrane w **kłos zarodnionośny** na szczycie pędu,
+      - u skrzypu polnego (*Equisetum arvense*) wiosną wyrastają brunatne pędy zarodnionośne bez chlorofilu, a później zielone pędy płonne (bez zarodni).
+
+      Inne rodzime: skrzyp leśny, skrzyp błotny.
+
+  - id: bio-rosl-023
+    type: tf
+    cke: IX.2.2
+    info: bio-rosl-022
+    difficulty: 2
+    statement: "U skrzypów fotosyntezę prowadzi głównie zielona łodyga, ponieważ liście są drobne i zrośnięte w pochewki."
+    answer: true
+    explanation: "Liście skrzypów są zredukowane, a zielona, członowana łodyga z gałązkami przejmuje fotosyntezę."
+
+  - id: bio-rosl-024
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-022
+    difficulty: 2
+    question: "Jak wyglądają wiosenne pędy skrzypu polnego?"
+    options:
+      - "Są brunatne, bez chlorofilu, zakończone kłosem zarodnionośnym"
+      - "Są zielone, z okółkami gałązek i kłosem zarodnionośnym"
+      - "Są zielone, z okółkami gałązek, bez kłosa"
+      - "Są brunatne, bez chlorofilu, z kupkami zarodni na liściach"
+    answer: 0
+    explanation: "Skrzyp polny wiosną wytwarza brunatne pędy zarodnionośne, a dopiero potem zielone pędy płonne z okółkami gałązek."
+
+  - id: bio-rosl-025
+    type: card
+    cke: IX.2.2
+    difficulty: 1
+    title: Paprociowe
+    body: |-
+      - dominuje **sporofit** z podziemnym **kłączem**, korzeniami przybyszowymi i dużymi, zwykle pierzasto podzielonymi liśćmi,
+      - młode liście są zwinięte **pastorałowato** i rozwijają się od nasady ku szczytowi,
+      - zarodnie są zwykle zebrane w kupki (**sorusy**) na spodniej stronie liści, często osłonięte **zawijką**,
+      - gametofit to małe, samodzielne **przedrośle**; do zapłodnienia potrzebna jest woda.
+
+      Rodzime przykłady: nerecznica samcza (*Dryopteris filix-mas*), orlica pospolita (*Pteridium aquilinum*), paprotka zwyczajna (*Polypodium vulgare*).
+
+  - id: bio-rosl-026
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-025
+    difficulty: 1
+    question: "Gdzie u nerecznicy samczej powstają zarodniki?"
+    options:
+      - "W kupkach zarodni na spodniej stronie liści"
+      - "W kłosie zarodnionośnym na szczycie pędu"
+      - "W puszce na szczycie sety"
+      - "Na spodniej stronie przedrośla"
+    answer: 0
+    explanation: "U paproci zarodnie tworzą kupki (sorusy) na spodzie liści sporofitu. Kłosy zarodnionośne mają skrzypy i widłaki, a puszki mchy."
+
+  - id: bio-rosl-027
+    type: cloze
+    cke: IX.2.2
+    info: bio-rosl-025
+    difficulty: 2
+    text: "Gametofit paproci to małe, samodzielne [[przedrośle]], a młode liście sporofitu są zwinięte [[pastorałowato]]."
+
+  - id: bio-rosl-028
+    type: flashcard
+    cke: IX.2.2
+    info: bio-rosl-025
+    difficulty: 2
+    front: "Sorus (kupka zarodni)"
+    back: "Skupienie zarodni na spodniej stronie liścia paproci, często osłonięte zawijką."
+
+  - id: bio-rosl-029
+    type: card
+    cke: IX.2.2
+    difficulty: 1
+    title: Rośliny nasienne
+    body: |-
+      Rośliny nasienne rozmnażają się przez **nasiona**, a zapłodnienie zachodzi dzięki łagiewce pyłkowej, bez udziału wody. Dominuje sporofit; gametofity są mikroskopijne i nie żyją samodzielnie.
+      - **Nagonasienne**: zalążki leżą odkryte (najczęściej na łuskach nasiennych szyszek), nie powstają owoce; zwykle drzewa lub krzewy o liściach igiełkowatych lub łuskowatych, np. sosna zwyczajna, świerk pospolity, jodła pospolita, modrzew europejski, cis pospolity, jałowiec pospolity.
+      - **Okrytonasienne**: mają kwiaty, zalążki ukryte w zalążni słupka, nasiona w **owocach**, np. dąb, rzepak, pszenica.
+
+  - id: bio-rosl-030
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-029
+    difficulty: 1
+    question: "Która cecha odróżnia rośliny nagonasienne od okrytonasiennych?"
+    options:
+      - "Zalążki nie są okryte zalążnią, więc nie powstają owoce"
+      - "Nie wytwarzają nasion"
+      - "Do zapłodnienia potrzebują wody"
+      - "W ich cyklu życiowym dominuje gametofit"
+    answer: 0
+    explanation: "Obie grupy wytwarzają nasiona, mają łagiewkę pyłkową i dominujący sporofit. Nagonasienne nie mają zalążni, więc nie tworzą owoców."
+
+  - id: bio-rosl-031
+    type: tf
+    cke: IX.2.2
+    info: bio-rosl-029
+    difficulty: 1
+    statement: "Cis pospolity i jałowiec pospolity są roślinami nagonasiennymi."
+    answer: true
+    explanation: "Oba gatunki należą do nagonasiennych, podobnie jak sosna, świerk, jodła i modrzew."
+
+  - id: bio-rosl-032
+    type: card
+    cke: IX.2.2
+    difficulty: 2
+    title: Jednoliścienne i dwuliścienne
+    body: |-
+      Okrytonasienne tradycyjnie dzieli się na:
+      - **jednoliścienne**: jeden liścień w zarodku, liście zwykle o nerwach równoległych lub łukowatych, wiązki przewodzące w łodydze rozproszone i zamknięte (bez kambium), wiązkowy system korzeniowy, części kwiatu zwykle po 3 lub ich wielokrotność; np. trawy, tulipan, lilia,
+      - **dwuliścienne**: dwa liścienie, liście o nerwach siatkowatych, wiązki w łodydze ułożone w pierścień, otwarte (z kambium), palowy system korzeniowy, części kwiatu zwykle po 4 lub 5; np. róża, dąb, groch.
+
+  - id: bio-rosl-033
+    type: mcq
+    cke: IX.2.2
+    info: bio-rosl-032
+    difficulty: 2
+    question: "Roślina ma liście o nerwach równoległych, okwiat z sześciu listków i wiązkowy system korzeniowy. Do jakiej grupy należy?"
+    options:
+      - "Do jednoliściennych"
+      - "Do dwuliściennych"
+      - "Do nagonasiennych"
+      - "Do paprociowych"
+    answer: 0
+    explanation: "Nerwy równoległe, części kwiatu po 3 lub ich wielokrotności (6) i wiązkowy system korzeniowy to cechy jednoliściennych."
+
+  - id: bio-rosl-034
+    type: tf
+    cke: IX.2.2
+    info: bio-rosl-032
+    difficulty: 2
+    statement: "U roślin jednoliściennych wiązki przewodzące w łodydze są ułożone w pierścień i zawierają kambium."
+    answer: false
+    explanation: "To opis dwuliściennych. U jednoliściennych wiązki są rozproszone i zamknięte, czyli bez kambium."
+
+  - id: bio-rosl-035
+    type: card
+    cke: IX.2.2
+    difficulty: 2
+    title: Jak rozpoznać grupę roślin lądowych
+    body: |-
+      - **mchy**: brak korzeni, dominuje zielony gametofit, sporofit to puszka na secie,
+      - **widłakowe**: drobne, gęsto ułożone liście, widlaście rozgałęzione pędy, zarodnie u nasady liści lub w kłosach,
+      - **skrzypowe**: członowana łodyga z pochewkami liści w węzłach i okółkami gałązek, kłos zarodnionośny,
+      - **paprociowe**: duże, zwykle pierzaste liście, za młodu pastorałowate, kupki zarodni na spodzie liści,
+      - **nasienne**: nasiona; nagonasienne bez owoców, okrytonasienne z kwiatami i owocami.
+
+  - id: bio-rosl-036
+    type: pairs
+    cke: IX.2.2
+    info: bio-rosl-035
+    difficulty: 2
+    prompt: "Dopasuj cechę rozpoznawczą do grupy roślin."
+    pairs:
+      - ['Puszka z zarodnikami na secie', 'Mchy']
+      - ['Widlaste rozgałęzienia pędów i drobne liście', 'Widłakowe']
+      - ['Członowana łodyga z okółkami gałązek', 'Skrzypowe']
+      - ['Kupki zarodni na spodzie dużych liści', 'Paprociowe']
+      - ['Nasiona w owocach', 'Okrytonasienne']
+
+  - id: bio-rosl-037
+    type: card
+    cke: IX.2.8
+    difficulty: 1
+    title: Znaczenie roślin dla człowieka
+    body: |-
+      - **pokarm**: zboża (pszenica, ryż, kukurydza) i inne rośliny uprawne to podstawa wyżywienia ludzi i zwierząt hodowlanych,
+      - **surowce**: drewno (budownictwo, papier, opał), włókna (len, bawełna), oleje roślinne,
+      - **leki**: np. z naparstnicy otrzymuje się leki nasercowe, a z cisu paklitaksel, lek przeciwnowotworowy,
+      - **paliwa kopalne**: węgiel kamienny powstał głównie z drzewiastych widłaków, skrzypów i paproci z karbonu, a torf ze szczątków torfowców i innych roślin bagiennych,
+      - tlen z fotosyntezy, ochrona gleby przed erozją, rośliny ozdobne.
+
+  - id: bio-rosl-038
+    type: mcq
+    cke: IX.2.8
+    info: bio-rosl-037
+    difficulty: 2
+    question: "Z jakich roślin powstały główne złoża węgla kamiennego?"
+    options:
+      - "Z drzewiastych widłaków, skrzypów i paproci z karbonu"
+      - "Z torfowców porastających dawne torfowiska"
+      - "Z krasnorostów i zielenic dawnych mórz"
+      - "Z traw z okresu po wymarciu dinozaurów"
+    answer: 0
+    explanation: "Węgiel kamienny pochodzi głównie z karbońskich lasów drzewiastych widłaków, skrzypów i paproci. Ze szczątków torfowców tworzy się torf."
+
+  - id: bio-rosl-039
+    type: tf
+    cke: IX.2.8
+    info: bio-rosl-037
+    difficulty: 2
+    statement: "Paklitaksel, stosowany w leczeniu nowotworów, otrzymuje się z cisu."
+    answer: true
+    explanation: "Paklitaksel pochodzi z cisu, a z naparstnicy otrzymuje się leki nasercowe."

@@ -1,0 +1,511 @@
+# Biologia (rozszerzona), IX.4 Odżywianie się roślin: drogi substratów i produktów fotosyntezy, transport
+# w łyku, adaptacje do wymiany gazowej, czynniki wpływające na fotosyntezę i doświadczenie, udział bakterii
+# glebowych i symbiotycznych oraz grzybów (mikoryza) w odżywianiu roślin.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-odzywianie-roslin
+subject: biologia
+title: Odżywianie się roślin
+cke: 'IX.4. Odżywianie się roślin'
+order: 60
+items:
+  - id: bio-rodz-001
+    type: card
+    cke: IX.4.1
+    difficulty: 1
+    title: Droga dwutlenku węgla do chloroplastów
+    body: |-
+      U roślin lądowych $\mathrm{CO_2}$ z powietrza wnika do liścia przez **aparaty szparkowe**, rozchodzi się po **przestworach międzykomórkowych**, rozpuszcza się w wodzie pokrywającej ściany komórek miękiszu i dyfunduje do chloroplastów.
+
+      Część $\mathrm{CO_2}$ zużywanego w fotosyntezie pochodzi z oddychania komórkowego tych samych komórek.
+
+      Rośliny całkowicie zanurzone pobierają $\mathrm{CO_2}$ rozpuszczony w wodzie całą powierzchnią liści i łodyg.
+
+  - id: bio-rodz-002
+    type: mcq
+    cke: IX.4.1
+    info: bio-rodz-001
+    difficulty: 1
+    question: Którędy dwutlenek węgla z atmosfery dociera do chloroplastów w liściu rośliny lądowej?
+    options:
+      - Przez aparaty szparkowe i przestwory międzykomórkowe
+      - Przez włośniki i naczynia ksylemu
+      - Przez kutykulę górnej skórki
+      - Przez rurki sitowe łyka z innych organów
+    answer: 0
+    explanation: $\mathrm{CO_2}$ wnika przez szparki, rozchodzi się w przestworach, a po rozpuszczeniu w wodzie na ścianach komórek dyfunduje do chloroplastów.
+
+  - id: bio-rodz-003
+    type: tf
+    cke: IX.4.1
+    info: bio-rodz-001
+    difficulty: 2
+    statement: Dwutlenek węgla zużywany w fotosyntezie może pochodzić także z oddychania komórkowego tej samej komórki.
+    answer: true
+    explanation: $\mathrm{CO_2}$ powstający w mitochondriach komórek miękiszu może zostać wykorzystany w ich chloroplastach.
+
+  - id: bio-rodz-004
+    type: card
+    cke: IX.4.1
+    difficulty: 1
+    title: Droga wody do komórek fotosyntetyzujących
+    body: |-
+      Wodę pobierają z gleby włośniki. Przechodzi ona przez korę pierwotną i śródskórnię do naczyń ksylemu w walcu osiowym korzenia, a następnie ksylemem łodygi i ogonka liściowego do wiązek przewodzących liścia (nerwów). Z zakończeń wiązek woda przechodzi do komórek miękiszu liścia, gdzie zachodzi fotosynteza.
+
+  - id: bio-rodz-005
+    type: order
+    cke: IX.4.1
+    info: bio-rodz-004
+    difficulty: 1
+    prompt: Ułóż etapy drogi wody z gleby do komórek miękiszu liścia.
+    items:
+      - Włośniki
+      - Kora pierwotna korzenia
+      - Śródskórnia
+      - Ksylem korzenia
+      - Ksylem łodygi
+      - Wiązki przewodzące liścia
+      - Komórki miękiszu liścia
+
+  - id: bio-rodz-006
+    type: card
+    cke: IX.4.2
+    difficulty: 2
+    title: Transport produktów fotosyntezy w łyku
+    body: |-
+      Cukry wytworzone w fotosyntezie są transportowane głównie jako **sacharoza** przez **łyko** (floem); u okrytonasiennych przez rurki sitowe z komórkami przyrurkowymi.
+
+      Transport biegnie od **donora** (źródła), czyli miejsca wytwarzania lub uwalniania cukrów, do **akceptora**, czyli miejsca ich zużywania lub magazynowania. Donorami są dojrzałe liście fotosyntetyzujące, a wiosną także organy spichrzowe (np. korzenie, bulwy). Akceptorami są m.in. merystemy, młode liście, korzenie, rozwijające się owoce i nasiona.
+
+      W łyku cukry płyną więc w górę lub w dół, zależnie od położenia akceptora.
+
+  - id: bio-rodz-007
+    type: mcq
+    cke: IX.4.2
+    info: bio-rodz-006
+    difficulty: 2
+    question: Wiosną z bulwy ziemniaka wyrastają nowe pędy. Jaką rolę pełni wtedy bulwa w transporcie cukrów?
+    options:
+      - Jest donorem, bo uwalnia cukry z zapasów
+      - Jest akceptorem, bo gromadzi skrobię
+      - Jest akceptorem, bo nie prowadzi fotosyntezy
+      - Nie uczestniczy w transporcie, bo nie ma liści
+    answer: 0
+    explanation: Donorem jest każdy organ, który wytwarza lub uwalnia cukry. Wiosną organy spichrzowe uwalniają je z zapasów i zaopatrują rosnące pędy (akceptory).
+
+  - id: bio-rodz-008
+    type: tf
+    cke: IX.4.2
+    info: bio-rodz-006
+    difficulty: 1
+    statement: Produkty fotosyntezy są transportowane w roślinie głównie w postaci skrobi.
+    answer: false
+    explanation: W łyku płynie głównie sacharoza. Skrobia jest materiałem zapasowym, nierozpuszczalnym w wodzie.
+
+  - id: bio-rodz-009
+    type: tf
+    cke: IX.4.2
+    info: bio-rodz-006
+    difficulty: 2
+    statement: W łyku substancje odżywcze mogą płynąć zarówno w górę, jak i w dół rośliny.
+    answer: true
+    explanation: Kierunek wyznacza położenie akceptora względem donora, np. z liści w dół do korzeni albo w górę do owoców i wierzchołka pędu.
+
+  - id: bio-rodz-010
+    type: card
+    cke: IX.4.2
+    difficulty: 3
+    title: Przepływ pod ciśnieniem w łyku
+    body: |-
+      Transport w łyku wyjaśnia hipoteza **przepływu pod ciśnieniem** (Müncha):
+      - w donorze sacharoza jest aktywnie (z użyciem ATP) ładowana do rurek sitowych,
+      - potencjał wody w rurkach spada, więc woda napływa do nich osmotycznie z sąsiedniego ksylemu i rośnie ciśnienie,
+      - w akceptorze sacharoza jest usuwana z rurek (zużywana albo zamieniana np. w skrobię), woda odpływa i ciśnienie spada,
+      - różnica ciśnień przepycha sok od donora do akceptora.
+
+      W odróżnieniu od przepływu w ksylemie ten transport odbywa się w żywych komórkach i wymaga energii.
+
+  - id: bio-rodz-011
+    type: order
+    cke: IX.4.2
+    info: bio-rodz-010
+    difficulty: 3
+    prompt: Ułóż etapy transportu sacharozy w łyku od liścia do korzenia.
+    items:
+      - Aktywne ładowanie sacharozy do rurek sitowych w liściu
+      - Osmotyczny napływ wody z ksylemu do rurek sitowych
+      - Wzrost ciśnienia w rurkach sitowych w liściu
+      - Przepływ soku w kierunku niższego ciśnienia
+      - Usuwanie sacharozy z rurek sitowych w korzeniu
+
+  - id: bio-rodz-012
+    type: mcq
+    cke: IX.4.2
+    info: bio-rodz-010
+    difficulty: 3
+    question: Dlaczego woda napływa do rurek sitowych w liściu, który jest donorem?
+    options:
+      - Załadowanie sacharozy obniża potencjał wody w rurkach sitowych
+      - Transpiracja wytwarza w rurkach sitowych podciśnienie
+      - Komórki przyrurkowe aktywnie pompują wodę z użyciem ATP
+      - Usunięcie sacharozy z rurek podwyższa w nich potencjał wody
+    answer: 0
+    explanation: Sacharoza ładowana do rurek obniża potencjał wody, więc woda napływa osmotycznie z ksylemu i rośnie ciśnienie. Usuwanie sacharozy zachodzi w akceptorze.
+
+  - id: bio-rodz-013
+    type: card
+    cke: IX.4.3
+    difficulty: 2
+    title: Liść przystosowany do wymiany gazowej
+    body: |-
+      - **aparaty szparkowe** w skórce regulują wymianę $\mathrm{CO_2}$, $\mathrm{O_2}$ i pary wodnej; u wielu roślin dwuliściennych przeważają w skórce dolnej, a u roślin o liściach pływających (np. grążela) są tylko w skórce górnej,
+      - **miękisz gąbczasty** ma duże **przestwory międzykomórkowe**, którymi gazy docierają do komórek,
+      - blaszka liściowa jest cienka i płaska: ma dużą powierzchnię, a droga dyfuzji gazów jest krótka.
+
+  - id: bio-rodz-014
+    type: mcq
+    cke: IX.4.3
+    info: bio-rodz-013
+    difficulty: 2
+    question: Dlaczego liście grążela, pływające po wodzie, mają aparaty szparkowe tylko w skórce górnej?
+    options:
+      - Dolna strona liścia przylega do wody, więc gazy wymieniane są z powietrzem tylko od góry
+      - Górna strona jest bardziej nasłoneczniona, więc szparki ograniczają tam transpirację
+      - W wodzie jest więcej tlenu niż w powietrzu, więc dolna strona go nie potrzebuje
+      - Szparki w dolnej skórce służyłyby do pobierania wody, której liść nie potrzebuje
+    answer: 0
+    explanation: Szparki mogą wymieniać gazy tylko z powietrzem, a z nim styka się wyłącznie górna powierzchnia liścia pływającego.
+
+  - id: bio-rodz-015
+    type: tf
+    cke: IX.4.3
+    info: bio-rodz-013
+    difficulty: 1
+    statement: Duże przestwory międzykomórkowe, ułatwiające dyfuzję gazów w liściu, występują w miękiszu gąbczastym.
+    answer: true
+    explanation: Luźno ułożone komórki miękiszu gąbczastego tworzą system przestworów połączonych ze szparkami.
+
+  - id: bio-rodz-016
+    type: card
+    cke: IX.4.3
+    difficulty: 2
+    title: Przetchlinki
+    body: |-
+      Zdrewniałe łodygi i korzenie okrywa **korek**, nieprzepuszczalny dla wody i gazów. Wymianę gazową żywych tkanek leżących pod nim umożliwiają **przetchlinki**: miejsca w korku z luźno ułożonymi komórkami i dużymi przestworami międzykomórkowymi. Na gałęziach i pniach widać je jako drobne, wyniesione plamki lub kreski.
+
+  - id: bio-rodz-018
+    type: flashcard
+    cke: IX.4.3
+    info: bio-rodz-016
+    difficulty: 1
+    front: Przetchlinki
+    back: Miejsca w korku łodyg i korzeni z luźno ułożonymi komórkami i dużymi przestworami międzykomórkowymi, umożliwiające wymianę gazową tkanek pod korkiem.
+
+  - id: bio-rodz-019
+    type: card
+    cke: IX.4.3
+    difficulty: 2
+    title: Miękisz powietrzny (aerenchyma)
+    body: |-
+      **Miękisz powietrzny** (aerenchyma) ma bardzo duże przestwory międzykomórkowe wypełnione powietrzem. Występuje u roślin wodnych i bagiennych (np. grzybień, grążel, trzcina) w liściach, łodygach i korzeniach.
+
+      Tworzy ciągły system kanałów, którymi tlen dyfunduje z części nadziemnych do korzeni i kłączy rosnących w podłożu ubogim w tlen (zalanym, mulistym).
+
+  - id: bio-rodz-020
+    type: mcq
+    cke: IX.4.3
+    info: bio-rodz-019
+    difficulty: 2
+    question: Jaką funkcję pełni miękisz powietrzny w korzeniach i kłączach trzciny rosnącej w mule?
+    options:
+      - Doprowadza tlen do tkanek rosnących w podłożu ubogim w tlen
+      - Przewodzi wodę z korzeni do liści
+      - Magazynuje skrobię na zimę
+      - Wzmacnia mechanicznie kłącza
+    answer: 0
+    explanation: Przestwory aerenchymy tworzą kanały, którymi tlen dyfunduje z nadziemnych części rośliny do organów w beztlenowym mule.
+
+  - id: bio-rodz-021
+    type: tf
+    cke: IX.4.3
+    info: bio-rodz-019
+    difficulty: 1
+    statement: Miękisz powietrzny jest typowy dla roślin suchych siedlisk.
+    answer: false
+    explanation: Aerenchyma występuje u roślin wodnych i bagiennych, których korzenie rosną w podłożu ubogim w tlen.
+
+  - id: bio-rodz-022
+    type: card
+    cke: IX.4.4
+    difficulty: 2
+    title: Czynniki wpływające na intensywność fotosyntezy
+    body: |-
+      Czynniki **zewnętrzne**:
+      - natężenie światła, stężenie $\mathrm{CO_2}$, temperatura,
+      - dostępność wody: przy jej niedoborze szparki się zamykają i ograniczają dopływ $\mathrm{CO_2}$,
+      - dostępność soli mineralnych, np. azotu i magnezu potrzebnych do syntezy chlorofilu.
+
+      Czynniki **wewnętrzne**: zawartość chlorofilu, liczba chloroplastów, liczba i stopień otwarcia aparatów szparkowych, budowa i wiek liścia, ilość i aktywność enzymów.
+
+  - id: bio-rodz-023
+    type: mcq
+    cke: IX.4.4
+    info: bio-rodz-022
+    difficulty: 2
+    question: Jak niedobór wody w glebie wpływa na fotosyntezę rośliny?
+    options:
+      - Obniża jej intensywność, bo zamknięte szparki ograniczają dopływ dwutlenku węgla
+      - Zwiększa jej intensywność, bo zamknięte szparki zatrzymują dwutlenek węgla w liściu
+      - Nie wpływa na nią, bo woda jest potrzebna tylko do transpiracji
+      - Obniża jej intensywność, bo brak wody hamuje dopływ światła do chloroplastów
+    answer: 0
+    explanation: Przy niedoborze wody roślina zamyka szparki, by ograniczyć transpirację, ale wtedy do liścia dociera mniej $\mathrm{CO_2}$.
+
+  - id: bio-rodz-024
+    type: tf
+    cke: IX.4.4
+    info: bio-rodz-022
+    difficulty: 1
+    statement: Niedobór magnezu w glebie może obniżyć intensywność fotosyntezy, bo magnez jest potrzebny do syntezy chlorofilu.
+    answer: true
+    explanation: Dostępność soli mineralnych, m.in. azotu i magnezu, wpływa na zawartość chlorofilu, a więc na fotosyntezę.
+
+  - id: bio-rodz-025
+    type: card
+    cke: IX.4.4
+    difficulty: 2
+    title: Natężenie światła a fotosynteza
+    body: |-
+      Przy słabym świetle intensywność fotosyntezy rośnie wraz z natężeniem światła.
+
+      Przy pewnym natężeniu fotosynteza równoważy oddychanie: to **świetlny punkt kompensacyjny**. Roślina nie pobiera wtedy netto $\mathrm{CO_2}$ ani nie wydziela netto $\mathrm{O_2}$. Poniżej niego przeważa oddychanie i roślina traci materię organiczną.
+
+      Przy silnym świetle przyrost intensywności słabnie, aż osiąga ona stały poziom (**wysycenie świetlne**). Wtedy ogranicza ją inny czynnik, np. stężenie $\mathrm{CO_2}$ lub temperatura.
+
+  - id: bio-rodz-026
+    type: mcq
+    cke: IX.4.4
+    info: bio-rodz-025
+    difficulty: 2
+    question: Co oznacza świetlny punkt kompensacyjny?
+    options:
+      - Natężenie światła, przy którym intensywność fotosyntezy równa się intensywności oddychania
+      - Natężenie światła, przy którym fotosynteza osiąga największą intensywność
+      - Najmniejsze natężenie światła, przy którym zaczyna się fotosynteza
+      - Natężenie światła, przy którym roślina przestaje oddychać
+    answer: 0
+    explanation: W punkcie kompensacyjnym fotosynteza i oddychanie się równoważą, więc wymiana $\mathrm{CO_2}$ i $\mathrm{O_2}$ netto wynosi zero. Maksimum intensywności to wysycenie świetlne.
+
+  - id: bio-rodz-027
+    type: tf
+    cke: IX.4.4
+    info: bio-rodz-025
+    difficulty: 2
+    statement: Przy natężeniu światła niższym niż punkt kompensacyjny roślina wydziela netto dwutlenek węgla.
+    answer: true
+    explanation: Poniżej punktu kompensacyjnego oddychanie przeważa nad fotosyntezą, więc roślina oddaje więcej $\mathrm{CO_2}$, niż pobiera.
+
+  - id: bio-rodz-028
+    type: card
+    cke: IX.4.4
+    difficulty: 3
+    title: Temperatura, CO2 i czynnik ograniczający
+    body: |-
+      **Temperatura** działa przez enzymy: intensywność fotosyntezy rośnie do temperatury optymalnej, a powyżej niej szybko spada.
+
+      **Stężenie $\mathrm{CO_2}$** w powietrzu (ok. 0,04%) często ogranicza fotosyntezę; jego zwiększenie podnosi intensywność, dopóki inny czynnik nie stanie się ograniczający. Dlatego w szklarniach wzbogaca się powietrze w $\mathrm{CO_2}$.
+
+      Zasada **czynnika ograniczającego**: o tempie procesu decyduje czynnik, którego jest najmniej względem potrzeb. Np. przy słabym świetle podniesienie temperatury prawie nie zwiększa fotosyntezy, bo ogranicza ją światło.
+
+  - id: bio-rodz-029
+    type: mcq
+    cke: IX.4.4
+    info: bio-rodz-028
+    difficulty: 3
+    question: Roślinę oświetlano bardzo słabym światłem. Jak zmieni się intensywność jej fotosyntezy po podniesieniu temperatury z 15 do 25°C?
+    options:
+      - Prawie się nie zmieni, bo czynnikiem ograniczającym jest światło
+      - Wyraźnie wzrośnie, bo enzymy będą działać szybciej
+      - Spadnie do zera, bo enzymy ulegną denaturacji
+      - Wzrośnie, bo wzrośnie stężenie dwutlenku węgla w powietrzu
+    answer: 0
+    explanation: O tempie procesu decyduje czynnik ograniczający. Przy słabym świetle jest nim natężenie światła, więc wzrost temperatury prawie nie przyspiesza fotosyntezy.
+
+  - id: bio-rodz-030
+    type: tf
+    cke: IX.4.4
+    info: bio-rodz-028
+    difficulty: 1
+    statement: Powyżej temperatury optymalnej intensywność fotosyntezy spada.
+    answer: true
+    explanation: Fotosynteza zależy od enzymów; powyżej optimum ich aktywność szybko maleje.
+
+  - id: bio-rodz-031
+    type: flashcard
+    cke: IX.4.4
+    info: bio-rodz-028
+    difficulty: 2
+    front: Czynnik ograniczający fotosyntezę
+    back: Czynnik, którego jest najmniej względem potrzeb rośliny; to on decyduje o intensywności procesu, a zwiększanie innych czynników niewiele wtedy zmienia.
+
+  - id: bio-rodz-032
+    type: card
+    cke: IX.4.4
+    difficulty: 2
+    title: 'Doświadczenie: światło i temperatura a fotosynteza moczarki'
+    body: |-
+      Pęd rośliny wodnej, np. moczarki kanadyjskiej (*Elodea canadensis*), umieszcza się w wodzie z dodatkiem wodorowęglanu sodu (źródło $\mathrm{CO_2}$) i liczy pęcherzyki gazu (głównie tlenu) wydzielane w jednostce czasu.
+      - wpływ światła: zmienia się odległość lampy od pędu przy stałej temperaturze wody (lampa nie może jej ogrzewać),
+      - wpływ temperatury: zestawy w wodzie o różnej temperaturze przy jednakowym oświetleniu.
+
+      Zmienna niezależna: natężenie światła lub temperatura. Zmienna zależna: liczba pęcherzyków w jednostce czasu.
+
+  - id: bio-rodz-033
+    type: mcq
+    cke: IX.4.4
+    info: bio-rodz-032
+    difficulty: 2
+    question: Dlaczego badając wpływ natężenia światła na fotosyntezę moczarki, trzeba pilnować, by lampa nie ogrzewała wody?
+    options:
+      - Temperatura też wpływa na fotosyntezę, więc musi być jednakowa we wszystkich próbach
+      - Ciepła woda zabija komórki moczarki w ciągu kilku minut
+      - Ogrzana woda rozkłada wodorowęglan sodu do tlenu
+      - Ciepło lampy niszczy chlorofil w liściach
+    answer: 0
+    explanation: Badać można tylko jeden czynnik naraz. Gdyby bliższa lampa ogrzewała wodę, nie dałoby się rozstrzygnąć, czy zmiana wynika ze światła, czy z temperatury.
+
+  - id: bio-rodz-034
+    type: tf
+    cke: IX.4.4
+    info: bio-rodz-032
+    difficulty: 2
+    statement: W doświadczeniu z moczarką i lampą zmienną zależną jest odległość lampy od pędu.
+    answer: false
+    explanation: Odległość lampy (natężenie światła) to zmienna niezależna. Zmienna zależna to liczba pęcherzyków gazu wydzielanych w jednostce czasu.
+
+  - id: bio-rodz-035
+    type: cloze
+    cke: IX.4.4
+    info: bio-rodz-032
+    difficulty: 2
+    text: 'Do wody z moczarką dodaje się wodorowęglan sodu jako źródło [[dwutlenku węgla|dwutlenek węgla|CO2]], a miarą intensywności fotosyntezy jest liczba [[pęcherzyków|pęcherzyków gazu|pęcherzyków tlenu]] wydzielanych w jednostce czasu.'
+
+  - id: bio-rodz-036
+    type: card
+    cke: IX.4.5
+    difficulty: 2
+    title: Bakterie brodawkowe wiążą azot dla roślin
+    body: |-
+      Rośliny bobowate (motylkowate, np. groch, koniczyna, łubin) żyją w symbiozie z **bakteriami brodawkowymi** (*Rhizobium* i pokrewne). Bakterie zasiedlają **brodawki korzeniowe** i wiążą azot cząsteczkowy $\mathrm{N_2}$, przekształcając go w amoniak, z którego roślina buduje związki organiczne. Roślina dostarcza bakteriom cukrów z fotosyntezy.
+
+      Podobną symbiozę z bakteriami *Frankia* tworzy olsza. Bobowate wzbogacają glebę w azot, dlatego uprawia się je w płodozmianie.
+
+  - id: bio-rodz-037
+    type: mcq
+    cke: IX.4.5
+    info: bio-rodz-036
+    difficulty: 1
+    question: Co roślina bobowata zyskuje dzięki symbiozie z bakteriami brodawkowymi?
+    options:
+      - Związki azotu powstałe z azotu cząsteczkowego
+      - Cukry wytworzone przez bakterie w fotosyntezie
+      - Jony fosforanowe pobrane przez strzępki z gleby
+      - Tlen potrzebny do oddychania korzeni
+    answer: 0
+    explanation: Bakterie brodawkowe wiążą $\mathrm{N_2}$ i przekształcają go w amoniak, z którego roślina buduje związki organiczne. Cukry płyną odwrotnie, od rośliny do bakterii.
+
+  - id: bio-rodz-038
+    type: tf
+    cke: IX.4.5
+    info: bio-rodz-036
+    difficulty: 1
+    statement: Uprawa łubinu i innych bobowatych zubaża glebę w związki azotu.
+    answer: false
+    explanation: Dzięki bakteriom brodawkowym bobowate wzbogacają glebę w azot, dlatego uprawia się je w płodozmianie.
+
+  - id: bio-rodz-039
+    type: card
+    cke: IX.4.5
+    difficulty: 2
+    title: Bakterie glebowe udostępniają azot roślinom
+    body: |-
+      - **amonifikacja**: bakterie i grzyby saprotroficzne rozkładają martwą materię organiczną (np. białka), uwalniając amoniak, który w glebie tworzy jony $\mathrm{NH_4^+}$,
+      - **nitryfikacja**: bakterie nitryfikacyjne w warunkach tlenowych utleniają jony amonowe do azotanów(III) $\mathrm{NO_2^-}$ (*Nitrosomonas*), a te do azotanów(V) $\mathrm{NO_3^-}$ (*Nitrobacter*), głównej formy azotu pobieranej przez rośliny.
+
+      Bakterie nitryfikacyjne są chemoautotrofami: energię z tego utleniania wykorzystują do wiązania $\mathrm{CO_2}$.
+
+  - id: bio-rodz-040
+    type: order
+    cke: IX.4.5
+    info: bio-rodz-039
+    difficulty: 2
+    prompt: Ułóż kolejne formy azotu w jego przemianach od martwej materii organicznej do formy chętnie pobieranej przez rośliny.
+    items:
+      - Białka martwych organizmów
+      - 'Jony amonowe $\mathrm{NH_4^+}$'
+      - 'Jony azotanowe(III) $\mathrm{NO_2^-}$'
+      - 'Jony azotanowe(V) $\mathrm{NO_3^-}$'
+    explanation: Amonifikacja uwalnia z białek amoniak (jony amonowe), a nitryfikacja utlenia je najpierw do azotanów(III), potem do azotanów(V).
+
+  - id: bio-rodz-041
+    type: pairs
+    cke: IX.4.5
+    info: bio-rodz-039
+    difficulty: 2
+    prompt: Dopasuj organizmy do przemiany, którą przeprowadzają.
+    pairs:
+      - [Bakterie i grzyby saprotroficzne, Rozkład białek z uwolnieniem amoniaku]
+      - [Nitrosomonas, Utlenianie jonów amonowych do azotanów(III)]
+      - [Nitrobacter, Utlenianie azotanów(III) do azotanów(V)]
+
+  - id: bio-rodz-042
+    type: tf
+    cke: IX.4.5
+    info: bio-rodz-039
+    difficulty: 2
+    statement: Bakterie nitryfikacyjne są heterotrofami, które czerpią węgiel z rozkładanej materii organicznej.
+    answer: false
+    explanation: 'Bakterie nitryfikacyjne są chemoautotrofami: energię z utleniania związków azotu wykorzystują do wiązania $\mathrm{CO_2}$.'
+
+  - id: bio-rodz-043
+    type: card
+    cke: IX.4.5
+    difficulty: 2
+    title: Mikoryza
+    body: |-
+      **Mikoryza** to symbioza grzyba z korzeniami rośliny. Strzępki grzyba zwiększają powierzchnię chłonną i dostarczają roślinie wody i soli mineralnych (zwłaszcza fosforu i azotu), a roślina oddaje grzybowi cukry z fotosyntezy.
+      - **ektomikoryza**: strzępki tworzą otoczkę (mufkę) wokół korzenia i wnikają między komórki kory, ale nie do ich wnętrza; głównie u drzew (np. sosna, dąb, brzoza),
+      - **endomikoryza**: strzępki wnikają do wnętrza komórek kory korzenia; występuje u większości gatunków roślin.
+
+      W naturze nasiona storczyków kiełkują dopiero z udziałem grzyba.
+
+  - id: bio-rodz-044
+    type: mcq
+    cke: IX.4.5
+    info: bio-rodz-043
+    difficulty: 2
+    question: Czym ektomikoryza różni się od endomikoryzy?
+    options:
+      - Strzępki grzyba nie wnikają do wnętrza komórek korzenia
+      - Grzyb nie otrzymuje od rośliny cukrów
+      - Występuje tylko u roślin zielnych
+      - Grzyb wiąże azot cząsteczkowy z powietrza
+    answer: 0
+    explanation: W ektomikoryzie strzępki tworzą otoczkę wokół korzenia i wnikają tylko między komórki kory; w endomikoryzie wnikają do ich wnętrza. W obu typach grzyb dostaje od rośliny cukry.
+
+  - id: bio-rodz-045
+    type: tf
+    cke: IX.4.5
+    info: bio-rodz-043
+    difficulty: 1
+    statement: W mikoryzie grzyb dostarcza roślinie cukrów, a roślina grzybowi wody i soli mineralnych.
+    answer: false
+    explanation: 'Jest odwrotnie: grzyb dostarcza wody i soli mineralnych (zwłaszcza fosforu), a roślina oddaje mu cukry z fotosyntezy.'
+
+  - id: bio-rodz-046
+    type: flashcard
+    cke: IX.4.5
+    info: bio-rodz-043
+    difficulty: 1
+    front: Mikoryza
+    back: Symbioza grzyba z korzeniami rośliny; grzyb zwiększa powierzchnię chłonną i dostarcza wody i soli mineralnych, roślina oddaje mu cukry.

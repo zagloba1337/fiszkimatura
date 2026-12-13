@@ -1,0 +1,270 @@
+# Chemia (rozszerzona), Energetyka reakcji: procesy egzo- i endoenergetyczne, entalpia, energia aktywacji, katalizator.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-energetyka
+subject: chemia
+title: Energetyka reakcji
+cke: IV. Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych
+order: 42
+items:
+  - id: chem-ener-001
+    type: card
+    cke: IV.4
+    difficulty: 1
+    title: Procesy egzo- i endoenergetyczne
+    body: |-
+      **Układ** to reagenty, którymi się zajmujemy; wszystko poza nim to **otoczenie**.
+
+      - Proces **egzoenergetyczny**: układ oddaje energię do otoczenia (np. jako ciepło, otoczenie się ogrzewa). Przykłady: spalanie, zobojętnianie kwasu zasadą, reakcja tlenku wapnia z wodą.
+      - Proces **endoenergetyczny**: układ pobiera energię z otoczenia (trzeba go ogrzewać albo otoczenie się ochładza). Przykłady: termiczny rozkład węglanu wapnia, fotosynteza.
+
+  - id: chem-ener-002
+    type: tf
+    cke: IV.4
+    info: chem-ener-001
+    difficulty: 1
+    statement: Jeśli podczas reakcji w probówce jej ścianki wyraźnie się ochładzają, to reakcja jest endoenergetyczna.
+    answer: true
+    explanation: Układ pobiera energię z otoczenia (także ze ścianek probówki i dłoni), więc otoczenie się ochładza.
+
+  - id: chem-ener-003
+    type: mcq
+    cke: IV.4
+    info: chem-ener-001
+    difficulty: 1
+    question: Który z procesów jest endoenergetyczny?
+    options:
+      - 'termiczny rozkład $\mathrm{CaCO_3}$'
+      - spalanie metanu
+      - zobojętnianie kwasu solnego roztworem NaOH
+      - reakcja tlenku wapnia z wodą
+    answer: 0
+    explanation: Rozkład węglanu wapnia zachodzi tylko podczas ciągłego ogrzewania, czyli układ pobiera energię. Pozostałe procesy wydzielają ciepło.
+
+  - id: chem-ener-004
+    type: card
+    cke: IV.9
+    difficulty: 1
+    title: Entalpia i znak ΔH
+    body: |-
+      Ciepło wymieniane z otoczeniem przez układ reagujący pod stałym ciśnieniem to **zmiana entalpii** układu:
+      $$\Delta H = H_{\text{produktów}} - H_{\text{substratów}}$$
+      - $\Delta H < 0$: produkty mają mniejszą entalpię niż substraty, układ oddaje ciepło: reakcja **egzotermiczna**
+      - $\Delta H > 0$: układ pobiera ciepło: reakcja **endotermiczna**
+
+  - id: chem-ener-005
+    type: mcq
+    cke: IV.9
+    info: chem-ener-004
+    difficulty: 1
+    question: 'Dla reakcji $\mathrm{N_2(g) + O_2(g) \rightarrow 2NO(g)}$ $\Delta H^\circ = 182{,}6\ \mathrm{kJ}$. Co z tego wynika?'
+    options:
+      - Reakcja jest endotermiczna, a entalpia produktu jest większa niż entalpia substratów.
+      - Reakcja jest egzotermiczna, a entalpia produktu jest większa niż entalpia substratów.
+      - Reakcja jest endotermiczna, a entalpia produktu jest mniejsza niż entalpia substratów.
+      - Reakcja jest egzotermiczna, a entalpia produktu jest mniejsza niż entalpia substratów.
+    answer: 0
+    explanation: '$\Delta H > 0$ oznacza, że układ pobiera ciepło, a $H_{\text{produktów}} > H_{\text{substratów}}$.'
+
+  - id: chem-ener-006
+    type: tf
+    cke: IV.9
+    info: chem-ener-004
+    difficulty: 1
+    statement: Zapis ΔH < 0 oznacza, że podczas reakcji układ pobiera ciepło z otoczenia.
+    answer: false
+    explanation: Ujemna zmiana entalpii oznacza, że entalpia układu zmalała, czyli układ oddał ciepło do otoczenia (reakcja egzotermiczna).
+
+  - id: chem-ener-007
+    type: card
+    cke: IV.9
+    difficulty: 2
+    title: Równanie termochemiczne
+    body: |-
+      Wartość $\Delta H$ podana przy równaniu dotyczy **takich liczb moli**, jakie wynikają ze współczynników, i stanów skupienia podanych w równaniu. Indeks $^\circ$ oznacza wartość standardową (ciśnienie 1000 hPa; w tablicach zwykle dla 298 K).
+
+      - Pomnożenie równania przez liczbę mnoży $\Delta H$ przez tę liczbę.
+      - Odwrócenie reakcji zmienia **znak** $\Delta H$ (wartość bez zmian).
+
+      Przykład: $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$, $\Delta H^\circ = -91{,}8\ \mathrm{kJ}$, więc rozkład 2 moli $\mathrm{NH_3}$ ma $\Delta H^\circ = +91{,}8\ \mathrm{kJ}$.
+
+  - id: chem-ener-008
+    type: mcq
+    cke: IV.9
+    info: chem-ener-007
+    difficulty: 2
+    question: 'Dla reakcji $\mathrm{N_2(g) + 3H_2(g) \rightarrow 2NH_3(g)}$ $\Delta H^\circ = -91{,}8\ \mathrm{kJ}$. Ile wynosi $\Delta H^\circ$ reakcji $\mathrm{NH_3(g) \rightarrow \tfrac{1}{2}N_2(g) + \tfrac{3}{2}H_2(g)}$?'
+    options:
+      - '$+45{,}9\ \mathrm{kJ}$'
+      - '$-45{,}9\ \mathrm{kJ}$'
+      - '$+91{,}8\ \mathrm{kJ}$'
+      - '$-183{,}6\ \mathrm{kJ}$'
+    answer: 0
+    explanation: 'Reakcję odwrócono (zmiana znaku) i podzielono przez 2 (połowa wartości): $+91{,}8 : 2 = +45{,}9\ \mathrm{kJ}$.'
+
+  - id: chem-ener-009
+    type: tf
+    cke: IV.9
+    info: chem-ener-007
+    difficulty: 2
+    statement: Spalenie 2 moli wodoru do wody ciekłej ma taką samą wartość ΔH jak spalenie 1 mola wodoru do wody ciekłej.
+    answer: false
+    explanation: 'ΔH jest proporcjonalna do liczby moli reagentów: dla 2 moli wodoru efekt cieplny jest dwa razy większy.'
+
+  - id: chem-ener-010
+    type: card
+    cke: IV.9
+    difficulty: 2
+    title: Entalpia tworzenia
+    body: |-
+      **Standardowa molowa entalpia tworzenia** $\Delta H^\circ_{tw}$ to zmiana entalpii przy tworzeniu **1 mola** związku z pierwiastków w ich stanach standardowych. Dla pierwiastków w stanie standardowym (np. $\mathrm{O_2(g)}$, $\mathrm{H_2(g)}$, C grafit) wynosi ona **0**.
+
+      Entalpię reakcji oblicza się z tablicowych entalpii tworzenia:
+      $$\Delta H^\circ = \sum \Delta H^\circ_{tw}(\text{produkty}) - \sum \Delta H^\circ_{tw}(\text{substraty})$$
+      (każdą wartość mnożymy przez współczynnik z równania).
+
+  - id: chem-ener-011
+    type: mcq
+    cke: IV.9
+    info: chem-ener-010
+    difficulty: 3
+    question: 'Standardowe entalpie tworzenia wynoszą: $\mathrm{CaO(s)}$ $-634{,}9$, $\mathrm{H_2O(c)}$ $-285{,}8$, $\mathrm{Ca(OH)_2(s)}$ $-985{,}2\ \mathrm{kJ\cdot mol^{-1}}$. Ile wynosi $\Delta H^\circ$ reakcji $\mathrm{CaO(s) + H_2O(c) \rightarrow Ca(OH)_2(s)}$?'
+    options:
+      - '$-64{,}5\ \mathrm{kJ}$'
+      - '$+64{,}5\ \mathrm{kJ}$'
+      - '$-1905{,}9\ \mathrm{kJ}$'
+      - '$-350{,}3\ \mathrm{kJ}$'
+    answer: 0
+    explanation: '$\Delta H^\circ = -985{,}2 - (-634{,}9 - 285{,}8) = -985{,}2 + 920{,}7 = -64{,}5\ \mathrm{kJ}$. Reakcja jest egzotermiczna.'
+
+  - id: chem-ener-012
+    type: tf
+    cke: IV.9
+    info: chem-ener-010
+    difficulty: 2
+    statement: Standardowa entalpia tworzenia tlenu cząsteczkowego O₂ w stanie gazowym jest równa zeru.
+    answer: true
+    explanation: Tlen $\mathrm{O_2(g)}$ jest pierwiastkiem w stanie standardowym, a dla takich substancji entalpia tworzenia wynosi 0.
+
+  - id: chem-ener-013
+    type: card
+    cke: IV.9
+    difficulty: 3
+    title: Prawo Hessa
+    body: |-
+      Efekt cieplny reakcji zależy tylko od stanu początkowego i końcowego, **nie od drogi** przemiany (prawo Hessa). Równania termochemiczne można więc dodawać i odejmować, robiąc to samo z ich wartościami $\Delta H$.
+
+      Przykład: $\mathrm{C + O_2 \rightarrow CO_2}$, $\Delta H^\circ = -393{,}5\ \mathrm{kJ}$ oraz $\mathrm{C + \tfrac{1}{2}O_2 \rightarrow CO}$, $\Delta H^\circ = -110{,}5\ \mathrm{kJ}$. Odejmując drugie równanie od pierwszego:
+      $$\mathrm{CO + \tfrac{1}{2}O_2 \rightarrow CO_2},\ \ \Delta H^\circ = -283{,}0\ \mathrm{kJ}$$
+
+  - id: chem-ener-014
+    type: mcq
+    cke: IV.9
+    info: chem-ener-013
+    difficulty: 3
+    question: 'Standardowe entalpie tworzenia wody wynoszą: $\mathrm{H_2O(c)}$ $-285{,}8$, $\mathrm{H_2O(g)}$ $-241{,}8\ \mathrm{kJ\cdot mol^{-1}}$. Ile wynosi $\Delta H^\circ$ parowania 1 mola wody, $\mathrm{H_2O(c) \rightarrow H_2O(g)}$?'
+    options:
+      - '$+44{,}0\ \mathrm{kJ}$'
+      - '$-44{,}0\ \mathrm{kJ}$'
+      - '$-527{,}6\ \mathrm{kJ}$'
+      - '$+527{,}6\ \mathrm{kJ}$'
+    answer: 0
+    explanation: 'Od tworzenia pary wodnej odejmujemy tworzenie wody ciekłej: $-241{,}8 - (-285{,}8) = +44{,}0\ \mathrm{kJ}$. Parowanie wymaga dostarczenia ciepła.'
+
+  - id: chem-ener-015
+    type: tf
+    cke: IV.9
+    info: chem-ener-013
+    difficulty: 2
+    statement: Efekt cieplny otrzymywania CO₂ z węgla i tlenu jest taki sam, gdy węgiel spala się od razu do CO₂, jak i wtedy, gdy najpierw powstaje CO, a potem CO spala się do CO₂.
+    answer: true
+    explanation: Zgodnie z prawem Hessa ΔH zależy tylko od stanu początkowego i końcowego, nie od drogi przemiany.
+
+  - id: chem-ener-016
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Energia aktywacji na wykresie
+    body: |-
+      **Energia aktywacji** $E_a$ to najmniejsza energia, jaką muszą mieć zderzające się drobiny substratów, aby zaszła reakcja. Na wykresie zmian energii w czasie reakcji jest to różnica między **szczytem** krzywej (stan przejściowy, kompleks aktywny) a poziomem **substratów**.
+
+      - reakcja egzoenergetyczna: produkty leżą **niżej** niż substraty
+      - reakcja endoenergetyczna: produkty leżą **wyżej** niż substraty
+
+      Efekt energetyczny to różnica poziomów produktów i substratów.
+
+  - id: chem-ener-017
+    type: mcq
+    cke: IV.4
+    info: chem-ener-016
+    difficulty: 2
+    question: 'Na wykresie energii reakcji poziom substratów wynosi 100 kJ, szczyt krzywej 250 kJ, a poziom produktów 40 kJ. Ile wynosi energia aktywacji tej reakcji?'
+    options:
+      - 150 kJ
+      - 210 kJ
+      - 60 kJ
+      - 250 kJ
+    answer: 0
+    explanation: 'Energia aktywacji to różnica między szczytem a poziomem substratów: 250 − 100 = 150 kJ. 210 kJ to energia aktywacji reakcji odwrotnej, a 60 kJ to ciepło wydzielone w reakcji ($\Delta H = -60\ \mathrm{kJ}$).'
+
+  - id: chem-ener-018
+    type: tf
+    cke: IV.4
+    info: chem-ener-016
+    difficulty: 2
+    statement: Na wykresie energetycznym reakcji endoenergetycznej poziom produktów leży wyżej niż poziom substratów.
+    answer: true
+    explanation: Układ pobiera energię, więc produkty mają większą energię (entalpię) niż substraty.
+
+  - id: chem-ener-019
+    type: card
+    cke: IV.4
+    difficulty: 3
+    title: Energia aktywacji reakcji odwrotnej
+    body: |-
+      Reakcje odwrotne mają **wspólny szczyt** na wykresie energii, ale startują z innego poziomu. Dlatego:
+      $$E_{a(\text{odwrotnej})} = E_{a(\text{wprost})} - \Delta H$$
+      - dla reakcji egzoenergetycznej ($\Delta H < 0$) energia aktywacji reakcji odwrotnej jest **większa** niż reakcji wprost
+      - dla reakcji endoenergetycznej energia aktywacji reakcji wprost nie może być mniejsza od $\Delta H$
+
+  - id: chem-ener-020
+    type: tf
+    cke: IV.4
+    info: chem-ener-019
+    difficulty: 3
+    statement: Dla reakcji egzoenergetycznej energia aktywacji reakcji odwrotnej jest mniejsza niż energia aktywacji reakcji wprost.
+    answer: false
+    explanation: 'Produkty reakcji egzoenergetycznej leżą niżej niż substraty, więc od poziomu produktów do wspólnego szczytu jest dalej: energia aktywacji reakcji odwrotnej jest większa.'
+
+  - id: chem-ener-021
+    type: card
+    cke: IV.5
+    difficulty: 2
+    title: Katalizator a energia aktywacji
+    body: |-
+      Katalizator umożliwia przebieg reakcji inną drogą, o **niższej energii aktywacji**: na wykresie szczyt krzywej jest niżej. Energia aktywacji obniża się o tyle samo dla reakcji wprost i odwrotnej.
+
+      Katalizator **nie zmienia** energii substratów ani produktów, więc **nie zmienia** $\Delta H$ reakcji.
+
+  - id: chem-ener-022
+    type: mcq
+    cke: IV.5
+    info: chem-ener-021
+    difficulty: 2
+    question: Co zmienia się na wykresie energetycznym reakcji po dodaniu katalizatora?
+    options:
+      - Obniża się szczyt krzywej, a poziomy substratów i produktów pozostają bez zmian.
+      - Obniża się poziom produktów, a szczyt krzywej pozostaje bez zmian.
+      - Podwyższa się poziom substratów, więc różnica do szczytu maleje.
+      - Obniża się szczyt krzywej i poziom produktów, więc rośnie efekt energetyczny.
+    answer: 0
+    explanation: Katalizator obniża tylko energię aktywacji (szczyt). Energie substratów i produktów, a więc ΔH, się nie zmieniają.
+
+  - id: chem-ener-023
+    type: tf
+    cke: IV.5
+    info: chem-ener-021
+    difficulty: 2
+    statement: Katalizator zwiększa ilość ciepła wydzielanego w reakcji egzotermicznej, bo obniża energię aktywacji.
+    answer: false
+    explanation: Katalizator nie zmienia ΔH. Obniża energię aktywacji, więc reakcja biegnie szybciej, ale wydziela tyle samo ciepła.

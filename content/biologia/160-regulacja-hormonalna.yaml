@@ -1,0 +1,1163 @@
+# Biologia (rozszerzona), Regulacja hormonalna: mechanizmy działania hormonów, gruczoły dokrewne człowieka,
+# nadrzędna rola podwzgórza i przysadki, ujemne sprzężenie zwrotne, glukoza i wapń, stres, wzrost i metabolizm,
+# hormony tkankowe, niedoczynność i nadczynność tarczycy.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-hormony
+subject: biologia
+title: Regulacja hormonalna
+cke: 'XI. Funkcjonowanie zwierząt: 2.5) Regulacja hormonalna'
+order: 160
+items:
+  - id: bio-horm-001
+    type: card
+    cke: XI.2.5.a
+    difficulty: 2
+    title: Jak działają hormony steroidowe
+    body: |-
+      Hormony **steroidowe** powstają z cholesterolu (np. kortyzol, aldosteron, testosteron, estrogeny, progesteron). Są lipofilne, więc przenikają przez błonę komórkową.
+
+      Ich receptory znajdują się **wewnątrz komórki** (w cytoplazmie lub w jądrze). Kompleks hormon-receptor wiąże się z DNA i zmienia ekspresję genów: włącza lub wyłącza syntezę określonych białek. Efekt pojawia się wolniej, ale trwa dłużej.
+
+  - id: bio-horm-002
+    type: card
+    cke: XI.2.5.a
+    difficulty: 2
+    title: Jak działają hormony peptydowe i większość pochodnych aminokwasów
+    body: |-
+      Hormony **peptydowe** (np. insulina, glukagon, ADH) i większość **pochodnych aminokwasów** (np. adrenalina, noradrenalina) są hydrofilowe i nie przechodzą przez błonę. Wiążą się z **receptorem błonowym**.
+
+      Sygnał do wnętrza komórki często przekazuje **przekaźnik drugiego rzędu**, np. cAMP. Uruchamia on kinazy białkowe, które fosforylują enzymy już obecne w komórce i zmieniają ich aktywność. Efekt jest szybki, a kaskada wielokrotnie wzmacnia sygnał.
+
+      Hormon działa tylko na **komórki docelowe**, czyli te, które mają dla niego receptor.
+
+  - id: bio-horm-003
+    type: card
+    cke: XI.2.5.a
+    difficulty: 3
+    title: Hormony tarczycy, wyjątek wśród pochodnych aminokwasów
+    body: |-
+      Tyroksyna (T4) i trijodotyronina (T3) są pochodnymi aminokwasu tyrozyny, ale działają podobnie do steroidów: są lipofilne, przenikają do wnętrza komórki i wiążą się z **receptorem w jądrze komórkowym**, zmieniając ekspresję genów.
+
+      O tym, gdzie leży receptor hormonu, decyduje więc jego rozpuszczalność w tłuszczach, a nie sama przynależność do grupy pochodnych aminokwasów.
+
+  - id: bio-horm-004
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Podwzgórze i jego hormony
+    body: |-
+      **Podwzgórze** to część międzymózgowia. Wytwarza:
+      - **liberyny**, które pobudzają przedni płat przysadki (np. tyreoliberyna TRH, kortykoliberyna CRH, gonadoliberyna GnRH),
+      - **statyny**, które go hamują (np. somatostatyna),
+      - **wazopresynę (ADH)** i **oksytocynę**; nie trafiają one do krwi w podwzgórzu, lecz są przenoszone do tylnego płata przysadki i tam uwalniane.
+
+  - id: bio-horm-005
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Przysadka i jej hormony
+    body: |-
+      **Przysadka** leży u podstawy mózgu, w zagłębieniu kości klinowej (siodło tureckie), i jest połączona szypułą z podwzgórzem.
+      - **przedni płat** wydziela: hormon wzrostu (GH), TSH, ACTH, FSH, LH i prolaktynę,
+      - **tylny płat** sam nie wytwarza hormonów: magazynuje i uwalnia do krwi wazopresynę (ADH) i oksytocynę wytworzone w podwzgórzu.
+
+  - id: bio-horm-006
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Tarczyca i przytarczyce
+    body: |-
+      **Tarczyca** leży na szyi, poniżej krtani, na przedniej powierzchni tchawicy. Wydziela **tyroksynę (T4)** i **trijodotyroninę (T3)**, do których syntezy potrzebny jest jod, a jej komórki C wydzielają **kalcytoninę** (obniża stężenie wapnia we krwi).
+
+      **Przytarczyce** to zwykle cztery małe gruczoły na tylnej powierzchni tarczycy. Wydzielają **parathormon** (podwyższa stężenie wapnia we krwi).
+
+  - id: bio-horm-007
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Nadnercza
+    body: |-
+      **Nadnercza** leżą na górnych biegunach nerek i mają dwie części:
+      - **kora**: aldosteron (mineralokortykoid, reguluje gospodarkę sodem i potasem), kortyzol (glikokortykoid) i niewielkie ilości androgenów; to hormony steroidowe,
+      - **rdzeń**: adrenalina i noradrenalina, czyli pochodne aminokwasów; rdzeń jest pobudzany do wydzielania bezpośrednio przez włókna układu współczulnego.
+
+  - id: bio-horm-008
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Trzustka i gonady
+    body: |-
+      **Trzustka** leży w jamie brzusznej, za żołądkiem. Jest gruczołem mieszanym: wydziela sok trzustkowy do dwunastnicy, a jej część dokrewną tworzą **wyspy trzustkowe (Langerhansa)**. Komórki **beta** wydzielają insulinę, komórki **alfa** glukagon.
+
+      **Jądra** (w mosznie) wydzielają głównie **testosteron**. **Jajniki** (w jamie miednicy) wydzielają **estrogeny** i **progesteron**; progesteron powstaje głównie w ciałku żółtym.
+
+  - id: bio-horm-009
+    type: card
+    cke: XI.2.5.b
+    difficulty: 1
+    title: Szyszynka i grasica
+    body: |-
+      **Szyszynka** (w międzymózgowiu) wydziela **melatoninę**. Jej wydzielanie rośnie w ciemności, a hamuje je światło, dzięki czemu melatonina reguluje rytm dobowy snu i czuwania.
+
+      **Grasica** (w śródpiersiu, za mostkiem) wydziela **tymozynę**, która wpływa na dojrzewanie limfocytów T. Grasica jest aktywna głównie w dzieciństwie, a po okresie dojrzewania stopniowo zanika.
+
+  - id: bio-horm-010
+    type: card
+    cke: XI.2.5.c
+    difficulty: 2
+    title: Podwzgórze łączy układ nerwowy z hormonalnym
+    body: |-
+      Podwzgórze odbiera informacje o stanie organizmu (np. o temperaturze ciała, ciśnieniu osmotycznym krwi, stresie) z własnych receptorów i z innych części układu nerwowego, a odpowiada wydzielaniem hormonów. Wytwarzają je **komórki neurosekrecyjne**, czyli neurony wydzielające hormony do krwi.
+      - liberyny i statyny docierają do przedniego płata przysadki przez **przysadkowy układ wrotny** (naczynia krwionośne łączące podwzgórze z przysadką),
+      - ADH i oksytocyna wędrują **aksonami** neuronów podwzgórza do tylnego płata przysadki i stamtąd przechodzą do krwi.
+
+  - id: bio-horm-011
+    type: card
+    cke: XI.2.5.c
+    difficulty: 2
+    title: Hormony tropowe przysadki
+    body: |-
+      Przedni płat przysadki wydziela **hormony tropowe**, które pobudzają inne gruczoły dokrewne:
+      - TSH (tyreotropina): tarczycę,
+      - ACTH (kortykotropina): korę nadnerczy,
+      - FSH i LH (gonadotropiny): jądra i jajniki.
+
+      Dzięki temu podwzgórze i przysadka są nadrzędne wobec tych gruczołów. Rdzeń nadnerczy, wyspy trzustkowe i przytarczyce nie podlegają hormonom tropowym: ich wydzielanie regulują impulsy nerwowe albo bezpośrednio stężenie substancji we krwi (glukozy, wapnia).
+
+  - id: bio-horm-012
+    type: card
+    cke: XI.2.5.c
+    difficulty: 1
+    title: Regulacja nerwowa a hormonalna
+    body: |-
+      - **nerwowa**: impulsy biegną wzdłuż neuronów do ściśle określonych komórek; odpowiedź jest szybka (milisekundy), krótkotrwała i precyzyjna,
+      - **hormonalna**: hormony są roznoszone z krwią po całym ciele, ale działają tylko na komórki z odpowiednim receptorem; odpowiedź jest wolniejsza, ale trwa dłużej.
+
+      Oba układy współpracują, np. układ współczulny pobudza rdzeń nadnerczy do wydzielania adrenaliny.
+
+  - id: bio-horm-013
+    type: card
+    cke: XI.2.5.d
+    difficulty: 2
+    title: Ujemne sprzężenie zwrotne na przykładzie tarczycy
+    body: |-
+      Podwzgórze wydziela **TRH**, które pobudza przysadkę do wydzielania **TSH**, a TSH pobudza tarczycę do wydzielania **T3 i T4**.
+
+      Gdy stężenie T3 i T4 we krwi rośnie, hamują one wydzielanie TRH i TSH, więc tarczyca zwalnia. Gdy stężenie spada, hamowanie słabnie i wydzielanie TRH i TSH rośnie.
+
+      To **ujemne sprzężenie zwrotne**: skutek działania hormonu hamuje jego dalsze wydzielanie, co utrzymuje stężenie hormonu w wąskim zakresie.
+
+  - id: bio-horm-014
+    type: card
+    cke: XI.2.5.d
+    difficulty: 3
+    title: Sprzężenie zwrotne w osi nadnerczy i gonad
+    body: |-
+      - oś kory nadnerczy: CRH (podwzgórze) $\rightarrow$ ACTH (przysadka) $\rightarrow$ **kortyzol** (kora nadnerczy); wysokie stężenie kortyzolu hamuje wydzielanie CRH i ACTH,
+      - oś gonad: GnRH (podwzgórze) $\rightarrow$ FSH i LH (przysadka) $\rightarrow$ hormony płciowe (testosteron, estrogeny, progesteron); hormony płciowe zwykle hamują wydzielanie GnRH, FSH i LH.
+
+      Wyjątek: przed owulacją wysokie stężenie estrogenów wywołuje gwałtowny wzrost wydzielania LH, czyli działa jako dodatnie sprzężenie zwrotne.
+
+  - id: bio-horm-015
+    type: card
+    cke: XI.2.5.e
+    difficulty: 1
+    title: Insulina obniża stężenie glukozy we krwi
+    body: |-
+      Po posiłku stężenie glukozy we krwi rośnie i komórki beta trzustki wydzielają **insulinę**. Insulina:
+      - zwiększa pobieranie glukozy przez komórki, zwłaszcza mięśni szkieletowych i tkanki tłuszczowej,
+      - pobudza syntezę glikogenu w wątrobie i mięśniach,
+      - pobudza przekształcanie glukozy w tłuszcze i hamuje rozkład tłuszczów,
+      - hamuje rozkład glikogenu i glukoneogenezę.
+
+      Insulina jest jedynym hormonem obniżającym stężenie glukozy we krwi.
+
+  - id: bio-horm-016
+    type: card
+    cke: XI.2.5.e
+    difficulty: 2
+    title: Glukagon podnosi stężenie glukozy we krwi
+    body: |-
+      Gdy stężenie glukozy spada (np. między posiłkami), komórki alfa trzustki wydzielają **glukagon**. Działa on głównie na **wątrobę**: pobudza rozkład glikogenu do glukozy (**glikogenolizę**) i wytwarzanie glukozy ze związków niecukrowych, np. aminokwasów (**glukoneogenezę**). Na glikogen mięśni nie działa, bo komórki mięśni szkieletowych nie mają receptorów dla glukagonu.
+
+      Insulina i glukagon działają **antagonistycznie**. Stężenie glukozy podnoszą też adrenalina, kortyzol i hormon wzrostu.
+
+  - id: bio-horm-017
+    type: card
+    cke: XI.2.5.e
+    difficulty: 2
+    title: Parathormon podnosi stężenie wapnia we krwi
+    body: |-
+      Gdy stężenie jonów wapnia we krwi spada, przytarczyce wydzielają **parathormon (PTH)**, który:
+      - pobudza osteoklasty do rozkładu tkanki kostnej, przez co wapń przechodzi z kości do krwi,
+      - zwiększa zwrotne wchłanianie wapnia w nerkach,
+      - pobudza w nerkach powstawanie aktywnej postaci witaminy D, która zwiększa wchłanianie wapnia w jelicie.
+
+  - id: bio-horm-018
+    type: card
+    cke: XI.2.5.e
+    difficulty: 2
+    title: Kalcytonina obniża stężenie wapnia we krwi
+    body: |-
+      Gdy stężenie jonów wapnia we krwi rośnie, komórki C tarczycy wydzielają **kalcytoninę**. Hamuje ona osteoklasty, więc z kości uwalnia się mniej wapnia i sprzyja jego odkładaniu w kościach, a także zwiększa wydalanie wapnia z moczem.
+
+      Kalcytonina i parathormon działają antagonistycznie.
+
+  - id: bio-horm-019
+    type: card
+    cke: XI.2.5.f
+    difficulty: 2
+    title: Szybka reakcja na stres, adrenalina
+    body: |-
+      W sytuacji zagrożenia podwzgórze przez układ współczulny pobudza **rdzeń nadnerczy** do wydzielania **adrenaliny** (i noradrenaliny). Adrenalina przygotowuje organizm do walki lub ucieczki:
+      - przyspiesza i wzmacnia pracę serca, podnosi ciśnienie krwi,
+      - rozszerza oskrzela,
+      - podnosi stężenie glukozy we krwi (rozkład glikogenu),
+      - kieruje więcej krwi do mięśni szkieletowych, a mniej do skóry i przewodu pokarmowego.
+
+  - id: bio-horm-020
+    type: card
+    cke: XI.2.5.f
+    difficulty: 2
+    title: Długotrwały stres, kortyzol
+    body: |-
+      Przy długotrwałym stresie podwzgórze wydziela **CRH**, przysadka **ACTH**, a kora nadnerczy **kortyzol**. Kortyzol:
+      - podnosi stężenie glukozy we krwi, pobudzając glukoneogenezę, m.in. z aminokwasów pochodzących z rozkładu białek mięśni,
+      - hamuje reakcje zapalne i odpowiedź odpornościową.
+
+      Dlatego przewlekły stres sprzyja infekcjom. Adrenalina działa niemal natychmiast i krótko, kortyzol wolniej, ale dłużej.
+
+  - id: bio-horm-021
+    type: card
+    cke: XI.2.5.g
+    difficulty: 2
+    title: Hormon wzrostu
+    body: |-
+      **Hormon wzrostu (GH, somatotropina)** z przedniego płata przysadki pobudza syntezę białek i podziały komórek, wzrost kości na długość (dopóki są chrząstki nasadowe) i rozwój mięśni; podnosi też stężenie glukozy we krwi.
+      - niedobór w dzieciństwie: **karłowatość przysadkowa**, czyli niski wzrost przy proporcjonalnej budowie ciała i prawidłowym rozwoju umysłowym (inaczej niż przy niedoczynności tarczycy u dzieci),
+      - nadmiar w dzieciństwie: **gigantyzm**,
+      - nadmiar u dorosłych: **akromegalia**, czyli powiększenie dłoni, stóp, żuchwy i nosa (kości nie rosną już na długość).
+
+  - id: bio-horm-022
+    type: card
+    cke: XI.2.5.g
+    difficulty: 2
+    title: Hormony tarczycy a tempo metabolizmu
+    body: |-
+      T3 i T4 przyspieszają **tempo metabolizmu**: zwiększają zużycie tlenu i wytwarzanie ciepła w większości komórek.
+
+      U dzieci są niezbędne do prawidłowego wzrostu i rozwoju, zwłaszcza **układu nerwowego**. W regulacji wzrostu współdziałają z hormonem wzrostu (nie hamują go).
+
+  - id: bio-horm-023
+    type: card
+    cke: XI.2.5.g
+    difficulty: 3
+    title: Hormony płciowe a zakończenie wzrostu
+    body: |-
+      W okresie dojrzewania rośnie wydzielanie hormonów płciowych (testosteronu, estrogenów), co wywołuje **skok pokwitaniowy**, czyli przyspieszenie wzrostu.
+
+      Te same hormony powodują jednak stopniowe kostnienie **chrząstek nasadowych** kości długich. Gdy chrząstki skostnieją, kości nie mogą już rosnąć na długość i wzrost ciała się kończy.
+
+  - id: bio-horm-024
+    type: card
+    cke: XI.2.5.h
+    difficulty: 2
+    title: Hormony tkankowe, gastryna
+    body: |-
+      **Hormony tkankowe** wydzielają komórki rozproszone w narządach, które nie są gruczołami dokrewnymi; często działają w pobliżu miejsca powstania.
+
+      **Gastryna** powstaje w komórkach G błony śluzowej żołądka (w części odźwiernikowej). Jej wydzielanie pobudzają produkty trawienia białek i rozciągnięcie ściany żołądka. Gastryna pobudza komórki okładzinowe do wydzielania **kwasu solnego**. Gdy treść żołądka staje się bardzo kwaśna, wydzielanie gastryny maleje.
+
+  - id: bio-horm-025
+    type: card
+    cke: XI.2.5.h
+    difficulty: 2
+    title: Erytropoetyna
+    body: |-
+      **Erytropoetyna (EPO)** powstaje głównie w **nerkach** (w mniejszej ilości w wątrobie) w odpowiedzi na **niedotlenienie**, np. po utracie krwi albo podczas pobytu wysoko w górach.
+
+      Pobudza **czerwony szpik kostny** do wytwarzania erytrocytów, co zwiększa ilość tlenu przenoszonego przez krew. Przy przewlekłej niewydolności nerek wydzielanie EPO maleje i rozwija się niedokrwistość; leczy się ją m.in. podawaniem syntetycznej EPO.
+
+  - id: bio-horm-026
+    type: card
+    cke: XI.2.5.h
+    difficulty: 2
+    title: Histamina
+    body: |-
+      **Histaminę** wydzielają głównie **komórki tuczne** (mastocyty) i granulocyty zasadochłonne, m.in. w stanie zapalnym i w reakcji alergicznej. Histamina:
+      - rozszerza naczynia krwionośne i zwiększa przepuszczalność naczyń włosowatych (zaczerwienienie, obrzęk),
+      - kurczy mięśnie gładkie oskrzeli (duszność, np. w astmie),
+      - w żołądku pobudza wydzielanie kwasu solnego.
+
+      Leki przeciwhistaminowe łagodzą objawy alergii.
+
+  - id: bio-horm-027
+    type: card
+    cke: XI.2.5.i
+    difficulty: 2
+    title: Niedoczynność tarczycy
+    body: |-
+      Niedobór T3 i T4 spowalnia metabolizm.
+      - u dorosłych: spowolnienie, senność, przyrost masy ciała, uczucie zimna, wolna akcja serca, sucha skóra, **obrzęk śluzowaty**; częstą przyczyną jest autoimmunologiczne zapalenie tarczycy (**choroba Hashimoto**),
+      - u dzieci (wrodzona niedoczynność): zahamowanie wzrostu i upośledzenie rozwoju umysłowego (**kretynizm**); dlatego u noworodków wykonuje się badania przesiewowe w kierunku tej choroby.
+
+  - id: bio-horm-028
+    type: card
+    cke: XI.2.5.i
+    difficulty: 2
+    title: Nadczynność tarczycy
+    body: |-
+      Nadmiar T3 i T4 przyspiesza metabolizm: chudnięcie mimo dobrego apetytu, przyspieszona akcja serca, nadpobudliwość i drażliwość, drżenie rąk, nadmierna potliwość, złe znoszenie ciepła.
+
+      Częstą przyczyną jest **choroba Gravesa-Basedowa**: organizm wytwarza przeciwciała, które pobudzają receptory dla TSH w tarczycy tak jak sam TSH. Charakterystycznym objawem tej choroby (choć nie u każdego chorego) jest wytrzeszcz oczu.
+
+  - id: bio-horm-029
+    type: card
+    cke: XI.2.5.i
+    difficulty: 2
+    title: Wole tarczycowe
+    body: |-
+      **Wole** to powiększenie tarczycy. Przy **niedoborze jodu** tarczyca wytwarza za mało T3 i T4, więc słabnie ujemne sprzężenie zwrotne: rośnie wydzielanie TSH, a TSH pobudza tarczycę do rozrostu.
+
+      Wole może towarzyszyć zarówno niedoczynności, jak i nadczynności tarczycy. Profilaktyką wola z niedoboru jodu jest **jodowanie soli kuchennej**.
+
+  # Pytania
+
+  - id: bio-horm-030
+    type: mcq
+    cke: XI.2.5.a
+    info: bio-horm-001
+    difficulty: 2
+    question: Gdzie znajduje się receptor dla kortyzolu w komórce docelowej?
+    options:
+      - Wewnątrz komórki, w cytoplazmie lub w jądrze
+      - W błonie komórkowej, sprzężony z wytwarzaniem cAMP
+      - W błonie komórkowej, w postaci kanału jonowego
+      - Na zewnętrznej powierzchni otoczki jądrowej, w porach jądrowych
+    answer: 0
+    explanation: Kortyzol jest hormonem steroidowym, lipofilnym, więc przenika przez błonę i wiąże się z receptorem wewnątrzkomórkowym. Receptory błonowe i przekaźnik cAMP dotyczą hormonów hydrofilowych.
+
+  - id: bio-horm-031
+    type: tf
+    cke: XI.2.5.a
+    info: bio-horm-001
+    difficulty: 2
+    statement: Hormony steroidowe działają głównie przez zmianę ekspresji genów w komórce docelowej.
+    answer: true
+    explanation: Kompleks hormon-receptor wiąże się z DNA i włącza lub wyłącza syntezę określonych białek.
+
+  - id: bio-horm-032
+    type: flashcard
+    cke: XI.2.5.a
+    info: bio-horm-001
+    difficulty: 1
+    front: Z jakiego związku powstają hormony steroidowe? Podaj przykłady.
+    back: Z cholesterolu; np. kortyzol, aldosteron, testosteron, estrogeny, progesteron.
+
+  - id: bio-horm-033
+    type: tf
+    cke: XI.2.5.a
+    info: bio-horm-002
+    difficulty: 2
+    statement: Insulina i glukagon przenikają do wnętrza komórki docelowej i wiążą się z receptorem w jądrze.
+    answer: false
+    explanation: To hormony peptydowe, hydrofilowe; nie przechodzą przez błonę, tylko wiążą się z receptorem błonowym.
+
+  - id: bio-horm-034
+    type: order
+    cke: XI.2.5.a
+    info: bio-horm-002
+    difficulty: 2
+    prompt: Ułóż w kolejności etapy działania hormonu peptydowego, który działa przez cAMP.
+    items:
+      - Hormon wiąże się z receptorem w błonie komórkowej
+      - Powstaje przekaźnik drugiego rzędu (cAMP)
+      - Zostają uruchomione kinazy białkowe
+      - Fosforylowane enzymy zmieniają swoją aktywność
+    explanation: Hormon nie wnika do komórki; sygnał przekazuje cAMP, a kinazy zmieniają aktywność enzymów już obecnych w komórce.
+
+  - id: bio-horm-035
+    type: cloze
+    cke: XI.2.5.a
+    info: bio-horm-002
+    difficulty: 1
+    text: 'Hormon działa tylko na komórki [[docelowe]], czyli te, które mają dla niego [[receptor|receptory]].'
+
+  - id: bio-horm-036
+    type: mcq
+    cke: XI.2.5.a
+    info: bio-horm-002
+    difficulty: 2
+    question: Dlaczego efekt działania hormonów peptydowych pojawia się zwykle szybciej niż efekt hormonów steroidowych?
+    options:
+      - Zmieniają aktywność enzymów już obecnych w komórce
+      - Przenikają przez błonę komórkową szybciej niż steroidy
+      - Działają bez wiązania się z receptorem
+      - Pobudzają syntezę nowych białek enzymatycznych
+    answer: 0
+    explanation: Kinazy uruchomione przez przekaźnik drugiego rzędu fosforylują istniejące enzymy. Synteza nowych białek (zmiana ekspresji genów) to wolniejszy mechanizm steroidów; hormony peptydowe nie przechodzą przez błonę.
+
+  - id: bio-horm-037
+    type: mcq
+    cke: XI.2.5.a
+    info: bio-horm-003
+    difficulty: 3
+    question: Który hormon, choć jest pochodną aminokwasu, wiąże się z receptorem w jądrze komórkowym?
+    options:
+      - Tyroksyna
+      - Adrenalina
+      - Noradrenalina
+      - Wazopresyna (ADH)
+    answer: 0
+    explanation: Tyroksyna, pochodna tyrozyny, jest lipofilna i działa przez receptor jądrowy. Adrenalina i noradrenalina działają przez receptory błonowe, a ADH jest peptydem.
+
+  - id: bio-horm-038
+    type: tf
+    cke: XI.2.5.a
+    info: bio-horm-003
+    difficulty: 3
+    statement: O tym, czy hormon ma receptor wewnątrz komórki, decyduje głównie jego rozpuszczalność w tłuszczach, a nie to, z jakiego związku powstał.
+    answer: true
+    explanation: 'Przykład to hormony tarczycy: są pochodnymi aminokwasu, a jako związki lipofilne działają przez receptor jądrowy, tak jak steroidy.'
+
+  - id: bio-horm-039
+    type: mcq
+    cke: XI.2.5.b
+    info: bio-horm-004
+    difficulty: 2
+    question: Która struktura wytwarza wazopresynę (ADH)?
+    options:
+      - Podwzgórze
+      - Tylny płat przysadki
+      - Przedni płat przysadki
+      - Kora nadnerczy
+    answer: 0
+    explanation: ADH wytwarza podwzgórze; tylny płat przysadki tylko go magazynuje i uwalnia do krwi.
+
+  - id: bio-horm-040
+    type: flashcard
+    cke: XI.2.5.b
+    info: bio-horm-004
+    difficulty: 1
+    front: Liberyny i statyny
+    back: Hormony podwzgórza; liberyny pobudzają, a statyny hamują wydzielanie hormonów przedniego płata przysadki (np. TRH, CRH, GnRH; somatostatyna).
+
+  - id: bio-horm-041
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-005
+    difficulty: 1
+    statement: Tylny płat przysadki sam wytwarza oksytocynę i wazopresynę.
+    answer: false
+    explanation: Oba hormony powstają w podwzgórzu; tylny płat przysadki je magazynuje i uwalnia.
+
+  - id: bio-horm-042
+    type: mcq
+    cke: XI.2.5.b
+    info: bio-horm-005
+    difficulty: 1
+    question: Który hormon NIE jest wydzielany przez przedni płat przysadki?
+    options:
+      - Oksytocyna
+      - Prolaktyna
+      - Hormon wzrostu
+      - Hormon luteinizujący (LH)
+    answer: 0
+    explanation: Oksytocynę uwalnia tylny płat przysadki (wytwarza ją podwzgórze). Prolaktyna, GH i LH pochodzą z płata przedniego.
+
+  - id: bio-horm-043
+    type: flashcard
+    cke: XI.2.5.b
+    info: bio-horm-005
+    difficulty: 1
+    front: Gdzie leży przysadka?
+    back: U podstawy mózgu, w zagłębieniu kości klinowej (siodło tureckie); jest połączona szypułą z podwzgórzem.
+
+  - id: bio-horm-044
+    type: mcq
+    cke: XI.2.5.b
+    info: bio-horm-006
+    difficulty: 1
+    question: Które gruczoły i hormony regulują stężenie wapnia we krwi?
+    options:
+      - Tarczyca (kalcytonina) i przytarczyce (parathormon)
+      - Przytarczyce (kalcytonina) i tarczyca (parathormon)
+      - Tarczyca (tyroksyna) i przytarczyce (parathormon)
+      - Przysadka (TSH) i tarczyca (kalcytonina)
+    answer: 0
+    explanation: Kalcytoninę wydzielają komórki C tarczycy, a parathormon przytarczyce. Tyroksyna i TSH nie regulują stężenia wapnia.
+
+  - id: bio-horm-045
+    type: cloze
+    cke: XI.2.5.b
+    info: bio-horm-006
+    difficulty: 1
+    text: 'Do syntezy tyroksyny i trijodotyroniny tarczyca potrzebuje [[jodu|jod]].'
+
+  - id: bio-horm-046
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-006
+    difficulty: 1
+    statement: Przytarczyce leżą na tylnej powierzchni tarczycy.
+    answer: true
+    explanation: Zwykle są to cztery małe gruczoły na tylnej powierzchni tarczycy; wydzielają parathormon.
+
+  - id: bio-horm-047
+    type: mcq
+    cke: XI.2.5.b
+    info: bio-horm-007
+    difficulty: 2
+    question: Która para hormonów pochodzi z tej samej części nadnerczy?
+    options:
+      - Aldosteron i kortyzol
+      - Kortyzol i adrenalina
+      - Aldosteron i noradrenalina
+      - Kortyzol i noradrenalina
+    answer: 0
+    explanation: Aldosteron i kortyzol wydziela kora nadnerczy, a adrenalinę i noradrenalinę rdzeń.
+
+  - id: bio-horm-048
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-007
+    difficulty: 2
+    statement: Hormony kory nadnerczy są pochodnymi aminokwasów, a hormony rdzenia nadnerczy są steroidami.
+    answer: false
+    explanation: 'Odwrotnie: kora wydziela hormony steroidowe (aldosteron, kortyzol), a rdzeń pochodne aminokwasów (adrenalinę, noradrenalinę).'
+
+  - id: bio-horm-049
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-007
+    difficulty: 2
+    statement: Rdzeń nadnerczy jest pobudzany do wydzielania bezpośrednio przez włókna układu współczulnego.
+    answer: true
+    explanation: Wydzielanie adrenaliny i noradrenaliny z rdzenia nadnerczy uruchamiają impulsy nerwowe, a nie hormon tropowy przysadki.
+
+  - id: bio-horm-050
+    type: cloze
+    cke: XI.2.5.b
+    info: bio-horm-008
+    difficulty: 1
+    text: 'Insulinę wydzielają komórki [[beta|β]] wysp trzustkowych, a glukagon komórki [[alfa|α]].'
+
+  - id: bio-horm-051
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-008
+    difficulty: 1
+    statement: Trzustka jest wyłącznie gruczołem dokrewnym.
+    answer: false
+    explanation: 'Trzustka jest gruczołem mieszanym: wyspy trzustkowe wydzielają hormony do krwi, a pozostała część sok trzustkowy do dwunastnicy.'
+
+  - id: bio-horm-052
+    type: flashcard
+    cke: XI.2.5.b
+    info: bio-horm-008
+    difficulty: 1
+    front: Gdzie powstaje progesteron?
+    back: W jajniku, głównie w ciałku żółtym.
+
+  - id: bio-horm-053
+    type: mcq
+    cke: XI.2.5.b
+    info: bio-horm-009
+    difficulty: 1
+    question: Które zdanie poprawnie opisuje melatoninę?
+    options:
+      - Jej wydzielanie rośnie w ciemności, reguluje rytm dobowy
+      - Jej wydzielanie rośnie pod wpływem światła, reguluje rytm dobowy
+      - Jej wydzielanie rośnie w ciemności, pobudza dojrzewanie limfocytów T
+      - Jej wydzielanie rośnie pod wpływem światła, pobudza czuwanie
+    answer: 0
+    explanation: Melatonina z szyszynki jest wydzielana w ciemności, a światło ją hamuje; reguluje rytm snu i czuwania. Na dojrzewanie limfocytów T wpływa tymozyna z grasicy.
+
+  - id: bio-horm-054
+    type: tf
+    cke: XI.2.5.b
+    info: bio-horm-009
+    difficulty: 1
+    statement: Grasica jest najbardziej aktywna u osób starszych, a w dzieciństwie jest słabo rozwinięta.
+    answer: false
+    explanation: Grasica jest aktywna głównie w dzieciństwie, a po okresie dojrzewania stopniowo zanika.
+
+  - id: bio-horm-055
+    type: mcq
+    cke: XI.2.5.c
+    info: bio-horm-010
+    difficulty: 2
+    question: Którą drogą liberyny podwzgórza docierają do przedniego płata przysadki?
+    options:
+      - Przez przysadkowy układ wrotny
+      - Aksonami neuronów podwzgórza
+      - Z płynem mózgowo-rdzeniowym
+      - Przez ogólny krwiobieg, po przejściu przez serce
+    answer: 0
+    explanation: Liberyny i statyny płyną naczyniami łączącymi podwzgórze z przysadką. Aksonami wędrują do tylnego płata ADH i oksytocyna.
+
+  - id: bio-horm-056
+    type: flashcard
+    cke: XI.2.5.c
+    info: bio-horm-010
+    difficulty: 2
+    front: Komórki neurosekrecyjne
+    back: Neurony wydzielające hormony do krwi; występują m.in. w podwzgórzu (wytwarzają liberyny, statyny, ADH i oksytocynę).
+
+  - id: bio-horm-057
+    type: tf
+    cke: XI.2.5.c
+    info: bio-horm-010
+    difficulty: 2
+    statement: Podwzgórze odbiera informacje o stanie organizmu, np. o ciśnieniu osmotycznym krwi, i odpowiada na nie wydzielaniem hormonów.
+    answer: true
+    explanation: Dlatego podwzgórze łączy układ nerwowy z hormonalnym.
+
+  - id: bio-horm-058
+    type: pairs
+    cke: XI.2.5.c
+    info: bio-horm-011
+    difficulty: 1
+    prompt: Dopasuj hormon tropowy przysadki do gruczołu, który pobudza.
+    pairs:
+      - [TSH, Tarczyca]
+      - [ACTH, Kora nadnerczy]
+      - [FSH i LH, Jądra i jajniki]
+
+  - id: bio-horm-059
+    type: mcq
+    cke: XI.2.5.c
+    info: bio-horm-011
+    difficulty: 2
+    question: Wydzielanie którego gruczołu NIE jest pobudzane przez hormon tropowy przysadki?
+    options:
+      - Rdzenia nadnerczy
+      - Kory nadnerczy
+      - Tarczycy
+      - Jajników
+    answer: 0
+    explanation: Rdzeń nadnerczy pobudzają włókna układu współczulnego. Korę nadnerczy pobudza ACTH, tarczycę TSH, a jajniki FSH i LH.
+
+  - id: bio-horm-060
+    type: tf
+    cke: XI.2.5.c
+    info: bio-horm-011
+    difficulty: 3
+    statement: Przytarczyce są pobudzane do wydzielania parathormonu przez hormon tropowy przysadki.
+    answer: false
+    explanation: Wydzielanie parathormonu zależy bezpośrednio od stężenia wapnia we krwi; przytarczyce nie podlegają hormonom tropowym.
+
+  - id: bio-horm-061
+    type: mcq
+    cke: XI.2.5.c
+    info: bio-horm-012
+    difficulty: 1
+    question: Która cecha dotyczy regulacji hormonalnej, a nie nerwowej?
+    options:
+      - Odpowiedź jest wolniejsza, ale trwa dłużej
+      - Sygnał trafia wzdłuż neuronów do ściśle określonych komórek
+      - Odpowiedź pojawia się w ciągu milisekund
+      - Działanie jest krótkotrwałe i precyzyjne
+    answer: 0
+    explanation: Hormony roznosi krew, więc działają wolniej, ale dłużej. Pozostałe cechy opisują regulację nerwową.
+
+  - id: bio-horm-062
+    type: tf
+    cke: XI.2.5.c
+    info: bio-horm-012
+    difficulty: 2
+    statement: Hormon roznoszony z krwią działa na wszystkie komórki organizmu, do których dociera.
+    answer: false
+    explanation: Hormon dociera wszędzie, ale działa tylko na komórki, które mają dla niego receptor.
+
+  - id: bio-horm-063
+    type: order
+    cke: XI.2.5.d
+    info: bio-horm-013
+    difficulty: 2
+    prompt: Ułóż etapy regulacji wydzielania hormonów tarczycy, zaczynając od podwzgórza.
+    items:
+      - Podwzgórze wydziela TRH
+      - Przysadka wydziela TSH
+      - Tarczyca wydziela T3 i T4
+      - Wysokie stężenie T3 i T4 hamuje wydzielanie TRH i TSH
+    explanation: Ostatni etap zamyka pętlę ujemnego sprzężenia zwrotnego.
+
+  - id: bio-horm-064
+    type: mcq
+    cke: XI.2.5.d
+    info: bio-horm-013
+    difficulty: 2
+    question: Jak zmieni się wydzielanie TSH, gdy stężenie T3 i T4 we krwi spadnie?
+    options:
+      - Wzrośnie, bo słabnie hamowanie przysadki
+      - Spadnie, bo tarczyca słabiej pobudza przysadkę
+      - Nie zmieni się, bo zależy wyłącznie od TRH
+      - Spadnie, bo zmaleje wydzielanie TRH
+    answer: 0
+    explanation: T3 i T4 hamują wydzielanie TRH i TSH; gdy ich ubywa, hamowanie słabnie i wydzielanie TRH oraz TSH rośnie.
+
+  - id: bio-horm-065
+    type: flashcard
+    cke: XI.2.5.d
+    info: bio-horm-013
+    difficulty: 1
+    front: Ujemne sprzężenie zwrotne
+    back: Mechanizm, w którym skutek działania hormonu (np. wysokie stężenie T3 i T4) hamuje jego dalsze wydzielanie; utrzymuje stężenie hormonu w wąskim zakresie.
+
+  - id: bio-horm-066
+    type: tf
+    cke: XI.2.5.d
+    info: bio-horm-014
+    difficulty: 3
+    statement: Długotrwałe przyjmowanie kortyzolu jako leku zmniejsza wydzielanie ACTH przez przysadkę.
+    answer: true
+    explanation: Wysokie stężenie kortyzolu we krwi hamuje wydzielanie CRH i ACTH, niezależnie od tego, czy kortyzol pochodzi z nadnerczy, czy z leku.
+
+  - id: bio-horm-067
+    type: mcq
+    cke: XI.2.5.d
+    info: bio-horm-014
+    difficulty: 2
+    question: Wydzielanie którego hormonu hamuje wysokie stężenie testosteronu we krwi?
+    options:
+      - LH
+      - ACTH
+      - TSH
+      - CRH
+    answer: 0
+    explanation: Testosteron należy do osi gonad i hamuje wydzielanie GnRH, FSH i LH. ACTH i CRH należą do osi kory nadnerczy, a TSH do osi tarczycy.
+
+  - id: bio-horm-068
+    type: tf
+    cke: XI.2.5.d
+    info: bio-horm-014
+    difficulty: 3
+    statement: Wydzielanie hormonów osi podwzgórze-przysadka-gonady podlega wyłącznie ujemnemu sprzężeniu zwrotnemu.
+    answer: false
+    explanation: Przed owulacją wysokie stężenie estrogenów wywołuje gwałtowny wzrost wydzielania LH, czyli działa jako dodatnie sprzężenie zwrotne.
+
+  - id: bio-horm-069
+    type: mcq
+    cke: XI.2.5.e
+    info: bio-horm-015
+    difficulty: 1
+    question: Który proces pobudza insulina?
+    options:
+      - Syntezę glikogenu w wątrobie i mięśniach
+      - Rozkład glikogenu w wątrobie
+      - Glukoneogenezę w wątrobie
+      - Rozkład tłuszczów w tkance tłuszczowej
+    answer: 0
+    explanation: 'Insulina sprzyja magazynowaniu: pobudza syntezę glikogenu i tłuszczów, a hamuje rozkład glikogenu, glukoneogenezę i rozkład tłuszczów.'
+
+  - id: bio-horm-070
+    type: tf
+    cke: XI.2.5.e
+    info: bio-horm-015
+    difficulty: 1
+    statement: Insulina jest jedynym hormonem obniżającym stężenie glukozy we krwi.
+    answer: true
+    explanation: Stężenie glukozy podnosi kilka hormonów (glukagon, adrenalina, kortyzol, hormon wzrostu), a obniża tylko insulina.
+
+  - id: bio-horm-071
+    type: cloze
+    cke: XI.2.5.e
+    info: bio-horm-015
+    difficulty: 2
+    text: 'Insulina zwiększa pobieranie glukozy przez komórki, zwłaszcza mięśni szkieletowych i tkanki [[tłuszczowej|tluszczowej]].'
+
+  - id: bio-horm-072
+    type: mcq
+    cke: XI.2.5.e
+    info: bio-horm-016
+    difficulty: 2
+    question: Na który narząd działa głównie glukagon?
+    options:
+      - Wątrobę
+      - Mięśnie szkieletowe
+      - Czerwony szpik kostny
+      - Nerki
+    answer: 0
+    explanation: Glukagon pobudza w wątrobie glikogenolizę i glukoneogenezę. Mięśnie szkieletowe nie mają receptorów dla glukagonu.
+
+  - id: bio-horm-073
+    type: tf
+    cke: XI.2.5.e
+    info: bio-horm-016
+    difficulty: 2
+    statement: Glukagon pobudza rozkład glikogenu zgromadzonego w mięśniach szkieletowych.
+    answer: false
+    explanation: Komórki mięśni szkieletowych nie mają receptorów dla glukagonu; glukagon uwalnia glukozę z glikogenu wątroby.
+
+  - id: bio-horm-074
+    type: flashcard
+    cke: XI.2.5.e
+    info: bio-horm-016
+    difficulty: 2
+    front: Glikogenoliza i glukoneogeneza
+    back: 'Glikogenoliza: rozkład glikogenu do glukozy. Glukoneogeneza: wytwarzanie glukozy ze związków niecukrowych, np. aminokwasów. Oba procesy zachodzą w wątrobie pod wpływem glukagonu.'
+
+  - id: bio-horm-075
+    type: tf
+    cke: XI.2.5.e
+    info: bio-horm-016
+    difficulty: 3
+    statement: Adrenalina i insulina działają antagonistycznie w regulacji stężenia glukozy we krwi.
+    answer: true
+    explanation: Adrenalina, podobnie jak glukagon, podnosi stężenie glukozy, a insulina je obniża.
+
+  - id: bio-horm-076
+    type: mcq
+    cke: XI.2.5.e
+    info: bio-horm-017
+    difficulty: 2
+    question: Który skutek wywołuje parathormon?
+    options:
+      - Pobudza osteoklasty do rozkładu tkanki kostnej
+      - Hamuje osteoklasty i sprzyja odkładaniu wapnia w kościach
+      - Zwiększa wydalanie wapnia z moczem
+      - Hamuje powstawanie aktywnej postaci witaminy D
+    answer: 0
+    explanation: 'Parathormon podnosi stężenie wapnia we krwi: uwalnia go z kości, zwiększa jego zwrotne wchłanianie w nerkach i pobudza powstawanie aktywnej witaminy D. Pozostałe skutki obniżałyby stężenie wapnia.'
+
+  - id: bio-horm-077
+    type: cloze
+    cke: XI.2.5.e
+    info: bio-horm-017
+    difficulty: 2
+    text: 'Parathormon pobudza w nerkach powstawanie aktywnej postaci witaminy [[D]], która zwiększa wchłanianie wapnia w [[jelicie|jelitach]].'
+
+  - id: bio-horm-078
+    type: tf
+    cke: XI.2.5.e
+    info: bio-horm-017
+    difficulty: 3
+    statement: Usunięcie przytarczyc prowadzi do spadku stężenia wapnia we krwi.
+    answer: true
+    explanation: Bez parathormonu ustaje jego działanie podnoszące stężenie wapnia (uwalnianie z kości, zwrotne wchłanianie w nerkach, aktywacja witaminy D).
+
+  - id: bio-horm-079
+    type: mcq
+    cke: XI.2.5.e
+    info: bio-horm-018
+    difficulty: 2
+    question: Kiedy tarczyca zwiększa wydzielanie kalcytoniny?
+    options:
+      - Gdy stężenie wapnia we krwi rośnie
+      - Gdy stężenie wapnia we krwi spada
+      - Gdy stężenie glukozy we krwi rośnie
+      - Gdy stężenie glukozy we krwi spada
+    answer: 0
+    explanation: Kalcytonina obniża stężenie wapnia, więc jest wydzielana, gdy wapnia we krwi przybywa.
+
+  - id: bio-horm-080
+    type: tf
+    cke: XI.2.5.e
+    info: bio-horm-018
+    difficulty: 2
+    statement: Kalcytonina pobudza osteoklasty, dzięki czemu wapń przechodzi z kości do krwi.
+    answer: false
+    explanation: Kalcytonina hamuje osteoklasty; osteoklasty pobudza parathormon.
+
+  - id: bio-horm-081
+    type: mcq
+    cke: XI.2.5.f
+    info: bio-horm-019
+    difficulty: 2
+    question: Który skutek NIE jest wywoływany przez adrenalinę?
+    options:
+      - Zwężenie oskrzeli
+      - Przyspieszenie pracy serca
+      - Wzrost stężenia glukozy we krwi
+      - Większy przepływ krwi przez mięśnie szkieletowe
+    answer: 0
+    explanation: Adrenalina rozszerza oskrzela, co ułatwia wentylację płuc podczas walki lub ucieczki.
+
+  - id: bio-horm-082
+    type: tf
+    cke: XI.2.5.f
+    info: bio-horm-019
+    difficulty: 2
+    statement: W nagłym stresie rdzeń nadnerczy wydziela adrenalinę, bo pobudza go ACTH z przysadki.
+    answer: false
+    explanation: Rdzeń nadnerczy pobudzają impulsy z układu współczulnego, którym steruje podwzgórze. ACTH pobudza korę nadnerczy do wydzielania kortyzolu.
+
+  - id: bio-horm-083
+    type: mcq
+    cke: XI.2.5.f
+    info: bio-horm-020
+    difficulty: 2
+    question: Dlaczego przewlekły stres sprzyja infekcjom?
+    options:
+      - Kortyzol hamuje odpowiedź odpornościową
+      - Kortyzol obniża stężenie glukozy we krwi
+      - Adrenalina hamuje wydzielanie kortyzolu
+      - ACTH pobudza rozkład przeciwciał w wątrobie
+    answer: 0
+    explanation: Kortyzol wydzielany przy długotrwałym stresie hamuje reakcje zapalne i odpowiedź odpornościową. Stężenie glukozy kortyzol podnosi, a nie obniża.
+
+  - id: bio-horm-084
+    type: order
+    cke: XI.2.5.f
+    info: bio-horm-020
+    difficulty: 1
+    prompt: Ułóż etapy hormonalnej odpowiedzi na długotrwały stres.
+    items:
+      - Podwzgórze wydziela CRH
+      - Przysadka wydziela ACTH
+      - Kora nadnerczy wydziela kortyzol
+      - Kortyzol pobudza glukoneogenezę
+    explanation: CRH pobudza przysadkę, ACTH korę nadnerczy, a kortyzol podnosi stężenie glukozy we krwi.
+
+  - id: bio-horm-085
+    type: tf
+    cke: XI.2.5.f
+    info: bio-horm-020
+    difficulty: 2
+    statement: Kortyzol podnosi stężenie glukozy we krwi m.in. przez glukoneogenezę z aminokwasów pochodzących z rozkładu białek mięśni.
+    answer: true
+    explanation: To jeden z głównych efektów kortyzolu przy długotrwałym stresie.
+
+  - id: bio-horm-086
+    type: pairs
+    cke: XI.2.5.g
+    info: bio-horm-021
+    difficulty: 2
+    prompt: Dopasuj zaburzenie do jego przyczyny.
+    pairs:
+      - [Karłowatość przysadkowa, Niedobór hormonu wzrostu w dzieciństwie]
+      - [Gigantyzm, Nadmiar hormonu wzrostu w dzieciństwie]
+      - [Akromegalia, Nadmiar hormonu wzrostu u dorosłych]
+
+  - id: bio-horm-087
+    type: tf
+    cke: XI.2.5.g
+    info: bio-horm-021
+    difficulty: 2
+    statement: Akromegalia polega na nadmiernym wzroście kości na długość u dorosłych.
+    answer: false
+    explanation: U dorosłych kości nie rosną już na długość; nadmiar GH powoduje powiększenie dłoni, stóp, żuchwy i nosa.
+
+  - id: bio-horm-088
+    type: mcq
+    cke: XI.2.5.g
+    info: bio-horm-021
+    difficulty: 3
+    question: Dziecko ma bardzo niski wzrost, proporcjonalną budowę ciała i prawidłowy rozwój umysłowy. Co jest najbardziej prawdopodobną przyczyną?
+    options:
+      - Niedobór hormonu wzrostu
+      - Niedobór hormonów tarczycy
+      - Nadmiar hormonu wzrostu
+      - Niedobór insuliny
+    answer: 0
+    explanation: Tak wygląda karłowatość przysadkowa. Niedoczynność tarczycy u dzieci upośledza także rozwój umysłowy, a nadmiar GH w dzieciństwie daje gigantyzm.
+
+  - id: bio-horm-089
+    type: tf
+    cke: XI.2.5.g
+    info: bio-horm-022
+    difficulty: 1
+    statement: Hormony tarczycy zwiększają zużycie tlenu i wytwarzanie ciepła w komórkach.
+    answer: true
+    explanation: T3 i T4 przyspieszają tempo metabolizmu w większości komórek ciała.
+
+  - id: bio-horm-090
+    type: mcq
+    cke: XI.2.5.g
+    info: bio-horm-022
+    difficulty: 2
+    question: Dlaczego niedobór hormonów tarczycy u małego dziecka jest szczególnie groźny?
+    options:
+      - Są niezbędne do prawidłowego rozwoju układu nerwowego
+      - Hamują wydzielanie hormonu wzrostu
+      - Odpowiadają za dojrzewanie limfocytów T
+      - Obniżają tempo metabolizmu
+    answer: 0
+    explanation: U dzieci T3 i T4 są niezbędne do wzrostu i rozwoju, zwłaszcza układu nerwowego. Współdziałają z hormonem wzrostu, a tempo metabolizmu przyspieszają.
+
+  - id: bio-horm-091
+    type: tf
+    cke: XI.2.5.g
+    info: bio-horm-023
+    difficulty: 3
+    statement: Hormony płciowe w okresie dojrzewania najpierw przyspieszają wzrost, a później przyczyniają się do jego zakończenia.
+    answer: true
+    explanation: Wywołują skok pokwitaniowy, a następnie kostnienie chrząstek nasadowych, po którym kości nie rosną już na długość.
+
+  - id: bio-horm-092
+    type: cloze
+    cke: XI.2.5.g
+    info: bio-horm-023
+    difficulty: 2
+    text: 'Wzrost kości na długość kończy się, gdy skostnieją chrząstki [[nasadowe]].'
+
+  - id: bio-horm-093
+    type: mcq
+    cke: XI.2.5.h
+    info: bio-horm-024
+    difficulty: 2
+    question: Co pobudza komórki G żołądka do wydzielania gastryny?
+    options:
+      - Produkty trawienia białek w żołądku
+      - Bardzo kwaśna treść żołądka
+      - Niedotlenienie tkanek
+      - Wysokie stężenie glukozy we krwi
+    answer: 0
+    explanation: Wydzielanie gastryny pobudzają produkty trawienia białek i rozciągnięcie ściany żołądka; silnie kwaśna treść je zmniejsza.
+
+  - id: bio-horm-094
+    type: tf
+    cke: XI.2.5.h
+    info: bio-horm-024
+    difficulty: 2
+    statement: Gastryna jest wydzielana przez trzustkę i pobudza wydzielanie soku trzustkowego.
+    answer: false
+    explanation: Gastrynę wydzielają komórki G błony śluzowej żołądka; pobudza ona komórki okładzinowe do wydzielania kwasu solnego.
+
+  - id: bio-horm-095
+    type: flashcard
+    cke: XI.2.5.h
+    info: bio-horm-024
+    difficulty: 1
+    front: Hormon tkankowy
+    back: Hormon wydzielany przez komórki rozproszone w narządach, które nie są gruczołami dokrewnymi; często działa w pobliżu miejsca powstania (np. gastryna, erytropoetyna, histamina).
+
+  - id: bio-horm-096
+    type: mcq
+    cke: XI.2.5.h
+    info: bio-horm-025
+    difficulty: 1
+    question: Gdzie powstaje głównie erytropoetyna?
+    options:
+      - W nerkach
+      - W czerwonym szpiku kostnym
+      - W wątrobie
+      - W śledzionie
+    answer: 0
+    explanation: EPO powstaje głównie w nerkach (mniej w wątrobie) i działa na czerwony szpik kostny, gdzie powstają erytrocyty.
+
+  - id: bio-horm-097
+    type: tf
+    cke: XI.2.5.h
+    info: bio-horm-025
+    difficulty: 2
+    statement: Pobyt wysoko w górach zwiększa wydzielanie erytropoetyny.
+    answer: true
+    explanation: Mniejsza dostępność tlenu wywołuje niedotlenienie, które pobudza wydzielanie EPO i wytwarzanie erytrocytów.
+
+  - id: bio-horm-098
+    type: tf
+    cke: XI.2.5.h
+    info: bio-horm-025
+    difficulty: 2
+    statement: Niedokrwistość u osób z przewlekłą niewydolnością nerek wynika m.in. z nadmiaru erytropoetyny.
+    answer: false
+    explanation: Uszkodzone nerki wydzielają mniej EPO, więc szpik wytwarza mniej erytrocytów; leczy się to podawaniem syntetycznej EPO.
+
+  - id: bio-horm-099
+    type: mcq
+    cke: XI.2.5.h
+    info: bio-horm-026
+    difficulty: 2
+    question: Który objaw reakcji alergicznej wynika z działania histaminy na naczynia włosowate?
+    options:
+      - Obrzęk tkanek
+      - Rozszerzenie oskrzeli
+      - Bladość skóry
+      - Zmniejszone wydzielanie kwasu solnego
+    answer: 0
+    explanation: Histamina zwiększa przepuszczalność naczyń włosowatych i rozszerza naczynia (obrzęk, zaczerwienienie). Oskrzela kurczy, a wydzielanie kwasu solnego pobudza.
+
+  - id: bio-horm-100
+    type: cloze
+    cke: XI.2.5.h
+    info: bio-horm-026
+    difficulty: 2
+    text: 'Histaminę wydzielają głównie komórki [[tuczne|mastocyty]] i granulocyty zasadochłonne.'
+
+  - id: bio-horm-101
+    type: tf
+    cke: XI.2.5.h
+    info: bio-horm-026
+    difficulty: 2
+    statement: Histamina pobudza wydzielanie kwasu solnego w żołądku.
+    answer: true
+    explanation: Poza udziałem w stanie zapalnym i alergii histamina pobudza w żołądku wydzielanie kwasu solnego.
+
+  - id: bio-horm-102
+    type: mcq
+    cke: XI.2.5.i
+    info: bio-horm-027
+    difficulty: 2
+    question: Które objawy wskazują na niedoczynność tarczycy u dorosłego?
+    options:
+      - Uczucie zimna i wolna akcja serca
+      - Drżenie rąk i nadpobudliwość
+      - Chudnięcie mimo dobrego apetytu
+      - Nadmierna potliwość i złe znoszenie ciepła
+    answer: 0
+    explanation: Niedobór T3 i T4 spowalnia metabolizm, więc chory marznie, a serce bije wolniej. Pozostałe objawy wynikają z przyspieszonego metabolizmu, czyli z nadczynności.
+
+  - id: bio-horm-103
+    type: tf
+    cke: XI.2.5.i
+    info: bio-horm-027
+    difficulty: 2
+    statement: Nieleczona wrodzona niedoczynność tarczycy prowadzi do zahamowania wzrostu i upośledzenia rozwoju umysłowego.
+    answer: true
+    explanation: To kretynizm; dlatego u noworodków wykonuje się badania przesiewowe w kierunku tej choroby.
+
+  - id: bio-horm-104
+    type: flashcard
+    cke: XI.2.5.i
+    info: bio-horm-027
+    difficulty: 2
+    front: Choroba Hashimoto
+    back: Autoimmunologiczne zapalenie tarczycy; częsta przyczyna niedoczynności tarczycy u dorosłych.
+
+  - id: bio-horm-105
+    type: mcq
+    cke: XI.2.5.i
+    info: bio-horm-028
+    difficulty: 2
+    question: Na czym polega choroba Gravesa-Basedowa?
+    options:
+      - Przeciwciała pobudzają receptory dla TSH w tarczycy
+      - Przeciwciała niszczą tarczycę, co prowadzi do jej niedoczynności
+      - Przysadka wydziela za mało TSH
+      - Niedobór jodu w diecie wywołuje rozrost tarczycy
+    answer: 0
+    explanation: Przeciwciała działają jak TSH i pobudzają tarczycę do nadmiernego wydzielania T3 i T4, czyli wywołują nadczynność.
+
+  - id: bio-horm-106
+    type: tf
+    cke: XI.2.5.i
+    info: bio-horm-028
+    difficulty: 1
+    statement: Nadczynność tarczycy objawia się zwykle przyrostem masy ciała i sennością.
+    answer: false
+    explanation: 'Przy nadczynności metabolizm przyspiesza: chory chudnie mimo apetytu, jest nadpobudliwy i drażliwy.'
+
+  - id: bio-horm-107
+    type: order
+    cke: XI.2.5.i
+    info: bio-horm-029
+    difficulty: 3
+    prompt: Ułóż etapy powstawania wola przy niedoborze jodu.
+    items:
+      - Brakuje jodu w diecie
+      - Tarczyca wytwarza za mało T3 i T4
+      - Słabnie ujemne sprzężenie zwrotne i rośnie wydzielanie TSH
+      - TSH pobudza tarczycę do rozrostu
+    explanation: Wole z niedoboru jodu to skutek nadmiernego pobudzania tarczycy przez TSH.
+
+  - id: bio-horm-108
+    type: tf
+    cke: XI.2.5.i
+    info: bio-horm-029
+    difficulty: 2
+    statement: Wole występuje wyłącznie przy niedoczynności tarczycy.
+    answer: false
+    explanation: Wole, czyli powiększenie tarczycy, może towarzyszyć zarówno niedoczynności, jak i nadczynności tarczycy.

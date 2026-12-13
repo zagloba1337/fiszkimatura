@@ -1,0 +1,359 @@
+# Chemia (rozszerzona), dział XV: aldehydy i ketony. Budowa i nazwy, otrzymywanie przez utlenianie
+# alkoholi (P.XV.2), próby Tollensa i Trommera, odróżnianie aldehydu od ketonu, metanal i propanon,
+# temperatury wrzenia. Status draft = czeka na sprawdzenie przez człowieka.
+id: chem-aldehydy-ketony
+subject: chemia
+title: Aldehydy i ketony
+cke: 'XV. Związki karbonylowe: aldehydy i ketony'
+order: 150
+items:
+  - id: chem-karb-001
+    type: card
+    cke: XV.1
+    difficulty: 1
+    title: Grupa karbonylowa w aldehydach i ketonach
+    body: |-
+      Aldehydy i ketony zawierają grupę karbonylową $\mathrm{C{=}O}$. Różni je jej położenie:
+      - **aldehyd**: atom węgla grupy karbonylowej jest związany z atomem wodoru; grupa aldehydowa $\mathrm{{-}CHO}$ leży na końcu łańcucha ($\mathrm{R{-}CHO}$; w metanalu $\mathrm{HCHO}$ są dwa atomy wodoru),
+      - **keton**: atom węgla grupy karbonylowej jest związany z dwoma atomami węgla ($\mathrm{R_1{-}CO{-}R_2}$), więc najprostszy keton ma 3 atomy węgla.
+
+      Nasycone aldehydy i ketony mają wzór $\mathrm{C_nH_{2n}O}$; przy tej samej liczbie atomów C są izomerami grup funkcyjnych (np. propanal i propanon).
+
+  - id: chem-karb-002
+    type: mcq
+    cke: XV.1
+    info: chem-karb-001
+    difficulty: 2
+    question: Który związek jest izomerem propanonu?
+    options:
+      - propanal
+      - propan-2-ol
+      - kwas propanowy
+      - etanal
+    answer: 0
+    explanation: 'Propanon i propanal mają ten sam wzór sumaryczny $\mathrm{C_3H_6O}$, a różnią się położeniem grupy karbonylowej (izomeria grup funkcyjnych). Propan-2-ol to $\mathrm{C_3H_8O}$, kwas propanowy $\mathrm{C_3H_6O_2}$, etanal $\mathrm{C_2H_4O}$.'
+
+  - id: chem-karb-003
+    type: tf
+    cke: XV.1
+    info: chem-karb-001
+    difficulty: 1
+    statement: W cząsteczce ketonu atom węgla grupy karbonylowej jest związany z atomem wodoru.
+    answer: false
+    explanation: Tak jest w aldehydach (grupa $\mathrm{{-}CHO}$). W ketonie atom węgla grupy karbonylowej jest związany z dwoma atomami węgla.
+
+  - id: chem-karb-004
+    type: tf
+    cke: XV.1
+    info: chem-karb-001
+    difficulty: 1
+    statement: Najprostszy keton ma w cząsteczce trzy atomy węgla.
+    answer: true
+    explanation: Atom węgla grupy karbonylowej w ketonie musi być związany z dwoma innymi atomami węgla, więc najprostszym ketonem jest propanon $\mathrm{CH_3{-}CO{-}CH_3}$.
+
+  - id: chem-karb-005
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Nazwy aldehydów i ketonów
+    body: |-
+      Nazwę tworzy się od nazwy węglowodoru o tej samej liczbie atomów C:
+      - aldehydy: końcówka **-al**; atom C grupy $\mathrm{{-}CHO}$ ma numer 1, więc lokantu się nie podaje: metanal (formaldehyd), etanal (aldehyd octowy), propanal, butanal,
+      - ketony: końcówka **-on** z lokantem atomu C grupy karbonylowej (możliwie najmniejszym): propanon (aceton), butanon, pentan-2-on, pentan-3-on. W propanonie i butanonie lokant jest zbędny, bo grupa karbonylowa może być tylko przy C2.
+
+      Łańcuch numeruje się od strony bliższej grupie karbonylowej, np. $\mathrm{(CH_3)_2CH{-}CH_2{-}CHO}$ to 3-metylobutanal.
+
+  - id: chem-karb-006
+    type: pairs
+    cke: XII.1
+    info: chem-karb-005
+    difficulty: 2
+    prompt: Dopasuj wzór do nazwy systematycznej.
+    pairs:
+      - ['$\mathrm{HCHO}$', metanal]
+      - ['$\mathrm{CH_3{-}CHO}$', etanal]
+      - ['$\mathrm{CH_3{-}CO{-}CH_3}$', propanon]
+      - ['$\mathrm{CH_3{-}CO{-}CH_2{-}CH_2{-}CH_3}$', pentan-2-on]
+      - ['$\mathrm{CH_3{-}CH_2{-}CO{-}CH_2{-}CH_3}$', pentan-3-on]
+
+  - id: chem-karb-007
+    type: mcq
+    cke: XII.1
+    info: chem-karb-005
+    difficulty: 2
+    question: 'Jaka jest nazwa systematyczna związku $\mathrm{(CH_3)_2CH{-}CH_2{-}CHO}$?'
+    options:
+      - 3-metylobutanal
+      - 2-metylobutanal
+      - 2-metylobutan-4-al
+      - 3-metylopentanal
+    answer: 0
+    explanation: Łańcuch główny ma 4 atomy C i numeruje się go od atomu węgla grupy $\mathrm{{-}CHO}$ (C1). Grupa metylowa jest przy C3, a lokantu 1 dla grupy aldehydowej się nie podaje.
+
+  - id: chem-karb-008
+    type: tf
+    cke: XII.1
+    info: chem-karb-005
+    difficulty: 1
+    statement: 'Związek o wzorze $\mathrm{CH_3{-}CH_2{-}CO{-}CH_3}$ to butanal.'
+    answer: false
+    explanation: Grupa karbonylowa jest wewnątrz łańcucha (połączona z dwoma atomami węgla), więc to keton, czyli butanon. Butanal ma wzór $\mathrm{CH_3{-}CH_2{-}CH_2{-}CHO}$.
+
+  - id: chem-karb-009
+    type: card
+    cke: P.XV.2
+    difficulty: 2
+    title: Utlenianie alkoholi tlenkiem miedzi(II)
+    body: |-
+      Ogrzany tlenek miedzi(II) utlenia metanol i alkohole I-rzędowe do aldehydów, a II-rzędowe do ketonów. Czarny $\mathrm{CuO}$ redukuje się do czerwonobrunatnej miedzi:
+
+      $\mathrm{CH_3OH + CuO \xrightarrow{T} HCHO + Cu + H_2O}$
+
+      $\mathrm{CH_3CH_2OH + CuO \xrightarrow{T} CH_3CHO + Cu + H_2O}$
+
+      $\mathrm{CH_3CH_2CH_2OH + CuO \xrightarrow{T} CH_3CH_2CHO + Cu + H_2O}$
+
+      $\mathrm{CH_3CH(OH)CH_3 + CuO \xrightarrow{T} CH_3COCH_3 + Cu + H_2O}$
+
+  - id: chem-karb-010
+    type: mcq
+    cke: P.XV.2
+    info: chem-karb-009
+    difficulty: 1
+    question: Jaki produkt organiczny powstaje w reakcji propan-1-olu z ogrzanym tlenkiem miedzi(II)?
+    options:
+      - propanal
+      - propanon
+      - propen
+      - propan-2-ol
+    answer: 0
+    explanation: Propan-1-ol jest alkoholem I-rzędowym, więc CuO utlenia go do aldehydu, czyli propanalu. Propanon powstaje z propan-2-olu.
+
+  - id: chem-karb-011
+    type: tf
+    cke: P.XV.2
+    info: chem-karb-009
+    difficulty: 2
+    statement: W reakcji alkoholu z ogrzanym tlenkiem miedzi(II) tlenek miedzi(II) jest utleniaczem i redukuje się do miedzi.
+    answer: true
+    explanation: Miedź zmienia stopień utlenienia z +II na 0 (czarny CuO przechodzi w czerwonobrunatną miedź), a alkohol utlenia się do związku karbonylowego.
+
+  - id: chem-karb-012
+    type: pairs
+    cke: P.XV.2
+    info: chem-karb-009
+    difficulty: 1
+    prompt: Dopasuj alkohol do produktu jego utlenienia ogrzanym tlenkiem miedzi(II).
+    pairs:
+      - [metanol, metanal]
+      - [etanol, etanal]
+      - [propan-1-ol, propanal]
+      - [propan-2-ol, propanon]
+
+  - id: chem-karb-013
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Próba Tollensa
+    body: |-
+      Odczynnik Tollensa to amoniakalny roztwór zawierający jony $\mathrm{[Ag(NH_3)_2]^+}$ (z $\mathrm{AgNO_3}$ i nadmiaru wody amoniakalnej). Po ogrzaniu z aldehydem na czystych ściankach probówki osadza się **lustro srebrne**: jony srebra redukują się do metalu, a aldehyd utlenia się do kwasu karboksylowego (w środowisku zasadowym w postaci anionu):
+
+      $\mathrm{R{-}CHO + 2[Ag(NH_3)_2]^+ + 3OH^- \rightarrow R{-}COO^- + 2Ag + 4NH_3 + 2H_2O}$
+
+      Typowe ketony, np. propanon, nie dają tej próby.
+
+  - id: chem-karb-014
+    type: mcq
+    cke: XV.2
+    info: chem-karb-013
+    difficulty: 1
+    question: Co zaobserwowano po ogrzaniu etanalu z odczynnikiem Tollensa?
+    options:
+      - Na ściankach probówki osadziło się lustro srebrne.
+      - Wytrącił się ceglastoczerwony osad.
+      - Powstał szafirowy roztwór.
+      - Roztwór zabarwił się na fioletowo.
+    answer: 0
+    explanation: Aldehyd redukuje jony srebra do metalicznego srebra, które tworzy na ściankach lustro. Ceglastoczerwony osad (Cu2O) to wynik próby Trommera.
+
+  - id: chem-karb-015
+    type: tf
+    cke: XV.2
+    info: chem-karb-013
+    difficulty: 2
+    statement: W próbie Tollensa aldehyd ulega redukcji, a jony srebra utlenieniu.
+    answer: false
+    explanation: Jest odwrotnie. Aldehyd utlenia się (do anionu kwasu karboksylowego), a jony srebra(I) redukują się do metalicznego srebra.
+
+  - id: chem-karb-016
+    type: flashcard
+    cke: XV.2
+    info: chem-karb-013
+    difficulty: 3
+    front: Równanie reakcji propanalu z odczynnikiem Tollensa (forma jonowa)
+    back: '$\mathrm{CH_3CH_2CHO + 2[Ag(NH_3)_2]^+ + 3OH^- \rightarrow CH_3CH_2COO^- + 2Ag + 4NH_3 + 2H_2O}$'
+
+  - id: chem-karb-017
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Próba Trommera
+    body: |-
+      Do świeżo strąconego, niebieskiego wodorotlenku miedzi(II) (z $\mathrm{CuSO_4}$ i nadmiaru $\mathrm{NaOH}$) dodaje się badaną substancję i ogrzewa. Aldehyd redukuje miedź(II) do miedzi(I): wytrąca się **ceglastoczerwony** osad tlenku miedzi(I) $\mathrm{Cu_2O}$, a aldehyd utlenia się do anionu kwasu karboksylowego:
+
+      $\mathrm{R{-}CHO + 2Cu(OH)_2 + OH^- \rightarrow R{-}COO^- + Cu_2O + 3H_2O}$
+
+      Typowe ketony, np. propanon, nie dają ceglastoczerwonego osadu.
+
+  - id: chem-karb-018
+    type: mcq
+    cke: XV.2
+    info: chem-karb-017
+    difficulty: 2
+    question: Jaki osad powstaje, gdy wynik próby Trommera jest dodatni?
+    options:
+      - ceglastoczerwony tlenek miedzi(I)
+      - czarny tlenek miedzi(II)
+      - niebieski wodorotlenek miedzi(II)
+      - metaliczna miedź w postaci lustra
+    answer: 0
+    explanation: 'Aldehyd redukuje miedź(II) do miedzi(I), więc powstaje ceglastoczerwony $\mathrm{Cu_2O}$. Niebieski $\mathrm{Cu(OH)_2}$ to sam odczynnik, a lustro (srebrne) daje próba Tollensa.'
+
+  - id: chem-karb-019
+    type: tf
+    cke: XV.2
+    info: chem-karb-017
+    difficulty: 2
+    statement: W próbie Trommera stopień utlenienia miedzi zmienia się z +II na +I.
+    answer: true
+    explanation: 'Miedź(II) w $\mathrm{Cu(OH)_2}$ redukuje się do miedzi(I) w $\mathrm{Cu_2O}$, a aldehyd się utlenia.'
+
+  - id: chem-karb-020
+    type: flashcard
+    cke: XV.2
+    info: chem-karb-017
+    difficulty: 3
+    front: Równanie reakcji etanalu z odczynnikiem Trommera (forma jonowa)
+    back: '$\mathrm{CH_3CHO + 2Cu(OH)_2 + OH^- \rightarrow CH_3COO^- + Cu_2O + 3H_2O}$'
+
+  - id: chem-karb-021
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Odróżnianie aldehydu od ketonu
+    body: |-
+      Aldehydy mają atom wodoru przy atomie węgla grupy karbonylowej, dlatego łatwo się utleniają i wykazują **właściwości redukujące**. Typowe ketony nie utleniają się łagodnymi utleniaczami.
+
+      Doświadczenie: substancję, o której wiadomo, że jest aldehydem albo ketonem, ogrzewa się z odczynnikiem Tollensa albo Trommera. Wynik dodatni (lustro srebrne albo ceglastoczerwony osad) świadczy, że jest aldehydem; brak tych zmian, że jest ketonem.
+
+  - id: chem-karb-022
+    type: mcq
+    cke: XV.2
+    info: chem-karb-021
+    difficulty: 2
+    question: Którą parę związków można odróżnić za pomocą próby Trommera?
+    options:
+      - propanal i propanon
+      - etanal i propanal
+      - propanon i butanon
+      - metanal i etanal
+    answer: 0
+    explanation: Wynik dodatni da tylko aldehyd (propanal), a keton (propanon) nie. W pozostałych parach oba związki są aldehydami albo oba ketonami, więc zachowają się tak samo.
+
+  - id: chem-karb-023
+    type: tf
+    cke: XV.2
+    info: chem-karb-021
+    difficulty: 1
+    statement: Aldehydy wykazują właściwości redukujące, ponieważ łatwo ulegają utlenieniu.
+    answer: true
+    explanation: Reduktor to substancja, która się utlenia. Aldehydy utleniają się do kwasów karboksylowych, redukując np. jony srebra(I) albo miedzi(II).
+
+  - id: chem-karb-024
+    type: card
+    cke: XV.3
+    difficulty: 1
+    title: Metanal i formalina
+    body: |-
+      Metanal (formaldehyd) w temperaturze pokojowej jest bezbarwnym **gazem** o ostrym, drażniącym zapachu; jest toksyczny. Jego wodny roztwór o stężeniu ok. 35–40% to **formalina**, stosowana m.in. do konserwowania preparatów biologicznych. Metanal otrzymuje się przez utlenianie metanolu; jest surowcem do produkcji żywic syntetycznych.
+
+  - id: chem-karb-025
+    type: flashcard
+    cke: XV.3
+    info: chem-karb-024
+    difficulty: 1
+    front: Formalina
+    back: Wodny roztwór metanalu (formaldehydu) o stężeniu ok. 35–40%, stosowany m.in. do konserwowania preparatów biologicznych.
+
+  - id: chem-karb-026
+    type: tf
+    cke: XV.3
+    info: chem-karb-024
+    difficulty: 1
+    statement: Metanal w temperaturze pokojowej jest cieczą, a formalina to czysty, nierozcieńczony metanal.
+    answer: false
+    explanation: Metanal w temperaturze pokojowej jest gazem, a formalina to jego wodny roztwór (ok. 35–40%).
+
+  - id: chem-karb-027
+    type: card
+    cke: XV.3
+    difficulty: 1
+    title: Propanon (aceton)
+    body: |-
+      Propanon (aceton) to bezbarwna, lotna ciecz (temperatura wrzenia ok. 56 °C), która miesza się z wodą w każdym stosunku. Jest ważnym **rozpuszczalnikiem**, m.in. składnikiem zmywaczy do paznokci. Można go otrzymać przez utlenienie propan-2-olu.
+
+  - id: chem-karb-028
+    type: tf
+    cke: XV.3
+    info: chem-karb-027
+    difficulty: 1
+    statement: Propanon (aceton) nie miesza się z wodą i tworzy z nią dwie warstwy.
+    answer: false
+    explanation: Propanon miesza się z wodą w każdym stosunku.
+
+  - id: chem-karb-029
+    type: mcq
+    cke: XV.3
+    info: chem-karb-027
+    difficulty: 1
+    question: Utlenienie którego alkoholu prowadzi do acetonu?
+    options:
+      - propan-2-olu
+      - propan-1-olu
+      - 2-metylopropan-2-olu
+      - etanolu
+    answer: 0
+    explanation: Aceton (propanon) to keton, więc powstaje z alkoholu II-rzędowego o 3 atomach C, czyli z propan-2-olu. Propan-1-ol daje propanal, etanol etanal, a 2-metylopropan-2-ol (III-rzędowy) się nie utlenia.
+
+  - id: chem-karb-030
+    type: card
+    cke: XV.3
+    difficulty: 2
+    title: Aldehydy i ketony, temperatura wrzenia i rozpuszczalność
+    body: |-
+      Cząsteczki aldehydów i ketonów są polarne, ale nie mają grupy $\mathrm{{-}OH}$, więc **nie tworzą wiązań wodorowych między sobą**. Dlatego wrą niżej niż alkohole o podobnej masie cząsteczkowej, np. etanal ok. 20 °C, a etanol ok. 78 °C.
+
+      Niższe aldehydy i ketony dobrze rozpuszczają się w wodzie, bo atom tlenu grupy $\mathrm{C{=}O}$ tworzy wiązania wodorowe z cząsteczkami wody.
+
+  - id: chem-karb-031
+    type: mcq
+    cke: XV.3
+    info: chem-karb-030
+    difficulty: 2
+    question: Dlaczego etanal wrze w znacznie niższej temperaturze niż etanol?
+    options:
+      - Cząsteczki etanalu nie tworzą między sobą wiązań wodorowych.
+      - Cząsteczki etanalu mają znacznie mniejszą masę niż cząsteczki etanolu.
+      - Cząsteczki etanalu są niepolarne.
+      - 'Etanal ma w cząsteczce wiązanie podwójne $\mathrm{C{=}C}$.'
+    answer: 0
+    explanation: Masy cząsteczkowe są prawie równe (44 i 46 u), a cząsteczki etanalu są polarne. Etanal nie ma grupy $\mathrm{{-}OH}$, więc jego cząsteczki nie tworzą między sobą wiązań wodorowych; wiązanie podwójne w etanalu to $\mathrm{C{=}O}$, nie $\mathrm{C{=}C}$.
+
+  - id: chem-karb-032
+    type: tf
+    cke: XV.3
+    info: chem-karb-030
+    difficulty: 2
+    statement: Propanon rozpuszcza się w wodzie, ponieważ atom tlenu grupy karbonylowej tworzy wiązania wodorowe z cząsteczkami wody.
+    answer: true
+    explanation: Cząsteczki propanonu nie tworzą wiązań wodorowych między sobą, ale atom tlenu grupy $\mathrm{C{=}O}$ może być akceptorem wiązania wodorowego od cząsteczki wody.

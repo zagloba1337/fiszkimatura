@@ -1,0 +1,690 @@
+# Wymagania szczegółowe z biologii, zakres rozszerzony, przepisane z podstawy programowej
+# w brzmieniu rozporządzenia MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), załącznik,
+# „Treści nauczania – wymagania szczegółowe” (działy I–XVIII), bez zmian w brzmieniu poza
+# usunięciem podziałów stron i łamań wierszy; średnik lub przecinek kończący punkt zamieniono na kropkę.
+# Numeracja: dział (cyfra rzymska), poddział (jeśli jest), punkt, litera; np. I.2.3 = I. Chemizm życia,
+# 2. Składniki organiczne, 3); II.4 = II. Komórka, 4); XI.2.3.h = XI. Funkcjonowanie zwierząt,
+# 2. Porównanie czynności życiowych, 3) Wymiana gazowa i krążenie, h).
+# Dopiski w nawiasach kwadratowych to kontekst dodany przy przepisywaniu (XI.1.3–XI.1.5), nie tekst źródła.
+# VIII.6: „prostitów” jak w źródle (literówka w Dz.U., chodzi o protisty).
+# Pominięcia: brak. W części biologicznej rozporządzenia nie ma wymagań fakultatywnych ani przypisu
+# „Z takiego wymagania nie jest przeprowadzany egzamin maturalny” (taki przypis ma tylko fizyka),
+# a Informator CKE z biologii od roku szkolnego 2024/2025 nie wyłącza żadnego wymagania: egzamin
+# „sprawdza, w jakim stopniu zdający spełnia wymagania określone w podstawie programowej kształcenia
+# ogólnego dla szkoły ponadpodstawowej” (Dz.U. 2024 poz. 1019), a przykładowe zadania odsyłają do
+# numeracji zakresu rozszerzonego.
+# Nie przepisano „Celów kształcenia – wymagań ogólnych” (I–VI: m.in. planowanie doświadczeń, próba
+# kontrolna i badawcza, proste analizy statystyczne); Informator przywołuje je obok wymagań szczegółowych.
+# Zakres podstawowy: źródło nie stwierdza, że zakres rozszerzony obejmuje wymagania zakresu
+# podstawowego (biologia rozszerzona ma własną, pełną listę treści; zakres podstawowy dotyczy głównie
+# organizmu człowieka i w dużej mierze się z nią pokrywa). „Warunki i sposób realizacji” zakładają
+# rozszerzanie wiedzy ze szkoły podstawowej i stosowanie statystyk opisowych (średnia arytmetyczna
+# i ważona, mediana, odchylenie standardowe); Informator dodaje dominantę.
+subject: biologia
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), biologia, zakres rozszerzony, treści nauczania – wymagania szczegółowe; Informator o egzaminie maturalnym z biologii od roku szkolnego 2024/2025 (CKE, Warszawa 2024). https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241019 ; https://eli.gov.pl/eli/DU/2024/1019/ogl ; https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/'
+requirements:
+  # I. Chemizm życia
+  # I.1. Składniki nieorganiczne
+  - id: I.1.1
+    text: 'Uczeń przedstawia znaczenie biologiczne makroelementów, w tym pierwiastków biogennych.'
+  - id: I.1.2
+    text: 'Uczeń przedstawia znaczenie biologiczne wybranych mikroelementów (Fe, I, F).'
+  - id: I.1.3
+    text: 'Uczeń wyjaśnia rolę wody w życiu organizmów, z uwzględnieniem jej właściwości fizycznych i chemicznych.'
+  # I.2. Składniki organiczne
+  - id: I.2.1
+    text: 'Uczeń przedstawia budowę węglowodanów (uwzględniając wiązania glikozydowe α, β); rozróżnia monosacharydy (glukoza, fruktoza, galaktoza, ryboza, deoksyryboza), disacharydy (sacharoza, laktoza, maltoza), polisacharydy (skrobia, glikogen, celuloza, chityna) i określa znaczenie biologiczne węglowodanów, uwzględniając ich właściwości fizyczne i chemiczne; planuje oraz przeprowadza doświadczenie wykazujące obecność skrobi w materiale biologicznym.'
+  - id: I.2.2
+    text: 'Uczeń przedstawia budowę białek (uwzględniając wiązania peptydowe); rozróżnia białka proste i złożone; opisuje strukturę I-, II-, III- i IV-rzędową białek; przedstawia wpływ czynników fizycznych i chemicznych na białko (zjawisko koagulacji i denaturacji); określa biologiczne znaczenie białek (albuminy, globuliny, histony, kolagen, keratyna, hemoglobina, mioglobina); przeprowadza obserwacje wpływu wybranych czynników fizycznych i chemicznych na białko.'
+  - id: I.2.3
+    text: 'Uczeń przedstawia budowę lipidów (uwzględniając wiązania estrowe); rozróżnia lipidy proste i złożone, przedstawia właściwości lipidów oraz określa ich znaczenie biologiczne.'
+  - id: I.2.4
+    text: 'Uczeń porównuje skład chemiczny i strukturę cząsteczek DNA i RNA, z uwzględnieniem rodzajów wiązań występujących w tych cząsteczkach; określa znaczenie biologiczne kwasów nukleinowych.'
+
+  # II. Komórka
+  - id: II.1
+    text: 'Uczeń rozpoznaje elementy budowy komórki eukariotycznej na preparacie mikroskopowym, na mikrofotografii, rysunku lub na schemacie.'
+  - id: II.2
+    text: 'Uczeń wykazuje związek budowy błony komórkowej z pełnionymi przez nią funkcjami.'
+  - id: II.3
+    text: 'Uczeń rozróżnia rodzaje transportu do i z komórki (dyfuzja prosta i wspomagana, transport aktywny, endocytoza i egzocytoza).'
+  - id: II.4
+    text: 'Uczeń wyjaśnia rolę błony komórkowej i tonoplastu w procesach osmotycznych; planuje i przeprowadza doświadczenie wykazujące zjawisko osmozy wywołane różnicą stężeń wewnątrz i na zewnątrz komórki; planuje i przeprowadza obserwację zjawiska plazmolizy.'
+  - id: II.5
+    text: 'Uczeń przedstawia budowę jądra komórkowego i jego rolę w funkcjonowaniu komórki.'
+  - id: II.6
+    text: 'Uczeń opisuje budowę rybosomów, ich powstawanie i pełnioną funkcję oraz określa ich lokalizację w komórce.'
+  - id: II.7
+    text: 'Uczeń przedstawia błony wewnątrzkomórkowe jako zintegrowany system strukturalno-funkcjonalny oraz określa jego rolę w kompartmentacji komórki.'
+  - id: II.8
+    text: 'Uczeń opisuje budowę mitochondriów i plastydów ze szczególnym uwzględnieniem chloroplastów; dokonuje obserwacji mikroskopowych plastydów w materiale biologicznym.'
+  - id: II.9
+    text: 'Uczeń przedstawia argumenty przemawiające za endosymbiotycznym pochodzeniem mitochondriów i chloroplastów.'
+  - id: II.10
+    text: 'Uczeń wykazuje związek budowy ściany komórkowej z pełnioną funkcją oraz wskazuje grupy organizmów, u których ona występuje.'
+  - id: II.11
+    text: 'Uczeń przedstawia znaczenie wakuoli w funkcjonowaniu komórki roślinnej.'
+  - id: II.12
+    text: 'Uczeń przedstawia znaczenie cytoszkieletu w ruchu komórek, transporcie wewnątrzkomórkowym, podziałach komórkowych oraz stabilizacji struktury komórki; dokonuje obserwacji mikroskopowych ruchów cytoplazmy w komórkach roślinnych.'
+  - id: II.13
+    text: 'Uczeń wykazuje różnice w budowie komórki prokariotycznej i eukariotycznej.'
+  - id: II.14
+    text: 'Uczeń wykazuje różnice w budowie komórki roślinnej, grzybowej i zwierzęcej.'
+
+  # III. Energia i metabolizm
+  # III.1. Podstawowe zasady metabolizmu
+  - id: III.1.1
+    text: 'Uczeń wyjaśnia, na przykładach, pojęcia: szlaku i cyklu metabolicznego.'
+  - id: III.1.2
+    text: 'Uczeń porównuje istotę procesów anabolicznych i katabolicznych oraz wykazuje, że są ze sobą powiązane.'
+  # III.2. Przenośniki energii oraz protonów i elektronów w komórce
+  - id: III.2.1
+    text: 'Uczeń wykazuje związek budowy ATP z jego rolą biologiczną.'
+  - id: III.2.2
+    text: 'Uczeń przedstawia znaczenie NAD+, FAD, NADP+ w procesach utleniania i redukcji.'
+  # III.3. Enzymy
+  - id: III.3.1
+    text: 'Uczeń przedstawia charakterystyczne cechy budowy enzymu.'
+  - id: III.3.2
+    text: 'Uczeń wyjaśnia, na czym polega swoistość substratowa enzymu oraz opisuje katalizę enzymatyczną.'
+  - id: III.3.3
+    text: 'Uczeń przedstawia sposoby regulacji aktywności enzymów (aktywacja, inhibicja).'
+  - id: III.3.4
+    text: 'Uczeń wyjaśnia mechanizm sprzężenia zwrotnego ujemnego jako sposobu regulacji przebiegu szlaków metabolicznych.'
+  - id: III.3.5
+    text: 'Uczeń wyjaśnia wpływ czynników fizykochemicznych (temperatury, pH, stężenia substratu) na przebieg katalizy enzymatycznej; planuje i przeprowadza doświadczenie badające wpływ różnych czynników na aktywność enzymów (katalaza, proteinaza).'
+  # III.4. Fotosynteza
+  - id: III.4.1
+    text: 'Uczeń wykazuje związek budowy chloroplastu z przebiegiem procesu fotosyntezy.'
+  - id: III.4.2
+    text: 'Uczeń przedstawia rolę barwników i fotosystemów w procesie fotosyntezy.'
+  - id: III.4.3
+    text: 'Uczeń analizuje na podstawie schematu przebieg fazy zależnej od światła oraz fazy niezależnej od światła; wyróżnia substraty i produkty obu faz; wykazuje rolę składników siły asymilacyjnej w fazie niezależnej od światła.'
+  - id: III.4.4
+    text: 'Uczeń wyjaśnia mechanizm powstawania ATP w procesie chemiosmozy w chloroplaście.'
+  - id: III.4.5
+    text: 'Uczeń opisuje na podstawie schematu fotofosforylację niecykliczną.'
+  # III.5. Pozyskiwanie energii użytecznej biologicznie
+  - id: III.5.1
+    text: 'Uczeń wykazuje związek budowy mitochondrium z przebiegiem procesu oddychania komórkowego.'
+  - id: III.5.2
+    text: 'Uczeń analizuje na podstawie schematu przebieg glikolizy, reakcji pomostowej i cyklu Krebsa, wyróżnia substraty i produkty tych procesów.'
+  - id: III.5.3
+    text: 'Uczeń przedstawia, na czym polega fosforylacja substratowa.'
+  - id: III.5.4
+    text: 'Uczeń wyjaśnia mechanizm powstawania ATP w procesie chemiosmozy w mitochondriach (fosforylacja oksydacyjna).'
+  - id: III.5.5
+    text: 'Uczeń porównuje drogi przemiany pirogronianu w fermentacji alkoholowej, mleczanowej i w oddychaniu tlenowym.'
+  - id: III.5.6
+    text: 'Uczeń wyjaśnia, dlaczego utlenianie substratu energetycznego w warunkach tlenowych dostarcza więcej energii niż w warunkach beztlenowych.'
+  - id: III.5.7
+    text: 'Uczeń analizuje na podstawie schematu przebieg glukoneogenezy i glikogenolizy oraz wykazuje związek tych procesów z pozyskiwaniem energii przez komórkę.'
+
+  # IV. Podziały komórkowe
+  - id: IV.1
+    text: 'Uczeń przedstawia organizację materiału genetycznego w komórce.'
+  - id: IV.2
+    text: 'Uczeń wyjaśnia mechanizm replikacji DNA, z uwzględnieniem roli enzymów (helikaza, prymaza, polimeraza DNA, ligaza).'
+  - id: IV.3
+    text: 'Uczeń opisuje cykl komórkowy, z uwzględnieniem zmian ilości DNA w poszczególnych jego etapach; uzasadnia konieczność replikacji DNA przed podziałem komórki.'
+  - id: IV.4
+    text: 'Uczeń opisuje przebieg kariokinezy podczas mitozy i mejozy.'
+  - id: IV.5
+    text: 'Uczeń rozpoznaje (na preparacie mikroskopowym, na schemacie, rysunku, mikrofotografii) poszczególne etapy mitozy i mejozy.'
+  - id: IV.6
+    text: 'Uczeń przedstawia znaczenie mitozy i mejozy w zachowaniu ciągłości życia na Ziemi.'
+  - id: IV.7
+    text: 'Uczeń wyjaśnia znaczenie procesu crossing-over i niezależnej segregacji chromosomów jako źródeł zmienności rekombinacyjnej i różnorodności biologicznej.'
+  - id: IV.8
+    text: 'Uczeń przedstawia apoptozę jako proces warunkujący prawidłowy rozwój i funkcjonowanie organizmów wielokomórkowych.'
+
+  # V. Zasady klasyfikacji i sposoby identyfikacji organizmów
+  - id: V.1
+    text: 'Uczeń wnioskuje na podstawie analizy kladogramów o pokrewieństwie ewolucyjnym organizmów.'
+  - id: V.2
+    text: 'Uczeń rozróżnia na drzewie filogenetycznym grupy monofiletyczne, parafiletyczne i polifiletyczne; wykazuje, że klasyfikacja organizmów oparta jest na ich filogenezie.'
+  - id: V.3
+    text: 'Uczeń porządkuje hierarchicznie podstawowe rangi taksonomiczne.'
+
+  # VI. Bakterie i archeowce
+  - id: VI.1
+    text: 'Uczeń przedstawia budowę komórki prokariotycznej, z uwzględnieniem różnic w budowie ściany komórkowej bakterii Gram-dodatnich i Gram-ujemnych.'
+  - id: VI.2
+    text: 'Uczeń wyjaśnia różnice między archeowcami i bakteriami; przedstawia znaczenie archeowców; przedstawia różnorodność form morfologicznych bakterii.'
+  - id: VI.3
+    text: 'Uczeń przedstawia czynności życiowe bakterii: odżywianie (chemoautotrofizm, fotoautotrofizm, heterotrofizm); oddychanie beztlenowe (denitryfikacja, fermentacja) i tlenowe; rozmnażanie.'
+  - id: VI.4
+    text: 'Uczeń wykazuje znaczenie procesów płciowych w zmienności genetycznej bakterii.'
+  - id: VI.5
+    text: 'Uczeń przedstawia znaczenie bakterii w przyrodzie i dla człowieka, w tym wywołujących choroby człowieka (gruźlica, tężec, borelioza, salmonelloza, kiła, rzeżączka).'
+
+  # VII. Grzyby
+  - id: VII.1
+    text: 'Uczeń przedstawia różnorodność morfologiczną grzybów.'
+  - id: VII.2
+    text: 'Uczeń przedstawia czynności życiowe grzybów: odżywianie, oddychanie i rozmnażanie; planuje i przeprowadza doświadczenie wykazujące, że drożdże przeprowadzają fermentację alkoholową.'
+  - id: VII.3
+    text: 'Uczeń przedstawia porosty jako organizmy symbiotyczne.'
+  - id: VII.4
+    text: 'Uczeń przedstawia drogi zarażenia się i zasady profilaktyki chorób wywołanych przez grzyby (grzybice skóry, narządów płciowych, płuc).'
+  - id: VII.5
+    text: 'Uczeń przedstawia znaczenie grzybów, w tym porostów, w przyrodzie i dla człowieka.'
+
+  # VIII. Protisty
+  - id: VIII.1
+    text: 'Uczeń przedstawia formy morfologiczne protistów.'
+  - id: VIII.2
+    text: 'Uczeń przedstawia czynności życiowe protistów: odżywianie, poruszanie się, rozmnażanie, wydalanie i osmoregulację; zakłada hodowlę protistów słodkowodnych i obserwuje wybrane czynności życiowe tych protistów.'
+  - id: VIII.3
+    text: 'Uczeń wykazuje związek budowy protistów ze środowiskiem i trybem ich życia (obecność aparatu ruchu, budowa błony komórkowej, obecność chloroplastów i wodniczek tętniących).'
+  - id: VIII.4
+    text: 'Uczeń analizuje na podstawie schematów przebieg cykli rozwojowych protistów i rozróżnia poszczególne fazy jądrowe.'
+  - id: VIII.5
+    text: 'Uczeń przedstawia drogi zarażenia się i zasady profilaktyki chorób wywołanych przez protisty (malaria, toksoplazmoza, lamblioza, rzęsistkowica).'
+  - id: VIII.6
+    text: 'Uczeń przedstawia znaczenie protistów (w tym prostitów fotosyntetyzujących i symbiotycznych) w przyrodzie i dla człowieka.'
+
+  # IX. Różnorodność roślin
+  # IX.1. Rośliny pierwotnie wodne
+  - id: IX.1.1
+    text: 'Uczeń rozróżnia zielenice i krasnorosty.'
+  - id: IX.1.2
+    text: 'Uczeń przedstawia znaczenie krasnorostów i zielenic w przyrodzie i dla człowieka.'
+  # IX.2. Rośliny lądowe i wtórnie wodne
+  - id: IX.2.1
+    text: 'Uczeń określa różnice między warunkami życia w wodzie i na lądzie.'
+  - id: IX.2.2
+    text: 'Uczeń przedstawia na przykładzie rodzimych gatunków cechy charakterystyczne mchów, widłakowych, skrzypowych, paprociowych i nasiennych oraz na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup.'
+  - id: IX.2.3
+    text: 'Uczeń rozpoznaje tkanki roślinne na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją.'
+  - id: IX.2.4
+    text: 'Uczeń przedstawia znaczenie połączeń międzykomórkowych w tkankach roślinnych.'
+  - id: IX.2.5
+    text: 'Uczeń wykazuje związek budowy morfologicznej i anatomicznej (pierwotnej i wtórnej) organów wegetatywnych roślin z pełnionymi przez nie funkcjami.'
+  - id: IX.2.6
+    text: 'Uczeń przedstawia cechy budowy roślin, które umożliwiły im zasiedlenie środowisk lądowych.'
+  - id: IX.2.7
+    text: 'Uczeń uzasadnia, że modyfikacje organów wegetatywnych roślin są adaptacją do różnych warunków środowiska i pełnionych funkcji.'
+  - id: IX.2.8
+    text: 'Uczeń przedstawia znaczenie roślin dla człowieka.'
+  # IX.3. Gospodarka wodna i odżywianie mineralne roślin
+  - id: IX.3.1
+    text: 'Uczeń wyjaśnia mechanizmy pobierania oraz transportu wody i soli mineralnych.'
+  - id: IX.3.2
+    text: 'Uczeń planuje i przeprowadza obserwację pozwalającą na identyfikację tkanki przewodzącej wodę w roślinie.'
+  - id: IX.3.3
+    text: 'Uczeń wykazuje związek zmian potencjału osmotycznego i potencjału wody z otwieraniem i zamykaniem szparek.'
+  - id: IX.3.4
+    text: 'Uczeń wykazuje wpływ czynników zewnętrznych (temperatura, światło, wilgotność, ruchy powietrza) na bilans wodny roślin; planuje i przeprowadza doświadczenie określające wpływ czynników zewnętrznych na intensywność transpiracji.'
+  - id: IX.3.5
+    text: 'Uczeń opisuje wpływ suszy fizjologicznej na bilans wodny rośliny.'
+  - id: IX.3.6
+    text: 'Uczeń podaje dostępne dla roślin formy wybranych makroelementów (N, S).'
+  - id: IX.3.7
+    text: 'Uczeń przedstawia znaczenie wybranych makro- i mikroelementów (N, S, Mg, K, P) dla roślin.'
+  # IX.4. Odżywianie się roślin
+  - id: IX.4.1
+    text: 'Uczeń określa drogi, jakimi do liści docierają substraty fotosyntezy.'
+  - id: IX.4.2
+    text: 'Uczeń określa drogi, jakimi transportowane są produkty fotosyntezy.'
+  - id: IX.4.3
+    text: 'Uczeń przedstawia adaptacje w budowie anatomicznej roślin do wymiany gazowej.'
+  - id: IX.4.4
+    text: 'Uczeń analizuje wpływ czynników zewnętrznych i wewnętrznych na przebieg procesu fotosyntezy; planuje i przeprowadza doświadczenie wykazujące wpływ temperatury i natężenia światła na intensywność fotosyntezy.'
+  - id: IX.4.5
+    text: 'Uczeń przedstawia udział innych organizmów (bakterie glebowe i symbiotyczne, grzyby) w pozyskiwaniu pokarmu przez rośliny.'
+  # IX.5. Rozmnażanie i rozprzestrzenianie się roślin
+  - id: IX.5.1
+    text: 'Uczeń opisuje na podstawie schematów, przemianę pokoleń mchów, paprociowych, widłakowych, skrzypowych, nagonasiennych i okrytonasiennych.'
+  - id: IX.5.2
+    text: 'Uczeń przedstawia sposoby bezpłciowego rozmnażania się roślin.'
+  - id: IX.5.3
+    text: 'Uczeń przedstawia budowę kwiatów roślin nasiennych.'
+  - id: IX.5.4
+    text: 'Uczeń wykazuje związek budowy kwiatu roślin okrytonasiennych ze sposobem ich zapylania.'
+  - id: IX.5.5
+    text: 'Uczeń opisuje proces zapłodnienia i powstawania nasion u roślin nasiennych oraz owoców u okrytonasiennych.'
+  - id: IX.5.6
+    text: 'Uczeń wykazuje związek budowy owocu ze sposobem rozprzestrzeniania się roślin okrytonasiennych.'
+  # IX.6. Wzrost i rozwój roślin
+  - id: IX.6.1
+    text: 'Uczeń przedstawia budowę nasienia bielmowego.'
+  - id: IX.6.2
+    text: 'Uczeń przedstawia wpływ czynników zewnętrznych i wewnętrznych na proces kiełkowania nasion; planuje i przeprowadza doświadczenie określające wpływ wybranych czynników (woda, temperatura, światło) na proces kiełkowania nasion.'
+  - id: IX.6.3
+    text: 'Uczeń planuje i przeprowadza doświadczenie wykazujące rolę liścieni we wzroście i rozwoju siewki rośliny.'
+  - id: IX.6.4
+    text: 'Uczeń określa rolę auksyn i etylenu w procesach wzrostu i rozwoju roślin.'
+  # IX.7. Reakcja na bodźce
+  - id: IX.7.1
+    text: 'Uczeń przedstawia nastie i tropizmy jako reakcje roślin na bodźce (światło, temperatura, grawitacja, bodźce mechaniczne i chemiczne); planuje i przeprowadza doświadczenie wykazujące różnice geotropizmu korzenia i pędu.'
+  - id: IX.7.2
+    text: 'Uczeń przedstawia rolę auksyn w ruchach wzrostowych roślin.'
+
+  # X. Różnorodność zwierząt
+  - id: X.1
+    text: 'Uczeń rozróżnia zwierzęta dwuwarstwowe i trójwarstwowe; owodniowce i bezowodniowce; łożyskowe i bezłożyskowe; skrzelodyszne i płucodyszne; zmiennocieplne i stałocieplne; na podstawie drzewa filogenetycznego wykazuje pokrewieństwo między grupami zwierząt.'
+  - id: X.2
+    text: 'Uczeń wykazuje związek trybu życia zwierząt z symetrią ich ciała (promienista i dwuboczna).'
+  - id: X.3
+    text: 'Uczeń wymienia cechy pozwalające na rozróżnienie parzydełkowców, płazińców, nicieni, pierścienic, mięczaków, stawonogów (skorupiaków, pajęczaków i owadów) i szkarłupni.'
+  - id: X.4
+    text: 'Uczeń wymienia cechy pozwalające na rozróżnienie ryb, płazów, gadów, ssaków i ptaków; na podstawie tych cech identyfikuje organizm jako przedstawiciela jednej z tych grup.'
+
+  # XI. Funkcjonowanie zwierząt
+  # XI.1. Podstawowe zasady budowy i funkcjonowania organizmu zwierzęcego
+  - id: XI.1.1
+    text: 'Uczeń rozpoznaje tkanki organizmu człowieka na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją.'
+  - id: XI.1.2
+    text: 'Uczeń przedstawia znaczenie połączeń międzykomórkowych w tkankach zwierzęcych.'
+  - id: XI.1.3
+    text: 'Uczeń [organizm zwierzęcy] wykazuje związek budowy narządów z pełnioną przez nie funkcją.'
+  - id: XI.1.4
+    text: 'Uczeń [organizm zwierzęcy] przedstawia powiązania funkcjonalne między narządami w obrębie układu.'
+  - id: XI.1.5
+    text: 'Uczeń [organizm zwierzęcy] przedstawia powiązania funkcjonalne między układami narządów w obrębie organizmu.'
+  - id: XI.1.6
+    text: 'Uczeń przedstawia mechanizmy warunkujące homeostazę (termoregulacja, osmoregulacja, stałość składu płynów ustrojowych, ciśnienie krwi).'
+  - id: XI.1.7
+    text: 'Uczeń wykazuje związek między wielkością, aktywnością życiową, temperaturą ciała, a zapotrzebowaniem energetycznym organizmu.'
+  # XI.2. Porównanie poszczególnych czynności życiowych zwierząt, z uwzględnieniem struktur odpowiedzialnych za ich przeprowadzanie
+  # XI.2.1) Odżywianie się
+  - id: XI.2.1.a
+    text: 'Uczeń przedstawia adaptacje w budowie i funkcjonowaniu układów pokarmowych zwierząt do rodzaju pokarmu oraz sposobu jego pobierania.'
+  - id: XI.2.1.b
+    text: 'Uczeń rozróżnia trawienie wewnątrzkomórkowe i zewnątrzkomórkowe u zwierząt.'
+  - id: XI.2.1.c
+    text: 'Uczeń przedstawia rolę nieorganicznych i organicznych składników pokarmowych w odżywianiu człowieka, w szczególności białek pełnowartościowych i niepełnowartościowych, NNKT, błonnika, witamin.'
+  - id: XI.2.1.d
+    text: 'Uczeń przedstawia związek budowy odcinków przewodu pokarmowego człowieka z pełnioną przez nie funkcją.'
+  - id: XI.2.1.e
+    text: 'Uczeń przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu.'
+  - id: XI.2.1.f
+    text: 'Uczeń przedstawia proces trawienia poszczególnych składników pokarmowych w przewodzie pokarmowym człowieka; planuje i przeprowadza doświadczenie sprawdzające warunki trawienia skrobi.'
+  - id: XI.2.1.g
+    text: 'Uczeń przedstawia wpływ mikrobiomu na funkcjonowanie organizmu człowieka.'
+  - id: XI.2.1.h
+    text: 'Uczeń przedstawia proces wchłaniania poszczególnych produktów trawienia składników pokarmowych w przewodzie pokarmowym człowieka.'
+  - id: XI.2.1.i
+    text: 'Uczeń przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym.'
+  - id: XI.2.1.j
+    text: 'Uczeń przedstawia rolę ośrodka głodu i sytości w przyjmowaniu pokarmu przez człowieka.'
+  - id: XI.2.1.k
+    text: 'Uczeń przedstawia zasady racjonalnego żywienia człowieka.'
+  - id: XI.2.1.l
+    text: 'Uczeń przedstawia zaburzenia odżywiania (anoreksja, bulimia) i przewiduje ich skutki zdrowotne.'
+  - id: XI.2.1.m
+    text: 'Uczeń podaje przyczyny otyłości u człowieka oraz sposoby jej profilaktyki.'
+  - id: XI.2.1.n
+    text: 'Uczeń przedstawia znaczenie badań diagnostycznych (gastroskopia, kolonoskopia, USG) w profilaktyce chorób układu pokarmowego, w tym raka żołądka, raka jelita grubego.'
+  # XI.2.2) Odporność
+  - id: XI.2.2.a
+    text: 'Uczeń rozróżnia odporność wrodzoną (nieswoistą) i nabytą (swoistą) oraz komórkową i humoralną.'
+  - id: XI.2.2.b
+    text: 'Uczeń opisuje sposoby nabywania odporności swoistej (czynny i bierny).'
+  - id: XI.2.2.c
+    text: 'Uczeń przedstawia narządy i komórki układu odpornościowego człowieka.'
+  - id: XI.2.2.d
+    text: 'Uczeń przedstawia rolę mediatorów układu odpornościowego w reakcji odpornościowej (białka ostrej fazy, cytokiny).'
+  - id: XI.2.2.e
+    text: 'Uczeń wyjaśnia, na czym polega zgodność tkankowa, i przedstawia jej znaczenie w transplantologii.'
+  - id: XI.2.2.f
+    text: 'Uczeń wyjaśnia istotę konfliktu serologicznego i przedstawia znaczenie podawania przeciwciał anty-Rh.'
+  - id: XI.2.2.g
+    text: 'Uczeń analizuje zaburzenia funkcjonowania układu odpornościowego (nadmierna i osłabiona odpowiedź immunologiczna) oraz podaje sytuacje wymagające immunosupresji (przeszczepy, alergie, choroby autoimmunologiczne).'
+  # XI.2.3) Wymiana gazowa i krążenie
+  - id: XI.2.3.a
+    text: 'Uczeń przedstawia warunki umożliwiające i ułatwiające dyfuzję gazów przez powierzchnie wymiany gazowej.'
+  - id: XI.2.3.b
+    text: 'Uczeń wykazuje związek lokalizacji (wewnętrzna i zewnętrzna) i budowy powierzchni wymiany gazowej ze środowiskiem życia.'
+  - id: XI.2.3.c
+    text: 'Uczeń podaje przykłady narządów wymiany gazowej, wskazując grupy zwierząt, u których występują.'
+  - id: XI.2.3.d
+    text: 'Uczeń porównuje budowę płuc gromad kręgowców.'
+  - id: XI.2.3.e
+    text: 'Uczeń wyjaśnia mechanizm wymiany gazowej w skrzelach, uwzględniając mechanizm przeciwprądowy.'
+  - id: XI.2.3.f
+    text: 'Uczeń wyjaśnia mechanizm wentylacji płuc u płazów, gadów, ptaków i ssaków.'
+  - id: XI.2.3.g
+    text: 'Uczeń wykazuje związek między budową a funkcją elementów układu oddechowego człowieka.'
+  - id: XI.2.3.h
+    text: 'Uczeń opisuje wymianę gazową w tkankach i płucach, uwzględniając powinowactwo hemoglobiny do tlenu w różnych warunkach pH i temperatury krwi oraz w zależności od ciśnienia parcjalnego tlenu w środowisku zewnętrznym.'
+  - id: XI.2.3.i
+    text: 'Uczeń analizuje wpływ czynników zewnętrznych na funkcjonowanie układu oddechowego (tlenek węgla, pyłowe zanieczyszczenie powietrza, dym tytoniowy, smog).'
+  - id: XI.2.3.j
+    text: 'Uczeń przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej, spirometria, bronchoskopia).'
+  - id: XI.2.3.k
+    text: 'Uczeń przedstawia rolę krwi w transporcie gazów oddechowych.'
+  - id: XI.2.3.l
+    text: 'Uczeń określa znaczenie krzepnięcia krwi dla zachowania homeostazy organizmu.'
+  - id: XI.2.3.m
+    text: 'Uczeń przedstawia rodzaje układów krążenia u zwierząt (otwarte, zamknięte) oraz wykazuje związek między budową układu krążenia a jego funkcją u poznanych grup zwierząt.'
+  - id: XI.2.3.n
+    text: 'Uczeń wykazuje związek między budową a funkcją naczyń krwionośnych.'
+  - id: XI.2.3.o
+    text: 'Uczeń porównuje, określając tendencje ewolucyjne, budowę serc gromad kręgowców.'
+  - id: XI.2.3.p
+    text: 'Uczeń przedstawia budowę serca człowieka oraz krążenie krwi w obiegu płucnym i ustrojowym.'
+  - id: XI.2.3.q
+    text: 'Uczeń przedstawia automatyzm pracy serca.'
+  - id: XI.2.3.r
+    text: 'Uczeń wykazuje związek między stylem życia i chorobami układu krążenia (miażdżyca, zawał mięśnia sercowego, choroba wieńcowa serca, nadciśnienie tętnicze, udar, żylaki); przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu krążenia (EKG, pomiar ciśnienia tętniczego, badania krwi).'
+  - id: XI.2.3.s
+    text: 'Uczeń przedstawia funkcje elementów układu limfatycznego i przedstawia rolę limfy.'
+  # XI.2.4) Wydalanie i osmoregulacja
+  - id: XI.2.4.a
+    text: 'Uczeń wykazuje konieczność regulacji osmotycznej u zwierząt żyjących w różnych środowiskach.'
+  - id: XI.2.4.b
+    text: 'Uczeń przedstawia istotę procesu wydalania oraz wymienia substancje, które są wydalane z organizmu.'
+  - id: XI.2.4.c
+    text: 'Uczeń wykazuje związek między środowiskiem życia zwierząt i rodzajem wydalanego azotowego produktu przemiany materii.'
+  - id: XI.2.4.d
+    text: 'Uczeń przedstawia układy wydalnicze zwierząt.'
+  - id: XI.2.4.e
+    text: 'Uczeń przedstawia związek między budową a funkcją narządów układu moczowego człowieka.'
+  - id: XI.2.4.f
+    text: 'Uczeń przedstawia proces tworzenia moczu u człowieka oraz wyjaśnia znaczenie regulacji hormonalnej w tym procesie.'
+  - id: XI.2.4.g
+    text: 'Uczeń analizuje znaczenie badań diagnostycznych w profilaktyce chorób układu moczowego (badanie ogólne moczu).'
+  - id: XI.2.4.h
+    text: 'Uczeń przedstawia dializę jako metodę postępowania medycznego przy niewydolności nerek.'
+  # XI.2.5) Regulacja hormonalna
+  - id: XI.2.5.a
+    text: 'Uczeń wyjaśnia, w jaki sposób hormony steroidowe i niesteroidowe (pochodne aminokwasów i peptydowe) regulują czynności komórek docelowych.'
+  - id: XI.2.5.b
+    text: 'Uczeń podaje lokalizacje gruczołów dokrewnych człowieka i wymienia nazwy hormonów przez nie produkowanych.'
+  - id: XI.2.5.c
+    text: 'Uczeń wyjaśnia, w jaki sposób koordynowana jest aktywność układów hormonalnego i nerwowego (nadrzędna rola podwzgórza i przysadki).'
+  - id: XI.2.5.d
+    text: 'Uczeń wyjaśnia mechanizm sprzężenia zwrotnego ujemnego na osi podwzgórze – przysadka – gruczoł (hormony tarczycy, kory nadnerczy i gonad).'
+  - id: XI.2.5.e
+    text: 'Uczeń przedstawia antagonistyczne działanie hormonów na przykładzie regulacji poziomu glukozy i wapnia we krwi.'
+  - id: XI.2.5.f
+    text: 'Uczeń wyjaśnia rolę hormonów w reakcji na stres u człowieka.'
+  - id: XI.2.5.g
+    text: 'Uczeń przedstawia rolę hormonów w regulacji wzrostu i tempa metabolizmu.'
+  - id: XI.2.5.h
+    text: 'Uczeń przedstawia rolę hormonów tkankowych na przykładzie gastryny, erytropoetyny i histaminy.'
+  - id: XI.2.5.i
+    text: 'Uczeń określa skutki niedoczynności i nadczynności tarczycy.'
+  # XI.2.6) Regulacja nerwowa
+  - id: XI.2.6.a
+    text: 'Uczeń wyjaśnia istotę powstawania i przewodzenia impulsu nerwowego; wykazuje związek między budową neuronu a przewodzeniem impulsu nerwowego.'
+  - id: XI.2.6.b
+    text: 'Uczeń przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych; podaje przykłady tych neuroprzekaźników.'
+  - id: XI.2.6.c
+    text: 'Uczeń przedstawia drogę impulsu nerwowego w łuku odruchowym.'
+  - id: XI.2.6.d
+    text: 'Uczeń porównuje rodzaje odruchów i przedstawia rolę odruchów warunkowych w procesie uczenia się.'
+  - id: XI.2.6.e
+    text: 'Uczeń przedstawia budowę i funkcje mózgu, rdzenia kręgowego i nerwów człowieka.'
+  - id: XI.2.6.f
+    text: 'Uczeń przedstawia rolę autonomicznego układu nerwowego w utrzymaniu homeostazy oraz podaje lokalizacje ośrodków tego układu.'
+  - id: XI.2.6.g
+    text: 'Uczeń wyróżnia rodzaje receptorów u zwierząt ze względu na rodzaj odbieranego bodźca.'
+  - id: XI.2.6.h
+    text: 'Uczeń wykazuje związek między lokalizacją receptorów w organizmie człowieka a pełnioną funkcją.'
+  - id: XI.2.6.i
+    text: 'Uczeń przedstawia budowę oraz działanie oka i ucha człowieka; omawia podstawowe zasady higieny wzroku i słuchu.'
+  - id: XI.2.6.j
+    text: 'Uczeń przedstawia budowę i rolę zmysłu smaku i węchu.'
+  - id: XI.2.6.k
+    text: 'Uczeń wykazuje biologiczne znaczenie snu.'
+  - id: XI.2.6.l
+    text: 'Uczeń wyjaśnia wpływ substancji psychoaktywnych, w tym dopalaczy, na funkcjonowanie organizmu.'
+  - id: XI.2.6.m
+    text: 'Uczeń przedstawia wybrane choroby układu nerwowego (depresja, choroba Alzheimera, choroba Parkinsona) oraz znaczenie ich wczesnej diagnostyki dla ograniczenia społecznych skutków tych chorób.'
+  # XI.2.7) Poruszanie się
+  - id: XI.2.7.a
+    text: 'Uczeń przedstawia związek między środowiskiem życia a sposobem poruszania się.'
+  - id: XI.2.7.b
+    text: 'Uczeń rozróżnia rodzaje ruchu zwierząt (rzęskowy, mięśniowy).'
+  - id: XI.2.7.c
+    text: 'Uczeń analizuje współdziałanie mięśni z różnymi typami szkieletu (hydrauliczny, zewnętrzny, wewnętrzny).'
+  - id: XI.2.7.d
+    text: 'Uczeń analizuje budowę szkieletu wewnętrznego (na schemacie, modelu, fotografii) jako wyraz adaptacji do środowiska i trybu życia.'
+  - id: XI.2.7.e
+    text: 'Uczeń opisuje współdziałanie mięśni, ścięgien, stawów i kości w ruchu człowieka.'
+  - id: XI.2.7.f
+    text: 'Uczeń przedstawia budowę mięśnia szkieletowego (filamenty aktynowe i miozynowe, miofibrylla, włókno mięśniowe, brzusiec mięśnia).'
+  - id: XI.2.7.g
+    text: 'Uczeń wyjaśnia, na podstawie schematu, molekularny mechanizm skurczu mięśnia.'
+  - id: XI.2.7.h
+    text: 'Uczeń przedstawia sposoby pozyskiwania ATP niezbędnego do skurczu mięśnia.'
+  - id: XI.2.7.i
+    text: 'Uczeń przedstawia antagonizm i współdziałanie mięśni w wykonywaniu ruchów.'
+  - id: XI.2.7.j
+    text: 'Uczeń rozpoznaje (na modelu, schemacie, rysunku) rodzaje połączeń kości i określa ich funkcje.'
+  - id: XI.2.7.k
+    text: 'Uczeń rozpoznaje (na modelu, schemacie, rysunku) kości szkieletu osiowego, obręczy i kończyn człowieka.'
+  - id: XI.2.7.l
+    text: 'Uczeń wyjaśnia wpływ odżywiania się (w tym suplementacji) i aktywności fizycznej na rozwój oraz stan kości i mięśni człowieka.'
+  - id: XI.2.7.m
+    text: 'Uczeń przedstawia wpływ substancji stosowanych w dopingu na organizm człowieka.'
+  # XI.2.8) Pokrycie ciała i termoregulacja
+  - id: XI.2.8.a
+    text: 'Uczeń przedstawia różne rodzaje pokrycia ciała zwierząt i podaje ich funkcje.'
+  - id: XI.2.8.b
+    text: 'Uczeń wykazuje związek między budową a funkcją skóry kręgowców.'
+  - id: XI.2.8.c
+    text: 'Uczeń przedstawia przykłady sposobów regulacji temperatury ciała u zwierząt endotermicznych oraz ektotermicznych.'
+  - id: XI.2.8.d
+    text: 'Uczeń przedstawia rolę skóry w syntezie prowitaminy D; wykazuje związek nadmiernej ekspozycji na promieniowanie UV z procesem starzenia się skóry oraz zwiększonym ryzykiem wystąpienia chorób i zmian skórnych.'
+  # XI.2.9) Rozmnażanie i rozwój
+  - id: XI.2.9.a
+    text: 'Uczeń porównuje bezpłciowe i płciowe rozmnażanie zwierząt w aspekcie zmienności genetycznej.'
+  - id: XI.2.9.b
+    text: 'Uczeń przedstawia na przykładzie wybranych grup zwierząt sposoby rozmnażania bezpłciowego.'
+  - id: XI.2.9.c
+    text: 'Uczeń przedstawia istotę rozmnażania płciowego.'
+  - id: XI.2.9.d
+    text: 'Uczeń rozróżnia zapłodnienie zewnętrzne i wewnętrzne oraz podaje przykłady grup zwierząt, u których występuje.'
+  - id: XI.2.9.e
+    text: 'Uczeń wykazuje związek budowy jaja ze środowiskiem życia.'
+  - id: XI.2.9.f
+    text: 'Uczeń analizuje na podstawie schematu cykle rozwojowe zwierząt pasożytniczych; rozróżnia żywicieli pośrednich i ostatecznych.'
+  - id: XI.2.9.g
+    text: 'Uczeń rozróżnia rozwój prosty i złożony oraz podaje przykłady zwierząt, u których występuje.'
+  - id: XI.2.9.h
+    text: 'Uczeń porównuje przeobrażenie zupełne i niezupełne u owadów, uwzględniając rolę poczwarki w cyklu rozwojowym.'
+  - id: XI.2.9.i
+    text: 'Uczeń przedstawia rolę błon płodowych w rozwoju zarodkowym owodniowców.'
+  - id: XI.2.9.j
+    text: 'Uczeń przedstawia budowę i funkcje narządów układu rozrodczego męskiego i żeńskiego człowieka.'
+  - id: XI.2.9.k
+    text: 'Uczeń analizuje na podstawie schematu proces gametogenezy u człowieka i wskazuje podobieństwa oraz różnice w przebiegu powstawania gamet męskich i żeńskich.'
+  - id: XI.2.9.l
+    text: 'Uczeń analizuje na podstawie schematu przebieg cyklu menstruacyjnego, z uwzględnieniem działania hormonów przysadkowych i jajnikowych w jego regulacji.'
+  - id: XI.2.9.m
+    text: 'Uczeń przedstawia rolę syntetycznych hormonów (progesteronu i estrogenów) w regulacji cyklu menstruacyjnego.'
+  - id: XI.2.9.n
+    text: 'Uczeń przedstawia przebieg ciąży, z uwzględnieniem funkcji łożyska; analizuje wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży; wyjaśnia istotę i znaczenie badań prenatalnych.'
+  - id: XI.2.9.o
+    text: 'Uczeń przedstawia etapy ontogenezy człowieka, uwzględniając skutki wydłużającego się okresu starości.'
+
+  # XII. Wirusy
+  - id: XII.1
+    text: 'Uczeń przedstawia budowę wirusów jako bezkomórkowych form infekcyjnych.'
+  - id: XII.2
+    text: 'Uczeń przedstawia różnorodność morfologiczną i genetyczną wirusów.'
+  - id: XII.3
+    text: 'Uczeń wykazuje związek budowy wirusów ze sposobem infekowania komórek.'
+  - id: XII.4
+    text: 'Uczeń porównuje cykle infekcyjne wirusów (lityczny i lizogeniczny).'
+  - id: XII.5
+    text: 'Uczeń wyjaśnia mechanizm odwrotnej transkrypcji i jego znaczenie w namnażaniu retrowirusów.'
+  - id: XII.6
+    text: 'Uczeń przedstawia drogi rozprzestrzeniania się i zasady profilaktyki chorób człowieka wywoływanych przez wirusy (wścieklizna, AIDS, schorzenia wywołane zakażeniem HPV, grypa, odra, ospa, różyczka, świnka, WZW typu A, B i C).'
+  - id: XII.7
+    text: 'Uczeń przedstawia znaczenie wirusów w przyrodzie i dla człowieka.'
+
+  # XIII. Ekspresja informacji genetycznej
+  - id: XIII.1
+    text: 'Uczeń porównuje strukturę genu organizmu prokariotycznego i eukariotycznego.'
+  - id: XIII.2
+    text: 'Uczeń opisuje proces transkrypcji, z uwzględnieniem roli polimerazy RNA.'
+  - id: XIII.3
+    text: 'Uczeń opisuje proces obróbki potranskrypcyjnej u organizmów eukariotycznych.'
+  - id: XIII.4
+    text: 'Uczeń przedstawia cechy kodu genetycznego.'
+  - id: XIII.5
+    text: 'Uczeń opisuje proces translacji i przedstawia znaczenie modyfikacji potranslacyjnej białek.'
+  - id: XIII.6
+    text: 'Uczeń porównuje przebieg ekspresji informacji genetycznej w komórce prokariotycznej i eukariotycznej.'
+  - id: XIII.7
+    text: 'Uczeń przedstawia istotę regulacji ekspresji genów u organizmów eukariotycznych.'
+
+  # XIV. Genetyka klasyczna
+  # XIV.1. Dziedziczenie cech
+  - id: XIV.1.1
+    text: 'Uczeń zapisuje i analizuje krzyżówki (w tym krzyżówki testowe) oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów oraz stosunek fenotypowy w pokoleniach potomnych, w tym cech warunkowanych przez allele wielokrotne.'
+  - id: XIV.1.2
+    text: 'Uczeń przedstawia dziedziczenie jednogenowe, dwugenowe i wielogenowe (dominacja pełna, dominacja niepełna, kodominacja, współdziałanie dwóch lub większej liczby genów).'
+  - id: XIV.1.3
+    text: 'Uczeń przedstawia główne założenia chromosomowej teorii dziedziczności Morgana.'
+  - id: XIV.1.4
+    text: 'Uczeń analizuje dziedziczenie cech sprzężonych; oblicza odległość między genami; na podstawie odległości między genami określa kolejność ich ułożenia na chromosomie.'
+  - id: XIV.1.5
+    text: 'Uczeń wyjaśnia istotę dziedziczenia pozajądrowego.'
+  - id: XIV.1.6
+    text: 'Uczeń przedstawia determinację oraz dziedziczenie płci.'
+  - id: XIV.1.7
+    text: 'Uczeń przedstawia dziedziczenie cech sprzężonych z płcią.'
+  - id: XIV.1.8
+    text: 'Uczeń analizuje rodowody i na ich podstawie ustala sposób dziedziczenia danej cechy.'
+  # XIV.2. Zmienność organizmów
+  - id: XIV.2.1
+    text: 'Uczeń opisuje zmienność jako różnorodność fenotypową osobników w populacji.'
+  - id: XIV.2.2
+    text: 'Uczeń przedstawia typy zmienności genetycznej (rekombinacyjna i mutacyjna).'
+  - id: XIV.2.3
+    text: 'Uczeń rozróżnia ciągłą i nieciągłą zmienność cechy; wyjaśnia genetyczne podłoże tych zmienności.'
+  - id: XIV.2.4
+    text: 'Uczeń przedstawia źródła zmienności rekombinacyjnej.'
+  - id: XIV.2.5
+    text: 'Uczeń przedstawia rodzaje mutacji genowych oraz określa ich skutki.'
+  - id: XIV.2.6
+    text: 'Uczeń przedstawia rodzaje aberracji chromosomowych (strukturalnych i liczbowych) oraz określa ich skutki.'
+  - id: XIV.2.7
+    text: 'Uczeń określa na podstawie analizy rodowodu lub kariotypu podłoże genetyczne chorób człowieka (mukowiscydoza, fenyloketonuria, pląsawica Huntingtona, hemofilia, daltonizm, zespół Klinefeltera, zespół Turnera, zespół Downa).'
+  - id: XIV.2.8
+    text: 'Uczeń wykazuje związek między narażeniem organizmu na działanie czynników mutagennych (fizycznych, chemicznych, biologicznych) a zwiększonym ryzykiem wystąpienia chorób.'
+  - id: XIV.2.9
+    text: 'Uczeń przedstawia transformację nowotworową komórek jako następstwo mutacji w obrębie genów kodujących białka regulujące cykl komórkowy oraz odpowiedzialnych za naprawę DNA.'
+
+  # XV. Biotechnologia. Podstawy inżynierii genetycznej
+  - id: XV.1
+    text: 'Uczeń rozróżnia biotechnologię tradycyjną i molekularną.'
+  - id: XV.2
+    text: 'Uczeń przedstawia współczesne zastosowania metod biotechnologii tradycyjnej w przemyśle farmaceutycznym, spożywczym, rolnictwie, biodegradacji i oczyszczaniu ścieków.'
+  - id: XV.3
+    text: 'Uczeń przedstawia narzędzia wykorzystywane w biotechnologii molekularnej (enzymy: polimerazy, ligazy i enzymy restrykcyjne) i określa ich zastosowania.'
+  - id: XV.4
+    text: 'Uczeń przedstawia istotę technik stosowanych w inżynierii genetycznej (hybrydyzacja DNA, analiza restrykcyjna i elektroforeza DNA, metoda PCR, sekwencjonowanie DNA metodą Sangera).'
+  - id: XV.5
+    text: 'Uczeń przedstawia zastosowania wybranych technik inżynierii genetycznej w medycynie sądowej, kryminalistyce, diagnostyce chorób.'
+  - id: XV.6
+    text: 'Uczeń wyjaśnia, czym jest organizm transgeniczny i GMO; przedstawia sposoby otrzymywania organizmów transgenicznych.'
+  - id: XV.7
+    text: 'Uczeń przedstawia potencjalne korzyści i zagrożenia wynikające z zastosowania organizmów modyfikowanych genetycznie w rolnictwie, przemyśle, medycynie i badaniach naukowych; podaje przykłady produktów otrzymanych z wykorzystaniem modyfikowanych genetycznie organizmów.'
+  - id: XV.8
+    text: 'Uczeń opisuje klonowanie organizmów metodą transferu jąder komórkowych i metodą rozdziału komórek zarodka na wczesnych etapach jego rozwoju oraz przedstawia zastosowania tych metod.'
+  - id: XV.9
+    text: 'Uczeń przedstawia sposoby otrzymywania i pozyskiwania komórek macierzystych oraz ich zastosowania w medycynie.'
+  - id: XV.10
+    text: 'Uczeń przedstawia sytuacje, w których zasadne jest korzystanie z poradnictwa genetycznego.'
+  - id: XV.11
+    text: 'Uczeń przedstawia ogólną zasadę działania terapii genowej.'
+  - id: XV.12
+    text: 'Uczeń przedstawia szanse i zagrożenia wynikające z zastosowań biotechnologii molekularnej.'
+  - id: XV.13
+    text: 'Uczeń dyskutuje o problemach społecznych i etycznych związanych z rozwojem inżynierii genetycznej oraz formułuje własne opinie w tym zakresie.'
+
+  # XVI. Ewolucja
+  - id: XVI.1
+    text: 'Uczeń przedstawia podstawowe źródła wiedzy o mechanizmach i przebiegu ewolucji.'
+  - id: XVI.2
+    text: 'Uczeń określa pokrewieństwo ewolucyjne gatunków na podstawie analizy drzewa filogenetycznego.'
+  - id: XVI.3
+    text: 'Uczeń przedstawia rodzaje zmienności i wykazuje znaczenie zmienności genetycznej w procesie ewolucji.'
+  - id: XVI.4
+    text: 'Uczeń wyjaśnia mechanizm działania doboru naturalnego i przedstawia jego rodzaje (stabilizujący, kierunkowy i różnicujący).'
+  - id: XVI.5
+    text: 'Uczeń wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne.'
+  - id: XVI.6
+    text: 'Uczeń określa warunki, w jakich zachodzi dryf genetyczny.'
+  - id: XVI.7
+    text: 'Uczeń przedstawia przyczyny zmian częstości alleli w populacji.'
+  - id: XVI.8
+    text: 'Uczeń przedstawia założenia prawa Hardy’ego – Weinberga.'
+  - id: XVI.9
+    text: 'Uczeń stosuje równanie Hardy’ego – Weinberga do obliczenia częstości alleli, genotypów i fenotypów w populacji.'
+  - id: XVI.10
+    text: 'Uczeń przedstawia gatunek jako izolowaną pulę genową.'
+  - id: XVI.11
+    text: 'Uczeń przedstawia mechanizm powstawania gatunków wskutek specjacji allopatrycznej i sympatrycznej.'
+  - id: XVI.12
+    text: 'Uczeń opisuje warunki, w jakich zachodzi radiacja adaptacyjna oraz ewolucja zbieżna.'
+  - id: XVI.13
+    text: 'Uczeń rozpoznaje, na podstawie opisu, schematu, rysunku, konwergencję i dywergencję.'
+  - id: XVI.14
+    text: 'Uczeń porządkuje chronologicznie formy kopalne człowiekowatych, wskazując na ich cechy charakterystyczne.'
+  - id: XVI.15
+    text: 'Uczeń określa pokrewieństwo człowieka z innymi zwierzętami na podstawie analizy drzewa rodowego.'
+  - id: XVI.16
+    text: 'Uczeń przedstawia podobieństwa między człowiekiem a innymi naczelnymi; przedstawia cechy odróżniające człowieka od małp człekokształtnych.'
+
+  # XVII. Ekologia
+  # XVII.1. Ekologia organizmów
+  - id: XVII.1.1
+    text: 'Uczeń rozróżnia czynniki biotyczne i abiotyczne oddziałujące na organizmy.'
+  - id: XVII.1.2
+    text: 'Uczeń przedstawia elementy niszy ekologicznej organizmu; rozróżnia niszę ekologiczną od siedliska.'
+  - id: XVII.1.3
+    text: 'Uczeń wyjaśnia, czym jest tolerancja ekologiczna.'
+  - id: XVII.1.4
+    text: 'Uczeń wykazuje znaczenie organizmów o wąskim zakresie tolerancji ekologicznej w bioindykacji.'
+  - id: XVII.1.5
+    text: 'Uczeń określa środowisko życia organizmu na podstawie jego tolerancji ekologicznej na określony czynnik.'
+  - id: XVII.1.6
+    text: 'Uczeń przedstawia adaptacje form ekologicznych roślin do życia w różnych siedliskach.'
+  # XVII.2. Ekologia populacji
+  - id: XVII.2.1
+    text: 'Uczeń przedstawia istotę teorii metapopulacji oraz określa znaczenie migracji w przepływie genów dla przetrwania gatunku w środowisku.'
+  - id: XVII.2.2
+    text: 'Uczeń charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna, wiekowa i płciowa); dokonuje obserwacji cech populacji wybranego gatunku.'
+  # XVII.3. Ekologia ekosystemu. Ochrona i gospodarka ekosystemami
+  - id: XVII.3.1
+    text: 'Uczeń wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm obligatoryjny i fakultatywny, komensalizm) w ekosystemie i podaje ich przykłady.'
+  - id: XVII.3.2
+    text: 'Uczeń przedstawia skutki konkurencji wewnątrzgatunkowej i międzygatunkowej.'
+  - id: XVII.3.3
+    text: 'Uczeń wyjaśnia zmiany liczebności populacji w układzie zjadający i zjadany.'
+  - id: XVII.3.4
+    text: 'Uczeń przedstawia adaptacje drapieżników, pasożytów i roślinożerców do zdobywania pokarmu.'
+  - id: XVII.3.5
+    text: 'Uczeń przedstawia adaptacje obronne ofiar drapieżników, żywicieli pasożytów oraz zjadanych roślin.'
+  - id: XVII.3.6
+    text: 'Uczeń określa zależności pokarmowe w ekosystemie na podstawie analizy fragmentów sieci pokarmowych; przedstawia zależności pokarmowe w biocenozie w postaci łańcuchów pokarmowych.'
+  - id: XVII.3.7
+    text: 'Uczeń wyjaśnia przepływ energii i obieg materii w ekosystemie.'
+  - id: XVII.3.8
+    text: 'Uczeń opisuje obieg węgla i azotu w przyrodzie, wykazując rolę różnych grup organizmów w tych obiegach.'
+  - id: XVII.3.9
+    text: 'Uczeń przedstawia sukcesję jako proces przemiany ekosystemu w czasie.'
+
+  # XVIII. Różnorodność biologiczna, jej zagrożenia i ochrona
+  - id: XVIII.1
+    text: 'Uczeń przedstawia typy różnorodności biologicznej: genetyczną, gatunkową i ekosystemową.'
+  - id: XVIII.2
+    text: 'Uczeń wymienia główne czynniki geograficzne kształtujące różnorodność gatunkową i ekosystemową Ziemi (klimat, ukształtowanie powierzchni); podaje przykłady miejsc charakteryzujących się szczególnym bogactwem gatunkowym; podaje przykłady endemitów jako gatunków unikatowych dla danego miejsca regionu; wykazuje związek między rozmieszczeniem biomów a warunkami klimatycznymi na kuli ziemskiej.'
+  - id: XVIII.3
+    text: 'Uczeń wykazuje wpływ działalności człowieka (intensyfikacji rolnictwa, urbanizacji, industrializacji, rozwoju komunikacji i turystyki) na różnorodność biologiczną.'
+  - id: XVIII.4
+    text: 'Uczeń wyjaśnia znaczenie restytucji i reintrodukcji gatunków dla zachowania różnorodności biologicznej; podaje przykłady restytuowanych gatunków.'
+  - id: XVIII.5
+    text: 'Uczeń uzasadnia konieczność stosowania różnych form ochrony przyrody, w tym Natura 2000.'
+  - id: XVIII.6
+    text: 'Uczeń uzasadnia konieczność współpracy międzynarodowej (CITES, Konwencja o Różnorodności Biologicznej, Agenda 21) dla ochrony różnorodności biologicznej.'
+  - id: XVIII.7
+    text: 'Uczeń przedstawia istotę zrównoważonego rozwoju.'

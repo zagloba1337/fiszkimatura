@@ -1,0 +1,286 @@
+# Biologia (rozszerzona), Zasady klasyfikacji: kladogramy, grupy mono-, para- i polifiletyczne, rangi taksonomiczne.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-klasyfikacja
+subject: biologia
+title: Klasyfikacja organizmów
+cke: V. Zasady klasyfikacji i sposoby identyfikacji organizmów
+order: 50
+items:
+  - id: bio-klas-001
+    type: card
+    cke: V.1
+    difficulty: 1
+    title: Jak czytać kladogram
+    body: |-
+      **Kladogram** przedstawia pokrewieństwo ewolucyjne grup organizmów. Każdy **węzeł** (rozgałęzienie) oznacza ich wspólnego przodka.
+
+      Dwie grupy są tym bliżej spokrewnione, im bliżej końców gałęzi leży ich **ostatni wspólny przodek**. Grupy wyrastające z tego samego węzła to **grupy siostrzane**.
+
+      Obrót gałęzi wokół węzła nie zmienia pokrewieństwa, więc nie decyduje o nim to, czy nazwy grup stoją na rysunku obok siebie.
+
+  - id: bio-klas-002
+    type: mcq
+    cke: V.1
+    info: bio-klas-001
+    difficulty: 2
+    question: Co na kladogramie świadczy o tym, że grupa A jest bliżej spokrewniona z grupą B niż z grupą C?
+    options:
+      - A i B mają wspólnego przodka, który nie jest przodkiem C
+      - Nazwy A i B są zapisane na rysunku obok siebie
+      - Gałąź prowadząca do C jest dłuższa niż gałęzie A i B
+      - A i B są do siebie bardziej podobne z wyglądu niż do C
+    answer: 0
+    explanation: O pokrewieństwie decyduje to, jak niedawno żył ostatni wspólny przodek. Kolejność nazw można zmienić obrotem gałęzi, a podobieństwo wyglądu może wynikać z cech analogicznych.
+
+  - id: bio-klas-003
+    type: tf
+    cke: V.1
+    info: bio-klas-001
+    difficulty: 2
+    statement: Obrócenie gałęzi kladogramu wokół węzła zmienia przedstawione na nim pokrewieństwo grup.
+    answer: false
+    explanation: Obrót wokół węzła zmienia tylko kolejność nazw na rysunku. Wspólni przodkowie (węzły) pozostają ci sami, więc pokrewieństwo się nie zmienia.
+
+  - id: bio-klas-004
+    type: flashcard
+    cke: V.1
+    info: bio-klas-001
+    difficulty: 1
+    front: Grupy siostrzane (na kladogramie)
+    back: Dwie grupy wyrastające z tego samego węzła, czyli mające wspólnego przodka, którego nie dzielą z żadną inną grupą na drzewie; są ze sobą najbliżej spokrewnione.
+
+  - id: bio-klas-005
+    type: card
+    cke: V.1
+    difficulty: 2
+    title: Na jakich cechach opiera się pokrewieństwo
+    body: |-
+      O pokrewieństwie świadczą **cechy homologiczne**, czyli odziedziczone po wspólnym przodku. Grupę wyróżniają zwłaszcza nowe cechy, które ma ona cała i tylko ona (np. włosy u ssaków).
+
+      **Cechy analogiczne** są podobne budową lub funkcją, ale powstały niezależnie, np. skrzydła ptaka i owada. Wynikają z przystosowania do podobnych warunków (konwergencji) i **nie** świadczą o pokrewieństwie.
+
+      Dziś pokrewieństwo ustala się głównie na podstawie porównania sekwencji DNA i białek.
+
+  - id: bio-klas-006
+    type: tf
+    cke: V.1
+    info: bio-klas-005
+    difficulty: 1
+    statement: Podobieństwo skrzydeł ptaka i owada świadczy o bliskim pokrewieństwie tych zwierząt.
+    answer: false
+    explanation: Skrzydła ptaka i owada to cechy analogiczne, powstałe niezależnie w wyniku konwergencji. Nie świadczą o pokrewieństwie.
+
+  - id: bio-klas-007
+    type: mcq
+    cke: V.1
+    info: bio-klas-005
+    difficulty: 2
+    question: Które cechy są podstawą wnioskowania o pokrewieństwie ewolucyjnym?
+    options:
+      - Cechy homologiczne, odziedziczone po wspólnym przodku
+      - Cechy analogiczne, powstałe w wyniku konwergencji
+      - Cechy wynikające z życia w podobnym środowisku
+      - Cechy nabyte przez osobnika w ciągu życia
+    answer: 0
+    explanation: Tylko cechy odziedziczone po wspólnym przodku wskazują na pokrewieństwo. Cechy analogiczne i przystosowania do podobnego środowiska mogą się pojawić niezależnie u odległych grup.
+
+  - id: bio-klas-008
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Grupy mono-, para- i polifiletyczne
+    body: |-
+      - **monofiletyczna** (klad): wspólny przodek i **wszyscy** jego potomkowie,
+      - **parafiletyczna**: wspólny przodek i tylko **część** jego potomków (pominięto jakąś linię wywodzącą się od tego przodka),
+      - **polifiletyczna**: organizmy z różnych linii ewolucyjnych, połączone na podstawie podobnych cech, bez ich ostatniego wspólnego przodka.
+
+      Na drzewie grupa monofiletyczna to cała gałąź „odcięta” jednym cięciem poniżej węzła.
+
+  - id: bio-klas-009
+    type: pairs
+    cke: V.2
+    info: bio-klas-008
+    difficulty: 2
+    prompt: Dopasuj typ grupy do jej opisu.
+    pairs:
+      - ['Grupa monofiletyczna', 'Wspólny przodek i wszyscy jego potomkowie']
+      - ['Grupa parafiletyczna', 'Wspólny przodek i tylko część jego potomków']
+      - ['Grupa polifiletyczna', 'Organizmy z różnych linii bez ich wspólnego przodka']
+
+  - id: bio-klas-010
+    type: cloze
+    cke: V.2
+    info: bio-klas-008
+    difficulty: 2
+    text: 'Grupa obejmująca wspólnego przodka i wszystkich jego potomków to grupa [[monofiletyczna]], nazywana też [[kladem]].'
+
+  - id: bio-klas-011
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Przykłady grup mono-, para- i polifiletycznych
+    body: |-
+      - **monofiletyczne**: ssaki, ptaki, rośliny okrytonasienne,
+      - **parafiletyczne**: gady w ujęciu tradycyjnym (ptaki wywodzą się od gadów, a nie są do nich zaliczane), bezkręgowce (pominięto kręgowce),
+      - **polifiletyczne**: glony (organizmy fotosyntetyzujące z różnych linii ewolucyjnych), zwierzęta stałocieplne (ptaki i ssaki; stałocieplność powstała u nich niezależnie).
+
+  - id: bio-klas-012
+    type: mcq
+    cke: V.2
+    info: bio-klas-011
+    difficulty: 2
+    question: Dlaczego gady w ujęciu tradycyjnym (bez ptaków) są grupą parafiletyczną?
+    options:
+      - Obejmują wspólnego przodka, ale nie wszystkich jego potomków, bo pomijają ptaki
+      - Obejmują organizmy z różnych linii, połączone tylko na podstawie podobnych cech
+      - Obejmują wspólnego przodka i wszystkich jego potomków
+      - Nie obejmują wspólnego przodka, bo ptaki są starsze od gadów
+    answer: 0
+    explanation: Ptaki wywodzą się od gadów, więc grupa „gady” bez ptaków pomija część potomków wspólnego przodka. To definicja grupy parafiletycznej.
+
+  - id: bio-klas-013
+    type: tf
+    cke: V.2
+    info: bio-klas-011
+    difficulty: 3
+    statement: Zwierzęta stałocieplne, czyli ptaki i ssaki, tworzą grupę polifiletyczną.
+    answer: true
+    explanation: Stałocieplność powstała niezależnie u ptaków i u ssaków, a ich ostatni wspólny przodek nie był stałocieplny. Grupa wyróżniona tą cechą jest polifiletyczna.
+
+  - id: bio-klas-014
+    type: pairs
+    cke: V.2
+    info: bio-klas-011
+    difficulty: 2
+    prompt: Dopasuj grupę organizmów do typu grupy.
+    pairs:
+      - ['Ssaki', 'Monofiletyczna']
+      - ['Bezkręgowce', 'Parafiletyczna']
+      - ['Glony', 'Polifiletyczna']
+
+  - id: bio-klas-015
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Klasyfikacja oparta na filogenezie
+    body: |-
+      Współczesna systematyka jest **filogenetyczna**: grupuje organizmy według pokrewieństwa ewolucyjnego, a nie samego podobieństwa wyglądu.
+
+      Według zasad kladystyki taksonami powinny być tylko grupy **monofiletyczne**. Grupy polifiletyczne (np. „glony”) uznaje się za sztuczne i nie traktuje jako taksonów. Niektóre tradycyjne nazwy grup parafiletycznych (np. „bezkręgowce”) nadal się stosuje, ale nie odzwierciedlają one pełnego pokrewieństwa.
+
+      Gdy nowe dane (np. sekwencje DNA) zmieniają obraz pokrewieństwa, zmienia się też klasyfikacja.
+
+  - id: bio-klas-016
+    type: tf
+    cke: V.2
+    info: bio-klas-015
+    difficulty: 2
+    statement: We współczesnej systematyce glony są uznawane za takson, bo wszystkie przeprowadzają fotosyntezę.
+    answer: false
+    explanation: Glony to grupa polifiletyczna, czyli sztuczna, a taksonami powinny być grupy monofiletyczne. Wspólna cecha (fotosynteza) nie wystarcza, gdy organizmy pochodzą z różnych linii.
+
+  - id: bio-klas-017
+    type: mcq
+    cke: V.2
+    info: bio-klas-015
+    difficulty: 2
+    question: Którą grupę organizmów można uznać za takson według zasad kladystyki?
+    options:
+      - Grupę monofiletyczną
+      - Grupę parafiletyczną
+      - Grupę polifiletyczną
+      - Każdą grupę organizmów podobnych z wyglądu
+    answer: 0
+    explanation: Według kladystyki takson powinien obejmować wspólnego przodka i wszystkich jego potomków. Podobieństwo wyglądu może wynikać z konwergencji.
+
+  - id: bio-klas-018
+    type: card
+    cke: V.3
+    difficulty: 1
+    title: Hierarchia rang taksonomicznych
+    body: |-
+      Od najwyższej do najniższej:
+      - u zwierząt: domena, królestwo, **typ**, **gromada**, rząd, rodzina, rodzaj, gatunek,
+      - u roślin: domena, królestwo, **gromada**, **klasa**, rząd, rodzina, rodzaj, gatunek.
+
+      Zwierzęcej gromadzie odpowiada więc roślinna klasa, a zwierzęcemu typowi roślinna gromada. Każda ranga wyższa obejmuje jedną lub więcej jednostek rangi niższej.
+
+  - id: bio-klas-019
+    type: order
+    cke: V.3
+    info: bio-klas-018
+    difficulty: 1
+    prompt: Uporządkuj rangi taksonomiczne zwierząt od najwyższej do najniższej.
+    items:
+      - Królestwo
+      - Typ
+      - Gromada
+      - Rząd
+      - Rodzina
+      - Rodzaj
+      - Gatunek
+
+  - id: bio-klas-020
+    type: mcq
+    cke: V.3
+    info: bio-klas-018
+    difficulty: 2
+    question: Dwa gatunki zwierząt należą do tego samego rzędu. Co wiadomo o nich na pewno?
+    options:
+      - Należą do tej samej gromady
+      - Należą do tej samej rodziny
+      - Należą do tego samego rodzaju
+      - Należą do różnych typów
+    answer: 0
+    explanation: Rząd mieści się w gromadzie, więc gatunki z jednego rzędu należą też do jednej gromady i jednego typu. Mogą natomiast należeć do różnych rodzin i rodzajów.
+
+  - id: bio-klas-021
+    type: tf
+    cke: V.3
+    info: bio-klas-018
+    difficulty: 2
+    statement: W systematyce roślin ranga gromady jest wyższa niż ranga klasy.
+    answer: true
+    explanation: U roślin kolejność to gromada, klasa, rząd. Roślinna gromada odpowiada zwierzęcemu typowi, a klasa zwierzęcej gromadzie.
+
+  - id: bio-klas-022
+    type: card
+    cke: V.3
+    difficulty: 1
+    title: Takson, ranga i nazwa gatunku
+    body: |-
+      **Ranga** to poziom w hierarchii (np. rodzina), a **takson** to konkretna grupa organizmów na tym poziomie (np. psowate).
+
+      Nazwa naukowa gatunku jest **dwuczłonowa** (binominalna, od Linneusza): nazwa rodzaju pisana wielką literą i epitet gatunkowy małą literą, kursywą, np. *Quercus robur* (dąb szypułkowy). Gatunki o tym samym pierwszym członie nazwy należą do jednego rodzaju.
+
+  - id: bio-klas-023
+    type: mcq
+    cke: V.3
+    info: bio-klas-022
+    difficulty: 1
+    question: Co oznacza pierwszy człon naukowej nazwy gatunku, np. *Quercus* w nazwie *Quercus robur*?
+    options:
+      - Nazwę rodzaju
+      - Nazwę rodziny
+      - Epitet gatunkowy
+      - Nazwę rzędu
+    answer: 0
+    explanation: Nazwa gatunku składa się z nazwy rodzaju (wielką literą) i epitetu gatunkowego (małą literą).
+
+  - id: bio-klas-024
+    type: tf
+    cke: V.3
+    info: bio-klas-022
+    difficulty: 2
+    statement: Gatunki *Quercus robur* i *Quercus petraea* należą do tego samego rodzaju, a więc także do tej samej rodziny.
+    answer: true
+    explanation: Ten sam pierwszy człon nazwy oznacza ten sam rodzaj, a rodzaj mieści się w jednej rodzinie.
+
+  - id: bio-klas-025
+    type: flashcard
+    cke: V.3
+    info: bio-klas-022
+    difficulty: 1
+    front: Czym różni się takson od rangi taksonomicznej?
+    back: Ranga to poziom w hierarchii klasyfikacji (np. rodzina), a takson to konkretna grupa organizmów o tej randze (np. psowate).

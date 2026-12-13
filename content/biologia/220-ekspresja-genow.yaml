@@ -1,0 +1,761 @@
+# Biologia (rozszerzona), Ekspresja informacji genetycznej: struktura genu u prokariotów i eukariotów,
+# transkrypcja i polimeraza RNA, obróbka potranskrypcyjna, kod genetyczny, translacja, modyfikacje potranslacyjne,
+# porównanie ekspresji u prokariotów i eukariotów, regulacja ekspresji genów u eukariotów.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-ekspresja
+subject: biologia
+title: Ekspresja informacji genetycznej
+cke: XIII. Ekspresja informacji genetycznej
+order: 220
+items:
+  - id: bio-ekspr-001
+    type: card
+    cke: XIII.1
+    difficulty: 1
+    title: Gen i jego budowa
+    body: |-
+      **Gen** to odcinek DNA zawierający informację o budowie polipeptydu albo funkcjonalnej cząsteczki RNA, np. tRNA lub rRNA (takie RNA nie ulega translacji). W genie wyróżnia się:
+      - **promotor**: sekwencję, do której przyłącza się polimeraza RNA; wyznacza początek transkrypcji i nić, która będzie przepisywana,
+      - **odcinek transkrybowany**, zawierający informację o produkcie,
+      - sekwencję sygnalizującą koniec transkrypcji (u bakterii **terminator**).
+
+      Odczytanie informacji z genu i wytworzenie jego produktu to **ekspresja genu**.
+
+  - id: bio-ekspr-002
+    type: mcq
+    cke: XIII.1
+    info: bio-ekspr-001
+    difficulty: 1
+    question: Do którego odcinka genu przyłącza się polimeraza RNA na początku transkrypcji?
+    options:
+      - Do terminatora
+      - Do promotora
+      - Do pierwszego eksonu
+      - Do pierwszego intronu
+    answer: 1
+    explanation: Polimeraza RNA wiąże się z promotorem, który wyznacza początek transkrypcji. Terminator sygnalizuje jej koniec, a eksony i introny należą do odcinka transkrybowanego.
+
+  - id: bio-ekspr-003
+    type: tf
+    cke: XIII.1
+    info: bio-ekspr-001
+    difficulty: 2
+    statement: Produktem ekspresji każdego genu jest białko.
+    answer: false
+    explanation: Niektóre geny kodują funkcjonalne RNA, np. tRNA i rRNA, które nie ulega translacji.
+
+  - id: bio-ekspr-004
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Gen prokariotyczny i operon
+    body: |-
+      U prokariotów odcinek kodujący genu jest **ciągły**: nie ma intronów.
+
+      Geny o powiązanych funkcjach (np. kodujące enzymy jednego szlaku) często tworzą **operon**: kilka genów leżących obok siebie pod kontrolą jednego, wspólnego promotora. Są przepisywane razem na jedną cząsteczkę mRNA, która jest **policistronowa**: zawiera informację o kilku różnych białkach, odczytywanych z niej przez rybosomy osobno.
+
+  - id: bio-ekspr-005
+    type: mcq
+    cke: XIII.1
+    info: bio-ekspr-004
+    difficulty: 2
+    question: Co oznacza, że mRNA bakterii jest policistronowe?
+    options:
+      - Jest odczytywane jednocześnie przez wiele rybosomów
+      - Zawiera introny, wycinane po transkrypcji
+      - Zawiera informację o kilku różnych białkach
+      - Powstaje z kilku genów, z których każdy ma własny promotor
+    answer: 2
+    explanation: mRNA policistronowe powstaje z operonu, czyli kilku genów pod wspólnym promotorem, i koduje kilka białek. Odczytywanie mRNA przez wiele rybosomów naraz to polisom, a introny w genach bakterii nie występują.
+
+  - id: bio-ekspr-006
+    type: tf
+    cke: XIII.1
+    info: bio-ekspr-004
+    difficulty: 2
+    statement: W operonie każdy gen ma własny promotor.
+    answer: false
+    explanation: Geny operonu mają jeden wspólny promotor i są przepisywane razem na jedno mRNA policistronowe.
+
+  - id: bio-ekspr-007
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Gen eukariotyczny
+    body: |-
+      Większość genów eukariotycznych, w odróżnieniu od genów bakterii, jest **nieciągła (mozaikowa)**: odcinki kodujące, czyli **eksony**, są poprzedzielane niekodującymi **intronami**. Introny są przepisywane na pre-mRNA i wycinane podczas jego obróbki.
+
+      Każdy gen ma zwykle własny promotor (eukarioty nie mają operonów typowych dla bakterii), a mRNA jest **monocistronowe**: koduje jeden polipeptyd. Na transkrypcję wpływają też **sekwencje wzmacniające (enhancery)**, które zwiększają jej intensywność, choć mogą leżeć daleko od genu.
+
+  - id: bio-ekspr-008
+    type: tf
+    cke: XIII.1
+    info: bio-ekspr-007
+    difficulty: 2
+    statement: Introny są przepisywane na pre-mRNA, ale nie ma ich w dojrzałym mRNA.
+    answer: true
+    explanation: Transkrypcji ulega cały odcinek genu z intronami; introny są wycinane podczas obróbki pre-mRNA.
+
+  - id: bio-ekspr-009
+    type: mcq
+    cke: XIII.1
+    info: bio-ekspr-007
+    difficulty: 2
+    question: Która cecha jest typowa dla genu eukariotycznego, a nie dla genu bakterii?
+    options:
+      - Obecność promotora
+      - Obecność intronów między eksonami
+      - Zawieranie informacji o budowie białka
+      - Wspólny promotor kilku genów w operonie
+    answer: 1
+    explanation: Introny występują w większości genów eukariotycznych, a w genach bakterii nie. Promotor i informację o białku mają geny obu grup, a operony są typowe dla bakterii.
+
+  - id: bio-ekspr-010
+    type: cloze
+    cke: XIII.1
+    info: bio-ekspr-007
+    difficulty: 1
+    text: 'Odcinki genu eukariotycznego, których informacja trafia do dojrzałego mRNA, to [[eksony|egzony]], a rozdzielające je odcinki niekodujące to [[introny]].'
+
+  - id: bio-ekspr-011
+    type: tf
+    cke: XIII.7
+    info: bio-ekspr-007
+    difficulty: 2
+    statement: Sekwencje wzmacniające zwiększają transkrypcję genu, choć mogą leżeć daleko od niego.
+    answer: true
+    explanation: Enhancery to sekwencje regulatorowe DNA, które mogą działać nawet z dużej odległości od promotora regulowanego genu.
+
+  - id: bio-ekspr-012
+    type: card
+    cke: XIII.2
+    difficulty: 1
+    title: Transkrypcja
+    body: |-
+      **Transkrypcja** to synteza RNA na matrycy DNA. Przepisywana jest tylko jedna nić genu, **nić matrycowa (antysensowna)**. Polimeraza RNA dobiera rybonukleotydy komplementarne do matrycy (naprzeciw A w DNA wstawia U, naprzeciw T wstawia A, naprzeciw G wstawia C, naprzeciw C wstawia G) i łączy je wiązaniami fosfodiestrowymi.
+
+      RNA rośnie w kierunku 5' → 3', a matryca jest odczytywana od końca 3' do 5'. Polimeraza RNA sama rozplata DNA i nie potrzebuje startera. U eukariotów transkrypcja zachodzi w jądrze (a także w mitochondriach i plastydach), u prokariotów w cytoplazmie.
+
+  - id: bio-ekspr-013
+    type: mcq
+    cke: XIII.2
+    info: bio-ekspr-012
+    difficulty: 2
+    question: Fragment nici matrycowej DNA ma sekwencję 3'-TACGGA-5'. Jaka jest sekwencja przepisanego z niego RNA?
+    options:
+      - 5'-ATGCCT-3'
+      - 5'-UACGGA-3'
+      - 5'-AUGCCU-3'
+      - 5'-UCCGUA-3'
+    answer: 2
+    explanation: RNA jest komplementarne i antyrównoległe do matrycy, a zamiast tyminy ma uracyl. Naprzeciw 3'-TACGGA-5' powstaje 5'-AUGCCU-3'.
+
+  - id: bio-ekspr-014
+    type: tf
+    cke: XIII.2
+    info: bio-ekspr-012
+    difficulty: 1
+    statement: Polimeraza RNA, podobnie jak polimeraza DNA, potrzebuje startera, aby rozpocząć syntezę.
+    answer: false
+    explanation: Polimeraza RNA rozpoczyna syntezę RNA bez startera; sama też rozplata podwójną helisę DNA.
+
+  - id: bio-ekspr-015
+    type: tf
+    cke: XIII.2
+    info: bio-ekspr-012
+    difficulty: 1
+    statement: Podczas transkrypcji naprzeciw adeniny w nici matrycowej DNA polimeraza RNA wbudowuje nukleotyd z uracylem.
+    answer: true
+    explanation: RNA nie zawiera tyminy; komplementarny do adeniny jest w nim uracyl.
+
+  - id: bio-ekspr-016
+    type: card
+    cke: XIII.2
+    difficulty: 2
+    title: Nić matrycowa i nić kodująca
+    body: |-
+      Nić DNA komplementarna do matrycowej to **nić kodująca (sensowna)**. Ma taką samą sekwencję i orientację (5' → 3') jak powstałe na matrycy RNA, z tą różnicą, że zamiast uracylu zawiera tyminę. Dlatego sekwencję genu podaje się zwykle jako sekwencję nici kodującej.
+
+      W różnych genach tego samego chromosomu matrycą może być różna nić DNA; o tym, która nić zostanie przepisana, decyduje położenie i orientacja promotora.
+
+  - id: bio-ekspr-017
+    type: mcq
+    cke: XIII.2
+    info: bio-ekspr-016
+    difficulty: 2
+    question: Nić kodująca fragmentu genu ma sekwencję 5'-ATGGCA-3'. Jaka jest sekwencja mRNA powstałego z tego fragmentu?
+    options:
+      - 5'-UACCGU-3'
+      - 5'-AUGGCA-3'
+      - 3'-UACCGU-5'
+      - 5'-ATGGCA-3'
+    answer: 1
+    explanation: mRNA ma taką samą sekwencję i orientację jak nić kodująca, tylko zamiast tyminy zawiera uracyl.
+
+  - id: bio-ekspr-018
+    type: tf
+    cke: XIII.2
+    info: bio-ekspr-016
+    difficulty: 2
+    statement: W obrębie jednego chromosomu matrycą dla wszystkich genów jest zawsze ta sama nić DNA.
+    answer: false
+    explanation: Dla różnych genów matrycą może być różna nić; decyduje o tym położenie i orientacja promotora.
+
+  - id: bio-ekspr-019
+    type: cloze
+    cke: XIII.2
+    info: bio-ekspr-016
+    difficulty: 2
+    text: 'Nić DNA o takiej samej sekwencji jak mRNA (z tyminą zamiast uracylu) to nić [[kodująca|sensowna|kodujaca]].'
+
+  - id: bio-ekspr-020
+    type: card
+    cke: XIII.2
+    difficulty: 2
+    title: Etapy transkrypcji i polimerazy RNA
+    body: |-
+      - **inicjacja**: polimeraza RNA przyłącza się do promotora (u eukariotów z pomocą czynników transkrypcyjnych), rozplata fragment DNA i zaczyna syntezę RNA,
+      - **elongacja**: polimeraza przesuwa się wzdłuż genu i wydłuża RNA, a za nią DNA ponownie zwija się w podwójną helisę,
+      - **terminacja**: po przepisaniu sekwencji sygnalizującej koniec RNA i polimeraza odłączają się od DNA.
+
+      Prokarioty mają jeden rodzaj polimerazy RNA, który syntetyzuje wszystkie rodzaje RNA. U eukariotów w jądrze działają trzy: polimeraza RNA I (większość rRNA), II (pre-mRNA) i III (tRNA i najmniejsze rRNA).
+
+  - id: bio-ekspr-021
+    type: order
+    cke: XIII.2
+    info: bio-ekspr-020
+    difficulty: 1
+    prompt: Ułóż etapy transkrypcji we właściwej kolejności.
+    items:
+      - Przyłączenie polimerazy RNA do promotora
+      - Rozplecenie fragmentu DNA
+      - Wydłużanie RNA komplementarnego do nici matrycowej
+      - Odłączenie RNA i polimerazy od DNA
+
+  - id: bio-ekspr-022
+    type: mcq
+    cke: XIII.2
+    info: bio-ekspr-020
+    difficulty: 3
+    question: Który enzym syntetyzuje pre-mRNA w jądrze komórki eukariotycznej?
+    options:
+      - Polimeraza RNA I
+      - Polimeraza RNA III
+      - Prymaza
+      - Polimeraza RNA II
+    answer: 3
+    explanation: Pre-mRNA syntetyzuje polimeraza RNA II. Polimeraza I wytwarza większość rRNA, polimeraza III tRNA i najmniejsze rRNA, a prymaza tworzy startery podczas replikacji DNA.
+
+  - id: bio-ekspr-023
+    type: tf
+    cke: XIII.2
+    info: bio-ekspr-020
+    difficulty: 2
+    statement: W komórce bakterii mRNA, tRNA i rRNA syntetyzuje ten sam rodzaj polimerazy RNA.
+    answer: true
+    explanation: Prokarioty mają jeden rodzaj polimerazy RNA. U eukariotów różne rodzaje RNA syntetyzują w jądrze trzy różne polimerazy.
+
+  - id: bio-ekspr-024
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Obróbka potranskrypcyjna pre-mRNA
+    body: |-
+      U eukariotów produktem transkrypcji genu kodującego białko jest **pre-mRNA**, które w jądrze dojrzewa do mRNA:
+      - na końcu 5' przyłączana jest **czapeczka** (7-metyloguanozyna): chroni mRNA przed rozkładem i umożliwia przyłączenie rybosomu,
+      - na końcu 3' dobudowywany jest **ogon poli(A)** z ok. 200 nukleotydów adeninowych: zwiększa trwałość mRNA i ułatwia jego transport z jądra,
+      - zachodzi **splicing (składanie)**: wycięcie intronów i połączenie eksonów, przeprowadzane przez spliceosomy (kompleksy białek i małych cząsteczek RNA).
+
+      Dojrzałe mRNA przechodzi przez pory jądrowe do cytoplazmy. U prokariotów mRNA nie przechodzi takiej obróbki.
+
+  - id: bio-ekspr-025
+    type: pairs
+    cke: XIII.3
+    info: bio-ekspr-024
+    difficulty: 2
+    prompt: Dopasuj element obróbki pre-mRNA do jego opisu.
+    pairs:
+      - [Czapeczka na końcu 5', Ochrona przed rozkładem i przyłączenie rybosomu]
+      - [Ogon poli(A) na końcu 3', Zwiększenie trwałości i transport z jądra]
+      - [Splicing, Wycięcie intronów i połączenie eksonów]
+      - [Spliceosom, Kompleks białek i małych RNA przeprowadzający splicing]
+
+  - id: bio-ekspr-026
+    type: tf
+    cke: XIII.3
+    info: bio-ekspr-024
+    difficulty: 1
+    statement: Obróbka pre-mRNA u eukariotów zachodzi w cytoplazmie, po wyjściu pre-mRNA z jądra.
+    answer: false
+    explanation: Pre-mRNA dojrzewa w jądrze; do cytoplazmy przez pory jądrowe przechodzi dopiero dojrzałe mRNA.
+
+  - id: bio-ekspr-027
+    type: mcq
+    cke: XIII.3
+    info: bio-ekspr-024
+    difficulty: 2
+    question: Czym dojrzałe mRNA eukariotów różni się od pre-mRNA, z którego powstało?
+    options:
+      - Nie zawiera intronów, ma czapeczkę na końcu 5' i ogon poli(A) na końcu 3'
+      - Nie zawiera eksonów, ma czapeczkę na końcu 3' i ogon poli(A) na końcu 5'
+      - Zawiera tyminę zamiast uracylu i jest dwuniciowe
+      - Zawiera dodatkowe introny dobudowane w cytoplazmie
+    answer: 0
+    explanation: Podczas obróbki wycinane są introny (eksony zostają), na końcu 5' powstaje czapeczka, a na końcu 3' ogon poli(A). mRNA pozostaje jednoniciowe i zawiera uracyl.
+
+  - id: bio-ekspr-028
+    type: card
+    cke: XIII.3
+    difficulty: 3
+    title: Alternatywne składanie eksonów
+    body: |-
+      Z tego samego pre-mRNA mogą być wycinane różne odcinki, a eksony łączone w różnych kombinacjach (**alternatywny splicing**). Z jednego genu powstaje wtedy kilka różnych mRNA, a z nich różne białka, np. w różnych tkankach. Dzięki temu organizmy eukariotyczne wytwarzają znacznie więcej rodzajów białek, niż mają genów.
+
+      Bakterie nie przeprowadzają splicingu. Aby otrzymać w bakteriach białko eukariotyczne, przeprowadza się **odwrotną transkrypcję** dojrzałego mRNA: powstaje cDNA, czyli gen pozbawiony intronów.
+
+  - id: bio-ekspr-029
+    type: cloze
+    cke: XIII.3
+    info: bio-ekspr-028
+    difficulty: 3
+    text: 'Aby otrzymać białko eukariotyczne w bakterii, przeprowadza się odwrotną [[transkrypcję|transkrypcje]] dojrzałego mRNA, uzyskując gen pozbawiony [[intronów|intronow]].'
+
+  - id: bio-ekspr-030
+    type: tf
+    cke: XIII.3
+    info: bio-ekspr-028
+    difficulty: 2
+    statement: Dzięki alternatywnemu składaniu eksonów jeden gen może być źródłem kilku różnych białek.
+    answer: true
+    explanation: Różne kombinacje eksonów dają różne mRNA, a z nich różne białka; dlatego rodzajów białek jest więcej niż genów.
+
+  - id: bio-ekspr-031
+    type: mcq
+    cke: XIII.3
+    info: bio-ekspr-028
+    difficulty: 3
+    question: Dlaczego, aby wytworzyć ludzkie białko w bakteriach, wprowadza się do nich cDNA, a nie gen wycięty z genomu człowieka?
+    options:
+      - Bakterie nie mają rybosomów, więc potrzebują gotowego mRNA
+      - cDNA zawiera czapeczkę i ogon poli(A), niezbędne bakteriom do translacji
+      - Bakterie nie wycinają intronów, a cDNA ich nie zawiera
+      - Gen z genomu człowieka zawiera uracyl, którego bakterie nie odczytują
+    answer: 2
+    explanation: Gen z genomu człowieka ma introny, których bakteria nie usunie. cDNA powstaje z dojrzałego mRNA przez odwrotną transkrypcję, więc intronów nie ma.
+
+  - id: bio-ekspr-032
+    type: card
+    cke: XIII.4
+    difficulty: 1
+    title: Kod genetyczny i kodony
+    body: |-
+      **Kod genetyczny** to sposób zapisu kolejności aminokwasów w białku za pomocą sekwencji nukleotydów w mRNA. Jednostką kodu jest **kodon**: trójka kolejnych nukleotydów. Z czterech rodzajów nukleotydów można utworzyć $4^3 = 64$ kodony:
+      - 61 kodonów koduje 20 aminokwasów,
+      - 3 kodony **stop** (UAA, UAG, UGA) nie kodują aminokwasów, tylko kończą translację,
+      - kodon **start** AUG rozpoczyna translację i koduje metioninę.
+
+  - id: bio-ekspr-033
+    type: mcq
+    cke: XIII.4
+    info: bio-ekspr-032
+    difficulty: 1
+    question: Ile różnych kodonów koduje aminokwasy?
+    options:
+      - '64'
+      - '20'
+      - '61'
+      - '3'
+    answer: 2
+    explanation: Z 64 kodonów 3 to kodony stop, więc aminokwasy koduje 61 kodonów. Aminokwasów jest 20.
+
+  - id: bio-ekspr-034
+    type: tf
+    cke: XIII.4
+    info: bio-ekspr-032
+    difficulty: 1
+    statement: Kodon AUG rozpoczyna translację i jednocześnie koduje metioninę.
+    answer: true
+    explanation: AUG to kodon start, który koduje metioninę; dlatego pierwszym aminokwasem syntetyzowanego łańcucha jest metionina.
+
+  - id: bio-ekspr-035
+    type: cloze
+    cke: XIII.4
+    info: bio-ekspr-032
+    difficulty: 1
+    text: 'Kodony UAA, UAG i UGA nie kodują aminokwasów, tylko kończą translację; są to kodony [[stop|terminacyjne|nonsensowne]].'
+
+  - id: bio-ekspr-036
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Cechy kodu genetycznego
+    body: |-
+      - **trójkowy**: aminokwas koduje trójka nukleotydów (kodon),
+      - **jednoznaczny**: dany kodon oznacza zawsze ten sam aminokwas,
+      - **zdegenerowany**: jeden aminokwas może być kodowany przez kilka kodonów (np. leucynę koduje 6 kodonów), dlatego część zamian nukleotydów nie zmienia białka,
+      - **bezprzecinkowy**: między kodonami nie ma nukleotydów rozdzielających,
+      - **niezachodzący**: każdy nukleotyd należy tylko do jednego kodonu,
+      - **kolinearny**: kolejność kodonów w mRNA odpowiada kolejności aminokwasów w białku,
+      - **uniwersalny**: u niemal wszystkich organizmów kodony znaczą to samo; wyjątków jest niewiele, np. w mitochondriach kręgowców UGA koduje tryptofan zamiast być kodonem stop.
+
+  - id: bio-ekspr-037
+    type: pairs
+    cke: XIII.4
+    info: bio-ekspr-036
+    difficulty: 2
+    prompt: Dopasuj cechę kodu genetycznego do jej opisu.
+    pairs:
+      - [Trójkowy, Aminokwas koduje sekwencja trzech nukleotydów]
+      - [Jednoznaczny, Dany kodon oznacza zawsze ten sam aminokwas]
+      - [Zdegenerowany, Jeden aminokwas może mieć kilka kodonów]
+      - [Bezprzecinkowy, Między kodonami nie ma nukleotydów rozdzielających]
+      - [Niezachodzący, Każdy nukleotyd należy tylko do jednego kodonu]
+      - [Uniwersalny, U niemal wszystkich organizmów kodony znaczą to samo]
+
+  - id: bio-ekspr-038
+    type: mcq
+    cke: XIII.4
+    info: bio-ekspr-036
+    difficulty: 2
+    question: Która cecha kodu genetycznego sprawia, że niektóre zamiany pojedynczego nukleotydu w genie nie zmieniają sekwencji aminokwasów w białku?
+    options:
+      - Jednoznaczność
+      - Uniwersalność
+      - Bezprzecinkowość
+      - Zdegenerowanie
+    answer: 3
+    explanation: Kod jest zdegenerowany, więc zmieniony kodon może oznaczać ten sam aminokwas co pierwotny.
+
+  - id: bio-ekspr-039
+    type: tf
+    cke: XIII.4
+    info: bio-ekspr-036
+    difficulty: 2
+    statement: Jednoznaczność kodu genetycznego oznacza, że każdy aminokwas jest kodowany przez dokładnie jeden kodon.
+    answer: false
+    explanation: Jednoznaczność oznacza, że dany kodon koduje zawsze ten sam aminokwas. To, że aminokwas może mieć kilka kodonów, to zdegenerowanie kodu.
+
+  - id: bio-ekspr-040
+    type: tf
+    cke: XIII.4
+    info: bio-ekspr-036
+    difficulty: 3
+    statement: W mitochondriach kręgowców kodon UGA koduje tryptofan, co jest wyjątkiem od uniwersalności kodu genetycznego.
+    answer: true
+    explanation: W standardowym kodzie UGA jest kodonem stop, a w mitochondriach kręgowców oznacza tryptofan.
+
+  - id: bio-ekspr-041
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Uczestnicy translacji
+    body: |-
+      **Translacja** to synteza polipeptydu na matrycy mRNA, zachodząca na rybosomach. Biorą w niej udział:
+      - **mRNA**: matryca odczytywana kodon po kodonie w kierunku 5' → 3',
+      - **rybosom**: duża i mała podjednostka zbudowane z rRNA i białek; ma miejsca wiązania tRNA oznaczane A, P i E,
+      - **tRNA**: przenosi aminokwas przyłączony do końca 3'; jego **antykodon** jest komplementarny do kodonu mRNA i łączy się z nim antyrównolegle,
+      - **syntetazy aminoacylo-tRNA**: enzymy przyłączające właściwy aminokwas do tRNA z użyciem energii z ATP,
+      - aminokwasy, GTP i białkowe czynniki translacyjne.
+
+  - id: bio-ekspr-042
+    type: mcq
+    cke: XIII.5
+    info: bio-ekspr-041
+    difficulty: 3
+    question: Kodon w mRNA ma sekwencję 5'-GCA-3'. Który antykodon ma rozpoznające go tRNA?
+    options:
+      - 5'-CGU-3'
+      - 3'-CGU-5'
+      - 3'-CGT-5'
+      - 5'-GCA-3'
+    answer: 1
+    explanation: Antykodon jest komplementarny do kodonu i ułożony antyrównolegle, więc naprzeciw 5'-GCA-3' leży 3'-CGU-5'. tRNA jest cząsteczką RNA, więc nie zawiera tyminy.
+
+  - id: bio-ekspr-043
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-041
+    difficulty: 2
+    statement: Właściwy aminokwas przyłączają do tRNA enzymy zwane syntetazami aminoacylo-tRNA, które zużywają przy tym ATP.
+    answer: true
+    explanation: Syntetazy aminoacylo-tRNA rozpoznają tRNA i odpowiadający mu aminokwas; reakcja wymaga energii z ATP.
+
+  - id: bio-ekspr-044
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-041
+    difficulty: 1
+    statement: Antykodon jest sekwencją trzech nukleotydów w cząsteczce mRNA.
+    answer: false
+    explanation: Antykodon znajduje się w tRNA. W mRNA są kodony, z którymi antykodony się łączą.
+
+  - id: bio-ekspr-045
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Etapy translacji
+    body: |-
+      - **inicjacja**: mała podjednostka rybosomu wiąże mRNA i odnajduje kodon start AUG; łączy się z nim tRNA niosący metioninę, potem przyłącza się duża podjednostka; tRNA inicjatorowy zajmuje miejsce P,
+      - **elongacja**: do miejsca A wchodzi tRNA z aminokwasem pasującym do kodonu; rRNA dużej podjednostki katalizuje utworzenie wiązania peptydowego; rybosom przesuwa się o jeden kodon (translokacja), a wolny tRNA opuszcza rybosom przez miejsce E,
+      - **terminacja**: gdy w miejscu A znajdzie się kodon stop, wiąże się z nim białkowy czynnik uwalniający (nie tRNA); polipeptyd zostaje uwolniony, a rybosom rozpada się na podjednostki.
+
+      Łańcuch rośnie od końca aminowego (N) do karboksylowego (C).
+
+  - id: bio-ekspr-046
+    type: order
+    cke: XIII.5
+    info: bio-ekspr-045
+    difficulty: 2
+    prompt: Ułóż etapy translacji we właściwej kolejności.
+    items:
+      - Przyłączenie małej podjednostki rybosomu do mRNA
+      - Związanie tRNA z metioniną z kodonem AUG
+      - Przyłączenie dużej podjednostki rybosomu
+      - Wydłużanie łańcucha przez kolejne wiązania peptydowe i translokacje
+      - Związanie czynnika uwalniającego z kodonem stop
+      - Uwolnienie polipeptydu i rozpad rybosomu na podjednostki
+
+  - id: bio-ekspr-047
+    type: mcq
+    cke: XIII.5
+    info: bio-ekspr-045
+    difficulty: 2
+    question: Co wiąże się z kodonem stop, gdy znajdzie się on w miejscu A rybosomu?
+    options:
+      - tRNA bez przyłączonego aminokwasu
+      - Białkowy czynnik uwalniający
+      - tRNA z metioniną
+      - Mała podjednostka kolejnego rybosomu
+    answer: 1
+    explanation: Kodonów stop nie rozpoznaje żadne tRNA. Wiąże się z nimi białkowy czynnik uwalniający, co kończy translację i uwalnia polipeptyd.
+
+  - id: bio-ekspr-048
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-045
+    difficulty: 2
+    statement: Wiązanie peptydowe podczas translacji tworzy się dzięki aktywności katalitycznej rRNA dużej podjednostki rybosomu.
+    answer: true
+    explanation: Wiązanie peptydowe katalizuje rRNA dużej podjednostki rybosomu.
+
+  - id: bio-ekspr-049
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-045
+    difficulty: 2
+    statement: Podczas translacji polipeptyd rośnie od końca karboksylowego do końca aminowego.
+    answer: false
+    explanation: Jest odwrotnie, bo pierwszy aminokwas (metionina) tworzy koniec aminowy (N), a łańcuch wydłuża się w stronę końca karboksylowego (C).
+
+  - id: bio-ekspr-050
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Polisomy i miejsce syntezy białek
+    body: |-
+      Jedną cząsteczkę mRNA może jednocześnie odczytywać wiele rybosomów, tworząc **polisom (polirybosom)**; tak z jednego mRNA szybko powstaje wiele cząsteczek tego samego białka.
+
+      Białka działające w cytozolu powstają na wolnych rybosomach. Białka wydzielane z komórki, błonowe i lizosomowe są syntetyzowane na rybosomach związanych z **szorstką siateczką śródplazmatyczną**: sekwencja sygnałowa na początku polipeptydu kieruje rybosom do siateczki, białko trafia do jej wnętrza lub błony, a potem do aparatu Golgiego.
+
+  - id: bio-ekspr-051
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-050
+    difficulty: 2
+    statement: Rybosomy tworzące polisom syntetyzują różne białka, bo każdy z nich odczytuje inny fragment mRNA.
+    answer: false
+    explanation: Wszystkie rybosomy polisomu odczytują to samo mRNA od początku do końca, więc wytwarzają wiele cząsteczek tego samego białka.
+
+  - id: bio-ekspr-052
+    type: mcq
+    cke: XIII.5
+    info: bio-ekspr-050
+    difficulty: 2
+    question: Gdzie syntetyzowane są białka wydzielane z komórki, np. enzymy trawienne?
+    options:
+      - Na wolnych rybosomach w cytozolu
+      - Na rybosomach szorstkiej siateczki śródplazmatycznej
+      - W aparacie Golgiego, który łączy aminokwasy w łańcuchy
+      - W jąderku, gdzie powstają rybosomy
+    answer: 1
+    explanation: Białka wydzielane powstają na rybosomach szorstkiej siateczki, do których kieruje je sekwencja sygnałowa; aparat Golgiego je modyfikuje i sortuje, ale ich nie syntetyzuje.
+
+  - id: bio-ekspr-053
+    type: card
+    cke: XIII.5
+    difficulty: 2
+    title: Modyfikacje potranslacyjne białek
+    body: |-
+      Polipeptyd zaraz po translacji zwykle nie jest jeszcze funkcjonalnym białkiem. Modyfikacje potranslacyjne to m.in.:
+      - **fałdowanie** do właściwej struktury przestrzennej (z pomocą białek opiekuńczych, czyli chaperonów) i tworzenie mostków disiarczkowych,
+      - **wycinanie fragmentów**, np. z proinsuliny po wycięciu fragmentu (peptydu C) powstaje aktywna insulina,
+      - **przyłączanie grup chemicznych**: reszt cukrowych (glikozylacja, w siateczce śródplazmatycznej i aparacie Golgiego), reszt fosforanowych (fosforylacja, która włącza lub wyłącza aktywność wielu enzymów),
+      - **łączenie podjednostek** w białko o strukturze czwartorzędowej (np. hemoglobina).
+
+      Dzięki nim białko uzyskuje aktywność i trafia we właściwe miejsce, a komórka może szybko regulować jego działanie.
+
+  - id: bio-ekspr-054
+    type: pairs
+    cke: XIII.5
+    info: bio-ekspr-053
+    difficulty: 2
+    prompt: Dopasuj modyfikację potranslacyjną do jej opisu.
+    pairs:
+      - [Fałdowanie z udziałem chaperonów, Uzyskanie właściwej struktury przestrzennej]
+      - [Wycięcie peptydu C z proinsuliny, Powstanie aktywnej insuliny]
+      - [Glikozylacja, Przyłączenie reszt cukrowych]
+      - [Fosforylacja, Przyłączenie reszt fosforanowych zmieniające aktywność enzymu]
+      - [Łączenie podjednostek, Powstanie struktury czwartorzędowej]
+
+  - id: bio-ekspr-055
+    type: tf
+    cke: XIII.5
+    info: bio-ekspr-053
+    difficulty: 2
+    statement: Insulina powstaje z dłuższego polipeptydu, proinsuliny, przez wycięcie jego fragmentu.
+    answer: true
+    explanation: Wycięcie peptydu C z proinsuliny jest modyfikacją potranslacyjną, dzięki której powstaje aktywna insulina.
+
+  - id: bio-ekspr-056
+    type: mcq
+    cke: XIII.5
+    info: bio-ekspr-053
+    difficulty: 2
+    question: Dlaczego polipeptyd o prawidłowej sekwencji aminokwasów może nie spełniać swojej funkcji?
+    options:
+      - Mógł nie zostać właściwie sfałdowany lub zmodyfikowany po translacji
+      - Powstał na matrycy dojrzałego mRNA, a nie pre-mRNA
+      - Jego mRNA miało czapeczkę na końcu 5'
+      - Powstał w cytoplazmie, a nie w jądrze komórkowym
+    answer: 0
+    explanation: Funkcja białka zależy od jego struktury przestrzennej i modyfikacji potranslacyjnych, nie tylko od sekwencji aminokwasów. Translacja zachodzi na matrycy dojrzałego mRNA w cytoplazmie.
+
+  - id: bio-ekspr-057
+    type: card
+    cke: XIII.6
+    difficulty: 2
+    title: Ekspresja genów u prokariotów i eukariotów
+    body: |-
+      **Prokarioty**:
+      - transkrypcja i translacja zachodzą w cytoplazmie i mogą przebiegać jednocześnie: rybosomy zaczynają odczytywać mRNA, zanim zakończy się jego synteza,
+      - mRNA nie przechodzi obróbki (brak intronów, czapeczki i ogona poli(A)) i często jest policistronowe,
+      - rybosomy 70S.
+
+      **Eukarioty**:
+      - transkrypcja zachodzi w jądrze, a translacja w cytoplazmie; oba procesy oddziela otoczka jądrowa,
+      - pre-mRNA ulega obróbce i dopiero dojrzałe mRNA wychodzi do cytoplazmy,
+      - mRNA jest monocistronowe, rybosomy cytoplazmatyczne 80S.
+
+  - id: bio-ekspr-058
+    type: mcq
+    cke: XIII.6
+    info: bio-ekspr-057
+    difficulty: 2
+    question: Dlaczego u bakterii translacja mRNA może się rozpocząć, zanim zakończy się jego transkrypcja?
+    options:
+      - Bakterie mają rybosomy 80S, które działają szybciej niż 70S
+      - Polimeraza RNA bakterii pełni jednocześnie funkcję rybosomu
+      - Bakterie nie mają otoczki jądrowej, więc oba procesy zachodzą w cytoplazmie
+      - mRNA bakterii przed translacją musi zostać pozbawione intronów
+    answer: 2
+    explanation: Bez otoczki jądrowej rybosomy mają dostęp do powstającego mRNA, które nie wymaga obróbki. Bakterie mają rybosomy 70S, a ich geny nie zawierają intronów.
+
+  - id: bio-ekspr-059
+    type: tf
+    cke: XIII.6
+    info: bio-ekspr-057
+    difficulty: 2
+    statement: Zarówno u prokariotów, jak i u eukariotów pre-mRNA przed translacją jest pozbawiane intronów.
+    answer: false
+    explanation: Obróbka pre-mRNA, w tym wycinanie intronów, zachodzi u eukariotów. Geny prokariotów nie mają intronów, a ich mRNA nie przechodzi takiej obróbki.
+
+  - id: bio-ekspr-060
+    type: flashcard
+    cke: XIII.6
+    info: bio-ekspr-057
+    difficulty: 2
+    front: Podaj trzy różnice w przebiegu ekspresji genów między bakterią a komórką eukariotyczną.
+    back: 'Bakteria: transkrypcja i translacja w cytoplazmie, mogą zachodzić jednocześnie; brak obróbki mRNA; mRNA często policistronowe. Eukariota: transkrypcja w jądrze, translacja w cytoplazmie; pre-mRNA przechodzi obróbkę (czapeczka, ogon poli(A), splicing); mRNA monocistronowe.'
+
+  - id: bio-ekspr-061
+    type: card
+    cke: XIII.7
+    difficulty: 2
+    title: Istota regulacji ekspresji genów
+    body: |-
+      Prawie wszystkie komórki organizmu mają ten sam zestaw genów, a mimo to różnią się budową i funkcją. Wynika to z **różnej ekspresji genów**: w danej komórce aktywna jest tylko część z nich.
+
+      Geny metabolizmu podstawowego (np. kodujące białka rybosomów lub enzymy glikolizy) działają w prawie wszystkich komórkach. Inne ulegają ekspresji tylko w określonych komórkach, np. gen insuliny w komórkach beta wysp trzustki, gen hemoglobiny w erytroblastach (komórkach, z których powstają erytrocyty), geny przeciwciał w limfocytach B.
+
+      Ekspresja zmienia się też w odpowiedzi na sygnały (np. hormony). Regulacja oszczędza energię i budulec oraz decyduje o różnicowaniu komórek.
+
+  - id: bio-ekspr-062
+    type: tf
+    cke: XIII.7
+    info: bio-ekspr-061
+    difficulty: 1
+    statement: Neuron i komórka mięśniowa tego samego człowieka różnią się budową, bo zawierają różne zestawy genów.
+    answer: false
+    explanation: Obie komórki mają ten sam zestaw genów; różnią się tym, które geny ulegają w nich ekspresji.
+
+  - id: bio-ekspr-063
+    type: mcq
+    cke: XIII.7
+    info: bio-ekspr-061
+    difficulty: 2
+    question: Który gen ulega ekspresji w prawie wszystkich komórkach organizmu człowieka?
+    options:
+      - Gen insuliny
+      - Gen hemoglobiny
+      - Gen białka rybosomowego
+      - Gen przeciwciała
+    answer: 2
+    explanation: Białka rybosomów są potrzebne każdej komórce syntetyzującej białka, więc ich geny należą do genów metabolizmu podstawowego. Geny insuliny, hemoglobiny i przeciwciał działają tylko w wyspecjalizowanych komórkach.
+
+  - id: bio-ekspr-064
+    type: card
+    cke: XIII.7
+    difficulty: 3
+    title: Poziomy regulacji ekspresji genów u eukariotów
+    body: |-
+      - **struktura chromatyny**: geny w luźnej euchromatynie mogą być przepisywane, w skondensowanej heterochromatynie nie; acetylacja histonów rozluźnia chromatynę, a **metylacja DNA** (cytozyn) wycisza geny,
+      - **transkrypcja** (główny poziom regulacji): czynniki transkrypcyjne wiążą się z promotorem i sekwencjami regulatorowymi (wzmacniającymi lub wyciszającymi),
+      - **obróbka mRNA**: np. alternatywne składanie eksonów,
+      - **trwałość mRNA i translacja**: np. małe cząsteczki RNA (mikroRNA) wiążą się z mRNA i hamują jego translację lub powodują jego rozkład,
+      - **etap po translacji**: modyfikacje, aktywacja i rozkład białek.
+
+  - id: bio-ekspr-065
+    type: mcq
+    cke: XIII.7
+    info: bio-ekspr-064
+    difficulty: 2
+    question: Jak metylacja DNA w obrębie genu wpływa zwykle na jego ekspresję?
+    options:
+      - Zwiększa transkrypcję, bo rozluźnia chromatynę
+      - Powoduje wycięcie genu z chromosomu
+      - Zmienia sekwencję aminokwasów kodowanego białka
+      - Wycisza gen, hamując jego transkrypcję
+    answer: 3
+    explanation: Metylacja cytozyn w DNA wycisza geny. Chromatynę rozluźnia acetylacja histonów, a metylacja nie zmienia sekwencji nukleotydów ani białka.
+
+  - id: bio-ekspr-066
+    type: tf
+    cke: XIII.7
+    info: bio-ekspr-064
+    difficulty: 2
+    statement: Acetylacja histonów rozluźnia chromatynę i ułatwia transkrypcję genów.
+    answer: true
+    explanation: Po acetylacji histony słabiej wiążą DNA, chromatyna się rozluźnia, a czynniki transkrypcyjne i polimeraza RNA łatwiej docierają do genów.
+
+  - id: bio-ekspr-067
+    type: pairs
+    cke: XIII.7
+    info: bio-ekspr-064
+    difficulty: 3
+    prompt: Dopasuj mechanizm do poziomu regulacji ekspresji genów, na którym działa.
+    pairs:
+      - [Metylacja DNA, Struktura chromatyny]
+      - [Wiązanie czynników transkrypcyjnych z DNA, Transkrypcja]
+      - [Alternatywne składanie eksonów, Obróbka mRNA]
+      - [Wiązanie mikroRNA z mRNA, Trwałość mRNA i translacja]
+      - [Fosforylacja enzymu, Etap po translacji]

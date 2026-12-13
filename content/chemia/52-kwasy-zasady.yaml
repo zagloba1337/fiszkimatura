@@ -1,0 +1,370 @@
+# Chemia (rozszerzona), Kwasy i zasady Brønsteda-Lowry'ego, odczyn roztworów kwasów, zasad i soli (hydroliza), odczyn po reakcji.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+# Stałe dysocjacji wg tablic CKE „Wybrane wzory i stałe fizykochemiczne…” (25°C).
+id: chem-kwasy-zasady
+subject: chemia
+title: Kwasy i zasady, odczyn roztworów soli
+cke: VI. Reakcje w roztworach wodnych
+order: 52
+items:
+  - id: chem-bro-001
+    type: card
+    cke: VI.7
+    difficulty: 1
+    title: Kwasy i zasady według Brønsteda-Lowry'ego
+    body: |-
+      Według teorii Brønsteda-Lowry'ego:
+      - **kwas** to drobina, która **oddaje proton** ($\mathrm{H^+}$), czyli donor protonu
+      - **zasada** to drobina, która **przyłącza proton**, czyli akceptor protonu
+
+      Reakcja kwasu z zasadą polega na **przeniesieniu protonu**. Kwasami i zasadami mogą być cząsteczki i jony, np. $\mathrm{NH_4^+}$ (kwas), $\mathrm{CH_3COO^-}$ (zasada).
+
+  - id: chem-bro-002
+    type: mcq
+    cke: VI.7
+    info: chem-bro-001
+    difficulty: 1
+    question: 'W reakcji $\mathrm{HCl + NH_3 \rightarrow NH_4^+ + Cl^-}$ według teorii Brønsteda-Lowry''ego zasadą jest:'
+    options:
+      - '$\mathrm{NH_3}$, bo przyłącza proton'
+      - '$\mathrm{HCl}$, bo oddaje proton'
+      - '$\mathrm{NH_3}$, bo oddaje proton'
+      - '$\mathrm{Cl^-}$, bo powstaje z cząsteczki obojętnej'
+    answer: 0
+    explanation: 'Amoniak przyjmuje proton od HCl i staje się jonem $\mathrm{NH_4^+}$, więc jest akceptorem protonu, czyli zasadą.'
+
+  - id: chem-bro-003
+    type: tf
+    cke: VI.7
+    info: chem-bro-001
+    difficulty: 1
+    statement: Według teorii Brønsteda-Lowry'ego zasadą może być tylko związek zawierający grupy wodorotlenowe.
+    answer: false
+    explanation: 'Zasadą jest każda drobina zdolna przyłączyć proton, także cząsteczka bez grup OH (np. $\mathrm{NH_3}$) albo anion (np. $\mathrm{CH_3COO^-}$).'
+
+  - id: chem-bro-004
+    type: card
+    cke: VI.7
+    difficulty: 2
+    title: Sprzężone pary kwas i zasada
+    body: |-
+      Kwas po oddaniu protonu staje się **sprzężoną z nim zasadą**; zasada po przyłączeniu protonu staje się **sprzężonym kwasem**. Drobiny pary różnią się o **jeden proton**:
+      $$\underset{\text{kwas 1}}{\mathrm{CH_3COOH}} + \underset{\text{zasada 2}}{\mathrm{H_2O}} \rightleftarrows \underset{\text{zasada 1}}{\mathrm{CH_3COO^-}} + \underset{\text{kwas 2}}{\mathrm{H_3O^+}}$$
+      Pary: $\mathrm{CH_3COOH/CH_3COO^-}$ oraz $\mathrm{H_3O^+/H_2O}$.
+
+      Im mocniejszy kwas, tym słabsza sprzężona z nim zasada (np. $\mathrm{Cl^-}$ jest bardzo słabą zasadą).
+
+  - id: chem-bro-005
+    type: mcq
+    cke: VI.7
+    info: chem-bro-004
+    difficulty: 2
+    question: 'Która para jest sprzężoną parą kwas i zasada według Brønsteda-Lowry''ego?'
+    options:
+      - '$\mathrm{H_2CO_3}$ i $\mathrm{HCO_3^-}$'
+      - '$\mathrm{H_2CO_3}$ i $\mathrm{CO_3^{2-}}$'
+      - '$\mathrm{H_3O^+}$ i $\mathrm{OH^-}$'
+      - '$\mathrm{NH_4^+}$ i $\mathrm{NH_2^-}$'
+    answer: 0
+    explanation: 'Drobiny sprzężonej pary różnią się o jeden proton. W pozostałych parach różnica wynosi dwa protony.'
+
+  - id: chem-bro-006
+    type: flashcard
+    cke: VI.7
+    info: chem-bro-004
+    difficulty: 2
+    front: 'Sprzężona zasada jonu $\mathrm{NH_4^+}$ i sprzężony kwas jonu $\mathrm{OH^-}$'
+    back: '$\mathrm{NH_3}$ (powstaje po oddaniu protonu przez $\mathrm{NH_4^+}$) oraz $\mathrm{H_2O}$ (powstaje po przyłączeniu protonu przez $\mathrm{OH^-}$).'
+
+  - id: chem-bro-007
+    type: card
+    cke: VI.7
+    difficulty: 2
+    title: Drobiny amfiprotyczne
+    body: |-
+      Niektóre drobiny mogą zarówno oddawać, jak i przyłączać proton, czyli w zależności od partnera reakcji są kwasem albo zasadą. Nazywa się je **amfiprotycznymi** (amfolitami Brønsteda). Przykłady: $\mathrm{H_2O}$, $\mathrm{HCO_3^-}$, $\mathrm{HS^-}$, $\mathrm{H_2PO_4^-}$, $\mathrm{HPO_4^{2-}}$.
+
+      Woda wobec $\mathrm{NH_3}$ jest kwasem ($\mathrm{H_2O \rightarrow OH^-}$), a wobec $\mathrm{HCl}$ zasadą ($\mathrm{H_2O \rightarrow H_3O^+}$).
+
+  - id: chem-bro-008
+    type: tf
+    cke: VI.7
+    info: chem-bro-007
+    difficulty: 2
+    statement: 'W reakcji $\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$ woda pełni funkcję kwasu Brønsteda.'
+    answer: true
+    explanation: 'Cząsteczka wody oddaje proton amoniakowi i staje się jonem $\mathrm{OH^-}$, więc jest donorem protonu.'
+
+  - id: chem-bro-009
+    type: mcq
+    cke: VI.7
+    info: chem-bro-007
+    difficulty: 2
+    question: Która drobina może być zarówno kwasem, jak i zasadą Brønsteda?
+    options:
+      - '$\mathrm{HCO_3^-}$'
+      - '$\mathrm{CO_3^{2-}}$'
+      - '$\mathrm{NH_4^+}$'
+      - '$\mathrm{Cl^-}$'
+    answer: 0
+    explanation: '$\mathrm{HCO_3^-}$ może oddać proton (staje się $\mathrm{CO_3^{2-}}$) albo go przyłączyć (staje się $\mathrm{H_2CO_3}$). $\mathrm{CO_3^{2-}}$ nie ma protonu do oddania, a $\mathrm{NH_4^+}$ nie przyłącza kolejnego protonu.'
+
+  - id: chem-bro-010
+    type: card
+    cke: VI.8
+    difficulty: 1
+    title: Skąd odczyn kwasowy i zasadowy
+    body: |-
+      - **Kwasy** oddają proton cząsteczkom wody; powstają jony oksoniowe (hydroniowe) $\mathrm{H_3O^+}$, które nadają odczyn kwasowy: $\mathrm{HCl + H_2O \rightarrow H_3O^+ + Cl^-}$
+      - **Wodorotlenki** rozpuszczalne w wodzie dysocjują z uwolnieniem jonów $\mathrm{OH^-}$ (zasady Brønsteda): $\mathrm{NaOH \rightarrow Na^+ + OH^-}$
+      - **Amoniak** przyjmuje proton od wody: $\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$; powstają jony $\mathrm{OH^-}$, więc odczyn jest zasadowy
+
+  - id: chem-bro-011
+    type: mcq
+    cke: VI.8
+    info: chem-bro-010
+    difficulty: 1
+    question: Które równanie wyjaśnia zasadowy odczyn wodnego roztworu amoniaku?
+    options:
+      - '$\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$'
+      - '$\mathrm{NH_3 \rightleftarrows NH_2^- + H^+}$'
+      - '$\mathrm{NH_4OH \rightarrow N^{3-} + H^+ + H_2O}$'
+      - '$\mathrm{NH_3 + H_2O \rightleftarrows NH_2^- + H_3O^+}$'
+    answer: 0
+    explanation: 'Amoniak jest zasadą: przyłącza proton od cząsteczki wody, a powstające jony $\mathrm{OH^-}$ nadają roztworowi odczyn zasadowy.'
+
+  - id: chem-bro-012
+    type: cloze
+    cke: VI.8
+    info: chem-bro-010
+    difficulty: 1
+    text: 'Kwas chlorowodorowy oddaje proton cząsteczce wody, w wyniku czego powstają jony [[oksoniowe|hydroniowe]], odpowiedzialne za odczyn [[kwasowy]] roztworu.'
+
+  - id: chem-bro-013
+    type: card
+    cke: VI.8
+    difficulty: 2
+    title: Sole o odczynie obojętnym
+    body: |-
+      Sole pochodzące od **mocnego kwasu i mocnej zasady**, np. $\mathrm{NaCl}$, $\mathrm{KNO_3}$, $\mathrm{KCl}$, $\mathrm{NaNO_3}$, nie ulegają reakcji z wodą (hydrolizie): aniony mocnych kwasów (np. $\mathrm{Cl^-}$, $\mathrm{NO_3^-}$) są bardzo słabymi zasadami, a kationy litowców nie oddają protonów. Ich roztwory mają odczyn **obojętny**.
+
+  - id: chem-bro-014
+    type: tf
+    cke: VI.8
+    info: chem-bro-013
+    difficulty: 1
+    statement: Wodny roztwór azotanu(V) potasu ma odczyn obojętny.
+    answer: true
+    explanation: '$\mathrm{KNO_3}$ to sól mocnego kwasu i mocnej zasady; ani jony $\mathrm{K^+}$, ani $\mathrm{NO_3^-}$ nie reagują z wodą.'
+
+  - id: chem-bro-015
+    type: card
+    cke: VI.8
+    difficulty: 2
+    title: Sole o odczynie zasadowym
+    body: |-
+      Sole **słabego kwasu i mocnej zasady**, np. $\mathrm{CH_3COONa}$, $\mathrm{Na_2CO_3}$, $\mathrm{K_2S}$, $\mathrm{NaNO_2}$, dają odczyn **zasadowy**. Anion słabego kwasu jest zasadą Brønsteda: przyłącza proton od wody, uwalniając jony $\mathrm{OH^-}$:
+      $$\mathrm{CH_3COO^- + H_2O \rightleftarrows CH_3COOH + OH^-}$$
+      $$\mathrm{CO_3^{2-} + H_2O \rightleftarrows HCO_3^- + OH^-}$$
+      Kation $\mathrm{Na^+}$ lub $\mathrm{K^+}$ nie reaguje z wodą.
+
+  - id: chem-bro-016
+    type: mcq
+    cke: VI.8
+    info: chem-bro-015
+    difficulty: 2
+    question: 'Które równanie wyjaśnia zasadowy odczyn wodnego roztworu azotanu(III) sodu?'
+    options:
+      - '$\mathrm{NO_2^- + H_2O \rightleftarrows HNO_2 + OH^-}$'
+      - '$\mathrm{Na^+ + H_2O \rightleftarrows NaOH + H^+}$'
+      - '$\mathrm{NO_2^- + H_3O^+ \rightleftarrows HNO_2 + H_2O}$'
+      - '$\mathrm{NaNO_2 \rightarrow Na^+ + NO_2^-}$'
+    answer: 0
+    explanation: 'Anion słabego kwasu azotowego(III) przyjmuje proton od wody i powstają jony $\mathrm{OH^-}$. Sama dysocjacja soli nie wyjaśnia odczynu, a $\mathrm{Na^+}$ z wodą nie reaguje.'
+
+  - id: chem-bro-017
+    type: tf
+    cke: VI.8
+    info: chem-bro-015
+    difficulty: 2
+    statement: Wodny roztwór węglanu sodu ma odczyn zasadowy, bo jony węglanowe przyłączają protony od cząsteczek wody.
+    answer: true
+    explanation: '$\mathrm{CO_3^{2-} + H_2O \rightleftarrows HCO_3^- + OH^-}$: powstają jony wodorotlenkowe.'
+
+  - id: chem-bro-018
+    type: card
+    cke: VI.8
+    difficulty: 2
+    title: Sole o odczynie kwasowym
+    body: |-
+      Sole **mocnego kwasu i słabej zasady**, np. $\mathrm{NH_4Cl}$, $\mathrm{NH_4NO_3}$, dają odczyn **kwasowy**. Kation amonowy jest kwasem Brønsteda: oddaje proton wodzie:
+      $$\mathrm{NH_4^+ + H_2O \rightleftarrows NH_3 + H_3O^+}$$
+      Odczyn kwasowy mają też roztwory wielu soli metali, których wodorotlenki są słabymi zasadami, np. $\mathrm{AlCl_3}$, $\mathrm{ZnCl_2}$, $\mathrm{CuSO_4}$, $\mathrm{FeCl_3}$: reagują z wodą ich uwodnione kationy.
+
+  - id: chem-bro-019
+    type: mcq
+    cke: VI.8
+    info: chem-bro-018
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie sole, których wodne roztwory mają odczyn kwasowy?
+    options:
+      - '$\mathrm{NH_4Cl}$, $\mathrm{AlCl_3}$, $\mathrm{ZnCl_2}$'
+      - '$\mathrm{NH_4Cl}$, $\mathrm{NaCl}$, $\mathrm{ZnCl_2}$'
+      - '$\mathrm{AlCl_3}$, $\mathrm{Na_2CO_3}$, $\mathrm{CuSO_4}$'
+      - '$\mathrm{KNO_3}$, $\mathrm{NH_4NO_3}$, $\mathrm{FeCl_3}$'
+    answer: 0
+    explanation: '$\mathrm{NaCl}$ i $\mathrm{KNO_3}$ dają odczyn obojętny, a $\mathrm{Na_2CO_3}$ zasadowy. Kationy $\mathrm{NH_4^+}$, $\mathrm{Al^{3+}}$ i $\mathrm{Zn^{2+}}$ nadają roztworom odczyn kwasowy.'
+
+  - id: chem-bro-020
+    type: tf
+    cke: VI.8
+    info: chem-bro-018
+    difficulty: 2
+    statement: 'Kwasowy odczyn roztworu chlorku amonu wynika z tego, że jony chlorkowe oddają protony cząsteczkom wody.'
+    answer: false
+    explanation: 'Jony $\mathrm{Cl^-}$ nie mają protonu do oddania i nie reagują z wodą. Proton oddaje kation $\mathrm{NH_4^+}$, tworząc $\mathrm{NH_3}$ i $\mathrm{H_3O^+}$.'
+
+  - id: chem-bro-021
+    type: card
+    cke: VI.8
+    difficulty: 3
+    title: Sól słabego kwasu i słabej zasady, wodorosole
+    body: |-
+      Gdy z wodą reagują **oba jony** soli, o odczynie decyduje porównanie mocy: $K_a$ kationu jako kwasu i $K_b$ anionu jako zasady. W $\mathrm{CH_3COONH_4}$ stałe dysocjacji kwasu octowego ($1{,}75\cdot 10^{-5}$) i amoniaku ($1{,}78\cdot 10^{-5}$) są prawie równe, więc odczyn jest praktycznie **obojętny**.
+
+      Podobnie w wodorosolach: jon $\mathrm{HCO_3^-}$ silniej przyłącza proton ($K_b = K_w : K_{a1} \approx 2{,}2\cdot 10^{-8}$), niż go oddaje ($K_{a2} = 4{,}68\cdot 10^{-11}$), więc roztwór $\mathrm{NaHCO_3}$ ma odczyn **słabo zasadowy**.
+
+  - id: chem-bro-022
+    type: tf
+    cke: VI.8
+    info: chem-bro-021
+    difficulty: 3
+    statement: Wodny roztwór wodorowęglanu sodu ma odczyn kwasowy, bo jon wodorowęglanowy zawiera atom wodoru, który może oddać.
+    answer: false
+    explanation: 'Jon $\mathrm{HCO_3^-}$ jest amfiprotyczny, ale jako zasada działa silniej niż jako kwas ($K_b > K_{a2}$), dlatego roztwór $\mathrm{NaHCO_3}$ jest słabo zasadowy.'
+
+  - id: chem-bro-023
+    type: mcq
+    cke: VI.8
+    info: chem-bro-021
+    difficulty: 3
+    question: 'Dlaczego roztwór octanu amonu ma odczyn praktycznie obojętny?'
+    options:
+      - Kation i anion reagują z wodą w podobnym stopniu, bo Ka kwasu octowego i Kb amoniaku są prawie równe.
+      - Ani kation, ani anion nie reagują z wodą.
+      - Octan amonu jest nieelektrolitem.
+      - Reaguje z wodą tylko anion octanowy, a powstające jony OH⁻ zobojętnia kwas octowy.
+    answer: 0
+    explanation: 'Jon $\mathrm{NH_4^+}$ oddaje protony, a jon $\mathrm{CH_3COO^-}$ je przyłącza; oba procesy zachodzą w podobnym stopniu, więc stężenia $\mathrm{H_3O^+}$ i $\mathrm{OH^-}$ pozostają prawie równe.'
+
+  - id: chem-bro-030
+    type: card
+    cke: VI.8
+    difficulty: 2
+    title: Porównywanie odczynu roztworów
+    body: |-
+      Roztwory o **jednakowym stężeniu molowym** można uszeregować według stężenia jonów $\mathrm{H^+}$. Dla roztworów o stężeniu $0{,}1\ \mathrm{mol\cdot dm^{-3}}$ (od najbardziej kwasowego, 25°C):
+      - mocny kwas ($\mathrm{HCl}$, $\mathrm{HBr}$): dysocjuje praktycznie całkowicie, pH = 1
+      - słaby kwas $\mathrm{CH_3COOH}$: dysocjuje częściowo, pH ≈ 2,9
+      - $\mathrm{NH_4Cl}$ (hydroliza kationu): proton oddaje tylko niewielka część kationów, pH ≈ 5,1
+      - $\mathrm{NaCl}$ (sól niehydrolizująca): pH = 7
+      - $\mathrm{NaNO_2}$, $\mathrm{CH_3COONa}$ (hydroliza anionu): pH ok. 8–9
+      - mocna zasada ($\mathrm{NaOH}$, $\mathrm{Ba(OH)_2}$): pH ≥ 13
+
+  - id: chem-bro-031
+    type: mcq
+    cke: VI.8
+    info: chem-bro-030
+    difficulty: 2
+    question: 'Który z roztworów o stężeniu $0{,}1\ \mathrm{mol\cdot dm^{-3}}$ ma najniższe pH?'
+    options:
+      - '$\mathrm{HCl}$'
+      - '$\mathrm{CH_3COOH}$'
+      - '$\mathrm{NH_4Cl}$'
+      - '$\mathrm{NaCl}$'
+    answer: 0
+    explanation: 'Mocny kwas solny dysocjuje praktycznie całkowicie, więc daje najwięcej jonów $\mathrm{H^+}$. Kwas octowy dysocjuje częściowo, a w roztworze $\mathrm{NH_4Cl}$ proton oddaje tylko niewielka część kationów amonowych.'
+
+  - id: chem-bro-024
+    type: order
+    cke: VI.8
+    info: chem-bro-030
+    difficulty: 3
+    prompt: 'Uszereguj wodne roztwory o stężeniu 0,1 mol/dm³ od najmniejszego do największego stężenia jonów OH⁻.'
+    items:
+      - '$\mathrm{HBr}$'
+      - '$\mathrm{CH_3COOH}$'
+      - '$\mathrm{NaCl}$'
+      - '$\mathrm{NaNO_2}$'
+      - '$\mathrm{Ba(OH)_2}$'
+    explanation: 'Mocny kwas HBr daje najwięcej jonów $\mathrm{H^+}$ (najmniej $\mathrm{OH^-}$), słaby kwas octowy mniej. NaCl ma odczyn obojętny. $\mathrm{NaNO_2}$ jest słabo zasadowy (hydroliza anionu), a $\mathrm{Ba(OH)_2}$ to mocna zasada.'
+
+  - id: chem-bro-025
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Odczyn po reakcji w ilościach stechiometrycznych
+    body: |-
+      Gdy kwas i zasada przereagują całkowicie (ilości stechiometryczne), o odczynie decyduje **powstała sól**:
+      - mocny kwas + mocna zasada (np. $\mathrm{HCl + NaOH}$): odczyn **obojętny**
+      - słaby kwas + mocna zasada (np. $\mathrm{CH_3COOH + NaOH}$): odczyn **zasadowy** (hydroliza anionu)
+      - mocny kwas + słaba zasada (np. $\mathrm{HCl + NH_3}$): odczyn **kwasowy** (hydroliza kationu)
+
+  - id: chem-bro-026
+    type: mcq
+    cke: VI.6
+    info: chem-bro-025
+    difficulty: 2
+    question: 'Zmieszano roztwory zawierające po 0,1 mola $\mathrm{CH_3COOH}$ i NaOH. Jaki odczyn ma otrzymany roztwór?'
+    options:
+      - zasadowy, bo powstały octan sodu ulega hydrolizie anionowej
+      - 'obojętny, bo kwas i zasada przereagowały w stosunku 1 : 1'
+      - kwasowy, bo kwas octowy dysocjuje tylko częściowo
+      - obojętny, bo octan sodu nie reaguje z wodą
+    answer: 0
+    explanation: 'Powstaje $\mathrm{CH_3COONa}$; jony $\mathrm{CH_3COO^-}$ przyłączają protony od wody i uwalniają jony $\mathrm{OH^-}$.'
+
+  - id: chem-bro-027
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Odczyn po reakcji w ilościach niestechiometrycznych
+    body: |-
+      Porównujemy **liczby moli** jonów $\mathrm{H^+}$, które może oddać kwas, i jonów $\mathrm{OH^-}$ z zasady (uwzględniając wzory: 1 mol $\mathrm{Ba(OH)_2}$ to 2 mole $\mathrm{OH^-}$, 1 mol $\mathrm{H_2SO_4}$ to 2 mole $\mathrm{H^+}$).
+      - nadmiar mocnego kwasu: odczyn **kwasowy**
+      - nadmiar mocnej zasady: odczyn **zasadowy**
+
+      Przykład: 1 mol HCl i 1 mol $\mathrm{Ba(OH)_2}$: 1 mol $\mathrm{H^+}$ zobojętnia tylko połowę z 2 moli $\mathrm{OH^-}$, odczyn jest zasadowy.
+
+  - id: chem-bro-028
+    type: mcq
+    cke: VI.6
+    info: chem-bro-027
+    difficulty: 2
+    question: 'Zmieszano roztwór zawierający 1 mol $\mathrm{H_2SO_4}$ z roztworem zawierającym 1 mol NaOH. Jaki odczyn ma roztwór po reakcji?'
+    options:
+      - kwasowy
+      - obojętny
+      - zasadowy
+      - zależny od objętości roztworów
+    answer: 0
+    explanation: '1 mol $\mathrm{H_2SO_4}$ może oddać 2 mole $\mathrm{H^+}$, a zasada dostarcza tylko 1 mol $\mathrm{OH^-}$; w nadmiarze pozostaje kwas.'
+
+  - id: chem-bro-029
+    type: tf
+    cke: VI.6
+    info: chem-bro-027
+    difficulty: 2
+    statement: 'Po zmieszaniu roztworów zawierających 0,2 mola HCl i 0,1 mola Ba(OH)₂ otrzymuje się roztwór o odczynie obojętnym.'
+    answer: true
+    explanation: '0,1 mola $\mathrm{Ba(OH)_2}$ dostarcza 0,2 mola $\mathrm{OH^-}$, co dokładnie zobojętnia 0,2 mola $\mathrm{H^+}$; powstaje $\mathrm{BaCl_2}$, sól mocnego kwasu i mocnej zasady.'
+
+  - id: chem-bro-032
+    type: tf
+    cke: VI.6
+    info: chem-bro-025
+    difficulty: 2
+    statement: 'Roztwór otrzymany ze zmieszania roztworów zawierających po 0,1 mola HCl i NH₃ ma odczyn kwasowy.'
+    answer: true
+    explanation: 'Powstaje chlorek amonu, sól mocnego kwasu i słabej zasady; kationy $\mathrm{NH_4^+}$ oddają protony wodzie.'

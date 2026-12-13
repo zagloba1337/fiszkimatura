@@ -1,0 +1,356 @@
+# Chemia (rozszerzona), Białka: budowa, struktura drugo- i trzeciorzędowa, denaturacja i wysalanie,
+# reakcja biuretowa i ksantoproteinowa.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-bialka
+subject: chemia
+title: Białka
+cke: XIX. Białka
+order: 190
+items:
+  - id: chem-bialk-001
+    type: card
+    cke: XIX.1
+    difficulty: 1
+    title: Białka jako polimery aminokwasów
+    body: |-
+      **Białka** to polimery kondensacyjne α-aminokwasów: reszty aminokwasów łączą się **wiązaniami peptydowymi** $\mathrm{-CO-NH-}$, a przy tworzeniu każdego wiązania odłącza się cząsteczka wody. Białka zawierają węgiel, wodór, tlen i azot, a większość także siarkę.
+
+      Kolejność (sekwencję) reszt aminokwasów w łańcuchu nazywa się **strukturą pierwszorzędową** białka.
+
+      Całkowita hydroliza białka daje mieszaninę α-aminokwasów.
+
+  - id: chem-bialk-002
+    type: mcq
+    cke: XIX.1
+    info: chem-bialk-001
+    difficulty: 1
+    question: Co określa struktura pierwszorzędowa białka?
+    options:
+      - kolejność reszt aminokwasów w łańcuchu
+      - zwinięcie łańcucha w helisę α
+      - przestrzenne ułożenie całego łańcucha
+      - liczbę mostków disiarczkowych w cząsteczce
+    answer: 0
+    explanation: Struktura pierwszorzędowa to sekwencja reszt aminokwasów połączonych wiązaniami peptydowymi. Helisa α to struktura drugorzędowa, a ułożenie przestrzenne całego łańcucha (z mostkami disiarczkowymi) to struktura trzeciorzędowa.
+
+  - id: chem-bialk-003
+    type: cloze
+    cke: XIX.1
+    info: chem-bialk-001
+    difficulty: 1
+    text: "Białka są polimerami kondensacyjnymi [[aminokwasów|α-aminokwasów|alfa-aminokwasów]], których reszty łączą się wiązaniami [[peptydowymi]]."
+
+  - id: chem-bialk-004
+    type: tf
+    cke: XIX.1
+    info: chem-bialk-001
+    difficulty: 2
+    statement: Produktami całkowitej hydrolizy białka są glukoza i glicerol.
+    answer: false
+    explanation: Białka są polimerami aminokwasów, więc ich całkowita hydroliza daje mieszaninę α-aminokwasów.
+
+  - id: chem-bialk-005
+    type: card
+    cke: XIX.1
+    difficulty: 1
+    title: Znaczenie i właściwości białek
+    body: |-
+      Białka pełnią w organizmach wiele funkcji, np.:
+      - **budulcowe**: keratyna (włosy, paznokcie), kolagen (skóra, ścięgna, kości),
+      - **katalityczne**: enzymy,
+      - **transportowe**: hemoglobina przenosi tlen,
+      - **regulacyjne**: niektóre hormony, np. insulina,
+      - **obronne**: przeciwciała.
+
+      Wiele białek rozpuszcza się w wodzie, tworząc **roztwory koloidalne**. **Żelatyna**, otrzymywana z kości i skór zwierząt, jest białkiem.
+
+  - id: chem-bialk-006
+    type: pairs
+    cke: XIX.1
+    info: chem-bialk-005
+    difficulty: 1
+    prompt: Dopasuj białko do jego funkcji.
+    pairs:
+      - [hemoglobina, transport tlenu]
+      - [keratyna, budulec włosów i paznokci]
+      - [insulina, hormon regulujący]
+      - [przeciwciała, obrona organizmu]
+
+  - id: chem-bialk-007
+    type: mcq
+    cke: XIX.1
+    info: chem-bialk-005
+    difficulty: 2
+    question: Żelatyna otrzymywana z kości i skór zwierząt rzeźnych jest
+    options:
+      - białkiem
+      - polisacharydem
+      - dekstryną
+      - tłuszczem
+    answer: 0
+    explanation: Żelatyna jest białkiem (powstaje z kolagenu). Podobnie jak polisacharyd agar tworzy żele, ale nie jest cukrem.
+
+  - id: chem-bialk-008
+    type: tf
+    cke: XIX.1
+    info: chem-bialk-005
+    difficulty: 1
+    statement: Białka rozpuszczalne w wodzie tworzą w niej roztwory koloidalne.
+    answer: true
+    explanation: Cząsteczki białek są bardzo duże, więc ich roztwory wodne są koloidami.
+
+  - id: chem-bialk-009
+    type: card
+    cke: XIX.3
+    difficulty: 2
+    title: Struktura drugorzędowa białek
+    body: |-
+      **Struktura drugorzędowa** to sposób zwinięcia lub pofałdowania fragmentów łańcucha polipeptydowego. Dwa główne typy:
+      - **helisa α**: łańcuch skręcony spiralnie,
+      - **struktura β** (pofałdowana kartka, harmonijka β): odcinki łańcucha ułożone obok siebie.
+
+      Obie stabilizują **wiązania wodorowe** między grupami $\mathrm{C{=}O}$ i $\mathrm{N{-}H}$ wiązań peptydowych (czyli w obrębie szkieletu łańcucha, nie łańcuchów bocznych).
+
+  - id: chem-bialk-010
+    type: mcq
+    cke: XIX.3
+    info: chem-bialk-009
+    difficulty: 2
+    question: Jakie oddziaływania stabilizują helisę α i strukturę β białek?
+    options:
+      - wiązania wodorowe między grupami peptydowymi szkieletu łańcucha
+      - mostki disiarczkowe między resztami cysteiny
+      - wiązania jonowe między naładowanymi łańcuchami bocznymi
+      - wiązania peptydowe między sąsiednimi odcinkami łańcucha
+    answer: 0
+    explanation: Strukturę drugorzędową utrzymują wiązania wodorowe między grupami $\mathrm{C{=}O}$ i $\mathrm{N{-}H}$ szkieletu. Mostki disiarczkowe i wiązania jonowe między łańcuchami bocznymi stabilizują strukturę trzeciorzędową.
+
+  - id: chem-bialk-011
+    type: flashcard
+    cke: XIX.3
+    info: chem-bialk-009
+    difficulty: 2
+    front: Jakie są dwa główne typy struktury drugorzędowej białek?
+    back: Helisa α (łańcuch skręcony spiralnie) i struktura β (pofałdowana kartka). Obie stabilizują wiązania wodorowe między grupami $\mathrm{C{=}O}$ i $\mathrm{N{-}H}$ wiązań peptydowych.
+
+  - id: chem-bialk-012
+    type: card
+    cke: XIX.3
+    difficulty: 2
+    title: Struktura trzeciorzędowa białek
+    body: |-
+      **Struktura trzeciorzędowa** to przestrzenne ułożenie całego łańcucha polipeptydowego. Stabilizują ją oddziaływania między **łańcuchami bocznymi** (resztami R) aminokwasów:
+      - **mostki disiarczkowe** $\mathrm{-S-S-}$ między resztami cysteiny (wiązania kowalencyjne),
+      - **wiązania jonowe** między grupami naładowanymi, np. $\mathrm{-COO^-}$ i $\mathrm{-NH_3^+}$,
+      - **wiązania wodorowe**,
+      - **oddziaływania van der Waalsa** między niepolarnymi łańcuchami bocznymi.
+
+  - id: chem-bialk-013
+    type: tf
+    cke: XIX.3
+    info: chem-bialk-012
+    difficulty: 2
+    statement: Mostki disiarczkowe stabilizujące strukturę trzeciorzędową białek powstają między resztami cysteiny.
+    answer: true
+    explanation: Cysteina ma grupę $\mathrm{-SH}$ w łańcuchu bocznym; dwie takie grupy mogą utworzyć kowalencyjny mostek $\mathrm{-S-S-}$.
+
+  - id: chem-bialk-014
+    type: tf
+    cke: XIX.3
+    info: chem-bialk-012
+    difficulty: 3
+    statement: Strukturę trzeciorzędową białka stabilizują wyłącznie wiązania wodorowe między grupami $\mathrm{C{=}O}$ i $\mathrm{N{-}H}$ wiązań peptydowych.
+    answer: false
+    explanation: 'Tak opisuje się strukturę drugorzędową. Strukturę trzeciorzędową stabilizują oddziaływania łańcuchów bocznych: mostki disiarczkowe, wiązania jonowe, wiązania wodorowe i oddziaływania van der Waalsa.'
+
+  - id: chem-bialk-015
+    type: pairs
+    cke: XIX.3
+    info: chem-bialk-012
+    difficulty: 3
+    prompt: Dopasuj oddziaływanie stabilizujące strukturę trzeciorzędową do jego opisu.
+    pairs:
+      - [mostek disiarczkowy, 'wiązanie kowalencyjne $\mathrm{-S-S-}$ między resztami cysteiny']
+      - [wiązanie jonowe, 'przyciąganie grup $\mathrm{-COO^-}$ i $\mathrm{-NH_3^+}$']
+      - [oddziaływania van der Waalsa, przyciąganie niepolarnych łańcuchów bocznych]
+
+  - id: chem-bialk-016
+    type: card
+    cke: XIX.2
+    difficulty: 2
+    title: Denaturacja białek
+    body: |-
+      **Denaturacja** to zniszczenie struktury przestrzennej białka (drugo- i trzeciorzędowej), przez co białko traci aktywność biologiczną. Sekwencja aminokwasów (struktura pierwszorzędowa) zostaje zachowana: wiązania peptydowe nie pękają.
+
+      Denaturację wywołują m.in. **wysoka temperatura**, **sole metali ciężkich** (np. $\mathrm{CuSO_4}$, sole ołowiu(II)), stężone kwasy i zasady, etanol.
+
+      Obserwacja: z roztworu białka (np. białka jaja) wytrąca się osad, który **nie rozpuszcza się** po dodaniu wody. Denaturacja wywołana ogrzewaniem lub solami metali ciężkich jest **nieodwracalna**.
+
+  - id: chem-bialk-017
+    type: mcq
+    cke: XIX.2
+    info: chem-bialk-016
+    difficulty: 2
+    question: Która struktura białka NIE ulega zniszczeniu podczas denaturacji?
+    options:
+      - pierwszorzędowa
+      - drugorzędowa
+      - trzeciorzędowa
+      - helisa α
+    answer: 0
+    explanation: Denaturacja niszczy strukturę przestrzenną (drugo- i trzeciorzędową, w tym helisy α), ale wiązania peptydowe nie pękają, więc sekwencja aminokwasów pozostaje.
+
+  - id: chem-bialk-018
+    type: mcq
+    cke: XIX.2
+    info: chem-bialk-016
+    difficulty: 2
+    question: Do roztworu białka jaja dodano roztwór siarczanu(VI) miedzi(II), a następnie do powstałego osadu dodano wodę. Co zaobserwowano po dodaniu wody?
+    options:
+      - osad się nie rozpuścił
+      - osad się rozpuścił
+      - roztwór zabarwił się na fioletowo
+      - roztwór zabarwił się na żółto
+    answer: 0
+    explanation: Sól metalu ciężkiego wywołuje denaturację, która jest nieodwracalna, więc osad nie rozpuszcza się w wodzie. Rozpuszczenie osadu po dodaniu wody jest typowe dla wysalania.
+
+  - id: chem-bialk-019
+    type: tf
+    cke: XIX.2
+    info: chem-bialk-016
+    difficulty: 1
+    statement: Białko, które uległo denaturacji pod wpływem wysokiej temperatury, zachowuje aktywność biologiczną.
+    answer: false
+    explanation: Denaturacja niszczy strukturę przestrzenną białka, a od niej zależy jego aktywność biologiczna, więc białko ją traci.
+
+  - id: chem-bialk-020
+    type: card
+    cke: XIX.2
+    difficulty: 2
+    title: Wysalanie białek
+    body: |-
+      **Wysalanie** to wytrącanie białka z roztworu po dodaniu stężonego roztworu soli metalu lekkiego lub soli amonowej, np. $\mathrm{NaCl}$, $\mathrm{(NH_4)_2SO_4}$.
+
+      Jony soli silnie wiążą cząsteczki wody i odbierają je cząsteczkom białka, niszcząc ich **otoczkę hydratacyjną**; cząstki koloidu łączą się i wypadają z roztworu.
+
+      Wysalanie jest procesem **odwracalnym**: po dodaniu wody osad się rozpuszcza, a białko nie traci aktywności biologicznej (jego struktura nie zostaje zniszczona).
+
+  - id: chem-bialk-021
+    type: mcq
+    cke: XIX.2
+    info: chem-bialk-020
+    difficulty: 2
+    question: Którą substancję należy dodać (w postaci stężonego roztworu) do roztworu białka, aby wywołać wysalanie, a nie denaturację?
+    options:
+      - chlorek sodu
+      - siarczan(VI) miedzi(II)
+      - octan ołowiu(II)
+      - etanol
+    answer: 0
+    explanation: Wysalanie wywołują stężone roztwory soli metali lekkich i soli amonowych, np. NaCl. Sole metali ciężkich (miedzi, ołowiu) i etanol powodują denaturację.
+
+  - id: chem-bialk-022
+    type: cloze
+    cke: XIX.2
+    info: chem-bialk-020
+    difficulty: 2
+    text: "Podczas wysalania jony soli odbierają cząsteczkom białka otoczkę [[hydratacyjną|wodną]]. Proces ten jest [[odwracalny]]: po dodaniu wody osad się rozpuszcza."
+
+  - id: chem-bialk-023
+    type: tf
+    cke: XIX.2
+    info: chem-bialk-020
+    difficulty: 2
+    statement: Białko wytrącone z roztworu stężonym roztworem siarczanu(VI) amonu rozpuszcza się ponownie po dodaniu wody.
+    answer: true
+    explanation: Siarczan(VI) amonu powoduje wysalanie, które jest odwracalne; struktura białka się nie zmienia.
+
+  - id: chem-bialk-024
+    type: card
+    cke: XIX.4
+    difficulty: 2
+    title: Reakcja biuretowa
+    body: |-
+      **Reakcja biuretowa** pozwala wykryć wiązania peptydowe, więc służy do identyfikacji białek. Do roztworu badanej substancji dodaje się roztwór $\mathrm{NaOH}$ i kilka kropli roztworu $\mathrm{CuSO_4}$ (jony $\mathrm{Cu^{2+}}$ w środowisku zasadowym).
+
+      Wynik pozytywny: **fioletowe** zabarwienie roztworu (kompleks jonów miedzi(II) z grupami peptydowymi).
+
+      Wynik pozytywny dają związki mające **co najmniej dwa wiązania peptydowe**, czyli tripeptydy, dłuższe peptydy i białka. Dipeptydy (jedno wiązanie peptydowe) i wolne aminokwasy jej nie dają.
+
+  - id: chem-bialk-025
+    type: mcq
+    cke: XIX.4
+    info: chem-bialk-024
+    difficulty: 2
+    question: Co zaobserwowano po dodaniu do roztworu białka roztworu NaOH i kilku kropli roztworu $\mathrm{CuSO_4}$?
+    options:
+      - fioletowe zabarwienie roztworu
+      - żółte zabarwienie, po dodaniu amoniaku pomarańczowe
+      - ceglastoczerwony osad po ogrzaniu
+      - szafirowe zabarwienie roztworu
+    answer: 0
+    explanation: 'Tak przebiega reakcja biuretowa: białko daje fioletowe zabarwienie. Żółte, a potem pomarańczowe zabarwienie to reakcja ksantoproteinowa, ceglastoczerwony osad to próba Trommera z cukrem redukującym, a szafirowy roztwór daje z $\mathrm{Cu(OH)_2}$ np. glukoza.'
+
+  - id: chem-bialk-026
+    type: tf
+    cke: XIX.4
+    info: chem-bialk-024
+    difficulty: 3
+    statement: Dipeptyd glicyloalanina daje pozytywny wynik reakcji biuretowej.
+    answer: false
+    explanation: Reakcję biuretową dają związki z co najmniej dwoma wiązaniami peptydowymi. Dipeptyd ma tylko jedno.
+
+  - id: chem-bialk-027
+    type: flashcard
+    cke: XIX.4
+    info: chem-bialk-024
+    difficulty: 2
+    front: Jakie minimalne wymaganie musi spełniać peptyd, żeby dał pozytywny wynik reakcji biuretowej?
+    back: Musi mieć co najmniej dwa wiązania peptydowe (tripeptyd lub dłuższy). Dipeptydy i aminokwasy wyniku nie dają.
+
+  - id: chem-bialk-028
+    type: card
+    cke: XIX.4
+    difficulty: 2
+    title: Reakcja ksantoproteinowa
+    body: |-
+      **Reakcja ksantoproteinowa**: do roztworu białka dodaje się **stężony kwas azotowy(V)** (mieszaninę można lekko ogrzać). Pojawia się **żółte** zabarwienie (często żółty osad), które po dodaniu amoniaku lub roztworu $\mathrm{NaOH}$ zmienia się na **pomarańczowe**.
+
+      Reakcja zachodzi dzięki nitrowaniu pierścieni aromatycznych w resztach aminokwasów aromatycznych (np. tyrozyny), więc wykrywa białka zawierające takie reszty, a nie same wiązania peptydowe. Dlatego np. skóra zabarwia się na żółto po kontakcie ze stężonym $\mathrm{HNO_3}$.
+
+  - id: chem-bialk-029
+    type: order
+    cke: XIX.4
+    info: chem-bialk-028
+    difficulty: 2
+    prompt: Uporządkuj etapy i obserwacje reakcji ksantoproteinowej.
+    items:
+      - dodanie stężonego kwasu azotowego(V) do roztworu białka
+      - pojawienie się żółtego zabarwienia
+      - dodanie amoniaku
+      - zmiana zabarwienia na pomarańczowe
+    explanation: Stężony $\mathrm{HNO_3}$ nitruje pierścienie aromatyczne reszt aminokwasów (żółte zabarwienie); w środowisku zasadowym barwa zmienia się na pomarańczową.
+
+  - id: chem-bialk-030
+    type: mcq
+    cke: XIX.4
+    info: chem-bialk-028
+    difficulty: 3
+    question: Obecność jakiego fragmentu cząsteczki białka wykrywa reakcja ksantoproteinowa?
+    options:
+      - pierścieni aromatycznych w resztach niektórych aminokwasów
+      - co najmniej dwóch wiązań peptydowych
+      - mostków disiarczkowych między resztami cysteiny
+      - wolnych grup aminowych na końcu łańcucha
+    answer: 0
+    explanation: Stężony $\mathrm{HNO_3}$ nitruje pierścienie aromatyczne (np. w resztach tyrozyny). Wiązania peptydowe wykrywa reakcja biuretowa.
+
+  - id: chem-bialk-031
+    type: tf
+    cke: XIX.4
+    info: chem-bialk-028
+    difficulty: 1
+    statement: Żółte zabarwienie skóry po kontakcie ze stężonym kwasem azotowym(V) jest skutkiem reakcji ksantoproteinowej.
+    answer: true
+    explanation: Kwas azotowy(V) reaguje z białkami skóry zawierającymi reszty aminokwasów aromatycznych, dając żółte zabarwienie.

@@ -1,0 +1,446 @@
+# Biologia (rozszerzona), Organy wegetatywne roślin: korzeń, łodyga i liść (budowa morfologiczna, pierwotna i wtórna),
+# przekształcenia korzeni, pędów i liści jako adaptacje do warunków środowiska i pełnionych funkcji.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-organy-roslin
+subject: biologia
+title: Organy wegetatywne roślin
+cke: 'IX. Różnorodność roślin: organy wegetatywne'
+order: 57
+items:
+  - id: bio-rorg-001
+    type: card
+    cke: IX.2.5
+    difficulty: 1
+    title: Budowa morfologiczna organów a ich funkcje
+    body: |-
+      - **Korzeń**: silnie rozgałęziony system korzeni z włośnikami ma dużą powierzchnię pobierania wody; korzeń palowy sięga głęboko, a wiązkowy system korzeniowy przerasta gęsto płytką warstwę gleby. Korzenie utrzymują roślinę w podłożu.
+      - **Łodyga**: składa się z węzłów (z liśćmi i pąkami) i międzywęźli; wynosi liście ku światłu, łączy korzenie z liśćmi i przewodzi substancje.
+      - **Liść**: cienka, płaska **blaszka** o dużej powierzchni pochłania światło i wymienia gazy; **ogonek** ustawia blaszkę względem światła, a ułożenie liści na łodydze ogranicza ich wzajemne zacienianie.
+
+  - id: bio-rorg-002
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-001
+    difficulty: 1
+    question: "Jakie znaczenie ma cienka, płaska blaszka liściowa o dużej powierzchni?"
+    options:
+      - "Ułatwia pochłanianie światła i wymianę gazową"
+      - "Ogranicza utratę wody przez transpirację"
+      - "Zwiększa wytrzymałość liścia na wiatr"
+      - "Umożliwia magazynowanie dużych ilości wody"
+    answer: 0
+    explanation: "Duża powierzchnia przy małej grubości sprzyja pochłanianiu światła i dyfuzji gazów. Sprzyja raczej utracie wody, a nie jej ograniczaniu."
+
+  - id: bio-rorg-003
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-001
+    difficulty: 1
+    statement: "Liście i pąki wyrastają na łodydze w węzłach, a odcinki między nimi to międzywęźla."
+    answer: true
+    explanation: "Podział łodygi na węzły i międzywęźla to cecha odróżniająca ją od korzenia."
+
+  - id: bio-rorg-004
+    type: card
+    cke: IX.2.5
+    difficulty: 1
+    title: Strefy korzenia
+    body: |-
+      Od wierzchołka korzenia kolejno:
+      - **czapeczka**: osłania stożek wzrostu; jej komórki złuszczają się i wydzielają śluz ułatwiający wnikanie w glebę,
+      - **strefa podziałów** (stożek wzrostu, merystem),
+      - **strefa wydłużania**: komórki rosną na długość i wpychają wierzchołek w głąb gleby,
+      - **strefa włośnikowa**: włośniki pobierają wodę i sole mineralne,
+      - **strefa korzeni bocznych**: przewodzi substancje i umacnia roślinę w podłożu.
+
+  - id: bio-rorg-005
+    type: order
+    cke: IX.2.5
+    info: bio-rorg-004
+    difficulty: 1
+    prompt: "Ułóż strefy korzenia od jego wierzchołka w stronę nasady."
+    items:
+      - "Czapeczka"
+      - "Strefa podziałów komórkowych"
+      - "Strefa wydłużania"
+      - "Strefa włośnikowa"
+      - "Strefa korzeni bocznych"
+
+  - id: bio-rorg-006
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-004
+    difficulty: 1
+    question: "W której strefie korzenia zachodzi głównie pobieranie wody i soli mineralnych?"
+    options:
+      - "W strefie włośnikowej"
+      - "W strefie wydłużania"
+      - "W strefie podziałów"
+      - "W strefie korzeni bocznych"
+    answer: 0
+    explanation: "Włośniki silnie zwiększają powierzchnię chłonną korzenia, dlatego woda i sole są pobierane głównie w strefie włośnikowej."
+
+  - id: bio-rorg-007
+    type: card
+    cke: IX.2.5
+    difficulty: 3
+    title: Budowa pierwotna korzenia
+    body: |-
+      Na przekroju poprzecznym przez strefę włośnikową, od zewnątrz:
+      - **ryzoderma** z włośnikami,
+      - **kora pierwotna**: miękisz z przestworami, magazynuje substancje i przewodzi wodę ku środkowi,
+      - **śródskórnia (endoderma)**: najgłębsza warstwa kory; ma w ścianach **pasemka Caspary'ego** wysycone suberyną i ligniną, które zamykają wodzie drogę przez ściany i zmuszają ją do przejścia przez błony do protoplastów, dzięki czemu roślina kontroluje, co trafia do walca,
+      - **walec osiowy**: jego zewnętrzna warstwa to **okolnica (perycykl)**, z której powstają korzenie boczne; w środku leży **wiązka promienista**.
+
+  - id: bio-rorg-008
+    type: order
+    cke: IX.2.5
+    info: bio-rorg-007
+    difficulty: 2
+    prompt: "Ułóż warstwy korzenia w budowie pierwotnej od zewnątrz do środka."
+    items:
+      - "Ryzoderma"
+      - "Kora pierwotna"
+      - "Śródskórnia"
+      - "Okolnica"
+      - "Wiązka promienista"
+
+  - id: bio-rorg-010
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-007
+    difficulty: 2
+    statement: "Korzenie boczne powstają z okolnicy, czyli zewnętrznej warstwy walca osiowego."
+    answer: true
+    explanation: "Okolnica (perycykl) zachowuje zdolność podziałów i daje początek korzeniom bocznym."
+
+  - id: bio-rorg-011
+    type: card
+    cke: IX.2.5
+    difficulty: 2
+    title: Budowa pierwotna łodygi
+    body: |-
+      - **skórka** z kutykulą,
+      - **kora pierwotna**: miękisz (często z chloroplastami), a tuż pod skórką często kolenchyma,
+      - **walec osiowy** z wiązkami przewodzącymi i **rdzeniem** z miękiszu.
+
+      U dwuliściennych wiązki (kolateralne otwarte) są ułożone w **pierścień**; u jednoliściennych wiązki (kolateralne zamknięte) są **rozproszone** w miękiszu, a granica kory i walca jest słabo widoczna. W wiązce łyko leży od strony skórki, a drewno od strony rdzenia.
+
+  - id: bio-rorg-012
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-011
+    difficulty: 2
+    question: "Jak ułożone są tkanki w wiązce przewodzącej łodygi dwuliściennej?"
+    options:
+      - "Łyko od strony skórki, drewno od strony rdzenia"
+      - "Drewno od strony skórki, łyko od strony rdzenia"
+      - "Drewno otacza łyko ze wszystkich stron"
+      - "Pasma drewna i łyka leżą na przemian na różnych promieniach"
+    answer: 0
+    explanation: "W wiązkach kolateralnych łodygi łyko jest zwrócone na zewnątrz, a drewno do środka. Pasma na przemian ma wiązka promienista korzenia."
+
+  - id: bio-rorg-013
+    type: card
+    cke: IX.2.5
+    difficulty: 2
+    title: Przyrost łodygi na grubość
+    body: |-
+      U nagonasiennych i drzewiastych dwuliściennych **kambium** tworzy w łodydze pierścień. Do wewnątrz odkłada **drewno wtórne**, a na zewnątrz **łyko wtórne**; drewna powstaje znacznie więcej, dlatego pień to głównie drewno.
+
+      **Felogen** w zewnętrznych warstwach łodygi wytwarza na zewnątrz **korek**, a do wewnątrz warstwę miękiszu (**fellodermę**). Felogen, korek i felloderma razem tworzą **perydermę**, która zastępuje pękającą skórkę.
+
+  - id: bio-rorg-014
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-013
+    difficulty: 2
+    statement: "Kambium odkłada drewno wtórne na zewnątrz, a łyko wtórne do wnętrza łodygi."
+    answer: false
+    explanation: "Jest odwrotnie: drewno wtórne powstaje do wewnątrz, a łyko wtórne na zewnątrz od kambium."
+
+  - id: bio-rorg-015
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-013
+    difficulty: 2
+    question: "Z czego składa się peryderma?"
+    options:
+      - "Z felogenu, korka i fellodermy"
+      - "Z kambium, drewna wtórnego i łyka wtórnego"
+      - "Ze skórki, kutykuli i włosków"
+      - "Z felogenu, kambium i łyka wtórnego"
+    answer: 0
+    explanation: "Peryderma to tkanka okrywająca wtórna: felogen wraz z wytwarzanym przez niego korkiem (na zewnątrz) i fellodermą (do wewnątrz)."
+
+  - id: bio-rorg-016
+    type: card
+    cke: IX.2.5
+    difficulty: 2
+    title: Słoje roczne
+    body: |-
+      W klimacie z porami roku kambium pracuje okresowo. Wiosną tworzy **drewno wczesne**: elementy przewodzące szerokie, o cienkich ścianach (jaśniejsza warstwa), co ułatwia przewodzenie dużej ilości wody do rozwijających się liści. Latem powstaje **drewno późne**: elementy węższe, o grubszych ścianach (ciemniejsza warstwa). Zimą kambium nie pracuje.
+
+      Granica między drewnem późnym jednego roku a wczesnym następnego jest wyraźna, więc przyrost z każdego roku, czyli **słój roczny**, można policzyć i oszacować wiek drzewa.
+
+  - id: bio-rorg-017
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-016
+    difficulty: 2
+    statement: "Drewno wczesne, powstające wiosną, ma elementy węższe i grubościenne."
+    answer: false
+    explanation: "Drewno wczesne ma elementy szerokie i cienkościenne. Wąskie i grubościenne elementy ma drewno późne, powstające latem."
+
+  - id: bio-rorg-018
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-016
+    difficulty: 2
+    question: "Dlaczego granice słojów rocznych w pniu drzewa są wyraźnie widoczne?"
+    options:
+      - "Drewno późne jednego roku sąsiaduje z drewnem wczesnym następnego roku"
+      - "Co roku kambium odkłada warstwę korka między warstwami drewna"
+      - "Zimą drewno wysycha i zmienia barwę"
+      - "Drewno wczesne powstaje tylko w latach z dużą ilością opadów"
+    answer: 0
+    explanation: "Ciemne, gęste drewno późne graniczy z jasnym, luźniejszym drewnem wczesnym z kolejnej wiosny, tworząc wyraźną granicę."
+
+  - id: bio-rorg-019
+    type: card
+    cke: IX.2.5
+    difficulty: 3
+    title: Przyrost wtórny korzenia
+    body: |-
+      U roślin drzewiastych korzeń także przyrasta na grubość. **Kambium** powstaje między pasmami drewna i łyka wiązki promienistej (częściowo z okolnicy) i, podobnie jak w łodydze, odkłada drewno wtórne do wewnątrz, a łyko wtórne na zewnątrz.
+
+      **Felogen** powstaje z okolnicy i wytwarza korek. Tkanki leżące na zewnątrz korka (kora pierwotna z ryzodermą) zostają odcięte od wody i pokarmu, obumierają i złuszczają się.
+
+  - id: bio-rorg-020
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-019
+    difficulty: 3
+    statement: "Podczas przyrostu wtórnego korzenia kora pierwotna z ryzodermą obumiera, a ochronę przejmuje korek."
+    answer: true
+    explanation: "Felogen powstaje z okolnicy, więc korek odcina leżące na zewnątrz tkanki kory pierwotnej i ryzodermę, które obumierają."
+
+  - id: bio-rorg-021
+    type: card
+    cke: IX.2.5
+    difficulty: 2
+    title: Budowa anatomiczna liścia
+    body: |-
+      Na przekroju blaszki liścia rośliny dwuliściennej:
+      - **skórka górna i dolna** z kutykulą; aparaty szparkowe są głównie w skórce dolnej,
+      - **miękisz palisadowy** pod skórką górną, gdzie dociera najwięcej światła: wydłużone komórki ustawione prostopadle do powierzchni, z największą liczbą chloroplastów, główne miejsce fotosyntezy,
+      - **miękisz gąbczasty**: luźno ułożone komórki z dużymi przestworami, w których dyfundują gazy,
+      - **wiązki przewodzące** (nerwy): drewno zwrócone ku górnej stronie liścia, łyko ku dolnej; doprowadzają wodę i odprowadzają produkty fotosyntezy.
+
+  - id: bio-rorg-022
+    type: mcq
+    cke: IX.2.5
+    info: bio-rorg-021
+    difficulty: 2
+    question: "Dlaczego miękisz palisadowy leży tuż pod skórką górną liścia?"
+    options:
+      - "Dociera tam najwięcej światła potrzebnego do fotosyntezy"
+      - "Tam znajduje się najwięcej aparatów szparkowych"
+      - "Tam przebiegają wszystkie wiązki przewodzące"
+      - "Chroni dolną część liścia przed utratą wody"
+    answer: 0
+    explanation: "Komórki palisadowe mają najwięcej chloroplastów i leżą od strony padającego światła. Aparaty szparkowe są głównie w skórce dolnej."
+
+  - id: bio-rorg-023
+    type: tf
+    cke: IX.2.5
+    info: bio-rorg-021
+    difficulty: 2
+    statement: "W nerwie liścia drewno jest zwrócone ku dolnej stronie blaszki, a łyko ku górnej."
+    answer: false
+    explanation: "Jest odwrotnie: drewno leży od strony górnej, a łyko od strony dolnej blaszki."
+
+  - id: bio-rorg-024
+    type: card
+    cke: IX.2.7
+    difficulty: 2
+    title: Przekształcenia korzeni
+    body: |-
+      - **spichrzowe**: gromadzą zapasy (marchew, burak, korzenie bulwiaste dalii),
+      - **podporowe**: korzenie przybyszowe wyrastające z dolnych węzłów łodygi i podpierające ją (kukurydza),
+      - **czepne**: przytwierdzają pnącze do podłoża (bluszcz),
+      - **oddechowe**: wyrastają ponad muliste, ubogie w tlen podłoże i doprowadzają powietrze do korzeni (rośliny namorzynowe),
+      - **powietrzne** z wielowarstwową skórką (welamenem), która chłonie wodę z opadów i powietrza (storczyki rosnące na drzewach),
+      - **ssawki**: wnikają do tkanek żywiciela i pobierają z nich substancje (kanianka, jemioła).
+
+  - id: bio-rorg-025
+    type: pairs
+    cke: IX.2.7
+    info: bio-rorg-024
+    difficulty: 2
+    prompt: "Dopasuj przekształcenie korzenia do rośliny."
+    pairs:
+      - ['Korzenie spichrzowe', 'Marchew']
+      - ['Korzenie podporowe', 'Kukurydza']
+      - ['Korzenie czepne', 'Bluszcz']
+      - ['Korzenie oddechowe', 'Rośliny namorzynowe']
+      - ['Korzenie z welamenem', 'Storczyki rosnące na drzewach']
+      - ['Ssawki', 'Kanianka']
+
+  - id: bio-rorg-026
+    type: mcq
+    cke: IX.2.7
+    info: bio-rorg-024
+    difficulty: 2
+    question: "Jaką funkcję pełnią korzenie oddechowe roślin namorzynowych?"
+    options:
+      - "Doprowadzają powietrze do korzeni tkwiących w mulistym, ubogim w tlen podłożu"
+      - "Pobierają wodę z powietrza"
+      - "Przytwierdzają roślinę do pni innych drzew"
+      - "Gromadzą materiały zapasowe na okres suszy"
+    answer: 0
+    explanation: "Muł na wybrzeżach jest ubogi w tlen, więc korzenie oddechowe wyrastają ponad podłoże i umożliwiają dostęp powietrza."
+
+  - id: bio-rorg-027
+    type: card
+    cke: IX.2.7
+    difficulty: 2
+    title: Przekształcenia pędów
+    body: |-
+      - **kłącze**: podziemna łodyga z łuskowatymi liśćmi i pąkami; gromadzi zapasy i służy rozmnażaniu (perz, konwalia),
+      - **bulwa pędowa**: zgrubiały koniec podziemnego pędu z pąkami (oczkami), np. ziemniak,
+      - **rozłogi**: długie, cienkie pędy płożące, z których wyrastają nowe rośliny (truskawka),
+      - **cebula**: bardzo skrócona łodyga (piętka) z mięsistymi, spichrzowymi liśćmi (cebula, tulipan),
+      - **łodygi sukulentów** (kaktusy): magazynują wodę i przejmują fotosyntezę,
+      - **ciernie pędowe** (głóg, tarnina) i **wąsy pędowe** (winorośl).
+
+  - id: bio-rorg-028
+    type: mcq
+    cke: IX.2.7
+    info: bio-rorg-027
+    difficulty: 2
+    question: "Dlaczego bulwę ziemniaka uznaje się za przekształcony pęd, a nie korzeń?"
+    options:
+      - "Ma pąki (oczka), z których wyrastają nowe pędy"
+      - "Gromadzi duże ilości skrobi"
+      - "Rośnie pod ziemią"
+      - "Nie zawiera chlorofilu"
+    answer: 0
+    explanation: "Pąki występują na pędach, nie na korzeniach. Gromadzenie skrobi i wzrost pod ziemią są cechami także korzeni spichrzowych."
+
+  - id: bio-rorg-029
+    type: tf
+    cke: IX.2.7
+    info: bio-rorg-027
+    difficulty: 1
+    statement: "Cebula to przekształcony korzeń spichrzowy."
+    answer: false
+    explanation: "Cebula to przekształcony pęd: bardzo skrócona łodyga (piętka) z mięsistymi, spichrzowymi liśćmi."
+
+  - id: bio-rorg-030
+    type: card
+    cke: IX.2.7
+    difficulty: 2
+    title: Przekształcenia liści
+    body: |-
+      - **ciernie liściowe**: ograniczają parowanie i chronią przed zjedzeniem (kaktusy, berberys); u robinii akacjowej w ciernie przekształcone są przylistki,
+      - **wąsy liściowe**: umożliwiają wspinanie się (groch),
+      - **liście spichrzowe**: mięsiste łuski cebuli, liście sukulentów (aloes, rozchodnik),
+      - **liście pułapkowe** roślin owadożernych (rosiczka, muchołówka): chwytają i trawią drobne zwierzęta, co uzupełnia niedobór azotu na ubogich siedliskach,
+      - **łuski pąków**: chronią zawiązki przed mrozem i wysychaniem.
+
+  - id: bio-rorg-031
+    type: mcq
+    cke: IX.2.7
+    info: bio-rorg-030
+    difficulty: 2
+    question: "Jakie znaczenie mają liście pułapkowe rosiczki rosnącej na torfowisku?"
+    options:
+      - "Uzupełniają niedobór azotu dzięki trawieniu schwytanych zwierząt"
+      - "Zastępują fotosyntezę, której rosiczka nie przeprowadza"
+      - "Chronią roślinę przed zjedzeniem przez roślinożerców"
+      - "Magazynują wodę na okres suszy"
+    answer: 0
+    explanation: "Rosiczka fotosyntetyzuje, ale gleba torfowiska jest uboga w azot; związki azotu uzyskuje z trawionych owadów."
+
+  - id: bio-rorg-032
+    type: pairs
+    cke: IX.2.7
+    info: bio-rorg-030
+    difficulty: 2
+    prompt: "Dopasuj przekształcenie liścia do rośliny."
+    pairs:
+      - ['Ciernie liściowe', 'Berberys']
+      - ['Wąsy liściowe', 'Groch']
+      - ['Liście pułapkowe', 'Rosiczka']
+      - ['Mięsiste łuski spichrzowe', 'Cebula']
+
+  - id: bio-rorg-033
+    type: card
+    cke: IX.2.7
+    difficulty: 2
+    title: Ciernie a kolce
+    body: |-
+      **Ciernie** to przekształcone organy (pędy, liście lub przylistki), w których przebiegają wiązki przewodzące; wyrastają z wnętrza organu i trudno je oderwać (głóg, berberys, robinia akacjowa).
+
+      **Kolce** róży czy jeżyny nie są przekształconymi organami, lecz wytworami skórki i leżących pod nią tkanek; nie mają wiązek przewodzących i łatwo je odłamać. Mimo różnego pochodzenia ciernie i kolce pełnią tę samą funkcję: chronią przed zjedzeniem.
+
+  - id: bio-rorg-034
+    type: tf
+    cke: IX.2.7
+    info: bio-rorg-033
+    difficulty: 2
+    statement: "Róża ma ciernie, czyli przekształcone pędy."
+    answer: false
+    explanation: "Róża ma kolce: wytwory skórki i tkanek pod nią, a nie przekształcone organy."
+
+  - id: bio-rorg-035
+    type: mcq
+    cke: IX.2.7
+    info: bio-rorg-033
+    difficulty: 2
+    question: "Który twór nie jest przekształconym organem, lecz wytworem skórki i tkanek leżących pod nią?"
+    options:
+      - "Kolec róży"
+      - "Cierń głogu"
+      - "Cierń berberysu"
+      - "Cierń robinii akacjowej"
+    answer: 0
+    explanation: "Kolce róży powstają ze skórki i tkanek pod nią. Ciernie głogu to przekształcone pędy, berberysu liście, a robinii przylistki."
+
+  - id: bio-rorg-036
+    type: card
+    cke: IX.2.7
+    difficulty: 3
+    title: Przekształcenia organów jako adaptacje
+    body: |-
+      Przekształcenia organów wegetatywnych są przystosowaniem do warunków życia i do pełnienia nowych funkcji:
+      - **susza**: u kaktusów liście przekształcone w ciernie ograniczają transpirację, a zielona, mięsista łodyga magazynuje wodę i prowadzi fotosyntezę,
+      - **niekorzystna pora roku**: zapasy w kłączach, bulwach i cebulach pozwalają przetrwać zimę lub suszę pod ziemią i szybko wyrosnąć w sprzyjającym okresie,
+      - **ubogie w azot podłoże**: liście pułapkowe roślin owadożernych,
+      - **dążenie do światła bez grubej łodygi**: wąsy i korzenie czepne pnączy,
+      - **podłoże ubogie w tlen**: korzenie oddechowe.
+
+  - id: bio-rorg-037
+    type: mcq
+    cke: IX.2.7
+    info: bio-rorg-036
+    difficulty: 3
+    question: "Liście kaktusów są przekształcone w ciernie. Która cecha kaktusa jest bezpośrednio związana z tym przekształceniem?"
+    options:
+      - "Zielona, mięsista łodyga przejmuje fotosyntezę"
+      - "Łodyga kaktusa jest okryta grubą warstwą korka"
+      - "Kaktus kwitnie krótko i obficie"
+      - "Kaktus ma korzenie podporowe"
+    answer: 0
+    explanation: "Ciernie nie prowadzą fotosyntezy, więc jej funkcję przejęła zielona łodyga, która magazynuje też wodę."
+
+  - id: bio-rorg-038
+    type: tf
+    cke: IX.2.7
+    info: bio-rorg-036
+    difficulty: 2
+    statement: "Kłącza, bulwy i cebule pozwalają roślinom przetrwać niekorzystną porę roku pod ziemią i szybko wyrosnąć w sprzyjającym okresie."
+    answer: true
+    explanation: "Zgromadzone w nich zapasy zasilają szybki wzrost nowych pędów, np. wiosną."

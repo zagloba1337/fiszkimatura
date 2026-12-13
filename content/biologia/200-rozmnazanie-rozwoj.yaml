@@ -1,0 +1,2091 @@
+# Biologia (rozszerzona), Rozmnażanie i rozwój: rozmnażanie bezpłciowe i płciowe, zapłodnienie, budowa jaj,
+# cykle rozwojowe pasożytów, rozwój prosty i złożony, przeobrażenie owadów, błony płodowe, układ rozrodczy człowieka,
+# gametogeneza, cykl miesiączkowy, antykoncepcja hormonalna, ciąża i badania prenatalne, ontogeneza,
+# choroby układu rozrodczego i choroby przenoszone drogą płciową (P.V.10.4–P.V.10.6).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-rozmnazanie
+subject: biologia
+title: Rozmnażanie i rozwój
+cke: 'XI. Funkcjonowanie zwierząt: 2.9) Rozmnażanie i rozwój'
+order: 200
+items:
+  # ---------- KARTY ----------
+  - id: bio-rozm-001
+    type: card
+    cke: XI.2.9.a
+    difficulty: 1
+    title: Rozmnażanie bezpłciowe a zmienność
+    body: |-
+      W rozmnażaniu bezpłciowym nowy osobnik powstaje z komórek somatycznych jednego rodzica (w wyniku podziałów mitotycznych), bez udziału gamet. Potomstwo jest genetycznie identyczne z rodzicem i ze sobą (klon); różnice mogą wynikać tylko z mutacji.
+
+      Zalety: szybkie zwiększanie liczebności populacji, nie trzeba szukać partnera. Wada: brak zmienności rekombinacyjnej, więc przy zmianie warunków (np. pojawieniu się nowego patogenu) wszystkie osobniki są podobnie narażone.
+
+  - id: bio-rozm-002
+    type: card
+    cke: XI.2.9.a
+    difficulty: 2
+    title: Rozmnażanie płciowe a zmienność
+    body: |-
+      Potomstwo z rozmnażania płciowego różni się genetycznie od rodziców i od siebie nawzajem. Źródła tej **zmienności rekombinacyjnej**:
+      - **crossing-over** w profazie I mejozy (wymiana odcinków między chromosomami homologicznymi),
+      - **niezależna segregacja** chromosomów homologicznych do komórek potomnych w anafazie I mejozy,
+      - **losowe łączenie się gamet** podczas zapłodnienia.
+
+      Zróżnicowane potomstwo zwiększa szansę przetrwania populacji w zmieniającym się środowisku. Koszty: potrzeba partnera i wolniejsze tempo rozmnażania.
+
+  - id: bio-rozm-003
+    type: card
+    cke: XI.2.9.b
+    difficulty: 1
+    title: Pączkowanie, podział i strobilizacja
+    body: |-
+      - **pączkowanie**: na ciele rodzica wyrasta uwypuklenie (pączek), które rozwija się w nowego osobnika i odrywa się (np. u stułbi) albo pozostaje połączone z rodzicem, tworząc kolonię (np. u koralowców),
+      - **podział**: ciało dzieli się na dwa samodzielne osobniki, np. poprzecznie u niektórych wypławków,
+      - **strobilizacja**: poprzeczny podział polipa krążkopławów (np. chełbi) na krążki, z których powstają młode meduzy.
+
+  - id: bio-rozm-004
+    type: card
+    cke: XI.2.9.b
+    difficulty: 2
+    title: Fragmentacja
+    body: |-
+      **Fragmentacja** polega na rozpadzie ciała na kilka części, z których każda odtwarza brakujące narządy i staje się nowym osobnikiem. Jej podstawą jest duża zdolność do **regeneracji**.
+
+      Występuje m.in. u niektórych wypławków, wstężnic i pierścienic oraz u niektórych rozgwiazd (z ramienia z fragmentem tarczy centralnej może odrosnąć cała rozgwiazda).
+
+  - id: bio-rozm-005
+    type: card
+    cke: XI.2.9.c
+    difficulty: 1
+    title: Istota rozmnażania płciowego
+    body: |-
+      Rozmnażanie płciowe polega na połączeniu dwóch gamet (**zapłodnieniu**) w diploidalną **zygotę**, z której rozwija się nowy osobnik. U zwierząt gamety są haploidalne i powstają w wyniku **mejozy**; dzięki temu liczba chromosomów w kolejnych pokoleniach pozostaje stała.
+
+      Gamety zwierząt są wyraźnie zróżnicowane: komórka jajowa jest duża, nieruchoma i zawiera materiał zapasowy, a plemnik jest mały i ruchliwy (ma witkę).
+
+  - id: bio-rozm-006
+    type: card
+    cke: XI.2.9.c
+    difficulty: 2
+    title: Rozdzielnopłciowość i obojnactwo
+    body: |-
+      Większość zwierząt jest **rozdzielnopłciowa**: samica wytwarza komórki jajowe, a samiec plemniki.
+
+      **Obojnaki** (hermafrodyty) mają gonady obu płci i wytwarzają oba rodzaje gamet, np. dżdżownica, ślimak winniczek, tasiemce. Mimo to zwykle dochodzi u nich do **zapłodnienia krzyżowego**: dwa osobniki wymieniają się plemnikami, co zwiększa zmienność genetyczną potomstwa. Samozapłodnienie jest możliwe np. u tasiemców.
+
+  - id: bio-rozm-007
+    type: card
+    cke: XI.2.9.c
+    difficulty: 2
+    title: Partenogeneza
+    body: |-
+      **Partenogeneza** (dzieworództwo) to rozwój nowego osobnika z **niezapłodnionej** komórki jajowej. Nowy osobnik rozwija się z gamety, ale bez zapłodnienia, dlatego źródła różnie ją klasyfikują: jako szczególną formę rozmnażania płciowego albo jako rozmnażanie bezpłciowe.
+
+      Przykłady: mszyce i rozwielitki w sprzyjających warunkach rozmnażają się partenogenetycznie przez kolejne pokolenia. U pszczoły miodnej z niezapłodnionych jaj rozwijają się samce (trutnie), a z zapłodnionych samice (robotnice i królowe).
+
+  - id: bio-rozm-008
+    type: card
+    cke: XI.2.9.d
+    difficulty: 1
+    title: Zapłodnienie zewnętrzne
+    body: |-
+      Przy **zapłodnieniu zewnętrznym** gamety łączą się poza ciałem samicy, w wodzie. Występuje u większości ryb kostnoszkieletowych, u płazów bezogonowych (żaby, ropuchy) i u wielu bezkręgowców wodnych (np. szkarłupni).
+
+      Wymaga środowiska wodnego. Większość gamet ginie, dlatego zwierzęta te wytwarzają ich bardzo dużo i uwalniają je jednocześnie (np. podczas tarła).
+
+      Dla porównania: u gadów, ptaków, ssaków i ryb chrzęstnoszkieletowych zapłodnienie jest wewnętrzne.
+
+  - id: bio-rozm-009
+    type: card
+    cke: XI.2.9.d
+    difficulty: 1
+    title: Zapłodnienie wewnętrzne
+    body: |-
+      Przy **zapłodnieniu wewnętrznym** plemniki są wprowadzane do dróg rodnych samicy (zwykle podczas kopulacji) i tam łączą się z komórką jajową. Występuje u gadów, ptaków i ssaków, u ryb chrzęstnoszkieletowych (np. rekinów, w odróżnieniu od większości ryb kostnoszkieletowych), u owadów i pajęczaków.
+
+      Uniezależnia połączenie gamet od wody w środowisku, więc jest przystosowaniem do życia na lądzie. Szansa zapłodnienia jest większa, dlatego wystarcza mniej gamet.
+
+  - id: bio-rozm-010
+    type: card
+    cke: XI.2.9.e
+    difficulty: 1
+    title: Jaja ryb i płazów
+    body: |-
+      Ryby i płazy składają jaja do wody (u płazów często jako skrzek). Jaja nie mają skorupki ani błon płodowych; otaczają je tylko cienkie osłonki (u płazów galaretowata otoczka), przez które łatwo przenikają woda i gazy oddechowe.
+
+      Na powietrzu takie jaja szybko by wyschły, dlatego zarodek może się rozwijać tylko w wodzie lub w bardzo wilgotnym miejscu. Ryby i płazy to **bezowodniowce**.
+
+  - id: bio-rozm-011
+    type: card
+    cke: XI.2.9.e
+    difficulty: 2
+    title: Jajo owodniowe gadów i ptaków
+    body: |-
+      Gady i ptaki składają jaja na lądzie. **Jajo owodniowe** ma:
+      - **skorupkę** (u ptaków wapienną, u wielu gadów skórzastą), która chroni przed uszkodzeniem i wysychaniem, a przez pory przepuszcza gazy oddechowe,
+      - dużo **żółtka** jako zapasu pokarmu oraz **białko** (zapas wody i białek),
+      - **błony płodowe** wytwarzane przez zarodek, m.in. owodnię z płynem otaczającym zarodek.
+
+      Dzięki temu rozwój zarodka nie zależy od wody w środowisku.
+
+  - id: bio-rozm-012
+    type: card
+    cke: XI.2.9.f
+    difficulty: 1
+    title: Żywiciel pośredni i ostateczny
+    body: |-
+      **Żywiciel ostateczny**: organizm, w którym pasożyt osiąga dojrzałość płciową i rozmnaża się płciowo.
+
+      **Żywiciel pośredni**: organizm, w którym rozwijają się młodociane (larwalne) stadia pasożyta, przed osiągnięciem dojrzałości płciowej.
+
+      Pasożyt może mieć tylko jednego żywiciela (np. glista ludzka), żywiciela pośredniego i ostatecznego (np. tasiemiec uzbrojony) albo dwóch żywicieli pośrednich (np. bruzdogłowiec szeroki).
+
+  - id: bio-rozm-013
+    type: card
+    cke: XI.2.9.f
+    difficulty: 2
+    title: Tasiemiec uzbrojony i nieuzbrojony
+    body: |-
+      Żywicielem ostatecznym obu tasiemców jest **człowiek** (dorosła postać żyje w jelicie cienkim). Żywiciel pośredni: **świnia** dla tasiemca uzbrojonego (*Taenia solium*), **bydło** dla tasiemca nieuzbrojonego (*Taenia saginata*).
+
+      Cykl: człony z jajami wydostają się z kałem; zwierzę połyka jaja z pokarmem; z jaja wychodzi larwa (onkosfera), która z krwią trafia do mięśni i przekształca się w **wągra**. Człowiek zaraża się, jedząc surowe lub niedogotowane mięso z wągrami.
+
+      Główka tasiemca uzbrojonego ma przyssawki i wieniec haczyków, a nieuzbrojonego tylko przyssawki.
+
+  - id: bio-rozm-014
+    type: card
+    cke: XI.2.9.f
+    difficulty: 3
+    title: Człowiek jako żywiciel pośredni tasiemców
+    body: |-
+      Zjedzenie mięsa z wągrami czyni człowieka żywicielem ostatecznym tasiemca. Jeśli jednak człowiek połknie **jaja tasiemca uzbrojonego** (np. z niemytymi warzywami lub brudnymi rękami), staje się jego żywicielem pośrednim: wągry osiedlają się m.in. w mięśniach, oku, mózgu (**wągrzyca**).
+
+      **Tasiemiec bąblowcowy**: żywicielem ostatecznym jest pies (i inne psowate), pośrednim np. owca. Człowiek, który połknie jego jaja (np. po kontakcie z psem, bez mycia rąk), staje się żywicielem pośrednim: w wątrobie lub płucach rozwijają się pęcherze larwalne (**bąblowica**).
+
+  - id: bio-rozm-015
+    type: card
+    cke: XI.2.9.f
+    difficulty: 2
+    title: Motylica wątrobowa
+    body: |-
+      Żywiciel ostateczny: głównie **bydło i owce** (rzadko człowiek); dorosła motylica żyje w przewodach żółciowych wątroby. Żywiciel pośredni: ślimak wodny **błotniarka moczarowa**.
+
+      Cykl: jaja z kałem trafiają do wody; wylęga się orzęsiona larwa (**miracydium**), która wnika do ślimaka; w nim przekształca się w **sporocystę**, ta wytwarza **redie**, a z nich powstają **cerkarie**. Cerkarie opuszczają ślimaka i otorbiają się na roślinach jako **metacerkarie**; zwierzę zaraża się, zjadając je z trawą.
+
+  - id: bio-rozm-016
+    type: card
+    cke: XI.2.9.f
+    difficulty: 2
+    title: Bruzdogłowiec szeroki
+    body: |-
+      Bruzdogłowiec szeroki ma **dwóch żywicieli pośrednich**. Z jaja w wodzie wylęga się larwa, którą zjadają drobne skorupiaki **widłonogi** (pierwszy żywiciel pośredni). Widłonogi zjadają **ryby słodkowodne** (drugi żywiciel pośredni), w których mięśniach osiedlają się larwy.
+
+      Żywiciel ostateczny: **człowiek** i inne ssaki jedzące ryby. Człowiek zaraża się, jedząc surowe lub niedogotowane ryby słodkowodne (np. szczupaka, okonia).
+
+  - id: bio-rozm-017
+    type: card
+    cke: XI.2.9.f
+    difficulty: 2
+    title: Glista ludzka
+    body: |-
+      Glista ludzka nie ma żywiciela pośredniego: rozwija się w jednym żywicielu, człowieku, ale jej jaja muszą najpierw dojrzeć w glebie.
+
+      Cykl: jaja z kałem trafiają do gleby i przez kilka tygodni dojrzewają (stają się inwazyjne); człowiek połyka je z brudnymi rękami lub niemytymi warzywami; w jelicie wylęgają się larwy, przebijają ścianę jelita i z krwią docierają do **płuc**; stamtąd przez oskrzela i tchawicę wędrują do gardła, są połykane i w **jelicie cienkim** dojrzewają do postaci dorosłych.
+
+  - id: bio-rozm-018
+    type: card
+    cke: XI.2.9.f
+    difficulty: 3
+    title: Włosień kręty
+    body: |-
+      U włośnia krętego **ten sam osobnik** jest najpierw żywicielem ostatecznym, a potem pośrednim. Dorosłe nicienie żyją krótko w jelicie cienkim (np. świni, szczura, człowieka); samice rodzą larwy, które z krwią docierają do **mięśni szkieletowych** i otorbiają się w nich.
+
+      Aby cykl trwał dalej, mięso z otorbionymi larwami musi zjeść inny ssak. Człowiek zaraża się, jedząc surowe lub niedogotowane mięso (wieprzowinę, dziczyznę), którego nie zbadano na obecność włośni. **Włośnica** może być śmiertelna.
+
+  - id: bio-rozm-019
+    type: card
+    cke: XI.2.9.g
+    difficulty: 1
+    title: Rozwój prosty i złożony
+    body: |-
+      **Rozwój prosty**: z jaja (albo z organizmu matki) wychodzi młody osobnik podobny do dorosłego, który głównie rośnie i dojrzewa płciowo. Przykłady: gady, ptaki, ssaki, pająki.
+
+      **Rozwój złożony** (z przeobrażeniem): z jaja wylęga się **larwa**, która różni się od postaci dorosłej budową, często też trybem życia i pokarmem, i przechodzi przeobrażenie (metamorfozę). Przykłady: płazy (kijanka), większość owadów, większość parzydełkowców.
+
+      Larwa i postać dorosła często nie konkurują ze sobą o pokarm.
+
+  - id: bio-rozm-020
+    type: card
+    cke: XI.2.9.h
+    difficulty: 1
+    title: Przeobrażenie niezupełne
+    body: |-
+      Stadia: **jajo, larwa, postać dorosła (imago)**, bez poczwarki. Larwa jest zwykle podobna do owada dorosłego, ale nie ma w pełni wykształconych skrzydeł ani dojrzałych narządów rozrodczych. Rośnie i kilka razy linieje, a jej zawiązki skrzydeł powiększają się z każdym linieniem.
+
+      Przykłady: prostoskrzydłe (szarańcza, konik polny), ważki, karaczany, pluskwiaki. Chrząszcze, motyle, muchówki i błonkówki mają natomiast przeobrażenie zupełne.
+
+  - id: bio-rozm-021
+    type: card
+    cke: XI.2.9.h
+    difficulty: 2
+    title: Przeobrażenie zupełne i rola poczwarki
+    body: |-
+      Stadia: **jajo, larwa, poczwarka, postać dorosła (imago)**. Larwa wyraźnie różni się od owada dorosłego budową i zwykle pokarmem (np. gąsienica motyla gryzie liście, a motyl pije nektar).
+
+      **Poczwarka** nie pobiera pokarmu i zwykle się nie porusza. W niej rozpada się większość narządów larwalnych, a z grup niezróżnicowanych komórek powstają narządy owada dorosłego (skrzydła, aparat gębowy, narządy rozrodcze).
+
+      Przykłady: motyle, chrząszcze, muchówki, błonkówki (pszczoły, mrówki).
+
+  - id: bio-rozm-022
+    type: card
+    cke: XI.2.9.i
+    difficulty: 2
+    title: Błony płodowe owodniowców
+    body: |-
+      Gady, ptaki i ssaki to **owodniowce**: ich zarodki wytwarzają **błony płodowe** (ryby i płazy ich nie mają):
+      - **owodnia**: worek z płynem owodniowym otaczający zarodek, chroni przed wysychaniem i wstrząsami,
+      - **kosmówka**: zewnętrzna błona; u gadów i ptaków uczestniczy w wymianie gazowej, u ssaków łożyskowych tworzy płodową część łożyska,
+      - **omocznia**: u gadów i ptaków gromadzi zbędne produkty przemiany materii (kwas moczowy); u ssaków bierze udział w tworzeniu naczyń pępowiny,
+      - **pęcherzyk żółtkowy**: otacza żółtko; u ssaków powstają w nim pierwsze komórki krwi.
+
+  - id: bio-rozm-023
+    type: card
+    cke: XI.2.9.j
+    difficulty: 2
+    title: Jądra i najądrza
+    body: |-
+      **Jądra** leżą w mosznie, poza jamą brzuszną; mają tam niższą temperaturę, która sprzyja wytwarzaniu plemników. W **kanalikach nasiennych** zachodzi spermatogeneza; **komórki Sertolego** (podporowe) odżywiają rozwijające się plemniki, a **komórki śródmiąższowe** (Leydiga) leżące między kanalikami wytwarzają **testosteron**.
+
+      W **najądrzach** plemniki dojrzewają, uzyskują zdolność ruchu i są przechowywane.
+
+      Przysadkowy hormon FSH (folikulotropina) pobudza spermatogenezę, a LH (lutropina) wydzielanie testosteronu.
+
+  - id: bio-rozm-024
+    type: card
+    cke: XI.2.9.j
+    difficulty: 2
+    title: Drogi wyprowadzające nasienie i gruczoły dodatkowe
+    body: |-
+      Plemniki płyną z najądrza **nasieniowodem** do **cewki moczowej**, która biegnie przez **prącie** (narząd kopulacyjny).
+
+      Gruczoły dodatkowe wytwarzają płynną część nasienia:
+      - **pęcherzyki nasienne**: wydzielina bogata we fruktozę, źródło energii dla plemników,
+      - **gruczoł krokowy** (prostata): otacza cewkę moczową tuż pod pęcherzem moczowym; jego zasadowa wydzielina wchodzi w skład nasienia,
+      - **gruczoły opuszkowo-cewkowe**: śluzowa wydzielina nawilża cewkę przed wytryskiem.
+
+      Zasadowy odczyn nasienia chroni plemniki przed kwaśnym środowiskiem pochwy.
+
+  - id: bio-rozm-025
+    type: card
+    cke: XI.2.9.j
+    difficulty: 1
+    title: Jajniki i jajowody
+    body: |-
+      **Jajniki** leżą w jamie miednicy. Dojrzewają w nich komórki jajowe (w **pęcherzykach jajnikowych**) i powstają hormony płciowe: **estrogeny** i **progesteron**.
+
+      **Jajowód** zaczyna się lejkiem ze strzępkami, który przechwytuje komórkę jajową po owulacji. Ruch rzęsek nabłonka i skurcze ściany jajowodu przesuwają ją w stronę macicy. W jajowodzie zwykle dochodzi do **zapłodnienia**.
+
+  - id: bio-rozm-026
+    type: card
+    cke: XI.2.9.j
+    difficulty: 1
+    title: Macica i pochwa
+    body: |-
+      **Macica** to narząd, w którym rozwija się zarodek i płód. Jej błona śluzowa (**endometrium**) w każdym cyklu narasta i przygotowuje się do zagnieżdżenia zarodka, a gdy do niego nie dojdzie, złuszcza się podczas miesiączki. Grubą ścianę macicy tworzą **mięśnie gładkie**, które kurczą się podczas porodu.
+
+      **Szyjka macicy** łączy macicę z **pochwą**. Pochwa jest narządem kopulacyjnym i kanałem rodnym; jej kwaśny odczyn, utrzymywany przez bakterie kwasu mlekowego, chroni przed drobnoustrojami chorobotwórczymi.
+
+  - id: bio-rozm-027
+    type: card
+    cke: XI.2.9.k
+    difficulty: 2
+    title: Spermatogeneza
+    body: |-
+      Zachodzi w kanalikach nasiennych jąder **od okresu dojrzewania przez całe życie** mężczyzny:
+      - **spermatogonia** (2n) dzielą się mitotycznie,
+      - część z nich rośnie i staje się **spermatocytami I rzędu** (2n),
+      - po I podziale mejotycznym powstają dwa **spermatocyty II rzędu** (n),
+      - po II podziale mejotycznym powstają cztery **spermatydy** (n),
+      - spermatydy przekształcają się w **plemniki** (tworzy się witka i akrosom, ubywa cytoplazmy).
+
+      Z jednego spermatocytu I rzędu powstają **cztery plemniki**.
+
+  - id: bio-rozm-028
+    type: card
+    cke: XI.2.9.k
+    difficulty: 3
+    title: Oogeneza
+    body: |-
+      **Oogonia** namnażają się mitotycznie tylko w **życiu płodowym**. Jeszcze przed urodzeniem przekształcają się w **oocyty I rzędu**, które rozpoczynają mejozę i zatrzymują się w profazie I aż do dojrzałości płciowej.
+
+      W każdym cyklu zwykle jeden oocyt I rzędu kończy I podział mejotyczny: powstaje duży **oocyt II rzędu** i małe **ciałko kierunkowe**. Podczas owulacji uwalniany jest oocyt II rzędu zatrzymany w metafazie II. II podział mejotyczny kończy się dopiero po wniknięciu plemnika (powstaje komórka jajowa i drugie ciałko kierunkowe).
+
+  - id: bio-rozm-029
+    type: card
+    cke: XI.2.9.k
+    difficulty: 2
+    title: Spermatogeneza a oogeneza
+    body: |-
+      Podobieństwa: w obu procesach komórki diploidalne namnażają się mitotycznie, rosną, a potem w wyniku mejozy powstają haploidalne gamety.
+
+      Różnice:
+      - z jednego spermatocytu I rzędu powstają **4 plemniki**, a z jednego oocytu I rzędu **1 komórka jajowa** i ciałka kierunkowe, bo cytoplazma dzieli się nierówno i komórka jajowa zachowuje prawie całą,
+      - spermatogeneza trwa nieprzerwanie od okresu dojrzewania, a oogeneza zaczyna się w życiu płodowym, ma długie przerwy i ustaje w okresie przekwitania,
+      - plemniki powstają w ogromnej liczbie, a komórki jajowe dojrzewają zwykle pojedynczo w kolejnych cyklach.
+
+  - id: bio-rozm-030
+    type: card
+    cke: XI.2.9.l
+    difficulty: 2
+    title: Hormony regulujące cykl miesiączkowy
+    body: |-
+      Cykl reguluje oś podwzgórze, przysadka, jajnik. Podwzgórze wydziela **GnRH**, który pobudza przysadkę do wydzielania gonadotropin:
+      - **FSH** (folikulotropina): pobudza wzrost pęcherzyków jajnikowych i wydzielanie przez nie estrogenów,
+      - **LH** (lutropina): jego gwałtowny wzrost w połowie cyklu wywołuje **owulację**, potem LH pobudza powstanie i działanie **ciałka żółtego**.
+
+      Hormony jajnika: **estrogeny** (z pęcherzyka) odbudowują endometrium po miesiączce, **progesteron** (z ciałka żółtego) przygotowuje je do zagnieżdżenia zarodka.
+
+  - id: bio-rozm-031
+    type: card
+    cke: XI.2.9.l
+    difficulty: 2
+    title: Pierwsza połowa cyklu i owulacja
+    body: |-
+      Cykl liczy się od 1. dnia miesiączki i trwa średnio ok. 28 dni.
+      - dni ok. 1–5: **menstruacja**, złuszczanie endometrium,
+      - pod wpływem FSH rośnie pęcherzyk jajnikowy (wzrost zaczyna się już w czasie miesiączki) i wydziela coraz więcej **estrogenów**, które odbudowują endometrium (faza folikularna),
+      - wysokie stężenie estrogenów pobudza przysadkę do gwałtownego wydzielania **LH**,
+      - ok. 14. dnia (w cyklu 28-dniowym) następuje **owulacja**: pęknięcie dojrzałego pęcherzyka i uwolnienie oocytu.
+
+  - id: bio-rozm-032
+    type: card
+    cke: XI.2.9.l
+    difficulty: 2
+    title: Druga połowa cyklu i miesiączka
+    body: |-
+      Po owulacji z resztek pęcherzyka powstaje **ciałko żółte**, które wydziela głównie **progesteron** (i estrogeny). Progesteron przygotowuje endometrium do przyjęcia zarodka (silne ukrwienie, wydzielanie gruczołów). Wysokie stężenia progesteronu i estrogenów hamują wydzielanie FSH i LH (ujemne sprzężenie zwrotne), więc nowe pęcherzyki nie dojrzewają.
+
+      Bez zapłodnienia ciałko żółte zanika po ok. 10–12 dniach, stężenie progesteronu spada i endometrium się złuszcza: zaczyna się **miesiączka**. Zahamowanie przysadki ustępuje i rośnie wydzielanie FSH.
+
+  - id: bio-rozm-033
+    type: card
+    cke: XI.2.9.m
+    difficulty: 2
+    title: Syntetyczne hormony w antykoncepcji
+    body: |-
+      Tabletki antykoncepcyjne zawierają **syntetyczne** estrogeny i progestageny (substancje działające jak progesteron) albo same progestageny. Działają jak wysokie stężenie hormonów jajnika: przez **ujemne sprzężenie zwrotne** hamują wydzielanie FSH i LH przez przysadkę, więc pęcherzyk nie dojrzewa i **nie dochodzi do owulacji**. Progestageny dodatkowo **zagęszczają śluz szyjkowy**, co utrudnia plemnikom wędrówkę.
+
+      Syntetyczne hormony stosuje się też w leczeniu zaburzeń cyklu. Nie chronią przed chorobami przenoszonymi drogą płciową.
+
+  - id: bio-rozm-034
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Zapłodnienie, zagnieżdżenie i hCG
+    body: |-
+      Do zapłodnienia dochodzi zwykle w **jajowodzie**. Zygota dzieli się (bruzdkowanie), wędrując przez kilka dni do macicy, i przekształca się w **blastocystę**, która pod koniec 1. tygodnia zaczyna się zagnieżdżać w endometrium (**implantacja**).
+
+      Zewnętrzna warstwa zarodka (późniejsza kosmówka) wydziela **gonadotropinę kosmówkową (hCG)**. Podtrzymuje ona ciałko żółte, które dalej wydziela progesteron, więc endometrium się nie złuszcza i nie dochodzi do miesiączki. Obecność hCG w moczu wykrywają testy ciążowe.
+
+  - id: bio-rozm-035
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Okres zarodkowy i płodowy
+    body: |-
+      Ciąża trwa ok. 38 tygodni od zapłodnienia (lekarze liczą 40 tygodni od pierwszego dnia ostatniej miesiączki).
+      - **okres zarodkowy** (od zapłodnienia do końca 8. tygodnia): powstają zawiązki wszystkich narządów; zarodek jest wtedy najbardziej wrażliwy na czynniki szkodliwe,
+      - **okres płodowy** (od 9. tygodnia do porodu): narządy płodu głównie rosną i dojrzewają, a płód przybiera na masie.
+
+      Poród wywołują skurcze mięśni macicy, nasilane przez **oksytocynę**.
+
+  - id: bio-rozm-036
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Łożysko
+    body: |-
+      **Łożysko** tworzą kosmki kosmówki zarodka i błona śluzowa macicy matki; z płodem łączy je **pępowina**. Krew matki i płodu się nie miesza: substancje przenikają przez cienką barierę kosmków. Funkcje łożyska:
+      - wymiana gazowa i dostarczanie płodowi składników odżywczych,
+      - usuwanie zbędnych produktów przemiany materii płodu (np. dwutlenku węgla, mocznika),
+      - wydzielanie hormonów (hCG, progesteron, estrogeny),
+      - przekazywanie przeciwciał IgG matki (odporność bierna noworodka).
+
+      Łożysko nie zatrzymuje jednak wszystkich szkodliwych substancji i drobnoustrojów (przechodzą np. alkohol i wirus różyczki).
+
+  - id: bio-rozm-037
+    type: card
+    cke: P.V.10.4
+    difficulty: 1
+    title: Owodnia i płyn owodniowy
+    body: |-
+      **Owodnia** to błona płodowa tworząca worek, w którym zarodek, a potem płód, jest zanurzony w **płynie owodniowym** (wodach płodowych). Płyn owodniowy:
+      - amortyzuje wstrząsy i ucisk,
+      - utrzymuje stałą temperaturę otoczenia płodu,
+      - umożliwia swobodne ruchy płodu i zapobiega jego zrastaniu się z błonami.
+
+      Tlen i składniki odżywcze płód otrzymuje przez łożysko, nie z płynu owodniowego. Komórki płodu obecne w płynie można pobrać w amniopunkcji i zbadać.
+
+  - id: bio-rozm-038
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Czynniki zewnętrzne szkodzące w ciąży
+    body: |-
+      - **alkohol**: przenika przez łożysko; może wywołać płodowy zespół alkoholowy (FAS: niska masa ciała, wady twarzy, zaburzenia rozwoju umysłowego); nie jest znana żadna bezpieczna dawka,
+      - **palenie tytoniu**: niedotlenienie płodu, niska masa urodzeniowa, większe ryzyko poronienia i porodu przedwczesnego,
+      - narkotyki, niektóre leki, promieniowanie jonizujące (np. RTG),
+      - zakażenia: **różyczka** (wady serca, oczu, słuchu), **toksoplazmoza** (pierwotniak z surowego mięsa i kocich odchodów; uszkodzenia mózgu i oczu).
+
+      **Kwas foliowy** przyjmowany przed ciążą i na jej początku zmniejsza ryzyko wad cewy nerwowej.
+
+  - id: bio-rozm-039
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Czynniki wewnętrzne a przebieg ciąży
+    body: |-
+      Czynniki wewnętrzne to cechy organizmu matki i zarodka:
+      - **wiek matki**: z wiekiem rośnie ryzyko poronienia i aberracji chromosomowych u dziecka (np. zespołu Downa),
+      - **choroby matki**, np. cukrzyca, nadciśnienie, choroby tarczycy,
+      - **niezgodność czynnika Rh** (matka Rh-, płód Rh+): przeciwciała matki mogą niszczyć erytrocyty płodu, zwykle w kolejnej ciąży,
+      - wady genetyczne zarodka.
+
+      Czynniki zewnętrzne to natomiast m.in. używki, zakażenia i promieniowanie.
+
+  - id: bio-rozm-040
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Badania prenatalne nieinwazyjne
+    body: |-
+      **Badania prenatalne** wykrywają wady rozwojowe i choroby genetyczne płodu w czasie ciąży. Pozwalają przygotować się do porodu i leczenia dziecka, a niektóre wady leczyć jeszcze przed urodzeniem.
+
+      **Nieinwazyjne** (przesiewowe, bez ryzyka dla płodu): USG (np. ocena przezierności karkowej w 11–14. tygodniu), badania biochemiczne krwi matki (np. PAPP-A i hCG), badanie wolnego DNA płodu we krwi matki (NIPT). Oceniają one tylko **ryzyko** choroby; nieprawidłowy wynik trzeba potwierdzić badaniem inwazyjnym.
+
+  - id: bio-rozm-041
+    type: card
+    cke: XI.2.9.n
+    difficulty: 2
+    title: Badania prenatalne inwazyjne
+    body: |-
+      **Inwazyjne** badania prenatalne dają ostateczną diagnozę, bo pobiera się materiał z komórkami płodu i bada np. jego kariotyp:
+      - **biopsja kosmówki**: pobranie fragmentu kosmówki, zwykle w I trymestrze,
+      - **amniopunkcja**: pobranie igłą płynu owodniowego z komórkami płodu, zwykle w II trymestrze,
+      - **kordocenteza**: pobranie krwi płodu z pępowiny.
+
+      Niosą niewielkie ryzyko powikłań, m.in. poronienia, dlatego wykonuje się je przy zwiększonym ryzyku choroby płodu, np. po nieprawidłowym wyniku badań przesiewowych.
+
+  - id: bio-rozm-042
+    type: card
+    cke: XI.2.9.o
+    difficulty: 1
+    title: Etapy ontogenezy człowieka
+    body: |-
+      **Ontogeneza** to rozwój osobniczy od zapłodnienia do śmierci:
+      - okres **prenatalny**: zarodkowy i płodowy,
+      - okres **noworodkowy**: pierwsze 4 tygodnie życia,
+      - okres **niemowlęcy**: do końca 1. roku życia,
+      - okres **poniemowlęcy**, **przedszkolny** i **szkolny**: intensywny wzrost, rozwój ruchowy i psychiczny,
+      - okres **dojrzewania** (pokwitania): rozwój cech płciowych, skok wzrostu,
+      - okres **dojrzałości** (dorosłości),
+      - okres **starości**.
+
+  - id: bio-rozm-043
+    type: card
+    cke: XI.2.9.o
+    difficulty: 1
+    title: Starzenie się organizmu
+    body: |-
+      Starzenie się to stopniowe i nieodwracalne pogarszanie się funkcji narządów. Typowe zmiany: spadek masy mięśni i gęstości kości (ryzyko osteoporozy), utrata elastyczności skóry, pogorszenie wzroku i słuchu, słabsza wydolność serca i płuc, słabsza odporność, osłabienie pamięci.
+
+      U kobiet ok. 50. roku życia następuje **menopauza**: ustanie miesiączek związane ze spadkiem wydzielania estrogenów przez jajniki. U mężczyzn wydzielanie testosteronu spada stopniowo.
+
+  - id: bio-rozm-044
+    type: card
+    cke: XI.2.9.o
+    difficulty: 2
+    title: Skutki wydłużającego się okresu starości
+    body: |-
+      Dzięki postępowi medycyny i lepszym warunkom życia ludzie żyją dłużej, więc rośnie odsetek osób starszych w społeczeństwie. Skutki:
+      - więcej przypadków chorób wieku podeszłego: chorób układu krążenia, nowotworów, cukrzycy typu 2, osteoporozy, chorób Alzheimera i Parkinsona,
+      - rosnące potrzeby i koszty opieki zdrowotnej (geriatria, rehabilitacja) oraz opieki długoterminowej,
+      - mniejszy udział osób w wieku produkcyjnym i obciążenie systemu emerytalnego.
+
+      Dlatego ważne jest zdrowe starzenie się: aktywność fizyczna i umysłowa, dieta, badania profilaktyczne.
+
+  - id: bio-rozm-045
+    type: card
+    cke: P.V.10.5
+    difficulty: 2
+    title: Rak szyjki macicy
+    body: |-
+      Główną przyczyną raka szyjki macicy jest przewlekłe zakażenie **onkogennymi typami wirusa HPV** (głównie 16 i 18), przenoszonego drogą płciową.
+
+      Profilaktyka:
+      - **szczepienie przeciw HPV**, najskuteczniejsze przed rozpoczęciem współżycia,
+      - **badania przesiewowe**: cytologia (ocena komórek pobranych z szyjki macicy) i test na obecność DNA HPV wysokiego ryzyka; wykrywają zmiany przednowotworowe, zanim rozwinie się rak.
+
+      Szczepionka nie chroni przed wszystkimi typami onkogennymi, dlatego kobiety zaszczepione także powinny wykonywać badania przesiewowe.
+
+  - id: bio-rozm-046
+    type: card
+    cke: P.V.10.5
+    difficulty: 1
+    title: Rak jądra
+    body: |-
+      Rak jądra występuje najczęściej u **młodych mężczyzn** (ok. 20–40 lat). Objawy: niebolesne zgrubienie, guzek lub powiększenie jądra, uczucie ciężkości w mosznie.
+
+      Podstawą wczesnego wykrycia jest **samobadanie jąder** raz w miesiącu (zalecane od ok. 15. roku życia) i zgłoszenie się do lekarza przy każdej zmianie; dalsza diagnostyka to m.in. USG moszny. Wcześnie wykryty rak jądra jest w większości przypadków wyleczalny.
+
+  - id: bio-rozm-047
+    type: card
+    cke: P.V.10.5
+    difficulty: 2
+    title: Rak jajnika
+    body: |-
+      Rak jajnika długo nie daje objawów albo daje objawy niecharakterystyczne (wzdęcia, bóle podbrzusza, uczucie pełności, zmęczenie). Dlatego zwykle wykrywa się go w **zaawansowanym stadium**, co pogarsza rokowanie.
+
+      Nie ma skutecznego badania przesiewowego raka jajnika. W diagnostyce, zwłaszcza u kobiet z grupy ryzyka (np. z rodzinnym obciążeniem, z mutacją genu *BRCA1*), wykorzystuje się **USG przezpochwowe** i oznaczanie we krwi markera nowotworowego **CA-125**; ważne są regularne wizyty u ginekologa. Cytologia nie służy do wykrywania raka jajnika.
+
+  - id: bio-rozm-048
+    type: card
+    cke: P.V.10.5
+    difficulty: 2
+    title: Łagodny rozrost gruczołu krokowego
+    body: |-
+      **Łagodny rozrost (przerost) gruczołu krokowego** jest częsty u starszych mężczyzn (zwykle po 50. roku życia). Nie jest nowotworem złośliwym. Powiększona prostata uciska **cewkę moczową**, więc pojawia się utrudnione oddawanie moczu: słaby strumień, częste parcie, oddawanie moczu w nocy, uczucie niepełnego opróżnienia pęcherza.
+
+      Diagnostyka: badanie **per rectum** (palcem przez odbytnicę), USG oraz oznaczenie we krwi **PSA** (antygenu swoistego dla gruczołu krokowego), które pomaga też wykryć raka prostaty, dającego podobne objawy.
+
+  - id: bio-rozm-049
+    type: card
+    cke: P.V.10.6
+    difficulty: 2
+    title: Bakteryjne choroby przenoszone drogą płciową
+    body: |-
+      - **kiła**: krętek blady (*Treponema pallidum*); początkowo niebolesne owrzodzenie, nieleczona uszkadza wiele narządów, w tym układ nerwowy; może zakazić płód,
+      - **rzeżączka**: dwoinka rzeżączki (*Neisseria gonorrhoeae*); u mężczyzn zwykle ropna wydzielina z cewki i pieczenie przy oddawaniu moczu, u kobiet często przebiega skąpoobjawowo,
+      - **chlamydioza**: *Chlamydia trachomatis*; często bezobjawowa, ważna przyczyna niepłodności.
+
+      Leczy się je antybiotykami; leczenie powinien przejść także partner.
+
+  - id: bio-rozm-050
+    type: card
+    cke: P.V.10.6
+    difficulty: 2
+    title: Rzęsistkowica, grzybice i zakażenia HPV
+    body: |-
+      - **rzęsistkowica**: wywołuje ją pierwotniak **rzęsistek pochwowy** (*Trichomonas vaginalis*); stan zapalny pochwy lub cewki moczowej, upławy,
+      - **grzybice narządów płciowych**: najczęściej drożdżak *Candida albicans*; świąd, pieczenie, biała wydzielina; sprzyjają im m.in. antybiotykoterapia, cukrzyca i obniżona odporność,
+      - **zakażenia HPV** (wirus brodawczaka ludzkiego): niektóre typy wywołują kłykciny kończyste (brodawki narządów płciowych), typy onkogenne mogą prowadzić do raka szyjki macicy.
+
+  - id: bio-rozm-051
+    type: card
+    cke: P.V.10.6
+    difficulty: 1
+    title: Profilaktyka chorób przenoszonych drogą płciową
+    body: |-
+      - używanie **prezerwatywy** (znacznie zmniejsza ryzyko zakażenia, ale nie chroni w 100%, np. przed HPV ze zmian na skórze poza obszarem, który osłania),
+      - ograniczenie liczby partnerów, wierność jednemu niezakażonemu partnerowi,
+      - **szczepienie przeciw HPV** (i przeciw wirusowemu zapaleniu wątroby typu B),
+      - regularne badania, szybkie leczenie zakażenia i jednoczesne leczenie partnera.
+
+      Inne metody antykoncepcji (np. tabletki hormonalne, wkładka wewnątrzmaciczna, metody naturalne) nie chronią przed zakażeniem.
+
+  # ---------- PYTANIA ----------
+  - id: bio-rozm-052
+    type: mcq
+    cke: XI.2.9.a
+    info: bio-rozm-001
+    difficulty: 1
+    question: Potomstwo powstałe w wyniku rozmnażania bezpłciowego jednego osobnika
+    options:
+      - jest genetycznie identyczne z rodzicem, a różnice mogą wynikać tylko z mutacji
+      - różni się od rodzica dzięki crossing-over w komórkach somatycznych
+      - ma połowę materiału genetycznego rodzica, bo powstaje z komórek haploidalnych
+      - jest zróżnicowane dzięki losowemu łączeniu się komórek rodzica
+    answer: 0
+    explanation: Nowy osobnik powstaje z komórek somatycznych rodzica w wyniku mitoz, bez mejozy i bez gamet, więc jest jego klonem. Zmienność może wnieść tylko mutacja.
+
+  - id: bio-rozm-053
+    type: tf
+    cke: XI.2.9.a
+    info: bio-rozm-001
+    difficulty: 1
+    statement: Rozmnażanie bezpłciowe pozwala szybko zwiększyć liczebność populacji, bo nie wymaga znalezienia partnera.
+    answer: true
+    explanation: Jeden osobnik wystarcza do wydania potomstwa, dlatego liczebność może rosnąć szybko.
+
+  - id: bio-rozm-054
+    type: pairs
+    cke: XI.2.9.a
+    info: bio-rozm-002
+    difficulty: 2
+    prompt: Dopasuj źródło zmienności rekombinacyjnej do etapu, na którym zachodzi.
+    pairs:
+      - ['crossing-over', 'profaza I mejozy']
+      - ['niezależna segregacja chromosomów homologicznych', 'anafaza I mejozy']
+      - ['losowe łączenie się gamet', 'zapłodnienie']
+
+  - id: bio-rozm-055
+    type: tf
+    cke: XI.2.9.a
+    info: bio-rozm-002
+    difficulty: 2
+    statement: Crossing-over zachodzi podczas zapłodnienia, gdy łączą się chromosomy plemnika i komórki jajowej.
+    answer: false
+    explanation: Crossing-over to wymiana odcinków między chromosomami homologicznymi w profazie I mejozy. Przy zapłodnieniu źródłem zmienności jest losowe łączenie się gamet.
+
+  - id: bio-rozm-056
+    type: mcq
+    cke: XI.2.9.a
+    info: bio-rozm-001
+    difficulty: 2
+    question: W której sytuacji brak zmienności genetycznej potomstwa jest dla populacji rozmnażającej się bezpłciowo największym zagrożeniem?
+    options:
+      - Gdy w środowisku pojawia się nowy patogen
+      - Gdy warunki są stabilne i sprzyjające przez wiele pokoleń
+      - Gdy trzeba szybko zasiedlić nowe, puste siedlisko
+      - Gdy osobniki żyją w rozproszeniu i rzadko się spotykają
+    answer: 0
+    explanation: Klony są podobnie podatne na nowy czynnik, więc patogen może zagrozić całej populacji. W stabilnych warunkach, przy zasiedlaniu siedliska i przy rzadkich spotkaniach rozmnażanie bezpłciowe jest wręcz korzystne.
+
+  - id: bio-rozm-057
+    type: mcq
+    cke: XI.2.9.b
+    info: bio-rozm-003
+    difficulty: 2
+    question: W jaki sposób powstają kolonie koralowców?
+    options:
+      - przez pączkowanie, w którym pączki pozostają połączone z rodzicem
+      - przez pączkowanie, w którym pączki odrywają się i żyją samodzielnie
+      - przez strobilizację, czyli poprzeczny podział polipa na krążki
+      - przez poprzeczny podział ciała na dwa samodzielne osobniki
+    answer: 0
+    explanation: Kolonia powstaje, gdy pączki nie odrywają się od rodzica. Odrywające się pączki to sposób stułbi, a strobilizacja daje młode meduzy krążkopławów.
+
+  - id: bio-rozm-058
+    type: cloze
+    cke: XI.2.9.b
+    info: bio-rozm-003
+    difficulty: 2
+    text: 'Poprzeczny podział polipa krążkopławów na krążki, z których powstają młode meduzy, to [[strobilizacja]].'
+
+  - id: bio-rozm-059
+    type: tf
+    cke: XI.2.9.b
+    info: bio-rozm-003
+    difficulty: 1
+    statement: Stułbia rozmnaża się bezpłciowo przez pączkowanie, a rozwinięty pączek odrywa się od rodzica.
+    answer: true
+    explanation: U stułbi pączek rozwija się w nowego osobnika i odrywa się, nie tworząc kolonii.
+
+  - id: bio-rozm-060
+    type: tf
+    cke: XI.2.9.b
+    info: bio-rozm-004
+    difficulty: 1
+    statement: Podstawą rozmnażania przez fragmentację jest zdolność do regeneracji, dzięki której każda część odtwarza brakujące narządy.
+    answer: true
+    explanation: Fragmentacja jest możliwa tylko wtedy, gdy oderwane części potrafią odtworzyć całe ciało.
+
+  - id: bio-rozm-061
+    type: flashcard
+    cke: XI.2.9.b
+    info: bio-rozm-004
+    difficulty: 1
+    front: Fragmentacja
+    back: Rozmnażanie bezpłciowe przez rozpad ciała na części, z których każda odtwarza brakujące narządy (np. niektóre wypławki, wstężnice, pierścienice, rozgwiazdy).
+
+  - id: bio-rozm-062
+    type: mcq
+    cke: XI.2.9.c
+    info: bio-rozm-005
+    difficulty: 2
+    question: Jakie znaczenie ma to, że gamety zwierząt powstają w wyniku mejozy?
+    options:
+      - Po zapłodnieniu zygota ma taką samą liczbę chromosomów jak komórki ciała rodziców
+      - Gamety zawierają więcej materiału zapasowego niż komórki ciała
+      - Plemniki uzyskują dzięki temu zdolność ruchu
+      - Zygota powstała z dwóch gamet jest haploidalna
+    answer: 0
+    explanation: Mejoza daje haploidalne gamety, a ich połączenie przywraca diploidalną liczbę chromosomów, więc pozostaje ona stała w kolejnych pokoleniach.
+
+  - id: bio-rozm-063
+    type: tf
+    cke: XI.2.9.c
+    info: bio-rozm-005
+    difficulty: 1
+    statement: U zwierząt plemnik jest duży i zawiera materiał zapasowy, a komórka jajowa jest mała i ruchliwa.
+    answer: false
+    explanation: 'Odwrotnie: komórka jajowa jest duża, nieruchoma i ma materiał zapasowy, a plemnik jest mały i ruchliwy.'
+
+  - id: bio-rozm-064
+    type: cloze
+    cke: XI.2.9.c
+    info: bio-rozm-005
+    difficulty: 1
+    text: 'Połączenie dwóch gamet to [[zapłodnienie]], a jego produktem jest diploidalna [[zygota]].'
+
+  - id: bio-rozm-065
+    type: tf
+    cke: XI.2.9.c
+    info: bio-rozm-006
+    difficulty: 2
+    statement: Obojnaki, takie jak dżdżownica i ślimak winniczek, zwykle zapładniają się same, bez udziału drugiego osobnika.
+    answer: false
+    explanation: 'U obojnaków zwykle zachodzi zapłodnienie krzyżowe: dwa osobniki wymieniają się plemnikami.'
+
+  - id: bio-rozm-066
+    type: mcq
+    cke: XI.2.9.c
+    info: bio-rozm-006
+    difficulty: 2
+    question: Jakie znaczenie ma zapłodnienie krzyżowe u obojnaków?
+    options:
+      - Zwiększa zmienność genetyczną potomstwa
+      - Umożliwia rozmnażanie bez wytwarzania gamet
+      - Sprawia, że potomstwo jest genetycznie identyczne z rodzicem
+      - Pozwala każdemu osobnikowi zapłodnić własne komórki jajowe
+    answer: 0
+    explanation: Łączą się gamety dwóch różnych osobników, więc potomstwo jest bardziej zróżnicowane niż przy samozapłodnieniu.
+
+  - id: bio-rozm-067
+    type: flashcard
+    cke: XI.2.9.c
+    info: bio-rozm-006
+    difficulty: 1
+    front: Obojnak (hermafrodyta)
+    back: Zwierzę, które ma gonady obu płci i wytwarza zarówno komórki jajowe, jak i plemniki, np. dżdżownica, ślimak winniczek, tasiemce.
+
+  - id: bio-rozm-068
+    type: mcq
+    cke: XI.2.9.c
+    info: bio-rozm-007
+    difficulty: 2
+    question: Co rozwija się z niezapłodnionych jaj pszczoły miodnej?
+    options:
+      - samce (trutnie)
+      - robotnice
+      - królowe
+      - robotnice i królowe
+    answer: 0
+    explanation: Z jaj niezapłodnionych rozwijają się trutnie, a z zapłodnionych samice, czyli robotnice i królowe.
+
+  - id: bio-rozm-069
+    type: cloze
+    cke: XI.2.9.c
+    info: bio-rozm-007
+    difficulty: 1
+    text: 'Rozwój nowego osobnika z niezapłodnionej komórki jajowej to [[partenogeneza|dzieworództwo]].'
+
+  - id: bio-rozm-070
+    type: tf
+    cke: XI.2.9.c
+    info: bio-rozm-007
+    difficulty: 2
+    statement: Mszyce i rozwielitki mogą w sprzyjających warunkach rozmnażać się partenogenetycznie przez kolejne pokolenia.
+    answer: true
+    explanation: To klasyczne przykłady zwierząt, u których przez wiele pokoleń samice rozwijają się z niezapłodnionych jaj.
+
+  - id: bio-rozm-071
+    type: mcq
+    cke: XI.2.9.d
+    info: bio-rozm-008
+    difficulty: 1
+    question: U której grupy zwierząt występuje zapłodnienie zewnętrzne?
+    options:
+      - płazy bezogonowe
+      - ptaki
+      - gady
+      - ryby chrzęstnoszkieletowe
+    answer: 0
+    explanation: Żaby i ropuchy uwalniają gamety do wody. U ptaków, gadów i ryb chrzęstnoszkieletowych (np. rekinów) zapłodnienie jest wewnętrzne.
+
+  - id: bio-rozm-072
+    type: tf
+    cke: XI.2.9.d
+    info: bio-rozm-008
+    difficulty: 2
+    statement: Zwierzęta z zapłodnieniem zewnętrznym wytwarzają zwykle mniej gamet niż zwierzęta z zapłodnieniem wewnętrznym.
+    answer: false
+    explanation: Przy zapłodnieniu zewnętrznym większość gamet ginie w wodzie, dlatego zwierzęta te wytwarzają ich bardzo dużo.
+
+  - id: bio-rozm-073
+    type: mcq
+    cke: XI.2.9.d
+    info: bio-rozm-009
+    difficulty: 2
+    question: Dlaczego zapłodnienie wewnętrzne jest przystosowaniem do życia na lądzie?
+    options:
+      - Uniezależnia połączenie gamet od obecności wody w środowisku
+      - Pozwala wytwarzać więcej gamet niż zapłodnienie zewnętrzne
+      - Umożliwia zapłodnienie bez udziału partnera
+      - Sprawia, że potomstwo jest genetycznie identyczne z matką
+    answer: 0
+    explanation: Plemniki trafiają do dróg rodnych samicy, więc gamety nie muszą się spotkać w wodzie. Zwierzęta z zapłodnieniem wewnętrznym wytwarzają mniej gamet, a potomstwo ma geny obojga rodziców.
+
+  - id: bio-rozm-074
+    type: tf
+    cke: XI.2.9.d
+    info: bio-rozm-009
+    difficulty: 2
+    statement: Rekiny, podobnie jak większość ryb kostnoszkieletowych, mają zapłodnienie zewnętrzne.
+    answer: false
+    explanation: Rekiny należą do ryb chrzęstnoszkieletowych, u których zapłodnienie jest wewnętrzne, w odróżnieniu od większości ryb kostnoszkieletowych.
+
+  - id: bio-rozm-075
+    type: tf
+    cke: XI.2.9.e
+    info: bio-rozm-010
+    difficulty: 1
+    statement: Jaja płazów mają skorupkę, która chroni zarodek przed wysychaniem.
+    answer: false
+    explanation: Jaja płazów nie mają skorupki, tylko galaretowatą otoczkę, dlatego muszą się rozwijać w wodzie lub w bardzo wilgotnym miejscu.
+
+  - id: bio-rozm-076
+    type: flashcard
+    cke: XI.2.9.e
+    info: bio-rozm-010
+    difficulty: 1
+    front: Bezowodniowce
+    back: Kręgowce, których zarodki nie wytwarzają błon płodowych i rozwijają się w wodzie lub bardzo wilgotnym środowisku, czyli ryby i płazy.
+
+  - id: bio-rozm-077
+    type: mcq
+    cke: XI.2.9.e
+    info: bio-rozm-011
+    difficulty: 2
+    question: Co umożliwia wymianę gazową zarodka ptaka mimo twardej osłony jaja?
+    options:
+      - pory w wapiennej skorupce
+      - galaretowata otoczka jaja
+      - duża ilość żółtka
+      - białko stanowiące zapas wody
+    answer: 0
+    explanation: Skorupka ma pory, przez które przechodzą gazy oddechowe. Żółtko i białko to zapasy pokarmu i wody, a galaretowatą otoczkę mają jaja płazów.
+
+  - id: bio-rozm-078
+    type: mcq
+    cke: XI.2.9.e
+    info: bio-rozm-011
+    difficulty: 2
+    question: Dlaczego gady i ptaki mogą składać jaja na lądzie?
+    options:
+      - Jajo ma skorupkę i błony płodowe, które chronią zarodek przed wysychaniem
+      - Zarodek w jaju rozwija się bez pobierania tlenu
+      - Zarodek rozwija się bez zapasów pokarmu, więc jajo jest lekkie
+      - Jajo ma galaretowatą otoczkę, która zatrzymuje wodę
+    answer: 0
+    explanation: Skorupka i owodnia z płynem chronią przed wysychaniem; przez pory skorupki zarodek pobiera tlen, a żółtko jest jego zapasem pokarmu.
+
+  - id: bio-rozm-079
+    type: flashcard
+    cke: XI.2.9.f
+    info: bio-rozm-012
+    difficulty: 1
+    front: Żywiciel ostateczny pasożyta
+    back: Organizm, w którym pasożyt osiąga dojrzałość płciową i rozmnaża się płciowo.
+
+  - id: bio-rozm-080
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-012
+    difficulty: 1
+    question: Żywicielem pośrednim pasożyta jest organizm, w którym
+    options:
+      - rozwijają się młodociane stadia pasożyta
+      - pasożyt osiąga dojrzałość płciową
+      - pasożyt rozmnaża się płciowo i składa jaja
+      - pasożyt kończy swój cykl rozwojowy
+    answer: 0
+    explanation: W żywicielu pośrednim żyją stadia larwalne. Dojrzałość płciową i rozmnażanie płciowe pasożyt osiąga w żywicielu ostatecznym.
+
+  - id: bio-rozm-081
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-012
+    difficulty: 2
+    statement: Glista ludzka ma żywiciela pośredniego, w którym rozwijają się jej larwy.
+    answer: false
+    explanation: Glista ludzka rozwija się w jednym żywicielu, człowieku; nie ma żywiciela pośredniego.
+
+  - id: bio-rozm-082
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-013
+    difficulty: 1
+    question: Żywicielem pośrednim tasiemca nieuzbrojonego jest
+    options:
+      - bydło
+      - świnia
+      - człowiek
+      - pies
+    answer: 0
+    explanation: Wągry tasiemca nieuzbrojonego rozwijają się w mięśniach bydła. Świnia jest żywicielem pośrednim tasiemca uzbrojonego, a człowiek ostatecznym obu gatunków.
+
+  - id: bio-rozm-083
+    type: order
+    cke: XI.2.9.f
+    info: bio-rozm-013
+    difficulty: 2
+    prompt: Ułóż etapy cyklu rozwojowego tasiemca uzbrojonego, zaczynając od dorosłego tasiemca w jelicie człowieka.
+    items:
+      - Człony z jajami wydostają się z kałem człowieka
+      - Świnia połyka jaja razem z pokarmem
+      - Onkosfera wędruje z krwią do mięśni
+      - W mięśniach powstaje wągier
+      - Człowiek zjada niedogotowane mięso z wągrami
+
+  - id: bio-rozm-084
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-013
+    difficulty: 2
+    statement: Główka tasiemca nieuzbrojonego ma wieniec haczyków.
+    answer: false
+    explanation: Wieniec haczyków ma tasiemiec uzbrojony; główka tasiemca nieuzbrojonego ma tylko przyssawki.
+
+  - id: bio-rozm-085
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-014
+    difficulty: 3
+    question: W jakiej sytuacji człowiek staje się żywicielem pośrednim tasiemca uzbrojonego?
+    options:
+      - gdy połknie jaja tasiemca, np. z niemytymi warzywami
+      - gdy zje niedogotowaną wieprzowinę z wągrami
+      - gdy zje surową wołowinę z wągrami
+      - gdy połknie dorosłe człony tasiemca razem z mięsem
+    answer: 0
+    explanation: Z połkniętych jaj rozwijają się w ciele człowieka wągry (wągrzyca). Zjedzenie mięsa z wągrami czyni człowieka żywicielem ostatecznym.
+
+  - id: bio-rozm-086
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-014
+    difficulty: 2
+    statement: W cyklu tasiemca bąblowcowego żywicielem ostatecznym jest pies, a człowiek może być żywicielem pośrednim.
+    answer: true
+    explanation: Człowiek, który połknie jaja tasiemca bąblowcowego, staje się żywicielem pośrednim; w jego wątrobie lub płucach rozwijają się pęcherze larwalne.
+
+  - id: bio-rozm-087
+    type: order
+    cke: XI.2.9.f
+    info: bio-rozm-015
+    difficulty: 3
+    prompt: Ułóż stadia rozwojowe motylicy wątrobowej od jaja do stadium zakaźnego dla bydła.
+    items:
+      - Jajo
+      - Miracydium
+      - Sporocysta
+      - Redia
+      - Cerkaria
+      - Metacerkaria
+
+  - id: bio-rozm-088
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-015
+    difficulty: 2
+    question: Żywicielem pośrednim motylicy wątrobowej jest
+    options:
+      - ślimak wodny błotniarka moczarowa
+      - owca
+      - bydło
+      - człowiek
+    answer: 0
+    explanation: Larwy motylicy rozwijają się w błotniarce moczarowej. Bydło i owce są żywicielami ostatecznymi, a człowiek bywa nim rzadko.
+
+  - id: bio-rozm-089
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-015
+    difficulty: 2
+    statement: Bydło zaraża się motylicą wątrobową, pijąc wodę z orzęsionymi larwami (miracydiami).
+    answer: false
+    explanation: Miracydium wnika do ślimaka. Bydło zaraża się, zjadając z trawą metacerkarie otorbione na roślinach.
+
+  - id: bio-rozm-090
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-016
+    difficulty: 2
+    question: Którzy żywiciele pośredni występują w cyklu bruzdogłowca szerokiego?
+    options:
+      - widłonogi, a potem ryby słodkowodne
+      - tylko ryby słodkowodne
+      - ślimaki wodne, a potem ryby słodkowodne
+      - tylko widłonogi
+    answer: 0
+    explanation: 'Bruzdogłowiec ma dwóch żywicieli pośrednich: larwę zjadają widłonogi, a te są zjadane przez ryby, w których mięśniach osiedlają się larwy.'
+
+  - id: bio-rozm-091
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-016
+    difficulty: 1
+    statement: Człowiek zaraża się bruzdogłowcem szerokim, jedząc surowe lub niedogotowane ryby słodkowodne.
+    answer: true
+    explanation: W mięśniach ryb znajdują się larwy, które w jelicie człowieka dojrzewają do postaci dorosłej.
+
+  - id: bio-rozm-092
+    type: order
+    cke: XI.2.9.f
+    info: bio-rozm-017
+    difficulty: 2
+    prompt: Ułóż etapy rozwoju glisty ludzkiej w organizmie człowieka, zaczynając od połknięcia jaja.
+    items:
+      - Wylęg larwy z jaja w jelicie
+      - Przebicie ściany jelita i wędrówka z krwią
+      - Pobyt larwy w płucach
+      - Wędrówka przez oskrzela i tchawicę do gardła
+      - Połknięcie i dojrzewanie w jelicie cienkim
+
+  - id: bio-rozm-093
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-017
+    difficulty: 1
+    question: Jak człowiek zaraża się glistą ludzką?
+    options:
+      - połykając dojrzałe jaja, np. z brudnymi rękami lub niemytymi warzywami
+      - jedząc niedogotowaną wieprzowinę z otorbionymi larwami
+      - jedząc surowe ryby słodkowodne z larwami
+      - jedząc niedogotowaną wołowinę z wągrami
+    answer: 0
+    explanation: Glista nie ma żywiciela pośredniego, więc źródłem zakażenia są jej jaja z gleby. Mięso z larwami przenosi m.in. włośnia, ryby bruzdogłowca, a wołowina tasiemca nieuzbrojonego.
+
+  - id: bio-rozm-094
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-017
+    difficulty: 2
+    statement: Jaja glisty ludzkiej są zakaźne od razu po wydaleniu z kałem.
+    answer: false
+    explanation: Jaja muszą przez kilka tygodni dojrzewać w glebie, zanim staną się inwazyjne.
+
+  - id: bio-rozm-095
+    type: tf
+    cke: XI.2.9.f
+    info: bio-rozm-018
+    difficulty: 2
+    statement: U włośnia krętego ten sam osobnik żywiciela jest najpierw żywicielem ostatecznym, a potem pośrednim.
+    answer: true
+    explanation: Dorosłe nicienie żyją w jego jelicie, a larwy otorbiają się w jego mięśniach szkieletowych.
+
+  - id: bio-rozm-096
+    type: mcq
+    cke: XI.2.9.f
+    info: bio-rozm-018
+    difficulty: 2
+    question: Gdzie otorbiają się larwy włośnia krętego?
+    options:
+      - w mięśniach szkieletowych
+      - w przewodach żółciowych wątroby
+      - w świetle jelita cienkiego
+      - w pęcherzykach płucnych
+    answer: 0
+    explanation: Larwy z krwią docierają do mięśni szkieletowych i tam się otorbiają. W jelicie cienkim żyją krótko postacie dorosłe.
+
+  - id: bio-rozm-097
+    type: cloze
+    cke: XI.2.9.f
+    info: bio-rozm-018
+    difficulty: 2
+    text: 'Badanie wieprzowiny i dziczyzny przed spożyciem chroni przed zarażeniem włośniem krętym i chorobą zwaną [[włośnica|włośnicą]].'
+
+  - id: bio-rozm-098
+    type: mcq
+    cke: XI.2.9.g
+    info: bio-rozm-019
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie zwierzęta o rozwoju prostym?
+    options:
+      - jaszczurka, gołąb, pająk
+      - żaba, jaszczurka, gołąb
+      - motyl, pająk, kot
+      - traszka, wąż, mysz
+    answer: 0
+    explanation: Gady, ptaki i pająki mają rozwój prosty. Żaba i traszka (płazy) oraz motyl (owad) mają rozwój złożony z larwą.
+
+  - id: bio-rozm-099
+    type: tf
+    cke: XI.2.9.g
+    info: bio-rozm-019
+    difficulty: 2
+    statement: Larwa i postać dorosła zwierzęcia o rozwoju złożonym często nie konkurują ze sobą o pokarm.
+    answer: true
+    explanation: Larwa często ma inny tryb życia i pokarm niż postać dorosła, np. kijanka i żaba.
+
+  - id: bio-rozm-100
+    type: flashcard
+    cke: XI.2.9.g
+    info: bio-rozm-019
+    difficulty: 1
+    front: Rozwój złożony (z przeobrażeniem)
+    back: Rozwój, w którym z jaja wylęga się larwa różniąca się od postaci dorosłej budową (często też trybem życia i pokarmem) i przechodząca przeobrażenie, np. u płazów i większości owadów.
+
+  - id: bio-rozm-101
+    type: order
+    cke: XI.2.9.h
+    info: bio-rozm-021
+    difficulty: 1
+    prompt: Ułóż stadia rozwoju owada o przeobrażeniu zupełnym.
+    items:
+      - Jajo
+      - Larwa
+      - Poczwarka
+      - Postać dorosła (imago)
+
+  - id: bio-rozm-102
+    type: mcq
+    cke: XI.2.9.h
+    info: bio-rozm-021
+    difficulty: 2
+    question: Co zachodzi w stadium poczwarki?
+    options:
+      - Rozpad większości narządów larwalnych i tworzenie narządów owada dorosłego
+      - Intensywne odżywianie się i gromadzenie zapasów
+      - Kolejne linienia, po których powiększają się zawiązki skrzydeł
+      - Składanie jaj przez dojrzałą płciowo samicę
+    answer: 0
+    explanation: Poczwarka nie pobiera pokarmu; w niej ciało larwy przebudowuje się w ciało owada dorosłego. Linienia ze wzrostem zawiązków skrzydeł to cecha larw owadów o przeobrażeniu niezupełnym.
+
+  - id: bio-rozm-103
+    type: tf
+    cke: XI.2.9.h
+    info: bio-rozm-021
+    difficulty: 1
+    statement: Gąsienica motyla i dorosły motyl odżywiają się innym pokarmem.
+    answer: true
+    explanation: Gąsienica gryzie liście, a motyl pije nektar, więc larwa i postać dorosła nie konkurują o pokarm.
+
+  - id: bio-rozm-104
+    type: mcq
+    cke: XI.2.9.h
+    info: bio-rozm-020
+    difficulty: 2
+    question: Który owad przechodzi przeobrażenie niezupełne?
+    options:
+      - konik polny
+      - chrabąszcz
+      - pszczoła
+      - mucha domowa
+    answer: 0
+    explanation: Konik polny należy do prostoskrzydłych. Chrabąszcz (chrząszcz), pszczoła (błonkówka) i mucha (muchówka) mają przeobrażenie zupełne.
+
+  - id: bio-rozm-105
+    type: tf
+    cke: XI.2.9.h
+    info: bio-rozm-020
+    difficulty: 1
+    statement: U owadów o przeobrażeniu niezupełnym larwa przekształca się w postać dorosłą przez stadium poczwarki.
+    answer: false
+    explanation: 'Przeobrażenie niezupełne nie ma stadium poczwarki: larwa po kolejnych linieniach staje się postacią dorosłą.'
+
+  - id: bio-rozm-106
+    type: pairs
+    cke: XI.2.9.i
+    info: bio-rozm-022
+    difficulty: 2
+    prompt: Dopasuj błonę płodową do jej funkcji.
+    pairs:
+      - ['owodnia', 'worek z płynem chroniący zarodek przed wysychaniem i wstrząsami']
+      - ['kosmówka', 'u ssaków łożyskowych tworzy płodową część łożyska']
+      - ['omocznia', 'u gadów i ptaków gromadzi kwas moczowy']
+      - ['pęcherzyk żółtkowy', 'u ssaków miejsce powstawania pierwszych komórek krwi']
+
+  - id: bio-rozm-107
+    type: mcq
+    cke: XI.2.9.i
+    info: bio-rozm-022
+    difficulty: 1
+    question: Która grupa kręgowców nie należy do owodniowców?
+    options:
+      - płazy
+      - gady
+      - ptaki
+      - ssaki
+    answer: 0
+    explanation: Owodniowce to gady, ptaki i ssaki. Zarodki płazów (i ryb) nie wytwarzają błon płodowych.
+
+  - id: bio-rozm-108
+    type: tf
+    cke: XI.2.9.i
+    info: bio-rozm-022
+    difficulty: 1
+    statement: Błony płodowe występują u zarodków wszystkich kręgowców, także ryb i płazów.
+    answer: false
+    explanation: 'Błony płodowe mają tylko owodniowce: gady, ptaki i ssaki.'
+
+  - id: bio-rozm-109
+    type: mcq
+    cke: XI.2.9.j
+    info: bio-rozm-023
+    difficulty: 2
+    question: Które komórki jądra wytwarzają testosteron?
+    options:
+      - komórki śródmiąższowe (Leydiga)
+      - komórki Sertolego
+      - spermatogonia
+      - spermatocyty I rzędu
+    answer: 0
+    explanation: Testosteron wydzielają komórki śródmiąższowe leżące między kanalikami nasiennymi. Komórki Sertolego odżywiają rozwijające się plemniki.
+
+  - id: bio-rozm-110
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-023
+    difficulty: 1
+    statement: Położenie jąder w mosznie zapewnia im niższą temperaturę niż w jamie brzusznej, co sprzyja wytwarzaniu plemników.
+    answer: true
+    explanation: Spermatogeneza przebiega prawidłowo w temperaturze niższej niż wnętrze jamy brzusznej.
+
+  - id: bio-rozm-111
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-023
+    difficulty: 2
+    statement: Plemniki uzyskują zdolność ruchu już w kanalikach nasiennych, a najądrze służy tylko do ich wyprowadzania.
+    answer: false
+    explanation: Plemniki dojrzewają i uzyskują zdolność ruchu w najądrzu, które je też przechowuje.
+
+  - id: bio-rozm-112
+    type: cloze
+    cke: XI.2.9.j
+    info: bio-rozm-023
+    difficulty: 3
+    text: 'U mężczyzny przysadkowy hormon [[FSH|folikulotropina]] pobudza spermatogenezę, a [[LH|lutropina]] pobudza wydzielanie testosteronu.'
+
+  - id: bio-rozm-113
+    type: pairs
+    cke: XI.2.9.j
+    info: bio-rozm-024
+    difficulty: 2
+    prompt: Dopasuj narząd męskiego układu rozrodczego do jego funkcji.
+    pairs:
+      - ['pęcherzyki nasienne', 'wydzielina bogata we fruktozę']
+      - ['gruczoł krokowy', 'otacza cewkę moczową tuż pod pęcherzem moczowym']
+      - ['gruczoły opuszkowo-cewkowe', 'śluz nawilżający cewkę przed wytryskiem']
+      - ['nasieniowód', 'przewodzi plemniki z najądrza do cewki moczowej']
+
+  - id: bio-rozm-114
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-024
+    difficulty: 2
+    statement: Fruktoza, która jest źródłem energii dla plemników, pochodzi z wydzieliny gruczołu krokowego.
+    answer: false
+    explanation: Wydzielinę bogatą we fruktozę wytwarzają pęcherzyki nasienne.
+
+  - id: bio-rozm-115
+    type: mcq
+    cke: XI.2.9.j
+    info: bio-rozm-024
+    difficulty: 2
+    question: Jakie znaczenie ma zasadowy odczyn nasienia?
+    options:
+      - Chroni plemniki przed kwaśnym środowiskiem pochwy
+      - Dostarcza plemnikom energii do ruchu
+      - Nawilża cewkę moczową przed wytryskiem
+      - Pobudza komórki jądra do wydzielania testosteronu
+    answer: 0
+    explanation: Zasadowe nasienie zobojętnia kwaśne środowisko pochwy. Energii dostarcza fruktoza, a cewkę nawilża śluz gruczołów opuszkowo-cewkowych.
+
+  - id: bio-rozm-116
+    type: mcq
+    cke: XI.2.9.j
+    info: bio-rozm-025
+    difficulty: 1
+    question: Gdzie u człowieka zwykle dochodzi do zapłodnienia?
+    options:
+      - w jajowodzie
+      - w macicy
+      - w jajniku
+      - w pochwie
+    answer: 0
+    explanation: Plemniki docierają do jajowodu, gdzie spotykają komórkę jajową uwolnioną podczas owulacji.
+
+  - id: bio-rozm-117
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-025
+    difficulty: 1
+    statement: Komórka jajowa przesuwa się w jajowodzie dzięki własnej witce.
+    answer: false
+    explanation: Komórka jajowa jest nieruchoma; przesuwają ją ruch rzęsek nabłonka i skurcze ściany jajowodu.
+
+  - id: bio-rozm-118
+    type: flashcard
+    cke: XI.2.9.j
+    info: bio-rozm-025
+    difficulty: 1
+    front: Funkcje jajnika
+    back: Dojrzewanie komórek jajowych w pęcherzykach jajnikowych oraz wydzielanie hormonów płciowych, estrogenów i progesteronu.
+
+  - id: bio-rozm-119
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-026
+    difficulty: 1
+    statement: Kwaśny odczyn pochwy, utrzymywany przez bakterie kwasu mlekowego, chroni przed drobnoustrojami chorobotwórczymi.
+    answer: true
+    explanation: Kwaśne środowisko utrudnia rozwój wielu drobnoustrojów chorobotwórczych.
+
+  - id: bio-rozm-120
+    type: tf
+    cke: XI.2.9.j
+    info: bio-rozm-026
+    difficulty: 2
+    statement: Ściana macicy jest zbudowana głównie z mięśni poprzecznie prążkowanych, które kurczą się podczas porodu.
+    answer: false
+    explanation: Grubą ścianę macicy tworzą mięśnie gładkie.
+
+  - id: bio-rozm-121
+    type: mcq
+    cke: XI.2.9.j
+    info: bio-rozm-026
+    difficulty: 1
+    question: Jaką funkcję pełni endometrium?
+    options:
+      - jest miejscem zagnieżdżenia się zarodka
+      - kurczy się podczas porodu
+      - wytwarza estrogeny i progesteron
+      - przechwytuje komórkę jajową po owulacji
+    answer: 0
+    explanation: Błona śluzowa macicy przygotowuje się w każdym cyklu do przyjęcia zarodka. Kurczą się mięśnie gładkie macicy, hormony wytwarzają jajniki, a komórkę jajową przechwytuje lejek jajowodu.
+
+  - id: bio-rozm-122
+    type: order
+    cke: XI.2.9.k
+    info: bio-rozm-027
+    difficulty: 2
+    prompt: Ułóż etapy spermatogenezy od komórki macierzystej do gamety.
+    items:
+      - Spermatogonium
+      - Spermatocyt I rzędu
+      - Spermatocyt II rzędu
+      - Spermatyda
+      - Plemnik
+
+  - id: bio-rozm-123
+    type: mcq
+    cke: XI.2.9.k
+    info: bio-rozm-027
+    difficulty: 1
+    question: Ile plemników powstaje z jednego spermatocytu I rzędu?
+    options:
+      - '4'
+      - '2'
+      - '1'
+      - '8'
+    answer: 0
+    explanation: Po dwóch podziałach mejotycznych powstają cztery spermatydy, a z każdej jeden plemnik.
+
+  - id: bio-rozm-124
+    type: tf
+    cke: XI.2.9.k
+    info: bio-rozm-027
+    difficulty: 2
+    statement: Spermatocyty II rzędu są komórkami diploidalnymi.
+    answer: false
+    explanation: Spermatocyty II rzędu powstają po I podziale mejotycznym, więc są haploidalne (n). Diploidalne są spermatogonia i spermatocyty I rzędu.
+
+  - id: bio-rozm-125
+    type: mcq
+    cke: XI.2.9.k
+    info: bio-rozm-028
+    difficulty: 3
+    question: Jaka komórka jest uwalniana z jajnika podczas owulacji?
+    options:
+      - oocyt II rzędu zatrzymany w metafazie II
+      - oocyt I rzędu zatrzymany w profazie I
+      - komórka jajowa po zakończeniu mejozy
+      - oogonium zdolne do podziałów mitotycznych
+    answer: 0
+    explanation: Przed owulacją oocyt I rzędu kończy I podział mejotyczny, a uwolniony oocyt II rzędu zatrzymuje się w metafazie II; mejoza kończy się dopiero po wniknięciu plemnika.
+
+  - id: bio-rozm-126
+    type: tf
+    cke: XI.2.9.k
+    info: bio-rozm-028
+    difficulty: 2
+    statement: Oogonia namnażają się mitotycznie przez całe życie kobiety, od okresu dojrzewania do menopauzy.
+    answer: false
+    explanation: Oogonia namnażają się tylko w życiu płodowym i jeszcze przed urodzeniem przekształcają się w oocyty I rzędu.
+
+  - id: bio-rozm-127
+    type: tf
+    cke: XI.2.9.k
+    info: bio-rozm-028
+    difficulty: 2
+    statement: II podział mejotyczny w oogenezie kończy się dopiero po wniknięciu plemnika do oocytu II rzędu.
+    answer: true
+    explanation: Bez zapłodnienia oocyt II rzędu nie kończy mejozy; po wniknięciu plemnika powstaje komórka jajowa i drugie ciałko kierunkowe.
+
+  - id: bio-rozm-128
+    type: mcq
+    cke: XI.2.9.k
+    info: bio-rozm-029
+    difficulty: 2
+    question: Dlaczego w oogenezie z jednego oocytu I rzędu powstaje tylko jedna komórka jajowa?
+    options:
+      - Cytoplazma dzieli się nierówno i większość zachowuje komórka jajowa, a pozostałe komórki to ciałka kierunkowe
+      - W oogenezie nie zachodzi mejoza, tylko jeden podział mitotyczny
+      - Trzy z czterech powstających komórek jajowych giną w jajowodzie
+      - Oocyt I rzędu przechodzi tylko I podział mejotyczny
+    answer: 0
+    explanation: 'Podziały w oogenezie są nierówne: komórka jajowa dostaje prawie całą cytoplazmę z materiałem zapasowym, a ciałka kierunkowe są małe.'
+
+  - id: bio-rozm-129
+    type: tf
+    cke: XI.2.9.k
+    info: bio-rozm-029
+    difficulty: 1
+    statement: Zarówno spermatogeneza, jak i oogeneza prowadzą do powstania haploidalnych gamet w wyniku mejozy.
+    answer: true
+    explanation: To główne podobieństwo obu procesów.
+
+  - id: bio-rozm-130
+    type: tf
+    cke: XI.2.9.k
+    info: bio-rozm-029
+    difficulty: 2
+    statement: Oogeneza, podobnie jak spermatogeneza, rozpoczyna się w okresie dojrzewania i trwa bez przerw.
+    answer: false
+    explanation: Oogeneza zaczyna się w życiu płodowym i ma długie przerwy; nieprzerwanie od okresu dojrzewania przebiega spermatogeneza.
+
+  - id: bio-rozm-131
+    type: pairs
+    cke: XI.2.9.l
+    info: bio-rozm-030
+    difficulty: 2
+    prompt: Dopasuj hormon do jego roli w cyklu miesiączkowym.
+    pairs:
+      - ['GnRH', 'pobudza przysadkę do wydzielania gonadotropin']
+      - ['FSH', 'pobudza wzrost pęcherzyków jajnikowych']
+      - ['LH', 'jego gwałtowny wzrost wywołuje owulację']
+      - ['estrogeny', 'odbudowują endometrium po miesiączce']
+      - ['progesteron', 'przygotowuje endometrium do zagnieżdżenia zarodka']
+
+  - id: bio-rozm-132
+    type: mcq
+    cke: XI.2.9.l
+    info: bio-rozm-030
+    difficulty: 1
+    question: Który hormon wydziela głównie ciałko żółte?
+    options:
+      - progesteron
+      - FSH
+      - LH
+      - GnRH
+    answer: 0
+    explanation: Ciałko żółte w jajniku wydziela głównie progesteron. FSH i LH wydziela przysadka, a GnRH podwzgórze.
+
+  - id: bio-rozm-133
+    type: cloze
+    cke: XI.2.9.l
+    info: bio-rozm-030
+    difficulty: 2
+    text: 'Gwałtowny wzrost stężenia hormonu [[LH|lutropiny]] w połowie cyklu wywołuje [[owulację|owulacja|jajeczkowanie]].'
+
+  - id: bio-rozm-134
+    type: order
+    cke: XI.2.9.l
+    info: bio-rozm-031
+    difficulty: 2
+    prompt: Ułóż w kolejności przyczynowo-skutkowej zdarzenia pierwszej połowy cyklu miesiączkowego.
+    items:
+      - Wzrost pęcherzyka jajnikowego pod wpływem FSH
+      - Wzrost stężenia estrogenów i odbudowa endometrium
+      - Gwałtowny wzrost wydzielania LH
+      - Owulacja
+
+  - id: bio-rozm-135
+    type: tf
+    cke: XI.2.9.l
+    info: bio-rozm-031
+    difficulty: 1
+    statement: W cyklu trwającym 28 dni owulacja następuje zwykle ok. 14. dnia, licząc od pierwszego dnia miesiączki.
+    answer: true
+    explanation: Cykl liczy się od pierwszego dnia miesiączki, a owulacja w cyklu 28-dniowym przypada mniej więcej na jego połowę.
+
+  - id: bio-rozm-136
+    type: mcq
+    cke: XI.2.9.l
+    info: bio-rozm-031
+    difficulty: 3
+    question: Co pobudza przysadkę do gwałtownego wydzielania LH przed owulacją?
+    options:
+      - wysokie stężenie estrogenów wydzielanych przez rosnący pęcherzyk
+      - wysokie stężenie progesteronu wydzielanego przez ciałko żółte
+      - spadek stężenia estrogenów pod koniec miesiączki
+      - hCG wydzielana przez zarodek
+    answer: 0
+    explanation: Rosnący pęcherzyk wydziela coraz więcej estrogenów, a ich wysokie stężenie wywołuje skok LH. Ciałko żółte powstaje dopiero po owulacji, a hCG wydziela zarodek po zapłodnieniu.
+
+  - id: bio-rozm-137
+    type: mcq
+    cke: XI.2.9.l
+    info: bio-rozm-032
+    difficulty: 2
+    question: Co bezpośrednio wywołuje miesiączkę?
+    options:
+      - spadek stężenia progesteronu po zaniku ciałka żółtego
+      - wzrost stężenia FSH na początku cyklu
+      - gwałtowny wzrost stężenia LH
+      - wzrost stężenia estrogenów wydzielanych przez pęcherzyk
+    answer: 0
+    explanation: Bez zapłodnienia ciałko żółte zanika, progesteron przestaje podtrzymywać endometrium i ono się złuszcza. Spadek progesteronu znosi też hamowanie przysadki, więc rośnie FSH, ale to nie FSH wywołuje złuszczanie.
+
+  - id: bio-rozm-138
+    type: tf
+    cke: XI.2.9.l
+    info: bio-rozm-032
+    difficulty: 2
+    statement: Wysokie stężenie progesteronu w drugiej połowie cyklu pobudza przysadkę do wydzielania FSH, przez co dojrzewają kolejne pęcherzyki.
+    answer: false
+    explanation: Wysokie stężenia progesteronu i estrogenów hamują wydzielanie FSH i LH (ujemne sprzężenie zwrotne), więc nowe pęcherzyki nie dojrzewają.
+
+  - id: bio-rozm-139
+    type: cloze
+    cke: XI.2.9.l
+    info: bio-rozm-032
+    difficulty: 1
+    text: 'Po owulacji z resztek pęcherzyka jajnikowego powstaje [[ciałko żółte]], które wydziela głównie [[progesteron]].'
+
+  - id: bio-rozm-140
+    type: mcq
+    cke: XI.2.9.m
+    info: bio-rozm-033
+    difficulty: 2
+    question: Dlaczego dwuskładnikowe tabletki antykoncepcyjne zapobiegają owulacji?
+    options:
+      - Syntetyczne hormony hamują wydzielanie FSH i LH przez przysadkę
+      - Syntetyczne hormony pobudzają przysadkę do wydzielania dużych ilości LH
+      - Syntetyczne hormony niszczą oocyty w jajnikach
+      - Syntetyczne hormony powodują złuszczanie endometrium w połowie cyklu
+    answer: 0
+    explanation: Syntetyczne estrogeny i progestageny działają jak wysokie stężenie hormonów jajnika i przez ujemne sprzężenie zwrotne hamują przysadkę; pęcherzyk nie dojrzewa i nie dochodzi do owulacji.
+
+  - id: bio-rozm-141
+    type: tf
+    cke: XI.2.9.m
+    info: bio-rozm-033
+    difficulty: 1
+    statement: Tabletki antykoncepcyjne chronią przed chorobami przenoszonymi drogą płciową.
+    answer: false
+    explanation: Hormony zapobiegają owulacji, ale nie chronią przed zakażeniem.
+
+  - id: bio-rozm-142
+    type: tf
+    cke: XI.2.9.m
+    info: bio-rozm-033
+    difficulty: 2
+    statement: Progestageny zawarte w tabletkach zagęszczają śluz szyjkowy, co utrudnia plemnikom wędrówkę.
+    answer: true
+    explanation: To dodatkowy mechanizm działania obok hamowania owulacji.
+
+  - id: bio-rozm-143
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-034
+    difficulty: 2
+    question: Jaka jest rola gonadotropiny kosmówkowej (hCG) na początku ciąży?
+    options:
+      - podtrzymuje ciałko żółte, które dalej wydziela progesteron
+      - wywołuje owulację kolejnego pęcherzyka
+      - pobudza skurcze macicy
+      - hamuje wydzielanie progesteronu przez jajnik
+    answer: 0
+    explanation: Dzięki hCG ciałko żółte nie zanika i wydziela progesteron, więc endometrium się nie złuszcza i ciąża jest utrzymana.
+
+  - id: bio-rozm-144
+    type: order
+    cke: XI.2.9.n
+    info: bio-rozm-034
+    difficulty: 1
+    prompt: Ułóż etapy od zapłodnienia do zagnieżdżenia zarodka.
+    items:
+      - Zapłodnienie w jajowodzie
+      - Bruzdkowanie zygoty podczas wędrówki do macicy
+      - Powstanie blastocysty
+      - Zagnieżdżenie blastocysty w endometrium
+
+  - id: bio-rozm-145
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-034
+    difficulty: 2
+    statement: Testy ciążowe wykrywają w moczu progesteron wydzielany przez zarodek.
+    answer: false
+    explanation: Testy ciążowe wykrywają gonadotropinę kosmówkową (hCG), którą wydziela zewnętrzna warstwa zarodka.
+
+  - id: bio-rozm-146
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-035
+    difficulty: 2
+    question: Dlaczego zarodek jest najbardziej wrażliwy na czynniki szkodliwe w pierwszych 8 tygodniach rozwoju?
+    options:
+      - Bo powstają wtedy zawiązki wszystkich narządów
+      - Bo jego narządy głównie rosną i dojrzewają
+      - Bo najszybciej przybiera wtedy na masie
+      - Bo nie wytworzył jeszcze błon płodowych
+    answer: 0
+    explanation: W okresie zarodkowym powstają zawiązki narządów, więc czynnik szkodliwy może spowodować wadę rozwojową. Wzrost i dojrzewanie narządów oraz przyrost masy to cechy okresu płodowego.
+
+  - id: bio-rozm-147
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-035
+    difficulty: 1
+    statement: Okres płodowy trwa od 9. tygodnia rozwoju do porodu.
+    answer: true
+    explanation: Okres zarodkowy kończy się z końcem 8. tygodnia, potem zaczyna się okres płodowy.
+
+  - id: bio-rozm-148
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-035
+    difficulty: 2
+    statement: Okres zarodkowy kończy się w chwili zagnieżdżenia się zarodka w macicy.
+    answer: false
+    explanation: Zagnieżdżenie zaczyna się pod koniec 1. tygodnia, a okres zarodkowy trwa do końca 8. tygodnia.
+
+  - id: bio-rozm-149
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-036
+    difficulty: 2
+    question: Które zdanie o łożysku jest prawdziwe?
+    options:
+      - Krew matki i płodu się nie miesza, a substancje przenikają przez barierę kosmków
+      - Krew matki przepływa bezpośrednio do naczyń krwionośnych płodu
+      - Łożysko zatrzymuje wszystkie drobnoustroje i substancje szkodliwe
+      - Łożysko powstaje wyłącznie z tkanek matki
+    answer: 0
+    explanation: Krew matki i płodu rozdziela bariera kosmków. Łożysko tworzą tkanki zarodka (kosmówka) i matki, a przepuszcza np. alkohol i wirusa różyczki.
+
+  - id: bio-rozm-150
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-036
+    difficulty: 1
+    statement: Łożysko wydziela hormony, m.in. hCG, progesteron i estrogeny.
+    answer: true
+    explanation: Łożysko pełni także funkcję gruczołu dokrewnego.
+
+  - id: bio-rozm-151
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-036
+    difficulty: 2
+    statement: Przez łożysko przechodzą przeciwciała IgG matki, które dają noworodkowi odporność bierną.
+    answer: true
+    explanation: Przeciwciała IgG matki chronią dziecko przez pierwsze miesiące życia.
+
+  - id: bio-rozm-152
+    type: mcq
+    cke: P.V.10.4
+    info: bio-rozm-037
+    difficulty: 1
+    question: Która funkcja płynu owodniowego jest prawidłowa?
+    options:
+      - amortyzuje wstrząsy i umożliwia swobodne ruchy płodu
+      - dostarcza płodowi tlenu z krwi matki
+      - wydziela hormony podtrzymujące ciążę
+      - dostarcza płodowi składników odżywczych zamiast łożyska
+    answer: 0
+    explanation: Płyn owodniowy chroni płód mechanicznie i utrzymuje stałą temperaturę. Tlen i składniki odżywcze płód otrzymuje przez łożysko, które też wydziela hormony.
+
+  - id: bio-rozm-153
+    type: tf
+    cke: P.V.10.4
+    info: bio-rozm-037
+    difficulty: 1
+    statement: Komórki płodu obecne w płynie owodniowym można pobrać podczas amniopunkcji i zbadać.
+    answer: true
+    explanation: Amniopunkcja polega na pobraniu płynu owodniowego, w którym są komórki płodu.
+
+  - id: bio-rozm-154
+    type: pairs
+    cke: XI.2.9.n
+    info: bio-rozm-038
+    difficulty: 2
+    prompt: Dopasuj czynnik do jego możliwego skutku dla płodu.
+    pairs:
+      - ['alkohol', 'płodowy zespół alkoholowy (FAS)']
+      - ['różyczka', 'wady serca, oczu i słuchu']
+      - ['palenie tytoniu', 'niedotlenienie i niska masa urodzeniowa']
+      - ['niedobór kwasu foliowego', 'wady cewy nerwowej']
+
+  - id: bio-rozm-155
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-038
+    difficulty: 1
+    statement: Niewielkie ilości alkoholu są w ciąży bezpieczne, bo alkohol nie przenika przez łożysko.
+    answer: false
+    explanation: Alkohol przenika przez łożysko i nie jest znana żadna bezpieczna dawka alkoholu w ciąży.
+
+  - id: bio-rozm-156
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-038
+    difficulty: 2
+    question: Jak można zarazić się toksoplazmozą groźną dla płodu?
+    options:
+      - przez surowe mięso lub kontakt z kocimi odchodami
+      - przez połknięcie jaj glisty z gleby
+      - przez picie wody z orzęsionymi larwami
+      - przez kontakt z chorym na różyczkę
+    answer: 0
+    explanation: Toksoplazmozę wywołuje pierwotniak, którym można się zarazić przez surowe mięso i kocie odchody. Różyczka to choroba wirusowa.
+
+  - id: bio-rozm-157
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-039
+    difficulty: 2
+    question: Który czynnik wpływający na przebieg ciąży jest czynnikiem wewnętrznym?
+    options:
+      - cukrzyca matki
+      - palenie tytoniu
+      - zakażenie wirusem różyczki
+      - promieniowanie rentgenowskie
+    answer: 0
+    explanation: Choroby matki to czynnik wewnętrzny. Używki, zakażenia i promieniowanie to czynniki zewnętrzne.
+
+  - id: bio-rozm-159
+    type: mcq
+    cke: XI.2.9.n
+    info: bio-rozm-040
+    difficulty: 2
+    question: Badanie przesiewowe (USG i PAPP-A) wykazało zwiększone ryzyko choroby genetycznej płodu. Co pozwoli postawić pewną diagnozę?
+    options:
+      - badanie inwazyjne, np. amniopunkcja
+      - badanie wolnego DNA płodu we krwi matki (NIPT)
+      - powtórzenie badania PAPP-A
+      - kolejne badanie USG
+    answer: 0
+    explanation: Badania nieinwazyjne, w tym NIPT, oceniają tylko ryzyko. Ostateczną diagnozę daje badanie materiału z komórkami płodu.
+
+  - id: bio-rozm-160
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-040
+    difficulty: 1
+    statement: Nieinwazyjne badania prenatalne, takie jak USG i badania krwi matki, nie stwarzają ryzyka poronienia.
+    answer: true
+    explanation: Nie wymagają pobierania materiału z wnętrza macicy, dlatego są bezpieczne dla płodu.
+
+  - id: bio-rozm-161
+    type: flashcard
+    cke: XI.2.9.n
+    info: bio-rozm-040
+    difficulty: 1
+    front: Znaczenie badań prenatalnych
+    back: Wczesne wykrycie wad rozwojowych i chorób genetycznych płodu; pozwala przygotować się do porodu i leczenia dziecka, a niektóre wady leczyć jeszcze przed urodzeniem.
+
+  - id: bio-rozm-162
+    type: pairs
+    cke: XI.2.9.n
+    info: bio-rozm-041
+    difficulty: 2
+    prompt: Dopasuj inwazyjne badanie prenatalne do materiału, który się pobiera.
+    pairs:
+      - ['biopsja kosmówki', 'fragment kosmówki']
+      - ['amniopunkcja', 'płyn owodniowy']
+      - ['kordocenteza', 'krew płodu z pępowiny']
+
+  - id: bio-rozm-163
+    type: tf
+    cke: XI.2.9.n
+    info: bio-rozm-041
+    difficulty: 1
+    statement: Badania inwazyjne wykonuje się rutynowo u wszystkich ciężarnych, bo nie niosą żadnego ryzyka.
+    answer: false
+    explanation: Niosą niewielkie ryzyko powikłań, m.in. poronienia, dlatego wykonuje się je przy zwiększonym ryzyku choroby płodu.
+
+  - id: bio-rozm-164
+    type: order
+    cke: XI.2.9.o
+    info: bio-rozm-042
+    difficulty: 1
+    prompt: Ułóż okresy ontogenezy człowieka w kolejności.
+    items:
+      - Okres zarodkowy
+      - Okres płodowy
+      - Okres noworodkowy
+      - Okres niemowlęcy
+      - Okres dojrzewania
+      - Okres dojrzałości
+      - Okres starości
+
+  - id: bio-rozm-165
+    type: mcq
+    cke: XI.2.9.o
+    info: bio-rozm-042
+    difficulty: 1
+    question: Jak długo trwa okres noworodkowy?
+    options:
+      - pierwsze 4 tygodnie życia
+      - do końca 1. roku życia
+      - pierwsze 3 lata życia
+      - pierwszy tydzień życia
+    answer: 0
+    explanation: Okres noworodkowy to pierwsze 4 tygodnie po urodzeniu; do końca 1. roku życia trwa okres niemowlęcy.
+
+  - id: bio-rozm-166
+    type: tf
+    cke: XI.2.9.o
+    info: bio-rozm-043
+    difficulty: 1
+    statement: Starzenie się organizmu wiąże się m.in. ze spadkiem gęstości kości, co zwiększa ryzyko osteoporozy.
+    answer: true
+    explanation: Spadek masy mięśni i gęstości kości to typowe zmiany starcze.
+
+  - id: bio-rozm-167
+    type: mcq
+    cke: XI.2.9.o
+    info: bio-rozm-043
+    difficulty: 1
+    question: Czym jest menopauza?
+    options:
+      - ustaniem miesiączek związanym ze spadkiem wydzielania estrogenów przez jajniki
+      - nagłym ustaniem wydzielania testosteronu u mężczyzn
+      - okresem pierwszych miesiączek w czasie dojrzewania
+      - zanikiem ciałka żółtego pod koniec każdego cyklu
+    answer: 0
+    explanation: Menopauza następuje u kobiet ok. 50. roku życia. U mężczyzn wydzielanie testosteronu spada stopniowo, nie nagle.
+
+  - id: bio-rozm-168
+    type: tf
+    cke: XI.2.9.o
+    info: bio-rozm-043
+    difficulty: 2
+    statement: U mężczyzn wydzielanie testosteronu ustaje nagle około 50. roku życia.
+    answer: false
+    explanation: U mężczyzn wydzielanie testosteronu z wiekiem spada stopniowo.
+
+  - id: bio-rozm-169
+    type: mcq
+    cke: XI.2.9.o
+    info: bio-rozm-044
+    difficulty: 2
+    question: Który skutek wydłużania się okresu starości dotyczy całego społeczeństwa?
+    options:
+      - wzrost kosztów opieki zdrowotnej i obciążenie systemu emerytalnego
+      - spadek liczby zachorowań na choroby układu krążenia
+      - wzrost udziału osób w wieku produkcyjnym
+      - mniejsze zapotrzebowanie na opiekę długoterminową
+    answer: 0
+    explanation: Rośnie odsetek osób starszych, więc rosną potrzeby opieki zdrowotnej i długoterminowej, a udział osób w wieku produkcyjnym maleje.
+
+  - id: bio-rozm-170
+    type: tf
+    cke: XI.2.9.o
+    info: bio-rozm-044
+    difficulty: 1
+    statement: Wraz ze wzrostem odsetka osób starszych w społeczeństwie rośnie liczba przypadków choroby Alzheimera i osteoporozy.
+    answer: true
+    explanation: To choroby wieku podeszłego, więc przybywa ich, gdy ludzie żyją dłużej.
+
+  - id: bio-rozm-171
+    type: mcq
+    cke: P.V.10.5
+    info: bio-rozm-045
+    difficulty: 1
+    question: Co jest główną przyczyną raka szyjki macicy?
+    options:
+      - przewlekłe zakażenie onkogennymi typami wirusa HPV
+      - zakażenie rzęsistkiem pochwowym
+      - zakażenie drożdżakiem Candida albicans
+      - zakażenie dwoinką rzeżączki
+    answer: 0
+    explanation: Raka szyjki macicy wywołują przede wszystkim onkogenne typy HPV, głównie 16 i 18.
+
+  - id: bio-rozm-172
+    type: tf
+    cke: P.V.10.5
+    info: bio-rozm-045
+    difficulty: 1
+    statement: Cytologia pozwala wykryć zmiany przednowotworowe szyjki macicy, zanim rozwinie się rak.
+    answer: true
+    explanation: Dlatego jest podstawą badań przesiewowych, obok testu na DNA HPV wysokiego ryzyka.
+
+  - id: bio-rozm-173
+    type: tf
+    cke: P.V.10.5
+    info: bio-rozm-045
+    difficulty: 2
+    statement: Kobieta zaszczepiona przeciw HPV nie musi wykonywać badań przesiewowych w kierunku raka szyjki macicy.
+    answer: false
+    explanation: Szczepionka nie chroni przed wszystkimi typami onkogennymi HPV, więc badania przesiewowe są nadal potrzebne.
+
+  - id: bio-rozm-174
+    type: mcq
+    cke: P.V.10.5
+    info: bio-rozm-046
+    difficulty: 1
+    question: Co jest podstawową metodą wczesnego wykrywania raka jądra?
+    options:
+      - comiesięczne samobadanie jąder
+      - oznaczenie PSA we krwi
+      - badanie per rectum
+      - badanie ogólne moczu
+    answer: 0
+    explanation: Samobadanie pozwala szybko zauważyć zgrubienie lub powiększenie jądra; diagnostykę uzupełnia USG moszny.
+
+  - id: bio-rozm-175
+    type: tf
+    cke: P.V.10.5
+    info: bio-rozm-046
+    difficulty: 1
+    statement: Rak jądra występuje najczęściej u mężczyzn po 60. roku życia.
+    answer: false
+    explanation: Rak jądra dotyczy głównie młodych mężczyzn, ok. 20–40 lat.
+
+  - id: bio-rozm-176
+    type: tf
+    cke: P.V.10.5
+    info: bio-rozm-047
+    difficulty: 1
+    statement: Rak jajnika jest zwykle wykrywany wcześnie, bo od początku daje charakterystyczne objawy.
+    answer: false
+    explanation: Długo nie daje objawów albo daje objawy niecharakterystyczne, dlatego zwykle wykrywa się go w stadium zaawansowanym.
+
+  - id: bio-rozm-177
+    type: mcq
+    cke: P.V.10.5
+    info: bio-rozm-047
+    difficulty: 2
+    question: Które badania wykorzystuje się w diagnostyce raka jajnika?
+    options:
+      - USG przezpochwowe i oznaczenie markera CA-125
+      - cytologia i test na DNA HPV
+      - USG moszny i samobadanie
+      - badanie per rectum i oznaczenie PSA
+    answer: 0
+    explanation: Cytologia i test HPV służą wykrywaniu raka szyjki macicy, a pozostałe badania dotyczą mężczyzn.
+
+  - id: bio-rozm-178
+    type: mcq
+    cke: P.V.10.5
+    info: bio-rozm-048
+    difficulty: 2
+    question: Dlaczego łagodny rozrost gruczołu krokowego utrudnia oddawanie moczu?
+    options:
+      - Powiększony gruczoł uciska cewkę moczową
+      - Powiększony gruczoł uciska moczowody
+      - Gruczoł wydziela substancje uszkadzające nerki
+      - Rozrost gruczołu hamuje wytwarzanie moczu w nerkach
+    answer: 0
+    explanation: Prostata otacza cewkę moczową pod pęcherzem, więc jej powiększenie zwęża cewkę i utrudnia odpływ moczu.
+
+  - id: bio-rozm-179
+    type: tf
+    cke: P.V.10.5
+    info: bio-rozm-048
+    difficulty: 1
+    statement: Łagodny rozrost gruczołu krokowego jest nowotworem złośliwym.
+    answer: false
+    explanation: To łagodne powiększenie gruczołu. Podobne objawy może dać rak prostaty, dlatego wykonuje się m.in. badanie PSA.
+
+  - id: bio-rozm-180
+    type: flashcard
+    cke: P.V.10.5
+    info: bio-rozm-048
+    difficulty: 2
+    front: PSA
+    back: Antygen swoisty dla gruczołu krokowego oznaczany we krwi; pomaga w diagnostyce chorób prostaty, m.in. raka gruczołu krokowego.
+
+  - id: bio-rozm-181
+    type: pairs
+    cke: P.V.10.6
+    info: bio-rozm-049
+    difficulty: 2
+    prompt: Dopasuj chorobę do jej sprawcy.
+    pairs:
+      - ['kiła', 'krętek blady']
+      - ['rzeżączka', 'dwoinka rzeżączki']
+      - ['chlamydioza', 'Chlamydia trachomatis']
+
+  - id: bio-rozm-182
+    type: tf
+    cke: P.V.10.6
+    info: bio-rozm-049
+    difficulty: 1
+    statement: Chlamydioza często przebiega bezobjawowo i może prowadzić do niepłodności.
+    answer: true
+    explanation: Brak objawów sprzyja późnemu rozpoznaniu i powikłaniom, m.in. niepłodności.
+
+  - id: bio-rozm-183
+    type: tf
+    cke: P.V.10.6
+    info: bio-rozm-049
+    difficulty: 1
+    statement: Kiłę, rzeżączkę i chlamydiozę wywołują wirusy, dlatego antybiotyki są w nich nieskuteczne.
+    answer: false
+    explanation: To choroby bakteryjne, leczone antybiotykami.
+
+  - id: bio-rozm-184
+    type: pairs
+    cke: P.V.10.6
+    info: bio-rozm-050
+    difficulty: 2
+    prompt: Dopasuj chorobę do jej sprawcy.
+    pairs:
+      - ['rzęsistkowica', 'rzęsistek pochwowy (pierwotniak)']
+      - ['grzybica narządów płciowych', 'Candida albicans (drożdżak)']
+      - ['kłykciny kończyste', 'wirus brodawczaka ludzkiego (HPV)']
+
+  - id: bio-rozm-185
+    type: mcq
+    cke: P.V.10.6
+    info: bio-rozm-050
+    difficulty: 1
+    question: Do jakiej grupy organizmów należy sprawca rzęsistkowicy?
+    options:
+      - pierwotniaki
+      - bakterie
+      - wirusy
+      - grzyby
+    answer: 0
+    explanation: Rzęsistkowicę wywołuje pierwotniak rzęsistek pochwowy.
+
+  - id: bio-rozm-186
+    type: mcq
+    cke: P.V.10.6
+    info: bio-rozm-051
+    difficulty: 1
+    question: Która metoda zmniejsza ryzyko zakażenia chorobami przenoszonymi drogą płciową?
+    options:
+      - używanie prezerwatywy
+      - przyjmowanie tabletek antykoncepcyjnych
+      - stosowanie wkładki wewnątrzmacicznej
+      - obserwacja cyklu miesiączkowego
+    answer: 0
+    explanation: Prezerwatywa ogranicza kontakt z wydzielinami i błonami śluzowymi partnera. Inne metody antykoncepcji nie chronią przed zakażeniem.
+
+  - id: bio-rozm-187
+    type: tf
+    cke: P.V.10.6
+    info: bio-rozm-051
+    difficulty: 1
+    statement: Po wykryciu choroby przenoszonej drogą płciową leczenie powinien przejść także partner.
+    answer: true
+    explanation: Inaczej partnerzy mogą się wzajemnie ponownie zakażać.
+
+  - id: bio-rozm-188
+    type: tf
+    cke: P.V.10.6
+    info: bio-rozm-051
+    difficulty: 2
+    statement: Prezerwatywa całkowicie eliminuje ryzyko zakażenia wirusem HPV.
+    answer: false
+    explanation: Prezerwatywa znacznie zmniejsza ryzyko, ale nie chroni przed zakażeniem ze zmian na skórze poza obszarem, który osłania.

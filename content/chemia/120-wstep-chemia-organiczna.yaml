@@ -1,0 +1,989 @@
+# Chemia (rozszerzona), dział XII: wstęp do chemii organicznej. Klasyfikacja związków, grupy funkcyjne,
+# nazewnictwo, homologia, wzory ogólne, rzędowość, izomeria konstytucyjna i stereoizomeria (cis-trans,
+# optyczna, projekcja Fischera), właściwości fizyczne w szeregach homologicznych, typy i mechanizmy reakcji.
+# Status draft = czeka na sprawdzenie przez człowieka.
+id: chem-wstep-organiczna
+subject: chemia
+title: Wstęp do chemii organicznej
+cke: 'XII. Wstęp do chemii organicznej'
+order: 120
+items:
+  - id: chem-org-001
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Podział węglowodorów
+    body: |-
+      Węglowodory zbudowane są wyłącznie z atomów węgla i wodoru.
+      - **nasycone**: między atomami węgla tylko wiązania pojedyncze (alkany, cykloalkany),
+      - **nienasycone**: co najmniej jedno wiązanie $\mathrm{C{=}C}$ lub $\mathrm{C{\equiv}C}$ (alkeny, alkiny),
+      - **cykliczne**: atomy węgla tworzą pierścień; mogą być nasycone (cykloheksan) albo nienasycone (cykloheksen),
+      - **aromatyczne**: mają pierścień benzenowy z elektronami zdelokalizowanymi (benzen, metylobenzen).
+
+  - id: chem-org-002
+    type: mcq
+    cke: XII.1
+    info: chem-org-001
+    difficulty: 1
+    question: 'Cykloheksan $\mathrm{C_6H_{12}}$ to węglowodór:'
+    options:
+      - nasycony cykliczny
+      - nienasycony cykliczny
+      - aromatyczny
+      - nienasycony łańcuchowy
+    answer: 0
+    explanation: 'W cykloheksanie atomy węgla tworzą pierścień i łączą się tylko wiązaniami pojedynczymi. Nie ma pierścienia benzenowego, więc nie jest aromatyczny.'
+
+  - id: chem-org-003
+    type: tf
+    cke: XII.1
+    info: chem-org-001
+    difficulty: 1
+    statement: 'Każdy węglowodór cykliczny jest węglowodorem aromatycznym.'
+    answer: false
+    explanation: 'Węglowodory aromatyczne mają pierścień benzenowy (elektrony zdelokalizowane). Cykloheksan czy cykloheksen są cykliczne, ale nie aromatyczne.'
+
+  - id: chem-org-004
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Grupy funkcyjne związków jednofunkcyjnych
+    body: |-
+      - fluorowcopochodne: atom fluorowca (F, Cl, Br, I) zamiast atomu wodoru,
+      - alkohole: grupa $\mathrm{{-}OH}$ przy nasyconym atomie węgla (hybrydyzacja sp3),
+      - fenole: grupa $\mathrm{{-}OH}$ bezpośrednio przy atomie węgla pierścienia aromatycznego,
+      - aldehydy: grupa $\mathrm{{-}CHO}$; ketony: grupa $\mathrm{C{=}O}$ związana z dwoma atomami węgla,
+      - kwasy karboksylowe: $\mathrm{{-}COOH}$; estry: $\mathrm{R{-}COO{-}R'}$,
+      - aminy: $\mathrm{{-}NH_2}$ (lub atom azotu związany z kilkoma grupami węglowodorowymi); amidy: $\mathrm{{-}CONH_2}$.
+
+  - id: chem-org-005
+    type: pairs
+    cke: XII.1
+    info: chem-org-004
+    difficulty: 1
+    prompt: Dopasuj grupę atomów do klasy związków.
+    pairs:
+      - ['$\mathrm{{-}CHO}$', aldehydy]
+      - ['$\mathrm{{-}COOH}$', kwasy karboksylowe]
+      - ['$\mathrm{{-}COO{-}}$ między dwiema grupami węglowodorowymi', estry]
+      - ['$\mathrm{{-}CONH_2}$', amidy]
+      - ['$\mathrm{{-}NH_2}$ przy atomie węgla', aminy]
+      - ['$\mathrm{{-}Cl}$ zamiast atomu wodoru', fluorowcopochodne]
+
+  - id: chem-org-006
+    type: mcq
+    cke: XII.1
+    info: chem-org-004
+    difficulty: 2
+    question: Który związek jest ketonem?
+    options:
+      - '$\mathrm{CH_3{-}CO{-}CH_3}$'
+      - '$\mathrm{CH_3{-}CH_2{-}CHO}$'
+      - '$\mathrm{CH_3{-}COO{-}CH_3}$'
+      - '$\mathrm{CH_3{-}CO{-}NH_2}$'
+    answer: 0
+    explanation: 'W ketonie atom węgla grupy $\mathrm{C{=}O}$ jest związany z dwoma atomami węgla. W aldehydzie jest związany z atomem wodoru, w estrze z atomem tlenu, a w amidzie z atomem azotu.'
+
+  - id: chem-org-007
+    type: tf
+    cke: XII.1
+    info: chem-org-004
+    difficulty: 1
+    statement: 'W fenolach grupa hydroksylowa jest związana bezpośrednio z atomem węgla pierścienia aromatycznego.'
+    answer: true
+    explanation: 'Tym fenole różnią się od alkoholi, w których grupa $\mathrm{{-}OH}$ jest przy nasyconym atomie węgla.'
+
+  - id: chem-org-008
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Związki wielofunkcyjne
+    body: |-
+      W związkach wielofunkcyjnych z podstawy jedna cząsteczka zawiera różne grupy funkcyjne:
+      - **hydroksykwasy**: $\mathrm{{-}OH}$ i $\mathrm{{-}COOH}$, np. kwas mlekowy $\mathrm{CH_3{-}CH(OH){-}COOH}$,
+      - **aminokwasy**: $\mathrm{{-}NH_2}$ i $\mathrm{{-}COOH}$, np. glicyna (kwas aminoetanowy) $\mathrm{H_2N{-}CH_2{-}COOH}$,
+      - **peptydy i białka**: reszty aminokwasów połączone wiązaniami peptydowymi $\mathrm{{-}CO{-}NH{-}}$,
+      - **cukry**: kilka grup $\mathrm{{-}OH}$ oraz grupa aldehydowa lub ketonowa (w formie łańcuchowej).
+
+  - id: chem-org-009
+    type: mcq
+    cke: XII.1
+    info: chem-org-008
+    difficulty: 1
+    question: Który związek jest hydroksykwasem?
+    options:
+      - '$\mathrm{CH_3{-}CH(OH){-}COOH}$'
+      - '$\mathrm{CH_3{-}CH(NH_2){-}COOH}$'
+      - '$\mathrm{HO{-}CH_2{-}CH_2{-}OH}$'
+      - '$\mathrm{CH_3{-}CO{-}COOH}$'
+    answer: 0
+    explanation: 'Hydroksykwas ma grupy $\mathrm{{-}OH}$ i $\mathrm{{-}COOH}$. Związek z grupą $\mathrm{{-}NH_2}$ to aminokwas, diol nie ma grupy karboksylowej, a w ostatnim zamiast $\mathrm{{-}OH}$ jest grupa karbonylowa.'
+
+  - id: chem-org-010
+    type: tf
+    cke: XII.1
+    info: chem-org-008
+    difficulty: 1
+    statement: 'Glukoza należy do związków wielofunkcyjnych, bo ma w cząsteczce kilka grup hydroksylowych i grupę aldehydową.'
+    answer: true
+    explanation: 'Cukry zawierają różne grupy funkcyjne: grupy $\mathrm{{-}OH}$ oraz grupę aldehydową (aldozy, np. glukoza) lub ketonową (ketozy).'
+
+  - id: chem-org-011
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: 'Nazewnictwo: łańcuch główny i numeracja'
+    body: |-
+      1. Łańcuch główny: najdłuższy łańcuch zawierający atom węgla z grupą funkcyjną (w alkenach i alkinach wiązanie wielokrotne).
+      2. Numeracja od końca, który daje najniższy lokant grupie funkcyjnej wyrażonej końcówką, potem wiązaniu wielokrotnemu, potem podstawnikom.
+      3. Podstawniki wymienia się alfabetycznie; przedrostki di-, tri-, tetra- nie wpływają na kolejność.
+
+      Przykład: $\mathrm{CH_3{-}CH(CH_3){-}CH(C_2H_5){-}CH_2{-}CH_3}$ to 3-etylo-2-metylopentan.
+
+  - id: chem-org-012
+    type: mcq
+    cke: XII.1
+    info: chem-org-011
+    difficulty: 2
+    question: 'Jaka jest nazwa systematyczna związku $\mathrm{CH_3{-}CH(CH_3){-}CH(C_2H_5){-}CH_2{-}CH_3}$?'
+    options:
+      - 3-etylo-2-metylopentan
+      - 2-metylo-3-etylopentan
+      - 3-etylo-4-metylopentan
+      - 2-etylo-3-metylopentan
+    answer: 0
+    explanation: 'Łańcuch główny ma 5 atomów C. Numeracja od lewej daje lokanty 2 i 3 (od prawej byłyby 3 i 4). Podstawniki alfabetycznie: etylo przed metylo.'
+
+  - id: chem-org-013
+    type: tf
+    cke: XII.1
+    info: chem-org-011
+    difficulty: 1
+    statement: 'Nazwa 3-metylobutan jest poprawną nazwą systematyczną.'
+    answer: false
+    explanation: 'Łańcuch numeruje się tak, by podstawnik miał najniższy lokant: poprawnie 2-metylobutan.'
+
+  - id: chem-org-014
+    type: tf
+    cke: XII.1
+    info: chem-org-011
+    difficulty: 2
+    statement: 'Przy ustalaniu kolejności alfabetycznej podstawników pomija się przedrostki di- i tri-.'
+    answer: true
+    explanation: 'Liczą się nazwy podstawników, nie przedrostki zwielokrotniające, np. 3-etylo-2,2-dimetylopentan: etylo przed metylo.'
+
+  - id: chem-org-015
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Końcówki i przedrostki w nazwach
+    body: |-
+      - alkany **-an**, alkeny **-en**, alkiny **-yn**: but-1-en, but-2-yn,
+      - fluorowcopochodne: przedrostki fluoro-, chloro-, bromo-, jodo-: 2-chloropropan,
+      - alkohole **-ol** (dwie grupy: -diol): propan-2-ol, etano-1,2-diol,
+      - aldehydy **-al** (bez lokantu, C grupy $\mathrm{{-}CHO}$ ma numer 1): butanal,
+      - ketony **-on**: pentan-2-on,
+      - kwasy: kwas ...**owy**, atom C grupy $\mathrm{{-}COOH}$ ma numer 1: kwas propanowy,
+      - estry: alkanian alkilu, np. etanian etylu.
+
+      Lokant stawia się przed końcówką, której dotyczy.
+
+  - id: chem-org-016
+    type: pairs
+    cke: XII.1
+    info: chem-org-015
+    difficulty: 1
+    prompt: Dopasuj nazwę do wzoru.
+    pairs:
+      - [but-2-en, '$\mathrm{CH_3{-}CH{=}CH{-}CH_3}$']
+      - [propan-2-ol, '$\mathrm{CH_3{-}CH(OH){-}CH_3}$']
+      - [butanal, '$\mathrm{CH_3{-}CH_2{-}CH_2{-}CHO}$']
+      - [butanon, '$\mathrm{CH_3{-}CO{-}CH_2{-}CH_3}$']
+      - [kwas propanowy, '$\mathrm{CH_3{-}CH_2{-}COOH}$']
+      - [2-chloropropan, '$\mathrm{CH_3{-}CHCl{-}CH_3}$']
+
+  - id: chem-org-017
+    type: mcq
+    cke: XII.1
+    info: chem-org-015
+    difficulty: 2
+    question: 'Jaka jest nazwa systematyczna związku $\mathrm{CH_3{-}CH(CH_3){-}CH_2{-}OH}$?'
+    options:
+      - 2-metylopropan-1-ol
+      - 2-metylopropan-3-ol
+      - 2-metylopropan-2-ol
+      - butan-1-ol
+    answer: 0
+    explanation: 'Łańcuch główny (3 atomy C) numeruje się od atomu węgla z grupą $\mathrm{{-}OH}$ (C1); grupa metylowa jest przy C2. Butan-1-ol to izomer o łańcuchu prostym.'
+
+  - id: chem-org-018
+    type: cloze
+    cke: XII.1
+    info: chem-org-015
+    difficulty: 1
+    text: 'Związek $\mathrm{CH_2{=}CH{-}CH_2{-}CH_3}$ to [[but-1-en|buten-1]], a $\mathrm{CH_3{-}CH(OH){-}CH_2{-}CH_3}$ to [[butan-2-ol|2-butanol]].'
+
+  - id: chem-org-019
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Nazwy pochodnych benzenu
+    body: |-
+      Nazwy tworzy się od słowa benzen: metylobenzen (toluen), chlorobenzen, nitrobenzen, benzenol (fenol, hydroksybenzen), kwas benzenokarboksylowy (benzoesowy).
+
+      Przy dwóch podstawnikach ich położenie opisują lokanty 1,2, 1,3 albo 1,4 (położenia orto, meta, para), np. 1,4-dimetylobenzen. Pierścień numeruje się tak, by lokanty były najniższe, a przy wyborze decyduje kolejność alfabetyczna: 1-chloro-2-nitrobenzen.
+
+  - id: chem-org-020
+    type: mcq
+    cke: XII.1
+    info: chem-org-019
+    difficulty: 2
+    question: 'Dwie grupy metylowe są związane z atomami węgla pierścienia benzenowego rozdzielonymi jednym atomem węgla pierścienia. Jaka jest nazwa tego związku?'
+    options:
+      - 1,3-dimetylobenzen
+      - 1,2-dimetylobenzen
+      - 1,4-dimetylobenzen
+      - 1,5-dimetylobenzen
+    answer: 0
+    explanation: 'To położenie meta, czyli lokanty 1,3. Lokanty 1,5 opisują to samo położenie, ale nie są najniższe, więc nazwa 1,5-dimetylobenzen jest błędna.'
+
+  - id: chem-org-021
+    type: tf
+    cke: XII.1
+    info: chem-org-019
+    difficulty: 2
+    statement: 'Nazwa 1-nitro-2-chlorobenzen jest poprawna.'
+    answer: false
+    explanation: 'Oba sposoby numeracji dają lokanty 1 i 2, więc lokant 1 dostaje podstawnik pierwszy alfabetycznie, a podstawniki wymienia się alfabetycznie: 1-chloro-2-nitrobenzen.'
+
+  - id: chem-org-022
+    type: card
+    cke: XII.2
+    difficulty: 1
+    title: Homologi i szereg homologiczny
+    body: |-
+      **Szereg homologiczny** to ciąg związków tego samego typu (o tej samej grupie funkcyjnej), w którym każdy kolejny związek różni się od poprzedniego o grupę $\mathrm{CH_2}$. Związki z jednego szeregu to **homologi**. Mają podobne właściwości chemiczne, a ich właściwości fizyczne zmieniają się stopniowo. Skład wszystkich członów szeregu opisuje jeden **wzór ogólny**.
+
+  - id: chem-org-023
+    type: mcq
+    cke: XII.2
+    info: chem-org-022
+    difficulty: 1
+    question: Która para związków to homologi?
+    options:
+      - '$\mathrm{CH_3OH}$ i $\mathrm{C_2H_5OH}$'
+      - '$\mathrm{C_2H_5OH}$ i $\mathrm{CH_3{-}O{-}CH_3}$'
+      - '$\mathrm{CH_3CHO}$ i $\mathrm{CH_3COOH}$'
+      - '$\mathrm{C_2H_4}$ i $\mathrm{C_2H_6}$'
+    answer: 0
+    explanation: 'Metanol i etanol to alkohole różniące się o grupę $\mathrm{CH_2}$. Etanol i metoksymetan to izomery, a pozostałe pary różnią się grupą funkcyjną lub liczbą atomów wodoru, nie grupą $\mathrm{CH_2}$.'
+
+  - id: chem-org-024
+    type: tf
+    cke: XII.2
+    info: chem-org-022
+    difficulty: 1
+    statement: 'Propanal i propanon są homologami.'
+    answer: false
+    explanation: 'Mają ten sam wzór sumaryczny $\mathrm{C_3H_6O}$ i różne grupy funkcyjne, więc są izomerami, a nie homologami.'
+
+  - id: chem-org-025
+    type: card
+    cke: XII.2
+    difficulty: 1
+    title: Wzory ogólne
+    body: |-
+      - alkany: $\mathrm{C_nH_{2n+2}}$,
+      - alkeny i cykloalkany: $\mathrm{C_nH_{2n}}$,
+      - alkiny: $\mathrm{C_nH_{2n-2}}$,
+      - nasycone alkohole monohydroksylowe: $\mathrm{C_nH_{2n+1}OH}$,
+      - nasycone aldehydy: $\mathrm{C_nH_{2n+1}CHO}$ (dla metanalu $n = 0$),
+      - nasycone kwasy monokarboksylowe: $\mathrm{C_nH_{2n+1}COOH}$ (dla kwasu metanowego $n = 0$).
+
+      Ten sam wzór sumaryczny może więc mieć związek łańcuchowy nienasycony i cykliczny nasycony.
+
+  - id: chem-org-026
+    type: mcq
+    cke: XII.2
+    info: chem-org-025
+    difficulty: 1
+    question: Który wzór sumaryczny może opisywać alken?
+    options:
+      - '$\mathrm{C_5H_{10}}$'
+      - '$\mathrm{C_5H_{12}}$'
+      - '$\mathrm{C_5H_8}$'
+      - '$\mathrm{C_6H_6}$'
+    answer: 0
+    explanation: 'Alkeny mają wzór $\mathrm{C_nH_{2n}}$; dla $n = 5$ to $\mathrm{C_5H_{10}}$. $\mathrm{C_5H_{12}}$ to alkan, $\mathrm{C_5H_8}$ pasuje do alkinu, $\mathrm{C_6H_6}$ to benzen.'
+
+  - id: chem-org-027
+    type: tf
+    cke: XII.2
+    info: chem-org-025
+    difficulty: 2
+    statement: 'Węglowodór o wzorze $\mathrm{C_4H_8}$ może być węglowodorem nasyconym.'
+    answer: true
+    explanation: 'Wzór $\mathrm{C_nH_{2n}}$ mają alkeny, ale także cykloalkany, np. cyklobutan, który ma tylko wiązania pojedyncze.'
+
+  - id: chem-org-028
+    type: flashcard
+    cke: XII.2
+    info: chem-org-025
+    difficulty: 1
+    front: Wzór ogólny alkinów
+    back: '$\mathrm{C_nH_{2n-2}}$'
+
+  - id: chem-org-029
+    type: card
+    cke: XII.2
+    difficulty: 2
+    title: Rzędowość w związkach organicznych
+    body: |-
+      **Rzędowość atomu węgla** to liczba atomów węgla, z którymi jest on bezpośrednio związany (I-, II-, III- albo IV-rzędowy).
+
+      Rzędowość **alkoholu** i **fluorowcopochodnej** to rzędowość atomu węgla, przy którym jest grupa $\mathrm{{-}OH}$ (atom fluorowca), np. propan-2-ol jest II-rzędowy, a 2-metylopropan-2-ol III-rzędowy.
+
+      Rzędowość **aminy** określa się inaczej: to liczba atomów węgla związanych z atomem azotu.
+
+  - id: chem-org-030
+    type: mcq
+    cke: XII.2
+    info: chem-org-029
+    difficulty: 2
+    question: 'Jaką rzędowość ma fluorowcopochodna 2-chloro-2-metylopropan $\mathrm{(CH_3)_3C{-}Cl}$?'
+    options:
+      - III-rzędowa
+      - I-rzędowa
+      - II-rzędowa
+      - IV-rzędowa
+    answer: 0
+    explanation: 'Atom węgla związany z atomem chloru jest połączony z trzema atomami węgla grup metylowych, więc jest III-rzędowy; taka jest też rzędowość fluorowcopochodnej.'
+
+  - id: chem-org-031
+    type: tf
+    cke: XII.2
+    info: chem-org-029
+    difficulty: 2
+    statement: 'Rzędowość aminy, tak jak rzędowość alkoholu, określa się na podstawie rzędowości atomu węgla połączonego z grupą funkcyjną.'
+    answer: false
+    explanation: 'Rzędowość aminy to liczba atomów węgla związanych z atomem azotu. Na podstawie rzędowości atomu węgla określa się rzędowość alkoholi i fluorowcopochodnych.'
+
+  - id: chem-org-032
+    type: card
+    cke: XII.2
+    difficulty: 2
+    title: Izomeria konstytucyjna i jej rodzaje
+    body: |-
+      **Izomery** mają ten sam wzór sumaryczny i różną budowę. **Izomery konstytucyjne** różnią się kolejnością połączeń atomów:
+      - **szkieletowa**: inny szkielet węglowy, np. butan i 2-metylopropan,
+      - **położenia**: inne położenie grupy funkcyjnej, podstawnika lub wiązania wielokrotnego, np. propan-1-ol i propan-2-ol, but-1-en i but-2-en,
+      - **grup funkcyjnych**: różne grupy funkcyjne, np. propanal i propanon, etanol i metoksymetan, kwas propanowy i etanian metylu.
+
+  - id: chem-org-033
+    type: pairs
+    cke: XII.2
+    info: chem-org-032
+    difficulty: 1
+    prompt: Dopasuj parę izomerów do rodzaju izomerii.
+    pairs:
+      - [butan i 2-metylopropan, szkieletowa]
+      - [propan-1-ol i propan-2-ol, położenia]
+      - [propanal i propanon, grup funkcyjnych]
+
+  - id: chem-org-034
+    type: mcq
+    cke: XII.2
+    info: chem-org-032
+    difficulty: 2
+    question: 'Kwas butanowy i etanian etylu (oba $\mathrm{C_4H_8O_2}$) to izomery:'
+    options:
+      - grup funkcyjnych
+      - szkieletowe
+      - położenia
+      - geometryczne
+    answer: 0
+    explanation: 'Jeden związek ma grupę karboksylową, drugi estrową, więc to izomeria grup funkcyjnych.'
+
+  - id: chem-org-035
+    type: tf
+    cke: XII.2
+    info: chem-org-032
+    difficulty: 2
+    statement: 'But-1-en i 2-metylopropen to izomery położenia.'
+    answer: false
+    explanation: 'But-1-en ma łańcuch prosty, a 2-metylopropen rozgałęziony, więc różnią się szkieletem węglowym (izomeria szkieletowa).'
+
+  - id: chem-org-036
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Liczba izomerów konstytucyjnych alkanów
+    body: |-
+      - $\mathrm{C_4H_{10}}$: **2** izomery (butan, 2-metylopropan),
+      - $\mathrm{C_5H_{12}}$: **3** (pentan, 2-metylobutan, 2,2-dimetylopropan),
+      - $\mathrm{C_6H_{14}}$: **5** (heksan, 2-metylopentan, 3-metylopentan, 2,2-dimetylobutan, 2,3-dimetylobutan).
+
+      Rysując izomery, zaczyna się od łańcucha prostego, potem skraca się go i przestawia rozgałęzienia. Ten sam związek narysowany inaczej (np. z grupą metylową na końcu łańcucha) nie jest nowym izomerem.
+
+  - id: chem-org-037
+    type: mcq
+    cke: XII.3
+    info: chem-org-036
+    difficulty: 1
+    question: 'Ile izomerów konstytucyjnych ma alkan o wzorze $\mathrm{C_5H_{12}}$?'
+    options:
+      - '3'
+      - '2'
+      - '4'
+      - '5'
+    answer: 0
+    explanation: 'Są to pentan, 2-metylobutan i 2,2-dimetylopropan.'
+
+  - id: chem-org-038
+    type: tf
+    cke: XII.3
+    info: chem-org-036
+    difficulty: 2
+    statement: 'Związek nazwany 1-metylobutan jest izomerem pentanu innym niż pentan.'
+    answer: false
+    explanation: 'Grupa metylowa na końcu łańcucha butanu przedłuża łańcuch do 5 atomów C, więc to po prostu pentan (nazwa 1-metylobutan jest błędna).'
+
+  - id: chem-org-039
+    type: tf
+    cke: XII.3
+    info: chem-org-036
+    difficulty: 2
+    statement: '2-Metylopentan i 3-metylopentan to dwa różne izomery heksanu.'
+    answer: true
+    explanation: 'Mają ten sam wzór $\mathrm{C_6H_{14}}$, a grupa metylowa jest przy innym atomie łańcucha głównego (przy C2 albo C3).'
+
+  - id: chem-org-040
+    type: card
+    cke: XII.3
+    difficulty: 3
+    title: 'Izomery o wzorze C4H8'
+    body: |-
+      Wzór $\mathrm{C_4H_8}$ mają:
+      - alkeny: but-1-en, but-2-en (występuje jako izomer cis i trans) i 2-metylopropen, czyli 3 izomery konstytucyjne, a z uwzględnieniem izomerii cis-trans 4 alkeny,
+      - cykloalkany: cyklobutan i metylocyklopropan.
+
+      Alkeny i cykloalkany o tym samym wzorze sumarycznym są względem siebie izomerami konstytucyjnymi.
+
+  - id: chem-org-041
+    type: mcq
+    cke: XII.3
+    info: chem-org-040
+    difficulty: 3
+    question: 'Ile różnych alkenów (z uwzględnieniem izomerów cis-trans) ma wzór $\mathrm{C_4H_8}$?'
+    options:
+      - '4'
+      - '3'
+      - '5'
+      - '6'
+    answer: 0
+    explanation: 'But-1-en, cis-but-2-en, trans-but-2-en i 2-metylopropen. Cyklobutan i metylocyklopropan mają ten wzór, ale nie są alkenami.'
+
+  - id: chem-org-042
+    type: tf
+    cke: XII.3
+    info: chem-org-040
+    difficulty: 2
+    statement: 'Cyklobutan jest izomerem but-1-enu.'
+    answer: true
+    explanation: 'Oba mają wzór $\mathrm{C_4H_8}$ i różną budowę (pierścień nasycony i łańcuch z wiązaniem podwójnym).'
+
+  - id: chem-org-043
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: Izomeria geometryczna (cis-trans)
+    body: |-
+      Wokół wiązania podwójnego $\mathrm{C{=}C}$ nie ma swobodnego obrotu, więc położenie podstawników przy tych atomach węgla jest ustalone.
+      - izomer **cis**: dwa takie same (lub odpowiadające sobie) podstawniki po tej samej stronie wiązania podwójnego,
+      - izomer **trans**: po przeciwnych stronach.
+
+      Warunek: **każdy** z dwóch atomów węgla wiązania podwójnego ma dwa **różne** podstawniki. Np. but-2-en tworzy izomery cis i trans, a but-1-en nie (przy C1 są dwa atomy wodoru).
+
+  - id: chem-org-044
+    type: mcq
+    cke: XII.4
+    info: chem-org-043
+    difficulty: 2
+    question: Który związek występuje w postaci izomerów cis i trans?
+    options:
+      - pent-2-en
+      - pent-1-en
+      - 2-metylobut-2-en
+      - 1,1-dichloroeten
+    answer: 0
+    explanation: 'W pent-2-enie C2 ma podstawniki H i $\mathrm{CH_3}$, a C3 ma H i $\mathrm{C_2H_5}$. W pozostałych jeden z atomów węgla wiązania podwójnego ma dwa jednakowe podstawniki (dwa H, dwie grupy $\mathrm{CH_3}$ albo dwa Cl).'
+
+  - id: chem-org-045
+    type: tf
+    cke: XII.4
+    info: chem-org-043
+    difficulty: 1
+    statement: 'But-1-en występuje w postaci izomerów cis i trans.'
+    answer: false
+    explanation: 'Atom C1 but-1-enu ma dwa atomy wodoru, więc nie jest spełniony warunek dwóch różnych podstawników przy każdym atomie węgla wiązania podwójnego.'
+
+  - id: chem-org-046
+    type: tf
+    cke: XII.4
+    info: chem-org-043
+    difficulty: 2
+    statement: '1,2-Dichloroeten $\mathrm{CHCl{=}CHCl}$ występuje w postaci izomerów cis i trans.'
+    answer: true
+    explanation: 'Każdy atom węgla wiązania podwójnego ma dwa różne podstawniki: H i Cl.'
+
+  - id: chem-org-047
+    type: cloze
+    cke: XII.4
+    info: chem-org-043
+    difficulty: 1
+    text: 'Izomeria cis-trans jest możliwa, bo wokół wiązania [[podwójnego]] między atomami węgla nie ma swobodnego obrotu.'
+
+  - id: chem-org-048
+    type: card
+    cke: XII.6
+    difficulty: 3
+    title: Właściwości izomerów cis i trans
+    body: |-
+      Izomery cis i trans to **diastereoizomery**: różnią się właściwościami fizycznymi (temperatura topnienia i wrzenia, rozpuszczalność, polarność). Np. kwas maleinowy (cis-butenodiowy) topi się w ok. 135 °C, a kwas fumarowy (trans) w ok. 287 °C.
+
+      W izomerze trans momenty dipolowe wiązań często się znoszą: trans-1,2-dichloroeten jest cząsteczką niepolarną, a cis-1,2-dichloroeten polarną.
+
+  - id: chem-org-049
+    type: tf
+    cke: XII.6
+    info: chem-org-048
+    difficulty: 1
+    statement: 'Izomery cis i trans tego samego związku różnią się temperaturą topnienia.'
+    answer: true
+    explanation: 'To diastereoizomery, więc różnią się właściwościami fizycznymi, np. kwas maleinowy (cis) topi się w ok. 135 °C, a fumarowy (trans) w ok. 287 °C.'
+
+  - id: chem-org-050
+    type: mcq
+    cke: XII.6
+    info: chem-org-048
+    difficulty: 3
+    question: Która cząsteczka jest niepolarna?
+    options:
+      - trans-1,2-dichloroeten
+      - cis-1,2-dichloroeten
+      - 1,1-dichloroeten
+      - chloroeten
+    answer: 0
+    explanation: 'W izomerze trans wiązania węgiel-chlor są skierowane przeciwnie, więc ich momenty dipolowe się znoszą. W pozostałych cząsteczkach się nie znoszą.'
+
+  - id: chem-org-051
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Chiralność i asymetryczny atom węgla
+    body: |-
+      Cząsteczka **chiralna** nie pokrywa się ze swoim odbiciem lustrzanym (jak lewa i prawa dłoń). Najczęściej odpowiada za to **asymetryczny atom węgla** (centrum stereogeniczne): atom C związany z **czterema różnymi** podstawnikami, np. C2 w butan-2-olu (H, OH, $\mathrm{CH_3}$, $\mathrm{C_2H_5}$). Cząsteczka z jednym takim atomem jest zawsze chiralna.
+
+      Atom węgla z wiązaniem podwójnym albo z dwoma jednakowymi podstawnikami nie jest asymetryczny.
+
+  - id: chem-org-052
+    type: mcq
+    cke: XII.5
+    info: chem-org-051
+    difficulty: 2
+    question: Która cząsteczka ma asymetryczny atom węgla?
+    options:
+      - butan-2-ol
+      - propan-2-ol
+      - 2-metylopropan-2-ol
+      - butan-1-ol
+    answer: 0
+    explanation: 'C2 butan-2-olu ma cztery różne podstawniki: H, OH, $\mathrm{CH_3}$ i $\mathrm{C_2H_5}$. W propan-2-olu i 2-metylopropan-2-olu atom z grupą OH ma dwie (trzy) grupy metylowe, a w butan-1-olu C1 ma dwa atomy wodoru.'
+
+  - id: chem-org-053
+    type: tf
+    cke: XII.5
+    info: chem-org-051
+    difficulty: 2
+    statement: 'W kwasie 2-hydroksypropanowym (mlekowym) atom węgla C2 jest asymetryczny.'
+    answer: true
+    explanation: 'C2 jest związany z H, OH, $\mathrm{CH_3}$ i $\mathrm{COOH}$, czyli z czterema różnymi podstawnikami.'
+
+  - id: chem-org-054
+    type: tf
+    cke: XII.5
+    info: chem-org-051
+    difficulty: 2
+    statement: 'Cząsteczka glicyny $\mathrm{H_2N{-}CH_2{-}COOH}$ ma asymetryczny atom węgla.'
+    answer: false
+    explanation: 'Atom węgla grupy $\mathrm{CH_2}$ ma dwa jednakowe podstawniki (atomy wodoru), więc glicyna nie jest chiralna.'
+
+  - id: chem-org-055
+    type: flashcard
+    cke: XII.5
+    info: chem-org-051
+    difficulty: 1
+    front: Asymetryczny atom węgla (centrum stereogeniczne)
+    back: Atom węgla związany z czterema różnymi podstawnikami.
+
+  - id: chem-org-056
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Enancjomery, diastereoizomery, racemat
+    body: |-
+      - **enancjomery**: stereoizomery, które są swoimi nienakładalnymi odbiciami lustrzanymi,
+      - **diastereoizomery**: stereoizomery, które nie są enancjomerami (np. izomery cis i trans albo izomery z kilkoma centrami stereogenicznymi różniące się konfiguracją tylko części z nich).
+
+      Związek z $n$ centrami stereogenicznymi ma najwyżej $2^n$ stereoizomerów.
+
+      **Racemat** (mieszanina racemiczna) to mieszanina równomolowa dwóch enancjomerów; nie skręca płaszczyzny światła spolaryzowanego.
+
+  - id: chem-org-057
+    type: tf
+    cke: XII.5
+    info: chem-org-056
+    difficulty: 2
+    statement: 'Izomery cis i trans but-2-enu są enancjomerami.'
+    answer: false
+    explanation: 'Nie są swoimi odbiciami lustrzanymi; to diastereoizomery.'
+
+  - id: chem-org-058
+    type: mcq
+    cke: XII.5
+    info: chem-org-056
+    difficulty: 2
+    question: Ile najwyżej stereoizomerów może mieć związek o trzech centrach stereogenicznych?
+    options:
+      - '8'
+      - '3'
+      - '6'
+      - '9'
+    answer: 0
+    explanation: 'Maksymalna liczba stereoizomerów to $2^n$, czyli $2^3 = 8$.'
+
+  - id: chem-org-059
+    type: tf
+    cke: XII.5
+    info: chem-org-056
+    difficulty: 2
+    statement: 'Racemat jest optycznie nieczynny, choć składa się z cząsteczek chiralnych.'
+    answer: true
+    explanation: 'Zawiera równe ilości obu enancjomerów, które skręcają płaszczyznę światła spolaryzowanego o ten sam kąt w przeciwne strony, więc efekty się znoszą.'
+
+  - id: chem-org-060
+    type: card
+    cke: XII.5
+    difficulty: 3
+    title: Forma mezo
+    body: |-
+      Cząsteczka z kilkoma centrami stereogenicznymi nie musi być chiralna. Jeśli ma wewnętrzną płaszczyznę symetrii, pokrywa się ze swoim odbiciem lustrzanym: to **forma mezo**, optycznie nieczynna.
+
+      Przykład: kwas winowy (2,3-dihydroksybutanodiowy) ma dwa centra stereogeniczne, ale tylko **3** stereoizomery: parę enancjomerów i formę mezo, która jest diastereoizomerem każdego z nich.
+
+  - id: chem-org-061
+    type: tf
+    cke: XII.5
+    info: chem-org-060
+    difficulty: 2
+    statement: 'Każda cząsteczka zawierająca asymetryczne atomy węgla jest chiralna.'
+    answer: false
+    explanation: 'Cząsteczka z dwoma (lub więcej) centrami stereogenicznymi i płaszczyzną symetrii (forma mezo, np. kwasu winowego) nie jest chiralna.'
+
+  - id: chem-org-062
+    type: mcq
+    cke: XII.5
+    info: chem-org-060
+    difficulty: 3
+    question: Ile stereoizomerów ma kwas winowy (kwas 2,3-dihydroksybutanodiowy)?
+    options:
+      - '3'
+      - '2'
+      - '4'
+      - '6'
+    answer: 0
+    explanation: 'Wzór $2^n$ daje 4, ale dwa z tych układów to ta sama cząsteczka (forma mezo). Zostają para enancjomerów i forma mezo.'
+
+  - id: chem-org-063
+    type: card
+    cke: XII.5
+    difficulty: 3
+    title: Projekcja Fischera
+    body: |-
+      Asymetryczny atom węgla leży w punkcie przecięcia linii. Wiązania **poziome** są skierowane **do patrzącego**, a **pionowe** za płaszczyznę rysunku. Łańcuch węglowy rysuje się pionowo, z atomem węgla o najniższym lokancie (np. grupą $\mathrm{{-}CHO}$ lub $\mathrm{{-}COOH}$) na górze.
+
+      Przy jednym centrum stereogenicznym zamiana miejscami dwóch podstawników daje wzór enancjomeru (dwie takie zamiany przywracają wyjściową cząsteczkę), a obrót wzoru o 180° w płaszczyźnie rysunku nie zmienia cząsteczki. Przy kilku centrach wzór enancjomeru otrzymuje się, zmieniając konfigurację przy każdym z nich; zmiana tylko części centrów daje diastereoizomer.
+
+  - id: chem-org-064
+    type: tf
+    cke: XII.5
+    info: chem-org-063
+    difficulty: 2
+    statement: 'W projekcji Fischera wiązania poziome są skierowane w stronę patrzącego.'
+    answer: true
+    explanation: 'Poziome są skierowane do patrzącego, a pionowe za płaszczyznę rysunku.'
+
+  - id: chem-org-065
+    type: mcq
+    cke: XII.5
+    info: chem-org-063
+    difficulty: 3
+    question: Jak z projekcji Fischera jednego enancjomeru (jedno centrum stereogeniczne) otrzymać wzór drugiego?
+    options:
+      - zamienić miejscami dwa podstawniki przy centrum stereogenicznym
+      - obrócić wzór o 180° w płaszczyźnie rysunku
+      - zamienić miejscami jednocześnie dwie pary podstawników
+      - nie da się, bo enancjomery mają identyczne projekcje Fischera
+    answer: 0
+    explanation: 'Jedna zamiana odwraca konfigurację. Obrót o 180° i dwie zamiany dają tę samą cząsteczkę, a enancjomery mają różne (lustrzane) projekcje.'
+
+  - id: chem-org-066
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Właściwości enancjomerów i diastereoizomerów
+    body: |-
+      **Enancjomery** mają takie same właściwości fizyczne (temperatura topnienia i wrzenia, gęstość, rozpuszczalność) i chemiczne wobec substancji achiralnych. Różnią się kierunkiem skręcania płaszczyzny światła spolaryzowanego (ten sam kąt, przeciwne strony) oraz oddziaływaniem z innymi cząsteczkami chiralnymi, np. z enzymami, dlatego mogą działać różnie w organizmie.
+
+      **Diastereoizomery** różnią się właściwościami fizycznymi i chemicznymi.
+
+  - id: chem-org-067
+    type: mcq
+    cke: XII.6
+    info: chem-org-066
+    difficulty: 2
+    question: Czym różnią się enancjomery kwasu mlekowego?
+    options:
+      - kierunkiem skręcania płaszczyzny światła spolaryzowanego
+      - temperaturą topnienia
+      - rozpuszczalnością w wodzie
+      - masą molową
+    answer: 0
+    explanation: 'Enancjomery mają jednakowe właściwości fizyczne poza kierunkiem skręcania płaszczyzny światła spolaryzowanego (i oddziaływaniem z innymi cząsteczkami chiralnymi).'
+
+  - id: chem-org-068
+    type: tf
+    cke: XII.6
+    info: chem-org-066
+    difficulty: 2
+    statement: 'Dwa enancjomery mogą różnie działać w organizmie, bo inaczej oddziałują z chiralnymi cząsteczkami, np. enzymami.'
+    answer: true
+    explanation: 'W środowisku achiralnym enancjomery zachowują się jednakowo, ale enzymy i receptory są chiralne, więc mogą rozróżniać enancjomery.'
+
+  - id: chem-org-069
+    type: card
+    cke: XII.6
+    difficulty: 1
+    title: 'Temperatura wrzenia: długość i rozgałęzienie łańcucha'
+    body: |-
+      W szeregu homologicznym wraz z długością łańcucha rośnie temperatura wrzenia, bo silniejsze są oddziaływania międzycząsteczkowe (van der Waalsa). Alkany o łańcuchu prostym od metanu do butanu są w temperaturze pokojowej gazami, a dłuższe cieczami lub ciałami stałymi.
+
+      Wśród izomerów im bardziej rozgałęziony łańcuch, tym niższa temperatura wrzenia (mniejsza powierzchnia kontaktu cząsteczek): heksan 68,7 °C, pentan 36,1 °C, 2-metylobutan 27,8 °C, 2,2-dimetylopropan ok. 10 °C.
+
+  - id: chem-org-070
+    type: tf
+    cke: XII.6
+    info: chem-org-069
+    difficulty: 1
+    statement: '2-Metylobutan ma wyższą temperaturę wrzenia niż pentan.'
+    answer: false
+    explanation: 'Rozgałęzienie zmniejsza powierzchnię kontaktu cząsteczek i osłabia oddziaływania międzycząsteczkowe: 2-metylobutan wrze w 27,8 °C, pentan w 36,1 °C.'
+
+  - id: chem-org-071
+    type: order
+    cke: XII.6
+    info: chem-org-069
+    difficulty: 2
+    prompt: Uszereguj alkany od najniższej do najwyższej temperatury wrzenia.
+    items:
+      - 2,2-dimetylopropan
+      - 2-metylobutan
+      - pentan
+      - heksan
+    explanation: 'Izomery $\mathrm{C_5H_{12}}$: im większe rozgałęzienie, tym niższa temperatura wrzenia. Heksan ma najdłuższy łańcuch, więc wrze najwyżej.'
+
+  - id: chem-org-072
+    type: mcq
+    cke: XII.6
+    info: chem-org-069
+    difficulty: 1
+    question: Dlaczego heksan wrze w wyższej temperaturze niż pentan?
+    options:
+      - ma dłuższy łańcuch, więc oddziaływania van der Waalsa między cząsteczkami są silniejsze
+      - jego cząsteczki tworzą między sobą wiązania wodorowe
+      - ma bardziej rozgałęziony łańcuch węglowy
+      - jego cząsteczki są bardziej polarne dzięki wiązaniom wielokrotnym
+    answer: 0
+    explanation: 'Alkany nie tworzą wiązań wodorowych i nie mają wiązań wielokrotnych; o temperaturze wrzenia decydują oddziaływania van der Waalsa, silniejsze przy dłuższym łańcuchu.'
+
+  - id: chem-org-073
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Grupy funkcyjne a temperatura wrzenia i rozpuszczalność
+    body: |-
+      Cząsteczki alkoholi i kwasów karboksylowych tworzą między sobą **wiązania wodorowe**, więc związki te wrą znacznie wyżej niż węglowodory o podobnej masie: etanol 78 °C, propan −42 °C. Izomer etanolu metoksymetan $\mathrm{CH_3{-}O{-}CH_3}$ wrze w ok. −24 °C, bo jego cząsteczki nie tworzą między sobą wiązań wodorowych.
+
+      Najniższe alkohole i kwasy karboksylowe mieszają się z wodą bez ograniczeń (wiązania wodorowe z wodą). Ze wzrostem długości łańcucha (części hydrofobowej) rozpuszczalność w wodzie maleje. Węglowodory praktycznie nie rozpuszczają się w wodzie.
+
+  - id: chem-org-074
+    type: mcq
+    cke: XII.6
+    info: chem-org-073
+    difficulty: 2
+    question: Który związek ma najwyższą temperaturę wrzenia?
+    options:
+      - etanol
+      - metoksymetan
+      - propan
+      - etan
+    answer: 0
+    explanation: 'Tylko cząsteczki etanolu tworzą między sobą wiązania wodorowe, więc etanol wrze najwyżej (78 °C).'
+
+  - id: chem-org-076
+    type: tf
+    cke: XII.6
+    info: chem-org-073
+    difficulty: 2
+    statement: 'Etanol i metoksymetan mają ten sam wzór sumaryczny, ale etanol wrze w znacznie wyższej temperaturze, bo jego cząsteczki tworzą między sobą wiązania wodorowe.'
+    answer: true
+    explanation: 'W metoksymetanie atom tlenu nie jest związany z atomem wodoru, więc cząsteczki eteru nie tworzą między sobą wiązań wodorowych.'
+
+  - id: chem-org-077
+    type: card
+    cke: XII.7
+    difficulty: 1
+    title: Typy reakcji związków organicznych
+    body: |-
+      - **addycja** (przyłączanie): z dwóch cząsteczek powstaje jedna, a wiązanie wielokrotne przechodzi w wiązanie o mniejszej krotności (podwójne w pojedyncze, potrójne w podwójne),
+      - **eliminacja**: od cząsteczki odłącza się mała cząsteczka (np. $\mathrm{H_2O}$, $\mathrm{HBr}$) i powstaje wiązanie wielokrotne,
+      - **substytucja** (podstawianie): atom lub grupa atomów zostaje zastąpiona innym atomem lub grupą,
+      - **polimeryzacja**: łączenie wielu cząsteczek monomeru w makrocząsteczkę bez produktu ubocznego,
+      - **kondensacja**: łączenie cząsteczek z odłączeniem małej cząsteczki (zwykle wody), np. powstawanie wiązania peptydowego; wielokrotnie powtórzona to polikondensacja.
+
+  - id: chem-org-078
+    type: pairs
+    cke: XII.7
+    info: chem-org-077
+    difficulty: 2
+    prompt: Dopasuj reakcję do jej typu.
+    pairs:
+      - ['$\mathrm{CH_2{=}CH_2 + HCl \rightarrow CH_3{-}CH_2Cl}$', addycja]
+      - ['$\mathrm{CH_4 + Cl_2 \xrightarrow{h\nu} CH_3Cl + HCl}$', substytucja]
+      - ['$\mathrm{CH_3{-}CH_2OH \xrightarrow{H_2SO_4,\,T} CH_2{=}CH_2 + H_2O}$', eliminacja]
+      - ['$\mathrm{nCH_2{=}CH_2 \rightarrow ({-}CH_2{-}CH_2{-})_n}$', polimeryzacja]
+      - [dwie cząsteczki glicyny tworzą dipeptyd i wodę, kondensacja]
+
+  - id: chem-org-079
+    type: mcq
+    cke: XII.7
+    info: chem-org-077
+    difficulty: 2
+    question: 'Reakcja 2-bromopropanu z KOH w etanolu, w której powstają propen, KBr i woda, to:'
+    options:
+      - eliminacja
+      - addycja
+      - substytucja
+      - kondensacja
+    answer: 0
+    explanation: 'Od cząsteczki 2-bromopropanu odłącza się HBr (wiąże go zasada) i powstaje wiązanie podwójne, więc to eliminacja.'
+
+  - id: chem-org-080
+    type: tf
+    cke: XII.7
+    info: chem-org-077
+    difficulty: 1
+    statement: 'Podczas polimeryzacji etenu powstaje, oprócz polietylenu, woda.'
+    answer: false
+    explanation: 'W polimeryzacji nie powstaje produkt uboczny. Mała cząsteczka (np. woda) odłącza się w polikondensacji.'
+
+  - id: chem-org-081
+    type: card
+    cke: XII.7
+    difficulty: 2
+    title: Rozpad wiązania na rodniki albo jony
+    body: |-
+      - **rozpad homolityczny**: każdy z atomów zatrzymuje jeden elektron z pary wiążącej; powstają **rodniki**, czyli drobiny z niesparowanym elektronem, np. $\mathrm{Cl_2 \xrightarrow{h\nu} 2Cl^{\bullet}}$; sprzyja mu światło lub wysoka temperatura i wiązanie słabo spolaryzowane,
+      - **rozpad heterolityczny**: para elektronowa zostaje przy jednym atomie; powstają **kation i anion**; typowy dla wiązań silnie spolaryzowanych.
+
+  - id: chem-org-082
+    type: tf
+    cke: XII.7
+    info: chem-org-081
+    difficulty: 1
+    statement: 'Podczas homolitycznego rozpadu wiązania powstają kation i anion.'
+    answer: false
+    explanation: 'Przy rozpadzie homolitycznym każdy atom zatrzymuje po jednym elektronie i powstają rodniki. Jony powstają przy rozpadzie heterolitycznym.'
+
+  - id: chem-org-083
+    type: cloze
+    cke: XII.7
+    info: chem-org-081
+    difficulty: 1
+    text: 'Drobina z niesparowanym elektronem to [[rodnik|wolny rodnik]]; powstaje w wyniku [[homolitycznego]] rozpadu wiązania.'
+
+  - id: chem-org-084
+    type: card
+    cke: XII.7
+    difficulty: 2
+    title: 'Mechanizmy: rodnikowy, elektrofilowy, nukleofilowy'
+    body: |-
+      O mechanizmie decyduje drobina atakująca cząsteczkę związku organicznego:
+      - **rodnikowy**: reagują rodniki (np. chlorowanie alkanów w świetle),
+      - **elektrofilowy**: atakuje **elektrofil**, drobina z niedoborem elektronów (np. $\mathrm{H^+}$, $\mathrm{Br^+}$, $\mathrm{NO_2^+}$), szukająca miejsc bogatych w elektrony: wiązania $\mathrm{C{=}C}$, pierścienia benzenowego,
+      - **nukleofilowy**: atakuje **nukleofil**, drobina z wolną parą elektronową lub ładunkiem ujemnym (np. $\mathrm{OH^-}$, $\mathrm{H_2O}$, $\mathrm{NH_3}$), szukająca atomu z ładunkiem cząstkowym dodatnim, np. atomu C związanego z fluorowcem.
+
+  - id: chem-org-085
+    type: mcq
+    cke: XII.7
+    info: chem-org-084
+    difficulty: 2
+    question: Która drobina jest elektrofilem?
+    options:
+      - '$\mathrm{NO_2^+}$'
+      - '$\mathrm{OH^-}$'
+      - '$\mathrm{NH_3}$'
+      - '$\mathrm{H_2O}$'
+    answer: 0
+    explanation: 'Kation nitroniowy ma niedobór elektronów. Jon wodorotlenkowy, amoniak i woda mają wolne pary elektronowe, więc są nukleofilami.'
+
+  - id: chem-org-086
+    type: tf
+    cke: XII.7
+    info: chem-org-084
+    difficulty: 2
+    statement: 'Cząsteczka amoniaku może działać jako nukleofil, bo ma wolną parę elektronową.'
+    answer: true
+    explanation: 'Nukleofil to drobina z wolną parą elektronową lub ładunkiem ujemnym; atom azotu w $\mathrm{NH_3}$ ma wolną parę.'
+
+  - id: chem-org-087
+    type: card
+    cke: XII.7
+    difficulty: 2
+    title: Typ i mechanizm reakcji na przykładach
+    body: |-
+      - $\mathrm{CH_4 + Cl_2 \xrightarrow{h\nu} CH_3Cl + HCl}$: substytucja rodnikowa,
+      - $\mathrm{CH_2{=}CH_2 + Br_2 \rightarrow CH_2Br{-}CH_2Br}$: addycja elektrofilowa,
+      - $\mathrm{C_6H_6 + Br_2 \xrightarrow{FeBr_3} C_6H_5Br + HBr}$: substytucja elektrofilowa,
+      - $\mathrm{CH_3{-}CH_2Br + OH^- \xrightarrow{H_2O} CH_3{-}CH_2OH + Br^-}$: substytucja nukleofilowa.
+
+  - id: chem-org-088
+    type: pairs
+    cke: XII.7
+    info: chem-org-087
+    difficulty: 2
+    prompt: Dopasuj reakcję do jej typu i mechanizmu.
+    pairs:
+      - [chlorowanie metanu w świetle, substytucja rodnikowa]
+      - [przyłączenie bromu do etenu, addycja elektrofilowa]
+      - ['bromowanie benzenu wobec $\mathrm{FeBr_3}$', substytucja elektrofilowa]
+      - [bromoetan z wodnym roztworem NaOH, substytucja nukleofilowa]
+
+  - id: chem-org-089
+    type: tf
+    cke: XII.7
+    info: chem-org-087
+    difficulty: 2
+    statement: 'Reakcja bromoetanu z wodnym roztworem wodorotlenku sodu to substytucja elektrofilowa.'
+    answer: false
+    explanation: 'Jon $\mathrm{OH^-}$ (nukleofil) atakuje atom węgla związany z bromem i zastępuje atom bromu: to substytucja nukleofilowa.'

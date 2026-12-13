@@ -1,0 +1,546 @@
+# Chemia (rozszerzona), VIII. Reakcje utleniania i redukcji: stopnie utlenienia, utleniacz i reduktor,
+# typowe stopnie utlenienia, bilans elektronowo-jonowy, kierunek reakcji redoks z potencjałów (VIII.1–VIII.6).
+# Potencjały standardowe z tablic CKE „Wybrane wzory i stałe fizykochemiczne” (2023).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-redoks
+subject: chemia
+title: Reakcje utleniania i redukcji
+cke: VIII. Reakcje utleniania i redukcji
+order: 80
+items:
+  - id: chem-redox-001
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Stopień utlenienia
+    body: |-
+      **Stopień utlenienia** to umowny ładunek atomu, jaki miałby on, gdyby wszystkie wiązania w drobinie były jonowe (wspólne pary elektronowe przypisuje się atomowi bardziej elektroujemnemu).
+      - pierwiastek w stanie wolnym ma stopień utlenienia 0 (np. $\mathrm{Fe}$, $\mathrm{O_2}$, $\mathrm{S_8}$),
+      - suma stopni utlenienia w cząsteczce wynosi 0,
+      - w jonie suma równa się ładunkowi jonu.
+
+  - id: chem-redox-002
+    type: tf
+    cke: VIII.1
+    info: chem-redox-001
+    difficulty: 1
+    statement: Suma stopni utlenienia wszystkich atomów w jonie siarczanowym(VI) wynosi 0.
+    answer: false
+    explanation: 'W jonie suma stopni utlenienia równa się ładunkowi jonu. Dla $\mathrm{SO_4^{2-}}$ wynosi -2: siarka +VI, cztery atomy tlenu po -II.'
+
+  - id: chem-redox-003
+    type: mcq
+    cke: VIII.1
+    info: chem-redox-001
+    difficulty: 1
+    question: 'Jaki stopień utlenienia ma tlen w cząsteczce $\mathrm{O_3}$?'
+    options:
+      - '0'
+      - '-II'
+      - '-I'
+      - '+II'
+    answer: 0
+    explanation: 'Ozon to pierwiastek w stanie wolnym (cząsteczka zbudowana z atomów jednego pierwiastka), więc stopień utlenienia tlenu wynosi 0.'
+
+  - id: chem-redox-004
+    type: card
+    cke: VIII.4
+    difficulty: 2
+    title: Reguły ustalania stopni utlenienia
+    body: |-
+      - fluor w związkach zawsze -I,
+      - tlen zwykle -II; w nadtlenkach (np. $\mathrm{H_2O_2}$, $\mathrm{Na_2O_2}$) -I, w $\mathrm{OF_2}$ +II,
+      - wodór zwykle +I; w wodorkach metali (np. $\mathrm{LiH}$, $\mathrm{NaH}$, $\mathrm{CaH_2}$) -I,
+      - metale grupy 1. mają +I, grupy 2. +II, glin +III.
+
+      Stopień utlenienia pozostałych atomów oblicza się z sumy: w $\mathrm{K_2Cr_2O_7}$ chrom ma +VI, w $\mathrm{KMnO_4}$ mangan +VII, w $\mathrm{K_2MnO_4}$ +VI, w $\mathrm{NH_4^+}$ azot -III, w $\mathrm{SO_3^{2-}}$ siarka +IV.
+
+  - id: chem-redox-005
+    type: mcq
+    cke: VIII.4
+    info: chem-redox-004
+    difficulty: 2
+    question: 'Jaki stopień utlenienia ma chrom w $\mathrm{K_2Cr_2O_7}$?'
+    options:
+      - '+VI'
+      - '+III'
+      - '+VII'
+      - '+XII'
+    answer: 0
+    explanation: '2·(+I) + 2x + 7·(-II) = 0, więc 2x = 12 i x = +VI. Wartość +XII to suma dla obu atomów chromu, a nie stopień utlenienia jednego atomu.'
+
+  - id: chem-redox-006
+    type: tf
+    cke: VIII.4
+    info: chem-redox-004
+    difficulty: 2
+    statement: W nadtlenku wodoru tlen ma stopień utlenienia -II.
+    answer: false
+    explanation: 'W nadtlenkach tlen ma stopień utlenienia -I: w $\mathrm{H_2O_2}$ dwa atomy wodoru (+I) równoważą dwa atomy tlenu po -I.'
+
+  - id: chem-redox-007
+    type: tf
+    cke: VIII.4
+    info: chem-redox-004
+    difficulty: 2
+    statement: W wodorku wapnia wodór ma stopień utlenienia -I.
+    answer: true
+    explanation: 'W wodorkach metali wodór jest bardziej elektroujemny od metalu: w $\mathrm{CaH_2}$ wapń ma +II, a każdy atom wodoru -I.'
+
+  - id: chem-redox-008
+    type: pairs
+    cke: VIII.4
+    info: chem-redox-004
+    difficulty: 2
+    prompt: Dopasuj drobinę do stopnia utlenienia wskazanego pierwiastka.
+    pairs:
+      - ['Mn w $\mathrm{KMnO_4}$', '+VII']
+      - ['Mn w $\mathrm{K_2MnO_4}$', '+VI']
+      - ['N w $\mathrm{NH_4^+}$', '-III']
+      - ['S w $\mathrm{SO_3^{2-}}$', '+IV']
+
+  - id: chem-redox-009
+    type: card
+    cke: VIII.4
+    difficulty: 3
+    title: Stopnie utlenienia węgla w związkach organicznych
+    body: |-
+      W związkach organicznych stopień utlenienia ustala się dla każdego atomu węgla osobno: każde wiązanie z wodorem daje -1, każde wiązanie z atomem bardziej elektroujemnym (O, N, halogen) +1 (wiązanie podwójne +2), a wiązanie między atomami węgla 0.
+
+      Przykłady: w $\mathrm{CH_4}$ węgiel ma -IV, w $\mathrm{CH_3OH}$ -II, w $\mathrm{HCHO}$ 0, w $\mathrm{HCOOH}$ +II, w $\mathrm{CO_2}$ +IV. W etanolu $\mathrm{CH_3CH_2OH}$ węgiel grupy $\mathrm{CH_3}$ ma -III, a węgiel grupy $\mathrm{CH_2OH}$ -I.
+
+  - id: chem-redox-010
+    type: mcq
+    cke: VIII.4
+    info: chem-redox-009
+    difficulty: 3
+    question: 'Jaki stopień utlenienia ma atom węgla grupy karboksylowej w kwasie octowym $\mathrm{CH_3COOH}$?'
+    options:
+      - '+III'
+      - '+II'
+      - '0'
+      - '-III'
+    answer: 0
+    explanation: 'Ten atom węgla tworzy wiązanie podwójne z tlenem (+2), wiązanie z grupą OH (+1) i wiązanie z drugim atomem węgla (0): razem +III. Wartość -III ma węgiel grupy metylowej, a 0 to średni stopień utlenienia węgla w tej cząsteczce.'
+
+  - id: chem-redox-011
+    type: order
+    cke: VIII.4
+    info: chem-redox-009
+    difficulty: 2
+    prompt: Ułóż związki od najniższego do najwyższego stopnia utlenienia atomu węgla.
+    items:
+      - '$\mathrm{CH_4}$'
+      - '$\mathrm{CH_3OH}$'
+      - '$\mathrm{HCHO}$'
+      - '$\mathrm{HCOOH}$'
+      - '$\mathrm{CO_2}$'
+    explanation: 'Kolejno: -IV, -II, 0, +II, +IV. Utlenianie metanu przez metanol, metanal i kwas metanowy do $\mathrm{CO_2}$ to kolejne etapy wzrostu stopnia utlenienia węgla.'
+
+  - id: chem-redox-012
+    type: card
+    cke: VIII.1
+    difficulty: 1
+    title: Utlenianie, redukcja, utleniacz, reduktor
+    body: |-
+      - **utlenianie**: oddawanie elektronów, stopień utlenienia rośnie,
+      - **redukcja**: przyjmowanie elektronów, stopień utlenienia maleje,
+      - **utleniacz**: drobina, która przyjmuje elektrony (sama się redukuje),
+      - **reduktor**: drobina, która oddaje elektrony (sama się utlenia).
+
+      Utlenianie i redukcja zachodzą zawsze jednocześnie, a liczba elektronów oddanych przez reduktor równa się liczbie elektronów przyjętych przez utleniacz.
+
+  - id: chem-redox-013
+    type: tf
+    cke: VIII.1
+    info: chem-redox-012
+    difficulty: 1
+    statement: Utleniacz to substancja, która w reakcji ulega utlenieniu.
+    answer: false
+    explanation: 'Utleniacz przyjmuje elektrony, czyli sam ulega redukcji. Utlenieniu ulega reduktor.'
+
+  - id: chem-redox-014
+    type: cloze
+    cke: VIII.1
+    info: chem-redox-012
+    difficulty: 1
+    text: 'Redukcja polega na [[przyjmowaniu|pobieraniu|przyłączaniu]] elektronów, a stopień utlenienia redukowanego pierwiastka [[maleje|obniża się|zmniejsza się]].'
+
+  - id: chem-redox-015
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Wskazywanie utleniacza i reduktora
+    body: |-
+      W reakcji $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$ cynk oddaje elektrony (utlenianie, reduktor), a kation $\mathrm{Cu^{2+}}$ je przyjmuje (redukcja, utleniacz).
+
+      W reakcji $\mathrm{Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe}$ utleniaczem jest $\mathrm{Fe_2O_3}$ (żelazo z +III na 0), a reduktorem glin (z 0 na +III).
+
+      W reakcji $\mathrm{Cu + 4HNO_3 \rightarrow Cu(NO_3)_2 + 2NO_2 + 2H_2O}$ (stężony kwas) utleniaczem są tylko 2 z 4 cząsteczek $\mathrm{HNO_3}$ (azot z +V na +IV); pozostałe dostarczają jonów azotanowych(V) do soli i nie zmieniają stopnia utlenienia.
+
+  - id: chem-redox-016
+    type: mcq
+    cke: VIII.2
+    info: chem-redox-015
+    difficulty: 2
+    question: 'Co jest utleniaczem w reakcji $\mathrm{Fe_2O_3 + 2Al \rightarrow Al_2O_3 + 2Fe}$?'
+    options:
+      - '$\mathrm{Fe_2O_3}$'
+      - '$\mathrm{Al}$'
+      - '$\mathrm{Al_2O_3}$'
+      - '$\mathrm{Fe}$'
+    answer: 0
+    explanation: 'Żelazo w $\mathrm{Fe_2O_3}$ zmienia stopień utlenienia z +III na 0, czyli przyjmuje elektrony; tlenek żelaza(III) jest więc utleniaczem. Glin jest reduktorem, a $\mathrm{Al_2O_3}$ i $\mathrm{Fe}$ to produkty.'
+
+  - id: chem-redox-017
+    type: tf
+    cke: VIII.2
+    info: chem-redox-015
+    difficulty: 3
+    statement: 'W reakcji $\mathrm{Cu + 4HNO_3 \rightarrow Cu(NO_3)_2 + 2NO_2 + 2H_2O}$ wszystkie cząsteczki kwasu azotowego(V) pełnią funkcję utleniacza.'
+    answer: false
+    explanation: 'Redukcji do $\mathrm{NO_2}$ ulegają tylko 2 z 4 cząsteczek $\mathrm{HNO_3}$. Azot w dwóch pozostałych zachowuje stopień utlenienia +V i trafia do $\mathrm{Cu(NO_3)_2}$.'
+
+  - id: chem-redox-018
+    type: tf
+    cke: VIII.2
+    info: chem-redox-015
+    difficulty: 1
+    statement: 'W reakcji $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$ reduktorem jest cynk.'
+    answer: true
+    explanation: 'Cynk oddaje dwa elektrony i utlenia się do $\mathrm{Zn^{2+}}$, więc jest reduktorem.'
+
+  - id: chem-redox-019
+    type: card
+    cke: VIII.2
+    difficulty: 2
+    title: Dysproporcjonowanie i synproporcjonowanie
+    body: |-
+      **Dysproporcjonowanie**: atomy tego samego pierwiastka częściowo się utleniają, a częściowo redukują; ta sama substancja jest utleniaczem i reduktorem, np. $\mathrm{Cl_2 + 2NaOH \rightarrow NaCl + NaClO + H_2O}$ (chlor z 0 na -I i +I), $\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$ (tlen z -I na -II i 0).
+
+      **Synproporcjonowanie** (komproporcjonowanie): ten sam pierwiastek z dwóch różnych stopni utlenienia przechodzi na jeden pośredni, np. $\mathrm{2H_2S + SO_2 \rightarrow 3S + 2H_2O}$ (siarka z -II i +IV na 0).
+
+  - id: chem-redox-020
+    type: mcq
+    cke: VIII.2
+    info: chem-redox-019
+    difficulty: 2
+    question: Która reakcja jest dysproporcjonowaniem?
+    options:
+      - '$\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$'
+      - '$\mathrm{2H_2S + SO_2 \rightarrow 3S + 2H_2O}$'
+      - '$\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$'
+      - '$\mathrm{CaCO_3 \rightarrow CaO + CO_2}$'
+    answer: 0
+    explanation: 'W rozkładzie $\mathrm{H_2O_2}$ tlen z -I częściowo redukuje się do -II, a częściowo utlenia do 0. Reakcja siarkowodoru z $\mathrm{SO_2}$ to synproporcjonowanie, a rozkład węglanu nie jest reakcją redoks.'
+
+  - id: chem-redox-021
+    type: tf
+    cke: VIII.2
+    info: chem-redox-019
+    difficulty: 2
+    statement: 'W reakcji $\mathrm{Cl_2 + 2NaOH \rightarrow NaCl + NaClO + H_2O}$ chlor jest jednocześnie utleniaczem i reduktorem.'
+    answer: true
+    explanation: 'Jeden atom chloru redukuje się do -I (w $\mathrm{NaCl}$), a drugi utlenia do +I (w $\mathrm{NaClO}$): to dysproporcjonowanie.'
+
+  - id: chem-redox-022
+    type: card
+    cke: VIII.3
+    difficulty: 2
+    title: Typowe stopnie utlenienia a konfiguracja elektronowa
+    body: |-
+      - Najwyższy stopień utlenienia pierwiastków grup 1., 2. oraz od 13. do 17. jest zwykle równy liczbie elektronów walencyjnych (np. S +VI, Cl +VII, N +V). Wyjątki: fluor (tylko -I) i tlen (nie osiąga +VI).
+      - Najniższy stopień utlenienia niemetalu to liczba elektronów brakujących do oktetu ze znakiem minus: N -III, S -II, Cl -I.
+      - Metale przejściowe oddają elektrony 4s i 3d: chrom $\mathrm{[Ar]3d^54s^1}$ ma najwyżej +VI, mangan $\mathrm{[Ar]3d^54s^2}$ najwyżej +VII.
+      - Cynk $\mathrm{[Ar]3d^{10}4s^2}$ ma w związkach tylko +II.
+
+  - id: chem-redox-023
+    type: mcq
+    cke: VIII.3
+    info: chem-redox-022
+    difficulty: 2
+    question: Jaki jest najwyższy stopień utlenienia manganu?
+    options:
+      - '+VII'
+      - '+II'
+      - '+IV'
+      - '+VI'
+    answer: 0
+    explanation: 'Mangan ma konfigurację $\mathrm{[Ar]3d^54s^2}$, czyli 7 elektronów walencyjnych (5 na 3d i 2 na 4s); może oddać wszystkie, np. w $\mathrm{KMnO_4}$.'
+
+  - id: chem-redox-024
+    type: tf
+    cke: VIII.3
+    info: chem-redox-022
+    difficulty: 2
+    statement: Najniższy stopień utlenienia siarki w związkach wynosi -II.
+    answer: true
+    explanation: 'Siarka ma 6 elektronów walencyjnych; do oktetu brakuje jej dwóch, dlatego np. w $\mathrm{H_2S}$ i siarczkach ma -II.'
+
+  - id: chem-redox-025
+    type: tf
+    cke: VIII.3
+    info: chem-redox-022
+    difficulty: 2
+    statement: Fluor, tak jak chlor, może mieć w związkach stopień utlenienia +VII.
+    answer: false
+    explanation: 'Fluor jest najbardziej elektroujemnym pierwiastkiem i w związkach ma wyłącznie stopień utlenienia -I. Chlor osiąga +VII, np. w $\mathrm{HClO_4}$.'
+
+  - id: chem-redox-026
+    type: card
+    cke: VIII.3
+    difficulty: 2
+    title: Typowe stopnie utlenienia wybranych pierwiastków
+    body: |-
+      - azot: od -III ($\mathrm{NH_3}$) do +V ($\mathrm{HNO_3}$), np. +II w $\mathrm{NO}$, +IV w $\mathrm{NO_2}$,
+      - siarka: -II, +IV, +VI,
+      - chlor: -I, +I, +III, +V, +VII,
+      - chrom: +II, +III, +VI,
+      - mangan: +II, +IV, +VI, +VII,
+      - żelazo: +II, +III; miedź: +I, +II.
+
+      Pierwiastek na najwyższym stopniu utlenienia może być tylko utleniaczem, na najniższym tylko reduktorem, a na pośrednim i utleniaczem, i reduktorem.
+
+  - id: chem-redox-027
+    type: mcq
+    cke: VIII.3
+    info: chem-redox-026
+    difficulty: 3
+    question: W której drobinie atom siarki lub azotu może w reakcjach redoks zarówno podwyższyć, jak i obniżyć swój stopień utlenienia?
+    options:
+      - '$\mathrm{SO_2}$'
+      - '$\mathrm{H_2S}$'
+      - '$\mathrm{SO_4^{2-}}$'
+      - '$\mathrm{NH_3}$'
+    answer: 0
+    explanation: 'Siarka w $\mathrm{SO_2}$ ma pośredni stopień utlenienia (+IV), więc może go podwyższyć do +VI albo obniżyć; $\mathrm{SO_2}$ może więc być i utleniaczem, i reduktorem. Siarka w $\mathrm{H_2S}$ i azot w $\mathrm{NH_3}$ mają stopnie najniższe (mogą je tylko podwyższyć), a siarka w $\mathrm{SO_4^{2-}}$ najwyższy (może go tylko obniżyć).'
+
+  - id: chem-redox-028
+    type: tf
+    cke: VIII.3
+    info: chem-redox-026
+    difficulty: 2
+    statement: Mangan w jonie manganianowym(VII) może w reakcjach redoks tylko obniżyć swój stopień utlenienia.
+    answer: true
+    explanation: 'Mangan ma w $\mathrm{MnO_4^-}$ najwyższy możliwy stopień utlenienia (+VII), więc może go tylko obniżyć, czyli przyjąć elektrony; dlatego jon $\mathrm{MnO_4^-}$ jest typowym utleniaczem.'
+
+  - id: chem-redox-029
+    type: card
+    cke: VIII.5
+    difficulty: 2
+    title: Bilans elektronowo-jonowy w środowisku kwasowym
+    body: |-
+      1. Zapisz osobno równanie utleniania i równanie redukcji (półreakcje).
+      2. Uzgodnij atomy inne niż tlen i wodór.
+      3. Uzgodnij tlen, dopisując cząsteczki $\mathrm{H_2O}$.
+      4. Uzgodnij wodór, dopisując kationy $\mathrm{H^+}$.
+      5. Uzgodnij ładunek, dopisując elektrony.
+      6. Pomnóż półreakcje tak, by liczba elektronów oddanych i przyjętych była równa.
+      7. Dodaj półreakcje stronami i uprość.
+
+  - id: chem-redox-030
+    type: order
+    cke: VIII.5
+    info: chem-redox-029
+    difficulty: 2
+    prompt: Ułóż etapy uzgadniania półreakcji metodą bilansu elektronowo-jonowego w środowisku kwasowym.
+    items:
+      - Uzgodnienie atomów innych niż tlen i wodór
+      - Uzgodnienie tlenu cząsteczkami wody
+      - Uzgodnienie wodoru kationami wodoru
+      - Uzgodnienie ładunku elektronami
+      - Wyrównanie liczby elektronów w obu półreakcjach
+      - Dodanie półreakcji stronami
+    explanation: 'Elektrony dopisuje się dopiero po uzgodnieniu wszystkich atomów, bo wtedy można policzyć ładunek obu stron półreakcji.'
+
+  - id: chem-redox-031
+    type: card
+    cke: VIII.5
+    difficulty: 3
+    title: 'Przykład bilansu: manganian(VII) i żelazo(II)'
+    body: |-
+      Redukcja: $\mathrm{MnO_4^- + 8H^+ + 5e^- \rightarrow Mn^{2+} + 4H_2O}$
+
+      Utlenianie: $\mathrm{Fe^{2+} \rightarrow Fe^{3+} + e^-}$ (mnożymy przez 5)
+
+      Suma: $\mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \rightarrow Mn^{2+} + 5Fe^{3+} + 4H_2O}$
+
+      Sprawdzenie ładunku: po lewej -1 + 10 + 8 = 17, po prawej 2 + 15 = 17.
+
+  - id: chem-redox-032
+    type: mcq
+    cke: VIII.5
+    info: chem-redox-031
+    difficulty: 2
+    question: 'Ile elektronów przyjmuje jon $\mathrm{MnO_4^-}$, gdy w środowisku kwasowym redukuje się do $\mathrm{Mn^{2+}}$?'
+    options:
+      - '5'
+      - '2'
+      - '3'
+      - '7'
+    answer: 0
+    explanation: 'Mangan zmienia stopień utlenienia z +VII na +II, czyli przyjmuje 5 elektronów.'
+
+  - id: chem-redox-033
+    type: tf
+    cke: VIII.5
+    info: chem-redox-031
+    difficulty: 2
+    statement: 'W uzgodnionym równaniu reakcji jonów $\mathrm{MnO_4^-}$ z jonami $\mathrm{Fe^{2+}}$ w środowisku kwasowym na jeden jon manganianowy(VII) przypada pięć jonów żelaza(II).'
+    answer: true
+    explanation: 'Jon $\mathrm{MnO_4^-}$ przyjmuje 5 elektronów, a każdy $\mathrm{Fe^{2+}}$ oddaje 1, więc stosunek wynosi 1 : 5.'
+
+  - id: chem-redox-034
+    type: card
+    cke: VIII.5
+    difficulty: 3
+    title: Bilans elektronowo-jonowy w środowisku zasadowym
+    body: |-
+      W środowisku zasadowym tlen i wodór uzgadnia się cząsteczkami $\mathrm{H_2O}$ i anionami $\mathrm{OH^-}$ (w równaniu nie może być $\mathrm{H^+}$).
+
+      Redukcja: $\mathrm{MnO_4^- + 2H_2O + 3e^- \rightarrow MnO_2 + 4OH^-}$ (razy 2)
+
+      Utlenianie: $\mathrm{NO_2^- + 2OH^- \rightarrow NO_3^- + H_2O + 2e^-}$ (razy 3)
+
+      Po dodaniu i uproszczeniu: $\mathrm{2MnO_4^- + 3NO_2^- + H_2O \rightarrow 2MnO_2 + 3NO_3^- + 2OH^-}$
+
+  - id: chem-redox-035
+    type: mcq
+    cke: VIII.5
+    info: chem-redox-034
+    difficulty: 3
+    question: 'Która półreakcja utleniania jonów azotanowych(III) jest poprawnie zapisana dla środowiska zasadowego?'
+    options:
+      - '$\mathrm{NO_2^- + 2OH^- \rightarrow NO_3^- + H_2O + 2e^-}$'
+      - '$\mathrm{NO_2^- + H_2O \rightarrow NO_3^- + 2H^+ + 2e^-}$'
+      - '$\mathrm{NO_2^- + 2OH^- + 2e^- \rightarrow NO_3^- + H_2O}$'
+      - '$\mathrm{NO_2^- + OH^- \rightarrow NO_3^- + H^+ + 2e^-}$'
+    answer: 0
+    explanation: 'W środowisku zasadowym nie zapisuje się $\mathrm{H^+}$. Przy utlenianiu elektrony stoją po stronie produktów, a ładunek obu stron musi być równy: -3 = -1 - 2.'
+
+  - id: chem-redox-036
+    type: tf
+    cke: VIII.5
+    info: chem-redox-034
+    difficulty: 2
+    statement: Bilansując reakcję redoks w środowisku zasadowym, można w końcowym równaniu pozostawić kationy wodoru.
+    answer: false
+    explanation: 'W środowisku zasadowym w równaniu występują tylko $\mathrm{H_2O}$ i $\mathrm{OH^-}$; ewentualne $\mathrm{H^+}$ trzeba zobojętnić, dodając do obu stron jony $\mathrm{OH^-}$.'
+
+  - id: chem-redox-037
+    type: card
+    cke: VIII.5
+    difficulty: 3
+    title: Bilans w formie cząsteczkowej
+    body: |-
+      Po uzgodnieniu równania jonowego dopisuje się jony, które nie zmieniają stopnia utlenienia, i zapisuje równanie cząsteczkowe. Przykład:
+
+      $\mathrm{Cr_2O_7^{2-} + 3SO_3^{2-} + 8H^+ \rightarrow 2Cr^{3+} + 3SO_4^{2-} + 4H_2O}$
+
+      $\mathrm{K_2Cr_2O_7 + 3Na_2SO_3 + 4H_2SO_4 \rightarrow Cr_2(SO_4)_3 + 3Na_2SO_4 + K_2SO_4 + 4H_2O}$
+
+      Bilans elektronowy: dwa atomy chromu przyjmują po 3 elektrony (+VI na +III), trzy atomy siarki oddają po 2 (+IV na +VI).
+
+  - id: chem-redox-038
+    type: mcq
+    cke: VIII.5
+    info: chem-redox-037
+    difficulty: 3
+    question: 'Ile jonów $\mathrm{SO_3^{2-}}$ utlenia jeden jon $\mathrm{Cr_2O_7^{2-}}$ w środowisku kwasowym?'
+    options:
+      - '3'
+      - '2'
+      - '6'
+      - '1'
+    answer: 0
+    explanation: 'Jon dichromianowy(VI) przyjmuje 6 elektronów (2 atomy chromu po 3), a każdy jon siarczanowy(IV) oddaje 2 elektrony, więc stosunek wynosi 1 : 3.'
+
+  - id: chem-redox-039
+    type: tf
+    cke: VIII.5
+    info: chem-redox-037
+    difficulty: 2
+    statement: 'W reakcji dichromianu(VI) potasu z siarczanem(IV) sodu w środowisku kwasowym siarka jest reduktorem.'
+    answer: true
+    explanation: 'Siarka podwyższa stopień utlenienia z +IV na +VI, czyli oddaje elektrony; utleniaczem jest chrom(VI).'
+
+  - id: chem-redox-040
+    type: card
+    cke: VIII.6
+    difficulty: 2
+    title: Kierunek reakcji redoks a potencjały standardowe
+    body: |-
+      Forma utleniona układu o **wyższym** potencjale standardowym utlenia formę zredukowaną układu o **niższym** potencjale. Przykłady (wartości z tablic CKE):
+      - $\mathrm{Cl_2/Cl^-}$ (1,358 V) i $\mathrm{Br_2/Br^-}$ (1,066 V): $\mathrm{Cl_2 + 2Br^- \rightarrow 2Cl^- + Br_2}$; brom nie utlenia jonów chlorkowych,
+      - $\mathrm{Fe^{3+}/Fe^{2+}}$ (0,771 V) i $\mathrm{I_2/I^-}$ (0,536 V): $\mathrm{2Fe^{3+} + 2I^- \rightarrow 2Fe^{2+} + I_2}$,
+      - $\mathrm{Fe^{3+}/Fe^{2+}}$ (0,771 V) i $\mathrm{Cu^{2+}/Cu}$ (0,342 V): $\mathrm{2Fe^{3+} + Cu \rightarrow 2Fe^{2+} + Cu^{2+}}$,
+      - $\mathrm{MnO_4^-/Mn^{2+}}$ (1,507 V) i $\mathrm{Cl_2/Cl^-}$ (1,358 V): w środowisku kwasowym jony manganianowe(VII) utleniają jony chlorkowe do chloru.
+
+      Jony $\mathrm{Fe^{3+}}$ nie utlenią więc jonów bromkowych ani chlorkowych, bo układy $\mathrm{Br_2/Br^-}$ i $\mathrm{Cl_2/Cl^-}$ mają wyższe potencjały.
+
+  - id: chem-redox-041
+    type: mcq
+    cke: VIII.6
+    info: chem-redox-040
+    difficulty: 2
+    question: 'Które jony zostaną utlenione przez jony $\mathrm{Fe^{3+}}$ w warunkach standardowych? (potencjały standardowe: $\mathrm{Fe^{3+}/Fe^{2+}}$ 0,771 V; $\mathrm{I_2/I^-}$ 0,536 V; $\mathrm{Br_2/Br^-}$ 1,066 V; $\mathrm{Cl_2/Cl^-}$ 1,358 V; $\mathrm{MnO_4^-/Mn^{2+}}$ 1,507 V)'
+    options:
+      - '$\mathrm{I^-}$'
+      - '$\mathrm{Br^-}$'
+      - '$\mathrm{Cl^-}$'
+      - '$\mathrm{Mn^{2+}}$'
+    answer: 0
+    explanation: 'Jony $\mathrm{Fe^{3+}}$ mogą utlenić tylko formę zredukowaną układu o niższym potencjale niż 0,771 V, czyli jony jodkowe: $\mathrm{2Fe^{3+} + 2I^- \rightarrow 2Fe^{2+} + I_2}$. Pozostałe układy mają potencjały wyższe.'
+
+  - id: chem-redox-042
+    type: tf
+    cke: VIII.6
+    info: chem-redox-040
+    difficulty: 2
+    statement: 'Jony $\mathrm{Fe^{3+}}$ utleniają miedź do jonów $\mathrm{Cu^{2+}}$, bo potencjał układu $\mathrm{Fe^{3+}/Fe^{2+}}$ jest wyższy niż układu $\mathrm{Cu^{2+}/Cu}$.'
+    answer: true
+    explanation: '0,771 V > 0,342 V, więc zachodzi reakcja $\mathrm{2Fe^{3+} + Cu \rightarrow 2Fe^{2+} + Cu^{2+}}$.'
+
+  - id: chem-redox-043
+    type: tf
+    cke: VIII.6
+    info: chem-redox-040
+    difficulty: 2
+    statement: 'Jod utlenia jony żelaza(II) do jonów żelaza(III).'
+    answer: false
+    explanation: 'Potencjał układu $\mathrm{I_2/I^-}$ (0,536 V) jest niższy niż układu $\mathrm{Fe^{3+}/Fe^{2+}}$ (0,771 V), więc samorzutnie zachodzi reakcja odwrotna: jony $\mathrm{Fe^{3+}}$ utleniają jony jodkowe.'
+
+  - id: chem-redox-044
+    type: card
+    cke: VIII.6
+    difficulty: 2
+    title: Metale w roztworach soli i kwasów a potencjały
+    body: |-
+      Metal o niższym potencjale standardowym wypiera z roztworu soli metal o wyższym potencjale (wartości z tablic CKE): $\mathrm{Zn}$ (-0,762 V) wypiera miedź (0,342 V), $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$; miedź wypiera srebro (0,800 V), $\mathrm{Cu + 2Ag^+ \rightarrow Cu^{2+} + 2Ag}$.
+
+      Odwrotne reakcje nie zachodzą: miedź nie reaguje z roztworem soli cynku, a srebro z roztworem soli miedzi(II).
+
+      Kationy wodoru (0,000 V) utleniają metale o ujemnym potencjale, dlatego tylko te metale wypierają wodór z kwasów nieutleniających.
+
+  - id: chem-redox-045
+    type: mcq
+    cke: VIII.6
+    info: chem-redox-044
+    difficulty: 2
+    question: 'Płytkę miedzianą zanurzano kolejno w podanych roztworach. W którym zajdzie reakcja? (potencjały standardowe: Zn -0,762 V; Fe -0,447 V; H 0,000 V; Cu 0,342 V; Ag 0,800 V)'
+    options:
+      - '$\mathrm{AgNO_3}$'
+      - '$\mathrm{ZnSO_4}$'
+      - '$\mathrm{FeSO_4}$'
+      - '$\mathrm{HCl}$'
+    answer: 0
+    explanation: 'Miedź może zredukować tylko kationy układu o wyższym potencjale niż jej własny, czyli $\mathrm{Ag^+}$. Kationy cynku, żelaza(II) i wodoru mają niższy potencjał, więc miedź ich nie redukuje.'
+
+  - id: chem-redox-046
+    type: tf
+    cke: VIII.6
+    info: chem-redox-044
+    difficulty: 1
+    statement: Srebro wypiera miedź z roztworu siarczanu(VI) miedzi(II).
+    answer: false
+    explanation: 'Srebro ma wyższy potencjał standardowy (0,800 V) niż miedź (0,342 V), więc nie redukuje jonów $\mathrm{Cu^{2+}}$. Zachodzi reakcja odwrotna: miedź wypiera srebro.'

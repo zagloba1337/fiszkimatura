@@ -1,0 +1,291 @@
+# Chemia (rozszerzona), Reakcje w roztworach: zapis jonowy, zobojętnianie, strącanie osadów, iloczyn rozpuszczalności.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+# Rozpuszczalność i wartości Ks wg tablic CKE „Wybrane wzory i stałe fizykochemiczne…” (25°C).
+id: chem-reakcje-jonowe
+subject: chemia
+title: Zobojętnianie, strącanie osadów, iloczyn rozpuszczalności
+cke: VI. Reakcje w roztworach wodnych
+order: 54
+items:
+  - id: chem-jon-001
+    type: card
+    cke: VI.9
+    difficulty: 1
+    title: Zapis jonowy pełny i skrócony
+    body: |-
+      - **Zapis jonowy pełny**: mocne elektrolity rozpuszczalne w wodzie (mocne kwasy, mocne zasady, rozpuszczalne sole) zapisujemy jako jony; **w postaci cząsteczkowej** zostają osady, gazy, woda i słabe elektrolity.
+      - **Zapis jonowy skrócony**: pomijamy jony, które występują po obu stronach bez zmian (nie biorą udziału w reakcji).
+
+      W poprawnym równaniu jonowym zgadza się liczba atomów każdego pierwiastka i **suma ładunków** po obu stronach.
+
+  - id: chem-jon-002
+    type: tf
+    cke: VI.9
+    info: chem-jon-001
+    difficulty: 1
+    statement: W zapisie jonowym kwas octowy zapisuje się w postaci cząsteczkowej, bo jest elektrolitem słabym.
+    answer: true
+    explanation: 'Słaby elektrolit występuje w roztworze głównie w postaci cząsteczek, dlatego w równaniu jonowym piszemy $\mathrm{CH_3COOH}$.'
+
+  - id: chem-jon-003
+    type: mcq
+    cke: VI.9
+    info: chem-jon-001
+    difficulty: 2
+    question: 'Które równanie jonowe jest poprawnie zbilansowane?'
+    options:
+      - '$\mathrm{Fe^{3+} + 3OH^- \rightarrow Fe(OH)_3}$'
+      - '$\mathrm{Fe^{3+} + OH^- \rightarrow Fe(OH)_3}$'
+      - '$\mathrm{Fe^{3+} + 3OH^- \rightarrow Fe(OH)_3 + 3e^-}$'
+      - '$\mathrm{Fe^{2+} + 3OH^- \rightarrow Fe(OH)_3}$'
+    answer: 0
+    explanation: 'Po lewej stronie suma ładunków to $+3 - 3 = 0$, tak jak po prawej, i zgadza się liczba atomów. W pozostałych równaniach brakuje atomów albo ładunki się nie bilansują.'
+
+  - id: chem-jon-004
+    type: card
+    cke: VI.9
+    difficulty: 1
+    title: Zobojętnianie
+    body: |-
+      **Zobojętnianie** to reakcja kwasu z zasadą, w której jony $\mathrm{H^+}$ i $\mathrm{OH^-}$ tworzą wodę.
+      - cząsteczkowo: $\mathrm{HCl + NaOH \rightarrow NaCl + H_2O}$
+      - jonowo pełny: $\mathrm{H^+ + Cl^- + Na^+ + OH^- \rightarrow Na^+ + Cl^- + H_2O}$
+      - jonowo skrócony: $\mathrm{H^+ + OH^- \rightarrow H_2O}$ (lub $\mathrm{H_3O^+ + OH^- \rightarrow 2H_2O}$)
+
+      Ten sam zapis skrócony ma każda reakcja mocnego kwasu z mocną zasadą, w której nie powstaje osad.
+
+  - id: chem-jon-005
+    type: mcq
+    cke: VI.9
+    info: chem-jon-004
+    difficulty: 1
+    question: 'Które równanie jest skróconym zapisem jonowym reakcji $\mathrm{HNO_3 + KOH \rightarrow KNO_3 + H_2O}$?'
+    options:
+      - '$\mathrm{H^+ + OH^- \rightarrow H_2O}$'
+      - '$\mathrm{K^+ + NO_3^- \rightarrow KNO_3}$'
+      - '$\mathrm{HNO_3 + OH^- \rightarrow NO_3^- + H_2O}$'
+      - '$\mathrm{H^+ + NO_3^- + K^+ + OH^- \rightarrow KNO_3 + H_2O}$'
+    answer: 0
+    explanation: 'Jony $\mathrm{K^+}$ i $\mathrm{NO_3^-}$ są po obu stronach bez zmian ($\mathrm{KNO_3}$ to rozpuszczalna sól), więc się je pomija.'
+
+  - id: chem-jon-006
+    type: card
+    cke: VI.9
+    difficulty: 2
+    title: Zobojętnianie ze słabym elektrolitem lub osadem
+    body: |-
+      Zapis skrócony zależy od tego, co jest słabym elektrolitem lub osadem:
+      - słaby kwas: $\mathrm{CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O}$
+      - słaba zasada (amoniak): $\mathrm{NH_3 + H^+ \rightarrow NH_4^+}$
+      - wodorotlenek trudno rozpuszczalny: $\mathrm{Mg(OH)_2 + 2H^+ \rightarrow Mg^{2+} + 2H_2O}$
+      - powstaje osad: $\mathrm{2H^+ + SO_4^{2-} + Ba^{2+} + 2OH^- \rightarrow BaSO_4 + 2H_2O}$ (tu zapis pełny i skrócony są takie same)
+
+  - id: chem-jon-007
+    type: mcq
+    cke: VI.9
+    info: chem-jon-006
+    difficulty: 2
+    question: 'Które równanie jest skróconym zapisem jonowym reakcji kwasu octowego z wodorotlenkiem sodu?'
+    options:
+      - '$\mathrm{CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O}$'
+      - '$\mathrm{H^+ + OH^- \rightarrow H_2O}$'
+      - '$\mathrm{CH_3COO^- + Na^+ \rightarrow CH_3COONa}$'
+      - '$\mathrm{CH_3COOH + NaOH \rightarrow CH_3COO^- + Na^+ + H_2O}$'
+    answer: 0
+    explanation: 'Kwas octowy jest słabym elektrolitem, więc zostaje w postaci cząsteczkowej; jon $\mathrm{Na^+}$ nie bierze udziału w reakcji, a NaOH jako mocną zasadę zapisuje się jonowo.'
+
+  - id: chem-jon-008
+    type: tf
+    cke: VI.9
+    info: chem-jon-006
+    difficulty: 2
+    statement: 'Reakcję kwasu siarkowego(VI) z wodorotlenkiem baru opisuje skrócone równanie jonowe $\mathrm{H^+ + OH^- \rightarrow H_2O}$.'
+    answer: false
+    explanation: 'W tej reakcji powstaje też osad $\mathrm{BaSO_4}$, więc jony $\mathrm{Ba^{2+}}$ i $\mathrm{SO_4^{2-}}$ biorą udział w reakcji: $\mathrm{2H^+ + SO_4^{2-} + Ba^{2+} + 2OH^- \rightarrow BaSO_4 + 2H_2O}$.'
+
+  - id: chem-jon-009
+    type: card
+    cke: VI.9
+    difficulty: 1
+    title: Strącanie osadów
+    body: |-
+      Osad wytrąca się, gdy po zmieszaniu roztworów spotykają się jony tworzące **substancję trudno rozpuszczalną** (tabela rozpuszczalności: T). Przykład:
+      - cząsteczkowo: $\mathrm{AgNO_3 + NaCl \rightarrow AgCl\downarrow + NaNO_3}$
+      - jonowo pełny: $\mathrm{Ag^+ + NO_3^- + Na^+ + Cl^- \rightarrow AgCl\downarrow + Na^+ + NO_3^-}$
+      - jonowo skrócony: $\mathrm{Ag^+ + Cl^- \rightarrow AgCl\downarrow}$
+
+      Gdy wszystkie możliwe produkty są rozpuszczalne (np. po zmieszaniu roztworów $\mathrm{KCl}$ i $\mathrm{NaNO_3}$), reakcja nie zachodzi.
+
+  - id: chem-jon-010
+    type: tf
+    cke: VI.9
+    info: chem-jon-009
+    difficulty: 1
+    statement: Po zmieszaniu wodnych roztworów chlorku potasu i azotanu(V) sodu wytrąca się osad.
+    answer: false
+    explanation: 'Wszystkie sole, które mogłyby powstać ($\mathrm{KNO_3}$, $\mathrm{NaCl}$), są dobrze rozpuszczalne, więc jony pozostają w roztworze.'
+
+  - id: chem-jon-011
+    type: mcq
+    cke: VI.9
+    info: chem-jon-009
+    difficulty: 2
+    question: 'Zmieszano roztwory $\mathrm{BaCl_2}$ i $\mathrm{Na_2SO_4}$. Które równanie jest skróconym zapisem jonowym zachodzącej reakcji?'
+    options:
+      - '$\mathrm{Ba^{2+} + SO_4^{2-} \rightarrow BaSO_4\downarrow}$'
+      - '$\mathrm{Na^+ + Cl^- \rightarrow NaCl\downarrow}$'
+      - '$\mathrm{Ba^{2+} + 2Cl^- \rightarrow BaCl_2\downarrow}$'
+      - '$\mathrm{2Na^+ + SO_4^{2-} \rightarrow Na_2SO_4\downarrow}$'
+    answer: 0
+    explanation: 'Trudno rozpuszczalny jest tylko siarczan(VI) baru; jony $\mathrm{Na^+}$ i $\mathrm{Cl^-}$ pozostają w roztworze.'
+
+  - id: chem-jon-012
+    type: card
+    cke: VI.9
+    difficulty: 2
+    title: Barwy typowych osadów
+    body: |-
+      - $\mathrm{AgCl}$: biały; $\mathrm{AgBr}$: jasnożółty (kremowy); $\mathrm{AgI}$: żółty
+      - $\mathrm{BaSO_4}$, $\mathrm{CaCO_3}$: białe
+      - $\mathrm{Cu(OH)_2}$: niebieski, galaretowaty: $\mathrm{Cu^{2+} + 2OH^- \rightarrow Cu(OH)_2\downarrow}$
+      - $\mathrm{Fe(OH)_3}$: brunatny, galaretowaty: $\mathrm{Fe^{3+} + 3OH^- \rightarrow Fe(OH)_3\downarrow}$
+
+  - id: chem-jon-013
+    type: pairs
+    cke: VI.9
+    info: chem-jon-012
+    difficulty: 2
+    prompt: Dopasuj osad do jego barwy.
+    pairs:
+      - ['$\mathrm{Cu(OH)_2}$', 'niebieski']
+      - ['$\mathrm{Fe(OH)_3}$', 'brunatny']
+      - ['$\mathrm{AgCl}$', 'biały']
+      - ['$\mathrm{AgI}$', 'żółty']
+
+  - id: chem-jon-014
+    type: mcq
+    cke: VI.9
+    info: chem-jon-012
+    difficulty: 2
+    question: 'Do roztworu siarczanu(VI) miedzi(II) dodano roztworu wodorotlenku sodu. Co zaobserwowano i jakie jest skrócone równanie reakcji?'
+    options:
+      - 'niebieski osad; $\mathrm{Cu^{2+} + 2OH^- \rightarrow Cu(OH)_2\downarrow}$'
+      - 'biały osad; $\mathrm{2Na^+ + SO_4^{2-} \rightarrow Na_2SO_4\downarrow}$'
+      - 'brunatny osad; $\mathrm{Cu^{2+} + 2OH^- \rightarrow Cu(OH)_2\downarrow}$'
+      - 'niebieski osad; $\mathrm{CuSO_4 + 2OH^- \rightarrow Cu(OH)_2\downarrow + SO_4^{2-}}$'
+    answer: 0
+    explanation: 'Wytrąca się niebieski, galaretowaty wodorotlenek miedzi(II). $\mathrm{CuSO_4}$ jest rozpuszczalną solą, więc w zapisie jonowym występuje jako jony; $\mathrm{SO_4^{2-}}$ i $\mathrm{Na^+}$ się pomija.'
+
+  - id: chem-jon-015
+    type: card
+    cke: VI.9
+    difficulty: 2
+    title: Reakcje soli z wodą w zapisie jonowym
+    body: |-
+      Hydrolizę soli zapisuje się jonowo tak samo jak inne reakcje: jony niereagujące z wodą pomija się w zapisie skróconym.
+
+      Octan sodu (odczyn zasadowy):
+      - pełny: $\mathrm{CH_3COO^- + Na^+ + H_2O \rightleftarrows CH_3COOH + Na^+ + OH^-}$
+      - skrócony: $\mathrm{CH_3COO^- + H_2O \rightleftarrows CH_3COOH + OH^-}$
+
+      Chlorek amonu (odczyn kwasowy):
+      - pełny: $\mathrm{NH_4^+ + Cl^- + H_2O \rightleftarrows NH_3 + H_3O^+ + Cl^-}$
+      - skrócony: $\mathrm{NH_4^+ + H_2O \rightleftarrows NH_3 + H_3O^+}$
+
+  - id: chem-jon-016
+    type: tf
+    cke: VI.9
+    info: chem-jon-015
+    difficulty: 2
+    statement: 'Skrócone równanie hydrolizy chlorku amonu to $\mathrm{Cl^- + H_2O \rightleftarrows HCl + OH^-}$.'
+    answer: false
+    explanation: 'Z wodą reaguje kation amonowy: $\mathrm{NH_4^+ + H_2O \rightleftarrows NH_3 + H_3O^+}$. Jon chlorkowy, zasada sprzężona z mocnym kwasem, nie reaguje z wodą.'
+
+  - id: chem-jon-017
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Iloczyn rozpuszczalności Ks
+    body: |-
+      W roztworze nasyconym trudno rozpuszczalnej soli ustala się równowaga między osadem a jonami, np. $\mathrm{AgCl(s) \rightleftarrows Ag^+ + Cl^-}$. Jej stała to **iloczyn rozpuszczalności**:
+      $$K_s = [\mathrm{Ag^+}]\cdot[\mathrm{Cl^-}]$$
+      Dla soli $\mathrm{A_xB_y}$: $K_s = [\mathrm{A}]^x\cdot[\mathrm{B}]^y$, np. dla $\mathrm{Ca_3(PO_4)_2}$: $K_s = [\mathrm{Ca^{2+}}]^3\cdot[\mathrm{PO_4^{3-}}]^2$.
+
+      $K_s$ zależy od temperatury. Osad wytrąca się, gdy iloczyn stężeń jonów (w odpowiednich potęgach) **przekroczy** $K_s$.
+
+  - id: chem-jon-018
+    type: mcq
+    cke: VI.3
+    info: chem-jon-017
+    difficulty: 2
+    question: 'Które wyrażenie jest iloczynem rozpuszczalności wodorotlenku magnezu?'
+    options:
+      - '$K_s = [\mathrm{Mg^{2+}}]\cdot[\mathrm{OH^-}]^2$'
+      - '$K_s = [\mathrm{Mg^{2+}}]\cdot 2[\mathrm{OH^-}]$'
+      - '$K_s = [\mathrm{Mg^{2+}}]\cdot[\mathrm{OH^-}]$'
+      - '$K_s = \dfrac{[\mathrm{Mg^{2+}}]\cdot[\mathrm{OH^-}]^2}{[\mathrm{Mg(OH)_2}]}$'
+    answer: 0
+    explanation: 'Z $\mathrm{Mg(OH)_2 \rightleftarrows Mg^{2+} + 2OH^-}$: współczynnik 2 jest wykładnikiem. Stałej fazy (osadu) nie wpisuje się do wyrażenia.'
+
+  - id: chem-jon-019
+    type: tf
+    cke: VI.3
+    info: chem-jon-017
+    difficulty: 2
+    statement: Osad trudno rozpuszczalnej soli wytrąca się dopiero wtedy, gdy iloczyn stężeń jej jonów w roztworze (w odpowiednich potęgach) przekroczy wartość iloczynu rozpuszczalności.
+    answer: true
+    explanation: Dopóki iloczyn stężeń jonów jest mniejszy od Ks, roztwór jest nienasycony i osad się nie tworzy.
+
+  - id: chem-jon-020
+    type: card
+    cke: VI.3
+    difficulty: 3
+    title: Porównywanie rozpuszczalności na podstawie Ks
+    body: |-
+      Dla soli **tego samego typu** (np. AB: AgCl, AgBr, AgI) mniejsze $K_s$ oznacza mniejszą rozpuszczalność: $K_s$(AgCl) = $1{,}77\cdot 10^{-10}$ > $K_s$(AgBr) = $5{,}35\cdot 10^{-13}$ > $K_s$(AgI) = $8{,}52\cdot 10^{-17}$, więc najsłabiej rozpuszcza się AgI.
+
+      Dla soli **różnego typu** porównanie $K_s$ może prowadzić do błędu: $\mathrm{CaF_2}$ ma mniejszy $K_s$ ($3{,}45\cdot 10^{-11}$) niż AgCl, a jego rozpuszczalność molowa jest większa (ok. $2\cdot 10^{-4}$ wobec ok. $1{,}3\cdot 10^{-5}\ \mathrm{mol\cdot dm^{-3}}$).
+
+      Dodanie **wspólnego jonu** (np. NaCl do nasyconego roztworu AgCl) zmniejsza rozpuszczalność osadu.
+
+  - id: chem-jon-021
+    type: mcq
+    cke: VI.3
+    info: chem-jon-020
+    difficulty: 3
+    question: 'Do roztworu zawierającego jony $\mathrm{Cl^-}$, $\mathrm{Br^-}$ i $\mathrm{I^-}$ o jednakowych stężeniach dodawano kroplami roztwór $\mathrm{AgNO_3}$. Który osad wytrącił się jako pierwszy?'
+    options:
+      - '$\mathrm{AgI}$'
+      - '$\mathrm{AgCl}$'
+      - '$\mathrm{AgBr}$'
+      - wszystkie trzy jednocześnie
+    answer: 0
+    explanation: 'Sole są tego samego typu, a AgI ma najmniejszy $K_s$, więc iloczyn $[\mathrm{Ag^+}][\mathrm{I^-}]$ przekroczy $K_s$ przy najmniejszym stężeniu jonów srebra.'
+
+  - id: chem-jon-022
+    type: tf
+    cke: VI.3
+    info: chem-jon-020
+    difficulty: 3
+    statement: 'Każda sól o mniejszym iloczynie rozpuszczalności ma mniejszą rozpuszczalność molową niż sól o większym iloczynie rozpuszczalności.'
+    answer: false
+    explanation: 'Tak jest tylko dla soli tego samego typu. Na przykład $\mathrm{CaF_2}$ ma mniejszy $K_s$ niż AgCl, ale rozpuszcza się lepiej (w mol na dm³).'
+
+  - id: chem-jon-023
+    type: tf
+    cke: VI.3
+    info: chem-jon-020
+    difficulty: 2
+    statement: 'Rozpuszczalność chlorku srebra w rozcieńczonym roztworze chlorku sodu jest mniejsza niż w czystej wodzie.'
+    answer: true
+    explanation: 'Wspólny jon $\mathrm{Cl^-}$ przesuwa równowagę $\mathrm{AgCl(s) \rightleftarrows Ag^+ + Cl^-}$ w lewo, więc rozpuszcza się mniej AgCl.'
+
+  - id: chem-jon-024
+    type: tf
+    cke: VI.9
+    info: chem-jon-004
+    difficulty: 1
+    statement: 'Reakcje HCl z NaOH i HNO₃ z KOH mają takie samo skrócone równanie jonowe.'
+    answer: true
+    explanation: 'W obu reakcjach mocny kwas reaguje z mocną zasadą, a powstająca sól jest rozpuszczalna, więc zostaje tylko $\mathrm{H^+ + OH^- \rightarrow H_2O}$.'

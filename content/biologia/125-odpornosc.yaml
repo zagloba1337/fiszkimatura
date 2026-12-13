@@ -1,0 +1,887 @@
+# Biologia (rozszerzona), XI.2.2 Odporność: odporność nieswoista i swoista, komórkowa i humoralna,
+# czynna i bierna, narządy i komórki układu odpornościowego, mediatory (białka ostrej fazy, cytokiny),
+# zgodność tkankowa i przeszczepy, konflikt serologiczny, zaburzenia odporności i immunosupresja.
+# Punkty zakresu podstawowego P.V.3.1–P.V.3.6 pokrywają się z XI.2.2, więc cytowane są numery rozszerzone.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-odpornosc
+subject: biologia
+title: Odporność
+cke: 'XI.2.2. Odporność'
+order: 125
+items:
+  - id: bio-odp-001
+    type: card
+    cke: XI.2.2.a
+    difficulty: 1
+    title: Odporność nieswoista i swoista
+    body: |-
+      **Odporność nieswoista (wrodzona)** działa od razu po wniknięciu drobnoustroju. Rozpoznaje cechy wspólne wielu patogenów, a nie konkretny antygen, i nie tworzy pamięci immunologicznej: przy każdym kontakcie reaguje tak samo.
+
+      **Odporność swoista (nabyta)** rozwija się w ciągu życia, po kontakcie z konkretnym antygenem. Odpowiadają za nią **limfocyty B i T**. Pierwsza odpowiedź trwa kilka dni, ale pozostają **komórki pamięci**, więc przy kolejnym kontakcie z tym samym antygenem reakcja jest szybsza i silniejsza.
+
+  - id: bio-odp-002
+    type: tf
+    cke: XI.2.2.a
+    info: bio-odp-001
+    difficulty: 1
+    statement: Odporność nieswoista tworzy pamięć immunologiczną, dzięki której przy ponownym kontakcie z tym samym drobnoustrojem reaguje szybciej.
+    answer: false
+    explanation: 'Pamięć immunologiczną tworzy odporność swoista (komórki pamięci powstające z limfocytów). Odporność nieswoista reaguje przy każdym kontakcie tak samo.'
+
+  - id: bio-odp-003
+    type: mcq
+    cke: XI.2.2.a
+    info: bio-odp-001
+    difficulty: 1
+    question: Która cecha dotyczy odporności swoistej, a nie nieswoistej?
+    options:
+      - Jest skierowana przeciw konkretnemu antygenowi i tworzy komórki pamięci
+      - Działa natychmiast po wniknięciu drobnoustroju
+      - Rozpoznaje cechy wspólne wielu różnych patogenów
+      - Jest wrodzona i nie zależy od wcześniejszego kontaktu z patogenem
+    answer: 0
+    explanation: 'Odporność swoista (limfocyty B i T) rozpoznaje konkretny antygen i zostawia komórki pamięci. Pozostałe cechy opisują odporność nieswoistą.'
+
+  - id: bio-odp-004
+    type: card
+    cke: XI.2.2.a
+    difficulty: 1
+    title: Mechanizmy odporności nieswoistej
+    body: |-
+      - **bariery fizyczne**: skóra i błony śluzowe, a także odruchy usuwające drobnoustroje (kaszel, kichanie),
+      - **bariery chemiczne**: kwas solny w żołądku, pot, łój, **lizozym** we łzach i ślinie (rozkłada cukrowce ściany komórkowej bakterii),
+      - **komórki**: fagocyty (neutrofile, makrofagi) pochłaniające drobnoustroje oraz komórki NK,
+      - **substancje w płynach ustrojowych**: białka układu dopełniacza (m.in. powodują rozpad komórek bakterii), białka ostrej fazy, interferony,
+      - **stan zapalny** i gorączka.
+
+  - id: bio-odp-005
+    type: mcq
+    cke: XI.2.2.a
+    info: bio-odp-004
+    difficulty: 2
+    question: 'Lizozym obecny we łzach i ślinie chroni przed bakteriami, ponieważ:'
+    options:
+      - rozkłada cukrowce budujące ścianę komórkową bakterii
+      - jest przeciwciałem rozpoznającym konkretny gatunek bakterii
+      - zakwasza środowisko, podobnie jak kwas solny w żołądku
+      - pobudza limfocyty B do wytwarzania przeciwciał
+    answer: 0
+    explanation: 'Lizozym to enzym, element nieswoistej bariery chemicznej: rozkłada cukrowce ściany komórkowej bakterii. Nie jest przeciwciałem i nie działa swoiście.'
+
+  - id: bio-odp-006
+    type: tf
+    cke: XI.2.2.a
+    info: bio-odp-004
+    difficulty: 1
+    statement: Kwas solny w żołądku i lizozym we łzach należą do nieswoistych mechanizmów obrony organizmu.
+    answer: true
+    explanation: 'To bariery chemiczne odporności nieswoistej: działają na wiele różnych drobnoustrojów, bez rozpoznawania konkretnego antygenu.'
+
+  - id: bio-odp-007
+    type: card
+    cke: XI.2.2.a
+    difficulty: 2
+    title: Stan zapalny
+    body: |-
+      Stan zapalny to nieswoista reakcja na uszkodzenie tkanki lub wniknięcie drobnoustrojów. Komórki tuczne uwalniają **histaminę**, która **rozszerza naczynia krwionośne** i **zwiększa ich przepuszczalność**. Do tkanki napływa więcej krwi, wycieka z niej płyn, a w miejsce zapalenia przechodzą leukocyty (fagocyty), które usuwają czynnik szkodliwy; potem następuje gojenie.
+
+      Objawy: **zaczerwienienie i ocieplenie** (większy przepływ krwi), **obrzęk** (płyn w tkance), **ból**, czasem upośledzenie funkcji narządu.
+
+  - id: bio-odp-008
+    type: mcq
+    cke: XI.2.2.a
+    info: bio-odp-007
+    difficulty: 2
+    question: Co jest bezpośrednią przyczyną obrzęku w miejscu stanu zapalnego?
+    options:
+      - Wzrost przepuszczalności naczyń krwionośnych i wyciek płynu do tkanki
+      - Zwężenie naczyń krwionośnych w miejscu zapalenia
+      - Wytwarzanie przeciwciał przez plazmocyty w tkance
+      - Wzrost temperatury całego ciała
+    answer: 0
+    explanation: 'Histamina zwiększa przepuszczalność naczyń, więc płyn z krwi przechodzi do tkanki. Naczynia w zapaleniu rozszerzają się, a nie zwężają.'
+
+  - id: bio-odp-009
+    type: order
+    cke: XI.2.2.a
+    info: bio-odp-007
+    difficulty: 2
+    prompt: Ułóż etapy stanu zapalnego w kolejności.
+    items:
+      - Uszkodzenie tkanki i uwolnienie histaminy z komórek tucznych
+      - Rozszerzenie naczyń i wzrost ich przepuszczalności
+      - Napływ leukocytów (fagocytów) do miejsca zapalenia
+      - Usunięcie czynnika szkodliwego i gojenie
+    explanation: 'Histamina zmienia naczynia, dzięki czemu leukocyty mogą przejść do tkanki i usunąć czynnik szkodliwy.'
+
+  - id: bio-odp-010
+    type: tf
+    cke: XI.2.2.a
+    info: bio-odp-007
+    difficulty: 1
+    statement: Zaczerwienienie i ocieplenie skóry w miejscu stanu zapalnego wynikają z rozszerzenia naczyń i większego przepływu krwi.
+    answer: true
+    explanation: 'Rozszerzone naczynia doprowadzają więcej ciepłej krwi, stąd zaczerwienienie i ocieplenie. Obrzęk to skutek wycieku płynu do tkanki.'
+
+  - id: bio-odp-011
+    type: card
+    cke: XI.2.2.a
+    difficulty: 2
+    title: Odporność komórkowa i humoralna
+    body: |-
+      Podział na komórkową i humoralną dotyczy obu rodzajów odporności:
+      - **humoralna**: działają substancje rozpuszczone w płynach ustrojowych (łac. *humor*, płyn),
+      - **komórkowa**: działają bezpośrednio komórki.
+
+      W odporności nieswoistej humoralne są np. lizozym, dopełniacz, interferony, a komórkowa jest fagocytoza.
+
+      W odporności swoistej humoralną tworzą **przeciwciała** wytwarzane przez plazmocyty (z limfocytów B), skierowane głównie przeciw antygenom poza komórkami (bakterie, toksyny). Komórkową tworzą **limfocyty T**: limfocyty Tc niszczą komórki zakażone wirusami i komórki nowotworowe.
+
+  - id: bio-odp-012
+    type: pairs
+    cke: XI.2.2.a
+    info: bio-odp-011
+    difficulty: 2
+    prompt: Dopasuj mechanizm obronny do rodzaju odporności.
+    pairs:
+      - [Wiązanie antygenu przez przeciwciała, swoista humoralna]
+      - [Niszczenie komórek zakażonych wirusem przez limfocyty Tc, swoista komórkowa]
+      - [Fagocytoza bakterii przez makrofag, nieswoista komórkowa]
+      - [Rozkład ściany bakterii przez lizozym, nieswoista humoralna]
+
+  - id: bio-odp-013
+    type: tf
+    cke: XI.2.2.a
+    info: bio-odp-011
+    difficulty: 2
+    statement: Swoista odpowiedź humoralna polega głównie na niszczeniu komórek zakażonych wirusami przez limfocyty Tc.
+    answer: false
+    explanation: 'To odpowiedź komórkowa. Odpowiedź humoralna to przeciwciała wytwarzane przez plazmocyty, skierowane głównie przeciw antygenom znajdującym się poza komórkami.'
+
+  - id: bio-odp-014
+    type: card
+    cke: XI.2.2.c
+    difficulty: 1
+    title: Narządy układu odpornościowego
+    body: |-
+      **Narządy pierwotne (centralne)**, w których komórki odpornościowe powstają i dojrzewają:
+      - **czerwony szpik kostny**: powstają w nim wszystkie leukocyty, dojrzewają **limfocyty B**,
+      - **grasica**: dojrzewają **limfocyty T**.
+
+      **Narządy wtórne (obwodowe)**, w których limfocyty spotykają antygeny i namnażają się:
+      - **węzły chłonne**: filtrują limfę,
+      - **śledziona**: filtruje krew, usuwa zużyte erytrocyty,
+      - **migdałki**: chronią wejście do dróg oddechowych i pokarmowych,
+      - **grudki chłonne** w błonach śluzowych, np. kępki Peyera w jelicie cienkim, wyrostek robaczkowy.
+
+  - id: bio-odp-015
+    type: mcq
+    cke: XI.2.2.c
+    info: bio-odp-014
+    difficulty: 1
+    question: W którym narządzie dojrzewają limfocyty T?
+    options:
+      - W grasicy
+      - W śledzionie
+      - W węzłach chłonnych
+      - W migdałkach
+    answer: 0
+    explanation: 'Grasica jest narządem pierwotnym, w którym dojrzewają limfocyty T (od niej pochodzi litera T). Limfocyty B dojrzewają w szpiku kostnym.'
+
+  - id: bio-odp-016
+    type: tf
+    cke: XI.2.2.c
+    info: bio-odp-014
+    difficulty: 2
+    statement: Śledziona i węzły chłonne są pierwotnymi narządami układu odpornościowego.
+    answer: false
+    explanation: 'Narządy pierwotne to szpik kostny i grasica. Śledziona i węzły chłonne są narządami wtórnymi: limfocyty spotykają w nich antygeny i namnażają się.'
+
+  - id: bio-odp-017
+    type: pairs
+    cke: XI.2.2.c
+    info: bio-odp-014
+    difficulty: 2
+    prompt: Dopasuj narząd układu odpornościowego do jego funkcji.
+    pairs:
+      - [Czerwony szpik kostny, powstawanie leukocytów i dojrzewanie limfocytów B]
+      - [Grasica, dojrzewanie limfocytów T]
+      - [Węzły chłonne, filtrowanie limfy]
+      - [Śledziona, filtrowanie krwi i usuwanie zużytych erytrocytów]
+      - [Migdałki, ochrona wejścia do dróg oddechowych i pokarmowych]
+
+  - id: bio-odp-018
+    type: card
+    cke: XI.2.2.c
+    difficulty: 2
+    title: Komórki odporności nieswoistej
+    body: |-
+      - **neutrofile** (granulocyty obojętnochłonne): fagocyty, które jako pierwsze docierają do miejsca zakażenia; są głównym składnikiem ropy,
+      - **makrofagi**: powstają z **monocytów**; fagocytują drobnoustroje i martwe komórki oraz prezentują antygeny limfocytom,
+      - **komórki dendrytyczne**: wychwytują antygeny, przenoszą je do węzłów chłonnych i prezentują limfocytom T,
+      - **komórki NK** (naturalni zabójcy): niszczą komórki zakażone wirusami i komórki nowotworowe bez wcześniejszego kontaktu z antygenem,
+      - **komórki tuczne (mastocyty)**: uwalniają histaminę.
+
+  - id: bio-odp-019
+    type: mcq
+    cke: XI.2.2.c
+    info: bio-odp-018
+    difficulty: 1
+    question: Z których krwinek powstają makrofagi?
+    options:
+      - Z monocytów
+      - Z limfocytów B
+      - Z neutrofili
+      - Z limfocytów T
+    answer: 0
+    explanation: 'Makrofagi to tkankowa postać monocytów. Limfocyty B przekształcają się w plazmocyty i komórki pamięci.'
+
+  - id: bio-odp-020
+    type: tf
+    cke: XI.2.2.c
+    info: bio-odp-018
+    difficulty: 2
+    statement: Komórki NK niszczą komórki zakażone wirusami dopiero po wcześniejszym kontakcie organizmu z danym wirusem.
+    answer: false
+    explanation: 'Komórki NK należą do odporności nieswoistej: niszczą komórki zakażone wirusami i nowotworowe bez wcześniejszego kontaktu z antygenem.'
+
+  - id: bio-odp-021
+    type: flashcard
+    cke: XI.2.2.c
+    info: bio-odp-018
+    difficulty: 2
+    front: Jaką rolę pełnią komórki dendrytyczne?
+    back: Wychwytują antygeny, przenoszą je do węzłów chłonnych i prezentują limfocytom T, uruchamiając odpowiedź swoistą.
+
+  - id: bio-odp-022
+    type: card
+    cke: XI.2.2.c
+    difficulty: 2
+    title: Limfocyty B i T
+    body: |-
+      **Limfocyty B** po aktywacji namnażają się i przekształcają w:
+      - **plazmocyty** (komórki plazmatyczne), które wytwarzają **przeciwciała**,
+      - **komórki pamięci**, które przez lata krążą w organizmie.
+
+      **Limfocyty T**:
+      - **pomocnicze (Th)** wydzielają cytokiny, które pobudzają limfocyty B i Tc; same nie niszczą komórek,
+      - **cytotoksyczne (Tc)** niszczą komórki zakażone wirusami, nowotworowe i obce (np. przeszczepione), m.in. za pomocą perforyn,
+      - także z limfocytów T powstają komórki pamięci.
+
+  - id: bio-odp-023
+    type: mcq
+    cke: XI.2.2.c
+    info: bio-odp-022
+    difficulty: 1
+    question: Które komórki wytwarzają przeciwciała?
+    options:
+      - Plazmocyty
+      - Limfocyty Tc
+      - Limfocyty Th
+      - Makrofagi
+    answer: 0
+    explanation: 'Przeciwciała wytwarzają plazmocyty, czyli komórki powstałe z aktywowanych limfocytów B. Limfocyty T i makrofagi przeciwciał nie wytwarzają.'
+
+  - id: bio-odp-024
+    type: tf
+    cke: XI.2.2.c
+    info: bio-odp-022
+    difficulty: 2
+    statement: Limfocyty T pomocnicze (Th) bezpośrednio niszczą komórki zakażone wirusami.
+    answer: false
+    explanation: 'Limfocyty Th wydzielają cytokiny pobudzające limfocyty B i Tc. Komórki zakażone niszczą limfocyty cytotoksyczne (Tc).'
+
+  - id: bio-odp-025
+    type: cloze
+    cke: XI.2.2.c
+    info: bio-odp-022
+    difficulty: 2
+    text: 'Aktywowany limfocyt B przekształca się w [[plazmocyty|komórki plazmatyczne|plazmocyt]], które wytwarzają przeciwciała, oraz w komórki [[pamięci]].'
+
+  - id: bio-odp-026
+    type: card
+    cke: XI.2.2.c
+    difficulty: 3
+    title: Uruchomienie odpowiedzi swoistej
+    body: |-
+      Komórka prezentująca antygen (komórka dendrytyczna, makrofag) pochłania drobnoustrój i rozkłada go. Fragmenty antygenu umieszcza na powierzchni w białkach **MHC klasy II** i prezentuje je **limfocytom Th**.
+
+      Limfocyt Th, który rozpozna antygen, zostaje aktywowany i wydziela **cytokiny** (np. interleukinę 2). Pobudzają one do podziałów limfocyty B rozpoznające ten sam antygen (powstają plazmocyty i komórki pamięci) oraz limfocyty Tc.
+
+  - id: bio-odp-027
+    type: order
+    cke: XI.2.2.c
+    info: bio-odp-026
+    difficulty: 3
+    prompt: Ułóż etapy swoistej odpowiedzi humoralnej w kolejności.
+    items:
+      - Komórka dendrytyczna pochłania drobnoustrój
+      - Fragment antygenu zostaje zaprezentowany limfocytowi Th w białku MHC klasy II
+      - Aktywowany limfocyt Th wydziela cytokiny
+      - Limfocyt B namnaża się i różnicuje w plazmocyty
+      - Plazmocyty wydzielają przeciwciała
+
+  - id: bio-odp-028
+    type: mcq
+    cke: XI.2.2.c
+    info: bio-odp-026
+    difficulty: 2
+    question: Którym komórkom komórki dendrytyczne i makrofagi prezentują antygen w białkach MHC klasy II?
+    options:
+      - Limfocytom T pomocniczym (Th)
+      - Plazmocytom
+      - Neutrofilom
+      - Erytrocytom
+    answer: 0
+    explanation: 'Antygen w MHC klasy II rozpoznają limfocyty Th, które po aktywacji wydzielają cytokiny pobudzające limfocyty B i Tc.'
+
+  - id: bio-odp-029
+    type: card
+    cke: XI.2.2.a
+    difficulty: 2
+    title: Przeciwciała (immunoglobuliny)
+    body: |-
+      Przeciwciało to białko o kształcie litery Y, zbudowane z **dwóch łańcuchów ciężkich i dwóch lekkich**. Końce ramion to **części zmienne**, które wiążą antygen: każde przeciwciało pasuje tylko do jednego rodzaju antygenu. Związanie antygenu ułatwia fagocytozę, zlepia drobnoustroje (aglutynacja) i uruchamia dopełniacz.
+
+      Klasy u człowieka to m.in.:
+      - **IgG**: najliczniejsze, jedyne przechodzą przez łożysko do płodu,
+      - **IgA**: chronią błony śluzowe, są w ślinie, łzach i mleku matki,
+      - **IgE**: biorą udział w reakcjach alergicznych i zwalczaniu pasożytów.
+
+  - id: bio-odp-030
+    type: tf
+    cke: XI.2.2.a
+    info: bio-odp-029
+    difficulty: 2
+    statement: Przez łożysko do krwi płodu przechodzą przeciwciała klasy IgG.
+    answer: true
+    explanation: 'IgG jako jedyna klasa przeciwciał przechodzi przez łożysko. Dzięki temu noworodek ma przez pewien czas przeciwciała matki.'
+
+  - id: bio-odp-031
+    type: mcq
+    cke: XI.2.2.a
+    info: bio-odp-029
+    difficulty: 2
+    question: Która część przeciwciała decyduje o tym, z jakim antygenem się ono zwiąże?
+    options:
+      - Część zmienna na końcach ramion
+      - Część stała łańcuchów ciężkich
+      - Łańcuch lekki w całości, niezależnie od sekwencji
+      - Miejsce połączenia dwóch łańcuchów ciężkich
+    answer: 0
+    explanation: 'Antygen wiążą części zmienne łańcuchów lekkich i ciężkich na końcach ramion litery Y; ich różnorodność odpowiada za swoistość przeciwciał.'
+
+  - id: bio-odp-032
+    type: card
+    cke: XI.2.2.b
+    difficulty: 1
+    title: Odpowiedź pierwotna i wtórna
+    body: |-
+      **Odpowiedź pierwotna** (pierwszy kontakt z antygenem) rozwija się powoli, przez kilka dni; przeciwciał powstaje stosunkowo mało. Powstają wtedy **komórki pamięci**.
+
+      **Odpowiedź wtórna** (ponowny kontakt z tym samym antygenem) jest **szybsza i silniejsza**, z dużo większą ilością przeciwciał, bo uruchamiają ją komórki pamięci. Patogen zostaje zwykle usunięty, zanim wywoła objawy choroby. Na tym opiera się działanie szczepień.
+
+  - id: bio-odp-033
+    type: tf
+    cke: XI.2.2.b
+    info: bio-odp-032
+    difficulty: 1
+    statement: Przy ponownym kontakcie z tym samym antygenem odpowiedź odpornościowa jest szybsza i silniejsza niż przy pierwszym dzięki komórkom pamięci.
+    answer: true
+    explanation: 'To odpowiedź wtórna: komórki pamięci powstałe w odpowiedzi pierwotnej szybko się namnażają i powstaje znacznie więcej przeciwciał.'
+
+  - id: bio-odp-034
+    type: mcq
+    cke: XI.2.2.b
+    info: bio-odp-032
+    difficulty: 2
+    question: Dlaczego osoba zaszczepiona zwykle nie choruje po kontakcie z danym patogenem?
+    options:
+      - Komórki pamięci powstałe po szczepieniu umożliwiają szybką i silną odpowiedź wtórną
+      - Szczepionka zawiera gotowe przeciwciała, które krążą we krwi przez całe życie
+      - Szczepionka wzmacnia wyłącznie odporność nieswoistą
+      - Po szczepieniu patogen nie może wniknąć przez skórę i błony śluzowe
+    answer: 0
+    explanation: 'Szczepionka wywołuje odpowiedź pierwotną i powstanie komórek pamięci. Przy kontakcie z patogenem zachodzi szybka odpowiedź wtórna. Gotowe przeciwciała zawiera surowica, nie szczepionka.'
+
+  - id: bio-odp-035
+    type: card
+    cke: XI.2.2.b
+    difficulty: 1
+    title: Odporność czynna i bierna
+    body: |-
+      **Czynna**: organizm sam wytwarza przeciwciała i komórki pamięci; odporność utrzymuje się długo.
+      - naturalna: po przechorowaniu (np. ospy wietrznej),
+      - sztuczna: po szczepieniu.
+
+      **Bierna**: organizm dostaje gotowe przeciwciała; ochrona działa od razu, ale trwa krótko (przeciwciała są rozkładane) i nie powstają komórki pamięci.
+      - naturalna: przeciwciała matki przechodzące przez łożysko (IgG) lub z mlekiem matki (IgA),
+      - sztuczna: podanie surowicy odpornościowej (immunoglobulin).
+
+  - id: bio-odp-036
+    type: pairs
+    cke: XI.2.2.b
+    info: bio-odp-035
+    difficulty: 1
+    prompt: Dopasuj sytuację do rodzaju nabytej odporności.
+    pairs:
+      - [Przechorowanie ospy wietrznej, czynna naturalna]
+      - [Szczepienie przeciw odrze, czynna sztuczna]
+      - [Przeciwciała matki w mleku pobieranym przez niemowlę, bierna naturalna]
+      - [Podanie surowicy odpornościowej, bierna sztuczna]
+
+  - id: bio-odp-037
+    type: tf
+    cke: XI.2.2.b
+    info: bio-odp-035
+    difficulty: 2
+    statement: Odporność bierna utrzymuje się krótko, ponieważ organizm nie wytwarza wtedy komórek pamięci, a otrzymane przeciwciała są stopniowo rozkładane.
+    answer: true
+    explanation: 'W odporności biernej organizm dostaje gotowe przeciwciała, ale sam ich nie wytwarza i nie tworzy komórek pamięci.'
+
+  - id: bio-odp-038
+    type: card
+    cke: XI.2.2.b
+    difficulty: 2
+    title: Szczepionka a surowica
+    body: |-
+      **Szczepionka** zawiera **antygeny** (szczepionki mRNA: informację do ich wytworzenia), które nie wywołują choroby, np. żywe drobnoustroje o osłabionej chorobotwórczości (atenuowane), drobnoustroje zabite, ich oczyszczone fragmenty albo unieczynnione toksyny (**anatoksyny**, np. tężcowa, błonicza). Pobudza odpowiedź swoistą: ochrona pojawia się po pewnym czasie, ale trwa długo (komórki pamięci). Stosowana zapobiegawczo.
+
+      **Surowica odpornościowa** zawiera **gotowe przeciwciała** z krwi ludzi lub zwierząt wcześniej uodpornionych (np. antytoksyna błonicza). Działa natychmiast, ale krótko (od kilku tygodni do kilku miesięcy, bo przeciwciała są rozkładane). Stosowana, gdy ochrona potrzebna jest od razu.
+
+  - id: bio-odp-039
+    type: mcq
+    cke: XI.2.2.b
+    info: bio-odp-038
+    difficulty: 2
+    question: W której sytuacji lepiej podać surowicę odpornościową niż szczepionkę?
+    options:
+      - Gdy ochrona przed toksyną lub patogenem jest potrzebna natychmiast
+      - Gdy celem jest odporność na wiele lat
+      - Gdy chcemy, aby organizm wytworzył komórki pamięci
+      - Gdy uodparniamy zdrowe niemowlę według kalendarza szczepień
+    answer: 0
+    explanation: 'Surowica zawiera gotowe przeciwciała, więc działa od razu, ale krótko i bez komórek pamięci. Długotrwałą ochronę z komórkami pamięci daje szczepionka.'
+
+  - id: bio-odp-040
+    type: tf
+    cke: XI.2.2.b
+    info: bio-odp-038
+    difficulty: 1
+    statement: Surowica odpornościowa wywołuje w organizmie powstanie komórek pamięci, dlatego chroni przez wiele lat.
+    answer: false
+    explanation: 'Surowica zawiera gotowe przeciwciała (odporność bierna): chroni od razu, ale krótko (tygodnie, najwyżej kilka miesięcy) i nie tworzy komórek pamięci.'
+
+  - id: bio-odp-041
+    type: flashcard
+    cke: XI.2.2.b
+    info: bio-odp-038
+    difficulty: 2
+    front: Co to jest anatoksyna?
+    back: Unieczynniona toksyna bakteryjna, która nie jest już trująca, ale zachowuje właściwości antygenu; stosowana w szczepionkach (np. przeciw tężcowi i błonicy).
+
+  - id: bio-odp-042
+    type: card
+    cke: XI.2.2.d
+    difficulty: 2
+    title: Białka ostrej fazy
+    body: |-
+      Białka ostrej fazy to głównie glikoproteiny wytwarzane w **wątrobie**. Ich ilość w osoczu szybko i silnie rośnie przy zakażeniu, urazie czy oparzeniu; wytwarzanie pobudzają **cytokiny** uwalniane przez makrofagi. Należą do nich m.in. **białko C-reaktywne (CRP)** i fibrynogen.
+
+      Działanie: opłaszczają bakterie, co ułatwia fagocytozę (opsonizacja), aktywują dopełniacz, uczestniczą w krzepnięciu krwi (fibrynogen).
+
+      Stężenie **CRP** jest badanym w laboratorium **wskaźnikiem stanu zapalnego**: zaczyna rosnąć już kilka godzin po początku ostrego zakażenia i może wzrosnąć nawet kilkaset razy (szczyt po ok. 2 dobach).
+
+  - id: bio-odp-043
+    type: mcq
+    cke: XI.2.2.d
+    info: bio-odp-042
+    difficulty: 1
+    question: Gdzie powstają białka ostrej fazy, np. CRP?
+    options:
+      - W wątrobie
+      - W grasicy
+      - W plazmocytach
+      - W węzłach chłonnych
+    answer: 0
+    explanation: 'Białka ostrej fazy wytwarza wątroba pod wpływem cytokin uwalnianych przez makrofagi. Plazmocyty wytwarzają przeciwciała.'
+
+  - id: bio-odp-044
+    type: tf
+    cke: XI.2.2.d
+    info: bio-odp-042
+    difficulty: 1
+    statement: Podwyższone stężenie białka CRP we krwi wskazuje na toczący się w organizmie stan zapalny.
+    answer: true
+    explanation: 'CRP jest białkiem ostrej fazy; jego stężenie gwałtownie rośnie przy zakażeniu, urazie lub oparzeniu, dlatego jest wskaźnikiem stanu zapalnego.'
+
+  - id: bio-odp-045
+    type: cloze
+    cke: XI.2.2.d
+    info: bio-odp-042
+    difficulty: 2
+    text: 'Białka ostrej fazy opłaszczają bakterie, co ułatwia ich [[fagocytozę|fagocytoze]]. Zjawisko to nazywamy [[opsonizacją|opsonizacja]].'
+
+  - id: bio-odp-046
+    type: card
+    cke: XI.2.2.d
+    difficulty: 2
+    title: Cytokiny
+    body: |-
+      Cytokiny to białka sygnałowe wydzielane przez komórki układu odpornościowego (i inne), które regulują rodzaj i siłę odpowiedzi. Należą do nich:
+      - **interleukiny**: przekazują sygnały między leukocytami; np. IL-2 z limfocytów Th pobudza podziały limfocytów,
+      - **interferony**: wydzielane przez komórki zakażone wirusem, chronią sąsiednie komórki, hamując namnażanie wirusa,
+      - **chemokiny**: kierują leukocyty do miejsca zakażenia,
+      - **TNF** (czynnik martwicy nowotworów).
+
+      Interleukiny 1 i 6 z makrofagów działają na ośrodek termoregulacji w podwzgórzu (**gorączka**) i pobudzają wątrobę do wytwarzania białek ostrej fazy.
+
+  - id: bio-odp-047
+    type: mcq
+    cke: XI.2.2.d
+    info: bio-odp-046
+    difficulty: 2
+    question: Które cytokiny wydzielają komórki zakażone wirusem, aby chronić komórki sąsiednie przed namnażaniem się w nich wirusa?
+    options:
+      - Interferony
+      - Chemokiny
+      - Immunoglobuliny
+      - Białka ostrej fazy
+    answer: 0
+    explanation: 'Interferony hamują namnażanie wirusów w sąsiednich komórkach. Chemokiny kierują leukocyty do miejsca zakażenia, a immunoglobuliny i białka ostrej fazy nie są cytokinami.'
+
+  - id: bio-odp-048
+    type: tf
+    cke: XI.2.2.d
+    info: bio-odp-046
+    difficulty: 2
+    statement: Gorączka przy zakażeniu powstaje m.in. dlatego, że interleukiny wydzielane przez makrofagi działają na ośrodek termoregulacji w podwzgórzu.
+    answer: true
+    explanation: 'Interleukiny 1 i 6 z makrofagów działają na ośrodek termoregulacji w podwzgórzu, co podnosi temperaturę ciała; pobudzają też wątrobę do wytwarzania białek ostrej fazy.'
+
+  - id: bio-odp-049
+    type: pairs
+    cke: XI.2.2.d
+    info: bio-odp-046
+    difficulty: 2
+    prompt: Dopasuj cytokinę do jej działania.
+    pairs:
+      - [Interferony, hamowanie namnażania wirusów w sąsiednich komórkach]
+      - [Chemokiny, kierowanie leukocytów do miejsca zakażenia]
+      - [Interleukina 2, pobudzanie podziałów limfocytów]
+      - [Interleukiny 1 i 6, wywołanie gorączki i wytwarzania białek ostrej fazy]
+
+  - id: bio-odp-050
+    type: card
+    cke: XI.2.2.e
+    difficulty: 2
+    title: Antygeny zgodności tkankowej (MHC, HLA)
+    body: |-
+      Na powierzchni komórek znajdują się białka **głównego układu zgodności tkankowej (MHC)**; u człowieka nazywa się je **HLA**. Prezentują one fragmenty antygenów limfocytom T:
+      - **MHC klasy I**: na wszystkich komórkach jądrzastych; rozpoznają je limfocyty Tc,
+      - **MHC klasy II**: na komórkach prezentujących antygen (np. makrofagi, komórki dendrytyczne); rozpoznają je limfocyty Th.
+
+      Geny HLA (na chromosomie 6) mają bardzo wiele alleli, więc każdy człowiek ma niemal niepowtarzalny zestaw tych białek. **Zgodność tkankowa** to podobieństwo antygenów HLA dawcy i biorcy.
+
+  - id: bio-odp-051
+    type: mcq
+    cke: XI.2.2.e
+    info: bio-odp-050
+    difficulty: 2
+    question: Na których komórkach występują białka MHC klasy I?
+    options:
+      - Na wszystkich komórkach jądrzastych
+      - Tylko na komórkach prezentujących antygen
+      - Tylko na limfocytach T
+      - Tylko na komórkach zakażonych wirusem
+    answer: 0
+    explanation: 'MHC klasy I mają wszystkie komórki jądrzaste. MHC klasy II występują na komórkach prezentujących antygen, np. makrofagach i komórkach dendrytycznych.'
+
+  - id: bio-odp-052
+    type: flashcard
+    cke: XI.2.2.e
+    info: bio-odp-050
+    difficulty: 2
+    front: Na czym polega zgodność tkankowa?
+    back: Na podobieństwie (lub identyczności) antygenów zgodności tkankowej, czyli białek MHC (u człowieka HLA), dawcy i biorcy przeszczepu.
+
+  - id: bio-odp-053
+    type: card
+    cke: XI.2.2.e
+    difficulty: 2
+    title: Przeszczepy i dobór dawcy
+    body: |-
+      Limfocyty T biorcy rozpoznają obce białka HLA dawcy i atakują przeszczep (**odrzucenie**). Im większa zgodność tkankowa, tym mniejsze ryzyko.
+      - **autoprzeszczep** (z własnego ciała) i przeszczep od **bliźnięcia jednojajowego**: antygeny identyczne, brak odrzucenia,
+      - **alloprzeszczep** (od innego człowieka): antygeny różne, konieczne leki immunosupresyjne,
+      - **ksenoprzeszczep** (od innego gatunku): największe różnice antygenów, najsilniejsza reakcja odrzucenia.
+
+      Przy przeszczepie od żywego dawcy (np. szpiku) dawcy szuka się najpierw w rodzinie, zwłaszcza wśród rodzeństwa. Rodzeństwo ma 25% szans na identyczny zestaw HLA, bo każde dziecko dziedziczy od każdego z rodziców jeden z dwóch zestawów genów HLA.
+
+  - id: bio-odp-054
+    type: mcq
+    cke: XI.2.2.e
+    info: bio-odp-053
+    difficulty: 1
+    question: Przy którym przeszczepie nerki ryzyko odrzucenia jest najmniejsze?
+    options:
+      - Od bliźnięcia jednojajowego
+      - Od rodzica
+      - Od niespokrewnionego dawcy zmarłego
+      - Od świni (ksenoprzeszczep)
+    answer: 0
+    explanation: 'Bliźnięta jednojajowe mają identyczne antygeny HLA, więc przeszczep nie jest odrzucany. Rodzic dzieli z dzieckiem tylko połowę genów HLA, a przy ksenoprzeszczepie różnice antygenów są największe.'
+
+  - id: bio-odp-055
+    type: tf
+    cke: XI.2.2.e
+    info: bio-odp-053
+    difficulty: 2
+    statement: Rodzeństwo z tych samych rodziców zawsze ma identyczne antygeny HLA.
+    answer: false
+    explanation: 'Każde dziecko dziedziczy od każdego rodzica jeden z dwóch zestawów genów HLA, więc rodzeństwo ma 25% szans na pełną zgodność; identyczne HLA mają bliźnięta jednojajowe.'
+
+  - id: bio-odp-056
+    type: tf
+    cke: XI.2.2.e
+    info: bio-odp-053
+    difficulty: 1
+    statement: Biorca alloprzeszczepu musi przyjmować leki immunosupresyjne, aby zmniejszyć ryzyko odrzucenia przeszczepu.
+    answer: true
+    explanation: 'Alloprzeszczep pochodzi od innego człowieka i ma inne antygeny HLA, które rozpoznają limfocyty T biorcy; leki immunosupresyjne hamują tę reakcję.'
+
+  - id: bio-odp-057
+    type: card
+    cke: XI.2.2.f
+    difficulty: 2
+    title: Konflikt serologiczny
+    body: |-
+      Może wystąpić, gdy **matka ma krew Rh-**, a **płód Rh+** (antygen D odziedziczony po ojcu). Pod koniec ciąży, a zwłaszcza podczas porodu, erytrocyty płodu dostają się do krwi matki. Jej układ odpornościowy wytwarza **przeciwciała anty-D** (anty-Rh, anty-RhD) i komórki pamięci.
+
+      Pierwsza ciąża jest zwykle niezagrożona. W **kolejnej ciąży z płodem Rh+** przeciwciała anty-D (klasy IgG) przechodzą przez łożysko i niszczą erytrocyty płodu (aglutynacja, hemoliza). Skutkiem jest **choroba hemolityczna płodu lub noworodka**: niedokrwistość, obrzęk płodu, nawet śmierć.
+
+  - id: bio-odp-058
+    type: mcq
+    cke: XI.2.2.f
+    info: bio-odp-057
+    difficulty: 1
+    question: W której sytuacji może dojść do konfliktu serologicznego w układzie Rh?
+    options:
+      - Matka Rh-, płód Rh+
+      - Matka Rh+, płód Rh-
+      - Matka Rh-, płód Rh-
+      - Matka Rh+, płód Rh+
+    answer: 0
+    explanation: 'Przeciwciała anty-D wytwarza tylko matka Rh-, gdy do jej krwi trafią erytrocyty płodu z antygenem D (Rh+).'
+
+  - id: bio-odp-059
+    type: tf
+    cke: XI.2.2.f
+    info: bio-odp-057
+    difficulty: 2
+    statement: Konflikt serologiczny zwykle najsilniej zagraża dziecku w pierwszej ciąży matki Rh- z płodem Rh+.
+    answer: false
+    explanation: 'Przeciwciała anty-D powstają głównie po kontakcie z krwią płodu podczas porodu, więc zagrożona jest zwykle kolejna ciąża z płodem Rh+.'
+
+  - id: bio-odp-060
+    type: order
+    cke: XI.2.2.f
+    info: bio-odp-057
+    difficulty: 2
+    prompt: Ułóż etapy konfliktu serologicznego w kolejności (matka Rh-, bez profilaktyki).
+    items:
+      - Erytrocyty płodu Rh+ dostają się do krwi matki podczas pierwszego porodu
+      - Matka wytwarza przeciwciała anty-D i komórki pamięci
+      - W kolejnej ciąży z płodem Rh+ przeciwciała anty-D przechodzą przez łożysko
+      - Przeciwciała niszczą erytrocyty płodu, rozwija się choroba hemolityczna
+
+  - id: bio-odp-061
+    type: card
+    cke: XI.2.2.f
+    difficulty: 2
+    title: Immunoglobulina anty-D
+    body: |-
+      Konfliktowi zapobiega podanie **matce Rh-** gotowych przeciwciał anty-D (**immunoglobuliny anty-D**): **do 72 godzin po porodzie** dziecka Rh+, a zapobiegawczo także w trakcie ciąży (między 28. a 30. tygodniem).
+
+      Podane przeciwciała wiążą erytrocyty płodu, które trafiły do krwi matki, i prowadzą do ich usunięcia, **zanim jej układ odpornościowy je rozpozna**. Matka nie wytwarza więc własnych przeciwciał ani komórek pamięci. Podane przeciwciała są potem rozkładane, więc nie zagrażają kolejnemu dziecku. To przykład sztucznej odporności biernej.
+
+  - id: bio-odp-062
+    type: mcq
+    cke: XI.2.2.f
+    info: bio-odp-061
+    difficulty: 2
+    question: Dlaczego matce Rh- po porodzie dziecka Rh+ podaje się immunoglobulinę anty-D?
+    options:
+      - Aby usunąć erytrocyty dziecka z jej krwi, zanim jej układ odpornościowy wytworzy własne przeciwciała i komórki pamięci
+      - Aby uodpornić ją czynnie na antygen D na całe życie
+      - Aby zniszczyć przeciwciała anty-D, które dziecko przekazało matce
+      - Aby zmienić jej grupę krwi na Rh+
+    answer: 0
+    explanation: 'Gotowe przeciwciała anty-D usuwają erytrocyty płodu z krwi matki, więc nie dochodzi do jej uczulenia. To odporność bierna, krótkotrwała, a nie czynna.'
+
+  - id: bio-odp-063
+    type: tf
+    cke: XI.2.2.f
+    info: bio-odp-061
+    difficulty: 1
+    statement: Immunoglobulinę anty-D podaje się noworodkowi Rh+, aby chronić jego erytrocyty.
+    answer: false
+    explanation: 'Immunoglobulinę anty-D podaje się matce Rh- (do 72 godzin po porodzie dziecka Rh+ oraz zapobiegawczo w ciąży), aby nie wytworzyła własnych przeciwciał anty-D.'
+
+  - id: bio-odp-064
+    type: cloze
+    cke: XI.2.2.f
+    info: bio-odp-061
+    difficulty: 2
+    text: 'Immunoglobulinę anty-D podaje się matce Rh- najpóźniej w ciągu [[72]] godzin po porodzie dziecka Rh+.'
+
+  - id: bio-odp-065
+    type: card
+    cke: XI.2.2.g
+    difficulty: 2
+    title: Alergia
+    body: |-
+      **Alergia** to nadmierna reakcja układu odpornościowego na substancje zwykle nieszkodliwe, czyli **alergeny** (np. pyłki traw, kurz, jad osy, orzeszki ziemne, białka mleka krowiego).
+
+      **Pierwszy kontakt** nie daje objawów: powstają przeciwciała **IgE**, które osiadają na **komórkach tucznych** (uczulenie). Przy **kolejnym kontakcie** alergen wiąże się z IgE na tych komórkach, a one uwalniają **histaminę**, co wywołuje objawy zapalne (katar, wysypka, duszność).
+
+      Najgroźniejszy jest **wstrząs anafilaktyczny**: obrzęk dróg oddechowych i nagły spadek ciśnienia krwi, stan zagrożenia życia.
+
+  - id: bio-odp-066
+    type: tf
+    cke: XI.2.2.g
+    info: bio-odp-065
+    difficulty: 2
+    statement: Objawy alergii pojawiają się już przy pierwszym kontakcie z alergenem.
+    answer: false
+    explanation: 'Pierwszy kontakt prowadzi do uczulenia: powstają IgE, które osiadają na komórkach tucznych. Objawy pojawiają się przy kolejnym kontakcie, gdy komórki tuczne uwalniają histaminę.'
+
+  - id: bio-odp-067
+    type: order
+    cke: XI.2.2.g
+    info: bio-odp-065
+    difficulty: 2
+    prompt: Ułóż etapy reakcji alergicznej w kolejności.
+    items:
+      - Pierwszy kontakt z alergenem
+      - Wytworzenie przeciwciał IgE, które osiadają na komórkach tucznych
+      - Kolejny kontakt z tym samym alergenem
+      - Związanie alergenu z IgE na komórkach tucznych
+      - Uwolnienie histaminy i pojawienie się objawów
+
+  - id: bio-odp-068
+    type: mcq
+    cke: XI.2.2.g
+    info: bio-odp-065
+    difficulty: 2
+    question: Które przeciwciała odgrywają główną rolę w reakcji alergicznej?
+    options:
+      - IgE
+      - IgG
+      - IgA
+      - Anty-D
+    answer: 0
+    explanation: 'W alergii powstają przeciwciała IgE, które osiadają na komórkach tucznych; po związaniu alergenu komórki te uwalniają histaminę.'
+
+  - id: bio-odp-069
+    type: card
+    cke: XI.2.2.g
+    difficulty: 2
+    title: Choroby autoimmunologiczne
+    body: |-
+      W chorobie autoimmunologicznej układ odpornościowy traktuje **własne antygeny** jak obce i niszczy własne komórki lub tkanki (nadmierna, źle skierowana odpowiedź). Choroby te są zwykle przewlekłe. Przykłady:
+      - **cukrzyca typu 1**: niszczenie komórek β wysp trzustki, niedobór insuliny,
+      - **choroba Hashimoto**: niszczenie tarczycy, jej niedoczynność,
+      - **stwardnienie rozsiane**: niszczenie osłonek mielinowych włókien nerwowych,
+      - **reumatoidalne zapalenie stawów (RZS)**: przewlekłe zapalenie stawów.
+
+  - id: bio-odp-070
+    type: pairs
+    cke: XI.2.2.g
+    info: bio-odp-069
+    difficulty: 2
+    prompt: Dopasuj chorobę autoimmunologiczną do struktury atakowanej przez układ odpornościowy.
+    pairs:
+      - [Cukrzyca typu 1, komórki β wysp trzustki]
+      - [Choroba Hashimoto, tarczyca]
+      - [Stwardnienie rozsiane, osłonki mielinowe włókien nerwowych]
+      - [Reumatoidalne zapalenie stawów, stawy]
+
+  - id: bio-odp-071
+    type: tf
+    cke: XI.2.2.g
+    info: bio-odp-069
+    difficulty: 1
+    statement: W chorobie autoimmunologicznej układ odpornościowy reaguje na własne antygeny organizmu.
+    answer: true
+    explanation: 'Układ odpornościowy traktuje własne antygeny jak obce i niszczy własne komórki, np. komórki β trzustki w cukrzycy typu 1.'
+
+  - id: bio-odp-072
+    type: card
+    cke: XI.2.2.g
+    difficulty: 2
+    title: Niedobory odporności, AIDS
+    body: |-
+      Przy **niedoborze odporności** (osłabionej odpowiedzi) organizm słabo broni się przed drobnoustrojami. Niedobory bywają **wrodzone** (uwarunkowane genetycznie) albo **nabyte**, np. po leczeniu immunosupresyjnym lub w zakażeniu HIV.
+
+      **AIDS** (zespół nabytego niedoboru odporności) wywołuje wirus **HIV**, który niszczy **limfocyty T pomocnicze (Th)**. Bez nich nie są pobudzane limfocyty B ani Tc, więc słabnie zarówno odpowiedź humoralna, jak i komórkowa. Chory zapada na zakażenia, z którymi zdrowy organizm łatwo sobie radzi (zakażenia oportunistyczne). Leczenie hamuje namnażanie wirusa, ale go nie usuwa.
+
+  - id: bio-odp-073
+    type: mcq
+    cke: XI.2.2.g
+    info: bio-odp-072
+    difficulty: 1
+    question: Które komórki niszczy wirus HIV?
+    options:
+      - Limfocyty T pomocnicze (Th)
+      - Erytrocyty
+      - Komórki tuczne
+      - Plazmocyty
+    answer: 0
+    explanation: 'HIV niszczy limfocyty Th. Ich brak osłabia pobudzanie limfocytów B i Tc, czyli całą odpowiedź swoistą.'
+
+  - id: bio-odp-074
+    type: tf
+    cke: XI.2.2.g
+    info: bio-odp-072
+    difficulty: 2
+    statement: Utrata limfocytów Th w przebiegu AIDS osłabia zarówno odpowiedź humoralną, jak i komórkową.
+    answer: true
+    explanation: 'Limfocyty Th pobudzają cytokinami limfocyty B (odpowiedź humoralna) i Tc (odpowiedź komórkowa), więc ich utrata osłabia obie.'
+
+  - id: bio-odp-075
+    type: card
+    cke: XI.2.2.g
+    difficulty: 2
+    title: Immunosupresja
+    body: |-
+      **Immunosupresja** to celowe hamowanie reakcji układu odpornościowego lekami (immunosupresyjnymi). Stosuje się ją, gdy reakcja odpornościowa szkodzi organizmowi:
+      - po **przeszczepach** (zapobiega odrzuceniu; często przez całe życie),
+      - w ciężkich **alergiach**,
+      - w **chorobach autoimmunologicznych**.
+
+      Skutek uboczny: osłabiona odporność, więc większa podatność na zakażenia. Osoba w trakcie immunosupresji powinna unikać kontaktu z chorymi zakaźnie.
+
+  - id: bio-odp-076
+    type: mcq
+    cke: XI.2.2.g
+    info: bio-odp-075
+    difficulty: 1
+    question: W której sytuacji NIE stosuje się leczenia immunosupresyjnego?
+    options:
+      - W AIDS
+      - Po przeszczepie nerki od niespokrewnionego dawcy
+      - W chorobie autoimmunologicznej
+      - W ciężkiej alergii
+    answer: 0
+    explanation: 'AIDS to niedobór odporności, więc dalsze hamowanie układu odpornościowego by mu szkodziło. Immunosupresję stosuje się, gdy reakcja odpornościowa jest szkodliwa: po przeszczepach, w alergiach i chorobach autoimmunologicznych.'
+
+  - id: bio-odp-077
+    type: tf
+    cke: XI.2.2.g
+    info: bio-odp-075
+    difficulty: 1
+    statement: Osoba przyjmująca leki immunosupresyjne jest bardziej narażona na choroby zakaźne.
+    answer: true
+    explanation: 'Leki immunosupresyjne hamują reakcje odpornościowe, także przeciw drobnoustrojom, więc rośnie podatność na zakażenia.'

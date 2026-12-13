@@ -1,0 +1,461 @@
+# Chemia (rozszerzona), Roztwory: układy homo- i heterogeniczne, emulsje, stężenia, rozpuszczalność, rozdzielanie mieszanin.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-roztwory
+subject: chemia
+title: Roztwory i rozdzielanie mieszanin
+cke: V. Roztwory
+order: 46
+items:
+  - id: chem-rozt-001
+    type: card
+    cke: V.1
+    difficulty: 1
+    title: Układy homogeniczne i heterogeniczne
+    body: |-
+      **Układ homogeniczny** (jednorodny) ma w całej objętości jednakowe właściwości; nie widać w nim granic faz ani składników. Przykłady: roztwór właściwy soli lub cukru w wodzie, powietrze.
+
+      **Układ heterogeniczny** (niejednorodny) składa się z co najmniej dwóch faz oddzielonych granicą. Przykłady: zawiesina piasku w wodzie, olej z wodą, mgła, dym.
+
+  - id: chem-rozt-002
+    type: mcq
+    cke: V.1
+    info: chem-rozt-001
+    difficulty: 1
+    question: Który z układów jest homogeniczny?
+    options:
+      - wodny roztwór chlorku sodu
+      - zawiesina kredy w wodzie
+      - olej roślinny wstrząśnięty z wodą
+      - mgła
+    answer: 0
+    explanation: Roztwór właściwy soli ma jednakowe właściwości w całej objętości. Pozostałe układy mają co najmniej dwie fazy (ciało stałe lub ciecz rozproszone w innej fazie).
+
+  - id: chem-rozt-003
+    type: card
+    cke: V.1
+    difficulty: 2
+    title: Roztwór właściwy, koloid, zawiesina
+    body: |-
+      Układy różnią się wielkością rozproszonych cząstek:
+      - **roztwór właściwy**: pojedyncze cząsteczki lub jony; przechodzi przez sączek, nie rozprasza wyraźnie światła
+      - **układ koloidalny**: cząstki większe; przechodzą przez sączek z bibuły, ale **rozpraszają światło**: w smudze światła widać jasny stożek (**efekt Tyndalla**)
+      - **zawiesina**: cząstki duże, opadają (sedymentują), można je odsączyć
+
+      Koloid w postaci płynnej to **zol**; galaretowaty, „zestalony” koloid to **żel** (np. stygnący roztwór żelatyny lub agaru).
+
+  - id: chem-rozt-004
+    type: mcq
+    cke: V.1
+    info: chem-rozt-003
+    difficulty: 2
+    question: Jak odróżnić układ koloidalny od roztworu właściwego, gdy oba wyglądają na klarowne?
+    options:
+      - przepuszczając przez nie wiązkę światła i obserwując, czy widać jej smugę
+      - sącząc je przez bibułę i sprawdzając, czy na sączku zostaje osad
+      - pozostawiając je na kilka minut i obserwując, czy cząstki opadają
+      - sprawdzając papierkiem wskaźnikowym ich odczyn
+    answer: 0
+    explanation: Cząstki koloidu rozpraszają światło (efekt Tyndalla), a roztwór właściwy nie. Cząstki koloidalne przechodzą przez bibułę i samorzutnie nie opadają, więc sączenie i odstawienie ich nie odróżnią.
+
+  - id: chem-rozt-005
+    type: cloze
+    cke: V.1
+    info: chem-rozt-003
+    difficulty: 2
+    text: 'Agar rozpuszczony w gorącej wodzie tworzy płynny układ koloidalny, czyli [[zol]]. Po ostygnięciu przyjmuje galaretowatą postać, czyli staje się [[żelem|zelem]].'
+
+  - id: chem-rozt-006
+    type: card
+    cke: V.1
+    difficulty: 1
+    title: Emulsja
+    body: |-
+      **Emulsja** to układ dwóch **niemieszających się cieczy**, w którym jedna jest rozproszona w drugiej w postaci drobnych kropelek (np. olej w wodzie). Powstaje podczas intensywnego wstrząsania lub mieszania.
+
+      Emulsja jest nietrwała: po pewnym czasie ciecze się rozwarstwiają. Trwałość zwiększa **emulgator**, którego cząsteczki mają część hydrofilową i hydrofobową i gromadzą się na granicy kropelek (np. mydło, lecytyna z żółtka jaja).
+
+      Przykłady emulsji: mleko, śmietana, majonez.
+
+  - id: chem-rozt-007
+    type: tf
+    cke: V.1
+    info: chem-rozt-006
+    difficulty: 1
+    statement: Emulsję otrzymuje się przez intensywne wstrząsanie dwóch cieczy, które dobrze się ze sobą mieszają, np. wody i etanolu.
+    answer: false
+    explanation: Emulsja powstaje z cieczy niemieszających się (np. oleju i wody). Woda i etanol mieszają się w każdym stosunku i tworzą roztwór właściwy.
+
+  - id: chem-rozt-008
+    type: mcq
+    cke: V.1
+    info: chem-rozt-006
+    difficulty: 2
+    question: Dlaczego mydło stabilizuje emulsję oleju w wodzie?
+    options:
+      - Jego cząsteczki mają część hydrofilową i hydrofobową i otaczają kropelki oleju na granicy faz.
+      - Mydło rozpuszcza olej, tworząc z wodą roztwór właściwy.
+      - Mydło zwiększa gęstość wody, więc kropelki oleju nie wypływają.
+      - Mydło reaguje z olejem, tworząc substancję dobrze rozpuszczalną w wodzie.
+    answer: 0
+    explanation: Mydło działa jako emulgator. Część hydrofobowa wnika w kropelkę oleju, a hydrofilowa jest zwrócona do wody, co utrudnia łączenie się kropelek.
+
+  - id: chem-rozt-009
+    type: card
+    cke: V.2
+    difficulty: 1
+    title: Rozpuszczalność
+    body: |-
+      **Rozpuszczalność** to największa masa substancji (w gramach), jaką można rozpuścić w **100 g rozpuszczalnika** w danej temperaturze; powstaje wtedy **roztwór nasycony**. W roztworze nienasyconym można rozpuścić jeszcze więcej substancji.
+
+      - rozpuszczalność większości ciał stałych **rośnie** ze wzrostem temperatury (wyjątkiem jest np. $\mathrm{Ca(OH)_2}$)
+      - rozpuszczalność gazów **maleje** ze wzrostem temperatury, a **rośnie** ze wzrostem ciśnienia
+
+  - id: chem-rozt-010
+    type: tf
+    cke: V.2
+    info: chem-rozt-009
+    difficulty: 1
+    statement: Rozpuszczalność gazów w wodzie rośnie wraz ze wzrostem temperatury.
+    answer: false
+    explanation: Rozpuszczalność gazów maleje ze wzrostem temperatury (np. ciepły napój gazowany szybciej traci $\mathrm{CO_2}$), a rośnie ze wzrostem ciśnienia.
+
+  - id: chem-rozt-011
+    type: tf
+    cke: V.2
+    info: chem-rozt-009
+    difficulty: 2
+    statement: Rozpuszczalność podaje się jako masę substancji w 100 g roztworu nasyconego.
+    answer: false
+    explanation: Rozpuszczalność odnosi się do 100 g rozpuszczalnika (np. wody), a nie do 100 g roztworu.
+
+  - id: chem-rozt-012
+    type: card
+    cke: V.2
+    difficulty: 1
+    title: Stężenie procentowe i molowe
+    body: |-
+      **Stężenie procentowe** (masowe): masa substancji w 100 g roztworu:
+      $$c_p = \frac{m_s}{m_r}\cdot 100\%,\qquad m_r = m_s + m_{\text{rozpuszczalnika}}$$
+      **Stężenie molowe**: liczba moli substancji w 1 dm³ roztworu:
+      $$c_m = \frac{n}{V_r}\ \ [\mathrm{mol\cdot dm^{-3}}]$$
+      $V_r$ to objętość **roztworu**, nie rozpuszczalnika.
+
+  - id: chem-rozt-013
+    type: mcq
+    cke: V.2
+    info: chem-rozt-012
+    difficulty: 1
+    question: 'W 250 cm³ roztworu jest 4 g NaOH ($M = 40\ \mathrm{g\cdot mol^{-1}}$). Jakie jest stężenie molowe tego roztworu?'
+    options:
+      - '$0{,}4\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$0{,}1\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$1{,}6\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$0{,}025\ \mathrm{mol\cdot dm^{-3}}$'
+    answer: 0
+    explanation: '$n = 4 : 40 = 0{,}1\ \mathrm{mol}$; $c_m = 0{,}1 : 0{,}25\ \mathrm{dm^3} = 0{,}4\ \mathrm{mol\cdot dm^{-3}}$.'
+
+  - id: chem-rozt-014
+    type: mcq
+    cke: V.2
+    info: chem-rozt-012
+    difficulty: 2
+    question: W 90 g wody rozpuszczono 10 g soli. Jakie jest stężenie procentowe roztworu?
+    options:
+      - '10%'
+      - '11,1%'
+      - '9%'
+      - '90%'
+    answer: 0
+    explanation: 'Masa roztworu to 100 g, więc $c_p = 10 : 100 \cdot 100\% = 10\%$. Wynik 11,1% daje błędne dzielenie przez masę wody.'
+
+  - id: chem-rozt-015
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Stężenie roztworu nasyconego
+    body: |-
+      Z rozpuszczalności $R$ (g na 100 g wody) obliczamy stężenie procentowe roztworu nasyconego w danej temperaturze:
+      $$c_p = \frac{R}{100\ \mathrm{g} + R}\cdot 100\%$$
+      Przykład: rozpuszczalność NaCl w 25°C wynosi 36,0 g/100 g wody, więc nasycony roztwór ma $c_p = 36 : 136 \cdot 100\% \approx 26{,}5\%$.
+
+  - id: chem-rozt-016
+    type: mcq
+    cke: V.2
+    info: chem-rozt-015
+    difficulty: 2
+    question: Rozpuszczalność pewnej soli w danej temperaturze wynosi 25 g/100 g wody. Jakie jest stężenie procentowe jej roztworu nasyconego w tej temperaturze?
+    options:
+      - '20%'
+      - '25%'
+      - '33,3%'
+      - '12,5%'
+    answer: 0
+    explanation: '$c_p = 25 : (100 + 25)\cdot 100\% = 20\%$. Wynik 25% byłby poprawny tylko, gdyby rozpuszczalność dotyczyła 100 g roztworu.'
+
+  - id: chem-rozt-017
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Rozcieńczanie i zatężanie
+    body: |-
+      - **Rozcieńczanie** (dodanie rozpuszczalnika): masa i liczba moli substancji się **nie zmieniają**, rośnie masa i objętość roztworu, więc stężenie maleje. Dla stężenia molowego: $c_1V_1 = c_2V_2$.
+      - **Zatężanie**: odparowanie części rozpuszczalnika (masa substancji stała, masa roztworu maleje) albo dodanie substancji (rośnie masa substancji i roztworu).
+
+  - id: chem-rozt-018
+    type: mcq
+    cke: V.2
+    info: chem-rozt-017
+    difficulty: 2
+    question: Do 100 g roztworu soli o stężeniu 10% dodano 100 g wody. Jakie jest stężenie otrzymanego roztworu?
+    options:
+      - '5%'
+      - '10%'
+      - '20%'
+      - '9,1%'
+    answer: 0
+    explanation: 'Masa soli się nie zmienia (10 g), a masa roztworu wzrasta do 200 g: 10 : 200 · 100% = 5%.'
+
+  - id: chem-rozt-019
+    type: mcq
+    cke: V.2
+    info: chem-rozt-017
+    difficulty: 2
+    question: Ze 100 g roztworu soli o stężeniu 10% odparowano 50 g wody (sól się nie wytrąciła). Jakie jest stężenie otrzymanego roztworu?
+    options:
+      - '20%'
+      - '5%'
+      - '15%'
+      - '10%'
+    answer: 0
+    explanation: 'Masa soli pozostaje równa 10 g, a masa roztworu maleje do 50 g: 10 : 50 · 100% = 20%.'
+
+  - id: chem-rozt-020
+    type: tf
+    cke: V.2
+    info: chem-rozt-017
+    difficulty: 2
+    statement: 'Po rozcieńczeniu 0,5 dm³ roztworu o stężeniu $2\ \mathrm{mol\cdot dm^{-3}}$ wodą do objętości 2 dm³ otrzymano roztwór o stężeniu $0{,}5\ \mathrm{mol\cdot dm^{-3}}$.'
+    answer: true
+    explanation: 'Liczba moli się nie zmienia: $n = 2\cdot 0{,}5 = 1\ \mathrm{mol}$, więc $c = 1 : 2 = 0{,}5\ \mathrm{mol\cdot dm^{-3}}$.'
+
+  - id: chem-rozt-021
+    type: card
+    cke: V.3
+    difficulty: 2
+    title: Przygotowanie roztworu o danym stężeniu
+    body: |-
+      **Stężenie molowe**: oblicz masę substancji, odważ ją, przenieś do **kolby miarowej**, rozpuść w części wody, uzupełnij wodą **do kreski** i wymieszaj.
+
+      **Stężenie procentowe**: oblicz masy substancji i wody, odważ substancję, odmierz wodę (cylindrem miarowym; dla wody 1 g ≈ 1 cm³) i rozpuść substancję w zlewce, mieszając bagietką.
+
+  - id: chem-rozt-022
+    type: order
+    cke: V.3
+    info: chem-rozt-021
+    difficulty: 2
+    prompt: Ułóż czynności przygotowania roztworu NaCl o stężeniu molowym 0,1 mol/dm³ w kolbie miarowej.
+    items:
+      - Obliczenie masy NaCl potrzebnej do przygotowania roztworu.
+      - Odważenie obliczonej masy NaCl.
+      - Przeniesienie soli do kolby miarowej i rozpuszczenie jej w części wody.
+      - Uzupełnienie kolby wodą do kreski.
+      - Wymieszanie zawartości kolby.
+
+  - id: chem-rozt-023
+    type: tf
+    cke: V.3
+    info: chem-rozt-021
+    difficulty: 2
+    statement: Aby otrzymać 1 dm³ roztworu o stężeniu 1 mol/dm³, wystarczy rozpuścić 1 mol substancji w 1 dm³ wody.
+    answer: false
+    explanation: Stężenie molowe odnosi się do objętości roztworu. Substancję rozpuszcza się w części wody w kolbie miarowej i uzupełnia wodą do kreski 1 dm³.
+
+  - id: chem-rozt-024
+    type: card
+    cke: V.4
+    difficulty: 1
+    title: Odparowanie, krystalizacja, destylacja
+    body: |-
+      Roztwór właściwy przechodzi przez sączek, więc nie da się go rozdzielić sączeniem. Stosuje się m.in.:
+      - **odparowanie** rozpuszczalnika: zostaje substancja stała
+      - **krystalizację**: substancja wydziela się w postaci kryształów, gdy roztwór staje się przesycony (po odparowaniu części rozpuszczalnika lub ochłodzeniu)
+      - **destylację**: ciecz odparowuje się i skrapla jej pary w chłodnicy; tak oddziela się rozpuszczalnik od substancji stałej albo ciecze o różnych **temperaturach wrzenia**
+
+  - id: chem-rozt-025
+    type: mcq
+    cke: V.4
+    info: chem-rozt-024
+    difficulty: 1
+    question: Którą metodą można rozdzielić mieszaninę wody i etanolu?
+    options:
+      - destylacją
+      - sączeniem
+      - dekantacją
+      - sedymentacją
+    answer: 0
+    explanation: Woda i etanol tworzą roztwór właściwy (mieszają się), ale różnią się temperaturą wrzenia, więc rozdziela się je destylacją.
+
+  - id: chem-rozt-026
+    type: card
+    cke: V.4
+    difficulty: 2
+    title: Ekstrakcja
+    body: |-
+      **Ekstrakcja** polega na przeniesieniu składnika mieszaniny do innego rozpuszczalnika, który **nie miesza się** z pierwszym i w którym ten składnik rozpuszcza się **lepiej**. Po wytrząśnięciu ciecze rozdzielają się na dwie warstwy (np. w rozdzielaczu).
+
+      Przykład: jod słabo rozpuszcza się w wodzie, a dobrze w chloroformie $\mathrm{CHCl_3}$; po wytrząśnięciu wody jodowej z chloroformem jod przechodzi do warstwy organicznej, która barwi się na **fioletowo**.
+
+  - id: chem-rozt-027
+    type: mcq
+    cke: V.4
+    info: chem-rozt-026
+    difficulty: 2
+    question: Jaki warunek musi spełniać rozpuszczalnik używany do ekstrakcji jodu z roztworu wodnego?
+    options:
+      - nie miesza się z wodą, a jod rozpuszcza się w nim lepiej niż w wodzie
+      - dobrze miesza się z wodą, a jod rozpuszcza się w nim lepiej niż w wodzie
+      - nie miesza się z wodą, a jod rozpuszcza się w nim gorzej niż w wodzie
+      - ma niższą temperaturę wrzenia niż jod
+    answer: 0
+    explanation: Rozpuszczalnik musi tworzyć z wodą osobną warstwę i lepiej rozpuszczać składnik, który ma do niego przejść.
+
+  - id: chem-rozt-028
+    type: card
+    cke: V.4
+    difficulty: 2
+    title: Chromatografia
+    body: |-
+      **Chromatografia** rozdziela składniki, bo przemieszczają się one z **różną szybkością**: w różnym stopniu wiążą się z **fazą nieruchomą** (stacjonarną, np. bibułą lub warstwą żelu krzemionkowego) i rozpuszczają w **fazie ruchomej** (rozpuszczalniku, który przesuwa się po fazie nieruchomej).
+
+      Składnik silniej zatrzymywany przez fazę nieruchomą przesuwa się wolniej. Przykład: rozdzielanie barwników atramentu lub barwników liści na pasku bibuły.
+
+  - id: chem-rozt-029
+    type: tf
+    cke: V.4
+    info: chem-rozt-028
+    difficulty: 2
+    statement: W chromatografii składnik, który silniej oddziałuje z fazą nieruchomą, przesuwa się szybciej niż pozostałe.
+    answer: false
+    explanation: Silniejsze oddziaływanie z fazą nieruchomą zatrzymuje składnik, więc przesuwa się on wolniej.
+
+  - id: chem-rozt-030
+    type: card
+    cke: V.4
+    difficulty: 2
+    title: Elektroforeza
+    body: |-
+      **Elektroforeza** to ruch cząstek obdarzonych **ładunkiem** (jonów, cząsteczek białek, cząstek koloidalnych) w **polu elektrycznym**, w stronę elektrody o przeciwnym znaku. Cząstki o różnym ładunku i rozmiarze przemieszczają się z różną szybkością, co pozwala je rozdzielić.
+
+      Stosuje się ją np. do rozdzielania białek i kwasów nukleinowych, a w przemyśle do nakładania koloidalnych farb na karoserie samochodów.
+
+  - id: chem-rozt-031
+    type: mcq
+    cke: V.4
+    info: chem-rozt-030
+    difficulty: 2
+    question: 'Koloidalne cząstki farby, obdarzone ładunkiem, osadzają się na karoserii samochodu podłączonej do źródła prądu stałego. Jak nazywa się to zjawisko?'
+    options:
+      - elektroforeza
+      - elektroliza
+      - ekstrakcja
+      - sedymentacja
+    answer: 0
+    explanation: Ruch naładowanych cząstek koloidalnych w polu elektrycznym to elektroforeza. Elektroliza to reakcje redoks zachodzące na elektrodach podczas przepływu prądu.
+
+  - id: chem-rozt-032
+    type: pairs
+    cke: V.4
+    info: chem-rozt-030
+    difficulty: 2
+    prompt: Dopasuj metodę rozdzielania do zasady, na której się opiera.
+    pairs:
+      - ['elektroforeza', 'różna szybkość ruchu naładowanych cząstek w polu elektrycznym']
+      - ['chromatografia', 'różne oddziaływanie składników z fazą nieruchomą i ruchomą']
+      - ['ekstrakcja', 'różna rozpuszczalność składnika w dwóch niemieszających się cieczach']
+      - ['destylacja', 'różne temperatury wrzenia składników']
+
+  - id: chem-rozt-033
+    type: card
+    cke: V.5
+    difficulty: 1
+    title: Rozdzielanie zawiesin
+    body: |-
+      Mieszaninę niejednorodną ciała stałego z cieczą rozdziela się, korzystając z tego, że ciało stałe się nie rozpuszcza:
+      - **sedymentacja**: opadanie cząstek ciała stałego na dno
+      - **dekantacja**: ostrożne zlanie cieczy znad osadu (po sedymentacji)
+      - **sączenie** (filtracja): osad zostaje na sączku, a ciecz, która przez niego przeszła, to **przesącz**
+      - **wirowanie**: przyspiesza oddzielenie osadu od cieczy
+
+  - id: chem-rozt-034
+    type: flashcard
+    cke: V.5
+    info: chem-rozt-033
+    difficulty: 1
+    front: Dekantacja
+    back: Zlanie cieczy znad osadu, który wcześniej opadł na dno naczynia (po sedymentacji).
+
+  - id: chem-rozt-035
+    type: tf
+    cke: V.5
+    info: chem-rozt-033
+    difficulty: 1
+    statement: Ciecz, która podczas sączenia przeszła przez sączek, nazywa się przesączem.
+    answer: true
+    explanation: Na sączku zostaje osad, a przez sączek przechodzi przesącz.
+
+  - id: chem-rozt-036
+    type: order
+    cke: V.5
+    info: chem-rozt-033
+    difficulty: 2
+    prompt: Ułóż etapy otrzymania czystej soli kuchennej z jej mieszaniny z piaskiem.
+    items:
+      - Dodanie wody do mieszaniny i mieszanie, aż sól się rozpuści.
+      - 'Sączenie, przy którym piasek zostaje na sączku.'
+      - Odparowanie wody z przesączu.
+    explanation: Sól rozpuszcza się w wodzie, a piasek nie, więc sączenie oddziela piasek. Sól zostaje w przesączu i otrzymuje się ją po odparowaniu wody.
+
+  - id: chem-rozt-037
+    type: tf
+    cke: V.4
+    info: chem-rozt-024
+    difficulty: 1
+    statement: 'Z wodnego roztworu chlorku sodu można otrzymać czystą wodę przez destylację.'
+    answer: true
+    explanation: 'Podczas destylacji odparowuje woda, a jej pary skraplają się w chłodnicy; sól zostaje w kolbie.'
+
+  - id: chem-rozt-038
+    type: tf
+    cke: V.4
+    info: chem-rozt-026
+    difficulty: 2
+    statement: 'Po wytrząśnięciu wody jodowej z chloroformem warstwa chloroformu barwi się na fioletowo.'
+    answer: true
+    explanation: 'Jod znacznie lepiej rozpuszcza się w chloroformie niż w wodzie, więc przechodzi do warstwy organicznej, nadając jej fioletową barwę.'
+
+  - id: chem-rozt-039
+    type: card
+    cke: V.2
+    difficulty: 3
+    title: Przeliczanie stężenia procentowego na molowe
+    body: |-
+      Aby przeliczyć stężenie procentowe na molowe, potrzebna jest **gęstość roztworu** $d$:
+      $$c_m = \frac{c_p\cdot d}{100\%\cdot M}$$
+      ($d$ w $\mathrm{g\cdot dm^{-3}}$, $M$ w $\mathrm{g\cdot mol^{-1}}$). Wzór wynika z tego, że 1 dm³ roztworu ma masę $d$, a substancja stanowi $c_p$ tej masy.
+
+      Przykład: kwas solny 36,5% o gęstości $1{,}18\ \mathrm{g\cdot cm^{-3}}$ (1180 g/dm³), $M(\mathrm{HCl}) = 36{,}5\ \mathrm{g\cdot mol^{-1}}$: $c_m = 0{,}365\cdot 1180 : 36{,}5 = 11{,}8\ \mathrm{mol\cdot dm^{-3}}$.
+
+  - id: chem-rozt-040
+    type: mcq
+    cke: V.2
+    info: chem-rozt-039
+    difficulty: 3
+    question: 'Roztwór NaOH ma stężenie 20% i gęstość $1{,}2\ \mathrm{g\cdot cm^{-3}}$; $M(\mathrm{NaOH}) = 40\ \mathrm{g\cdot mol^{-1}}$. Jakie jest jego stężenie molowe?'
+    options:
+      - '$6\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$5\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$0{,}6\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$4{,}8\ \mathrm{mol\cdot dm^{-3}}$'
+    answer: 0
+    explanation: '1 dm³ roztworu ma masę 1200 g, w tym 20%, czyli 240 g NaOH; $240 : 40 = 6$ moli, więc $c_m = 6\ \mathrm{mol\cdot dm^{-3}}$. Wynik 5 daje pominięcie gęstości (przyjęcie 1000 g).'

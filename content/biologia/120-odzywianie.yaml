@@ -1,0 +1,1816 @@
+# Biologia (rozszerzona), XI.2.1 Odżywianie się: adaptacje układów pokarmowych zwierząt, trawienie wewnątrz-
+# i zewnątrzkomórkowe, składniki pokarmowe, przewód pokarmowy człowieka, wydzieliny, trawienie i wchłanianie,
+# doświadczenie z trawieniem skrobi, mikrobiom, wątroba, ośrodek głodu i sytości, racjonalne żywienie,
+# zaburzenia odżywiania, otyłość, badania diagnostyczne. Punkty P.V.2.1–P.V.2.11 zakresu podstawowego
+# pokrywają się z XI.2.1, więc pozycje cytują numery zakresu rozszerzonego.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-odzywianie
+subject: biologia
+title: Odżywianie się
+cke: 'XI.2.1. Odżywianie się'
+order: 120
+items:
+  - id: bio-odz-001
+    type: card
+    cke: XI.2.1.b
+    difficulty: 1
+    title: Trawienie wewnątrzkomórkowe i zewnątrzkomórkowe
+    body: |-
+      **Trawienie wewnątrzkomórkowe**: komórka pochłania cząstki pokarmu (fagocytoza) i trawi je w wodniczkach pokarmowych enzymami lizosomów. Wyłącznie w ten sposób trawią **gąbki** (pokarm wychwytują komórki kołnierzykowate).
+
+      **Trawienie zewnątrzkomórkowe**: enzymy są wydzielane do jamy lub przewodu pokarmowego, a komórki wchłaniają gotowe produkty; pozwala trawić duże kawałki pokarmu. Tylko w ten sposób trawią m.in. kręgowce.
+
+      **Oba rodzaje** mają **parzydełkowce**: trawienie zaczyna się w jamie chłonąco-trawiącej, a drobne cząstki są pochłaniane i dotrawiane w komórkach jej ściany.
+
+  - id: bio-odz-002
+    type: mcq
+    cke: XI.2.1.b
+    info: bio-odz-001
+    difficulty: 1
+    question: U którego zwierzęcia trawienie zachodzi wyłącznie wewnątrzkomórkowo?
+    options:
+      - gąbka
+      - stułbia
+      - dżdżownica
+      - żaba
+    answer: 0
+    explanation: 'Gąbki nie mają jamy trawiącej: cząstki pokarmu pochłaniają komórki kołnierzykowate i trawią je w wodniczkach. Stułbia (parzydełkowiec) trawi zewnątrz- i wewnątrzkomórkowo, a dżdżownica i żaba zewnątrzkomórkowo w przewodzie pokarmowym.'
+
+  - id: bio-odz-003
+    type: tf
+    cke: XI.2.1.b
+    info: bio-odz-001
+    difficulty: 2
+    statement: U parzydełkowców trawienie rozpoczyna się w jamie chłonąco-trawiącej, a kończy wewnątrz komórek.
+    answer: true
+    explanation: 'Enzymy wydzielone do jamy chłonąco-trawiącej rozkładają zdobycz na drobne cząstki, które komórki ściany jamy pochłaniają i dotrawiają w wodniczkach.'
+
+  - id: bio-odz-004
+    type: pairs
+    cke: XI.2.1.b
+    info: bio-odz-001
+    difficulty: 1
+    prompt: Dopasuj zwierzę do sposobu trawienia.
+    pairs:
+      - [gąbka, wyłącznie wewnątrzkomórkowe]
+      - [stułbia, zewnątrzkomórkowe i wewnątrzkomórkowe]
+      - [człowiek, wyłącznie zewnątrzkomórkowe]
+
+  - id: bio-odz-005
+    type: card
+    cke: XI.2.1.a
+    difficulty: 2
+    title: Uzębienie i jelito ssaków a rodzaj pokarmu
+    body: |-
+      Ssaki mają zęby zróżnicowane (siekacze, kły, przedtrzonowe, trzonowe), dostosowane do pokarmu:
+      - **mięsożercy** (pies, kot): duże, ostre kły do chwytania i zabijania ofiary oraz **łamacze** (ostatni przedtrzonowy górny i pierwszy trzonowy dolny), które tną mięso i kruszą kości; jelito krótkie, bo pokarm zwierzęcy jest łatwo strawny,
+      - **roślinożercy** (koń, krowa): zęby trzonowe i przedtrzonowe z szerokimi powierzchniami do rozcierania roślin, kły słabe lub ich brak; jelito długie,
+      - **gryzonie**: siekacze rosnące przez całe życie i ścierane podczas gryzienia, brak kłów.
+
+  - id: bio-odz-006
+    type: mcq
+    cke: XI.2.1.a
+    info: bio-odz-005
+    difficulty: 1
+    question: Łamacze to zęby charakterystyczne dla
+    options:
+      - mięsożerców, np. psa
+      - roślinożerców, np. konia
+      - gryzoni, np. bobra
+      - przeżuwaczy, np. krowy
+    answer: 0
+    explanation: 'Łamacze (ostatni przedtrzonowy górny i pierwszy trzonowy dolny) tną mięso i kruszą kości. Roślinożercy mają szerokie zęby rozcierające, a gryzonie rosnące przez całe życie siekacze.'
+
+  - id: bio-odz-007
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-005
+    difficulty: 1
+    statement: Mięsożercy mają zwykle dłuższe jelito niż roślinożercy o podobnej wielkości, bo mięso trudno się trawi.
+    answer: false
+    explanation: 'Jest odwrotnie: pokarm zwierzęcy jest łatwo strawny, więc jelito mięsożerców jest krótkie, a roślinożerców długie.'
+
+  - id: bio-odz-008
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-005
+    difficulty: 2
+    statement: Siekacze gryzoni rosną przez całe życie, a ich długość utrzymuje się dzięki ścieraniu podczas gryzienia.
+    answer: true
+    explanation: 'Stały wzrost siekaczy równoważy ich ścieranie przy gryzieniu twardego pokarmu roślinnego.'
+
+  - id: bio-odz-009
+    type: card
+    cke: XI.2.1.a
+    difficulty: 2
+    title: Żołądek przeżuwaczy
+    body: |-
+      Żołądek przeżuwaczy (krowa, owca, jeleń) ma cztery komory: **żwacz**, **czepiec**, **księgi** (przedżołądki, bez gruczołów trawiennych) i **trawieniec**, czyli żołądek właściwy wydzielający sok żołądkowy.
+      - Ssaki nie wytwarzają enzymów rozkładających celulozę; w żwaczu robią to symbiotyczne bakterie, pierwotniaki i grzyby.
+      - Pokarm ze żwacza i czepca wraca do jamy gębowej, jest ponownie żuty (przeżuwanie) i połykany.
+      - W trawieńcu i jelicie trawione są także same mikroorganizmy, co dostarcza zwierzęciu białka.
+
+  - id: bio-odz-010
+    type: order
+    cke: XI.2.1.a
+    info: bio-odz-009
+    difficulty: 2
+    prompt: Ułóż komory żołądka przeżuwacza w kolejności przepływu pokarmu.
+    items:
+      - żwacz
+      - czepiec
+      - księgi
+      - trawieniec
+
+  - id: bio-odz-011
+    type: mcq
+    cke: XI.2.1.a
+    info: bio-odz-009
+    difficulty: 2
+    question: Która komora żołądka przeżuwacza jest żołądkiem właściwym, wydzielającym sok żołądkowy?
+    options:
+      - trawieniec
+      - żwacz
+      - czepiec
+      - księgi
+    answer: 0
+    explanation: 'Żwacz, czepiec i księgi to przedżołądki bez gruczołów trawiennych. Sok żołądkowy wydziela tylko trawieniec.'
+
+  - id: bio-odz-012
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-009
+    difficulty: 1
+    statement: Krowa rozkłada celulozę własnymi enzymami wydzielanymi przez ścianę żwacza.
+    answer: false
+    explanation: 'Ssaki nie wytwarzają enzymów trawiących celulozę. W żwaczu rozkładają ją symbiotyczne mikroorganizmy.'
+
+  - id: bio-odz-013
+    type: card
+    cke: XI.2.1.a
+    difficulty: 2
+    title: Jelito ślepe roślinożerców nieprzeżuwających
+    body: |-
+      U roślinożerców, które nie są przeżuwaczami, np. konia, zająca i królika, celulozę rozkładają symbiotyczne mikroorganizmy żyjące w bardzo dużym **jelicie ślepym** (i w okrężnicy), czyli w odcinku za jelitem cienkim. Żołądek tych zwierząt jest jednokomorowy.
+
+      U człowieka jelito ślepe jest małe, a jego wyrostek robaczkowy nie bierze udziału w trawieniu.
+
+  - id: bio-odz-014
+    type: mcq
+    cke: XI.2.1.a
+    info: bio-odz-013
+    difficulty: 2
+    question: W którym odcinku przewodu pokarmowego konia symbiotyczne mikroorganizmy rozkładają celulozę?
+    options:
+      - w jelicie ślepym i okrężnicy
+      - w żwaczu
+      - w żołądku mięśniowym
+      - w wolu
+    answer: 0
+    explanation: 'Koń nie jest przeżuwaczem i nie ma żwacza; ma jednokomorowy żołądek, a celulozę rozkładają mikroorganizmy w rozbudowanym jelicie ślepym i okrężnicy. Wole i żołądek mięśniowy występują u ptaków.'
+
+  - id: bio-odz-015
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-013
+    difficulty: 2
+    statement: Silnie rozwinięte jelito ślepe u konia i królika jest przystosowaniem do pokarmu roślinnego.
+    answer: true
+    explanation: 'W powiększonym jelicie ślepym żyją mikroorganizmy rozkładające celulozę, której same ssaki nie trawią.'
+
+  - id: bio-odz-016
+    type: card
+    cke: XI.2.1.a
+    difficulty: 1
+    title: Przewód pokarmowy ptaków
+    body: |-
+      Ptaki nie mają zębów: pokarm chwytają dziobem, którego kształt zależy od rodzaju pokarmu. Rozdrabnianie przejmuje żołądek. Kolejno:
+      - **wole** (rozszerzenie przełyku, np. u kur i gołębi): gromadzi i zmiękcza pokarm,
+      - **żołądek gruczołowy**: wydziela soki trawienne,
+      - **żołądek mięśniowy**: grube, umięśnione ściany rozcierają pokarm, często z pomocą połkniętych kamyków; najsilniej rozwinięty u ptaków ziarnożernych.
+
+  - id: bio-odz-017
+    type: pairs
+    cke: XI.2.1.a
+    info: bio-odz-016
+    difficulty: 1
+    prompt: Dopasuj część przewodu pokarmowego ptaka do jej funkcji.
+    pairs:
+      - [wole, gromadzenie i zmiękczanie pokarmu]
+      - [żołądek gruczołowy, wydzielanie soków trawiennych]
+      - [żołądek mięśniowy, mechaniczne rozcieranie pokarmu]
+
+  - id: bio-odz-018
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-016
+    difficulty: 1
+    statement: U ptaków pokarm rozciera żołądek gruczołowy, w którym często znajdują się połknięte kamyki.
+    answer: false
+    explanation: 'Pokarm rozciera żołądek mięśniowy (z kamykami). Żołądek gruczołowy wydziela soki trawienne.'
+
+  - id: bio-odz-019
+    type: order
+    cke: XI.2.1.a
+    info: bio-odz-016
+    difficulty: 2
+    prompt: Ułóż odcinki przewodu pokarmowego kury w kolejności przechodzenia pokarmu.
+    items:
+      - wole
+      - żołądek gruczołowy
+      - żołądek mięśniowy
+      - jelito
+
+  - id: bio-odz-020
+    type: card
+    cke: XI.2.1.a
+    difficulty: 2
+    title: Filtratory i pasożyty wewnętrzne
+    body: |-
+      - **Filtratory** odcedzają z wody drobne cząstki pokarmu: gąbki, małże (przez skrzela), wieloryby fiszbinowe (fiszbiny zamiast zębów).
+      - Niektóre **pasożyty wewnętrzne** żyjące w jelicie żywiciela, np. tasiemce, nie mają przewodu pokarmowego: wchłaniają gotowe, strawione przez żywiciela substancje całą powierzchnią ciała.
+
+  - id: bio-odz-021
+    type: mcq
+    cke: XI.2.1.a
+    info: bio-odz-020
+    difficulty: 1
+    question: W jaki sposób tasiemiec pobiera pokarm?
+    options:
+      - wchłania strawione substancje całą powierzchnią ciała
+      - trawi pokarm w jamie chłonąco-trawiącej
+      - odcedza cząstki pokarmu przez skrzela
+      - wysysa krew żywiciela aparatem kłująco-ssącym
+    answer: 0
+    explanation: 'Tasiemiec żyje w jelicie żywiciela wśród strawionego już pokarmu i nie ma przewodu pokarmowego, więc wchłania substancje całą powierzchnią ciała.'
+
+  - id: bio-odz-022
+    type: tf
+    cke: XI.2.1.a
+    info: bio-odz-020
+    difficulty: 1
+    statement: Małże są filtratorami, które odcedzają cząstki pokarmu z wody przepływającej przez skrzela.
+    answer: true
+    explanation: 'Skrzela małży służą nie tylko do wymiany gazowej, ale też do odfiltrowywania pokarmu z wody.'
+
+  - id: bio-odz-023
+    type: card
+    cke: XI.2.1.a
+    difficulty: 2
+    title: Aparaty gębowe owadów
+    body: |-
+      Budowa aparatu gębowego owada zależy od rodzaju pokarmu i sposobu jego pobierania:
+      - **gryzący** (szarańcza, chrząszcze): silne żuwaczki odgryzają i rozdrabniają stały pokarm,
+      - **kłująco-ssący** (komar, mszyca): przebija tkanki i wysysa płyny (krew, sok roślin),
+      - **ssący** (motyl): długa, zwinięta trąbka do pobierania nektaru,
+      - **liżący** (mucha domowa): zlizuje płynny pokarm,
+      - **gryząco-liżący** (pszczoła): żuwaczki i długi języczek do nektaru.
+
+  - id: bio-odz-024
+    type: pairs
+    cke: XI.2.1.a
+    info: bio-odz-023
+    difficulty: 1
+    prompt: Dopasuj owada do typu aparatu gębowego.
+    pairs:
+      - [szarańcza, gryzący]
+      - [komar, kłująco-ssący]
+      - [motyl, ssący]
+      - [pszczoła, gryząco-liżący]
+
+  - id: bio-odz-025
+    type: mcq
+    cke: XI.2.1.a
+    info: bio-odz-023
+    difficulty: 1
+    question: Który typ aparatu gębowego pozwala mszycy żywić się sokiem z wnętrza roślin?
+    options:
+      - kłująco-ssący
+      - gryzący
+      - liżący
+      - gryząco-liżący
+    answer: 0
+    explanation: 'Sok płynie wewnątrz tkanek rośliny, więc trzeba je przebić i wyssać płyn. Gryzący służy do pokarmu stałego, a liżący do płynu dostępnego na powierzchni.'
+
+  - id: bio-odz-026
+    type: card
+    cke: XI.2.1.c
+    difficulty: 1
+    title: Rola głównych składników pokarmowych
+    body: |-
+      - **Węglowodany**: główne i najszybciej dostępne źródło energii (ok. 17 kJ, czyli ok. 4 kcal z 1 g).
+      - **Tłuszcze**: najbardziej skoncentrowane źródło energii (ok. 38 kJ, czyli ok. 9 kcal z 1 g), materiał zapasowy, izolacja cieplna, rozpuszczalnik witamin A, D, E, K.
+      - **Białka**: przede wszystkim materiał budulcowy, a także enzymy, hormony, przeciwciała; w mniejszym stopniu źródło energii (ok. 17 kJ z 1 g).
+      - **Woda i sole mineralne** nie dostarczają energii, ale są niezbędne: woda to środowisko reakcji i transportu, sole budują np. kości i regulują procesy życiowe.
+
+  - id: bio-odz-027
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-026
+    difficulty: 1
+    question: Który składnik pokarmowy dostarcza najwięcej energii w przeliczeniu na 1 g?
+    options:
+      - tłuszcze
+      - węglowodany
+      - białka
+      - woda
+    answer: 0
+    explanation: 'Z 1 g tłuszczu organizm uzyskuje ok. 38 kJ, ponad dwa razy więcej niż z 1 g węglowodanów lub białek (ok. 17 kJ). Woda nie dostarcza energii.'
+
+  - id: bio-odz-028
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-026
+    difficulty: 1
+    statement: Podstawową funkcją białek w pożywieniu jest dostarczanie materiału budulcowego, a nie energii.
+    answer: true
+    explanation: 'Białka służą głównie do budowy i odnowy tkanek oraz wytwarzania enzymów, hormonów i przeciwciał; źródłem energii są w mniejszym stopniu.'
+
+  - id: bio-odz-029
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-026
+    difficulty: 1
+    statement: Sole mineralne są źródłem energii dla organizmu, choć mniej wydajnym niż węglowodany.
+    answer: false
+    explanation: 'Woda i sole mineralne nie dostarczają energii. Są niezbędne jako składniki budulcowe i regulatory procesów życiowych.'
+
+  - id: bio-odz-030
+    type: card
+    cke: XI.2.1.c
+    difficulty: 2
+    title: Białka pełnowartościowe i niepełnowartościowe
+    body: |-
+      Część aminokwasów białkowych człowiek musi otrzymywać z pożywieniem, bo nie potrafi ich wytworzyć: to **aminokwasy egzogenne** (np. lizyna, tryptofan, metionina, leucyna).
+      - **Białka pełnowartościowe** zawierają wszystkie aminokwasy egzogenne w odpowiednich proporcjach; źródła: głównie produkty zwierzęce (jaja, mleko, mięso, ryby), z roślinnych soja.
+      - **Białka niepełnowartościowe** mają za mało co najmniej jednego aminokwasu egzogennego; to większość białek roślinnych (np. białka zbóż są ubogie w lizynę).
+
+      Łączenie różnych produktów roślinnych (np. zbóż z roślinami strączkowymi) uzupełnia te braki.
+
+  - id: bio-odz-031
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-030
+    difficulty: 1
+    question: Białko pełnowartościowe to białko, które
+    options:
+      - zawiera wszystkie aminokwasy egzogenne w odpowiednich proporcjach
+      - pochodzi wyłącznie z produktów zwierzęcych
+      - zawiera wszystkie aminokwasy białkowe w równych ilościach
+      - nie wymaga trawienia przed wchłonięciem
+    answer: 0
+    explanation: 'Kryterium jest zawartość aminokwasów egzogennych, których organizm nie wytwarza. Pełnowartościowe jest też np. białko soi, więc nie tylko białka zwierzęce.'
+
+  - id: bio-odz-032
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-030
+    difficulty: 2
+    statement: Wszystkie białka roślinne są niepełnowartościowe.
+    answer: false
+    explanation: 'Większość białek roślinnych jest niepełnowartościowa, ale białko soi zalicza się do pełnowartościowych.'
+
+  - id: bio-odz-033
+    type: flashcard
+    cke: XI.2.1.c
+    info: bio-odz-030
+    difficulty: 1
+    front: Aminokwasy egzogenne
+    back: Aminokwasy, których organizm człowieka nie potrafi wytworzyć, więc musi je otrzymywać z pożywieniem (np. lizyna, tryptofan, metionina).
+
+  - id: bio-odz-034
+    type: cloze
+    cke: XI.2.1.c
+    info: bio-odz-030
+    difficulty: 2
+    text: 'Białka zbóż są ubogie w [[lizynę|lizyne|lizyna]], dlatego warto łączyć je w diecie z roślinami [[strączkowymi|straczkowymi]].'
+
+  - id: bio-odz-035
+    type: card
+    cke: XI.2.1.c
+    difficulty: 2
+    title: NNKT
+    body: |-
+      **NNKT** (niezbędne nienasycone kwasy tłuszczowe) to wielonienasycone kwasy tłuszczowe, których organizm człowieka nie potrafi wytworzyć, więc muszą pochodzić z pożywienia: **kwas linolowy** (rodzina omega-6) i **kwas alfa-linolenowy** (omega-3).
+
+      Źródła: oleje roślinne (np. rzepakowy, lniany, słonecznikowy), orzechy, nasiona, tłuste ryby morskie (kwasy omega-3).
+
+      Znaczenie: są składnikami fosfolipidów błon komórkowych (ważne m.in. dla mózgu i siatkówki) i substratami do wytwarzania **eikozanoidów** (np. prostaglandyn), cząsteczek sygnałowych regulujących m.in. stan zapalny.
+
+  - id: bio-odz-036
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-035
+    difficulty: 2
+    question: Która para kwasów tłuszczowych należy do NNKT?
+    options:
+      - kwas linolowy i kwas alfa-linolenowy
+      - kwas palmitynowy i kwas stearynowy
+      - kwas oleinowy i kwas palmitynowy
+      - kwas masłowy i kwas stearynowy
+    answer: 0
+    explanation: 'NNKT to wielonienasycone kwasy linolowy (omega-6) i alfa-linolenowy (omega-3). Kwasy palmitynowy, stearynowy i masłowy są nasycone, a oleinowy jednonienasycony; organizm potrafi je wytworzyć.'
+
+  - id: bio-odz-037
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-035
+    difficulty: 1
+    statement: Organizm człowieka wytwarza NNKT z glukozy, więc ich brak w diecie nie jest groźny.
+    answer: false
+    explanation: 'NNKT są niezbędne właśnie dlatego, że organizm nie potrafi ich wytworzyć; muszą pochodzić z pożywienia.'
+
+  - id: bio-odz-038
+    type: cloze
+    cke: XI.2.1.c
+    info: bio-odz-035
+    difficulty: 2
+    text: 'NNKT są składnikami fosfolipidów błon komórkowych oraz substratami do wytwarzania [[eikozanoidów|eikozanoidow|eikozanoidy]], np. prostaglandyn.'
+
+  - id: bio-odz-039
+    type: card
+    cke: XI.2.1.c
+    difficulty: 1
+    title: Błonnik pokarmowy
+    body: |-
+      **Błonnik pokarmowy** to składniki ścian komórkowych roślin (m.in. celuloza, hemicelulozy, pektyny, lignina), których nie rozkładają enzymy trawienne człowieka. Znaczenie:
+      - zwiększa objętość treści jelitowej i pobudza **perystaltykę**, zapobiega zaparciom,
+      - daje uczucie sytości i spowalnia wchłanianie glukozy (mniejsze wahania jej stężenia we krwi),
+      - wiąże część cholesterolu i kwasów żółciowych, obniżając stężenie cholesterolu we krwi,
+      - jest pożywką dla korzystnych bakterii jelita grubego.
+
+      Dieta uboga w błonnik sprzyja zaparciom i zwiększa ryzyko raka jelita grubego.
+
+  - id: bio-odz-040
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-039
+    difficulty: 1
+    statement: Celuloza zawarta w błonniku jest rozkładana przez amylazę trzustkową do glukozy.
+    answer: false
+    explanation: 'Enzymy trawienne człowieka nie rozkładają celulozy ani innych składników błonnika. Amylaza trawi skrobię.'
+
+  - id: bio-odz-041
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-039
+    difficulty: 1
+    question: Które działanie ma błonnik pokarmowy?
+    options:
+      - pobudza perystaltykę jelit
+      - jest głównym źródłem energii dla mięśni
+      - dostarcza aminokwasów egzogennych
+      - przyspiesza wchłanianie glukozy
+    answer: 0
+    explanation: 'Błonnik zwiększa objętość treści jelitowej i pobudza perystaltykę. Nie jest trawiony, więc nie dostarcza ani energii, ani aminokwasów, a wchłanianie glukozy spowalnia.'
+
+  - id: bio-odz-042
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-039
+    difficulty: 2
+    statement: Dieta bogata w błonnik może obniżać stężenie cholesterolu we krwi.
+    answer: true
+    explanation: 'Błonnik wiąże w jelicie część cholesterolu i kwasów żółciowych, które są wydalane z kałem.'
+
+  - id: bio-odz-043
+    type: card
+    cke: XI.2.1.c
+    difficulty: 2
+    title: Witaminy rozpuszczalne w tłuszczach
+    body: |-
+      Witaminy **A, D, E, K** wchłaniają się razem z tłuszczami (potrzebna jest żółć) i są magazynowane w organizmie, dlatego ich nadmiar może prowadzić do **hiperwitaminozy**.
+      - **A**: składnik barwnika wzrokowego, potrzebna do utrzymania nabłonków; niedobór: **kurza ślepota** (słabe widzenie o zmierzchu).
+      - **D**: wchłanianie wapnia i fosforu, mineralizacja kości; niedobór: **krzywica** u dzieci, rozmiękanie kości u dorosłych. Powstaje też w skórze pod wpływem promieniowania UV.
+      - **E**: przeciwutleniacz chroniący lipidy błon.
+      - **K**: wytwarzanie czynników krzepnięcia krwi; niedobór: skłonność do krwawień.
+
+  - id: bio-odz-044
+    type: pairs
+    cke: XI.2.1.c
+    info: bio-odz-043
+    difficulty: 1
+    prompt: Dopasuj witaminę do skutku jej niedoboru lub do jej funkcji.
+    pairs:
+      - [witamina A, kurza ślepota]
+      - [witamina D, krzywica u dzieci]
+      - [witamina K, skłonność do krwawień]
+      - [witamina E, ochrona lipidów błon przed utlenianiem]
+
+  - id: bio-odz-045
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-043
+    difficulty: 2
+    statement: Witamin rozpuszczalnych w tłuszczach nie da się przedawkować, bo ich nadmiar jest szybko wydalany z moczem.
+    answer: false
+    explanation: 'Witaminy A, D, E, K są magazynowane w organizmie, więc ich nadmiar może się kumulować i prowadzić do hiperwitaminozy.'
+
+  - id: bio-odz-046
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-043
+    difficulty: 3
+    question: U osoby z zaburzonym wydzielaniem żółci najbardziej prawdopodobny jest niedobór witaminy
+    options:
+      - K
+      - C
+      - B1
+      - B12
+    answer: 0
+    explanation: 'Żółć jest potrzebna do wchłaniania tłuszczów, a razem z nimi witamin A, D, E, K. Witaminy C i B1 są rozpuszczalne w wodzie, a do wchłaniania B12 potrzebny jest czynnik wewnętrzny z żołądka.'
+
+  - id: bio-odz-047
+    type: card
+    cke: XI.2.1.c
+    difficulty: 2
+    title: Witaminy rozpuszczalne w wodzie
+    body: |-
+      Witaminy **C** i **z grupy B** rozpuszczają się w wodzie; ich nadmiar jest zwykle wydalany z moczem, więc trzeba je regularnie dostarczać.
+      - **C**: potrzebna do syntezy kolagenu, przeciwutleniacz, ułatwia wchłanianie żelaza; niedobór: **szkorbut** (krwawienie dziąseł, osłabienie naczyń).
+      - **B1**: przemiany węglowodanów; niedobór: choroba **beri-beri** (zaburzenia nerwowe i krążenia).
+      - **B12** i **kwas foliowy**: podziały komórek, wytwarzanie erytrocytów; niedobór: **niedokrwistość**. Brak kwasu foliowego w ciąży zwiększa ryzyko wad cewy nerwowej płodu. B12 występuje naturalnie praktycznie tylko w produktach zwierzęcych.
+
+  - id: bio-odz-048
+    type: pairs
+    cke: XI.2.1.c
+    info: bio-odz-047
+    difficulty: 1
+    prompt: Dopasuj witaminę do choroby wywołanej jej niedoborem.
+    pairs:
+      - [witamina C, szkorbut]
+      - [witamina B1, beri-beri]
+      - [witamina B12, niedokrwistość]
+
+  - id: bio-odz-049
+    type: mcq
+    cke: XI.2.1.c
+    info: bio-odz-047
+    difficulty: 2
+    question: Na niedobór której witaminy jest szczególnie narażony weganin, który nie przyjmuje suplementów?
+    options:
+      - B12
+      - C
+      - kwasu foliowego
+      - B1
+    answer: 0
+    explanation: 'Witamina B12 występuje naturalnie praktycznie tylko w produktach zwierzęcych. Witaminę C, kwas foliowy i B1 dostarczają też produkty roślinne.'
+
+  - id: bio-odz-050
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-047
+    difficulty: 1
+    statement: Kobietom w ciąży zaleca się odpowiednią podaż kwasu foliowego, bo jego niedobór zwiększa ryzyko wad cewy nerwowej płodu.
+    answer: true
+    explanation: 'Kwas foliowy jest potrzebny do podziałów komórek, intensywnych w rozwijającym się zarodku.'
+
+  - id: bio-odz-051
+    type: card
+    cke: XI.2.1.c
+    difficulty: 1
+    title: Wybrane składniki mineralne w diecie
+    body: |-
+      - **Wapń**: budowa kości i zębów, krzepnięcie krwi, skurcz mięśni; źródło: mleko i jego przetwory; długotrwały niedobór sprzyja **osteoporozie**.
+      - **Żelazo**: składnik hemoglobiny i mioglobiny; niedobór: **niedokrwistość**.
+      - **Jod**: składnik hormonów tarczycy; niedobór: **wole** (powiększenie tarczycy), u dzieci zaburzenia rozwoju. W Polsce sól kuchenna jest jodowana.
+      - **Fluor**: wzmacnia szkliwo, chroni przed próchnicą.
+      - **Sód i potas**: przewodzenie impulsów nerwowych, gospodarka wodna; nadmiar sodu (soli) sprzyja nadciśnieniu.
+
+  - id: bio-odz-052
+    type: pairs
+    cke: XI.2.1.c
+    info: bio-odz-051
+    difficulty: 1
+    prompt: Dopasuj pierwiastek do skutku jego niedoboru.
+    pairs:
+      - [wapń, osteoporoza]
+      - [żelazo, niedokrwistość]
+      - [jod, wole]
+      - [fluor, próchnica zębów]
+
+  - id: bio-odz-053
+    type: tf
+    cke: XI.2.1.c
+    info: bio-odz-051
+    difficulty: 1
+    statement: Nadmierne spożycie soli kuchennej sprzyja nadciśnieniu tętniczemu.
+    answer: true
+    explanation: 'Nadmiar sodu z soli kuchennej sprzyja podwyższeniu ciśnienia krwi.'
+
+  - id: bio-odz-054
+    type: card
+    cke: XI.2.1.d
+    difficulty: 2
+    title: Budowa ściany przewodu pokarmowego
+    body: |-
+      Od przełyku do jelita grubego ściana ma podobne warstwy (od światła):
+      - **błona śluzowa**: nabłonek (wydzielanie, wchłanianie, ochrona) z gruczołami,
+      - **błona podśluzowa**: tkanka łączna z naczyniami krwionośnymi i chłonnymi oraz splotami nerwowymi,
+      - **błona mięśniowa**: mięśnie gładkie (warstwa okrężna i podłużna); ich skurcze to **perystaltyka**, która miesza treść i przesuwa ją dalej; w górnej części przełyku są mięśnie poprzecznie prążkowane,
+      - **błona surowicza** (otrzewna), a w przełyku łącznotkankowa przydanka.
+
+  - id: bio-odz-055
+    type: order
+    cke: XI.2.1.d
+    info: bio-odz-054
+    difficulty: 2
+    prompt: Ułóż warstwy ściany jelita od strony światła na zewnątrz.
+    items:
+      - błona śluzowa
+      - błona podśluzowa
+      - błona mięśniowa
+      - błona surowicza
+
+  - id: bio-odz-056
+    type: mcq
+    cke: XI.2.1.d
+    info: bio-odz-054
+    difficulty: 1
+    question: Ruchy perystaltyczne jelita wywołują skurcze
+    options:
+      - mięśni gładkich błony mięśniowej
+      - mięśni poprzecznie prążkowanych błony podśluzowej
+      - komórek nabłonka błony śluzowej
+      - błony surowiczej
+    answer: 0
+    explanation: 'Perystaltykę wywołują skurcze warstw okrężnej i podłużnej mięśni gładkich w błonie mięśniowej. W ścianie jelita nie ma mięśni poprzecznie prążkowanych, a błona podśluzowa to tkanka łączna.'
+
+  - id: bio-odz-057
+    type: card
+    cke: XI.2.1.d
+    difficulty: 1
+    title: Jama ustna, gardło, przełyk
+    body: |-
+      - **Jama ustna**: zęby rozdrabniają pokarm (dorosły ma 32 zęby stałe), język miesza go ze śliną i formuje kęs. Ślinę wydzielają m.in. trzy pary dużych **ślinianek**: przyuszne, podżuchwowe i podjęzykowe.
+      - **Gardło**: krzyżują się w nim drogi pokarmowa i oddechowa; podczas połykania **nagłośnia** zamyka wejście do krtani.
+      - **Przełyk**: przesuwa kęs do żołądka ruchami perystaltycznymi (także w pozycji leżącej); jego ściana nie wydziela enzymów i nie wchłania. Zwieracz na końcu przełyku utrudnia cofanie się treści żołądka.
+
+  - id: bio-odz-058
+    type: mcq
+    cke: XI.2.1.d
+    info: bio-odz-057
+    difficulty: 1
+    question: Co zapobiega dostaniu się kęsa pokarmu do krtani podczas połykania?
+    options:
+      - nagłośnia
+      - zwieracz przełyku
+      - ślinianki podjęzykowe
+      - perystaltyka przełyku
+    answer: 0
+    explanation: 'W czasie połykania nagłośnia zamyka wejście do krtani, więc kęs trafia z gardła do przełyku.'
+
+  - id: bio-odz-059
+    type: tf
+    cke: XI.2.1.d
+    info: bio-odz-057
+    difficulty: 1
+    statement: Ściana przełyku wydziela enzymy, które trawią białka kęsa.
+    answer: false
+    explanation: 'Przełyk tylko przesuwa kęs do żołądka ruchami perystaltycznymi; nie wydziela enzymów i nie wchłania.'
+
+  - id: bio-odz-060
+    type: flashcard
+    cke: XI.2.1.d
+    info: bio-odz-057
+    difficulty: 1
+    front: Trzy pary dużych ślinianek człowieka
+    back: Przyuszne, podżuchwowe i podjęzykowe.
+
+  - id: bio-odz-061
+    type: card
+    cke: XI.2.1.d
+    difficulty: 1
+    title: Budowa żołądka
+    body: |-
+      Żołądek gromadzi pokarm, miesza go z sokiem żołądkowym w półpłynną **miazgę pokarmową** i porcjami przekazuje ją do dwunastnicy przez **odźwiernik** (wejście z przełyku to wpust). Przystosowania:
+      - fałdy błony śluzowej pozwalają mu się rozciągać,
+      - gruba błona mięśniowa (trzy warstwy mięśni gładkich) silnie miesza treść,
+      - błona śluzowa zawiera liczne gruczoły żołądkowe wytwarzające sok żołądkowy.
+
+  - id: bio-odz-062
+    type: tf
+    cke: XI.2.1.d
+    info: bio-odz-061
+    difficulty: 1
+    statement: Treść żołądka przechodzi do dwunastnicy przez wpust.
+    answer: false
+    explanation: 'Do dwunastnicy prowadzi odźwiernik. Wpustem pokarm wchodzi do żołądka z przełyku.'
+
+  - id: bio-odz-063
+    type: mcq
+    cke: XI.2.1.d
+    info: bio-odz-061
+    difficulty: 2
+    question: Która cecha budowy żołądka umożliwia silne mieszanie treści z sokiem żołądkowym?
+    options:
+      - gruba błona mięśniowa z trzema warstwami mięśni gładkich
+      - fałdy błony śluzowej
+      - obecność odźwiernika
+      - kosmki zwiększające powierzchnię
+    answer: 0
+    explanation: 'Mieszanie zapewniają skurcze grubej, trójwarstwowej błony mięśniowej. Fałdy umożliwiają rozciąganie, odźwiernik reguluje przechodzenie treści, a kosmków żołądek nie ma.'
+
+  - id: bio-odz-064
+    type: card
+    cke: XI.2.1.d
+    difficulty: 2
+    title: Budowa jelita cienkiego
+    body: |-
+      Jelito cienkie tworzą **dwunastnica** (uchodzą do niej przewody trzustki i wątroby), **jelito czcze** i **jelito kręte**. To główne miejsce trawienia i wchłaniania dzięki ogromnej powierzchni wewnętrznej, którą zwiększają:
+      - **fałdy okrężne** ściany,
+      - **kosmki jelitowe**: palczaste wypustki błony śluzowej,
+      - **mikrokosmki** komórek nabłonka, tworzące rąbek szczoteczkowy.
+
+      Nabłonek jest jednowarstwowy, zawiera komórki kubkowe wydzielające śluz. W każdym kosmku są naczynia włosowate krwionośne i **naczynie chłonne**.
+
+  - id: bio-odz-065
+    type: mcq
+    cke: XI.2.1.d
+    info: bio-odz-064
+    difficulty: 1
+    question: Która struktura NIE zwiększa powierzchni wchłaniania w jelicie cienkim?
+    options:
+      - komórki kubkowe
+      - fałdy okrężne
+      - kosmki jelitowe
+      - mikrokosmki
+    answer: 0
+    explanation: 'Komórki kubkowe wydzielają śluz. Powierzchnię zwiększają fałdy okrężne, kosmki i mikrokosmki.'
+
+  - id: bio-odz-066
+    type: tf
+    cke: XI.2.1.d
+    info: bio-odz-064
+    difficulty: 1
+    statement: Wewnątrz kosmka jelitowego znajdują się zarówno naczynia włosowate krwionośne, jak i naczynie chłonne.
+    answer: true
+    explanation: 'Do naczyń krwionośnych trafiają m.in. monosacharydy i aminokwasy, a do naczynia chłonnego produkty trawienia tłuszczów.'
+
+  - id: bio-odz-067
+    type: order
+    cke: XI.2.1.d
+    info: bio-odz-064
+    difficulty: 1
+    prompt: Ułóż odcinki jelita cienkiego w kolejności przechodzenia treści.
+    items:
+      - dwunastnica
+      - jelito czcze
+      - jelito kręte
+
+  - id: bio-odz-068
+    type: card
+    cke: XI.2.1.d
+    difficulty: 1
+    title: Jelito grube
+    body: |-
+      Jelito grube to **jelito ślepe** (kątnica) z wyrostkiem robaczkowym, **okrężnica** i **odbytnica**. Nie ma kosmków i nie wydziela enzymów trawiennych. Większość wody wchłania się już w jelicie cienkim; jelito grube odzyskuje resztę wody i elektrolity, zagęszczając treść w kał. Jego komórki kubkowe wydzielają śluz ułatwiający przesuwanie kału. Żyją w nim liczne bakterie.
+
+      Kał to głównie niestrawione resztki (m.in. błonnik), bakterie, złuszczone komórki nabłonka i barwniki żółciowe.
+
+  - id: bio-odz-069
+    type: tf
+    cke: XI.2.1.d
+    info: bio-odz-068
+    difficulty: 2
+    statement: Najwięcej wody z treści pokarmowej wchłania się w jelicie grubym.
+    answer: false
+    explanation: 'Większość wody wchłania się już w jelicie cienkim; jelito grube odzyskuje jej pozostałą część i zagęszcza treść w kał.'
+
+  - id: bio-odz-070
+    type: order
+    cke: XI.2.1.d
+    info: bio-odz-068
+    difficulty: 1
+    prompt: Ułóż odcinki jelita grubego w kolejności przechodzenia treści.
+    items:
+      - jelito ślepe
+      - okrężnica
+      - odbytnica
+
+  - id: bio-odz-071
+    type: tf
+    cke: XI.2.1.d
+    info: bio-odz-068
+    difficulty: 1
+    statement: Jelito grube nie ma kosmków i nie wydziela enzymów trawiennych.
+    answer: true
+    explanation: 'Trawienie i wchłanianie produktów trawienia kończą się w jelicie cienkim; jelito grube wchłania głównie wodę i elektrolity.'
+
+  - id: bio-odz-072
+    type: card
+    cke: XI.2.1.e
+    difficulty: 1
+    title: Ślina
+    body: |-
+      Ślina ma odczyn zbliżony do obojętnego i zawiera:
+      - **amylazę ślinową**: rozpoczyna trawienie skrobi do dekstryn i maltozy,
+      - **śluz**: zlepia i nawilża kęs, ułatwia połykanie,
+      - **lizozym**: enzym niszczący ściany komórkowe bakterii.
+
+      Ślina rozpuszcza też substancje smakowe i oczyszcza zęby. Amylaza ślinowa działa w jamie ustnej i jeszcze przez pewien czas wewnątrz kęsa w żołądku, dopóki nie przeniknie go kwaśny sok żołądkowy, który ją unieczynnia.
+
+  - id: bio-odz-073
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-072
+    difficulty: 1
+    question: Który składnik śliny niszczy bakterie?
+    options:
+      - lizozym
+      - amylaza ślinowa
+      - śluz
+      - woda
+    answer: 0
+    explanation: 'Lizozym rozkłada ściany komórkowe bakterii. Amylaza trawi skrobię, a śluz zlepia i nawilża kęs.'
+
+  - id: bio-odz-074
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-072
+    difficulty: 2
+    statement: Kwaśne środowisko w żołądku unieczynnia amylazę ślinową.
+    answer: true
+    explanation: 'Amylaza ślinowa działa w środowisku zbliżonym do obojętnego; gdy kwaśny sok żołądkowy przeniknie kęs, enzym przestaje działać.'
+
+  - id: bio-odz-075
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-072
+    difficulty: 1
+    statement: Amylaza ślinowa rozpoczyna trawienie białek w jamie ustnej.
+    answer: false
+    explanation: 'Amylaza ślinowa trawi skrobię. Trawienie białek zaczyna się dopiero w żołądku.'
+
+  - id: bio-odz-076
+    type: card
+    cke: XI.2.1.e
+    difficulty: 2
+    title: Sok żołądkowy
+    body: |-
+      Gruczoły żołądka zawierają komórki:
+      - **główne**: wydzielają **pepsynogen**, nieaktywną postać enzymu,
+      - **okładzinowe**: wydzielają **kwas solny** i **czynnik wewnętrzny** (Castle'a), niezbędny do wchłaniania witaminy B12 (jej niedobór powoduje niedokrwistość),
+      - **śluzowe**: wydzielają śluz chroniący ścianę żołądka przed kwasem i pepsyną.
+
+      Kwas solny tworzy silnie kwaśne środowisko (pH ok. 2), denaturuje białka, zabija większość bakterii i przekształca pepsynogen w aktywną **pepsynę**, która rozkłada białka na polipeptydy. Wydzielanie nieaktywnej postaci chroni komórki przed strawieniem.
+
+  - id: bio-odz-077
+    type: pairs
+    cke: XI.2.1.e
+    info: bio-odz-076
+    difficulty: 2
+    prompt: Dopasuj komórki gruczołów żołądka do ich wydzieliny.
+    pairs:
+      - [komórki główne, pepsynogen]
+      - [komórki okładzinowe, kwas solny i czynnik wewnętrzny]
+      - [komórki śluzowe, śluz ochronny]
+
+  - id: bio-odz-078
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-076
+    difficulty: 2
+    question: Dlaczego komórki żołądka wydzielają pepsynogen, a nie od razu pepsynę?
+    options:
+      - aby enzym nie strawił komórek, które go wytwarzają
+      - bo pepsyna nie rozpuszcza się w wodzie
+      - aby enzym mógł działać już w jamie ustnej
+      - bo pepsynogen trawi tłuszcze, a pepsyna białka
+    answer: 0
+    explanation: 'Nieaktywny pepsynogen nie rozkłada białek komórek wydzielających. Aktywuje go dopiero kwas solny w świetle żołądka.'
+
+  - id: bio-odz-079
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-076
+    difficulty: 3
+    question: Dlaczego po usunięciu całego żołądka może rozwinąć się niedokrwistość?
+    options:
+      - brakuje czynnika wewnętrznego, bez którego nie wchłania się witamina B12
+      - brakuje pepsyny, bez której nie wchłania się żelazo
+      - brakuje kwasu solnego, który jest składnikiem hemoglobiny
+      - brakuje śluzu, który chroni erytrocyty
+    answer: 0
+    explanation: 'Czynnik wewnętrzny wydzielają komórki okładzinowe żołądka. Bez niego witamina B12 nie jest wchłaniana, a jej niedobór powoduje niedokrwistość.'
+
+  - id: bio-odz-080
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-076
+    difficulty: 1
+    statement: Kwas solny w żołądku przekształca pepsynogen w pepsynę i zabija większość bakterii z pokarmem.
+    answer: true
+    explanation: 'Kwas solny aktywuje pepsynogen, denaturuje białka pokarmu i działa bakteriobójczo.'
+
+  - id: bio-odz-081
+    type: card
+    cke: XI.2.1.e
+    difficulty: 2
+    title: Sok trzustkowy
+    body: |-
+      Trzustka wydziela do **dwunastnicy** sok zawierający:
+      - **wodorowęglany**: zobojętniają kwaśną treść z żołądka, tworząc odczyn korzystny dla enzymów jelitowych,
+      - **amylazę trzustkową** (skrobia), **lipazę trzustkową** (tłuszcze), **nukleazy** (kwasy nukleinowe),
+      - enzymy trawiące białka w nieaktywnych postaciach, m.in. **trypsynogen** i **chymotrypsynogen**.
+
+      Trypsynogen aktywuje w dwunastnicy **enteropeptydaza** (enterokinaza) wytwarzana przez komórki jelita; powstała **trypsyna** aktywuje chymotrypsynogen i kolejne cząsteczki trypsynogenu.
+
+  - id: bio-odz-082
+    type: order
+    cke: XI.2.1.e
+    info: bio-odz-081
+    difficulty: 3
+    prompt: Ułóż etapy aktywacji enzymów trzustkowych trawiących białka.
+    items:
+      - trzustka wydziela trypsynogen i chymotrypsynogen
+      - enteropeptydaza jelita przekształca trypsynogen w trypsynę
+      - trypsyna przekształca chymotrypsynogen w chymotrypsynę
+
+  - id: bio-odz-083
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-081
+    difficulty: 1
+    question: Jaka jest rola wodorowęglanów w soku trzustkowym?
+    options:
+      - zobojętniają kwaśną treść napływającą z żołądka
+      - emulgują tłuszcze
+      - aktywują pepsynogen
+      - rozkładają skrobię do maltozy
+    answer: 0
+    explanation: 'Wodorowęglany zobojętniają kwas solny z żołądka. Tłuszcze emulguje żółć, pepsynogen aktywuje kwas solny, a skrobię rozkłada amylaza.'
+
+  - id: bio-odz-084
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-081
+    difficulty: 2
+    statement: Sok trzustkowy zawiera enzymy trawiące węglowodany, tłuszcze, białka i kwasy nukleinowe.
+    answer: true
+    explanation: 'Zawiera amylazę, lipazę, enzymy trawiące białka (np. trypsynogen) oraz nukleazy.'
+
+  - id: bio-odz-085
+    type: card
+    cke: XI.2.1.e
+    difficulty: 1
+    title: Żółć
+    body: |-
+      **Żółć** wytwarzają komórki wątroby; między posiłkami gromadzi się i zagęszcza w **pęcherzyku żółciowym**, a po posiłku spływa do dwunastnicy. **Nie zawiera enzymów**. Jej **sole (kwasy) żółciowe** emulgują tłuszcze, czyli rozbijają je na drobne kropelki, co zwiększa powierzchnię działania lipazy. Żółć ułatwia też wchłanianie produktów trawienia tłuszczów i witamin A, D, E, K. Z żółcią wydalana jest **bilirubina**, barwnik powstający z rozkładu hemu.
+
+  - id: bio-odz-086
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-085
+    difficulty: 1
+    statement: Żółć zawiera lipazę, która rozkłada tłuszcze na kwasy tłuszczowe.
+    answer: false
+    explanation: 'Żółć nie zawiera enzymów. Emulguje tłuszcze, a rozkłada je lipaza z soku trzustkowego.'
+
+  - id: bio-odz-087
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-085
+    difficulty: 1
+    question: Gdzie powstaje żółć?
+    options:
+      - w wątrobie
+      - w pęcherzyku żółciowym
+      - w trzustce
+      - w dwunastnicy
+    answer: 0
+    explanation: 'Żółć wytwarzają komórki wątroby; pęcherzyk żółciowy tylko ją gromadzi i zagęszcza.'
+
+  - id: bio-odz-088
+    type: cloze
+    cke: XI.2.1.e
+    info: bio-odz-085
+    difficulty: 2
+    text: 'Sole żółciowe [[emulgują|emulguja]] tłuszcze, zwiększając powierzchnię działania [[lipazy]].'
+
+  - id: bio-odz-089
+    type: card
+    cke: XI.2.1.e
+    difficulty: 2
+    title: Enzymy jelita cienkiego
+    body: |-
+      Trawienie kończą enzymy wytwarzane przez komórki nabłonka jelita cienkiego (w soku jelitowym i na błonie mikrokosmków):
+      - **maltaza**: maltoza → 2 cząsteczki glukozy,
+      - **sacharaza**: sacharoza → glukoza + fruktoza,
+      - **laktaza**: laktoza → glukoza + galaktoza,
+      - **peptydazy** (aminopeptydazy, dipeptydazy): krótkie peptydy → aminokwasy,
+      - enzymy rozkładające nukleotydy do pentoz, zasad azotowych i reszt fosforanowych.
+
+      Niedobór laktazy powoduje **nietolerancję laktozy**: nierozłożoną laktozę fermentują bakterie jelita grubego (wzdęcia, biegunka).
+
+  - id: bio-odz-090
+    type: pairs
+    cke: XI.2.1.e
+    info: bio-odz-089
+    difficulty: 2
+    prompt: Dopasuj dwucukier do produktów jego trawienia.
+    pairs:
+      - [maltoza, dwie cząsteczki glukozy]
+      - [sacharoza, glukoza i fruktoza]
+      - [laktoza, glukoza i galaktoza]
+
+  - id: bio-odz-091
+    type: mcq
+    cke: XI.2.1.e
+    info: bio-odz-089
+    difficulty: 2
+    question: Skąd biorą się wzdęcia i biegunka po wypiciu mleka u osoby z nietolerancją laktozy?
+    options:
+      - nierozłożoną laktozę fermentują bakterie jelita grubego
+      - laktoza denaturuje enzymy trzustkowe
+      - nadmiar galaktozy uszkadza kosmki jelitowe
+      - laktoza hamuje wydzielanie żółci
+    answer: 0
+    explanation: 'Przy niedoborze laktazy laktoza nie jest rozkładana ani wchłaniana w jelicie cienkim i trafia do jelita grubego, gdzie fermentują ją bakterie.'
+
+  - id: bio-odz-092
+    type: tf
+    cke: XI.2.1.e
+    info: bio-odz-089
+    difficulty: 1
+    statement: Laktaza rozkłada laktozę na dwie cząsteczki glukozy.
+    answer: false
+    explanation: 'Produktami rozkładu laktozy są glukoza i galaktoza. Dwie cząsteczki glukozy powstają z maltozy.'
+
+  - id: bio-odz-093
+    type: card
+    cke: XI.2.1.f
+    difficulty: 1
+    title: Trawienie węglowodanów
+    body: |-
+      - **Jama ustna**: amylaza ślinowa rozkłada skrobię do dekstryn i maltozy.
+      - **Żołądek**: brak własnych enzymów trawiących węglowodany; amylaza ślinowa działa tylko wewnątrz kęsa, do jego zakwaszenia.
+      - **Dwunastnica**: amylaza trzustkowa rozkłada skrobię i dekstryny, głównie do maltozy.
+      - **Jelito cienkie**: maltaza, sacharaza i laktaza rozkładają dwucukry do cukrów prostych, które się wchłaniają.
+
+      **Celulozy** człowiek nie trawi, bo nie wytwarza enzymu, który by ją rozkładał.
+
+  - id: bio-odz-094
+    type: order
+    cke: XI.2.1.f
+    info: bio-odz-093
+    difficulty: 1
+    prompt: Ułóż enzymy w kolejności, w jakiej działają podczas trawienia skrobi do glukozy.
+    items:
+      - amylaza ślinowa
+      - amylaza trzustkowa
+      - maltaza
+
+  - id: bio-odz-095
+    type: tf
+    cke: XI.2.1.f
+    info: bio-odz-093
+    difficulty: 2
+    statement: Końcowym produktem trawienia skrobi, który wchłania się do krwi, jest maltoza.
+    answer: false
+    explanation: 'Maltoza jest dwucukrem; rozkłada ją maltaza jelitowa do glukozy i dopiero glukoza się wchłania.'
+
+  - id: bio-odz-096
+    type: card
+    cke: XI.2.1.f
+    difficulty: 2
+    title: Trawienie białek
+    body: |-
+      - **Żołądek**: pepsyna rozkłada białka na polipeptydy.
+      - **Jelito cienkie**: enzymy z soku trzustkowego, **trypsyna** i **chymotrypsyna**, rozcinają wiązania peptydowe wewnątrz łańcuchów (to endopeptydazy), a **karboksypeptydaza** odcina aminokwasy od końca karboksylowego łańcucha.
+      - Trawienie kończą peptydazy jelitowe: **aminopeptydazy** (odcinają aminokwasy od końca aminowego) i **dipeptydazy** (rozkładają dipeptydy).
+
+      Produktem końcowym są **aminokwasy**.
+
+  - id: bio-odz-097
+    type: mcq
+    cke: XI.2.1.f
+    info: bio-odz-096
+    difficulty: 1
+    question: W którym odcinku przewodu pokarmowego człowieka rozpoczyna się trawienie białek?
+    options:
+      - w żołądku
+      - w jamie ustnej
+      - w dwunastnicy
+      - w jelicie grubym
+    answer: 0
+    explanation: 'Pierwszym enzymem trawiącym białka jest pepsyna w żołądku. Ślina nie zawiera enzymów trawiących białka.'
+
+  - id: bio-odz-098
+    type: tf
+    cke: XI.2.1.f
+    info: bio-odz-096
+    difficulty: 2
+    statement: Trypsyna jest wydzielana przez komórki główne żołądka.
+    answer: false
+    explanation: 'Komórki główne żołądka wydzielają pepsynogen. Trypsyna pochodzi z soku trzustkowego i działa w jelicie cienkim.'
+
+  - id: bio-odz-099
+    type: flashcard
+    cke: XI.2.1.f
+    info: bio-odz-096
+    difficulty: 2
+    front: Endopeptydazy (przykłady)
+    back: Enzymy rozcinające wiązania peptydowe wewnątrz łańcucha białka, np. pepsyna, trypsyna, chymotrypsyna.
+
+  - id: bio-odz-100
+    type: card
+    cke: XI.2.1.f
+    difficulty: 2
+    title: Trawienie tłuszczów i kwasów nukleinowych
+    body: |-
+      **Tłuszcze** są trawione głównie w jelicie cienkim. Najpierw **żółć** emulguje je na drobne kropelki (proces fizyczny, bez rozkładu cząsteczek), potem **lipaza trzustkowa** hydrolizuje triacyloglicerole do **kwasów tłuszczowych** i **monoacylogliceroli** (częściowo aż do glicerolu).
+
+      **Kwasy nukleinowe** rozkładają nukleazy z soku trzustkowego do nukleotydów, a enzymy jelita cienkiego dalej do pentoz, zasad azotowych i reszt fosforanowych.
+
+  - id: bio-odz-101
+    type: tf
+    cke: XI.2.1.f
+    info: bio-odz-100
+    difficulty: 2
+    statement: Emulgacja tłuszczów przez żółć polega na ich hydrolizie do kwasów tłuszczowych.
+    answer: false
+    explanation: 'Emulgacja to proces fizyczny: rozbicie tłuszczu na drobne kropelki. Hydrolizę przeprowadza lipaza trzustkowa.'
+
+  - id: bio-odz-102
+    type: mcq
+    cke: XI.2.1.f
+    info: bio-odz-100
+    difficulty: 2
+    question: Jakie są końcowe produkty trawienia kwasów nukleinowych w przewodzie pokarmowym?
+    options:
+      - pentozy, zasady azotowe i reszty fosforanowe
+      - aminokwasy
+      - glukoza i fruktoza
+      - kwasy tłuszczowe i glicerol
+    answer: 0
+    explanation: 'Nukleazy trzustkowe rozkładają kwasy nukleinowe do nukleotydów, a enzymy jelitowe nukleotydy do pentoz, zasad azotowych i reszt fosforanowych.'
+
+  - id: bio-odz-103
+    type: cloze
+    cke: XI.2.1.f
+    info: bio-odz-100
+    difficulty: 2
+    text: 'Lipaza trzustkowa hydrolizuje triacyloglicerole do kwasów tłuszczowych i [[monoacylogliceroli]].'
+
+  - id: bio-odz-104
+    type: card
+    cke: XI.2.1.f
+    difficulty: 2
+    title: 'Doświadczenie: trawienie skrobi przez ślinę'
+    body: |-
+      - **Próba badawcza**: kleik skrobiowy + ślina; **próba kontrolna**: kleik skrobiowy + taka sama objętość wody destylowanej zamiast śliny. Pozostałe warunki są jednakowe, np. łaźnia wodna ok. 37°C (temperatura ciała).
+      - Po pewnym czasie do prób dodaje się **płyn Lugola** (roztwór jodu w jodku potasu), który ze skrobią daje **granatowe** zabarwienie.
+      - Wynik: w próbie kontrolnej zabarwienie granatowe; w próbie ze śliną brak granatowego zabarwienia (płyn ma żółtobrązową barwę odczynnika), czyli skrobia została rozłożona przez amylazę ślinową.
+
+  - id: bio-odz-105
+    type: mcq
+    cke: XI.2.1.f
+    info: bio-odz-104
+    difficulty: 2
+    question: Badano, czy ślina rozkłada skrobię. Próba badawcza zawierała kleik skrobiowy i ślinę w 37°C. Która próba jest właściwą próbą kontrolną?
+    options:
+      - kleik skrobiowy i woda destylowana zamiast śliny, 37°C
+      - ślina i woda destylowana zamiast kleiku, 37°C
+      - kleik skrobiowy i ślina w 4°C
+      - kleik skrobiowy, ślina i płyn Lugola od początku, 37°C
+    answer: 0
+    explanation: 'Próba kontrolna różni się od badawczej tylko badanym czynnikiem (obecnością śliny). Zmiana temperatury to inny czynnik, a próba bez skrobi nie pokaże, czy skrobia znika.'
+
+  - id: bio-odz-106
+    type: tf
+    cke: XI.2.1.f
+    info: bio-odz-104
+    difficulty: 1
+    statement: Granatowe zabarwienie próby po dodaniu płynu Lugola świadczy o tym, że skrobia została strawiona.
+    answer: false
+    explanation: 'Płyn Lugola barwi na granatowo skrobię, więc granatowe zabarwienie oznacza, że skrobia nadal jest w próbie.'
+
+  - id: bio-odz-107
+    type: cloze
+    cke: XI.2.1.f
+    info: bio-odz-104
+    difficulty: 1
+    text: 'Obecność skrobi wykrywa się [[płynem Lugola|plynem Lugola|płyn Lugola|plyn Lugola]], który zabarwia ją na kolor [[granatowy|granatowo]].'
+
+  - id: bio-odz-108
+    type: card
+    cke: XI.2.1.f
+    difficulty: 2
+    title: Warunki trawienia skrobi
+    body: |-
+      W doświadczeniu badającym warunki trawienia skrobi zmienia się tylko jeden czynnik (**zmienna niezależna**), np. temperaturę albo pH. Po dodaniu płynu Lugola skrobia pozostaje (zabarwienie granatowe), gdy:
+      - próbę trzymano w niskiej temperaturze: enzym działa bardzo wolno,
+      - ślinę wcześniej zagotowano: wysoka temperatura **denaturuje** amylazę nieodwracalnie, więc po ostudzeniu nie odzyskuje ona aktywności,
+      - środowisko zakwaszono, jak w żołądku: amylaza ślinowa przestaje działać.
+
+      Najszybciej skrobia znika w ok. 37°C i odczynie zbliżonym do obojętnego.
+
+  - id: bio-odz-109
+    type: tf
+    cke: XI.2.1.f
+    info: bio-odz-108
+    difficulty: 2
+    statement: Ślina przegotowana, a następnie ostudzona do 37°C, rozkłada skrobię tak samo jak ślina nieprzegotowana.
+    answer: false
+    explanation: 'Gotowanie denaturuje amylazę nieodwracalnie, więc po ostudzeniu enzym nie odzyskuje aktywności i skrobia pozostaje w próbie.'
+
+  - id: bio-odz-110
+    type: mcq
+    cke: XI.2.1.f
+    info: bio-odz-108
+    difficulty: 2
+    question: 'Przygotowano trzy próby z kleikiem skrobiowym i śliną: w 4°C, w 37°C oraz w 37°C z dodatkiem kwasu solnego. W której skrobia zostanie rozłożona najszybciej?'
+    options:
+      - w 37°C bez kwasu
+      - w 4°C
+      - w 37°C z kwasem solnym
+      - we wszystkich jednakowo szybko
+    answer: 0
+    explanation: 'Amylaza ślinowa działa najszybciej w ok. 37°C i odczynie zbliżonym do obojętnego. W niskiej temperaturze działa bardzo wolno, a w środowisku kwaśnym przestaje działać.'
+
+  - id: bio-odz-111
+    type: flashcard
+    cke: XI.2.1.f
+    info: bio-odz-108
+    difficulty: 1
+    front: Zmienna niezależna w doświadczeniu badającym wpływ temperatury na trawienie skrobi przez ślinę
+    back: Temperatura (czynnik celowo zmieniany przez badacza); pozostałe warunki są jednakowe we wszystkich próbach.
+
+  - id: bio-odz-112
+    type: card
+    cke: XI.2.1.g
+    difficulty: 2
+    title: Mikrobiom jelitowy i jego znaczenie
+    body: |-
+      **Mikrobiota jelitowa** (mikrobiom) to ogół mikroorganizmów, głównie bakterii, żyjących w przewodzie pokarmowym, najliczniej w jelicie grubym. Korzyści dla człowieka:
+      - fermentują błonnik do krótkołańcuchowych kwasów tłuszczowych (np. masłowego), które odżywiają komórki nabłonka jelita grubego,
+      - wytwarzają niektóre witaminy (K, z grupy B),
+      - konkurują z drobnoustrojami chorobotwórczymi, utrudniając im zasiedlenie jelita,
+      - wpływają na rozwój i działanie układu odpornościowego.
+
+  - id: bio-odz-113
+    type: tf
+    cke: XI.2.1.g
+    info: bio-odz-112
+    difficulty: 1
+    statement: Bakterie jelitowe wytwarzają witaminę K.
+    answer: true
+    explanation: 'Mikrobiota jelitowa wytwarza m.in. witaminę K i niektóre witaminy z grupy B.'
+
+  - id: bio-odz-114
+    type: mcq
+    cke: XI.2.1.g
+    info: bio-odz-112
+    difficulty: 2
+    question: Co powstaje, gdy bakterie jelita grubego fermentują błonnik?
+    options:
+      - krótkołańcuchowe kwasy tłuszczowe odżywiające nabłonek jelita
+      - glukoza wchłaniana do żyły wrotnej
+      - aminokwasy egzogenne
+      - kwasy żółciowe
+    answer: 0
+    explanation: 'Fermentacja błonnika daje krótkołańcuchowe kwasy tłuszczowe, np. masłowy, które są źródłem energii dla komórek nabłonka jelita grubego.'
+
+  - id: bio-odz-115
+    type: tf
+    cke: XI.2.1.g
+    info: bio-odz-112
+    difficulty: 1
+    statement: Najwięcej mikroorganizmów w przewodzie pokarmowym człowieka żyje w żołądku.
+    answer: false
+    explanation: 'Mikrobiota jest najliczniejsza w jelicie grubym; kwaśny sok żołądkowy zabija większość bakterii.'
+
+  - id: bio-odz-116
+    type: card
+    cke: XI.2.1.g
+    difficulty: 2
+    title: Zaburzenia mikrobioty, probiotyki i prebiotyki
+    body: |-
+      **Dysbioza** to zaburzenie składu mikrobioty jelitowej, np. po kuracji antybiotykami albo przy diecie ubogiej w błonnik, a bogatej w cukry i żywność przetworzoną. Wiąże się m.in. z biegunkami, zakażeniami jelit (namnażają się drobnoustroje chorobotwórcze) i stanami zapalnymi.
+
+      Odbudowie korzystnej mikrobioty sprzyjają:
+      - **probiotyki**: żywe, korzystne mikroorganizmy (np. bakterie fermentacji mlekowej w jogurtach, kiszonkach),
+      - **prebiotyki**: nietrawione składniki pokarmu (np. inulina, inne rodzaje błonnika), które są pożywką dla korzystnych bakterii.
+
+  - id: bio-odz-117
+    type: mcq
+    cke: XI.2.1.g
+    info: bio-odz-116
+    difficulty: 1
+    question: Czym jest prebiotyk?
+    options:
+      - nietrawionym składnikiem pokarmu, który jest pożywką dla korzystnych bakterii jelitowych
+      - preparatem zawierającym żywe bakterie fermentacji mlekowej
+      - antybiotykiem działającym tylko w jelicie grubym
+      - enzymem trawiącym błonnik
+    answer: 0
+    explanation: 'Prebiotyki (np. inulina) to pożywka dla korzystnych bakterii. Żywe mikroorganizmy to probiotyki.'
+
+  - id: bio-odz-118
+    type: tf
+    cke: XI.2.1.g
+    info: bio-odz-116
+    difficulty: 1
+    statement: Kuracja antybiotykami może zaburzyć skład mikrobioty jelitowej.
+    answer: true
+    explanation: 'Antybiotyki zabijają także korzystne bakterie jelitowe, co może prowadzić do dysbiozy, np. biegunki.'
+
+  - id: bio-odz-119
+    type: flashcard
+    cke: XI.2.1.g
+    info: bio-odz-116
+    difficulty: 1
+    front: Probiotyk
+    back: Żywe, korzystne dla zdrowia mikroorganizmy, np. bakterie fermentacji mlekowej w jogurtach i kiszonkach.
+
+  - id: bio-odz-120
+    type: card
+    cke: XI.2.1.h
+    difficulty: 2
+    title: Wchłanianie cukrów prostych, aminokwasów i wody
+    body: |-
+      Produkty trawienia wchłaniają się głównie w jelicie cienkim, przez komórki nabłonka kosmków:
+      - **glukoza i galaktoza**: transport aktywny, razem z jonami sodu,
+      - **fruktoza**: dyfuzja ułatwiona (przez białko transportowe, bez nakładu energii),
+      - **aminokwasy**: głównie transport aktywny, razem z jonami sodu,
+      - **woda**: osmotycznie, za wchłanianymi substancjami.
+
+      Cukry proste i aminokwasy trafiają do naczyń włosowatych krwionośnych kosmka, a dalej **żyłą wrotną** do wątroby. Witamina B12 (związana z czynnikiem wewnętrznym) wchłania się w jelicie krętym.
+
+  - id: bio-odz-121
+    type: tf
+    cke: XI.2.1.h
+    info: bio-odz-120
+    difficulty: 2
+    statement: Glukoza jest wchłaniana z jelita wyłącznie na drodze dyfuzji prostej.
+    answer: false
+    explanation: 'Glukoza (i galaktoza) jest wchłaniana transportem aktywnym, razem z jonami sodu.'
+
+  - id: bio-odz-122
+    type: mcq
+    cke: XI.2.1.h
+    info: bio-odz-120
+    difficulty: 2
+    question: W jaki sposób fruktoza przechodzi ze światła jelita do komórek nabłonka?
+    options:
+      - przez dyfuzję ułatwioną
+      - przez transport aktywny razem z jonami sodu
+      - w micelach z solami żółciowymi
+      - przez fagocytozę
+    answer: 0
+    explanation: 'Fruktoza przechodzi przez białko transportowe zgodnie z gradientem stężeń, bez nakładu energii. Transport aktywny z jonami sodu dotyczy glukozy i galaktozy.'
+
+  - id: bio-odz-123
+    type: mcq
+    cke: XI.2.1.h
+    info: bio-odz-120
+    difficulty: 1
+    question: Którym naczyniem aminokwasy wchłonięte w jelicie płyną do wątroby?
+    options:
+      - żyłą wrotną
+      - naczyniem chłonnym
+      - tętnicą wątrobową
+      - żyłą główną dolną
+    answer: 0
+    explanation: 'Aminokwasy i cukry proste trafiają do naczyń włosowatych kosmka, a stamtąd żyłą wrotną do wątroby.'
+
+  - id: bio-odz-124
+    type: card
+    cke: XI.2.1.h
+    difficulty: 2
+    title: Wchłanianie produktów trawienia tłuszczów
+    body: |-
+      Kwasy tłuszczowe i monoacyloglicerole tworzą z solami żółciowymi drobne **micele**, z których przenikają (głównie dyfuzją) do komórek nabłonka jelita. W komórce odtwarzane są z nich triacyloglicerole, które łączą się z białkami i innymi lipidami w **chylomikrony**.
+
+      Chylomikrony są za duże, by przejść do naczyń włosowatych krwionośnych, dlatego trafiają do **naczynia chłonnego** kosmka i z chłonką, z pominięciem wątroby, do krwi żylnej. Razem z tłuszczami wchłaniają się witaminy A, D, E, K.
+
+  - id: bio-odz-125
+    type: mcq
+    cke: XI.2.1.h
+    info: bio-odz-124
+    difficulty: 2
+    question: Do jakiego naczynia trafiają chylomikrony z komórek nabłonka jelita?
+    options:
+      - do naczynia chłonnego kosmka
+      - do naczyń włosowatych krwionośnych kosmka
+      - bezpośrednio do żyły wrotnej
+      - do tętnicy krezkowej
+    answer: 0
+    explanation: 'Chylomikrony są zbyt duże, by przejść do naczyń włosowatych krwionośnych; wnikają do naczynia chłonnego i z chłonką trafiają do krwi.'
+
+  - id: bio-odz-126
+    type: tf
+    cke: XI.2.1.h
+    info: bio-odz-124
+    difficulty: 3
+    statement: W komórkach nabłonka jelita z wchłoniętych kwasów tłuszczowych i monoacylogliceroli ponownie powstają triacyloglicerole.
+    answer: true
+    explanation: 'Triacyloglicerole odtworzone w komórce łączą się z białkami i innymi lipidami w chylomikrony.'
+
+  - id: bio-odz-127
+    type: card
+    cke: XI.2.1.i
+    difficulty: 2
+    title: Rola wątroby w przemianach wchłoniętych substancji
+    body: |-
+      Krew z jelit płynie **żyłą wrotną** do wątroby, zanim trafi do krążenia ogólnego. Wątroba:
+      - przy nadmiarze glukozy magazynuje ją jako **glikogen**, a przy niedoborze uwalnia glukozę z glikogenu; wytwarza też glukozę z innych związków (glukoneogeneza),
+      - przekształca nadmiar glukozy w tłuszcze,
+      - odłącza od aminokwasów grupy aminowe (deaminacja), a powstały toksyczny amoniak przekształca w **mocznik**,
+      - wytwarza białka osocza (np. albuminy, fibrynogen) i cholesterol,
+      - magazynuje witaminy (A, D, B12) i żelazo,
+      - unieszkodliwia substancje toksyczne, np. alkohol, leki.
+
+  - id: bio-odz-128
+    type: tf
+    cke: XI.2.1.i
+    info: bio-odz-127
+    difficulty: 2
+    statement: Mocznik powstaje w nerkach z amoniaku dostarczanego z krwią.
+    answer: false
+    explanation: 'Mocznik powstaje w wątrobie z amoniaku uwalnianego podczas deaminacji aminokwasów; nerki go tylko wydalają.'
+
+  - id: bio-odz-129
+    type: mcq
+    cke: XI.2.1.i
+    info: bio-odz-127
+    difficulty: 1
+    question: Co dzieje się w wątrobie z nadmiarem glukozy wchłoniętej po posiłku?
+    options:
+      - jest magazynowany jako glikogen lub przekształcany w tłuszcze
+      - jest przekształcany w mocznik
+      - jest wydalany z żółcią
+      - jest przekształcany w aminokwasy egzogenne
+    answer: 0
+    explanation: 'Wątroba magazynuje nadmiar glukozy jako glikogen, a gdy go dużo, przekształca glukozę w tłuszcze. Mocznik powstaje z amoniaku z aminokwasów, a aminokwasów egzogennych organizm nie wytwarza.'
+
+  - id: bio-odz-130
+    type: cloze
+    cke: XI.2.1.i
+    info: bio-odz-127
+    difficulty: 2
+    text: 'Odłączanie grup aminowych od aminokwasów to [[deaminacja]]; powstały amoniak wątroba przekształca w [[mocznik]].'
+
+  - id: bio-odz-131
+    type: card
+    cke: XI.2.1.j
+    difficulty: 2
+    title: Ośrodek głodu i sytości
+    body: |-
+      Przyjmowanie pokarmu reguluje **podwzgórze**: ośrodek głodu pobudza do jedzenia, a ośrodek sytości hamuje łaknienie. Ośrodki odbierają sygnały:
+      - spadek stężenia glukozy we krwi pobudza ośrodek głodu,
+      - rozciągnięcie ścian żołądka po posiłku daje sygnał sytości,
+      - **grelina**, hormon wydzielany głównie przez pusty żołądek, pobudza łaknienie,
+      - **leptyna**, hormon tkanki tłuszczowej, hamuje łaknienie (informuje o zapasach tłuszczu).
+
+      Na apetyt wpływają też nawyki, emocje, stres oraz widok i zapach jedzenia.
+
+  - id: bio-odz-132
+    type: pairs
+    cke: XI.2.1.j
+    info: bio-odz-131
+    difficulty: 2
+    prompt: Dopasuj element regulacji przyjmowania pokarmu do jego opisu.
+    pairs:
+      - [grelina, hormon z żołądka pobudzający łaknienie]
+      - [leptyna, hormon tkanki tłuszczowej hamujący łaknienie]
+      - [podwzgórze, miejsce ośrodków głodu i sytości]
+
+  - id: bio-odz-133
+    type: tf
+    cke: XI.2.1.j
+    info: bio-odz-131
+    difficulty: 1
+    statement: Spadek stężenia glukozy we krwi pobudza ośrodek sytości.
+    answer: false
+    explanation: 'Niskie stężenie glukozy pobudza ośrodek głodu, co skłania do jedzenia.'
+
+  - id: bio-odz-134
+    type: tf
+    cke: XI.2.1.j
+    info: bio-odz-131
+    difficulty: 1
+    statement: Rozciągnięcie ścian żołądka po posiłku jest jednym z sygnałów sytości.
+    answer: true
+    explanation: 'Wypełniony, rozciągnięty żołądek przekazuje informację, która prowadzi do uczucia sytości.'
+
+  - id: bio-odz-135
+    type: card
+    cke: XI.2.1.k
+    difficulty: 1
+    title: 'Zasady zdrowego żywienia: Talerz Zdrowego Żywienia'
+    body: |-
+      Aktualne polskie zalecenia dla dorosłych to **Talerz Zdrowego Żywienia** (2020), opracowany w Narodowym Instytucie Zdrowia Publicznego PZH (Państwowym Instytucie Badawczym) i upowszechniany przez Narodowe Centrum Edukacji Żywieniowej. Zastąpił wcześniejszą piramidę żywienia dla dorosłych. Proporcje na talerzu:
+      - **połowa**: warzywa i owoce, z przewagą warzyw,
+      - **ćwierć**: produkty zbożowe, przede wszystkim pełnoziarniste,
+      - **ćwierć**: produkty białkowe: ryby, jaja, nasiona roślin strączkowych, nabiał, orzechy, w mniejszych ilościach chude mięso.
+
+      Uzupełnienie: niewielka ilość tłuszczów roślinnych (np. oliwa, olej rzepakowy) zamiast zwierzęcych, woda zamiast słodkich napojów. Jeść mniej: czerwonego i przetworzonego mięsa, cukru, soli, żywności wysoko przetworzonej.
+
+  - id: bio-odz-136
+    type: tf
+    cke: XI.2.1.k
+    info: bio-odz-135
+    difficulty: 1
+    statement: Według Talerza Zdrowego Żywienia produkty zbożowe powinny zajmować połowę talerza.
+    answer: false
+    explanation: 'Połowę talerza zajmują warzywa i owoce, z przewagą warzyw. Produkty zbożowe, najlepiej pełnoziarniste, to ćwierć talerza.'
+
+  - id: bio-odz-137
+    type: mcq
+    cke: XI.2.1.k
+    info: bio-odz-135
+    difficulty: 1
+    question: Jaką część talerza powinny zajmować warzywa i owoce według Talerza Zdrowego Żywienia?
+    options:
+      - połowę, z przewagą warzyw
+      - połowę, z przewagą owoców
+      - ćwierć, z przewagą warzyw
+      - trzy czwarte, z przewagą owoców
+    answer: 0
+    explanation: 'Warzywa i owoce mają zajmować połowę talerza, a warzyw powinno być więcej niż owoców.'
+
+  - id: bio-odz-138
+    type: tf
+    cke: XI.2.1.k
+    info: bio-odz-135
+    difficulty: 1
+    statement: Zaleca się zastępowanie tłuszczów zwierzęcych olejami roślinnymi.
+    answer: true
+    explanation: 'Oleje roślinne dostarczają nienasyconych kwasów tłuszczowych, w tym NNKT.'
+
+  - id: bio-odz-139
+    type: card
+    cke: XI.2.1.k
+    difficulty: 1
+    title: Bilans energetyczny
+    body: |-
+      Energia z pożywienia powinna równoważyć jej wydatek: nadwyżka odkłada się głównie jako tłuszcz, niedobór prowadzi do chudnięcia. Zapotrzebowanie energetyczne zależy od wieku, płci, masy ciała, aktywności fizycznej i stanu fizjologicznego (np. wzrost, ciąża).
+
+      Zalecenia żywieniowe uzupełniają codzienna aktywność fizyczna i utrzymywanie prawidłowej masy ciała. WHO zaleca spożycie soli poniżej 5 g dziennie.
+
+  - id: bio-odz-140
+    type: mcq
+    cke: XI.2.1.k
+    info: bio-odz-135
+    difficulty: 1
+    question: Które produkty, obok produktów zbożowych, powinny zajmować ćwierć talerza według Talerza Zdrowego Żywienia?
+    options:
+      - produkty białkowe, np. ryby, jaja, nasiona roślin strączkowych, nabiał
+      - owoce
+      - tłuszcze roślinne
+      - przetworzone mięso i wędliny
+    answer: 0
+    explanation: 'Ćwierć talerza to produkty białkowe. Owoce należą do połowy talerza razem z warzywami, tłuszcze roślinne są tylko niewielkim uzupełnieniem, a przetworzone mięso należy ograniczać.'
+
+  - id: bio-odz-141
+    type: tf
+    cke: XI.2.1.k
+    info: bio-odz-139
+    difficulty: 1
+    statement: Zapotrzebowanie energetyczne człowieka nie zależy od jego aktywności fizycznej.
+    answer: false
+    explanation: 'Zapotrzebowanie zależy m.in. od aktywności fizycznej, wieku, płci, masy ciała i stanu fizjologicznego.'
+
+  - id: bio-odz-142
+    type: cloze
+    cke: XI.2.1.k
+    info: bio-odz-139
+    difficulty: 1
+    text: 'WHO zaleca spożywanie mniej niż [[5]] g soli dziennie.'
+
+  - id: bio-odz-143
+    type: card
+    cke: XI.2.1.l
+    difficulty: 2
+    title: Anoreksja
+    body: |-
+      **Anoreksja** (jadłowstręt psychiczny) to zaburzenie psychiczne, najczęściej u dziewcząt i młodych kobiet: chory ogranicza jedzenie (często też intensywnie ćwiczy), bo mimo niedowagi postrzega się jako zbyt gruby i silnie boi się przytycia.
+
+      Skutki wyniszczenia: zanik tkanki tłuszczowej i mięśni, zaburzenia i zanik miesiączkowania, **osteoporoza**, spowolnienie akcji serca, niskie ciśnienie krwi, zaburzenia rytmu serca i elektrolitowe, niedokrwistość, wychłodzenie. Nieleczona może prowadzić do śmierci; leczenie łączy psychoterapię z odżywianiem pod kontrolą lekarza.
+
+  - id: bio-odz-144
+    type: mcq
+    cke: XI.2.1.l
+    info: bio-odz-143
+    difficulty: 1
+    question: Który zestaw objawów jest typowy dla zaawansowanej anoreksji?
+    options:
+      - zanik miesiączkowania, osteoporoza, spowolnienie akcji serca
+      - otyłość, nadciśnienie, cukrzyca typu 2
+      - powiększenie tarczycy, wytrzeszcz oczu
+      - kurza ślepota i krzywica
+    answer: 0
+    explanation: 'Wyniszczenie organizmu w anoreksji powoduje m.in. zaburzenia hormonalne (zanik miesiączkowania), ubytek masy kostnej i spowolnienie akcji serca.'
+
+  - id: bio-odz-145
+    type: tf
+    cke: XI.2.1.l
+    info: bio-odz-143
+    difficulty: 1
+    statement: W anoreksji chory, mimo niedowagi, postrzega swoje ciało jako zbyt grube.
+    answer: true
+    explanation: 'Zaburzony obraz własnego ciała i silny lęk przed przytyciem to istota tego zaburzenia.'
+
+  - id: bio-odz-146
+    type: card
+    cke: XI.2.1.l
+    difficulty: 2
+    title: Bulimia
+    body: |-
+      **Bulimia** (żarłoczność psychiczna) to powtarzające się napady objadania się (dużo jedzenia w krótkim czasie, z utratą kontroli), po których chory „równoważy” je prowokowaniem wymiotów, środkami przeczyszczającymi, głodówkami lub nadmiernym wysiłkiem. Masa ciała jest zwykle prawidłowa, więc choroba długo pozostaje niezauważona.
+
+      Skutki: niszczenie szkliwa zębów i zapalenie przełyku przez kwas z wymiocin, powiększenie ślinianek przyusznych, zaburzenia elektrolitowe (m.in. niedobór potasu, który może zaburzać rytm serca).
+
+  - id: bio-odz-147
+    type: tf
+    cke: XI.2.1.l
+    info: bio-odz-146
+    difficulty: 1
+    statement: Osoby chorujące na bulimię mają zwykle skrajną niedowagę.
+    answer: false
+    explanation: 'Masa ciała w bulimii jest zwykle prawidłowa, dlatego choroba długo pozostaje niezauważona.'
+
+  - id: bio-odz-148
+    type: mcq
+    cke: XI.2.1.l
+    info: bio-odz-146
+    difficulty: 2
+    question: Który skutek bulimii wynika bezpośrednio z częstego prowokowania wymiotów?
+    options:
+      - niszczenie szkliwa zębów przez kwas z żołądka
+      - kurza ślepota
+      - wole tarczycy
+      - otyłość
+    answer: 0
+    explanation: 'Wymiociny zawierają kwas solny z soku żołądkowego, który rozpuszcza szkliwo i drażni przełyk.'
+
+  - id: bio-odz-149
+    type: card
+    cke: XI.2.1.m
+    difficulty: 1
+    title: Otyłość i jej przyczyny
+    body: |-
+      **Otyłość** to nadmierne nagromadzenie tkanki tłuszczowej. U dorosłych ocenia się ją wskaźnikiem **BMI**: masa ciała w kilogramach podzielona przez kwadrat wzrostu w metrach. Wg WHO: BMI 25 i więcej to nadwaga, 30 i więcej otyłość (wartości prawidłowe: 18,5–24,9).
+
+      Główna przyczyna to dodatni bilans energetyczny: nadmiar kalorycznego, przetworzonego jedzenia (cukry, tłuszcze, słodkie napoje) przy małej aktywności fizycznej. Sprzyjają jej też skłonności genetyczne, niektóre choroby hormonalne (np. niedoczynność tarczycy), niektóre leki, stres i zbyt krótki sen.
+
+  - id: bio-odz-150
+    type: mcq
+    cke: XI.2.1.m
+    info: bio-odz-149
+    difficulty: 1
+    question: Dorosły ma BMI równe 32. Wg kryteriów WHO oznacza to
+    options:
+      - otyłość
+      - nadwagę
+      - prawidłową masę ciała
+      - niedowagę
+    answer: 0
+    explanation: 'BMI 30 i więcej oznacza otyłość; nadwaga to BMI od 25 do poniżej 30.'
+
+  - id: bio-odz-151
+    type: tf
+    cke: XI.2.1.m
+    info: bio-odz-149
+    difficulty: 1
+    statement: Główną przyczyną otyłości jest długotrwały dodatni bilans energetyczny.
+    answer: true
+    explanation: 'Gdy energia z pożywienia przewyższa jej wydatek, nadwyżka odkłada się jako tłuszcz.'
+
+  - id: bio-odz-152
+    type: tf
+    cke: XI.2.1.m
+    info: bio-odz-149
+    difficulty: 2
+    statement: Niedoczynność tarczycy może sprzyjać tyciu.
+    answer: true
+    explanation: 'Niektóre choroby hormonalne, m.in. niedoczynność tarczycy, sprzyjają otyłości.'
+
+  - id: bio-odz-153
+    type: card
+    cke: XI.2.1.m
+    difficulty: 1
+    title: Skutki otyłości i jej profilaktyka
+    body: |-
+      Otyłość zwiększa ryzyko cukrzycy typu 2, nadciśnienia, miażdżycy i choroby wieńcowej, udaru, zwyrodnienia stawów i niektórych nowotworów (np. jelita grubego).
+
+      Profilaktyka (najlepiej od dzieciństwa):
+      - dieta o wartości energetycznej dopasowanej do potrzeb, regularne posiłki,
+      - ograniczenie cukrów, słodyczy, słodkich napojów i żywności wysoko przetworzonej,
+      - więcej warzyw i produktów bogatych w błonnik,
+      - codzienna aktywność fizyczna,
+      - kontrola masy ciała.
+
+  - id: bio-odz-154
+    type: mcq
+    cke: XI.2.1.m
+    info: bio-odz-153
+    difficulty: 1
+    question: Która choroba jest typowym powikłaniem otyłości?
+    options:
+      - cukrzyca typu 2
+      - szkorbut
+      - krzywica
+      - kurza ślepota
+    answer: 0
+    explanation: 'Otyłość zwiększa ryzyko cukrzycy typu 2, nadciśnienia i miażdżycy. Pozostałe choroby wynikają z niedoborów witamin.'
+
+  - id: bio-odz-155
+    type: tf
+    cke: XI.2.1.m
+    info: bio-odz-153
+    difficulty: 1
+    statement: Codzienna aktywność fizyczna jest jednym z podstawowych sposobów zapobiegania otyłości.
+    answer: true
+    explanation: 'Aktywność fizyczna zwiększa wydatek energetyczny i pomaga utrzymać bilans energetyczny.'
+
+  - id: bio-odz-156
+    type: card
+    cke: XI.2.1.n
+    difficulty: 1
+    title: Badania diagnostyczne układu pokarmowego
+    body: |-
+      - **Gastroskopia**: przez usta wprowadza się endoskop (giętki przewód z kamerą), by obejrzeć przełyk, żołądek i dwunastnicę; można pobrać wycinki, np. w kierunku raka żołądka lub zakażenia *Helicobacter pylori*.
+      - **Kolonoskopia**: endoskop wprowadza się przez odbyt, by obejrzeć jelito grube; można pobrać wycinki i od razu usunąć **polipy**, z których może rozwinąć się rak. To podstawowe badanie przesiewowe w kierunku raka jelita grubego.
+      - **USG jamy brzusznej**: nieinwazyjne badanie ultradźwiękami, m.in. wątroby, trzustki, pęcherzyka żółciowego (np. kamienie), wykrywa też guzy.
+
+  - id: bio-odz-157
+    type: pairs
+    cke: XI.2.1.n
+    info: bio-odz-156
+    difficulty: 1
+    prompt: Dopasuj badanie do jego opisu.
+    pairs:
+      - [gastroskopia, endoskopia górnego odcinka przewodu pokarmowego]
+      - [kolonoskopia, endoskopia jelita grubego z możliwością usunięcia polipów]
+      - [USG jamy brzusznej, nieinwazyjne obrazowanie narządów ultradźwiękami]
+
+  - id: bio-odz-158
+    type: mcq
+    cke: XI.2.1.n
+    info: bio-odz-156
+    difficulty: 1
+    question: Podczas którego badania można od razu usunąć polipy jelita grubego?
+    options:
+      - kolonoskopii
+      - gastroskopii
+      - USG jamy brzusznej
+      - pomiaru BMI
+    answer: 0
+    explanation: 'Kolonoskopia pozwala obejrzeć jelito grube, pobrać wycinki i usunąć polipy, z których mógłby rozwinąć się rak.'
+
+  - id: bio-odz-159
+    type: tf
+    cke: XI.2.1.n
+    info: bio-odz-156
+    difficulty: 1
+    statement: Badanie USG jamy brzusznej wymaga wprowadzenia endoskopu do przewodu pokarmowego.
+    answer: false
+    explanation: 'USG jest badaniem nieinwazyjnym: obraz narządów uzyskuje się za pomocą ultradźwięków przez powłoki brzucha.'
+
+  - id: bio-odz-160
+    type: card
+    cke: XI.2.1.n
+    difficulty: 2
+    title: Rak żołądka i rak jelita grubego
+    body: |-
+      **Rak żołądka**: czynniki ryzyka to m.in. zakażenie *Helicobacter pylori*, dieta bogata w sól i produkty konserwowane solą (np. peklowane), a uboga w owoce, palenie tytoniu.
+
+      **Rak jelita grubego**: ryzyko rośnie z wiekiem, przy polipach jelita i zachorowaniach w rodzinie; sprzyjają mu dieta bogata w czerwone i przetworzone mięso, a uboga w błonnik, otyłość, mała aktywność fizyczna, alkohol i palenie.
+
+      Oba nowotwory długo nie dają objawów, dlatego ważne są badania: wczesne wykrycie zwiększa szansę wyleczenia.
+
+  - id: bio-odz-161
+    type: tf
+    cke: XI.2.1.n
+    info: bio-odz-160
+    difficulty: 1
+    statement: Zakażenie bakterią Helicobacter pylori jest czynnikiem ryzyka raka żołądka.
+    answer: true
+    explanation: 'Przewlekłe zakażenie H. pylori uszkadza błonę śluzową żołądka i zwiększa ryzyko raka.'
+
+  - id: bio-odz-162
+    type: mcq
+    cke: XI.2.1.n
+    info: bio-odz-160
+    difficulty: 2
+    question: Który czynnik zwiększa ryzyko raka jelita grubego?
+    options:
+      - dieta bogata w przetworzone mięso, a uboga w błonnik
+      - dieta bogata w warzywa i produkty pełnoziarniste
+      - regularna aktywność fizyczna
+      - prawidłowa masa ciała
+    answer: 0
+    explanation: 'Ryzyko zwiększają m.in. dieta z dużą ilością czerwonego i przetworzonego mięsa i małą ilością błonnika, otyłość i mała aktywność fizyczna.'
+
+  - id: bio-odz-163
+    type: tf
+    cke: XI.2.1.n
+    info: bio-odz-160
+    difficulty: 1
+    statement: Rak jelita grubego zwykle od początku daje wyraźne objawy, więc badania przesiewowe nie są potrzebne.
+    answer: false
+    explanation: 'Nowotwór długo przebiega bezobjawowo, dlatego badania (np. kolonoskopia) pozwalają wykryć go lub zmiany przedrakowe wcześnie.'

@@ -1,0 +1,309 @@
+# Wymagania szczegółowe z chemii, ZAKRES PODSTAWOWY, przepisane z podstawy programowej
+# w brzmieniu rozporządzenia MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), załącznik nr 1, s. 271–281
+# („Treści nauczania – wymagania szczegółowe”, działy I–XXII zakresu podstawowego).
+# Po co: Informator CKE od 2024/2025 podaje, że egzamin maturalny z chemii sprawdza „wymagania z zakresu
+# podstawowego i rozszerzonego”. Lista zakresu rozszerzonego jest w requirements/chemia.yaml.
+# Numeracja: prefiks P. + dział.punkt zakresu podstawowego (np. P.IV.3 = punkt 3) działu IV zakresu
+# podstawowego), żeby nie kolidować z numeracją zakresu rozszerzonego (działy mają te same numery,
+# ale inne punkty). Podpunkty a), b) jako P.XVI.6.a/b i P.XVII.5.a/b (z ich wspólnym wstępem).
+# W dziale XXI wspólny wstęp („Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje”)
+# dołączono do każdego punktu.
+# Zasada cytowania (pole cke): najpierw punkt zakresu rozszerzonego (chemia.yaml); punkt P. tylko wtedy,
+# gdy dana treść występuje wyłącznie w zakresie podstawowym.
+# Pominięte punkty: brak (źródło nie zawiera przypisów o wymaganiach wyłączonych z egzaminu maturalnego,
+# Informator CKE nie wyłącza żadnego punktu). Warunki realizacji: treści opisane czasownikami „wyszukuje,
+# porządkuje, porównuje, prezentuje” „nie powinny być egzekwowane jako wiedza faktograficzna”.
+# Osobliwości zachowane jak w źródle: „żeliwa; oraz” (P.IX.5), niezamknięty nawias (P.XVII.4, P.XXII.2),
+# „klasyfikacje amin” (P.XVIII.1).
+subject: chemia
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), załącznik nr 1: CHEMIA, zakres podstawowy, treści nauczania – wymagania szczegółowe; Informator o egzaminie maturalnym z chemii od roku szkolnego 2024/2025, CKE, Warszawa 2024 (egzamin sprawdza wymagania z zakresu podstawowego i rozszerzonego). https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019 ; https://eli.gov.pl/eli/DU/2024/1019/ogl ; https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/2024/Informator_EM2024_chemia.pdf'
+requirements:
+  # I. Atomy, cząsteczki i stechiometria chemiczna (zakres podstawowy)
+  - id: P.I.1
+    text: 'Uczeń stosuje pojęcie mola i stałej Avogadra.'
+  - id: P.I.2
+    text: 'Uczeń odczytuje w układzie okresowym masy atomowe pierwiastków i na ich podstawie oblicza masę molową związków chemicznych (nieorganicznych i organicznych) o podanych wzorach lub nazwach.'
+  - id: P.I.3
+    text: 'Uczeń dokonuje interpretacji jakościowej i ilościowej równania reakcji w ujęciu molowym, masowym i objętościowym (dla gazów).'
+  - id: P.I.4
+    text: 'Uczeń ustala wzór empiryczny i rzeczywisty związku chemicznego (nieorganicznego i organicznego) na podstawie jego składu i masy molowej.'
+  - id: P.I.5
+    text: 'Uczeń wykonuje obliczenia dotyczące: liczby moli oraz mas substratów i produktów (stechiometria wzorów i równań chemicznych), objętości gazów w warunkach normalnych, po zmieszaniu substratów w stosunku stechiometrycznym.'
+
+  # II. Budowa atomu a układ okresowy pierwiastków (zakres podstawowy)
+  - id: P.II.1
+    text: 'Uczeń stosuje pojęcia: powłoka, podpowłoka; pisze konfiguracje elektronowe atomów pierwiastków do Z=20 i jonów o podanym ładunku, uwzględniając przynależność elektronów do podpowłok (zapisy konfiguracji: pełne, skrócone).'
+  - id: P.II.2
+    text: 'Uczeń określa przynależność pierwiastków do bloków konfiguracyjnych: s, p układu okresowego na podstawie konfiguracji elektronowej.'
+  - id: P.II.3
+    text: 'Uczeń wskazuje związek między budową elektronową atomu a położeniem pierwiastka w układzie okresowym i jego właściwościami fizycznymi (np. promieniem atomowym, energią jonizacji) i chemicznymi.'
+
+  # III. Wiązania chemiczne. Oddziaływania międzycząsteczkowe (zakres podstawowy)
+  - id: P.III.1
+    text: 'Uczeń określa rodzaj wiązania (jonowe, kowalencyjne, metaliczne); na podstawie elektroujemności według Paulinga określa polaryzację wiązania kowalencyjnego.'
+  - id: P.III.2
+    text: 'Uczeń pisze wzory elektronowe typowych cząsteczek związków kowalencyjnych i jonów złożonych, z uwzględnieniem wolnych par elektronowych.'
+  - id: P.III.3
+    text: 'Uczeń określa typ wiązania (σ i π) w cząsteczkach związków nieorganicznych i organicznych.'
+  - id: P.III.4
+    text: 'Uczeń opisuje i przewiduje wpływ rodzaju wiązania (jonowe, kowalencyjne, metaliczne), oddziaływań międzycząsteczkowych (siły van der Waalsa, wiązania wodorowe) na właściwości fizyczne substancji nieorganicznych i organicznych; wskazuje te cząsteczki i fragmenty cząsteczek, które są polarne, oraz te, które są niepolarne.'
+  - id: P.III.5
+    text: 'Uczeń porównuje właściwości fizyczne substancji tworzących kryształy jonowe, kowalencyjne, molekularne oraz metaliczne.'
+  - id: P.III.6
+    text: 'Uczeń wyjaśnia pojęcie alotropii pierwiastków; wyszukuje, porządkuje, porównuje i prezentuje informacje o budowie diamentu, grafitu, grafenu i fullerenów oraz o ich właściwościach i zastosowaniach.'
+
+  # IV. Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych (zakres podstawowy)
+  - id: P.IV.1
+    text: 'Uczeń definiuje szybkość reakcji (jako zmianę stężenia reagenta w czasie).'
+  - id: P.IV.2
+    text: 'Uczeń przewiduje wpływ: stężenia (ciśnienia) substratów, obecności katalizatora, stopnia rozdrobnienia substratów i temperatury na szybkość reakcji; projektuje i przeprowadza odpowiednie doświadczenia.'
+  - id: P.IV.3
+    text: 'Uczeń stosuje pojęcia: egzoenergetyczny, endoenergetyczny, energia aktywacji do opisu efektów energetycznych przemian; zaznacza wartość energii aktywacji na schemacie ilustrującym zmiany energii w reakcji egzo- i endoenergetycznej.'
+  - id: P.IV.4
+    text: 'Uczeń porównuje wartość energii aktywacji przebiegającej z udziałem i bez udziału katalizatora.'
+  - id: P.IV.5
+    text: 'Uczeń stosuje pojęcie entalpii; interpretuje zapis ΔH < 0 i ΔH > 0; określa efekt energetyczny reakcji chemicznej na podstawie wartości entalpii.'
+
+  # V. Roztwory (zakres podstawowy)
+  - id: P.V.1
+    text: 'Uczeń rozróżnia układy homogeniczne i heterogeniczne; opisuje tworzenie się emulsji.'
+  - id: P.V.2
+    text: 'Uczeń wykonuje obliczenia związane z przygotowaniem, rozcieńczaniem i zatężaniem roztworów z zastosowaniem pojęć: stężenie procentowe i molowe oraz rozpuszczalność.'
+  - id: P.V.3
+    text: 'Uczeń projektuje i przeprowadza doświadczenie pozwalające otrzymać roztwór o zadanym stężeniu procentowym lub molowym.'
+  - id: P.V.4
+    text: 'Uczeń opisuje sposoby rozdzielenia roztworów właściwych (ciał stałych w cieczach, cieczy w cieczach) na składniki (m.in. ekstrakcja, chromatografia).'
+  - id: P.V.5
+    text: 'Uczeń projektuje i przeprowadza doświadczenie pozwalające rozdzielić mieszaninę niejednorodną (ciał stałych w cieczach) na składniki.'
+
+  # VI. Reakcje w roztworach wodnych (zakres podstawowy)
+  - id: P.VI.1
+    text: 'Uczeń pisze równania dysocjacji elektrolitycznej związków nieorganicznych i organicznych, z uwzględnieniem dysocjacji stopniowej.'
+  - id: P.VI.2
+    text: 'Uczeń stosuje termin stopień dysocjacji dla ilościowego opisu zjawiska dysocjacji elektrolitycznej.'
+  - id: P.VI.3
+    text: 'Uczeń interpretuje wartości pH w ujęciu jakościowym i ilościowym (związek między wartością pH a stężeniem jonów wodorowych).'
+  - id: P.VI.4
+    text: 'Uczeń uzasadnia przyczynę kwasowego odczynu wodnych roztworów kwasów, zasadowego odczynu wodnych roztworów niektórych wodorotlenków (zasad) i amoniaku oraz odczynu niektórych wodnych roztworów soli; pisze odpowiednie równania reakcji.'
+  - id: P.VI.5
+    text: 'Uczeń pisze równania reakcji: zobojętniania, wytrącania osadów i wybranych soli z wodą w formie jonowej pełnej i skróconej.'
+
+  # VII. Systematyka związków nieorganicznych (zakres podstawowy)
+  - id: P.VII.1
+    text: 'Uczeń na podstawie wzoru sumarycznego, opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: tlenków, wodorków, wodorotlenków, kwasów, soli (w tym wodorosoli i hydratów).'
+  - id: P.VII.2
+    text: 'Uczeń na podstawie wzoru sumarycznego związku nieorganicznego pisze jego nazwę, na podstawie nazwy pisze jego wzór sumaryczny.'
+  - id: P.VII.3
+    text: 'Uczeń pisze równania reakcji otrzymywania tlenków pierwiastków o liczbach atomowych od 1 do 30 (synteza pierwiastków z tlenem, rozkład soli, np. CaCO3, i wodorotlenków, np. Cu(OH)2).'
+  - id: P.VII.4
+    text: 'Uczeń opisuje typowe właściwości chemiczne tlenków pierwiastków o liczbach atomowych od 1 do 20, w tym zachowanie wobec wody, kwasów i zasad; pisze odpowiednie równania reakcji w formie cząsteczkowej i jonowej.'
+  - id: P.VII.5
+    text: 'Uczeń klasyfikuje tlenki pierwiastków o liczbach atomowych od 1 do 20 ze względu na ich charakter chemiczny (kwasowy, zasadowy, amfoteryczny i obojętny); wnioskuje o charakterze chemicznym tlenku na podstawie wyników doświadczenia.'
+  - id: P.VII.6
+    text: 'Uczeń klasyfikuje wodorki: CH4, NH3, H2O, HF, H2S, HCl, HBr, HI ze względu na ich charakter chemiczny (kwasowy, zasadowy i obojętny); wnioskuje o charakterze chemicznym wodorku na podstawie wyników doświadczenia; pisze odpowiednie równania reakcji potwierdzające charakter chemiczny wodorków.'
+  - id: P.VII.7
+    text: 'Uczeń projektuje i przeprowadza doświadczenia pozwalające otrzymać różnymi metodami: wodorotlenki, kwasy i sole; pisze odpowiednie równania reakcji.'
+  - id: P.VII.8
+    text: 'Uczeń wnioskuje o charakterze chemicznym (zasadowym, amfoterycznym) wodorotlenku na podstawie wyników doświadczenia; pisze odpowiednie równania reakcji potwierdzające charakter chemiczny wodorotlenków.'
+  - id: P.VII.9
+    text: 'Uczeń opisuje typowe właściwości chemiczne kwasów, w tym zachowanie wobec metali, tlenków metali, wodorotlenków i soli kwasów o mniejszej mocy; projektuje i przeprowadza odpowiednie doświadczenia; pisze odpowiednie równania reakcji.'
+  - id: P.VII.10
+    text: 'Uczeń klasyfikuje poznane kwasy ze względu na ich skład (kwasy tlenowe i beztlenowe), moc i właściwości utleniające.'
+  - id: P.VII.11
+    text: 'Uczeń przewiduje przebieg reakcji soli z mocnymi kwasami (wypieranie kwasów słabszych, nietrwałych, lotnych) oraz soli z zasadami; pisze odpowiednie równania reakcji.'
+
+  # VIII. Reakcje utleniania i redukcji (zakres podstawowy)
+  - id: P.VIII.1
+    text: 'Uczeń stosuje pojęcia: utleniacz, reduktor, utlenianie, redukcja.'
+  - id: P.VIII.2
+    text: 'Uczeń wskazuje utleniacz, reduktor, proces utleniania i redukcji w podanej reakcji.'
+  - id: P.VIII.3
+    text: 'Uczeń oblicza stopnie utlenienia pierwiastków w jonie i cząsteczce związku nieorganicznego.'
+  - id: P.VIII.4
+    text: 'Uczeń stosuje zasady bilansu elektronowego – dobiera współczynniki stechiometryczne w schematach reakcji utleniania-redukcji (w formie cząsteczkowej).'
+
+  # IX. Elektrochemia (zakres podstawowy)
+  - id: P.IX.1
+    text: 'Uczeń stosuje pojęcia: półogniwo, anoda, katoda, ogniwo galwaniczne, klucz elektrolityczny, potencjał standardowy półogniwa, szereg elektrochemiczny, SEM.'
+  - id: P.IX.2
+    text: 'Uczeń pisze równania reakcji zachodzących na elektrodach (na katodzie i anodzie) ogniwa galwanicznego zbudowanego z półogniw metalicznych (I rodzaju) o danym schemacie.'
+  - id: P.IX.3
+    text: 'Uczeń oblicza SEM ogniwa galwanicznego zbudowanego z półogniw metalicznych (I rodzaju) na podstawie standardowych potencjałów półogniw, z których jest ono zbudowane.'
+  - id: P.IX.4
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o współczesnych źródłach prądu stałego (akumulator, bateria, ogniwo paliwowe).'
+  - id: P.IX.5
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o przebiegu korozji elektrochemicznej stali i żeliwa; oraz o sposobach ochrony metali przed korozją elektrochemiczną.'
+
+  # X. Metale, niemetale i ich związki (zakres podstawowy)
+  - id: P.X.1
+    text: 'Uczeń opisuje podobieństwa we właściwościach pierwiastków w grupach układu okresowego i zmienność właściwości w okresach.'
+  - id: P.X.2
+    text: 'Uczeń opisuje podstawowe właściwości fizyczne metali i wyjaśnia je na podstawie znajomości natury wiązania metalicznego.'
+  - id: P.X.3
+    text: 'Uczeń wyjaśnia, na czym polega pasywacja glinu; tłumaczy znaczenie tego zjawiska w zastosowaniu glinu w technice.'
+  - id: P.X.4
+    text: 'Uczeń pisze równania reakcji ilustrujące typowe właściwości chemiczne metali wobec: wody (dla Na, K, Mg, Ca), kwasów nieutleniających (dla Na, K, Ca, Mg, Al, Zn, Fe, Mn, Cr), przewiduje i opisuje przebieg reakcji rozcieńczonego i stężonego kwasu azotowego(V) z Al, Cu, Ag.'
+  - id: P.X.5
+    text: 'Uczeń pisze równania reakcji ilustrujące typowe właściwości chemiczne niemetali, w tym m.in. równania reakcji: wodoru z niemetalami (Cl2, O2, N2, S), chloru, siarki z metalami (Na, K, Mg, Ca, Fe, Cu).'
+
+  # XI. Zastosowania wybranych związków nieorganicznych (zakres podstawowy)
+  - id: P.XI.1
+    text: 'Uczeń bada i opisuje właściwości tlenku krzemu(IV); wyszukuje, porządkuje, porównuje i prezentuje informacje o odmianach tlenku krzemu(IV) występujących w przyrodzie i ich zastosowaniach.'
+  - id: P.XI.2
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o procesie produkcji szkła, rodzajach szkła oraz jego właściwościach i zastosowaniach.'
+  - id: P.XI.3
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach i zastosowaniach skał wapiennych (wapień, marmur, kreda); projektuje i przeprowadza doświadczenie, którego celem będzie odróżnienie skał wapiennych od innych skał i minerałów; pisze odpowiednie równania reakcji.'
+  - id: P.XI.4
+    text: 'Uczeń opisuje mechanizm usuwania twardości przemijającej wody; pisze odpowiednie równania reakcji.'
+  - id: P.XI.5
+    text: 'Uczeń pisze wzory hydratów i soli bezwodnych (CaSO4, (CaSO4)2·H2O i CaSO4·2H2O); przewiduje zachowanie się hydratów podczas ogrzewania i weryfikuje swoje przewidywania doświadczalnie; wyjaśnia proces twardnienia zaprawy gipsowej; pisze odpowiednie równanie reakcji.'
+  - id: P.XI.6
+    text: 'Uczeń wyszukuje i prezentuje informacje na temat składu nawozów naturalnych i sztucznych oraz klasyfikuje je pod kątem zawartości pierwiastków.'
+
+  # XII. Wstęp do chemii organicznej (zakres podstawowy)
+  - id: P.XII.1
+    text: 'Uczeń na podstawie wzoru sumarycznego, półstrukturalnego (grupowego), opisu budowy lub właściwości fizykochemicznych klasyfikuje dany związek chemiczny do: węglowodorów (nasyconych, nienasyconych, aromatycznych), związków jednofunkcyjnych (fluorowcopochodnych, alkoholi i fenoli, aldehydów i ketonów, kwasów karboksylowych, estrów, amin), związków wielofunkcyjnych (hydroksykwasów, aminokwasów, peptydów, cukrów); na podstawie wzorów strukturalnych lub półstrukturalnych (grupowych) podaje nazwy systematyczne związków zawierających w szkielecie do 8 atomów węgla: węglowodorów, jednofunkcyjnych pochodnych węglowodorów (fluorowcopochodnych, alkoholi, fenoli, aldehydów, ketonów, kwasów karboksylowych, estrów); na podstawie nazw systematycznych rysuje ich wzory strukturalne i półstrukturalne (grupowe).'
+  - id: P.XII.2
+    text: 'Uczeń stosuje pojęcia: homolog, szereg homologiczny, wzór ogólny, izomeria konstytucyjna (szkieletowa, położenia, grup funkcyjnych); rozpoznaje i klasyfikuje izomery.'
+  - id: P.XII.3
+    text: 'Uczeń rysuje wzory strukturalne i półstrukturalne izomerów konstytucyjnych o podanym wzorze sumarycznym; wśród podanych wzorów węglowodorów i ich pochodnych wskazuje izomery konstytucyjne.'
+  - id: P.XII.4
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o właściwościach fizycznych (np. temperatura topnienia, temperatura wrzenia, rozpuszczalność w wodzie) związków organicznych; porównuje właściwości substancji wynikające z różnic w budowie cząsteczek (długość łańcucha węglowego, kształt łańcucha węglowego, obecność podstawnika lub grupy funkcyjnej).'
+  - id: P.XII.5
+    text: 'Uczeń klasyfikuje reakcje związków organicznych ze względu na typ procesu (addycja, eliminacja, substytucja, polimeryzacja, kondensacja).'
+
+  # XIII. Węglowodory (zakres podstawowy)
+  - id: P.XIII.1
+    text: 'Uczeń opisuje właściwości chemiczne alkanów na przykładzie reakcji: spalania, substytucji (podstawiania) atomu (lub atomów) wodoru przez atom (lub atomy) chloru przy udziale światła; pisze odpowiednie równania reakcji.'
+  - id: P.XIII.2
+    text: 'Uczeń opisuje właściwości chemiczne alkenów na przykładzie reakcji: spalania, addycji (przyłączania): H2, Br2 lub Cl2, HCl, H2O, polimeryzacji; przewiduje możliwość powstania różnych produktów w reakcji przyłączenia cząsteczek niesymetrycznych do niesymetrycznych alkenów; pisze odpowiednie równania reakcji.'
+  - id: P.XIII.3
+    text: 'Uczeń opisuje właściwości chemiczne alkinów na przykładzie reakcji: spalania, addycji (przyłączenia): H2, Br2 lub Cl2, HCl, H2O; pisze odpowiednie równania reakcji.'
+  - id: P.XIII.4
+    text: 'Uczeń ustala wzór monomeru, z którego został otrzymany polimer o podanej strukturze; rysuje wzór polimeru powstającego z monomeru o podanym wzorze lub nazwie; pisze odpowiednie równania reakcji.'
+  - id: P.XIII.5
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o tworzywach; wskazuje na zagrożenia związane z gazami powstającymi w wyniku ich spalania.'
+  - id: P.XIII.6
+    text: 'Uczeń opisuje budowę cząsteczki benzenu, z uwzględnieniem delokalizacji elektronów; wyjaśnia, dlaczego benzen, w przeciwieństwie do alkenów i alkinów, nie odbarwia wody bromowej ani wodnego roztworu manganianu(VII) potasu.'
+  - id: P.XIII.7
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje na temat destylacji ropy naftowej i pirolizy węgla kamiennego.'
+  - id: P.XIII.8
+    text: 'Uczeń wyjaśnia pojęcie liczby oktanowej (LO) i podaje sposoby zwiększania LO benzyny; tłumaczy, na czym polega kraking oraz reforming.'
+
+  # XIV. Hydroksylowe pochodne węglowodorów − alkohole i fenole (zakres podstawowy)
+  - id: P.XIV.1
+    text: 'Uczeń na podstawie wzoru lub opisu klasyfikuje substancje do alkoholi lub fenoli.'
+  - id: P.XIV.2
+    text: 'Uczeń opisuje właściwości chemiczne alkoholi na przykładzie reakcji: spalania, reakcji z HBr, zachowania wobec sodu, utlenienia do związków karbonylowych, eliminacji wody, reakcji z kwasami karboksylowymi; pisze odpowiednie równania reakcji.'
+  - id: P.XIV.3
+    text: 'Uczeń porównuje właściwości fizyczne i chemiczne alkoholi mono- i polihydroksylowych (etanolu (alkoholu etylowego), etano-1,2-diolu (glikolu etylenowego) i propano-1,2,3-triolu (glicerolu)); odróżnia alkohol monohydroksylowy od alkoholu polihydroksylowego; na podstawie obserwacji wyników doświadczenia klasyfikuje alkohol do mono- lub polihydroksylowych.'
+  - id: P.XIV.4
+    text: 'Uczeń opisuje właściwości chemiczne fenolu (benzenolu, hydroksybenzenu) na podstawie reakcji z: sodem, wodorotlenkiem sodu; formułuje wniosek dotyczący kwasowego charakteru fenolu; pisze odpowiednie równania reakcji; na podstawie wyników doświadczenia klasyfikuje substancję do alkoholi lub fenoli.'
+  - id: P.XIV.5
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o metodach otrzymywania, właściwościach fizycznych i chemicznych oraz zastosowaniach alkoholi i fenoli.'
+
+  # XV. Związki karbonylowe − aldehydy i ketony (zakres podstawowy)
+  - id: P.XV.1
+    text: 'Uczeń opisuje podobieństwa i różnice w budowie cząsteczek aldehydów i ketonów (położenie grupy karbonylowej); na podstawie wzoru lub opisu klasyfikuje substancję do aldehydów lub ketonów.'
+  - id: P.XV.2
+    text: 'Uczeń pisze równania reakcji utleniania metanolu, etanolu, propan-1-olu, propan-2-olu.'
+  - id: P.XV.3
+    text: 'Uczeń na podstawie wyników doświadczenia klasyfikuje substancję do aldehydów lub ketonów; przewiduje produkty organiczne reakcji aldehydów z odczynnikiem Tollensa i odczynnikiem Trommera.'
+  - id: P.XV.4
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o metodach otrzymywania, właściwościach i zastosowaniach aldehydów i ketonów.'
+
+  # XVI. Kwasy karboksylowe (zakres podstawowy)
+  - id: P.XVI.1
+    text: 'Uczeń wskazuje grupę karboksylową i resztę kwasową we wzorach kwasów karboksylowych (alifatycznych i aromatycznych).'
+  - id: P.XVI.2
+    text: 'Uczeń pisze równania reakcji otrzymywania kwasów karboksylowych (np. z alkoholi lub z aldehydów).'
+  - id: P.XVI.3
+    text: 'Uczeń pisze równania dysocjacji elektrolitycznej rozpuszczalnych w wodzie kwasów karboksylowych i nazywa powstające w tych reakcjach jony.'
+  - id: P.XVI.4
+    text: 'Uczeń opisuje właściwości chemiczne kwasów karboksylowych na podstawie reakcji tworzenia: soli, estrów; pisze odpowiednie równania reakcji; przeprowadza doświadczenia pozwalające otrzymywać sole kwasów karboksylowych (w reakcjach kwasów z: metalami, tlenkami metali, wodorotlenkami metali i solami kwasów o mniejszej mocy).'
+  - id: P.XVI.5
+    text: 'Uczeń na podstawie wyników doświadczenia porównuje moc kwasów.'
+  - id: P.XVI.6.a
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o zastosowaniu kwasów karboksylowych.'
+  - id: P.XVI.6.b
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o budowie, występowaniu i zastosowaniach hydroksykwasów.'
+
+  # XVII. Estry i tłuszcze (zakres podstawowy)
+  - id: P.XVII.1
+    text: 'Uczeń opisuje strukturę cząsteczek estrów i wiązania estrowego.'
+  - id: P.XVII.2
+    text: 'Uczeń projektuje i przeprowadza reakcje estryfikacji; pisze równania reakcji alkoholi z kwasami karboksylowymi; wskazuje funkcję stężonego H2SO4.'
+  - id: P.XVII.3
+    text: 'Uczeń wyjaśnia i porównuje przebieg hydrolizy estrów (np. octanu etylu) w środowisku kwasowym (reakcja z wodą w obecności kwasu siarkowego(VI)) oraz w środowisku zasadowym (reakcja z wodorotlenkiem sodu); pisze odpowiednie równania reakcji.'
+  - id: P.XVII.4
+    text: 'Uczeń opisuje budowę tłuszczów stałych i ciekłych (jako estrów glicerolu i długołańcuchowych kwasów tłuszczowych.'
+  - id: P.XVII.5.a
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o procesie usuwania brudu; zaznacza fragmenty hydrofobowe i hydrofilowe we wzorach cząsteczek substancji powierzchniowo czynnych.'
+  - id: P.XVII.5.b
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o właściwościach fizycznych i zastosowaniach estrów i tłuszczów.'
+
+  # XVIII. Związki organiczne zawierające azot (zakres podstawowy)
+  - id: P.XVIII.1
+    text: 'Uczeń opisuje budowę i klasyfikacje amin.'
+  - id: P.XVIII.2
+    text: 'Uczeń porównuje budowę amoniaku i amin; rysuje wzory elektronowe cząsteczek amoniaku i metyloaminy.'
+  - id: P.XVIII.3
+    text: 'Uczeń wskazuje na różnice i podobieństwa w budowie metyloaminy i fenyloaminy (aniliny).'
+  - id: P.XVIII.4
+    text: 'Uczeń wyjaśnia przyczynę zasadowych właściwości amoniaku i amin; pisze odpowiednie równania reakcji.'
+  - id: P.XVIII.5
+    text: 'Uczeń pisze równania reakcji metyloaminy z wodą i z kwasem solnym.'
+  - id: P.XVIII.6
+    text: 'Uczeń pisze równanie reakcji fenyloaminy (aniliny) z kwasem solnym.'
+  - id: P.XVIII.7
+    text: 'Uczeń pisze wzór ogólny α-aminokwasów, w postaci RCH(NH2)COOH.'
+  - id: P.XVIII.8
+    text: 'Uczeń opisuje właściwości kwasowo-zasadowe aminokwasów oraz mechanizm powstawania jonów obojnaczych.'
+  - id: P.XVIII.9
+    text: 'Uczeń pisze równania reakcji kondensacji dwóch cząsteczek aminokwasów (o podanych wzorach) i wskazuje wiązanie peptydowe w otrzymanym produkcie.'
+  - id: P.XVIII.10
+    text: 'Uczeń tworzy wzory dipeptydów, powstających z podanych aminokwasów.'
+  - id: P.XVIII.11
+    text: 'Uczeń opisuje przebieg hydrolizy peptydów, rysuje wzory półstrukturalne (grupowe) aminokwasów powstających w procesie hydrolizy peptydu o danej strukturze.'
+
+  # XIX. Białka (zakres podstawowy)
+  - id: P.XIX.1
+    text: 'Uczeń opisuje budowę białek (jako polimerów kondensacyjnych aminokwasów).'
+  - id: P.XIX.2
+    text: 'Uczeń obserwuje proces denaturacji białek wywołanej oddziaływaniem na nie soli metali ciężkich i wysokiej temperatury.'
+  - id: P.XIX.3
+    text: 'Uczeń projektuje i przeprowadza doświadczenie pozwalające na identyfikację białek (reakcja biuretowa i reakcja ksantoproteinowa).'
+
+  # XX. Cukry (zakres podstawowy)
+  - id: P.XX.1
+    text: 'Uczeń dokonuje podziału cukrów na proste i złożone, klasyfikuje cukry proste ze względu na liczbę atomów węgla w cząsteczce i grupę funkcyjną.'
+  - id: P.XX.2
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o pochodzeniu cukrów prostych, zawartych np. w owocach (fotosynteza).'
+  - id: P.XX.3
+    text: 'Uczeń zapisuje wzory łańcuchowe w projekcji Fischera glukozy i fruktozy; wykazuje, że cukry proste należą do polihydroksyaldehydów lub polihydroksyketonów.'
+  - id: P.XX.4
+    text: 'Uczeń projektuje i przeprowadza doświadczenie, którego wynik potwierdzi właściwości redukujące glukozy.'
+  - id: P.XX.5
+    text: 'Uczeń obserwuje różnice we właściwościach skrobi i celulozy.'
+
+  # XXI. Chemia wokół nas (zakres podstawowy)
+  - id: P.XXI.1
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o właściwościach leczniczych i toksycznych substancji chemicznych (dawka, rozpuszczalność w wodzie, sposób przenikania do organizmu), np. leków, nikotyny, etanolu.'
+  - id: P.XXI.2
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje na temat działania składników popularnych leków (np. węgla aktywowanego, kwasu acetylosalicylowego, środków neutralizujących nadmiar kwasu w żołądku).'
+  - id: P.XXI.3
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje na temat składników zawartych w kawie, herbacie, mleku, wodzie mineralnej, napojach typu cola w aspekcie ich działania na organizm ludzki.'
+  - id: P.XXI.4
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o procesach zachodzących podczas wyrabiania ciasta i pieczenia chleba, produkcji wina, otrzymywania kwaśnego mleka, jogurtów, serów.'
+  - id: P.XXI.5
+    text: 'Uczeń wyszukuje, porządkuje, porównuje i prezentuje informacje o chemicznym składzie środków do mycia szkła, przetykania rur, czyszczenia metali i biżuterii w aspekcie zastosowań tych produktów; stosuje te środki, z uwzględnieniem zasad bezpieczeństwa.'
+
+  # XXII. Elementy ochrony środowiska (zakres podstawowy)
+  - id: P.XXII.1
+    text: 'Uczeń tłumaczy, na czym polegają sorpcyjne właściwości gleby w uprawie roślin i ochronie środowiska; planuje i przeprowadza badanie kwasowości gleby oraz badanie właściwości sorpcyjnych gleby.'
+  - id: P.XXII.2
+    text: 'Uczeń wyszukuje, porządkuje i prezentuje informacje o rodzajach zanieczyszczeń powietrza, wody i gleby (np. metale ciężkie, węglowodory, produkty spalania paliw, freony, pyły, azotany(V), fosforany(V) (ortofosforany(V)), ich źródłach oraz wpływie na stan środowiska naturalnego, w tym klimatu.'
+  - id: P.XXII.3
+    text: 'Uczeń proponuje sposoby ochrony środowiska naturalnego przed zanieczyszczeniem i degradacją zgodnie z zasadami zrównoważonego rozwoju.'
+  - id: P.XXII.4
+    text: 'Uczeń wskazuje potrzebę rozwoju gałęzi przemysłu chemicznego (leki, źródła energii, materiały); wskazuje problemy i zagrożenia wynikające z niewłaściwego planowania i prowadzenia procesów chemicznych; uzasadnia konieczność projektowania i wdrażania procesów chemicznych umożliwiających ograniczenie lub wyeliminowanie używania albo wytwarzania niebezpiecznych substancji; wyjaśnia zasady tzw. zielonej chemii.'

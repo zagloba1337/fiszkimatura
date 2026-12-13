@@ -1,0 +1,616 @@
+# Biologia (rozszerzona), XVII. Ekologia: 3. Ekologia ekosystemu (punkty 1–5).
+# Zależności nieantagonistyczne, konkurencja, układ zjadający i zjadany, adaptacje drapieżników, pasożytów
+# i roślinożerców oraz adaptacje obronne ofiar, żywicieli i roślin.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-ekologia-zaleznosci
+subject: biologia
+title: Zależności między organizmami
+cke: XVII. Ekologia
+order: 266
+items:
+  # ---------- KARTY ----------
+  - id: bio-ekol-101
+    type: card
+    cke: XVII.3.1
+    difficulty: 1
+    title: Mutualizm obligatoryjny
+    body: |-
+      **Mutualizm** to zależność korzystna dla obu gatunków. **Mutualizm obligatoryjny** (symbioza) jest dla partnerów niezbędny: w naturze nie mogą bez siebie żyć. Przykłady:
+      - **porosty**: grzyb i glon (lub sinica); glon dostarcza związków organicznych z fotosyntezy, grzyb wody, soli mineralnych i ochrony przed wysychaniem,
+      - **termity i wiciowce** w ich jelicie (u części gatunków termitów, tzw. termitów niższych): wiciowce trawią celulozę z drewna zjadanego przez termity, a same mają pokarm i schronienie.
+
+  - id: bio-ekol-102
+    type: card
+    cke: XVII.3.1
+    difficulty: 1
+    title: Mutualizm fakultatywny
+    body: |-
+      **Mutualizm fakultatywny** (protokooperacja) jest korzystny dla obu gatunków, ale nie jest niezbędny: każdy może żyć bez partnera. Przykłady:
+      - **rak pustelnik i ukwiał**: ukwiał osiadły na muszli chroni raka parzydełkami, a sam jest przenoszony i korzysta z resztek pokarmu,
+      - **mrówki i mszyce**: mrówki zjadają słodką spadź mszyc i chronią je przed drapieżnikami,
+      - **owady zapylające i rośliny**: owady zbierają nektar i pyłek, rośliny zostają zapylone.
+
+  - id: bio-ekol-103
+    type: card
+    cke: XVII.3.1
+    difficulty: 1
+    title: Komensalizm
+    body: |-
+      **Komensalizm** to zależność, w której jeden gatunek (komensal) odnosi korzyść, a dla drugiego jest ona obojętna. Przykłady:
+      - **epifity** (np. storczyki epifityczne i oplątwy w lasach tropikalnych) rosną na pniach i gałęziach drzew, co daje im dostęp do światła; nie pobierają od drzewa wody ani pokarmu,
+      - **podnawki** przyczepiają się do rekinów, są przez nie przenoszone i zjadają resztki ich pokarmu,
+      - **padlinożercy**, np. sępy, zjadają resztki ofiar upolowanych przez drapieżniki (współbiesiadnictwo).
+
+  - id: bio-ekol-104
+    type: card
+    cke: XVII.3.1
+    difficulty: 2
+    title: Znaczenie zależności nieantagonistycznych
+    body: |-
+      Zależności nieantagonistyczne pozwalają gatunkom korzystać z zasobów, których same nie mogłyby wykorzystać, i zwiększają stabilność ekosystemu:
+      - porosty jako organizmy pionierskie zasiedlają nagie skały i zapoczątkowują tworzenie gleby,
+      - bakterie brodawkowe w korzeniach roślin bobowatych wiążą azot atmosferyczny, co wzbogaca glebę w związki azotu,
+      - mikoryza ułatwia roślinom pobieranie wody i soli mineralnych,
+      - zwierzęta zapylają kwiaty i rozsiewają nasiona, co umożliwia rozmnażanie i rozprzestrzenianie się roślin.
+
+  - id: bio-ekol-105
+    type: card
+    cke: XVII.3.2
+    difficulty: 2
+    title: Konkurencja wewnątrzgatunkowa
+    body: |-
+      **Konkurencja wewnątrzgatunkowa** zachodzi między osobnikami tego samego gatunku, które mają identyczne wymagania. Jest tym silniejsza, im większe zagęszczenie populacji. Skutki:
+      - **regulacja liczebności**: przy dużym zagęszczeniu spada rozrodczość, rośnie śmiertelność i emigracja,
+      - **terytorializm** i rozmieszczenie równomierne,
+      - **samoprzerzedzanie się** roślin (np. w gęstym młodniku słabsze drzewa obumierają),
+      - przewaga w rozrodzie osobników najlepiej przystosowanych, czyli działanie doboru naturalnego.
+
+  - id: bio-ekol-106
+    type: card
+    cke: XVII.3.2
+    difficulty: 3
+    title: Pojemność środowiska
+    body: |-
+      Przy nieograniczonych zasobach liczebność populacji rosłaby wykładniczo (**krzywa J**). W rzeczywistości wraz ze wzrostem zagęszczenia nasila się konkurencja wewnątrzgatunkowa i inne czynniki ograniczające (**opór środowiska**), więc wzrost zwalnia, a liczebność stabilizuje się w pobliżu **pojemności środowiska**, czyli największej liczebności, jaką dane środowisko może trwale utrzymać. Taki przebieg wzrostu opisuje **krzywa S** (wzrost logistyczny).
+
+  - id: bio-ekol-107
+    type: card
+    cke: XVII.3.2
+    difficulty: 2
+    title: Konkurencja międzygatunkowa i zasada Gausego
+    body: |-
+      **Konkurencja międzygatunkowa** zachodzi, gdy gatunki korzystają z tych samych ograniczonych zasobów (pokarm, światło, miejsce gniazdowania). Jest tym silniejsza, im bardziej nakładają się ich nisze.
+
+      **Zasada konkurencyjnego wypierania** (Gausego): dwa gatunki o identycznych niszach nie mogą trwale współistnieć; silniejszy konkurent wypiera słabszego. Gause wykazał to na dwóch gatunkach pantofelków korzystających z tego samego pokarmu: hodowane osobno rozwijały się oba, a hodowane razem po pewnym czasie jeden z nich wymierał.
+
+  - id: bio-ekol-108
+    type: card
+    cke: XVII.3.2
+    difficulty: 2
+    title: Skutki konkurencji międzygatunkowej
+    body: |-
+      Konkurencja międzygatunkowa może prowadzić do:
+      - **wyparcia** słabszego gatunku z danego obszaru,
+      - **zawężenia niszy realizowanej** konkurentów (np. gatunek żyje tylko tam, gdzie konkurent jest słabszy),
+      - **zróżnicowania nisz** w toku ewolucji: gatunki korzystają z zasobów w inny sposób, w innym miejscu lub czasie i dzięki temu współistnieją. Przykład: kilka gatunków lasówek żeruje na owadach w różnych częściach koron tych samych drzew iglastych.
+
+  - id: bio-ekol-109
+    type: card
+    cke: XVII.3.3
+    difficulty: 2
+    title: Cykliczne zmiany liczebności drapieżnika i ofiary
+    body: |-
+      Liczebność drapieżnika i jego ofiary często zmienia się cyklicznie:
+      - dużo ofiar, więc drapieżniki mają pokarm i ich liczebność rośnie,
+      - dużo drapieżników zjada wiele ofiar, więc liczebność ofiar spada,
+      - brak pokarmu powoduje spadek liczebności drapieżników,
+      - mniej drapieżników pozwala ofiarom znów się namnożyć.
+
+      Szczyty liczebności drapieżnika występują **z opóźnieniem** względem szczytów liczebności ofiary, a drapieżników jest zwykle mniej niż ofiar. Klasycznym przykładem są cykle liczebności rysia kanadyjskiego i zająca amerykańskiego.
+
+  - id: bio-ekol-110
+    type: card
+    cke: XVII.3.3
+    difficulty: 2
+    title: Rola drapieżników i pasożytów w regulacji liczebności
+    body: |-
+      Drapieżniki i pasożyty ograniczają liczebność populacji ofiar i żywicieli, nie dopuszczając do ich nadmiernego namnożenia i wyczerpania zasobów pokarmowych. Drapieżniki łowią najczęściej osobniki chore, stare i słabe, więc działają jak czynnik doboru naturalnego.
+
+      Pasożyt zwykle nie zabija szybko żywiciela, bo jego śmierć oznacza utratę źródła pokarmu i miejsca życia pasożyta; osłabia go jednak i zwiększa jego śmiertelność.
+
+  - id: bio-ekol-111
+    type: card
+    cke: XVII.3.4
+    difficulty: 2
+    title: Adaptacje drapieżników
+    body: |-
+      - **zmysły**: oczy skierowane do przodu umożliwiają widzenie przestrzenne i ocenę odległości (sowy, koty), echolokacja nietoperzy, wyczuwanie ciepła ofiary przez grzechotniki,
+      - **narządy chwytne i zabijające**: kły i łamacze drapieżnych ssaków, pazury i hakowato zakrzywiony dziób ptaków drapieżnych,
+      - **jad** (węże, pająki) i sieci łowne pająków,
+      - **sposób polowania**: szybki pościg, zasadzka z ubarwieniem maskującym, polowanie zespołowe (wilki, lwy).
+
+  - id: bio-ekol-112
+    type: card
+    cke: XVII.3.4
+    difficulty: 2
+    title: Adaptacje pasożytów
+    body: |-
+      - **narządy czepne**: przyssawki i haczyki na główce tasiemca, przyssawki przywr, aparat gębowy kleszczy z zadziorami,
+      - **uproszczenie budowy**: tasiemiec nie ma przewodu pokarmowego i wchłania pokarm całą powierzchnią ciała; powłoka chroni go przed enzymami trawiennymi żywiciela,
+      - **duża rozrodczość** i często obojnactwo, które wyrównują małą szansę trafienia potomstwa do żywiciela,
+      - **złożone cykle rozwojowe** z żywicielem pośrednim i ostatecznym,
+      - substancje przeciwkrzepliwe i znieczulające w ślinie pasożytów wysysających krew (np. kleszczy),
+      - u pasożytów roślinnych **ssawki** wrastające w tkanki przewodzące żywiciela: kanianka (pasożyt) pobiera z nich wodę i związki organiczne, jemioła (półpasożyt) prowadzi fotosyntezę i pobiera tylko wodę z solami mineralnymi.
+
+  - id: bio-ekol-113
+    type: card
+    cke: XVII.3.4
+    difficulty: 2
+    title: Adaptacje roślinożerców
+    body: |-
+      Pokarm roślinny jest ubogi w białko i trudny do strawienia (celuloza). Przystosowania roślinożerców:
+      - **zęby** z szerokimi, pofałdowanymi powierzchniami do rozcierania; u gryzoni stale rosnące siekacze,
+      - **symbiotyczne mikroorganizmy** trawiące celulozę: u przeżuwaczy w wielokomorowym żołądku (przeżuwanie pokarmu), u konia i królika w silnie rozwiniętym jelicie ślepym,
+      - **długi przewód pokarmowy**, który wydłuża trawienie,
+      - u owadów **aparat gębowy** gryzący (np. gąsienice) albo kłująco-ssący, którym np. mszyce pobierają sok z łyka.
+
+  - id: bio-ekol-114
+    type: card
+    cke: XVII.3.5
+    difficulty: 2
+    title: Obrona ofiar drapieżników
+    body: |-
+      - **ubarwienie ochronne** (maskujące), np. biała zimą sierść zająca bielaka,
+      - **mimetyzm**: upodobnienie kształtem i barwą do elementów otoczenia, np. patyczaki przypominające gałązki,
+      - **ubarwienie ostrzegawcze**: jaskrawe barwy zwierząt jadowitych lub trujących (osy, biedronki, salamandra plamista), które drapieżnik uczy się omijać,
+      - **mechaniczne środki obrony**: kolce jeża, pancerze żółwi, muszle ślimaków,
+      - **zachowania**: ucieczka, życie w stadzie i wzajemne ostrzeganie się, odrzucanie ogona (autotomia) przez jaszczurki.
+
+  - id: bio-ekol-115
+    type: card
+    cke: XVII.3.5
+    difficulty: 3
+    title: Mimikra Batesa i Müllera
+    body: |-
+      **Mimikra** (uznawana za odmianę mimetyzmu) to upodobnienie się jednego gatunku do innego, który ma skuteczną obronę.
+      - **Mimikra Batesa**: gatunek bezbronny naśladuje gatunek groźny lub niejadalny, np. nieszkodliwe bzygi mają czarno-żółte ubarwienie podobne do os. Drapieżnik, który nauczył się omijać osy, omija także bzygi.
+      - **Mimikra Müllera**: kilka gatunków groźnych lub niejadalnych ma podobne ubarwienie ostrzegawcze, np. różne gatunki os i pszczół. Drapieżnik szybciej uczy się unikać tego wzoru, więc zyskują wszystkie.
+
+  - id: bio-ekol-116
+    type: card
+    cke: XVII.3.5
+    difficulty: 2
+    title: Obrona żywicieli przed pasożytami
+    body: |-
+      - **układ odpornościowy**: odpowiedź swoista (przeciwciała, limfocyty) i nieswoista (np. stan zapalny), która niszczy pasożyty wewnętrzne lub ogranicza ich namnażanie,
+      - **bariery**: skóra, śluz, kwaśny sok żołądkowy,
+      - **zachowania**: iskanie się u naczelnych, kąpiele piaskowe i wodne ptaków usuwające pasożyty zewnętrzne, unikanie zanieczyszczonego pokarmu i miejsc,
+      - u roślin: gruba kutykula, substancje chemiczne hamujące rozwój patogenów i pasożytów.
+
+  - id: bio-ekol-117
+    type: card
+    cke: XVII.3.5
+    difficulty: 2
+    title: Obrona roślin przed roślinożercami
+    body: |-
+      - **mechaniczna**: kolce (róża) i ciernie (akacje), twarde liście, krzemionka w liściach traw ścierająca zęby,
+      - **chemiczna**: substancje trujące lub odstraszające, np. alkaloidy (nikotyna w tytoniu), garbniki o cierpkim smaku, olejki eteryczne,
+      - **mutualizm z mrówkami**: niektóre tropikalne akacje dają mrówkom schronienie w dużych cierniach i pokarm, a mrówki atakują roślinożerców,
+      - zdolność **odrastania** po zgryzieniu (np. trawy rosną od nasady liścia).
+
+  # ---------- PYTANIA ----------
+  - id: bio-ekol-118
+    type: mcq
+    cke: XVII.3.1
+    info: bio-ekol-101
+    difficulty: 1
+    question: Który przykład przedstawia mutualizm obligatoryjny?
+    options:
+      - Grzyb i glon tworzące porost
+      - Rak pustelnik i ukwiał
+      - Mrówki i mszyce
+      - Podnawka i rekin
+    answer: 0
+    explanation: Partnerzy w poroście w naturze nie żyją bez siebie. Rak pustelnik z ukwiałem i mrówki z mszycami to mutualizm fakultatywny, a podnawka z rekinem to komensalizm.
+
+  - id: bio-ekol-119
+    type: tf
+    cke: XVII.3.1
+    info: bio-ekol-101
+    difficulty: 2
+    statement: Niektóre termity korzystają z wiciowców żyjących w ich jelicie, bo wiciowce trawią celulozę z drewna.
+    answer: true
+    explanation: 'To mutualizm obligatoryjny: wiciowce trawią celulozę, a termity zapewniają im pokarm i schronienie.'
+
+  - id: bio-ekol-120
+    type: cloze
+    cke: XVII.3.1
+    info: bio-ekol-101
+    difficulty: 2
+    text: 'W poroście [[glon|glony|sinica]] dostarcza związków organicznych z fotosyntezy, a [[grzyb]] zapewnia wodę, sole mineralne i ochronę przed wysychaniem.'
+
+  - id: bio-ekol-121
+    type: tf
+    cke: XVII.3.1
+    info: bio-ekol-102
+    difficulty: 2
+    statement: W mutualizmie fakultatywnym każdy z partnerów może żyć bez drugiego.
+    answer: true
+    explanation: Protokooperacja jest korzystna dla obu stron, ale nie niezbędna, w odróżnieniu od mutualizmu obligatoryjnego.
+
+  - id: bio-ekol-122
+    type: mcq
+    cke: XVII.3.1
+    info: bio-ekol-102
+    difficulty: 2
+    question: Jaką korzyść ma ukwiał z życia na muszli zamieszkanej przez raka pustelnika?
+    options:
+      - Jest przenoszony i korzysta z resztek pokarmu raka
+      - Otrzymuje od raka związki organiczne z fotosyntezy
+      - Pasożytuje na raku, pobierając jego płyny ciała
+      - Nie ma żadnej korzyści, bo to komensalizm
+    answer: 0
+    explanation: Ukwiał zyskuje transport i resztki pokarmu, a rak ochronę parzydełkami ukwiału; korzystają obaj, ale mogą żyć osobno.
+
+  - id: bio-ekol-123
+    type: pairs
+    cke: XVII.3.1
+    info: bio-ekol-103
+    difficulty: 2
+    prompt: Dopasuj komensala do korzyści, jaką odnosi.
+    pairs:
+      - [Oplątwa rosnąca na gałęzi drzewa, Dostęp do światła]
+      - [Podnawka przyczepiona do rekina, Przenoszenie i resztki pokarmu rekina]
+      - [Sęp, Resztki ofiar upolowanych przez drapieżniki]
+
+  - id: bio-ekol-124
+    type: mcq
+    cke: XVII.3.1
+    info: bio-ekol-103
+    difficulty: 2
+    question: Dlaczego zależność epifitów i drzew, na których rosną, zalicza się do komensalizmu?
+    options:
+      - Epifit zyskuje dostęp do światła, a dla drzewa ta zależność jest obojętna
+      - Epifit pobiera z drzewa wodę i związki organiczne
+      - Obie rośliny odnoszą równe korzyści
+      - Drzewo bez epifitów nie mogłoby przeżyć
+    answer: 0
+    explanation: Epifit wykorzystuje drzewo tylko jako podporę i nie pobiera od niego pokarmu ani wody, więc korzysta jeden partner, a drugi nie traci.
+
+  - id: bio-ekol-126
+    type: mcq
+    cke: XVII.3.1
+    info: bio-ekol-104
+    difficulty: 2
+    question: Dlaczego porosty mogą jako pierwsze zasiedlać nagie skały?
+    options:
+      - Glon dostarcza związków organicznych, a grzyb wody i soli mineralnych, więc porost nie potrzebuje gleby
+      - Porosty pobierają związki organiczne ze skały
+      - Porosty są pasożytami mchów rosnących na skałach
+      - Porosty nie potrzebują wody do życia
+    answer: 0
+    explanation: Mutualizm grzyba i glonu pozwala żyć bez gleby; porosty jako organizmy pionierskie zapoczątkowują jej tworzenie.
+
+  - id: bio-ekol-127
+    type: mcq
+    cke: XVII.3.2
+    info: bio-ekol-105
+    difficulty: 2
+    question: Jak zmienia się konkurencja wewnątrzgatunkowa wraz ze wzrostem zagęszczenia populacji?
+    options:
+      - Nasila się, co obniża rozrodczość i zwiększa śmiertelność
+      - Słabnie, bo osobniki łatwiej znajdują partnerów
+      - Nie zmienia się, bo zależy tylko od klimatu
+      - Zanika, bo osobniki tego samego gatunku mają różne wymagania
+    answer: 0
+    explanation: Im więcej osobników o identycznych wymaganiach, tym mniej zasobów na jednego; to reguluje liczebność populacji.
+
+  - id: bio-ekol-128
+    type: tf
+    cke: XVII.3.2
+    info: bio-ekol-105
+    difficulty: 2
+    statement: Obumieranie słabszych drzew w gęstym młodniku jest skutkiem konkurencji wewnątrzgatunkowej.
+    answer: true
+    explanation: 'To samoprzerzedzanie się: drzewa tego samego gatunku konkurują o światło, wodę i sole mineralne, a słabsze giną.'
+
+  - id: bio-ekol-129
+    type: mcq
+    cke: XVII.3.2
+    info: bio-ekol-106
+    difficulty: 3
+    question: Co oznacza pojemność środowiska dla danej populacji?
+    options:
+      - Największą liczebność, jaką środowisko może trwale utrzymać
+      - Największą liczbę gatunków, które mogą żyć w danym siedlisku
+      - Tempo wzrostu populacji przy nieograniczonych zasobach
+      - Liczbę osobników, które opuszczają populację w ciągu roku
+    answer: 0
+    explanation: Wokół pojemności środowiska stabilizuje się liczebność populacji rosnącej według krzywej S.
+
+  - id: bio-ekol-130
+    type: tf
+    cke: XVII.3.2
+    info: bio-ekol-106
+    difficulty: 3
+    statement: Krzywa S opisuje wzrost populacji, w której wraz ze wzrostem zagęszczenia nasila się opór środowiska.
+    answer: true
+    explanation: Przy rosnącym zagęszczeniu nasila się konkurencja wewnątrzgatunkowa, więc wzrost zwalnia i liczebność stabilizuje się. Krzywa J to wzrost wykładniczy bez ograniczeń.
+
+  - id: bio-ekol-131
+    type: flashcard
+    cke: XVII.3.2
+    info: bio-ekol-107
+    difficulty: 2
+    front: Zasada konkurencyjnego wypierania (Gausego)
+    back: Dwa gatunki o identycznych niszach nie mogą trwale współistnieć; silniejszy konkurent wypiera słabszego.
+
+  - id: bio-ekol-132
+    type: mcq
+    cke: XVII.3.2
+    info: bio-ekol-107
+    difficulty: 2
+    question: Dwa gatunki pantofelków odżywiające się tym samym pokarmem hodowano osobno i razem. Osobno oba się rozwijały, razem po pewnym czasie jeden wymarł. Co to wykazało?
+    options:
+      - Gatunki o identycznych niszach nie mogą trwale współistnieć
+      - Gatunki te łączył mutualizm obligatoryjny
+      - Jeden gatunek był drapieżnikiem drugiego
+      - Wymarcie wywołał niedobór światła
+    answer: 0
+    explanation: 'To doświadczenie Gausego: przy tych samych wymaganiach silniejszy konkurent wypiera słabszego.'
+
+  - id: bio-ekol-133
+    type: tf
+    cke: XVII.3.2
+    info: bio-ekol-107
+    difficulty: 2
+    statement: Konkurencja międzygatunkowa jest tym słabsza, im bardziej nakładają się nisze ekologiczne gatunków.
+    answer: false
+    explanation: Im bardziej nisze się nakładają, tym więcej wspólnych zasobów i tym silniejsza konkurencja.
+
+  - id: bio-ekol-134
+    type: mcq
+    cke: XVII.3.2
+    info: bio-ekol-108
+    difficulty: 2
+    question: Kilka gatunków lasówek żywi się owadami w koronach tych samych drzew iglastych, ale każdy żeruje w innej ich części. Co umożliwia im współistnienie?
+    options:
+      - Zróżnicowanie nisz ekologicznych
+      - Identyczne nisze ekologiczne
+      - Mutualizm między gatunkami
+      - Brak jakiejkolwiek konkurencji o pokarm
+    answer: 0
+    explanation: Korzystanie z zasobów w różnych miejscach zmniejsza nakładanie się nisz i osłabia konkurencję, więc gatunki mogą żyć obok siebie.
+
+  - id: bio-ekol-135
+    type: tf
+    cke: XVII.3.2
+    info: bio-ekol-108
+    difficulty: 2
+    statement: Jednym ze skutków konkurencji międzygatunkowej może być zawężenie niszy realizowanej słabszego konkurenta.
+    answer: true
+    explanation: Słabszy konkurent zajmuje tylko tę część warunków, w których konkurent go nie wypiera.
+
+  - id: bio-ekol-136
+    type: order
+    cke: XVII.3.3
+    info: bio-ekol-109
+    difficulty: 2
+    prompt: Ułóż etapy cyklicznej zmiany liczebności w układzie drapieżnik i ofiara, zaczynając od wzrostu liczebności ofiar.
+    items:
+      - Wzrost liczebności ofiar
+      - Wzrost liczebności drapieżników
+      - Spadek liczebności ofiar
+      - Spadek liczebności drapieżników
+    explanation: Liczebność drapieżnika podąża za liczebnością ofiary z opóźnieniem, a potem cykl się powtarza.
+
+  - id: bio-ekol-137
+    type: mcq
+    cke: XVII.3.3
+    info: bio-ekol-109
+    difficulty: 2
+    question: Jak w typowym cyklu położone są szczyty liczebności drapieżnika względem szczytów liczebności jego ofiary?
+    options:
+      - Występują z opóźnieniem po szczytach liczebności ofiary
+      - Występują przed szczytami liczebności ofiary
+      - Pokrywają się w czasie ze szczytami liczebności ofiary
+      - Występują w czasie najmniejszej liczebności drapieżników
+    answer: 0
+    explanation: Drapieżniki namnażają się dopiero wtedy, gdy mają dużo pokarmu, więc ich szczyt następuje po szczycie liczebności ofiar.
+
+  - id: bio-ekol-138
+    type: tf
+    cke: XVII.3.3
+    info: bio-ekol-110
+    difficulty: 2
+    statement: Drapieżniki łowią najczęściej osobniki chore, stare i słabe, więc działają jak czynnik doboru naturalnego w populacji ofiar.
+    answer: true
+    explanation: Usuwanie słabszych osobników sprawia, że rozmnażają się głównie osobniki lepiej przystosowane.
+
+  - id: bio-ekol-139
+    type: mcq
+    cke: XVII.3.3
+    info: bio-ekol-110
+    difficulty: 2
+    question: Dlaczego pasożyt zwykle nie zabija szybko swojego żywiciela?
+    options:
+      - Śmierć żywiciela oznacza utratę źródła pokarmu i miejsca życia pasożyta
+      - Pasożyt nie pobiera od żywiciela żadnych substancji
+      - Żywiciel zawsze niszczy pasożyta przed wyrządzeniem szkody
+      - Pasożyt odżywia się wyłącznie martwą materią organiczną
+    answer: 0
+    explanation: Pasożyt korzysta z żywego żywiciela; szybkie zabicie go jest dla pasożyta niekorzystne.
+
+  - id: bio-ekol-140
+    type: pairs
+    cke: XVII.3.4
+    info: bio-ekol-111
+    difficulty: 2
+    prompt: Dopasuj drapieżnika do jego przystosowania do zdobywania pokarmu.
+    pairs:
+      - [Nietoperz owadożerny, Echolokacja]
+      - [Grzechotnik, Wyczuwanie ciepła ofiary]
+      - [Pająk krzyżak, Sieć łowna]
+      - [Wilk, Polowanie zespołowe]
+      - [Jastrząb, 'Hakowaty dziób i silne szpony']
+
+  - id: bio-ekol-141
+    type: tf
+    cke: XVII.3.4
+    info: bio-ekol-111
+    difficulty: 2
+    statement: Oczy skierowane do przodu ułatwiają drapieżnikowi ocenę odległości od ofiary.
+    answer: true
+    explanation: Pola widzenia obu oczu w dużej części się pokrywają, co daje widzenie przestrzenne.
+
+  - id: bio-ekol-142
+    type: mcq
+    cke: XVII.3.4
+    info: bio-ekol-112
+    difficulty: 2
+    question: Która cecha tasiemca jest przystosowaniem do pasożytnictwa w jelicie żywiciela?
+    options:
+      - Wchłanianie pokarmu całą powierzchnią ciała przy braku przewodu pokarmowego
+      - Silnie rozwinięty przewód pokarmowy z wieloma enzymami
+      - Dobrze rozwinięte narządy zmysłów i szybkie pływanie
+      - Mała liczba jaj o dużej ilości substancji zapasowych
+    answer: 0
+    explanation: W jelicie żywiciela pokarm jest już strawiony, więc tasiemiec wchłania go powierzchnią ciała. Pasożyty mają dużą, a nie małą rozrodczość.
+
+  - id: bio-ekol-143
+    type: tf
+    cke: XVII.3.4
+    info: bio-ekol-112
+    difficulty: 2
+    statement: Jemioła jest półpasożytem, bo prowadzi fotosyntezę, a od drzewa pobiera wodę z solami mineralnymi.
+    answer: true
+    explanation: Ma zielone liście i sama wytwarza związki organiczne; ssawkami pobiera z drewna żywiciela wodę i sole mineralne.
+
+  - id: bio-ekol-144
+    type: flashcard
+    cke: XVII.3.4
+    info: bio-ekol-112
+    difficulty: 2
+    front: Dlaczego pasożyty mają zwykle bardzo dużą rozrodczość?
+    back: Szansa, że pojedyncze jajo lub larwa trafi do odpowiedniego żywiciela, jest bardzo mała; duża liczba potomstwa to wyrównuje.
+
+  - id: bio-ekol-145
+    type: mcq
+    cke: XVII.3.4
+    info: bio-ekol-113
+    difficulty: 2
+    question: Dlaczego przeżuwacze mogą odżywiać się trawą bogatą w celulozę?
+    options:
+      - W ich wielokomorowym żołądku żyją mikroorganizmy trawiące celulozę
+      - Same wytwarzają w ślinie enzymy rozkładające celulozę
+      - Mają bardzo krótki przewód pokarmowy
+      - Mają ostre kły do rozcinania źdźbeł
+    answer: 0
+    explanation: Kręgowce nie mają własnych enzymów trawiących celulozę; robią to symbiotyczne mikroorganizmy. Długi przewód pokarmowy wydłuża trawienie.
+
+  - id: bio-ekol-146
+    type: tf
+    cke: XVII.3.4
+    info: bio-ekol-113
+    difficulty: 2
+    statement: Mszyce mają gryzący aparat gębowy, którym zjadają liście.
+    answer: false
+    explanation: Mszyce mają kłująco-ssący aparat gębowy i pobierają sok z łyka; gryzący aparat gębowy mają np. gąsienice.
+
+  - id: bio-ekol-147
+    type: mcq
+    cke: XVII.3.5
+    info: bio-ekol-114
+    difficulty: 2
+    question: Czemu służy jaskrawe, ostrzegawcze ubarwienie salamandry plamistej?
+    options:
+      - Sygnalizuje drapieżnikom, że jest trująca
+      - Maskuje ją na tle ściółki
+      - Przywabia ofiary
+      - Ułatwia jej pobieranie tlenu przez skórę
+    answer: 0
+    explanation: Ubarwienie ostrzegawcze mają zwierzęta jadowite lub trujące; drapieżnik uczy się je omijać.
+
+  - id: bio-ekol-148
+    type: pairs
+    cke: XVII.3.5
+    info: bio-ekol-114
+    difficulty: 2
+    prompt: Dopasuj przykład do sposobu obrony przed drapieżnikiem.
+    pairs:
+      - [Patyczak przypominający gałązkę, Mimetyzm]
+      - [Biała zimą sierść zająca bielaka, Ubarwienie ochronne]
+      - [Jaskrawe barwy biedronki, Ubarwienie ostrzegawcze]
+      - [Jaszczurka odrzucająca ogon, Autotomia]
+
+  - id: bio-ekol-149
+    type: mcq
+    cke: XVII.3.5
+    info: bio-ekol-115
+    difficulty: 3
+    question: Nieszkodliwy bzyg ma czarno-żółte ubarwienie podobne do osy. Jak nazywa się to zjawisko?
+    options:
+      - Mimikra Batesa
+      - Mimikra Müllera
+      - Ubarwienie ochronne
+      - Autotomia
+    answer: 0
+    explanation: Bezbronny gatunek naśladuje gatunek groźny. W mimikrze Müllera podobne są do siebie gatunki, które wszystkie mają skuteczną obronę.
+
+  - id: bio-ekol-150
+    type: tf
+    cke: XVII.3.5
+    info: bio-ekol-115
+    difficulty: 3
+    statement: W mimikrze Müllera podobne ubarwienie ostrzegawcze mają gatunki, z których każdy jest groźny lub niejadalny.
+    answer: true
+    explanation: Wspólny wzór ubarwienia sprawia, że drapieżnik szybciej uczy się go unikać, więc korzystają wszystkie te gatunki.
+
+  - id: bio-ekol-151
+    type: tf
+    cke: XVII.3.5
+    info: bio-ekol-116
+    difficulty: 2
+    statement: Kąpiele piaskowe ptaków pomagają im usuwać pasożyty zewnętrzne.
+    answer: true
+    explanation: To jedna z behawioralnych form obrony żywicieli przed pasożytami, obok np. iskania się u naczelnych.
+
+  - id: bio-ekol-152
+    type: mcq
+    cke: XVII.3.5
+    info: bio-ekol-116
+    difficulty: 2
+    question: Który mechanizm obrony żywiciela przed pasożytami wewnętrznymi polega na wytwarzaniu przeciwciał?
+    options:
+      - Odpowiedź odpornościowa swoista
+      - Iskanie się
+      - Kąpiele piaskowe
+      - Bariera z kwaśnego soku żołądkowego
+    answer: 0
+    explanation: Przeciwciała wytwarzane przez limfocyty są elementem odporności swoistej. Pozostałe przykłady nie polegają na wytwarzaniu przeciwciał.
+
+  - id: bio-ekol-153
+    type: pairs
+    cke: XVII.3.5
+    info: bio-ekol-117
+    difficulty: 2
+    prompt: Dopasuj przykład do sposobu obrony rośliny przed roślinożercami.
+    pairs:
+      - [Nikotyna w liściach tytoniu, Obrona chemiczna]
+      - [Krzemionka w liściach traw, Obrona mechaniczna]
+      - [Mrówki zamieszkujące ciernie akacji, Mutualizm z mrówkami]
+      - [Wzrost liści traw od nasady, Odrastanie po zgryzieniu]
+
+  - id: bio-ekol-154
+    type: mcq
+    cke: XVII.3.5
+    info: bio-ekol-117
+    difficulty: 2
+    question: Który przykład przedstawia chemiczną obronę rośliny przed roślinożercami?
+    options:
+      - Garbniki nadające liściom cierpki smak
+      - Ciernie na pędach akacji
+      - Twarde, skórzaste liście
+      - Szybkie odrastanie po zgryzieniu
+    answer: 0
+    explanation: Garbniki to substancje chemiczne zniechęcające do zjadania. Ciernie i twarde liście to obrona mechaniczna, a odrastanie to zdolność regeneracji.

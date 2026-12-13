@@ -1,0 +1,1858 @@
+# Biologia (rozszerzona), II. Komórka: budowa komórki, błona i transport, osmoza, jądro, rybosomy,
+# system błon, mitochondria i plastydy, endosymbioza, ściana, wakuola, cytoszkielet, porównania typów komórek.
+id: bio-komorka
+subject: biologia
+title: Komórka
+cke: II. Komórka
+order: 20
+items:
+  - id: bio-kom-001
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: Mikroskop świetlny a elektronowy
+    body: |-
+      W mikroskopie świetlnym w komórce roślinnej widać ścianę komórkową, jądro z jąderkiem, dużą wakuolę, chloroplasty i ziarna skrobi. Rozdzielczość tego mikroskopu wynosi ok. 0,2 µm, więc mniejsze struktury i pojedyncze błony są w nim niewidoczne.
+
+      Dopiero w mikroskopie elektronowym widać rybosomy, budowę błon, cysterny siateczki śródplazmatycznej, grzebienie mitochondriów i tylakoidy chloroplastów.
+
+  - id: bio-kom-002
+    type: card
+    cke: II.1
+    difficulty: 2
+    title: Organella otoczone dwiema błonami na mikrofotografii
+    body: |-
+      - **jądro**: duże, otoczka z dwóch błon przerwana porami, wewnątrz chromatyna i ciemniejsze jąderko,
+      - **mitochondrium**: owalne, błona wewnętrzna tworzy fałdy, czyli **grzebienie**, wnikające do wnętrza (macierzy),
+      - **chloroplast**: soczewkowaty, wewnątrz system błon **tylakoidów**, miejscami ułożonych w stosy (**grana**), często z ziarnami skrobi.
+
+  - id: bio-kom-003
+    type: card
+    cke: II.1
+    difficulty: 2
+    title: Elementy systemu błon na mikrofotografii
+    body: |-
+      - **siateczka szorstka**: spłaszczone cysterny, których powierzchnię pokrywają drobne ciemne punkty, czyli rybosomy,
+      - **siateczka gładka**: rozgałęzione kanaliki bez rybosomów,
+      - **aparat Golgiego**: stos kilku spłaszczonych, lekko wygiętych cystern bez rybosomów, otoczony licznymi pęcherzykami,
+      - **lizosomy** i inne pęcherzyki: drobne, kuliste, otoczone jedną błoną.
+
+  - id: bio-kom-004
+    type: card
+    cke: II.2
+    difficulty: 1
+    title: Model płynnej mozaiki
+    body: |-
+      Podstawą błony biologicznej jest **dwuwarstwa fosfolipidowa**: hydrofilowe „głowy” fosfolipidów są zwrócone do wody po obu stronach błony, a hydrofobowe „ogony” (reszty kwasów tłuszczowych) do wnętrza dwuwarstwy. W dwuwarstwę wbudowane są białka.
+
+      Według **modelu płynnej mozaiki** lipidy i wiele białek mogą przemieszczać się w płaszczyźnie błony, więc błona jest płynna i elastyczna, a białka tworzą w niej „mozaikę”. Hydrofobowe wnętrze błony utrudnia przenikanie jonów i cząsteczek polarnych.
+
+  - id: bio-kom-005
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Białka błonowe
+    body: |-
+      **Białka integralne** są zanurzone w dwuwarstwie lipidowej, często przechodzą przez nią na wylot. **Białka powierzchniowe** są związane z powierzchnią błony. Sama dwuwarstwa jest barierą, która przepuszcza głównie małe cząsteczki niepolarne; swoiste funkcje błony zależą od białek:
+      - transport: kanały, przenośniki, pompy,
+      - receptory odbierające sygnały, np. hormony,
+      - enzymy,
+      - połączenia między komórkami i z cytoszkieletem,
+      - rozpoznawanie komórek (glikoproteiny).
+
+  - id: bio-kom-006
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Cholesterol i glikokaliks
+    body: |-
+      W błonach komórek zwierzęcych między fosfolipidami występuje **cholesterol**. Stabilizuje on błonę: w wyższej temperaturze ogranicza jej płynność, a w niższej zapobiega jej zestaleniu.
+
+      Na zewnętrznej powierzchni błony łańcuchy cukrowe glikoprotein i glikolipidów tworzą **glikokaliks**. Umożliwia on rozpoznawanie się komórek (np. odróżnianie komórek własnych od obcych przez układ odpornościowy), przyleganie komórek do siebie i chroni powierzchnię komórki.
+
+  - id: bio-kom-007
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Selektywna przepuszczalność błony
+    body: |-
+      Błona komórkowa jest **selektywnie przepuszczalna** (półprzepuszczalna):
+      - przez dwuwarstwę lipidową łatwo przenikają małe cząsteczki niepolarne (tlen, dwutlenek węgla) i substancje rozpuszczalne w tłuszczach, np. hormony steroidowe,
+      - woda przenika przez dwuwarstwę w niewielkim stopniu, znacznie szybciej przez białkowe kanały, **akwaporyny**,
+      - jony i duże cząsteczki polarne (np. glukoza, aminokwasy) przechodzą tylko z udziałem białek transportujących.
+
+      Dzięki temu skład wnętrza komórki różni się od składu otoczenia.
+
+  - id: bio-kom-008
+    type: card
+    cke: II.3
+    difficulty: 1
+    title: Dyfuzja prosta
+    body: |-
+      **Dyfuzja prosta** to przenikanie substancji przez dwuwarstwę lipidową zgodnie z gradientem stężeń (z miejsca o wyższym do miejsca o niższym stężeniu), bez udziału białek i bez nakładu energii z ATP. Tak przenikają małe cząsteczki niepolarne, np. tlen i dwutlenek węgla. Szybkość dyfuzji prostej rośnie proporcjonalnie do różnicy stężeń po obu stronach błony.
+
+  - id: bio-kom-009
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Dyfuzja wspomagana
+    body: |-
+      **Dyfuzja wspomagana** (ułatwiona), tak jak prosta, zachodzi zgodnie z gradientem stężeń i bez nakładu energii z ATP. W odróżnieniu od dyfuzji prostej wymaga białek błonowych:
+      - **kanałów**, np. kanałów jonowych czy akwaporyn przepuszczających wodę,
+      - **przenośników**, które wiążą cząsteczkę i zmieniają kształt, np. przenośników glukozy.
+
+      Gdy wszystkie przenośniki są zajęte, szybkość transportu przestaje rosnąć mimo wzrostu stężenia (wysycenie). Dyfuzja prosta takiego ograniczenia nie ma.
+
+  - id: bio-kom-010
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Transport aktywny
+    body: |-
+      **Transport aktywny** przenosi substancje **wbrew gradientowi stężeń**. Wymaga białek przenośnikowych (pomp) i nakładu energii, zwykle z hydrolizy ATP. Tym różni się od dyfuzji prostej i wspomaganej, które ATP nie zużywają.
+
+      Przykład: **pompa sodowo-potasowa** w błonie komórek zwierzęcych przy hydrolizie jednej cząsteczki ATP wypompowuje z komórki 3 jony $\mathrm{Na^+}$ i wprowadza do niej 2 jony $\mathrm{K^+}$. Utrzymuje wysokie stężenie $\mathrm{K^+}$ w komórce i wysokie stężenie $\mathrm{Na^+}$ na zewnątrz.
+
+  - id: bio-kom-011
+    type: card
+    cke: II.3
+    difficulty: 3
+    title: Transport aktywny wtórny
+    body: |-
+      Gradient jonów wytworzony przez pompy może napędzać transport innych substancji. Komórki nabłonka jelita pobierają glukozę wbrew jej gradientowi stężeń przez białko, które przenosi ją razem z jonami $\mathrm{Na^+}$ wnikającymi do komórki zgodnie z ich gradientem. Ten gradient utrzymuje pompa sodowo-potasowa zużywająca ATP.
+
+      Taki transport to **transport aktywny wtórny**: białko przenoszące glukozę nie zużywa ATP bezpośrednio, ale transport zależy od ATP pośrednio.
+
+  - id: bio-kom-012
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Endocytoza
+    body: |-
+      **Endocytoza** to pobieranie do komórki dużych cząsteczek lub cząstek: błona komórkowa otacza materiał i odrywa się jako pęcherzyk wewnątrz komórki. Rodzaje:
+      - **fagocytoza**: pobieranie dużych cząstek stałych, np. bakterii przez białe krwinki,
+      - **pinocytoza**: pobieranie kropelek płynu z rozpuszczonymi substancjami,
+      - **endocytoza zależna od receptorów**: wybiórcze pobieranie cząsteczek związanych z receptorami błony, np. cholesterolu w lipoproteinach LDL.
+
+      Endocytoza wymaga nakładu energii.
+
+  - id: bio-kom-013
+    type: card
+    cke: II.3
+    difficulty: 1
+    title: Egzocytoza
+    body: |-
+      **Egzocytoza** to usuwanie z komórki substancji zamkniętych w pęcherzykach, głównie dużych cząsteczek: pęcherzyk (np. z aparatu Golgiego) zlewa się z błoną komórkową i uwalnia zawartość na zewnątrz. Tak wydzielane są np. enzymy trawienne, hormony białkowe (insulina), neuroprzekaźniki i przeciwciała.
+
+      Błona pęcherzyka staje się częścią błony komórkowej, więc egzocytoza dostarcza do niej nowych lipidów i białek. Egzocytoza, tak jak endocytoza, wymaga nakładu energii.
+
+  - id: bio-kom-014
+    type: card
+    cke: II.4
+    difficulty: 1
+    title: Osmoza i rodzaje roztworów
+    body: |-
+      **Osmoza** to przenikanie wody przez błonę półprzepuszczalną z roztworu o niższym stężeniu substancji rozpuszczonych do roztworu o wyższym stężeniu. Względem wnętrza komórki roztwór może być:
+      - **hipotoniczny**: ma niższe stężenie, woda napływa do komórki,
+      - **izotoniczny**: ma takie samo stężenie, ilość wody wnikającej i wypływającej się równoważy,
+      - **hipertoniczny**: ma wyższe stężenie, woda wypływa z komórki.
+
+  - id: bio-kom-015
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Komórka zwierzęca w roztworach o różnym stężeniu
+    body: |-
+      Komórka zwierzęca nie ma ściany komórkowej, więc jej objętość zależy od stężenia otaczającego roztworu. Na przykładzie erytrocytów:
+      - w roztworze **hipotonicznym** (np. w wodzie destylowanej) pęcznieją, a w końcu pękają (**hemoliza**),
+      - w **izotonicznym** (np. w 0,9% roztworze NaCl, czyli soli fizjologicznej) zachowują kształt,
+      - w **hipertonicznym** tracą wodę i obkurczają się.
+
+      Dlatego do kroplówek używa się zwykle roztworów izotonicznych z osoczem, np. soli fizjologicznej.
+
+  - id: bio-kom-016
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Turgor, plazmoliza i deplazmoliza
+    body: |-
+      W roztworze **hipotonicznym** woda napływa do wakuoli, protoplast naciska na ścianę komórkową i powstaje **turgor** (jędrność komórki). Sztywna ściana nie pozwala komórce pęknąć.
+
+      W roztworze **hipertonicznym** woda wypływa głównie z wakuoli, protoplast się kurczy i odstaje od ściany: to **plazmoliza**. Przestrzeń między ścianą a protoplastem wypełnia roztwór zewnętrzny, bo ściana jest przepuszczalna. Po przeniesieniu do wody protoplast znów wypełnia komórkę: to **deplazmoliza**.
+
+  - id: bio-kom-017
+    type: card
+    cke: II.4
+    difficulty: 3
+    title: Rola tonoplastu w procesach osmotycznych
+    body: |-
+      W dojrzałej komórce roślinnej woda, która wnika do komórki, gromadzi się głównie w dużej wakuoli. Po drodze pokonuje dwie błony półprzepuszczalne: błonę komórkową i **tonoplast**, czyli błonę wakuoli. Białka transportujące tonoplastu gromadzą w soku komórkowym jony i inne substancje, więc sok ma wysokie stężenie i woda napływa do wakuoli na drodze osmozy. Od ilości wody w wakuoli zależy turgor komórki.
+
+  - id: bio-kom-018
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: 'Doświadczenie: osmoza w tkance ziemniaka'
+    body: |-
+      Jednakowe, zważone kawałki bulwy ziemniaka umieszcza się w roztworach sacharozy (lub NaCl) o różnych stężeniach i w wodzie destylowanej, a po pewnym czasie waży ponownie.
+      - zmienna niezależna: stężenie roztworu; zmienna zależna: zmiana masy kawałków,
+      - w roztworach hipotonicznych masa rośnie, w hipertonicznych maleje,
+      - stężenie, przy którym masa się nie zmienia, jest w przybliżeniu izotoniczne z sokiem komórkowym.
+
+      Pozostałe warunki (temperatura, czas, wielkość kawałków) muszą być we wszystkich próbach jednakowe.
+
+  - id: bio-kom-019
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Obserwacja plazmolizy
+    body: |-
+      Do obserwacji plazmolizy używa się zwykle skórki z łuski czerwonej cebuli: barwny sok komórkowy w wakuoli pokazuje, jak kurczy się protoplast. Preparat ogląda się najpierw w kropli wody, potem wprowadza pod szkiełko nakrywkowe stężony roztwór NaCl lub sacharozy, odciągając wodę bibułą z drugiej strony. Protoplasty odstają od ścian. Po przepłukaniu preparatu wodą zachodzi deplazmoliza. Komórki obserwowane w wodzie służą do porównania.
+
+  - id: bio-kom-020
+    type: card
+    cke: II.5
+    difficulty: 2
+    title: Otoczka jądrowa i pory jądrowe
+    body: |-
+      Jądro otacza **otoczka jądrowa** z dwóch błon; zewnętrzna przechodzi w siateczkę śródplazmatyczną szorstką i bywa pokryta rybosomami. W otoczce są **pory jądrowe**, kompleksy białkowe, przez które zachodzi wybiórczy transport:
+      - z jądra do cytoplazmy: mRNA, tRNA, podjednostki rybosomów,
+      - z cytoplazmy do jądra: białka (np. histony, polimerazy, białka rybosomalne) i nukleotydy.
+
+      Otoczka oddziela transkrypcję (w jądrze) od translacji (w cytoplazmie).
+
+  - id: bio-kom-021
+    type: card
+    cke: II.5
+    difficulty: 2
+    title: Chromatyna i jąderko
+    body: |-
+      Wnętrze jądra wypełnia sok jądrowy (kariolimfa) z **chromatyną**, czyli DNA połączonym z białkami, głównie histonami.
+      - **euchromatyna**: luźniej upakowana, zawiera geny, które mogą ulegać transkrypcji,
+      - **heterochromatyna**: silnie skondensowana, w mikroskopie ciemniejsza, nieaktywna transkrypcyjnie.
+
+      **Jąderko** nie jest otoczone błoną; powstaje w nim rRNA i są w nim składane podjednostki rybosomów. Jest duże w komórkach intensywnie syntetyzujących białka.
+
+  - id: bio-kom-022
+    type: card
+    cke: II.5
+    difficulty: 2
+    title: Rola jądra, komórki bezjądrowe i wielojądrowe
+    body: |-
+      Jądro zawiera większość informacji genetycznej komórki (część DNA mają też mitochondria i chloroplasty). Zachodzi w nim replikacja DNA i transkrypcja, więc kieruje syntezą białek i metabolizmem komórki. Większość komórek ma jedno jądro. Wyjątki:
+      - **bez jądra**: dojrzałe erytrocyty ssaków i człony rurek sitowych roślin; nie mogą się dzielić, a erytrocyty człowieka żyją ok. 120 dni,
+      - **wielojądrowe**: np. włókna mięśni szkieletowych.
+
+  - id: bio-kom-023
+    type: card
+    cke: II.6
+    difficulty: 2
+    title: Budowa rybosomów
+    body: |-
+      **Rybosom** to struktura nieotoczona błoną, zbudowana z rRNA i białek, złożona z dwóch podjednostek: dużej i małej. Podjednostki łączą się w działający rybosom dopiero podczas translacji, na cząsteczce mRNA. Na jednej cząsteczce mRNA może pracować jednocześnie wiele rybosomów (**polirybosom**, polisom).
+
+      Rybosomy w cytoplazmie eukariontów (**80S**) są większe od rybosomów prokariontów (**70S**); rybosomy mitochondriów i chloroplastów przypominają bakteryjne.
+
+  - id: bio-kom-024
+    type: card
+    cke: II.6
+    difficulty: 3
+    title: Powstawanie rybosomów
+    body: |-
+      Podjednostki rybosomów powstają w **jąderku**. Powstaje tam większość rRNA, a białka rybosomalne, wytworzone przez rybosomy w cytoplazmie, są transportowane do jądra przez pory jądrowe. W jąderku rRNA łączy się z białkami w małe i duże podjednostki, które osobno opuszczają jądro przez pory jądrowe. W cytoplazmie łączą się w kompletny rybosom dopiero przy rozpoczęciu translacji.
+
+  - id: bio-kom-025
+    type: card
+    cke: II.6
+    difficulty: 2
+    title: Lokalizacja rybosomów w komórce
+    body: |-
+      - **rybosomy wolne** w cytozolu syntetyzują białka pozostające w cytozolu oraz białka kierowane m.in. do jądra, mitochondriów i chloroplastów,
+      - **rybosomy związane** z siateczką szorstką (i z zewnętrzną błoną otoczki jądrowej) syntetyzują białka wydzielane z komórki, białka błon i białka lizosomów; białka te trafiają do wnętrza siateczki,
+      - **rybosomy mitochondriów i chloroplastów** syntetyzują część białek tych organelli.
+
+  - id: bio-kom-026
+    type: card
+    cke: II.7
+    difficulty: 2
+    title: Siateczka śródplazmatyczna
+    body: |-
+      **Siateczka śródplazmatyczna** (retikulum endoplazmatyczne) to system kanałów i cystern otoczonych pojedynczą błoną.
+      - **szorstka**: pokryta rybosomami; w jej wnętrzu białka są fałdowane i modyfikowane (np. dołączanie reszt cukrowych), a potem trafiają w pęcherzykach do aparatu Golgiego; silnie rozwinięta w komórkach wydzielających białka, np. trzustki,
+      - **gładka**: bez rybosomów; synteza lipidów (fosfolipidów, hormonów steroidowych), unieszkodliwianie trucizn i leków (np. w wątrobie), magazynowanie jonów wapnia (np. w komórkach mięśni).
+
+  - id: bio-kom-027
+    type: card
+    cke: II.7
+    difficulty: 2
+    title: Aparat Golgiego
+    body: |-
+      **Aparat Golgiego** to stos spłaszczonych cystern otoczonych pojedynczą błoną. Do strony **cis** docierają pęcherzyki z siateczki śródplazmatycznej, a od strony **trans** odrywają się pęcherzyki z gotowymi produktami. Funkcje:
+      - modyfikacja białek i lipidów (np. dołączanie i przebudowa reszt cukrowych),
+      - sortowanie i pakowanie produktów do pęcherzyków: wydzielniczych, kierowanych do błony, lizosomów,
+      - u roślin wytwarzanie polisacharydów ściany komórkowej (pektyn, hemiceluloz).
+
+  - id: bio-kom-028
+    type: card
+    cke: II.7
+    difficulty: 2
+    title: Lizosomy
+    body: |-
+      **Lizosomy** to pęcherzyki otoczone pojedynczą błoną, powstające z aparatu Golgiego. Zawierają enzymy hydrolityczne (np. proteazy, lipazy, nukleazy), aktywne w kwaśnym środowisku (pH ok. 5) wnętrza lizosomu. Trawią materiał pobrany na drodze endocytozy oraz zużyte organella komórki (**autofagia**).
+
+      Enzymy, które wyciekną do cytozolu o pH ok. 7, są mało aktywne; to chroni komórkę przed samostrawieniem.
+
+  - id: bio-kom-029
+    type: card
+    cke: II.7
+    difficulty: 2
+    title: System błon wewnętrznych i kompartmentacja
+    body: |-
+      Otoczka jądrowa, siateczka śródplazmatyczna, aparat Golgiego, lizosomy, wakuole, pęcherzyki i błona komórkowa tworzą **system błon wewnętrznych**: łączą się bezpośrednio lub wymieniają materiał przez pęcherzyki. Mitochondria i chloroplasty do niego nie należą. Przykład współpracy, droga białka wydzielniczego: rybosomy siateczki szorstkiej, wnętrze siateczki, pęcherzyk, aparat Golgiego, pęcherzyk wydzielniczy, egzocytoza.
+
+      Błony dzielą komórkę na przedziały (**kompartmentacja**) o różnych warunkach (pH, enzymy), więc nawet przeciwstawne procesy mogą zachodzić jednocześnie.
+
+  - id: bio-kom-030
+    type: card
+    cke: II.8
+    difficulty: 1
+    title: Budowa mitochondrium
+    body: |-
+      **Mitochondrium** otaczają dwie błony. Zewnętrzna jest gładka i dość przepuszczalna. Wewnętrzna, słabo przepuszczalna, tworzy fałdy, czyli **grzebienie mitochondrialne**, zwiększające jej powierzchnię; są w niej enzymy łańcucha oddechowego i syntaza ATP. Między błonami leży przestrzeń międzybłonowa. Wnętrze wypełnia **macierz** z enzymami m.in. cyklu Krebsa, własnym kolistym DNA i rybosomami. Mitochondriów jest dużo w komórkach o dużym zapotrzebowaniu na energię, np. mięśniowych.
+
+  - id: bio-kom-031
+    type: card
+    cke: II.8
+    difficulty: 2
+    title: Budowa chloroplastu
+    body: |-
+      **Chloroplast** otacza otoczka z dwóch błon. Wnętrze wypełnia **stroma** z enzymami (m.in. fazy niezależnej od światła), kolistym DNA, rybosomami i często ziarnami skrobi. W stromie leży system błon **tylakoidów**: ułożone w stosy spłaszczone tylakoidy to **grana**, a łączą je tylakoidy stromy. W błonach tylakoidów są barwniki (chlorofile, karotenoidy) zebrane w fotosystemy, przenośniki elektronów i syntaza ATP.
+
+  - id: bio-kom-032
+    type: card
+    cke: II.8
+    difficulty: 2
+    title: Rodzaje plastydów
+    body: |-
+      Plastydy powstają z **proplastydów** i mogą się przekształcać jedne w drugie.
+      - **chloroplasty**: zielone, z chlorofilem, przeprowadzają fotosyntezę,
+      - **chromoplasty**: żółte, pomarańczowe lub czerwone od karotenoidów, barwią np. kwiaty i owoce (dojrzały pomidor, papryka),
+      - **leukoplasty**: bezbarwne, magazynujące, np. **amyloplasty** ze skrobią (bulwa ziemniaka).
+
+      Przekształcenia: w dojrzewającym pomidorze chloroplasty zmieniają się w chromoplasty, a w bulwie ziemniaka na świetle leukoplasty w chloroplasty (bulwa zielenieje).
+
+  - id: bio-kom-033
+    type: card
+    cke: II.8
+    difficulty: 2
+    title: Obserwacja plastydów
+    body: |-
+      - **chloroplasty**: w liściu moczarki kanadyjskiej (*Elodea canadensis*) lub mchu; liść jest cienki, więc preparat robi się bez krojenia,
+      - **chromoplasty**: w miąższu owocu papryki lub pomidora, w korzeniu marchwi,
+      - **amyloplasty**: w zeskrobanym miąższu bulwy ziemniaka; po dodaniu płynu Lugola ziarna skrobi barwią się na granatowo.
+
+      Uwaga: czerwona barwa skórki cebuli pochodzi od antocyjanów rozpuszczonych w wakuoli, a nie od plastydów.
+
+  - id: bio-kom-034
+    type: card
+    cke: II.9
+    difficulty: 2
+    title: Argumenty za endosymbiotycznym pochodzeniem organelli
+    body: |-
+      Według **teorii endosymbiozy** mitochondria pochodzą od tlenowych bakterii (alfaproteobakterii), a chloroplasty od sinic, wchłoniętych przez komórkę i nie strawionych. Argumenty:
+      - dwie błony otaczające organellum,
+      - własne koliste DNA niezwiązane z histonami, jak u bakterii,
+      - własne rybosomy podobne do bakteryjnych, wrażliwe na antybiotyki działające na bakterie,
+      - powstają tylko przez podział istniejących organelli, podobnie jak bakterie,
+      - wielkość zbliżona do bakterii i podobieństwo ich DNA do DNA bakterii.
+
+  - id: bio-kom-035
+    type: card
+    cke: II.10
+    difficulty: 1
+    title: Występowanie i skład ściany komórkowej
+    body: |-
+      Ściana komórkowa leży na zewnątrz błony komórkowej. Występuje u:
+      - **roślin**: szkielet z mikrofibryli **celulozy**, wypełnienie z pektyn i hemiceluloz,
+      - **grzybów**: głównym składnikiem szkieletu jest **chityna**,
+      - większości **bakterii**: zbudowana z **peptydoglikanu** (mureiny),
+      - wielu protistów, np. glonów (często celuloza); okrzemki mają pancerzyk z krzemionki.
+
+      **Zwierzęta** nie mają ściany komórkowej; chitynowy pancerz stawonogów nie jest ścianą komórkową.
+
+  - id: bio-kom-036
+    type: card
+    cke: II.10
+    difficulty: 2
+    title: Budowa ściany komórkowej roślin
+    body: |-
+      Sąsiednie komórki roślinne spaja **blaszka środkowa**, zbudowana głównie z pektyn. Rosnąca komórka wytwarza cienką, elastyczną **ścianę pierwotną**, w której mikrofibryle celulozy są ułożone w różnych kierunkach, więc ściana może się rozciągać. Po zakończeniu wzrostu wiele komórek odkłada od strony błony komórkowej grubą, sztywną **ścianę wtórną** z warstw równolegle ułożonych mikrofibryli. Przez ściany przechodzą **plazmodesmy**: kanały z pasmami cytoplazmy łączące sąsiednie komórki.
+
+  - id: bio-kom-037
+    type: card
+    cke: II.10
+    difficulty: 3
+    title: Wtórne zmiany ściany komórkowej
+    body: |-
+      - **inkrustacja**, czyli odkładanie substancji między mikrofibrylami celulozy: **lignina** powoduje drewnienie, zwiększa sztywność i wytrzymałość ściany (np. w naczyniach i włóknach drewna); inkrustować mogą też związki mineralne, np. krzemionka u skrzypów,
+      - **adkrustacja**, czyli odkładanie substancji na powierzchni ściany: **kutyna** tworzy kutykulę na zewnętrznych ścianach skórki, a **suberyna** powoduje korkowacenie ścian; obie są hydrofobowe i ograniczają utratę wody.
+
+  - id: bio-kom-038
+    type: card
+    cke: II.10
+    difficulty: 1
+    title: Funkcje ściany komórkowej
+    body: |-
+      Ściana komórkowa:
+      - nadaje komórce stały kształt i chroni ją przed uszkodzeniami mechanicznymi,
+      - przeciwdziała pęknięciu komórki w roztworze hipotonicznym; dzięki niej powstaje turgor, który usztywnia rośliny zielne,
+      - chroni przed patogenami,
+      - jest przepuszczalna dla wody i substancji rozpuszczonych, więc nie decyduje o tym, co wnika do komórki; o wybiórczej przepuszczalności decyduje błona komórkowa.
+
+  - id: bio-kom-039
+    type: card
+    cke: II.11
+    difficulty: 1
+    title: Wakuola i sok komórkowy
+    body: |-
+      Dojrzała komórka roślinna ma zwykle jedną dużą **wakuolę**, która może zajmować nawet 90% objętości komórki. Otacza ją błona zwana **tonoplastem**. Młode komórki mają wiele drobnych wakuoli, które w miarę wzrostu komórki łączą się w jedną.
+
+      Wakuolę wypełnia **sok komórkowy**: wodny roztwór soli mineralnych, cukrów, kwasów organicznych, białek, barwników i produktów ubocznych metabolizmu.
+
+  - id: bio-kom-040
+    type: card
+    cke: II.11
+    difficulty: 2
+    title: Funkcje wakuoli
+    body: |-
+      - utrzymanie **turgoru**, a dzięki niemu jędrności tkanek; wzrost komórki na długość przez napływ wody do wakuoli,
+      - magazynowanie wody, jonów, cukrów i białek zapasowych,
+      - gromadzenie produktów ubocznych metabolizmu i substancji trujących (np. alkaloidów), które chronią przed zjadaniem przez zwierzęta,
+      - barwa płatków i owoców: rozpuszczone w soku **antocyjany**,
+      - trawienie zbędnych składników komórki dzięki enzymom hydrolitycznym (rola podobna do lizosomów).
+
+  - id: bio-kom-041
+    type: card
+    cke: II.12
+    difficulty: 1
+    title: Elementy cytoszkieletu
+    body: |-
+      **Cytoszkielet** to sieć włókien białkowych w cytoplazmie, stale budowanych i rozkładanych:
+      - **mikrotubule**: najgrubsze (ok. 25 nm), puste w środku rurki z **tubuliny**,
+      - **mikrofilamenty** (filamenty aktynowe): najcieńsze (ok. 7 nm), z **aktyny**,
+      - **filamenty pośrednie**: średnica ok. 10 nm, z różnych białek, np. keratyny w nabłonku i lamin w jądrze; pełnią funkcję podporową, nadają komórce wytrzymałość na rozciąganie.
+
+      Cytoszkielet stabilizuje kształt komórki i umożliwia ruch komórki oraz organelli.
+
+  - id: bio-kom-042
+    type: card
+    cke: II.12
+    difficulty: 2
+    title: Mikrotubule
+    body: |-
+      Mikrotubule:
+      - tworzą **wrzeciono podziałowe**, które rozdziela chromosomy podczas podziału jądra,
+      - są „szynami” transportu wewnątrzkomórkowego: białka motoryczne (kinezyna, dyneina) przesuwają po nich pęcherzyki i organella, zużywając ATP,
+      - budują ruchome **rzęski i wici** eukariontów (9 par mikrotubul na obwodzie i 2 pojedyncze w środku, układ 9×2+2) oraz ich ciałka podstawowe,
+      - budują **centriole** (9 trójek mikrotubul) w komórkach zwierzęcych; komórki roślin okrytonasiennych nie mają centrioli.
+
+  - id: bio-kom-043
+    type: card
+    cke: II.12
+    difficulty: 2
+    title: Mikrofilamenty
+    body: |-
+      Mikrofilamenty aktynowe, współdziałając z białkiem **miozyną**, umożliwiają:
+      - **ruch pełzakowaty** komórek (tworzenie nibynóżek, np. przez ameby i białe krwinki),
+      - skurcz komórek mięśniowych,
+      - **cytokinezę** komórek zwierzęcych: pierścień z aktyny i miozyny przewęża komórkę,
+      - **ruchy cytoplazmy** w komórkach roślinnych, które przemieszczają organella.
+
+      Rzęski, wici i wrzeciono podziałowe budują natomiast mikrotubule.
+
+  - id: bio-kom-044
+    type: card
+    cke: II.12
+    difficulty: 2
+    title: Obserwacja ruchów cytoplazmy
+    body: |-
+      Ruchy cytoplazmy obserwuje się najczęściej w komórkach liścia **moczarki kanadyjskiej** (*Elodea canadensis*). Samej cytoplazmy w mikroskopie świetlnym nie widać, ale ruch zdradzają chloroplasty przesuwane przez nią wzdłuż ścian komórki, wokół dużej wakuoli centralnej (ruch rotacyjny). Ruch cytoplazmy napędzają filamenty aktynowe i miozyna, z wykorzystaniem energii z ATP.
+
+  - id: bio-kom-045
+    type: card
+    cke: II.13
+    difficulty: 1
+    title: Komórka prokariotyczna a eukariotyczna
+    body: |-
+      Komórka **prokariotyczna** (bakterie, archeowce):
+      - nie ma jądra; DNA (zwykle jeden kolisty chromosom) leży w cytoplazmie w obszarze zwanym **nukleoidem**; często są też dodatkowe małe koliste cząsteczki DNA, **plazmidy**,
+      - nie ma organelli otoczonych błonami (mitochondriów, plastydów, siateczki, aparatu Golgiego),
+      - ma rybosomy **70S**, mniejsze niż rybosomy w cytoplazmie eukariontów (80S),
+      - jest zwykle znacznie mniejsza: ok. 0,1–5 µm, a eukariotyczna zwykle 10–100 µm.
+
+  - id: bio-kom-046
+    type: card
+    cke: II.13
+    difficulty: 2
+    title: Ściana, wić i podział komórki bakterii
+    body: |-
+      - ściana komórkowa większości bakterii zawiera **peptydoglikan** (mureinę), który nie występuje u eukariontów,
+      - DNA bakterii nie jest związane z histonami,
+      - wić bakterii zbudowana jest z białka **flageliny** i nie zawiera mikrotubul (w odróżnieniu od wici eukariontów o układzie 9×2+2),
+      - komórka bakterii dzieli się przez **podział prosty** (rozszczepienie), bez mitozy i bez wrzeciona podziałowego.
+
+  - id: bio-kom-047
+    type: card
+    cke: II.14
+    difficulty: 2
+    title: Komórka roślinna, grzybowa i zwierzęca
+    body: |-
+      - **roślinna**: ściana komórkowa z celulozy, plastydy, duża wakuola z sokiem komórkowym, materiał zapasowy: skrobia; u roślin okrytonasiennych brak centrioli,
+      - **grzybowa**: ściana komórkowa z chityny, brak plastydów, obecne wakuole, materiał zapasowy: glikogen (i tłuszcze),
+      - **zwierzęca**: brak ściany komórkowej i plastydów, brak dużej wakuoli centralnej, obecne centriole, materiał zapasowy: glikogen.
+
+  # ---------- pytania ----------
+
+  - id: bio-kom-048
+    type: mcq
+    cke: II.1
+    info: bio-kom-001
+    difficulty: 1
+    question: Którą strukturę komórki można zobaczyć dopiero w mikroskopie elektronowym?
+    options:
+      - Rybosomy
+      - Jądro komórkowe
+      - Chloroplasty
+      - Wakuolę
+    answer: 0
+    explanation: Rybosomy są znacznie mniejsze niż rozdzielczość mikroskopu świetlnego (ok. 0,2 µm). Jądro, chloroplasty i dużą wakuolę widać już w mikroskopie świetlnym.
+
+  - id: bio-kom-049
+    type: tf
+    cke: II.1
+    info: bio-kom-001
+    difficulty: 1
+    statement: W mikroskopie świetlnym można zobaczyć grzebienie mitochondrialne.
+    answer: false
+    explanation: Grzebienie mitochondriów, podobnie jak tylakoidy i rybosomy, są widoczne dopiero w mikroskopie elektronowym.
+
+  - id: bio-kom-050
+    type: mcq
+    cke: II.1
+    info: bio-kom-002
+    difficulty: 2
+    question: Na mikrofotografii elektronowej widać organellum otoczone dwiema błonami, z których wewnętrzna tworzy liczne fałdy wnikające do wnętrza. Co to za organellum?
+    options:
+      - Mitochondrium
+      - Chloroplast
+      - Jądro komórkowe
+      - Aparat Golgiego
+    answer: 0
+    explanation: Fałdy błony wewnętrznej to grzebienie mitochondrialne. Chloroplast ma wewnątrz osobny system tylakoidów, jądro ma otoczkę z porami, a aparat Golgiego to stos cystern otoczonych pojedynczą błoną.
+
+  - id: bio-kom-051
+    type: pairs
+    cke: II.1
+    info: bio-kom-002
+    difficulty: 2
+    prompt: Dopasuj cechę widoczną na mikrofotografii elektronowej do organellum.
+    pairs:
+      - [Grzebienie wnikające do macierzy, Mitochondrium]
+      - [Tylakoidy ułożone w grana, Chloroplast]
+      - [Otoczka z porami i jąderko, Jądro komórkowe]
+
+  - id: bio-kom-052
+    type: mcq
+    cke: II.1
+    info: bio-kom-003
+    difficulty: 2
+    question: Po czym na mikrofotografii elektronowej odróżnisz siateczkę śródplazmatyczną szorstką od aparatu Golgiego?
+    options:
+      - Cysterny siateczki szorstkiej pokrywają rybosomy
+      - Siateczka szorstka jest otoczona dwiema błonami
+      - Cysterny aparatu Golgiego pokrywają rybosomy
+      - Aparat Golgiego zawiera tylakoidy
+    answer: 0
+    explanation: Rybosomy widoczne jako drobne ciemne punkty na powierzchni cystern to cecha siateczki szorstkiej. Aparat Golgiego to stos wygiętych cystern bez rybosomów, otoczony pęcherzykami; obie struktury mają pojedynczą błonę.
+
+  - id: bio-kom-053
+    type: tf
+    cke: II.1
+    info: bio-kom-003
+    difficulty: 1
+    statement: Lizosomy są otoczone dwiema błonami.
+    answer: false
+    explanation: Lizosomy to drobne pęcherzyki otoczone jedną błoną. Dwie błony mają jądro, mitochondria i chloroplasty.
+
+  - id: bio-kom-054
+    type: mcq
+    cke: II.2
+    info: bio-kom-004
+    difficulty: 1
+    question: Jak są ułożone fosfolipidy w błonie komórkowej?
+    options:
+      - Tworzą dwuwarstwę, w której hydrofobowe ogony są skierowane do wnętrza, a hydrofilowe głowy do wody
+      - Tworzą dwuwarstwę, w której hydrofilowe głowy są skierowane do wnętrza, a hydrofobowe ogony do wody
+      - Tworzą pojedynczą warstwę, w której hydrofilowe głowy są skierowane do cytoplazmy
+      - Tworzą dwuwarstwę, w której ogony jednej warstwy stykają się z głowami drugiej
+    answer: 0
+    explanation: Hydrofobowe reszty kwasów tłuszczowych unikają wody i zwracają się ku sobie we wnętrzu dwuwarstwy, a hydrofilowe głowy kontaktują się z wodą po obu stronach błony.
+
+  - id: bio-kom-055
+    type: tf
+    cke: II.2
+    info: bio-kom-004
+    difficulty: 2
+    statement: Według modelu płynnej mozaiki białka błonowe są trwale unieruchomione, a w płaszczyźnie błony przemieszczać się mogą tylko lipidy.
+    answer: false
+    explanation: W płaszczyźnie błony mogą się przemieszczać zarówno lipidy, jak i wiele białek; stąd „płynna” mozaika.
+
+  - id: bio-kom-056
+    type: cloze
+    cke: II.2
+    info: bio-kom-004
+    difficulty: 1
+    text: 'Błona komórkowa zbudowana jest z [[dwuwarstwy fosfolipidowej|dwuwarstwy lipidowej|dwuwarstwy]], w którą wbudowane są białka; według modelu [[płynnej mozaiki]] jej składniki mogą przemieszczać się w płaszczyźnie błony.'
+
+  - id: bio-kom-057
+    type: mcq
+    cke: II.2
+    info: bio-kom-005
+    difficulty: 2
+    question: Która funkcja błony komórkowej zależy przede wszystkim od białek błonowych?
+    options:
+      - Odbieranie sygnałów hormonalnych
+      - Przepuszczanie tlenu do komórki
+      - Przepuszczanie dwutlenku węgla z komórki
+      - Stanowienie bariery dla jonów
+    answer: 0
+    explanation: Receptory odbierające sygnały, np. hormony, to białka. Tlen i dwutlenek węgla przenikają przez samą dwuwarstwę lipidową, która jest też barierą dla jonów.
+
+  - id: bio-kom-058
+    type: tf
+    cke: II.2
+    info: bio-kom-005
+    difficulty: 1
+    statement: Białka integralne mogą przechodzić przez całą grubość dwuwarstwy lipidowej.
+    answer: true
+    explanation: Białka integralne są zanurzone w dwuwarstwie i często przechodzą przez nią na wylot, np. kanały i przenośniki.
+
+  - id: bio-kom-059
+    type: mcq
+    cke: II.2
+    info: bio-kom-006
+    difficulty: 2
+    question: Gdzie znajduje się glikokaliks i co go tworzy?
+    options:
+      - Na zewnętrznej powierzchni błony; łańcuchy cukrowe glikoprotein i glikolipidów
+      - Na wewnętrznej powierzchni błony; łańcuchy cukrowe glikoprotein i glikolipidów
+      - Na zewnętrznej powierzchni błony; cząsteczki cholesterolu
+      - Na wewnętrznej powierzchni błony; włókna cytoszkieletu
+    answer: 0
+    explanation: Glikokaliks tworzą łańcuchy cukrowe glikoprotein i glikolipidów zwrócone na zewnątrz komórki. Cholesterol leży między fosfolipidami we wnętrzu błony.
+
+  - id: bio-kom-060
+    type: tf
+    cke: II.2
+    info: bio-kom-006
+    difficulty: 2
+    statement: Cholesterol w błonach komórek zwierzęcych zapobiega ich zestaleniu w niskiej temperaturze.
+    answer: true
+    explanation: 'Cholesterol stabilizuje błonę: w niskiej temperaturze zapobiega jej zestaleniu, a w wysokiej ogranicza nadmierną płynność.'
+
+  - id: bio-kom-061
+    type: flashcard
+    cke: II.2
+    info: bio-kom-006
+    difficulty: 1
+    front: Glikokaliks
+    back: Warstwa łańcuchów cukrowych glikoprotein i glikolipidów na zewnętrznej powierzchni błony; umożliwia rozpoznawanie się komórek i ich przyleganie.
+
+  - id: bio-kom-062
+    type: mcq
+    cke: II.2
+    info: bio-kom-007
+    difficulty: 1
+    question: Która substancja najłatwiej przenika przez dwuwarstwę lipidową bez udziału białek?
+    options:
+      - Tlen
+      - Glukoza
+      - Jony sodu
+      - Aminokwasy
+    answer: 0
+    explanation: Tlen to mała cząsteczka niepolarna. Jony oraz duże cząsteczki polarne, jak glukoza i aminokwasy, potrzebują białek transportujących.
+
+  - id: bio-kom-063
+    type: tf
+    cke: II.2
+    info: bio-kom-007
+    difficulty: 2
+    statement: Woda przenika przez błonę komórkową wyłącznie przez akwaporyny.
+    answer: false
+    explanation: Woda w niewielkim stopniu przenika też przez samą dwuwarstwę lipidową; akwaporyny znacznie przyspieszają jej przepływ.
+
+  - id: bio-kom-064
+    type: tf
+    cke: II.2
+    info: bio-kom-007
+    difficulty: 2
+    statement: Hormony steroidowe mogą przenikać przez dwuwarstwę lipidową bez udziału białek transportujących.
+    answer: true
+    explanation: Steroidy są rozpuszczalne w tłuszczach, więc przenikają przez hydrofobowe wnętrze błony.
+
+  - id: bio-kom-065
+    type: mcq
+    cke: II.3
+    info: bio-kom-008
+    difficulty: 1
+    question: Która cecha opisuje dyfuzję prostą?
+    options:
+      - Zachodzi zgodnie z gradientem stężeń, bez udziału białek
+      - Zachodzi wbrew gradientowi stężeń, z nakładem ATP
+      - Zachodzi zgodnie z gradientem stężeń, z udziałem przenośników
+      - Zachodzi przez otoczenie substancji fragmentem błony
+    answer: 0
+    explanation: W dyfuzji prostej substancja przenika przez dwuwarstwę lipidową z miejsca o wyższym do miejsca o niższym stężeniu, bez białek i bez ATP.
+
+  - id: bio-kom-066
+    type: tf
+    cke: II.3
+    info: bio-kom-008
+    difficulty: 2
+    statement: Szybkość dyfuzji prostej rośnie wraz ze wzrostem różnicy stężeń substancji po obu stronach błony.
+    answer: true
+    explanation: W dyfuzji prostej szybkość przenikania jest proporcjonalna do różnicy stężeń.
+
+  - id: bio-kom-067
+    type: mcq
+    cke: II.3
+    info: bio-kom-009
+    difficulty: 2
+    question: Co mają wspólnego dyfuzja prosta i dyfuzja wspomagana?
+    options:
+      - Obie zachodzą zgodnie z gradientem stężeń, bez nakładu ATP
+      - Obie wymagają udziału białek błonowych
+      - Obie mogą przenosić substancje wbrew gradientowi stężeń
+      - Obie mają ograniczoną szybkość z powodu wysycenia przenośników
+    answer: 0
+    explanation: Obie są transportem biernym. Białek wymaga tylko dyfuzja wspomagana i tylko ona ulega wysyceniu.
+
+  - id: bio-kom-068
+    type: tf
+    cke: II.3
+    info: bio-kom-009
+    difficulty: 3
+    statement: Szybkość dyfuzji wspomaganej przez przenośniki rośnie bez ograniczeń wraz ze wzrostem stężenia transportowanej substancji.
+    answer: false
+    explanation: Gdy wszystkie przenośniki są zajęte, szybkość transportu przestaje rosnąć (wysycenie). Bez takiego ograniczenia przebiega dyfuzja prosta.
+
+  - id: bio-kom-069
+    type: flashcard
+    cke: II.3
+    info: bio-kom-009
+    difficulty: 1
+    front: Akwaporyny
+    back: Białkowe kanały w błonie, przez które woda szybko przenika na drodze dyfuzji wspomaganej.
+
+  - id: bio-kom-070
+    type: mcq
+    cke: II.3
+    info: bio-kom-010
+    difficulty: 2
+    question: Jakie jony i w którą stronę przenosi pompa sodowo-potasowa przy hydrolizie jednej cząsteczki ATP?
+    options:
+      - '3 jony $\mathrm{Na^+}$ na zewnątrz i 2 jony $\mathrm{K^+}$ do wnętrza komórki'
+      - '2 jony $\mathrm{Na^+}$ na zewnątrz i 3 jony $\mathrm{K^+}$ do wnętrza komórki'
+      - '3 jony $\mathrm{K^+}$ na zewnątrz i 2 jony $\mathrm{Na^+}$ do wnętrza komórki'
+      - '3 jony $\mathrm{Na^+}$ do wnętrza i 2 jony $\mathrm{K^+}$ na zewnątrz komórki'
+    answer: 0
+    explanation: Pompa wypompowuje sód i wprowadza potas, dlatego w komórce jest wysokie stężenie $\mathrm{K^+}$, a na zewnątrz wysokie stężenie $\mathrm{Na^+}$.
+
+  - id: bio-kom-071
+    type: tf
+    cke: II.3
+    info: bio-kom-010
+    difficulty: 2
+    statement: Zahamowanie wytwarzania ATP w komórce zatrzymuje transport aktywny, ale nie wpływa bezpośrednio na dyfuzję prostą.
+    answer: true
+    explanation: Transport aktywny zużywa energię z ATP, a dyfuzja prosta zachodzi zgodnie z gradientem stężeń bez nakładu ATP.
+
+  - id: bio-kom-072
+    type: cloze
+    cke: II.3
+    info: bio-kom-010
+    difficulty: 1
+    text: 'Transport substancji wbrew gradientowi stężeń, z udziałem pomp białkowych i z nakładem energii z ATP, to transport [[aktywny|czynny]].'
+
+  - id: bio-kom-073
+    type: mcq
+    cke: II.3
+    info: bio-kom-011
+    difficulty: 3
+    question: Dlaczego zahamowanie pompy sodowo-potasowej hamuje pobieranie glukozy przez komórki nabłonka jelita, choć białko przenoszące glukozę nie hydrolizuje ATP?
+    options:
+      - 'Zanika gradient jonów $\mathrm{Na^+}$, który napędza transport glukozy'
+      - Pompa sodowo-potasowa sama przenosi cząsteczki glukozy
+      - Glukoza wnika do tych komórek wyłącznie na drodze dyfuzji prostej
+      - 'Jony $\mathrm{Na^+}$ gromadzą się na zewnątrz komórki i blokują przenośnik glukozy'
+    answer: 0
+    explanation: Glukoza jest pobierana razem z jonami sodu wnikającymi zgodnie z ich gradientem. Bez pompy sód gromadzi się w komórce, gradient zanika i transport glukozy ustaje; to transport aktywny wtórny.
+
+  - id: bio-kom-074
+    type: tf
+    cke: II.3
+    info: bio-kom-011
+    difficulty: 3
+    statement: W transporcie aktywnym wtórnym białko przenoszące glukozę bezpośrednio hydrolizuje ATP.
+    answer: false
+    explanation: Białko przenoszące glukozę wykorzystuje gradient jonów sodu; ATP zużywa pompa sodowo-potasowa, która ten gradient utrzymuje.
+
+  - id: bio-kom-075
+    type: pairs
+    cke: II.3
+    info: bio-kom-012
+    difficulty: 1
+    prompt: Dopasuj rodzaj endocytozy do przykładu.
+    pairs:
+      - [Fagocytoza, Pochłonięcie bakterii przez białą krwinkę]
+      - [Pinocytoza, Pobranie kropelki płynu z rozpuszczonymi substancjami]
+      - [Endocytoza zależna od receptorów, Pobranie lipoprotein LDL związanych z receptorami błony]
+
+  - id: bio-kom-076
+    type: tf
+    cke: II.3
+    info: bio-kom-012
+    difficulty: 1
+    statement: Endocytoza nie wymaga nakładu energii, ponieważ błona sama otacza pobierany materiał.
+    answer: false
+    explanation: Endocytoza, podobnie jak egzocytoza, wymaga nakładu energii.
+
+  - id: bio-kom-077
+    type: mcq
+    cke: II.3
+    info: bio-kom-012
+    difficulty: 2
+    question: Lipoproteiny LDL wiążą się z białkami receptorowymi błony, a potem zostają otoczone błoną i wciągnięte do komórki w pęcherzyku. Jaki to rodzaj transportu?
+    options:
+      - Endocytoza zależna od receptorów
+      - Fagocytoza
+      - Dyfuzja wspomagana
+      - Egzocytoza
+    answer: 0
+    explanation: Wybiórcze pobieranie cząsteczek związanych z receptorami błony w pęcherzykach to endocytoza zależna od receptorów. Fagocytoza dotyczy dużych cząstek stałych, np. bakterii.
+
+  - id: bio-kom-078
+    type: mcq
+    cke: II.3
+    info: bio-kom-013
+    difficulty: 1
+    question: Która substancja jest wydzielana z komórki na drodze egzocytozy?
+    options:
+      - Insulina wydzielana przez komórki trzustki
+      - Dwutlenek węgla usuwany z komórki mięśniowej
+      - Tlen uwalniany z komórki miękiszu liścia
+      - Woda wypływająca z komórki w roztworze hipertonicznym
+    answer: 0
+    explanation: Egzocytoza usuwa duże cząsteczki, np. hormony białkowe, w pęcherzykach. Małe cząsteczki, jak tlen, dwutlenek węgla i woda, przenikają przez błonę bez tworzenia pęcherzyków.
+
+  - id: bio-kom-079
+    type: tf
+    cke: II.3
+    info: bio-kom-013
+    difficulty: 2
+    statement: Podczas egzocytozy błona pęcherzyka włącza się w błonę komórkową i zwiększa jej powierzchnię.
+    answer: true
+    explanation: Pęcherzyk zlewa się z błoną komórkową, więc jego błona staje się jej częścią; tak do błony trafiają nowe lipidy i białka.
+
+  - id: bio-kom-080
+    type: cloze
+    cke: II.4
+    info: bio-kom-014
+    difficulty: 1
+    text: 'Roztwór o niższym stężeniu substancji rozpuszczonych niż wnętrze komórki to roztwór [[hipotoniczny]]; woda przenika wtedy [[do komórki|do wnętrza komórki]].'
+
+  - id: bio-kom-081
+    type: tf
+    cke: II.4
+    info: bio-kom-014
+    difficulty: 1
+    statement: W osmozie woda przenika z roztworu o wyższym stężeniu substancji rozpuszczonych do roztworu o niższym stężeniu.
+    answer: false
+    explanation: Jest odwrotnie, woda przenika z roztworu o niższym stężeniu (hipotonicznego) do roztworu o wyższym stężeniu (hipertonicznego).
+
+  - id: bio-kom-082
+    type: mcq
+    cke: II.4
+    info: bio-kom-015
+    difficulty: 1
+    question: Co stanie się z erytrocytami umieszczonymi w wodzie destylowanej?
+    options:
+      - Napęcznieją i pękną
+      - Stracą wodę i się obkurczą
+      - Zachowają swój kształt
+      - Stracą wodę, a potem pękną
+    answer: 0
+    explanation: Woda destylowana jest hipotoniczna względem erytrocytów, więc woda napływa do nich; bez ściany komórkowej komórki pękają (hemoliza).
+
+  - id: bio-kom-083
+    type: tf
+    cke: II.4
+    info: bio-kom-015
+    difficulty: 1
+    statement: Roztwór 0,9% NaCl jest izotoniczny względem erytrocytów człowieka.
+    answer: true
+    explanation: To sól fizjologiczna; erytrocyty zachowują w niej kształt.
+
+  - id: bio-kom-084
+    type: tf
+    cke: II.4
+    info: bio-kom-015
+    difficulty: 2
+    statement: W roztworze hipertonicznym erytrocyty pękają, ponieważ nie mają ściany komórkowej.
+    answer: false
+    explanation: W roztworze hipertonicznym erytrocyty tracą wodę i się obkurczają. Pękają w roztworze hipotonicznym.
+
+  - id: bio-kom-085
+    type: order
+    cke: II.4
+    info: bio-kom-016
+    difficulty: 2
+    prompt: Ułóż w kolejności zmiany w komórce roślinnej umieszczonej w roztworze hipertonicznym.
+    items:
+      - Woda wypływa z wakuoli
+      - Wakuola zmniejsza objętość, protoplast się kurczy
+      - Protoplast odstaje od ściany komórkowej
+      - Po przeniesieniu do wody protoplast znów wypełnia komórkę
+    explanation: Utrata wody z wakuoli prowadzi do plazmolizy; przeniesienie komórki do wody wywołuje deplazmolizę.
+
+  - id: bio-kom-086
+    type: mcq
+    cke: II.4
+    info: bio-kom-016
+    difficulty: 2
+    question: Dlaczego komórka roślinna nie pęka w wodzie destylowanej?
+    options:
+      - Sztywna ściana komórkowa przeciwdziała nadmiernemu rozciąganiu protoplastu
+      - Błona komórkowa roślin jest nieprzepuszczalna dla wody
+      - Woda wnikająca do komórki natychmiast z niej wypływa przez ścianę
+      - Woda destylowana jest izotoniczna względem soku komórkowego
+    answer: 0
+    explanation: Woda napływa do wakuoli i protoplast naciska na ścianę (turgor), ale sztywna ściana nie pozwala komórce pęknąć.
+
+  - id: bio-kom-087
+    type: tf
+    cke: II.4
+    info: bio-kom-016
+    difficulty: 3
+    statement: Podczas plazmolizy przestrzeń między ścianą komórkową a odstającym protoplastem wypełnia powietrze.
+    answer: false
+    explanation: Ściana komórkowa jest przepuszczalna, więc tę przestrzeń wypełnia roztwór zewnętrzny.
+
+  - id: bio-kom-088
+    type: flashcard
+    cke: II.4
+    info: bio-kom-016
+    difficulty: 1
+    front: Deplazmoliza
+    back: Powrót protoplastu do przylegania do ściany komórkowej po przeniesieniu splazmolizowanej komórki do wody.
+
+  - id: bio-kom-089
+    type: mcq
+    cke: II.4
+    info: bio-kom-017
+    difficulty: 2
+    question: Jaką rolę w procesach osmotycznych pełni tonoplast?
+    options:
+      - Jest błoną półprzepuszczalną, przez którą woda wnika do wakuoli i z niej wypływa
+      - Jest całkowicie przepuszczalny, więc nie wpływa na skład soku komórkowego
+      - Jest sztywny, więc chroni komórkę przed pęknięciem
+      - Jest nieprzepuszczalny dla wody, więc wakuola nie zmienia objętości
+    answer: 0
+    explanation: Tonoplast jest błoną półprzepuszczalną; jego białka transportujące gromadzą substancje w soku komórkowym, więc woda napływa do wakuoli na drodze osmozy. Przed pęknięciem chroni ściana komórkowa.
+
+  - id: bio-kom-090
+    type: tf
+    cke: II.4
+    info: bio-kom-017
+    difficulty: 3
+    statement: Gromadzenie jonów w soku komórkowym przez białka transportujące tonoplastu sprzyja napływowi wody do wakuoli.
+    answer: true
+    explanation: Wyższe stężenie soku komórkowego powoduje, że woda wnika do wakuoli na drodze osmozy, co utrzymuje turgor.
+
+  - id: bio-kom-091
+    type: mcq
+    cke: II.4
+    info: bio-kom-018
+    difficulty: 2
+    question: Kawałki bulwy ziemniaka po godzinie w roztworze sacharozy zmniejszyły masę. Który wniosek jest poprawny?
+    options:
+      - Roztwór był hipertoniczny względem soku komórkowego
+      - Roztwór był hipotoniczny względem soku komórkowego
+      - Roztwór był izotoniczny względem soku komórkowego
+      - Komórki pobrały z roztworu sacharozę i wodę
+    answer: 0
+    explanation: Spadek masy oznacza, że woda wypłynęła z komórek, czyli roztwór miał wyższe stężenie niż sok komórkowy.
+
+  - id: bio-kom-092
+    type: tf
+    cke: II.4
+    info: bio-kom-018
+    difficulty: 2
+    statement: W doświadczeniu z kawałkami ziemniaka w roztworach o różnym stężeniu zmienną zależną jest stężenie roztworu.
+    answer: false
+    explanation: Stężenie roztworu to zmienna niezależna (ustala ją badacz). Zmienna zależna to zmiana masy kawałków ziemniaka.
+
+  - id: bio-kom-093
+    type: mcq
+    cke: II.4
+    info: bio-kom-019
+    difficulty: 2
+    question: Dlaczego do obserwacji plazmolizy często wybiera się skórkę czerwonej cebuli?
+    options:
+      - Barwny sok komórkowy w wakuoli pokazuje, jak kurczy się protoplast
+      - Jej komórki nie mają ściany komórkowej, więc łatwo się obkurczają
+      - Jej komórki mają liczne chloroplasty, które wyznaczają granice protoplastu
+      - Jej barwnik zabarwia ścianę komórkową, więc ściana się kurczy
+    answer: 0
+    explanation: Zabarwiona wakuola ułatwia dostrzeżenie zmniejszania się protoplastu i odstawania go od ściany, która zachowuje kształt.
+
+  - id: bio-kom-094
+    type: order
+    cke: II.4
+    info: bio-kom-019
+    difficulty: 1
+    prompt: Ułóż w kolejności czynności podczas obserwacji plazmolizy i deplazmolizy w skórce cebuli.
+    items:
+      - Przygotowanie preparatu skórki w kropli wody
+      - Obserwacja komórek w wodzie
+      - Wprowadzenie stężonego roztworu NaCl pod szkiełko nakrywkowe
+      - Obserwacja protoplastów odstających od ścian
+      - Przepłukanie preparatu wodą i obserwacja deplazmolizy
+
+  - id: bio-kom-095
+    type: mcq
+    cke: II.5
+    info: bio-kom-020
+    difficulty: 2
+    question: Co jest transportowane przez pory jądrowe z jądra do cytoplazmy?
+    options:
+      - Podjednostki rybosomów
+      - Histony
+      - Polimerazy
+      - Białka rybosomalne
+    answer: 0
+    explanation: Z jądra wychodzą m.in. mRNA, tRNA i podjednostki rybosomów. Histony, polimerazy i białka rybosomalne powstają w cytoplazmie i są transportowane do jądra.
+
+  - id: bio-kom-096
+    type: tf
+    cke: II.5
+    info: bio-kom-020
+    difficulty: 2
+    statement: Zewnętrzna błona otoczki jądrowej przechodzi w siateczkę śródplazmatyczną szorstką.
+    answer: true
+    explanation: Zewnętrzna błona otoczki łączy się z siateczką szorstką i bywa pokryta rybosomami.
+
+  - id: bio-kom-097
+    type: tf
+    cke: II.5
+    info: bio-kom-020
+    difficulty: 2
+    statement: Transkrypcja genów jądrowych i translacja ich mRNA zachodzą w komórce eukariotycznej w tym samym przedziale.
+    answer: false
+    explanation: Otoczka jądrowa oddziela transkrypcję, zachodzącą w jądrze, od translacji, zachodzącej w cytoplazmie.
+
+  - id: bio-kom-098
+    type: mcq
+    cke: II.5
+    info: bio-kom-021
+    difficulty: 2
+    question: Jaką funkcję pełni jąderko?
+    options:
+      - Powstaje w nim rRNA i są w nim składane podjednostki rybosomów
+      - Oddziela transkrypcję od translacji
+      - Jest miejscem translacji mRNA
+      - Przechowuje całą heterochromatynę jądra
+    answer: 0
+    explanation: Jąderko to miejsce powstawania rRNA i składania podjednostek rybosomów, dlatego jest duże w komórkach intensywnie syntetyzujących białka.
+
+  - id: bio-kom-099
+    type: tf
+    cke: II.5
+    info: bio-kom-021
+    difficulty: 2
+    statement: Heterochromatyna jest luźno upakowana i zawiera geny aktywnie ulegające transkrypcji.
+    answer: false
+    explanation: Tak opisuje się euchromatynę. Heterochromatyna jest silnie skondensowana i nieaktywna transkrypcyjnie.
+
+  - id: bio-kom-100
+    type: flashcard
+    cke: II.5
+    info: bio-kom-021
+    difficulty: 1
+    front: Chromatyna
+    back: DNA połączone z białkami, głównie histonami, wypełniające jądro komórkowe.
+
+  - id: bio-kom-101
+    type: tf
+    cke: II.5
+    info: bio-kom-022
+    difficulty: 1
+    statement: Dojrzałe erytrocyty ssaków nie mają jądra, dlatego nie mogą się dzielić.
+    answer: true
+    explanation: Bez jądra komórka nie może się dzielić; erytrocyty są stale zastępowane nowymi.
+
+  - id: bio-kom-102
+    type: mcq
+    cke: II.5
+    info: bio-kom-022
+    difficulty: 1
+    question: Która komórka ma wiele jąder?
+    options:
+      - Włókno mięśnia szkieletowego
+      - Dojrzały erytrocyt ssaka
+      - Człon rurki sitowej
+      - Komórka nabłonka jelita
+    answer: 0
+    explanation: Włókna mięśni szkieletowych są wielojądrowe. Dojrzały erytrocyt ssaka i człon rurki sitowej nie mają jądra, a większość komórek, np. nabłonka, ma jedno jądro.
+
+  - id: bio-kom-103
+    type: tf
+    cke: II.5
+    info: bio-kom-022
+    difficulty: 3
+    statement: Jądro komórkowe zawiera całe DNA komórki eukariotycznej.
+    answer: false
+    explanation: Jądro zawiera większość DNA, ale własne DNA mają też mitochondria i chloroplasty.
+
+  - id: bio-kom-104
+    type: mcq
+    cke: II.6
+    info: bio-kom-023
+    difficulty: 1
+    question: Z czego zbudowany jest rybosom?
+    options:
+      - Z rRNA i białek
+      - Z DNA i histonów
+      - Z fosfolipidów i białek
+      - Z mRNA i tRNA
+    answer: 0
+    explanation: Rybosom składa się z dwóch podjednostek zbudowanych z rRNA i białek; nie jest otoczony błoną.
+
+  - id: bio-kom-105
+    type: tf
+    cke: II.6
+    info: bio-kom-023
+    difficulty: 1
+    statement: Rybosomy są otoczone pojedynczą błoną białkowo-lipidową.
+    answer: false
+    explanation: Rybosomy nie są otoczone błoną; to kompleksy rRNA i białek.
+
+  - id: bio-kom-106
+    type: flashcard
+    cke: II.6
+    info: bio-kom-023
+    difficulty: 2
+    front: Polirybosom (polisom)
+    back: Wiele rybosomów jednocześnie prowadzących translację tej samej cząsteczki mRNA.
+
+  - id: bio-kom-107
+    type: tf
+    cke: II.6
+    info: bio-kom-023
+    difficulty: 2
+    statement: Rybosomy w cytoplazmie komórek eukariotycznych są większe od rybosomów bakterii.
+    answer: true
+    explanation: Rybosomy cytoplazmatyczne eukariontów to rybosomy 80S, a bakterii 70S.
+
+  - id: bio-kom-108
+    type: order
+    cke: II.6
+    info: bio-kom-024
+    difficulty: 3
+    prompt: Ułóż w kolejności etapy powstawania rybosomu w komórce eukariotycznej.
+    items:
+      - Synteza białek rybosomalnych w cytoplazmie
+      - Transport białek rybosomalnych do jądra przez pory jądrowe
+      - Łączenie rRNA z białkami w podjednostki w jąderku
+      - Wyjście podjednostek z jądra przez pory jądrowe
+      - Połączenie podjednostek w rybosom przy rozpoczęciu translacji
+
+  - id: bio-kom-109
+    type: tf
+    cke: II.6
+    info: bio-kom-024
+    difficulty: 2
+    statement: Kompletne rybosomy powstają w jąderku i w tej postaci przechodzą przez pory jądrowe do cytoplazmy.
+    answer: false
+    explanation: Z jądra wychodzą osobno mała i duża podjednostka; łączą się w rybosom w cytoplazmie, dopiero przy rozpoczęciu translacji.
+
+  - id: bio-kom-110
+    type: mcq
+    cke: II.6
+    info: bio-kom-025
+    difficulty: 2
+    question: Które białko jest syntetyzowane przez rybosomy związane z siateczką śródplazmatyczną szorstką?
+    options:
+      - Enzym trawienny wydzielany przez komórkę trzustki
+      - Enzym działający w cytozolu
+      - Histon transportowany do jądra
+      - Białko transportowane do mitochondrium z cytozolu
+    answer: 0
+    explanation: Rybosomy związane z siateczką szorstką syntetyzują białka wydzielane, błonowe i lizosomowe. Białka cytozolu oraz białka kierowane do jądra i mitochondriów powstają na rybosomach wolnych.
+
+  - id: bio-kom-111
+    type: cloze
+    cke: II.6
+    info: bio-kom-025
+    difficulty: 2
+    text: 'Białka wydzielane z komórki syntetyzują rybosomy związane z [[siateczką szorstką|siateczką śródplazmatyczną szorstką|retikulum szorstkim|siateczka szorstka]], a białka pozostające w cytozolu rybosomy [[wolne]].'
+
+  - id: bio-kom-112
+    type: mcq
+    cke: II.7
+    info: bio-kom-026
+    difficulty: 2
+    question: Która funkcja jest typowa dla siateczki śródplazmatycznej gładkiej?
+    options:
+      - Synteza hormonów steroidowych
+      - Synteza białek wydzielniczych
+      - Powstawanie rRNA
+      - Trawienie zużytych organelli
+    answer: 0
+    explanation: Siateczka gładka syntetyzuje lipidy, w tym steroidy, unieszkodliwia trucizny i magazynuje jony wapnia. Białka wydzielnicze powstają na siateczce szorstkiej.
+
+  - id: bio-kom-113
+    type: mcq
+    cke: II.7
+    info: bio-kom-026
+    difficulty: 2
+    question: W której komórce siateczka śródplazmatyczna szorstka jest najsilniej rozwinięta?
+    options:
+      - W komórce trzustki wydzielającej enzymy trawienne
+      - W komórce mięśnia magazynującej jony wapnia
+      - W komórce wytwarzającej hormony steroidowe
+      - W komórce wątroby unieszkodliwiającej leki
+    answer: 0
+    explanation: Siateczka szorstka z rybosomami wytwarza białka wydzielnicze. Magazynowanie wapnia, synteza steroidów i unieszkodliwianie leków to funkcje siateczki gładkiej.
+
+  - id: bio-kom-114
+    type: tf
+    cke: II.7
+    info: bio-kom-026
+    difficulty: 2
+    statement: W komórkach wątroby siateczka gładka uczestniczy w unieszkodliwianiu trucizn i leków.
+    answer: true
+    explanation: Unieszkodliwianie trucizn i leków, obok syntezy lipidów i magazynowania jonów wapnia, to funkcja siateczki gładkiej.
+
+  - id: bio-kom-115
+    type: mcq
+    cke: II.7
+    info: bio-kom-027
+    difficulty: 2
+    question: Które zdanie poprawnie opisuje aparat Golgiego?
+    options:
+      - Modyfikuje i sortuje białka otrzymane w pęcherzykach z siateczki śródplazmatycznej
+      - Syntetyzuje białka wydzielnicze dzięki rybosomom na powierzchni cystern
+      - Jest otoczony dwiema błonami i zawiera własne DNA
+      - Jest zbudowany z jednej kulistej cysterny bez pęcherzyków
+    answer: 0
+    explanation: Aparat Golgiego to stos cystern otoczonych pojedynczą błoną, bez rybosomów; modyfikuje, sortuje i pakuje produkty do pęcherzyków.
+
+  - id: bio-kom-116
+    type: tf
+    cke: II.7
+    info: bio-kom-027
+    difficulty: 2
+    statement: W komórkach roślinnych aparat Golgiego wytwarza polisacharydy ściany komórkowej, np. pektyny.
+    answer: true
+    explanation: Aparat Golgiego roślin wytwarza pektyny i hemicelulozy, które w pęcherzykach trafiają do ściany komórkowej.
+
+  - id: bio-kom-117
+    type: cloze
+    cke: II.7
+    info: bio-kom-027
+    difficulty: 3
+    text: 'Pęcherzyki z siateczki śródplazmatycznej docierają do strony [[cis]] aparatu Golgiego, a pęcherzyki z gotowymi produktami odrywają się od strony [[trans]].'
+
+  - id: bio-kom-118
+    type: mcq
+    cke: II.7
+    info: bio-kom-028
+    difficulty: 3
+    question: Dlaczego enzymy, które wyciekły z lizosomu do cytozolu, w niewielkim stopniu uszkadzają komórkę?
+    options:
+      - W obojętnym pH cytozolu są mało aktywne
+      - Działają wyłącznie w środowisku zasadowym
+      - Cytozol nie zawiera białek ani lipidów
+      - Są natychmiast usuwane z komórki przez egzocytozę
+    answer: 0
+    explanation: Enzymy lizosomowe są najbardziej aktywne w kwaśnym środowisku (pH ok. 5). W cytozolu o pH ok. 7 ich aktywność jest mała.
+
+  - id: bio-kom-119
+    type: flashcard
+    cke: II.7
+    info: bio-kom-028
+    difficulty: 1
+    front: Autofagia
+    back: Trawienie przez lizosomy własnych, zużytych organelli komórki.
+
+  - id: bio-kom-120
+    type: order
+    cke: II.7
+    info: bio-kom-029
+    difficulty: 2
+    prompt: Ułóż w kolejności etapy drogi białka wydzielniczego w komórce.
+    items:
+      - Synteza na rybosomach siateczki szorstkiej
+      - Przejście do wnętrza siateczki szorstkiej
+      - Transport w pęcherzyku do aparatu Golgiego
+      - Modyfikacja i sortowanie w aparacie Golgiego
+      - Transport w pęcherzyku wydzielniczym do błony komórkowej
+      - Egzocytoza
+
+  - id: bio-kom-121
+    type: mcq
+    cke: II.7
+    info: bio-kom-029
+    difficulty: 2
+    question: Na czym polega znaczenie kompartmentacji komórki?
+    options:
+      - W przedziałach o różnych warunkach mogą jednocześnie zachodzić różne, nawet przeciwstawne procesy
+      - Wszystkie enzymy komórki działają dzięki niej w tym samym pH
+      - Zawartość wszystkich organelli może się dzięki niej swobodnie mieszać
+      - Organella nie muszą dzięki niej wymieniać materiału przez pęcherzyki
+    answer: 0
+    explanation: Błony dzielą komórkę na przedziały o różnym pH i zestawie enzymów, więc np. synteza i rozkład mogą zachodzić jednocześnie bez zakłóceń.
+
+  - id: bio-kom-122
+    type: tf
+    cke: II.7
+    info: bio-kom-029
+    difficulty: 3
+    statement: Mitochondria i chloroplasty należą do systemu błon wewnętrznych komórki.
+    answer: false
+    explanation: System błon wewnętrznych tworzą m.in. otoczka jądrowa, siateczka, aparat Golgiego, lizosomy, wakuole, pęcherzyki i błona komórkowa. Mitochondria i chloroplasty do niego nie należą.
+
+  - id: bio-kom-123
+    type: pairs
+    cke: II.8
+    info: bio-kom-030
+    difficulty: 2
+    prompt: Dopasuj element mitochondrium do jego opisu.
+    pairs:
+      - [Błona zewnętrzna, Gładka i dość przepuszczalna]
+      - [Błona wewnętrzna, Zawiera łańcuch oddechowy i syntazę ATP]
+      - [Przestrzeń międzybłonowa, Obszar między dwiema błonami]
+      - [Macierz, Zawiera enzymy cyklu Krebsa i koliste DNA]
+
+  - id: bio-kom-124
+    type: tf
+    cke: II.8
+    info: bio-kom-030
+    difficulty: 1
+    statement: Grzebienie mitochondrialne to fałdy zewnętrznej błony mitochondrium.
+    answer: false
+    explanation: Grzebienie tworzy błona wewnętrzna; zewnętrzna jest gładka.
+
+  - id: bio-kom-125
+    type: mcq
+    cke: II.8
+    info: bio-kom-031
+    difficulty: 1
+    question: Gdzie w chloroplaście znajduje się chlorofil?
+    options:
+      - W błonach tylakoidów
+      - W stromie
+      - W przestrzeni między błonami otoczki
+      - W zewnętrznej błonie otoczki
+    answer: 0
+    explanation: Barwniki fotosyntetyczne, zebrane w fotosystemy, leżą w błonach tylakoidów. Stroma zawiera enzymy, DNA i rybosomy.
+
+  - id: bio-kom-126
+    type: flashcard
+    cke: II.8
+    info: bio-kom-031
+    difficulty: 1
+    front: Granum
+    back: Stos spłaszczonych tylakoidów w chloroplaście.
+
+  - id: bio-kom-127
+    type: tf
+    cke: II.8
+    info: bio-kom-031
+    difficulty: 2
+    statement: Stroma chloroplastu zawiera własne DNA i rybosomy.
+    answer: true
+    explanation: W stromie są koliste DNA, rybosomy, enzymy fazy niezależnej od światła i często ziarna skrobi.
+
+  - id: bio-kom-128
+    type: pairs
+    cke: II.8
+    info: bio-kom-032
+    difficulty: 1
+    prompt: Dopasuj rodzaj plastydu do opisu.
+    pairs:
+      - [Chloroplast, Przeprowadza fotosyntezę]
+      - [Chromoplast, Nadaje barwę dojrzałym owocom papryki]
+      - [Amyloplast, Magazynuje skrobię w bulwie ziemniaka]
+      - [Proplastyd, 'Plastyd, z którego powstają pozostałe']
+
+  - id: bio-kom-129
+    type: mcq
+    cke: II.8
+    info: bio-kom-032
+    difficulty: 2
+    question: Zielony pomidor w czasie dojrzewania staje się czerwony. Jaka zmiana zachodzi w jego komórkach?
+    options:
+      - Chloroplasty przekształcają się w chromoplasty
+      - Chromoplasty przekształcają się w chloroplasty
+      - Leukoplasty przekształcają się w chloroplasty
+      - Amyloplasty przekształcają się w chloroplasty
+    answer: 0
+    explanation: Podczas dojrzewania pomidora chloroplasty tracą chlorofil i gromadzą karotenoidy, stając się chromoplastami.
+
+  - id: bio-kom-130
+    type: tf
+    cke: II.8
+    info: bio-kom-032
+    difficulty: 2
+    statement: Zielenienie bulwy ziemniaka wystawionej na światło wynika z przekształcania się leukoplastów w chloroplasty.
+    answer: true
+    explanation: Plastydy mogą się przekształcać; na świetle leukoplasty bulwy zmieniają się w chloroplasty z chlorofilem.
+
+  - id: bio-kom-131
+    type: mcq
+    cke: II.8
+    info: bio-kom-033
+    difficulty: 1
+    question: Jak wykazać, że ziarna widoczne w komórkach bulwy ziemniaka to skrobia?
+    options:
+      - Dodać płyn Lugola, po którym ziarna zabarwią się na granatowo
+      - Dodać płyn Lugola, po którym ziarna zabarwią się na czerwono
+      - Dodać stężony roztwór soli, po którym ziarna się obkurczą
+      - Oświetlić preparat, po czym ziarna się zazielenią
+    answer: 0
+    explanation: Płyn Lugola (roztwór jodu) barwi skrobię na granatowo; to typowy odczynnik do wykrywania skrobi.
+
+  - id: bio-kom-132
+    type: mcq
+    cke: II.8
+    info: bio-kom-033
+    difficulty: 2
+    question: Który materiał nadaje się do obserwacji chromoplastów?
+    options:
+      - Miąższ owocu czerwonej papryki
+      - Liść moczarki kanadyjskiej
+      - Miąższ bulwy ziemniaka
+      - Skórka z łuski czerwonej cebuli
+    answer: 0
+    explanation: Chromoplasty barwią owoce papryki i pomidora oraz korzeń marchwi. W moczarce obserwuje się chloroplasty, w bulwie ziemniaka amyloplasty, a barwa czerwonej cebuli pochodzi od antocyjanów w wakuoli.
+
+  - id: bio-kom-133
+    type: tf
+    cke: II.8
+    info: bio-kom-033
+    difficulty: 1
+    statement: Liść moczarki kanadyjskiej nadaje się do obserwacji chloroplastów bez krojenia, ponieważ jest cienki.
+    answer: true
+    explanation: Cienki liść moczarki można położyć na szkiełku w całości; chloroplasty widać w mikroskopie świetlnym.
+
+  - id: bio-kom-134
+    type: mcq
+    cke: II.9
+    info: bio-kom-034
+    difficulty: 2
+    question: Który argument przemawia za endosymbiotycznym pochodzeniem mitochondriów?
+    options:
+      - Mają koliste DNA i rybosomy podobne do bakteryjnych
+      - Są otoczone pojedynczą błoną, jak lizosomy
+      - Powstają z błon siateczki śródplazmatycznej
+      - Ich DNA jest związane z histonami, jak DNA jądrowe
+    answer: 0
+    explanation: Koliste DNA bez histonów i rybosomy podobne do bakteryjnych upodabniają mitochondria do bakterii. Mitochondria mają dwie błony i powstają tylko przez podział istniejących mitochondriów.
+
+  - id: bio-kom-135
+    type: tf
+    cke: II.9
+    info: bio-kom-034
+    difficulty: 3
+    statement: Antybiotyki hamujące działanie rybosomów bakteryjnych mogą hamować syntezę białek w mitochondriach.
+    answer: true
+    explanation: Rybosomy mitochondriów są podobne do bakteryjnych i wrażliwe na antybiotyki działające na bakterie; to jeden z argumentów za teorią endosymbiozy.
+
+  - id: bio-kom-136
+    type: cloze
+    cke: II.9
+    info: bio-kom-034
+    difficulty: 1
+    text: 'Według teorii endosymbiozy chloroplasty pochodzą od [[sinic|cyjanobakterii]], a mitochondria od tlenowych [[alfaproteobakterii|bakterii|α-proteobakterii]].'
+
+  - id: bio-kom-137
+    type: tf
+    cke: II.9
+    info: bio-kom-034
+    difficulty: 2
+    statement: Mitochondria mogą powstawać w komórce od nowa z błon siateczki śródplazmatycznej.
+    answer: false
+    explanation: Mitochondria, podobnie jak chloroplasty, powstają tylko przez podział już istniejących organelli, tak jak bakterie przez podział komórki.
+
+  - id: bio-kom-138
+    type: pairs
+    cke: II.10
+    info: bio-kom-035
+    difficulty: 1
+    prompt: Dopasuj organizm do głównego składnika szkieletowego jego ściany komórkowej.
+    pairs:
+      - [Roślina, Celuloza]
+      - [Grzyb, Chityna]
+      - [Bakteria, Peptydoglikan (mureina)]
+      - [Okrzemka, Krzemionka]
+
+  - id: bio-kom-139
+    type: tf
+    cke: II.10
+    info: bio-kom-035
+    difficulty: 2
+    statement: Komórki owadów mają ścianę komórkową zbudowaną z chityny.
+    answer: false
+    explanation: Zwierzęta, w tym owady, nie mają ściany komórkowej. Chitynowy pancerz stawonogów nie jest ścianą komórkową; ścianę z chityny mają grzyby.
+
+  - id: bio-kom-140
+    type: order
+    cke: II.10
+    info: bio-kom-036
+    difficulty: 2
+    prompt: Ułóż elementy w kolejności od blaszki środkowej w kierunku wnętrza komórki roślinnej o ścianie wtórnej.
+    items:
+      - Blaszka środkowa
+      - Ściana pierwotna
+      - Ściana wtórna
+      - Błona komórkowa
+    explanation: Ściana wtórna jest odkładana od strony błony komórkowej, czyli między ścianą pierwotną a protoplastem.
+
+  - id: bio-kom-141
+    type: mcq
+    cke: II.10
+    info: bio-kom-036
+    difficulty: 2
+    question: Dlaczego rosnące komórki roślinne mają ścianę pierwotną, a nie wtórną?
+    options:
+      - Ściana pierwotna jest cienka i elastyczna, więc może się rozciągać razem z komórką
+      - Ściana pierwotna jest gruba i sztywna, więc chroni komórkę przed rozciąganiem
+      - Ściana pierwotna nie zawiera celulozy, więc nie stawia oporu
+      - Ściana pierwotna jest odkładana dopiero po zakończeniu wzrostu komórki
+    answer: 0
+    explanation: W ścianie pierwotnej mikrofibryle celulozy są ułożone w różnych kierunkach, więc może się ona rozciągać. Gruba, sztywna ściana wtórna powstaje po zakończeniu wzrostu.
+
+  - id: bio-kom-142
+    type: flashcard
+    cke: II.10
+    info: bio-kom-036
+    difficulty: 1
+    front: Plazmodesmy
+    back: Kanały w ścianach komórkowych z pasmami cytoplazmy, łączące sąsiednie komórki roślinne.
+
+  - id: bio-kom-143
+    type: mcq
+    cke: II.10
+    info: bio-kom-037
+    difficulty: 2
+    question: Na czym polega drewnienie ściany komórkowej?
+    options:
+      - Na inkrustacji ściany ligniną
+      - Na adkrustacji ściany suberyną
+      - Na adkrustacji ściany kutyną
+      - Na inkrustacji ściany krzemionką
+    answer: 0
+    explanation: Drewnienie to odkładanie ligniny między mikrofibrylami celulozy (inkrustacja). Suberyna powoduje korkowacenie, kutyna tworzy kutykulę, a krzemionka usztywnia np. ściany skrzypów.
+
+  - id: bio-kom-144
+    type: pairs
+    cke: II.10
+    info: bio-kom-037
+    difficulty: 2
+    prompt: Dopasuj substancję odkładaną w ścianie komórkowej do jej efektu.
+    pairs:
+      - [Lignina, Drewnienie ściany]
+      - [Suberyna, Korkowacenie ściany]
+      - [Kutyna, Kutykula na skórce]
+      - [Krzemionka, Mineralizacja ściany u skrzypów]
+
+  - id: bio-kom-145
+    type: tf
+    cke: II.10
+    info: bio-kom-037
+    difficulty: 3
+    statement: Suberyna i kutyna są odkładane między mikrofibrylami celulozy, czyli na drodze inkrustacji.
+    answer: false
+    explanation: Suberyna i kutyna są odkładane na powierzchni ściany (adkrustacja). Inkrustacja dotyczy np. ligniny i związków mineralnych.
+
+  - id: bio-kom-146
+    type: mcq
+    cke: II.10
+    info: bio-kom-038
+    difficulty: 2
+    question: Które zdanie o ścianie komórkowej roślin jest prawdziwe?
+    options:
+      - Przepuszcza wodę i substancje w niej rozpuszczone
+      - Jest wybiórczo przepuszczalna i decyduje o tym, co wnika do komórki
+      - Jest nieprzepuszczalna dla wody, dlatego chroni komórkę przed pęknięciem
+      - Uczestniczy w transporcie aktywnym jonów do komórki
+    answer: 0
+    explanation: Ściana jest przepuszczalna; o wybiórczym przenikaniu substancji decyduje błona komórkowa. Przed pęknięciem chroni sztywność ściany, a nie jej nieprzepuszczalność.
+
+  - id: bio-kom-147
+    type: tf
+    cke: II.10
+    info: bio-kom-038
+    difficulty: 2
+    statement: Więdnięcie rośliny zielnej wiąże się ze spadkiem turgoru jej komórek.
+    answer: true
+    explanation: Turgor, czyli nacisk protoplastu na sztywną ścianę, usztywnia rośliny zielne; gdy komórki tracą wodę, roślina więdnie.
+
+  - id: bio-kom-148
+    type: mcq
+    cke: II.11
+    info: bio-kom-039
+    difficulty: 2
+    question: Czym różni się wakuola młodej komórki roślinnej od wakuoli dojrzałej komórki?
+    options:
+      - Młoda komórka ma wiele drobnych wakuoli, a dojrzała zwykle jedną dużą
+      - Młoda komórka ma jedną dużą wakuolę, a dojrzała wiele drobnych
+      - Młoda komórka nie ma wakuoli, powstaje ona po zakończeniu wzrostu
+      - Wakuole młodej komórki nie są otoczone tonoplastem
+    answer: 0
+    explanation: Drobne wakuole młodej komórki w miarę jej wzrostu łączą się w jedną dużą wakuolę, która może zajmować nawet 90% objętości komórki.
+
+  - id: bio-kom-149
+    type: cloze
+    cke: II.11
+    info: bio-kom-039
+    difficulty: 1
+    text: 'Błonę otaczającą wakuolę nazywamy [[tonoplastem|tonoplast]], a wodny roztwór wypełniający wakuolę to [[sok komórkowy|sokiem komórkowym]].'
+
+  - id: bio-kom-150
+    type: mcq
+    cke: II.11
+    info: bio-kom-040
+    difficulty: 2
+    question: Która funkcja wakuoli wiąże się z obroną rośliny przed roślinożercami?
+    options:
+      - Gromadzenie alkaloidów i innych substancji trujących
+      - Utrzymywanie turgoru komórki
+      - Wzrost komórki na długość
+      - Magazynowanie cukrów
+    answer: 0
+    explanation: Substancje trujące zgromadzone w soku komórkowym, np. alkaloidy, zniechęcają zwierzęta do zjadania rośliny.
+
+  - id: bio-kom-151
+    type: tf
+    cke: II.11
+    info: bio-kom-040
+    difficulty: 1
+    statement: Barwa płatków wielu kwiatów może pochodzić od antocyjanów rozpuszczonych w soku komórkowym.
+    answer: true
+    explanation: Antocyjany to barwniki rozpuszczone w soku komórkowym wakuoli, w odróżnieniu od karotenoidów zawartych w chromoplastach.
+
+  - id: bio-kom-152
+    type: tf
+    cke: II.11
+    info: bio-kom-040
+    difficulty: 2
+    statement: Wakuola nie uczestniczy we wzroście komórki roślinnej, bo wzrost zależy wyłącznie od przybywania cytoplazmy.
+    answer: false
+    explanation: Komórka roślinna rośnie na długość głównie dzięki napływowi wody do wakuoli.
+
+  - id: bio-kom-153
+    type: pairs
+    cke: II.12
+    info: bio-kom-041
+    difficulty: 1
+    prompt: Dopasuj element cytoszkieletu do budującego go białka.
+    pairs:
+      - [Mikrotubule, Tubulina]
+      - [Mikrofilamenty, Aktyna]
+      - [Filamenty pośrednie, Keratyna lub laminy]
+
+  - id: bio-kom-154
+    type: tf
+    cke: II.12
+    info: bio-kom-041
+    difficulty: 1
+    statement: Mikrofilamenty są najgrubszymi elementami cytoszkieletu.
+    answer: false
+    explanation: Mikrofilamenty (ok. 7 nm) są najcieńsze; najgrubsze są mikrotubule (ok. 25 nm).
+
+  - id: bio-kom-155
+    type: mcq
+    cke: II.12
+    info: bio-kom-042
+    difficulty: 2
+    question: Kolchicyna uniemożliwia tworzenie mikrotubul. Który proces zostanie bezpośrednio zahamowany w komórce, na którą zadziała kolchicyna?
+    options:
+      - Rozdzielanie chromosomów podczas podziału jądra
+      - Synteza ATP w mitochondriach
+      - Transkrypcja w jądrze komórkowym
+      - Dyfuzja tlenu przez błonę komórkową
+    answer: 0
+    explanation: Mikrotubule tworzą wrzeciono podziałowe, które rozdziela chromosomy. Bez mikrotubul wrzeciono nie powstaje.
+
+  - id: bio-kom-156
+    type: tf
+    cke: II.12
+    info: bio-kom-042
+    difficulty: 2
+    statement: Ruchome rzęski i wici eukariontów zawierają mikrotubule ułożone w układzie 9×2+2.
+    answer: true
+    explanation: Dziewięć par mikrotubul leży na obwodzie, a dwie pojedyncze w środku.
+
+  - id: bio-kom-157
+    type: tf
+    cke: II.12
+    info: bio-kom-042
+    difficulty: 2
+    statement: Komórki roślin okrytonasiennych mają centriole zbudowane z 9 trójek mikrotubul.
+    answer: false
+    explanation: Centriole (9 trójek mikrotubul) występują w komórkach zwierzęcych; komórki roślin okrytonasiennych ich nie mają.
+
+  - id: bio-kom-158
+    type: mcq
+    cke: II.12
+    info: bio-kom-043
+    difficulty: 2
+    question: Który proces zależy głównie od mikrofilamentów aktynowych?
+    options:
+      - Przewężanie komórki zwierzęcej podczas cytokinezy
+      - Rozdzielanie chromosomów do biegunów komórki
+      - Ruch rzęsek nabłonka dróg oddechowych
+      - Ruch wici plemnika
+    answer: 0
+    explanation: Pierścień z aktyny i miozyny przewęża komórkę zwierzęcą podczas cytokinezy. Wrzeciono podziałowe, rzęski i wici są zbudowane z mikrotubul.
+
+  - id: bio-kom-159
+    type: tf
+    cke: II.12
+    info: bio-kom-043
+    difficulty: 1
+    statement: Ruch pełzakowaty ameby wymaga udziału filamentów aktynowych.
+    answer: true
+    explanation: Mikrofilamenty aktynowe współdziałające z miozyną umożliwiają tworzenie nibynóżek i ruch pełzakowaty.
+
+  - id: bio-kom-160
+    type: mcq
+    cke: II.12
+    info: bio-kom-044
+    difficulty: 1
+    question: Co pozwala dostrzec ruchy cytoplazmy w komórkach liścia moczarki w mikroskopie świetlnym?
+    options:
+      - Przemieszczanie się chloroplastów wzdłuż ścian komórki
+      - Zmiana barwy soku komórkowego
+      - Odstawanie protoplastu od ściany komórkowej
+      - Ruch ściany komórkowej
+    answer: 0
+    explanation: Samej cytoplazmy nie widać, ale przesuwane przez nią chloroplasty zdradzają jej ruch wokół wakuoli centralnej.
+
+  - id: bio-kom-161
+    type: tf
+    cke: II.12
+    info: bio-kom-044
+    difficulty: 3
+    statement: Ruchy cytoplazmy w komórkach moczarki napędzają mikrotubule i dyneina.
+    answer: false
+    explanation: Ruchy cytoplazmy w komórkach roślinnych napędzają filamenty aktynowe współdziałające z miozyną.
+
+  - id: bio-kom-162
+    type: mcq
+    cke: II.13
+    info: bio-kom-045
+    difficulty: 1
+    question: Która struktura występuje zarówno w komórce bakterii, jak i w komórce zwierzęcej?
+    options:
+      - Rybosomy
+      - Mitochondria
+      - Aparat Golgiego
+      - Otoczka jądrowa
+    answer: 0
+    explanation: Rybosomy mają wszystkie komórki (u bakterii 70S, w cytoplazmie eukariontów 80S). Bakterie nie mają jądra ani organelli otoczonych błonami.
+
+  - id: bio-kom-163
+    type: tf
+    cke: II.13
+    info: bio-kom-045
+    difficulty: 2
+    statement: Nukleoid to otoczony błoną obszar komórki bakterii, w którym znajduje się jej chromosom.
+    answer: false
+    explanation: Nukleoid to obszar cytoplazmy, w którym leży DNA bakterii; nie jest otoczony błoną, bo prokarionty nie mają jądra.
+
+  - id: bio-kom-164
+    type: cloze
+    cke: II.13
+    info: bio-kom-045
+    difficulty: 1
+    text: 'Dodatkowe małe koliste cząsteczki DNA występujące w komórkach bakterii obok chromosomu to [[plazmidy|plazmid]].'
+
+  - id: bio-kom-165
+    type: mcq
+    cke: II.13
+    info: bio-kom-046
+    difficulty: 2
+    question: Czym różni się wić bakterii od wici plemnika?
+    options:
+      - Wić bakterii jest zbudowana z flageliny i nie zawiera mikrotubul
+      - Wić bakterii zawiera mikrotubule w układzie 9×2+2, a wić plemnika nie
+      - Wić bakterii jest zbudowana z tubuliny, a wić plemnika z flageliny
+      - Wić bakterii zawiera mikrotubule, ale w innym układzie niż wić plemnika
+    answer: 0
+    explanation: Wić bakterii zbudowana jest z białka flageliny; mikrotubule w układzie 9×2+2 występują w wiciach eukariontów, np. plemników.
+
+  - id: bio-kom-166
+    type: tf
+    cke: II.13
+    info: bio-kom-046
+    difficulty: 2
+    statement: Komórki bakterii dzielą się przez mitozę, ale bez udziału wrzeciona podziałowego.
+    answer: false
+    explanation: Bakterie dzielą się przez podział prosty (rozszczepienie), bez mitozy i bez wrzeciona podziałowego.
+
+  - id: bio-kom-167
+    type: tf
+    cke: II.13
+    info: bio-kom-046
+    difficulty: 1
+    statement: Peptydoglikan (mureina) jest składnikiem ściany komórkowej większości bakterii, ale nie występuje u eukariontów.
+    answer: true
+    explanation: Ściany komórkowe eukariontów zbudowane są z innych związków, np. z celulozy u roślin i chityny u grzybów.
+
+  - id: bio-kom-168
+    type: pairs
+    cke: II.14
+    info: bio-kom-047
+    difficulty: 1
+    prompt: Dopasuj zestaw cech do typu komórki.
+    pairs:
+      - ['Ściana z chityny, brak plastydów', Komórka grzybowa]
+      - ['Ściana z celulozy, plastydy', Komórka roślinna]
+      - ['Brak ściany, obecne centriole', Komórka zwierzęca]
+
+  - id: bio-kom-169
+    type: mcq
+    cke: II.14
+    info: bio-kom-047
+    difficulty: 2
+    question: Którą cechę ma komórka grzybowa, a nie ma komórka roślinna?
+    options:
+      - Glikogen jako materiał zapasowy
+      - Ściana komórkowa
+      - Wakuole
+      - Plastydy
+    answer: 0
+    explanation: Grzyby, podobnie jak zwierzęta, magazynują glikogen, a rośliny skrobię. Ścianę i wakuole mają obie komórki, a plastydy tylko roślinna.
+
+  - id: bio-kom-170
+    type: tf
+    cke: II.14
+    info: bio-kom-047
+    difficulty: 1
+    statement: Zarówno komórki grzybów, jak i komórki zwierząt magazynują glikogen.
+    answer: true
+    explanation: Glikogen jest materiałem zapasowym grzybów i zwierząt; rośliny magazynują skrobię.

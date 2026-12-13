@@ -49,12 +49,16 @@ export default defineConfig({
         theme_color: '#11151c',
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
       },
-      workbox: { globPatterns: ['**/*.{js,css,html,svg,woff2}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        // Baza treści (7 przedmiotów) to jeden chunk ok. 4,3 MB (1,2 MB gzip); musi trafić do cache offline.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+      },
     }),
   ],
   build: {
-    // ~1500 pozycji treści to osobny chunk ok. 170 kB gzip — świadomie, bez ostrzeżenia.
-    chunkSizeWarningLimit: 800,
+    // Baza treści to osobny, duży chunk: świadomie, bez ostrzeżenia.
+    chunkSizeWarningLimit: 5000,
     rolldownOptions: {
       output: {
         codeSplitting: {

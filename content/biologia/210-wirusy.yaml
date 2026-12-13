@@ -1,0 +1,940 @@
+# Biologia (rozszerzona), Wirusy: budowa, różnorodność, związek budowy ze sposobem infekowania,
+# cykl lityczny i lizogeniczny, odwrotna transkrypcja, choroby wirusowe człowieka i profilaktyka, znaczenie wirusów.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-wirusy
+subject: biologia
+title: Wirusy
+cke: XII. Wirusy
+order: 210
+items:
+  - id: bio-wir-001
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Wirusy, czyli bezkomórkowe formy infekcyjne
+    body: |-
+      Wirusy nie mają budowy komórkowej: nie mają cytoplazmy ani rybosomów i nie prowadzą własnego metabolizmu (nie wytwarzają ATP, same nie syntetyzują białek).
+
+      Poza komórką występują jako **wiriony**, czyli nieaktywne cząstki, które nie rosną i nie dzielą się. Namnażają się wyłącznie we wnętrzu żywej komórki gospodarza, wykorzystując jej rybosomy, enzymy, nukleotydy, aminokwasy i ATP. Są więc **bezwzględnymi pasożytami wewnątrzkomórkowymi** i zwykle nie zalicza się ich do organizmów.
+
+  - id: bio-wir-002
+    type: mcq
+    cke: XII.1
+    info: bio-wir-001
+    difficulty: 1
+    question: Która cecha odróżnia wirusy od bakterii?
+    options:
+      - Brak jądra komórkowego
+      - Obecność kwasu nukleinowego
+      - Brak rybosomów i własnego metabolizmu
+      - Zdolność do namnażania się
+    answer: 2
+    explanation: Wirusy nie mają rybosomów ani metabolizmu, więc namnażają się tylko w komórce gospodarza. Bakterie też nie mają jądra, a kwas nukleinowy i zdolność do namnażania mają i bakterie, i wirusy.
+
+  - id: bio-wir-003
+    type: tf
+    cke: XII.1
+    info: bio-wir-001
+    difficulty: 1
+    statement: Wirusy można namnażać na pożywce zawierającej cukry i aminokwasy, bez udziału żywych komórek.
+    answer: false
+    explanation: Wirusy nie mają własnego metabolizmu ani rybosomów, dlatego namnażają się wyłącznie w żywych komórkach gospodarza.
+
+  - id: bio-wir-004
+    type: cloze
+    cke: XII.1
+    info: bio-wir-001
+    difficulty: 1
+    text: 'Wirus poza komórką gospodarza występuje jako nieaktywna cząstka zwana [[wirionem|wirion]].'
+
+  - id: bio-wir-005
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Budowa wirionu
+    body: |-
+      - **kwas nukleinowy**: materiał genetyczny wirusa, DNA albo RNA (nigdy oba naraz),
+      - **kapsyd**: białkowy płaszcz zbudowany z podjednostek zwanych **kapsomerami**, chroni kwas nukleinowy; kapsyd razem z kwasem nukleinowym to nukleokapsyd,
+      - **osłonka** (tylko u części wirusów, np. HIV, wirusa grypy): dwuwarstwa lipidowa pochodząca z błony komórki gospodarza, z wbudowanymi glikoproteinami wirusa.
+
+      Niektóre wiriony zawierają też własne enzymy, np. HIV ma odwrotną transkryptazę.
+
+  - id: bio-wir-006
+    type: pairs
+    cke: XII.1
+    info: bio-wir-005
+    difficulty: 1
+    prompt: Dopasuj element wirionu do jego opisu.
+    pairs:
+      - [Kwas nukleinowy, Materiał genetyczny wirusa]
+      - [Kapsyd, Białkowy płaszcz chroniący materiał genetyczny]
+      - [Kapsomer, Podjednostka budująca kapsyd]
+      - [Osłonka, Dwuwarstwa lipidowa z glikoproteinami wirusa]
+
+  - id: bio-wir-007
+    type: tf
+    cke: XII.1
+    info: bio-wir-005
+    difficulty: 2
+    statement: Lipidy osłonki wirusa grypy pochodzą z błony komórki, w której wirus się namnożył.
+    answer: true
+    explanation: Osłonka powstaje z błony komórki gospodarza, do której wbudowane są glikoproteiny kodowane przez wirusa.
+
+  - id: bio-wir-008
+    type: tf
+    cke: XII.1
+    info: bio-wir-005
+    difficulty: 1
+    statement: Każdy wirus ma osłonkę lipidową otaczającą kapsyd.
+    answer: false
+    explanation: Osłonkę mają tylko niektóre wirusy (np. HIV, wirus grypy). Kapsyd ma każdy wirion.
+
+  - id: bio-wir-009
+    type: card
+    cke: XII.2
+    difficulty: 2
+    title: Różnorodność morfologiczna wirusów
+    body: |-
+      Kształt wirionu zależy głównie od budowy kapsydu:
+      - **helikalny (spiralny)**: kapsomery ułożone spiralnie wokół kwasu nukleinowego, wirion pałeczkowaty, np. wirus mozaiki tytoniu,
+      - **wielościenny (ikosaedralny)**: kapsyd w kształcie dwudziestościanu, np. adenowirusy i wirus brodawczaka ludzkiego (HPV), oba bez osłonki,
+      - **złożony**: np. bakteriofag T4 z wielościenną główką i ogonkiem z włókienkami.
+
+      Wirusy **osłonkowe** (np. HIV, wirus grypy) mają dodatkowo osłonkę lipidową. Większość wirusów ma kilkadziesiąt do kilkuset nanometrów, więc widać je tylko w mikroskopie elektronowym.
+
+  - id: bio-wir-010
+    type: pairs
+    cke: XII.2
+    info: bio-wir-009
+    difficulty: 2
+    prompt: Dopasuj wirus do budowy jego wirionu.
+    pairs:
+      - [Wirus mozaiki tytoniu, Kapsyd helikalny i pałeczkowaty wirion]
+      - [Adenowirus, Kapsyd wielościenny bez osłonki]
+      - [Bakteriofag T4, Budowa złożona z główką i ogonkiem]
+      - [HIV, Nukleokapsyd otoczony osłonką lipidową]
+
+  - id: bio-wir-011
+    type: tf
+    cke: XII.2
+    info: bio-wir-009
+    difficulty: 1
+    statement: Większość wirusów można zobaczyć w mikroskopie świetlnym, bo mają wielkość zbliżoną do bakterii.
+    answer: false
+    explanation: Większość wirusów ma kilkadziesiąt do kilkuset nanometrów, więc są widoczne dopiero w mikroskopie elektronowym.
+
+  - id: bio-wir-012
+    type: cloze
+    cke: XII.2
+    info: bio-wir-009
+    difficulty: 2
+    text: 'Kapsyd wirusa mozaiki tytoniu ma budowę [[helikalną|spiralną|helikalna|spiralna]], dlatego wirion ma kształt pałeczki.'
+
+  - id: bio-wir-013
+    type: card
+    cke: XII.2
+    difficulty: 2
+    title: Różnorodność genetyczna wirusów
+    body: |-
+      Materiałem genetycznym wirusa jest DNA albo RNA. Kwas nukleinowy może być:
+      - dwuniciowy albo jednoniciowy,
+      - liniowy albo kolisty,
+      - jednoczęściowy albo podzielony na odcinki, np. genom wirusa grypy A to 8 odcinków jednoniciowego RNA.
+
+      Przykłady: bakteriofag T4 i adenowirusy mają dwuniciowe DNA, HPV dwuniciowe koliste DNA, a HIV, wirus grypy i wirus odry jednoniciowe RNA. Rodzaj kwasu nukleinowego jest jedną z podstaw podziału wirusów (wirusy DNA i wirusy RNA).
+
+  - id: bio-wir-014
+    type: mcq
+    cke: XII.2
+    info: bio-wir-013
+    difficulty: 2
+    question: Który wirus ma genom złożony z ośmiu odcinków jednoniciowego RNA?
+    options:
+      - Bakteriofag T4
+      - Wirus brodawczaka ludzkiego (HPV)
+      - Adenowirus
+      - Wirus grypy A
+    answer: 3
+    explanation: Genom wirusa grypy A to 8 odcinków jednoniciowego RNA. T4 i adenowirusy mają dwuniciowe DNA, a HPV dwuniciowe koliste DNA.
+
+  - id: bio-wir-015
+    type: tf
+    cke: XII.2
+    info: bio-wir-013
+    difficulty: 2
+    statement: Materiałem genetycznym każdego wirusa jest DNA, a RNA pełni u wirusów tylko funkcję pośrednika w syntezie białek.
+    answer: false
+    explanation: U wielu wirusów (np. HIV, wirusa grypy, wirusa odry) materiałem genetycznym jest RNA.
+
+  - id: bio-wir-016
+    type: tf
+    cke: XII.2
+    info: bio-wir-013
+    difficulty: 2
+    statement: Wirus brodawczaka ludzkiego (HPV) ma materiał genetyczny w postaci dwuniciowego, kolistego DNA.
+    answer: true
+    explanation: HPV jest wirusem DNA z dwuniciowym, kolistym genomem.
+
+  - id: bio-wir-017
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Swoistość wirusów wobec komórek
+    body: |-
+      Wirus zakaża tylko komórki, które mają na powierzchni odpowiednie **receptory**. Białka kapsydu albo glikoproteiny osłonki wirusa dopasowują się do nich jak klucz do zamka.
+
+      Dlatego każdy wirus ma określony zakres gospodarzy i często atakuje tylko wybrane typy komórek: bakteriofagi zakażają bakterie, wirus grypy komórki nabłonka dróg oddechowych, wirusy WZW komórki wątroby, a HIV komórki z białkiem **CD4** na powierzchni (głównie limfocyty T pomocnicze, a także makrofagi).
+
+  - id: bio-wir-018
+    type: mcq
+    cke: XII.3
+    info: bio-wir-017
+    difficulty: 2
+    question: Dlaczego HIV zakaża głównie limfocyty T pomocnicze, a nie na przykład komórki nabłonka jelita?
+    options:
+      - Limfocyty T pomocnicze mają białko CD4, z którym wiąże się glikoproteina osłonki HIV
+      - Tylko limfocyty mają rybosomy, których wirus potrzebuje do syntezy białek
+      - Komórki nabłonka jelita mają ścianę komórkową, przez którą wirus nie przenika
+      - Limfocyty T nie mają jądra, więc wirus łatwo wbudowuje w nie swój materiał genetyczny
+    answer: 0
+    explanation: O tym, które komórki zakaża wirus, decydują receptory na ich powierzchni. HIV rozpoznaje białko CD4. Rybosomy mają wszystkie komórki, komórki zwierzęce nie mają ściany komórkowej, a limfocyty mają jądro.
+
+  - id: bio-wir-019
+    type: tf
+    cke: XII.3
+    info: bio-wir-017
+    difficulty: 1
+    statement: O tym, jakie komórki zakaża dany wirus, decyduje przede wszystkim obecność na ich powierzchni receptorów rozpoznawanych przez białka wirusa.
+    answer: true
+    explanation: Białka kapsydu lub osłonki wirusa wiążą się ze swoistymi receptorami komórki; bez nich wirus nie przyłączy się do komórki.
+
+  - id: bio-wir-020
+    type: cloze
+    cke: XII.3
+    info: bio-wir-017
+    difficulty: 2
+    text: 'HIV przyłącza się do komórek, które mają na powierzchni białko [[CD4]].'
+
+  - id: bio-wir-021
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Wnikanie wirusa do komórki
+    body: |-
+      - **bakteriofag** przyczepia się włókienkami ogonka do ściany komórkowej bakterii, enzym ogonka (lizozym) nadtrawia ścianę, a kurczący się ogonek wstrzykuje do komórki tylko DNA; kapsyd zostaje na zewnątrz,
+      - **wirusy osłonkowe** (np. HIV): osłonka zlewa się z błoną komórkową (fuzja) i do cytoplazmy trafia nukleokapsyd; wiele wirusów zwierzęcych jest też wciąganych do komórki na drodze endocytozy,
+      - **wirusy roślinne** wnikają przez uszkodzenia ściany komórkowej (np. rany, miejsca żerowania mszyc), a między komórkami rośliny przenoszą się przez plazmodesmy.
+
+  - id: bio-wir-022
+    type: mcq
+    cke: XII.3
+    info: bio-wir-021
+    difficulty: 2
+    question: Co wnika do wnętrza komórki bakterii podczas zakażenia bakteriofagiem T4?
+    options:
+      - Cały wirion, który rozpada się dopiero w cytoplazmie
+      - Tylko DNA faga
+      - DNA faga razem z białkami kapsydu, bez ogonka
+      - Nukleokapsyd, po zlaniu się osłonki z błoną komórkową
+    answer: 1
+    explanation: Ogonek faga wstrzykuje do bakterii tylko DNA, a kapsyd zostaje na zewnątrz. Fuzja osłonki z błoną dotyczy wirusów osłonkowych, a T4 osłonki nie ma.
+
+  - id: bio-wir-023
+    type: tf
+    cke: XII.3
+    info: bio-wir-021
+    difficulty: 2
+    statement: Wirusy roślinne przemieszczają się między sąsiednimi komórkami rośliny przez plazmodesmy.
+    answer: true
+    explanation: Plazmodesmy łączą cytoplazmę sąsiednich komórek roślinnych i umożliwiają przenoszenie się wirusów bez pokonywania ściany komórkowej.
+
+  - id: bio-wir-024
+    type: tf
+    cke: XII.3
+    info: bio-wir-021
+    difficulty: 2
+    statement: Bakteriofag T4 wnika do bakterii dzięki fuzji swojej osłonki lipidowej z błoną komórkową.
+    answer: false
+    explanation: T4 nie ma osłonki. Przyczepia się do ściany komórkowej, nadtrawia ją lizozymem i wstrzykuje do bakterii swoje DNA.
+
+  - id: bio-wir-025
+    type: card
+    cke: XII.4
+    difficulty: 1
+    title: Cykl lityczny
+    body: |-
+      Cykl lityczny kończy się rozpadem (**lizą**) komórki gospodarza; tak namnaża się np. bakteriofag T4. Etapy:
+      - **adsorpcja**: przyłączenie faga do receptorów na powierzchni bakterii,
+      - **wnikanie**: wstrzyknięcie DNA faga do komórki,
+      - **replikacja i synteza**: geny faga przejmują kontrolę nad komórką; z jej nukleotydów i aminokwasów, za pomocą jej rybosomów i ATP, powstają kopie DNA faga i białka wirusowe,
+      - **składanie** nowych wirionów,
+      - **uwolnienie**: enzymy faga rozkładają ścianę komórkową, bakteria pęka, a nowe fagi wydostają się na zewnątrz.
+
+  - id: bio-wir-026
+    type: order
+    cke: XII.4
+    info: bio-wir-025
+    difficulty: 1
+    prompt: Ułóż etapy cyklu litycznego bakteriofaga we właściwej kolejności.
+    items:
+      - Przyłączenie faga do receptorów bakterii
+      - Wstrzyknięcie DNA faga do komórki
+      - Replikacja DNA faga i synteza białek wirusowych
+      - Składanie nowych wirionów
+      - Liza komórki i uwolnienie fagów
+
+  - id: bio-wir-027
+    type: tf
+    cke: XII.4
+    info: bio-wir-025
+    difficulty: 1
+    statement: W cyklu litycznym zakażona bakteria przeżywa i dzieli się, przekazując DNA faga komórkom potomnym.
+    answer: false
+    explanation: Cykl lityczny kończy się lizą, czyli rozpadem komórki. Przekazywanie DNA faga komórkom potomnym zachodzi w cyklu lizogenicznym.
+
+  - id: bio-wir-028
+    type: mcq
+    cke: XII.4
+    info: bio-wir-025
+    difficulty: 2
+    question: Skąd pochodzą budulec i energia do syntezy nowych bakteriofagów w cyklu litycznym?
+    options:
+      - Z zapasu ATP i aminokwasów przyniesionego w główce faga
+      - Z kapsydu faga, rozkładanego w cytoplazmie na aminokwasy
+      - Z komórki gospodarza, której nukleotydy, aminokwasy, rybosomy i ATP wykorzystuje fag
+      - Z rybosomów, które fag wstrzykuje do bakterii razem z DNA
+    answer: 2
+    explanation: Fag nie ma metabolizmu ani rybosomów; wstrzykuje tylko DNA, a kapsyd zostaje na zewnątrz. Wszystko do syntezy nowych wirionów dostarcza komórka gospodarza.
+
+  - id: bio-wir-029
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: Cykl lizogeniczny
+    body: |-
+      Fagi **łagodne (umiarkowane)**, np. fag λ (lambda), mogą przejść cykl lizogeniczny. DNA faga wbudowuje się do chromosomu bakterii i staje się **profagiem**. Geny faga pozostają nieaktywne, bakteria żyje normalnie, a przy każdym podziale profag jest replikowany razem z chromosomem i trafia do obu komórek potomnych.
+
+      Czynniki uszkadzające DNA (np. promieniowanie UV) mogą wywołać **indukcję**: profag wycina się z chromosomu i rozpoczyna się cykl lityczny. Fagi, które przechodzą wyłącznie cykl lityczny (np. T4), to fagi **zjadliwe (wirulentne)**.
+
+  - id: bio-wir-030
+    type: pairs
+    cke: XII.4
+    info: bio-wir-029
+    difficulty: 2
+    prompt: Dopasuj pojęcie do jego opisu.
+    pairs:
+      - [Profag, DNA faga wbudowane w chromosom bakterii]
+      - [Indukcja, Wycięcie profagu i przejście do cyklu litycznego]
+      - [Fag łagodny, Może przejść cykl lityczny albo lizogeniczny]
+      - [Fag zjadliwy, Przechodzi wyłącznie cykl lityczny]
+
+  - id: bio-wir-031
+    type: tf
+    cke: XII.4
+    info: bio-wir-029
+    difficulty: 2
+    statement: W cyklu lizogenicznym profag jest kopiowany razem z chromosomem bakterii i trafia do komórek potomnych.
+    answer: true
+    explanation: Profag jest częścią chromosomu bakterii, więc ulega replikacji przy każdym podziale komórki.
+
+  - id: bio-wir-032
+    type: mcq
+    cke: XII.4
+    info: bio-wir-029
+    difficulty: 3
+    question: Hodowlę bakterii zawierających profag naświetlono promieniowaniem UV. Czego należy się spodziewać?
+    options:
+      - Profag zostanie trwale usunięty, a bakterie staną się odporne na fagi
+      - Bakterie zaczną dzielić się szybciej, bo profag będzie częściej kopiowany
+      - Promieniowanie zniszczy kapsydy profagów obecnych w bakteriach
+      - Część bakterii ulegnie lizie, bo UV może wywołać przejście faga w cykl lityczny
+    answer: 3
+    explanation: Czynniki uszkadzające DNA, np. UV, mogą wywołać indukcję profagu, który wycina się z chromosomu i rozpoczyna cykl lityczny zakończony lizą. Profag to samo DNA, nie ma kapsydu.
+
+  - id: bio-wir-033
+    type: flashcard
+    cke: XII.4
+    info: bio-wir-029
+    difficulty: 2
+    front: Czym różni się cykl lizogeniczny od litycznego?
+    back: W cyklu litycznym fag od razu się namnaża i powoduje lizę komórki. W lizogenicznym DNA faga wbudowuje się do chromosomu bakterii (profag) i jest powielane razem z nim; bakteria żyje i dzieli się, dopóki nie nastąpi indukcja.
+
+  - id: bio-wir-034
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: Wirusy zwierzęce, pączkowanie i prowirus
+    body: |-
+      Wirusy osłonkowe (np. HIV, wirus grypy) mogą opuszczać komórkę przez **pączkowanie**: nukleokapsyd otacza się fragmentem błony komórkowej z wbudowanymi białkami wirusa, więc komórka nie musi od razu ulec rozpadowi.
+
+      Stanem podobnym do profaga jest **prowirus** retrowirusów (np. HIV): DNA wirusa wbudowane w chromosom komórki gospodarza i przekazywane komórkom potomnym przy podziałach.
+
+  - id: bio-wir-035
+    type: tf
+    cke: XII.4
+    info: bio-wir-034
+    difficulty: 2
+    statement: Wirusy osłonkowe mogą opuszczać komórkę przez pączkowanie, otaczając się fragmentem jej błony komórkowej.
+    answer: true
+    explanation: Podczas pączkowania nukleokapsyd zabiera fragment błony komórkowej, który staje się osłonką wirusa.
+
+  - id: bio-wir-036
+    type: mcq
+    cke: XII.4
+    info: bio-wir-034
+    difficulty: 2
+    question: Co w komórce zakażonej przez HIV jest odpowiednikiem profaga?
+    options:
+      - Jednoniciowe RNA wirusa wbudowane w chromosom gospodarza
+      - Prowirus, czyli DNA wirusa wbudowane w chromosom gospodarza
+      - Kapsyd wirusa pozostający w cytoplazmie
+      - Osłonka wirusa zlana z błoną komórkową
+    answer: 1
+    explanation: Prowirus, podobnie jak profag, jest DNA wirusa wbudowanym w chromosom gospodarza i kopiowanym razem z nim. Do chromosomu może zostać wbudowane tylko DNA, nie RNA.
+
+  - id: bio-wir-037
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Cykl replikacyjny HIV
+    body: |-
+      HIV to retrowirus: ma genom z jednoniciowego RNA (w wirionie dwie kopie) i enzym **odwrotną transkryptazę**. Przebieg zakażenia:
+      - glikoproteina osłonki wiąże się z białkiem CD4, osłonka zlewa się z błoną komórkową,
+      - odwrotna transkryptaza przepisuje RNA wirusa na DNA (najpierw powstaje hybryda RNA i DNA, potem dwuniciowe DNA),
+      - enzym **integraza** wbudowuje DNA wirusa do chromosomu gospodarza (prowirus),
+      - polimeraza RNA gospodarza przepisuje prowirus na RNA: genomowe RNA nowych wirionów i mRNA, na którego matrycy powstają białka wirusa,
+      - nowe wiriony składają się i odpączkowują od komórki.
+
+  - id: bio-wir-038
+    type: order
+    cke: XII.5
+    info: bio-wir-037
+    difficulty: 2
+    prompt: Ułóż etapy namnażania HIV w komórce we właściwej kolejności.
+    items:
+      - Związanie glikoproteiny osłonki z CD4 i fuzja z błoną
+      - Odwrotna transkrypcja RNA wirusa na DNA
+      - Wbudowanie DNA wirusa do chromosomu gospodarza
+      - Transkrypcja prowirusa przez polimerazę RNA gospodarza
+      - Synteza białek wirusa na rybosomach gospodarza
+      - Składanie wirionów i pączkowanie
+
+  - id: bio-wir-039
+    type: mcq
+    cke: XII.5
+    info: bio-wir-037
+    difficulty: 3
+    question: Który enzym przepisuje prowirus HIV na RNA?
+    options:
+      - Odwrotna transkryptaza wirusa
+      - Integraza wirusa
+      - Polimeraza RNA komórki gospodarza
+      - Polimeraza DNA komórki gospodarza
+    answer: 2
+    explanation: Prowirus jest transkrybowany jak geny komórki, przez polimerazę RNA gospodarza. Odwrotna transkryptaza tworzy DNA na matrycy RNA, a integraza wbudowuje DNA do chromosomu.
+
+  - id: bio-wir-040
+    type: cloze
+    cke: XII.5
+    info: bio-wir-037
+    difficulty: 2
+    text: 'Enzym retrowirusa, który wbudowuje DNA wirusa do chromosomu gospodarza, to [[integraza]].'
+
+  - id: bio-wir-041
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Odwrotna transkrypcja i jej znaczenie
+    body: |-
+      **Odwrotna transkrypcja** to synteza DNA na matrycy RNA, prowadzona przez **odwrotną transkryptazę** (polimerazę DNA zależną od RNA). Jest odstępstwem od typowego kierunku przepływu informacji (DNA → RNA → białko).
+
+      Dla retrowirusa jest niezbędna: do chromosomu gospodarza można wbudować tylko DNA, a prowirus pozostaje w komórce na stałe. Odwrotna transkryptaza często wbudowuje błędne nukleotydy i nie poprawia błędów, dlatego HIV szybko się zmienia: powstają warianty oporne na leki, co utrudnia też opracowanie szczepionki. Leki hamujące odwrotną transkryptazę spowalniają namnażanie HIV.
+
+  - id: bio-wir-042
+    type: tf
+    cke: XII.5
+    info: bio-wir-041
+    difficulty: 1
+    statement: Odwrotna transkryptaza syntetyzuje RNA na matrycy DNA.
+    answer: false
+    explanation: Jest odwrotnie, bo odwrotna transkryptaza syntetyzuje DNA na matrycy RNA. RNA na matrycy DNA tworzy polimeraza RNA (transkrypcja).
+
+  - id: bio-wir-043
+    type: mcq
+    cke: XII.5
+    info: bio-wir-041
+    difficulty: 2
+    question: Dlaczego u HIV szybko powstają warianty oporne na leki?
+    options:
+      - Odwrotna transkryptaza często wbudowuje błędne nukleotydy i nie poprawia błędów
+      - Integraza wbudowuje DNA wirusa zawsze w to samo miejsce chromosomu
+      - HIV ma genom z dwuniciowego DNA, który łatwo ulega rekombinacji
+      - Prowirus nie jest kopiowany podczas podziałów komórki gospodarza
+    answer: 0
+    explanation: Błędy odwrotnej transkryptazy, które nie są korygowane, powodują dużą zmienność HIV. Genom HIV to jednoniciowe RNA, a prowirus jest kopiowany razem z chromosomem.
+
+  - id: bio-wir-044
+    type: tf
+    cke: XII.5
+    info: bio-wir-041
+    difficulty: 3
+    statement: Bez odwrotnej transkrypcji retrowirus nie mógłby wbudować swojej informacji genetycznej do chromosomu gospodarza.
+    answer: true
+    explanation: Genom retrowirusa to RNA, a do chromosomu można wbudować tylko DNA. Dlatego RNA musi najpierw zostać przepisane na DNA.
+
+  - id: bio-wir-045
+    type: card
+    cke: XII.6
+    difficulty: 1
+    title: Drogi szerzenia się chorób wirusowych
+    body: |-
+      - **kropelkowa** (z wydzieliną dróg oddechowych): grypa, odra, świnka, różyczka, ospa wietrzna,
+      - **pokarmowa** (skażona woda i żywność, brudne ręce): WZW typu A,
+      - **przez krew** (wspólne igły, niejałowy sprzęt medyczny i kosmetyczny) i **kontakty seksualne**: HIV, WZW typu B; WZW typu C szerzy się głównie przez krew,
+      - **kontakty seksualne** (kontakt skóry i błon śluzowych): HPV,
+      - **ślina chorego zwierzęcia** (ugryzienie): wścieklizna.
+
+      Niektóre wirusy mogą też przejść z matki na dziecko, np. HIV i WZW B (m.in. przy porodzie) oraz różyczka (przez łożysko).
+
+  - id: bio-wir-046
+    type: pairs
+    cke: XII.6
+    info: bio-wir-045
+    difficulty: 1
+    prompt: Dopasuj chorobę wirusową do głównej drogi zakażenia.
+    pairs:
+      - [Grypa, Droga kropelkowa]
+      - [WZW typu A, Droga pokarmowa]
+      - [Wścieklizna, Ugryzienie przez chore zwierzę]
+      - [WZW typu C, Głównie przez krew]
+      - [HPV, Kontakty seksualne]
+
+  - id: bio-wir-047
+    type: mcq
+    cke: XII.6
+    info: bio-wir-045
+    difficulty: 2
+    question: Którą chorobą wirusową można zarazić się przede wszystkim drogą pokarmową?
+    options:
+      - WZW typu B
+      - WZW typu A
+      - WZW typu C
+      - Różyczką
+    answer: 1
+    explanation: WZW A szerzy się drogą pokarmową (skażona woda i żywność, brudne ręce). WZW B i C przenoszą się przez krew (WZW B także drogą płciową), a różyczka drogą kropelkową.
+
+  - id: bio-wir-048
+    type: tf
+    cke: XII.6
+    info: bio-wir-045
+    difficulty: 1
+    statement: Odra, świnka i różyczka szerzą się głównie drogą kropelkową.
+    answer: true
+    explanation: Wirusy tych chorób przenoszą się z wydzieliną dróg oddechowych chorego.
+
+  - id: bio-wir-049
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: HIV i AIDS, drogi zakażenia i profilaktyka
+    body: |-
+      HIV niszczy limfocyty T pomocnicze; nieleczone zakażenie po latach prowadzi do **AIDS** (zespół nabytego niedoboru odporności) z zakażeniami oportunistycznymi.
+
+      Wirus przenosi się przez krew (np. wspólne igły i strzykawki), kontakty seksualne oraz z zakażonej matki na dziecko (w ciąży, przy porodzie, przy karmieniu piersią). Nie przenosi się przez ukąszenia komarów, podanie ręki, wspólne naczynia ani przebywanie w jednym pomieszczeniu.
+
+      Profilaktyka: prezerwatywy, sprzęt jednorazowy, badanie krwi dawców, leczenie przeciwwirusowe zakażonych (także kobiet w ciąży). Szczepionki przeciw HIV nie ma, a antybiotyki nie działają na wirusy.
+
+  - id: bio-wir-050
+    type: tf
+    cke: XII.6
+    info: bio-wir-049
+    difficulty: 1
+    statement: HIV może zostać przeniesiony przez ukąszenie komara, który wcześniej ssał krew osoby zakażonej.
+    answer: false
+    explanation: Komary i inne owady ssące krew nie przenoszą HIV. Wirus szerzy się przez krew (np. wspólne igły), kontakty seksualne i z matki na dziecko.
+
+  - id: bio-wir-051
+    type: mcq
+    cke: XII.6
+    info: bio-wir-049
+    difficulty: 2
+    question: Które działanie zmniejsza ryzyko przeniesienia HIV z zakażonej matki na dziecko?
+    options:
+      - Podanie noworodkowi szczepionki przeciw HIV
+      - Podanie matce antybiotyku przed porodem
+      - Leczenie przeciwwirusowe matki w czasie ciąży
+      - Szczepienie matki przeciw WZW typu B
+    answer: 2
+    explanation: Leczenie przeciwwirusowe ogranicza namnażanie HIV i zmniejsza ryzyko zakażenia dziecka. Szczepionki przeciw HIV nie ma, antybiotyki nie działają na wirusy, a szczepienie przeciw WZW B nie chroni przed HIV.
+
+  - id: bio-wir-052
+    type: tf
+    cke: XII.6
+    info: bio-wir-049
+    difficulty: 1
+    statement: Używanie wspólnych igieł i strzykawek grozi zakażeniem HIV.
+    answer: true
+    explanation: HIV przenosi się przez krew, więc wspólne igły i strzykawki są jedną z dróg zakażenia.
+
+  - id: bio-wir-053
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Zakażenia HPV
+    body: |-
+      Wirus brodawczaka ludzkiego (HPV) przenosi się głównie drogą płciową. Prezerwatywa zmniejsza ryzyko zakażenia, ale nie chroni całkowicie, bo nie zakrywa całej skóry okolic płciowych.
+
+      Przewlekłe zakażenie **onkogennymi** typami HPV (najważniejsze to 16 i 18) może prowadzić do raka szyjki macicy, a także m.in. raka odbytu, prącia i gardła. Inne typy (np. 6 i 11) powodują brodawki narządów płciowych (kłykciny kończyste).
+
+      Profilaktyka: **szczepienie**, najlepiej przed rozpoczęciem współżycia (zapobiega zakażeniu, ale nie leczy już istniejącego), oraz regularne badania przesiewowe szyjki macicy (np. cytologia), które wykrywają zmiany przednowotworowe.
+
+  - id: bio-wir-054
+    type: tf
+    cke: XII.6
+    info: bio-wir-053
+    difficulty: 2
+    statement: Szczepionka przeciw HPV leczy istniejące zakażenie i cofa zmiany przednowotworowe szyjki macicy.
+    answer: false
+    explanation: Szczepionka zapobiega zakażeniu, ale nie leczy zakażenia, które już nastąpiło. Dlatego najlepiej zaszczepić się przed rozpoczęciem współżycia.
+
+  - id: bio-wir-055
+    type: mcq
+    cke: XII.6
+    info: bio-wir-053
+    difficulty: 2
+    question: Które stwierdzenie o HPV jest prawdziwe?
+    options:
+      - Rak szyjki macicy rozwija się głównie po zakażeniu typami 6 i 11, wywołującymi kłykciny
+      - Prezerwatywa całkowicie chroni przed zakażeniem HPV
+      - HPV jest związany wyłącznie z rakiem szyjki macicy, więc nie zagraża mężczyznom
+      - Przewlekłe zakażenie typami onkogennymi, np. 16 i 18, może prowadzić do raka
+    answer: 3
+    explanation: Raka wywołują typy onkogenne (głównie 16 i 18), także raka odbytu, prącia i gardła. Typy 6 i 11 powodują kłykciny, a prezerwatywa zmniejsza ryzyko, ale nie chroni całkowicie.
+
+  - id: bio-wir-056
+    type: tf
+    cke: XII.6
+    info: bio-wir-053
+    difficulty: 1
+    statement: Badania przesiewowe szyjki macicy pozwalają wykryć zmiany przednowotworowe, zanim rozwinie się rak.
+    answer: true
+    explanation: Cytologia i inne badania przesiewowe wykrywają zmiany przednowotworowe, których leczenie zapobiega rakowi szyjki macicy.
+
+  - id: bio-wir-057
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Grypa
+    body: |-
+      Wirus grypy przenosi się drogą kropelkową i przez skażone powierzchnie. Niszczy nabłonek dróg oddechowych, co ułatwia nadkażenia bakteryjne; groźne powikłania to m.in. zapalenie płuc i zapalenie mięśnia sercowego.
+
+      Wirus ciągle się zmienia: mutacje genów białek powierzchniowych (hemaglutyniny i neuraminidazy) zmieniają jego antygeny, a u wirusa grypy A wymiana całych odcinków RNA między szczepami może dać nowy podtyp, zdolny wywołać pandemię. Dlatego skład szczepionki aktualizuje się co sezon i zaleca się **coroczne szczepienie**. Antybiotyki nie działają na wirusa grypy; stosuje się je tylko przy nadkażeniach bakteryjnych.
+
+  - id: bio-wir-058
+    type: mcq
+    cke: XII.6
+    info: bio-wir-057
+    difficulty: 2
+    question: Dlaczego szczepienie przeciw grypie zaleca się powtarzać co roku?
+    options:
+      - Wirus grypy ciągle zmienia antygeny powierzchniowe, więc skład szczepionki aktualizuje się co sezon
+      - Wirus grypy pozostaje w organizmie w postaci utajonej i co roku się uaktywnia
+      - Wirus grypy niszczy limfocyty pamięci, tak jak HIV niszczy limfocyty T pomocnicze
+      - Szczepionka zawiera antybiotyk, który po roku przestaje działać
+    answer: 0
+    explanation: Mutacje genów hemaglutyniny i neuraminidazy zmieniają antygeny wirusa, więc przeciwciała z poprzedniego sezonu mogą go słabo rozpoznawać.
+
+  - id: bio-wir-059
+    type: tf
+    cke: XII.6
+    info: bio-wir-057
+    difficulty: 1
+    statement: Grypę skutecznie leczy się antybiotykami, bo niszczą one wirusa w komórkach nabłonka dróg oddechowych.
+    answer: false
+    explanation: Antybiotyki nie działają na wirusy. Stosuje się je tylko przy bakteryjnych nadkażeniach, np. bakteryjnym zapaleniu płuc.
+
+  - id: bio-wir-060
+    type: tf
+    cke: XII.6
+    info: bio-wir-057
+    difficulty: 3
+    statement: Nowy podtyp wirusa grypy A może powstać przez wymianę całych odcinków RNA między różnymi szczepami.
+    answer: true
+    explanation: Genom wirusa grypy A składa się z odcinków RNA, które mogą się wymieniać między szczepami zakażającymi tę samą komórkę. Tak mogą powstać wirusy z nowymi antygenami, zdolne wywołać pandemię.
+
+  - id: bio-wir-061
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Odra, świnka i różyczka
+    body: |-
+      Wszystkie trzy szerzą się drogą kropelkową, a zapobiega im **szczepionka skojarzona MMR** (zawiera żywe, osłabione wirusy), w Polsce obowiązkowa dla dzieci (dwie dawki).
+      - **odra**: bardzo zaraźliwa; powikłania m.in. zapalenie płuc, zapalenie ucha środkowego, zapalenie mózgu,
+      - **świnka**: obrzęk ślinianek przyusznych; powikłania m.in. zapalenie opon mózgowo-rdzeniowych i zapalenie jąder (może prowadzić do niepłodności),
+      - **różyczka**: u dzieci zwykle łagodna, ale zakażenie w ciąży (zwłaszcza w pierwszym trymestrze) może spowodować poronienie lub wady płodu (serca, wzroku, słuchu).
+
+  - id: bio-wir-062
+    type: mcq
+    cke: XII.6
+    info: bio-wir-061
+    difficulty: 2
+    question: Dlaczego szczególnie ważne jest, aby kobieta była uodporniona na różyczkę przed zajściem w ciążę?
+    options:
+      - Różyczka u dorosłych kobiet zwykle kończy się zapaleniem mózgu
+      - Zakażenie w ciąży może wywołać poronienie lub wady serca, wzroku i słuchu płodu
+      - Wirus różyczki wywołuje raka szyjki macicy
+      - Różyczka powoduje zapalenie jajników prowadzące do niepłodności
+    answer: 1
+    explanation: Wirus różyczki przechodzi przez łożysko i uszkadza płód, zwłaszcza w pierwszym trymestrze. Raka szyjki macicy wywołuje HPV, a niepłodność jako powikłanie (przez zapalenie jąder) kojarzy się ze świnką.
+
+  - id: bio-wir-063
+    type: tf
+    cke: XII.6
+    info: bio-wir-061
+    difficulty: 2
+    statement: Zapalenie jąder, które może prowadzić do niepłodności, jest typowym powikłaniem różyczki.
+    answer: false
+    explanation: Zapalenie jąder to powikłanie świnki. Różyczka jest groźna przede wszystkim dla płodu.
+
+  - id: bio-wir-064
+    type: cloze
+    cke: XII.6
+    info: bio-wir-061
+    difficulty: 1
+    text: 'Szczepionka MMR chroni przed odrą, [[świnką|swinka|świnka]] i różyczką.'
+
+  - id: bio-wir-065
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Ospa wietrzna i ospa prawdziwa
+    body: |-
+      **Ospa wietrzna** szerzy się drogą kropelkową i przez bezpośredni kontakt z chorym; jest bardzo zaraźliwa. Po wyzdrowieniu wirus nie znika: pozostaje w organizmie w postaci utajonej (w komórkach nerwowych zwojów czuciowych) i przy spadku odporności może się uaktywnić, wywołując **półpasiec**. Zapobiega jej szczepionka z żywym, osłabionym wirusem.
+
+      **Ospę prawdziwą** (wywoływaną przez inny wirus) zlikwidowano dzięki światowej akcji szczepień: WHO ogłosiła jej eradykację w 1980 r.
+
+  - id: bio-wir-066
+    type: mcq
+    cke: XII.6
+    info: bio-wir-065
+    difficulty: 2
+    question: Dlaczego osoba, która w dzieciństwie przechorowała ospę wietrzną, może po latach zachorować na półpasiec?
+    options:
+      - Półpasiec wywołuje bakteria zakażająca skórę uszkodzoną wcześniej przez ospę
+      - Wirus ospy wietrznej wbudowuje się do DNA komórek skóry jako prowirus
+      - Wirus pozostaje w organizmie w postaci utajonej i uaktywnia się przy spadku odporności
+      - Po ospie wietrznej nie powstaje odporność, więc dochodzi do ponownego zakażenia z zewnątrz
+    answer: 2
+    explanation: Półpasiec to uaktywnienie wirusa ospy wietrznej, który po przechorowaniu pozostaje utajony w komórkach nerwowych. Prowirus tworzą retrowirusy, a wirus ospy wietrznej do nich nie należy.
+
+  - id: bio-wir-067
+    type: tf
+    cke: XII.6
+    info: bio-wir-065
+    difficulty: 1
+    statement: Ospa prawdziwa została zlikwidowana na świecie dzięki szczepieniom.
+    answer: true
+    explanation: Dzięki światowej akcji szczepień WHO ogłosiła w 1980 r. eradykację ospy prawdziwej.
+
+  - id: bio-wir-068
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: WZW typu A i B
+    body: |-
+      Wirusowe zapalenia wątroby (WZW) wywołują różne wirusy, które łączy to, że atakują komórki wątroby.
+      - **WZW A** szerzy się drogą pokarmową (brudne ręce, skażona woda i żywność). Nie przechodzi w postać przewlekłą. Zapobiegają mu higiena, bezpieczna woda i szczepienie.
+      - **WZW B** szerzy się przez krew (niejałowy sprzęt medyczny i kosmetyczny, wspólne igły), kontakty seksualne i z matki na dziecko przy porodzie. Może przejść w przewlekłe zapalenie, prowadzące do marskości i raka wątroby. W Polsce szczepienie jest obowiązkowe dla dzieci, a pierwszą dawkę noworodek dostaje zwykle już w pierwszej dobie życia.
+
+  - id: bio-wir-069
+    type: mcq
+    cke: XII.6
+    info: bio-wir-068
+    difficulty: 2
+    question: Przed którą chorobą chroni w Polsce obowiązkowe szczepienie, którego pierwszą dawkę noworodek dostaje zwykle już w pierwszej dobie życia?
+    options:
+      - WZW typu A
+      - WZW typu B
+      - WZW typu C
+      - AIDS
+    answer: 1
+    explanation: Szczepienie przeciw WZW B jest obowiązkowe dla dzieci i zwykle zaczyna się w pierwszej dobie życia, bo wirus może przejść z matki na dziecko przy porodzie. Przeciw WZW C i HIV nie ma szczepionki.
+
+  - id: bio-wir-070
+    type: tf
+    cke: XII.6
+    info: bio-wir-068
+    difficulty: 2
+    statement: WZW typu A często przechodzi w przewlekłe zapalenie wątroby prowadzące do marskości.
+    answer: false
+    explanation: WZW A nie przechodzi w postać przewlekłą. Przewlekłe zapalenie, marskość i rak wątroby grożą przy WZW B i C.
+
+  - id: bio-wir-071
+    type: tf
+    cke: XII.6
+    info: bio-wir-068
+    difficulty: 2
+    statement: Wirus WZW typu B może zostać przeniesiony z zakażonej matki na dziecko podczas porodu.
+    answer: true
+    explanation: Przeniesienie przy porodzie jest jedną z dróg zakażenia WZW B; dlatego szczepienie zaczyna się zwykle już w pierwszej dobie życia.
+
+  - id: bio-wir-072
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: WZW typu C
+    body: |-
+      Wirus WZW C przenosi się głównie przez krew: przy zabiegach niejałowym sprzętem (medycznych, kosmetycznych, tatuażu), wspólnych igłach, dawniej przy przetaczaniu niebadanej krwi.
+
+      U większości zakażonych choroba przechodzi w postać przewlekłą, często przez lata bez objawów, i może prowadzić do marskości i raka wątroby. **Szczepionki przeciw WZW C nie ma**, ale nowoczesne leki przeciwwirusowe pozwalają wyleczyć ponad 95% chorych. Profilaktyka polega na unikaniu kontaktu z cudzą krwią i korzystaniu z jałowego sprzętu.
+
+  - id: bio-wir-073
+    type: tf
+    cke: XII.6
+    info: bio-wir-072
+    difficulty: 2
+    statement: Przed WZW typu C chroni szczepienie ochronne, podobnie jak przed WZW typu B.
+    answer: false
+    explanation: Szczepionki przeciw WZW C nie ma. Chroni unikanie kontaktu z cudzą krwią i jałowy sprzęt; chorobę leczy się lekami przeciwwirusowymi.
+
+  - id: bio-wir-074
+    type: mcq
+    cke: XII.6
+    info: bio-wir-072
+    difficulty: 2
+    question: Która sytuacja wiąże się z największym ryzykiem zakażenia wirusem WZW typu C?
+    options:
+      - Wykonanie tatuażu niejałowym sprzętem
+      - Picie nieprzegotowanej wody ze studni
+      - Siedzenie w jednej klasie z osobą zakażoną
+      - Rozmowa z osobą zakażoną, która kicha
+    answer: 0
+    explanation: WZW C szerzy się głównie przez krew, np. przy zabiegach niejałowym sprzętem. Skażona woda to droga zakażenia WZW A, a WZW C nie szerzy się drogą kropelkową ani przez zwykłe kontakty.
+
+  - id: bio-wir-075
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Wścieklizna
+    body: |-
+      Wirus wścieklizny przenosi się ze śliną chorego zwierzęcia, głównie przez ugryzienie (także gdy ślina dostanie się na uszkodzoną skórę lub błony śluzowe). W Polsce chorują głównie dzikie drapieżniki, np. lisy, a także nietoperze, psy i koty.
+
+      Wirus wędruje wzdłuż nerwów do ośrodkowego układu nerwowego i wywołuje zapalenie mózgu. Okres wylęgania trwa zwykle kilka tygodni do kilku miesięcy, a po wystąpieniu objawów choroba praktycznie zawsze kończy się śmiercią.
+
+      Profilaktyka: obowiązkowe szczepienie psów, szczepionki w przynętach dla lisów, unikanie kontaktu z dzikimi zwierzętami, a po pogryzieniu niezwłoczne **szczepienie poekspozycyjne**, które wytwarza odporność, zanim wirus dotrze do mózgu.
+
+  - id: bio-wir-076
+    type: mcq
+    cke: XII.6
+    info: bio-wir-075
+    difficulty: 3
+    question: Dlaczego szczepienie podane dopiero po pogryzieniu przez zwierzę chore na wściekliznę może uchronić przed chorobą?
+    options:
+      - Szczepionka zawiera antybiotyk niszczący wirusa w ranie
+      - Wirus wścieklizny nie namnaża się w organizmie człowieka, tylko w ślinie zwierząt
+      - Wirus pozostaje w ranie do końca życia i nigdy nie dociera do nerwów
+      - Wirus powoli wędruje nerwami do mózgu, więc odporność zdąży powstać wcześniej
+    answer: 3
+    explanation: Okres wylęgania trwa zwykle tygodnie lub miesiące, a w tym czasie szczepienie wytwarza odporność, zanim wirus dotrze do ośrodkowego układu nerwowego.
+
+  - id: bio-wir-077
+    type: tf
+    cke: XII.6
+    info: bio-wir-075
+    difficulty: 1
+    statement: Po wystąpieniu objawów wścieklizna jest skutecznie leczona lekami przeciwwirusowymi.
+    answer: false
+    explanation: Po wystąpieniu objawów wścieklizna praktycznie zawsze kończy się śmiercią. Ratunkiem jest szczepienie poekspozycyjne podane zaraz po pogryzieniu.
+
+  - id: bio-wir-078
+    type: tf
+    cke: XII.6
+    info: bio-wir-075
+    difficulty: 1
+    statement: W Polsce szczepienie psów przeciw wściekliźnie jest obowiązkowe.
+    answer: true
+    explanation: Obowiązkowe szczepienie psów, a także szczepionki w przynętach dla lisów, ograniczają szerzenie się wścieklizny.
+
+  - id: bio-wir-079
+    type: card
+    cke: XII.7
+    difficulty: 2
+    title: Znaczenie wirusów w przyrodzie
+    body: |-
+      Wirusy nie mają własnego metabolizmu, więc nie są ani producentami, ani destruentami; ich rola w przyrodzie wynika z zakażania komórek:
+      - regulują liczebność populacji, np. bakteriofagi niszczą bakterie w wodach i glebie, a wirusy wywołujące choroby roślin i zwierząt ograniczają liczebność gospodarzy,
+      - przenoszą geny między organizmami (np. transdukcja u bakterii), co zwiększa zmienność genetyczną,
+      - w genomach wielu organizmów, także człowieka, są sekwencje pochodzenia wirusowego (np. retrowirusowego), co świadczy o ich udziale w ewolucji.
+
+  - id: bio-wir-080
+    type: mcq
+    cke: XII.7
+    info: bio-wir-079
+    difficulty: 2
+    question: Które stwierdzenie poprawnie opisuje rolę bakteriofagów w przyrodzie?
+    options:
+      - Wiążą azot atmosferyczny w glebie
+      - Rozkładają martwą materię organiczną jako destruenty
+      - Regulują liczebność populacji bakterii
+      - Wytwarzają materię organiczną w wodach morskich
+    answer: 2
+    explanation: Fagi zakażają i niszczą bakterie. Nie mają własnego metabolizmu, więc nie wiążą azotu, nie rozkładają materii i nie wytwarzają związków organicznych.
+
+  - id: bio-wir-081
+    type: tf
+    cke: XII.7
+    info: bio-wir-079
+    difficulty: 2
+    statement: Wirusy mogą przenosić geny między organizmami, na przykład bakteriofagi między komórkami bakterii.
+    answer: true
+    explanation: Przenoszenie fragmentów DNA bakterii przez bakteriofagi to transdukcja; zwiększa ona zmienność genetyczną bakterii.
+
+  - id: bio-wir-082
+    type: card
+    cke: XII.7
+    difficulty: 2
+    title: Znaczenie wirusów dla człowieka
+    body: |-
+      Szkody: choroby ludzi, zwierząt hodowlanych (np. ptasia grypa) i roślin uprawnych (np. wirus mozaiki tytoniu), a także niszczenie przez fagi kultur bakterii fermentacji mlekowej w zakładach mleczarskich.
+
+      Korzyści:
+      - **terapia fagowa**: bakteriofagi (zakażają tylko bakterie, nie komórki człowieka) służą do zwalczania bakterii, także opornych na antybiotyki,
+      - zmodyfikowane wirusy są **wektorami** w inżynierii genetycznej i terapii genowej,
+      - produkcja **szczepionek** (np. z osłabionych lub inaktywowanych wirusów),
+      - biologiczne zwalczanie szkodników (np. bakulowirusy zakażające owady),
+      - enzymy wirusowe, np. odwrotna transkryptaza do otrzymywania cDNA.
+
+  - id: bio-wir-083
+    type: pairs
+    cke: XII.7
+    info: bio-wir-082
+    difficulty: 2
+    prompt: Dopasuj zastosowanie do wykorzystywanego w nim wirusa lub jego elementu.
+    pairs:
+      - [Terapia fagowa, Bakteriofagi niszczące bakterie chorobotwórcze]
+      - [Terapia genowa, Zmodyfikowany wirus przenoszący gen do komórek]
+      - [Otrzymywanie cDNA, Odwrotna transkryptaza retrowirusów]
+      - [Biologiczne zwalczanie szkodników, Bakulowirusy zakażające owady]
+
+  - id: bio-wir-084
+    type: tf
+    cke: XII.7
+    info: bio-wir-082
+    difficulty: 2
+    statement: Bakteriofagi stosowane w terapii fagowej zakażają zarówno bakterie, jak i komórki człowieka.
+    answer: false
+    explanation: Bakteriofagi zakażają tylko bakterie, dlatego mogą niszczyć bakterie chorobotwórcze, także oporne na antybiotyki, nie atakując komórek człowieka.
+
+  - id: bio-wir-085
+    type: mcq
+    cke: XII.7
+    info: bio-wir-082
+    difficulty: 2
+    question: Dlaczego bakteriofagi mogą powodować straty w przemyśle mleczarskim?
+    options:
+      - Wywołują u krów choroby przenoszone przez mleko na ludzi
+      - Niszczą bakterie fermentacji mlekowej używane do produkcji jogurtów i serów
+      - Rozkładają laktozę w mleku, zanim zrobią to bakterie
+      - Przekształcają białka mleka w toksyny
+    answer: 1
+    explanation: Fagi zakażają bakterie fermentacji mlekowej w kulturach starterowych i zaburzają produkcję. Nie mają metabolizmu, więc nie rozkładają laktozy ani białek, a bakteriofagi nie zakażają zwierząt.

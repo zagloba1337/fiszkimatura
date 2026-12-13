@@ -1,0 +1,1024 @@
+# Biologia (rozszerzona), XI.1: tkanki człowieka, połączenia międzykomórkowe, narządy i układy,
+# homeostaza (termoregulacja, osmoregulacja, skład płynów ustrojowych, ciśnienie krwi), zapotrzebowanie energetyczne.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-zwierzeta-zasady
+subject: biologia
+title: Tkanki i homeostaza
+cke: 'XI. Funkcjonowanie zwierząt (XI.1)'
+order: 110
+items:
+  - id: bio-zas-001
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Tkanka nabłonkowa, cechy ogólne
+    body: |-
+      Komórki nabłonka ściśle do siebie przylegają, połączone połączeniami międzykomórkowymi; substancji międzykomórkowej jest bardzo mało. Nabłonek leży na **błonie podstawnej**, która oddziela go od tkanki łącznej.
+
+      Nabłonek **nie ma naczyń krwionośnych**: tlen i składniki odżywcze docierają do niego przez dyfuzję z naczyń tkanki łącznej leżącej pod spodem. Wiele nabłonków dobrze się regeneruje dzięki dzielącym się komórkom macierzystym.
+
+      Funkcje: ochrona, wydzielanie, wchłanianie, transport substancji, odbieranie bodźców.
+
+  - id: bio-zas-002
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-001
+    difficulty: 1
+    statement: Komórki nabłonka otrzymują tlen bezpośrednio z naczyń krwionośnych biegnących między nimi.
+    answer: false
+    explanation: Nabłonek nie jest unaczyniony. Tlen i składniki odżywcze docierają do niego przez dyfuzję z naczyń tkanki łącznej, oddzielonej od nabłonka błoną podstawną.
+
+  - id: bio-zas-003
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-001
+    difficulty: 1
+    question: Która cecha jest typowa dla tkanki nabłonkowej?
+    options:
+      - Ściśle przylegające komórki i bardzo mało substancji międzykomórkowej
+      - Dużo substancji międzykomórkowej z licznymi włóknami białkowymi
+      - Liczne naczynia krwionośne między komórkami
+      - Brak zdolności do regeneracji
+    answer: 0
+    explanation: Komórki nabłonka ściśle przylegają do siebie. Dużo substancji międzykomórkowej ma tkanka łączna; nabłonek nie ma naczyń, a wiele nabłonków dobrze się regeneruje.
+
+  - id: bio-zas-004
+    type: flashcard
+    cke: XI.1.1
+    info: bio-zas-001
+    difficulty: 1
+    front: Błona podstawna
+    back: Warstwa, na której leży nabłonek; oddziela go od tkanki łącznej, przez którą dyfuzją docierają do nabłonka tlen i składniki odżywcze.
+
+  - id: bio-zas-005
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Nabłonki jednowarstwowe
+    body: |-
+      - **płaski**: cienka warstwa spłaszczonych komórek, krótka droga dyfuzji; pęcherzyki płucne, śródbłonek naczyń krwionośnych,
+      - **sześcienny**: kanaliki nerkowe, przewody gruczołów; wydzielanie i wchłanianie,
+      - **walcowaty**: wyściela m.in. żołądek i jelita; wchłanianie i wydzielanie (w jelitach są w nim komórki kubkowe wydzielające śluz),
+      - **wielorzędowy migawkowy**: wszystkie komórki leżą na błonie podstawnej, ale nie wszystkie sięgają powierzchni, więc jądra leżą na różnych wysokościach; wyściela drogi oddechowe (np. tchawicę), a ruch rzęsek przesuwa śluz z zanieczyszczeniami w stronę gardła.
+
+  - id: bio-zas-006
+    type: pairs
+    cke: XI.1.1
+    info: bio-zas-005
+    difficulty: 1
+    prompt: Dopasuj nabłonek do miejsca jego występowania.
+    pairs:
+      - [jednowarstwowy płaski, ściana pęcherzyka płucnego]
+      - [jednowarstwowy sześcienny, kanalik nerkowy]
+      - [jednowarstwowy walcowaty, wyściółka jelita]
+      - [wielorzędowy migawkowy, wyściółka tchawicy]
+
+  - id: bio-zas-007
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-005
+    difficulty: 2
+    question: Dlaczego ściany pęcherzyków płucnych są zbudowane z nabłonka jednowarstwowego płaskiego?
+    options:
+      - Cienka warstwa spłaszczonych komórek skraca drogę dyfuzji gazów
+      - Rzęski tego nabłonka usuwają zanieczyszczenia z pęcherzyków
+      - Komórki tego nabłonka wydzielają duże ilości śluzu
+      - Kilka warstw komórek chroni pęcherzyki przed uszkodzeniem
+    answer: 0
+    explanation: 'Nabłonek płaski jest cienki, więc tlen i dwutlenek węgla mają krótką drogę dyfuzji. Rzęski ma nabłonek wielorzędowy dróg oddechowych, a nabłonek jednowarstwowy ma tylko jedną warstwę komórek.'
+
+  - id: bio-zas-008
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-005
+    difficulty: 2
+    statement: W nabłonku wielorzędowym tylko komórki najniższego rzędu stykają się z błoną podstawną.
+    answer: false
+    explanation: Wszystkie komórki nabłonka wielorzędowego leżą na błonie podstawnej; tylko nie wszystkie sięgają jego powierzchni, dlatego jądra leżą na różnych wysokościach.
+
+  - id: bio-zas-009
+    type: card
+    cke: XI.1.1
+    difficulty: 2
+    title: Nabłonki wielowarstwowe i przejściowy
+    body: |-
+      **Nabłonek wielowarstwowy płaski** chroni przed uszkodzeniami mechanicznymi: komórki warstwy najgłębszej dzielą się, nowe przesuwają się ku powierzchni, a zewnętrzne złuszczają się.
+      - **rogowaciejący**: powierzchniowe komórki obumierają wypełnione keratyną; tworzy naskórek, chroni też przed utratą wody,
+      - **nierogowaciejący**: wyściela jamę ustną, przełyk i pochwę.
+
+      **Nabłonek przejściowy** wyściela drogi moczowe (m.in. moczowody i pęcherz moczowy); przy rozciąganiu ściany komórki się spłaszczają, a nabłonek staje się cieńszy, ale pozostaje szczelny.
+
+  - id: bio-zas-010
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-009
+    difficulty: 2
+    question: Który narząd jest wysłany nabłonkiem wielowarstwowym płaskim nierogowaciejącym?
+    options:
+      - Przełyk
+      - Skóra (naskórek)
+      - Pęcherzyk płucny
+      - Pęcherz moczowy
+    answer: 0
+    explanation: 'Nierogowaciejący nabłonek wielowarstwowy płaski wyściela jamę ustną, przełyk i pochwę. Naskórek jest rogowaciejący, pęcherzyk płucny ma nabłonek jednowarstwowy płaski, a pęcherz moczowy nabłonek przejściowy.'
+
+  - id: bio-zas-011
+    type: cloze
+    cke: XI.1.1
+    info: bio-zas-009
+    difficulty: 1
+    text: 'Naskórek jest zbudowany z nabłonka wielowarstwowego płaskiego [[rogowaciejącego]], a pęcherz moczowy wyściela nabłonek [[przejściowy]].'
+
+  - id: bio-zas-012
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-009
+    difficulty: 1
+    statement: W nabłonku wielowarstwowym płaskim dzielą się komórki warstwy najgłębszej, a komórki powierzchniowe się złuszczają.
+    answer: true
+    explanation: Nowe komórki powstają w warstwie najgłębszej i przesuwają się ku powierzchni, zastępując złuszczane komórki zewnętrzne.
+
+  - id: bio-zas-013
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Nabłonek gruczołowy
+    body: |-
+      Komórki nabłonka wydzielające substancje tworzą gruczoły.
+      - **Gruczoły zewnątrzwydzielnicze** mają przewody wyprowadzające i wydzielają na powierzchnię ciała lub do światła narządów, np. gruczoły potowe, ślinowe.
+      - **Gruczoły dokrewne** nie mają przewodów: wydzielają hormony bezpośrednio do krwi, np. tarczyca.
+      - **Gruczoły jednokomórkowe** to pojedyncze komórki wydzielnicze, np. komórki kubkowe wydzielające śluz w nabłonku jelita i dróg oddechowych.
+
+      Trzustka jest gruczołem mieszanym: wydziela sok trzustkowy do dwunastnicy i hormony do krwi.
+
+  - id: bio-zas-014
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-013
+    difficulty: 1
+    statement: Gruczoły dokrewne wydzielają hormony przewodami wyprowadzającymi do światła narządów.
+    answer: false
+    explanation: Gruczoły dokrewne nie mają przewodów i wydzielają hormony do krwi. Przewody wyprowadzające mają gruczoły zewnątrzwydzielnicze.
+
+  - id: bio-zas-015
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-013
+    difficulty: 2
+    question: Dlaczego trzustkę nazywa się gruczołem mieszanym?
+    options:
+      - Wydziela sok trzustkowy do dwunastnicy i hormony do krwi
+      - Zbudowana jest z nabłonka i tkanki mięśniowej
+      - Wydziela jednocześnie śluz i pot
+      - Ma przewody wyprowadzające, ale wydziela wyłącznie hormony
+    answer: 0
+    explanation: Trzustka łączy funkcję zewnątrzwydzielniczą (sok trzustkowy uchodzący do dwunastnicy) z dokrewną (hormony wydzielane do krwi).
+
+  - id: bio-zas-016
+    type: flashcard
+    cke: XI.1.1
+    info: bio-zas-013
+    difficulty: 1
+    front: Komórka kubkowa
+    back: Jednokomórkowy gruczoł w nabłonku jelita i dróg oddechowych, wydzielający śluz.
+
+  - id: bio-zas-017
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Tkanka łączna, cechy i podział
+    body: |-
+      Tkanki łączne mają **dużo substancji międzykomórkowej**: włókna białkowe (kolagenowe, odporne na rozciąganie; sprężyste, nadające elastyczność) i substancję podstawową. Rozwijają się z tkanki zarodkowej zwanej mezenchymą.
+
+      Podział:
+      - właściwe: wiotka, zbita, tłuszczowa,
+      - podporowe (szkieletowe): chrzęstna, kostna,
+      - płynne: krew i limfa (substancją międzykomórkową krwi jest osocze).
+
+      Funkcje: łączenie innych tkanek, zręby narządów, podpora, ochrona mechaniczna, magazynowanie, transport.
+
+  - id: bio-zas-018
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-017
+    difficulty: 1
+    question: Która z wymienionych tkanek NIE jest tkanką łączną?
+    options:
+      - Nabłonek wielowarstwowy płaski
+      - Krew
+      - Chrząstka
+      - Tkanka tłuszczowa
+    answer: 0
+    explanation: Nabłonki to osobna grupa tkanek. Krew (tkanka płynna), chrząstka (podporowa) i tkanka tłuszczowa (właściwa) są tkankami łącznymi.
+
+  - id: bio-zas-019
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-017
+    difficulty: 1
+    statement: Krew jest tkanką łączną, a jej substancją międzykomórkową jest osocze.
+    answer: true
+    explanation: Krew należy do tkanek łącznych płynnych; elementy morfotyczne są zawieszone w osoczu, które pełni rolę płynnej substancji międzykomórkowej.
+
+  - id: bio-zas-020
+    type: pairs
+    cke: XI.1.1
+    info: bio-zas-017
+    difficulty: 1
+    prompt: Dopasuj tkankę do grupy tkanek łącznych.
+    pairs:
+      - [tkanka tłuszczowa, łączna właściwa]
+      - [tkanka kostna, łączna podporowa]
+      - [limfa, łączna płynna]
+
+  - id: bio-zas-021
+    type: card
+    cke: XI.1.1
+    difficulty: 2
+    title: Tkanka łączna właściwa i tłuszczowa
+    body: |-
+      - **Wiotka**: luźno ułożone włókna; wypełnia przestrzenie między narządami, otacza naczynia i nerwy, pośredniczy w wymianie substancji między krwią a tkankami.
+      - **Zbita**: dużo ściśle ułożonych włókien kolagenowych, duża wytrzymałość na rozciąganie; ścięgna i więzadła (włókna równoległe), skóra właściwa (włókna splecione w sieć).
+      - **Tłuszczowa żółta**: magazyn energii, izolacja cieplna, ochrona mechaniczna narządów.
+      - **Tłuszczowa brunatna**: wytwarza ciepło (termoregulacja); najwięcej jej u noworodków i ssaków hibernujących.
+
+  - id: bio-zas-022
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-021
+    difficulty: 1
+    question: Z jakiej tkanki są zbudowane ścięgna?
+    options:
+      - Z tkanki łącznej zbitej z równolegle ułożonymi włóknami kolagenowymi
+      - Z tkanki łącznej wiotkiej
+      - Z tkanki chrzęstnej sprężystej
+      - Z tkanki mięśniowej gładkiej
+    answer: 0
+    explanation: Ścięgna przenoszą siłę mięśnia na kość, więc muszą być wytrzymałe na rozciąganie. Zapewniają to liczne, równoległe włókna kolagenowe tkanki łącznej zbitej.
+
+  - id: bio-zas-023
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-021
+    difficulty: 2
+    statement: Główną funkcją brunatnej tkanki tłuszczowej jest magazynowanie energii na długi czas.
+    answer: false
+    explanation: Brunatna tkanka tłuszczowa wytwarza ciepło i bierze udział w termoregulacji (dużo jej u noworodków i ssaków hibernujących). Magazynem energii jest tkanka tłuszczowa żółta.
+
+  - id: bio-zas-024
+    type: card
+    cke: XI.1.1
+    difficulty: 2
+    title: Tkanka chrzęstna
+    body: |-
+      Komórki chrzęstne leżą w jamkach, otoczone sprężystą substancją międzykomórkową. Chrząstka **nie ma naczyń krwionośnych ani nerwów**: składniki odżywcze docierają do niej przez dyfuzję, dlatego regeneruje się słabo.
+      - **szklista**: powierzchnie stawowe kości, chrząstki żebrowe, tchawica, krtań,
+      - **sprężysta** (dużo włókien sprężystych): małżowina uszna, nagłośnia,
+      - **włóknista** (dużo włókien kolagenowych, bardzo wytrzymała mechanicznie): krążki międzykręgowe, spojenie łonowe.
+
+  - id: bio-zas-025
+    type: pairs
+    cke: XI.1.1
+    info: bio-zas-024
+    difficulty: 2
+    prompt: Dopasuj miejsce występowania do rodzaju chrząstki.
+    pairs:
+      - [małżowina uszna, chrząstka sprężysta]
+      - [krążek międzykręgowy, chrząstka włóknista]
+      - [powierzchnia stawowa kości, chrząstka szklista]
+
+  - id: bio-zas-026
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-024
+    difficulty: 2
+    statement: Uszkodzona chrząstka stawowa szybko się regeneruje, ponieważ jest silnie unaczyniona.
+    answer: false
+    explanation: Chrząstka nie ma naczyń krwionośnych; składniki odżywcze docierają do niej tylko przez dyfuzję, dlatego regeneruje się słabo.
+
+  - id: bio-zas-027
+    type: card
+    cke: XI.1.1
+    difficulty: 2
+    title: Tkanka kostna
+    body: |-
+      Komórki kostne (osteocyty) otacza substancja międzykomórkowa z dwóch składników:
+      - **nieorganicznego** (głównie fosforany wapnia): twardość i odporność na ściskanie,
+      - **organicznego** (głównie kolagen): elastyczność i odporność na złamanie.
+
+      **Kość zbita** tworzy osteony: blaszki kostne ułożone wokół kanału z naczyniami i nerwami. **Kość gąbczasta** ma beleczki, a przestrzenie między nimi wypełnia m.in. szpik czerwony. Osteoblasty wytwarzają kość, osteoklasty ją rozkładają, więc kość stale się przebudowuje. Kości magazynują wapń i fosfor.
+
+  - id: bio-zas-028
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-027
+    difficulty: 2
+    question: Kość przez kilka dni moczono w kwasie solnym; po wyjęciu dała się zgiąć w łuk. Co jest przyczyną tej zmiany?
+    options:
+      - Kwas usunął związki nieorganiczne, a pozostał elastyczny kolagen
+      - Kwas rozłożył kolagen, a pozostały sole mineralne
+      - Kwas zniszczył osteocyty, które usztywniały kość
+      - Kwas wypłukał szpik kostny z kości gąbczastej
+    answer: 0
+    explanation: Związki nieorganiczne (fosforany wapnia) rozpuszczają się w kwasie i to one dają twardość. Pozostały składnik organiczny, głównie kolagen, nadaje kości elastyczność.
+
+  - id: bio-zas-029
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-027
+    difficulty: 1
+    statement: Osteoklasty to komórki, które wytwarzają nową tkankę kostną.
+    answer: false
+    explanation: Nową tkankę kostną wytwarzają osteoblasty. Osteoklasty ją rozkładają; dzięki obu typom komórek kość stale się przebudowuje.
+
+  - id: bio-zas-030
+    type: flashcard
+    cke: XI.1.1
+    info: bio-zas-027
+    difficulty: 2
+    front: Osteon
+    back: Jednostka budulcowa kości zbitej; blaszki kostne ułożone wokół centralnego kanału z naczyniami krwionośnymi i nerwami.
+
+  - id: bio-zas-031
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Krew jako tkanka
+    body: |-
+      Krew to tkanka łączna płynna: **osocze** (ok. 55% objętości; głównie woda z białkami, solami, glukozą) i **elementy morfotyczne**:
+      - **erytrocyty**: dojrzałe nie mają jądra (jak u innych ssaków); u człowieka mają kształt dwuwklęsłego krążka i zawierają hemoglobinę,
+      - **leukocyty**: mają jądro, nie zawierają hemoglobiny; biorą udział w obronie organizmu,
+      - **płytki krwi**: bezjądrowe fragmenty dużych komórek (megakariocytów); biorą udział w krzepnięciu krwi.
+
+  - id: bio-zas-032
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-031
+    difficulty: 1
+    statement: Dojrzałe erytrocyty człowieka mają jądro komórkowe.
+    answer: false
+    explanation: Dojrzałe erytrocyty ssaków, w tym człowieka, nie mają jądra; u człowieka mają kształt dwuwklęsłego krążka i są wypełnione hemoglobiną.
+
+  - id: bio-zas-033
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-031
+    difficulty: 1
+    question: Które elementy morfotyczne krwi są fragmentami megakariocytów?
+    options:
+      - Płytki krwi
+      - Erytrocyty
+      - Leukocyty
+      - Limfocyty
+    answer: 0
+    explanation: Płytki krwi to bezjądrowe fragmenty megakariocytów i biorą udział w krzepnięciu. Erytrocyty i leukocyty (w tym limfocyty) to całe komórki.
+
+  - id: bio-zas-034
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Trzy rodzaje tkanki mięśniowej
+    body: |-
+      - **Gładka**: wrzecionowate komórki z jednym, centralnie położonym jądrem, bez prążkowania; skurcz powolny, długotrwały, mało męczący, niezależny od woli; ściany narządów wewnętrznych i naczyń krwionośnych.
+      - **Poprzecznie prążkowana szkieletowa**: długie, wielojądrowe włókna (powstają z połączenia wielu komórek), jądra na obwodzie; skurcz szybki, silny, zależny od woli, ale włókna szybko się męczą.
+      - **Poprzecznie prążkowana serca**: rozgałęzione komórki z 1–2 centralnie położonymi jądrami, połączone wstawkami; skurcz niezależny od woli, rytmiczny, mięsień praktycznie nie ulega zmęczeniu.
+
+  - id: bio-zas-035
+    type: pairs
+    cke: XI.1.1
+    info: bio-zas-034
+    difficulty: 1
+    prompt: Dopasuj cechę do rodzaju tkanki mięśniowej.
+    pairs:
+      - [wielojądrowe włókna z jądrami na obwodzie, szkieletowa]
+      - [wrzecionowate komórki bez prążkowania, gładka]
+      - [rozgałęzione komórki połączone wstawkami, sercowa]
+
+  - id: bio-zas-036
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-034
+    difficulty: 1
+    question: Która tkanka mięśniowa tworzy warstwy mięśniowe w ścianie jelita?
+    options:
+      - Gładka
+      - Poprzecznie prążkowana szkieletowa
+      - Poprzecznie prążkowana serca
+      - Każda z nich w równym stopniu
+    answer: 0
+    explanation: Ściany narządów wewnętrznych tworzy tkanka mięśniowa gładka; jej skurcze są powolne, długotrwałe i niezależne od woli.
+
+  - id: bio-zas-037
+    type: tf
+    cke: XI.1.1
+    info: bio-zas-034
+    difficulty: 2
+    statement: Włókna tkanki mięśniowej szkieletowej kurczą się szybko i silnie, ale szybko się męczą.
+    answer: true
+    explanation: Tak opisuje się mięśnie szkieletowe; mało męczliwy jest powolny skurcz mięśni gładkich i rytmiczna praca mięśnia sercowego.
+
+  - id: bio-zas-038
+    type: cloze
+    cke: XI.1.1
+    info: bio-zas-034
+    difficulty: 1
+    text: 'Skurcz tkanki mięśniowej szkieletowej jest [[zależny]] od woli, a skurcz tkanki mięśniowej gładkiej i sercowej jest od woli [[niezależny]].'
+
+  - id: bio-zas-039
+    type: card
+    cke: XI.1.1
+    difficulty: 1
+    title: Tkanka nerwowa
+    body: |-
+      Tkankę nerwową tworzą **neurony** i **komórki glejowe**. Typowy neuron ma ciało komórki, liczne krótkie dendryty (przewodzą pobudzenie do ciała komórki) i jeden akson (przewodzi pobudzenie od ciała komórki). Dojrzałe neurony się nie dzielą.
+
+      Komórki glejowe podtrzymują, odżywiają, izolują i chronią neurony; mogą się dzielić. Osłonkę mielinową, która przyspiesza przewodzenie impulsów, tworzą w ośrodkowym układzie nerwowym oligodendrocyty, a w obwodowym komórki Schwanna.
+
+  - id: bio-zas-041
+    type: mcq
+    cke: XI.1.1
+    info: bio-zas-039
+    difficulty: 1
+    question: W którą stronę przewodzi pobudzenie akson neuronu?
+    options:
+      - Od ciała komórki
+      - Do ciała komórki
+      - W obu kierunkach jednocześnie
+      - Wyłącznie między komórkami glejowymi
+    answer: 0
+    explanation: Akson przewodzi pobudzenie od ciała komórki, a dendryty do ciała komórki.
+
+  - id: bio-zas-042
+    type: flashcard
+    cke: XI.1.1
+    info: bio-zas-039
+    difficulty: 1
+    front: Funkcje komórek glejowych
+    back: Podtrzymują, odżywiają, izolują i chronią neurony; tworzą osłonkę mielinową (oligodendrocyty w OUN, komórki Schwanna w obwodowym układzie nerwowym).
+
+  - id: bio-zas-043
+    type: card
+    cke: XI.1.2
+    difficulty: 2
+    title: Rodzaje połączeń międzykomórkowych
+    body: |-
+      - **Połączenia zamykające (ścisłe)**: pas białek wokół komórki przy jej szczycie uszczelnia przestrzeń między komórkami; substancje nie mogą swobodnie przeciekać między nimi, więc przechodzą głównie przez komórki, w kontrolowany sposób (np. nabłonek jelita).
+      - **Połączenia zwierające** (obwódki zwierające i desmosomy): mechanicznie spinają komórki, są połączone z cytoszkieletem; chronią przed rozerwaniem tkanki narażone na naprężenia (naskórek, mięsień sercowy).
+      - **Połączenia szczelinowe (neksus)**: kanały białkowe łączące cytoplazmę sąsiednich komórek; przechodzą przez nie jony i małe cząsteczki.
+
+  - id: bio-zas-044
+    type: pairs
+    cke: XI.1.2
+    info: bio-zas-043
+    difficulty: 2
+    prompt: Dopasuj połączenie międzykomórkowe do jego funkcji.
+    pairs:
+      - [połączenie zamykające, uszczelnia przestrzeń między komórkami]
+      - [desmosom, chroni tkankę przed rozerwaniem]
+      - [połączenie szczelinowe, przepuszcza jony między komórkami]
+
+  - id: bio-zas-045
+    type: mcq
+    cke: XI.1.2
+    info: bio-zas-043
+    difficulty: 2
+    question: Jakie znaczenie mają połączenia zamykające w nabłonku jelita?
+    options:
+      - Zapobiegają przeciekaniu treści jelita między komórkami, więc substancje są wchłaniane przez komórki
+      - Umożliwiają przepływ jonów między sąsiednimi komórkami nabłonka
+      - Chronią nabłonek przed rozerwaniem podczas skurczów jelita
+      - Łączą komórki nabłonka z błoną podstawną
+    answer: 0
+    explanation: 'Połączenia zamykające uszczelniają nabłonek, więc wchłanianie przebiega przez komórki i może być kontrolowane. Przepływ jonów to rola połączeń szczelinowych, a ochrona przed rozerwaniem to rola połączeń zwierających.'
+
+  - id: bio-zas-046
+    type: tf
+    cke: XI.1.2
+    info: bio-zas-043
+    difficulty: 2
+    statement: Desmosomy należą do połączeń zamykających i ich główną rolą jest uszczelnianie przestrzeni między komórkami.
+    answer: false
+    explanation: Desmosomy to połączenia zwierające; mechanicznie spinają komórki i zwiększają wytrzymałość tkanki na rozerwanie. Uszczelniają połączenia zamykające.
+
+  - id: bio-zas-047
+    type: card
+    cke: XI.1.2
+    difficulty: 2
+    title: Znaczenie połączeń w mięśniu sercowym
+    body: |-
+      Komórki mięśnia sercowego łączą się **wstawkami**, w których są desmosomy i połączenia szczelinowe.
+      - **Desmosomy** utrzymują komórki razem mimo ciągłych, silnych skurczów.
+      - **Połączenia szczelinowe** pozwalają jonom przechodzić z komórki do komórki, więc pobudzenie szybko się rozchodzi, a komórki kurczą się jednocześnie, jak jedna całość.
+
+      Połączenia szczelinowe w podobny sposób synchronizują skurcze niektórych mięśni gładkich (np. w ścianie macicy), a między neuronami tworzą synapsy elektryczne.
+
+  - id: bio-zas-048
+    type: mcq
+    cke: XI.1.2
+    info: bio-zas-047
+    difficulty: 2
+    question: Dzięki którym połączeniom pobudzenie szybko przechodzi z jednej komórki mięśnia sercowego na sąsiednie?
+    options:
+      - Połączeniom szczelinowym
+      - Desmosomom
+      - Połączeniom zamykającym
+      - Hemidesmosomom
+    answer: 0
+    explanation: Połączenia szczelinowe przepuszczają jony między komórkami, więc pobudzenie się rozchodzi i serce kurczy się jak jedna całość. Desmosomy tylko mechanicznie spinają komórki.
+
+  - id: bio-zas-049
+    type: tf
+    cke: XI.1.2
+    info: bio-zas-047
+    difficulty: 2
+    statement: Desmosomy we wstawkach chronią komórki mięśnia sercowego przed rozdzieleniem podczas silnych skurczów.
+    answer: true
+    explanation: Desmosomy to połączenia zwierające, połączone z cytoszkieletem; utrzymują komórki razem mimo naprężeń.
+
+  - id: bio-zas-050
+    type: card
+    cke: XI.1.3
+    difficulty: 1
+    title: Poziomy organizacji organizmu
+    body: |-
+      Komórki o podobnej budowie i funkcji tworzą **tkanki**. **Narząd** to zespół różnych tkanek współdziałających w pełnieniu określonej funkcji (np. w ścianie żołądka są nabłonek, tkanka łączna z naczyniami i nerwami oraz tkanka mięśniowa gładka). Narządy współpracujące w jednej czynności tworzą **układ narządów**, a wszystkie układy razem **organizm**.
+
+  - id: bio-zas-051
+    type: order
+    cke: XI.1.3
+    info: bio-zas-050
+    difficulty: 1
+    prompt: Ułóż poziomy organizacji organizmu zwierzęcego od najprostszego.
+    items:
+      - komórka
+      - tkanka
+      - narząd
+      - układ narządów
+      - organizm
+
+  - id: bio-zas-052
+    type: tf
+    cke: XI.1.3
+    info: bio-zas-050
+    difficulty: 1
+    statement: Narząd jest zbudowany z jednego rodzaju tkanki.
+    answer: false
+    explanation: Narząd to zespół różnych tkanek współdziałających w pełnieniu funkcji; np. ściana żołądka zawiera nabłonek, tkankę łączną, naczynia, nerwy i mięśnie gładkie.
+
+  - id: bio-zas-053
+    type: card
+    cke: XI.1.3
+    difficulty: 2
+    title: Budowa narządów a ich funkcja
+    body: |-
+      Powtarzające się zasady:
+      - **duża powierzchnia** tam, gdzie zachodzi wymiana lub wchłanianie: liczne pęcherzyki płucne, kosmki jelitowe,
+      - **cienkie ściany** tam, gdzie zachodzi dyfuzja: ściana naczynia włosowatego to jedna warstwa śródbłonka,
+      - **grube, umięśnione ściany** tam, gdzie potrzebna jest siła: lewa komora serca, tłocząca krew do całego ciała, ma grubszą ścianę niż prawa, tłocząca krew tylko do płuc,
+      - **elementy usztywniające** tam, gdzie przewód musi pozostać drożny: chrzęstne półpierścienie tchawicy.
+
+  - id: bio-zas-055
+    type: pairs
+    cke: XI.1.3
+    info: bio-zas-053
+    difficulty: 2
+    prompt: Dopasuj cechę budowy do funkcji, której sprzyja.
+    pairs:
+      - [liczne pęcherzyki płucne, duża powierzchnia wymiany gazowej]
+      - [ściana naczynia włosowatego z jednej warstwy komórek, krótka droga dyfuzji]
+      - [chrzęstne półpierścienie tchawicy, utrzymanie drożności przewodu]
+      - [gruba ściana lewej komory, tłoczenie krwi do całego ciała]
+
+  - id: bio-zas-056
+    type: card
+    cke: XI.1.4
+    difficulty: 1
+    title: Współpraca narządów w obrębie układu
+    body: |-
+      Narządy jednego układu działają w kolejności, jedne przygotowują pracę innych:
+      - **układ oddechowy**: jama nosowa ogrzewa, nawilża i oczyszcza powietrze, zanim dotrze ono do pęcherzyków płucnych,
+      - **układ moczowy**: nerki wytwarzają mocz, moczowody odprowadzają go do pęcherza moczowego, w którym się gromadzi, a cewka moczowa wyprowadza go na zewnątrz,
+      - **układ pokarmowy**: wątroba wytwarza żółć, pęcherzyk żółciowy ją gromadzi, a do dwunastnicy uchodzi ona razem z sokiem trzustkowym.
+
+  - id: bio-zas-057
+    type: order
+    cke: XI.1.4
+    info: bio-zas-056
+    difficulty: 1
+    prompt: Ułóż narządy układu moczowego w kolejności przepływu moczu.
+    items:
+      - nerka
+      - moczowód
+      - pęcherz moczowy
+      - cewka moczowa
+
+  - id: bio-zas-058
+    type: mcq
+    cke: XI.1.4
+    info: bio-zas-056
+    difficulty: 1
+    question: Który narząd wytwarza żółć?
+    options:
+      - Wątroba
+      - Pęcherzyk żółciowy
+      - Trzustka
+      - Dwunastnica
+    answer: 0
+    explanation: Żółć powstaje w wątrobie; pęcherzyk żółciowy ją tylko gromadzi, a uchodzi ona do dwunastnicy.
+
+  - id: bio-zas-059
+    type: tf
+    cke: XI.1.4
+    info: bio-zas-056
+    difficulty: 1
+    statement: Jama nosowa przygotowuje powietrze dla płuc, ogrzewając je, nawilżając i oczyszczając.
+    answer: true
+    explanation: Dzięki temu do pęcherzyków płucnych dociera powietrze ogrzane, wilgotne i oczyszczone z części zanieczyszczeń.
+
+  - id: bio-zas-060
+    type: card
+    cke: XI.1.5
+    difficulty: 1
+    title: Współpraca układów narządów
+    body: |-
+      Komórki potrzebują stałego dopływu substancji i usuwania zbędnych produktów, a zapewnia to kilka układów naraz:
+      - **pokarmowy** dostarcza składników odżywczych, **oddechowy** tlenu,
+      - **krwionośny** rozprowadza je do komórek i odbiera produkty przemiany materii,
+      - **wydalniczy** (nerki) usuwa zbędne produkty, a płuca dwutlenek węgla,
+      - **nerwowy** i **hormonalny** koordynują pracę wszystkich układów.
+
+  - id: bio-zas-061
+    type: mcq
+    cke: XI.1.5
+    info: bio-zas-060
+    difficulty: 1
+    question: Które układy koordynują pracę pozostałych układów narządów?
+    options:
+      - Nerwowy i hormonalny
+      - Krwionośny i limfatyczny
+      - Oddechowy i pokarmowy
+      - Wydalniczy i krwionośny
+    answer: 0
+    explanation: Pracę układów regulują i koordynują układ nerwowy i hormonalny. Krwionośny transportuje substancje, ale ich nie koordynuje.
+
+  - id: bio-zas-062
+    type: tf
+    cke: XI.1.5
+    info: bio-zas-060
+    difficulty: 1
+    statement: Dwutlenek węgla powstający w komórkach jest transportowany przez krew i usuwany z organizmu głównie przez płuca.
+    answer: true
+    explanation: Krew odbiera dwutlenek węgla z tkanek i przenosi go do płuc, skąd jest wydychany.
+
+  - id: bio-zas-063
+    type: card
+    cke: XI.1.5
+    difficulty: 2
+    title: Układy narządów podczas wysiłku
+    body: |-
+      Pracujące mięśnie szkieletowe zużywają więcej tlenu i glukozy, wytwarzają więcej dwutlenku węgla i ciepła. W odpowiedzi:
+      - **oddechowy**: oddechy stają się szybsze i głębsze,
+      - **krwionośny**: serce bije szybciej i silniej, naczynia w mięśniach się rozszerzają, więc dopływa do nich więcej krwi,
+      - **skóra**: rozszerzają się naczynia skórne i zwiększa się pocenie, co oddaje nadmiar ciepła,
+      - **nerwowy i hormonalny** (m.in. adrenalina) koordynują te zmiany.
+
+  - id: bio-zas-064
+    type: mcq
+    cke: XI.1.5
+    info: bio-zas-063
+    difficulty: 2
+    question: Która zmiana NIE zachodzi w organizmie człowieka podczas intensywnego wysiłku fizycznego?
+    options:
+      - Zwężenie naczyń krwionośnych w pracujących mięśniach
+      - Przyspieszenie i pogłębienie oddechów
+      - Przyspieszenie pracy serca
+      - Zwiększenie wydzielania potu
+    answer: 0
+    explanation: Naczynia w pracujących mięśniach się rozszerzają, żeby dopływało do nich więcej krwi z tlenem i glukozą. Pozostałe zmiany zachodzą.
+
+  - id: bio-zas-065
+    type: tf
+    cke: XI.1.5
+    info: bio-zas-063
+    difficulty: 1
+    statement: Podczas wysiłku pocenie się i rozszerzenie naczyń skórnych pomagają oddać nadmiar ciepła wytwarzanego przez pracujące mięśnie.
+    answer: true
+    explanation: Rozszerzone naczynia skórne doprowadzają więcej ciepłej krwi pod powierzchnię skóry, a parowanie potu odbiera ciepło.
+
+  - id: bio-zas-066
+    type: card
+    cke: XI.1.6
+    difficulty: 2
+    title: Homeostaza i sprzężenie zwrotne
+    body: |-
+      **Homeostaza** to utrzymywanie względnie stałych warunków środowiska wewnętrznego (np. temperatury, stężenia glukozy, ciśnienia krwi) mimo zmian w otoczeniu.
+
+      Działa głównie przez **ujemne sprzężenie zwrotne**: receptor wykrywa zmianę, ośrodek (zwykle w mózgu) porównuje ją z wartością prawidłową, a efektor (mięsień lub gruczoł) wywołuje reakcję **przeciwną** do zmiany.
+
+      **Dodatnie sprzężenie zwrotne** wzmacnia zmianę aż do zakończenia procesu, np. podczas porodu oksytocyna nasila skurcze macicy, a skurcze pobudzają wydzielanie oksytocyny; podobnie przebiega krzepnięcie krwi.
+
+  - id: bio-zas-067
+    type: order
+    cke: XI.1.6
+    info: bio-zas-066
+    difficulty: 1
+    prompt: Ułóż elementy pętli regulacji homeostazy w kolejności przepływu informacji.
+    items:
+      - zmiana parametru środowiska wewnętrznego
+      - receptor
+      - ośrodek
+      - efektor
+      - reakcja przeciwna do zmiany
+
+  - id: bio-zas-068
+    type: mcq
+    cke: XI.1.6
+    info: bio-zas-066
+    difficulty: 2
+    question: Który proces jest przykładem dodatniego sprzężenia zwrotnego?
+    options:
+      - Nasilanie się skurczów macicy podczas porodu pod wpływem oksytocyny
+      - Pocenie się w odpowiedzi na wzrost temperatury ciała
+      - Spadek stężenia glukozy we krwi po wydzieleniu insuliny
+      - Zwolnienie akcji serca po wzroście ciśnienia krwi
+    answer: 0
+    explanation: 'W dodatnim sprzężeniu reakcja wzmacnia zmianę, jak skurcze macicy i oksytocyna podczas porodu. Pozostałe przykłady to ujemne sprzężenie: reakcja cofa zmianę.'
+
+  - id: bio-zas-069
+    type: tf
+    cke: XI.1.6
+    info: bio-zas-066
+    difficulty: 2
+    statement: Większość mechanizmów homeostazy opiera się na dodatnim sprzężeniu zwrotnym.
+    answer: false
+    explanation: Stałość środowiska wewnętrznego utrzymuje głównie ujemne sprzężenie zwrotne, bo reakcja przeciwdziała zmianie. Dodatnie wzmacnia zmianę i dotyczy procesów, które muszą się szybko zakończyć (poród, krzepnięcie).
+
+  - id: bio-zas-070
+    type: card
+    cke: XI.1.6
+    difficulty: 1
+    title: Termoregulacja człowieka
+    body: |-
+      Ośrodek termoregulacji znajduje się w **podwzgórzu**; informacje o temperaturze odbiera on od termoreceptorów skóry i własnych.
+
+      **Zimno** (ograniczenie utraty i wzrost wytwarzania ciepła): zwężenie naczyń krwionośnych skóry, drżenie mięśniowe, wzrost tempa metabolizmu.
+
+      **Gorąco** (zwiększenie utraty ciepła): rozszerzenie naczyń krwionośnych skóry, wydzielanie potu, którego parowanie odbiera ciepło.
+
+      Pomagają też zachowania, np. ubranie, szukanie cienia.
+
+  - id: bio-zas-071
+    type: mcq
+    cke: XI.1.6
+    info: bio-zas-070
+    difficulty: 1
+    question: Która reakcja organizmu człowieka ogranicza utratę ciepła w zimnym otoczeniu?
+    options:
+      - Zwężenie naczyń krwionośnych skóry
+      - Rozszerzenie naczyń krwionośnych skóry
+      - Zwiększone wydzielanie potu
+      - Spadek tempa metabolizmu
+    answer: 0
+    explanation: Zwężenie naczyń skórnych zmniejsza przepływ ciepłej krwi pod powierzchnią skóry, więc ciało traci mniej ciepła. Rozszerzenie naczyń skóry i pocenie zwiększają utratę ciepła (reakcje na gorąco), a w zimnie tempo metabolizmu rośnie, a nie spada.
+
+  - id: bio-zas-072
+    type: cloze
+    cke: XI.1.6
+    info: bio-zas-070
+    difficulty: 1
+    text: 'Ośrodek termoregulacji człowieka znajduje się w [[podwzgórzu]]. W zimnie mięśnie wytwarzają ciepło dzięki [[drżeniu|drżeniu mięśniowemu|drżeniu mięśni]].'
+
+  - id: bio-zas-073
+    type: tf
+    cke: XI.1.6
+    info: bio-zas-070
+    difficulty: 1
+    statement: Pot ochładza ciało, bo jego parowanie odbiera ciepło ze skóry.
+    answer: true
+    explanation: Parowanie wody wymaga energii, którą woda pobiera ze skóry, dlatego wydzielanie potu zwiększa utratę ciepła.
+
+  - id: bio-zas-074
+    type: card
+    cke: XI.1.6
+    difficulty: 2
+    title: Osmoregulacja jako element homeostazy
+    body: |-
+      Organizm utrzymuje stałe stężenie substancji rozpuszczonych (ciśnienie osmotyczne) w płynach ustrojowych, regulując ilość wody.
+
+      **Niedobór wody** (np. obfite pocenie, biegunka): stężenie płynów rośnie, pojawia się pragnienie, przysadka uwalnia więcej hormonu antydiuretycznego (ADH, wazopresyny), nerki zatrzymują więcej wody, a mocz jest mniej obfity i bardziej zagęszczony.
+
+      **Nadmiar wody**: ADH jest mniej, więc nerki wydalają więcej rozcieńczonego moczu.
+
+  - id: bio-zas-075
+    type: mcq
+    cke: XI.1.6
+    info: bio-zas-074
+    difficulty: 2
+    question: Jak zmieni się wydzielanie ADH i ilość moczu u osoby odwodnionej po długim wysiłku w upale?
+    options:
+      - ADH wzrośnie, moczu będzie mniej i będzie bardziej zagęszczony
+      - ADH wzrośnie, moczu będzie więcej i będzie rozcieńczony
+      - ADH spadnie, moczu będzie mniej i będzie zagęszczony
+      - ADH spadnie, moczu będzie więcej i będzie rozcieńczony
+    answer: 0
+    explanation: Przy niedoborze wody wydziela się więcej ADH, nerki zatrzymują wodę, więc moczu jest mniej i jest bardziej stężony.
+
+  - id: bio-zas-076
+    type: tf
+    cke: XI.1.6
+    info: bio-zas-074
+    difficulty: 1
+    statement: Po wypiciu dużej ilości wody wydzielanie ADH maleje i nerki wydalają więcej rozcieńczonego moczu.
+    answer: true
+    explanation: Nadmiar wody obniża stężenie płynów ustrojowych; mniej ADH oznacza mniejsze zatrzymywanie wody w nerkach.
+
+  - id: bio-zas-077
+    type: card
+    cke: XI.1.6
+    difficulty: 2
+    title: Stałość składu płynów ustrojowych
+    body: |-
+      **Glukoza**: na czczo prawidłowo 70–99 mg/dl. Po posiłku insulina (z trzustki) obniża jej stężenie, bo ułatwia pobieranie glukozy przez komórki i jej magazynowanie w postaci glikogenu; między posiłkami glukagon podnosi je, bo uruchamia rozkład glikogenu w wątrobie.
+
+      **pH krwi**: ok. 7,35–7,45. Zmianom przeciwdziałają: układy buforowe krwi (m.in. wodorowęglanowy; działają najszybciej, w ciągu sekund), płuca (usuwanie CO₂, zależnie od tempa i głębokości oddychania) oraz nerki (wydalanie nadmiaru kwasów lub zasad; działają najwolniej).
+
+  - id: bio-zas-078
+    type: mcq
+    cke: XI.1.6
+    info: bio-zas-077
+    difficulty: 2
+    question: Który hormon podnosi stężenie glukozy we krwi między posiłkami?
+    options:
+      - Glukagon
+      - Insulina
+      - Hormon antydiuretyczny
+      - Oksytocyna
+    answer: 0
+    explanation: 'Glukagon uruchamia rozkład glikogenu w wątrobie i uwalnianie glukozy do krwi. Insulina działa przeciwnie: obniża stężenie glukozy.'
+
+  - id: bio-zas-079
+    type: tf
+    cke: XI.1.6
+    info: bio-zas-077
+    difficulty: 2
+    statement: Przyspieszenie i pogłębienie oddechów usuwa więcej CO₂ z krwi i przeciwdziała jej zakwaszeniu.
+    answer: true
+    explanation: Dwutlenek węgla tworzy w wodzie kwas węglowy; im więcej CO₂ wydychamy, tym mniej kwasu we krwi, więc pH rośnie.
+
+  - id: bio-zas-080
+    type: flashcard
+    cke: XI.1.6
+    info: bio-zas-077
+    difficulty: 2
+    front: Trzy mechanizmy utrzymujące stałe pH krwi
+    back: 'Układy buforowe krwi (najszybsze; m.in. wodorowęglanowy), płuca (usuwanie CO₂), nerki (wydalanie nadmiaru kwasów lub zasad; najwolniejsze).'
+
+  - id: bio-zas-081
+    type: card
+    cke: XI.1.6
+    difficulty: 3
+    title: Regulacja ciśnienia krwi
+    body: |-
+      **Baroreceptory** w łuku aorty i zatokach szyjnych reagują na rozciąganie ścian tętnic i wysyłają informację do ośrodka w **rdzeniu przedłużonym**.
+      - **Wzrost ciśnienia**: rośnie aktywność układu przywspółczulnego, a maleje współczulnego; serce bije wolniej i słabiej, naczynia się rozszerzają, ciśnienie spada.
+      - **Spadek ciśnienia**: rośnie aktywność układu współczulnego, a maleje przywspółczulnego; serce bije szybciej i silniej, naczynia się zwężają, ciśnienie rośnie.
+
+      Ten odruch działa w ciągu sekund (np. po nagłym wstaniu). Długotrwale ciśnienie regulują nerki, zmieniając objętość krwi.
+
+  - id: bio-zas-082
+    type: mcq
+    cke: XI.1.6
+    info: bio-zas-081
+    difficulty: 2
+    question: Jaka jest reakcja odruchowa organizmu na nagły wzrost ciśnienia tętniczego krwi?
+    options:
+      - Zwolnienie pracy serca i rozszerzenie naczyń krwionośnych
+      - Przyspieszenie pracy serca i zwężenie naczyń krwionośnych
+      - Zwolnienie pracy serca i zwężenie naczyń krwionośnych
+      - Przyspieszenie pracy serca i rozszerzenie naczyń krwionośnych
+    answer: 0
+    explanation: 'To ujemne sprzężenie zwrotne: wolniejsza i słabsza praca serca oraz rozszerzenie naczyń obniżają ciśnienie. Przyspieszenie i zwężenie naczyń to reakcja na spadek ciśnienia.'
+
+  - id: bio-zas-083
+    type: tf
+    cke: XI.1.6
+    info: bio-zas-081
+    difficulty: 2
+    statement: Baroreceptory w łuku aorty i zatokach szyjnych reagują na rozciąganie ścian tętnic.
+    answer: true
+    explanation: Wyższe ciśnienie bardziej rozciąga ściany tętnic, co silniej pobudza baroreceptory; informacja trafia do ośrodka w rdzeniu przedłużonym.
+
+  - id: bio-zas-084
+    type: cloze
+    cke: XI.1.6
+    info: bio-zas-081
+    difficulty: 2
+    text: 'Ośrodek regulujący pracę serca i średnicę naczyń w odpowiedzi na sygnały z baroreceptorów znajduje się w [[rdzeniu przedłużonym]].'
+
+  - id: bio-zas-085
+    type: card
+    cke: XI.1.7
+    difficulty: 2
+    title: Wielkość ciała a tempo metabolizmu
+    body: |-
+      Im mniejsze zwierzę, tym większy jest stosunek powierzchni jego ciała do objętości. Mały endoterm relatywnie szybciej traci więc ciepło przez powierzchnię ciała i musi go więcej wytwarzać: ma **wyższe tempo metabolizmu na jednostkę masy ciała**. Na przykład mysz zużywa na gram masy ponad 10 razy więcej tlenu niż słoń.
+
+      Dlatego małe ssaki i ptaki muszą jeść stosunkowo dużo i często. Całkowite (a nie przeliczone na gram) zapotrzebowanie energetyczne dużego zwierzęcia jest oczywiście większe.
+
+  - id: bio-zas-086
+    type: mcq
+    cke: XI.1.7
+    info: bio-zas-085
+    difficulty: 2
+    question: Dlaczego ryjówka ma znacznie wyższe tempo metabolizmu na gram masy ciała niż jeleń?
+    options:
+      - Ma większy stosunek powierzchni ciała do objętości, więc relatywnie szybciej traci ciepło
+      - Ma mniejszy stosunek powierzchni ciała do objętości, więc wolniej traci ciepło
+      - Jest ektotermem, więc jej temperatura zależy od otoczenia
+      - Potrzebuje mniej energii na utrzymanie stałej temperatury ciała
+    answer: 0
+    explanation: Małe zwierzę ma dużą powierzchnię w stosunku do objętości, przez którą traci ciepło, więc musi wytwarzać go relatywnie więcej. Ryjówka jest ssakiem, a więc endotermem.
+
+  - id: bio-zas-087
+    type: tf
+    cke: XI.1.7
+    info: bio-zas-085
+    difficulty: 2
+    statement: Słoń zużywa w ciągu doby mniej energii niż mysz.
+    answer: false
+    explanation: W przeliczeniu na gram masy mysz zużywa więcej energii, ale całkowite zapotrzebowanie dużego słonia jest znacznie większe.
+
+  - id: bio-zas-088
+    type: card
+    cke: XI.1.7
+    difficulty: 2
+    title: Endotermy i ektotermy
+    body: |-
+      **Endotermy** (ptaki i ssaki) utrzymują względnie stałą temperaturę ciała dzięki ciepłu z własnego metabolizmu i izolacji (pióra, sierść, tkanka tłuszczowa). Kosztuje to dużo energii, więc potrzebują znacznie więcej pokarmu niż ektotermy o podobnej masie, ale mogą być aktywne także w chłodzie.
+
+      **Ektotermy** (np. gady, płazy, ryby) mają temperaturę ciała zależną od otoczenia i regulują ją głównie zachowaniem (wygrzewanie się, szukanie cienia). Zużywają mniej energii, ale w chłodzie ich metabolizm i aktywność spadają.
+
+  - id: bio-zas-089
+    type: mcq
+    cke: XI.1.7
+    info: bio-zas-088
+    difficulty: 2
+    question: Jaszczurka i mysz mają podobną masę ciała. Które zdanie poprawnie porównuje ich zapotrzebowanie energetyczne?
+    options:
+      - Mysz potrzebuje znacznie więcej energii, bo utrzymuje stałą temperaturę ciała dzięki ciepłu z metabolizmu
+      - Jaszczurka potrzebuje więcej energii, bo musi się wygrzewać na słońcu
+      - Obie potrzebują tyle samo energii, bo mają podobną masę
+      - Jaszczurka potrzebuje więcej energii, bo nie ma izolacji cieplnej
+    answer: 0
+    explanation: Mysz jest endotermem i stale wytwarza ciepło, co kosztuje dużo energii. Jaszczurka jako ektoterm czerpie ciepło z otoczenia, więc zużywa znacznie mniej energii.
+
+  - id: bio-zas-090
+    type: tf
+    cke: XI.1.7
+    info: bio-zas-088
+    difficulty: 1
+    statement: Ektotermy regulują temperaturę ciała głównie przez zachowanie, np. wygrzewanie się na słońcu lub chowanie w cieniu.
+    answer: true
+    explanation: Ektotermy czerpią ciepło głównie z otoczenia, więc temperaturę ciała zmieniają, wybierając cieplejsze lub chłodniejsze miejsca.
+
+  - id: bio-zas-091
+    type: flashcard
+    cke: XI.1.7
+    info: bio-zas-088
+    difficulty: 1
+    front: Endoterm
+    back: Zwierzę (ptak, ssak) utrzymujące względnie stałą temperaturę ciała dzięki ciepłu z własnego metabolizmu; ma duże zapotrzebowanie energetyczne.
+
+  - id: bio-zas-092
+    type: card
+    cke: XI.1.7
+    difficulty: 2
+    title: Aktywność, odrętwienie i hibernacja
+    body: |-
+      Zapotrzebowanie energetyczne rośnie wraz z aktywnością: wysiłek fizyczny zwiększa je wielokrotnie w porównaniu ze spoczynkiem.
+
+      Niektóre endotermy oszczędzają energię, wchodząc w **odrętwienie**: obniżają temperaturę ciała i tempo metabolizmu. Długotrwałe odrętwienie w zimie, gdy brakuje pokarmu, to **hibernacja** (np. jeż, nietoperze, susły). Niektóre małe endotermy wchodzą w odrętwienie tylko na część doby, np. kolibry nocą.
+
+  - id: bio-zas-093
+    type: tf
+    cke: XI.1.7
+    info: bio-zas-092
+    difficulty: 2
+    statement: Podczas hibernacji temperatura ciała zwierzęcia i tempo jego metabolizmu spadają, co oszczędza energię.
+    answer: true
+    explanation: Hibernacja to długotrwałe odrętwienie; obniżenie temperatury ciała i metabolizmu pozwala przetrwać zimę mimo braku pokarmu.
+
+  - id: bio-zas-094
+    type: mcq
+    cke: XI.1.7
+    info: bio-zas-092
+    difficulty: 2
+    question: Jakie znaczenie ma dla kolibra wchodzenie w odrętwienie nocą?
+    options:
+      - Obniża temperaturę ciała i tempo metabolizmu, więc oszczędza energię
+      - Podnosi temperaturę ciała, więc chroni przed wychłodzeniem
+      - Zwiększa tempo metabolizmu, więc ułatwia trawienie pokarmu
+      - Zwiększa wytwarzanie ciepła przez drżenie mięśniowe
+    answer: 0
+    explanation: Koliber jest małym endotermem z bardzo wysokim tempem metabolizmu na gram masy; odrętwienie obniża temperaturę ciała i metabolizm, ograniczając zużycie energii, gdy nie może się odżywiać.

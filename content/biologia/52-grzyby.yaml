@@ -1,0 +1,573 @@
+# Biologia (rozszerzona), Grzyby: budowa i formy, odżywianie, oddychanie i fermentacja drożdży (doświadczenie),
+# rozmnażanie, porosty, grzybice, znaczenie grzybów i porostów.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-grzyby
+subject: biologia
+title: Grzyby
+cke: VII. Grzyby
+order: 52
+items:
+  - id: bio-grzyb-001
+    type: card
+    cke: VII.1
+    difficulty: 1
+    title: Ogólne cechy grzybów
+    body: |-
+      Grzyby to eukarionty i **heterotrofy**; nie mają chloroplastów. Ich ściana komórkowa zbudowana jest głównie z **chityny**, a materiałem zapasowym jest **glikogen** (nie skrobia).
+
+      Ciało większości grzybów tworzą nitkowate **strzępki**, które razem budują **grzybnię**. Niektóre grzyby, np. drożdże, są jednokomórkowe.
+
+  - id: bio-grzyb-002
+    type: mcq
+    cke: VII.1
+    info: bio-grzyb-001
+    difficulty: 1
+    question: Który zestaw cech dotyczy grzybów?
+    options:
+      - Ściana komórkowa z chityny, materiał zapasowy glikogen
+      - Ściana komórkowa z celulozy, materiał zapasowy skrobia
+      - Ściana komórkowa z mureiny, materiał zapasowy glikogen
+      - Ściana komórkowa z chityny, materiał zapasowy skrobia
+    answer: 0
+    explanation: Grzyby mają ścianę głównie z chityny i gromadzą glikogen. Celuloza i skrobia są typowe dla roślin, a mureina dla bakterii.
+
+  - id: bio-grzyb-003
+    type: tf
+    cke: VII.1
+    info: bio-grzyb-001
+    difficulty: 1
+    statement: Wszystkie grzyby zbudowane są ze strzępek tworzących grzybnię.
+    answer: false
+    explanation: Większość grzybów tworzy grzybnię ze strzępek, ale niektóre, np. drożdże, są jednokomórkowe.
+
+  - id: bio-grzyb-004
+    type: card
+    cke: VII.1
+    difficulty: 2
+    title: Strzępki, grzybnia i owocniki
+    body: |-
+      **Strzępki** mogą być podzielone poprzecznymi **przegrodami** na komórki albo nie mieć przegród; wtedy strzępka jest jedną wielojądrową strukturą (np. u pleśniaka).
+
+      U wielu grzybów (np. borowików, pieczarek) zbite, splecione strzępki tworzą **owocnik**. Splot strzępek budujący owocnik to **nibytkanka** (plektenchyma), bo nie powstaje z podziałów komórek jak prawdziwa tkanka. U grzybów kapeluszowych owocnik ma **trzon** i **kapelusz**; pod kapeluszem są blaszki lub rurki, na których powstają zarodniki.
+
+  - id: bio-grzyb-005
+    type: flashcard
+    cke: VII.1
+    info: bio-grzyb-004
+    difficulty: 2
+    front: Nibytkanka (plektenchyma)
+    back: Zbity splot strzępek budujący np. owocnik grzyba; przypomina tkankę, ale powstaje ze splecenia strzępek, a nie z podziałów komórek.
+
+  - id: bio-grzyb-006
+    type: tf
+    cke: VII.1
+    info: bio-grzyb-004
+    difficulty: 2
+    statement: Owocnik grzyba kapeluszowego zbudowany jest z prawdziwej tkanki powstałej z podziałów komórek.
+    answer: false
+    explanation: Owocnik tworzy nibytkanka (plektenchyma), czyli splot strzępek, a nie tkanka powstała z podziałów komórek.
+
+  - id: bio-grzyb-007
+    type: cloze
+    cke: VII.1
+    info: bio-grzyb-004
+    difficulty: 1
+    text: 'Owocnik grzyba kapeluszowego składa się z [[trzonu]] i [[kapelusza]], pod którym leżą blaszki lub rurki wytwarzające zarodniki.'
+
+  - id: bio-grzyb-008
+    type: card
+    cke: VII.2
+    difficulty: 1
+    title: Odżywianie się grzybów
+    body: |-
+      Grzyby są **heterotrofami** odżywiającymi się przez **wchłanianie**: wydzielają enzymy trawienne na zewnątrz (trawienie **zewnątrzkomórkowe**), a powstałe proste związki wchłaniają całą powierzchnią strzępek.
+
+      - **saprotrofy** rozkładają martwą materię organiczną,
+      - **pasożyty** żyją kosztem żywych organizmów,
+      - **symbionty** tworzą korzystne związki, np. **mikoryzę** z korzeniami roślin i porosty z glonami lub sinicami.
+
+  - id: bio-grzyb-009
+    type: mcq
+    cke: VII.2
+    info: bio-grzyb-008
+    difficulty: 1
+    question: Jak grzyby pobierają pokarm?
+    options:
+      - Wydzielają enzymy na zewnątrz, a produkty trawienia wchłaniają powierzchnią strzępek
+      - Pochłaniają cząstki pokarmu na drodze fagocytozy i trawią je w wakuolach
+      - Wytwarzają związki organiczne w fotosyntezie
+      - Wytwarzają związki organiczne dzięki energii z utleniania związków nieorganicznych
+    answer: 0
+    explanation: Grzyby trawią pokarm zewnątrzkomórkowo i wchłaniają rozpuszczone produkty. Nie są fotoautotrofami ani chemoautotrofami, nie pobierają też pokarmu przez fagocytozę.
+
+  - id: bio-grzyb-010
+    type: tf
+    cke: VII.2
+    info: bio-grzyb-008
+    difficulty: 1
+    statement: Wśród grzybów są saprotrofy, pasożyty i symbionty.
+    answer: true
+    explanation: Grzyby są heterotrofami; rozkładają martwą materię, pasożytują na żywych organizmach lub żyją w symbiozie, np. w mikoryzie i porostach.
+
+  - id: bio-grzyb-011
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Oddychanie grzybów i fermentacja alkoholowa
+    body: |-
+      Większość grzybów oddycha **tlenowo**. **Drożdże** są względnymi beztlenowcami: w warunkach tlenowych oddychają głównie tlenowo, a bez tlenu przeprowadzają **fermentację alkoholową**:
+
+      $\mathrm{C_6H_{12}O_6 \rightarrow 2\,C_2H_5OH + 2\,CO_2}$
+
+      Fermentacja daje tylko 2 cząsteczki ATP z cząsteczki glukozy (z glikolizy), znacznie mniej niż oddychanie tlenowe.
+
+  - id: bio-grzyb-013
+    type: tf
+    cke: VII.2
+    info: bio-grzyb-011
+    difficulty: 2
+    statement: Fermentacja alkoholowa dostarcza drożdżom więcej ATP z jednej cząsteczki glukozy niż oddychanie tlenowe.
+    answer: false
+    explanation: Fermentacja daje tylko 2 ATP z cząsteczki glukozy, pochodzące z glikolizy; oddychanie tlenowe daje ich znacznie więcej.
+
+  - id: bio-grzyb-014
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Doświadczenie z fermentacją drożdży
+    body: |-
+      **Problem**: czy drożdże przeprowadzają fermentację alkoholową?
+
+      **Próba badawcza**: zawiesina drożdży w roztworze glukozy, bez dostępu tlenu (np. kolba zamknięta korkiem z rurką albo pokryta warstwą oleju), w temperaturze ok. 30°C. Wydzielający się gaz prowadzi się rurką do **wody wapiennej**.
+
+      **Próba kontrolna**: taki sam zestaw, różniący się tylko jednym czynnikiem, np. z drożdżami zabitymi przez zagotowanie.
+
+      **Wynik**: w próbie badawczej woda wapienna **mętnieje** (wydziela się $\mathrm{CO_2}$) i pojawia się zapach alkoholu; w kontrolnej nie.
+
+  - id: bio-grzyb-015
+    type: mcq
+    cke: VII.2
+    info: bio-grzyb-014
+    difficulty: 2
+    question: Która próba kontrolna jest właściwa w doświadczeniu wykazującym, że żywe drożdże przeprowadzają fermentację alkoholową w roztworze glukozy?
+    options:
+      - Taki sam zestaw z drożdżami zabitymi przez zagotowanie
+      - Taki sam zestaw z dwa razy większą ilością drożdży
+      - Zestaw z żywymi drożdżami w roztworze glukozy w temperaturze 10°C, otwarty
+      - Zestaw z żywymi drożdżami w wodzie z glukozą, ale bez wody wapiennej
+    answer: 0
+    explanation: Próba kontrolna różni się od badawczej tylko badanym czynnikiem, tu obecnością żywych drożdży. Pozostałe zestawy zmieniają kilka warunków albo nie pozwalają wykryć CO2.
+
+  - id: bio-grzyb-016
+    type: tf
+    cke: VII.2
+    info: bio-grzyb-014
+    difficulty: 1
+    statement: Zmętnienie wody wapiennej w doświadczeniu z drożdżami świadczy o wydzielaniu dwutlenku węgla.
+    answer: true
+    explanation: CO2 reaguje z wodą wapienną, tworząc nierozpuszczalny węglan wapnia, który powoduje zmętnienie.
+
+  - id: bio-grzyb-017
+    type: flashcard
+    cke: VII.2
+    info: bio-grzyb-014
+    difficulty: 1
+    front: Czym różni się próba kontrolna od próby badawczej?
+    back: Tylko jednym czynnikiem, którego wpływ się bada (np. obecnością żywych drożdży); wszystkie pozostałe warunki są takie same.
+
+  - id: bio-grzyb-018
+    type: card
+    cke: VII.2
+    difficulty: 3
+    title: Warunki a intensywność fermentacji drożdży
+    body: |-
+      - kolba **otwarta i napowietrzana**: drożdże oddychają głównie tlenowo, fermentacja jest najsłabsza,
+      - kolba **szczelnie zamknięta**: po zużyciu tlenu drożdże fermentują, ale gromadzący się $\mathrm{CO_2}$ zakwasza zawiesinę i hamuje fermentację,
+      - kolba **bez dostępu tlenu, z ujściem dla gazu**: fermentacja jest najintensywniejsza, bo nie ma tlenu, a $\mathrm{CO_2}$ uchodzi i nie zakwasza zawiesiny.
+
+      Intensywność fermentacji zależy też od temperatury (optimum dla drożdży piekarniczych ok. 30°C) i ilości cukru.
+
+  - id: bio-grzyb-019
+    type: mcq
+    cke: VII.2
+    info: bio-grzyb-018
+    difficulty: 3
+    question: W którym zestawie fermentacja alkoholowa drożdży będzie najintensywniejsza?
+    options:
+      - W kolbie bez dostępu tlenu, z ujściem dla wydzielanego gazu
+      - W kolbie otwartej, stale napowietrzanej
+      - W kolbie szczelnie zamkniętej, bez ujścia dla gazu
+      - W kolbie otwartej, w temperaturze 5°C
+    answer: 0
+    explanation: Brak tlenu wymusza fermentację, a uchodzenie CO2 zapobiega zakwaszeniu zawiesiny. W kolbie napowietrzanej drożdże oddychają tlenowo, a w zamkniętej gromadzący się CO2 hamuje fermentację.
+
+  - id: bio-grzyb-020
+    type: tf
+    cke: VII.2
+    info: bio-grzyb-018
+    difficulty: 2
+    statement: W otwartej, napowietrzanej kolbie drożdże uzyskują energię głównie w oddychaniu tlenowym.
+    answer: true
+    explanation: Przy dostępie tlenu drożdże oddychają głównie tlenowo, więc fermentacja jest tam najsłabsza.
+
+  - id: bio-grzyb-021
+    type: card
+    cke: VII.2
+    difficulty: 1
+    title: Rozmnażanie bezpłciowe grzybów
+    body: |-
+      - **zarodniki** bezpłciowe, powstające w wyniku mitozy, np. w zarodniach (pleśniak) lub odcinane na końcach strzępek (konidia, np. u pędzlaka *Penicillium*); rozprzestrzenia je głównie wiatr,
+      - **fragmentacja grzybni**: z kawałka grzybni wyrasta nowa,
+      - **pączkowanie** u drożdży: na komórce macierzystej tworzy się uwypuklenie, które oddziela się jako nowa komórka.
+
+  - id: bio-grzyb-022
+    type: mcq
+    cke: VII.2
+    info: bio-grzyb-021
+    difficulty: 1
+    question: W jaki sposób rozmnażają się bezpłciowo drożdże?
+    options:
+      - Przez pączkowanie
+      - Przez fragmentację owocnika
+      - Przez koniugację
+      - Przez wytwarzanie przetrwalników
+    answer: 0
+    explanation: Na komórce drożdży tworzy się pączek, który oddziela się jako nowa komórka.
+
+  - id: bio-grzyb-023
+    type: tf
+    cke: VII.2
+    info: bio-grzyb-021
+    difficulty: 2
+    statement: Zarodniki bezpłciowe grzybów powstają w wyniku mejozy.
+    answer: false
+    explanation: Zarodniki bezpłciowe powstają w wyniku mitozy. Mejoza zachodzi przy rozmnażaniu płciowym.
+
+  - id: bio-grzyb-024
+    type: card
+    cke: VII.2
+    difficulty: 3
+    title: Rozmnażanie płciowe workowców i podstawczaków
+    body: |-
+      U workowców i podstawczaków łączą się strzępki lub komórki dwóch grzybni. Najpierw zlewa się cytoplazma (**plazmogamia**), a jądra pozostają osobno; powstaje stadium **dwujądrowe** (dikariotyczne, faza jąder sprzężonych n + n). Później jądra się łączą (**kariogamia**) w diploidalną zygotę, która przechodzi **mejozę**. Powstają haploidalne zarodniki.
+
+      U workowców zarodniki powstają w **workach** (zwykle po 8), u podstawczaków na **podstawkach** (zwykle po 4). Faza diploidalna jest u większości grzybów krótka.
+
+  - id: bio-grzyb-025
+    type: order
+    cke: VII.2
+    info: bio-grzyb-024
+    difficulty: 3
+    prompt: Uporządkuj etapy rozmnażania płciowego workowców i podstawczaków.
+    items:
+      - Plazmogamia, czyli zlanie się cytoplazmy
+      - Stadium dwujądrowe (dikariotyczne)
+      - Kariogamia, czyli połączenie jąder
+      - Mejoza w diploidalnej zygocie
+      - Powstanie haploidalnych zarodników
+
+  - id: bio-grzyb-026
+    type: pairs
+    cke: VII.2
+    info: bio-grzyb-024
+    difficulty: 2
+    prompt: Dopasuj pojęcie do opisu.
+    pairs:
+      - ['Plazmogamia', 'Zlanie się cytoplazmy bez łączenia jąder']
+      - ['Kariogamia', 'Połączenie jąder w diploidalne jądro zygoty']
+      - ['Worek', 'Struktura wytwarzająca zarodniki u workowców']
+      - ['Podstawka', 'Struktura wytwarzająca zarodniki u podstawczaków']
+
+  - id: bio-grzyb-027
+    type: card
+    cke: VII.3
+    difficulty: 1
+    title: Porosty jako organizmy symbiotyczne
+    body: |-
+      Porost to trwały związek symbiotyczny (mutualizm) **grzyba** (zwykle workowca) i organizmu fotosyntetyzującego: **zielenicy** lub **sinicy**.
+
+      - glon lub sinica wytwarza w fotosyntezie **związki organiczne**, z których korzysta grzyb; sinice mogą też wiązać azot,
+      - grzyb tworzy ciało porostu (**plechę**), chroni partnera przed wysychaniem i dostarcza mu **wodę z solami mineralnymi**.
+
+  - id: bio-grzyb-028
+    type: mcq
+    cke: VII.3
+    info: bio-grzyb-027
+    difficulty: 1
+    question: Co grzyb otrzymuje od glonu w porostach?
+    options:
+      - Związki organiczne wytworzone w fotosyntezie
+      - Wodę i sole mineralne
+      - Ochronę przed wysychaniem
+      - Chitynę do budowy ściany komórkowej
+    answer: 0
+    explanation: Glon (lub sinica) fotosyntetyzuje i przekazuje grzybowi związki organiczne. Wodę, sole mineralne i ochronę zapewnia grzyb.
+
+  - id: bio-grzyb-029
+    type: tf
+    cke: VII.3
+    info: bio-grzyb-027
+    difficulty: 2
+    statement: Partnerem fotosyntetyzującym w porostach może być sinica, czyli bakteria.
+    answer: true
+    explanation: W porostach z grzybem żyje zielenica albo sinica; sinice są bakteriami fotosyntetyzującymi.
+
+  - id: bio-grzyb-030
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Plecha i rozmnażanie porostów
+    body: |-
+      Ze względu na kształt plechy wyróżnia się porosty:
+      - **skorupiaste**: plecha ściśle przylega do podłoża,
+      - **listkowate**: płaska, klapowana plecha, słabiej przyrośnięta,
+      - **krzaczkowate**: rozgałęziona, wzniesiona lub zwisająca plecha.
+
+      Porosty rozmnażają się wegetatywnie przez fragmenty plechy oraz **urwistki** (soredia) i **izydia**, które zawierają oba komponenty: strzępki grzyba i komórki glonu, więc wyrasta z nich cały nowy porost.
+
+  - id: bio-grzyb-031
+    type: mcq
+    cke: VII.3
+    info: bio-grzyb-030
+    difficulty: 2
+    question: Dlaczego z urwistka (soredium) może wyrosnąć nowy porost?
+    options:
+      - Zawiera zarówno strzępki grzyba, jak i komórki glonu
+      - Jest zarodnikiem grzyba powstałym w worku
+      - Zawiera tylko komórki glonu, które wytworzą nowego grzyba
+      - Powstaje z połączenia gamet grzyba i glonu
+    answer: 0
+    explanation: Urwistki zawierają oba komponenty porostu, więc odtwarzają cały związek symbiotyczny. Zarodnik grzyba musiałby dopiero znaleźć odpowiedniego glona.
+
+  - id: bio-grzyb-032
+    type: pairs
+    cke: VII.3
+    info: bio-grzyb-030
+    difficulty: 1
+    prompt: Dopasuj typ plechy porostu do jej opisu.
+    pairs:
+      - ['Skorupiasta', 'Ściśle przylega do podłoża']
+      - ['Listkowata', 'Płaska i klapowana']
+      - ['Krzaczkowata', 'Rozgałęziona, wzniesiona lub zwisająca']
+
+  - id: bio-grzyb-033
+    type: card
+    cke: VII.4
+    difficulty: 1
+    title: Grzybice skóry
+    body: |-
+      Wywołują je głównie **dermatofity**, a najczęstsza jest **grzybica stóp**. Zakażenie następuje przez kontakt ze skórą chorego lub z przedmiotami i powierzchniami, na których są grzyby: wspólne ręczniki i obuwie, podłogi basenów, saun i przebieralni; źródłem mogą być też zwierzęta. Rozwojowi sprzyjają ciepło i wilgoć.
+
+      Profilaktyka: własny ręcznik i obuwie, klapki na basenie i w saunie, dokładne osuszanie skóry (zwłaszcza między palcami), przewiewne obuwie i odzież.
+
+  - id: bio-grzyb-034
+    type: tf
+    cke: VII.4
+    info: bio-grzyb-033
+    difficulty: 1
+    statement: Noszenie klapek na basenie i dokładne osuszanie stóp zmniejsza ryzyko grzybicy stóp.
+    answer: true
+    explanation: Grzyby wywołujące grzybicę skóry przenoszą się przez wilgotne podłogi i sprzyja im wilgoć, więc te zasady ograniczają zakażenie.
+
+  - id: bio-grzyb-035
+    type: mcq
+    cke: VII.4
+    info: bio-grzyb-033
+    difficulty: 1
+    question: Które warunki najbardziej sprzyjają rozwojowi grzybicy stóp?
+    options:
+      - Ciepło i wilgoć, np. w nieprzewiewnym obuwiu
+      - Niska temperatura i suche powietrze
+      - Częste mycie i osuszanie stóp
+      - Silne nasłonecznienie skóry
+    answer: 0
+    explanation: Dermatofitom sprzyja ciepłe i wilgotne środowisko, dlatego zaleca się przewiewne obuwie i dokładne osuszanie skóry.
+
+  - id: bio-grzyb-036
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Grzybice narządów płciowych
+    body: |-
+      Najczęściej wywołują je drożdżaki z rodzaju *Candida* (np. *Candida albicans*), które w niewielkiej ilości żyją na błonach śluzowych zdrowego człowieka. Choroba rozwija się, gdy zaburzona zostaje równowaga mikroflory i odporność, np. po **antybiotykoterapii** (giną bakterie hamujące rozwój grzybów), przy obniżonej odporności, w cukrzycy. Zakażenie może być przenoszone też drogą płciową.
+
+      Profilaktyka: higiena, przewiewna bielizna, rozsądne stosowanie antybiotyków, leczenie obojga partnerów.
+
+  - id: bio-grzyb-037
+    type: mcq
+    cke: VII.4
+    info: bio-grzyb-036
+    difficulty: 2
+    question: Dlaczego długotrwałe przyjmowanie antybiotyków sprzyja grzybicom wywoływanym przez *Candida*?
+    options:
+      - Antybiotyki niszczą bakterie, które hamują nadmierny rozwój grzybów
+      - Antybiotyki są dla grzybów źródłem pokarmu
+      - Antybiotyki przekształcają bakterie w grzyby
+      - Antybiotyki zwiększają odporność, co sprzyja grzybom
+    answer: 0
+    explanation: Antybiotyki działają na bakterie, nie na grzyby. Gdy ginie część bakterii mikroflory, drożdżaki *Candida* mogą się nadmiernie namnażać.
+
+  - id: bio-grzyb-038
+    type: tf
+    cke: VII.4
+    info: bio-grzyb-036
+    difficulty: 2
+    statement: Drożdżaki *Candida* mogą w niewielkiej ilości występować na błonach śluzowych zdrowego człowieka.
+    answer: true
+    explanation: '*Candida* należy do mikroflory błon śluzowych; chorobę wywołuje dopiero nadmierne namnożenie przy zaburzeniu równowagi mikroflory lub odporności.'
+
+  - id: bio-grzyb-039
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Grzybice płuc
+    body: |-
+      Przykładem jest **aspergiloza** wywoływana przez kropidlaki (*Aspergillus*). Do zakażenia dochodzi przez **wdychanie zarodników** grzybów obecnych w otoczeniu (np. w zawilgoconych, zapleśniałych pomieszczeniach). Choroba nie przenosi się z człowieka na człowieka. Zagraża głównie osobom z **obniżoną odpornością** (np. po przeszczepach) i z chorobami płuc.
+
+      Profilaktyka: unikanie pomieszczeń z pleśnią i miejsc z dużą ilością pyłu z zarodnikami, usuwanie zawilgocenia, szczególna ochrona osób z obniżoną odpornością.
+
+  - id: bio-grzyb-040
+    type: mcq
+    cke: VII.4
+    info: bio-grzyb-039
+    difficulty: 1
+    question: Jaką drogą najczęściej dochodzi do zakażenia grzybami wywołującymi grzybicę płuc?
+    options:
+      - Przez wdychanie zarodników grzybów z otoczenia
+      - Przez kontakt płciowy
+      - Przez ukłucie owada
+      - Przez spożycie surowego mięsa
+    answer: 0
+    explanation: Zarodniki grzybów, np. kropidlaków, unoszą się w powietrzu i są wdychane do płuc.
+
+  - id: bio-grzyb-041
+    type: tf
+    cke: VII.4
+    info: bio-grzyb-039
+    difficulty: 2
+    statement: Aspergiloza płuc najczęściej rozwija się u osób z prawidłową odpornością, a osoby z osłabioną odpornością są na nią mniej narażone.
+    answer: false
+    explanation: Aspergiloza zagraża głównie osobom z obniżoną odpornością, np. po przeszczepach, oraz z chorobami płuc.
+
+  - id: bio-grzyb-042
+    type: card
+    cke: VII.5
+    difficulty: 1
+    title: Znaczenie grzybów w przyrodzie
+    body: |-
+      - **reducenci**: rozkładają martwą materię organiczną, w tym trudno rozkładalne celulozę i ligninę drewna,
+      - **mikoryza**: strzępki grzyba oplatają korzenie lub wnikają do nich; grzyb ułatwia roślinie pobieranie wody i soli mineralnych, a otrzymuje od niej związki organiczne,
+      - **pasożyty** roślin (np. rdze, głownie, sporysz) i zwierząt,
+      - pokarm dla wielu zwierząt.
+
+  - id: bio-grzyb-043
+    type: mcq
+    cke: VII.5
+    info: bio-grzyb-042
+    difficulty: 1
+    question: Na czym polega korzyść rośliny z mikoryzy?
+    options:
+      - Grzyb ułatwia jej pobieranie wody i soli mineralnych
+      - Grzyb dostarcza jej glukozę wytworzoną w fotosyntezie
+      - Grzyb wiąże dla niej azot atmosferyczny w brodawkach korzeniowych
+      - Grzyb chroni jej liście przed roślinożercami
+    answer: 0
+    explanation: Strzępki grzyba zwiększają powierzchnię pobierania wody i soli mineralnych. Grzyb nie fotosyntetyzuje, a brodawki korzeniowe tworzą bakterie.
+
+  - id: bio-grzyb-044
+    type: tf
+    cke: VII.5
+    info: bio-grzyb-042
+    difficulty: 2
+    statement: W mikoryzie roślina przekazuje grzybowi związki organiczne.
+    answer: true
+    explanation: 'Mikoryza jest mutualizmem: grzyb dostarcza wodę i sole mineralne, a roślina związki organiczne z fotosyntezy.'
+
+  - id: bio-grzyb-045
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Znaczenie grzybów dla człowieka
+    body: |-
+      **Korzystne**:
+      - drożdże w piekarnictwie (spulchnianie ciasta przez $\mathrm{CO_2}$), browarnictwie i winiarstwie (etanol),
+      - pędzlaki (*Penicillium*) w produkcji serów pleśniowych i **penicyliny**, pierwszego szeroko stosowanego antybiotyku,
+      - grzyby jadalne.
+
+      **Szkodliwe**:
+      - zatrucia grzybami trującymi (np. muchomorem sromotnikowym),
+      - **mikotoksyny** w spleśniałej żywności, np. rakotwórcze aflatoksyny kropidlaków,
+      - choroby roślin uprawnych, ludzi i zwierząt, niszczenie drewna i żywności.
+
+  - id: bio-grzyb-046
+    type: mcq
+    cke: VII.5
+    info: bio-grzyb-045
+    difficulty: 1
+    question: Grzyby z którego rodzaju wykorzystuje się do produkcji penicyliny?
+    options:
+      - '*Penicillium*'
+      - '*Aspergillus*'
+      - '*Candida*'
+      - '*Saccharomyces*'
+    answer: 0
+    explanation: Penicylinę wytwarzają pędzlaki (*Penicillium*). Kropidlaki (*Aspergillus*) mogą wytwarzać aflatoksyny, *Candida* wywołuje grzybice, a *Saccharomyces* to drożdże.
+
+  - id: bio-grzyb-047
+    type: tf
+    cke: VII.5
+    info: bio-grzyb-045
+    difficulty: 2
+    statement: Ciasto drożdżowe rośnie dzięki etanolowi wydzielanemu przez drożdże.
+    answer: false
+    explanation: Ciasto spulchnia dwutlenek węgla powstający w fermentacji; etanol odparowuje podczas pieczenia.
+
+  - id: bio-grzyb-048
+    type: flashcard
+    cke: VII.5
+    info: bio-grzyb-045
+    difficulty: 2
+    front: Mikotoksyny
+    back: Toksyczne substancje wytwarzane przez niektóre grzyby, np. pleśnie w spleśniałej żywności; przykładem są rakotwórcze aflatoksyny kropidlaków.
+
+  - id: bio-grzyb-049
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Znaczenie porostów
+    body: |-
+      - **organizmy pionierskie**: zasiedlają nagie skały, przyczyniają się do ich wietrzenia i powstawania gleby,
+      - **bioindykatory** czystości powietrza: są bardzo wrażliwe na zanieczyszczenia, zwłaszcza **dwutlenek siarki**; na podstawie występujących gatunków ocenia się stan powietrza (**skala porostowa**),
+      - pokarm zwierząt, np. chrobotek reniferowy dla reniferów w tundrze.
+
+  - id: bio-grzyb-050
+    type: mcq
+    cke: VII.5
+    info: bio-grzyb-049
+    difficulty: 2
+    question: Dlaczego porosty wykorzystuje się do oceny czystości powietrza?
+    options:
+      - Są bardzo wrażliwe na zanieczyszczenia, zwłaszcza dwutlenek siarki
+      - Pochłaniają z powietrza i rozkładają dwutlenek siarki
+      - Rosną szybciej w zanieczyszczonym powietrzu
+      - Wytwarzają barwniki zmieniające kolor pod wpływem tlenu
+    answer: 0
+    explanation: Wrażliwe gatunki porostów znikają tam, gdzie powietrze jest zanieczyszczone, więc skład gatunkowy porostów (skala porostowa) wskazuje stopień zanieczyszczenia.
+
+  - id: bio-grzyb-051
+    type: tf
+    cke: VII.5
+    info: bio-grzyb-049
+    difficulty: 1
+    statement: Porosty jako organizmy pionierskie przyczyniają się do powstawania gleby na nagich skałach.
+    answer: true
+    explanation: Porosty zasiedlają nagie skały, przyspieszają ich wietrzenie, a ich szczątki tworzą próchnicę.
+
+  - id: bio-grzyb-052
+    type: flashcard
+    cke: VII.5
+    info: bio-grzyb-049
+    difficulty: 2
+    front: Skala porostowa
+    back: Sposób oceny zanieczyszczenia powietrza (głównie dwutlenkiem siarki) na podstawie tego, jakie gatunki porostów występują na danym terenie.

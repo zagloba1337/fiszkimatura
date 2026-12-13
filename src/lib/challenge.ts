@@ -6,7 +6,10 @@ import { SUBJECT_IDS, type SubjectId } from '../content/schema';
  * Kod (8 znaków) zawiera ustawienia i ziarno losowania, więc obie osoby dostają te same pytania
  * w tej samej kolejności i z tą samą kolejnością odpowiedzi, bez żadnego serwera.
  *
- * Bity kodu (40): wersja 2 | przedmioty 5 | dział 6 (0 = wszystkie) | liczba pytań 2 | ziarno 20 | suma kontrolna 5.
+ * Bity kodu (40) = 35 bitów danych + 5 bitów sumy kontrolnej. Dane zaczynają się od 2 bitów wersji:
+ *  - wersja 0 (pierwsze 5 przedmiotów): przedmioty 5 | dział 6 (0 = wszystkie) | liczba pytań 2 | ziarno 20,
+ *  - wersja 1 (z biologią i chemią):    przedmioty 7 | dział 6 | liczba pytań 2 | ziarno 18.
+ * Nowe kody są w wersji 1; stare (wersja 0) dalej działają.
  */
 export const COUNTS = [5, 10, 15, 20] as const;
 
@@ -23,24 +26,32 @@ export interface Challenge extends ChallengeSettings {
 }
 
 const ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // Crockford: bez I, L, O, U
-const SEED_BITS = 2 ** 20;
+/** Układ bitów w danej wersji kodu: ile miejsca na maskę przedmiotów i na ziarno. */
+const LAYOUT = [
+  { mask: 2 ** 5, seed: 2 ** 20 },
+  { mask: 2 ** 7, seed: 2 ** 18 },
+] as const;
+const VERSION = 1;
+export const SEED_RANGE = LAYOUT[VERSION].seed;
+const DATA_BITS = 2 ** 33; // 35 bitów danych, z czego 2 najstarsze to wersja
 
 function checksum(digits: number[]): number {
   return digits.reduce((s, d, i) => s + d * (i + 1) * (i % 2 ? 3 : 7), 0) % 32;
 }
 
-export function encodeChallenge(s: ChallengeSettings, seed = Math.floor(Math.random() * SEED_BITS)): Challenge {
+export function encodeChallenge(s: ChallengeSettings, seed = Math.floor(Math.random() * SEED_RANGE)): Challenge {
+  const L = LAYOUT[VERSION];
   const mask = s.subjects.reduce((m, id) => m | (1 << SUBJECT_IDS.indexOf(id)), 0);
   const topics = s.subjects.length === 1 ? topicsOf(s.subjects[0]) : [];
   const topic = s.topicId ? topics.findIndex((t) => t.id === s.topicId) + 1 : 0;
-  let v = (((0 * 32 + mask) * 64 + topic) * 4 + COUNTS.indexOf(s.count)) * SEED_BITS + seed;
+  let v = VERSION * DATA_BITS + ((mask * 64 + topic) * 4 + COUNTS.indexOf(s.count)) * L.seed + (seed % L.seed);
   const digits: number[] = [];
   for (let i = 0; i < 7; i++) {
     digits.unshift(v % 32);
     v = Math.floor(v / 32);
   }
   digits.push(checksum(digits));
-  return { ...s, topicId: topic ? s.topicId : undefined, seed, code: digits.map((d) => ALPHABET[d]).join('') };
+  return { ...s, topicId: topic ? s.topicId : undefined, seed: seed % L.seed, code: digits.map((d) => ALPHABET[d]).join('') };
 }
 
 /** Kod wpisany przez człowieka: wielkie litery, bez spacji i myślników, O→0, I/L→1. */
@@ -61,14 +72,18 @@ export function decodeChallenge(raw: string): Challenge | null {
   if (digits.some((d) => d < 0) || checksum(digits.slice(0, 7)) !== digits[7]) return null;
   let v = 0;
   for (const d of digits.slice(0, 7)) v = v * 32 + d;
-  const seed = v % SEED_BITS;
-  v = Math.floor(v / SEED_BITS);
+  const version = Math.floor(v / DATA_BITS);
+  const L = LAYOUT[version as 0 | 1];
+  if (!L) return null;
+  v %= DATA_BITS;
+  const seed = v % L.seed;
+  v = Math.floor(v / L.seed);
   const count = COUNTS[v % 4];
   v = Math.floor(v / 4);
   const topic = v % 64;
   v = Math.floor(v / 64);
-  const mask = v % 32;
-  if (Math.floor(v / 32) !== 0 || mask === 0) return null;
+  const mask = v;
+  if (mask === 0 || mask >= L.mask || mask >= 2 ** SUBJECT_IDS.length) return null;
   const subjects = SUBJECT_IDS.filter((_, i) => mask & (1 << i));
   let topicId: string | undefined;
   if (topic) {

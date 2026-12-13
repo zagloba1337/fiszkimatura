@@ -1,0 +1,699 @@
+# Chemia (rozszerzona), Estry i tłuszcze: budowa estrów, estryfikacja (także z kwasami nieorganicznymi),
+# równowaga estryfikacji i hydrolizy, hydroliza kwasowa i zasadowa, tłuszcze, mydła, substancje powierzchniowo
+# czynne i usuwanie brudu, ciągi przemian.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-estry-tluszcze
+subject: chemia
+title: Estry i tłuszcze
+cke: XVII. Estry i tłuszcze
+order: 170
+items:
+  - id: chem-ester-001
+    type: card
+    cke: XVII.1
+    difficulty: 1
+    title: Budowa i nazwy estrów
+    body: |-
+      Estry mają wzór ogólny $\mathrm{R_1{-}COO{-}R_2}$: część $\mathrm{R_1{-}CO{-}}$ pochodzi od kwasu, a $\mathrm{{-}O{-}R_2}$ od alkoholu. Grupa estrowa to $\mathrm{{-}COO{-}}$; **wiązanie estrowe** łączy atom węgla grupy karbonylowej z atomem tlenu pochodzącym z alkoholu.
+
+      Nazwa: nazwa anionu kwasu + nazwa grupy alkilowej alkoholu, np. $\mathrm{CH_3COOC_2H_5}$ to etanian etylu (octan etylu), $\mathrm{HCOOCH_3}$ to metanian metylu.
+
+      Estry kwasów monokarboksylowych są izomerami kwasów karboksylowych o tym samym wzorze sumarycznym (np. $\mathrm{C_4H_8O_2}$: etanian etylu i kwas butanowy).
+
+  - id: chem-ester-002
+    type: mcq
+    cke: XVII.1
+    info: chem-ester-001
+    difficulty: 1
+    question: 'Jak nazywa się ester o wzorze $\mathrm{CH_3COOCH_3}$?'
+    options:
+      - etanian metylu
+      - metanian etylu
+      - etanian etylu
+      - propanian metylu
+    answer: 0
+    explanation: 'Część $\mathrm{CH_3CO{-}}$ pochodzi od kwasu etanowego (anion: etanian), a grupa $\mathrm{{-}OCH_3}$ od metanolu (metyl). Metanian etylu to $\mathrm{HCOOC_2H_5}$, izomer etanianu metylu.'
+
+  - id: chem-ester-003
+    type: tf
+    cke: XVII.1
+    info: chem-ester-001
+    difficulty: 2
+    statement: 'Etanian etylu i kwas butanowy są izomerami.'
+    answer: true
+    explanation: 'Oba związki mają wzór sumaryczny $\mathrm{C_4H_8O_2}$, ale różne grupy funkcyjne (estrową i karboksylową), więc są izomerami.'
+
+  - id: chem-ester-004
+    type: cloze
+    cke: XVII.1
+    info: chem-ester-001
+    difficulty: 1
+    text: "Ester $\\mathrm{HCOOC_2H_5}$ nosi nazwę [[metanian etylu|mrówczan etylu]]; jego fragment pochodzący od alkoholu to grupa [[etylowa|etylu]]."
+
+  - id: chem-ester-005
+    type: card
+    cke: XVII.2
+    difficulty: 1
+    title: Reakcja estryfikacji
+    body: |-
+      **Estryfikacja** to reakcja kwasu z alkoholem, w której powstają ester i woda. Jest odwracalna; prowadzi się ją w obecności stężonego $\mathrm{H_2SO_4}$, np.:
+
+      $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$
+
+      Z kwasem karboksylowym woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu wodoru grupy hydroksylowej alkoholu. Dowiedziono tego, stosując alkohol znakowany izotopem $\mathrm{^{18}O}$: znakowany tlen znajduje się potem w estrze, a nie w wodzie.
+
+  - id: chem-ester-006
+    type: mcq
+    cke: XVII.2
+    info: chem-ester-005
+    difficulty: 2
+    question: 'Kwas etanowy poddano estryfikacji etanolem, w którego grupie hydroksylowej był izotop $\mathrm{^{18}O}$. Gdzie znajdzie się znakowany tlen?'
+    options:
+      - w cząsteczkach estru
+      - w cząsteczkach wody
+      - po połowie w estrze i w wodzie
+      - w cząsteczkach kwasu siarkowego(VI)
+    answer: 0
+    explanation: 'Woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu H alkoholu, więc atom tlenu alkoholu zostaje w estrze jako tlen wiązania estrowego.'
+
+  - id: chem-ester-007
+    type: tf
+    cke: XVII.2
+    info: chem-ester-005
+    difficulty: 2
+    statement: 'W estryfikacji kwasem karboksylowym cząsteczka wody powstaje z grupy hydroksylowej alkoholu i atomu wodoru grupy karboksylowej.'
+    answer: false
+    explanation: 'Jest odwrotnie: odłącza się grupa $\mathrm{{-}OH}$ kwasu i atom wodoru grupy hydroksylowej alkoholu (potwierdza to doświadczenie z tlenem $\mathrm{^{18}O}$ w alkoholu).'
+
+  - id: chem-ester-008
+    type: flashcard
+    cke: XVII.2
+    info: chem-ester-005
+    difficulty: 1
+    front: 'Co powstaje w reakcji kwasu etanowego z etanolem (stężony $\mathrm{H_2SO_4}$)?'
+    back: 'Etanian etylu (octan etylu) i woda: $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$; reakcja jest odwracalna.'
+
+  - id: chem-ester-009
+    type: card
+    cke: XVII.2
+    difficulty: 2
+    title: Funkcja stężonego kwasu siarkowego(VI)
+    body: |-
+      Stężony $\mathrm{H_2SO_4}$ pełni w estryfikacji dwie funkcje:
+      - jest **katalizatorem**: przyspiesza ustalanie się stanu równowagi,
+      - jest substancją **higroskopijną**: wiąże wodę powstającą w reakcji, dzięki czemu równowaga przesuwa się w stronę estru i rośnie wydajność.
+
+      Sam katalizator nie zmienia położenia równowagi; wydajność zwiększa tu usuwanie produktu (wody).
+
+  - id: chem-ester-010
+    type: mcq
+    cke: XVII.2
+    info: chem-ester-009
+    difficulty: 2
+    question: 'Dlaczego do estryfikacji używa się stężonego, a nie rozcieńczonego kwasu siarkowego(VI)?'
+    options:
+      - 'stężony kwas oprócz katalizowania wiąże wodę, co zwiększa wydajność estru'
+      - 'tylko stężony kwas jest katalizatorem tej reakcji, rozcieńczony jej nie przyspiesza'
+      - 'stężony kwas utlenia alkohol do kwasu, który potem tworzy ester'
+      - 'stężony kwas jest substratem i wchodzi w skład cząsteczki estru'
+    answer: 0
+    explanation: 'Stężony $\mathrm{H_2SO_4}$ jest katalizatorem i środkiem higroskopijnym: wiąże wodę, więc równowaga przesuwa się w stronę produktów. W estrze kwasu karboksylowego nie ma atomów pochodzących z $\mathrm{H_2SO_4}$.'
+
+  - id: chem-ester-011
+    type: tf
+    cke: XVII.2
+    info: chem-ester-009
+    difficulty: 2
+    statement: 'Stężony kwas siarkowy(VI) zwiększa wydajność estryfikacji wyłącznie dlatego, że jest katalizatorem.'
+    answer: false
+    explanation: 'Katalizator nie przesuwa stanu równowagi, tylko przyspiesza jego ustalenie. Wydajność rośnie dzięki temu, że stężony $\mathrm{H_2SO_4}$ wiąże wodę (właściwości higroskopijne).'
+
+  - id: chem-ester-012
+    type: card
+    cke: XVII.3
+    difficulty: 2
+    title: Położenie równowagi estryfikacji i hydrolizy
+    body: |-
+      Estryfikacja i kwasowa hydroliza estru to reakcje przeciwne, prowadzące do tego samego stanu równowagi. Zgodnie z regułą przekory:
+      - **więcej estru** daje: nadmiar alkoholu lub kwasu, usuwanie wody (np. wiązanie jej stężonym $\mathrm{H_2SO_4}$), oddestylowywanie estru,
+      - **hydrolizie sprzyja**: duży nadmiar wody, usuwanie kwasu lub alkoholu.
+
+      Katalizator (jony $\mathrm{H^+}$) przyspiesza obie reakcje jednakowo i nie zmienia położenia równowagi.
+
+  - id: chem-ester-013
+    type: mcq
+    cke: XVII.3
+    info: chem-ester-012
+    difficulty: 2
+    question: 'Która zmiana warunków zwiększy ilość octanu etylu w układzie, w którym ustaliła się równowaga estryfikacji?'
+    options:
+      - dodanie nadmiaru etanolu
+      - dodanie wody
+      - dodanie octanu etylu
+      - zastąpienie katalizatora innym, bardziej aktywnym
+    answer: 0
+    explanation: 'Zwiększenie stężenia substratu przesuwa równowagę w stronę produktów. Dodanie wody lub estru przesuwa ją w stronę substratów, a katalizator nie zmienia położenia równowagi.'
+
+  - id: chem-ester-014
+    type: tf
+    cke: XVII.3
+    info: chem-ester-012
+    difficulty: 1
+    statement: 'Oddestylowywanie estru z mieszaniny reakcyjnej zwiększa wydajność estryfikacji.'
+    answer: true
+    explanation: 'Usuwanie produktu z układu przesuwa równowagę w stronę produktów (reguła przekory).'
+
+  - id: chem-ester-015
+    type: tf
+    cke: XVII.3
+    info: chem-ester-012
+    difficulty: 2
+    statement: 'Duży nadmiar wody sprzyja hydrolizie estru w środowisku kwasowym.'
+    answer: true
+    explanation: 'Woda jest substratem hydrolizy, więc jej nadmiar przesuwa równowagę w stronę kwasu i alkoholu.'
+
+  - id: chem-ester-016
+    type: card
+    cke: XVII.2
+    difficulty: 2
+    title: Estry kwasów nieorganicznych
+    body: |-
+      Alkohole tworzą estry także z kwasami nieorganicznymi, np. z kwasem azotowym(V) (w obecności stężonego $\mathrm{H_2SO_4}$):
+
+      $\mathrm{C_2H_5OH + HNO_3 \rightarrow C_2H_5ONO_2 + H_2O}$ (azotan(V) etylu)
+
+      $\mathrm{C_3H_5(OH)_3 + 3HNO_3 \rightarrow C_3H_5(ONO_2)_3 + 3H_2O}$
+
+      Produkt drugiej reakcji to **triazotan(V) glicerolu**, zwyczajowo nitrogliceryna: materiał wybuchowy i lek rozszerzający naczynia krwionośne. Mimo nazwy nie jest związkiem nitrowym: atomy azotu łączą się z atomami tlenu, a nie z węglem.
+
+  - id: chem-ester-017
+    type: mcq
+    cke: XVII.2
+    info: chem-ester-016
+    difficulty: 2
+    question: 'Do jakiej grupy związków należy nitrogliceryna?'
+    options:
+      - do estrów kwasu nieorganicznego
+      - do nitrozwiązków
+      - do soli kwasu azotowego(V)
+      - do estrów kwasu karboksylowego
+    answer: 0
+    explanation: 'Nitrogliceryna to triazotan(V) glicerolu, ester glicerolu i kwasu azotowego(V). W cząsteczce nie ma wiązań $\mathrm{C{-}N}$, więc nie jest nitrozwiązkiem.'
+
+  - id: chem-ester-018
+    type: tf
+    cke: XVII.2
+    info: chem-ester-016
+    difficulty: 2
+    statement: 'W reakcji glicerolu z kwasem azotowym(V) powstaje triazotan(V) glicerolu, a na 1 cząsteczkę glicerolu odłączają się 3 cząsteczki wody.'
+    answer: true
+    explanation: 'Każda z trzech grup $\mathrm{{-}OH}$ glicerolu tworzy wiązanie estrowe z cząsteczką $\mathrm{HNO_3}$, a przy każdym odłącza się jedna cząsteczka wody.'
+
+  - id: chem-ester-019
+    type: card
+    cke: XVII.4
+    difficulty: 2
+    title: Hydroliza estru w środowisku kwasowym
+    body: |-
+      W obecności kwasu (np. $\mathrm{H_2SO_4}$) ester reaguje z wodą, tworząc kwas karboksylowy i alkohol:
+
+      $\mathrm{CH_3COOC_2H_5 + H_2O \rightleftarrows CH_3COOH + C_2H_5OH}$
+
+      Jest to reakcja odwrotna do estryfikacji, więc jest **odwracalna**: ustala się stan równowagi i ester nie ulega hydrolizie całkowicie. Kwas jest tu tylko katalizatorem, nie zużywa się.
+
+  - id: chem-ester-020
+    type: card
+    cke: XVII.4
+    difficulty: 2
+    title: Hydroliza estru w środowisku zasadowym
+    body: |-
+      Z wodorotlenkiem sodu ester tworzy **sól kwasu karboksylowego** i alkohol:
+
+      $\mathrm{CH_3COOC_2H_5 + NaOH \rightarrow CH_3COONa + C_2H_5OH}$
+
+      Ta reakcja jest **nieodwracalna**: anion karboksylanowy nie reaguje z alkoholem, więc hydroliza zachodzi do końca. $\mathrm{NaOH}$ jest substratem i zużywa się w stosunku molowym 1 : 1 do grup estrowych. Zasadową hydrolizę estrów (zwłaszcza tłuszczów) nazywa się **zmydlaniem**.
+
+  - id: chem-ester-021
+    type: mcq
+    cke: XVII.4
+    info: chem-ester-020
+    difficulty: 1
+    question: 'Jakie są produkty reakcji octanu etylu z wodnym roztworem wodorotlenku sodu?'
+    options:
+      - 'etanian sodu i etanol'
+      - 'kwas etanowy i etanolan sodu'
+      - 'kwas etanowy i etanol'
+      - 'propanian sodu i metanol'
+    answer: 0
+    explanation: 'W środowisku zasadowym zamiast kwasu powstaje jego sól: $\mathrm{CH_3COOC_2H_5 + NaOH \rightarrow CH_3COONa + C_2H_5OH}$.'
+
+  - id: chem-ester-022
+    type: pairs
+    cke: XVII.4
+    info: chem-ester-020
+    difficulty: 2
+    prompt: Dopasuj cechę do rodzaju hydrolizy estru.
+    pairs:
+      - ['hydroliza kwasowa: produkty', 'kwas karboksylowy i alkohol']
+      - ['hydroliza zasadowa: produkty', 'sól kwasu karboksylowego i alkohol']
+      - ['hydroliza kwasowa: przebieg', 'odwracalna, ustala się równowaga']
+      - ['hydroliza zasadowa: przebieg', 'nieodwracalna, zachodzi do końca']
+
+  - id: chem-ester-023
+    type: tf
+    cke: XVII.4
+    info: chem-ester-019
+    difficulty: 2
+    statement: 'Kwasowa hydroliza octanu etylu zachodzi do końca, bo kwas siarkowy(VI) zużywa się w reakcji.'
+    answer: false
+    explanation: 'Hydroliza kwasowa jest odwracalna (ustala się równowaga), a kwas jest katalizatorem i się nie zużywa. Do końca przebiega hydroliza zasadowa.'
+
+  - id: chem-ester-024
+    type: mcq
+    cke: XVII.4
+    info: chem-ester-020
+    difficulty: 3
+    question: 'Dlaczego hydroliza estru w roztworze NaOH jest nieodwracalna?'
+    options:
+      - 'powstaje anion karboksylanowy, który nie tworzy estru z alkoholem'
+      - 'NaOH jest katalizatorem silniejszym niż kwas siarkowy(VI)'
+      - 'powstający alkohol natychmiast odparowuje z roztworu'
+      - 'w środowisku zasadowym ester nie może powstać, bo brak w nim wody'
+    answer: 0
+    explanation: 'Kwas powstający w hydrolizie reaguje z NaOH i przechodzi w sól; anion karboksylanowy nie reaguje z alkoholem, więc reakcja odwrotna nie zachodzi. NaOH jest substratem, nie katalizatorem.'
+
+  - id: chem-ester-025
+    type: card
+    cke: XVII.5
+    difficulty: 1
+    title: Tłuszcze jako estry glicerolu
+    body: |-
+      Tłuszcze to **triestry glicerolu** (propano-1,2,3-triolu) i **wyższych kwasów tłuszczowych**: długołańcuchowych, nierozgałęzionych kwasów monokarboksylowych. Najczęściej spotykane kwasy:
+      - palmitynowy $\mathrm{C_{15}H_{31}COOH}$ i stearynowy $\mathrm{C_{17}H_{35}COOH}$: nasycone,
+      - oleinowy $\mathrm{C_{17}H_{33}COOH}$: jedno wiązanie podwójne $\mathrm{C{=}C}$,
+      - linolowy $\mathrm{C_{17}H_{31}COOH}$: dwa wiązania podwójne.
+
+      W jednej cząsteczce tłuszczu mogą być reszty różnych kwasów.
+
+  - id: chem-ester-026
+    type: pairs
+    cke: XVII.5
+    info: chem-ester-025
+    difficulty: 2
+    prompt: Dopasuj kwas tłuszczowy do jego wzoru.
+    pairs:
+      - ['kwas palmitynowy', '$\mathrm{C_{15}H_{31}COOH}$']
+      - ['kwas stearynowy', '$\mathrm{C_{17}H_{35}COOH}$']
+      - ['kwas oleinowy', '$\mathrm{C_{17}H_{33}COOH}$']
+      - ['kwas linolowy', '$\mathrm{C_{17}H_{31}COOH}$']
+
+  - id: chem-ester-027
+    type: tf
+    cke: XVII.5
+    info: chem-ester-025
+    difficulty: 1
+    statement: 'Tłuszcze są estrami etanolu i wyższych kwasów tłuszczowych.'
+    answer: false
+    explanation: 'Alkoholem tworzącym tłuszcze jest glicerol (propano-1,2,3-triol); tłuszcze to triestry glicerolu.'
+
+  - id: chem-ester-028
+    type: flashcard
+    cke: XVII.5
+    info: chem-ester-025
+    difficulty: 1
+    front: 'Czym są tłuszcze pod względem chemicznym?'
+    back: 'Triestrami glicerolu (propano-1,2,3-triolu) i wyższych kwasów tłuszczowych, np. palmitynowego, stearynowego, oleinowego.'
+
+  - id: chem-ester-029
+    type: card
+    cke: XVII.5
+    difficulty: 2
+    title: Tłuszcze stałe i ciekłe
+    body: |-
+      **Tłuszcze stałe** (zwykle zwierzęce, np. smalec, łój) zawierają głównie reszty kwasów **nasyconych**. **Tłuszcze ciekłe**, czyli oleje (zwykle roślinne), zawierają dużo reszt kwasów **nienasyconych**.
+
+      Wiązania podwójne (konfiguracja *cis*) zaginają łańcuchy, przez co cząsteczki układają się luźniej i oddziałują słabiej; stąd niższa temperatura topnienia olejów.
+
+      Tłuszcz nienasycony **odbarwia wodę bromową** (addycja bromu do wiązań $\mathrm{C{=}C}$), a nasycony nie; tak można je odróżnić.
+
+  - id: chem-ester-030
+    type: mcq
+    cke: XVII.5
+    info: chem-ester-029
+    difficulty: 2
+    question: 'Jak doświadczalnie odróżnić olej roślinny od tłuszczu zawierającego wyłącznie reszty kwasów nasyconych?'
+    options:
+      - 'woda bromowa odbarwi się tylko w próbce z olejem'
+      - 'woda bromowa odbarwi się tylko w próbce z tłuszczem nasyconym'
+      - 'tylko olej ulegnie hydrolizie w roztworze NaOH'
+      - 'tylko olej rozpuści się w wodzie'
+    answer: 0
+    explanation: 'Olej zawiera reszty kwasów nienasyconych, do których wiązań $\mathrm{C{=}C}$ przyłącza się brom. Oba tłuszcze ulegają zmydlaniu i oba są nierozpuszczalne w wodzie.'
+
+  - id: chem-ester-031
+    type: tf
+    cke: XVII.5
+    info: chem-ester-029
+    difficulty: 2
+    statement: 'Oleje mają niższą temperaturę topnienia niż tłuszcze stałe, ponieważ zawierają więcej reszt kwasów nasyconych.'
+    answer: false
+    explanation: 'Jest odwrotnie: oleje zawierają dużo reszt kwasów nienasyconych, których zagięte łańcuchy utrudniają ciasne upakowanie cząsteczek.'
+
+  - id: chem-ester-032
+    type: card
+    cke: XVII.9
+    difficulty: 2
+    title: Utwardzanie tłuszczów
+    body: |-
+      **Utwardzanie** to uwodornienie olejów: wodór przyłącza się do wiązań $\mathrm{C{=}C}$ reszt kwasów nienasyconych w obecności katalizatora niklowego, w podwyższonej temperaturze i pod zwiększonym ciśnieniem. Reszty kwasów nienasyconych przechodzą w nasycone, a ciekły olej w tłuszcz stały (tak produkuje się np. margaryny).
+
+      Przykład: trioleinian glicerolu przyłącza 3 cząsteczki $\mathrm{H_2}$ i przechodzi w tristearynian glicerolu.
+
+  - id: chem-ester-033
+    type: cloze
+    cke: XVII.9
+    info: chem-ester-032
+    difficulty: 2
+    text: "Utwardzanie olejów polega na przyłączaniu [[wodoru]] do wiązań podwójnych w obecności katalizatora [[niklowego|niklu|Ni]]; z trioleinianu glicerolu powstaje [[tristearynian glicerolu|tristearynian]]."
+
+  - id: chem-ester-034
+    type: tf
+    cke: XVII.9
+    info: chem-ester-032
+    difficulty: 2
+    statement: 'Podczas utwardzania tłuszczów reszty kwasów nienasyconych przechodzą w reszty kwasów nasyconych, a temperatura topnienia tłuszczu rośnie.'
+    answer: true
+    explanation: 'Uwodornienie usuwa wiązania $\mathrm{C{=}C}$; reszty nasycone pakują się ciaśniej, więc ciekły olej staje się tłuszczem stałym.'
+
+  - id: chem-ester-035
+    type: card
+    cke: XVII.4
+    difficulty: 2
+    title: Zmydlanie tłuszczów i mydła
+    body: |-
+      Tłuszcz ogrzewany z roztworem $\mathrm{NaOH}$ lub $\mathrm{KOH}$ daje glicerol i sole wyższych kwasów tłuszczowych, czyli **mydła**:
+
+      $\mathrm{(C_{17}H_{35}COO)_3C_3H_5 + 3NaOH \rightarrow C_3H_5(OH)_3 + 3C_{17}H_{35}COONa}$
+
+      Mydła sodowe są stałe (mydła twarde), a potasowe miękkie lub ciekłe (mydła maziste). W hydrolizie kwasowej tłuszczu zamiast soli powstają wolne kwasy tłuszczowe i glicerol.
+
+  - id: chem-ester-036
+    type: mcq
+    cke: XVII.4
+    info: chem-ester-035
+    difficulty: 1
+    question: 'Jakie produkty powstają podczas ogrzewania tristearynianu glicerolu z roztworem NaOH?'
+    options:
+      - 'glicerol i stearynian sodu'
+      - 'glicerol i kwas stearynowy'
+      - 'etanol i stearynian sodu'
+      - 'glicerolan sodu i kwas stearynowy'
+    answer: 0
+    explanation: 'Zasadowa hydroliza (zmydlanie) tłuszczu daje glicerol i sól sodową kwasu tłuszczowego, czyli mydło. Wolny kwas stearynowy powstałby w hydrolizie kwasowej.'
+
+  - id: chem-ester-037
+    type: tf
+    cke: XVII.4
+    info: chem-ester-035
+    difficulty: 1
+    statement: 'Mydła potasowe są stałe, a mydła sodowe ciekłe lub maziste.'
+    answer: false
+    explanation: 'Jest odwrotnie: mydła sodowe są stałe (twarde), a potasowe miękkie lub ciekłe.'
+
+  - id: chem-ester-038
+    type: cloze
+    cke: XVII.4
+    info: chem-ester-035
+    difficulty: 1
+    text: "Zasadową hydrolizę tłuszczów nazywa się [[zmydlaniem]], a jej produktami są [[glicerol|gliceryna|propano-1,2,3-triol]] i mydła."
+
+  - id: chem-ester-039
+    type: card
+    cke: XVII.9
+    difficulty: 1
+    title: Właściwości fizyczne i zastosowania estrów
+    body: |-
+      Estry o małych cząsteczkach to lotne, bezbarwne ciecze, zwykle o przyjemnym, owocowym lub kwiatowym zapachu; słabo rozpuszczają się w wodzie. Między ich cząsteczkami nie tworzą się wiązania wodorowe (brak grup $\mathrm{{-}OH}$), dlatego mają niższe temperatury wrzenia niż izomeryczne kwasy karboksylowe.
+
+      Zastosowania: składniki aromatów i kompozycji zapachowych, rozpuszczalniki (np. octan etylu w rozpuszczalnikach lakierów i klejów).
+
+  - id: chem-ester-040
+    type: mcq
+    cke: XVII.9
+    info: chem-ester-039
+    difficulty: 2
+    question: 'Dlaczego etanian etylu wrze w znacznie niższej temperaturze niż izomeryczny kwas butanowy?'
+    options:
+      - 'między cząsteczkami estru nie tworzą się wiązania wodorowe'
+      - 'cząsteczka estru ma mniejszą masę molową'
+      - 'ester ulega w czasie ogrzewania rozkładowi'
+      - 'między cząsteczkami estru występują wiązania jonowe'
+    answer: 0
+    explanation: 'Izomery mają tę samą masę molową. Cząsteczki kwasu łączą się wiązaniami wodorowymi dzięki grupie $\mathrm{{-}COOH}$, a cząsteczki estru nie mają grupy $\mathrm{{-}OH}$, więc oddziałują słabiej.'
+
+  - id: chem-ester-041
+    type: tf
+    cke: XVII.9
+    info: chem-ester-039
+    difficulty: 1
+    statement: 'Estry o małych cząsteczkach są lotnymi cieczami o owocowym zapachu i są stosowane jako rozpuszczalniki.'
+    answer: true
+    explanation: 'Takie estry (np. octan etylu) są lotne, pachną owocowo i dobrze rozpuszczają wiele substancji organicznych.'
+
+  - id: chem-ester-042
+    type: card
+    cke: XVII.9
+    difficulty: 1
+    title: Właściwości fizyczne i zastosowania tłuszczów
+    body: |-
+      Tłuszcze nie rozpuszczają się w wodzie, a rozpuszczają w rozpuszczalnikach niepolarnych (np. w benzynie, heksanie). Mają mniejszą gęstość niż woda, więc olej wlany do wody tworzy warstwę na powierzchni.
+
+      Zastosowania: składnik pożywienia (źródło energii), surowiec do produkcji mydeł i glicerolu, produkcja margaryn przez utwardzanie olejów.
+
+  - id: chem-ester-043
+    type: mcq
+    cke: XVII.9
+    info: chem-ester-042
+    difficulty: 1
+    question: 'Co się stanie po wlaniu oleju roślinnego do probówki z wodą i wstrząśnięciu?'
+    options:
+      - 'po chwili olej utworzy warstwę nad wodą'
+      - 'olej rozpuści się w wodzie, tworząc roztwór właściwy'
+      - 'olej opadnie na dno probówki pod warstwę wody'
+      - 'olej ulegnie hydrolizie do glicerolu i kwasów tłuszczowych'
+    answer: 0
+    explanation: 'Tłuszcze nie rozpuszczają się w wodzie i mają od niej mniejszą gęstość, więc olej zbiera się nad wodą. Hydroliza wymaga katalizatora (kwasu, enzymu) albo zasady i ogrzewania.'
+
+  - id: chem-ester-044
+    type: tf
+    cke: XVII.9
+    info: chem-ester-042
+    difficulty: 1
+    statement: 'Tłuszcze dobrze rozpuszczają się w benzynie i heksanie.'
+    answer: true
+    explanation: 'Tłuszcze są niepolarne, więc rozpuszczają się w rozpuszczalnikach niepolarnych, a nie w wodzie.'
+
+  - id: chem-ester-045
+    type: card
+    cke: XVII.7
+    difficulty: 2
+    title: Budowa substancji powierzchniowo czynnych
+    body: |-
+      Cząsteczka (jon) substancji powierzchniowo czynnej ma dwie części:
+      - **hydrofobową** (lipofilową): długi łańcuch węglowodorowy, np. $\mathrm{C_{17}H_{35}{-}}$ w anionie stearynianowym,
+      - **hydrofilową**: grupę polarną lub jonową, np. $\mathrm{{-}COO^-}$ w mydłach albo $\mathrm{{-}SO_3^-}$ w syntetycznych alkilobenzenosulfonianach.
+
+      W wodzie takie cząstki gromadzą się na powierzchni i **obniżają napięcie powierzchniowe**; należą do nich mydła i detergenty syntetyczne.
+
+  - id: chem-ester-046
+    type: mcq
+    cke: XVII.7
+    info: chem-ester-045
+    difficulty: 1
+    question: 'Który fragment anionu stearynianowego $\mathrm{C_{17}H_{35}COO^-}$ jest hydrofilowy?'
+    options:
+      - 'grupa karboksylanowa $\mathrm{{-}COO^-}$'
+      - 'łańcuch $\mathrm{C_{17}H_{35}{-}}$'
+      - 'końcowa grupa metylowa łańcucha'
+      - 'cały anion jest jednakowo hydrofobowy'
+    answer: 0
+    explanation: 'Grupa $\mathrm{{-}COO^-}$ jest jonowa i oddziałuje z wodą (hydrofilowa); długi łańcuch węglowodorowy, łącznie z grupą metylową na końcu, jest hydrofobowy.'
+
+  - id: chem-ester-047
+    type: tf
+    cke: XVII.7
+    info: chem-ester-045
+    difficulty: 2
+    statement: 'Substancje powierzchniowo czynne zwiększają napięcie powierzchniowe wody.'
+    answer: false
+    explanation: 'Gromadząc się na powierzchni wody, obniżają jej napięcie powierzchniowe; dzięki temu woda lepiej zwilża brudne powierzchnie.'
+
+  - id: chem-ester-048
+    type: flashcard
+    cke: XVII.7
+    info: chem-ester-045
+    difficulty: 1
+    front: 'Jakie dwie części ma cząsteczka (jon) substancji powierzchniowo czynnej?'
+    back: 'Hydrofobową (długi łańcuch węglowodorowy) i hydrofilową (grupa polarna lub jonowa, np. $\mathrm{{-}COO^-}$, $\mathrm{{-}SO_3^-}$).'
+
+  - id: chem-ester-049
+    type: card
+    cke: XVII.6
+    difficulty: 2
+    title: Jak mydło usuwa brud
+    body: |-
+      Brud tłusty nie rozpuszcza się w wodzie. Roztwór mydła lepiej zwilża tkaninę (niższe napięcie powierzchniowe). Hydrofobowe łańcuchy anionów mydła wnikają w kropelki tłuszczu, a hydrofilowe grupy $\mathrm{{-}COO^-}$ zostają zwrócone do wody.
+
+      Otoczone w ten sposób kropelki brudu odrywają się od powierzchni i tworzą w wodzie emulsję, którą spłukuje się wodą. Podobne skupiska jonów mydła, z łańcuchami skierowanymi do środka, to **micele**.
+
+  - id: chem-ester-050
+    type: mcq
+    cke: XVII.6
+    info: chem-ester-049
+    difficulty: 2
+    question: 'Jak ułożone są aniony mydła wokół kropelki tłuszczu podczas prania?'
+    options:
+      - 'łańcuchy węglowodorowe w tłuszczu, grupy $\mathrm{{-}COO^-}$ w stronę wody'
+      - 'grupy $\mathrm{{-}COO^-}$ w tłuszczu, łańcuchy węglowodorowe w stronę wody'
+      - 'całe aniony rozpuszczają się w tłuszczu'
+      - 'aniony łączą się z tłuszczem wiązaniami estrowymi'
+    answer: 0
+    explanation: 'Hydrofobowy łańcuch ma powinowactwo do tłuszczu, a hydrofilowa grupa karboksylanowa do wody; tak kropelka brudu zostaje otoczona i przeniesiona do wody.'
+
+  - id: chem-ester-051
+    type: tf
+    cke: XVII.6
+    info: chem-ester-049
+    difficulty: 1
+    statement: 'Mydło usuwa tłusty brud, ponieważ ulega z nim reakcji zmydlania.'
+    answer: false
+    explanation: 'Mycie to proces fizykochemiczny: aniony mydła otaczają kropelki tłuszczu i przenoszą je do wody (emulsja), bez reakcji chemicznej z brudem.'
+
+  - id: chem-ester-052
+    type: card
+    cke: XVII.6
+    difficulty: 2
+    title: Mydło w wodzie twardej
+    body: |-
+      Woda twarda zawiera jony $\mathrm{Ca^{2+}}$ i $\mathrm{Mg^{2+}}$. Tworzą one z anionami mydła **nierozpuszczalne sole** (osad), np.:
+
+      $\mathrm{Ca^{2+} + 2C_{17}H_{35}COO^- \rightarrow (C_{17}H_{35}COO)_2Ca\downarrow}$
+
+      Część mydła zużywa się więc bez pożytku, roztwór słabo się pieni i gorzej myje. Detergenty syntetyczne (np. alkilobenzenosulfoniany sodu) dobrze myją także w wodzie twardej.
+
+  - id: chem-ester-053
+    type: mcq
+    cke: XVII.6
+    info: chem-ester-052
+    difficulty: 2
+    question: 'Dlaczego mydło gorzej myje w wodzie twardej?'
+    options:
+      - 'jony $\mathrm{Ca^{2+}}$ i $\mathrm{Mg^{2+}}$ strącają aniony mydła jako nierozpuszczalne sole'
+      - 'jony $\mathrm{Ca^{2+}}$ i $\mathrm{Mg^{2+}}$ hydrolizują mydło do glicerolu'
+      - 'w wodzie twardej mydło ulega utwardzeniu wodorem'
+      - 'jony $\mathrm{Ca^{2+}}$ zwiększają rozpuszczalność tłuszczu w wodzie'
+    answer: 0
+    explanation: 'Powstają osady soli wapnia i magnezu kwasów tłuszczowych, np. $\mathrm{(C_{17}H_{35}COO)_2Ca}$, więc mniej anionów mydła bierze udział w myciu.'
+
+  - id: chem-ester-054
+    type: tf
+    cke: XVII.6
+    info: chem-ester-052
+    difficulty: 1
+    statement: 'Po dodaniu roztworu mydła do wody zawierającej jony wapnia wytrąca się osad.'
+    answer: true
+    explanation: 'Jony $\mathrm{Ca^{2+}}$ tworzą z anionami mydła nierozpuszczalne sole kwasów tłuszczowych.'
+
+  - id: chem-ester-055
+    type: card
+    cke: XVII.6
+    difficulty: 3
+    title: Odczyn roztworu mydła i mydło w kwasie
+    body: |-
+      Mydło to sól słabego kwasu i mocnej zasady, więc jego roztwór ma **odczyn zasadowy** (fenoloftaleina barwi się na malinowo), bo anion ulega hydrolizie:
+
+      $\mathrm{C_{17}H_{35}COO^- + H_2O \rightleftarrows C_{17}H_{35}COOH + OH^-}$
+
+      W środowisku kwasowym aniony mydła przechodzą w nierozpuszczalny w wodzie kwas tłuszczowy, który się wytrąca; mydło traci wtedy zdolność mycia:
+
+      $\mathrm{C_{17}H_{35}COO^- + H^+ \rightarrow C_{17}H_{35}COOH\downarrow}$
+
+  - id: chem-ester-056
+    type: tf
+    cke: XVII.6
+    info: chem-ester-055
+    difficulty: 2
+    statement: 'Wodny roztwór mydła sodowego ma odczyn kwasowy.'
+    answer: false
+    explanation: 'Aniony kwasu tłuszczowego (słabego kwasu) ulegają hydrolizie z wytworzeniem jonów $\mathrm{OH^-}$, więc odczyn jest zasadowy.'
+
+  - id: chem-ester-057
+    type: mcq
+    cke: XVII.6
+    info: chem-ester-055
+    difficulty: 2
+    question: 'Co zaobserwujemy po dodaniu kwasu solnego do wodnego roztworu stearynianu sodu?'
+    options:
+      - 'wytrąci się biały osad kwasu stearynowego'
+      - 'wydzieli się bezbarwny gaz'
+      - 'roztwór zabarwi się na fioletowo'
+      - 'nie będzie żadnych zmian, bo sól mocnej zasady nie reaguje z kwasem'
+    answer: 0
+    explanation: 'Jony $\mathrm{H^+}$ wypierają słaby kwas tłuszczowy z jego soli; kwas stearynowy jest nierozpuszczalny w wodzie, więc się wytrąca.'
+
+  - id: chem-ester-058
+    type: card
+    cke: XVII.8
+    difficulty: 3
+    title: Ciąg przemian od etenu do octanu etylu
+    body: |-
+      Kolejne etapy:
+      - eten + woda (kat. $\mathrm{H^+}$): $\mathrm{CH_2{=}CH_2 + H_2O \rightarrow CH_3CH_2OH}$
+      - etanol + $\mathrm{CuO}$ (ogrzewanie): $\mathrm{C_2H_5OH + CuO \rightarrow CH_3CHO + Cu + H_2O}$
+      - etanal + odczynnik Trommera (ogrzewanie): $\mathrm{CH_3CHO + 2Cu(OH)_2 \rightarrow CH_3COOH + Cu_2O + 2H_2O}$
+      - kwas etanowy + etanol (stęż. $\mathrm{H_2SO_4}$): $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$
+
+      Ester można dalej zhydrolizować, np. $\mathrm{NaOH}$ daje etanian sodu i etanol.
+
+  - id: chem-ester-059
+    type: order
+    cke: XVII.8
+    info: chem-ester-058
+    difficulty: 2
+    prompt: Ułóż związki w kolejności, w jakiej powstają w ciągu przemian od etenu do octanu etylu.
+    items:
+      - eten
+      - etanol
+      - etanal
+      - kwas etanowy
+      - octan etylu
+    explanation: 'Eten przyłącza wodę (etanol), etanol utlenia się tlenkiem miedzi(II) do etanalu, etanal odczynnikiem Trommera do kwasu etanowego, a kwas z etanolem tworzy ester.'
+
+  - id: chem-ester-060
+    type: mcq
+    cke: XVII.8
+    info: chem-ester-058
+    difficulty: 2
+    question: 'Którym odczynnikiem (w podanych warunkach) można przeprowadzić etanol w etanal?'
+    options:
+      - 'tlenkiem miedzi(II) podczas ogrzewania'
+      - 'stężonym kwasem siarkowym(VI)'
+      - 'wodorotlenkiem sodu w roztworze wodnym'
+      - 'wodorem w obecności niklu'
+    answer: 0
+    explanation: '$\mathrm{CuO}$ utlenia alkohol pierwszorzędowy do aldehydu: $\mathrm{C_2H_5OH + CuO \rightarrow CH_3CHO + Cu + H_2O}$. Stężony $\mathrm{H_2SO_4}$ katalizuje estryfikację, a wodór z niklem redukuje (uwodornia).'
+
+  - id: chem-ester-061
+    type: mcq
+    cke: XVII.4
+    info: chem-ester-019
+    difficulty: 2
+    question: 'Jakie są produkty hydrolizy propanianu metylu $\mathrm{C_2H_5COOCH_3}$ w obecności kwasu siarkowego(VI)?'
+    options:
+      - 'kwas propanowy i metanol'
+      - 'kwas etanowy i etanol'
+      - 'propanian sodu i metanol'
+      - 'kwas metanowy i propan-1-ol'
+    answer: 0
+    explanation: 'W środowisku kwasowym ester rozpada się na kwas i alkohol, z których powstał: $\mathrm{C_2H_5COOCH_3 + H_2O \rightleftarrows C_2H_5COOH + CH_3OH}$. Sól (propanian sodu) powstałaby w hydrolizie zasadowej.'

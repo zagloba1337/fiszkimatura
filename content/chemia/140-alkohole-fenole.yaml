@@ -1,0 +1,912 @@
+# Chemia (rozszerzona), dział XIV: alkohole i fenole. Budowa, rzędowość, właściwości fizyczne,
+# reakcje alkoholi (spalanie, Na, HCl/HBr, eliminacja wody, estryfikacja, utlenianie), odróżnianie
+# alkoholi mono- i polihydroksylowych oraz III-rzędowych, fenole (kwasowość, Br2, HNO3, FeCl3),
+# ciągi przemian od węglowodorów. Status draft = czeka na sprawdzenie przez człowieka.
+id: chem-alkohole-fenole
+subject: chemia
+title: Alkohole i fenole
+cke: 'XIV. Hydroksylowe pochodne węglowodorów: alkohole i fenole'
+order: 140
+items:
+  - id: chem-alk-001
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Alkohole a fenole, budowa
+    body: |-
+      Alkohole i fenole mają grupę hydroksylową -OH, ale związaną z innym atomem węgla:
+      - **alkohol**: -OH przy atomie węgla o hybrydyzacji sp3, np. etanol, cykloheksanol, a także fenylometanol $\mathrm{C_6H_5{-}CH_2{-}OH}$ (-OH nie jest tu przy pierścieniu),
+      - **fenol**: -OH związana bezpośrednio z atomem węgla pierścienia aromatycznego, np. benzenol (fenol) $\mathrm{C_6H_5{-}OH}$ albo 4-metylofenol.
+
+      Wzór ogólny nasyconych alkoholi monohydroksylowych: $\mathrm{C_nH_{2n+1}OH}$.
+
+  - id: chem-alk-002
+    type: mcq
+    cke: XIV.1
+    info: chem-alk-001
+    difficulty: 2
+    question: Który związek jest fenolem?
+    options:
+      - '$\mathrm{CH_3{-}C_6H_4{-}OH}$'
+      - '$\mathrm{C_6H_5{-}CH_2{-}OH}$'
+      - '$\mathrm{C_6H_{11}{-}OH}$'
+      - '$\mathrm{C_6H_5{-}CH_2{-}CH_2{-}OH}$'
+    answer: 0
+    explanation: 'W metylofenolu grupa -OH jest związana bezpośrednio z pierścieniem aromatycznym. W fenylometanolu i 2-fenyloetanolu -OH jest przy atomie węgla łańcucha (sp3), a cykloheksanol nie ma pierścienia aromatycznego: to alkohole.'
+
+  - id: chem-alk-003
+    type: tf
+    cke: XIV.1
+    info: chem-alk-001
+    difficulty: 2
+    statement: 'Fenylometanol ($\mathrm{C_6H_5{-}CH_2{-}OH}$) jest fenolem, bo ma w cząsteczce pierścień benzenowy i grupę -OH.'
+    answer: false
+    explanation: O przynależności decyduje atom węgla związany z -OH. W fenylometanolu jest to atom węgla grupy $\mathrm{CH_2}$ (sp3), a nie atom pierścienia, więc to alkohol (alkohol benzylowy).
+
+  - id: chem-alk-004
+    type: flashcard
+    cke: XIV.1
+    info: chem-alk-001
+    difficulty: 1
+    front: Wzór ogólny nasyconych alkoholi monohydroksylowych
+    back: '$\mathrm{C_nH_{2n+1}OH}$ (sumarycznie $\mathrm{C_nH_{2n+2}O}$)'
+
+  - id: chem-alk-005
+    type: card
+    cke: XIV.1
+    difficulty: 2
+    title: Rzędowość alkoholi
+    body: |-
+      Rzędowość alkoholu to rzędowość atomu węgla, z którym związana jest grupa -OH, czyli liczba atomów węgla bezpośrednio połączonych z tym atomem:
+      - I-rzędowy: $\mathrm{CH_3{-}CH_2{-}CH_2{-}OH}$ (propan-1-ol),
+      - II-rzędowy: $\mathrm{CH_3{-}CH(OH){-}CH_3}$ (propan-2-ol),
+      - III-rzędowy: $\mathrm{(CH_3)_3C{-}OH}$ (2-metylopropan-2-ol).
+
+      Liczba grup -OH decyduje o czymś innym: o podziale na alkohole mono- i polihydroksylowe.
+
+  - id: chem-alk-006
+    type: mcq
+    cke: XIV.1
+    info: chem-alk-005
+    difficulty: 3
+    question: Który alkohol jest III-rzędowy?
+    options:
+      - 2-metylobutan-2-ol
+      - 3-metylobutan-2-ol
+      - 2-metylobutan-1-ol
+      - 2,2-dimetylopropan-1-ol
+    answer: 0
+    explanation: 'W 2-metylobutan-2-olu atom węgla z grupą -OH jest połączony z trzema atomami węgla. W 3-metylobutan-2-olu z dwoma (II-rzędowy), a w 2-metylobutan-1-olu i 2,2-dimetylopropan-1-olu z jednym (I-rzędowe), choć ten sąsiedni atom węgla jest rozgałęziony.'
+
+  - id: chem-alk-007
+    type: tf
+    cke: XIV.1
+    info: chem-alk-005
+    difficulty: 1
+    statement: Rzędowość alkoholu określa się na podstawie liczby grup -OH w jego cząsteczce.
+    answer: false
+    explanation: Rzędowość alkoholu to rzędowość atomu węgla połączonego z grupą -OH. Liczba grup -OH decyduje o podziale na alkohole mono- i polihydroksylowe.
+
+  - id: chem-alk-008
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Alkohole, temperatura wrzenia i rozpuszczalność
+    body: |-
+      Cząsteczki alkoholi tworzą między sobą **wiązania wodorowe** (przez grupy -OH), dlatego alkohole wrą znacznie wyżej niż węglowodory o podobnej masie cząsteczkowej, np. etanol (ok. 78 °C) i propan (gaz).
+
+      Wiązania wodorowe z wodą sprawiają, że metanol, etanol i propanole mieszają się z wodą w każdym stosunku. W szeregu homologicznym wraz z wydłużaniem łańcucha temperatura wrzenia rośnie, a rozpuszczalność w wodzie maleje (rośnie niepolarna część cząsteczki): butan-1-ol rozpuszcza się już tylko w ograniczonym stopniu.
+
+  - id: chem-alk-009
+    type: mcq
+    cke: XII.6
+    info: chem-alk-008
+    difficulty: 2
+    question: 'Dlaczego etanol ($M$ = 46 g/mol) wrze w znacznie wyższej temperaturze niż propan ($M$ = 44 g/mol)?'
+    options:
+      - Cząsteczki etanolu tworzą między sobą wiązania wodorowe.
+      - Cząsteczki etanolu mają większą masę niż cząsteczki propanu.
+      - Etanol w stanie ciekłym jest zdysocjowany na jony.
+      - Cząsteczki etanolu są niepolarne i silnie się przyciągają.
+    answer: 0
+    explanation: Masy cząsteczek są prawie takie same, a etanol nie dysocjuje na jony. O wysokiej temperaturze wrzenia decydują wiązania wodorowe między polarnymi grupami -OH.
+
+  - id: chem-alk-010
+    type: tf
+    cke: XII.6
+    info: chem-alk-008
+    difficulty: 1
+    statement: W szeregu homologicznym alkoholi monohydroksylowych rozpuszczalność w wodzie rośnie wraz z wydłużaniem łańcucha węglowego.
+    answer: false
+    explanation: Rozpuszczalność maleje, bo rośnie niepolarna część węglowodorowa cząsteczki. Metanol, etanol i propanole mieszają się z wodą bez ograniczeń, a butan-1-ol już tylko w ograniczonym stopniu.
+
+  - id: chem-alk-011
+    type: cloze
+    cke: XII.6
+    info: chem-alk-008
+    difficulty: 1
+    text: 'Etanol miesza się z wodą w każdym stosunku, bo jego cząsteczki tworzą z cząsteczkami wody [[wiązania wodorowe|wiązanie wodorowe]].'
+
+  - id: chem-alk-012
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Alkohole polihydroksylowe, właściwości
+    body: |-
+      Etano-1,2-diol (glikol etylenowy), propano-1,2-diol (glikol propylenowy) i propano-1,2,3-triol (glicerol) to bezbarwne, lepkie ciecze, mieszające się z wodą w każdym stosunku.
+
+      Więcej grup -OH w cząsteczce oznacza więcej wiązań wodorowych, dlatego wrą znacznie wyżej niż etanol (ok. 78 °C): glikol etylenowy ok. 197 °C, glicerol ok. 290 °C.
+
+      Glikol etylenowy jest **trujący** (składnik płynów do chłodnic), a glikol propylenowy i glicerol są mało szkodliwe (kosmetyki, żywność).
+
+  - id: chem-alk-013
+    type: order
+    cke: XIV.3
+    info: chem-alk-012
+    difficulty: 2
+    prompt: Uszereguj alkohole od najniższej do najwyższej temperatury wrzenia.
+    items:
+      - etanol
+      - etano-1,2-diol
+      - propano-1,2,3-triol
+    explanation: Im więcej grup -OH, tym więcej wiązań wodorowych między cząsteczkami (ok. 78 °C, 197 °C i 290 °C).
+
+  - id: chem-alk-014
+    type: tf
+    cke: XIV.3
+    info: chem-alk-012
+    difficulty: 1
+    statement: Glikol etylenowy, podobnie jak glicerol, jest praktycznie nieszkodliwy i dlatego dodaje się go do kosmetyków.
+    answer: false
+    explanation: Glikol etylenowy (etano-1,2-diol) jest trujący. W kosmetykach i żywności stosuje się glicerol oraz glikol propylenowy (propano-1,2-diol).
+
+  - id: chem-alk-015
+    type: flashcard
+    cke: XIV.3
+    info: chem-alk-012
+    difficulty: 1
+    front: Który alkohol polihydroksylowy jest trujący i jest składnikiem płynów do chłodnic?
+    back: Etano-1,2-diol (glikol etylenowy).
+
+  - id: chem-alk-016
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Odróżnianie alkoholi mono- i polihydroksylowych
+    body: |-
+      Do świeżo strąconego wodorotlenku miedzi(II) (niebieski osad z $\mathrm{CuSO_4}$ i $\mathrm{NaOH}$) dodaje się badany alkohol i wstrząsa:
+      - glikol etylenowy, glikol propylenowy, glicerol: osad się roztwarza, powstaje klarowny **szafirowy** (ciemnoniebieski) roztwór związku kompleksowego,
+      - etanol (alkohol monohydroksylowy): brak objawów reakcji, niebieski osad pozostaje.
+
+      Taki wynik dają alkohole polihydroksylowe z grupami -OH przy sąsiednich atomach węgla.
+
+  - id: chem-alk-017
+    type: mcq
+    cke: XIV.3
+    info: chem-alk-016
+    difficulty: 2
+    question: 'Do dwóch probówek ze świeżo strąconym $\mathrm{Cu(OH)_2}$ dodano etanol i glicerol, po czym wstrząśnięto. Co zaobserwowano w probówce z glicerolem?'
+    options:
+      - Niebieski osad się roztworzył, powstał szafirowy roztwór.
+      - Niebieski osad zmienił barwę na ceglastoczerwoną.
+      - Niebieski osad pozostał bez zmian.
+      - Niebieski osad się roztworzył, powstał bezbarwny roztwór.
+    answer: 0
+    explanation: Glicerol, jako alkohol polihydroksylowy z grupami -OH przy sąsiednich atomach węgla, tworzy z jonami miedzi(II) szafirowy związek kompleksowy. Bez zmian pozostaje osad w probówce z etanolem.
+
+  - id: chem-alk-018
+    type: tf
+    cke: XIV.3
+    info: chem-alk-016
+    difficulty: 1
+    statement: Etanol, podobnie jak glicerol, roztwarza świeżo strącony wodorotlenek miedzi(II) z utworzeniem szafirowego roztworu.
+    answer: false
+    explanation: Etanol jest alkoholem monohydroksylowym i nie daje tej reakcji; niebieski osad pozostaje. Szafirowy roztwór powstaje z alkoholami polihydroksylowymi, np. glicerolem.
+
+  - id: chem-alk-019
+    type: tf
+    cke: XIV.3
+    info: chem-alk-016
+    difficulty: 2
+    statement: Propano-1,2-diol daje ze świeżo strąconym wodorotlenkiem miedzi(II) taki sam wynik jak glicerol, czyli szafirowy roztwór.
+    answer: true
+    explanation: Glikol propylenowy ma grupy -OH przy sąsiednich atomach węgla, więc tak jak glikol etylenowy i glicerol roztwarza osad z utworzeniem szafirowego roztworu.
+
+  - id: chem-alk-020
+    type: card
+    cke: XIV.2
+    difficulty: 1
+    title: Spalanie alkoholi
+    body: |-
+      Alkohole są palne. Przy pełnym dostępie tlenu powstają $\mathrm{CO_2}$ i $\mathrm{H_2O}$, przy niedoborze tlenu także tlenek węgla(II) albo węgiel (sadza):
+
+      $\mathrm{C_2H_5OH + 3O_2 \rightarrow 2CO_2 + 3H_2O}$
+
+      $\mathrm{C_2H_5OH + 2O_2 \rightarrow 2CO + 3H_2O}$
+
+      $\mathrm{C_2H_5OH + O_2 \rightarrow 2C + 3H_2O}$
+
+  - id: chem-alk-021
+    type: mcq
+    cke: XIV.2
+    info: chem-alk-020
+    difficulty: 2
+    question: Który zapis poprawnie przedstawia spalanie całkowite metanolu?
+    options:
+      - '$\mathrm{2CH_3OH + 3O_2 \rightarrow 2CO_2 + 4H_2O}$'
+      - '$\mathrm{CH_3OH + 2O_2 \rightarrow CO_2 + 2H_2O}$'
+      - '$\mathrm{2CH_3OH + O_2 \rightarrow 2CO + 4H_2O}$'
+      - '$\mathrm{CH_3OH + O_2 \rightarrow CO_2 + 2H_2}$'
+    answer: 0
+    explanation: 'Produkty spalania całkowitego to $\mathrm{CO_2}$ i $\mathrm{H_2O}$. Bilans: 2 atomy C, 8 atomów H i 8 atomów O po obu stronach. Pozostałe zapisy mają niezgodną liczbę atomów tlenu.'
+
+  - id: chem-alk-022
+    type: tf
+    cke: XIV.2
+    info: chem-alk-020
+    difficulty: 1
+    statement: Przy niedoborze tlenu produktem spalania etanolu może być tlenek węgla(II).
+    answer: true
+    explanation: 'Przy niepełnym dostępie tlenu zachodzi spalanie niecałkowite: $\mathrm{C_2H_5OH + 2O_2 \rightarrow 2CO + 3H_2O}$ (albo powstaje węgiel).'
+
+  - id: chem-alk-023
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Alkohole wobec sodu i NaOH
+    body: |-
+      Alkohole reagują z sodem: wydziela się wodór i powstaje alkoholan, np. etanolan sodu (łagodniej niż sód z wodą):
+
+      $\mathrm{2C_2H_5OH + 2Na \rightarrow 2C_2H_5ONa + H_2}$
+
+      Alkohole praktycznie nie dysocjują w wodzie (odczyn obojętny) i **nie reagują z wodnym roztworem NaOH**. Etanolan sodu reaguje z wodą i jego roztwór ma odczyn zasadowy:
+
+      $\mathrm{C_2H_5O^- + H_2O \rightarrow C_2H_5OH + OH^-}$
+
+  - id: chem-alk-024
+    type: mcq
+    cke: XIV.2
+    info: chem-alk-023
+    difficulty: 1
+    question: Jakie produkty powstają w reakcji propan-1-olu z sodem?
+    options:
+      - propanolan sodu i wodór
+      - propanolan sodu i woda
+      - wodorotlenek sodu i propen
+      - propan i wodorotlenek sodu
+    answer: 0
+    explanation: Sód wypiera wodór z grupy -OH alkoholu, podobnie jak z wody. Powstaje alkoholan (propanolan sodu) i wodór.
+
+  - id: chem-alk-025
+    type: tf
+    cke: XIV.2
+    info: chem-alk-023
+    difficulty: 2
+    statement: Etanol reaguje z wodnym roztworem wodorotlenku sodu, tworząc etanolan sodu i wodę.
+    answer: false
+    explanation: Alkohole praktycznie nie dysocjują i nie reagują z wodnym roztworem NaOH. Etanolan sodu otrzymuje się w reakcji etanolu z sodem.
+
+  - id: chem-alk-026
+    type: tf
+    cke: XIV.2
+    info: chem-alk-023
+    difficulty: 2
+    statement: Wodny roztwór etanolanu sodu ma odczyn zasadowy.
+    answer: true
+    explanation: 'Anion etanolanowy reaguje z wodą: $\mathrm{C_2H_5O^- + H_2O \rightarrow C_2H_5OH + OH^-}$, więc w roztworze przybywa jonów wodorotlenkowych.'
+
+  - id: chem-alk-027
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Alkohole z HCl i HBr
+    body: |-
+      W reakcji alkoholu z bromowodorem albo chlorowodorem grupa -OH zostaje zastąpiona atomem fluorowca: powstaje fluorowcoalkan i woda. To reakcja **substytucji**:
+
+      $\mathrm{CH_3{-}CH_2{-}OH + HBr \rightarrow CH_3{-}CH_2{-}Br + H_2O}$ (bromoetan)
+
+      $\mathrm{CH_3{-}CH(OH){-}CH_3 + HCl \rightarrow CH_3{-}CHCl{-}CH_3 + H_2O}$ (2-chloropropan)
+
+  - id: chem-alk-028
+    type: mcq
+    cke: XIV.2
+    info: chem-alk-027
+    difficulty: 2
+    question: Jaki jest organiczny produkt reakcji propan-2-olu z bromowodorem?
+    options:
+      - 2-bromopropan
+      - 1-bromopropan
+      - propen
+      - 2-bromopropan-1-ol
+    answer: 0
+    explanation: Atom bromu zastępuje grupę -OH w tym samym miejscu, w którym była (przy atomie C2). Nie powstaje alken, bo to substytucja, a nie eliminacja.
+
+  - id: chem-alk-029
+    type: flashcard
+    cke: XIV.2
+    info: chem-alk-027
+    difficulty: 1
+    front: Jaki to typ reakcji, gdy alkohol z HBr daje bromoalkan?
+    back: 'Substytucja: grupa -OH zostaje zastąpiona atomem bromu, drugim produktem jest woda.'
+
+  - id: chem-alk-030
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Eliminacja wody z alkoholi
+    body: |-
+      Ogrzewanie alkoholu ze stężonym kwasem siarkowym(VI) (albo przepuszczanie jego par nad ogrzanym $\mathrm{Al_2O_3}$) powoduje odszczepienie cząsteczki wody: grupy -OH i atomu wodoru od sąsiedniego atomu węgla. Powstaje alken (reakcja **eliminacji**):
+
+      $\mathrm{CH_3{-}CH_2{-}OH \xrightarrow{H_2SO_4,\ T} CH_2{=}CH_2 + H_2O}$
+
+      Z butan-2-olu mogą powstać izomeryczne alkeny: but-1-en oraz but-2-en (jako izomery cis i trans).
+
+  - id: chem-alk-031
+    type: mcq
+    cke: XIV.2
+    info: chem-alk-030
+    difficulty: 3
+    question: Jakie alkeny mogą powstać w wyniku eliminacji wody z butan-2-olu?
+    options:
+      - but-1-en oraz cis- i trans-but-2-en
+      - wyłącznie but-1-en
+      - wyłącznie trans-but-2-en
+      - but-1-en i 2-metylopropen
+    answer: 0
+    explanation: Atom wodoru może zostać oderwany od atomu C1 albo C3 (oba sąsiadują z C2 niosącym -OH). Daje to but-1-en albo but-2-en, który występuje jako izomery cis i trans. 2-Metylopropen ma inny szkielet węglowy.
+
+  - id: chem-alk-032
+    type: tf
+    cke: XIV.2
+    info: chem-alk-030
+    difficulty: 1
+    statement: Przemiana etanolu w eten pod wpływem stężonego kwasu siarkowego(VI) jest reakcją addycji.
+    answer: false
+    explanation: Od cząsteczki etanolu odszczepia się cząsteczka wody, więc jest to eliminacja. Addycja to proces odwrotny (przyłączenie wody do etenu).
+
+  - id: chem-alk-033
+    type: cloze
+    cke: XIV.2
+    info: chem-alk-030
+    difficulty: 1
+    text: 'Reakcja, w której od alkoholu odszczepia się cząsteczka wody i powstaje alken, to reakcja [[eliminacji|eliminacja]].'
+
+  - id: chem-alk-034
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Alkohole z kwasami tlenowymi, estry
+    body: |-
+      Alkohole reagują z kwasami tlenowymi, nieorganicznymi i karboksylowymi, w obecności stężonego $\mathrm{H_2SO_4}$; powstają **estry** i woda:
+
+      $\mathrm{C_3H_5(OH)_3 + 3HNO_3 \rightarrow C_3H_5(ONO_2)_3 + 3H_2O}$
+
+      Produkt to triazotan(V) glicerolu, tzw. nitrogliceryna: mimo nazwy jest estrem, a nie związkiem nitrowym (brak wiązań C-N).
+
+      $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$
+
+      Estryfikacja kwasem karboksylowym jest reakcją odwracalną; produkt to etanian etylu.
+
+  - id: chem-alk-035
+    type: tf
+    cke: XIV.2
+    info: chem-alk-034
+    difficulty: 2
+    statement: Nitrogliceryna jest związkiem nitrowym, w którym grupy $\mathrm{{-}NO_2}$ są związane z atomami węgla.
+    answer: false
+    explanation: Nitrogliceryna to triazotan(V) glicerolu, ester kwasu azotowego(V). Grupy $\mathrm{{-}NO_2}$ są związane z atomami tlenu (ugrupowania $\mathrm{C{-}O{-}NO_2}$), a nie z atomami węgla.
+
+  - id: chem-alk-036
+    type: mcq
+    cke: XIV.2
+    info: chem-alk-034
+    difficulty: 1
+    question: 'Jakie są produkty reakcji kwasu etanowego z etanolem w obecności stężonego $\mathrm{H_2SO_4}$?'
+    options:
+      - etanian etylu i woda
+      - etanian etylu i wodór
+      - etanal i woda
+      - etanolan etylu i woda
+    answer: 0
+    explanation: Alkohol z kwasem karboksylowym tworzy ester (etanian etylu) i wodę; reakcja jest odwracalna.
+
+  - id: chem-alk-037
+    type: card
+    cke: XIV.4
+    difficulty: 2
+    title: Utlenianie alkoholi a rzędowość
+    body: |-
+      Utlenienie alkoholu do związku karbonylowego (np. tlenkiem miedzi(II) albo dichromianem(VI) potasu w środowisku kwasowym) wymaga atomu wodoru przy atomie węgla związanym z grupą -OH:
+      - alkohol I-rzędowy → **aldehyd** (przy nadmiarze utleniacza dalej → kwas karboksylowy),
+      - alkohol II-rzędowy → **keton**,
+      - alkohol III-rzędowy nie ma takiego atomu wodoru, więc w tych warunkach **nie ulega utlenieniu**.
+
+  - id: chem-alk-038
+    type: pairs
+    cke: XIV.4
+    info: chem-alk-037
+    difficulty: 2
+    prompt: Dopasuj alkohol do organicznego produktu jego utlenienia tlenkiem miedzi(II).
+    pairs:
+      - [butan-1-ol, butanal]
+      - [butan-2-ol, butanon]
+      - [2-metylopropan-1-ol, 2-metylopropanal]
+      - [2-metylopropan-2-ol, nie ulega utlenieniu]
+
+  - id: chem-alk-039
+    type: tf
+    cke: XIV.4
+    info: chem-alk-037
+    difficulty: 2
+    statement: 2-Metylopropan-2-ol utlenia się dichromianem(VI) potasu w środowisku kwasowym do ketonu.
+    answer: false
+    explanation: To alkohol III-rzędowy. Atom węgla z grupą -OH nie ma atomu wodoru, więc alkohol nie ulega utlenieniu. Do ketonów utleniają się alkohole II-rzędowe.
+
+  - id: chem-alk-040
+    type: mcq
+    cke: XIV.4
+    info: chem-alk-037
+    difficulty: 3
+    question: Który alkohol w wyniku utlenienia daje keton?
+    options:
+      - pentan-3-ol
+      - pentan-1-ol
+      - 2-metylobutan-2-ol
+      - 2,2-dimetylopropan-1-ol
+    answer: 0
+    explanation: 'Pentan-3-ol jest II-rzędowy, więc utlenia się do ketonu (pentan-3-onu). Pentan-1-ol i 2,2-dimetylopropan-1-ol są I-rzędowe (dają aldehydy), a 2-metylobutan-2-ol jest III-rzędowy i się nie utlenia.'
+
+  - id: chem-alk-041
+    type: card
+    cke: XIV.4
+    difficulty: 2
+    title: Jak odróżnić alkohol III-rzędowy
+    body: |-
+      Do probówek z alkoholami dodaje się zakwaszony roztwór dichromianu(VI) potasu albo manganianu(VII) potasu:
+      - alkohol I- lub II-rzędowy utlenia się: pomarańczowy roztwór $\mathrm{K_2Cr_2O_7}$ zmienia barwę na **zieloną** (powstają jony $\mathrm{Cr^{3+}}$), a fioletowy roztwór $\mathrm{KMnO_4}$ się **odbarwia**,
+      - alkohol III-rzędowy (np. 2-metylopropan-2-ol) nie utlenia się: barwa roztworu się nie zmienia.
+
+  - id: chem-alk-042
+    type: mcq
+    cke: XIV.4
+    info: chem-alk-041
+    difficulty: 2
+    question: 'Do zakwaszonego roztworu $\mathrm{K_2Cr_2O_7}$ dodano butan-2-ol i ogrzano. Co zaobserwowano?'
+    options:
+      - Pomarańczowy roztwór zmienił barwę na zieloną.
+      - Pomarańczowy roztwór się odbarwił.
+      - Zielony roztwór zmienił barwę na pomarańczową.
+      - Barwa roztworu się nie zmieniła.
+    answer: 0
+    explanation: 'Butan-2-ol (II-rzędowy) utlenia się do butanonu, a pomarańczowe jony dichromianowe(VI) redukują się do zielonych jonów $\mathrm{Cr^{3+}}$. Bez zmian barwy byłoby z alkoholem III-rzędowym.'
+
+  - id: chem-alk-043
+    type: tf
+    cke: XIV.4
+    info: chem-alk-041
+    difficulty: 2
+    statement: Zakwaszony roztwór manganianu(VII) potasu pozwala odróżnić 2-metylopropan-2-ol od butan-1-olu, bo odbarwia się tylko w probówce z butan-1-olem.
+    answer: true
+    explanation: Butan-1-ol (I-rzędowy) utlenia się i odbarwia fioletowy roztwór, a 2-metylopropan-2-ol (III-rzędowy) nie ulega utlenieniu.
+
+  - id: chem-alk-044
+    type: flashcard
+    cke: XIV.4
+    info: chem-alk-041
+    difficulty: 1
+    front: Jakie jony nadają zieloną barwę roztworowi po utlenieniu alkoholu dichromianem(VI) potasu w środowisku kwasowym?
+    back: 'Jony chromu(III), $\mathrm{Cr^{3+}}$.'
+
+  - id: chem-alk-045
+    type: card
+    cke: XIV.4
+    difficulty: 3
+    title: Etanol i dichromian(VI), równania
+    body: |-
+      W środowisku kwasowym jony dichromianowe(VI) utleniają etanol, a same redukują się do jonów $\mathrm{Cr^{3+}}$. Etanol jest **reduktorem**, a jon $\mathrm{Cr_2O_7^{2-}}$ utleniaczem.
+
+      Do etanalu:
+      $\mathrm{3C_2H_5OH + Cr_2O_7^{2-} + 8H^+ \rightarrow 3CH_3CHO + 2Cr^{3+} + 7H_2O}$
+
+      Do kwasu etanowego (nadmiar utleniacza):
+      $\mathrm{3C_2H_5OH + 2Cr_2O_7^{2-} + 16H^+ \rightarrow 3CH_3COOH + 4Cr^{3+} + 11H_2O}$
+
+  - id: chem-alk-046
+    type: tf
+    cke: XIV.4
+    info: chem-alk-045
+    difficulty: 2
+    statement: W reakcji etanolu z dichromianem(VI) potasu w środowisku kwasowym etanol pełni funkcję utleniacza.
+    answer: false
+    explanation: Etanol oddaje elektrony (utlenia się do etanalu lub kwasu etanowego), więc jest reduktorem. Utleniaczem są jony $\mathrm{Cr_2O_7^{2-}}$, które redukują się do $\mathrm{Cr^{3+}}$.
+
+  - id: chem-alk-047
+    type: mcq
+    cke: XIV.4
+    info: chem-alk-045
+    difficulty: 3
+    question: Które równanie utleniania etanolu do etanalu jest poprawnie zbilansowane?
+    options:
+      - '$\mathrm{3C_2H_5OH + Cr_2O_7^{2-} + 8H^+ \rightarrow 3CH_3CHO + 2Cr^{3+} + 7H_2O}$'
+      - '$\mathrm{C_2H_5OH + Cr_2O_7^{2-} + 8H^+ \rightarrow CH_3CHO + 2Cr^{3+} + 5H_2O}$'
+      - '$\mathrm{3C_2H_5OH + Cr_2O_7^{2-} + 8H^+ \rightarrow 3CH_3CHO + 2Cr^{2+} + 7H_2O}$'
+      - '$\mathrm{3C_2H_5OH + Cr_2O_7^{2-} + 14H^+ \rightarrow 3CH_3CHO + 2Cr^{3+} + 10H_2O}$'
+    answer: 0
+    explanation: 'Każda cząsteczka etanolu oddaje 2 elektrony, a jon dichromianowy(VI) przyjmuje 6 (2 atomy Cr: +VI → +III), stąd stosunek 3 : 1. Poprawny zapis ma zgodne atomy i ładunek (+6 po obu stronach). W pozostałych nie zgadza się liczba atomów tlenu albo ładunek, a produktem redukcji jest $\mathrm{Cr^{3+}}$, nie $\mathrm{Cr^{2+}}$.'
+
+  - id: chem-alk-048
+    type: card
+    cke: XIV.5
+    difficulty: 3
+    title: Manganian(VII) potasu i etanol
+    body: |-
+      W środowisku kwasowym jony manganianowe(VII) utleniają etanol do kwasu etanowego i same redukują się do jonów $\mathrm{Mn^{2+}}$ (fioletowy roztwór się odbarwia):
+
+      $\mathrm{5C_2H_5OH + 4MnO_4^- + 12H^+ \rightarrow 5CH_3COOH + 4Mn^{2+} + 11H_2O}$
+
+      Bilans elektronowy: atom węgla grupy $\mathrm{{-}CH_2OH}$ zmienia stopień utlenienia z −I na +III (oddaje 4 elektrony), mangan z +VII na +II (przyjmuje 5 elektronów), stąd stosunek 5 : 4.
+
+  - id: chem-alk-049
+    type: cloze
+    cke: XIV.5
+    info: chem-alk-048
+    difficulty: 3
+    text: 'Gdy etanol utlenia się zakwaszonym roztworem manganianu(VII) potasu do kwasu etanowego, atom węgla grupy $\mathrm{{-}CH_2OH}$ zmienia stopień utlenienia z −I na [[+III|III|+3]], a mangan z +VII na [[+II|II|+2]].'
+
+  - id: chem-alk-050
+    type: tf
+    cke: XIV.5
+    info: chem-alk-048
+    difficulty: 2
+    statement: W reakcji etanolu z manganianem(VII) potasu w środowisku kwasowym na 5 cząsteczek etanolu przypadają 4 jony manganianowe(VII).
+    answer: true
+    explanation: Cząsteczka etanolu oddaje 4 elektrony, jon $\mathrm{MnO_4^-}$ przyjmuje 5, więc 5 · 4 = 4 · 5 = 20 elektronów.
+
+  - id: chem-alk-051
+    type: card
+    cke: XIV.6
+    difficulty: 2
+    title: Fenol jako słaby kwas
+    body: |-
+      Fenol jest słabym kwasem i w wodzie w niewielkim stopniu dysocjuje:
+      $\mathrm{C_6H_5OH + H_2O \rightleftarrows C_6H_5O^- + H_3O^+}$ (anion fenolanowy).
+
+      W przeciwieństwie do alkoholi reaguje nie tylko z sodem, lecz także z zasadami, np. z NaOH; powstaje fenolan sodu, a fenol się roztwarza:
+      $\mathrm{2C_6H_5OH + 2Na \rightarrow 2C_6H_5ONa + H_2}$
+      $\mathrm{C_6H_5OH + NaOH \rightarrow C_6H_5ONa + H_2O}$
+
+  - id: chem-alk-052
+    type: mcq
+    cke: XIV.6
+    info: chem-alk-051
+    difficulty: 2
+    question: Który odczynnik pozwala odróżnić fenol od etanolu w reakcji kwasowo-zasadowej?
+    options:
+      - wodny roztwór NaOH
+      - metaliczny sód
+      - rozcieńczony kwas solny
+      - wodny roztwór NaCl
+    answer: 0
+    explanation: Z NaOH reaguje tylko fenol (jest słabym kwasem). Sód reaguje i z fenolem, i z etanolem (w obu przypadkach wydziela się wodór), więc ich nie odróżni.
+
+  - id: chem-alk-053
+    type: tf
+    cke: XIV.6
+    info: chem-alk-051
+    difficulty: 2
+    statement: Sód pozwala odróżnić fenol od etanolu, bo z sodem reaguje tylko fenol.
+    answer: false
+    explanation: Z sodem reagują oba związki (powstaje fenolan albo etanolan sodu i wodór). Fenol od alkoholu odróżnia reakcja z wodnym roztworem NaOH.
+
+  - id: chem-alk-054
+    type: flashcard
+    cke: XIV.6
+    info: chem-alk-051
+    difficulty: 2
+    front: Równanie reakcji fenolu z wodnym roztworem NaOH w formie jonowej skróconej
+    back: '$\mathrm{C_6H_5OH + OH^- \rightarrow C_6H_5O^- + H_2O}$'
+
+  - id: chem-alk-055
+    type: card
+    cke: XIV.7
+    difficulty: 2
+    title: Fenol a kwas węglowy
+    body: |-
+      Fenol jest kwasem słabszym od kwasu węglowego. Po wprowadzeniu $\mathrm{CO_2}$ do klarownego roztworu fenolanu sodu roztwór **mętnieje**: kwas węglowy wypiera fenol z jego soli, a fenol słabo rozpuszcza się w zimnej wodzie:
+
+      $\mathrm{C_6H_5ONa + CO_2 + H_2O \rightarrow C_6H_5OH + NaHCO_3}$
+
+      Zasada: kwas mocniejszy wypiera słabszy z jego soli. Moc kwasowa rośnie w szeregu: etanol < fenol < kwas węglowy.
+
+  - id: chem-alk-056
+    type: order
+    cke: XIV.7
+    info: chem-alk-055
+    difficulty: 2
+    prompt: Uszereguj związki od najsłabszego do najmocniejszego kwasu.
+    items:
+      - etanol
+      - fenol
+      - kwas węglowy
+    explanation: Fenol reaguje z NaOH (w przeciwieństwie do etanolu), ale kwas węglowy wypiera go z roztworu fenolanu sodu.
+
+  - id: chem-alk-057
+    type: mcq
+    cke: XIV.7
+    info: chem-alk-055
+    difficulty: 2
+    question: 'Co zaobserwowano po przepuszczeniu $\mathrm{CO_2}$ przez klarowny wodny roztwór fenolanu sodu?'
+    options:
+      - Roztwór zmętniał.
+      - Roztwór zabarwił się na fioletowo.
+      - Wydzielały się pęcherzyki bezbarwnego gazu.
+      - Nie zaobserwowano żadnych zmian.
+    answer: 0
+    explanation: Kwas węglowy jest mocniejszy od fenolu i wypiera go z soli. Uwolniony fenol słabo rozpuszcza się w zimnej wodzie, więc roztwór mętnieje.
+
+  - id: chem-alk-058
+    type: tf
+    cke: XIV.7
+    info: chem-alk-055
+    difficulty: 2
+    statement: Kwas węglowy wypiera fenol z roztworu fenolanu sodu, co dowodzi, że fenol jest kwasem mocniejszym od kwasu węglowego.
+    answer: false
+    explanation: Wyparcie fenolu z jego soli dowodzi, że fenol jest kwasem słabszym od kwasu węglowego (mocniejszy kwas wypiera słabszy).
+
+  - id: chem-alk-059
+    type: card
+    cke: XIV.6
+    difficulty: 2
+    title: Fenol i woda bromowa
+    body: |-
+      Grupa -OH silnie aktywuje pierścień, więc fenol reaguje z wodą bromową już w temperaturze pokojowej, **bez katalizatora** (benzen wymaga katalizatora, np. $\mathrm{FeBr_3}$). Woda bromowa się odbarwia i wytrąca się **biały osad** 2,4,6-tribromofenolu. To substytucja w pozycjach 2, 4 i 6 (orto i para względem -OH):
+
+      $\mathrm{C_6H_5OH + 3Br_2 \rightarrow C_6H_2Br_3OH + 3HBr}$
+
+  - id: chem-alk-060
+    type: mcq
+    cke: XIV.6
+    info: chem-alk-059
+    difficulty: 2
+    question: Jaki jest organiczny produkt reakcji fenolu z nadmiarem wody bromowej?
+    options:
+      - 2,4,6-tribromofenol
+      - 3,4,5-tribromofenol
+      - 3,5-dibromofenol
+      - bromobenzen
+    answer: 0
+    explanation: Grupa -OH kieruje podstawniki w pozycje orto i para, czyli 2, 4 i 6. Pozycje 3 i 5 (meta) nie są przez nią uprzywilejowane, a grupa -OH nie zostaje zastąpiona.
+
+  - id: chem-alk-061
+    type: tf
+    cke: XIV.6
+    info: chem-alk-059
+    difficulty: 2
+    statement: 'Fenol, podobnie jak benzen, reaguje z bromem dopiero w obecności katalizatora, np. $\mathrm{FeBr_3}$.'
+    answer: false
+    explanation: Grupa -OH aktywuje pierścień, dlatego fenol reaguje z wodą bromową bez katalizatora już w temperaturze pokojowej. Katalizatora wymaga benzen.
+
+  - id: chem-alk-062
+    type: cloze
+    cke: XIV.6
+    info: chem-alk-059
+    difficulty: 1
+    text: 'Po dodaniu wody bromowej do roztworu fenolu woda bromowa się odbarwia i wytrąca się [[biały]] osad 2,4,6-tribromofenolu.'
+
+  - id: chem-alk-063
+    type: card
+    cke: XIV.6
+    difficulty: 3
+    title: Nitrowanie fenolu
+    body: |-
+      Fenol nitruje się łatwiej niż benzen, bez mieszaniny nitrującej; grupa -OH kieruje podstawniki w pozycje orto i para (2, 4, 6):
+      - z **rozcieńczonym** kwasem azotowym(V) powstaje mieszanina 2-nitrofenolu i 4-nitrofenolu:
+      $\mathrm{C_6H_5OH + HNO_3 \rightarrow C_6H_4(OH)NO_2 + H_2O}$
+      - ze **stężonym** kwasem azotowym(V) powstaje 2,4,6-trinitrofenol (kwas pikrynowy):
+      $\mathrm{C_6H_5OH + 3HNO_3 \rightarrow C_6H_2(NO_2)_3OH + 3H_2O}$
+
+  - id: chem-alk-064
+    type: mcq
+    cke: XIV.6
+    info: chem-alk-063
+    difficulty: 2
+    question: Jakie produkty organiczne powstają w reakcji fenolu z rozcieńczonym kwasem azotowym(V)?
+    options:
+      - 2-nitrofenol i 4-nitrofenol
+      - 3-nitrofenol
+      - 2,4,6-trinitrofenol
+      - 3-nitrofenol i 4-nitrofenol
+    answer: 0
+    explanation: Z rozcieńczonym kwasem powstają mononitrofenole w pozycjach orto i para (2 i 4). 2,4,6-Trinitrofenol powstaje ze stężonym kwasem azotowym(V), a pozycja 3 (meta) nie jest uprzywilejowana.
+
+  - id: chem-alk-065
+    type: flashcard
+    cke: XIV.6
+    info: chem-alk-063
+    difficulty: 2
+    front: Kwas pikrynowy, nazwa systematyczna i sposób otrzymania
+    back: 2,4,6-Trinitrofenol; powstaje w reakcji fenolu ze stężonym kwasem azotowym(V).
+
+  - id: chem-alk-066
+    type: card
+    cke: XIV.6
+    difficulty: 1
+    title: Chlorek żelaza(III), odróżnianie fenoli od alkoholi
+    body: |-
+      Fenole tworzą z wodnym roztworem chlorku żelaza(III) związki kompleksowe, które barwią roztwór na **fioletowo** (czasem granatowo). Alkohole nie dają tej reakcji.
+
+      Do zaklasyfikowania substancji do alkoholi albo fenoli służą więc: próba z $\mathrm{FeCl_3}$ (fioletowe zabarwienie tylko z fenolem) oraz reakcja z wodnym roztworem NaOH (reaguje tylko fenol).
+
+  - id: chem-alk-067
+    type: mcq
+    cke: XIV.6
+    info: chem-alk-066
+    difficulty: 1
+    question: 'Roztwór którego związku zabarwi się na fioletowo po dodaniu wodnego roztworu $\mathrm{FeCl_3}$?'
+    options:
+      - benzenolu
+      - fenylometanolu
+      - etanolu
+      - propano-1,2,3-triolu
+    answer: 0
+    explanation: Fioletowe zabarwienie z chlorkiem żelaza(III) dają fenole, a benzenol to fenol. Fenylometanol, etanol i glicerol są alkoholami.
+
+  - id: chem-alk-068
+    type: tf
+    cke: XIV.6
+    info: chem-alk-066
+    difficulty: 1
+    statement: Fioletowe zabarwienie roztworu po dodaniu chlorku żelaza(III) wskazuje, że badany związek jest fenolem, a nie alkoholem.
+    answer: true
+    explanation: Barwne związki kompleksowe z jonami żelaza(III) tworzą fenole; alkohole tej reakcji nie dają.
+
+  - id: chem-alk-069
+    type: card
+    cke: XIV.8
+    difficulty: 2
+    title: Od węglowodoru do alkoholu
+    body: |-
+      - alkan → (Cl2 lub Br2, światło) fluorowcoalkan → (wodny roztwór KOH lub NaOH) alkohol:
+      $\mathrm{CH_3{-}CH_2{-}Cl + KOH \xrightarrow{H_2O} CH_3{-}CH_2{-}OH + KCl}$
+      - alken + woda (katalizator: kwas), zgodnie z regułą Markownikowa:
+      $\mathrm{CH_2{=}CH{-}CH_3 + H_2O \xrightarrow{H^+} CH_3{-}CH(OH){-}CH_3}$ (główny produkt: propan-2-ol)
+
+      Uwaga: KOH w roztworze **alkoholowym** powoduje eliminację: z fluorowcoalkanu powstaje alken, a nie alkohol.
+
+  - id: chem-alk-070
+    type: mcq
+    cke: XIV.8
+    info: chem-alk-069
+    difficulty: 2
+    question: Jaki jest główny produkt reakcji propenu z wodą w obecności kwasu?
+    options:
+      - propan-2-ol
+      - propan-1-ol
+      - propanal
+      - propano-1,2-diol
+    answer: 0
+    explanation: Zgodnie z regułą Markownikowa atom wodoru przyłącza się do atomu węgla połączonego z większą liczbą atomów wodoru (C1), a grupa -OH do C2. Propan-1-ol powstaje tylko jako produkt uboczny.
+
+  - id: chem-alk-071
+    type: tf
+    cke: XIV.8
+    info: chem-alk-069
+    difficulty: 2
+    statement: Chloroetan ogrzewany z wodnym roztworem KOH przekształca się w eten.
+    answer: false
+    explanation: W wodnym roztworze KOH zachodzi substytucja i powstaje etanol. Eten (eliminacja) powstaje, gdy chloroetan ogrzewa się z KOH w roztworze alkoholowym.
+
+  - id: chem-alk-072
+    type: tf
+    cke: XIV.8
+    info: chem-alk-069
+    difficulty: 2
+    statement: Przyłączenie wody do propenu w obecności kwasu daje jako główny produkt alkohol II-rzędowy.
+    answer: true
+    explanation: Głównym produktem jest propan-2-ol, w którym grupa -OH jest przy atomie węgla połączonym z dwoma innymi atomami węgla.
+
+  - id: chem-alk-073
+    type: card
+    cke: XIV.8
+    difficulty: 3
+    title: Od benzenu do fenolu
+    body: |-
+      1. Chlorowanie benzenu wobec katalizatora:
+      $\mathrm{C_6H_6 + Cl_2 \xrightarrow{FeCl_3} C_6H_5Cl + HCl}$
+
+      2. Chlorobenzen ogrzewany z NaOH w wysokiej temperaturze i pod wysokim ciśnieniem daje fenolan sodu:
+      $\mathrm{C_6H_5Cl + 2OH^- \rightarrow C_6H_5O^- + Cl^- + H_2O}$
+
+      3. Zakwaszenie roztworu (np. kwasem solnym) uwalnia fenol:
+      $\mathrm{C_6H_5O^- + H^+ \rightarrow C_6H_5OH}$
+
+  - id: chem-alk-074
+    type: order
+    cke: XIV.8
+    info: chem-alk-073
+    difficulty: 2
+    prompt: Uszereguj związki w kolejności, w jakiej występują w ciągu przemian od benzenu do fenolu.
+    items:
+      - benzen
+      - chlorobenzen
+      - fenolan sodu
+      - fenol
+    explanation: Benzen chloruje się wobec FeCl3, chlorobenzen z NaOH (wysoka temperatura i ciśnienie) daje fenolan sodu, a zakwaszenie uwalnia fenol.
+
+  - id: chem-alk-075
+    type: mcq
+    cke: XIV.8
+    info: chem-alk-073
+    difficulty: 2
+    question: W jakich warunkach chlorobenzen przekształca się w fenolan sodu?
+    options:
+      - ogrzewanie z NaOH w wysokiej temperaturze i pod wysokim ciśnieniem
+      - reakcja z chlorem w obecności FeCl3
+      - ogrzewanie ze stężonym kwasem siarkowym(VI)
+      - przepuszczanie CO2 przez wodną mieszaninę
+    answer: 0
+    explanation: Atom chloru w chlorobenzenie zastępuje się grupą $\mathrm{{-}O^-}$ dopiero w drastycznych warunkach (NaOH, wysoka temperatura i ciśnienie). Chlor z FeCl3 służy do otrzymania chlorobenzenu z benzenu, a CO2 uwalnia fenol z fenolanu.
+
+  - id: chem-alk-076
+    type: card
+    cke: XIV.9
+    difficulty: 1
+    title: Etanol i metanol, otrzymywanie i toksyczność
+    body: |-
+      **Etanol** otrzymuje się m.in. przez fermentację alkoholową cukrów (pod wpływem enzymów drożdży) oraz przez przyłączenie wody do etenu:
+      $\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$
+
+      **Metanol** produkuje się z gazu syntezowego (katalizator, podwyższone ciśnienie):
+      $\mathrm{CO + 2H_2 \rightarrow CH_3OH}$
+
+      Metanol jest silnie trujący: spożycie nawet niewielkiej ilości może spowodować ślepotę lub śmierć.
+
+  - id: chem-alk-077
+    type: tf
+    cke: XIV.9
+    info: chem-alk-076
+    difficulty: 1
+    statement: Metanol otrzymuje się przemysłowo w fermentacji alkoholowej cukrów.
+    answer: false
+    explanation: W fermentacji alkoholowej cukrów powstaje etanol. Metanol produkuje się z gazu syntezowego (CO i H2).
+
+  - id: chem-alk-078
+    type: mcq
+    cke: XIV.9
+    info: chem-alk-076
+    difficulty: 1
+    question: Jakie produkty powstają w fermentacji alkoholowej glukozy?
+    options:
+      - etanol i tlenek węgla(IV)
+      - etanol i woda
+      - metanol i tlenek węgla(IV)
+      - kwas etanowy i woda
+    answer: 0
+    explanation: '$\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$: z jednej cząsteczki glukozy powstają dwie cząsteczki etanolu i dwie tlenku węgla(IV).'
+
+  - id: chem-alk-079
+    type: card
+    cke: XIV.9
+    difficulty: 1
+    title: Fenol, właściwości i zastosowania
+    body: |-
+      Fenol (benzenol) w temperaturze pokojowej to bezbarwne kryształy (temperatura topnienia ok. 41 °C), różowiejące na powietrzu wskutek częściowego utlenienia. W zimnej wodzie rozpuszcza się w ograniczonym stopniu, w gorącej znacznie lepiej.
+
+      Jest **trujący i żrący**; jego wodny roztwór (karbol) dawniej służył do dezynfekcji. Fenol jest surowcem m.in. do produkcji żywic fenolowo-formaldehydowych, leków i barwników.
+
+  - id: chem-alk-080
+    type: tf
+    cke: XIV.9
+    info: chem-alk-079
+    difficulty: 1
+    statement: Fenol w temperaturze pokojowej jest bezbarwną cieczą, która miesza się z zimną wodą w każdym stosunku.
+    answer: false
+    explanation: Fenol w temperaturze pokojowej jest ciałem stałym (bezbarwne kryształy, temperatura topnienia ok. 41 °C) i w zimnej wodzie rozpuszcza się w ograniczonym stopniu.
+
+  - id: chem-alk-081
+    type: flashcard
+    cke: XIV.9
+    info: chem-alk-079
+    difficulty: 1
+    front: Do produkcji jakich tworzyw jest surowcem fenol?
+    back: Żywic fenolowo-formaldehydowych (fenol jest też surowcem do produkcji leków i barwników).

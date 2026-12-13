@@ -1,0 +1,865 @@
+# Biologia (rozszerzona), Różnorodność zwierząt: podziały zwierząt (listki zarodkowe, błony płodowe, łożysko,
+# narządy oddechowe, termoregulacja), drzewo filogenetyczne, symetria ciała, cechy grup bezkręgowców i kręgowców.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-zwierzeta
+subject: biologia
+title: Różnorodność zwierząt
+cke: X. Różnorodność zwierząt
+order: 65
+items:
+  - id: bio-zwierz-001
+    type: card
+    cke: X.1
+    difficulty: 1
+    title: Zwierzęta dwuwarstwowe i trójwarstwowe
+    body: |-
+      Podział opiera się na liczbie **listków zarodkowych**, z których powstają tkanki i narządy.
+
+      - **dwuwarstwowe**: tylko ektoderma i endoderma, między nimi galaretowata mezoglea; należą do nich **parzydełkowce**,
+      - **trójwarstwowe**: dodatkowo **mezoderma** (z niej m.in. mięśnie, a u wielu grup wyściółka wtórnej jamy ciała); to m.in. płazińce, nicienie, pierścienice, mięczaki, stawonogi, szkarłupnie i strunowce.
+
+      Zwierzęta trójwarstwowe mają w rozwoju budowę dwubocznie symetryczną.
+
+  - id: bio-zwierz-002
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-001
+    difficulty: 1
+    question: Która grupa zwierząt jest dwuwarstwowa?
+    options:
+      - Parzydełkowce
+      - Płazińce
+      - Nicienie
+      - Szkarłupnie
+    answer: 0
+    explanation: Parzydełkowce mają tylko ektodermę i endodermę z mezogleą pomiędzy nimi. Płazińce, nicienie i szkarłupnie mają też mezodermę, są więc trójwarstwowe.
+
+  - id: bio-zwierz-003
+    type: tf
+    cke: X.1
+    info: bio-zwierz-001
+    difficulty: 2
+    statement: Mezoglea parzydełkowców jest trzecim listkiem zarodkowym, odpowiednikiem mezodermy.
+    answer: false
+    explanation: Mezoglea to galaretowata warstwa między ektodermą a endodermą, a nie listek zarodkowy. Parzydełkowce są dwuwarstwowe.
+
+  - id: bio-zwierz-004
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Owodniowce i bezowodniowce
+    body: |-
+      **Owodniowce** (gady, ptaki, ssaki) mają w rozwoju zarodkowym **błony płodowe**: owodnię, kosmówkę i omocznię (oraz pęcherzyk żółtkowy). **Owodnia** otacza zarodek workiem wypełnionym płynem, więc rozwój nie wymaga zbiornika wodnego. U owodniowców zapłodnienie jest wewnętrzne.
+
+      **Bezowodniowce** (ryby, płazy) nie mają owodni, kosmówki ani omoczni; ich jaja rozwijają się zwykle w wodzie, a zapłodnienie jest najczęściej zewnętrzne.
+
+  - id: bio-zwierz-005
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-004
+    difficulty: 1
+    question: Która para zawiera wyłącznie owodniowce?
+    options:
+      - Jaszczurka i kura
+      - Żaba i jaszczurka
+      - Karp i kura
+      - Traszka i pies
+    answer: 0
+    explanation: Owodniowce to gady, ptaki i ssaki. Żaba i traszka (płazy) oraz karp (ryba) to bezowodniowce.
+
+  - id: bio-zwierz-006
+    type: tf
+    cke: X.1
+    info: bio-zwierz-004
+    difficulty: 2
+    statement: Owodnia uniezależniła rozmnażanie owodniowców od środowiska wodnego, bo zarodek rozwija się w wypełnionym płynem worku.
+    answer: true
+    explanation: Owodnia tworzy wokół zarodka środowisko wodne, więc jaja gadów i ptaków mogą rozwijać się na lądzie.
+
+  - id: bio-zwierz-007
+    type: flashcard
+    cke: X.1
+    info: bio-zwierz-004
+    difficulty: 1
+    front: Błony płodowe owodniowców
+    back: Owodnia, kosmówka i omocznia (oraz pęcherzyk żółtkowy); owodnię, kosmówkę i omocznię mają gady, ptaki i ssaki, a nie mają ich ryby i płazy.
+
+  - id: bio-zwierz-008
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Ssaki łożyskowe i bezłożyskowe
+    body: |-
+      - **stekowce** (np. dziobak, kolczatka): składają jaja, nie mają łożyska,
+      - **torbacze** (np. kangur, koala): mają tylko proste łożysko, ciąża trwa krótko; młode rodzą się bardzo niedorozwinięte i rozwijają się dalej, u większości gatunków w torbie, przy sutku,
+      - **łożyskowce** (większość ssaków, w tym człowiek): rozbudowane łożysko odżywia płód i wymienia z nim gazy przez długą ciążę, więc młode rodzą się dobrze rozwinięte.
+
+      Wszystkie ssaki karmią młode mlekiem.
+
+  - id: bio-zwierz-009
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-008
+    difficulty: 2
+    question: Czym różni się rozwój młodego kangura od rozwoju młodego psa?
+    options:
+      - Kangur rodzi się po krótkiej ciąży bardzo niedorozwinięty i rozwija się dalej w torbie
+      - Kangur wykluwa się z jaja złożonego przez samicę do torby
+      - Kangur przez całą długą ciążę odżywia się przez rozbudowane łożysko
+      - Młody kangur nie jest karmiony mlekiem, tylko od razu roślinami
+    answer: 0
+    explanation: 'Kangur to torbacz: ma proste łożysko i krótką ciążę, a młode rozwija się w torbie przy sutku. Jaja składają stekowce, a długi rozwój dzięki rozbudowanemu łożysku to cecha łożyskowców, np. psa.'
+
+  - id: bio-zwierz-010
+    type: pairs
+    cke: X.1
+    info: bio-zwierz-008
+    difficulty: 2
+    prompt: Dopasuj grupę ssaków do przedstawiciela.
+    pairs:
+      - [Stekowce, Dziobak]
+      - [Torbacze, Koala]
+      - [Łożyskowce, Człowiek]
+
+  - id: bio-zwierz-011
+    type: card
+    cke: X.1
+    difficulty: 1
+    title: Skrzelodyszne i płucodyszne
+    body: |-
+      Wśród kręgowców:
+      - **skrzelami** oddychają ryby oraz larwy płazów (kijanki),
+      - **płucami** oddychają gady, ptaki i ssaki, a także większość dorosłych płazów, u których ważną rolę odgrywa również wymiana gazowa przez wilgotną skórę.
+
+      Skrzela to cienkie, silnie ukrwione wyrostki o dużej powierzchni, przystosowane do pobierania tlenu rozpuszczonego w wodzie. Płuca leżą wewnątrz ciała, co chroni powierzchnię wymiany gazowej przed wysychaniem na lądzie.
+
+  - id: bio-zwierz-012
+    type: tf
+    cke: X.1
+    info: bio-zwierz-011
+    difficulty: 1
+    statement: Kijanka żaby oddycha skrzelami, a dorosła żaba płucami i skórą.
+    answer: true
+    explanation: Larwy płazów żyją w wodzie i oddychają skrzelami. Po przeobrażeniu dorosła żaba oddycha płucami, wspomaganymi przez wymianę gazową przez skórę.
+
+  - id: bio-zwierz-013
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-011
+    difficulty: 2
+    question: Dlaczego płuca, a nie skrzela, są narządem wymiany gazowej kręgowców lądowych?
+    options:
+      - Leżą wewnątrz ciała, więc wilgotna powierzchnia wymiany gazowej nie wysycha
+      - Mają mniejszą powierzchnię niż skrzela, więc ciało traci mniej ciepła
+      - Nie wymagają ukrwienia, bo tlen dociera bezpośrednio do komórek
+      - Pobierają tlen rozpuszczony w wodzie, którą zwierzę wypija
+    answer: 0
+    explanation: Powierzchnia wymiany gazowej musi być wilgotna i cienka. Ukryta wewnątrz ciała nie wysycha na powietrzu, a zewnętrzne skrzela na lądzie by wyschły i się zlepiły.
+
+  - id: bio-zwierz-014
+    type: card
+    cke: X.1
+    difficulty: 1
+    title: Zmiennocieplne i stałocieplne
+    body: |-
+      **Zmiennocieplne** (ektotermiczne): temperatura ciała zależy głównie od temperatury otoczenia, bo zwierzę wytwarza mało ciepła w metabolizmie. Regulują ją głównie zachowaniem (np. wygrzewanie się jaszczurki w słońcu). Należą tu ryby, płazy i gady.
+
+      **Stałocieplne** (endotermiczne): utrzymują stałą, wysoką temperaturę ciała dzięki ciepłu z intensywnego metabolizmu, niezależnie od otoczenia. To **ptaki i ssaki**. Płacą za to dużym zapotrzebowaniem na pokarm.
+
+  - id: bio-zwierz-015
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-014
+    difficulty: 1
+    question: Które zwierzęta są stałocieplne?
+    options:
+      - Wróbel i kret
+      - Żmija i kret
+      - Wróbel i ropucha
+      - Szczupak i kret
+    answer: 0
+    explanation: Stałocieplne są ptaki (wróbel) i ssaki (kret). Żmija (gad), ropucha (płaz) i szczupak (ryba) są zmiennocieplne.
+
+  - id: bio-zwierz-016
+    type: tf
+    cke: X.1
+    info: bio-zwierz-014
+    difficulty: 2
+    statement: Mysz potrzebuje więcej pokarmu niż jaszczurka o tej samej masie, bo jako zwierzę stałocieplne wytwarza dużo ciepła w metabolizmie.
+    answer: true
+    explanation: Stałocieplność wymaga intensywnego metabolizmu, który dostarcza ciepła. Zmiennocieplna jaszczurka zużywa znacznie mniej energii.
+
+  - id: bio-zwierz-017
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Drzewo filogenetyczne zwierząt
+    body: |-
+      - parzydełkowce (dwuwarstwowe) oddzieliły się wcześniej niż zwierzęta dwubocznie symetryczne (trójwarstwowe),
+      - trójwarstwowe dzielą się na **pierwouste** (otwór gębowy powstaje z pragęby zarodka) i **wtórouste** (z pragęby powstaje odbyt, a otwór gębowy wtórnie),
+      - pierwouste to m.in. płazińce, pierścienice, mięczaki oraz liniejące **wylinkowce**: nicienie i stawonogi,
+      - wtórouste to **szkarłupnie i strunowce** (w tym kręgowce).
+
+      Szkarłupnie są więc bliżej spokrewnione z kręgowcami niż ze stawonogami czy mięczakami.
+
+  - id: bio-zwierz-018
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-017
+    difficulty: 2
+    question: Z którą grupą zwierząt najbliżej spokrewnione są strunowce?
+    options:
+      - Ze szkarłupniami
+      - Ze stawonogami
+      - Z mięczakami
+      - Z pierścienicami
+    answer: 0
+    explanation: Strunowce i szkarłupnie to wtórouste. Stawonogi, mięczaki i pierścienice należą do pierwoustych.
+
+  - id: bio-zwierz-019
+    type: tf
+    cke: X.1
+    info: bio-zwierz-017
+    difficulty: 2
+    statement: U zwierząt wtóroustych z pragęby zarodka powstaje otwór gębowy.
+    answer: false
+    explanation: U wtóroustych z pragęby powstaje odbyt, a otwór gębowy tworzy się wtórnie. Z pragęby powstaje otwór gębowy u pierwoustych.
+
+  - id: bio-zwierz-020
+    type: mcq
+    cke: X.1
+    info: bio-zwierz-017
+    difficulty: 3
+    question: Którą parę grup łączy w jedną linię ewolucyjną (wylinkowce) okresowe linienie oskórka?
+    options:
+      - Nicienie i stawonogi
+      - Płazińce i nicienie
+      - Pierścienice i stawonogi
+      - Mięczaki i nicienie
+    answer: 0
+    explanation: Nicienie i stawonogi należą do wylinkowców, czyli pierwoustych zrzucających oskórek. Płazińce, pierścienice i mięczaki należą do drugiej linii pierwoustych, mimo że pierścienice, podobnie jak stawonogi, mają ciało członowane.
+
+  - id: bio-zwierz-021
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Pokrewieństwo grup kręgowców
+    body: |-
+      - od ryb oddzieliły się czworonogi, wśród których najwcześniej odgałęziły się płazy,
+      - pozostałe czworonogi to **owodniowce**: z jednej linii wywodzą się ssaki, z drugiej gady i ptaki,
+      - **ptaki** wywodzą się od gadów (dinozaurów); ze współczesnych gadów są najbliżej spokrewnione z **krokodylami**.
+
+      Dlatego gady bez ptaków są grupą parafiletyczną, a ptaki są bliżej spokrewnione z krokodylami niż krokodyle z jaszczurkami.
+
+  - id: bio-zwierz-022
+    type: tf
+    cke: X.1
+    info: bio-zwierz-021
+    difficulty: 3
+    statement: Krokodyle są bliżej spokrewnione z jaszczurkami niż z ptakami.
+    answer: false
+    explanation: Ptaki wywodzą się od dinozaurów, a krokodyle są ich najbliższymi współczesnymi krewnymi wśród gadów. Jaszczurki należą do dalszej linii.
+
+  - id: bio-zwierz-023
+    type: order
+    cke: X.1
+    info: bio-zwierz-021
+    difficulty: 2
+    prompt: Ułóż grupy od najdalej do najbliżej spokrewnionej z ptakami.
+    items:
+      - Ryby
+      - Płazy
+      - Ssaki
+      - Krokodyle
+    explanation: Od linii prowadzącej do ptaków najpierw oddzieliły się ryby, potem płazy, następnie ssaki (u podstawy owodniowców); krokodyle i ptaki mają najbliższego wspólnego przodka.
+
+  - id: bio-zwierz-024
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Symetria ciała a tryb życia
+    body: |-
+      **Symetria promienista** (wiele płaszczyzn symetrii przez oś ciała) występuje u zwierząt osiadłych lub biernie unoszonych w wodzie, np. polipów i meduz parzydełkowców. Pokarm i zagrożenia mogą nadejść z każdej strony, więc narządy rozmieszczone dookoła ciała dają przewagę.
+
+      **Symetria dwuboczna** (jedna płaszczyzna) towarzyszy aktywnemu poruszaniu się w jednym kierunku. Przód ciała pierwszy styka się z otoczeniem, więc skupiają się tam narządy zmysłów i zwoje nerwowe (**cefalizacja**).
+
+      Dorosłe szkarłupnie (wolno pełzające lub osiadłe) mają symetrię pięciopromienistą, ale ich larwy są dwubocznie symetryczne.
+
+  - id: bio-zwierz-025
+    type: mcq
+    cke: X.2
+    info: bio-zwierz-024
+    difficulty: 2
+    question: Który tryb życia sprzyja symetrii promienistej ciała?
+    options:
+      - Osiadły lub biernie unoszony w wodzie
+      - Aktywne pływanie w pogoni za ofiarą
+      - Szybkie pełzanie w jednym kierunku
+      - Ryjenie korytarzy w glebie
+    answer: 0
+    explanation: Zwierzę osiadłe lub dryfujące odbiera bodźce i pokarm ze wszystkich stron, co sprzyja symetrii promienistej. Aktywny ruch w jednym kierunku, także pływanie i ryjenie, sprzyja symetrii dwubocznej.
+
+  - id: bio-zwierz-026
+    type: flashcard
+    cke: X.2
+    info: bio-zwierz-024
+    difficulty: 2
+    front: Cefalizacja
+    back: Skupienie narządów zmysłów i zwojów nerwowych w przedniej części ciała zwierząt dwubocznie symetrycznych, która pierwsza styka się z otoczeniem podczas ruchu.
+
+  - id: bio-zwierz-027
+    type: tf
+    cke: X.2
+    info: bio-zwierz-024
+    difficulty: 3
+    statement: Dwubocznie symetryczne larwy szkarłupni wskazują, że symetria promienista dorosłych szkarłupni jest wtórna.
+    answer: true
+    explanation: Szkarłupnie należą do zwierząt dwubocznie symetrycznych (wtóroustych); dwuboczną symetrię zachowały larwy, a pięciopromienista symetria dorosłych powstała wtórnie.
+
+  - id: bio-zwierz-028
+    type: card
+    cke: X.3
+    difficulty: 1
+    title: Parzydełkowce
+    body: |-
+      - dwuwarstwowe, o symetrii promienistej,
+      - **jama chłonąco-trawiąca** z jednym otworem, który służy do pobierania pokarmu i usuwania niestrawionych resztek,
+      - **komórki parzydełkowe** na czułkach, służące do chwytania ofiar i obrony (występują tylko u parzydełkowców),
+      - dwie postacie: osiadły **polip** i swobodnie pływająca **meduza**; u wielu gatunków obie występują w cyklu rozwojowym, ale np. stułbia, ukwiały i koralowce występują tylko jako polipy,
+      - rozproszony, **siateczkowy** układ nerwowy, bez mózgu.
+
+      Przykłady: stułbia (polip słodkowodny), chełbia modra (meduza), ukwiały, koralowce.
+
+  - id: bio-zwierz-029
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-028
+    difficulty: 1
+    question: Która cecha występuje wyłącznie u parzydełkowców?
+    options:
+      - Komórki parzydełkowe
+      - Symetria promienista
+      - Przewód pokarmowy z jednym otworem
+      - Brak układu krwionośnego
+    answer: 0
+    explanation: Komórki parzydełkowe wyróżniają parzydełkowce spośród wszystkich zwierząt. Symetria promienista występuje też u dorosłych szkarłupni, a jeden otwór przewodu pokarmowego i brak układu krwionośnego także u płazińców.
+
+  - id: bio-zwierz-030
+    type: tf
+    cke: X.3
+    info: bio-zwierz-028
+    difficulty: 1
+    statement: Stułbia jest polipem i ma siateczkowy układ nerwowy bez mózgu.
+    answer: true
+    explanation: Stułbia to słodkowodny parzydełkowiec w postaci polipa; jak wszystkie parzydełkowce ma rozproszony, siateczkowy układ nerwowy.
+
+  - id: bio-zwierz-031
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Płazińce
+    body: |-
+      - trójwarstwowe, dwubocznie symetryczne, ciało **spłaszczone grzbietobrzusznie**, niesegmentowane,
+      - **brak jamy ciała**: przestrzeń między narządami wypełnia miękisz (parenchyma),
+      - przewód pokarmowy **ślepo zakończony** (bez odbytu); tasiemce nie mają go wcale i wchłaniają pokarm całą powierzchnią ciała,
+      - brak układu krwionośnego i oddechowego: gazy przenikają przez cienkie ciało dzięki dyfuzji,
+      - wydalanie przez **protonefrydia** (z komórkami płomykowymi); większość to obojnaki.
+
+      Przykłady: wypławek (wolno żyjący), motylica wątrobowa (przywra), tasiemiec nieuzbrojony.
+
+  - id: bio-zwierz-032
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-031
+    difficulty: 2
+    question: Jaki związek ma spłaszczenie ciała płazińców z ich budową wewnętrzną?
+    options:
+      - Krótka droga dyfuzji zastępuje brakujące układy oddechowy i krwionośny
+      - Duża powierzchnia ciała jest potrzebna do pracy skrzeli
+      - Spłaszczone ciało mieści rozbudowaną wtórną jamę ciała
+      - Płaskie ciało ułatwia pracę zamkniętego układu krwionośnego
+    answer: 0
+    explanation: Płazińce nie mają układu oddechowego ani krwionośnego; w cienkim ciele tlen dociera do komórek przez dyfuzję. Nie mają też jamy ciała ani skrzeli.
+
+  - id: bio-zwierz-033
+    type: tf
+    cke: X.3
+    info: bio-zwierz-031
+    difficulty: 2
+    statement: Przewód pokarmowy wypławka ma otwór gębowy i odbyt.
+    answer: false
+    explanation: 'U płazińców przewód pokarmowy jest ślepo zakończony: niestrawione resztki są usuwane przez otwór gębowy.'
+
+  - id: bio-zwierz-034
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Nicienie
+    body: |-
+      - ciało **obłe** (okrągłe w przekroju), wydłużone, **niesegmentowane**, pokryte **oskórkiem**, który zrzucają podczas wzrostu (linienie),
+      - **pierwotna jama ciała** wypełniona płynem,
+      - przewód pokarmowy **drożny**: otwór gębowy i odbyt (płazińce mają ślepo zakończony),
+      - pod skórą tylko **mięśnie podłużne**, więc poruszają się, wyginając ciało,
+      - brak układu krwionośnego i oddechowego; zwykle **rozdzielnopłciowe**.
+
+      Przykłady pasożytów człowieka: glista ludzka, owsik ludzki, włosień kręty.
+
+  - id: bio-zwierz-035
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-034
+    difficulty: 2
+    question: Która cecha odróżnia nicienie od płazińców?
+    options:
+      - Drożny przewód pokarmowy z otworem gębowym i odbytem
+      - Brak układu krwionośnego
+      - Dwuboczna symetria ciała
+      - Pasożytniczy tryb życia części gatunków
+    answer: 0
+    explanation: Nicienie mają drożny przewód pokarmowy, a płazińce ślepo zakończony. Brak układu krwionośnego, symetrię dwuboczną i gatunki pasożytnicze mają obie grupy.
+
+  - id: bio-zwierz-036
+    type: tf
+    cke: X.3
+    info: bio-zwierz-034
+    difficulty: 2
+    statement: Ciało nicieni jest podzielone na pierścienie (segmenty), podobnie jak ciało dżdżownicy.
+    answer: false
+    explanation: Nicienie mają ciało obłe i niesegmentowane. Ciało podzielone na segmenty (metameria) mają pierścienice, np. dżdżownica.
+
+  - id: bio-zwierz-037
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Pierścienice
+    body: |-
+      - ciało podzielone na podobne do siebie segmenty (**metameria homonomiczna**),
+      - **wtórna jama ciała** (celoma) podzielona przegrodami,
+      - u większości **zamknięty** układ krwionośny,
+      - wydalanie przez **metanefrydia**, powtarzające się w kolejnych segmentach,
+      - **drabinkowy** (brzuszny) układ nerwowy,
+      - u wieloszczetów i skąposzczetów **szczecinki** pomagające w ruchu; pijawki mają przyssawki.
+
+      Przykłady: dżdżownica (skąposzczet), pijawka lekarska, nereida (wieloszczet morski).
+
+  - id: bio-zwierz-038
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-037
+    difficulty: 2
+    question: Który zestaw cech opisuje dżdżownicę?
+    options:
+      - Ciało segmentowane, wtórna jama ciała, zamknięty układ krwionośny
+      - Ciało niesegmentowane, pierwotna jama ciała, brak układu krwionośnego
+      - Ciało segmentowane, brak jamy ciała, otwarty układ krwionośny
+      - Ciało niesegmentowane, wtórna jama ciała, otwarty układ krwionośny
+    answer: 0
+    explanation: 'Dżdżownica to pierścienica: ma metamerię, celomę i zamknięty układ krwionośny. Zestaw z pierwotną jamą ciała i bez układu krwionośnego pasuje do nicieni.'
+
+  - id: bio-zwierz-039
+    type: cloze
+    cke: X.3
+    info: bio-zwierz-037
+    difficulty: 2
+    text: 'Pierścienice mają ciało zbudowane z podobnych segmentów, czyli wykazują metamerię [[homonomiczną]], a ich narządami wydalniczymi są [[metanefrydia]].'
+
+  - id: bio-zwierz-040
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Mięczaki
+    body: |-
+      - ciało miękkie, **niesegmentowane**: zwykle głowa, umięśniona **noga** i **worek trzewiowy**,
+      - **płaszcz** (fałd skóry) wytwarza wapienną **muszlę** (u niektórych zredukowaną) i otacza **jamę płaszczową** ze skrzelami; u ślimaków lądowych jama płaszczowa działa jak płuco,
+      - **tarka** do zeskrobywania pokarmu u ślimaków i głowonogów; **małże** nie mają tarki ani wyodrębnionej głowy i odfiltrowują pokarm z wody,
+      - układ krwionośny otwarty, u głowonogów zamknięty.
+
+      Przykłady: ślimaki winniczek i błotniarka, szczeżuja (małż), ośmiornica (głowonóg).
+
+  - id: bio-zwierz-041
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-040
+    difficulty: 2
+    question: Który mięczak nie ma tarki i odżywia się, odfiltrowując pokarm z wody?
+    options:
+      - Szczeżuja
+      - Winniczek
+      - Ośmiornica
+      - Błotniarka
+    answer: 0
+    explanation: Szczeżuja jest małżem; małże nie mają tarki ani głowy i są filtratorami. Ślimaki (winniczek, błotniarka) i głowonogi (ośmiornica) mają tarkę.
+
+  - id: bio-zwierz-043
+    type: flashcard
+    cke: X.3
+    info: bio-zwierz-040
+    difficulty: 1
+    front: Płaszcz mięczaków
+    back: Fałd skóry okrywający worek trzewiowy; wytwarza muszlę i otacza jamę płaszczową, w której leżą skrzela (u ślimaków lądowych działa ona jak płuco).
+
+  - id: bio-zwierz-044
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Stawonogi, cechy wspólne
+    body: |-
+      - **członowane odnóża** (od nich nazwa grupy),
+      - **oskórek z chityną** tworzy szkielet zewnętrzny; nie rośnie razem ze zwierzęciem, więc stawonogi **linieją**,
+      - segmenty ciała są zróżnicowane i zrośnięte w odcinki o różnych funkcjach (**metameria heteronomiczna**), np. głowa, tułów i odwłok,
+      - **otwarty** układ krwionośny,
+      - drabinkowy układ nerwowy z dużym zwojem nadprzełykowym.
+
+      Główne grupy: skorupiaki, pajęczaki i owady.
+
+  - id: bio-zwierz-045
+    type: tf
+    cke: X.3
+    info: bio-zwierz-044
+    difficulty: 2
+    statement: Stawonogi wykazują metamerię heteronomiczną, czyli segmenty ich ciała są zróżnicowane i tworzą odcinki o różnych funkcjach.
+    answer: true
+    explanation: U stawonogów segmenty zrastają się w odcinki (np. głowa, tułów, odwłok), w przeciwieństwie do jednakowych segmentów pierścienic.
+
+  - id: bio-zwierz-046
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-044
+    difficulty: 2
+    question: Dlaczego stawonogi muszą linieć, aby rosnąć?
+    options:
+      - Sztywny oskórek z chityną tworzy szkielet zewnętrzny, który nie rośnie
+      - Wraz ze wzrostem przybywa im segmentów ciała, które muszą się odłączyć
+      - Ich wapienna muszla pęka, gdy ciało staje się większe
+      - Ich szkielet wewnętrzny z płytek trzeba co pewien czas wymieniać
+    answer: 0
+    explanation: Szkielet zewnętrzny z chitynowego oskórka nie rozciąga się, więc zwierzę zrzuca go i przed stwardnieniem nowego oskórka powiększa rozmiary ciała.
+
+  - id: bio-zwierz-047
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Skorupiaki, pajęczaki i owady
+    body: |-
+      - **skorupiaki**: ciało zwykle z głowotułowiem i odwłokiem, **dwie pary czułków**, liczne odnóża; zwykle wodne, oddychają **skrzelami** (np. rak, rozwielitka; lądowe są np. stonogi),
+      - **pajęczaki**: głowotułów i odwłok (u roztoczy, np. kleszczy, zrośnięte), **brak czułków**, **cztery pary** odnóży krocznych, szczękoczułki i nogogłaszczki; oddychają płucotchawkami lub tchawkami (np. pająk krzyżak, kleszcz),
+      - **owady**: **głowa, tułów i odwłok**, **jedna para** czułków, **trzy pary** odnóży na tułowiu, zwykle skrzydła; oddychają **tchawkami** (np. pszczoła, biedronka).
+
+  - id: bio-zwierz-048
+    type: pairs
+    cke: X.3
+    info: bio-zwierz-047
+    difficulty: 2
+    prompt: Dopasuj grupę stawonogów do cechy, która ją wyróżnia.
+    pairs:
+      - [Skorupiaki, Dwie pary czułków]
+      - [Pajęczaki, Brak czułków i cztery pary odnóży krocznych]
+      - [Owady, Jedna para czułków i trzy pary odnóży]
+
+  - id: bio-zwierz-049
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-047
+    difficulty: 2
+    question: Który zestaw cech ma pająk krzyżak?
+    options:
+      - Głowotułów i odwłok, brak czułków, cztery pary odnóży krocznych
+      - Głowa, tułów i odwłok, jedna para czułków, trzy pary odnóży
+      - Głowotułów i odwłok, dwie pary czułków, oddychanie skrzelami
+      - Głowotułów i odwłok, jedna para czułków, cztery pary odnóży krocznych
+    answer: 0
+    explanation: 'Pająk jest pajęczakiem: nie ma czułków, a na głowotułowiu ma cztery pary odnóży krocznych. Trzy pary odnóży i jedna para czułków to cechy owadów, a dwie pary czułków i skrzela skorupiaków.'
+
+  - id: bio-zwierz-050
+    type: tf
+    cke: X.3
+    info: bio-zwierz-047
+    difficulty: 1
+    statement: Kleszcz jest owadem, bo jest pasożytem i ma szkielet zewnętrzny.
+    answer: false
+    explanation: 'Kleszcz jest pajęczakiem: nie ma czułków i jako dorosły ma cztery pary odnóży. Pasożytnictwo i szkielet zewnętrzny nie wyróżniają owadów.'
+
+  - id: bio-zwierz-051
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Szkarłupnie
+    body: |-
+      - wyłącznie **morskie**, wtórouste,
+      - dorosłe mają zwykle symetrię **pięciopromienistą**, larwy są dwubocznie symetryczne,
+      - **szkielet wewnętrzny** z wapiennych płytek leżących pod naskórkiem (pochodzenia mezodermalnego), często z kolcami,
+      - **układ ambulakralny** (wodny), występujący tylko u szkarłupni: system kanałów z wodą zakończony **nóżkami ambulakralnymi**, służącymi do poruszania się, chwytania pokarmu i wymiany gazowej,
+      - brak wyodrębnionego układu wydalniczego.
+
+      Przykłady: rozgwiazdy, jeżowce, strzykwy.
+
+  - id: bio-zwierz-052
+    type: mcq
+    cke: X.3
+    info: bio-zwierz-051
+    difficulty: 2
+    question: Która cecha występuje u szkarłupni?
+    options:
+      - Układ ambulakralny z nóżkami ambulakralnymi
+      - Szkielet zewnętrzny z chitynowego oskórka
+      - Jama chłonąco-trawiąca z komórkami parzydełkowymi
+      - Ciało złożone z jednakowych segmentów
+    answer: 0
+    explanation: Układ ambulakralny jest cechą szkarłupni. Chitynowy szkielet zewnętrzny mają stawonogi, komórki parzydełkowe parzydełkowce, a jednakowe segmenty pierścienice. Szkielet szkarłupni jest wewnętrzny i wapienny.
+
+  - id: bio-zwierz-053
+    type: tf
+    cke: X.3
+    info: bio-zwierz-051
+    difficulty: 2
+    statement: Szkarłupnie mają szkielet wewnętrzny z płytek wapiennych.
+    answer: true
+    explanation: Płytki wapienne szkarłupni leżą pod naskórkiem i powstają z mezodermy, więc jest to szkielet wewnętrzny.
+
+  - id: bio-zwierz-054
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Ryby
+    body: |-
+      - życie w wodzie, ciało zwykle opływowe, pokryte skórą z **łuskami** i śluzem,
+      - **płetwy** parzyste i nieparzyste,
+      - oddychają **skrzelami**,
+      - **linia boczna**: narząd wyczuwający ruch i drgania wody (nie mają jej gady, ptaki ani ssaki),
+      - serce z jednym przedsionkiem i jedną komorą, **jeden obieg** krwi,
+      - zmiennocieplne, bezowodniowce; zapłodnienie zwykle zewnętrzne,
+      - u wielu ryb kostnoszkieletowych **pęcherz pławny** regulujący zanurzenie.
+
+      Przykłady: karp, szczupak, rekin (chrzęstnoszkieletowy).
+
+  - id: bio-zwierz-055
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-054
+    difficulty: 1
+    question: Który narząd występuje u ryb, a nie występuje u ssaków?
+    options:
+      - Linia boczna
+      - Serce
+      - Kręgosłup
+      - Nerki
+    answer: 0
+    explanation: Linia boczna, wyczuwająca ruch wody, jest narządem zmysłu ryb (i larw płazów). Serce, kręgosłup i nerki mają wszystkie kręgowce.
+
+  - id: bio-zwierz-056
+    type: tf
+    cke: X.4
+    info: bio-zwierz-054
+    difficulty: 2
+    statement: Ryby mają jeden obieg krwi, a ich serce ma jeden przedsionek i jedną komorę.
+    answer: true
+    explanation: 'U ryb krew z serca płynie do skrzeli, a stamtąd do narządów i wraca do serca: to jeden obieg.'
+
+  - id: bio-zwierz-057
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Płazy
+    body: |-
+      - skóra **naga, wilgotna**, z licznymi gruczołami śluzowymi; uczestniczy w wymianie gazowej, ale nie chroni przed wysychaniem, więc płazy żyją w wilgotnych miejscach,
+      - larwy (kijanki) żyją w wodzie i oddychają skrzelami; po **przeobrażeniu** dorosłe oddychają płucami i skórą,
+      - serce z dwoma przedsionkami i jedną komorą, **dwa obiegi** krwi,
+      - zmiennocieplne, bezowodniowce; jaja bez owodni składają zwykle do wody (np. skrzek żab) lub w wilgotnych miejscach.
+
+      Przykłady: żaba trawna, ropucha szara, traszka zwyczajna.
+
+  - id: bio-zwierz-058
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-057
+    difficulty: 2
+    question: Dlaczego płazy, choć dorosłe oddychają płucami, są związane z wodą lub wilgotnym środowiskiem?
+    options:
+      - Mają nagą, przepuszczalną skórę i składają jaja bez owodni, zwykle do wody
+      - Ich płuca działają tylko wtedy, gdy są wypełnione wodą
+      - Mają łuski, które wymagają stałego zwilżania
+      - Mają serce z jedną komorą, które pracuje tylko w niskiej temperaturze
+    answer: 0
+    explanation: Naga, wilgotna skóra płazów łatwo traci wodę, a ich jaja nie mają owodni i rozwijają się zwykle w wodzie. Płazy nie mają łusek.
+
+  - id: bio-zwierz-059
+    type: tf
+    cke: X.4
+    info: bio-zwierz-057
+    difficulty: 2
+    statement: Serce płazów składa się z dwóch przedsionków i jednej komory.
+    answer: true
+    explanation: 'Płazy mają serce trójdzielne i dwa obiegi krwi: płucny (z udziałem skóry) i ogólny.'
+
+  - id: bio-zwierz-060
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Gady
+    body: |-
+      - skóra **sucha**, pokryta **rogowymi łuskami** lub tarczkami, prawie bez gruczołów (w odróżnieniu od nagiej, wilgotnej skóry płazów); chroni przed utratą wody,
+      - oddychają **płucami**,
+      - serce z dwoma przedsionkami i komorą z **niepełną przegrodą**; u krokodyli przegroda jest pełna,
+      - zapłodnienie wewnętrzne; większość składa na lądzie jaja ze skorupką i błonami płodowymi (owodniowce), a niektóre, np. żmija zygzakowata, rodzą żywe młode,
+      - zmiennocieplne.
+
+      Przykłady: jaszczurka zwinka, padalec, zaskroniec, żmija zygzakowata, żółw błotny.
+
+  - id: bio-zwierz-061
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-060
+    difficulty: 2
+    question: Która cecha pozwala odróżnić gady od płazów?
+    options:
+      - Sucha skóra pokryta rogowymi łuskami
+      - Zmiennocieplność
+      - Dwa przedsionki w sercu
+      - Oddychanie płucami u dorosłych osobników
+    answer: 0
+    explanation: Płazy mają skórę nagą i wilgotną, gady suchą z rogowymi łuskami. Zmiennocieplność, dwa przedsionki i płuca u dorosłych mają obie grupy.
+
+  - id: bio-zwierz-062
+    type: tf
+    cke: X.4
+    info: bio-zwierz-060
+    difficulty: 3
+    statement: U wszystkich gadów komora serca ma niepełną przegrodę.
+    answer: false
+    explanation: U większości gadów przegroda w komorze jest niepełna, ale krokodyle mają ją pełną, więc ich serce ma cztery części.
+
+  - id: bio-zwierz-063
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Ptaki
+    body: |-
+      - ciało pokryte **piórami**, kończyny przednie przekształcone w **skrzydła**,
+      - **dziób** bez zębów,
+      - lekki szkielet z **kośćmi pneumatycznymi** (z przestrzeniami powietrznymi); u ptaków latających **grzebień** na mostku, do którego przyczepiają się mięśnie lotne,
+      - płuca połączone z **workami powietrznymi**,
+      - serce z dwoma przedsionkami i dwiema komorami, stałocieplne,
+      - jaja z wapienną skorupą i błonami płodowymi (owodniowce).
+
+      Przykłady: wróbel, bocian biały, sikora bogatka.
+
+  - id: bio-zwierz-064
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-063
+    difficulty: 2
+    question: Która cecha ptaków bezpośrednio zmniejsza masę ciała, ułatwiając lot?
+    options:
+      - Kości pneumatyczne
+      - Serce z dwiema komorami
+      - Jaja z wapienną skorupą
+      - Stałocieplność
+    answer: 0
+    explanation: Kości pneumatyczne mają przestrzenie wypełnione powietrzem, więc szkielet jest lżejszy. Pozostałe cechy nie zmniejszają masy ciała.
+
+  - id: bio-zwierz-065
+    type: tf
+    cke: X.4
+    info: bio-zwierz-063
+    difficulty: 1
+    statement: Grzebień na mostku jest miejscem przyczepu mięśni poruszających skrzydłami.
+    answer: true
+    explanation: Silne mięśnie lotne ptaków latających przyczepiają się do grzebienia mostka.
+
+  - id: bio-zwierz-066
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Ssaki
+    body: |-
+      Cechy występujące u wszystkich ssaków i tylko u nich: **włosy** (przynajmniej w życiu płodowym) i **gruczoły mlekowe**, którymi samice karmią młode.
+
+      Inne cechy ssaków:
+      - skóra z gruczołami potowymi i łojowymi,
+      - zęby zwykle zróżnicowane (siekacze, kły, przedtrzonowe, trzonowe), osadzone w zębodołach,
+      - **przepona** oddzielająca klatkę piersiową od jamy brzusznej,
+      - serce z dwoma przedsionkami i dwiema komorami, stałocieplne,
+      - owodniowce; większość jest żyworodna (wyjątek: jajorodne stekowce).
+
+  - id: bio-zwierz-067
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-066
+    difficulty: 3
+    question: Która cecha występuje u wszystkich ssaków i wyłącznie u nich?
+    options:
+      - Włosy, obecne przynajmniej w życiu płodowym
+      - Błony płodowe
+      - Łożysko
+      - Serce z dwiema komorami
+    answer: 0
+    explanation: Błony płodowe mają wszystkie owodniowce, łożyska nie mają stekowce, a serce z dwiema komorami mają też ptaki i krokodyle. Włosy są cechą wszystkich ssaków i tylko ich.
+
+  - id: bio-zwierz-068
+    type: tf
+    cke: X.4
+    info: bio-zwierz-066
+    difficulty: 2
+    statement: Dziobak, który składa jaja, nie jest ssakiem, bo ssaki są żyworodne.
+    answer: false
+    explanation: 'Dziobak jest ssakiem: ma włosy i karmi młode mlekiem. Stekowce, do których należy, są wyjątkiem wśród ssaków, bo składają jaja.'
+
+  - id: bio-zwierz-069
+    type: flashcard
+    cke: X.4
+    info: bio-zwierz-066
+    difficulty: 1
+    front: Przepona
+    back: Mięsień oddzielający klatkę piersiową od jamy brzusznej, występujący u ssaków; bierze udział w wentylacji płuc.
+
+  - id: bio-zwierz-070
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Rozpoznawanie kręgowców po pokryciu ciała
+    body: |-
+      Pokrycie ciała pozwala szybko przypisać kręgowca do grupy:
+      - skóra ze śluzem i łuskami, płetwy: **ryba**,
+      - skóra naga, wilgotna, bez łusek: **płaz**,
+      - skóra sucha z rogowymi łuskami lub tarczkami: **gad**,
+      - pióra: **ptak**,
+      - włosy (sierść): **ssak**.
+
+      Wyglądem można się zmylić: padalec bez nóg to jaszczurka (gad), a delfin i wieloryb to ssaki (mają włosy przynajmniej w życiu płodowym i karmią młode mlekiem).
+
+  - id: bio-zwierz-071
+    type: pairs
+    cke: X.4
+    info: bio-zwierz-070
+    difficulty: 1
+    prompt: Dopasuj pokrycie ciała do grupy kręgowców.
+    pairs:
+      - [Pióra, Ptaki]
+      - [Włosy, Ssaki]
+      - [Sucha skóra z rogowymi łuskami, Gady]
+      - [Naga wilgotna skóra bez łusek, Płazy]
+      - [Skóra ze śluzem i łuskami, Ryby]
+
+  - id: bio-zwierz-072
+    type: mcq
+    cke: X.4
+    info: bio-zwierz-070
+    difficulty: 2
+    question: Do której grupy należy delfin?
+    options:
+      - Do ssaków
+      - Do ryb
+      - Do gadów
+      - Do płazów
+    answer: 0
+    explanation: 'Delfin ma opływowe ciało jak ryba, ale jest ssakiem: ma włosy przynajmniej w życiu płodowym i karmi młode mlekiem.'
+
+  - id: bio-zwierz-073
+    type: tf
+    cke: X.4
+    info: bio-zwierz-070
+    difficulty: 2
+    statement: Padalec, beznogi kręgowiec o suchej skórze pokrytej łuskami, jest płazem.
+    answer: false
+    explanation: Padalec jest beznogą jaszczurką, czyli gadem. Wskazuje na to sucha skóra z rogowymi łuskami; płazy mają skórę nagą i wilgotną.

@@ -1,0 +1,750 @@
+# Chemia (rozszerzona), Cukry: podział i klasyfikacja, szereg D, projekcja Fischera i wzory Hawortha glukozy
+# i fruktozy, próby Trommera i Tollensa, odróżnianie glukozy od fruktozy, wiązanie O-glikozydowe, disacharydy,
+# skrobia i celuloza.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-cukry
+subject: chemia
+title: Cukry
+cke: XX. Cukry
+order: 200
+items:
+  - id: chem-cukr-001
+    type: card
+    cke: XX.1
+    difficulty: 1
+    title: Podział cukrów
+    body: |-
+      - **Cukry proste (monosacharydy)** nie ulegają hydrolizie, np. glukoza, fruktoza, ryboza.
+      - **Cukry złożone** ulegają hydrolizie do cukrów prostych. Należą do nich **disacharydy** (dwucukry), zbudowane z dwóch reszt monosacharydów, np. sacharoza, maltoza, celobioza, oraz **polisacharydy** (wielocukry), zbudowane z bardzo wielu reszt, np. skrobia, celuloza.
+
+  - id: chem-cukr-002
+    type: pairs
+    cke: XX.1
+    info: chem-cukr-001
+    difficulty: 1
+    prompt: Dopasuj cukier do grupy, do której należy.
+    pairs:
+      - [fruktoza, monosacharyd]
+      - [maltoza, disacharyd]
+      - [celuloza, polisacharyd]
+
+  - id: chem-cukr-003
+    type: tf
+    cke: XX.1
+    info: chem-cukr-001
+    difficulty: 1
+    statement: Sacharoza jest cukrem prostym, ponieważ nie ulega hydrolizie.
+    answer: false
+    explanation: Sacharoza jest disacharydem; w wyniku hydrolizy daje dwa cukry proste (glukozę i fruktozę).
+
+  - id: chem-cukr-004
+    type: mcq
+    cke: XX.1
+    info: chem-cukr-001
+    difficulty: 1
+    question: Który cukier nie ulega hydrolizie?
+    options:
+      - ryboza
+      - sacharoza
+      - celobioza
+      - skrobia
+    answer: 0
+    explanation: Ryboza jest monosacharydem. Sacharoza i celobioza (disacharydy) oraz skrobia (polisacharyd) hydrolizują do cukrów prostych.
+
+  - id: chem-cukr-005
+    type: card
+    cke: XX.1
+    difficulty: 1
+    title: Klasyfikacja monosacharydów
+    body: |-
+      Ze względu na **grupę funkcyjną**:
+      - **aldozy** mają grupę aldehydową $\mathrm{-CHO}$,
+      - **ketozy** mają grupę ketonową (karbonylową $\mathrm{C{=}O}$ wewnątrz łańcucha).
+
+      Ze względu na **liczbę atomów węgla**: triozy (3), tetrozy (4), pentozy (5), heksozy (6).
+
+      Przykłady: aldehyd glicerynowy to aldotrioza, ryboza i deoksyryboza to aldopentozy, glukoza to aldoheksoza, fruktoza to ketoheksoza.
+
+  - id: chem-cukr-006
+    type: pairs
+    cke: XX.1
+    info: chem-cukr-005
+    difficulty: 2
+    prompt: Dopasuj monosacharyd do jego klasy.
+    pairs:
+      - [aldehyd glicerynowy, aldotrioza]
+      - [ryboza, aldopentoza]
+      - [glukoza, aldoheksoza]
+      - [fruktoza, ketoheksoza]
+
+  - id: chem-cukr-007
+    type: mcq
+    cke: XX.1
+    info: chem-cukr-005
+    difficulty: 1
+    question: Fruktoza jest
+    options:
+      - ketoheksozą
+      - aldoheksozą
+      - ketopentozą
+      - aldopentozą
+    answer: 0
+    explanation: Fruktoza ma sześć atomów węgla i grupę ketonową, więc jest ketoheksozą. Aldoheksozą jest glukoza.
+
+  - id: chem-cukr-008
+    type: cloze
+    cke: XX.1
+    info: chem-cukr-005
+    difficulty: 1
+    text: "Monosacharydy z grupą aldehydową to [[aldozy]], a z grupą ketonową to [[ketozy]]. Cukry o pięciu atomach węgla w cząsteczce to [[pentozy]]."
+
+  - id: chem-cukr-009
+    type: card
+    cke: XX.1
+    difficulty: 2
+    title: Szereg konfiguracyjny D
+    body: |-
+      O przynależności monosacharydu do szeregu D lub L decyduje konfiguracja **asymetrycznego atomu węgla najbardziej oddalonego od grupy karbonylowej** (w heksozach to C5). Gdy w projekcji Fischera (grupa karbonylowa u góry) grupa $\mathrm{-OH}$ przy tym atomie jest **po prawej stronie**, cukier należy do szeregu **D**, tak jak aldehyd D-glicerynowy.
+
+      Naturalne monosacharydy należą do szeregu D. Symbol D nie mówi, w którą stronę związek skręca płaszczyznę światła spolaryzowanego: D-fruktoza skręca ją w lewo.
+
+  - id: chem-cukr-010
+    type: mcq
+    cke: XX.1
+    info: chem-cukr-009
+    difficulty: 2
+    question: Położenie grupy $\mathrm{-OH}$ przy którym atomie węgla decyduje o tym, że glukoza należy do szeregu D?
+    options:
+      - C5
+      - C2
+      - C1
+      - C6
+    answer: 0
+    explanation: Decyduje asymetryczny atom węgla najbardziej oddalony od grupy karbonylowej, w heksozach C5. Atom C6 (grupa CH₂OH) nie jest asymetryczny.
+
+  - id: chem-cukr-011
+    type: tf
+    cke: XX.1
+    info: chem-cukr-009
+    difficulty: 2
+    statement: Przynależność cukru do szeregu D oznacza, że skręca on płaszczyznę światła spolaryzowanego w prawo.
+    answer: false
+    explanation: Symbol D opisuje konfigurację atomu węgla, a nie kierunek skręcania światła; np. D-fruktoza skręca płaszczyznę światła w lewo.
+
+  - id: chem-cukr-012
+    type: flashcard
+    cke: XX.1
+    info: chem-cukr-009
+    difficulty: 2
+    front: Jak w projekcji Fischera rozpoznać, że monosacharyd należy do szeregu D?
+    back: Przy asymetrycznym atomie węgla najbardziej oddalonym od grupy karbonylowej (w heksozach C5) grupa $\mathrm{-OH}$ jest po prawej stronie (grupa karbonylowa u góry).
+
+  - id: chem-cukr-013
+    type: card
+    cke: XX.3
+    difficulty: 2
+    title: Glukoza w projekcji Fischera
+    body: |-
+      Glukoza ($\mathrm{C_6H_{12}O_6}$) w formie łańcuchowej to **polihydroksyaldehyd**: ma grupę aldehydową przy C1, grupy $\mathrm{-OH}$ przy C2, C3, C4 i C5 oraz grupę $\mathrm{-CH_2OH}$ (C6), razem pięć grup hydroksylowych.
+
+      W projekcji Fischera D-glukozy (grupa $\mathrm{-CHO}$ u góry) grupy $\mathrm{-OH}$ są: przy C2 **po prawej**, przy C3 **po lewej**, przy C4 i C5 **po prawej**. Asymetryczne są cztery atomy: C2, C3, C4 i C5.
+
+  - id: chem-cukr-014
+    type: mcq
+    cke: XX.3
+    info: chem-cukr-013
+    difficulty: 2
+    question: Przy którym atomie węgla w projekcji Fischera D-glukozy grupa $\mathrm{-OH}$ znajduje się po lewej stronie?
+    options:
+      - C3
+      - C2
+      - C4
+      - C5
+    answer: 0
+    explanation: W D-glukozie grupy $\mathrm{-OH}$ przy C2, C4 i C5 są po prawej stronie, a przy C3 po lewej.
+
+  - id: chem-cukr-015
+    type: tf
+    cke: XX.3
+    info: chem-cukr-013
+    difficulty: 1
+    statement: Cząsteczka glukozy w formie łańcuchowej ma pięć grup hydroksylowych i jedną grupę aldehydową.
+    answer: true
+    explanation: Grupy $\mathrm{-OH}$ są przy C2, C3, C4, C5 i C6 (przy C6 w grupie $\mathrm{-CH_2OH}$), a grupa aldehydowa przy C1; dlatego glukoza jest polihydroksyaldehydem.
+
+  - id: chem-cukr-016
+    type: cloze
+    cke: XX.3
+    info: chem-cukr-013
+    difficulty: 1
+    text: "Glukoza jest polihydroksy[[aldehydem]], a w jej łańcuchowej cząsteczce asymetryczne są [[cztery|4]] atomy węgla."
+
+  - id: chem-cukr-017
+    type: card
+    cke: XX.3
+    difficulty: 2
+    title: Fruktoza w projekcji Fischera
+    body: |-
+      Fruktoza ma ten sam wzór sumaryczny co glukoza ($\mathrm{C_6H_{12}O_6}$), więc są **izomerami**. Fruktoza to **polihydroksyketon**: grupa karbonylowa jest przy C2, a przy C1 i C6 są grupy $\mathrm{-CH_2OH}$.
+
+      W projekcji Fischera D-fruktozy grupy $\mathrm{-OH}$ przy C3, C4 i C5 są ułożone tak jak w D-glukozie (C3 po lewej, C4 i C5 po prawej). Asymetryczne są tylko trzy atomy: C3, C4 i C5.
+
+  - id: chem-cukr-018
+    type: mcq
+    cke: XX.3
+    info: chem-cukr-017
+    difficulty: 1
+    question: Przy którym atomie węgla znajduje się grupa karbonylowa w łańcuchowej cząsteczce fruktozy?
+    options:
+      - C2
+      - C1
+      - C3
+      - C6
+    answer: 0
+    explanation: Fruktoza jest ketozą z grupą karbonylową przy C2; przy C1 i C6 są grupy $\mathrm{-CH_2OH}$.
+
+  - id: chem-cukr-019
+    type: tf
+    cke: XX.3
+    info: chem-cukr-017
+    difficulty: 2
+    statement: Glukoza i fruktoza są izomerami, a w ich projekcjach Fischera grupy $\mathrm{-OH}$ przy C3, C4 i C5 są ułożone tak samo.
+    answer: true
+    explanation: Oba cukry mają wzór $\mathrm{C_6H_{12}O_6}$; różnią się położeniem grupy karbonylowej (C1 w glukozie, C2 we fruktozie), a konfiguracja przy C3, C4 i C5 jest taka sama.
+
+  - id: chem-cukr-020
+    type: flashcard
+    cke: XX.3
+    info: chem-cukr-017
+    difficulty: 2
+    front: Czym różni się budowa łańcuchowej cząsteczki glukozy od fruktozy?
+    back: Glukoza jest polihydroksyaldehydem (grupa $\mathrm{-CHO}$ przy C1, cztery asymetryczne atomy C), fruktoza polihydroksyketonem (grupa C=O przy C2, trzy asymetryczne atomy C). Wzór sumaryczny obu to $\mathrm{C_6H_{12}O_6}$.
+
+  - id: chem-cukr-021
+    type: card
+    cke: XX.3
+    difficulty: 3
+    title: Cykliczne formy glukozy i anomery
+    body: |-
+      W roztworze glukoza występuje głównie w formach pierścieniowych. Grupa $\mathrm{-OH}$ przy C5 przyłącza się do grupy aldehydowej przy C1 i powstaje pierścień **sześcioczłonowy** (5 atomów C i 1 atom O), tzw. piranozowy.
+
+      Atom C1 staje się nowym centrum stereogenicznym, czyli **anomerycznym (półacetalowym)** atomem węgla. Powstają dwa **anomery, α i β**, różniące się tylko położeniem grupy $\mathrm{-OH}$ przy C1. W roztworze przechodzą one w siebie przez formę łańcuchową.
+
+  - id: chem-cukr-022
+    type: mcq
+    cke: XX.3
+    info: chem-cukr-021
+    difficulty: 2
+    question: Które grupy cząsteczki glukozy reagują ze sobą, gdy tworzy się jej pierścień sześcioczłonowy?
+    options:
+      - grupa $\mathrm{-OH}$ przy C5 i grupa aldehydowa przy C1
+      - grupa $\mathrm{-OH}$ przy C4 i grupa aldehydowa przy C1
+      - grupa $\mathrm{-OH}$ przy C6 i grupa aldehydowa przy C1
+      - grupa $\mathrm{-OH}$ przy C5 i grupa $\mathrm{-OH}$ przy C2
+    answer: 0
+    explanation: Grupa $\mathrm{-OH}$ przy C5 przyłącza się do grupy $\mathrm{-CHO}$ przy C1; pierścień tworzy pięć atomów węgla (od C1 do C5) i atom tlenu.
+
+  - id: chem-cukr-023
+    type: tf
+    cke: XX.3
+    info: chem-cukr-021
+    difficulty: 3
+    statement: Anomery α i β glukozy różnią się konfiguracją przy atomie C5.
+    answer: false
+    explanation: Anomery różnią się tylko położeniem grupy $\mathrm{-OH}$ przy anomerycznym atomie C1, który staje się centrum stereogenicznym przy zamknięciu pierścienia.
+
+  - id: chem-cukr-024
+    type: cloze
+    cke: XX.3
+    info: chem-cukr-021
+    difficulty: 2
+    text: "Atom C1 w cyklicznej formie glukozy nazywa się atomem [[anomerycznym|półacetalowym]]. W roztworze anomery α i β przechodzą w siebie przez formę [[łańcuchową|otwartą]]."
+
+  - id: chem-cukr-025
+    type: card
+    cke: XX.3
+    difficulty: 3
+    title: Wzory Hawortha anomerów α i β
+    body: |-
+      We wzorze taflowym (Hawortha) cukru szeregu D grupa $\mathrm{-CH_2OH}$ przy C5 jest **nad** płaszczyzną pierścienia. Grupy $\mathrm{-OH}$ leżące w projekcji Fischera po prawej stronie są **pod** płaszczyzną, a po lewej nad nią.
+
+      - **anomer α**: grupa $\mathrm{-OH}$ przy atomie anomerycznym jest **pod** płaszczyzną, po przeciwnej stronie niż $\mathrm{-CH_2OH}$,
+      - **anomer β**: ta grupa jest **nad** płaszczyzną, po tej samej stronie co $\mathrm{-CH_2OH}$.
+
+      W glukozie atomem anomerycznym jest C1.
+
+  - id: chem-cukr-026
+    type: mcq
+    cke: XX.3
+    info: chem-cukr-025
+    difficulty: 3
+    question: Gdzie we wzorze Hawortha α-D-glukopiranozy znajduje się grupa $\mathrm{-OH}$ przy atomie C1?
+    options:
+      - pod płaszczyzną pierścienia, po przeciwnej stronie niż grupa $\mathrm{-CH_2OH}$
+      - nad płaszczyzną pierścienia, po tej samej stronie co grupa $\mathrm{-CH_2OH}$
+      - pod płaszczyzną pierścienia, po tej samej stronie co grupa $\mathrm{-CH_2OH}$
+      - nad płaszczyzną pierścienia, po przeciwnej stronie niż grupa $\mathrm{-CH_2OH}$
+    answer: 0
+    explanation: W cukrach szeregu D grupa $\mathrm{-CH_2OH}$ jest nad płaszczyzną; w anomerze α grupa $\mathrm{-OH}$ przy atomie anomerycznym jest pod płaszczyzną, a w β nad nią.
+
+  - id: chem-cukr-027
+    type: tf
+    cke: XX.3
+    info: chem-cukr-025
+    difficulty: 3
+    statement: Grupy $\mathrm{-OH}$, które w projekcji Fischera leżą po prawej stronie, we wzorze Hawortha znajdują się nad płaszczyzną pierścienia.
+    answer: false
+    explanation: Grupy z prawej strony projekcji Fischera rysuje się we wzorze Hawortha pod płaszczyzną pierścienia, a grupy z lewej nad nią.
+
+  - id: chem-cukr-028
+    type: tf
+    cke: XX.3
+    info: chem-cukr-067
+    difficulty: 3
+    statement: W β-D-fruktofuranozie grupa $\mathrm{-OH}$ przy atomie C2 leży nad płaszczyzną pierścienia, po tej samej stronie co grupa $\mathrm{-CH_2OH}$ przy C5.
+    answer: true
+    explanation: Atomem anomerycznym fruktozy jest C2; w anomerze β grupa $\mathrm{-OH}$ przy nim jest po tej samej stronie co $\mathrm{-CH_2OH}$ przy C5, czyli nad płaszczyzną.
+
+  - id: chem-cukr-067
+    type: card
+    cke: XX.3
+    difficulty: 3
+    title: Pierścień pięcioczłonowy fruktozy
+    body: |-
+      Fruktoza może tworzyć pierścień **pięcioczłonowy** (4 atomy C i atom O, tzw. furanozowy): grupa $\mathrm{-OH}$ przy C5 przyłącza się do grupy karbonylowej przy C2. Taki pierścień ma reszta fruktozy w sacharozie.
+
+      Atomem anomerycznym fruktozy jest więc **C2**; niesie on grupę $\mathrm{-OH}$ i grupę $\mathrm{-CH_2OH}$ (C1). We wzorze Hawortha D-fruktozy obowiązuje ta sama reguła co dla glukozy: w anomerze **α** grupa $\mathrm{-OH}$ przy C2 jest pod płaszczyzną pierścienia (po przeciwnej stronie niż $\mathrm{-CH_2OH}$ przy C5), w anomerze **β** nad nią.
+
+  - id: chem-cukr-068
+    type: mcq
+    cke: XX.3
+    info: chem-cukr-067
+    difficulty: 3
+    question: Które grupy cząsteczki fruktozy reagują ze sobą, gdy tworzy się jej pierścień pięcioczłonowy?
+    options:
+      - grupa $\mathrm{-OH}$ przy C5 i grupa karbonylowa przy C2
+      - grupa $\mathrm{-OH}$ przy C6 i grupa karbonylowa przy C2
+      - grupa $\mathrm{-OH}$ przy C5 i grupa $\mathrm{-OH}$ przy C1
+      - grupa $\mathrm{-OH}$ przy C4 i grupa karbonylowa przy C1
+    answer: 0
+    explanation: Grupa $\mathrm{-OH}$ przy C5 przyłącza się do grupy karbonylowej przy C2; pierścień tworzą atomy C2, C3, C4, C5 i atom tlenu, a C2 staje się atomem anomerycznym.
+
+  - id: chem-cukr-069
+    type: tf
+    cke: XX.3
+    info: chem-cukr-067
+    difficulty: 2
+    statement: Reszta fruktozy w cząsteczce sacharozy ma pierścień pięcioczłonowy.
+    answer: true
+    explanation: W sacharozie fruktoza występuje w formie pierścienia pięcioczłonowego (furanozowego), zbudowanego z czterech atomów węgla i atomu tlenu.
+
+  - id: chem-cukr-029
+    type: card
+    cke: XX.2
+    difficulty: 1
+    title: Pochodzenie cukrów prostych
+    body: |-
+      Cukry proste powstają w roślinach w **fotosyntezie**: z tlenku węgla(IV) i wody, kosztem energii światła pochłanianej przez chlorofil, powstaje glukoza i wydziela się tlen:
+      $$\mathrm{6CO_2 + 6H_2O \xrightarrow{\text{światło, chlorofil}} C_6H_{12}O_6 + 6O_2}$$
+      Z glukozy rośliny wytwarzają inne cukry, m.in. sacharozę, skrobię (materiał zapasowy) i celulozę (budulec ścian komórkowych). Owoce zawierają glukozę, fruktozę i sacharozę.
+
+  - id: chem-cukr-030
+    type: mcq
+    cke: XX.2
+    info: chem-cukr-029
+    difficulty: 1
+    question: Jakie są produkty fotosyntezy?
+    options:
+      - glukoza i tlen
+      - glukoza i tlenek węgla(IV)
+      - skrobia i woda
+      - tlenek węgla(IV) i woda
+    answer: 0
+    explanation: W fotosyntezie z $\mathrm{CO_2}$ i wody powstaje glukoza, a wydziela się tlen. $\mathrm{CO_2}$ i woda są substratami.
+
+  - id: chem-cukr-031
+    type: tf
+    cke: XX.2
+    info: chem-cukr-029
+    difficulty: 1
+    statement: Celuloza jest dla roślin materiałem zapasowym, a skrobia budulcem ścian komórkowych.
+    answer: false
+    explanation: 'Jest odwrotnie: skrobia to materiał zapasowy, a celuloza buduje ściany komórkowe.'
+
+  - id: chem-cukr-032
+    type: card
+    cke: XX.4
+    difficulty: 2
+    title: Próba Trommera z glukozą
+    body: |-
+      Do świeżo strąconego wodorotlenku miedzi(II) (z $\mathrm{CuSO_4}$ i nadmiaru $\mathrm{NaOH}$) dodaje się roztwór glukozy i ogrzewa. Wytrąca się **ceglastoczerwony osad** tlenku miedzi(I) $\mathrm{Cu_2O}$.
+
+      Grupa aldehydowa glukozy utlenia się do karboksylowej (powstaje kwas glukonowy, w środowisku zasadowym jego sól), a miedź(II) redukuje się do miedzi(I):
+      $$\mathrm{CH_2OH(CHOH)_4CHO + 2Cu(OH)_2 \xrightarrow{T} CH_2OH(CHOH)_4COOH + Cu_2O + 2H_2O}$$
+      Wynik dowodzi **właściwości redukujących** glukozy.
+
+  - id: chem-cukr-033
+    type: mcq
+    cke: XX.4
+    info: chem-cukr-032
+    difficulty: 1
+    question: Co obserwuje się po ogrzaniu roztworu glukozy ze świeżo strąconym wodorotlenkiem miedzi(II)?
+    options:
+      - wytrąca się ceglastoczerwony osad
+      - powstaje szafirowy klarowny roztwór
+      - na ściankach probówki osadza się srebrzysta warstwa
+      - pojawia się fioletowe zabarwienie roztworu
+    answer: 0
+    explanation: Po ogrzaniu powstaje ceglastoczerwony $\mathrm{Cu_2O}$. Szafirowy roztwór tworzy się bez ogrzewania, srebrne lustro daje próba Tollensa, a fioletowe zabarwienie reakcja biuretowa.
+
+  - id: chem-cukr-034
+    type: tf
+    cke: XX.4
+    info: chem-cukr-032
+    difficulty: 2
+    statement: W próbie Trommera glukoza ulega redukcji, a jony miedzi(II) utlenieniu.
+    answer: false
+    explanation: 'Jest odwrotnie: glukoza (grupa aldehydowa) się utlenia, a miedź(II) redukuje się do miedzi(I) w $\mathrm{Cu_2O}$.'
+
+  - id: chem-cukr-035
+    type: flashcard
+    cke: XX.4
+    info: chem-cukr-032
+    difficulty: 2
+    front: Jaki produkt organiczny powstaje z glukozy w próbie Trommera?
+    back: Kwas glukonowy (w środowisku zasadowym jego sól); grupa aldehydowa $\mathrm{-CHO}$ utlenia się do $\mathrm{-COOH}$.
+
+  - id: chem-cukr-036
+    type: card
+    cke: XX.4
+    difficulty: 2
+    title: Próba Tollensa z glukozą
+    body: |-
+      Do amoniakalnego roztworu tlenku srebra(I) (odczynnika Tollensa, zawierającego jony $\mathrm{[Ag(NH_3)_2]^+}$) dodaje się roztwór glukozy i ogrzewa w łaźni wodnej. Na ściankach probówki osadza się metaliczne srebro, tzw. **lustro srebrne**.
+
+      Jony srebra(I) redukują się do srebra, a grupa aldehydowa glukozy utlenia się. Wynik potwierdza właściwości redukujące glukozy.
+
+  - id: chem-cukr-037
+    type: mcq
+    cke: XX.4
+    info: chem-cukr-036
+    difficulty: 1
+    question: Co świadczy o pozytywnym wyniku próby Tollensa z glukozą?
+    options:
+      - srebrna warstwa (lustro) na ściankach probówki
+      - ceglastoczerwony osad na dnie probówki
+      - szafirowe zabarwienie roztworu
+      - odbarwienie roztworu
+    answer: 0
+    explanation: Glukoza redukuje jony srebra(I) do metalicznego srebra, które osadza się na ściankach jako lustro srebrne. Ceglastoczerwony osad daje próba Trommera.
+
+  - id: chem-cukr-038
+    type: cloze
+    cke: XX.4
+    info: chem-cukr-036
+    difficulty: 1
+    text: "W próbie Tollensa jony srebra(I) ulegają [[redukcji]] do metalicznego srebra, które tworzy na ściankach probówki tzw. lustro [[srebrne]]."
+
+  - id: chem-cukr-039
+    type: card
+    cke: XX.4
+    difficulty: 2
+    title: Wykrywanie grup hydroksylowych w glukozie
+    body: |-
+      Do świeżo strąconego niebieskiego osadu $\mathrm{Cu(OH)_2}$ dodaje się roztwór glukozy **bez ogrzewania**. Osad się rozpuszcza i powstaje **klarowny, szafirowy roztwór** (związek kompleksowy miedzi(II)).
+
+      Tak samo reaguje glicerol. Wynik dowodzi obecności w cząsteczce **kilku grup hydroksylowych przy sąsiednich atomach węgla**. Dopiero ogrzanie mieszaniny z glukozą prowadzi do ceglastoczerwonego osadu.
+
+  - id: chem-cukr-040
+    type: tf
+    cke: XX.4
+    info: chem-cukr-039
+    difficulty: 2
+    statement: Szafirowy roztwór powstający z glukozy i $\mathrm{Cu(OH)_2}$ bez ogrzewania dowodzi obecności w glukozie grupy aldehydowej.
+    answer: false
+    explanation: Szafirowy roztwór dowodzi obecności kilku grup $\mathrm{-OH}$ przy sąsiednich atomach węgla (tak reaguje też glicerol). Na grupę aldehydową wskazuje ceglastoczerwony osad po ogrzaniu.
+
+  - id: chem-cukr-041
+    type: mcq
+    cke: XX.4
+    info: chem-cukr-039
+    difficulty: 2
+    question: Który związek, dodany bez ogrzewania do świeżo strąconego $\mathrm{Cu(OH)_2}$, także da klarowny szafirowy roztwór, tak jak glukoza?
+    options:
+      - glicerol
+      - etanol
+      - etanal
+      - propanon
+    answer: 0
+    explanation: Glicerol ma grupy $\mathrm{-OH}$ przy sąsiednich atomach węgla, więc reaguje jak glukoza. Etanol ma tylko jedną grupę $\mathrm{-OH}$, a etanal i propanon nie mają grup hydroksylowych.
+
+  - id: chem-cukr-042
+    type: card
+    cke: XX.5
+    difficulty: 3
+    title: Fruktoza a próby Trommera i Tollensa
+    body: |-
+      Fruktoza jest ketozą, a mimo to daje **pozytywny wynik** prób Trommera i Tollensa. Oba odczynniki mają odczyn zasadowy, a w środowisku zasadowym fruktoza przekształca się (przez formę enolową) w aldozy, m.in. glukozę, które się utleniają.
+
+      Dlatego prób Trommera i Tollensa **nie można użyć do odróżnienia** glukozy od fruktozy.
+
+  - id: chem-cukr-043
+    type: tf
+    cke: XX.5
+    info: chem-cukr-042
+    difficulty: 2
+    statement: Fruktoza nie daje lustra srebrnego w próbie Tollensa, ponieważ jest ketozą.
+    answer: false
+    explanation: W zasadowym środowisku odczynnika Tollensa fruktoza przekształca się w aldozy, więc daje pozytywny wynik próby.
+
+  - id: chem-cukr-044
+    type: flashcard
+    cke: XX.5
+    info: chem-cukr-042
+    difficulty: 3
+    front: Dlaczego fruktoza, choć jest ketozą, daje pozytywny wynik prób Trommera i Tollensa?
+    back: Odczynniki mają odczyn zasadowy, a w środowisku zasadowym fruktoza przekształca się przez formę enolową w aldozy (m.in. glukozę), które ulegają utlenieniu.
+
+  - id: chem-cukr-045
+    type: card
+    cke: XX.5
+    difficulty: 3
+    title: Odróżnianie glukozy od fruktozy
+    body: |-
+      Glukozę od fruktozy odróżnia **woda bromowa z dodatkiem wodorowęglanu sodu** ($\mathrm{NaHCO_3}$):
+      - z **glukozą** brunatna woda bromowa **odbarwia się** (wydziela się też bezbarwny gaz, $\mathrm{CO_2}$),
+      - z **fruktozą** barwa się **nie zmienia**.
+
+      Brom utlenia grupę aldehydową glukozy do karboksylowej (powstaje kwas glukonowy), a fruktoza w tych warunkach nie reaguje:
+      $$\mathrm{CH_2OH(CHOH)_4CHO + Br_2 + H_2O \rightarrow CH_2OH(CHOH)_4COOH + 2HBr}$$
+
+  - id: chem-cukr-046
+    type: mcq
+    cke: XX.5
+    info: chem-cukr-045
+    difficulty: 2
+    question: Którego odczynnika należy użyć, aby odróżnić roztwór glukozy od roztworu fruktozy?
+    options:
+      - wody bromowej z dodatkiem $\mathrm{NaHCO_3}$
+      - odczynnika Tollensa
+      - świeżo strąconego $\mathrm{Cu(OH)_2}$ z ogrzewaniem
+      - świeżo strąconego $\mathrm{Cu(OH)_2}$ bez ogrzewania
+    answer: 0
+    explanation: Woda bromowa (z $\mathrm{NaHCO_3}$) utlenia tylko glukozę. Próby Tollensa i Trommera wypadają pozytywnie dla obu cukrów, a bez ogrzewania oba dają szafirowy roztwór.
+
+  - id: chem-cukr-047
+    type: tf
+    cke: XX.5
+    info: chem-cukr-045
+    difficulty: 2
+    statement: Po dodaniu wody bromowej z $\mathrm{NaHCO_3}$ do roztworu fruktozy woda bromowa się odbarwia.
+    answer: false
+    explanation: Odbarwienie wody bromowej następuje z glukozą; fruktoza w tych warunkach nie reaguje i barwa się nie zmienia.
+
+  - id: chem-cukr-048
+    type: cloze
+    cke: XX.5
+    info: chem-cukr-045
+    difficulty: 2
+    text: "Glukoza odbarwia wodę [[bromową]], ponieważ jej grupa aldehydowa utlenia się do karboksylowej i powstaje kwas [[glukonowy]]."
+
+  - id: chem-cukr-049
+    type: card
+    cke: XX.6
+    difficulty: 2
+    title: Wiązanie O-glikozydowe
+    body: |-
+      **Wiązanie O-glikozydowe** powstaje w reakcji kondensacji grupy $\mathrm{-OH}$ przy **anomerycznym** (półacetalowym) atomie węgla jednego monosacharydu z grupą $\mathrm{-OH}$ drugiego; odłącza się cząsteczka wody i powstaje mostek $\mathrm{C{-}O{-}C}$.
+      - **maltoza**: dwie reszty glukozy, wiązanie **α-1,4**,
+      - **celobioza**: dwie reszty glukozy, wiązanie **β-1,4**,
+      - **sacharoza**: reszta glukozy i reszta fruktozy, wiązanie między C1 glukozy i C2 fruktozy (**α-1,β-2**).
+
+  - id: chem-cukr-050
+    type: pairs
+    cke: XX.6
+    info: chem-cukr-049
+    difficulty: 2
+    prompt: Dopasuj disacharyd do wiązania O-glikozydowego w jego cząsteczce.
+    pairs:
+      - [maltoza, 'α-1,4 między dwiema resztami glukozy']
+      - [celobioza, 'β-1,4 między dwiema resztami glukozy']
+      - [sacharoza, 'α-1,β-2 między resztą glukozy i resztą fruktozy']
+
+  - id: chem-cukr-051
+    type: mcq
+    cke: XX.6
+    info: chem-cukr-049
+    difficulty: 2
+    question: Między którymi atomami węgla reszt monosacharydów tworzy się wiązanie O-glikozydowe w sacharozie?
+    options:
+      - C1 glukozy i C2 fruktozy
+      - C1 glukozy i C4 fruktozy
+      - C1 glukozy i C1 fruktozy
+      - C4 glukozy i C2 fruktozy
+    answer: 0
+    explanation: W sacharozie wiązanie łączy anomeryczne atomy obu reszt, czyli C1 glukozy i C2 fruktozy (wiązanie α-1,β-2).
+
+  - id: chem-cukr-052
+    type: tf
+    cke: XX.6
+    info: chem-cukr-049
+    difficulty: 2
+    statement: Przy tworzeniu wiązania O-glikozydowego odłącza się cząsteczka wody.
+    answer: true
+    explanation: Wiązanie O-glikozydowe powstaje w reakcji kondensacji dwóch grup $\mathrm{-OH}$, z których jedna jest przy anomerycznym atomie węgla.
+
+  - id: chem-cukr-053
+    type: card
+    cke: XX.7
+    difficulty: 3
+    title: Dlaczego maltoza redukuje, a sacharoza nie
+    body: |-
+      W **maltozie** wiązanie α-1,4 angażuje atom anomeryczny tylko pierwszej reszty glukozy. Druga reszta zachowuje wolną grupę $\mathrm{-OH}$ przy anomerycznym C1 (grupę półacetalową), więc jej pierścień może się otworzyć do formy z grupą aldehydową. Maltoza jest **cukrem redukującym** (pozytywne próby Trommera i Tollensa). Tak samo celobioza.
+
+      W **sacharozie** wiązanie łączy **oba** atomy anomeryczne (C1 glukozy i C2 fruktozy). Nie ma grupy półacetalowej, pierścienie nie mogą się otworzyć, więc sacharoza **nie redukuje**.
+
+  - id: chem-cukr-054
+    type: mcq
+    cke: XX.7
+    info: chem-cukr-053
+    difficulty: 3
+    question: Dlaczego sacharoza nie wykazuje właściwości redukujących?
+    options:
+      - oba anomeryczne atomy węgla są zaangażowane w wiązanie glikozydowe, więc żaden pierścień nie może się otworzyć
+      - zawiera resztę fruktozy, a ketozy nie wykazują właściwości redukujących
+      - ma wiązanie β-glikozydowe, które nie może ulec hydrolizie
+      - nie ma w cząsteczce grup hydroksylowych
+    answer: 0
+    explanation: W sacharozie wiązanie łączy C1 glukozy i C2 fruktozy, więc brak wolnej grupy półacetalowej. Sama fruktoza redukuje odczynniki Trommera i Tollensa, a sacharoza ma wiele grup $\mathrm{-OH}$ i ulega hydrolizie.
+
+  - id: chem-cukr-055
+    type: tf
+    cke: XX.7
+    info: chem-cukr-053
+    difficulty: 2
+    statement: Maltoza daje pozytywny wynik próby Trommera.
+    answer: true
+    explanation: Jedna reszta glukozy w maltozie ma wolną grupę półacetalową, więc jej pierścień może się otworzyć do formy aldehydowej.
+
+  - id: chem-cukr-056
+    type: tf
+    cke: XX.7
+    info: chem-cukr-053
+    difficulty: 2
+    statement: Sacharoza daje lustro srebrne w próbie Tollensa.
+    answer: false
+    explanation: Sacharoza nie ma grupy półacetalowej (oba atomy anomeryczne tworzą wiązanie glikozydowe), więc nie redukuje odczynnika Tollensa.
+
+  - id: chem-cukr-057
+    type: card
+    cke: XX.7
+    difficulty: 2
+    title: Hydroliza sacharozy
+    body: |-
+      Sacharoza ulega hydrolizie po ogrzaniu w środowisku kwasowym (albo pod wpływem enzymu) na **glukozę i fruktozę**:
+      $$\mathrm{C_{12}H_{22}O_{11} + H_2O \xrightarrow{H^+} C_6H_{12}O_6\ (\text{glukoza}) + C_6H_{12}O_6\ (\text{fruktoza})}$$
+      Sama sacharoza nie daje pozytywnej próby Trommera, ale mieszanina po hydrolizie (zalkalizowana przed próbą) daje ceglastoczerwony osad, bo zawiera cukry redukujące.
+
+  - id: chem-cukr-058
+    type: mcq
+    cke: XX.7
+    info: chem-cukr-057
+    difficulty: 1
+    question: Jakie produkty powstają w wyniku całkowitej hydrolizy sacharozy?
+    options:
+      - glukoza i fruktoza
+      - dwie cząsteczki glukozy
+      - glukoza i galaktoza
+      - dwie cząsteczki fruktozy
+    answer: 0
+    explanation: Sacharoza zbudowana jest z reszty glukozy i reszty fruktozy. Dwie cząsteczki glukozy daje hydroliza maltozy lub celobiozy.
+
+  - id: chem-cukr-059
+    type: tf
+    cke: XX.7
+    info: chem-cukr-057
+    difficulty: 2
+    statement: Roztwór sacharozy po hydrolizie w środowisku kwasowym (i zalkalizowaniu) daje pozytywny wynik próby Trommera.
+    answer: true
+    explanation: Po hydrolizie w roztworze są glukoza i fruktoza, które są cukrami redukującymi.
+
+  - id: chem-cukr-060
+    type: card
+    cke: XX.8
+    difficulty: 2
+    title: Budowa skrobi i celulozy
+    body: |-
+      Oba polisacharydy są zbudowane z reszt glukozy, ale różnią się budową:
+      - **skrobia**: reszty **α-glukozy**; amyloza ma łańcuchy nierozgałęzione (wiązania α-1,4), a amylopektyna rozgałęzione (także wiązania α-1,6); to materiał zapasowy roślin,
+      - **celuloza**: reszty **β-glukozy** połączone wiązaniami β-1,4 w długie, nierozgałęzione łańcuchy, związane ze sobą wiązaniami wodorowymi we włókna; to budulec ścian komórkowych roślin.
+
+      Całkowita hydroliza skrobi i celulozy daje glukozę.
+
+  - id: chem-cukr-061
+    type: mcq
+    cke: XX.8
+    info: chem-cukr-060
+    difficulty: 2
+    question: Czym różni się budowa celulozy od budowy skrobi?
+    options:
+      - celuloza zawiera reszty β-glukozy, a skrobia reszty α-glukozy
+      - celuloza zawiera reszty fruktozy, a skrobia reszty glukozy
+      - celuloza ma łańcuchy rozgałęzione, a skrobia wyłącznie nierozgałęzione
+      - celuloza jest disacharydem, a skrobia polisacharydem
+    answer: 0
+    explanation: Oba polisacharydy są zbudowane z glukozy; w celulozie są to reszty β-glukozy (wiązania β-1,4), w skrobi α-glukozy. To amylopektyna skrobi jest rozgałęziona.
+
+  - id: chem-cukr-062
+    type: order
+    cke: XX.8
+    info: chem-cukr-060
+    difficulty: 2
+    prompt: Uporządkuj produkty hydrolizy skrobi od największych do najmniejszych cząsteczek.
+    items:
+      - skrobia
+      - dekstryny
+      - maltoza
+      - glukoza
+    explanation: Skrobia hydrolizuje stopniowo do krótszych łańcuchów (dekstryn), dalej do disacharydu maltozy, a na końcu do glukozy.
+
+  - id: chem-cukr-063
+    type: card
+    cke: XX.8
+    difficulty: 2
+    title: Właściwości skrobi i celulozy
+    body: |-
+      - **skrobia**: biały proszek, nie rozpuszcza się w zimnej wodzie, w gorącej tworzy **kleik** (koloid); z roztworem jodu (np. płynem Lugola) daje **granatowe** zabarwienie,
+      - **celuloza**: substancja włóknista, nie rozpuszcza się w wodzie (także gorącej), z jodem **nie** daje granatowego zabarwienia.
+
+      Ani skrobia, ani celuloza nie daje pozytywnego wyniku prób Trommera i Tollensa.
+
+  - id: chem-cukr-064
+    type: mcq
+    cke: XX.8
+    info: chem-cukr-063
+    difficulty: 1
+    question: Którym odczynnikiem można odróżnić skrobię od celulozy?
+    options:
+      - roztworem jodu (płynem Lugola)
+      - odczynnikiem Tollensa
+      - świeżo strąconym $\mathrm{Cu(OH)_2}$ z ogrzewaniem
+      - stężonym kwasem azotowym(V)
+    answer: 0
+    explanation: Skrobia daje z jodem granatowe zabarwienie, celuloza nie. Próby Tollensa i Trommera wypadają negatywnie dla obu polisacharydów.
+
+  - id: chem-cukr-065
+    type: tf
+    cke: XX.8
+    info: chem-cukr-063
+    difficulty: 1
+    statement: Skrobia ogrzewana z wodą tworzy kleik, a celuloza w gorącej wodzie się nie rozpuszcza.
+    answer: true
+    explanation: Skrobia w gorącej wodzie tworzy koloid (kleik); celuloza jest nierozpuszczalna także w gorącej wodzie.
+
+  - id: chem-cukr-066
+    type: cloze
+    cke: XX.8
+    info: chem-cukr-063
+    difficulty: 1
+    text: "Skrobia z roztworem jodu daje [[granatowe|ciemnoniebieskie]] zabarwienie, a celuloza takiego zabarwienia [[nie daje]]."

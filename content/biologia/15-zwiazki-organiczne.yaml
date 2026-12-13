@@ -1,0 +1,1386 @@
+# Biologia (rozszerzona), I.2 Składniki organiczne: węglowodany, białka, lipidy, kwasy nukleinowe
+# (budowa, wiązania, właściwości, znaczenie, doświadczenia ze skrobią i białkiem).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-zwiazki-organiczne
+subject: biologia
+title: Związki organiczne
+cke: I. Chemizm życia
+order: 15
+items:
+  # Węglowodany
+  - id: bio-orgz-001
+    type: card
+    cke: I.2.1
+    difficulty: 1
+    title: Podział monosacharydów
+    body: |-
+      Monosacharydy (cukry proste) mają w cząsteczce kilka grup hydroksylowych oraz grupę aldehydową (**aldozy**, np. glukoza, galaktoza, ryboza) albo ketonową (**ketozy**, np. fruktoza).
+
+      Według liczby atomów węgla wyróżnia się m.in. **pentozy** (ryboza, deoksyryboza) i **heksozy** (glukoza, fruktoza, galaktoza). Glukoza, fruktoza i galaktoza mają ten sam wzór sumaryczny $\mathrm{C_6H_{12}O_6}$, ale różnią się budową cząsteczki (są izomerami). W roztworze wodnym pentozy i heksozy występują głównie w formie pierścieniowej.
+
+  - id: bio-orgz-002
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-001
+    difficulty: 2
+    question: Który monosacharyd jest ketozą?
+    options:
+      - Fruktoza
+      - Glukoza
+      - Galaktoza
+      - Ryboza
+    answer: 0
+    explanation: Fruktoza ma grupę ketonową. Glukoza, galaktoza i ryboza mają grupę aldehydową, więc są aldozami.
+
+  - id: bio-orgz-003
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-001
+    difficulty: 1
+    statement: Glukoza, fruktoza i galaktoza mają ten sam wzór sumaryczny, ale różną budowę cząsteczki.
+    answer: true
+    explanation: Wszystkie trzy to heksozy o wzorze $\mathrm{C_6H_{12}O_6}$; są izomerami.
+
+  - id: bio-orgz-004
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-001
+    difficulty: 1
+    statement: Ryboza i deoksyryboza należą do heksoz.
+    answer: false
+    explanation: Ryboza i deoksyryboza mają po pięć atomów węgla, więc są pentozami.
+
+  - id: bio-orgz-005
+    type: card
+    cke: I.2.1
+    difficulty: 1
+    title: Znaczenie monosacharydów
+    body: |-
+      - **glukoza**: główny substrat oddychania komórkowego; monomer skrobi, glikogenu i celulozy; główny cukier krwi człowieka,
+      - **fruktoza**: cukier owoców i miodu; razem z glukozą tworzy sacharozę,
+      - **galaktoza**: razem z glukozą tworzy laktozę, cukier mleka,
+      - **ryboza**: składnik nukleotydów RNA oraz ATP,
+      - **deoksyryboza**: składnik nukleotydów DNA.
+
+  - id: bio-orgz-006
+    type: pairs
+    cke: I.2.1
+    info: bio-orgz-005
+    difficulty: 1
+    prompt: Dopasuj monosacharyd do jego znaczenia biologicznego.
+    pairs:
+      - ['Glukoza', 'Monomer skrobi, glikogenu i celulozy']
+      - ['Fruktoza', 'Cukier owoców i miodu']
+      - ['Galaktoza', 'Składnik laktozy']
+      - ['Ryboza', 'Składnik RNA i ATP']
+      - ['Deoksyryboza', 'Składnik DNA']
+
+  - id: bio-orgz-007
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-005
+    difficulty: 2
+    statement: Galaktoza jest składnikiem sacharozy.
+    answer: false
+    explanation: Sacharoza składa się z glukozy i fruktozy. Galaktoza razem z glukozą tworzy laktozę.
+
+  - id: bio-orgz-008
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Wiązanie O-glikozydowe α i β
+    body: |-
+      Monosacharydy łączą się **wiązaniem O-glikozydowym**: grupa hydroksylowa przy węglu anomerycznym jednego cukru (u glukozy przy pierwszym atomie węgla) reaguje z grupą hydroksylową drugiego cukru i odłącza się cząsteczka wody (**kondensacja**). Rozkład tego wiązania wymaga przyłączenia wody (**hydroliza**).
+
+      Wiązanie jest typu **α**, gdy ta grupa hydroksylowa leżała (we wzorze pierścieniowym) pod płaszczyzną pierścienia, a typu **β**, gdy leżała nad nią. Od typu wiązania zależą właściwości polisacharydu: enzymy rozkładające wiązania α (np. amylaza) nie rozkładają wiązań β.
+
+  - id: bio-orgz-009
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-008
+    difficulty: 2
+    statement: Wiązanie β-glikozydowe powstaje wtedy, gdy grupa hydroksylowa przy pierwszym atomie węgla glukozy leży pod płaszczyzną pierścienia.
+    answer: false
+    explanation: Gdy ta grupa leży pod płaszczyzną pierścienia, powstaje wiązanie α. Wiązanie β powstaje, gdy leży nad płaszczyzną.
+
+  - id: bio-orgz-010
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-008
+    difficulty: 1
+    question: Co towarzyszy powstaniu wiązania glikozydowego między dwiema cząsteczkami glukozy?
+    options:
+      - Odłączenie cząsteczki wody
+      - Przyłączenie cząsteczki wody
+      - Odłączenie cząsteczki dwutlenku węgla
+      - Przyłączenie reszty fosforanowej
+    answer: 0
+    explanation: Wiązanie glikozydowe powstaje w reakcji kondensacji, czyli z odłączeniem wody. Przyłączenie wody zachodzi przy rozkładzie tego wiązania (hydrolizie).
+
+  - id: bio-orgz-011
+    type: cloze
+    cke: I.2.1
+    info: bio-orgz-008
+    difficulty: 1
+    text: 'Rozkład wiązania glikozydowego z przyłączeniem cząsteczki wody to [[hydroliza]].'
+
+  - id: bio-orgz-012
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Disacharydy
+    body: |-
+      - **maltoza**: glukoza + glukoza, wiązanie α-1,4-glikozydowe; powstaje przy rozkładzie skrobi (np. w kiełkujących nasionach, w przewodzie pokarmowym pod wpływem amylazy),
+      - **sacharoza**: glukoza + fruktoza, wiązanie α,β-1,2-glikozydowe; główna forma transportu cukrów we floemie roślin; cukier z buraków cukrowych i trzciny cukrowej,
+      - **laktoza**: galaktoza + glukoza, wiązanie β-1,4-glikozydowe; cukier mleka ssaków.
+
+      Disacharydy dobrze rozpuszczają się w wodzie i mają słodki smak.
+
+  - id: bio-orgz-013
+    type: pairs
+    cke: I.2.1
+    info: bio-orgz-012
+    difficulty: 1
+    prompt: Dopasuj disacharyd do monosacharydów, z których jest zbudowany.
+    pairs:
+      - ['Maltoza', 'Glukoza i glukoza']
+      - ['Sacharoza', 'Glukoza i fruktoza']
+      - ['Laktoza', 'Galaktoza i glukoza']
+
+  - id: bio-orgz-014
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-012
+    difficulty: 2
+    question: Który opis budowy laktozy jest poprawny?
+    options:
+      - Galaktoza i glukoza połączone wiązaniem β-1,4-glikozydowym
+      - Dwie cząsteczki glukozy połączone wiązaniem α-1,4-glikozydowym
+      - Glukoza i fruktoza połączone wiązaniem β-1,4-glikozydowym
+      - Galaktoza i fruktoza połączone wiązaniem α-1,4-glikozydowym
+    answer: 0
+    explanation: Laktoza to cukier mleka zbudowany z galaktozy i glukozy połączonych wiązaniem β-1,4. Dwie glukozy połączone wiązaniem α-1,4 to maltoza.
+
+  - id: bio-orgz-015
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-012
+    difficulty: 2
+    statement: Sacharoza jest u roślin główną formą transportu cukrów we floemie.
+    answer: true
+    explanation: Produkty fotosyntezy są przewożone z liści do innych organów głównie jako sacharoza.
+
+  - id: bio-orgz-016
+    type: card
+    cke: I.2.1
+    difficulty: 3
+    title: Cukry redukujące i próba Trommera
+    body: |-
+      Cukry, które mają wolną grupę aldehydową albo mogą ją wytworzyć, mają **właściwości redukujące**. W **próbie Trommera** po ogrzaniu z niebieskim wodorotlenkiem miedzi(II) w środowisku zasadowym dają ceglastoczerwony osad tlenku miedzi(I).
+
+      Wynik dodatni dają m.in. glukoza, galaktoza, maltoza, laktoza, a także fruktoza (choć jest ketozą, w środowisku zasadowym przekształca się w formę z grupą aldehydową). **Sacharoza nie ma właściwości redukujących**, bo grupy decydujące o nich w obu monosacharydach są zaangażowane w wiązanie glikozydowe.
+
+  - id: bio-orgz-017
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-016
+    difficulty: 2
+    question: Który cukier daje ujemny wynik próby Trommera?
+    options:
+      - Sacharoza
+      - Glukoza
+      - Maltoza
+      - Laktoza
+    answer: 0
+    explanation: Sacharoza nie ma właściwości redukujących. Glukoza, maltoza i laktoza redukują wodorotlenek miedzi(II) do ceglastoczerwonego tlenku miedzi(I).
+
+  - id: bio-orgz-018
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-016
+    difficulty: 3
+    statement: Fruktoza, choć jest ketozą, daje dodatni wynik próby Trommera.
+    answer: true
+    explanation: W środowisku zasadowym fruktoza przekształca się w formę z grupą aldehydową, która redukuje jony miedzi(II).
+
+  - id: bio-orgz-019
+    type: cloze
+    cke: I.2.1
+    info: bio-orgz-016
+    difficulty: 2
+    text: 'W dodatniej próbie Trommera powstaje osad o barwie [[ceglastoczerwonej|ceglasto-czerwonej|ceglastej]].'
+    explanation: Osad to tlenek miedzi(I), powstający z niebieskiego wodorotlenku miedzi(II).
+
+  - id: bio-orgz-020
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Skrobia
+    body: |-
+      Skrobia to materiał zapasowy roślin, gromadzony w postaci **ziaren skrobi** w plastydach (np. w bulwach ziemniaka, w nasionach zbóż). Składa się z dwóch polisacharydów zbudowanych z α-glukozy:
+      - **amylozy**: nierozgałęzione łańcuchy z wiązaniami α-1,4-glikozydowymi, zwinięte w helisę,
+      - **amylopektyny**: łańcuchy z wiązaniami α-1,4, rozgałęzione; w miejscach rozgałęzień są wiązania α-1,6-glikozydowe.
+
+      Skrobia nie rozpuszcza się w zimnej wodzie.
+
+  - id: bio-orgz-021
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-020
+    difficulty: 2
+    question: Czym budowa amylopektyny różni się od budowy amylozy?
+    options:
+      - Ma rozgałęzienia połączone wiązaniami α-1,6-glikozydowymi
+      - Jest zbudowana z β-glukozy zamiast α-glukozy
+      - Ma wyłącznie wiązania β-1,4-glikozydowe
+      - Jest zbudowana z fruktozy zamiast glukozy
+    answer: 0
+    explanation: Oba składniki skrobi są zbudowane z α-glukozy połączonej wiązaniami α-1,4. Amylopektyna ma dodatkowo rozgałęzienia z wiązaniami α-1,6, a amyloza jest nierozgałęziona.
+
+  - id: bio-orgz-022
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-020
+    difficulty: 2
+    statement: Amyloza ma nierozgałęziony łańcuch zwinięty w helisę.
+    answer: true
+    explanation: Amyloza to liniowy polimer α-glukozy z wiązaniami α-1,4-glikozydowymi, który przyjmuje kształt helisy.
+
+  - id: bio-orgz-023
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-020
+    difficulty: 2
+    statement: Skrobia jest gromadzona w komórkach roślin w wakuolach.
+    answer: false
+    explanation: Skrobia jest gromadzona w plastydach, gdzie tworzy ziarna skrobi.
+
+  - id: bio-orgz-024
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Glikogen
+    body: |-
+      Glikogen to polisacharyd zapasowy zwierząt i grzybów. U człowieka gromadzi się głównie w **wątrobie** i **mięśniach szkieletowych**. Jest zbudowany z α-glukozy połączonej wiązaniami α-1,4- i α-1,6-glikozydowymi, podobnie jak amylopektyna, ale jest **silniej rozgałęziony**. Liczne końce łańcuchów pozwalają enzymom szybko odłączać glukozę z wielu miejsc naraz.
+
+      Glikogen wątroby służy do utrzymywania stężenia glukozy we krwi, a glikogen mięśni jest źródłem energii dla samych mięśni.
+
+  - id: bio-orgz-025
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-024
+    difficulty: 2
+    question: Jaką korzyść daje silne rozgałęzienie cząsteczki glikogenu?
+    options:
+      - Enzymy mogą jednocześnie odłączać glukozę z wielu końców łańcuchów
+      - Rozgałęzienia zawierają wiązania β, których nie rozkładają enzymy człowieka
+      - Rozgałęzione cząsteczki tworzą włókna wzmacniające komórki
+      - Rozgałęzienia chronią glikogen przed rozkładem, więc jest zapasem długoterminowym
+    answer: 0
+    explanation: Każde rozgałęzienie to dodatkowy koniec łańcucha, od którego enzym może odłączać glukozę. Dzięki temu glukoza jest uwalniana szybko, gdy rośnie zapotrzebowanie na energię.
+
+  - id: bio-orgz-026
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-024
+    difficulty: 1
+    statement: Glikogen jest polisacharydem zapasowym zwierząt i grzybów.
+    answer: true
+    explanation: U roślin funkcję tę pełni skrobia, a u zwierząt i grzybów glikogen.
+
+  - id: bio-orgz-027
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-024
+    difficulty: 3
+    statement: Glikogen mięśni szkieletowych służy głównie do utrzymywania stałego stężenia glukozy we krwi.
+    answer: false
+    explanation: Stężenie glukozy we krwi utrzymuje glikogen wątroby. Glikogen mięśni jest źródłem energii dla samych mięśni.
+
+  - id: bio-orgz-028
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Celuloza
+    body: |-
+      Celuloza to główny składnik **ściany komórkowej roślin**. Jest zbudowana z β-glukozy połączonej wiązaniami **β-1,4-glikozydowymi** w długie, nierozgałęzione łańcuchy. Łańcuchy układają się równolegle i łączą licznymi wiązaniami wodorowymi we **włókienka (mikrofibryle)**, wytrzymałe na rozciąganie i nierozpuszczalne w wodzie.
+
+      Enzymy trawienne człowieka nie rozkładają wiązań β-1,4, więc celuloza jest dla nas błonnikiem. Roślinożercy (np. przeżuwacze) trawią ją dzięki symbiotycznym mikroorganizmom wytwarzającym enzym **celulazę**.
+
+  - id: bio-orgz-029
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-028
+    difficulty: 1
+    question: Dlaczego człowiek nie trawi celulozy?
+    options:
+      - Nie wytwarza enzymu rozkładającego wiązania β-1,4-glikozydowe
+      - Celuloza nie zawiera glukozy, tylko jej pochodne z azotem
+      - Celuloza jest zbudowana z fruktozy, której człowiek nie wchłania
+      - Celuloza zawiera wiązania α-1,6, których nie rozkłada amylaza
+    answer: 0
+    explanation: Celuloza to polimer glukozy, ale z wiązaniami β-1,4. Ludzkie enzymy rozkładają wiązania α (np. w skrobi), a nie β. Pochodną glukozy z azotem buduje chitynę.
+
+  - id: bio-orgz-030
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-028
+    difficulty: 2
+    statement: Łańcuchy celulozy są silnie rozgałęzione, co nadaje ścianie komórkowej wytrzymałość.
+    answer: false
+    explanation: Łańcuchy celulozy są nierozgałęzione. Wytrzymałość daje ich równoległe ułożenie i liczne wiązania wodorowe między nimi.
+
+  - id: bio-orgz-031
+    type: cloze
+    cke: I.2.1
+    info: bio-orgz-028
+    difficulty: 2
+    text: 'Równolegle ułożone łańcuchy celulozy łączą się wiązaniami [[wodorowymi]] w mikrofibryle.'
+
+  - id: bio-orgz-032
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Chityna
+    body: |-
+      Chityna to polisacharyd zbudowany z **N-acetyloglukozaminy** (pochodnej glukozy zawierającej azot), połączonej wiązaniami β-1,4-glikozydowymi.
+
+      Jest głównym składnikiem **ściany komórkowej grzybów** oraz **oskórka (kutykuli) stawonogów**, któremu nadaje wytrzymałość. Podobnie jak celuloza pełni funkcję **budulcową**.
+
+  - id: bio-orgz-033
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-032
+    difficulty: 1
+    question: Który polisacharyd zawiera azot?
+    options:
+      - Chityna
+      - Celuloza
+      - Glikogen
+      - Amylopektyna
+    answer: 0
+    explanation: Monomerem chityny jest N-acetyloglukozamina, pochodna glukozy z azotem. Celuloza, glikogen i amylopektyna są zbudowane z samej glukozy.
+
+  - id: bio-orgz-034
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-032
+    difficulty: 1
+    statement: Chityna jest głównym składnikiem ściany komórkowej grzybów.
+    answer: true
+    explanation: Chityna buduje ścianę komórkową grzybów i oskórek stawonogów. Ściana komórkowa roślin jest zbudowana głównie z celulozy.
+
+  - id: bio-orgz-035
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-032
+    difficulty: 1
+    statement: Oskórek owadów jest zbudowany głównie z celulozy.
+    answer: false
+    explanation: Oskórek stawonogów, w tym owadów, jest zbudowany głównie z chityny.
+
+  - id: bio-orgz-036
+    type: card
+    cke: I.2.1
+    difficulty: 2
+    title: Rozpuszczalność cukrów a ich funkcje
+    body: |-
+      Monosacharydy i disacharydy dobrze rozpuszczają się w wodzie i są osmotycznie czynne: ich nagromadzenie w komórce zwiększa stężenie jej wnętrza i powoduje napływ wody. Dlatego cukry są **transportowane** w formie rozpuszczalnej (glukoza we krwi zwierząt, sacharoza we floemie roślin), a **magazynowane** jako polisacharydy (skrobia, glikogen). Te są nierozpuszczalne lub słabo rozpuszczalne, praktycznie nie wpływają na ciśnienie osmotyczne i zajmują mało miejsca. Nierozpuszczalne i wytrzymałe celuloza i chityna pełnią funkcje budulcowe.
+
+  - id: bio-orgz-037
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-036
+    difficulty: 2
+    question: Dlaczego rośliny magazynują cukier w postaci skrobi, a nie glukozy?
+    options:
+      - Skrobia jest nierozpuszczalna i praktycznie nie wpływa na ciśnienie osmotyczne komórki
+      - Skrobia dostarcza po rozkładzie więcej energii z grama niż tłuszcze
+      - Skrobia może być transportowana floemem do innych organów
+      - Glukoza jest w komórkach roślin od razu przekształcana w celulozę
+    answer: 0
+    explanation: Duża ilość rozpuszczonej glukozy powodowałaby napływ wody do komórki. Nierozpuszczalna skrobia gromadzi zapas bez zmiany stężenia wnętrza komórki. Cukry są transportowane floemem jako sacharoza, a nie skrobia.
+
+  - id: bio-orgz-038
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-036
+    difficulty: 2
+    statement: Nagromadzenie dużej ilości glukozy w komórce zwiększyłoby stężenie jej wnętrza i spowodowałoby napływ wody na drodze osmozy.
+    answer: true
+    explanation: Glukoza jest dobrze rozpuszczalna i osmotycznie czynna. Dlatego zapas cukru jest przechowywany jako nierozpuszczalny polisacharyd.
+
+  - id: bio-orgz-039
+    type: card
+    cke: I.2.1
+    difficulty: 1
+    title: Wykrywanie skrobi płynem Lugola
+    body: |-
+      **Płyn Lugola** (roztwór jodu w wodnym roztworze jodku potasu) ma barwę żółtobrunatną, a w obecności skrobi zmienia ją na **granatową**.
+
+      Doświadczenie: na badany materiał (np. plaster bulwy ziemniaka, rozgniecione nasiona fasoli, mąkę z wodą) nanosi się kilka kropli płynu Lugola i obserwuje barwę. **Próba kontrolna**: płyn Lugola dodany do wody destylowanej, w której nie ma skrobi; zachowuje on żółtobrunatną barwę. Granatowe zabarwienie badanego materiału świadczy o obecności w nim skrobi.
+
+  - id: bio-orgz-040
+    type: mcq
+    cke: I.2.1
+    info: bio-orgz-039
+    difficulty: 1
+    question: Jaką barwę przyjmuje plaster bulwy ziemniaka po naniesieniu płynu Lugola?
+    options:
+      - Granatową
+      - Ceglastoczerwoną
+      - Żółtobrunatną
+      - Zieloną
+    answer: 0
+    explanation: Bulwa ziemniaka zawiera dużo skrobi, która z płynem Lugola daje granatowe zabarwienie. Żółtobrunatną barwę zachowuje płyn Lugola bez skrobi, a ceglastoczerwony osad to wynik próby Trommera.
+
+  - id: bio-orgz-041
+    type: tf
+    cke: I.2.1
+    info: bio-orgz-039
+    difficulty: 1
+    statement: Jeśli po dodaniu płynu Lugola badany materiał zachowuje żółtobrunatną barwę, świadczy to o obecności w nim skrobi.
+    answer: false
+    explanation: Żółtobrunatna barwa to barwa samego płynu Lugola. O obecności skrobi świadczy zabarwienie granatowe.
+
+  # Białka
+  - id: bio-orgz-042
+    type: card
+    cke: I.2.2
+    difficulty: 1
+    title: Aminokwasy i wiązanie peptydowe
+    body: |-
+      Białka są polimerami **aminokwasów**. Aminokwas ma grupę aminową ($\mathrm{-NH_2}$), grupę karboksylową ($\mathrm{-COOH}$) i łańcuch boczny (R), którym aminokwasy różnią się między sobą. W białkach występuje zwykle 20 rodzajów aminokwasów.
+
+      **Wiązanie peptydowe** ($\mathrm{-CO-NH-}$) powstaje między grupą karboksylową jednego aminokwasu a grupą aminową drugiego, z odłączeniem cząsteczki wody. Łańcuch wielu aminokwasów to **polipeptyd**; na jednym jego końcu jest wolna grupa aminowa (koniec N), a na drugim wolna grupa karboksylowa (koniec C).
+
+  - id: bio-orgz-043
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-042
+    difficulty: 1
+    question: Między którymi grupami powstaje wiązanie peptydowe?
+    options:
+      - Karboksylową jednego aminokwasu i aminową drugiego
+      - Aminowymi dwóch aminokwasów
+      - Karboksylowymi dwóch aminokwasów
+      - Łańcuchami bocznymi dwóch aminokwasów
+    answer: 0
+    explanation: Wiązanie peptydowe łączy grupę karboksylową jednego aminokwasu z grupą aminową następnego; odłącza się przy tym woda.
+
+  - id: bio-orgz-044
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-042
+    difficulty: 1
+    statement: Aminokwasy budujące białka różnią się od siebie budową łańcucha bocznego.
+    answer: true
+    explanation: Grupa aminowa i karboksylowa są wspólne dla wszystkich aminokwasów, a łańcuch boczny (R) jest dla każdego inny.
+
+  - id: bio-orgz-045
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-042
+    difficulty: 2
+    statement: Łańcuch polipeptydowy ma wolne grupy aminowe na obu końcach.
+    answer: false
+    explanation: Na jednym końcu polipeptydu jest wolna grupa aminowa (koniec N), a na drugim wolna grupa karboksylowa (koniec C).
+
+  - id: bio-orgz-046
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Struktura I- i II-rzędowa białka
+    body: |-
+      - **Struktura I-rzędowa** to sekwencja (kolejność) aminokwasów w łańcuchu, utrzymywana przez wiązania peptydowe. Jest zapisana w informacji genetycznej i od niej zależą wyższe rzędy struktury.
+      - **Struktura II-rzędowa** to regularne, lokalne pofałdowanie łańcucha: **α-helisa** lub **β-harmonijka** (struktura β, pofałdowana kartka). Utrzymują ją **wiązania wodorowe** między grupami $\mathrm{C=O}$ i $\mathrm{N-H}$ wiązań peptydowych, czyli w obrębie szkieletu łańcucha, a nie łańcuchów bocznych.
+
+  - id: bio-orgz-047
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-046
+    difficulty: 2
+    question: Jakie wiązania stabilizują strukturę II-rzędową białka?
+    options:
+      - Wodorowe między grupami C=O i N-H wiązań peptydowych
+      - Disiarczkowe między resztami cysteiny
+      - Peptydowe między kolejnymi aminokwasami
+      - Jonowe między łańcuchami bocznymi aminokwasów
+    answer: 0
+    explanation: α-helisę i β-harmonijkę utrzymują wiązania wodorowe w obrębie szkieletu łańcucha. Mostki disiarczkowe i wiązania jonowe między łańcuchami bocznymi stabilizują strukturę III-rzędową, a wiązania peptydowe I-rzędową.
+
+  - id: bio-orgz-048
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-046
+    difficulty: 1
+    statement: Struktura I-rzędowa białka to kolejność aminokwasów w łańcuchu polipeptydowym.
+    answer: true
+    explanation: Sekwencja aminokwasów wynika z informacji genetycznej i decyduje o sposobie zwijania łańcucha.
+
+  - id: bio-orgz-049
+    type: cloze
+    cke: I.2.2
+    info: bio-orgz-046
+    difficulty: 1
+    text: 'Dwa typy struktury II-rzędowej białka to α-helisa i [[β-harmonijka|beta-harmonijka|harmonijka|pofałdowana kartka]].'
+
+  - id: bio-orgz-050
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Struktura III- i IV-rzędowa białka
+    body: |-
+      - **Struktura III-rzędowa** to przestrzenne ułożenie całego łańcucha polipeptydowego. Stabilizują ją oddziaływania między **łańcuchami bocznymi** aminokwasów: wiązania wodorowe, jonowe, **mostki disiarczkowe** (kowalencyjne, między resztami cysteiny) i oddziaływania hydrofobowe (niepolarne łańcuchy boczne skupiają się we wnętrzu cząsteczki).
+      - **Struktura IV-rzędowa** występuje tylko w białkach zbudowanych z **co najmniej dwóch łańcuchów polipeptydowych** (podjednostek) i opisuje ich wzajemne ułożenie. Np. hemoglobina ma 4 łańcuchy, a mioglobina, zbudowana z jednego łańcucha, nie ma struktury IV-rzędowej.
+
+  - id: bio-orgz-051
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-050
+    difficulty: 2
+    question: Białko jest zbudowane z dwóch łańcuchów polipeptydowych połączonych wiązaniami niekowalencyjnymi. Jaka jest najwyższa rzędowość struktury tego białka?
+    options:
+      - IV-rzędowa
+      - III-rzędowa
+      - II-rzędowa
+      - I-rzędowa
+    answer: 0
+    explanation: Białko zbudowane z co najmniej dwóch łańcuchów polipeptydowych ma strukturę IV-rzędową, która opisuje ułożenie podjednostek względem siebie.
+
+  - id: bio-orgz-052
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-050
+    difficulty: 2
+    statement: Mostki disiarczkowe stabilizujące strukturę III-rzędową białka powstają między resztami cysteiny.
+    answer: true
+    explanation: Cysteina ma w łańcuchu bocznym grupę z siarką. Dwie takie grupy mogą się połączyć kowalencyjnym mostkiem disiarczkowym.
+
+  - id: bio-orgz-053
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-050
+    difficulty: 2
+    statement: Mioglobina, zbudowana z jednego łańcucha polipeptydowego, ma strukturę IV-rzędową.
+    answer: false
+    explanation: Struktura IV-rzędowa wymaga co najmniej dwóch łańcuchów. Mioglobina ma jeden łańcuch, więc jej najwyższa struktura to III-rzędowa.
+
+  - id: bio-orgz-054
+    type: card
+    cke: I.2.2
+    difficulty: 1
+    title: Białka proste i złożone
+    body: |-
+      **Białka proste** są zbudowane wyłącznie z aminokwasów, np. albuminy, histony, keratyna.
+
+      **Białka złożone** zawierają oprócz części białkowej trwale związany składnik niebiałkowy, czyli **grupę prostetyczną**. Np. hemoglobina i mioglobina zawierają **hem** z jonem żelaza, glikoproteiny reszty cukrowe, lipoproteiny lipidy, a fosfoproteiny (np. kazeina mleka) reszty fosforanowe.
+
+  - id: bio-orgz-055
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-054
+    difficulty: 1
+    question: Które białko jest białkiem złożonym?
+    options:
+      - Hemoglobina
+      - Albumina
+      - Histon
+      - Keratyna
+    answer: 0
+    explanation: Hemoglobina zawiera niebiałkową grupę prostetyczną, hem. Albuminy, histony i keratyna są zbudowane wyłącznie z aminokwasów.
+
+  - id: bio-orgz-056
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-054
+    difficulty: 1
+    statement: Grupa prostetyczna to niebiałkowy składnik białka złożonego.
+    answer: true
+    explanation: Grupą prostetyczną jest np. hem w hemoglobinie, reszty cukrowe w glikoproteinach czy reszty fosforanowe w kazeinie.
+
+  - id: bio-orgz-057
+    type: cloze
+    cke: I.2.2
+    info: bio-orgz-054
+    difficulty: 1
+    text: 'Grupą prostetyczną hemoglobiny i mioglobiny jest [[hem]], zawierający jon żelaza.'
+
+  - id: bio-orgz-058
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Albuminy, globuliny i histony
+    body: |-
+      - **albuminy**: białka osocza krwi wytwarzane w wątrobie; utrzymują ciśnienie onkotyczne (koloidoosmotyczne) krwi, czyli zatrzymują wodę w naczyniach (ich niedobór sprzyja obrzękom); transportują m.in. kwasy tłuszczowe, niektóre hormony i leki,
+      - **globuliny**: białka osocza; część z nich transportuje różne substancje, a **γ-globuliny** to przeciwciała (immunoglobuliny),
+      - **histony**: zasadowe białka jądra komórkowego, wokół których nawija się DNA, tworząc nukleosomy; umożliwiają upakowanie DNA w chromatynie.
+
+  - id: bio-orgz-059
+    type: pairs
+    cke: I.2.2
+    info: bio-orgz-058
+    difficulty: 1
+    prompt: Dopasuj białko do jego funkcji.
+    pairs:
+      - ['Albuminy', 'Utrzymywanie ciśnienia onkotycznego krwi']
+      - ['γ-globuliny', 'Przeciwciała']
+      - ['Histony', 'Upakowanie DNA w nukleosomach']
+
+  - id: bio-orgz-060
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-058
+    difficulty: 2
+    statement: Histony to białka o charakterze kwasowym, które wiążą się z DNA.
+    answer: false
+    explanation: Histony są białkami zasadowymi. Wiążą się z DNA, które ma ujemnie naładowane reszty fosforanowe.
+
+  - id: bio-orgz-061
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-058
+    difficulty: 3
+    question: Jaki skutek może mieć znaczny spadek stężenia albumin w osoczu krwi?
+    options:
+      - Spadek ciśnienia onkotycznego krwi i przechodzenie wody do tkanek (obrzęki)
+      - Osłabienie odporności z powodu braku przeciwciał
+      - Zaburzenie upakowania DNA w jądrach komórek
+      - Wzrost ilości tlenu przenoszonego przez krew
+    answer: 0
+    explanation: Albuminy zatrzymują wodę w naczyniach krwionośnych. Gdy ich brakuje, woda przechodzi do tkanek i powstają obrzęki. Przeciwciała to γ-globuliny, a DNA upakowują histony.
+
+  - id: bio-orgz-062
+    type: card
+    cke: I.2.2
+    difficulty: 1
+    title: Kolagen i keratyna
+    body: |-
+      Kolagen i keratyna to **białka fibrylarne** (włókienkowe): wydłużone, nierozpuszczalne w wodzie, pełniące funkcje budulcowe.
+      - **kolagen** tworzy włókna tkanki łącznej (skóry, ścięgien, więzadeł, chrząstek, kości) i nadaje jej wytrzymałość na rozciąganie; jego cząsteczka to potrójna helisa z trzech łańcuchów,
+      - **keratyna** buduje włosy, paznokcie, pazury, rogi, pióra i zewnętrzne warstwy naskórka; zawiera dużo cysteiny, a liczne mostki disiarczkowe nadają jej twardość.
+
+  - id: bio-orgz-063
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-062
+    difficulty: 1
+    question: Które białko nadaje ścięgnom wytrzymałość na rozciąganie?
+    options:
+      - Kolagen
+      - Keratyna
+      - Mioglobina
+      - Albumina
+    answer: 0
+    explanation: Kolagen tworzy włókna tkanki łącznej, m.in. ścięgien i więzadeł. Keratyna buduje wytwory naskórka, np. włosy i paznokcie.
+
+  - id: bio-orgz-064
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-062
+    difficulty: 2
+    statement: Twardość keratyny wynika m.in. z licznych mostków disiarczkowych między resztami cysteiny.
+    answer: true
+    explanation: Keratyna zawiera dużo cysteiny, a mostki disiarczkowe silnie wiążą jej łańcuchy.
+
+  - id: bio-orgz-065
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-062
+    difficulty: 1
+    statement: Kolagen i keratyna to białka globularne, dobrze rozpuszczalne w wodzie.
+    answer: false
+    explanation: Oba są białkami fibrylarnymi, nierozpuszczalnymi w wodzie, i pełnią funkcje budulcowe.
+
+  - id: bio-orgz-066
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Hemoglobina i mioglobina
+    body: |-
+      - **hemoglobina**: białko erytrocytów, które transportuje tlen (a także część $\mathrm{CO_2}$); zbudowana z 4 łańcuchów polipeptydowych (2 α i 2 β), z których każdy ma hem z jonem $\mathrm{Fe^{2+}}$; jedna cząsteczka może więc przyłączyć 4 cząsteczki tlenu,
+      - **mioglobina**: białko mięśni (szkieletowych i serca), które **magazynuje tlen**; ma jeden łańcuch i jeden hem. Ma większe powinowactwo do tlenu niż hemoglobina, więc przejmuje od niej tlen i oddaje go, gdy jego stężenie w mięśniu bardzo spada, np. podczas intensywnej pracy.
+
+  - id: bio-orgz-067
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-066
+    difficulty: 1
+    question: Ile cząsteczek tlenu może związać jedna cząsteczka hemoglobiny?
+    options:
+      - '4'
+      - '1'
+      - '2'
+      - '8'
+    answer: 0
+    explanation: Hemoglobina ma 4 łańcuchy, każdy z jednym hemem, a każdy hem wiąże jedną cząsteczkę tlenu.
+
+  - id: bio-orgz-068
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-066
+    difficulty: 2
+    statement: Mioglobina ma mniejsze powinowactwo do tlenu niż hemoglobina.
+    answer: false
+    explanation: Mioglobina ma większe powinowactwo do tlenu, dzięki czemu przejmuje tlen od hemoglobiny i magazynuje go w mięśniach.
+
+  - id: bio-orgz-069
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-066
+    difficulty: 1
+    question: Jaka jest główna funkcja mioglobiny?
+    options:
+      - Magazynowanie tlenu w mięśniach
+      - Transport tlenu we krwi
+      - Transport dwutlenku węgla z mięśni do płuc
+      - Transport kwasów tłuszczowych w osoczu
+    answer: 0
+    explanation: Mioglobina występuje w mięśniach i magazynuje tlen. Tlen we krwi transportuje hemoglobina.
+
+  - id: bio-orgz-070
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Denaturacja białek
+    body: |-
+      **Denaturacja** to zmiana struktury przestrzennej białka (II-, III- i IV-rzędowej) przy zachowanej strukturze I-rzędowej: wiązania peptydowe nie pękają. Białko traci aktywność biologiczną, np. enzym przestaje katalizować reakcję. Czynniki denaturujące:
+      - fizyczne: wysoka temperatura, promieniowanie UV,
+      - chemiczne: stężone kwasy i zasady, sole metali ciężkich (np. $\mathrm{CuSO_4}$), etanol.
+
+      Denaturacja wywołana tymi czynnikami jest zwykle nieodwracalna (np. białko jaja ścięte podczas gotowania). Niektóre białka po usunięciu czynnika denaturującego samorzutnie odtwarzają strukturę i odzyskują aktywność (**renaturacja**), bo struktura I-rzędowa została zachowana.
+
+  - id: bio-orgz-071
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-070
+    difficulty: 1
+    question: Która struktura białka zostaje zachowana podczas denaturacji?
+    options:
+      - I-rzędowa
+      - II-rzędowa
+      - III-rzędowa
+      - IV-rzędowa
+    answer: 0
+    explanation: Denaturacja zmienia strukturę II-, III- i IV-rzędową, ale nie rozrywa wiązań peptydowych, więc sekwencja aminokwasów pozostaje bez zmian.
+
+  - id: bio-orgz-072
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-070
+    difficulty: 2
+    statement: Podczas denaturacji białka pod wpływem wysokiej temperatury rozrywane są wiązania peptydowe.
+    answer: false
+    explanation: Denaturacja nie narusza wiązań peptydowych, czyli struktury I-rzędowej. Zmienia się tylko przestrzenne ułożenie łańcucha.
+
+  - id: bio-orgz-073
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-070
+    difficulty: 1
+    statement: Sole metali ciężkich, np. siarczan(VI) miedzi(II), powodują denaturację białek.
+    answer: true
+    explanation: Sole metali ciężkich, obok wysokiej temperatury, stężonych kwasów i zasad oraz etanolu, należą do czynników denaturujących.
+
+  - id: bio-orgz-074
+    type: card
+    cke: I.2.2
+    difficulty: 3
+    title: Koagulacja i wysalanie a denaturacja
+    body: |-
+      Rozpuszczalne białka tworzą w wodzie roztwory koloidalne. **Koagulacja** to wytrącanie się białka z takiego roztworu (zlepianie się cząsteczek białka w większe skupiska).
+
+      Pod wpływem soli metali lekkich, np. stężonego roztworu $\mathrm{NaCl}$, zachodzi **wysalanie**: białko traci otoczkę wodną i się wytrąca, ale zachowuje swoją strukturę, więc po dodaniu wody znów się rozpuszcza (koagulacja **odwracalna**). Białko wytrącone przez czynniki denaturujące (wysoką temperaturę, sole metali ciężkich, stężone kwasy i zasady, etanol) po dodaniu wody się nie rozpuszcza (zmiany **nieodwracalne**).
+
+  - id: bio-orgz-075
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-074
+    difficulty: 2
+    question: Do roztworu białka jaja kurzego dodano stężony roztwór NaCl i wytrącił się osad. Co się stanie po dodaniu do osadu wody destylowanej?
+    options:
+      - Osad się rozpuści, bo białko nie uległo denaturacji
+      - Osad się nie rozpuści, bo białko uległo denaturacji
+      - Osad się nie rozpuści, bo wiązania peptydowe zostały rozerwane
+      - Osad się rozpuści, ale białko straci strukturę II-rzędową
+    answer: 0
+    explanation: Sól metalu lekkiego powoduje wysalanie, czyli koagulację odwracalną. Białko zachowuje strukturę i po dodaniu wody ponownie się rozpuszcza.
+
+  - id: bio-orgz-076
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-074
+    difficulty: 2
+    statement: Wysalanie białka solą metalu lekkiego, np. chlorkiem sodu, jest procesem odwracalnym.
+    answer: true
+    explanation: Przy wysalaniu białko nie traci struktury, więc po dodaniu wody ponownie się rozpuszcza.
+
+  - id: bio-orgz-077
+    type: card
+    cke: I.2.2
+    difficulty: 2
+    title: Obserwacja wpływu czynników na białko
+    body: |-
+      Do kilku probówek z jednakową ilością roztworu białka jaja kurzego dodaje się badane czynniki: jedną probówkę się ogrzewa, a do innych dodaje etanol, roztwór $\mathrm{CuSO_4}$ albo stężony roztwór $\mathrm{NaCl}$. **Próba kontrolna** to probówka z tym samym roztworem białka, do której dodano tylko wodę destylowaną i której nie ogrzewano.
+
+      Wynik: w próbach badawczych białko się wytrąca (ścina), a w kontrolnej roztwór się nie zmienia. Po dodaniu wody rozpuszcza się tylko osad wytrącony przez $\mathrm{NaCl}$.
+
+  - id: bio-orgz-078
+    type: mcq
+    cke: I.2.2
+    info: bio-orgz-077
+    difficulty: 2
+    question: Co jest próbą kontrolną w doświadczeniu badającym wpływ etanolu na białko jaja kurzego?
+    options:
+      - Roztwór białka z dodatkiem wody destylowanej zamiast etanolu
+      - Roztwór białka z dodatkiem etanolu, dodatkowo ogrzany
+      - Sam etanol, bez roztworu białka
+      - Roztwór białka z dodatkiem stężonego roztworu NaCl
+    answer: 0
+    explanation: Próba kontrolna różni się od badawczej tylko badanym czynnikiem, czyli zamiast etanolu dodaje się wodę destylowaną. Dzięki temu widać, że ścięcie białka spowodował etanol.
+
+  - id: bio-orgz-079
+    type: tf
+    cke: I.2.2
+    info: bio-orgz-077
+    difficulty: 2
+    statement: W doświadczeniu badającym wpływ temperatury na białko próba kontrolna powinna różnić się od próby badawczej tylko tym, że nie jest ogrzewana.
+    answer: true
+    explanation: Próba kontrolna ma te same warunki co badawcza poza badanym czynnikiem, tu wysoką temperaturą.
+
+  # Lipidy
+  - id: bio-orgz-080
+    type: card
+    cke: I.2.3
+    difficulty: 1
+    title: Budowa i podział lipidów
+    body: |-
+      Większość lipidów to **estry** kwasów tłuszczowych i alkoholi. **Wiązanie estrowe** powstaje między grupą karboksylową kwasu a grupą hydroksylową alkoholu, z odłączeniem wody. Lipidy dzieli się na:
+      - **proste**: zbudowane tylko z kwasów tłuszczowych i alkoholu, np. tłuszcze właściwe (triacyloglicerole) i woski,
+      - **złożone**: zawierają dodatkowo inny składnik, np. resztę kwasu fosforowego (fosfolipidy) albo część cukrową (glikolipidy).
+
+  - id: bio-orgz-081
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-080
+    difficulty: 1
+    question: Który lipid należy do lipidów złożonych?
+    options:
+      - Fosfolipid
+      - Triacyloglicerol
+      - Wosk
+      - Olej roślinny
+    answer: 0
+    explanation: Fosfolipid zawiera oprócz kwasów tłuszczowych i alkoholu resztę kwasu fosforowego. Triacyloglicerole (także oleje) i woski to lipidy proste.
+
+  - id: bio-orgz-082
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-080
+    difficulty: 1
+    statement: Wiązanie estrowe w lipidach powstaje między grupą karboksylową kwasu tłuszczowego a grupą hydroksylową alkoholu.
+    answer: true
+    explanation: Powstaniu wiązania estrowego towarzyszy odłączenie cząsteczki wody.
+
+  - id: bio-orgz-083
+    type: card
+    cke: I.2.3
+    difficulty: 1
+    title: Tłuszcze właściwe, nasycone i nienasycone
+    body: |-
+      **Tłuszcze właściwe (triacyloglicerole)** to estry glicerolu i trzech kwasów tłuszczowych.
+
+      Kwasy tłuszczowe **nasycone** mają w łańcuchu tylko wiązania pojedyncze; ich proste łańcuchy układają się ciasno, więc tłuszcze z ich przewagą są w temperaturze pokojowej **stałe** (głównie tłuszcze zwierząt lądowych, np. smalec). Kwasy **nienasycone** mają co najmniej jedno wiązanie podwójne C=C, które zagina łańcuch; tłuszcze z ich przewagą są **ciekłe** (oleje roślinne, tran).
+
+  - id: bio-orgz-084
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-083
+    difficulty: 2
+    question: Dlaczego oleje roślinne są w temperaturze pokojowej ciekłe?
+    options:
+      - Przeważają w nich kwasy nienasycone, których zagięte łańcuchy nie układają się ciasno
+      - Zawierają więcej cząsteczek glicerolu niż tłuszcze zwierzęce
+      - Ich kwasy tłuszczowe mają wyłącznie wiązania pojedyncze
+      - Zawierają reszty fosforanowe, które wiążą wodę
+    answer: 0
+    explanation: Wiązania podwójne zaginają łańcuchy kwasów tłuszczowych, więc cząsteczki nie mogą się ciasno ułożyć. Tłuszcze z przewagą kwasów nasyconych (tylko wiązania pojedyncze) są stałe.
+
+  - id: bio-orgz-085
+    type: cloze
+    cke: I.2.3
+    info: bio-orgz-083
+    difficulty: 1
+    text: 'Triacyloglicerol to ester glicerolu i [[trzech|3|trzy]] cząsteczek kwasów tłuszczowych.'
+
+  - id: bio-orgz-086
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-083
+    difficulty: 1
+    statement: Tłuszcze z przewagą nasyconych kwasów tłuszczowych są w temperaturze pokojowej zwykle ciekłe.
+    answer: false
+    explanation: Proste łańcuchy kwasów nasyconych układają się ciasno, więc takie tłuszcze (np. smalec) są stałe. Ciekłe są tłuszcze z przewagą kwasów nienasyconych.
+
+  - id: bio-orgz-087
+    type: card
+    cke: I.2.3
+    difficulty: 2
+    title: Woski
+    body: |-
+      **Woski** to lipidy proste: estry długołańcuchowych kwasów tłuszczowych i długołańcuchowych alkoholi z jedną grupą hydroksylową (a nie glicerolu). Są silnie hydrofobowe i nie przepuszczają wody.
+
+      Wchodzą w skład **kutykuli** pokrywającej liście i owoce, która ogranicza parowanie wody, oraz pokrywają pióra niektórych ptaków, chroniąc je przed zamakaniem. Wosk pszczeli służy pszczołom do budowy plastrów.
+
+  - id: bio-orgz-088
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-087
+    difficulty: 1
+    question: Jaką funkcję pełnią woski w kutykuli liści?
+    options:
+      - Ograniczają utratę wody przez parowanie
+      - Magazynują energię dla komórek liścia
+      - Przewodzą wodę do komórek miękiszu
+      - Pochłaniają światło potrzebne do fotosyntezy
+    answer: 0
+    explanation: Woski są hydrofobowe i nie przepuszczają wody, więc warstwa kutykuli zmniejsza parowanie z powierzchni liścia.
+
+  - id: bio-orgz-089
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-087
+    difficulty: 2
+    statement: Woski to estry glicerolu i trzech kwasów tłuszczowych.
+    answer: false
+    explanation: Tak zbudowane są tłuszcze właściwe. Woski to estry długołańcuchowych kwasów tłuszczowych i długołańcuchowych alkoholi z jedną grupą hydroksylową.
+
+  - id: bio-orgz-090
+    type: card
+    cke: I.2.3
+    difficulty: 2
+    title: Fosfolipidy
+    body: |-
+      Fosfolipid jest zbudowany z glicerolu, **dwóch** kwasów tłuszczowych i reszty **kwasu fosforowego**, do której zwykle jest przyłączona dodatkowa grupa (np. cholina). Cząsteczka jest **amfipatyczna**: ma hydrofilową „głowę” (część z resztą fosforanową) i dwa hydrofobowe „ogony” (łańcuchy kwasów tłuszczowych).
+
+      W wodzie fosfolipidy samorzutnie układają się w **dwuwarstwę**: głowy są zwrócone do wody, a ogony do wnętrza warstwy. Dwuwarstwa fosfolipidowa to podstawa budowy błon biologicznych.
+
+  - id: bio-orgz-091
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-090
+    difficulty: 1
+    question: Dlaczego fosfolipidy w środowisku wodnym tworzą dwuwarstwę?
+    options:
+      - Mają hydrofilową głowę i hydrofobowe ogony, które chowają się przed wodą
+      - Są całkowicie hydrofilowe i łączą się z wodą wiązaniami wodorowymi
+      - Łączą się ze sobą wiązaniami peptydowymi
+      - Są całkowicie hydrofobowe, więc zbijają się w krople
+    answer: 0
+    explanation: Fosfolipidy są amfipatyczne. Hydrofilowe głowy kontaktują się z wodą, a hydrofobowe ogony obu warstw zwracają się do siebie, z dala od wody.
+
+  - id: bio-orgz-092
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-090
+    difficulty: 1
+    statement: Cząsteczka fosfolipidu zawiera trzy reszty kwasów tłuszczowych.
+    answer: false
+    explanation: Fosfolipid ma dwie reszty kwasów tłuszczowych. Trzecią grupę hydroksylową glicerolu łączy z resztą kwasu fosforowego.
+
+  - id: bio-orgz-093
+    type: cloze
+    cke: I.2.3
+    info: bio-orgz-090
+    difficulty: 2
+    text: 'Cząsteczka, która ma część hydrofilową i część hydrofobową, jest [[amfipatyczna|amfifilowa]].'
+
+  - id: bio-orgz-094
+    type: card
+    cke: I.2.3
+    difficulty: 2
+    title: Glikolipidy i steroidy
+    body: |-
+      **Glikolipidy** to lipidy złożone z częścią cukrową. Występują w zewnętrznej warstwie błony komórkowej; ich reszty cukrowe, zwrócone na zewnątrz komórki, uczestniczą w rozpoznawaniu się komórek.
+
+      Do lipidów zalicza się też **steroidy**, które nie są estrami kwasów tłuszczowych: ich szkielet tworzą cztery połączone pierścienie. Należy do nich **cholesterol**, składnik błon komórek zwierzęcych, z którego powstają m.in. hormony steroidowe (np. płciowe, hormony kory nadnerczy), witamina D i kwasy żółciowe.
+
+  - id: bio-orgz-095
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-094
+    difficulty: 1
+    statement: Cholesterol jest substratem do syntezy hormonów steroidowych.
+    answer: true
+    explanation: Z cholesterolu powstają m.in. hormony płciowe i hormony kory nadnerczy, a także witamina D i kwasy żółciowe.
+
+  - id: bio-orgz-096
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-094
+    difficulty: 2
+    question: Czym budowa steroidów różni się od budowy tłuszczów właściwych?
+    options:
+      - Mają szkielet z czterech połączonych pierścieni i nie są estrami kwasów tłuszczowych
+      - Zawierają resztę kwasu fosforowego i dwa kwasy tłuszczowe
+      - Są estrami glicerolu i trzech nienasyconych kwasów tłuszczowych
+      - Zawierają część cukrową związaną z glicerolem
+    answer: 0
+    explanation: Steroidy, np. cholesterol, mają szkielet czteropierścieniowy. Reszta fosforanowa wyróżnia fosfolipidy, a część cukrowa glikolipidy.
+
+  - id: bio-orgz-097
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-094
+    difficulty: 2
+    statement: Reszty cukrowe glikolipidów błony komórkowej są zwrócone do wnętrza komórki.
+    answer: false
+    explanation: Glikolipidy występują w zewnętrznej warstwie błony, a ich reszty cukrowe są zwrócone na zewnątrz komórki, gdzie uczestniczą w rozpoznawaniu się komórek.
+
+  - id: bio-orgz-098
+    type: card
+    cke: I.2.3
+    difficulty: 1
+    title: Funkcje lipidów
+    body: |-
+      - **energetyczna i zapasowa**: 1 g tłuszczu dostarcza ok. 38 kJ energii, ponad dwa razy więcej niż 1 g węglowodanów lub białek (ok. 17 kJ); tłuszcz jest magazynowany bez wody, więc zajmuje mało miejsca,
+      - **termoizolacyjna** (tkanka tłuszczowa podskórna, np. u ssaków morskich) i **ochronna** (amortyzuje narządy, np. nerki),
+      - **budulcowa**: fosfolipidy i cholesterol w błonach,
+      - **regulacyjna**: hormony steroidowe,
+      - **ochrona przed utratą wody**: woski.
+
+      Podczas utleniania tłuszczów powstaje też dużo **wody metabolicznej**.
+
+  - id: bio-orgz-099
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-098
+    difficulty: 2
+    question: Dlaczego tłuszcz jest wydajniejszym materiałem zapasowym niż glikogen?
+    options:
+      - 1 g tłuszczu dostarcza ponad dwa razy więcej energii, a tłuszcz jest magazynowany bez wody
+      - Tłuszcz rozkłada się szybciej niż glikogen, także bez dostępu tlenu
+      - Tłuszcz dobrze rozpuszcza się w osoczu krwi
+      - Tłuszcz jest zbudowany z glukozy połączonej wiązaniami estrowymi
+    answer: 0
+    explanation: Tłuszcz ma ok. 38 kJ/g, a węglowodany ok. 17 kJ/g; ponadto tłuszcz nie wiąże wody, więc ten sam zapas energii waży mniej.
+
+  - id: bio-orgz-100
+    type: pairs
+    cke: I.2.3
+    info: bio-orgz-098
+    difficulty: 1
+    prompt: Dopasuj lipid do funkcji, którą pełni.
+    pairs:
+      - ['Fosfolipidy', 'Budowa błon biologicznych']
+      - ['Hormony steroidowe', 'Regulacja czynności organizmu']
+      - ['Woski', 'Ograniczanie utraty wody']
+      - ['Tkanka tłuszczowa podskórna', 'Izolacja cieplna']
+
+  - id: bio-orgz-101
+    type: card
+    cke: I.2.3
+    difficulty: 1
+    title: Właściwości lipidów
+    body: |-
+      Lipidy są **hydrofobowe**: nie rozpuszczają się w wodzie, a rozpuszczają się w rozpuszczalnikach niepolarnych (organicznych), np. w benzynie, eterze, chloroformie. Mają mniejszą gęstość niż woda, więc tłuszcz unosi się na jej powierzchni.
+
+      Ponieważ nie rozpuszczają się w wodzie, we krwi są transportowane w połączeniu z białkami (lipoproteiny). W tłuszczach rozpuszczają się witaminy A, D, E i K.
+
+  - id: bio-orgz-102
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-101
+    difficulty: 1
+    statement: Witaminy A, D, E i K rozpuszczają się w tłuszczach.
+    answer: true
+    explanation: To witaminy rozpuszczalne w tłuszczach, w odróżnieniu np. od witaminy C i witamin z grupy B.
+
+  - id: bio-orgz-103
+    type: mcq
+    cke: I.2.3
+    info: bio-orgz-101
+    difficulty: 1
+    question: W którym rozpuszczalniku najlepiej rozpuści się tłuszcz?
+    options:
+      - W eterze
+      - W wodzie destylowanej
+      - W roztworze chlorku sodu
+      - W roztworze glukozy
+    answer: 0
+    explanation: Tłuszcze są niepolarne i rozpuszczają się w rozpuszczalnikach organicznych, np. w eterze. Woda i roztwory wodne ich nie rozpuszczają.
+
+  - id: bio-orgz-104
+    type: tf
+    cke: I.2.3
+    info: bio-orgz-101
+    difficulty: 1
+    statement: Tłuszcze mają większą gęstość niż woda, dlatego opadają na dno naczynia.
+    answer: false
+    explanation: Tłuszcze mają mniejszą gęstość niż woda i unoszą się na jej powierzchni.
+
+  # Kwasy nukleinowe
+  - id: bio-orgz-105
+    type: card
+    cke: I.2.4
+    difficulty: 1
+    title: Nukleotyd
+    body: |-
+      Kwasy nukleinowe są polimerami **nukleotydów**. Nukleotyd składa się z:
+      - pentozy: **deoksyrybozy** w DNA, **rybozy** w RNA,
+      - reszty kwasu fosforowego (fosforanowej),
+      - zasady azotowej: **purynowej** (adenina A, guanina G; dwa pierścienie) albo **pirymidynowej** (cytozyna C, tymina T, uracyl U; jeden pierścień).
+
+      DNA zawiera A, G, C i T, a RNA zawiera A, G, C i U.
+
+  - id: bio-orgz-106
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-105
+    difficulty: 1
+    question: Która zasada azotowa występuje w RNA, a nie występuje w DNA?
+    options:
+      - Uracyl
+      - Tymina
+      - Cytozyna
+      - Adenina
+    answer: 0
+    explanation: RNA zawiera uracyl zamiast tyminy. Cytozyna i adenina występują w obu kwasach nukleinowych, a tymina tylko w DNA.
+
+  - id: bio-orgz-107
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-105
+    difficulty: 1
+    statement: Adenina i guanina to zasady pirymidynowe.
+    answer: false
+    explanation: Adenina i guanina to zasady purynowe (dwa pierścienie). Pirymidynowe są cytozyna, tymina i uracyl.
+
+  - id: bio-orgz-108
+    type: cloze
+    cke: I.2.4
+    info: bio-orgz-105
+    difficulty: 1
+    text: 'Nukleotyd DNA składa się z [[deoksyrybozy]], reszty kwasu fosforowego i zasady azotowej.'
+
+  - id: bio-orgz-109
+    type: card
+    cke: I.2.4
+    difficulty: 2
+    title: Wiązania w kwasach nukleinowych
+    body: |-
+      - **wiązanie N-glikozydowe** łączy zasadę azotową z pierwszym atomem węgla pentozy,
+      - **wiązanie fosfodiestrowe** łączy kolejne nukleotydy w nić: reszta fosforanowa łączy węgiel 3' pentozy jednego nukleotydu z węglem 5' pentozy następnego. Tak powstaje **szkielet cukrowo-fosforanowy**, z którego wystają zasady,
+      - **wiązania wodorowe** łączą komplementarne zasady dwóch nici (albo dwóch odcinków jednej nici RNA).
+
+      Nić ma kierunek: koniec 5' (z wolną resztą fosforanową) i koniec 3' (z wolną grupą $\mathrm{-OH}$).
+
+  - id: bio-orgz-110
+    type: pairs
+    cke: I.2.4
+    info: bio-orgz-109
+    difficulty: 2
+    prompt: Dopasuj wiązanie do elementów kwasu nukleinowego, które łączy.
+    pairs:
+      - ['Wiązanie N-glikozydowe', 'Zasada azotowa i pentoza']
+      - ['Wiązanie fosfodiestrowe', 'Pentozy sąsiednich nukleotydów jednej nici']
+      - ['Wiązania wodorowe', 'Komplementarne zasady dwóch nici']
+
+  - id: bio-orgz-111
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-109
+    difficulty: 1
+    statement: Wiązania fosfodiestrowe łączą komplementarne zasady w dwuniciowym DNA.
+    answer: false
+    explanation: Komplementarne zasady łączą wiązania wodorowe. Wiązania fosfodiestrowe łączą nukleotydy w obrębie jednej nici.
+
+  - id: bio-orgz-112
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-109
+    difficulty: 1
+    question: Co tworzy szkielet nici kwasu nukleinowego?
+    options:
+      - Na przemian pentozy i reszty fosforanowe
+      - Na przemian zasady purynowe i pirymidynowe
+      - Pary zasad połączone wiązaniami wodorowymi
+      - Zasady azotowe połączone wiązaniami N-glikozydowymi
+    answer: 0
+    explanation: Szkielet nici tworzą pentozy połączone przez reszty fosforanowe (wiązania fosfodiestrowe). Zasady wystają ze szkieletu.
+
+  - id: bio-orgz-113
+    type: card
+    cke: I.2.4
+    difficulty: 2
+    title: Budowa podwójnej helisy DNA
+    body: |-
+      Cząsteczka DNA składa się zwykle z **dwóch nici** skręconych w prawoskrętną **podwójną helisę**. Szkielety cukrowo-fosforanowe są na zewnątrz, a pary zasad we wnętrzu. Nici są:
+      - **komplementarne**: naprzeciw A leży zawsze T, a naprzeciw G leży C (zasada purynowa łączy się z pirymidynową),
+      - **antyrównoległe**: biegną w przeciwnych kierunkach, jedna 5'→3', a druga 3'→5'.
+
+      Parę A i T łączą **dwa**, a parę G i C **trzy** wiązania wodorowe.
+
+  - id: bio-orgz-114
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-113
+    difficulty: 2
+    question: "Fragment jednej nici DNA ma sekwencję 5'-ATGC-3'. Jaka jest sekwencja odpowiadającego mu fragmentu nici komplementarnej?"
+    options:
+      - "3'-TACG-5'"
+      - "5'-TACG-3'"
+      - "3'-UACG-5'"
+      - "3'-ATGC-5'"
+    answer: 0
+    explanation: Naprzeciw A leży T, naprzeciw T leży A, naprzeciw G leży C, a naprzeciw C leży G. Nić komplementarna jest antyrównoległa, więc naprzeciw końca 5' leży jej koniec 3'. Uracyl nie występuje w DNA.
+
+  - id: bio-orgz-115
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-113
+    difficulty: 1
+    statement: Nici DNA są równoległe, czyli obie biegną w kierunku 5'→3'.
+    answer: false
+    explanation: "Nici DNA są antyrównoległe: jedna biegnie w kierunku 5'→3', a druga 3'→5'."
+
+  - id: bio-orgz-116
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-113
+    difficulty: 1
+    statement: Guanina i cytozyna w DNA są połączone trzema wiązaniami wodorowymi.
+    answer: true
+    explanation: Parę G i C łączą trzy wiązania wodorowe, a parę A i T dwa.
+
+  - id: bio-orgz-117
+    type: card
+    cke: I.2.4
+    difficulty: 3
+    title: Reguła Chargaffa i trwałość DNA
+    body: |-
+      W dwuniciowym DNA każda adenina łączy się z tyminą, a guanina z cytozyną. Dlatego liczba A równa się liczbie T, a liczba G liczbie C, więc zasad purynowych jest tyle samo co pirymidynowych (A + G = T + C). To **reguła Chargaffa**. Np. jeśli A stanowi 20% zasad, to T też 20%, a G i C po 30%. Reguła nie dotyczy jednoniciowego RNA.
+
+      Im więcej par G i C, tym więcej wiązań wodorowych między niciami i tym wyższej temperatury trzeba, by rozdzielić nici DNA.
+
+  - id: bio-orgz-118
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-117
+    difficulty: 2
+    question: Która zależność jest zawsze prawdziwa dla dwuniciowego DNA?
+    options:
+      - A + G = T + C
+      - A = G
+      - A + T = G + C
+      - A = U
+    answer: 0
+    explanation: Ponieważ A łączy się z T, a G z C, liczba puryn (A + G) równa się liczbie pirymidyn (T + C). Udział par A i T oraz G i C różni się między organizmami, a uracylu w DNA nie ma.
+
+  - id: bio-orgz-119
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-117
+    difficulty: 3
+    statement: Z dwóch dwuniciowych cząsteczek DNA o tej samej długości wyższej temperatury rozdzielenia nici wymaga ta, która ma więcej par G i C.
+    answer: true
+    explanation: Para G i C jest połączona trzema wiązaniami wodorowymi, a para A i T dwoma, więc DNA bogate w G i C jest trwalsze.
+
+  - id: bio-orgz-120
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-117
+    difficulty: 2
+    statement: Reguła Chargaffa obowiązuje także dla jednoniciowego RNA.
+    answer: false
+    explanation: Równość A i T oraz G i C wynika z parowania zasad dwóch nici, więc dotyczy dwuniciowego DNA, a nie jednoniciowego RNA.
+
+  - id: bio-orgz-121
+    type: card
+    cke: I.2.4
+    difficulty: 1
+    title: Porównanie DNA i RNA
+    body: |-
+      - **cukier**: w DNA deoksyryboza, w RNA ryboza,
+      - **zasady**: w DNA A, G, C, T; w RNA A, G, C, U,
+      - **liczba nici**: DNA zwykle dwie (podwójna helisa); RNA zwykle jedna, która może tworzyć dwuniciowe odcinki przez parowanie zasad w obrębie cząsteczki (np. w tRNA),
+      - **położenie w komórce eukariotycznej**: DNA głównie w jądrze, a także w mitochondriach i plastydach; RNA w jądrze, w cytoplazmie (np. w rybosomach), w mitochondriach i plastydach,
+      - **wielkość**: cząsteczki DNA są zwykle znacznie dłuższe niż cząsteczki RNA.
+
+  - id: bio-orgz-122
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-121
+    difficulty: 1
+    question: Która cecha odróżnia RNA od DNA?
+    options:
+      - Zawiera rybozę i uracyl
+      - Zawiera deoksyrybozę i tyminę
+      - Ma nukleotydy połączone wiązaniami fosfodiestrowymi
+      - Zawiera zasady purynowe i pirymidynowe
+    answer: 0
+    explanation: Ryboza i uracyl występują tylko w RNA. Deoksyryboza i tymina są cechami DNA, a wiązania fosfodiestrowe i oba rodzaje zasad występują w obu kwasach.
+
+  - id: bio-orgz-123
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-121
+    difficulty: 2
+    statement: Cząsteczka RNA, choć jednoniciowa, może tworzyć dwuniciowe odcinki dzięki parowaniu komplementarnych zasad w obrębie tej samej cząsteczki.
+    answer: true
+    explanation: Tak powstaje np. charakterystyczny kształt tRNA.
+
+  - id: bio-orgz-124
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-121
+    difficulty: 1
+    statement: W komórkach eukariotycznych DNA występuje wyłącznie w jądrze komórkowym.
+    answer: false
+    explanation: DNA występuje głównie w jądrze, ale także w mitochondriach, a u roślin również w plastydach.
+
+  - id: bio-orgz-125
+    type: card
+    cke: I.2.4
+    difficulty: 1
+    title: Znaczenie DNA i rodzajów RNA
+    body: |-
+      - **DNA** przechowuje informację genetyczną i dzięki replikacji przekazuje ją komórkom potomnym; u niektórych wirusów nośnikiem informacji genetycznej jest RNA,
+      - **mRNA** (informacyjny) przenosi informację o kolejności aminokwasów w białku z DNA do rybosomów,
+      - **tRNA** (transportujący) dostarcza aminokwasy do rybosomów; jego antykodon rozpoznaje kodon w mRNA,
+      - **rRNA** (rybosomowy) razem z białkami buduje rybosomy i katalizuje tworzenie wiązań peptydowych.
+
+  - id: bio-orgz-126
+    type: pairs
+    cke: I.2.4
+    info: bio-orgz-125
+    difficulty: 1
+    prompt: Dopasuj kwas nukleinowy do jego funkcji.
+    pairs:
+      - ['DNA', 'Przechowuje informację genetyczną komórki']
+      - ['mRNA', 'Przenosi informację o kolejności aminokwasów do rybosomów']
+      - ['tRNA', 'Dostarcza aminokwasy do rybosomów']
+      - ['rRNA', 'Buduje rybosomy i katalizuje tworzenie wiązań peptydowych']
+
+  - id: bio-orgz-127
+    type: tf
+    cke: I.2.4
+    info: bio-orgz-125
+    difficulty: 1
+    statement: U niektórych wirusów nośnikiem informacji genetycznej jest RNA.
+    answer: true
+    explanation: Wirusy RNA, np. wirus grypy czy HIV, mają materiał genetyczny w postaci RNA.
+
+  - id: bio-orgz-128
+    type: mcq
+    cke: I.2.4
+    info: bio-orgz-125
+    difficulty: 1
+    question: Który kwas nukleinowy ma antykodon?
+    options:
+      - tRNA
+      - mRNA
+      - rRNA
+      - DNA
+    answer: 0
+    explanation: Antykodon tRNA paruje z kodonem w mRNA, dzięki czemu do rybosomu trafia właściwy aminokwas.

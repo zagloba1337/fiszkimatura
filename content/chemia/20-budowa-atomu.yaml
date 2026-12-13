@@ -1,0 +1,587 @@
+# Chemia (rozszerzona), dział II: liczby kwantowe, zakaz Pauliego i reguła Hunda, konfiguracje elektronowe
+# atomów (Z ≤ 38) i jonów, bloki s, p, d, położenie w układzie okresowym a promień, energia jonizacji, właściwości.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-budowa-atomu
+subject: chemia
+title: Budowa atomu
+cke: II. Budowa atomu
+order: 20
+items:
+  - id: chem-atom-001
+    type: card
+    cke: II.1
+    difficulty: 2
+    title: Liczby kwantowe
+    body: |-
+      Stan elektronu w atomie opisują cztery liczby kwantowe:
+      - **główna** $n$ = 1, 2, 3, …: numer powłoki (K, L, M, N…); określa głównie energię elektronu i rozmiar orbitalu;
+      - **poboczna** $l$ = 0, 1, …, $n-1$: podpowłoka i kształt orbitalu ($l$ = 0: s, 1: p, 2: d, 3: f);
+      - **magnetyczna** $m$ = $-l$, …, 0, …, $+l$: orientacja orbitalu w przestrzeni; podpowłoka ma $2l+1$ orbitali;
+      - **magnetyczna spinowa** $m_s$ = $+\frac{1}{2}$ albo $-\frac{1}{2}$: orientacja spinu elektronu.
+
+  - id: chem-atom-002
+    type: mcq
+    cke: II.1
+    info: chem-atom-001
+    difficulty: 1
+    question: Jakie wartości może przyjmować poboczna liczba kwantowa elektronu, dla którego n = 3?
+    options:
+      - 0, 1, 2
+      - 1, 2, 3
+      - 0, 1, 2, 3
+      - −2, −1, 0, 1, 2
+    answer: 0
+    explanation: 'Poboczna liczba kwantowa przyjmuje wartości od 0 do n − 1, czyli dla n = 3: 0, 1, 2 (podpowłoki 3s, 3p, 3d). Wartości od −2 do 2 może mieć magnetyczna liczba kwantowa dla l = 2.'
+
+  - id: chem-atom-003
+    type: mcq
+    cke: II.1
+    info: chem-atom-001
+    difficulty: 1
+    question: Elektron jest opisany liczbami kwantowymi n = 4 i l = 1. Na której podpowłoce się znajduje?
+    options:
+      - 4p
+      - 4s
+      - 4d
+      - 4f
+    answer: 0
+    explanation: 'n = 4 to czwarta powłoka, a l = 1 oznacza podpowłokę p. Podpowłoce s odpowiada l = 0, d: l = 2, f: l = 3.'
+
+  - id: chem-atom-004
+    type: tf
+    cke: II.1
+    info: chem-atom-001
+    difficulty: 2
+    statement: Magnetyczna liczba kwantowa określa kształt orbitalu.
+    answer: false
+    explanation: 'Kształt orbitalu (typ podpowłoki) określa poboczna liczba kwantowa $l$. Magnetyczna liczba kwantowa $m$ określa orientację orbitalu w przestrzeni.'
+
+  - id: chem-atom-005
+    type: mcq
+    cke: II.1
+    info: chem-atom-001
+    difficulty: 3
+    question: Który zestaw liczb kwantowych (n, l, m) nie może opisywać orbitalu w atomie?
+    options:
+      - n = 2, l = 2, m = 0
+      - n = 3, l = 2, m = −2
+      - n = 2, l = 1, m = −1
+      - n = 4, l = 0, m = 0
+    answer: 0
+    explanation: 'Dla n = 2 poboczna liczba kwantowa może wynosić tylko 0 albo 1 (l ≤ n − 1), więc l = 2 jest niemożliwe. W pozostałych zestawach m mieści się w przedziale od −l do +l.'
+
+  - id: chem-atom-006
+    type: pairs
+    cke: II.1
+    info: chem-atom-001
+    difficulty: 1
+    prompt: Dopasuj liczbę kwantową do tego, co opisuje.
+    pairs:
+      - ['główna $n$', 'numer powłoki']
+      - ['poboczna $l$', 'kształt orbitalu (typ podpowłoki)']
+      - ['magnetyczna $m$', 'orientacja orbitalu w przestrzeni']
+      - ['magnetyczna spinowa $m_s$', 'orientacja spinu elektronu']
+
+  - id: chem-atom-007
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: Powłoka, podpowłoka, stan orbitalny
+    body: |-
+      - **Powłoka**: elektrony o tej samej wartości $n$. Powłoka $n$ ma $n$ podpowłok i $n^2$ orbitali, mieści najwyżej $2n^2$ elektronów (K: 2, L: 8, M: 18, N: 32).
+      - **Podpowłoka**: elektrony o tych samych $n$ i $l$. Podpowłoka s ma 1 orbital (do 2 elektronów), p: 3 orbitale (do 6), d: 5 orbitali (do 10).
+      - **Stan orbitalny** (orbital): opisany trzema liczbami $n$, $l$, $m$; mieści najwyżej 2 elektrony.
+      - **Spin** elektronu opisuje liczba $m_s$; dwa elektrony jednego orbitalu mają przeciwne spiny.
+
+  - id: chem-atom-008
+    type: tf
+    cke: II.1
+    info: chem-atom-007
+    difficulty: 1
+    statement: Powłoka M (n = 3) może pomieścić najwyżej 18 elektronów.
+    answer: true
+    explanation: 'Maksymalna liczba elektronów na powłoce to $2n^2$, czyli dla n = 3: 2 · 9 = 18 (3s: 2, 3p: 6, 3d: 10).'
+
+  - id: chem-atom-009
+    type: mcq
+    cke: II.1
+    info: chem-atom-007
+    difficulty: 2
+    question: Ile orbitali (stanów orbitalnych) tworzy powłokę o n = 3?
+    options:
+      - '9'
+      - '3'
+      - '18'
+      - '6'
+    answer: 0
+    explanation: 'Powłoka ma $n^2$ orbitali: 3s (1) + 3p (3) + 3d (5) = 9. Liczba 18 to maksymalna liczba elektronów, a 3 to liczba podpowłok.'
+
+  - id: chem-atom-010
+    type: tf
+    cke: II.1
+    info: chem-atom-007
+    difficulty: 2
+    statement: Wszystkie elektrony podpowłoki 2p mają takie same wartości głównej i pobocznej liczby kwantowej.
+    answer: true
+    explanation: 'Podpowłokę tworzą elektrony o tych samych n i l (tu n = 2, l = 1). Różnią się wartościami m i $m_s$.'
+
+  - id: chem-atom-011
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Zakaz Pauliego i reguła Hunda
+    body: |-
+      **Zakaz Pauliego**: w atomie nie mogą istnieć dwa elektrony o jednakowych wartościach wszystkich czterech liczb kwantowych. Wniosek: na jednym orbitalu są najwyżej 2 elektrony, o przeciwnych spinach (elektrony sparowane).
+
+      **Reguła Hunda**: elektrony obsadzają orbitale tej samej podpowłoki tak, aby liczba niesparowanych elektronów była jak największa: najpierw pojedynczo, z jednakowo skierowanymi spinami, dopiero potem tworzą pary. Np. azot (2p³): ↑ | ↑ | ↑, czyli 3 elektrony niesparowane; tlen (2p⁴): ↑↓ | ↑ | ↑, czyli 2 niesparowane.
+
+  - id: chem-atom-012
+    type: tf
+    cke: II.2
+    info: chem-atom-011
+    difficulty: 2
+    statement: Zgodnie z zakazem Pauliego dwa elektrony tego samego orbitalu muszą różnić się wartością magnetycznej spinowej liczby kwantowej.
+    answer: true
+    explanation: 'Elektrony jednego orbitalu mają te same n, l i m, więc żeby nie mieć identycznego zestawu liczb kwantowych, muszą mieć różne $m_s$ (+1/2 i −1/2).'
+
+  - id: chem-atom-013
+    type: tf
+    cke: II.2
+    info: chem-atom-011
+    difficulty: 2
+    statement: W atomie azotu w stanie podstawowym trzy elektrony 2p zajmują dwa orbitale, jeden z parą elektronów i jeden z elektronem niesparowanym.
+    answer: false
+    explanation: 'Według reguły Hunda trzy elektrony 2p zajmują trzy różne orbitale pojedynczo, z jednakowymi spinami. Azot ma więc 3 elektrony niesparowane.'
+
+  - id: chem-atom-014
+    type: mcq
+    cke: II.2
+    info: chem-atom-011
+    difficulty: 2
+    question: 'Ile niesparowanych elektronów ma atom fosforu ($\mathrm{[Ne]\,3s^2 3p^3}$) w stanie podstawowym?'
+    options:
+      - '3'
+      - '1'
+      - '5'
+      - '0'
+    answer: 0
+    explanation: 'Trzy elektrony 3p obsadzają pojedynczo trzy orbitale p (reguła Hunda), więc są niesparowane. Elektrony 3s tworzą parę.'
+
+  - id: chem-atom-015
+    type: cloze
+    cke: II.2
+    info: chem-atom-011
+    difficulty: 1
+    text: 'Na jednym orbitalu mogą się znajdować najwyżej [[dwa|2]] elektrony, i to o [[przeciwnych|przeciwnie skierowanych]] spinach.'
+
+  - id: chem-atom-016
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Kolejność zapełniania podpowłok
+    body: |-
+      W stanie podstawowym elektrony zajmują podpowłoki w kolejności rosnącej energii:
+      $$\mathrm{1s,\ 2s,\ 2p,\ 3s,\ 3p,\ 4s,\ 3d,\ 4p,\ 5s}$$
+      Podpowłoka 4s zapełnia się wcześniej niż 3d: potas (Z = 19) ma konfigurację $\mathrm{[Ar]\,4s^1}$, wapń (Z = 20) $\mathrm{[Ar]\,4s^2}$, a dopiero od skandu (Z = 21) elektrony trafiają na 3d. Stront (Z = 38) ma konfigurację $\mathrm{[Kr]\,5s^2}$.
+
+  - id: chem-atom-017
+    type: order
+    cke: II.3
+    info: chem-atom-016
+    difficulty: 2
+    prompt: Ułóż podpowłoki w kolejności ich zapełniania w atomach w stanie podstawowym.
+    items:
+      - 3s
+      - 3p
+      - 4s
+      - 3d
+      - 4p
+      - 5s
+    explanation: 'Podpowłoka 4s ma niższą energię niż 3d i zapełnia się przed nią; po 3d zapełnia się 4p, a potem 5s.'
+
+  - id: chem-atom-018
+    type: mcq
+    cke: II.3
+    info: chem-atom-016
+    difficulty: 1
+    question: Która konfiguracja opisuje atom wapnia (Z = 20) w stanie podstawowym?
+    options:
+      - '$\mathrm{[Ar]\,4s^2}$'
+      - '$\mathrm{[Ar]\,3d^2}$'
+      - '$\mathrm{[Ar]\,3d^1 4s^1}$'
+      - '$\mathrm{[Ne]\,3s^2 3p^6 4s^1}$'
+    answer: 0
+    explanation: 'Po argonie (18 elektronów) zapełnia się najpierw podpowłoka 4s, więc dwa ostatnie elektrony wapnia są na 4s. Ostatnia konfiguracja ma tylko 19 elektronów (to atom potasu).'
+
+  - id: chem-atom-019
+    type: card
+    cke: II.3
+    difficulty: 1
+    title: Zapisy konfiguracji elektronowej
+    body: |-
+      - **Pełny** (z podpowłokami): siarka $\mathrm{1s^2\,2s^2\,2p^6\,3s^2\,3p^4}$.
+      - **Skrócony**: wewnętrzne elektrony zastępuje symbol gazu szlachetnego w nawiasie: $\mathrm{[Ne]\,3s^2\,3p^4}$.
+      - **Schemat klatkowy**: każdy orbital to klatka, elektrony to strzałki (↑ albo ↓), np. 3s: ↑↓, 3p: ↑↓ | ↑ | ↑.
+
+      Podpowłoki można zapisywać według numeru powłoki, np. żelazo (Z = 26): $\mathrm{[Ar]\,3d^6\,4s^2}$, choć 4s zapełniało się przed 3d, albo w kolejności zapełniania: $\mathrm{[Ar]\,4s^2\,3d^6}$; oba zapisy są poprawne. Brom (Z = 35): $\mathrm{[Ar]\,3d^{10}\,4s^2\,4p^5}$.
+
+  - id: chem-atom-020
+    type: flashcard
+    cke: II.3
+    info: chem-atom-019
+    difficulty: 2
+    front: Skrócona konfiguracja elektronowa atomu arsenu (Z = 33)
+    back: '$\mathrm{[Ar]\,3d^{10}\,4s^2\,4p^3}$ (18 + 10 + 2 + 3 = 33 elektrony)'
+
+  - id: chem-atom-021
+    type: tf
+    cke: II.3
+    info: chem-atom-019
+    difficulty: 1
+    statement: 'Zapis $\mathrm{[Ne]\,3s^2\,3p^4}$ i zapis $\mathrm{1s^2\,2s^2\,2p^6\,3s^2\,3p^4}$ opisują tę samą konfigurację atomu siarki.'
+    answer: true
+    explanation: 'Symbol [Ne] zastępuje konfigurację neonu $\mathrm{1s^2\,2s^2\,2p^6}$, więc oba zapisy są równoważne (16 elektronów).'
+
+  - id: chem-atom-022
+    type: card
+    cke: II.3
+    difficulty: 3
+    title: 'Wyjątki: chrom i miedź'
+    body: |-
+      Dwa atomy o Z ≤ 38 mają konfigurację inną, niż wynikałoby z prostej kolejności zapełniania: jeden elektron 4s przechodzi na podpowłokę 3d, która staje się zapełniona w połowie albo całkowicie (stan o niższej energii).
+      - chrom (Z = 24): $\mathrm{[Ar]\,3d^5\,4s^1}$, a nie $\mathrm{3d^4\,4s^2}$; ma 6 elektronów niesparowanych;
+      - miedź (Z = 29): $\mathrm{[Ar]\,3d^{10}\,4s^1}$, a nie $\mathrm{3d^9\,4s^2}$; ma 1 elektron niesparowany.
+
+      Dla porównania mangan (Z = 25) ma konfigurację zgodną z regułą: $\mathrm{[Ar]\,3d^5\,4s^2}$ (5 niesparowanych).
+
+  - id: chem-atom-023
+    type: tf
+    cke: II.3
+    info: chem-atom-022
+    difficulty: 2
+    statement: 'Atom miedzi w stanie podstawowym ma konfigurację $\mathrm{[Ar]\,3d^9\,4s^2}$.'
+    answer: false
+    explanation: 'Miedź to wyjątek: jeden elektron 4s przechodzi na 3d i konfiguracja wynosi $\mathrm{[Ar]\,3d^{10}\,4s^1}$.'
+
+  - id: chem-atom-024
+    type: mcq
+    cke: II.3
+    info: chem-atom-022
+    difficulty: 3
+    question: Atomy której pary pierwiastków w stanie podstawowym mają różną liczbę niesparowanych elektronów?
+    options:
+      - chrom i mangan
+      - węgiel i tlen
+      - azot i fosfor
+      - magnez i cynk
+    answer: 0
+    explanation: 'Chrom ($\mathrm{3d^5\,4s^1}$) ma 6 niesparowanych elektronów, mangan ($\mathrm{3d^5\,4s^2}$) 5. Węgiel i tlen mają po 2, azot i fosfor po 3, a magnez i cynk (wszystkie podpowłoki zapełnione) po 0.'
+
+  - id: chem-atom-025
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Konfiguracje elektronowe jonów
+    body: |-
+      - **Anion**: do konfiguracji atomu dopisuje się elektrony, np. $\mathrm{Cl^-}$ i $\mathrm{S^{2-}}$: $\mathrm{[Ar]}$.
+      - **Kation**: elektrony odejmuje się najpierw z powłoki o najwyższym $n$, np. $\mathrm{Na^+}$: $\mathrm{[Ne]}$. Metale bloku d tracą najpierw elektrony 4s, dopiero potem 3d: Fe $\mathrm{[Ar]\,3d^6\,4s^2}$ → $\mathrm{Fe^{2+}}$: $\mathrm{[Ar]\,3d^6}$, $\mathrm{Fe^{3+}}$: $\mathrm{[Ar]\,3d^5}$; $\mathrm{Zn^{2+}}$: $\mathrm{[Ar]\,3d^{10}}$; $\mathrm{Cu^{2+}}$: $\mathrm{[Ar]\,3d^9}$.
+
+      Różne drobiny mogą mieć tę samą konfigurację, np. $\mathrm{O^{2-}}$, $\mathrm{F^-}$, Ne, $\mathrm{Na^+}$, $\mathrm{Mg^{2+}}$: $\mathrm{1s^2\,2s^2\,2p^6}$.
+
+  - id: chem-atom-026
+    type: mcq
+    cke: II.3
+    info: chem-atom-025
+    difficulty: 2
+    question: 'Jaka jest konfiguracja elektronowa jonu $\mathrm{Fe^{2+}}$ w stanie podstawowym?'
+    options:
+      - '$\mathrm{[Ar]\,3d^6}$'
+      - '$\mathrm{[Ar]\,3d^4\,4s^2}$'
+      - '$\mathrm{[Ar]\,3d^6\,4s^2}$'
+      - '$\mathrm{[Ar]\,3d^5\,4s^1}$'
+    answer: 0
+    explanation: 'Atom żelaza ($\mathrm{[Ar]\,3d^6\,4s^2}$) tworząc kation traci najpierw oba elektrony 4s, czyli z najwyższej powłoki, więc zostaje $\mathrm{3d^6}$.'
+
+  - id: chem-atom-027
+    type: mcq
+    cke: II.3
+    info: chem-atom-025
+    difficulty: 3
+    question: 'Ile niesparowanych elektronów ma jon $\mathrm{Fe^{3+}}$ w stanie podstawowym?'
+    options:
+      - '5'
+      - '3'
+      - '4'
+      - '6'
+    answer: 0
+    explanation: '$\mathrm{Fe^{3+}}$ ma konfigurację $\mathrm{[Ar]\,3d^5}$. Pięć elektronów obsadza pojedynczo pięć orbitali d (reguła Hunda), więc wszystkie są niesparowane.'
+
+  - id: chem-atom-028
+    type: tf
+    cke: II.3
+    info: chem-atom-025
+    difficulty: 1
+    statement: 'Jony $\mathrm{Na^+}$ i $\mathrm{F^-}$ mają taką samą konfigurację elektronową jak atom neonu.'
+    answer: true
+    explanation: 'Sód traci elektron 3s, a fluor przyjmuje jeden elektron; oba jony mają 10 elektronów: $\mathrm{1s^2\,2s^2\,2p^6}$.'
+
+  - id: chem-atom-029
+    type: cloze
+    cke: II.3
+    info: chem-atom-025
+    difficulty: 2
+    text: 'Tworząc kation, atom żelaza traci najpierw elektrony z podpowłoki [[4s]].'
+
+  - id: chem-atom-030
+    type: card
+    cke: II.4
+    difficulty: 1
+    title: Bloki s, p, d
+    body: |-
+      Blok konfiguracyjny wyznacza podpowłoka, którą zapełnia ostatni elektron (według kolejności zapełniania):
+      - **blok s**: grupy 1 i 2 (oraz hel, $\mathrm{1s^2}$, który leży w grupie 18),
+      - **blok p**: grupy 13–18 (bez helu),
+      - **blok d**: grupy 3–12.
+
+      **Numer okresu** jest równy liczbie powłok elektronowych atomu w stanie podstawowym, czyli największej wartości $n$ w konfiguracji (sprawdza się to dla wszystkich pierwiastków o Z ≤ 38).
+
+  - id: chem-atom-031
+    type: tf
+    cke: II.4
+    info: chem-atom-030
+    difficulty: 1
+    statement: Numer okresu, w którym leży pierwiastek o Z ≤ 38, jest równy liczbie powłok elektronowych jego atomu w stanie podstawowym.
+    answer: true
+    explanation: 'Np. sód ($\mathrm{[Ne]\,3s^1}$) ma 3 powłoki i leży w 3. okresie, a żelazo (najwyższa powłoka n = 4) w 4. okresie.'
+
+  - id: chem-atom-032
+    type: tf
+    cke: II.4
+    info: chem-atom-030
+    difficulty: 3
+    statement: 'Cynk ($\mathrm{[Ar]\,3d^{10}\,4s^2}$) należy do bloku s, bo elektrony 4s zapisuje się na końcu konfiguracji.'
+    answer: false
+    explanation: 'O bloku decyduje kolejność zapełniania: 4s zapełnia się przed 3d, więc ostatni elektron cynku trafia na 3d. Cynk leży w grupie 12 i należy do bloku d.'
+
+  - id: chem-atom-033
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Elektrony walencyjne i numer grupy
+    body: |-
+      **Elektrony walencyjne**: w blokach s i p elektrony ostatniej powłoki ($ns$, $np$); w bloku d elektrony $ns$ i $(n-1)d$.
+
+      Numer grupy:
+      - blok s: liczba elektronów walencyjnych (1 albo 2),
+      - blok p: 10 + liczba elektronów walencyjnych,
+      - blok d: liczba elektronów $ns$ i $(n-1)d$ razem.
+
+      Np. krzem $\mathrm{[Ne]\,3s^2\,3p^2}$: 4 elektrony walencyjne, grupa 14, okres 3, blok p. Żelazo $\mathrm{[Ar]\,3d^6\,4s^2}$: 8 elektronów walencyjnych, grupa 8, okres 4, blok d.
+
+  - id: chem-atom-034
+    type: mcq
+    cke: II.4
+    info: chem-atom-033
+    difficulty: 2
+    question: 'Atom pierwiastka ma konfigurację $\mathrm{[Ar]\,3d^{10}\,4s^2\,4p^3}$. Gdzie leży ten pierwiastek w układzie okresowym?'
+    options:
+      - okres 4, grupa 15, blok p
+      - okres 4, grupa 5, blok p
+      - okres 3, grupa 15, blok p
+      - okres 4, grupa 15, blok d
+    answer: 0
+    explanation: 'Najwyższa powłoka to n = 4 (okres 4). Ostatnie elektrony są na 4p (blok p), a elektronów walencyjnych jest 5 (4s² 4p³), więc grupa 10 + 5 = 15. To arsen.'
+
+  - id: chem-atom-035
+    type: mcq
+    cke: II.4
+    info: chem-atom-033
+    difficulty: 2
+    question: 'Ile elektronów walencyjnych ma atom manganu ($\mathrm{[Ar]\,3d^5\,4s^2}$)?'
+    options:
+      - '7'
+      - '2'
+      - '5'
+      - '3'
+    answer: 0
+    explanation: 'W bloku d do elektronów walencyjnych należą elektrony 4s i 3d: 2 + 5 = 7. Dlatego mangan leży w grupie 7.'
+
+  - id: chem-atom-036
+    type: pairs
+    cke: II.4
+    info: chem-atom-033
+    difficulty: 2
+    prompt: Dopasuj końcowy fragment konfiguracji atomu w stanie podstawowym do położenia pierwiastka.
+    pairs:
+      - ['… $\mathrm{3s^1}$', 'grupa 1, blok s']
+      - ['… $\mathrm{3s^2\,3p^5}$', 'grupa 17, blok p']
+      - ['… $\mathrm{3d^3\,4s^2}$', 'grupa 5, blok d']
+      - ['… $\mathrm{4s^2\,4p^2}$', 'grupa 14, blok p']
+      - ['… $\mathrm{3d^{10}\,4s^1}$', 'grupa 11, blok d']
+
+  - id: chem-atom-037
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Promień atomowy i jonowy
+    body: |-
+      - W **grupie** promień atomowy rośnie z góry na dół, bo przybywa powłok elektronowych.
+      - W **okresie** promień atomowy na ogół maleje od lewej do prawej: liczba powłok jest ta sama, a rosnący ładunek jądra silniej przyciąga elektrony.
+      - **Kation** jest mniejszy od atomu, z którego powstał, a **anion** większy.
+      - Jony o tej samej konfiguracji: im większy ładunek jądra, tym mniejszy promień, np. $\mathrm{O^{2-} > F^- > Na^+ > Mg^{2+} > Al^{3+}}$.
+
+  - id: chem-atom-038
+    type: mcq
+    cke: II.4
+    info: chem-atom-037
+    difficulty: 2
+    question: Który szereg pierwiastków jest uporządkowany według rosnącego promienia atomowego?
+    options:
+      - Cl, S, P, Si
+      - Si, P, S, Cl
+      - Rb, K, Na, Li
+      - I, Br, Cl, F
+    answer: 0
+    explanation: 'W 3. okresie promień maleje od lewej do prawej, więc od Cl do Si rośnie. Szeregi od Rb do Li i od I do F idą w górę grupy, czyli promień w nich maleje.'
+
+  - id: chem-atom-039
+    type: tf
+    cke: II.4
+    info: chem-atom-037
+    difficulty: 1
+    statement: 'Jon $\mathrm{Na^+}$ ma mniejszy promień niż atom sodu.'
+    answer: true
+    explanation: 'Sód, tworząc kation, traci całą powłokę walencyjną (3s), a pozostałe elektrony są silniej przyciągane przez jądro.'
+
+  - id: chem-atom-040
+    type: order
+    cke: II.4
+    info: chem-atom-037
+    difficulty: 3
+    prompt: Jony mają tę samą konfigurację elektronową co argon. Ułóż je od największego do najmniejszego promienia.
+    items:
+      - '$\mathrm{S^{2-}}$'
+      - '$\mathrm{Cl^-}$'
+      - '$\mathrm{K^+}$'
+      - '$\mathrm{Ca^{2+}}$'
+    explanation: 'Wszystkie mają 18 elektronów, a ładunek jądra rośnie: S (16), Cl (17), K (19), Ca (20). Im większy ładunek jądra, tym silniej przyciąga te same elektrony i tym mniejszy jon.'
+
+  - id: chem-atom-041
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Energia jonizacji
+    body: |-
+      **Pierwsza energia jonizacji**: najmniejsza energia potrzebna do oderwania jednego elektronu od atomu w stanie gazowym (w stanie podstawowym).
+      - W grupie na ogół maleje z góry na dół: elektron walencyjny jest dalej od jądra.
+      - W okresie ogólnie rośnie od lewej do prawej, z nieregularnościami, np. Be > B i N > O.
+
+      Kolejne energie jonizacji tego samego atomu są coraz większe. U pierwiastków bloków s i p wyraźny skok następuje po oderwaniu wszystkich elektronów walencyjnych, np. dla magnezu trzecia energia jonizacji jest kilkukrotnie większa od drugiej.
+
+  - id: chem-atom-042
+    type: tf
+    cke: II.4
+    info: chem-atom-041
+    difficulty: 1
+    statement: Pierwsza energia jonizacji litowców od litu do cezu maleje ze wzrostem liczby atomowej.
+    answer: true
+    explanation: 'W grupie z góry na dół elektron walencyjny jest coraz dalej od jądra i coraz słabiej przyciągany, więc łatwiej go oderwać.'
+
+  - id: chem-atom-043
+    type: tf
+    cke: II.4
+    info: chem-atom-041
+    difficulty: 3
+    statement: Pierwsza energia jonizacji tlenu jest większa niż azotu.
+    answer: false
+    explanation: 'To jedna z nieregularności w okresie: pierwsza energia jonizacji azotu jest większa niż tlenu (N > O), choć tlen leży dalej w okresie.'
+
+  - id: chem-atom-044
+    type: mcq
+    cke: II.4
+    info: chem-atom-041
+    difficulty: 3
+    question: 'Pierwiastek X leży w 3. okresie. Jego kolejne energie jonizacji wynoszą [kJ/mol]: 578, 1817, 2745, 11577. Do której grupy należy X?'
+    options:
+      - '13'
+      - '2'
+      - '14'
+      - '1'
+    answer: 0
+    explanation: 'Wyraźny skok jest między trzecią a czwartą energią jonizacji, więc atom ma 3 elektrony walencyjne. W 3. okresie to glin z grupy 13.'
+
+  - id: chem-atom-045
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Położenie w układzie a właściwości chemiczne
+    body: |-
+      - **Elektroujemność** rośnie w okresie od lewej do prawej i maleje w grupie z góry na dół; największą ma fluor.
+      - **Charakter metaliczny** rośnie w grupie z góry na dół i maleje w okresie od lewej do prawej.
+      - **Litowce** (grupa 1) są tym aktywniejsze, im niżej w grupie: coraz łatwiej oddają elektron walencyjny.
+      - **Fluorowce** (grupa 17) są tym mniej aktywne, im niżej w grupie: maleje ich elektroujemność i właściwości utleniające, np. chlor wypiera brom z bromków: $\mathrm{Cl_2 + 2Br^- \rightarrow 2Cl^- + Br_2}$.
+      - Pierwiastki jednej grupy głównej mają podobną konfigurację powłoki walencyjnej, dlatego mają podobne właściwości chemiczne.
+
+  - id: chem-atom-046
+    type: tf
+    cke: II.4
+    info: chem-atom-045
+    difficulty: 2
+    statement: W grupie 17 aktywność chemiczna rośnie od fluoru do jodu.
+    answer: false
+    explanation: 'Jest odwrotnie: fluor jest najaktywniejszy, a w dół grupy aktywność fluorowców maleje razem z ich elektroujemnością i właściwościami utleniającymi.'
+
+  - id: chem-atom-047
+    type: mcq
+    cke: II.4
+    info: chem-atom-045
+    difficulty: 1
+    question: Który z podanych litowców najłatwiej oddaje elektron walencyjny?
+    options:
+      - rubid
+      - lit
+      - sód
+      - potas
+    answer: 0
+    explanation: 'W grupie 1 aktywność rośnie z góry na dół. Rubid leży najniżej z podanych, więc najłatwiej oddaje elektron.'
+
+  - id: chem-atom-048
+    type: cloze
+    cke: II.4
+    info: chem-atom-045
+    difficulty: 1
+    text: 'Charakter metaliczny pierwiastków w grupie [[rośnie|wzrasta]] z góry na dół, a w okresie od lewej do prawej [[maleje|zmniejsza się]].'
+
+  - id: chem-atom-049
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Stan podstawowy i stan wzbudzony
+    body: |-
+      W **stanie podstawowym** elektrony zajmują podpowłoki o najniższej możliwej energii. W **stanie wzbudzonym** (po pochłonięciu energii) co najmniej jeden elektron jest na podpowłoce o wyższej energii, choć niższa nie jest zapełniona.
+
+      Np. magnez w stanie podstawowym: $\mathrm{[Ne]\,3s^2}$, w jednym ze stanów wzbudzonych: $\mathrm{[Ne]\,3s^1\,3p^1}$. Liczba elektronów się nie zmienia, więc pierwiastek rozpoznaje się, licząc wszystkie elektrony w konfiguracji.
+
+  - id: chem-atom-050
+    type: mcq
+    cke: II.3
+    info: chem-atom-049
+    difficulty: 2
+    question: 'Zapis $\mathrm{1s^2\,2s^2\,2p^6\,3s^1\,3p^2}$ przedstawia konfigurację atomu w stanie wzbudzonym. Jaki to pierwiastek?'
+    options:
+      - glin
+      - krzem
+      - magnez
+      - fosfor
+    answer: 0
+    explanation: 'Atom ma 2 + 2 + 6 + 1 + 2 = 13 elektronów, więc Z = 13, czyli glin. W stanie podstawowym miałby konfigurację $\mathrm{[Ne]\,3s^2\,3p^1}$.'
+
+  - id: chem-atom-051
+    type: tf
+    cke: II.3
+    info: chem-atom-049
+    difficulty: 1
+    statement: Atom w stanie wzbudzonym ma więcej elektronów niż w stanie podstawowym.
+    answer: false
+    explanation: 'Wzbudzenie tylko przenosi elektron na podpowłokę o wyższej energii; liczba elektronów pozostaje taka sama.'

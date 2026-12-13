@@ -1,0 +1,524 @@
+# Biologia (rozszerzona), I.1 Składniki nieorganiczne: makro- i mikroelementy (Fe, I, F), woda i jej właściwości.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-skladniki-nieorganiczne
+subject: biologia
+title: Składniki nieorganiczne
+cke: I. Chemizm życia
+order: 10
+items:
+  - id: bio-chem-001
+    type: card
+    cke: I.1.1
+    difficulty: 1
+    title: Makroelementy, mikroelementy i pierwiastki biogenne
+    body: |-
+      Pierwiastki niezbędne organizmom dzieli się według ilości, w jakiej w nich występują:
+      - **makroelementy**: występują w dużych ilościach, np. C, H, O, N, P, S, Ca, K, Mg,
+      - **mikroelementy**: występują w ilościach śladowych, np. Fe, I, F, Cu, Zn, Mn.
+
+      **Pierwiastki biogenne** (C, H, O, N, P, S) to makroelementy, z których zbudowane są związki organiczne: węglowodany, białka, lipidy i kwasy nukleinowe. Mała ilość mikroelementu nie oznacza małego znaczenia: jego niedobór także wywołuje zaburzenia.
+
+  - id: bio-chem-002
+    type: tf
+    cke: I.1.2
+    info: bio-chem-001
+    difficulty: 1
+    statement: Żelazo, jod i fluor należą do mikroelementów.
+    answer: true
+    explanation: Występują w organizmach w ilościach śladowych, ale są niezbędne. Ich niedobór wywołuje m.in. niedokrwistość (Fe), wole (I) i większą podatność na próchnicę (F).
+
+  - id: bio-chem-003
+    type: mcq
+    cke: I.1.1
+    info: bio-chem-001
+    difficulty: 1
+    question: Który zestaw zawiera wyłącznie pierwiastki biogenne?
+    options:
+      - C, H, O, N, P, S
+      - C, H, O, N, Fe, Mg
+      - C, O, N, Ca, K, Na
+      - H, O, N, I, F, S
+    answer: 0
+    explanation: Pierwiastki biogenne to C, H, O, N, P i S, czyli pierwiastki budujące związki organiczne. Fe, I i F to mikroelementy, a Ca, K, Na i Mg nie należą do pierwiastków biogennych.
+
+  - id: bio-chem-004
+    type: tf
+    cke: I.1.1
+    info: bio-chem-001
+    difficulty: 1
+    statement: Mikroelementy występują w organizmie w śladowych ilościach, dlatego nie są niezbędne do życia.
+    answer: false
+    explanation: Mikroelementy są niezbędne mimo małych ilości. Ich niedobór wywołuje zaburzenia, np. brak żelaza prowadzi do niedokrwistości.
+
+  - id: bio-chem-005
+    type: card
+    cke: I.1.1
+    difficulty: 2
+    title: Azot, fosfor i siarka
+    body: |-
+      - **azot (N)**: składnik aminokwasów (a więc białek), zasad azotowych nukleotydów (DNA, RNA, ATP) oraz chlorofilu,
+      - **fosfor (P)**: składnik kwasów nukleinowych, ATP i fosfolipidów błon; jako fosforany wapnia usztywnia kości i zęby,
+      - **siarka (S)**: składnik aminokwasów cysteiny i metioniny; mostki disiarczkowe między resztami cysteiny stabilizują strukturę wielu białek (np. keratyny); wchodzi też w skład koenzymu A.
+
+  - id: bio-chem-006
+    type: mcq
+    cke: I.1.1
+    info: bio-chem-005
+    difficulty: 2
+    question: Który pierwiastek wchodzi w skład fosfolipidów i kwasów nukleinowych, ale nie występuje w aminokwasach budujących białka?
+    options:
+      - Fosfor
+      - Siarka
+      - Azot
+      - Węgiel
+    answer: 0
+    explanation: Fosfor jest składnikiem reszt fosforanowych w nukleotydach i fosfolipidach. Azot, węgiel i siarka (w cysteinie i metioninie) występują w aminokwasach.
+
+  - id: bio-chem-007
+    type: tf
+    cke: I.1.1
+    info: bio-chem-005
+    difficulty: 2
+    statement: Mostki disiarczkowe, stabilizujące strukturę wielu białek, tworzą się między resztami metioniny.
+    answer: false
+    explanation: Mostki disiarczkowe tworzą się między resztami cysteiny. Metionina też zawiera siarkę, ale nie tworzy takich mostków.
+
+  - id: bio-chem-008
+    type: cloze
+    cke: I.1.1
+    info: bio-chem-005
+    difficulty: 1
+    text: 'Azot jest składnikiem aminokwasów, zasad azotowych nukleotydów oraz zielonego barwnika roślin, czyli [[chlorofilu]].'
+    explanation: Dlatego niedobór azotu zaburza u roślin zarówno syntezę białek, jak i chlorofilu.
+
+  - id: bio-chem-009
+    type: card
+    cke: I.1.1
+    difficulty: 2
+    title: Wapń i magnez
+    body: |-
+      - **wapń (Ca)**: jako fosforany wapnia buduje kości i zęby; jony wapnia są niezbędne do krzepnięcia krwi, skurczu mięśni i uwalniania neuroprzekaźników z zakończeń neuronów,
+      - **magnez (Mg)**: atom centralny cząsteczki **chlorofilu**; aktywator wielu enzymów, m.in. tych, które korzystają z ATP; u zwierząt wpływa na pracę mięśni i układu nerwowego.
+
+      Nie należy mylić chlorofilu z hemem: atomem centralnym hemu jest żelazo, a chlorofilu magnez.
+
+  - id: bio-chem-010
+    type: mcq
+    cke: I.1.1
+    info: bio-chem-009
+    difficulty: 1
+    question: Który pierwiastek jest atomem centralnym cząsteczki chlorofilu?
+    options:
+      - Magnez
+      - Żelazo
+      - Wapń
+      - Potas
+    answer: 0
+    explanation: Atomem centralnym chlorofilu jest magnez. Żelazo jest atomem centralnym hemu w hemoglobinie i mioglobinie.
+
+  - id: bio-chem-011
+    type: tf
+    cke: I.1.1
+    info: bio-chem-009
+    difficulty: 1
+    statement: Jony wapnia są niezbędne do krzepnięcia krwi i skurczu mięśni.
+    answer: true
+    explanation: Wapń, poza budową kości i zębów, uczestniczy w krzepnięciu krwi, skurczu mięśni i uwalnianiu neuroprzekaźników.
+
+  - id: bio-chem-012
+    type: tf
+    cke: I.1.1
+    info: bio-chem-009
+    difficulty: 2
+    statement: Jony magnezu są aktywatorami wielu enzymów, m.in. enzymów korzystających z ATP.
+    answer: true
+    explanation: Magnez jest kofaktorem wielu enzymów. Poza tym jest atomem centralnym chlorofilu.
+
+  - id: bio-chem-013
+    type: card
+    cke: I.1.1
+    difficulty: 2
+    title: Potas, sód i chlor
+    body: |-
+      - **potas (K)**: główny kation wnętrza komórek; ma duży udział w powstawaniu potencjału spoczynkowego błony neuronów i komórek mięśniowych; u roślin reguluje turgor i otwieranie aparatów szparkowych,
+      - **sód (Na)**: główny kation płynów zewnątrzkomórkowych zwierząt (osocza, płynu tkankowego); decyduje w dużej mierze o ich ciśnieniu osmotycznym; napływ jonów sodu do komórki zapoczątkowuje potencjał czynnościowy,
+      - **chlor (Cl)**: główny anion płynów zewnątrzkomórkowych, równoważy ładunek kationów; składnik kwasu solnego w soku żołądkowym.
+
+  - id: bio-chem-014
+    type: mcq
+    cke: I.1.1
+    info: bio-chem-013
+    difficulty: 2
+    question: Który jon jest głównym kationem we wnętrzu komórek zwierzęcych?
+    options:
+      - Potasowy
+      - Sodowy
+      - Wapniowy
+      - Magnezowy
+    answer: 0
+    explanation: We wnętrzu komórek przeważają jony potasu, a w płynach zewnątrzkomórkowych jony sodu. Ta różnica jest podstawą potencjałów błonowych.
+
+  - id: bio-chem-015
+    type: tf
+    cke: I.1.1
+    info: bio-chem-013
+    difficulty: 1
+    statement: U roślin jony potasu uczestniczą w regulacji turgoru i otwierania aparatów szparkowych.
+    answer: true
+    explanation: Potas jest u roślin ważnym czynnikiem osmotycznym; wpływa na turgor komórek, w tym komórek szparkowych.
+
+  - id: bio-chem-016
+    type: tf
+    cke: I.1.1
+    info: bio-chem-013
+    difficulty: 2
+    statement: Głównym kationem osocza krwi i płynu tkankowego jest jon potasu.
+    answer: false
+    explanation: Głównym kationem płynów zewnątrzkomórkowych jest jon sodu. Jony potasu przeważają we wnętrzu komórek.
+
+  - id: bio-chem-017
+    type: card
+    cke: I.1.2
+    difficulty: 1
+    title: Żelazo
+    body: |-
+      Żelazo jest składnikiem **hemu**, grupy prostetycznej hemoglobiny (transport tlenu we krwi) i mioglobiny (magazynowanie tlenu w mięśniach), a także cytochromów, czyli przenośników elektronów, m.in. w łańcuchu oddechowym.
+
+      Niedobór żelaza u człowieka prowadzi do **niedokrwistości (anemii)**: powstaje za mało hemoglobiny, więc tkanki są gorzej zaopatrywane w tlen (osłabienie, bladość). U roślin żelazo jest potrzebne do syntezy chlorofilu; jego niedobór powoduje **chlorozę**, czyli żółknięcie liści.
+
+  - id: bio-chem-018
+    type: mcq
+    cke: I.1.2
+    info: bio-chem-017
+    difficulty: 1
+    question: Dlaczego niedobór żelaza u człowieka prowadzi do niedokrwistości?
+    options:
+      - Żelazo jest składnikiem hemu, więc powstaje za mało hemoglobiny przenoszącej tlen
+      - Żelazo jest składnikiem błony erytrocytów, więc krwinki łatwo pękają
+      - Żelazo jest niezbędne do krzepnięcia krwi, więc dochodzi do krwotoków
+      - Żelazo jest głównym jonem osocza, więc spada jego ciśnienie osmotyczne
+    answer: 0
+    explanation: Żelazo wchodzi w skład hemu. Gdy go brakuje, organizm wytwarza mniej hemoglobiny i krew przenosi mniej tlenu. Do krzepnięcia krwi potrzebny jest wapń, a głównym kationem osocza jest sód.
+
+  - id: bio-chem-019
+    type: tf
+    cke: I.1.2
+    info: bio-chem-017
+    difficulty: 2
+    statement: Żelazo wchodzi w skład cytochromów, które przenoszą elektrony w łańcuchu oddechowym.
+    answer: true
+    explanation: Cytochromy zawierają hem z jonem żelaza, który może przyjmować i oddawać elektron.
+
+  - id: bio-chem-020
+    type: cloze
+    cke: I.1.2
+    info: bio-chem-017
+    difficulty: 2
+    text: 'Niedobór żelaza u roślin zaburza syntezę chlorofilu i powoduje żółknięcie liści, czyli [[chlorozę|chloroze]].'
+    explanation: Chlorozę mogą wywołać też niedobory innych pierwiastków, np. magnezu lub azotu.
+
+  - id: bio-chem-021
+    type: card
+    cke: I.1.2
+    difficulty: 1
+    title: Jod
+    body: |-
+      Jod jest składnikiem hormonów tarczycy: **tyroksyny (T4)** i **trójjodotyroniny (T3)**. Hormony te regulują tempo metabolizmu oraz wzrost i rozwój, zwłaszcza układu nerwowego.
+
+      Przy niedoborze jodu tarczyca wytwarza za mało hormonów i powiększa się (**wole**). Niedobór jodu u płodu i małego dziecka zaburza rozwój: prowadzi do niskiego wzrostu i upośledzenia umysłowego (kretynizm). Źródłami jodu są m.in. ryby morskie, owoce morza i sól jodowana.
+
+  - id: bio-chem-022
+    type: mcq
+    cke: I.1.2
+    info: bio-chem-021
+    difficulty: 1
+    question: Który zestaw poprawnie łączy rolę jodu w organizmie człowieka ze skutkiem jego niedoboru?
+    options:
+      - Składnik tyroksyny; wole
+      - Składnik hemoglobiny; niedokrwistość
+      - Składnik szkliwa; próchnica
+      - Składnik insuliny; cukrzyca
+    answer: 0
+    explanation: Jod wchodzi w skład hormonów tarczycy (T4 i T3). Przy jego niedoborze tarczyca się powiększa, powstaje wole. Hemoglobina zawiera żelazo, a odporność szkliwa zwiększa fluor.
+
+  - id: bio-chem-023
+    type: tf
+    cke: I.1.2
+    info: bio-chem-021
+    difficulty: 1
+    statement: Niedobór jodu w życiu płodowym i we wczesnym dzieciństwie może zaburzyć rozwój umysłowy.
+    answer: true
+    explanation: Hormony tarczycy są niezbędne do rozwoju układu nerwowego. Ich niedobór u płodu i dziecka prowadzi do kretynizmu.
+
+  - id: bio-chem-024
+    type: tf
+    cke: I.1.2
+    info: bio-chem-021
+    difficulty: 2
+    statement: Jod wchodzi w skład hormonów kory nadnerczy.
+    answer: false
+    explanation: Jod jest składnikiem hormonów tarczycy, tyroksyny i trójjodotyroniny.
+
+  - id: bio-chem-025
+    type: card
+    cke: I.1.2
+    difficulty: 1
+    title: Fluor
+    body: |-
+      Fluor wbudowuje się w szkliwo zębów: zastępuje część grup hydroksylowych hydroksyapatytu i tworzy **fluoroapatyt**, który jest twardszy i słabiej rozpuszcza się w kwasach. Szkliwo staje się odporniejsze na kwasy wytwarzane przez bakterie jamy ustnej, co chroni przed **próchnicą**; dlatego związki fluoru dodaje się do past do zębów. Fluor wpływa też na mineralizację kości.
+
+      Nadmiar fluoru szkodzi: wywołuje **fluorozę** (m.in. plamy na zębach, zaburzenia uwapnienia kości).
+
+  - id: bio-chem-026
+    type: mcq
+    cke: I.1.2
+    info: bio-chem-025
+    difficulty: 1
+    question: Jak fluor chroni zęby przed próchnicą?
+    options:
+      - Tworzy w szkliwie fluoroapatyt, który słabiej rozpuszcza się w kwasach
+      - Zobojętnia kwasy w jamie ustnej, podnosząc pH śliny
+      - Pobudza wydzielanie śliny, która wypłukuje resztki pokarmu
+      - Wbudowuje się w miazgę zęba i wzmacnia jej naczynia krwionośne
+    answer: 0
+    explanation: Fluor zastępuje grupy hydroksylowe hydroksyapatytu. Powstający fluoroapatyt jest twardszy i odporniejszy na kwasy wytwarzane przez bakterie.
+
+  - id: bio-chem-027
+    type: tf
+    cke: I.1.2
+    info: bio-chem-025
+    difficulty: 1
+    statement: Im więcej fluoru w diecie, tym zdrowsze są zęby i kości, niezależnie od dawki.
+    answer: false
+    explanation: Nadmiar fluoru wywołuje fluorozę, m.in. plamy na zębach i zaburzenia uwapnienia kości.
+
+  - id: bio-chem-028
+    type: card
+    cke: I.1.3
+    difficulty: 1
+    title: Polarność cząsteczki wody i wiązania wodorowe
+    body: |-
+      Tlen silniej niż wodór przyciąga wspólne elektrony, dlatego cząsteczka wody jest **dipolem**: przy atomie tlenu ma cząstkowy ładunek ujemny, a przy atomach wodoru dodatni. Sąsiednie cząsteczki łączą się **wiązaniami wodorowymi**. Wiązania te są słabe i stale powstają oraz pękają, ale jest ich bardzo dużo.
+
+      Od nich zależy większość biologicznie ważnych właściwości wody: duże ciepło właściwe i ciepło parowania, spójność i napięcie powierzchniowe oraz mniejsza gęstość lodu niż wody.
+
+  - id: bio-chem-029
+    type: mcq
+    cke: I.1.3
+    info: bio-chem-028
+    difficulty: 1
+    question: Co jest przyczyną tworzenia się wiązań wodorowych między cząsteczkami wody?
+    options:
+      - Polarność cząsteczek wody
+      - Obecność jonów wodorowych i wodorotlenkowych
+      - Wiązania kowalencyjne między atomami tlenu sąsiednich cząsteczek
+      - Mała masa cząsteczki wody
+    answer: 0
+    explanation: Cząsteczka wody jest dipolem. Cząstkowo dodatni wodór jednej cząsteczki przyciąga cząstkowo ujemny tlen drugiej, co tworzy wiązanie wodorowe.
+
+  - id: bio-chem-030
+    type: tf
+    cke: I.1.3
+    info: bio-chem-028
+    difficulty: 2
+    statement: Wiązania wodorowe między cząsteczkami ciekłej wody są trwałe i raz utworzone utrzymują się długo.
+    answer: false
+    explanation: Wiązania wodorowe są słabe i w ciekłej wodzie stale powstają i pękają. Ich siła wynika z ogromnej liczby.
+
+  - id: bio-chem-031
+    type: card
+    cke: I.1.3
+    difficulty: 1
+    title: Woda jako rozpuszczalnik
+    body: |-
+      Woda rozpuszcza związki jonowe i polarne (np. sole, cukry proste, aminokwasy): jej cząsteczki otaczają jony i cząsteczki polarne **otoczką hydratacyjną**. Takie substancje nazywamy **hydrofilowymi**. Związki niepolarne (np. tłuszcze) są **hydrofobowe**: nie rozpuszczają się w wodzie.
+
+      Większość reakcji w komórce zachodzi w roztworach wodnych, więc woda jest środowiskiem reakcji. Jest też ośrodkiem transportu substancji, np. we krwi, w soku floemowym i w moczu.
+
+  - id: bio-chem-032
+    type: mcq
+    cke: I.1.3
+    info: bio-chem-031
+    difficulty: 1
+    question: Która substancja jest hydrofobowa?
+    options:
+      - Triacyloglicerol (tłuszcz)
+      - Glukoza
+      - Chlorek sodu
+      - Glicyna (aminokwas)
+    answer: 0
+    explanation: Tłuszcze są niepolarne i nie rozpuszczają się w wodzie. Glukoza i aminokwasy są polarne, a chlorek sodu jest związkiem jonowym, więc wszystkie trzy dobrze rozpuszczają się w wodzie.
+
+  - id: bio-chem-033
+    type: tf
+    cke: I.1.3
+    info: bio-chem-031
+    difficulty: 2
+    statement: Cząsteczki wody otaczają rozpuszczone jony, tworząc wokół nich otoczkę hydratacyjną.
+    answer: true
+    explanation: Dipole wody zwracają się do kationu biegunem ujemnym (tlenem), a do anionu biegunem dodatnim (wodorami).
+
+  - id: bio-chem-034
+    type: cloze
+    cke: I.1.3
+    info: bio-chem-031
+    difficulty: 1
+    text: 'Substancje, które dobrze rozpuszczają się w wodzie, nazywamy [[hydrofilowymi|hydrofilnymi]], a te, które się w niej nie rozpuszczają, [[hydrofobowymi|hydrofobnymi]].'
+
+  - id: bio-chem-035
+    type: card
+    cke: I.1.3
+    difficulty: 2
+    title: Ciepło właściwe i ciepło parowania wody
+    body: |-
+      Woda ma duże **ciepło właściwe**: aby ją ogrzać, trzeba dostarczyć dużo energii (część idzie na rozrywanie wiązań wodorowych), a stygnąc, długo oddaje ciepło. Dlatego temperatura organizmów i zbiorników wodnych zmienia się powoli, nawet przy gwałtownych zmianach temperatury otoczenia.
+
+      Woda ma też duże **ciepło parowania**: parująca woda odbiera powierzchni dużo ciepła. Tak działa chłodzenie ciała przez **pocenie się** i chłodzenie liści podczas **transpiracji**.
+
+  - id: bio-chem-036
+    type: mcq
+    cke: I.1.3
+    info: bio-chem-035
+    difficulty: 1
+    question: Która właściwość wody umożliwia chłodzenie ciała ssaka przez pocenie się?
+    options:
+      - Duże ciepło parowania
+      - Duże napięcie powierzchniowe
+      - Największa gęstość w temperaturze ok. 4 °C
+      - Zdolność rozpuszczania soli
+    answer: 0
+    explanation: Odparowanie wody wymaga dużo energii, którą pot odbiera skórze. Pozostałe właściwości nie są związane z chłodzeniem przez parowanie.
+
+  - id: bio-chem-037
+    type: tf
+    cke: I.1.3
+    info: bio-chem-035
+    difficulty: 2
+    statement: Dzięki dużemu ciepłu właściwemu wody temperatura organizmów i zbiorników wodnych zmienia się powoli, nawet gdy temperatura otoczenia gwałtownie się zmienia.
+    answer: true
+    explanation: Woda pochłania dużo energii przy ogrzewaniu i długo oddaje ciepło przy stygnięciu, więc stabilizuje temperaturę.
+
+  - id: bio-chem-038
+    type: tf
+    cke: I.1.3
+    info: bio-chem-035
+    difficulty: 2
+    statement: Podczas transpiracji liście się nagrzewają, ponieważ parująca woda oddaje im ciepło.
+    answer: false
+    explanation: Jest odwrotnie. Parowanie wody odbiera liściom ciepło, więc transpiracja je chłodzi.
+
+  - id: bio-chem-039
+    type: card
+    cke: I.1.3
+    difficulty: 2
+    title: Gęstość wody i lodu
+    body: |-
+      Woda ma największą gęstość w temperaturze ok. **4 °C**. Przy zamarzaniu cząsteczki łączą się wiązaniami wodorowymi w luźną sieć krystaliczną, więc **lód ma mniejszą gęstość niż woda** i unosi się na jej powierzchni.
+
+      Warstwa lodu izoluje wodę pod spodem, a przy dnie zbiornika utrzymuje się najgęstsza woda o temperaturze ok. 4 °C. Dlatego zbiorniki zamarzają od góry, głębsze nie zamarzają do dna, a organizmy wodne mogą przetrwać zimę.
+
+  - id: bio-chem-040
+    type: mcq
+    cke: I.1.3
+    info: bio-chem-039
+    difficulty: 2
+    question: Dlaczego lód unosi się na powierzchni wody?
+    options:
+      - W lodzie cząsteczki wody tworzą luźną sieć wiązań wodorowych, więc lód ma mniejszą gęstość niż woda
+      - W lodzie są zamknięte pęcherzyki powietrza, które go unoszą
+      - W niskiej temperaturze pękają wiązania wodorowe, więc cząsteczki oddalają się od siebie
+      - Lód ma większą gęstość niż woda, ale utrzymuje go napięcie powierzchniowe
+    answer: 0
+    explanation: Przy zamarzaniu wiązania wodorowe ustawiają cząsteczki w luźną, uporządkowaną sieć. Cząsteczki są w niej dalej od siebie niż w wodzie ciekłej, więc gęstość lodu jest mniejsza.
+
+  - id: bio-chem-041
+    type: tf
+    cke: I.1.3
+    info: bio-chem-039
+    difficulty: 1
+    statement: Woda ma największą gęstość w temperaturze 0 °C, dlatego zimą przy dnie jeziora gromadzi się lód.
+    answer: false
+    explanation: Woda ma największą gęstość w ok. 4 °C. Lód jest lżejszy od wody, więc tworzy się na powierzchni, a przy dnie utrzymuje się woda o temperaturze ok. 4 °C.
+
+  - id: bio-chem-042
+    type: tf
+    cke: I.1.3
+    info: bio-chem-039
+    difficulty: 1
+    statement: Warstwa lodu na powierzchni jeziora izoluje wodę pod spodem i chroni ją przed zamarznięciem.
+    answer: true
+    explanation: Dlatego głębsze zbiorniki nie zamarzają do dna i organizmy wodne mogą w nich przezimować.
+
+  - id: bio-chem-043
+    type: card
+    cke: I.1.3
+    difficulty: 2
+    title: Spójność, przyleganie i napięcie powierzchniowe
+    body: |-
+      **Spójność (kohezja)** to wzajemne przyciąganie się cząsteczek wody dzięki wiązaniom wodorowym. **Przyleganie (adhezja)** to przyciąganie cząsteczek wody przez inne powierzchnie, np. ściany naczyń.
+
+      Kohezja powoduje duże **napięcie powierzchniowe**, dzięki któremu po wodzie mogą chodzić drobne zwierzęta, np. nartniki. Kohezja i adhezja umożliwiają roślinom przewodzenie wody w naczyniach od korzeni do liści w nieprzerwanym słupie, „zasysanym” przez transpirację. Adhezja odpowiada też za podsiąkanie wody w wąskich rurkach (kapilarach) i w glebie.
+
+  - id: bio-chem-044
+    type: pairs
+    cke: I.1.3
+    info: bio-chem-043
+    difficulty: 1
+    prompt: Dopasuj właściwość wody do jej opisu lub skutku.
+    pairs:
+      - ['Kohezja', 'Przyciąganie się cząsteczek wody nawzajem']
+      - ['Adhezja', 'Przyciąganie cząsteczek wody przez ściany naczyń']
+      - ['Napięcie powierzchniowe', 'Utrzymywanie się nartnika na powierzchni wody']
+
+  - id: bio-chem-045
+    type: tf
+    cke: I.1.3
+    info: bio-chem-043
+    difficulty: 2
+    statement: Nieprzerwany słup wody w naczyniach roślin utrzymuje się dzięki spójności cząsteczek wody i ich przyleganiu do ścian naczyń.
+    answer: true
+    explanation: Kohezja zapobiega rozerwaniu słupa wody, a adhezja wiąże go ze ścianami naczyń. Transpiracja zasysa wodę ku górze.
+
+  - id: bio-chem-046
+    type: card
+    cke: I.1.3
+    difficulty: 2
+    title: Woda jako substrat i produkt reakcji
+    body: |-
+      Woda uczestniczy w wielu reakcjach:
+      - jest **substratem** hydrolizy (np. rozkładu skrobi, białek i tłuszczów podczas trawienia) oraz fotosyntezy: rozkład wody (fotoliza) dostarcza elektronów, a uwolniony tlen pochodzi właśnie z wody,
+      - jest **produktem** kondensacji (np. powstawania wiązań peptydowych i glikozydowych) oraz oddychania tlenowego, w którym tlen jest redukowany do wody.
+
+      Ponadto woda nadaje komórkom roślin jędrność (**turgor**) i jest składnikiem płynów zmniejszających tarcie, np. mazi stawowej.
+
+  - id: bio-chem-047
+    type: mcq
+    cke: I.1.3
+    info: bio-chem-046
+    difficulty: 2
+    question: W której reakcji woda jest substratem?
+    options:
+      - Hydroliza maltozy do dwóch cząsteczek glukozy
+      - Połączenie dwóch aminokwasów w dipeptyd
+      - Połączenie glicerolu z kwasami tłuszczowymi
+      - Redukcja tlenu w łańcuchu oddechowym
+    answer: 0
+    explanation: Hydroliza to rozkład wiązania z przyłączeniem wody. Tworzenie wiązań peptydowych i estrowych to kondensacja, w której woda powstaje, podobnie jak przy redukcji tlenu w łańcuchu oddechowym.
+
+  - id: bio-chem-048
+    type: tf
+    cke: I.1.3
+    info: bio-chem-046
+    difficulty: 2
+    statement: Tlen uwalniany w fotosyntezie pochodzi z rozkładu wody.
+    answer: true
+    explanation: W fotolizie wody powstają elektrony, protony i tlen cząsteczkowy, który jest uwalniany do otoczenia.
+
+  - id: bio-chem-049
+    type: tf
+    cke: I.1.3
+    info: bio-chem-046
+    difficulty: 1
+    statement: Podczas powstawania wiązania peptydowego zużywana jest cząsteczka wody.
+    answer: false
+    explanation: Wiązanie peptydowe powstaje w reakcji kondensacji, czyli z odłączeniem cząsteczki wody. Wodę zużywa jego rozkład (hydroliza).

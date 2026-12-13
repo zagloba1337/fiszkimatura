@@ -1,0 +1,366 @@
+# Wymagania szczegółowe z biologii, ZAKRES PODSTAWOWY, przepisane z podstawy programowej
+# w brzmieniu rozporządzenia MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), załącznik,
+# „Treści nauczania – wymagania szczegółowe” (działy I–XI zakresu podstawowego), bez zmian w brzmieniu
+# poza usunięciem podziałów stron i łamań wierszy; średnik kończący punkt zamieniono na kropkę.
+# Po co: Informator CKE z biologii od roku szkolnego 2024/2025 mówi, że egzamin sprawdza wymagania
+# „określone w podstawie programowej kształcenia ogólnego dla szkoły ponadpodstawowej”, więc zakres
+# podstawowy też może się pojawić (w dużej mierze pokrywa się z rozszerzonym, zwłaszcza organizm człowieka).
+# Numery mają przedrostek P. (np. P.IV.3 = zakres podstawowy, IV. Podziały komórkowe, 3)), żeby nie myliły
+# się z numerami zakresu rozszerzonego w biologia.yaml (tam np. IV.3 to inny punkt).
+# Zasada cytowania: pozycja treści wskazuje najpierw numer zakresu rozszerzonego (biologia.yaml);
+# numer P. tylko wtedy, gdy treść występuje wyłącznie w zakresie podstawowym.
+# Pominięcia: brak (w biologii nie ma wymagań fakultatywnych ani przypisu o wyłączeniu z matury).
+# Nie przepisano „Celów kształcenia – wymagań ogólnych”.
+subject: biologia
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), biologia, zakres podstawowy, treści nauczania – wymagania szczegółowe; Informator o egzaminie maturalnym z biologii od roku szkolnego 2024/2025 (CKE, Warszawa 2024). https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241019 ; https://eli.gov.pl/eli/DU/2024/1019/ogl ; https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/'
+requirements:
+  # P.I. Chemizm życia
+  # P.I.1. Składniki nieorganiczne
+  - id: P.I.1.1
+    text: 'Uczeń przedstawia znaczenie biologiczne makroelementów, w tym pierwiastków biogennych.'
+  - id: P.I.1.2
+    text: 'Uczeń przedstawia znaczenie biologiczne wybranych mikroelementów (Fe, I, F).'
+  - id: P.I.1.3
+    text: 'Uczeń wyjaśnia rolę wody w życiu organizmów w oparciu o jej właściwości fizykochemiczne.'
+  # P.I.2. Składniki organiczne
+  - id: P.I.2.1
+    text: 'Uczeń rozróżnia monosacharydy (glukoza, fruktoza, galaktoza, ryboza, deoksyryboza), disacharydy (sacharoza, laktoza, maltoza), polisacharydy (skrobia, glikogen, celuloza); określa znaczenie biologiczne węglowodanów; planuje oraz przeprowadza doświadczenie wykazujące obecność skrobi w materiale biologicznym.'
+  - id: P.I.2.2
+    text: 'Uczeń rozróżnia białka proste i złożone; określa biologiczne znaczenie białek (kolagen, keratyna, hemoglobina, mioglobina); przedstawia wpływ czynników fizykochemicznych na białko (zjawisko denaturacji); przeprowadza obserwacje wpływu wybranych czynników fizykochemicznych na białko.'
+  - id: P.I.2.3
+    text: 'Uczeń rozróżnia lipidy proste i złożone; przedstawia właściwości lipidów oraz określa ich znaczenie biologiczne.'
+  - id: P.I.2.4
+    text: 'Uczeń porównuje strukturę cząsteczek DNA i RNA; określa znaczenie biologiczne kwasów nukleinowych.'
+
+  # P.II. Komórka
+  - id: P.II.1
+    text: 'Uczeń rozpoznaje elementy budowy komórki eukariotycznej na preparacie mikroskopowym, na mikrofotografii, rysunku lub na schemacie.'
+  - id: P.II.2
+    text: 'Uczeń wykazuje związek budowy błony biologicznej z pełnionymi przez nią funkcjami.'
+  - id: P.II.3
+    text: 'Uczeń rozróżnia rodzaje transportu do i z komórki (dyfuzja prosta i wspomagana, transport aktywny, endocytoza i egzocytoza).'
+  - id: P.II.4
+    text: 'Uczeń wyjaśnia rolę błony komórkowej w procesach osmotycznych; planuje i przeprowadza doświadczenie wykazujące wpływ roztworów o różnym stężeniu na zjawisko osmozy.'
+  - id: P.II.5
+    text: 'Uczeń przedstawia budowę jądra komórkowego i jego rolę w funkcjonowaniu komórki; przedstawia funkcję rybosomów i mitochondriów.'
+
+  # P.III. Energia i metabolizm
+  # P.III.1. Podstawowe zasady metabolizmu
+  - id: P.III.1.1
+    text: 'Uczeń porównuje istotę procesów anabolicznych i katabolicznych oraz wykazuje, że są ze sobą powiązane.'
+  - id: P.III.1.2
+    text: 'Uczeń przedstawia biologiczną rolę ATP.'
+  # P.III.2. Enzymy
+  - id: P.III.2.1
+    text: 'Uczeń przedstawia charakterystyczne cechy budowy enzymu.'
+  - id: P.III.2.2
+    text: 'Uczeń wyjaśnia istotę katalizy enzymatycznej.'
+  - id: P.III.2.3
+    text: 'Uczeń wyjaśnia wpływ czynników fizykochemicznych (temperatury, pH) na przebieg katalizy enzymatycznej; planuje i przeprowadza doświadczenie badające wpływ czynników na aktywność wybranych enzymów (katalaza).'
+  # P.III.3. Oddychanie komórkowe
+  - id: P.III.3.1
+    text: 'Uczeń wyróżnia substraty i produkty oddychania komórkowego; przedstawia znaczenie oddychania komórkowego w pozyskiwaniu energii użytecznej biologicznie.'
+  - id: P.III.3.2
+    text: 'Uczeń wyróżnia substraty i produkty fermentacji mleczanowej oraz określa warunki jej przebiegu.'
+  - id: P.III.3.3
+    text: 'Uczeń porównuje zysk energetyczny oddychania tlenowego i fermentacji mleczanowej.'
+  - id: P.III.3.4
+    text: 'Uczeń przedstawia na podstawie analizy schematu znaczenie glikogenolizy w przemianach energetycznych komórki.'
+
+  # P.IV. Podziały komórkowe
+  - id: P.IV.1
+    text: 'Uczeń przedstawia organizację materiału genetycznego w jądrze komórkowym.'
+  - id: P.IV.2
+    text: 'Uczeń opisuje cykl komórkowy, z uwzględnieniem zmian ilości DNA w poszczególnych jego etapach.'
+  - id: P.IV.3
+    text: 'Uczeń przedstawia istotę procesu replikacji DNA i uzasadnia jego konieczność przed podziałem komórki.'
+  - id: P.IV.4
+    text: 'Uczeń przedstawia znaczenie mitozy i mejozy w rozwoju i rozmnażaniu człowieka.'
+  - id: P.IV.5
+    text: 'Uczeń wyjaśnia znaczenie apoptozy dla prawidłowego rozwoju i funkcjonowania organizmu człowieka.'
+
+  # P.V. Budowa i fizjologia człowieka
+  # P.V.1. Podstawowe zasady budowy i funkcjonowania organizmu człowieka
+  - id: P.V.1.1
+    text: 'Uczeń rozpoznaje tkanki organizmu człowieka na preparacie mikroskopowym, na schemacie, mikrofotografii, na podstawie opisu i wykazuje związek ich budowy z pełnioną funkcją.'
+  - id: P.V.1.2
+    text: 'Uczeń wykazuje związek budowy narządów z pełnioną przez nie funkcją.'
+  - id: P.V.1.3
+    text: 'Uczeń przedstawia powiązania funkcjonalne między narządami w obrębie układu.'
+  - id: P.V.1.4
+    text: 'Uczeń przedstawia powiązania funkcjonalne między układami narządów w obrębie organizmu.'
+  - id: P.V.1.5
+    text: 'Uczeń przedstawia mechanizmy warunkujące homeostazę (termoregulacja, osmoregulacja, ciśnienie krwi).'
+  # P.V.2. Odżywianie się
+  - id: P.V.2.1
+    text: 'Uczeń przedstawia rolę nieorganicznych i organicznych składników pokarmowych w odżywianiu, w szczególności białek pełnowartościowych i niepełnowartościowych, NNKT, błonnika, witamin.'
+  - id: P.V.2.2
+    text: 'Uczeń przedstawia związek budowy odcinków przewodu pokarmowego z pełnioną przez nie funkcją.'
+  - id: P.V.2.3
+    text: 'Uczeń przedstawia rolę wydzielin gruczołów i komórek gruczołowych w obróbce pokarmu.'
+  - id: P.V.2.4
+    text: 'Uczeń przedstawia proces trawienia poszczególnych składników pokarmowych w przewodzie pokarmowym człowieka; planuje i przeprowadza doświadczenie sprawdzające warunki trawienia skrobi.'
+  - id: P.V.2.5
+    text: 'Uczeń przedstawia wpływ mikrobiomu na funkcjonowanie organizmu człowieka.'
+  - id: P.V.2.6
+    text: 'Uczeń przedstawia proces wchłaniania poszczególnych produktów trawienia składników pokarmowych w przewodzie pokarmowym.'
+  - id: P.V.2.7
+    text: 'Uczeń przedstawia rolę wątroby w przemianach substancji wchłoniętych w przewodzie pokarmowym.'
+  - id: P.V.2.8
+    text: 'Uczeń przedstawia zasady racjonalnego żywienia.'
+  - id: P.V.2.9
+    text: 'Uczeń przedstawia zaburzenia odżywiania (anoreksja, bulimia) i przewiduje ich skutki zdrowotne.'
+  - id: P.V.2.10
+    text: 'Uczeń podaje przyczyny otyłości oraz sposoby jej profilaktyki.'
+  - id: P.V.2.11
+    text: 'Uczeń przedstawia znaczenie badań diagnostycznych (gastroskopia, kolonoskopia, USG) w profilaktyce chorób układu pokarmowego, w tym raka żołądka, raka jelita grubego.'
+  # P.V.3. Odporność
+  - id: P.V.3.1
+    text: 'Uczeń rozróżnia odporność wrodzoną (nieswoistą) i nabytą (swoistą) oraz komórkową i humoralną.'
+  - id: P.V.3.2
+    text: 'Uczeń opisuje sposoby nabywania odporności swoistej (czynny i bierny).'
+  - id: P.V.3.3
+    text: 'Uczeń przedstawia narządy i komórki układu odpornościowego.'
+  - id: P.V.3.4
+    text: 'Uczeń wyjaśnia, na czym polega zgodność tkankowa, i przedstawia jej znaczenie w transplantologii.'
+  - id: P.V.3.5
+    text: 'Uczeń wyjaśnia istotę konfliktu serologicznego i przedstawia znaczenie podawania przeciwciał anty-Rh.'
+  - id: P.V.3.6
+    text: 'Uczeń analizuje zaburzenia funkcjonowania układu odpornościowego (nadmierna i osłabiona odpowiedź immunologiczna) oraz podaje sytuacje wymagające immunosupresji (przeszczepy, alergie, choroby autoimmunologiczne).'
+  # P.V.4. Wymiana gazowa i krążenie
+  - id: P.V.4.1
+    text: 'Uczeń wykazuje związek między budową a funkcją elementów układu oddechowego człowieka.'
+  - id: P.V.4.2
+    text: 'Uczeń wyjaśnia mechanizm wentylacji płuc.'
+  - id: P.V.4.3
+    text: 'Uczeń opisuje wymianę gazową w tkankach i płucach.'
+  - id: P.V.4.4
+    text: 'Uczeń analizuje wpływ czynników zewnętrznych na funkcjonowanie układu oddechowego (tlenek węgla, pyłowe zanieczyszczenie powietrza, dym tytoniowy, smog).'
+  - id: P.V.4.5
+    text: 'Uczeń przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu oddechowego (RTG klatki piersiowej, spirometria).'
+  - id: P.V.4.6
+    text: 'Uczeń przedstawia rolę krwi w transporcie gazów oddechowych.'
+  - id: P.V.4.7
+    text: 'Uczeń wykazuje związek między budową a funkcją naczyń krwionośnych.'
+  - id: P.V.4.8
+    text: 'Uczeń przedstawia budowę serca oraz krążenie krwi w obiegu płucnym i ustrojowym.'
+  - id: P.V.4.9
+    text: 'Uczeń przedstawia automatyzm pracy serca.'
+  - id: P.V.4.10
+    text: 'Uczeń wykazuje związek między stylem życia i chorobami układu krążenia (miażdżyca, zawał mięśnia sercowego, choroba wieńcowa serca, nadciśnienie tętnicze, udar, żylaki); przedstawia znaczenie badań diagnostycznych w profilaktyce chorób układu krążenia (EKG, pomiar ciśnienia tętniczego, badania krwi).'
+  - id: P.V.4.11
+    text: 'Uczeń przedstawia funkcje elementów układu limfatycznego i rolę limfy.'
+  # P.V.5. Wydalanie i osmoregulacja
+  - id: P.V.5.1
+    text: 'Uczeń przedstawia związek między budową a funkcją narządów układu moczowego.'
+  - id: P.V.5.2
+    text: 'Uczeń przedstawia istotę procesu wydalania oraz wymienia substancje, które są wydalane z organizmu.'
+  - id: P.V.5.3
+    text: 'Uczeń przedstawia proces tworzenia moczu oraz wyjaśnia znaczenie regulacji hormonalnej w tym procesie.'
+  - id: P.V.5.4
+    text: 'Uczeń analizuje znaczenie badań diagnostycznych w profilaktyce chorób układu moczowego (badanie ogólne moczu).'
+  - id: P.V.5.5
+    text: 'Uczeń przedstawia dializę jako metodę postępowania medycznego przy niewydolności nerek.'
+  # P.V.6. Regulacja hormonalna
+  - id: P.V.6.1
+    text: 'Uczeń podaje lokalizacje gruczołów dokrewnych i wymienia nazwy hormonów przez nie produkowanych.'
+  - id: P.V.6.2
+    text: 'Uczeń wyjaśnia mechanizm sprzężenia zwrotnego ujemnego na osi podwzgórze – przysadka – gruczoł na przykładzie regulacji wydzielania hormonów tarczycy.'
+  - id: P.V.6.3
+    text: 'Uczeń przedstawia antagonistyczne działanie hormonów na przykładzie regulacji poziomu glukozy we krwi.'
+  - id: P.V.6.4
+    text: 'Uczeń wyjaśnia rolę hormonów w reakcji na stres.'
+  - id: P.V.6.5
+    text: 'Uczeń przedstawia rolę hormonów w regulacji wzrostu i tempa metabolizmu.'
+  - id: P.V.6.6
+    text: 'Uczeń określa skutki niedoczynności i nadczynności tarczycy.'
+  # P.V.7. Regulacja nerwowa
+  - id: P.V.7.1
+    text: 'Uczeń wyjaśnia istotę powstawania i przewodzenia impulsu nerwowego.'
+  - id: P.V.7.2
+    text: 'Uczeń przedstawia działanie synapsy chemicznej, uwzględniając rolę przekaźników chemicznych; podaje przykłady tych neuroprzekaźników.'
+  - id: P.V.7.3
+    text: 'Uczeń przedstawia drogę impulsu nerwowego w łuku odruchowym.'
+  - id: P.V.7.4
+    text: 'Uczeń porównuje rodzaje odruchów i przedstawia rolę odruchów warunkowych w procesie uczenia się.'
+  - id: P.V.7.5
+    text: 'Uczeń przedstawia budowę i funkcje mózgu, rdzenia kręgowego i nerwów.'
+  - id: P.V.7.6
+    text: 'Uczeń przedstawia rolę autonomicznego układu nerwowego w utrzymaniu homeostazy.'
+  - id: P.V.7.7
+    text: 'Uczeń wyróżnia rodzaje receptorów ze względu na rodzaj odbieranego bodźca; wykazuje związek między lokalizacją receptorów w organizmie a pełnioną funkcją.'
+  - id: P.V.7.8
+    text: 'Uczeń przedstawia budowę oraz działanie oka i ucha; omawia podstawowe zasady higieny wzroku i słuchu.'
+  - id: P.V.7.9
+    text: 'Uczeń przedstawia budowę i rolę zmysłu smaku i węchu.'
+  - id: P.V.7.10
+    text: 'Uczeń wykazuje biologiczne znaczenie snu.'
+  - id: P.V.7.11
+    text: 'Uczeń wyjaśnia wpływ substancji psychoaktywnych, w tym dopalaczy, na funkcjonowanie organizmu.'
+  - id: P.V.7.12
+    text: 'Uczeń przedstawia wybrane choroby układu nerwowego (depresja, choroba Alzheimera, choroba Parkinsona) oraz znaczenie ich wczesnej diagnostyki dla ograniczenia społecznych skutków tych chorób.'
+  # P.V.8. Poruszanie się
+  - id: P.V.8.1
+    text: 'Uczeń rozpoznaje (na modelu, schemacie, rysunku) rodzaje połączeń kości i określa ich funkcje.'
+  - id: P.V.8.2
+    text: 'Uczeń rozpoznaje (na modelu, schemacie, rysunku) kości szkieletu osiowego, obręczy i kończyn.'
+  - id: P.V.8.3
+    text: 'Uczeń opisuje współdziałanie mięśni, ścięgien, stawów i kości w ruchu.'
+  - id: P.V.8.4
+    text: 'Uczeń przedstawia budowę mięśnia szkieletowego (włókno mięśniowe, brzusiec mięśnia).'
+  - id: P.V.8.5
+    text: 'Uczeń przedstawia antagonizm i współdziałanie mięśni w wykonywaniu ruchów.'
+  - id: P.V.8.6
+    text: 'Uczeń wyjaśnia wpływ odżywiania się (w tym suplementacji) i aktywności fizycznej na rozwój oraz stan kości i mięśni człowieka.'
+  - id: P.V.8.7
+    text: 'Uczeń przedstawia wpływ substancji stosowanych w dopingu na organizm człowieka.'
+  # P.V.9. Skóra i termoregulacja
+  - id: P.V.9.1
+    text: 'Uczeń wykazuje związek między budową a funkcją skóry.'
+  - id: P.V.9.2
+    text: 'Uczeń przedstawia rolę skóry w syntezie prowitaminy D; wykazuje związek nadmiernej ekspozycji na promieniowanie UV z procesem starzenia się skóry oraz zwiększonym ryzykiem wystąpienia chorób i zmian skórnych.'
+  # P.V.10. Rozmnażanie i rozwój
+  - id: P.V.10.1
+    text: 'Uczeń przedstawia budowę i funkcje narządów układu rozrodczego męskiego i żeńskiego.'
+  - id: P.V.10.2
+    text: 'Uczeń analizuje na podstawie schematu przebieg cyklu menstruacyjnego, z uwzględnieniem działania hormonów przysadkowych i jajnikowych w jego regulacji.'
+  - id: P.V.10.3
+    text: 'Uczeń przedstawia rolę syntetycznych hormonów (progesteronu i estrogenów) w regulacji cyklu menstruacyjnego.'
+  - id: P.V.10.4
+    text: 'Uczeń przedstawia przebieg ciąży, z uwzględnieniem funkcji łożyska i owodni; analizuje wpływ czynników wewnętrznych i zewnętrznych na przebieg ciąży; wyjaśnia istotę i znaczenie badań prenatalnych.'
+  - id: P.V.10.5
+    text: 'Uczeń przedstawia wybrane choroby układu rozrodczego (rak szyjki macicy, rak jądra, rak jajnika, przerost gruczołu krokowego) oraz znaczenie ich wczesnej diagnostyki.'
+  - id: P.V.10.6
+    text: 'Uczeń przedstawia wybrane choroby przenoszone drogą płciową (kiła, rzeżączka, chlamydioza, rzęsistkowica, zakażenia HPV, grzybice narządów płciowych) oraz sposoby ich profilaktyki.'
+  - id: P.V.10.7
+    text: 'Uczeń przedstawia etapy ontogenezy, uwzględniając skutki wydłużającego się okresu starości.'
+
+  # P.VI. Ekspresja informacji genetycznej w komórkach człowieka
+  - id: P.VI.1
+    text: 'Uczeń opisuje kariotyp człowieka oraz strukturę genu.'
+  - id: P.VI.2
+    text: 'Uczeń opisuje proces transkrypcji, z uwzględnieniem roli polimerazy RNA.'
+  - id: P.VI.3
+    text: 'Uczeń opisuje proces obróbki potranskrypcyjnej.'
+  - id: P.VI.4
+    text: 'Uczeń przedstawia cechy kodu genetycznego.'
+  - id: P.VI.5
+    text: 'Uczeń opisuje proces translacji.'
+  - id: P.VI.6
+    text: 'Uczeń przedstawia istotę regulacji ekspresji genów.'
+
+  # P.VII. Genetyka klasyczna
+  # P.VII.1. Dziedziczenie cech
+  - id: P.VII.1.1
+    text: 'Uczeń zapisuje i analizuje krzyżówki (w tym krzyżówki testowe) oraz określa prawdopodobieństwo wystąpienia określonych genotypów i fenotypów oraz stosunek fenotypowy w pokoleniach potomnych, w tym cech warunkowanych przez allele wielokrotne.'
+  - id: P.VII.1.2
+    text: 'Uczeń przedstawia dziedziczenie jednogenowe, dwugenowe i wielogenowe (dominacja pełna, dominacja niepełna, kodominacja).'
+  - id: P.VII.1.3
+    text: 'Uczeń przedstawia determinację oraz dziedziczenie płci u człowieka.'
+  - id: P.VII.1.4
+    text: 'Uczeń przedstawia dziedziczenie cech sprzężonych z płcią.'
+  - id: P.VII.1.5
+    text: 'Uczeń analizuje rodowody i na ich podstawie ustala sposób dziedziczenia danej cechy.'
+  # P.VII.2. Zmienność organizmów
+  - id: P.VII.2.1
+    text: 'Uczeń opisuje zmienność jako różnorodność fenotypową osobników w populacji.'
+  - id: P.VII.2.2
+    text: 'Uczeń przedstawia typy zmienności genetycznej (rekombinacyjna i mutacyjna).'
+  - id: P.VII.2.3
+    text: 'Uczeń przedstawia źródła zmienności rekombinacyjnej.'
+  - id: P.VII.2.4
+    text: 'Uczeń określa skutki mutacji genowych.'
+  - id: P.VII.2.5
+    text: 'Uczeń rozróżnia rodzaje aberracji chromosomowych (strukturalnych i liczbowych) oraz określa ich skutki.'
+  - id: P.VII.2.6
+    text: 'Uczeń określa, na podstawie analizy rodowodu lub kariotypu, podłoże genetyczne chorób człowieka (mukowiscydoza, pląsawica Huntingtona, hemofilia, daltonizm, zespół Downa).'
+  - id: P.VII.2.7
+    text: 'Uczeń wykazuje związek między narażeniem organizmu na działanie czynników mutagennych (fizycznych, chemicznych, biologicznych) a zwiększonym ryzykiem wystąpienia chorób.'
+  - id: P.VII.2.8
+    text: 'Uczeń przedstawia transformację nowotworową komórek jako następstwo mutacji w obrębie genów kodujących białka regulujące cykl komórkowy oraz odpowiedzialne za naprawę DNA.'
+
+  # P.VIII. Biotechnologia. Podstawy inżynierii genetycznej
+  - id: P.VIII.1
+    text: 'Uczeń rozróżnia biotechnologię tradycyjną i molekularną.'
+  - id: P.VIII.2
+    text: 'Uczeń przedstawia współczesne zastosowania metod biotechnologii tradycyjnej w przemyśle farmaceutycznym, spożywczym, rolnictwie, biodegradacji i oczyszczaniu ścieków.'
+  - id: P.VIII.3
+    text: 'Uczeń przedstawia istotę technik stosowanych w inżynierii genetycznej (elektroforeza DNA, metoda PCR).'
+  - id: P.VIII.4
+    text: 'Uczeń przedstawia zastosowania wybranych technik inżynierii genetycznej w medycynie sądowej, kryminalistyce, diagnostyce chorób.'
+  - id: P.VIII.5
+    text: 'Uczeń wyjaśnia, czym jest organizm transgeniczny i GMO.'
+  - id: P.VIII.6
+    text: 'Uczeń przedstawia potencjalne korzyści i zagrożenia wynikające z zastosowania organizmów modyfikowanych genetycznie w rolnictwie, przemyśle, medycynie i badaniach naukowych; podaje przykłady produktów otrzymanych z wykorzystaniem modyfikowanych genetycznie organizmów.'
+  - id: P.VIII.7
+    text: 'Uczeń przedstawia sytuacje, w których zasadne jest korzystanie z poradnictwa genetycznego.'
+  - id: P.VIII.8
+    text: 'Uczeń przedstawia ogólną zasadę działania terapii genowej.'
+  - id: P.VIII.9
+    text: 'Uczeń przedstawia szanse i zagrożenia wynikające z zastosowań biotechnologii molekularnej.'
+  - id: P.VIII.10
+    text: 'Uczeń dyskutuje o problemach społecznych i etycznych związanych z rozwojem inżynierii genetycznej oraz formułuje własne opinie w tym zakresie.'
+
+  # P.IX. Ewolucja
+  - id: P.IX.1
+    text: 'Uczeń przedstawia podstawowe źródła wiedzy o mechanizmach i przebiegu ewolucji.'
+  - id: P.IX.2
+    text: 'Uczeń określa pokrewieństwo ewolucyjne gatunków na podstawie analizy drzewa filogenetycznego.'
+  - id: P.IX.3
+    text: 'Uczeń wykazuje znaczenie zmienności genetycznej w procesie ewolucji.'
+  - id: P.IX.4
+    text: 'Uczeń wyjaśnia mechanizm działania doboru naturalnego i przedstawia jego rodzaje (stabilizujący, kierunkowy i różnicujący).'
+  - id: P.IX.5
+    text: 'Uczeń wykazuje, że dzięki doborowi naturalnemu organizmy zyskują nowe cechy adaptacyjne.'
+  - id: P.IX.6
+    text: 'Uczeń przedstawia gatunek jako izolowaną pulę genową.'
+  - id: P.IX.7
+    text: 'Uczeń przedstawia specjację jako mechanizm powstawania gatunków.'
+  - id: P.IX.8
+    text: 'Uczeń rozpoznaje, na podstawie opisu, schematu, rysunku, konwergencję i dywergencję.'
+  - id: P.IX.9
+    text: 'Uczeń określa pokrewieństwo człowieka z innymi zwierzętami, na podstawie analizy drzewa rodowego.'
+  - id: P.IX.10
+    text: 'Uczeń przedstawia podobieństwa między człowiekiem a innymi naczelnymi; przedstawia cechy odróżniające człowieka od małp człekokształtnych.'
+
+  # P.X. Ekologia
+  - id: P.X.1
+    text: 'Uczeń rozróżnia czynniki biotyczne i abiotyczne oddziałujące na organizmy.'
+  - id: P.X.2
+    text: 'Uczeń przedstawia elementy niszy ekologicznej organizmu; rozróżnia niszę ekologiczną od siedliska.'
+  - id: P.X.3
+    text: 'Uczeń wyjaśnia, czym jest tolerancja ekologiczna.'
+  - id: P.X.4
+    text: 'Uczeń wykazuje znaczenie organizmów o wąskim zakresie tolerancji ekologicznej w bioindykacji.'
+  - id: P.X.5
+    text: 'Uczeń charakteryzuje populację, określając jej cechy (liczebność, zagęszczenie, struktura przestrzenna, wiekowa i płciowa); dokonuje obserwacji cech populacji wybranego gatunku.'
+  - id: P.X.6
+    text: 'Uczeń wyjaśnia znaczenie zależności nieantagonistycznych (mutualizm obligatoryjny i fakultatywny, komensalizm) w ekosystemie i podaje ich przykłady.'
+  - id: P.X.7
+    text: 'Uczeń przedstawia skutki konkurencji wewnątrzgatunkowej i międzygatunkowej.'
+  - id: P.X.8
+    text: 'Uczeń wyjaśnia zmiany liczebności populacji w układzie zjadający i zjadany.'
+  - id: P.X.9
+    text: 'Uczeń przedstawia adaptacje drapieżników, pasożytów i roślinożerców do zdobywania pokarmu.'
+  - id: P.X.10
+    text: 'Uczeń przedstawia obronne adaptacje ofiar drapieżników, żywicieli pasożytów oraz zjadanych roślin.'
+  - id: P.X.11
+    text: 'Uczeń określa zależności pokarmowe w ekosystemie na podstawie analizy fragmentów sieci pokarmowych; przedstawia zależności pokarmowe w biocenozie w postaci łańcuchów pokarmowych.'
+  - id: P.X.12
+    text: 'Uczeń wyjaśnia przepływ energii i obieg materii w ekosystemie.'
+
+  # P.XI. Różnorodność biologiczna, jej zagrożenia i ochrona
+  - id: P.XI.1
+    text: 'Uczeń przedstawia typy różnorodności biologicznej: genetyczną, gatunkową i ekosystemową.'
+  - id: P.XI.2
+    text: 'Uczeń wymienia główne czynniki geograficzne kształtujące różnorodność gatunkową i ekosystemową Ziemi (klimat, ukształtowanie powierzchni); podaje przykłady miejsc charakteryzujących się szczególnym bogactwem gatunkowym; wykazuje związek między rozmieszczeniem biomów a warunkami klimatycznymi na kuli ziemskiej.'
+  - id: P.XI.3
+    text: 'Uczeń wykazuje wpływ działalności człowieka (intensyfikacji rolnictwa, urbanizacji, industrializacji, rozwoju komunikacji i turystyki) na różnorodność biologiczną.'
+  - id: P.XI.4
+    text: 'Uczeń wyjaśnia znaczenie restytucji i reintrodukcji gatunków dla zachowania różnorodności biologicznej; podaje przykłady restytuowanych gatunków.'
+  - id: P.XI.5
+    text: 'Uczeń uzasadnia konieczność stosowania różnych form ochrony przyrody, w tym Natura 2000.'
+  - id: P.XI.6
+    text: 'Uczeń uzasadnia konieczność współpracy międzynarodowej (CITES, Konwencja o Różnorodności Biologicznej, Agenda 21) dla ochrony różnorodności biologicznej.'
+  - id: P.XI.7
+    text: 'Uczeń przedstawia istotę zrównoważonego rozwoju.'

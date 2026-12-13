@@ -1,0 +1,1158 @@
+# Biologia (rozszerzona), III. Energia i metabolizm, część 1: szlaki i cykle, anabolizm i katabolizm,
+# ATP, przenośniki NAD+, FAD, NADP+, budowa i działanie enzymów, regulacja, czynniki, doświadczenia.
+id: bio-metabolizm-enzymy
+subject: biologia
+title: Metabolizm i enzymy
+cke: III. Energia i metabolizm
+order: 30
+items:
+  - id: bio-enz-001
+    type: card
+    cke: III.1.1
+    difficulty: 1
+    title: Szlak metaboliczny
+    body: |-
+      **Szlak metaboliczny** to ciąg kolejnych reakcji chemicznych, w którym produkt jednej reakcji jest substratem następnej. Każdą reakcję katalizuje swoisty enzym.
+
+      Związki powstające po drodze to **metabolity pośrednie**. Szlak prowadzi od substratu wyjściowego do produktu końcowego, np. **glikoliza** przekształca glukozę w pirogronian.
+
+  - id: bio-enz-002
+    type: card
+    cke: III.1.1
+    difficulty: 2
+    title: Cykl metaboliczny
+    body: |-
+      **Cykl metaboliczny** to szlak zamknięty: w ostatniej reakcji odtwarza się związek, który rozpoczynał cykl, i może on wejść w kolejny obrót. Dzięki temu niewielka ilość tego związku wystarcza do przekształcania dużej ilości substratu.
+
+      Przykłady:
+      - **cykl Krebsa**: odtwarzany jest szczawiooctan,
+      - **cykl Calvina**: odtwarzany jest RuBP (rybulozo-1,5-bisfosforan),
+      - **cykl mocznikowy**: odtwarzana jest ornityna.
+
+  - id: bio-enz-003
+    type: card
+    cke: III.1.2
+    difficulty: 1
+    title: Anabolizm i katabolizm
+    body: |-
+      **Anabolizm** to reakcje syntezy związków złożonych z prostszych. Wymagają dostarczenia energii (są endoergiczne). Przykłady: fotosynteza, synteza białek, synteza glikogenu z glukozy.
+
+      **Katabolizm** to reakcje rozkładu związków złożonych na prostsze. Uwalniają energię (są egzoergiczne). Przykłady: oddychanie komórkowe, fermentacja, rozkład glikogenu do glukozy.
+
+  - id: bio-enz-004
+    type: card
+    cke: III.1.2
+    difficulty: 2
+    title: Powiązanie anabolizmu z katabolizmem
+    body: |-
+      Procesy anaboliczne i kataboliczne są ze sobą powiązane:
+      - energia uwolniona w katabolizmie, zmagazynowana w ATP, napędza reakcje anaboliczne,
+      - katabolizm dostarcza prostych związków (np. acetylo-CoA, aminokwasów), z których powstają związki złożone,
+      - produkty anabolizmu (np. glikogen, tłuszcze) są substratami katabolizmu,
+      - enzymy katalizujące katabolizm powstają w procesie anabolicznym (synteza białek).
+
+  - id: bio-enz-005
+    type: card
+    cke: III.2.1
+    difficulty: 1
+    title: Budowa ATP
+    body: |-
+      **ATP (adenozynotrifosforan)** to nukleotyd zbudowany z:
+      - adeniny (zasady azotowej),
+      - rybozy (cukru pięciowęglowego),
+      - trzech reszt fosforanowych.
+
+      Adenina z rybozą tworzy adenozynę. Pierwsza reszta fosforanowa łączy się z rybozą **wiązaniem estrowym**, a reszty fosforanowe łączą się ze sobą dwoma **wiązaniami bezwodnikowymi**, nazywanymi wysokoenergetycznymi.
+
+  - id: bio-enz-006
+    type: card
+    cke: III.2.1
+    difficulty: 2
+    title: Hydroliza ATP i jej znaczenie
+    body: |-
+      Hydroliza wiązania między resztami fosforanowymi uwalnia dużą porcję energii:
+      ATP + H₂O → ADP + Pᵢ + energia. Najczęściej odłączana jest ostatnia (zewnętrzna) reszta fosforanowa.
+
+      To właśnie obecność wysokoenergetycznych wiązań bezwodnikowych, łatwo rozkładanych przez enzymy, pozwala ATP przenosić energię z procesów, które ją uwalniają, do procesów, które jej wymagają. Energię z hydrolizy ATP komórka zużywa m.in. na transport aktywny, skurcz mięśni, przewodzenie impulsów nerwowych i syntezy (anabolizm).
+
+  - id: bio-enz-007
+    type: card
+    cke: III.2.1
+    difficulty: 2
+    title: ATP jako przenośnik, a nie magazyn energii
+    body: |-
+      ATP to **uniwersalny przenośnik energii** we wszystkich komórkach. Nie służy do długotrwałego magazynowania energii: komórka ma go niewiele i stale go odtwarza, przyłączając resztę fosforanową do ADP (**fosforylacja**). Energii do tego dostarczają procesy kataboliczne (fosforylacja substratowa i oksydacyjna) albo światło (fotofosforylacja).
+
+      Zapasy energii organizmy gromadzą w postaci związków złożonych, np. glikogenu, skrobi i tłuszczów.
+
+  - id: bio-enz-008
+    type: card
+    cke: III.2.2
+    difficulty: 2
+    title: Przenośniki elektronów i protonów
+    body: |-
+      **Utlenianie** to oddanie elektronów (w komórce zwykle razem z protonami, czyli odłączenie wodoru), **redukcja** to ich przyjęcie. Elektrony i protony odłączone od utlenianego substratu przejmują koenzymy, które przy tym się redukują:
+      - $\mathrm{NAD^+}$ do $\mathrm{NADH + H^+}$,
+      - $\mathrm{FAD}$ do $\mathrm{FADH_2}$,
+      - $\mathrm{NADP^+}$ do $\mathrm{NADPH + H^+}$.
+
+      Forma zredukowana oddaje elektrony w innej reakcji i wraca do formy utlenionej, więc przenośnik działa wielokrotnie.
+
+  - id: bio-enz-009
+    type: card
+    cke: III.2.2
+    difficulty: 2
+    title: Rola NAD+, FAD i NADP+
+    body: |-
+      - $\mathrm{NAD^+}$ i $\mathrm{FAD}$ działają głównie w **katabolizmie**: przyjmują elektrony z utlenianych substratów (np. w glikolizie i cyklu Krebsa), a $\mathrm{NADH}$ i $\mathrm{FADH_2}$ oddają je do łańcucha oddechowego, co umożliwia syntezę ATP.
+      - $\mathrm{NADP^+}$ działa głównie w **anabolizmie**: w fazie fotosyntezy zależnej od światła jest redukowany, a $\mathrm{NADPH}$ dostarcza elektronów do reakcji syntezy, np. w cyklu Calvina.
+
+  - id: bio-enz-010
+    type: card
+    cke: III.3.1
+    difficulty: 1
+    title: Enzymy jako biokatalizatory
+    body: |-
+      **Enzymy** to biokatalizatory: przyspieszają reakcje chemiczne w organizmie. Prawie wszystkie są białkami, a o ich działaniu decyduje struktura przestrzenna cząsteczki.
+
+      Niektóre cząsteczki RNA też mają właściwości katalityczne; nazywa się je **rybozymami**. Przykładem jest rRNA w rybosomie, który katalizuje tworzenie wiązań peptydowych podczas translacji.
+
+  - id: bio-enz-011
+    type: card
+    cke: III.3.1
+    difficulty: 2
+    title: Enzymy proste i złożone
+    body: |-
+      **Enzymy proste** są zbudowane wyłącznie z białka (np. pepsyna). **Enzymy złożone (holoenzymy)** składają się z:
+      - **apoenzymu**: części białkowej,
+      - **kofaktora**: części niebiałkowej, niezbędnej do działania (jon metalu albo związek organiczny).
+
+      Kofaktor związany z apoenzymem trwale to **grupa prostetyczna** (np. hem w katalazie). Kofaktor organiczny związany nietrwale, odłączający się po reakcji, to **koenzym** (np. $\mathrm{NAD^+}$). Wiele koenzymów powstaje z witamin, np. $\mathrm{NAD^+}$ z witaminy B3 (PP), a FAD z witaminy B2.
+
+  - id: bio-enz-012
+    type: card
+    cke: III.3.1
+    difficulty: 2
+    title: Centrum aktywne
+    body: |-
+      **Centrum aktywne** to niewielki fragment cząsteczki enzymu (zwykle zagłębienie), w którym wiąże się substrat i zachodzi reakcja. Tworzą je łańcuchy boczne kilku aminokwasów, często odległych w łańcuchu polipeptydowym, ale zbliżonych dzięki zwinięciu białka (struktura III-rzędowa).
+
+      Substrat wiąże się w nim słabymi, nietrwałymi wiązaniami (m.in. wodorowymi i jonowymi). Kształt i rozmieszczenie ładunków w centrum aktywnym decydują o tym, jaki substrat enzym przyłączy.
+
+  - id: bio-enz-013
+    type: card
+    cke: III.3.2
+    difficulty: 1
+    title: Na czym polega kataliza enzymatyczna
+    body: |-
+      Enzym **obniża energię aktywacji**, czyli energię potrzebną do rozpoczęcia reakcji, dlatego reakcja zachodzi szybciej w temperaturze ciała.
+
+      Enzym:
+      - nie zużywa się w reakcji i może działać wielokrotnie, więc wystarcza go niewiele,
+      - nie zmienia bilansu energetycznego reakcji ani stanu równowagi, tylko przyspiesza jej osiągnięcie,
+      - nie umożliwia reakcji, które same z siebie nie mogłyby zajść.
+
+  - id: bio-enz-014
+    type: card
+    cke: III.3.2
+    difficulty: 2
+    title: Kompleks enzym-substrat i modele jego powstawania
+    body: |-
+      Substrat (S) wiąże się w centrum aktywnym enzymu (E), tworząc nietrwały **kompleks enzym-substrat (ES)**. W kompleksie substrat przekształca się w produkt (P), który się odłącza, a enzym wraca do stanu wyjściowego: E + S → ES → EP → E + P.
+
+      - **Model zamka i klucza**: centrum aktywne jest sztywne i od początku dokładnie pasuje do substratu.
+      - **Model indukowanego dopasowania**: centrum aktywne jest elastyczne i zmienia kształt podczas wiązania substratu, dopasowując się do niego. Ten model lepiej opisuje działanie enzymów.
+
+  - id: bio-enz-015
+    type: card
+    cke: III.3.2
+    difficulty: 2
+    title: Swoistość enzymów
+    body: |-
+      **Swoistość substratowa**: enzym wiąże tylko określony substrat (albo grupę bardzo podobnych substratów), bo tylko on pasuje kształtem i rozmieszczeniem ładunków do centrum aktywnego. Np. laktaza rozkłada laktozę, a sacharoza jest substratem sacharazy.
+
+      **Swoistość działania**: enzym katalizuje tylko jeden rodzaj reakcji danego substratu (np. laktaza hydrolizuje laktozę, ale jej nie utlenia).
+
+  - id: bio-enz-016
+    type: card
+    cke: III.3.3
+    difficulty: 2
+    title: Aktywacja enzymów
+    body: |-
+      Aktywność enzymów może być zwiększana przez:
+      - **aktywatory**, np. jony metali ($\mathrm{Mg^{2+}}$, $\mathrm{Zn^{2+}}$),
+      - **aktywację proenzymów**: niektóre enzymy powstają w formie nieaktywnej i stają się aktywne po odcięciu fragmentu łańcucha (np. pepsynogen zmienia się w pepsynę w kwaśnym środowisku żołądka, trypsynogen w trypsynę pod wpływem enterokinazy w jelicie); chroni to komórki, które je wytwarzają, przed strawieniem,
+      - **fosforylację**: przyłączenie reszty fosforanowej (z ATP) zmienia aktywność niektórych enzymów, a jej odłączenie przywraca stan wyjściowy.
+
+  - id: bio-enz-017
+    type: card
+    cke: III.3.3
+    difficulty: 2
+    title: Inhibicja kompetycyjna
+    body: |-
+      **Inhibitor kompetycyjny** ma budowę podobną do substratu i wiąże się w **centrum aktywnym**, konkurując z substratem. Hamowanie jest odwracalne: im więcej substratu w stosunku do inhibitora, tym słabsze hamowanie, a duży nadmiar substratu może je praktycznie znieść.
+
+      Przykłady: malonian hamuje dehydrogenazę bursztynianową (enzym cyklu Krebsa), bo przypomina bursztynian; przy zatruciu metanolem podaje się etanol, który konkuruje z metanolem o dehydrogenazę alkoholową.
+
+  - id: bio-enz-018
+    type: card
+    cke: III.3.3
+    difficulty: 2
+    title: Inhibicja niekompetycyjna
+    body: |-
+      **Inhibitor niekompetycyjny** nie przypomina substratu i wiąże się z enzymem **poza centrum aktywnym**. Zmienia kształt cząsteczki enzymu, także centrum aktywnego, przez co enzym gorzej katalizuje reakcję.
+
+      Zwiększenie stężenia substratu nie znosi tego hamowania, bo substrat i inhibitor nie konkurują o to samo miejsce. Inhibicja niekompetycyjna, podobnie jak kompetycyjna, jest odwracalna: inhibitor wiąże się nietrwale.
+
+  - id: bio-enz-019
+    type: card
+    cke: III.3.3
+    difficulty: 3
+    title: Regulacja allosteryczna
+    body: |-
+      **Enzymy allosteryczne** mają oprócz centrum aktywnego **centrum allosteryczne** (regulatorowe). Przyłączenie do niego cząsteczki efektora zmienia kształt enzymu, a przez to centrum aktywnego:
+      - **aktywator allosteryczny** zwiększa aktywność enzymu,
+      - **inhibitor allosteryczny** ją zmniejsza.
+
+      Efektor wiąże się nietrwale, więc regulacja jest odwracalna. Enzymy allosteryczne katalizują często kluczowe reakcje szlaków, np. pierwszy etap.
+
+  - id: bio-enz-020
+    type: card
+    cke: III.3.3
+    difficulty: 2
+    title: Inhibicja nieodwracalna
+    body: |-
+      **Inhibitor nieodwracalny** wiąże się z enzymem trwale (zwykle wiązaniem kowalencyjnym), najczęściej w centrum aktywnym, i trwale go unieczynnia. Usunięcie inhibitora z otoczenia nie przywraca aktywności; komórka musi wytworzyć nowe cząsteczki enzymu.
+
+      Przykłady: jony metali ciężkich (np. rtęci, ołowiu) wiążące się z grupami -SH białek oraz związki fosforoorganiczne (niektóre środki owadobójcze, gazy bojowe), które blokują acetylocholinoesterazę.
+
+  - id: bio-enz-021
+    type: card
+    cke: III.3.4
+    difficulty: 2
+    title: Sprzężenie zwrotne ujemne
+    body: |-
+      W **ujemnym sprzężeniu zwrotnym** produkt końcowy szlaku hamuje enzym katalizujący jedną z pierwszych reakcji tego szlaku (zwykle jako inhibitor allosteryczny). Gdy produktu jest dużo, szlak zwalnia; gdy produkt zostanie zużyty, hamowanie ustępuje i szlak przyspiesza.
+
+      Zapobiega to nadprodukcji i marnowaniu substratów oraz energii. Przykład: izoleucyna hamuje enzym katalizujący pierwszą reakcję szlaku jej syntezy z treoniny.
+
+  - id: bio-enz-022
+    type: card
+    cke: III.3.5
+    difficulty: 1
+    title: Wpływ temperatury na aktywność enzymów
+    body: |-
+      Wraz ze wzrostem temperatury aktywność enzymu rośnie (cząsteczki poruszają się szybciej i częściej się zderzają) aż do **temperatury optymalnej**; u enzymów człowieka jest ona zbliżona do temperatury ciała (ok. 37 °C).
+
+      Powyżej optimum aktywność gwałtownie spada, bo białko enzymu ulega **denaturacji** (zmienia się kształt centrum aktywnego), zwykle nieodwracalnie. Niska temperatura spowalnia reakcję, ale zwykle nie niszczy enzymu: po ogrzaniu aktywność wraca. Enzymy bakterii z gorących źródeł mają optimum znacznie wyższe.
+
+  - id: bio-enz-023
+    type: card
+    cke: III.3.5
+    difficulty: 2
+    title: Wpływ pH na aktywność enzymów
+    body: |-
+      Każdy enzym ma **optimum pH**, w którym działa najaktywniej. Zmiana pH zmienia ładunki grup aminokwasów (także w centrum aktywnym), co osłabia wiązanie substratu; silne odchylenie od optimum powoduje denaturację.
+
+      Przykłady optimum pH:
+      - pepsyna (żołądek): ok. 2,
+      - amylaza ślinowa: ok. 7,
+      - trypsyna (jelito cienkie): ok. 8,5.
+
+  - id: bio-enz-024
+    type: card
+    cke: III.3.5
+    difficulty: 2
+    title: Wpływ stężenia substratu i enzymu
+    body: |-
+      Przy stałej ilości enzymu szybkość reakcji rośnie wraz ze stężeniem substratu, ale tylko do pewnej wartości maksymalnej. Gdy wszystkie centra aktywne są zajęte (**enzym jest wysycony**), dalsze zwiększanie stężenia substratu nie przyspiesza reakcji.
+
+      Wtedy reakcję może przyspieszyć tylko zwiększenie ilości enzymu: przy nadmiarze substratu szybkość reakcji jest wprost proporcjonalna do stężenia enzymu.
+
+  - id: bio-enz-025
+    type: card
+    cke: III.3.5
+    difficulty: 2
+    title: Doświadczenie z katalazą
+    body: |-
+      **Katalaza** (enzym z grupą prostetyczną hem, obecny głównie w peroksysomach) rozkłada szkodliwy nadtlenek wodoru: $\mathrm{2H_2O_2 \rightarrow 2H_2O + O_2}$.
+
+      Na kawałek surowej wątroby nalewa się roztwór $\mathrm{H_2O_2}$: wydzielają się pęcherzyki tlenu i powstaje piana. Na wątrobie ugotowanej piana praktycznie nie powstaje, bo wysoka temperatura zdenaturowała katalazę. Ilość piany (albo objętość wydzielonego tlenu) jest miarą aktywności enzymu.
+
+  - id: bio-enz-026
+    type: card
+    cke: III.3.5
+    difficulty: 2
+    title: Doświadczenie z proteinazą
+    body: |-
+      Świeży ananas zawiera **bromelainę**, enzym rozkładający białka (proteinazę). Podobne enzymy mają kiwi i papaja.
+
+      Do roztworu żelatyny (białka) dodaje się świeży sok z ananasa: galaretka nie tężeje, bo enzym rozkłada żelatynę na krótkie fragmenty. Z sokiem wcześniej ugotowanym albo z ananasem z puszki galaretka tężeje, bo ogrzewanie zdenaturowało enzym.
+
+  - id: bio-enz-027
+    type: card
+    cke: III.3.5
+    difficulty: 2
+    title: Próba kontrolna i badawcza
+    body: |-
+      **Próba badawcza** to zestaw, w którym działa badany czynnik (zmienna niezależna). **Próba kontrolna** różni się od niej tylko brakiem tego czynnika; wszystkie inne warunki (ilość materiału, objętość i stężenie roztworu, czas) są jednakowe. Porównanie obu prób pokazuje wpływ badanego czynnika.
+
+      Np. problem: „Czy wysoka temperatura wpływa na aktywność katalazy?”. Próba badawcza: wątroba ugotowana, próba kontrolna: wątroba surowa, obie zalane tym samym roztworem $\mathrm{H_2O_2}$.
+
+  # ---------- pytania ----------
+
+  - id: bio-enz-028
+    type: mcq
+    cke: III.1.1
+    info: bio-enz-001
+    difficulty: 1
+    question: Co jest cechą każdego szlaku metabolicznego?
+    options:
+      - Produkt jednej reakcji jest substratem kolejnej reakcji
+      - Ostatnia reakcja odtwarza związek wyjściowy
+      - Wszystkie reakcje katalizuje jeden enzym
+      - Zachodzi wyłącznie w mitochondriach
+    answer: 0
+    explanation: Szlak to ciąg reakcji, w którym produkt jednej jest substratem następnej, a każdą reakcję katalizuje osobny, swoisty enzym. Odtwarzanie związku wyjściowego to cecha tylko cykli metabolicznych.
+
+  - id: bio-enz-029
+    type: flashcard
+    cke: III.1.1
+    info: bio-enz-001
+    difficulty: 1
+    front: Metabolity pośrednie
+    back: Związki powstające w kolejnych reakcjach szlaku metabolicznego między substratem wyjściowym a produktem końcowym.
+
+  - id: bio-enz-030
+    type: tf
+    cke: III.1.1
+    info: bio-enz-002
+    difficulty: 2
+    statement: W cyklu metabolicznym związek rozpoczynający cykl jest zużywany w całości i każdy obrót wymaga dostarczenia jego nowej porcji z zewnątrz.
+    answer: false
+    explanation: W cyklu związek wyjściowy odtwarza się w ostatniej reakcji i wchodzi w kolejny obrót, dlatego jego niewielka ilość wystarcza do przekształcania dużej ilości substratu.
+
+  - id: bio-enz-031
+    type: pairs
+    cke: III.1.1
+    info: bio-enz-002
+    difficulty: 2
+    prompt: Dopasuj cykl metaboliczny do związku, który jest w nim odtwarzany.
+    pairs:
+      - [Cykl Krebsa, Szczawiooctan]
+      - [Cykl Calvina, RuBP]
+      - [Cykl mocznikowy, Ornityna]
+
+  - id: bio-enz-032
+    type: mcq
+    cke: III.1.1
+    info: bio-enz-002
+    difficulty: 2
+    question: Który proces jest cyklem metabolicznym?
+    options:
+      - Cykl Calvina
+      - Glikoliza
+      - Fermentacja mleczanowa
+      - Synteza glikogenu z glukozy
+    answer: 0
+    explanation: W cyklu Calvina odtwarza się RuBP, który wiąże kolejne cząsteczki CO₂. Glikoliza i pozostałe procesy to szlaki, które nie odtwarzają związku wyjściowego.
+
+  - id: bio-enz-033
+    type: tf
+    cke: III.1.2
+    info: bio-enz-003
+    difficulty: 1
+    statement: Reakcje anaboliczne są endoergiczne, czyli wymagają dostarczenia energii.
+    answer: true
+    explanation: Anabolizm to synteza związków złożonych z prostszych, która wymaga energii. Katabolizm, czyli rozkład, energię uwalnia.
+
+  - id: bio-enz-034
+    type: mcq
+    cke: III.1.2
+    info: bio-enz-003
+    difficulty: 1
+    question: Który proces jest przykładem katabolizmu?
+    options:
+      - Rozkład glikogenu do glukozy
+      - Synteza glikogenu z glukozy
+      - Synteza białek z aminokwasów
+      - Fotosynteza
+    answer: 0
+    explanation: Rozkład związku złożonego na prostsze to katabolizm. Synteza glikogenu, synteza białek i fotosynteza to procesy anaboliczne.
+
+  - id: bio-enz-035
+    type: cloze
+    cke: III.1.2
+    info: bio-enz-003
+    difficulty: 1
+    text: "Rozkład związków złożonych na prostsze, połączony z uwalnianiem energii, to [[katabolizm]], a synteza związków złożonych z prostszych, wymagająca energii, to [[anabolizm]]."
+
+  - id: bio-enz-036
+    type: mcq
+    cke: III.1.2
+    info: bio-enz-004
+    difficulty: 2
+    question: Które stwierdzenie poprawnie opisuje powiązanie anabolizmu z katabolizmem?
+    options:
+      - Energia uwolniona w katabolizmie i przekazana przez ATP jest zużywana w anabolizmie
+      - Energia uwolniona w anabolizmie jest zużywana w katabolizmie
+      - Procesy anaboliczne i kataboliczne nigdy nie wykorzystują tych samych związków
+      - Katabolizm zachodzi tylko wtedy, gdy anabolizm jest całkowicie zahamowany
+    answer: 0
+    explanation: Katabolizm uwalnia energię, która w postaci ATP napędza syntezy. Oba typy procesów zachodzą równocześnie i wymieniają się związkami, np. produkty anabolizmu są substratami katabolizmu.
+
+  - id: bio-enz-037
+    type: tf
+    cke: III.1.2
+    info: bio-enz-004
+    difficulty: 2
+    statement: Enzymy katalizujące reakcje kataboliczne same powstają w procesie anabolicznym.
+    answer: true
+    explanation: Enzymy są białkami, a synteza białek to proces anaboliczny. To jeden z przejawów powiązania obu typów procesów.
+
+  - id: bio-enz-038
+    type: tf
+    cke: III.1.2
+    info: bio-enz-004
+    difficulty: 2
+    statement: Katabolizm dostarcza komórce tylko energii, a wszystkie substraty do syntez muszą pochodzić bezpośrednio z pokarmu.
+    answer: false
+    explanation: Katabolizm dostarcza także prostych związków, np. acetylo-CoA czy aminokwasów, z których komórka buduje związki złożone.
+
+  - id: bio-enz-039
+    type: mcq
+    cke: III.2.1
+    info: bio-enz-005
+    difficulty: 1
+    question: Jakie składniki budują cząsteczkę ATP?
+    options:
+      - Adenina, ryboza i trzy reszty fosforanowe
+      - Adenina, deoksyryboza i trzy reszty fosforanowe
+      - Adenozyna, ryboza i dwie reszty fosforanowe
+      - Adenina, glukoza i trzy reszty fosforanowe
+    answer: 0
+    explanation: ATP to nukleotyd zawierający adeninę, rybozę i trzy reszty fosforanowe. Adenozyna to już adenina połączona z rybozą, więc nie zawiera dodatkowej rybozy.
+
+  - id: bio-enz-040
+    type: cloze
+    cke: III.2.1
+    info: bio-enz-005
+    difficulty: 2
+    text: "W cząsteczce ATP pierwsza reszta fosforanowa łączy się z rybozą wiązaniem [[estrowym|fosfoestrowym]], a reszty fosforanowe łączą się ze sobą wiązaniami [[bezwodnikowymi|wysokoenergetycznymi]]."
+
+  - id: bio-enz-041
+    type: tf
+    cke: III.2.1
+    info: bio-enz-005
+    difficulty: 2
+    statement: W cząsteczce ATP występują trzy wiązania wysokoenergetyczne, po jednym przy każdej reszcie fosforanowej.
+    answer: false
+    explanation: Wysokoenergetyczne są dwa wiązania bezwodnikowe między resztami fosforanowymi. Wiązanie estrowe łączące pierwszą resztę z rybozą nie jest wysokoenergetyczne.
+
+  - id: bio-enz-042
+    type: mcq
+    cke: III.2.1
+    info: bio-enz-006
+    difficulty: 2
+    question: Która cecha budowy ATP umożliwia mu pełnienie roli przenośnika energii w komórce?
+    options:
+      - Obecność wysokoenergetycznych wiązań bezwodnikowych między resztami fosforanowymi
+      - Obecność wiązania estrowego między rybozą a pierwszą resztą fosforanową
+      - Obecność adeniny, która tworzy wiązania wodorowe z tyminą
+      - Obecność deoksyrybozy zamiast rybozy
+    answer: 0
+    explanation: Hydroliza wiązań bezwodnikowych między resztami fosforanowymi uwalnia dużą porcję energii. ATP zawiera rybozę, a wiązanie estrowe nie jest wysokoenergetyczne.
+
+  - id: bio-enz-043
+    type: cloze
+    cke: III.2.1
+    info: bio-enz-006
+    difficulty: 1
+    text: "W wyniku hydrolizy ATP powstaje [[ADP|adenozynodifosforan]] i reszta fosforanowa, a uwolniona energia jest wykorzystywana np. w transporcie [[aktywnym]]."
+
+  - id: bio-enz-044
+    type: tf
+    cke: III.2.1
+    info: bio-enz-006
+    difficulty: 2
+    statement: Hydroliza ATP do ADP i reszty fosforanowej uwalnia energię, którą komórka wykorzystuje m.in. do skurczu mięśni i syntezy związków.
+    answer: true
+    explanation: Energia z rozkładu wiązania między resztami fosforanowymi napędza procesy wymagające energii, np. skurcz mięśni, transport aktywny i reakcje anaboliczne.
+
+  - id: bio-enz-045
+    type: tf
+    cke: III.2.1
+    info: bio-enz-007
+    difficulty: 2
+    statement: ATP jest głównym długoterminowym magazynem energii w komórce.
+    answer: false
+    explanation: 'ATP to przenośnik energii: komórka ma go niewiele i stale go odtwarza z ADP. Zapasy energii gromadzi w glikogenie, skrobi i tłuszczach.'
+
+  - id: bio-enz-046
+    type: flashcard
+    cke: III.2.1
+    info: bio-enz-007
+    difficulty: 1
+    front: Fosforylacja ADP
+    back: Przyłączenie reszty fosforanowej do ADP, w wyniku którego powstaje ATP. Wymaga energii z procesów katabolicznych (fosforylacja substratowa i oksydacyjna) albo ze światła (fotofosforylacja).
+
+  - id: bio-enz-047
+    type: mcq
+    cke: III.2.1
+    info: bio-enz-007
+    difficulty: 2
+    question: W jakiej postaci organizmy gromadzą zapasy energii na dłuższy czas?
+    options:
+      - Glikogenu, skrobi i tłuszczów
+      - ATP zgromadzonego w cytozolu
+      - ADP i reszt fosforanowych
+      - Zredukowanych przenośników NADH i FADH₂
+    answer: 0
+    explanation: ATP jest stale zużywany i odtwarzany, więc nie służy do długotrwałego magazynowania energii. Zapasem są związki złożone, np. glikogen, skrobia i tłuszcze.
+
+  - id: bio-enz-048
+    type: pairs
+    cke: III.2.2
+    info: bio-enz-008
+    difficulty: 2
+    prompt: Dopasuj formę utlenioną przenośnika do jego formy zredukowanej.
+    pairs:
+      - ['$\mathrm{NAD^+}$', '$\mathrm{NADH + H^+}$']
+      - ['$\mathrm{FAD}$', '$\mathrm{FADH_2}$']
+      - ['$\mathrm{NADP^+}$', '$\mathrm{NADPH + H^+}$']
+
+  - id: bio-enz-049
+    type: tf
+    cke: III.2.2
+    info: bio-enz-008
+    difficulty: 2
+    statement: 'Przyjmując elektrony i protony odłączone od substratu, $\mathrm{NAD^+}$ ulega utlenieniu do $\mathrm{NADH}$.'
+    answer: false
+    explanation: Przyjęcie elektronów to redukcja. NAD⁺ redukuje się do NADH, a substrat, który oddał elektrony, zostaje utleniony.
+
+  - id: bio-enz-050
+    type: mcq
+    cke: III.2.2
+    info: bio-enz-008
+    difficulty: 2
+    question: Co dzieje się z substratem, od którego dehydrogenaza odłącza elektrony i protony przekazywane na NAD⁺?
+    options:
+      - Zostaje utleniony
+      - Zostaje zredukowany
+      - Zostaje ufosforylowany
+      - Ulega hydrolizie
+    answer: 0
+    explanation: Oddanie elektronów (w komórce zwykle razem z protonami) to utlenianie. Równocześnie NAD⁺ przyjmuje elektrony, czyli ulega redukcji.
+
+  - id: bio-enz-051
+    type: mcq
+    cke: III.2.2
+    info: bio-enz-009
+    difficulty: 2
+    question: Który przenośnik w zredukowanej postaci dostarcza elektronów do reakcji cyklu Calvina?
+    options:
+      - NADPH
+      - NADH
+      - FADH₂
+      - ATP
+    answer: 0
+    explanation: NADP⁺ jest redukowany w fazie zależnej od światła, a NADPH dostarcza elektronów do syntez w cyklu Calvina. NADH i FADH₂ oddają elektrony głównie do łańcucha oddechowego, a ATP nie jest przenośnikiem elektronów.
+
+  - id: bio-enz-052
+    type: tf
+    cke: III.2.2
+    info: bio-enz-009
+    difficulty: 2
+    statement: NADH i FADH₂ powstające w cyklu Krebsa oddają elektrony do łańcucha oddechowego, co umożliwia syntezę ATP.
+    answer: true
+    explanation: NAD⁺ i FAD przyjmują elektrony z utlenianych substratów w katabolizmie, a ich zredukowane formy przekazują je do łańcucha oddechowego.
+
+  - id: bio-enz-053
+    type: flashcard
+    cke: III.2.2
+    info: bio-enz-009
+    difficulty: 2
+    front: Czym różni się główna rola NAD⁺ od roli NADP⁺?
+    back: NAD⁺ przyjmuje elektrony głównie w procesach katabolicznych (np. glikoliza, cykl Krebsa), a NADPH dostarcza elektronów głównie do procesów anabolicznych (np. cykl Calvina).
+
+  - id: bio-enz-054
+    type: tf
+    cke: III.3.1
+    info: bio-enz-010
+    difficulty: 2
+    statement: Wszystkie enzymy są białkami.
+    answer: false
+    explanation: Prawie wszystkie enzymy są białkami, ale istnieją też rybozymy, czyli cząsteczki RNA o właściwościach katalitycznych, np. rRNA katalizujący tworzenie wiązań peptydowych w rybosomie.
+
+  - id: bio-enz-055
+    type: flashcard
+    cke: III.3.1
+    info: bio-enz-010
+    difficulty: 2
+    front: Rybozym
+    back: Cząsteczka RNA o właściwościach katalitycznych, np. rRNA w rybosomie, który katalizuje tworzenie wiązań peptydowych.
+
+  - id: bio-enz-056
+    type: pairs
+    cke: III.3.1
+    info: bio-enz-011
+    difficulty: 2
+    prompt: Dopasuj pojęcie do jego opisu.
+    pairs:
+      - [Apoenzym, Białkowa część enzymu złożonego]
+      - [Kofaktor, Niebiałkowa część enzymu złożonego]
+      - [Grupa prostetyczna, Kofaktor trwale związany z apoenzymem]
+      - [Koenzym, Organiczny kofaktor związany nietrwale]
+      - [Holoenzym, Kompletny enzym złożony z obu części]
+
+  - id: bio-enz-057
+    type: mcq
+    cke: III.3.1
+    info: bio-enz-011
+    difficulty: 2
+    question: Hem jest trwale związany z białkową częścią katalazy. Jak nazywa się taki składnik enzymu?
+    options:
+      - Grupa prostetyczna
+      - Koenzym
+      - Apoenzym
+      - Centrum allosteryczne
+    answer: 0
+    explanation: Kofaktor trwale związany z apoenzymem to grupa prostetyczna. Koenzym jest związany nietrwale, a apoenzym to część białkowa.
+
+  - id: bio-enz-058
+    type: tf
+    cke: III.3.1
+    info: bio-enz-011
+    difficulty: 2
+    statement: Apoenzym pozbawiony niezbędnego kofaktora nie wykazuje aktywności katalitycznej.
+    answer: true
+    explanation: Enzym złożony działa tylko jako holoenzym, czyli apoenzym połączony z kofaktorem.
+
+  - id: bio-enz-059
+    type: mcq
+    cke: III.3.1
+    info: bio-enz-011
+    difficulty: 3
+    question: Niedobór której witaminy może ograniczać wytwarzanie koenzymu NAD⁺?
+    options:
+      - Witaminy B3 (PP)
+      - Witaminy B2
+      - Witaminy C
+      - Witaminy D
+    answer: 0
+    explanation: NAD⁺ powstaje z witaminy B3 (PP, niacyny). Z witaminy B2 powstaje FAD.
+
+  - id: bio-enz-060
+    type: mcq
+    cke: III.3.1
+    info: bio-enz-012
+    difficulty: 2
+    question: Dlaczego w centrum aktywnym mogą współdziałać aminokwasy położone daleko od siebie w łańcuchu polipeptydowym?
+    options:
+      - Bo zwinięcie łańcucha w strukturze III-rzędowej zbliża je do siebie
+      - Bo struktura I-rzędowa ustawia je obok siebie
+      - Bo łączą się z substratem wiązaniami peptydowymi
+      - Bo centrum aktywne tworzy kofaktor, a nie aminokwasy
+    answer: 0
+    explanation: Centrum aktywne tworzą łańcuchy boczne aminokwasów zbliżonych dzięki przestrzennemu zwinięciu białka. Substrat wiąże się słabymi wiązaniami, nie peptydowymi.
+
+  - id: bio-enz-061
+    type: tf
+    cke: III.3.1
+    info: bio-enz-012
+    difficulty: 2
+    statement: Substrat wiąże się w centrum aktywnym enzymu trwałymi wiązaniami kowalencyjnymi.
+    answer: false
+    explanation: Substrat wiąże się w centrum aktywnym słabymi, nietrwałymi wiązaniami (m.in. wodorowymi i jonowymi), dlatego produkt może się później odłączyć.
+
+  - id: bio-enz-062
+    type: flashcard
+    cke: III.3.1
+    info: bio-enz-012
+    difficulty: 1
+    front: Centrum aktywne enzymu
+    back: Niewielki fragment cząsteczki enzymu, utworzony przez łańcuchy boczne kilku aminokwasów, w którym wiąże się substrat i zachodzi reakcja.
+
+  - id: bio-enz-063
+    type: mcq
+    cke: III.3.2
+    info: bio-enz-013
+    difficulty: 1
+    question: Na czym polega działanie enzymu jako katalizatora?
+    options:
+      - Obniża energię aktywacji reakcji
+      - Dostarcza energii potrzebnej do reakcji
+      - Przesuwa stan równowagi reakcji w stronę produktów
+      - Podwyższa temperaturę w miejscu reakcji
+    answer: 0
+    explanation: Enzym obniża energię aktywacji, dzięki czemu reakcja zachodzi szybciej. Nie dostarcza energii i nie zmienia stanu równowagi, tylko przyspiesza jej osiągnięcie.
+
+  - id: bio-enz-064
+    type: tf
+    cke: III.3.2
+    info: bio-enz-013
+    difficulty: 1
+    statement: Cząsteczka enzymu po przeprowadzeniu reakcji może katalizować kolejne reakcje.
+    answer: true
+    explanation: Enzym nie zużywa się w reakcji, dlatego działa wielokrotnie i wystarcza go niewiele.
+
+  - id: bio-enz-065
+    type: tf
+    cke: III.3.2
+    info: bio-enz-013
+    difficulty: 2
+    statement: Dzięki enzymom w komórce mogą zachodzić reakcje, które bez katalizatora w ogóle nie byłyby możliwe energetycznie.
+    answer: false
+    explanation: Enzym nie zmienia bilansu energetycznego reakcji. Przyspiesza tylko reakcje, które mogłyby zajść same, choć bardzo powoli.
+
+  - id: bio-enz-066
+    type: order
+    cke: III.3.2
+    info: bio-enz-014
+    difficulty: 1
+    prompt: Ułóż etapy katalizy enzymatycznej we właściwej kolejności.
+    items:
+      - Przyłączenie substratu do centrum aktywnego
+      - Powstanie kompleksu enzym-substrat
+      - Przekształcenie substratu w produkt
+      - Odłączenie produktu i powrót enzymu do stanu wyjściowego
+
+  - id: bio-enz-067
+    type: mcq
+    cke: III.3.2
+    info: bio-enz-014
+    difficulty: 2
+    question: Co zakłada model indukowanego dopasowania?
+    options:
+      - Centrum aktywne zmienia kształt podczas wiązania substratu
+      - Centrum aktywne jest sztywne i od początku idealnie pasuje do substratu
+      - Substrat zmienia kształt enzymu poza centrum aktywnym, w centrum allosterycznym
+      - Enzym wiąże dowolny substrat, a reakcję wybiera kofaktor
+    answer: 0
+    explanation: W modelu indukowanego dopasowania elastyczne centrum aktywne dopasowuje się do substratu podczas jego wiązania. Sztywne, z góry dopasowane centrum to model zamka i klucza.
+
+  - id: bio-enz-068
+    type: tf
+    cke: III.3.2
+    info: bio-enz-014
+    difficulty: 2
+    statement: W modelu indukowanego dopasowania centrum aktywne enzymu jest sztywne, a jego kształt od początku dokładnie pasuje do substratu.
+    answer: false
+    explanation: Sztywne, z góry dopasowane centrum aktywne zakłada model zamka i klucza. W modelu indukowanego dopasowania centrum aktywne jest elastyczne i zmienia kształt podczas wiązania substratu.
+
+  - id: bio-enz-069
+    type: mcq
+    cke: III.3.2
+    info: bio-enz-015
+    difficulty: 2
+    question: Dlaczego laktaza nie rozkłada sacharozy?
+    options:
+      - Sacharoza nie pasuje do centrum aktywnego laktazy
+      - Laktaza katalizuje tylko reakcje utleniania
+      - Sacharoza jest inhibitorem nieodwracalnym laktazy
+      - Laktaza działa tylko w kwaśnym środowisku żołądka
+    answer: 0
+    explanation: 'To przejaw swoistości substratowej: centrum aktywne laktazy pasuje kształtem i rozmieszczeniem ładunków do laktozy, a sacharozę rozkłada inny enzym, sacharaza.'
+
+  - id: bio-enz-070
+    type: flashcard
+    cke: III.3.2
+    info: bio-enz-015
+    difficulty: 2
+    front: Swoistość substratowa enzymu
+    back: Zdolność enzymu do wiązania tylko określonego substratu (albo grupy bardzo podobnych substratów), które pasują kształtem i rozmieszczeniem ładunków do jego centrum aktywnego.
+
+  - id: bio-enz-071
+    type: tf
+    cke: III.3.2
+    info: bio-enz-015
+    difficulty: 2
+    statement: Swoistość działania enzymu oznacza, że katalizuje on tylko jeden rodzaj reakcji danego substratu.
+    answer: true
+    explanation: Np. laktaza tylko hydrolizuje laktozę, a nie przeprowadza innych reakcji z jej udziałem.
+
+  - id: bio-enz-072
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-016
+    difficulty: 2
+    question: Dlaczego pepsyna jest wydzielana do żołądka w postaci nieaktywnego pepsynogenu?
+    options:
+      - Chroni to komórki, które ją wytwarzają, przed strawieniem
+      - Pepsynogen działa lepiej w zasadowym środowisku żołądka
+      - Pepsynogen jest aktywowany przez enterokinazę w żołądku
+      - Pepsyna rozkładałaby w żołądku skrobię
+    answer: 0
+    explanation: Enzym trawiący białka wytwarzany od razu w formie aktywnej trawiłby komórki, które go produkują. Pepsynogen staje się pepsyną dopiero w kwaśnym środowisku żołądka; enterokinaza aktywuje trypsynogen w jelicie.
+
+  - id: bio-enz-073
+    type: cloze
+    cke: III.3.3
+    info: bio-enz-016
+    difficulty: 2
+    text: "Pepsynogen zmienia się w aktywną [[pepsynę]] w kwaśnym środowisku żołądka, a trypsynogen w trypsynę pod wpływem [[enterokinazy|enteropeptydazy]] w jelicie."
+
+  - id: bio-enz-074
+    type: tf
+    cke: III.3.3
+    info: bio-enz-016
+    difficulty: 2
+    statement: Przyłączenie reszty fosforanowej do cząsteczki enzymu może zmienić jego aktywność.
+    answer: true
+    explanation: Fosforylacja to jeden ze sposobów regulacji aktywności enzymów; odłączenie reszty fosforanowej przywraca stan wyjściowy.
+
+  - id: bio-enz-075
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-017
+    difficulty: 2
+    question: Jak można osłabić działanie inhibitora kompetycyjnego?
+    options:
+      - Zwiększając stężenie substratu
+      - Zmniejszając stężenie substratu
+      - Podnosząc temperaturę znacznie powyżej optimum
+      - Zmniejszając ilość enzymu
+    answer: 0
+    explanation: Inhibitor kompetycyjny konkuruje z substratem o centrum aktywne, więc nadmiar substratu wypiera go i hamowanie słabnie. Temperatura powyżej optimum denaturuje enzym.
+
+  - id: bio-enz-076
+    type: tf
+    cke: III.3.3
+    info: bio-enz-017
+    difficulty: 2
+    statement: Malonian hamuje dehydrogenazę bursztynianową, ponieważ jest podobny do bursztynianu i wiąże się w centrum aktywnym tego enzymu.
+    answer: true
+    explanation: 'To klasyczny przykład inhibicji kompetycyjnej: inhibitor podobny do substratu konkuruje z nim o centrum aktywne.'
+
+  - id: bio-enz-077
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-017
+    difficulty: 3
+    question: Dlaczego przy zatruciu metanolem podaje się etanol?
+    options:
+      - Etanol konkuruje z metanolem o centrum aktywne dehydrogenazy alkoholowej
+      - Etanol nieodwracalnie unieczynnia dehydrogenazę alkoholową
+      - Etanol wiąże się z metanolem i tworzy związek wydalany z moczem
+      - Etanol przyłącza się do centrum allosterycznego i aktywuje rozkład metanolu
+    answer: 0
+    explanation: 'Etanol działa jak inhibitor kompetycyjny: zajmuje centrum aktywne dehydrogenazy alkoholowej, więc metanol jest przekształcany wolniej.'
+
+  - id: bio-enz-078
+    type: tf
+    cke: III.3.3
+    info: bio-enz-018
+    difficulty: 2
+    statement: Hamowanie przez inhibitor niekompetycyjny można znieść, zwiększając stężenie substratu.
+    answer: false
+    explanation: Inhibitor niekompetycyjny wiąże się poza centrum aktywnym i nie konkuruje z substratem, więc nadmiar substratu nie znosi hamowania.
+
+  - id: bio-enz-079
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-018
+    difficulty: 2
+    question: Gdzie wiąże się inhibitor niekompetycyjny i jak działa?
+    options:
+      - Poza centrum aktywnym; zmienia kształt enzymu, także centrum aktywnego
+      - W centrum aktywnym; konkuruje z substratem o miejsce wiązania
+      - W centrum aktywnym; trwale niszczy enzym wiązaniem kowalencyjnym
+      - Z substratem; zmienia jego kształt tak, że nie pasuje do enzymu
+    answer: 0
+    explanation: Inhibitor niekompetycyjny przyłącza się w innym miejscu niż substrat i zmienia konformację enzymu. Konkurencja o centrum aktywne to cecha inhibicji kompetycyjnej.
+
+  - id: bio-enz-080
+    type: pairs
+    cke: III.3.3
+    info: bio-enz-018
+    difficulty: 3
+    prompt: Dopasuj rodzaj inhibicji do jej cechy.
+    pairs:
+      - [Kompetycyjna, Nadmiar substratu osłabia hamowanie]
+      - [Niekompetycyjna, Inhibitor wiąże się nietrwale poza centrum aktywnym]
+      - [Nieodwracalna, Usunięcie inhibitora nie przywraca aktywności enzymu]
+
+  - id: bio-enz-081
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-019
+    difficulty: 3
+    question: Co dzieje się po przyłączeniu inhibitora allosterycznego do enzymu?
+    options:
+      - Zmienia się kształt enzymu i centrum aktywnego, więc aktywność enzymu spada
+      - Inhibitor zajmuje centrum aktywne, więc substrat nie może się przyłączyć
+      - Enzym zostaje trwale zdenaturowany
+      - Zwiększa się powinowactwo enzymu do substratu
+    answer: 0
+    explanation: Inhibitor allosteryczny wiąże się w centrum allosterycznym, a nie aktywnym, i zmienia konformację enzymu. Wzrost aktywności powoduje aktywator allosteryczny.
+
+  - id: bio-enz-082
+    type: flashcard
+    cke: III.3.3
+    info: bio-enz-019
+    difficulty: 3
+    front: Centrum allosteryczne
+    back: Miejsce w cząsteczce enzymu allosterycznego, inne niż centrum aktywne, do którego przyłącza się efektor (aktywator lub inhibitor), zmieniając kształt enzymu i jego aktywność.
+
+  - id: bio-enz-083
+    type: tf
+    cke: III.3.3
+    info: bio-enz-019
+    difficulty: 3
+    statement: Inhibitor allosteryczny przyłącza się do centrum aktywnego enzymu i blokuje dostęp substratu.
+    answer: false
+    explanation: Inhibitor allosteryczny wiąże się w centrum allosterycznym, czyli poza centrum aktywnym, i zmniejsza aktywność enzymu przez zmianę jego kształtu.
+
+  - id: bio-enz-084
+    type: mcq
+    cke: III.3.3
+    info: bio-enz-020
+    difficulty: 2
+    question: Co odróżnia inhibicję nieodwracalną od odwracalnej?
+    options:
+      - Inhibitor trwale wiąże się z enzymem i usunięcie go z otoczenia nie przywraca aktywności
+      - Inhibitor wiąże się zawsze poza centrum aktywnym
+      - Inhibitor jest podobny do substratu i konkuruje z nim
+      - Hamowanie można znieść, zwiększając stężenie substratu
+    answer: 0
+    explanation: Inhibitor nieodwracalny wiąże się trwale, zwykle kowalencyjnie, i unieczynnia enzym na stałe; komórka musi wytworzyć nowe cząsteczki enzymu.
+
+  - id: bio-enz-085
+    type: tf
+    cke: III.3.3
+    info: bio-enz-020
+    difficulty: 2
+    statement: Związki fosforoorganiczne, np. niektóre środki owadobójcze, nieodwracalnie hamują acetylocholinoesterazę.
+    answer: true
+    explanation: Wiążą się trwale z enzymem i go unieczynniają, dlatego są silnymi truciznami.
+
+  - id: bio-enz-086
+    type: cloze
+    cke: III.3.3
+    info: bio-enz-020
+    difficulty: 2
+    text: "Jony metali ciężkich, np. rtęci i ołowiu, hamują enzymy [[nieodwracalnie]], bo trwale wiążą się z grupami -SH białek."
+
+  - id: bio-enz-087
+    type: order
+    cke: III.3.4
+    info: bio-enz-021
+    difficulty: 2
+    prompt: Ułóż etapy regulacji szlaku metabolicznego przez ujemne sprzężenie zwrotne.
+    items:
+      - Rośnie stężenie produktu końcowego szlaku
+      - Produkt końcowy przyłącza się do enzymu pierwszego etapu szlaku
+      - Szlak zwalnia i powstaje mniej produktu
+      - Produkt zostaje zużyty, a jego stężenie spada
+      - Hamowanie ustępuje i szlak przyspiesza
+
+  - id: bio-enz-088
+    type: mcq
+    cke: III.3.4
+    info: bio-enz-021
+    difficulty: 2
+    question: Który enzym szlaku jest najczęściej hamowany przez produkt końcowy w ujemnym sprzężeniu zwrotnym?
+    options:
+      - Enzym katalizujący jedną z pierwszych reakcji szlaku
+      - Enzym katalizujący ostatnią reakcję szlaku
+      - Enzym, który rozkłada produkt końcowy
+      - Każdy enzym szlaku w jednakowym stopniu
+    answer: 0
+    explanation: Zahamowanie wczesnego etapu zatrzymuje cały szlak i zapobiega gromadzeniu się metabolitów pośrednich oraz marnowaniu substratów i energii.
+
+  - id: bio-enz-089
+    type: tf
+    cke: III.3.4
+    info: bio-enz-021
+    difficulty: 2
+    statement: W ujemnym sprzężeniu zwrotnym wzrost stężenia produktu końcowego przyspiesza jego wytwarzanie.
+    answer: false
+    explanation: 'Jest odwrotnie: nadmiar produktu końcowego hamuje enzym wczesnego etapu szlaku, więc produktu powstaje mniej.'
+
+  - id: bio-enz-090
+    type: cloze
+    cke: III.3.4
+    info: bio-enz-021
+    difficulty: 2
+    text: "Izoleucyna hamuje enzym katalizujący pierwszą reakcję szlaku jej syntezy z [[treoniny]]; jest to przykład ujemnego [[sprzężenia zwrotnego]]."
+
+  - id: bio-enz-091
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-022
+    difficulty: 1
+    question: Dlaczego powyżej temperatury optymalnej aktywność enzymu gwałtownie spada?
+    options:
+      - Białko enzymu ulega denaturacji i zmienia się kształt centrum aktywnego
+      - Cząsteczki substratu poruszają się zbyt wolno
+      - Enzym zużywa się szybciej w każdej reakcji
+      - Rośnie energia aktywacji reakcji niekatalizowanej
+    answer: 0
+    explanation: Wysoka temperatura niszczy strukturę przestrzenną białka (denaturacja), a zniekształcone centrum aktywne nie wiąże substratu. Wzrost temperatury przyspiesza ruch cząsteczek, a nie go spowalnia.
+
+  - id: bio-enz-092
+    type: tf
+    cke: III.3.5
+    info: bio-enz-022
+    difficulty: 2
+    statement: Niska temperatura zwykle nieodwracalnie niszczy enzymy, podobnie jak wysoka.
+    answer: false
+    explanation: Niska temperatura spowalnia reakcję, ale zwykle nie denaturuje enzymu; po ogrzaniu aktywność wraca. Nieodwracalną denaturację powoduje temperatura wysoka.
+
+  - id: bio-enz-093
+    type: tf
+    cke: III.3.5
+    info: bio-enz-022
+    difficulty: 1
+    statement: Optimum temperatury enzymów człowieka jest zbliżone do temperatury ciała, czyli ok. 37 °C.
+    answer: true
+    explanation: Enzymy człowieka działają najaktywniej w temperaturze ciała. Enzymy bakterii z gorących źródeł mają optimum znacznie wyższe.
+
+  - id: bio-enz-094
+    type: pairs
+    cke: III.3.5
+    info: bio-enz-023
+    difficulty: 2
+    prompt: Dopasuj enzym do przybliżonego optimum pH.
+    pairs:
+      - [Pepsyna, ok. 2]
+      - [Amylaza ślinowa, ok. 7]
+      - [Trypsyna, 'ok. 8,5']
+
+  - id: bio-enz-095
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-023
+    difficulty: 2
+    question: Dlaczego zmiana pH wpływa na aktywność enzymu?
+    options:
+      - Zmienia ładunki grup aminokwasów, także w centrum aktywnym
+      - Zmienia sekwencję aminokwasów w łańcuchu enzymu
+      - Rozkłada wiązania peptydowe w cząsteczce enzymu
+      - Zmienia ilość energii dostarczanej do reakcji
+    answer: 0
+    explanation: Zmiana pH zmienia stopień zjonizowania grup aminokwasów, co osłabia wiązanie substratu, a duże odchylenie od optimum denaturuje enzym. Sekwencja aminokwasów (struktura I-rzędowa) pozostaje bez zmian.
+
+  - id: bio-enz-096
+    type: tf
+    cke: III.3.5
+    info: bio-enz-023
+    difficulty: 2
+    statement: Pepsyna działa najaktywniej w środowisku obojętnym, a w kwaśnym traci aktywność.
+    answer: false
+    explanation: Optimum pH pepsyny wynosi ok. 2, co odpowiada kwaśnemu środowisku żołądka. W środowisku obojętnym najaktywniejsza jest np. amylaza ślinowa.
+
+  - id: bio-enz-097
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-024
+    difficulty: 2
+    question: Szybkość reakcji enzymatycznej przestała rosnąć mimo dalszego zwiększania stężenia substratu. Co jest tego przyczyną?
+    options:
+      - Wszystkie centra aktywne enzymu są zajęte przez substrat
+      - Enzym uległ denaturacji pod wpływem substratu
+      - Nadmiar substratu działa jak inhibitor nieodwracalny
+      - Substrat zaczął wiązać się w centrum allosterycznym
+    answer: 0
+    explanation: Przy stałej ilości enzymu szybkość reakcji rośnie tylko do momentu wysycenia enzymu. Dalej przyspieszyć reakcję może jedynie zwiększenie ilości enzymu.
+
+  - id: bio-enz-098
+    type: tf
+    cke: III.3.5
+    info: bio-enz-024
+    difficulty: 2
+    statement: Przy nadmiarze substratu dwukrotne zwiększenie stężenia enzymu przyspiesza reakcję w przybliżeniu dwukrotnie.
+    answer: true
+    explanation: Gdy substratu jest w nadmiarze, szybkość reakcji jest wprost proporcjonalna do stężenia enzymu.
+
+  - id: bio-enz-099
+    type: cloze
+    cke: III.3.5
+    info: bio-enz-024
+    difficulty: 2
+    text: "Gdy wszystkie centra aktywne są zajęte przez substrat, mówimy, że enzym jest [[wysycony|nasycony]], i dalsze zwiększanie stężenia substratu nie przyspiesza reakcji."
+
+  - id: bio-enz-100
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-025
+    difficulty: 2
+    question: Jaki gaz tworzy pęcherzyki piany po zalaniu surowej wątroby roztworem nadtlenku wodoru?
+    options:
+      - Tlen
+      - Wodór
+      - Dwutlenek węgla
+      - Para wodna
+    answer: 0
+    explanation: Katalaza rozkłada nadtlenek wodoru do wody i tlenu, a wydzielający się tlen tworzy pianę.
+
+  - id: bio-enz-101
+    type: tf
+    cke: III.3.5
+    info: bio-enz-025
+    difficulty: 2
+    statement: Na ugotowanej wątrobie zalanej roztworem nadtlenku wodoru piana praktycznie nie powstaje, bo katalaza uległa denaturacji.
+    answer: true
+    explanation: Katalaza jest białkiem, więc wysoka temperatura ją denaturuje i enzym przestaje rozkładać nadtlenek wodoru.
+
+  - id: bio-enz-102
+    type: flashcard
+    cke: III.3.5
+    info: bio-enz-025
+    difficulty: 1
+    front: Katalaza
+    back: Enzym (z grupą prostetyczną hem, głównie w peroksysomach) rozkładający szkodliwy nadtlenek wodoru do wody i tlenu.
+
+  - id: bio-enz-103
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-026
+    difficulty: 2
+    question: Dlaczego galaretka z żelatyny nie tężeje po dodaniu świeżego soku z ananasa?
+    options:
+      - Bromelaina z ananasa rozkłada białko żelatyny na krótkie fragmenty
+      - Kwasy z ananasa rozkładają skrobię, która zagęszcza galaretkę
+      - Cukry z ananasa wiążą wodę potrzebną do tężenia żelatyny
+      - Bromelaina rozkłada tłuszcze zawarte w żelatynie
+    answer: 0
+    explanation: Żelatyna jest białkiem, a bromelaina to enzym rozkładający białka (proteinaza). Krótkie fragmenty białka nie tworzą galaretki.
+
+  - id: bio-enz-104
+    type: tf
+    cke: III.3.5
+    info: bio-enz-026
+    difficulty: 2
+    statement: Galaretka z dodatkiem ananasa z puszki tężeje, ponieważ ogrzewanie podczas produkcji konserwy zdenaturowało enzym rozkładający białka.
+    answer: true
+    explanation: Bromelaina jest białkiem i wysoka temperatura ją unieczynnia, więc nie rozkłada żelatyny.
+
+  - id: bio-enz-105
+    type: mcq
+    cke: III.3.5
+    info: bio-enz-027
+    difficulty: 2
+    question: 'Problem badawczy: „Czy wysoka temperatura wpływa na aktywność katalazy?”. Który zestaw jest próbą kontrolną?'
+    options:
+      - Surowa wątroba zalana roztworem H₂O₂
+      - Ugotowana wątroba zalana roztworem H₂O₂
+      - Ugotowana wątroba zalana wodą destylowaną
+      - Surowa wątroba ogrzana do 100 °C po zalaniu roztworem H₂O₂
+    answer: 0
+    explanation: Próba kontrolna różni się od badawczej tylko brakiem badanego czynnika, tu wysokiej temperatury. Ugotowana wątroba z H₂O₂ to próba badawcza.
+
+  - id: bio-enz-106
+    type: tf
+    cke: III.3.5
+    info: bio-enz-027
+    difficulty: 2
+    statement: Próba kontrolna i próba badawcza powinny różnić się tylko jednym czynnikiem, którego wpływ się bada.
+    answer: true
+    explanation: Wszystkie pozostałe warunki (ilość materiału, objętość i stężenie roztworu, czas) muszą być jednakowe, inaczej nie wiadomo, który czynnik spowodował różnicę w wynikach.
+
+  - id: bio-enz-107
+    type: flashcard
+    cke: III.3.5
+    info: bio-enz-027
+    difficulty: 1
+    front: Próba kontrolna
+    back: Zestaw doświadczalny, który różni się od próby badawczej tylko brakiem badanego czynnika; służy do porównania i pokazuje, jaki wpływ ma ten czynnik.

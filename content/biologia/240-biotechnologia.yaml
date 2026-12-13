@@ -1,0 +1,1482 @@
+# Biologia (rozszerzona), XV. Biotechnologia. Podstawy inżynierii genetycznej: biotechnologia tradycyjna
+# i molekularna, enzymy, hybrydyzacja, elektroforeza, PCR, sekwencjonowanie, profil genetyczny, GMO,
+# klonowanie, komórki macierzyste, poradnictwo genetyczne, terapia genowa, szanse, zagrożenia i etyka.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-biotechnologia
+subject: biologia
+title: Biotechnologia i inżynieria genetyczna
+cke: 'XV. Biotechnologia. Podstawy inżynierii genetycznej'
+order: 240
+items:
+  - id: bio-biotech-001
+    type: card
+    cke: XV.1
+    difficulty: 1
+    title: Biotechnologia tradycyjna i molekularna
+    body: |-
+      **Biotechnologia** wykorzystuje organizmy (głównie mikroorganizmy), ich komórki lub enzymy do wytwarzania produktów i usług.
+
+      - **tradycyjna**: korzysta z naturalnych zdolności organizmów, których materiału genetycznego nie zmieniano metodami inżynierii genetycznej (co najwyżej wyselekcjonowano wydajniejsze szczepy); np. fermentacja w produkcji żywności, antybiotyki z grzybów, oczyszczanie ścieków,
+      - **molekularna**: opiera się na inżynierii genetycznej, czyli celowych zmianach DNA i przenoszeniu genów między organizmami; np. ludzka insulina z bakterii, rośliny transgeniczne, PCR, terapia genowa.
+
+  - id: bio-biotech-002
+    type: mcq
+    cke: XV.1
+    info: bio-biotech-001
+    difficulty: 1
+    question: Który przykład należy do biotechnologii molekularnej?
+    options:
+      - Produkcja penicyliny w hodowli wydajnego szczepu pędzlaka
+      - Wytwarzanie jogurtu przez bakterie fermentacji mlekowej
+      - Produkcja ludzkiej insuliny przez bakterie z wprowadzonym genem człowieka
+      - Oczyszczanie ścieków za pomocą osadu czynnego
+    answer: 2
+    explanation: Wprowadzenie genu człowieka do bakterii to metoda inżynierii genetycznej, czyli biotechnologia molekularna. Pozostałe procesy wykorzystują naturalne zdolności organizmów (biotechnologia tradycyjna).
+
+  - id: bio-biotech-003
+    type: tf
+    cke: XV.1
+    info: bio-biotech-001
+    difficulty: 2
+    statement: Otrzymywanie antybiotyków z wyselekcjonowanych, wydajniejszych szczepów grzybów, bez zmieniania ich DNA metodami inżynierii genetycznej, to przykład biotechnologii molekularnej.
+    answer: false
+    explanation: Selekcja wydajnych szczepów bez ingerencji w DNA metodami inżynierii genetycznej to biotechnologia tradycyjna.
+
+  - id: bio-biotech-004
+    type: card
+    cke: XV.2
+    difficulty: 1
+    title: Biotechnologia tradycyjna w przemyśle spożywczym
+    body: |-
+      - **fermentacja alkoholowa** drożdży (*Saccharomyces cerevisiae*): pieczywo (wydzielany $\mathrm{CO_2}$ spulchnia ciasto), wino, piwo,
+      - **fermentacja mlekowa** bakterii: jogurt, kefir (ziarna kefirowe zawierają bakterie i drożdże), kiszonki; kwas mlekowy obniża pH i hamuje rozwój drobnoustrojów psujących żywność,
+      - **sery**: bakterie mlekowe zakwaszają mleko, a podpuszczka (preparat zawierający enzym chymozynę) ścina jego białka; niektóre sery dojrzewają z udziałem pleśni *Penicillium*,
+      - **ocet**: bakterie octowe utleniają etanol do kwasu octowego.
+
+  - id: bio-biotech-005
+    type: pairs
+    cke: XV.2
+    info: bio-biotech-004
+    difficulty: 1
+    prompt: Dopasuj produkt spożywczy do procesu, który decyduje o jego powstaniu.
+    pairs:
+      - [Pieczywo drożdżowe, CO2 z fermentacji alkoholowej spulchnia ciasto]
+      - [Kiszona kapusta, Kwas mlekowy wytworzony przez bakterie obniża pH]
+      - [Ocet, Bakterie octowe utleniają etanol]
+      - [Ser, Podpuszczka (chymozyna) ścina białka mleka]
+
+  - id: bio-biotech-006
+    type: mcq
+    cke: XV.2
+    info: bio-biotech-004
+    difficulty: 1
+    question: Które drobnoustroje odpowiadają za wyrastanie ciasta drożdżowego i jaki proces przy tym zachodzi?
+    options:
+      - Bakterie mlekowe, które w fermentacji mlekowej wytwarzają kwas mlekowy
+      - Drożdże, które w fermentacji alkoholowej wydzielają dwutlenek węgla
+      - Bakterie octowe, które utleniają etanol do kwasu octowego
+      - Pleśnie *Penicillium*, które rozkładają białka mąki
+    answer: 1
+    explanation: Drożdże *Saccharomyces cerevisiae* fermentują cukry do etanolu i CO2, a pęcherzyki CO2 spulchniają ciasto.
+
+  - id: bio-biotech-007
+    type: tf
+    cke: XV.2
+    info: bio-biotech-004
+    difficulty: 1
+    statement: Kiszonki są trwałe, bo kwas mlekowy wytworzony przez bakterie obniża pH i hamuje rozwój drobnoustrojów powodujących psucie.
+    answer: true
+    explanation: Bakterie fermentacji mlekowej zakwaszają środowisko, a niskie pH hamuje rozwój większości drobnoustrojów psujących żywność.
+
+  - id: bio-biotech-008
+    type: card
+    cke: XV.2
+    difficulty: 1
+    title: Biotechnologia tradycyjna w farmacji
+    body: |-
+      Antybiotyki produkuje się w hodowlach mikroorganizmów, które wytwarzają je naturalnie:
+      - **penicylinę** wytwarzają grzyby z rodzaju *Penicillium* (pędzlak),
+      - **streptomycynę** wytwarzają promieniowce z rodzaju *Streptomyces*, czyli bakterie.
+
+      Wydajność produkcji zwiększa się, selekcjonując najwydajniejsze szczepy i dobierając warunki hodowli w bioreaktorach (fermentorach).
+
+  - id: bio-biotech-009
+    type: mcq
+    cke: XV.2
+    info: bio-biotech-008
+    difficulty: 1
+    question: Które zestawienie antybiotyku i jego naturalnego producenta jest poprawne?
+    options:
+      - Streptomycyna, grzyby z rodzaju *Penicillium*
+      - Penicylina, promieniowce z rodzaju *Streptomyces*
+      - Penicylina, grzyby z rodzaju *Penicillium*
+      - Penicylina, bakterie *Escherichia coli*
+    answer: 2
+    explanation: Penicylinę wytwarza pędzlak (*Penicillium*), a streptomycynę promieniowce z rodzaju *Streptomyces*.
+
+  - id: bio-biotech-010
+    type: tf
+    cke: XV.2
+    info: bio-biotech-008
+    difficulty: 2
+    statement: Promieniowce, z których pozyskuje się streptomycynę, należą do grzybów.
+    answer: false
+    explanation: Promieniowce (np. *Streptomyces*) to bakterie, mimo nitkowatej budowy przypominającej strzępki grzybów.
+
+  - id: bio-biotech-011
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Biotechnologia tradycyjna w rolnictwie
+    body: |-
+      - **kiszonki paszowe** (np. z kukurydzy, traw): fermentacja mlekowa konserwuje paszę dla zwierząt,
+      - **biopreparaty**: np. opryski preparatami z bakterią *Bacillus thuringiensis*, której białka są toksyczne dla larw niektórych owadów; to biologiczna ochrona roślin (w odróżnieniu od kukurydzy Bt, do której gen tej bakterii wprowadzono metodami inżynierii genetycznej),
+      - **szczepionki bakterii brodawkowych** (*Rhizobium*) dla roślin motylkowatych zwiększają wiązanie azotu atmosferycznego,
+      - **kompostowanie**: mikroorganizmy rozkładają odpady organiczne do próchnicy, stosowanej jako nawóz.
+
+  - id: bio-biotech-012
+    type: mcq
+    cke: XV.2
+    info: bio-biotech-011
+    difficulty: 2
+    question: Co jest przykładem biologicznej ochrony roślin metodą biotechnologii tradycyjnej?
+    options:
+      - Uprawa kukurydzy z wprowadzonym genem *Bacillus thuringiensis*
+      - Oprysk upraw preparatem zawierającym bakterie *Bacillus thuringiensis*
+      - Uprawa soi z bakteryjnym genem tolerancji na herbicyd
+      - Oprysk upraw syntetycznym insektycydem
+    answer: 1
+    explanation: Biopreparat z naturalnymi bakteriami to biotechnologia tradycyjna. Kukurydza Bt i soja z obcym genem to organizmy transgeniczne (biotechnologia molekularna), a syntetyczny insektycyd to ochrona chemiczna.
+
+  - id: bio-biotech-013
+    type: tf
+    cke: XV.2
+    info: bio-biotech-011
+    difficulty: 1
+    statement: Zaszczepianie roślin motylkowatych bakteriami brodawkowymi zwiększa ilość azotu atmosferycznego wiązanego na potrzeby tych roślin.
+    answer: true
+    explanation: Bakterie brodawkowe (*Rhizobium*) w brodawkach korzeniowych wiążą azot atmosferyczny i udostępniają go roślinie.
+
+  - id: bio-biotech-014
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Oczyszczanie ścieków i biodegradacja
+    body: |-
+      W biologicznej oczyszczalni ścieki miesza się z **osadem czynnym**, czyli zawiesiną bakterii i pierwotniaków, i napowietrza: mikroorganizmy tlenowe rozkładają związki organiczne ze ścieków.
+
+      Nadmiar osadu poddaje się **fermentacji metanowej** w komorach beztlenowych; powstaje **biogaz** (głównie metan, poza tym $\mathrm{CO_2}$), wykorzystywany jako paliwo.
+
+      **Biodegradacja** to rozkład substancji przez organizmy. Wykorzystuje się ją w **bioremediacji**, czyli oczyszczaniu środowiska, np. bakterie rozkładające ropę naftową oczyszczają skażoną glebę i wodę.
+
+  - id: bio-biotech-015
+    type: mcq
+    cke: XV.2
+    info: bio-biotech-014
+    difficulty: 1
+    question: Jaki gaz jest głównym składnikiem biogazu powstającego podczas fermentacji osadów ściekowych?
+    options:
+      - Metan
+      - Wodór
+      - Tlen
+      - Amoniak
+    answer: 0
+    explanation: Fermentacja metanowa przebiega bez dostępu tlenu, a jej głównym produktem gazowym jest metan (obok CO2).
+
+  - id: bio-biotech-016
+    type: tf
+    cke: XV.2
+    info: bio-biotech-014
+    difficulty: 2
+    statement: Osad czynny rozkłada zanieczyszczenia organiczne w warunkach beztlenowych, dlatego komór z osadem czynnym się nie napowietrza.
+    answer: false
+    explanation: Komory z osadem czynnym się napowietrza, bo zanieczyszczenia rozkładają w nim mikroorganizmy tlenowe. Warunki beztlenowe panują w komorach fermentacji metanowej nadmiaru osadu.
+
+  - id: bio-biotech-017
+    type: flashcard
+    cke: XV.2
+    info: bio-biotech-014
+    difficulty: 1
+    front: Co to jest bioremediacja?
+    back: Oczyszczanie środowiska (gleby, wody) z zanieczyszczeń dzięki ich biodegradacji przez organizmy, np. rozkład ropy naftowej przez bakterie.
+
+  - id: bio-biotech-018
+    type: card
+    cke: XV.3
+    difficulty: 1
+    title: Enzymy, narzędzia inżynierii genetycznej
+    body: |-
+      - **enzymy restrykcyjne**: przecinają dwuniciowe DNA w określonych, krótkich sekwencjach,
+      - **ligaza DNA**: łączy fragmenty DNA, tworząc wiązania fosfodiestrowe w szkielecie cukrowo-fosforanowym (w komórce łączy m.in. fragmenty Okazaki),
+      - **polimeraza DNA**: syntetyzuje nić DNA na matrycy DNA (PCR, sekwencjonowanie),
+      - **odwrotna transkryptaza**: syntetyzuje DNA na matrycy RNA; tak otrzymuje się **cDNA**, czyli DNA komplementarny do mRNA.
+
+  - id: bio-biotech-019
+    type: pairs
+    cke: XV.3
+    info: bio-biotech-018
+    difficulty: 1
+    prompt: Dopasuj enzym do jego zastosowania w inżynierii genetycznej.
+    pairs:
+      - [Enzym restrykcyjny, Przecina DNA w określonej sekwencji]
+      - [Ligaza DNA, Łączy fragmenty DNA wiązaniem fosfodiestrowym]
+      - [Polimeraza DNA, Syntetyzuje DNA na matrycy DNA]
+      - [Odwrotna transkryptaza, Syntetyzuje cDNA na matrycy mRNA]
+
+  - id: bio-biotech-020
+    type: mcq
+    cke: XV.3
+    info: bio-biotech-018
+    difficulty: 2
+    question: Jakie wiązanie tworzy ligaza DNA, łącząc fragmenty DNA?
+    options:
+      - Wodorowe między zasadami komplementarnymi
+      - N-glikozydowe między deoksyrybozą a zasadą
+      - Fosfodiestrowe w szkielecie cukrowo-fosforanowym
+      - Peptydowe między sąsiednimi nukleotydami
+    answer: 2
+    explanation: Ligaza zszywa szkielet nici, tworząc wiązanie fosfodiestrowe między sąsiednimi nukleotydami. Wiązania wodorowe między zasadami powstają samorzutnie.
+
+  - id: bio-biotech-022
+    type: card
+    cke: XV.3
+    difficulty: 2
+    title: Enzymy restrykcyjne
+    body: |-
+      **Enzymy restrykcyjne** (restryktazy) to enzymy bakterii, które rozpoznają w dwuniciowym DNA krótką, specyficzną sekwencję (zwykle 4–8 par nukleotydów) i przecinają w niej obie nici. U bakterii chronią przed obcym DNA, np. bakteriofagów; własne DNA bakterii jest chronione dzięki metylacji rozpoznawanych sekwencji.
+
+      Rozpoznawane sekwencje są zwykle **palindromowe**: obie nici czytane w kierunku 5' → 3' mają tę samą sekwencję, np. GAATTC rozpoznawane przez enzym *Eco*RI (nić komplementarna to 3'-CTTAAG-5', czyli od 5' też GAATTC).
+
+  - id: bio-biotech-023
+    type: flashcard
+    cke: XV.3
+    info: bio-biotech-022
+    difficulty: 1
+    front: Jaką naturalną funkcję pełnią enzymy restrykcyjne w komórkach bakterii?
+    back: Chronią bakterię przed obcym DNA (np. bakteriofagów), przecinając je w określonych sekwencjach.
+
+  - id: bio-biotech-024
+    type: tf
+    cke: XV.3
+    info: bio-biotech-022
+    difficulty: 2
+    statement: Bakteria wytwarzająca enzym restrykcyjny chroni własne DNA przed jego działaniem, metylując rozpoznawane przez ten enzym sekwencje.
+    answer: true
+    explanation: Zmetylowane sekwencje nie są cięte przez enzym restrykcyjny, więc enzym niszczy tylko obce, niezmetylowane DNA.
+
+  - id: bio-biotech-025
+    type: mcq
+    cke: XV.3
+    info: bio-biotech-022
+    difficulty: 3
+    question: Która z sekwencji (zapisanych od końca 5') jest palindromowa, czyli może być typowym miejscem rozpoznawanym przez enzym restrykcyjny?
+    options:
+      - GGATTC
+      - AGCTTA
+      - GACCAG
+      - GGATCC
+    answer: 3
+    explanation: Nić komplementarna do GGATCC to 3'-CCTAGG-5', czyli od końca 5' również GGATCC. Dla pozostałych sekwencji nić komplementarna czytana od 5' daje inną sekwencję (np. dla GGATTC jest to GAATCC).
+
+  - id: bio-biotech-026
+    type: card
+    cke: XV.3
+    difficulty: 2
+    title: Lepkie i tępe końce
+    body: |-
+      Gdy enzym przecina obie nici w miejscach przesuniętych względem siebie, powstają **lepkie końce**, czyli krótkie jednoniciowe odcinki. Np. *Eco*RI przecina sekwencję GAATTC między G i A, zostawiając jednoniciowe odcinki AATT. Lepkie końce powstałe po cięciu **tym samym enzymem** są komplementarne, więc fragmenty DNA z różnych źródeł (np. gen i plazmid) łatwo się łączą wiązaniami wodorowymi.
+
+      Gdy enzym przecina obie nici w tym samym miejscu, powstają **tępe końce** (np. enzym *Sma*I); łączą się one znacznie mniej wydajnie.
+
+  - id: bio-biotech-027
+    type: mcq
+    cke: XV.3
+    info: bio-biotech-026
+    difficulty: 2
+    question: Dlaczego gen i plazmid, które mają zostać połączone, przecina się tym samym enzymem restrykcyjnym?
+    options:
+      - Powstają komplementarne lepkie końce, które mogą się ze sobą połączyć
+      - Enzym restrykcyjny jednocześnie łączy fragmenty wiązaniami fosfodiestrowymi
+      - Tylko wtedy powstają tępe końce, które łączą się najwydajniej
+      - Enzym restrykcyjny usuwa przy tym z genu introny
+    answer: 0
+    explanation: Ten sam enzym zostawia na obu cząsteczkach komplementarne jednoniciowe odcinki (lepkie końce). Trwałe połączenie tworzy potem ligaza, a nie enzym restrykcyjny.
+
+  - id: bio-biotech-028
+    type: tf
+    cke: XV.3
+    info: bio-biotech-026
+    difficulty: 3
+    statement: Lepkie końce powstałe po cięciu DNA enzymem EcoRI są komplementarne do lepkich końców powstałych po cięciu dowolnym innym enzymem restrykcyjnym.
+    answer: false
+    explanation: Komplementarne są lepkie końce powstałe po cięciu tym samym enzymem (albo enzymem dającym identyczne końce). Różne enzymy zwykle zostawiają różne jednoniciowe odcinki.
+
+  - id: bio-biotech-029
+    type: card
+    cke: XV.3
+    difficulty: 2
+    title: Polimerazy DNA w biotechnologii
+    body: |-
+      **Polimeraza DNA** dobudowuje nukleotydy komplementarne do nici matrycowej, wydłużając nową nić w kierunku 5' → 3'. Nie potrafi rozpocząć syntezy sama: potrzebuje **startera**, czyli krótkiego odcinka z wolną grupą 3'-OH.
+
+      W PCR stosuje się **polimerazę Taq** z bakterii *Thermus aquaticus*, żyjącej w gorących źródłach. Jest **termostabilna**: nie traci aktywności, gdy mieszaninę reakcyjną w każdym cyklu ogrzewa się do ok. 95 °C.
+
+  - id: bio-biotech-030
+    type: mcq
+    cke: XV.3
+    info: bio-biotech-029
+    difficulty: 2
+    question: Dlaczego w PCR stosuje się polimerazę Taq?
+    options:
+      - Nie wymaga startera do rozpoczęcia syntezy
+      - Syntetyzuje DNA na matrycy RNA
+      - Przecina DNA w sekwencjach palindromowych
+      - Nie traci aktywności w temperaturze denaturacji DNA
+    answer: 3
+    explanation: Polimeraza Taq pochodzi z bakterii z gorących źródeł i wytrzymuje wielokrotne ogrzewanie do ok. 95 °C. Jak inne polimerazy DNA wymaga startera i matrycy DNA.
+
+  - id: bio-biotech-031
+    type: tf
+    cke: XV.3
+    info: bio-biotech-029
+    difficulty: 1
+    statement: Polimeraza DNA nie potrafi rozpocząć syntezy nowej nici bez startera.
+    answer: true
+    explanation: Polimeraza DNA może tylko wydłużać istniejący odcinek z wolną grupą 3'-OH, dlatego w PCR i sekwencjonowaniu dodaje się startery.
+
+  - id: bio-biotech-032
+    type: card
+    cke: XV.3
+    difficulty: 3
+    title: cDNA, czyli gen bez intronów
+    body: |-
+      Bakterie nie wycinają intronów (nie zachodzi u nich składanie pre-mRNA), więc gen eukariotyczny przeniesiony z genomu do bakterii nie da prawidłowego białka.
+
+      Dlatego izoluje się dojrzałe mRNA, już pozbawione intronów, i za pomocą **odwrotnej transkryptazy** przepisuje je na **cDNA**. cDNA zawiera tylko sekwencje kodujące (eksony), więc wprowadzony do bakterii może posłużyć do wytwarzania białka eukariotycznego.
+
+  - id: bio-biotech-033
+    type: mcq
+    cke: XV.3
+    info: bio-biotech-032
+    difficulty: 3
+    question: Aby otrzymać białko człowieka w bakteriach, do plazmidu wprowadza się zwykle cDNA, a nie gen wycięty z genomu. Dlaczego?
+    options:
+      - Bakteryjne rybosomy nie odczytują mRNA powstałego z genów człowieka
+      - Bakterie nie potrafią usuwać intronów z pre-mRNA
+      - cDNA zawiera introny niezbędne do translacji
+      - Bakterie posługują się innym kodem genetycznym niż człowiek
+    answer: 1
+    explanation: Gen z genomu człowieka zawiera introny, których bakteria nie wytnie. cDNA powstaje na matrycy dojrzałego mRNA, więc introny już nie zawiera.
+
+  - id: bio-biotech-034
+    type: cloze
+    cke: XV.3
+    info: bio-biotech-032
+    difficulty: 2
+    text: 'cDNA otrzymuje się na matrycy [[mRNA]] za pomocą enzymu [[odwrotnej transkryptazy|odwrotna transkryptaza]]; w przeciwieństwie do genu z genomu eukarionta nie zawiera on [[intronów|intronow]].'
+
+  - id: bio-biotech-035
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: Hybrydyzacja DNA
+    body: |-
+      **Hybrydyzacja DNA** to łączenie się komplementarnych pojedynczych nici kwasów nukleinowych pochodzących z różnych źródeł. DNA najpierw się denaturuje (np. przez ogrzanie), a po ochłodzeniu nici łączą się wiązaniami wodorowymi tam, gdzie są komplementarne.
+
+      - **Sonda molekularna**: krótki, jednoniciowy, wyznakowany (np. fluorescencyjnie lub radioaktywnie) fragment DNA (lub RNA) komplementarny do szukanej sekwencji; jej przyłączenie wykrywa określony gen, mutację lub DNA patogenu.
+      - Hybrydyzacja DNA dwóch gatunków służy do oceny pokrewieństwa: im bardziej podobne sekwencje, tym więcej sparowanych zasad i tym wyższa temperatura potrzebna do rozdzielenia nici hybrydy.
+
+  - id: bio-biotech-036
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-035
+    difficulty: 2
+    question: Dlaczego sonda molekularna wykrywa w próbce określony gen?
+    options:
+      - Przecina DNA w obrębie tego genu
+      - Jest jednoniciowa i komplementarna do sekwencji genu, więc się z nim łączy
+      - Powiela ten gen w kolejnych cyklach
+      - Wiąże się z białkiem kodowanym przez ten gen
+    answer: 1
+    explanation: Sonda to wyznakowany jednoniciowy fragment DNA; przyłącza się (hybrydyzuje) tylko do komplementarnej sekwencji, a znacznik pokazuje, gdzie się przyłączyła.
+
+  - id: bio-biotech-037
+    type: tf
+    cke: XV.4
+    info: bio-biotech-035
+    difficulty: 3
+    statement: Hybrydy DNA dwóch blisko spokrewnionych gatunków rozdzielają się w niższej temperaturze niż hybrydy DNA gatunków spokrewnionych daleko.
+    answer: false
+    explanation: Bliskie pokrewieństwo oznacza bardziej podobne sekwencje, więcej sparowanych zasad i więcej wiązań wodorowych, więc do rozdzielenia nici potrzeba wyższej temperatury.
+
+  - id: bio-biotech-038
+    type: card
+    cke: XV.4
+    difficulty: 1
+    title: Elektroforeza DNA
+    body: |-
+      **Elektroforeza** rozdziela fragmenty DNA według długości. Próbki nanosi się do studzienek w żelu (zwykle agarozowym) i przykłada napięcie elektryczne.
+
+      DNA ma ładunek ujemny (reszty fosforanowe), więc wędruje w stronę **anody** (+). Krótsze fragmenty łatwiej przechodzą przez pory żelu, więc w tym samym czasie przebywają dłuższą drogę niż dłuższe.
+
+      Długość fragmentów ustala się, porównując je z **markerem** (wzorcem) zawierającym fragmenty o znanej długości. DNA uwidacznia się barwnikiem świecącym w świetle UV.
+
+  - id: bio-biotech-039
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-038
+    difficulty: 1
+    question: Który fragment DNA przebędzie w żelu agarozowym najdłuższą drogę w tym samym czasie elektroforezy?
+    options:
+      - '3000 par zasad'
+      - '1200 par zasad'
+      - '500 par zasad'
+      - '150 par zasad'
+    answer: 3
+    explanation: Najkrótsze fragmenty najłatwiej przechodzą przez pory żelu, więc wędrują najdalej od studzienki.
+
+  - id: bio-biotech-040
+    type: tf
+    cke: XV.4
+    info: bio-biotech-038
+    difficulty: 1
+    statement: W elektroforezie fragmenty DNA wędrują w kierunku katody, bo reszty fosforanowe nadają im ładunek dodatni.
+    answer: false
+    explanation: Reszty fosforanowe nadają DNA ładunek ujemny, dlatego DNA wędruje do anody (bieguna dodatniego).
+
+  - id: bio-biotech-041
+    type: flashcard
+    cke: XV.4
+    info: bio-biotech-038
+    difficulty: 1
+    front: Do czego służy marker (wzorzec) w elektroforezie DNA?
+    back: Zawiera fragmenty DNA o znanej długości; porównanie z nimi pozwala ustalić długość badanych fragmentów.
+
+  - id: bio-biotech-042
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: Analiza restrykcyjna
+    body: |-
+      W **analizie restrykcyjnej** DNA trawi się jednym lub kilkoma enzymami restrykcyjnymi, a powstałe fragmenty rozdziela elektroforetycznie. Liczba i długość fragmentów zależą od liczby i położenia miejsc cięcia. Całkowite trawienie cząsteczki liniowej z $n$ miejscami cięcia daje $n + 1$ fragmentów, a cząsteczki kolistej (np. plazmidu) $n$ fragmentów.
+
+      Mutacja, która tworzy albo niszczy miejsce rozpoznawane przez enzym, zmienia wzór prążków. Dzięki temu analiza restrykcyjna pozwala porównywać DNA różnych osób i wykrywać niektóre mutacje.
+
+  - id: bio-biotech-043
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-042
+    difficulty: 3
+    question: Plazmid (kolista cząsteczka DNA) ma dwa miejsca rozpoznawane przez enzym EcoRI. Ile fragmentów powstanie po jego całkowitym strawieniu tym enzymem?
+    options:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+    answer: 1
+    explanation: W cząsteczce kolistej liczba fragmentów jest równa liczbie miejsc cięcia. Trzy fragmenty powstałyby z liniowej cząsteczki z dwoma miejscami cięcia.
+
+  - id: bio-biotech-044
+    type: tf
+    cke: XV.4
+    info: bio-biotech-042
+    difficulty: 2
+    statement: Mutacja punktowa w miejscu rozpoznawanym przez enzym restrykcyjny może zmienić liczbę prążków widocznych po elektroforezie.
+    answer: true
+    explanation: Jeśli mutacja zniszczy miejsce cięcia, dwa fragmenty pozostaną połączone w jeden dłuższy; jeśli utworzy nowe, powstanie dodatkowy fragment.
+
+  - id: bio-biotech-045
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: PCR, skład mieszaniny reakcyjnej
+    body: |-
+      **PCR** (łańcuchowa reakcja polimerazy) to powielanie (amplifikacja) wybranego fragmentu DNA w probówce. Mieszanina reakcyjna zawiera:
+      - **matrycę**: badane DNA z fragmentem do powielenia,
+      - **parę starterów**: krótkie jednoniciowe odcinki DNA komplementarne do końców powielanego fragmentu (po jednym dla każdej nici); to one wyznaczają, który fragment zostanie powielony,
+      - **termostabilną polimerazę DNA** (np. Taq),
+      - **mieszaninę deoksyrybonukleotydów** (dNTP), z których powstają nowe nici,
+      - **bufor** zapewniający odpowiednie pH i stężenie jonów $\mathrm{Mg^{2+}}$.
+
+  - id: bio-biotech-046
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-045
+    difficulty: 2
+    question: Który składnik mieszaniny PCR decyduje o tym, który fragment DNA zostanie powielony?
+    options:
+      - Termostabilna polimeraza DNA
+      - Para starterów
+      - Mieszanina deoksyrybonukleotydów
+      - Bufor z jonami magnezu
+    answer: 1
+    explanation: Startery są komplementarne do końców wybranego fragmentu, więc polimeraza dobudowuje nowe nici tylko od tych miejsc.
+
+  - id: bio-biotech-047
+    type: tf
+    cke: XV.4
+    info: bio-biotech-045
+    difficulty: 3
+    statement: W PCR startery są krótkimi odcinkami RNA syntetyzowanymi w trakcie reakcji przez prymazę, tak jak podczas replikacji w komórce.
+    answer: false
+    explanation: W PCR nie ma prymazy. Startery to gotowe, krótkie jednoniciowe odcinki DNA dodawane do mieszaniny reakcyjnej.
+
+  - id: bio-biotech-048
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: PCR, przebieg cyklu
+    body: |-
+      PCR przebiega w cyklach powtarzanych w termocyklerze (zwykle 25–40 razy). Każdy cykl ma trzy etapy:
+      - **denaturacja** (ok. 94–95 °C): rozdzielenie nici DNA przez zerwanie wiązań wodorowych,
+      - **przyłączanie starterów** (zwykle ok. 50–65 °C, zależnie od starterów): startery wiążą się z komplementarnymi odcinkami nici matrycowych,
+      - **wydłużanie** (ok. 72 °C): polimeraza dobudowuje nukleotydy do końców 3' starterów.
+
+      W każdym cyklu liczba kopii powielanego fragmentu teoretycznie się podwaja, więc z jednej cząsteczki po $n$ cyklach powstaje do $2^n$ kopii.
+
+  - id: bio-biotech-049
+    type: order
+    cke: XV.4
+    info: bio-biotech-048
+    difficulty: 1
+    prompt: Ułóż etapy jednego cyklu PCR w kolejności.
+    items:
+      - Denaturacja DNA w ok. 95 °C
+      - Przyłączanie starterów do nici matrycowych
+      - Wydłużanie nowych nici przez polimerazę w ok. 72 °C
+    explanation: Najpierw ogrzewanie rozdziela nici, potem po obniżeniu temperatury przyłączają się startery, a na końcu polimeraza wydłuża nowe nici.
+
+  - id: bio-biotech-050
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-048
+    difficulty: 3
+    question: Ile kopii fragmentu DNA teoretycznie powstanie z jednej dwuniciowej cząsteczki po 10 cyklach PCR?
+    options:
+      - '20'
+      - '100'
+      - '512'
+      - '1024'
+    answer: 3
+    explanation: W każdym cyklu liczba kopii się podwaja, więc po 10 cyklach jest ich 2 do potęgi 10, czyli 1024.
+
+  - id: bio-biotech-051
+    type: tf
+    cke: XV.4
+    info: bio-biotech-048
+    difficulty: 1
+    statement: Podczas przyłączania starterów temperatura mieszaniny jest wyższa niż podczas denaturacji.
+    answer: false
+    explanation: Denaturacja wymaga najwyższej temperatury (ok. 94–95 °C); startery przyłączają się po jej obniżeniu, zwykle do ok. 50–65 °C.
+
+  - id: bio-biotech-052
+    type: card
+    cke: XV.4
+    difficulty: 3
+    title: PCR, próby kontrolne
+    body: |-
+      Wynik PCR jest wiarygodny tylko wtedy, gdy próby kontrolne dały oczekiwany wynik:
+      - **kontrola pozytywna** zawiera DNA na pewno mające szukaną sekwencję (np. z komórek zakażonych wirusem); wynik dodatni potwierdza, że odczynniki, m.in. polimeraza, działają,
+      - **kontrola negatywna** nie zawiera DNA z szukaną sekwencją; wynik ujemny potwierdza, że odczynniki nie są nią zanieczyszczone.
+
+      Dodatni wynik kontroli negatywnej oznacza, że wynik badania jest niewiarygodny i trzeba je powtórzyć.
+
+  - id: bio-biotech-053
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-052
+    difficulty: 3
+    question: W teście PCR na obecność DNA wirusa próba badawcza, kontrola pozytywna i kontrola negatywna dały wynik dodatni. Jak należy zinterpretować wynik?
+    options:
+      - Pacjent jest zakażony, bo próba badawcza dała wynik dodatni
+      - Pacjent nie jest zakażony, bo kontrola negatywna dała wynik dodatni
+      - Polimeraza utraciła aktywność, więc wynik jest fałszywie dodatni
+      - Wynik jest niewiarygodny, bo odczynniki mogły być zanieczyszczone, więc badanie trzeba powtórzyć
+    answer: 3
+    explanation: Kontrola negatywna nie powinna dać produktu. Wynik dodatni wskazuje na zanieczyszczenie odczynników, więc nie można wnioskować o pacjencie. Dodatnia kontrola pozytywna świadczy, że polimeraza działa.
+
+  - id: bio-biotech-054
+    type: tf
+    cke: XV.4
+    info: bio-biotech-052
+    difficulty: 2
+    statement: Kontrola pozytywna w PCR pozwala sprawdzić, czy polimeraza DNA nie utraciła aktywności.
+    answer: true
+    explanation: Kontrola pozytywna zawiera DNA z szukaną sekwencją; jeśli nie da produktu, to któryś odczynnik, np. polimeraza, nie działa.
+
+  - id: bio-biotech-055
+    type: card
+    cke: XV.4
+    difficulty: 3
+    title: Sekwencjonowanie metodą Sangera, zasada
+    body: |-
+      Metoda Sangera ustala kolejność nukleotydów w DNA. Na matrycy, czyli jednej nici badanego DNA, polimeraza wydłuża starter. W mieszaninie są zwykłe deoksyrybonukleotydy (dNTP) i niewielka domieszka **dideoksyrybonukleotydów (ddNTP)**.
+
+      ddNTP nie mają grupy 3'-OH, więc po wbudowaniu ddNTP nie da się przyłączyć kolejnego nukleotydu i synteza nici się kończy. Ponieważ ddNTP wbudowuje się przypadkowo, powstają fragmenty o wszystkich możliwych długościach, a każdy kończy się ddNTP.
+
+  - id: bio-biotech-056
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-055
+    difficulty: 2
+    question: Dlaczego wbudowanie dideoksyrybonukleotydu kończy syntezę nici w metodzie Sangera?
+    options:
+      - Nie ma on grupy fosforanowej
+      - Nie ma on zasady azotowej
+      - Nie ma on grupy 3'-OH, do której przyłącza się kolejny nukleotyd
+      - Nie tworzy on wiązań wodorowych z nicią matrycową
+    answer: 2
+    explanation: Kolejny nukleotyd przyłącza się wiązaniem fosfodiestrowym do grupy 3'-OH końca nici. ddNTP jej nie ma, więc nić nie może być dalej wydłużana.
+
+  - id: bio-biotech-057
+    type: tf
+    cke: XV.4
+    info: bio-biotech-055
+    difficulty: 3
+    statement: W mieszaninie do sekwencjonowania metodą Sangera wszystkie nukleotydy są dideoksyrybonukleotydami.
+    answer: false
+    explanation: ddNTP to tylko niewielka domieszka; gdyby były jedynymi nukleotydami, synteza kończyłaby się na pierwszym wbudowanym nukleotydzie.
+
+  - id: bio-biotech-058
+    type: card
+    cke: XV.4
+    difficulty: 3
+    title: Sekwencjonowanie metodą Sangera, odczyt
+    body: |-
+      Fragmenty powstałe w reakcji rozdziela się elektroforetycznie według długości. Dziś każdy z czterech rodzajów ddNTP jest znakowany innym barwnikiem fluorescencyjnym, a fragmenty rozdziela się w kapilarze; w klasycznej wersji prowadzono cztery reakcje, każdą z domieszką innego ddNTP, i rozdzielano je na czterech ścieżkach żelu.
+
+      Odczytując końcowe nukleotydy fragmentów od najkrótszego do najdłuższego, otrzymuje się sekwencję nowo syntetyzowanej nici w kierunku 5' → 3'. Jest ona komplementarna do nici matrycowej.
+
+  - id: bio-biotech-059
+    type: mcq
+    cke: XV.4
+    info: bio-biotech-058
+    difficulty: 3
+    question: Po rozdziale fragmentów od najkrótszego do najdłuższego odczytano kolejne końcowe nukleotydy A, C, G, G, T. Jaka jest sekwencja odpowiadającego im odcinka nici matrycowej?
+    options:
+      - "5'-ACGGT-3'"
+      - "5'-TGCCA-3'"
+      - "3'-TGCCA-5'"
+      - "3'-ACGGT-5'"
+    answer: 2
+    explanation: "Odczyt daje nową nić 5'-ACGGT-3'. Nić matrycowa jest do niej komplementarna i antyrównoległa, czyli 3'-TGCCA-5'."
+
+  - id: bio-biotech-060
+    type: flashcard
+    cke: XV.4
+    info: bio-biotech-058
+    difficulty: 2
+    front: Czym różniły się cztery reakcje w klasycznej wersji metody Sangera?
+    back: Każda zawierała domieszkę innego dideoksyrybonukleotydu (ddATP, ddCTP, ddGTP albo ddTTP), a produkty rozdzielano na czterech ścieżkach żelu.
+
+  - id: bio-biotech-061
+    type: card
+    cke: XV.5
+    difficulty: 2
+    title: Profil genetyczny w kryminalistyce
+    body: |-
+      **Profil genetyczny** (genetyczny „odcisk palca”) ustala się na podstawie wielu (kilkunastu lub więcej) loci **STR**, czyli krótkich sekwencji powtórzonych tandemowo (jedna za drugą). Liczba powtórzeń w danym locus jest bardzo zmienna między ludźmi; każdy człowiek ma w locus dwa allele, po jednym od każdego z rodziców.
+
+      Odcinki z loci STR powiela się metodą PCR, więc wystarcza śladowa ilość materiału (np. krew, ślina, nasienie, włos z cebulką), a następnie rozdziela się je elektroforetycznie. Identyczny profil mają tylko bliźnięta jednojajowe; u osób niespokrewnionych jego zgodność jest skrajnie mało prawdopodobna.
+
+  - id: bio-biotech-062
+    type: mcq
+    cke: XV.5
+    info: bio-biotech-061
+    difficulty: 2
+    question: Dlaczego do ustalenia profilu genetycznego ze śladu krwi na miejscu przestępstwa stosuje się PCR?
+    options:
+      - Rozdziela fragmenty DNA według długości
+      - Powiela niewielką ilość DNA do ilości wystarczającej do analizy
+      - Ustala kolejność nukleotydów w całym genomie
+      - Przecina DNA w loci STR na fragmenty
+    answer: 1
+    explanation: Ślad zawiera bardzo mało DNA, a PCR powiela wybrane loci STR. Rozdział według długości to zadanie elektroforezy.
+
+  - id: bio-biotech-063
+    type: tf
+    cke: XV.5
+    info: bio-biotech-061
+    difficulty: 1
+    statement: Bliźnięta jednojajowe mają identyczny profil genetyczny STR, więc na jego podstawie nie da się ich odróżnić.
+    answer: true
+    explanation: Bliźnięta jednojajowe powstają z jednej zygoty i mają ten sam materiał genetyczny, a więc te same allele we wszystkich loci STR.
+
+  - id: bio-biotech-064
+    type: card
+    cke: XV.5
+    difficulty: 2
+    title: Ustalanie ojcostwa i identyfikacja osób
+    body: |-
+      W badaniu ojcostwa porównuje się profile STR dziecka, matki i domniemanego ojca. W każdym locus jeden allel dziecka pochodzi od matki, a drugi musi pochodzić od biologicznego ojca. Jeśli w kilku loci dziecko ma allel, którego nie ma ani matka, ani badany mężczyzna, ojcostwo zostaje wykluczone.
+
+      W podobny sposób, porównując profile z profilami krewnych, identyfikuje się ofiary katastrof i osoby zaginione.
+
+  - id: bio-biotech-065
+    type: mcq
+    cke: XV.5
+    info: bio-biotech-064
+    difficulty: 3
+    question: W jednym locus STR matka ma allele 12 i 15, a dziecko 12 i 17. Którego mężczyzny wynik w tym locus nie wyklucza ojcostwa?
+    options:
+      - Allele 12 i 15
+      - Allele 13 i 16
+      - Allele 14 i 17
+      - Allele 15 i 16
+    answer: 2
+    explanation: Matka nie ma allelu 17, więc dziecko musiało go odziedziczyć po ojcu. Spośród podanych mężczyzn allel 17 ma tylko ten z allelami 14 i 17.
+
+  - id: bio-biotech-066
+    type: tf
+    cke: XV.5
+    info: bio-biotech-064
+    difficulty: 1
+    statement: W badaniu ojcostwa wystarczy porównać profil dziecka z profilem domniemanego ojca, bo dziecko dziedziczy wszystkie allele STR po ojcu.
+    answer: false
+    explanation: Dziecko w każdym locus ma jeden allel od matki i jeden od ojca, dlatego porównuje się profile dziecka, matki i domniemanego ojca.
+
+  - id: bio-biotech-067
+    type: card
+    cke: XV.5
+    difficulty: 2
+    title: Techniki inżynierii genetycznej w diagnostyce chorób
+    body: |-
+      - **wykrywanie patogenów**: PCR wykrywa DNA bakterii i wirusów; w przypadku wirusów RNA (np. grypy, SARS-CoV-2) RNA najpierw przepisuje się odwrotną transkryptazą na cDNA (RT-PCR). Metody te wykrywają sam kwas nukleinowy patogenu, a nie przeciwciała, więc mogą wykryć zakażenie, zanim organizm je wytworzy,
+      - **wykrywanie mutacji** odpowiedzialnych za choroby dziedziczne (np. mukowiscydozę): PCR, sekwencjonowanie, analiza restrykcyjna, sondy,
+      - wykrywanie nosicielstwa alleli chorobowych i **diagnostyka prenatalna** (badanie DNA komórek płodu),
+      - wykrywanie zmian w DNA komórek nowotworowych.
+
+  - id: bio-biotech-068
+    type: mcq
+    cke: XV.5
+    info: bio-biotech-067
+    difficulty: 3
+    question: Dlaczego do wykrycia zakażenia wirusem RNA metodą PCR potrzebna jest odwrotna transkryptaza?
+    options:
+      - Polimeraza DNA w PCR powiela tylko DNA, więc RNA wirusa trzeba najpierw przepisać na cDNA
+      - Odwrotna transkryptaza tnie RNA wirusa w sekwencjach palindromowych
+      - Odwrotna transkryptaza zastępuje startery, których nie da się zaprojektować dla RNA
+      - Odwrotna transkryptaza wykrywa we krwi przeciwciała przeciw wirusowi
+    answer: 0
+    explanation: Polimeraza DNA używana w PCR wymaga matrycy DNA. Odwrotna transkryptaza tworzy cDNA na matrycy RNA wirusa i dopiero ono jest powielane (RT-PCR).
+
+  - id: bio-biotech-069
+    type: tf
+    cke: XV.5
+    info: bio-biotech-067
+    difficulty: 2
+    statement: Metodą PCR można wykryć zakażenie dopiero wtedy, gdy w organizmie pacjenta pojawią się przeciwciała przeciw patogenowi.
+    answer: false
+    explanation: PCR wykrywa kwas nukleinowy patogenu, a nie przeciwciała, więc może wykryć zakażenie wcześniej niż testy na przeciwciała.
+
+  - id: bio-biotech-070
+    type: card
+    cke: XV.6
+    difficulty: 1
+    title: GMO i organizm transgeniczny
+    body: |-
+      **Organizm zmodyfikowany genetycznie (GMO)** to mikroorganizm, roślina lub zwierzę, którego materiał genetyczny zmieniono metodami inżynierii genetycznej: np. wyłączono, osłabiono lub wzmocniono działanie genu, zmieniono jego sekwencję albo wprowadzono obcy gen.
+
+      **Organizm transgeniczny** to GMO, który oprócz własnych genów ma gen pochodzący od innego gatunku (**transgen**). Każdy organizm transgeniczny jest więc GMO, ale nie każdy GMO jest transgeniczny, np. organizm, w którym jedynie wyłączono działanie własnego genu, bez wprowadzania genu innego gatunku.
+
+  - id: bio-biotech-071
+    type: mcq
+    cke: XV.6
+    info: bio-biotech-070
+    difficulty: 2
+    question: Który organizm jest GMO, ale nie jest organizmem transgenicznym?
+    options:
+      - Bakteria z wprowadzonym genem insuliny człowieka
+      - Roślina z wyłączonym własnym genem, bez wprowadzonych genów innych gatunków
+      - Kukurydza z genem bakterii *Bacillus thuringiensis*
+      - Ryż z genami narcyza i bakterii
+    answer: 1
+    explanation: Roślina z wyłączonym własnym genem ma zmieniony materiał genetyczny, ale nie zawiera genu innego gatunku. Pozostałe organizmy mają transgeny.
+
+  - id: bio-biotech-072
+    type: tf
+    cke: XV.6
+    info: bio-biotech-070
+    difficulty: 1
+    statement: Każdy organizm zmodyfikowany genetycznie zawiera gen pochodzący od innego gatunku.
+    answer: false
+    explanation: Obcy gen ma organizm transgeniczny. GMO może mieć tylko zmienione własne geny, np. wyłączony gen.
+
+  - id: bio-biotech-073
+    type: flashcard
+    cke: XV.6
+    info: bio-biotech-070
+    difficulty: 1
+    front: Co to jest transgen?
+    back: Gen pochodzący od innego gatunku, wprowadzony do organizmu metodami inżynierii genetycznej.
+
+  - id: bio-biotech-074
+    type: card
+    cke: XV.6
+    difficulty: 2
+    title: Otrzymywanie bakterii transgenicznych
+    body: |-
+      - gen i plazmid (**wektor**) przecina się tym samym enzymem restrykcyjnym, aby powstały komplementarne lepkie końce,
+      - ligaza łączy gen z plazmidem, powstaje **zrekombinowane DNA**,
+      - zrekombinowany plazmid wprowadza się do bakterii,
+      - **selekcja**: bakterie hoduje się na pożywce z antybiotykiem; rosną tylko te, które przyjęły plazmid z genem oporności na ten antybiotyk (**gen markerowy**),
+      - wyselekcjonowane bakterie namnaża się, a one wytwarzają białko kodowane przez wprowadzony gen.
+
+      Wektorami mogą być też bakteriofagi.
+
+  - id: bio-biotech-075
+    type: order
+    cke: XV.6
+    info: bio-biotech-074
+    difficulty: 2
+    prompt: Ułóż etapy otrzymywania bakterii wytwarzających białko człowieka w kolejności.
+    items:
+      - Przecięcie genu i plazmidu tym samym enzymem restrykcyjnym
+      - Połączenie genu z plazmidem przez ligazę
+      - Wprowadzenie zrekombinowanego plazmidu do bakterii
+      - Hodowla bakterii na pożywce z antybiotykiem
+      - Namnożenie wyselekcjonowanych bakterii i pozyskanie białka
+    explanation: Najpierw powstaje zrekombinowane DNA (cięcie, łączenie), potem trafia do bakterii, a pożywka z antybiotykiem pozwala wybrać bakterie, które przyjęły plazmid.
+
+  - id: bio-biotech-076
+    type: mcq
+    cke: XV.6
+    info: bio-biotech-074
+    difficulty: 2
+    question: Po co plazmid wykorzystywany jako wektor ma gen oporności na antybiotyk?
+    options:
+      - Chroni bakterie przed infekcją bakteriofagów
+      - Zwiększa ilość białka wytwarzanego z wprowadzonego genu
+      - Umożliwia wyselekcjonowanie bakterii, które przyjęły plazmid
+      - Umożliwia przecięcie plazmidu enzymem restrykcyjnym
+    answer: 2
+    explanation: Na pożywce z antybiotykiem przeżywają tylko bakterie z plazmidem, więc gen oporności służy jako marker selekcyjny.
+
+  - id: bio-biotech-077
+    type: card
+    cke: XV.6
+    difficulty: 2
+    title: Otrzymywanie roślin transgenicznych
+    body: |-
+      - **wektor bakteryjny**: *Agrobacterium tumefaciens* w naturze przenosi fragment swojego **plazmidu Ti** do komórek roślin, gdzie włącza się on do genomu i wywołuje narośla. W biotechnologii wykorzystuje się plazmid, w którym geny wywołujące narośla zastąpiono pożądanym genem,
+      - **metoda biolistyczna** (mikrowstrzeliwanie, „armatka genowa”): mikrokulki złota lub wolframu pokryte DNA wstrzeliwuje się z dużą prędkością przez ścianę komórkową,
+      - **elektroporacja**: komórki pozbawione ściany (protoplasty) poddaje się impulsom elektrycznym, które tworzą przejściowe pory w błonie, przez które wnika DNA.
+
+      Z przekształconych komórek odtwarza się całe rośliny, które mają nowy gen we wszystkich komórkach.
+
+  - id: bio-biotech-078
+    type: mcq
+    cke: XV.6
+    info: bio-biotech-077
+    difficulty: 2
+    question: Na czym polega wykorzystanie bakterii *Agrobacterium tumefaciens* w otrzymywaniu roślin transgenicznych?
+    options:
+      - Bakteria rozkłada ścianę komórkową, dzięki czemu DNA wnika do protoplastu
+      - Bakteria przenosi do komórki roślinnej fragment swojego plazmidu, który włącza się do genomu rośliny
+      - Bakteria wytwarza enzymy restrykcyjne tnące genom rośliny w wybranym miejscu
+      - Bakteria dostarcza polimerazę, która powiela transgen w komórce roślinnej
+    answer: 1
+    explanation: Bakteria *Agrobacterium tumefaciens* naturalnie przenosi do komórek roślinnych fragment plazmidu Ti, który włącza się do ich genomu. W biotechnologii umieszcza się w tym fragmencie pożądany gen.
+
+  - id: bio-biotech-079
+    type: pairs
+    cke: XV.6
+    info: bio-biotech-077
+    difficulty: 2
+    prompt: Dopasuj metodę wprowadzania DNA do komórek roślinnych do jej opisu.
+    pairs:
+      - [Metoda biolistyczna, Wstrzeliwanie mikrokulek metalu pokrytych DNA]
+      - [Elektroporacja, Impulsy elektryczne tworzą pory w błonie protoplastu]
+      - ['*Agrobacterium tumefaciens*', Bakteria przenosi gen w plazmidzie Ti]
+
+  - id: bio-biotech-080
+    type: card
+    cke: XV.6
+    difficulty: 2
+    title: Otrzymywanie zwierząt transgenicznych
+    body: |-
+      Klasyczną metodą jest **mikroiniekcja**: do zapłodnionej komórki jajowej (zygoty) wstrzykuje się bardzo cienką pipetą roztwór DNA z transgenem. Zarodki wszczepia się następnie matkom zastępczym.
+
+      Transgen wbudowany do genomu zygoty jest obecny we wszystkich komórkach powstałego zwierzęcia, także w komórkach rozrodczych, więc może być dziedziczony przez potomstwo. DNA można też wprowadzać do komórek zwierzęcych wektorami wirusowymi albo przez elektroporację.
+
+  - id: bio-biotech-081
+    type: tf
+    cke: XV.6
+    info: bio-biotech-080
+    difficulty: 2
+    statement: Transgen wprowadzony metodą mikroiniekcji do zygoty może zostać przekazany potomstwu zwierzęcia transgenicznego.
+    answer: true
+    explanation: Po wbudowaniu do genomu zygoty transgen jest we wszystkich komórkach zwierzęcia, także w komórkach rozrodczych, więc jest dziedziczony.
+
+  - id: bio-biotech-082
+    type: mcq
+    cke: XV.6
+    info: bio-biotech-080
+    difficulty: 2
+    question: Która metoda jest klasycznym sposobem otrzymywania zwierząt transgenicznych?
+    options:
+      - Mikroiniekcję DNA do zapłodnionej komórki jajowej
+      - Zakażenie dorosłego zwierzęcia bakterią *Agrobacterium tumefaciens*
+      - Wstrzeliwanie mikrokulek pokrytych DNA przez ścianę komórkową
+      - Hodowlę protoplastów z DNA i odtworzenie z nich zwierzęcia
+    answer: 0
+    explanation: Komórki zwierzęce nie mają ściany komórkowej, nie tworzy się z nich protoplastów ani całych organizmów, a Agrobacterium zakaża rośliny. Stosuje się mikroiniekcję do zygoty.
+
+  - id: bio-biotech-083
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Produkty otrzymywane dzięki GMO, leki
+    body: |-
+      Mikroorganizmy z wprowadzonym genem człowieka wytwarzają białka lecznicze w hodowlach:
+      - **insulina ludzka**, produkowana w bakteriach *Escherichia coli*; była pierwszym lekiem otrzymanym metodami inżynierii genetycznej (dopuszczony do obrotu w 1982 r.),
+      - **hormon wzrostu** (somatotropina), stosowany w leczeniu niedoboru u dzieci,
+      - **antygen wirusa WZW typu B**, wytwarzany przez drożdże piekarskie i wykorzystywany jako szczepionka przeciw wirusowemu zapaleniu wątroby typu B.
+
+      Takich białek nie pozyskuje się ze zwierząt ani od ludzkich dawców, więc odpada ryzyko przeniesienia z nich czynników zakaźnych, a produkcja nie zależy od dostępności narządów czy tkanek.
+
+  - id: bio-biotech-084
+    type: mcq
+    cke: XV.7
+    info: bio-biotech-083
+    difficulty: 2
+    question: Jaka jest przewaga insuliny produkowanej przez bakterie transgeniczne nad insuliną izolowaną z trzustek zwierząt?
+    options:
+      - Bakteryjna insulina działa dłużej, bo ma zmienioną sekwencję aminokwasów
+      - Jest to insulina ludzka, a jej ilość nie zależy od dostępności narządów zwierzęcych
+      - Insulina z bakterii nie wymaga podawania we wstrzyknięciach
+      - Insulina z bakterii jest wytwarzana bez udziału genu człowieka
+    answer: 1
+    explanation: Bakteria ma wprowadzony gen człowieka, więc wytwarza insulinę ludzką, i to w ilości zależnej tylko od wielkości hodowli.
+
+  - id: bio-biotech-085
+    type: tf
+    cke: XV.7
+    info: bio-biotech-083
+    difficulty: 2
+    statement: Szczepionka przeciw WZW typu B zawiera antygen wirusa wytwarzany przez zmodyfikowane genetycznie drożdże.
+    answer: true
+    explanation: Do drożdży wprowadzono gen antygenu powierzchniowego wirusa HBV, a wytworzone białko jest składnikiem szczepionki.
+
+  - id: bio-biotech-086
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Produkty otrzymywane dzięki GMO, rośliny i żywność
+    body: |-
+      - **kukurydza Bt** (także bawełna, soja): ma gen bakterii *Bacillus thuringiensis* kodujący białko toksyczne dla larw niektórych owadów, więc wymaga mniej insektycydów,
+      - **rośliny odporne na herbicyd** (np. soja z bakteryjnym genem odporności na glifosat): po opryskaniu pola ginie chwast, a uprawa przeżywa,
+      - **złoty ryż**: ma wprowadzone geny innych roślin (w pierwszej wersji z narcyza, w nowszej z kukurydzy) i bakterii, dzięki którym gromadzi w bielmie beta-karoten (prowitaminę A); ma przeciwdziałać niedoborowi witaminy A,
+      - **chymozyna** (podpuszczka) do produkcji serów, wytwarzana przez zmodyfikowane mikroorganizmy zamiast pozyskiwania z żołądków cieląt.
+
+  - id: bio-biotech-087
+    type: mcq
+    cke: XV.7
+    info: bio-biotech-086
+    difficulty: 2
+    question: Jaką cechę nadaje kukurydzy wprowadzony do niej gen bakterii *Bacillus thuringiensis*?
+    options:
+      - Odporność na herbicyd
+      - Odporność na larwy niektórych owadów
+      - Zdolność do gromadzenia beta-karotenu
+      - Zdolność do wiązania azotu atmosferycznego
+    answer: 1
+    explanation: Gen ten koduje białko toksyczne dla larw niektórych owadów, dzięki czemu uprawa wymaga mniej insektycydów.
+
+  - id: bio-biotech-088
+    type: pairs
+    cke: XV.7
+    info: bio-biotech-086
+    difficulty: 2
+    prompt: Dopasuj produkt biotechnologii molekularnej do jego zastosowania.
+    pairs:
+      - [Złoty ryż, Dostarcza prowitaminę A w diecie]
+      - [Soja odporna na herbicyd, Przeżywa oprysk niszczący chwasty]
+      - [Kukurydza Bt, Jest odporna na larwy niektórych owadów]
+      - [Chymozyna z mikroorganizmów, Ścina białka mleka przy produkcji serów]
+
+  - id: bio-biotech-089
+    type: tf
+    cke: XV.7
+    info: bio-biotech-086
+    difficulty: 2
+    statement: Złoty ryż gromadzi w bielmie beta-karoten, czyli prowitaminę A, dzięki wprowadzonym do niego obcym genom.
+    answer: true
+    explanation: Wprowadzone geny (roślinne i bakteryjny) kodują enzymy szlaku prowadzącego do powstania beta-karotenu w bielmie.
+
+  - id: bio-biotech-090
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Potencjalne korzyści ze stosowania GMO
+    body: |-
+      - **rolnictwo**: wyższe plony, mniejsze zużycie insektycydów, uprawa na glebach suchych lub zasolonych, dłuższa trwałość plonów,
+      - **żywienie**: poprawa wartości odżywczej (np. prowitamina A w złotym ryżu),
+      - **medycyna i przemysł**: tanie i bezpieczne leki, szczepionki i enzymy wytwarzane w hodowlach mikroorganizmów,
+      - **ochrona środowiska**: mikroorganizmy rozkładające zanieczyszczenia, wytwarzające biopaliwa,
+      - **badania naukowe**: zwierzęta i rośliny modelowe, pozwalające poznać funkcje genów i mechanizmy chorób.
+
+  - id: bio-biotech-091
+    type: mcq
+    cke: XV.7
+    info: bio-biotech-090
+    difficulty: 1
+    question: Która korzyść z upraw roślin odpornych na szkodniki jest najlepiej uzasadniona?
+    options:
+      - Zmniejszenie zużycia insektycydów
+      - Całkowite wyeliminowanie chwastów z pola
+      - Uniezależnienie plonów od warunków pogodowych
+      - Zwiększenie zawartości witamin w nasionach
+    answer: 0
+    explanation: Roślina odporna na szkodniki wymaga mniej oprysków insektycydami. Odporność na szkodniki nie dotyczy chwastów, pogody ani zawartości witamin.
+
+  - id: bio-biotech-092
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Potencjalne zagrożenia ze stosowania GMO
+    body: |-
+      - **zdrowotne**: nowe białko może okazać się alergenem; obawy budzi też obecność w roślinach genów markerowych oporności na antybiotyki,
+      - **środowiskowe**: transgen może przenieść się przez pyłek na odmiany tradycyjne lub dzikich krewnych uprawy; rośliny odporne na herbicyd sprzyjają powstawaniu odpornych chwastów, a uprawy Bt wybieraniu odpornych szkodników,
+      - **przyrodnicze**: wypieranie odmian tradycyjnych zmniejsza różnorodność genetyczną upraw; toksyny mogą szkodzić owadom niebędącym szkodnikami,
+      - **gospodarcze i społeczne**: uzależnienie rolników od nasion i środków ochrony jednego producenta.
+
+      Dlatego GMO podlegają ocenie bezpieczeństwa, a żywność z GMO w Unii Europejskiej musi być oznakowana.
+
+  - id: bio-biotech-093
+    type: mcq
+    cke: XV.7
+    info: bio-biotech-092
+    difficulty: 3
+    question: Dlaczego powszechna uprawa roślin odpornych na herbicyd może z czasem zmniejszyć skuteczność tego herbicydu?
+    options:
+      - Herbicyd rozkłada się szybciej w obecności roślin transgenicznych
+      - Rośliny uprawne przekazują chwastom toksynę Bt
+      - Wśród chwastów działa selekcja sprzyjająca osobnikom odpornym na ten herbicyd
+      - Transgen odporności zanika w kolejnych pokoleniach uprawy
+    answer: 2
+    explanation: 'Częste stosowanie tego samego herbicydu to silna presja selekcyjna: przeżywają i rozmnażają się chwasty odporne, więc ich udział w populacji rośnie.'
+
+  - id: bio-biotech-094
+    type: tf
+    cke: XV.7
+    info: bio-biotech-092
+    difficulty: 2
+    statement: Transgen z uprawy może przedostać się wraz z pyłkiem do odmian tradycyjnych lub dziko rosnących krewnych tego gatunku.
+    answer: true
+    explanation: Pyłek roślin transgenicznych może zapylić spokrewnione rośliny, więc transgen przenosi się poza uprawę. To jedno z głównych zagrożeń środowiskowych.
+
+  - id: bio-biotech-095
+    type: card
+    cke: XV.8
+    difficulty: 2
+    title: Klonowanie metodą transferu jąder komórkowych
+    body: |-
+      **Klon** to organizm genetycznie identyczny z innym organizmem.
+
+      W **transferze jąder komórkowych** z komórki jajowej dawczyni usuwa się jądro, a na jego miejsce wprowadza jądro komórki somatycznej organizmu, który ma zostać sklonowany. Pobudzona do podziałów komórka tworzy zarodek, który wszczepia się matce zastępczej.
+
+      Powstały organizm ma jądrowy materiał genetyczny dawcy jądra, czyli jest jego klonem. Tak otrzymano w 1996 r. owcę Dolly, pierwszego ssaka sklonowanego z komórki somatycznej osobnika dorosłego.
+
+  - id: bio-biotech-096
+    type: mcq
+    cke: XV.8
+    info: bio-biotech-095
+    difficulty: 2
+    question: Z której komórki pochodzi jądrowy materiał genetyczny ssaka otrzymanego metodą transferu jąder komórkowych?
+    options:
+      - Z komórki somatycznej dawcy jądra
+      - Z komórki jajowej dawczyni
+      - Z komórki matki zastępczej
+      - Z plemnika użytego do zapłodnienia
+    answer: 0
+    explanation: Jądro komórki jajowej usuwa się i zastępuje jądrem komórki somatycznej, więc powstały organizm jest klonem dawcy jądra. Zapłodnienie w ogóle nie zachodzi.
+
+  - id: bio-biotech-097
+    type: cloze
+    cke: XV.8
+    info: bio-biotech-095
+    difficulty: 2
+    text: 'W klonowaniu metodą transferu jąder komórkowych z komórki jajowej usuwa się [[jądro|jadro]], a wprowadza się jądro komórki [[somatycznej]] klonowanego osobnika. Pierwszym ssakiem sklonowanym tą metodą z komórki osobnika dorosłego była owca [[Dolly]].'
+
+  - id: bio-biotech-098
+    type: tf
+    cke: XV.8
+    info: bio-biotech-095
+    difficulty: 2
+    statement: Zwierzę otrzymane metodą transferu jąder komórkowych powstaje z połączenia komórki jajowej z plemnikiem.
+    answer: false
+    explanation: Nie zachodzi tu zapłodnienie. Komórkę jajową z przeniesionym jądrem somatycznym pobudza się do podziałów sztucznie.
+
+  - id: bio-biotech-099
+    type: card
+    cke: XV.8
+    difficulty: 2
+    title: Klonowanie przez rozdział komórek zarodka
+    body: |-
+      Komórki zarodka na wczesnych etapach rozwoju można rozdzielić, a każda z nich rozwija się w odrębny zarodek. Powstają osobniki identyczne genetycznie, czyli sztucznie uzyskane odpowiedniki bliźniąt jednojajowych.
+
+      Metoda ta naśladuje naturalny proces powstawania bliźniąt jednojajowych i jest stosowana w hodowli zwierząt (np. bydła), aby z jednego cennego zarodka uzyskać więcej potomstwa. W odróżnieniu od transferu jąder nie pozwala klonować osobnika dorosłego o znanych cechach, bo powiela zarodek.
+
+  - id: bio-biotech-100
+    type: mcq
+    cke: XV.8
+    info: bio-biotech-099
+    difficulty: 3
+    question: Czym różni się klonowanie przez rozdział komórek zarodka od klonowania metodą transferu jąder komórkowych?
+    options:
+      - Powstałe osobniki nie są identyczne genetycznie
+      - Powiela się zarodek, a nie osobnika dorosłego o znanych cechach
+      - Wykorzystuje się komórkę jajową pozbawioną jądra
+      - Nie powstają z niego żywe osobniki, a tylko hodowle komórkowe
+    answer: 1
+    explanation: Rozdział komórek zarodka daje kopie zarodka, którego cech dorosłego jeszcze nie znamy. Transfer jądra pozwala sklonować osobnika dorosłego i wymaga komórki jajowej bez jądra.
+
+  - id: bio-biotech-101
+    type: tf
+    cke: XV.8
+    info: bio-biotech-099
+    difficulty: 1
+    statement: Osobniki powstałe przez rozdział komórek jednego zarodka są identyczne genetycznie, podobnie jak bliźnięta jednojajowe.
+    answer: true
+    explanation: Wszystkie pochodzą z jednej zygoty, więc mają ten sam materiał genetyczny.
+
+  - id: bio-biotech-102
+    type: card
+    cke: XV.8
+    difficulty: 2
+    title: Zastosowania klonowania
+    body: |-
+      - **klonowanie reprodukcyjne**: celem jest urodzenie osobnika będącego klonem; stosuje się je w hodowli zwierząt o cennych cechach, w powielaniu zwierząt transgenicznych wytwarzających leki i w próbach ratowania gatunków zagrożonych,
+      - **klonowanie terapeutyczne**: zarodka nie wszczepia się do macicy, lecz pozyskuje się z niego zarodkowe komórki macierzyste zgodne genetycznie z pacjentem, aby otrzymać z nich tkanki do przeszczepu.
+
+      Klonowanie reprodukcyjne człowieka jest w wielu krajach zakazane (zakazuje go m.in. Karta praw podstawowych Unii Europejskiej), a klonowanie terapeutyczne budzi spory etyczne, bo wiąże się ze zniszczeniem zarodka.
+
+  - id: bio-biotech-103
+    type: mcq
+    cke: XV.8
+    info: bio-biotech-102
+    difficulty: 3
+    question: Czym klonowanie terapeutyczne różni się od reprodukcyjnego?
+    options:
+      - Nie wykorzystuje komórki jajowej
+      - Daje osobnika różniącego się genetycznie od dawcy jądra
+      - Zarodka nie wszczepia się do macicy, lecz pozyskuje się z niego komórki macierzyste
+      - Prowadzi do narodzin klonu o zmienionym genomie
+    answer: 2
+    explanation: W klonowaniu terapeutycznym celem nie jest urodzenie osobnika, lecz uzyskanie z zarodka komórek macierzystych zgodnych genetycznie z pacjentem.
+
+  - id: bio-biotech-104
+    type: tf
+    cke: XV.8
+    info: bio-biotech-102
+    difficulty: 2
+    statement: Klonowanie reprodukcyjne wykorzystuje się w hodowli zwierząt o cennych cechach oraz do powielania zwierząt transgenicznych.
+    answer: true
+    explanation: Klon ma ten sam genotyp co dawca jądra, więc zachowuje jego cenne cechy, także wprowadzony transgen.
+
+  - id: bio-biotech-105
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Komórki macierzyste i ich potencjał
+    body: |-
+      **Komórki macierzyste** to komórki niewyspecjalizowane, zdolne do podziałów i do różnicowania się w komórki wyspecjalizowane. Różnią się zakresem możliwości:
+      - **totipotencjalne**: dają początek wszystkim komórkom organizmu i błonom płodowym; taka jest zygota i komórki kilku pierwszych podziałów zarodka,
+      - **pluripotencjalne**: dają początek komórkom wszystkich tkanek organizmu, ale nie tworzą już łożyska; znajdują się w węźle zarodkowym blastocysty,
+      - **multipotencjalne**: różnicują się tylko w kilka rodzajów komórek, np. komórki macierzyste szpiku kostnego dają początek krwinkom.
+
+  - id: bio-biotech-106
+    type: mcq
+    cke: XV.9
+    info: bio-biotech-105
+    difficulty: 2
+    question: Komórki macierzyste szpiku kostnego, z których powstają krwinki, są
+    options:
+      - totipotencjalne
+      - pluripotencjalne
+      - multipotencjalne
+      - niezdolne do podziałów
+    answer: 2
+    explanation: Dają początek tylko komórkom krwi, a nie wszystkim tkankom, więc są multipotencjalne.
+
+  - id: bio-biotech-107
+    type: pairs
+    cke: XV.9
+    info: bio-biotech-105
+    difficulty: 2
+    prompt: Dopasuj rodzaj komórek macierzystych do ich możliwości.
+    pairs:
+      - [Totipotencjalne, Dają początek całemu organizmowi i błonom płodowym]
+      - [Pluripotencjalne, Dają początek komórkom wszystkich tkanek organizmu]
+      - [Multipotencjalne, Różnicują się tylko w kilka rodzajów komórek]
+
+  - id: bio-biotech-108
+    type: tf
+    cke: XV.9
+    info: bio-biotech-105
+    difficulty: 2
+    statement: Zygota jest komórką pluripotencjalną, bo nie tworzy błon płodowych.
+    answer: false
+    explanation: 'Zygota jest totipotencjalna: daje początek i wszystkim tkankom organizmu, i błonom płodowym.'
+
+  - id: bio-biotech-109
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Skąd pozyskuje się komórki macierzyste
+    body: |-
+      - **zarodkowe**: z węzła zarodkowego blastocysty (zwykle zarodków z zapłodnienia pozaustrojowego); są pluripotencjalne, ale ich pozyskanie niszczy zarodek, co budzi sprzeciw etyczny,
+      - **z krwi pępowinowej**, pobieranej przy porodzie,
+      - **somatyczne (dorosłe)**: z tkanek dorosłego organizmu, np. ze szpiku kostnego; są multipotencjalne, więc mają mniejsze możliwości, ale można je pobrać od samego pacjenta,
+      - **indukowane pluripotencjalne (iPS)**: powstają z komórek somatycznych (np. fibroblastów skóry), do których wprowadza się kilka genów przywracających cechy komórek pluripotencjalnych; nie wymagają niszczenia zarodka.
+
+  - id: bio-biotech-110
+    type: mcq
+    cke: XV.9
+    info: bio-biotech-109
+    difficulty: 2
+    question: Jak otrzymuje się indukowane pluripotencjalne komórki macierzyste (iPS)?
+    options:
+      - Z węzła zarodkowego blastocysty
+      - Przez wprowadzenie kilku genów do komórek somatycznych, np. fibroblastów skóry
+      - Przez połączenie komórki somatycznej z komórką jajową
+      - Z krwi pępowinowej pobranej przy porodzie
+    answer: 1
+    explanation: Komórki iPS powstają z komórek somatycznych dzięki wprowadzeniu kilku genów, które przywracają im cechy komórek pluripotencjalnych.
+
+  - id: bio-biotech-111
+    type: tf
+    cke: XV.9
+    info: bio-biotech-109
+    difficulty: 2
+    statement: Pozyskanie zarodkowych komórek macierzystych wiąże się ze zniszczeniem zarodka, dlatego budzi sprzeciw etyczny.
+    answer: true
+    explanation: Komórki te pobiera się z węzła zarodkowego blastocysty, co uniemożliwia dalszy rozwój zarodka.
+
+  - id: bio-biotech-112
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Zastosowania komórek macierzystych w medycynie
+    body: |-
+      Komórki macierzyste mają odtwarzać tkanki uszkodzone przez chorobę lub uraz. Od dawna stosuje się **przeszczep szpiku kostnego** (komórek macierzystych krwiotwórczych) w leczeniu białaczek i innych chorób krwi; podobnie wykorzystuje się komórki z krwi pępowinowej.
+
+      Trwają badania nad leczeniem m.in. chorób siatkówki, cukrzycy i uszkodzeń rdzenia kręgowego. Komórki pochodzące od samego pacjenta (somatyczne lub iPS) mają tę przewagę, że tkanka z nich otrzymana nie zostanie odrzucona przez jego układ odpornościowy i nie przeniesie zakażenia od dawcy.
+
+  - id: bio-biotech-113
+    type: mcq
+    cke: XV.9
+    info: bio-biotech-112
+    difficulty: 3
+    question: Dlaczego wszczepienie pacjentowi tkanki otrzymanej z jego własnych komórek iPS jest dla niego korzystniejsze niż tkanki od innego dawcy?
+    options:
+      - Taka tkanka zawiera więcej komórek macierzystych
+      - Taka tkanka jest zgodna genetycznie, więc nie zostanie odrzucona
+      - Komórki iPS są totipotencjalne, więc odtworzą dowolny narząd
+      - Komórki iPS nie dzielą się, więc nie powstanie z nich nowotwór
+    answer: 1
+    explanation: Komórki iPS pacjenta mają jego genotyp, więc jego układ odpornościowy nie rozpozna tkanki jako obcej. Odpada też ryzyko przeniesienia zakażenia od dawcy.
+
+  - id: bio-biotech-114
+    type: tf
+    cke: XV.9
+    info: bio-biotech-112
+    difficulty: 1
+    statement: Przeszczep szpiku kostnego jest przykładem leczniczego zastosowania komórek macierzystych.
+    answer: true
+    explanation: Przeszczepia się w nim komórki macierzyste krwiotwórcze, które odtwarzają u biorcy wszystkie rodzaje krwinek.
+
+  - id: bio-biotech-115
+    type: card
+    cke: XV.10
+    difficulty: 2
+    title: Poradnictwo genetyczne
+    body: |-
+      W poradni genetycznej specjaliści zbierają wywiad rodzinny, analizują rodowód, w razie potrzeby zlecają badania genetyczne, oceniają ryzyko wystąpienia choroby u pacjenta lub jego dzieci i wyjaśniają możliwości profilaktyki i leczenia. Decyzję podejmują sami zainteresowani, a poradnia zapewnia też wsparcie psychologiczne.
+
+      Z porady warto skorzystać, gdy:
+      - w rodzinie występuje choroba genetyczna, wada wrodzona lub nowotwór o podłożu dziedzicznym,
+      - para urodziła już dziecko z chorobą genetyczną albo wadą wrodzoną,
+      - u kobiety wystąpiły powtarzające się poronienia,
+      - przyszła matka jest w starszym wieku (zwykle przyjmuje się powyżej 35 lat),
+      - przyszli rodzice są ze sobą spokrewnieni albo wiadomo, że są nosicielami allelu chorobowego.
+
+  - id: bio-biotech-116
+    type: mcq
+    cke: XV.10
+    info: bio-biotech-115
+    difficulty: 2
+    question: Która sytuacja nie jest typowym wskazaniem do skorzystania z poradnictwa genetycznego?
+    options:
+      - Powtarzające się poronienia u kobiety planującej ciążę
+      - Choroba genetyczna u krewnych przyszłych rodziców
+      - Przebycie przez przyszłą matkę grypy rok przed planowaną ciążą
+      - Urodzenie wcześniej dziecka z wadą wrodzoną
+    answer: 2
+    explanation: Przebyta wcześniej infekcja nie wskazuje na ryzyko choroby genetycznej u dziecka. Pozostałe sytuacje zwiększają prawdopodobieństwo wystąpienia choroby o podłożu genetycznym.
+
+  - id: bio-biotech-117
+    type: tf
+    cke: XV.10
+    info: bio-biotech-115
+    difficulty: 2
+    statement: Zadaniem poradni genetycznej jest podjęcie za pacjentów decyzji o posiadaniu potomstwa.
+    answer: false
+    explanation: Poradnia ocenia ryzyko i informuje o możliwościach, a decyzję podejmują sami zainteresowani.
+
+  - id: bio-biotech-118
+    type: flashcard
+    cke: XV.10
+    info: bio-biotech-115
+    difficulty: 1
+    front: Na czym polega praca poradni genetycznej?
+    back: Na zebraniu wywiadu rodzinnego i analizie rodowodu, zleceniu badań genetycznych, oszacowaniu ryzyka choroby u pacjenta lub jego dzieci oraz przedstawieniu możliwości profilaktyki i leczenia.
+
+  - id: bio-biotech-119
+    type: card
+    cke: XV.11
+    difficulty: 2
+    title: Terapia genowa
+    body: |-
+      **Terapia genowa** polega na leczeniu choroby przez wprowadzenie do komórek pacjenta materiału genetycznego: najczęściej prawidłowej kopii genu, którego wadliwa wersja wywołuje chorobę. Materiał dostarcza się **wektorem**, zwykle odpowiednio zmienionym wirusem, pozbawionym zdolności wywoływania choroby.
+
+      - **ex vivo**: komórki pacjenta (np. szpiku) pobiera się, wprowadza do nich gen poza organizmem i podaje z powrotem,
+      - **in vivo**: wektor z genem podaje się bezpośrednio do organizmu, np. do określonej tkanki.
+
+  - id: bio-biotech-120
+    type: mcq
+    cke: XV.11
+    info: bio-biotech-119
+    difficulty: 2
+    question: Na czym polega terapia genowa choroby wywołanej wadliwym allelem?
+    options:
+      - Na podaniu pacjentowi brakującego białka otrzymanego z bakterii
+      - Na wprowadzeniu do komórek pacjenta prawidłowej kopii genu
+      - Na usunięciu z organizmu komórek zawierających wadliwy allel
+      - Na zmianie allelu w komórkach jajowych matki przed zapłodnieniem
+    answer: 1
+    explanation: Istotą terapii genowej jest dostarczenie komórkom pacjenta prawidłowej wersji genu, zwykle za pomocą wektora wirusowego. Podanie gotowego białka to leczenie objawowe, a nie terapia genowa.
+
+  - id: bio-biotech-121
+    type: tf
+    cke: XV.11
+    info: bio-biotech-119
+    difficulty: 2
+    statement: W terapii genowej prowadzonej metodą ex vivo gen wprowadza się do pobranych komórek pacjenta, a następnie podaje mu je z powrotem.
+    answer: true
+    explanation: Tak postępuje się np. z komórkami szpiku. W metodzie in vivo wektor z genem podaje się bezpośrednio do organizmu.
+
+  - id: bio-biotech-122
+    type: cloze
+    cke: XV.11
+    info: bio-biotech-119
+    difficulty: 2
+    text: 'W terapii genowej prawidłową kopię genu dostarcza do komórek pacjenta [[wektor]], którym najczęściej jest zmieniony [[wirus]], pozbawiony zdolności wywoływania choroby.'
+
+  - id: bio-biotech-123
+    type: card
+    cke: XV.11
+    difficulty: 3
+    title: Komórki somatyczne a komórki rozrodcze w terapii genowej
+    body: |-
+      Stosowana terapia genowa dotyczy **komórek somatycznych**: zmiana obejmuje tylko leczonego pacjenta i nie jest dziedziczona przez jego potomstwo.
+
+      Ingerencja w komórki rozrodcze lub zarodki zmieniałaby genom także wszystkich następnych pokoleń, a jej skutków nie da się przewidzieć; z tego powodu jest w wielu krajach zakazana.
+
+      Trudności terapii genowej: dostarczenie genu do odpowiednich komórek, utrzymanie jego działania w czasie, reakcja układu odpornościowego na wektor oraz ryzyko, że gen wbuduje się w przypadkowe miejsce genomu i zaburzy działanie innego genu.
+
+  - id: bio-biotech-124
+    type: mcq
+    cke: XV.11
+    info: bio-biotech-123
+    difficulty: 3
+    question: Dlaczego terapia genowa komórek somatycznych nie zmienia puli genowej następnych pokoleń?
+    options:
+      - Wprowadzony gen działa tylko przez kilka dni
+      - Zmiana nie obejmuje komórek rozrodczych pacjenta
+      - Wprowadzony gen nie włącza się do DNA komórek
+      - Układ odpornościowy usuwa wprowadzony gen po zakończeniu leczenia
+    answer: 1
+    explanation: Potomstwu przekazywane są allele z komórek rozrodczych. Terapia obejmuje komórki somatyczne, więc zmiana dotyczy tylko leczonego pacjenta.
+
+  - id: bio-biotech-125
+    type: tf
+    cke: XV.11
+    info: bio-biotech-123
+    difficulty: 3
+    statement: Jednym z zagrożeń terapii genowej jest wbudowanie się wprowadzonego genu w przypadkowe miejsce genomu i zaburzenie działania innego genu.
+    answer: true
+    explanation: Miejsce wbudowania zwykle nie jest kontrolowane, a wstawka może uszkodzić lub rozregulować inny gen.
+
+  - id: bio-biotech-126
+    type: card
+    cke: XV.12
+    difficulty: 2
+    title: Szanse i zagrożenia biotechnologii molekularnej
+    body: |-
+      **Szanse**: leki i szczepionki wytwarzane przez mikroorganizmy, szybka i czuła diagnostyka (PCR, sekwencjonowanie), poznanie podłoża chorób, terapia genowa, wydajniejsze i mniej obciążające środowisko rolnictwo, oczyszczanie środowiska z zanieczyszczeń.
+
+      **Zagrożenia**: niepewność co do odległych skutków uwalniania GMO do środowiska, przenoszenie transgenów poza uprawy, ryzyko związane z wektorami wirusowymi w terapii genowej, możliwość wykorzystania technik do tworzenia groźnych patogenów, a także nierówny dostęp do kosztownych terapii.
+
+  - id: bio-biotech-127
+    type: mcq
+    cke: XV.12
+    info: bio-biotech-126
+    difficulty: 2
+    question: Który argument najtrafniej opisuje zagrożenie związane z rozwojem biotechnologii molekularnej?
+    options:
+      - Techniki inżynierii genetycznej mogą posłużyć do tworzenia groźnych patogenów
+      - Enzymy restrykcyjne stosowane w laboratoriach niszczą DNA osób pracujących z nimi
+      - Każde białko wytworzone przez organizm transgeniczny jest dla człowieka toksyczne
+      - Terapia genowa zmienia materiał genetyczny potomstwa leczonego pacjenta
+    answer: 0
+    explanation: 'Możliwość nadużycia technik jest realnym zagrożeniem. Pozostałe zdania są nieprawdziwe: terapia genowa dotyczy komórek somatycznych, a białka GMO nie są z zasady toksyczne.'
+
+  - id: bio-biotech-128
+    type: tf
+    cke: XV.12
+    info: bio-biotech-126
+    difficulty: 1
+    statement: Do szans związanych z biotechnologią molekularną zalicza się szybką diagnostykę chorób zakaźnych metodami wykrywającymi DNA lub RNA patogenu.
+    answer: true
+    explanation: Techniki takie jak PCR pozwalają wykryć patogen szybko i przy niewielkiej ilości materiału.
+
+  - id: bio-biotech-129
+    type: card
+    cke: XV.13
+    difficulty: 3
+    title: Spory etyczne wokół inżynierii genetycznej
+    body: |-
+      Najczęściej dyskutowane zagadnienia:
+      - **badania genetyczne**: komu wolno poznać wynik (pracodawca, ubezpieczyciel) i czy należy informować o ryzyku choroby, której nie można leczyć,
+      - **zarodki**: pozyskanie zarodkowych komórek macierzystych i klonowanie terapeutyczne niszczą zarodek,
+      - **klonowanie człowieka**: klonowanie reprodukcyjne człowieka jest w wielu krajach zakazane,
+      - **zmiany dziedziczne**: ingerencja w komórki rozrodcze i zarodki oraz wybór cech dziecka,
+      - **GMO**: prawo konsumenta do informacji (oznakowanie żywności) i wolny wybór rolnika,
+      - **dostęp**: kosztowne terapie dostępne tylko dla części pacjentów.
+
+      W sporach tych ważne jest odróżnianie faktów naukowych od ocen i wartości.
+
+  - id: bio-biotech-130
+    type: mcq
+    cke: XV.13
+    info: bio-biotech-129
+    difficulty: 3
+    question: Które stwierdzenie dotyczące sporów wokół inżynierii genetycznej jest oceną, a nie faktem naukowym?
+    options:
+      - Pozyskanie zarodkowych komórek macierzystych niszczy zarodek
+      - Niedopuszczalne jest niszczenie zarodka w celu pozyskania komórek macierzystych
+      - Komórki iPS powstają z przeprogramowanych komórek somatycznych
+      - Żywność z GMO w Unii Europejskiej musi być oznakowana
+    answer: 1
+    explanation: Zdanie o niedopuszczalności wyraża ocenę moralną. Pozostałe zdania opisują fakty, które można sprawdzić.
+
+  - id: bio-biotech-131
+    type: tf
+    cke: XV.13
+    info: bio-biotech-129
+    difficulty: 2
+    statement: Oznakowanie żywności zawierającej GMO w Unii Europejskiej ma zapewnić konsumentom możliwość świadomego wyboru.
+    answer: true
+    explanation: Obowiązek oznakowania wynika z prawa konsumenta do informacji o tym, co kupuje.

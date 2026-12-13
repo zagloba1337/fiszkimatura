@@ -1,0 +1,545 @@
+# Chemia (rozszerzona), dział I: nuklidy i izotopy, mol, masy atomowe i molowe, przemiany jądrowe,
+# wzory empiryczne, interpretacja równań, stechiometria (pojęcia), równanie Clapeyrona.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-stechiometria
+subject: chemia
+title: Atomy, mol i stechiometria
+cke: I. Atomy, cząsteczki i stechiometria chemiczna
+order: 10
+items:
+  - id: chem-stech-001
+    type: card
+    cke: I.1
+    difficulty: 1
+    title: Nuklid i izotop
+    body: |-
+      **Nuklid**: rodzaj atomu o określonej liczbie protonów i neutronów w jądrze, zapisywany jako ${}^{A}_{Z}\mathrm{E}$:
+      - $Z$: liczba atomowa, czyli liczba protonów (w atomie obojętnym także elektronów),
+      - $A$: liczba masowa, czyli liczba nukleonów (protonów i neutronów),
+      - liczba neutronów $= A - Z$.
+
+      **Izotopy**: nuklidy tego samego pierwiastka, czyli o tej samej liczbie atomowej $Z$, a różnej liczbie masowej $A$ (różnej liczbie neutronów). Np. izotopy wodoru: prot ${}^{1}_{1}\mathrm{H}$, deuter ${}^{2}_{1}\mathrm{H}$ i tryt ${}^{3}_{1}\mathrm{H}$.
+
+  - id: chem-stech-002
+    type: mcq
+    cke: I.1
+    info: chem-stech-001
+    difficulty: 1
+    question: 'Ile neutronów zawiera jądro nuklidu ${}^{37}_{17}\mathrm{Cl}$?'
+    options:
+      - '20'
+      - '17'
+      - '37'
+      - '54'
+    answer: 0
+    explanation: 'Liczba neutronów to różnica liczby masowej i atomowej: 37 − 17 = 20. Liczba 17 to liczba protonów, 37 to liczba wszystkich nukleonów.'
+
+  - id: chem-stech-003
+    type: tf
+    cke: I.1
+    info: chem-stech-001
+    difficulty: 2
+    statement: 'Nuklidy ${}^{14}_{6}\mathrm{C}$ i ${}^{14}_{7}\mathrm{N}$ są izotopami, ponieważ mają tę samą liczbę masową.'
+    answer: false
+    explanation: 'Izotopy mają tę samą liczbę atomową (ten sam pierwiastek), a różne liczby masowe. Te nuklidy mają różne liczby atomowe (6 i 7), więc należą do różnych pierwiastków.'
+
+  - id: chem-stech-004
+    type: tf
+    cke: I.1
+    info: chem-stech-001
+    difficulty: 1
+    statement: Jądra deuteru i trytu zawierają tyle samo protonów.
+    answer: true
+    explanation: 'Deuter i tryt to izotopy wodoru: oba mają Z = 1, czyli jeden proton. Różnią się liczbą neutronów (1 i 2).'
+
+  - id: chem-stech-005
+    type: cloze
+    cke: I.1
+    info: chem-stech-001
+    difficulty: 1
+    text: 'Izotopy jednego pierwiastka mają tę samą liczbę [[protonów|protonow]] w jądrze, a różnią się liczbą [[neutronów|neutronow]].'
+
+  - id: chem-stech-006
+    type: card
+    cke: I.1
+    difficulty: 1
+    title: Mol i stała Avogadra
+    body: |-
+      **Mol** to jednostka liczności materii (ilości substancji) w układzie SI. 1 mol zawiera dokładnie $6{,}022\,140\,76\cdot10^{23}$ drobin (atomów, cząsteczek, jonów, elektronów), zawsze trzeba wskazać, jakich.
+
+      **Stała Avogadra** $N_A = 6{,}022\,140\,76\cdot10^{23}\ \mathrm{mol^{-1}}$ (wartość dokładna) ma jednostkę $\mathrm{mol^{-1}}$ i wiąże liczbę drobin z liczbą moli: $N = n\cdot N_A$.
+
+      Przykład: 1 mol cząsteczek $\mathrm{H_2O}$ zawiera 2 mole atomów wodoru i 1 mol atomów tlenu.
+
+  - id: chem-stech-007
+    type: mcq
+    cke: I.1
+    info: chem-stech-006
+    difficulty: 2
+    question: 'Ile atomów zawiera 1 mol cząsteczek amoniaku $\mathrm{NH_3}$?'
+    options:
+      - '$4\cdot6{,}02\cdot10^{23}$'
+      - '$6{,}02\cdot10^{23}$'
+      - '$3\cdot6{,}02\cdot10^{23}$'
+      - '$17\cdot6{,}02\cdot10^{23}$'
+    answer: 0
+    explanation: 'Każda cząsteczka $\mathrm{NH_3}$ ma 4 atomy (1 N i 3 H), więc 1 mol cząsteczek zawiera 4 mole atomów, czyli $4\cdot N_A$ atomów. Liczba $6{,}02\cdot10^{23}$ to liczba cząsteczek, nie atomów.'
+
+  - id: chem-stech-008
+    type: tf
+    cke: I.1
+    info: chem-stech-006
+    difficulty: 2
+    statement: 'Stała Avogadra jest liczbą niemianowaną równą $6{,}022\cdot10^{23}$.'
+    answer: false
+    explanation: 'Stała Avogadra ma jednostkę $\mathrm{mol^{-1}}$: $N_A = 6{,}022\,140\,76\cdot10^{23}\ \mathrm{mol^{-1}}$. Mnożona przez liczbę moli daje liczbę drobin.'
+
+  - id: chem-stech-009
+    type: flashcard
+    cke: I.1
+    info: chem-stech-006
+    difficulty: 1
+    front: 'Ile moli atomów tlenu zawierają 2 mole cząsteczek $\mathrm{H_2SO_4}$?'
+    back: '8 moli, bo każda cząsteczka $\mathrm{H_2SO_4}$ zawiera 4 atomy tlenu (2 · 4 = 8).'
+
+  - id: chem-stech-010
+    type: card
+    cke: I.3
+    difficulty: 2
+    title: Masa atomowa pierwiastka
+    body: |-
+      Masa atomowa w układzie okresowym to **średnia masa atomów** pierwiastka z uwzględnieniem jego składu izotopowego: średnia ważona mas izotopów, w której wagami są ich udziały procentowe (zawartości w przyrodzie). Wyraża się ją w jednostkach masy atomowej: **1 u to 1/12 masy atomu** ${}^{12}\mathrm{C}$.
+
+      Gdy pierwiastek ma dwa izotopy, średnia leży bliżej masy tego, którego jest więcej. Np. chlor to ok. 76% ${}^{35}\mathrm{Cl}$ i ok. 24% ${}^{37}\mathrm{Cl}$, więc jego masa atomowa wynosi 35,45 u, a nie 35 ani 37.
+
+  - id: chem-stech-011
+    type: mcq
+    cke: I.3
+    info: chem-stech-010
+    difficulty: 2
+    question: 'Pierwiastek X ma dwa trwałe izotopy: ${}^{63}\mathrm{X}$ i ${}^{65}\mathrm{X}$. Jego masa atomowa wynosi 63,55 u. Który wniosek jest poprawny?'
+    options:
+      - W przyrodzie przeważa izotop o liczbie masowej 63.
+      - W przyrodzie przeważa izotop o liczbie masowej 65.
+      - Oba izotopy występują w przyrodzie w równych ilościach.
+      - Izotop o liczbie masowej 65 stanowi ok. 55% atomów.
+    answer: 0
+    explanation: 'Średnia ważona leży bliżej masy izotopu, którego jest więcej. 63,55 jest bliżej 63 niż 65, więc przeważa ${}^{63}\mathrm{X}$. Przy równych ilościach średnia wynosiłaby ok. 64.'
+
+  - id: chem-stech-012
+    type: tf
+    cke: I.3
+    info: chem-stech-010
+    difficulty: 2
+    statement: Masa atomowa chloru podana w układzie okresowym to masa jego najczęściej występującego izotopu.
+    answer: false
+    explanation: 'To średnia masa atomów chloru uwzględniająca skład izotopowy (ok. 76% chloru-35 i 24% chloru-37), dlatego wynosi 35,45 u.'
+
+  - id: chem-stech-013
+    type: tf
+    cke: I.3
+    info: chem-stech-010
+    difficulty: 1
+    statement: Jednostka masy atomowej (1 u) to 1/12 masy atomu izotopu węgla-12.
+    answer: true
+    explanation: 'Taka jest definicja jednostki masy atomowej: 1 u to 1/12 masy atomu ${}^{12}\mathrm{C}$.'
+
+  - id: chem-stech-014
+    type: card
+    cke: I.2
+    difficulty: 1
+    title: Masa cząsteczkowa i masa molowa
+    body: |-
+      **Masa cząsteczkowa**: suma mas atomowych wszystkich atomów w cząsteczce (w u).
+
+      **Masa molowa** $M$: masa 1 mola substancji, w $\mathrm{g/mol}$. Jest liczbowo równa masie cząsteczkowej (dla pierwiastka masie atomowej). Oblicza się ją z mas atomowych z układu okresowego, mnożąc je przez indeksy (także te za nawiasem), np.:
+      $$M_{\mathrm{Ca(OH)_2}} = 40{,}08 + 2\cdot(16{,}00 + 1{,}008) \approx 74{,}10\ \mathrm{g/mol}$$
+      Liczba moli: $n = \frac{m}{M}$.
+
+  - id: chem-stech-015
+    type: mcq
+    cke: I.2
+    info: chem-stech-014
+    difficulty: 2
+    question: 'Ile wynosi masa molowa siarczanu(VI) glinu $\mathrm{Al_2(SO_4)_3}$? Przyjmij masy atomowe: Al 27 u, S 32 u, O 16 u.'
+    options:
+      - 342 g/mol
+      - 150 g/mol
+      - 278 g/mol
+      - 315 g/mol
+    answer: 0
+    explanation: 'Indeks 3 za nawiasem mnoży całą grupę $\mathrm{SO_4}$: $2\cdot27 + 3\cdot(32 + 4\cdot16) = 54 + 288 = 342$ g/mol. 150 g/mol wychodzi, gdy pominie się indeks za nawiasem.'
+
+  - id: chem-stech-016
+    type: tf
+    cke: I.2
+    info: chem-stech-014
+    difficulty: 1
+    statement: Masa 1 mola cząsteczek tlenu $\mathrm{O_2}$ wynosi 16 g.
+    answer: false
+    explanation: 'Cząsteczka $\mathrm{O_2}$ zawiera dwa atomy tlenu, więc jej masa molowa wynosi $2\cdot16{,}00 = 32{,}00$ g/mol. 16 g to masa 1 mola atomów tlenu.'
+
+  - id: chem-stech-017
+    type: tf
+    cke: I.2
+    info: chem-stech-014
+    difficulty: 1
+    statement: Masa molowa wody wyrażona w g/mol jest liczbowo równa masie cząsteczkowej wody wyrażonej w u.
+    answer: true
+    explanation: 'Masa molowa jest liczbowo równa masie cząsteczkowej; różnią się jednostką (g/mol i u). Dla wody to ok. 18.'
+
+  - id: chem-stech-018
+    type: card
+    cke: I.4
+    difficulty: 2
+    title: Przemiany α i β−
+    body: |-
+      - **Rozpad α**: jądro emituje cząstkę α, czyli jądro helu ${}^{4}_{2}\mathrm{He}$. Liczba masowa maleje o 4, liczba atomowa o 2, np. ${}^{238}_{92}\mathrm{U} \rightarrow {}^{234}_{90}\mathrm{Th} + {}^{4}_{2}\mathrm{He}$.
+      - **Rozpad** $\beta^-$: w jądrze neutron przemienia się w proton i elektron, a elektron ${}^{\ 0}_{-1}\mathrm{e}$ zostaje wyemitowany z jądra (wraz z antyneutrinem, które nie zmienia bilansu). Liczba masowa się nie zmienia, liczba atomowa rośnie o 1, np. ${}^{14}_{6}\mathrm{C} \rightarrow {}^{14}_{7}\mathrm{N} + {}^{\ 0}_{-1}\mathrm{e}$.
+
+      W każdym równaniu suma liczb masowych i suma liczb atomowych (ładunków) po obu stronach są równe.
+
+  - id: chem-stech-019
+    type: mcq
+    cke: I.4
+    info: chem-stech-018
+    difficulty: 2
+    question: 'Jądro ${}^{226}_{88}\mathrm{Ra}$ ulega rozpadowi α. Jakie jądro powstaje?'
+    options:
+      - '${}^{222}_{86}\mathrm{Rn}$'
+      - '${}^{222}_{88}\mathrm{Ra}$'
+      - '${}^{226}_{89}\mathrm{Ac}$'
+      - '${}^{224}_{87}\mathrm{Fr}$'
+    answer: 0
+    explanation: 'W rozpadzie α liczba masowa maleje o 4 (226 → 222), a liczba atomowa o 2 (88 → 86); Z = 86 to radon. ${}^{226}_{89}\mathrm{Ac}$ powstałby w rozpadzie $\beta^-$.'
+
+  - id: chem-stech-020
+    type: tf
+    cke: I.4
+    info: chem-stech-018
+    difficulty: 1
+    statement: 'W przemianie $\beta^-$ liczba masowa jądra nie zmienia się, a liczba atomowa wzrasta o 1.'
+    answer: true
+    explanation: 'Neutron zamienia się w proton, więc protonów przybywa o jeden, a łączna liczba nukleonów pozostaje taka sama.'
+
+  - id: chem-stech-021
+    type: tf
+    cke: I.4
+    info: chem-stech-018
+    difficulty: 3
+    statement: 'Elektron emitowany w przemianie $\beta^-$ pochodzi z powłoki elektronowej atomu.'
+    answer: false
+    explanation: 'Elektron powstaje w jądrze, gdy neutron przemienia się w proton i elektron, i dopiero wtedy jest emitowany. Dlatego zmienia się liczba atomowa jądra.'
+
+  - id: chem-stech-022
+    type: mcq
+    cke: I.4
+    info: chem-stech-018
+    difficulty: 3
+    question: 'Jądro ${}^{238}_{92}\mathrm{U}$ ulega kolejno przemianom: α, $\beta^-$, $\beta^-$. Jakie jądro powstaje na końcu?'
+    options:
+      - '${}^{234}_{92}\mathrm{U}$'
+      - '${}^{234}_{90}\mathrm{Th}$'
+      - '${}^{230}_{90}\mathrm{Th}$'
+      - '${}^{234}_{94}\mathrm{Pu}$'
+    answer: 0
+    explanation: 'Rozpad α: A = 238 − 4 = 234, Z = 92 − 2 = 90. Dwa rozpady $\beta^-$ nie zmieniają A, a Z rośnie o 2: z 90 do 92. Powstaje uran-234.'
+
+  - id: chem-stech-023
+    type: cloze
+    cke: I.4
+    info: chem-stech-018
+    difficulty: 1
+    text: 'W rozpadzie α liczba masowa jądra maleje o [[4|cztery]], a liczba atomowa o [[2|dwa]].'
+
+  - id: chem-stech-024
+    type: card
+    cke: I.4
+    difficulty: 2
+    title: Sztuczne reakcje jądrowe
+    body: |-
+      Sztuczne reakcje jądrowe zachodzą, gdy jądra bombarduje się cząstkami (np. cząstkami α, protonami, neutronami). Obowiązują w nich te same zasady: suma liczb masowych i suma liczb atomowych po obu stronach są równe. Oznaczenia: proton ${}^{1}_{1}\mathrm{p}$ (albo ${}^{1}_{1}\mathrm{H}$), neutron ${}^{1}_{0}\mathrm{n}$.
+
+      Przykłady:
+      - ${}^{14}_{7}\mathrm{N} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{17}_{8}\mathrm{O} + {}^{1}_{1}\mathrm{H}$ (pierwsza sztuczna przemiana pierwiastka, 1919),
+      - ${}^{27}_{13}\mathrm{Al} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{30}_{15}\mathrm{P} + {}^{1}_{0}\mathrm{n}$ (powstaje promieniotwórczy izotop fosforu).
+
+  - id: chem-stech-025
+    type: mcq
+    cke: I.4
+    info: chem-stech-024
+    difficulty: 2
+    question: 'Czym jest cząstka X w reakcji ${}^{9}_{4}\mathrm{Be} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{12}_{6}\mathrm{C} + \mathrm{X}$?'
+    options:
+      - neutronem
+      - protonem
+      - cząstką α
+      - elektronem
+    answer: 0
+    explanation: 'Bilans liczb masowych: 9 + 4 = 12 + 1, bilans liczb atomowych: 4 + 2 = 6 + 0. X ma A = 1 i Z = 0, więc to neutron ${}^{1}_{0}\mathrm{n}$.'
+
+  - id: chem-stech-026
+    type: tf
+    cke: I.4
+    info: chem-stech-024
+    difficulty: 2
+    statement: 'W reakcji ${}^{27}_{13}\mathrm{Al} + {}^{4}_{2}\mathrm{He} \rightarrow \mathrm{X} + {}^{1}_{0}\mathrm{n}$ powstaje izotop krzemu.'
+    answer: false
+    explanation: 'Liczba atomowa X: 13 + 2 − 0 = 15, czyli fosfor (${}^{30}_{15}\mathrm{P}$). Krzem ma Z = 14.'
+
+  - id: chem-stech-027
+    type: flashcard
+    cke: I.4
+    info: chem-stech-024
+    difficulty: 1
+    front: Jakie dwie wielkości muszą się zgadzać po obu stronach równania reakcji jądrowej?
+    back: Suma liczb masowych (nukleonów) i suma liczb atomowych (ładunków jąder).
+
+  - id: chem-stech-028
+    type: card
+    cke: I.5
+    difficulty: 2
+    title: Wzór empiryczny i rzeczywisty
+    body: |-
+      **Wzór empiryczny** (elementarny): najprostszy całkowity stosunek liczb atomów pierwiastków w związku. **Wzór rzeczywisty**: faktyczna liczba atomów w cząsteczce; jest $k$-krotnością wzoru empirycznego, gdzie $k = \frac{M_{\text{rzeczywista}}}{M_{\text{wzoru empirycznego}}}$ (liczba całkowita). Gdy $k = 1$, oba wzory są takie same (np. $\mathrm{H_2O}$).
+
+      Np. glukoza $\mathrm{C_6H_{12}O_6}$ ma wzór empiryczny $\mathrm{CH_2O}$; benzen $\mathrm{C_6H_6}$ i etyn $\mathrm{C_2H_2}$ mają wspólny wzór empiryczny CH.
+
+      Ze składu: masy (procenty masowe) pierwiastków dzieli się przez ich masy molowe, a stosunek moli sprowadza do najmniejszych liczb całkowitych.
+
+  - id: chem-stech-029
+    type: mcq
+    cke: I.5
+    info: chem-stech-028
+    difficulty: 2
+    question: 'Który związek ma taki sam wzór empiryczny jak glukoza $\mathrm{C_6H_{12}O_6}$?'
+    options:
+      - 'kwas etanowy $\mathrm{CH_3COOH}$'
+      - 'etanol $\mathrm{C_2H_5OH}$'
+      - 'etanal $\mathrm{CH_3CHO}$'
+      - 'cykloheksan $\mathrm{C_6H_{12}}$'
+    answer: 0
+    explanation: 'Kwas etanowy to $\mathrm{C_2H_4O_2}$, czyli $(\mathrm{CH_2O})_2$, tak jak glukoza $(\mathrm{CH_2O})_6$. Etanol ma wzór empiryczny $\mathrm{C_2H_6O}$, etanal $\mathrm{C_2H_4O}$, a cykloheksan $\mathrm{CH_2}$.'
+
+  - id: chem-stech-030
+    type: mcq
+    cke: I.5
+    info: chem-stech-028
+    difficulty: 2
+    question: 'Związek ma wzór empiryczny $\mathrm{CH_2}$ i masę molową 56 g/mol. Jaki jest jego wzór rzeczywisty? Przyjmij: C 12 u, H 1 u.'
+    options:
+      - '$\mathrm{C_4H_8}$'
+      - '$\mathrm{C_2H_4}$'
+      - '$\mathrm{C_4H_{10}}$'
+      - '$\mathrm{C_3H_6}$'
+    answer: 0
+    explanation: 'Masa molowa $\mathrm{CH_2}$ to 14 g/mol, a $k = 56 : 14 = 4$, więc wzór rzeczywisty to $(\mathrm{CH_2})_4 = \mathrm{C_4H_8}$. $\mathrm{C_4H_{10}}$ ma inny wzór empiryczny ($\mathrm{C_2H_5}$).'
+
+  - id: chem-stech-031
+    type: tf
+    cke: I.5
+    info: chem-stech-028
+    difficulty: 1
+    statement: Wzór rzeczywisty związku może być taki sam jak jego wzór empiryczny.
+    answer: true
+    explanation: 'Gdy stosunek masy molowej do masy molowej wzoru empirycznego wynosi 1, oba wzory są identyczne, np. dla wody $\mathrm{H_2O}$.'
+
+  - id: chem-stech-032
+    type: card
+    cke: I.6
+    difficulty: 1
+    title: Interpretacja równania reakcji
+    body: |-
+      Równanie $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$ można odczytać:
+      - jakościowo: azot reaguje z wodorem, tworząc amoniak;
+      - molowo: 1 mol $\mathrm{N_2}$ + 3 mole $\mathrm{H_2}$ → 2 mole $\mathrm{NH_3}$ (stosunek współczynników);
+      - masowo (N 14 u, H 1 u): 28 g + 6 g → 34 g;
+      - objętościowo (gazy w tych samych p i T): 1 objętość + 3 objętości → 2 objętości.
+
+      Masa reagentów jest zachowana (prawo zachowania masy), ale liczba moli i objętość gazów nie muszą być: tu 4 mole substratów dają 2 mole produktu.
+
+  - id: chem-stech-033
+    type: mcq
+    cke: I.6
+    info: chem-stech-032
+    difficulty: 1
+    question: 'Które zdanie poprawnie interpretuje równanie $\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$?'
+    options:
+      - 2 mole wodoru reagują z 1 molem tlenu, tworząc 2 mole wody.
+      - 2 g wodoru reagują z 1 g tlenu, tworząc 2 g wody.
+      - 2 dm³ wodoru reagują z 1 dm³ tlenu, tworząc 3 dm³ pary wodnej (te same p i T).
+      - 2 atomy wodoru reagują z 1 cząsteczką tlenu, tworząc 2 cząsteczki wody.
+    answer: 0
+    explanation: 'Współczynniki określają stosunek moli (i cząsteczek), a nie gramów. Objętości gazów są w stosunku 2 : 1 : 2, więc powstają 2 dm³ pary. W równaniu reagują cząsteczki $\mathrm{H_2}$, nie atomy.'
+
+  - id: chem-stech-034
+    type: tf
+    cke: I.6
+    info: chem-stech-032
+    difficulty: 2
+    statement: 'W reakcji $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$ łączna liczba moli reagentów się nie zmienia.'
+    answer: false
+    explanation: 'Z 4 moli substratów (1 + 3) powstają 2 mole produktu. Zachowana jest masa (28 g + 6 g = 34 g), a nie liczba moli.'
+
+  - id: chem-stech-035
+    type: tf
+    cke: I.6
+    info: chem-stech-032
+    difficulty: 1
+    statement: Masa produktów reakcji chemicznej jest równa masie substratów, które przereagowały.
+    answer: true
+    explanation: 'To prawo zachowania masy: w reakcji atomy się nie tworzą ani nie znikają, tylko łączą się inaczej.'
+
+  - id: chem-stech-036
+    type: card
+    cke: I.6
+    difficulty: 2
+    title: Prawo Avogadra i objętość molowa gazów
+    body: |-
+      **Prawo Avogadra**: równe objętości różnych gazów w tej samej temperaturze i pod tym samym ciśnieniem zawierają tyle samo cząsteczek. Dlatego stosunek objętości gazowych reagentów (w tych samych warunkach) jest równy stosunkowi ich współczynników w równaniu.
+
+      W **warunkach normalnych** (0 °C, 1013,25 hPa) 1 mol gazu zajmuje 22,41 dm³ (wartość z tablic CKE). Dotyczy to tylko substancji gazowych: woda w tych warunkach nie jest gazem.
+
+  - id: chem-stech-037
+    type: mcq
+    cke: I.6
+    info: chem-stech-036
+    difficulty: 2
+    question: 'W reakcji $\mathrm{2SO_2 + O_2 \rightarrow 2SO_3}$ wszystkie reagenty są gazami, a objętości mierzy się w tych samych warunkach. Zużyto 10 dm³ tlenu. Ile dm³ $\mathrm{SO_3}$ powstało?'
+    options:
+      - '20 dm³'
+      - '10 dm³'
+      - '5 dm³'
+      - '30 dm³'
+    answer: 0
+    explanation: 'Objętości gazów są w stosunku współczynników: $\mathrm{O_2} : \mathrm{SO_3} = 1 : 2$, więc z 10 dm³ tlenu powstaje 20 dm³ $\mathrm{SO_3}$.'
+
+  - id: chem-stech-038
+    type: tf
+    cke: I.6
+    info: chem-stech-036
+    difficulty: 2
+    statement: W warunkach normalnych 1 mol wody zajmuje objętość 22,41 dm³.
+    answer: false
+    explanation: 'Objętość molowa 22,41 dm³ dotyczy gazów. W 0 °C woda nie jest gazem: 1 mol ciekłej wody (ok. 18 g) zajmuje tylko ok. 18 cm³.'
+
+  - id: chem-stech-039
+    type: tf
+    cke: I.6
+    info: chem-stech-036
+    difficulty: 2
+    statement: W tej samej temperaturze i pod tym samym ciśnieniem 1 dm³ wodoru i 1 dm³ chloru zawierają tyle samo cząsteczek.
+    answer: true
+    explanation: 'Wynika to z prawa Avogadra: liczba cząsteczek w danej objętości gazu nie zależy od rodzaju gazu, tylko od p i T.'
+
+  - id: chem-stech-040
+    type: card
+    cke: I.7
+    difficulty: 2
+    title: Nadmiar, niedomiar i wydajność
+    body: |-
+      Gdy substraty zmieszano w stosunku innym niż stechiometryczny (wynikający z równania), jeden jest **w nadmiarze** (część zostaje), a drugi **w niedomiarze**. Substrat w niedomiarze przereaguje całkowicie i to z jego ilości oblicza się ilość produktu.
+
+      **Wydajność reakcji**:
+      $$W = \frac{\text{ilość produktu otrzymana}}{\text{ilość produktu teoretyczna}}\cdot100\%$$
+      Ilość teoretyczna to ta obliczona z równania (dla całkowitego przereagowania substratu w niedomiarze). Ilości wyraża się w tych samych jednostkach (mole albo gramy).
+
+  - id: chem-stech-041
+    type: mcq
+    cke: I.7
+    info: chem-stech-040
+    difficulty: 2
+    question: 'Zmieszano 3 mole $\mathrm{H_2}$ i 2 mole $\mathrm{O_2}$. Zachodzi reakcja $\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$ z wydajnością 100%. Który substrat i w jakiej ilości pozostanie?'
+    options:
+      - 'tlen, 0,5 mola'
+      - 'wodór, 1 mol'
+      - 'tlen, 1 mol'
+      - 'wodór, 0,5 mola'
+    answer: 0
+    explanation: '3 mole $\mathrm{H_2}$ potrzebują 1,5 mola $\mathrm{O_2}$ (stosunek 2 : 1). Tlenu jest 2 mole, więc to on jest w nadmiarze i zostaje go 0,5 mola. Wodór przereaguje całkowicie.'
+
+  - id: chem-stech-042
+    type: tf
+    cke: I.7
+    info: chem-stech-040
+    difficulty: 2
+    statement: Gdy substraty zmieszano w stosunku niestechiometrycznym, ilość produktu oblicza się z ilości substratu użytego w nadmiarze.
+    answer: false
+    explanation: 'Ilość produktu wyznacza substrat w niedomiarze, bo to on przereaguje całkowicie; część substratu w nadmiarze zostaje niewykorzystana.'
+
+  - id: chem-stech-043
+    type: mcq
+    cke: I.7
+    info: chem-stech-040
+    difficulty: 1
+    question: Z obliczeń wynika, że w reakcji powinno powstać 0,40 mola produktu, a otrzymano 0,30 mola. Jaka była wydajność reakcji?
+    options:
+      - 75%
+      - 133%
+      - 25%
+      - 30%
+    answer: 0
+    explanation: 'Wydajność = ilość otrzymana : ilość teoretyczna · 100% = 0,30 : 0,40 · 100% = 75%. Odwrotny iloraz (133%) jest niemożliwy, bo wydajność nie przekracza 100%.'
+
+  - id: chem-stech-044
+    type: cloze
+    cke: I.7
+    info: chem-stech-040
+    difficulty: 1
+    text: 'Substrat, który przereaguje całkowicie i wyznacza ilość powstającego produktu, jest użyty w [[niedomiarze|niedomiar]].'
+
+  - id: chem-stech-045
+    type: card
+    cke: I.8
+    difficulty: 2
+    title: Równanie Clapeyrona
+    body: |-
+      Równanie stanu gazu doskonałego:
+      $$pV = nRT$$
+      gdzie:
+      - $p$: ciśnienie, $V$: objętość, $n$: liczba moli gazu,
+      - $T$: temperatura bezwzględna w kelwinach, $T = t + 273{,}15$,
+      - $R$: stała gazowa, $8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$; przy $p$ w hPa i $V$ w dm³: $R = 83{,}14\ \mathrm{\frac{hPa\cdot dm^3}{mol\cdot K}}$.
+
+      Równanie obowiązuje w dowolnych warunkach, nie tylko normalnych. Dla stałej porcji gazu w stałej temperaturze objętość jest odwrotnie proporcjonalna do ciśnienia, a pod stałym ciśnieniem wprost proporcjonalna do temperatury bezwzględnej.
+
+  - id: chem-stech-046
+    type: tf
+    cke: I.8
+    info: chem-stech-045
+    difficulty: 2
+    statement: Pod stałym ciśnieniem ogrzanie porcji gazu od 20 °C do 40 °C podwaja jego objętość.
+    answer: false
+    explanation: 'Objętość jest proporcjonalna do temperatury bezwzględnej: 293,15 K → 313,15 K, czyli wzrost tylko ok. 1,07 razy. Podwojenie wymagałoby wzrostu T w kelwinach dwukrotnie.'
+
+  - id: chem-stech-047
+    type: mcq
+    cke: I.8
+    info: chem-stech-045
+    difficulty: 2
+    question: Ciśnienie stałej porcji gazu zwiększono 2 razy i jednocześnie 2 razy zwiększono jego temperaturę bezwzględną. Jak zmieniła się objętość gazu?
+    options:
+      - nie zmieniła się
+      - wzrosła 4 razy
+      - zmalała 4 razy
+      - wzrosła 2 razy
+    answer: 0
+    explanation: 'Z $pV = nRT$: $V = \frac{nRT}{p}$. Dwukrotny wzrost T zwiększa V dwa razy, a dwukrotny wzrost p zmniejsza je dwa razy, więc V się nie zmienia.'
+
+  - id: chem-stech-048
+    type: flashcard
+    cke: I.8
+    info: chem-stech-045
+    difficulty: 2
+    front: Ile wynosi stała gazowa R, gdy ciśnienie wyrażamy w hPa, a objętość w dm³?
+    back: '$R = 83{,}14\ \mathrm{\frac{hPa\cdot dm^3}{mol\cdot K}}$ (w jednostkach SI: $8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$).'
+
+  - id: chem-stech-049
+    type: tf
+    cke: I.8
+    info: chem-stech-045
+    difficulty: 1
+    statement: Równanie Clapeyrona można stosować do gazu także w warunkach innych niż normalne.
+    answer: true
+    explanation: 'Równanie $pV = nRT$ wiąże ciśnienie, objętość, liczbę moli i temperaturę gazu w dowolnych warunkach; warunki normalne to tylko jeden szczególny przypadek.'

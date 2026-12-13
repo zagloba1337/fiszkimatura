@@ -1,0 +1,1823 @@
+# Biologia (rozszerzona), Regulacja nerwowa i narządy zmysłów: neuron, potencjały, przewodzenie, synapsa,
+# odruchy, budowa mózgowia i rdzenia, układ autonomiczny, receptory, oko, ucho, smak, węch, sen,
+# substancje psychoaktywne, choroby układu nerwowego (XI.2.6.a–m; P.V.7 ma te same treści).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-nerwowa
+subject: biologia
+title: Regulacja nerwowa i narządy zmysłów
+cke: 'XI. Funkcjonowanie zwierząt: 2.6) Regulacja nerwowa'
+order: 170
+items:
+  # ---------- KARTY ----------
+  - id: bio-nerw-001
+    type: card
+    cke: XI.2.6.a
+    difficulty: 1
+    title: Budowa neuronu
+    body: |-
+      - **ciało komórki** z jądrem: centrum metaboliczne neuronu,
+      - **dendryty**: krótkie, rozgałęzione wypustki, które odbierają sygnały (często od wielu neuronów) i przewodzą je do ciała komórki,
+      - **akson (neuryt)**: zwykle jedna, długa wypustka przewodząca impuls od ciała komórki do zakończeń,
+      - **kolbki synaptyczne**: rozszerzone zakończenia aksonu z pęcherzykami zawierającymi neuroprzekaźnik.
+
+      W neuronie impuls biegnie w jednym kierunku: dendryt, ciało komórki, akson, kolbka synaptyczna.
+
+  - id: bio-nerw-002
+    type: card
+    cke: XI.2.6.a
+    difficulty: 2
+    title: Osłonka mielinowa
+    body: |-
+      Wiele aksonów otacza **osłonka mielinowa**: owinięte wielokrotnie, bogate w lipidy błony komórek glejowych, które izolują akson elektrycznie. W nerwach obwodowych tworzą ją **komórki Schwanna**, w ośrodkowym układzie nerwowym **oligodendrocyty**.
+
+      Osłonka ma regularne przerwy, **przewężenia Ranviera**: tam błona aksonu styka się z płynem międzykomórkowym i są skupione kanały sodowe. Uszkodzenie mieliny spowalnia albo blokuje przewodzenie impulsów.
+
+  - id: bio-nerw-003
+    type: card
+    cke: XI.2.6.a
+    difficulty: 2
+    title: Potencjał spoczynkowy
+    body: |-
+      W spoczynku wnętrze neuronu jest naładowane ujemnie względem otoczenia, ok. $-70$ mV (**polaryzacja** błony). Na zewnątrz komórki jest więcej jonów $\mathrm{Na^+}$, wewnątrz więcej jonów $\mathrm{K^+}$ i ujemnie naładowanych białek.
+
+      Ten stan utrzymuje **pompa sodowo-potasowa**: zużywając ATP, w jednym cyklu wyprowadza 3 $\mathrm{Na^+}$ na zewnątrz i wprowadza 2 $\mathrm{K^+}$ do wnętrza. Błona w spoczynku jest znacznie bardziej przepuszczalna dla $\mathrm{K^+}$ niż dla $\mathrm{Na^+}$ (otwarte kanały potasowe), więc jony potasu wydostają się na zewnątrz, a białka zostają w środku.
+
+  - id: bio-nerw-004
+    type: card
+    cke: XI.2.6.a
+    difficulty: 2
+    title: Potencjał czynnościowy
+    body: |-
+      Bodziec co najmniej progowy obniża polaryzację błony do wartości progowej (ok. $-55$ mV). Wtedy:
+      - otwierają się bramkowane napięciem **kanały sodowe**, $\mathrm{Na^+}$ napływa do komórki i jej wnętrze staje się dodatnie (ok. +30 mV): **depolaryzacja**,
+      - kanały sodowe się zamykają, otwierają się **kanały potasowe**, $\mathrm{K^+}$ wypływa z komórki i wnętrze znów jest ujemne: **repolaryzacja** (często z krótką hiperpolaryzacją),
+      - pompa sodowo-potasowa przywraca wyjściowe rozmieszczenie jonów.
+
+  - id: bio-nerw-005
+    type: card
+    cke: XI.2.6.a
+    difficulty: 3
+    title: Zasada „wszystko albo nic” i okres refrakcji
+    body: |-
+      Bodziec podprogowy nie wywołuje potencjału czynnościowego, a każdy bodziec progowy lub silniejszy wywołuje potencjał o tej samej wysokości: to zasada **„wszystko albo nic”**. Siłę bodźca neuron przekazuje więc **częstotliwością** impulsów, a nie ich amplitudą.
+
+      Tuż po wzbudzeniu fragment błony jest w **okresie refrakcji** (bezwzględnej): jego kanały sodowe są nieaktywne i nie reaguje on na żaden bodziec. Dlatego impuls nie zawraca, lecz biegnie wzdłuż aksonu w jednym kierunku.
+
+  - id: bio-nerw-006
+    type: card
+    cke: XI.2.6.a
+    difficulty: 2
+    title: Przewodzenie ciągłe i skokowe
+    body: |-
+      We włóknie **bez osłonki mielinowej** impuls szerzy się **w sposób ciągły**: prądy lokalne depolaryzują kolejne, sąsiednie fragmenty błony. Przewodzenie jest wolne; przyspiesza je większa średnica aksonu (np. olbrzymie aksony kałamarnic, pozbawione mieliny).
+
+      We włóknie **z osłonką** błona pokryta mieliną nie przepuszcza jonów, więc potencjał czynnościowy powstaje tylko w przewężeniach Ranviera i „przeskakuje” między nimi: **przewodzenie skokowe**. Jest wielokrotnie szybsze i oszczędniejsze energetycznie, bo przez błonę przemieszcza się mniej jonów, które pompa musi potem przepompować.
+
+  - id: bio-nerw-007
+    type: card
+    cke: XI.2.6.b
+    difficulty: 2
+    title: Działanie synapsy chemicznej
+    body: |-
+      - impuls dociera do kolbki synaptycznej i otwiera w niej kanały wapniowe; $\mathrm{Ca^{2+}}$ wnika do zakończenia aksonu,
+      - pęcherzyki synaptyczne łączą się z **błoną presynaptyczną** i przez egzocytozę uwalniają **neuroprzekaźnik** do szczeliny synaptycznej,
+      - neuroprzekaźnik dyfunduje przez szczelinę i wiąże się z receptorami **błony postsynaptycznej**; otwierają się kanały jonowe i zmienia się potencjał tej błony,
+      - neuroprzekaźnik jest rozkładany przez enzym (acetylocholinę rozkłada **acetylocholinoesteraza**) albo wychwytywany zwrotnie przez kolbkę, co kończy przekazywanie sygnału.
+
+  - id: bio-nerw-008
+    type: card
+    cke: XI.2.6.b
+    difficulty: 3
+    title: Synapsy pobudzające i hamujące
+    body: |-
+      W **synapsie pobudzającej** neuroprzekaźnik otwiera kanały dla $\mathrm{Na^+}$: błona postsynaptyczna ulega depolaryzacji i zbliża się do progu pobudzenia. W **synapsie hamującej** otwierają się kanały dla $\mathrm{Cl^-}$ (napływ) lub $\mathrm{K^+}$ (wypływ): błona ulega hiperpolaryzacji i trudniej ją pobudzić.
+
+      Synapsa chemiczna przewodzi tylko w jedną stronę, bo neuroprzekaźnik uwalnia wyłącznie błona presynaptyczna, a receptory dla niego ma tylko błona postsynaptyczna. Uwolnienie, dyfuzja i związanie neuroprzekaźnika trwają chwilę (**opóźnienie synaptyczne**), dlatego przez synapsę impuls przechodzi wolniej niż wzdłuż aksonu.
+
+  - id: bio-nerw-009
+    type: card
+    cke: XI.2.6.b
+    difficulty: 2
+    title: Przykłady neuroprzekaźników
+    body: |-
+      - **acetylocholina**: w złączach nerwowo-mięśniowych pobudza mięśnie szkieletowe; przekaźnik części przywspółczulnej,
+      - **noradrenalina**: przekaźnik większości zakończeń zazwojowych części współczulnej; czuwanie i uwaga,
+      - **dopamina**: układ nagrody, kontrola ruchów (jej niedobór wywołuje objawy choroby Parkinsona),
+      - **serotonina**: regulacja nastroju, snu i apetytu,
+      - **GABA** (kwas γ-aminomasłowy): główny przekaźnik hamujący w mózgu,
+      - **glutaminian** (kwas glutaminowy): główny przekaźnik pobudzający w mózgu.
+
+  - id: bio-nerw-010
+    type: card
+    cke: XI.2.6.c
+    difficulty: 1
+    title: Łuk odruchowy
+    body: |-
+      **Odruch** to automatyczna reakcja organizmu na bodziec, zachodząca z udziałem ośrodkowego układu nerwowego. Jego drogą jest **łuk odruchowy**:
+      - **receptor** odbiera bodziec,
+      - **neuron czuciowy (dośrodkowy)** przewodzi impuls do ośrodka,
+      - **ośrodek** w rdzeniu kręgowym lub mózgowiu (często z neuronem pośredniczącym) przetwarza informację,
+      - **neuron ruchowy (odśrodkowy)** przewodzi impuls do efektora,
+      - **efektor**, czyli mięsień lub gruczoł, wykonuje reakcję.
+
+      Przerwanie dowolnego elementu łuku znosi odruch.
+
+  - id: bio-nerw-011
+    type: card
+    cke: XI.2.6.c
+    difficulty: 3
+    title: Łuk odruchowy w rdzeniu kręgowym
+    body: |-
+      Ciała neuronów czuciowych leżą w **zwojach rdzeniowych**, a ich wypustki wnikają do rdzenia **korzeniami grzbietowymi (tylnymi)**. Ciała neuronów ruchowych leżą w **rogach brzusznych (przednich)** istoty szarej, a ich aksony opuszczają rdzeń **korzeniami brzusznymi (przednimi)**.
+
+      **Odruch kolanowy** jest monosynaptyczny: neuron czuciowy łączy się w rdzeniu bezpośrednio z ruchowym. Odruch cofnięcia ręki po ukłuciu jest polisynaptyczny: między neuronem czuciowym a ruchowym działają neurony pośredniczące.
+
+  - id: bio-nerw-012
+    type: card
+    cke: XI.2.6.d
+    difficulty: 1
+    title: Odruchy bezwarunkowe i warunkowe
+    body: |-
+      **Odruchy bezwarunkowe** są wrodzone, takie same u wszystkich osobników gatunku i trwałe; ich ośrodki leżą w rdzeniu kręgowym i w podkorowych częściach mózgowia (np. w pniu mózgu). Przykłady: odruch kolanowy, źreniczny, ssania, kaszlu, wydzielanie śliny, gdy pokarm jest w jamie ustnej.
+
+      **Odruchy warunkowe** są nabyte w ciągu życia, indywidualne i nietrwałe: wygasają, gdy nie są wzmacniane. Powstają z udziałem kory mózgu. Przykład: wydzielanie śliny na widok lub zapach ulubionej potrawy.
+
+  - id: bio-nerw-013
+    type: card
+    cke: XI.2.6.d
+    difficulty: 2
+    title: Odruch warunkowy a uczenie się
+    body: |-
+      Iwan Pawłow wielokrotnie łączył u psów **bodziec obojętny** (np. dźwięk) z **bodźcem bezwarunkowym** (pokarmem wywołującym wydzielanie śliny). Po kilku powtórzeniach sam dźwięk wywoływał ślinienie: stał się **bodźcem warunkowym**. Gdy dźwięk przestano wzmacniać pokarmem, odruch **wygasał**.
+
+      Odruchy warunkowe są podstawą wielu form uczenia się: nawyków, umiejętności ruchowych (pisanie, jazda na rowerze) i unikania szkodliwych sytuacji. Dzięki nim zwierzę dostosowuje zachowanie do zmieniających się warunków.
+
+  - id: bio-nerw-014
+    type: card
+    cke: XI.2.6.e
+    difficulty: 1
+    title: Podział układu nerwowego człowieka
+    body: |-
+      **Ośrodkowy układ nerwowy** to mózgowie (w czaszce) i rdzeń kręgowy (w kanale kręgowym). **Obwodowy** tworzą nerwy i zwoje: od mózgowia odchodzi **12 par nerwów czaszkowych**, od rdzenia **31 par nerwów rdzeniowych**.
+
+      Nerw to wiązka włókien nerwowych otoczona tkanką łączną. Nerwy czuciowe przewodzą impulsy do ośrodkowego układu nerwowego, ruchowe od niego do efektorów, a mieszane w obu kierunkach. Wszystkie nerwy rdzeniowe są mieszane.
+
+  - id: bio-nerw-015
+    type: card
+    cke: XI.2.6.e
+    difficulty: 2
+    title: Rdzeń kręgowy i opony
+    body: |-
+      Mózgowie i rdzeń osłaniają trzy **opony mózgowo-rdzeniowe**, od zewnątrz: twarda, pajęcza i miękka; **płyn mózgowo-rdzeniowy** amortyzuje wstrząsy.
+
+      Na przekroju rdzenia **istota szara** (ciała neuronów) leży wewnątrz i ma kształt motyla, a **istota biała** (drogi nerwowe z aksonów otoczonych mieliną) na zewnątrz. Funkcje rdzenia:
+      - ośrodki odruchów bezwarunkowych (np. kolanowego, oddawania moczu),
+      - przewodzenie impulsów między mózgowiem a resztą ciała.
+
+  - id: bio-nerw-016
+    type: card
+    cke: XI.2.6.e
+    difficulty: 2
+    title: Kresomózgowie i płaty kory
+    body: |-
+      Dwie półkule mózgu łączy **spoidło wielkie**. Na powierzchni leży **kora** (istota szara), pofałdowana w zakręty i bruzdy, co zwiększa jej powierzchnię; pod nią jest istota biała. Kora odpowiada m.in. za świadomość, myślenie i pamięć. Ośrodki w płatach:
+      - **czołowy**: ruchowy (ruchy dowolne), planowanie, ośrodek ruchowy mowy (Broki),
+      - **ciemieniowy**: czucie dotyku, temperatury i bólu,
+      - **skroniowy**: słuch, ośrodek rozumienia mowy (Wernickego),
+      - **potyliczny**: wzrok.
+
+  - id: bio-nerw-017
+    type: card
+    cke: XI.2.6.e
+    difficulty: 2
+    title: Międzymózgowie
+    body: |-
+      **Wzgórze** to stacja przekaźnikowa: przez nie większość informacji czuciowych dociera do kory mózgu.
+
+      **Podwzgórze** zawiera ośrodki termoregulacji, głodu i sytości oraz pragnienia. Jest nadrzędnym ośrodkiem autonomicznego układu nerwowego, a ponieważ wydziela hormony i steruje przysadką, łączy regulację nerwową z hormonalną.
+
+  - id: bio-nerw-018
+    type: card
+    cke: XI.2.6.e
+    difficulty: 2
+    title: Pień mózgu i móżdżek
+    body: |-
+      - **śródmózgowie**: ośrodki odruchów wzrokowych i słuchowych (np. zwrócenie głowy w stronę bodźca, odruch źreniczny),
+      - **most**: łączy móżdżek z pozostałymi częściami mózgowia, współuczestniczy w regulacji oddychania,
+      - **rdzeń przedłużony**: ośrodek oddechowy i ośrodek krążenia (sercowo-naczyniowy), odruchy kaszlu, kichania, połykania i wymiotów; jego uszkodzenie bezpośrednio zagraża życiu,
+      - **móżdżek**: koordynacja ruchów, utrzymanie równowagi i napięcia mięśni; po alkoholu jego zaburzona praca daje chwiejny chód.
+
+  - id: bio-nerw-019
+    type: card
+    cke: XI.2.6.f
+    difficulty: 1
+    title: Część współczulna i przywspółczulna
+    body: |-
+      **Autonomiczny układ nerwowy** unerwia mięśnie gładkie, serce i gruczoły; działa niezależnie od woli. Jego dwie części działają na narządy zwykle przeciwstawnie:
+      - **współczulna** przygotowuje do wysiłku i reakcji „walcz lub uciekaj”: przyspiesza pracę serca, rozszerza oskrzela i źrenice, zwiększa stężenie glukozy we krwi, hamuje perystaltykę jelit i wydzielanie soków trawiennych,
+      - **przywspółczulna** sprzyja odpoczynkowi i trawieniu: zwalnia pracę serca, zwęża źrenice i oskrzela, pobudza perystaltykę i wydzielanie soków trawiennych.
+
+  - id: bio-nerw-020
+    type: card
+    cke: XI.2.6.f
+    difficulty: 3
+    title: Lokalizacja ośrodków autonomicznych
+    body: |-
+      - **część współczulna**: ośrodki w rogach bocznych istoty szarej rdzenia kręgowego w odcinku piersiowym i górnym lędźwiowym; większość zwojów tworzy łańcuchy (pnie współczulne) wzdłuż kręgosłupa, więc włókna przedzwojowe są krótkie, a zazwojowe długie,
+      - **część przywspółczulna**: ośrodki w pniu mózgu (włókna biegną w nerwach czaszkowych, głównie w nerwie błędnym) i w odcinku krzyżowym rdzenia; zwoje leżą przy narządzie lub w jego ścianie, więc włókna przedzwojowe są długie, a zazwojowe krótkie.
+
+      Nadrzędnym ośrodkiem obu części jest podwzgórze.
+
+  - id: bio-nerw-021
+    type: card
+    cke: XI.2.6.f
+    difficulty: 3
+    title: Przekaźniki układu autonomicznego i homeostaza
+    body: |-
+      Neurony przedzwojowe obu części wydzielają **acetylocholinę**. Neurony zazwojowe przywspółczulne też wydzielają acetylocholinę, a większość zazwojowych współczulnych **noradrenalinę**. Część współczulna pobudza ponadto rdzeń nadnerczy do wydzielania adrenaliny, która wzmacnia jej działanie.
+
+      Dzięki przeciwstawnym wpływom obu części na te same narządy organizm stale dopasowuje m.in. tętno, ciśnienie krwi, średnicę źrenic i pracę przewodu pokarmowego do bieżących potrzeb, co utrzymuje homeostazę.
+
+  - id: bio-nerw-022
+    type: card
+    cke: XI.2.6.g
+    difficulty: 1
+    title: Rodzaje receptorów według bodźca
+    body: |-
+      - **mechanoreceptory**: dotyk, ucisk, rozciąganie, drgania (dźwięk), położenie ciała (równowaga),
+      - **chemoreceptory**: substancje chemiczne (smak, węch, skład krwi),
+      - **termoreceptory**: temperatura,
+      - **fotoreceptory**: światło,
+      - **elektroreceptory**: pole elektryczne,
+      - **nocyceptory** (receptory bólu): bodźce uszkadzające tkanki.
+
+  - id: bio-nerw-023
+    type: card
+    cke: XI.2.6.g
+    difficulty: 2
+    title: Receptory u różnych zwierząt
+    body: |-
+      - **linia boczna** ryb: mechanoreceptory wykrywające ruchy i drgania wody,
+      - **ampułki Lorenziniego** rekinów: elektroreceptory wyczuwające słabe pola elektryczne wytwarzane przez ofiary,
+      - **narządy jamkowe** (dołki między okiem a nozdrzem) grzechotników: termoreceptory wyczuwające promieniowanie podczerwone ciepłych ofiar, także w ciemności,
+      - **narząd Jacobsona** (lemieszowo-nosowy) węży i jaszczurek: chemoreceptory, do których rozwidlony język wnosi cząsteczki zapachowe,
+      - **oczy złożone** owadów: fotoreceptory.
+
+  - id: bio-nerw-024
+    type: card
+    cke: XI.2.6.h
+    difficulty: 2
+    title: Receptory według miejsca odbioru bodźca
+    body: |-
+      - **eksteroreceptory** odbierają bodźce ze środowiska zewnętrznego: w skórze, oku, uchu, nosie, na języku,
+      - **interoreceptory** odbierają bodźce z wnętrza ciała, np. chemoreceptory w łuku aorty i tętnicach szyjnych reagują na stężenie $\mathrm{CO_2}$, $\mathrm{O_2}$ i pH krwi (informacja dla ośrodka oddechowego), a baroreceptory w ścianach tych naczyń na ciśnienie krwi,
+      - **proprioreceptory** w mięśniach, ścięgnach i stawach (np. wrzecionka mięśniowe) informują o położeniu części ciała i napięciu mięśni.
+
+  - id: bio-nerw-025
+    type: card
+    cke: XI.2.6.h
+    difficulty: 2
+    title: Rozmieszczenie receptorów a ich funkcja
+    body: |-
+      Receptory leżą tam, gdzie bodziec do nich dociera i gdzie informacja jest potrzebna:
+      - dotykowe są najgęściej w opuszkach palców, na wargach i języku, co umożliwia dokładne badanie przedmiotów i pokarmu; na plecach jest ich mało,
+      - węchowe w górnej części jamy nosowej, przez którą przepływa wdychane powietrze,
+      - smakowe w jamie ustnej, gdzie pokarm jest oceniany przed połknięciem,
+      - baroreceptory w ścianach dużych tętnic, gdzie mierzą ciśnienie krwi,
+      - proprioreceptory w narządzie ruchu, co pozwala koordynować ruchy bez patrzenia.
+
+  - id: bio-nerw-026
+    type: card
+    cke: XI.2.6.i
+    difficulty: 1
+    title: Budowa gałki ocznej
+    body: |-
+      Ściana gałki ocznej ma trzy warstwy:
+      - **zewnętrzną (włóknistą)**: nieprzezroczysta **twardówka**, z przodu przezroczysta **rogówka**,
+      - **środkową (naczyniową)**: **naczyniówka** odżywiająca siatkówkę, ciało rzęskowe z mięśniem rzęskowym i **tęczówka** z otworem, **źrenicą**; tęczówka reguluje ilość wpadającego światła,
+      - **wewnętrzną**: **siatkówka** z fotoreceptorami.
+
+      Wnętrze wypełniają ciecz wodnista (przed soczewką) i galaretowate **ciało szkliste**. Soczewka wisi na włóknach obwódki rzęskowej. Powieki, rzęsy, brwi i łzy chronią oko i nawilżają rogówkę.
+
+  - id: bio-nerw-027
+    type: card
+    cke: XI.2.6.i
+    difficulty: 2
+    title: Droga światła w oku
+    body: |-
+      Światło przechodzi kolejno przez rogówkę, ciecz wodnistą, źrenicę, soczewkę i ciało szkliste, a dociera do siatkówki. Promienie załamują rogówka (najsilniej) i soczewka.
+
+      Na siatkówce powstaje obraz **rzeczywisty, pomniejszony i odwrócony**. Impulsy z fotoreceptorów biegną **nerwem wzrokowym** do ośrodka wzroku w płacie potylicznym kory, gdzie obraz jest odbierany jako prosty.
+
+  - id: bio-nerw-028
+    type: card
+    cke: XI.2.6.i
+    difficulty: 3
+    title: Akomodacja i regulacja ilości światła
+    body: |-
+      **Akomodacja** to dostosowanie oka do ostrego widzenia z różnych odległości przez zmianę wypukłości soczewki.
+      - z bliska: mięsień rzęskowy się kurczy, włókna obwódki rzęskowej się rozluźniają i elastyczna soczewka staje się bardziej wypukła, silniej załamuje światło,
+      - w dal: mięsień rzęskowy się rozkurcza, włókna się napinają i spłaszczają soczewkę.
+
+      Z wiekiem soczewka traci elastyczność i słabnie widzenie z bliska (**starczowzroczność**). Ilość światła reguluje tęczówka: w jasnym świetle źrenica się zwęża, w ciemności rozszerza.
+
+  - id: bio-nerw-029
+    type: card
+    cke: XI.2.6.i
+    difficulty: 2
+    title: Pręciki i czopki
+    body: |-
+      - **pręciki**: bardzo wrażliwe na światło, działają o zmierzchu i w nocy, nie rozróżniają barw; zawierają barwnik **rodopsynę**, do której wytworzenia potrzebna jest witamina A (jej niedobór powoduje kurzą ślepotę); przeważają na obwodzie siatkówki,
+      - **czopki**: działają przy dobrym oświetleniu, odpowiadają za widzenie barwne i ostre (trzy rodzaje czopków); są skupione w **plamce żółtej**, miejscu najostrzejszego widzenia.
+
+      W miejscu wyjścia nerwu wzrokowego nie ma fotoreceptorów: to **plamka ślepa**.
+
+  - id: bio-nerw-030
+    type: card
+    cke: XI.2.6.i
+    difficulty: 2
+    title: Wady wzroku
+    body: |-
+      - **krótkowzroczność**: obraz dalekich przedmiotów powstaje **przed** siatkówką (gałka oczna zbyt długa albo zbyt silne załamywanie); korygują ją soczewki **rozpraszające (wklęsłe)**,
+      - **dalekowzroczność**: obraz powstaje **za** siatkówką (gałka zbyt krótka); korygują ją soczewki **skupiające (wypukłe)**,
+      - **astygmatyzm**: nierówna krzywizna rogówki (rzadziej soczewki) daje obraz nieostry, zniekształcony; korygują go soczewki cylindryczne.
+
+  - id: bio-nerw-031
+    type: card
+    cke: XI.2.6.i
+    difficulty: 1
+    title: Higiena wzroku
+    body: |-
+      - czytać i pracować przy dobrym, równomiernym oświetleniu,
+      - przy długiej pracy z bliska i przy ekranie robić przerwy i patrzeć w dal: mięsień rzęskowy się wtedy rozluźnia, oko odpoczywa od akomodacji; pamiętać o mruganiu (nawilżanie rogówki),
+      - w silnym słońcu nosić okulary z filtrem UV, przy pracach niebezpiecznych okulary ochronne,
+      - regularnie badać wzrok i nosić dobrane okulary,
+      - jeść produkty z witaminą A.
+
+  - id: bio-nerw-032
+    type: card
+    cke: XI.2.6.i
+    difficulty: 1
+    title: Budowa ucha
+    body: |-
+      - **ucho zewnętrzne**: małżowina uszna i przewód słuchowy zewnętrzny, zamknięty **błoną bębenkową**,
+      - **ucho środkowe**: jama bębenkowa z kosteczkami słuchowymi (**młoteczek, kowadełko, strzemiączko**); **trąbka słuchowa** (Eustachiusza) łączy ją z gardłem i wyrównuje ciśnienie po obu stronach błony bębenkowej,
+      - **ucho wewnętrzne (błędnik)**: **ślimak** z narządem spiralnym (Cortiego), czyli narząd słuchu, oraz przedsionek i kanały półkoliste, czyli narząd równowagi.
+
+  - id: bio-nerw-033
+    type: card
+    cke: XI.2.6.i
+    difficulty: 2
+    title: Droga fali dźwiękowej
+    body: |-
+      Fala dźwiękowa wpada przez małżowinę do przewodu słuchowego i wprawia w drgania błonę bębenkową, a ta kosteczki słuchowe: młoteczek, kowadełko i strzemiączko. Kosteczki **wzmacniają drgania** i przez **okienko owalne** przekazują je na płyn w ślimaku.
+
+      Ruch płynu pobudza **komórki rzęsate** (zmysłowe) narządu spiralnego, które zamieniają drgania na impulsy nerwowe. Impulsy biegną nerwem przedsionkowo-ślimakowym do ośrodka słuchu w płacie skroniowym kory.
+
+  - id: bio-nerw-034
+    type: card
+    cke: XI.2.6.i
+    difficulty: 2
+    title: Narząd równowagi
+    body: |-
+      Trzy **kanały półkoliste** leżą w trzech prostopadłych płaszczyznach; przemieszczanie się płynu względem komórek zmysłowych informuje o **ruchach obrotowych** głowy.
+
+      **Woreczek i łagiewka** w przedsionku zawierają kryształki węglanu wapnia (**otolity**) na galaretowatej błonie. Ich przesuwanie pobudza komórki zmysłowe i informuje o **położeniu głowy względem siły ciężkości** oraz o przyspieszeniach w ruchu prostoliniowym. Te informacje wykorzystuje móżdżek do utrzymania równowagi.
+
+  - id: bio-nerw-035
+    type: card
+    cke: XI.2.6.i
+    difficulty: 1
+    title: Higiena słuchu
+    body: |-
+      Długotrwały hałas (ok. 85 dB i więcej, np. głośna muzyka w słuchawkach) uszkadza komórki rzęsate ślimaka. Zniszczone komórki się nie odtwarzają, więc taki ubytek słuchu jest trwały. Zasady:
+      - ograniczać głośność i czas słuchania przez słuchawki, w hałasie stosować ochronniki słuchu,
+      - nie wkładać patyczków w głąb przewodu słuchowego: wpychają woskowinę i mogą uszkodzić błonę bębenkową,
+      - leczyć infekcje gardła i ucha, regularnie badać słuch.
+
+  - id: bio-nerw-036
+    type: card
+    cke: XI.2.6.j
+    difficulty: 2
+    title: Zmysł smaku
+    body: |-
+      Receptory smaku to chemoreceptory zebrane w **kubkach smakowych**, głównie w brodawkach języka, także na podniebieniu i w gardle. Wykrywają substancje rozpuszczone w ślinie.
+
+      Wyróżnia się pięć smaków podstawowych: słodki, słony, kwaśny, gorzki i **umami** (smak glutaminianu, „bulionowy”). Każdy obszar z kubkami smakowymi wyczuwa wszystkie smaki; „mapa języka” to mit. Smak pozwala ocenić pokarm (gorzki często ostrzega przed trucizną, słodki wskazuje źródło energii) i odruchowo pobudza wydzielanie śliny i soku żołądkowego.
+
+  - id: bio-nerw-037
+    type: card
+    cke: XI.2.6.j
+    difficulty: 2
+    title: Zmysł węchu
+    body: |-
+      **Nabłonek węchowy** w górnej części jamy nosowej zawiera komórki węchowe z rzęskami pokrytymi śluzem. Lotne substancje rozpuszczają się w śluzie i wiążą z receptorami, a impulsy biegną **nerwem węchowym** do mózgu.
+
+      Węch szybko się **adaptuje**: po chwili przestajemy czuć stały zapach. Wrażenie smaku potraw powstaje z połączenia smaku i węchu; przy katarze obrzęk i nadmiar śluzu utrudniają dostęp zapachów do nabłonka, więc jedzenie wydaje się bez smaku. Węch ostrzega też przed dymem czy zepsutym pokarmem.
+
+  - id: bio-nerw-038
+    type: card
+    cke: XI.2.6.k
+    difficulty: 2
+    title: Fazy snu
+    body: |-
+      Sen składa się z cykli trwających ok. 90 minut, powtarzanych w nocy 4–6 razy. Każdy cykl obejmuje:
+      - **fazę NREM**: od snu płytkiego do głębokiego (wolnofalowego),
+      - **fazę REM**: szybkie ruchy gałek ocznych, żywe marzenia senne, aktywny mózg i zwiotczenie większości mięśni szkieletowych.
+
+      Sen głęboki przeważa w pierwszej części nocy, a fazy REM wydłużają się nad ranem. Rytm snu i czuwania reguluje zegar biologiczny w podwzgórzu i **melatonina**, wydzielana przez szyszynkę w ciemności.
+
+  - id: bio-nerw-039
+    type: card
+    cke: XI.2.6.k
+    difficulty: 1
+    title: Biologiczne znaczenie snu
+    body: |-
+      Podczas snu organizm się regeneruje: w głębokim śnie wydziela się najwięcej hormonu wzrostu, w mózgu utrwalają się ślady pamięciowe (co sprzyja uczeniu się), a sen wspiera odporność.
+
+      Nastolatek potrzebuje ok. 8–10 godzin snu na dobę, dorosły co najmniej 7 godzin. Przewlekły niedobór snu pogarsza koncentrację, pamięć i nastrój, wydłuża czas reakcji (ryzyko wypadków), osłabia odporność i zwiększa ryzyko otyłości, cukrzycy typu 2 i chorób serca.
+
+  - id: bio-nerw-040
+    type: card
+    cke: XI.2.6.l
+    difficulty: 2
+    title: Jak działają substancje psychoaktywne
+    body: |-
+      Substancje psychoaktywne zmieniają pracę ośrodkowego układu nerwowego, wpływając na przekaźnictwo w synapsach: naśladują neuroprzekaźniki, zwiększają ich uwalnianie albo blokują ich rozkład lub wychwyt zwrotny (neuroprzekaźnik działa wtedy dłużej w szczelinie). Wiele z nich silnie pobudza układ nagrody (dopamina), co sprzyja uzależnieniu.
+
+      Przy regularnym przyjmowaniu rozwija się **tolerancja** (potrzeba coraz większych dawek), a po odstawieniu **zespół abstynencyjny** (przykre objawy fizyczne i psychiczne). Uzależnienie może być psychiczne i fizyczne.
+
+  - id: bio-nerw-041
+    type: card
+    cke: XI.2.6.l
+    difficulty: 2
+    title: Przykłady substancji psychoaktywnych
+    body: |-
+      - **alkohol etylowy**: działa hamująco (depresyjnie) na ośrodkowy układ nerwowy; spowalnia reakcje, zaburza koordynację i równowagę; przewlekle uszkadza wątrobę i mózg,
+      - **nikotyna**: pobudza receptory acetylocholiny, silnie uzależnia,
+      - **kokaina** i **amfetamina**: pobudzają (stymulanty), zwiększają ilość dopaminy i noradrenaliny w synapsach; przyspieszają pracę serca, mogą wywołać zawał i psychozę,
+      - **opioidy** (morfina, heroina): znoszą ból, w dużej dawce hamują ośrodek oddechowy, co grozi śmiercią.
+
+  - id: bio-nerw-042
+    type: card
+    cke: XI.2.6.l
+    difficulty: 1
+    title: Dopalacze
+    body: |-
+      **Dopalacze** to produkty z nowymi substancjami psychoaktywnymi, najczęściej syntetycznymi (np. syntetyczne kannabinoidy), sprzedawane jako „produkty kolekcjonerskie” lub „nie do spożycia”. Ich skład jest nieznany albo niezgodny z opisem i często się zmienia, a stężenie bywa różne, więc łatwo o ciężkie zatrucie; lekarzom trudno dobrać leczenie, a na wiele z nich nie ma odtrutki.
+
+      Skutki: silne pobudzenie lub lęk, psychozy, drgawki, zaburzenia rytmu serca, uszkodzenie serca, nerek i wątroby, zgony.
+
+  - id: bio-nerw-043
+    type: card
+    cke: XI.2.6.m
+    difficulty: 2
+    title: Depresja
+    body: |-
+      **Depresja** to choroba, a nie chwilowy smutek. Objawy utrzymują się co najmniej 2 tygodnie: obniżony nastrój, utrata zainteresowań i zdolności odczuwania przyjemności (**anhedonia**), spadek energii, zaburzenia snu i apetytu, poczucie winy, myśli samobójcze.
+
+      W jej powstawaniu uczestniczą m.in. zaburzenia przekaźnictwa serotoniny i noradrenaliny, przewlekły stres i czynniki genetyczne. Leczy się ją psychoterapią i lekami przeciwdepresyjnymi (np. hamującymi wychwyt zwrotny serotoniny).
+
+  - id: bio-nerw-044
+    type: card
+    cke: XI.2.6.m
+    difficulty: 2
+    title: Choroba Alzheimera
+    body: |-
+      **Choroba Alzheimera** to choroba neurodegeneracyjna i najczęstsza przyczyna otępienia; ryzyko rośnie z wiekiem. Poza neuronami odkładają się złogi białka **beta-amyloidu**, a w ich wnętrzu splątki białka **tau**; neurony obumierają, m.in. w hipokampie, ważnym dla pamięci.
+
+      Pierwszym objawem są zwykle zaburzenia pamięci świeżych zdarzeń, później orientacji i mowy, aż do utraty samodzielności. Choroba jest nieuleczalna; leki mogą jedynie łagodzić objawy.
+
+  - id: bio-nerw-045
+    type: card
+    cke: XI.2.6.m
+    difficulty: 2
+    title: Choroba Parkinsona
+    body: |-
+      W **chorobie Parkinsona** obumierają neurony **istoty czarnej** w śródmózgowiu, które wytwarzają **dopaminę**; jej niedobór zaburza kontrolę ruchów. Objawy: drżenie spoczynkowe (np. rąk), sztywność mięśni, spowolnienie ruchów, zaburzenia postawy i chodu.
+
+      Choroby nie da się wyleczyć. Podaje się **L-DOPA** (lewodopę), prekursor dopaminy: przenika ona z krwi do mózgu i tam jest przekształcana w dopaminę. Sama dopamina nie przechodzi przez barierę krew-mózg.
+
+  - id: bio-nerw-046
+    type: card
+    cke: XI.2.6.m
+    difficulty: 1
+    title: Znaczenie wczesnej diagnostyki chorób układu nerwowego
+    body: |-
+      Sygnały, z którymi warto szybko iść do lekarza: utrzymujący się ponad 2 tygodnie obniżony nastrój i anhedonia (depresja), narastające kłopoty z pamięcią świeżych zdarzeń (choroba Alzheimera), drżenie spoczynkowe rąk i spowolnienie ruchów (choroba Parkinsona).
+
+      Wczesne rozpoznanie pozwala szybciej zacząć leczenie: łagodzi objawy, w depresji zmniejsza ryzyko samobójstwa. Chory dłużej zachowuje samodzielność i zdolność do pracy, a rodzina może zaplanować opiekę. To ogranicza społeczne skutki chorób: koszty leczenia i opieki oraz obciążenie opiekunów.
+
+  # ---------- PYTANIA ----------
+  - id: bio-nerw-047
+    type: mcq
+    cke: XI.2.6.a
+    info: bio-nerw-001
+    difficulty: 1
+    question: Która część neuronu przewodzi impuls od ciała komórki do zakończeń synaptycznych?
+    options:
+      - Akson (neuryt)
+      - Dendryt
+      - Jądro komórkowe
+      - Pęcherzyk synaptyczny
+    answer: 0
+    explanation: Akson przewodzi impuls od ciała komórki do kolbek synaptycznych. Dendryty przewodzą sygnały w przeciwnym kierunku, do ciała komórki.
+
+  - id: bio-nerw-048
+    type: order
+    cke: XI.2.6.a
+    info: bio-nerw-001
+    difficulty: 1
+    prompt: Ułóż elementy neuronu w kolejności, w jakiej przechodzi przez nie impuls nerwowy.
+    items:
+      - Dendryt
+      - Ciało komórki
+      - Akson
+      - Kolbka synaptyczna
+
+  - id: bio-nerw-049
+    type: flashcard
+    cke: XI.2.6.a
+    info: bio-nerw-002
+    difficulty: 2
+    front: Przewężenie Ranviera
+    back: Przerwa w osłonce mielinowej, w której błona aksonu styka się z płynem międzykomórkowym; są tam skupione kanały sodowe.
+
+  - id: bio-nerw-050
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-002
+    difficulty: 2
+    statement: Osłonkę mielinową aksonów w nerwach obwodowych tworzą oligodendrocyty.
+    answer: false
+    explanation: W nerwach obwodowych mielinę tworzą komórki Schwanna; oligodendrocyty tworzą ją w ośrodkowym układzie nerwowym.
+
+  - id: bio-nerw-051
+    type: cloze
+    cke: XI.2.6.a
+    info: bio-nerw-002
+    difficulty: 2
+    text: 'Osłonka mielinowa składa się z owiniętych wokół aksonu błon komórek [[glejowych|gleju]], bogatych w lipidy, które izolują akson elektrycznie.'
+
+  - id: bio-nerw-052
+    type: mcq
+    cke: XI.2.6.a
+    info: bio-nerw-003
+    difficulty: 2
+    question: Jak działa pompa sodowo-potasowa w jednym cyklu pracy?
+    options:
+      - 'Wyprowadza 3 $\mathrm{Na^+}$ z komórki i wprowadza 2 $\mathrm{K^+}$ do komórki'
+      - 'Wyprowadza 2 $\mathrm{Na^+}$ z komórki i wprowadza 3 $\mathrm{K^+}$ do komórki'
+      - 'Wprowadza 3 $\mathrm{Na^+}$ do komórki i wyprowadza 2 $\mathrm{K^+}$ z komórki'
+      - 'Wyprowadza 3 $\mathrm{K^+}$ z komórki i wprowadza 2 $\mathrm{Na^+}$ do komórki'
+    answer: 0
+    explanation: Pompa, zużywając ATP, wyprowadza 3 jony sodu na zewnątrz i wprowadza 2 jony potasu do wnętrza, co utrzymuje różnicę stężeń tych jonów.
+
+  - id: bio-nerw-053
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-003
+    difficulty: 2
+    statement: W stanie spoczynku błona neuronu jest bardziej przepuszczalna dla jonów sodu niż dla jonów potasu.
+    answer: false
+    explanation: W spoczynku otwarte są głównie kanały potasowe, więc błona jest znacznie bardziej przepuszczalna dla jonów potasu; jony potasu wydostają się na zewnątrz.
+
+  - id: bio-nerw-054
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-003
+    difficulty: 1
+    statement: W spoczynku wnętrze neuronu jest naładowane ujemnie względem otoczenia.
+    answer: true
+    explanation: Potencjał spoczynkowy wynosi ok. -70 mV, czyli wnętrze komórki jest ujemne względem płynu międzykomórkowego.
+
+  - id: bio-nerw-055
+    type: order
+    cke: XI.2.6.a
+    info: bio-nerw-004
+    difficulty: 2
+    prompt: Ułóż zdarzenia w kolejności, w jakiej zachodzą podczas powstawania potencjału czynnościowego.
+    items:
+      - Bodziec obniża polaryzację błony do wartości progowej
+      - Otwierają się kanały sodowe i jony sodu napływają do komórki
+      - Zamykają się kanały sodowe, otwierają się kanały potasowe
+      - Jony potasu wypływają z komórki i błona ulega repolaryzacji
+      - Pompa sodowo-potasowa przywraca wyjściowe rozmieszczenie jonów
+
+  - id: bio-nerw-056
+    type: mcq
+    cke: XI.2.6.a
+    info: bio-nerw-004
+    difficulty: 2
+    question: Co bezpośrednio powoduje depolaryzację błony neuronu podczas potencjału czynnościowego?
+    options:
+      - 'Napływ $\mathrm{Na^+}$ do komórki'
+      - 'Wypływ $\mathrm{K^+}$ z komórki'
+      - 'Wypływ $\mathrm{Na^+}$ z komórki'
+      - Praca pompy sodowo-potasowej
+    answer: 0
+    explanation: Po otwarciu bramkowanych napięciem kanałów sodowych jony sodu napływają do komórki i jej wnętrze staje się dodatnie. Wypływ potasu odpowiada za repolaryzację.
+
+  - id: bio-nerw-057
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-004
+    difficulty: 2
+    statement: Repolaryzacja błony neuronu jest skutkiem wypływu jonów potasu z komórki.
+    answer: true
+    explanation: Po zamknięciu kanałów sodowych otwierają się kanały potasowe; wypływ jonów potasu przywraca ujemny potencjał wnętrza.
+
+  - id: bio-nerw-058
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-005
+    difficulty: 2
+    statement: Silniejszy bodziec wywołuje w neuronie potencjał czynnościowy o większej amplitudzie.
+    answer: false
+    explanation: 'Obowiązuje zasada „wszystko albo nic”: każdy potencjał czynnościowy ma tę samą wysokość. Silniejszy bodziec zwiększa częstotliwość impulsów.'
+
+  - id: bio-nerw-059
+    type: mcq
+    cke: XI.2.6.a
+    info: bio-nerw-005
+    difficulty: 3
+    question: Dlaczego impuls nerwowy biegnący wzdłuż aksonu nie zawraca?
+    options:
+      - Fragment błony tuż za impulsem jest w okresie refrakcji
+      - Osłonka mielinowa blokuje ruch impulsu wstecz
+      - Pompa sodowo-potasowa przesuwa impuls w stronę zakończeń
+      - Kanały sodowe występują tylko na końcu aksonu
+    answer: 0
+    explanation: Tuż po wzbudzeniu kanały sodowe danego fragmentu błony są nieaktywne (refrakcja), więc pobudzić może się tylko fragment przed impulsem.
+
+  - id: bio-nerw-060
+    type: flashcard
+    cke: XI.2.6.a
+    info: bio-nerw-005
+    difficulty: 2
+    front: Zasada „wszystko albo nic”
+    back: Bodziec podprogowy nie wywołuje potencjału czynnościowego, a każdy bodziec progowy lub silniejszy wywołuje potencjał o tej samej wysokości.
+
+  - id: bio-nerw-061
+    type: mcq
+    cke: XI.2.6.a
+    info: bio-nerw-006
+    difficulty: 2
+    question: Dlaczego przewodzenie skokowe jest szybsze od ciągłego?
+    options:
+      - Potencjał czynnościowy powstaje tylko w przewężeniach Ranviera
+      - Mielina przewodzi jony sodu wzdłuż aksonu
+      - Pod mieliną błona aksonu ma więcej kanałów sodowych
+      - Impuls w takim włóknie nie wymaga napływu jonów sodu
+    answer: 0
+    explanation: Błona pokryta mieliną nie przepuszcza jonów, więc pobudzenie „przeskakuje” od przewężenia do przewężenia zamiast obejmować kolejno każdy fragment błony.
+
+  - id: bio-nerw-062
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-006
+    difficulty: 2
+    statement: Przewodzenie skokowe zużywa mniej energii niż ciągłe, bo przez błonę przemieszcza się mniej jonów.
+    answer: true
+    explanation: Jony przemieszczają się tylko w przewężeniach Ranviera, więc pompa sodowo-potasowa musi przepompować ich mniej, zużywając mniej ATP.
+
+  - id: bio-nerw-063
+    type: tf
+    cke: XI.2.6.a
+    info: bio-nerw-006
+    difficulty: 3
+    statement: Olbrzymie aksony kałamarnic przewodzą impulsy szybko dzięki grubej osłonce mielinowej.
+    answer: false
+    explanation: Aksony olbrzymie kałamarnic nie mają mieliny; szybkie przewodzenie zawdzięczają dużej średnicy.
+
+  - id: bio-nerw-064
+    type: order
+    cke: XI.2.6.b
+    info: bio-nerw-007
+    difficulty: 2
+    prompt: Ułóż etapy przekazywania impulsu w synapsie chemicznej we właściwej kolejności.
+    items:
+      - Impuls dociera do kolbki synaptycznej
+      - Jony wapnia napływają do kolbki
+      - Pęcherzyki uwalniają neuroprzekaźnik do szczeliny
+      - Neuroprzekaźnik wiąże się z receptorami błony postsynaptycznej
+      - Zmienia się potencjał błony postsynaptycznej
+      - Neuroprzekaźnik jest rozkładany lub wychwytywany zwrotnie
+
+  - id: bio-nerw-065
+    type: mcq
+    cke: XI.2.6.b
+    info: bio-nerw-007
+    difficulty: 2
+    question: Napływ których jonów do kolbki synaptycznej wyzwala uwolnienie neuroprzekaźnika?
+    options:
+      - '$\mathrm{Ca^{2+}}$'
+      - '$\mathrm{Na^+}$'
+      - '$\mathrm{K^+}$'
+      - '$\mathrm{Cl^-}$'
+    answer: 0
+    explanation: Impuls otwiera w kolbce kanały wapniowe; jony wapnia powodują łączenie się pęcherzyków z błoną presynaptyczną i egzocytozę neuroprzekaźnika.
+
+  - id: bio-nerw-066
+    type: cloze
+    cke: XI.2.6.b
+    info: bio-nerw-007
+    difficulty: 2
+    text: 'Acetylocholinę w szczelinie synaptycznej rozkłada enzym [[acetylocholinoesteraza|acetylocholinesteraza|esteraza acetylocholinowa]].'
+
+  - id: bio-nerw-067
+    type: tf
+    cke: XI.2.6.b
+    info: bio-nerw-008
+    difficulty: 2
+    statement: W synapsie hamującej neuroprzekaźnik wywołuje depolaryzację błony postsynaptycznej.
+    answer: false
+    explanation: W synapsie hamującej otwierają się kanały dla jonów chlorkowych lub potasowych i błona ulega hiperpolaryzacji. Depolaryzacja zachodzi w synapsie pobudzającej.
+
+  - id: bio-nerw-068
+    type: mcq
+    cke: XI.2.6.b
+    info: bio-nerw-008
+    difficulty: 3
+    question: Dlaczego synapsa chemiczna przewodzi impuls tylko w jednym kierunku?
+    options:
+      - Neuroprzekaźnik uwalnia tylko błona presynaptyczna, a receptory ma tylko postsynaptyczna
+      - Kanały wapniowe występują tylko w błonie postsynaptycznej
+      - Pompa sodowo-potasowa działa tylko w błonie postsynaptycznej
+      - Neuroprzekaźnik jest rozkładany, zanim dotrze do błony postsynaptycznej
+    answer: 0
+    explanation: Pęcherzyki z neuroprzekaźnikiem są tylko w kolbce presynaptycznej, a receptory tylko na błonie postsynaptycznej, więc sygnał nie może przejść wstecz.
+
+  - id: bio-nerw-069
+    type: flashcard
+    cke: XI.2.6.b
+    info: bio-nerw-008
+    difficulty: 3
+    front: Opóźnienie synaptyczne
+    back: Czas potrzebny na uwolnienie neuroprzekaźnika, jego dyfuzję przez szczelinę i związanie z receptorami; dlatego przez synapsę impuls przechodzi wolniej niż wzdłuż aksonu.
+
+  - id: bio-nerw-070
+    type: pairs
+    cke: XI.2.6.b
+    info: bio-nerw-009
+    difficulty: 2
+    prompt: Dopasuj neuroprzekaźnik do jego roli.
+    pairs:
+      - [Acetylocholina, Pobudzanie mięśni szkieletowych w złączu nerwowo-mięśniowym]
+      - [Dopamina, Układ nagrody i kontrola ruchów]
+      - [Serotonina, Regulacja nastroju i snu]
+      - [GABA, Główny przekaźnik hamujący w mózgu]
+      - [Glutaminian, Główny przekaźnik pobudzający w mózgu]
+
+  - id: bio-nerw-071
+    type: mcq
+    cke: XI.2.6.b
+    info: bio-nerw-009
+    difficulty: 1
+    question: Niedobór którego neuroprzekaźnika w mózgu wywołuje objawy choroby Parkinsona?
+    options:
+      - Dopaminy
+      - Serotoniny
+      - Acetylocholiny
+      - GABA
+    answer: 0
+    explanation: Dopamina uczestniczy w kontroli ruchów; jej niedobór daje objawy choroby Parkinsona.
+
+  - id: bio-nerw-072
+    type: order
+    cke: XI.2.6.c
+    info: bio-nerw-010
+    difficulty: 1
+    prompt: Ułóż elementy łuku odruchowego w kolejności przewodzenia impulsu.
+    items:
+      - Receptor
+      - Neuron czuciowy
+      - Ośrodek w rdzeniu kręgowym lub mózgowiu
+      - Neuron ruchowy
+      - Efektor
+
+  - id: bio-nerw-073
+    type: tf
+    cke: XI.2.6.c
+    info: bio-nerw-010
+    difficulty: 1
+    statement: Neuron czuciowy przewodzi impulsy od ośrodkowego układu nerwowego do efektora.
+    answer: false
+    explanation: Neuron czuciowy (dośrodkowy) przewodzi impulsy od receptora do ośrodka; do efektora prowadzi neuron ruchowy (odśrodkowy).
+
+  - id: bio-nerw-074
+    type: mcq
+    cke: XI.2.6.c
+    info: bio-nerw-010
+    difficulty: 1
+    question: Co jest efektorem w łuku odruchowym?
+    options:
+      - Mięsień lub gruczoł
+      - Receptor w skórze
+      - Neuron pośredniczący
+      - Rdzeń kręgowy
+    answer: 0
+    explanation: Efektor wykonuje reakcję na bodziec; jest nim mięsień albo gruczoł.
+
+  - id: bio-nerw-075
+    type: tf
+    cke: XI.2.6.c
+    info: bio-nerw-011
+    difficulty: 2
+    statement: W odruchu kolanowym neuron czuciowy łączy się w rdzeniu bezpośrednio z neuronem ruchowym.
+    answer: true
+    explanation: 'Odruch kolanowy jest monosynaptyczny: nie ma w nim neuronu pośredniczącego.'
+
+  - id: bio-nerw-076
+    type: mcq
+    cke: XI.2.6.c
+    info: bio-nerw-011
+    difficulty: 3
+    question: Jaki będzie skutek przecięcia korzenia brzusznego (przedniego) nerwu rdzeniowego?
+    options:
+      - Porażenie mięśni unerwianych przez ten nerw przy zachowanym czuciu
+      - Utrata czucia przy zachowanej zdolności ruchu
+      - Utrata zarówno czucia, jak i ruchu
+      - Brak skutków, bo impulsy ominą korzeń inną drogą
+    answer: 0
+    explanation: Korzeniem brzusznym wychodzą aksony neuronów ruchowych, a czuciowe wnikają do rdzenia korzeniem grzbietowym, który pozostaje nieuszkodzony.
+
+  - id: bio-nerw-077
+    type: cloze
+    cke: XI.2.6.c
+    info: bio-nerw-011
+    difficulty: 3
+    text: 'Ciała neuronów czuciowych leżą w [[zwojach rdzeniowych|zwoju rdzeniowym]], a ciała neuronów ruchowych w rogach [[brzusznych|przednich]] istoty szarej rdzenia.'
+
+  - id: bio-nerw-078
+    type: tf
+    cke: XI.2.6.d
+    info: bio-nerw-012
+    difficulty: 1
+    statement: Wydzielanie śliny na widok ulubionej potrawy jest odruchem bezwarunkowym.
+    answer: false
+    explanation: To odruch warunkowy, nabyty przez doświadczenie. Bezwarunkowe jest wydzielanie śliny, gdy pokarm znajduje się w jamie ustnej.
+
+  - id: bio-nerw-079
+    type: mcq
+    cke: XI.2.6.d
+    info: bio-nerw-012
+    difficulty: 2
+    question: Która cecha dotyczy odruchów warunkowych?
+    options:
+      - Wygasają, gdy nie są wzmacniane
+      - Są wrodzone i wspólne dla całego gatunku
+      - Ich ośrodki leżą wyłącznie w rdzeniu kręgowym
+      - Pozostają trwałe przez całe życie bez wzmacniania
+    answer: 0
+    explanation: Odruchy warunkowe są nabyte, indywidualne i nietrwałe, a powstają z udziałem kory mózgu. Pozostałe cechy opisują odruchy bezwarunkowe albo są fałszywe.
+
+  - id: bio-nerw-080
+    type: flashcard
+    cke: XI.2.6.d
+    info: bio-nerw-013
+    difficulty: 2
+    front: Bodziec warunkowy
+    back: Bodziec pierwotnie obojętny, który po wielokrotnym skojarzeniu z bodźcem bezwarunkowym sam wywołuje odruch (np. dźwięk wywołujący ślinienie u psów Pawłowa).
+
+  - id: bio-nerw-081
+    type: order
+    cke: XI.2.6.d
+    info: bio-nerw-013
+    difficulty: 2
+    prompt: Ułóż etapy doświadczenia Pawłowa w kolejności.
+    items:
+      - Sam dźwięk nie wywołuje u psa wydzielania śliny
+      - Dźwięk wielokrotnie towarzyszy podaniu pokarmu
+      - Sam dźwięk wywołuje wydzielanie śliny
+      - Dźwięk przestaje być wzmacniany pokarmem i odruch wygasa
+
+  - id: bio-nerw-082
+    type: tf
+    cke: XI.2.6.d
+    info: bio-nerw-013
+    difficulty: 1
+    statement: Nabywanie umiejętności ruchowych, np. jazdy na rowerze, opiera się m.in. na tworzeniu odruchów warunkowych.
+    answer: true
+    explanation: Odruchy warunkowe są podstawą nawyków i umiejętności ruchowych, czyli wielu form uczenia się.
+
+  - id: bio-nerw-083
+    type: mcq
+    cke: XI.2.6.e
+    info: bio-nerw-014
+    difficulty: 1
+    question: Ile par nerwów rdzeniowych ma człowiek?
+    options:
+      - '31'
+      - '12'
+      - '24'
+      - '33'
+    answer: 0
+    explanation: Od rdzenia kręgowego odchodzi 31 par nerwów rdzeniowych; 12 par to nerwy czaszkowe.
+
+  - id: bio-nerw-084
+    type: tf
+    cke: XI.2.6.e
+    info: bio-nerw-014
+    difficulty: 2
+    statement: Nerwy rdzeniowe zawierają wyłącznie włókna ruchowe.
+    answer: false
+    explanation: 'Wszystkie nerwy rdzeniowe są mieszane: zawierają włókna czuciowe i ruchowe.'
+
+  - id: bio-nerw-085
+    type: tf
+    cke: XI.2.6.e
+    info: bio-nerw-015
+    difficulty: 2
+    statement: W rdzeniu kręgowym istota szara leży na zewnątrz, a istota biała wewnątrz.
+    answer: false
+    explanation: 'W rdzeniu jest odwrotnie: istota szara w kształcie motyla leży wewnątrz, a istota biała z drogami nerwowymi na zewnątrz.'
+
+  - id: bio-nerw-086
+    type: order
+    cke: XI.2.6.e
+    info: bio-nerw-015
+    difficulty: 2
+    prompt: Ułóż opony mózgowo-rdzeniowe od zewnętrznej do wewnętrznej.
+    items:
+      - Opona twarda
+      - Opona pajęcza
+      - Opona miękka
+
+  - id: bio-nerw-087
+    type: mcq
+    cke: XI.2.6.e
+    info: bio-nerw-015
+    difficulty: 1
+    question: Jakie funkcje pełni rdzeń kręgowy?
+    options:
+      - Zawiera ośrodki odruchów bezwarunkowych i przewodzi impulsy między mózgowiem a ciałem
+      - Zawiera ośrodki mowy i przewodzi impulsy między półkulami mózgu
+      - Koordynuje ruchy i utrzymuje równowagę ciała
+      - Reguluje temperaturę ciała oraz uczucie głodu i pragnienia
+    answer: 0
+    explanation: Rdzeń jest ośrodkiem odruchów bezwarunkowych (np. kolanowego) i drogą przewodzenia impulsów. Pozostałe funkcje należą do kory, móżdżku i podwzgórza.
+
+  - id: bio-nerw-088
+    type: pairs
+    cke: XI.2.6.e
+    info: bio-nerw-016
+    difficulty: 2
+    prompt: Dopasuj płat kory mózgu do ośrodka, który się w nim znajduje.
+    pairs:
+      - [Płat czołowy, Ośrodek ruchowy mowy (Broki)]
+      - [Płat ciemieniowy, Ośrodek czucia dotyku i temperatury]
+      - [Płat skroniowy, Ośrodek słuchu]
+      - [Płat potyliczny, Ośrodek wzroku]
+
+  - id: bio-nerw-089
+    type: tf
+    cke: XI.2.6.e
+    info: bio-nerw-016
+    difficulty: 1
+    statement: Pofałdowanie kory mózgu w zakręty i bruzdy zwiększa jej powierzchnię.
+    answer: true
+    explanation: Zakręty i bruzdy pozwalają zmieścić w czaszce korę o dużej powierzchni, a więc z dużą liczbą neuronów.
+
+  - id: bio-nerw-090
+    type: mcq
+    cke: XI.2.6.e
+    info: bio-nerw-016
+    difficulty: 2
+    question: W którym płacie kory leży ośrodek rozumienia mowy (Wernickego)?
+    options:
+      - W skroniowym
+      - W czołowym
+      - W potylicznym
+      - W ciemieniowym
+    answer: 0
+    explanation: Ośrodek rozumienia mowy leży w płacie skroniowym, a ośrodek ruchowy mowy (Broki) w płacie czołowym.
+
+  - id: bio-nerw-091
+    type: mcq
+    cke: XI.2.6.e
+    info: bio-nerw-017
+    difficulty: 2
+    question: Który ośrodek znajduje się w podwzgórzu?
+    options:
+      - Ośrodek termoregulacji
+      - Ośrodek oddechowy
+      - Ośrodek koordynacji ruchów
+      - Ośrodek wzroku
+    answer: 0
+    explanation: Podwzgórze zawiera ośrodki termoregulacji, głodu i sytości oraz pragnienia. Ośrodek oddechowy leży w rdzeniu przedłużonym, koordynacja ruchów to móżdżek, wzrok to płat potyliczny.
+
+  - id: bio-nerw-092
+    type: tf
+    cke: XI.2.6.e
+    info: bio-nerw-017
+    difficulty: 2
+    statement: Wzgórze jest nadrzędnym ośrodkiem autonomicznego układu nerwowego.
+    answer: false
+    explanation: Nadrzędnym ośrodkiem autonomicznym jest podwzgórze. Wzgórze przekazuje informacje czuciowe do kory mózgu.
+
+  - id: bio-nerw-093
+    type: pairs
+    cke: XI.2.6.e
+    info: bio-nerw-018
+    difficulty: 2
+    prompt: Dopasuj część mózgowia do jej funkcji.
+    pairs:
+      - [Rdzeń przedłużony, Ośrodek oddechowy i ośrodek krążenia]
+      - [Móżdżek, Koordynacja ruchów i równowaga]
+      - [Śródmózgowie, Ośrodki odruchów wzrokowych i słuchowych]
+      - [Most, Połączenie móżdżku z pozostałymi częściami mózgowia]
+
+  - id: bio-nerw-094
+    type: tf
+    cke: XI.2.6.e
+    info: bio-nerw-018
+    difficulty: 1
+    statement: Uszkodzenie rdzenia przedłużonego bezpośrednio zagraża życiu, bo mieszczą się w nim ośrodek oddechowy i ośrodek krążenia.
+    answer: true
+    explanation: Rdzeń przedłużony steruje oddychaniem i pracą układu krążenia, więc jego uszkodzenie zagraża życiu.
+
+  - id: bio-nerw-095
+    type: mcq
+    cke: XI.2.6.e
+    info: bio-nerw-018
+    difficulty: 2
+    question: Chwiejny chód po spożyciu alkoholu wynika głównie z zaburzenia pracy
+    options:
+      - móżdżku
+      - rdzenia przedłużonego
+      - wzgórza
+      - płata potylicznego
+    answer: 0
+    explanation: Móżdżek koordynuje ruchy oraz utrzymuje równowagę i napięcie mięśni; alkohol zaburza jego pracę.
+
+  - id: bio-nerw-096
+    type: mcq
+    cke: XI.2.6.f
+    info: bio-nerw-019
+    difficulty: 2
+    question: Który efekt wywołuje pobudzenie części przywspółczulnej autonomicznego układu nerwowego?
+    options:
+      - Zwężenie źrenic
+      - Rozszerzenie oskrzeli
+      - Przyspieszenie pracy serca
+      - Zahamowanie perystaltyki jelit
+    answer: 0
+    explanation: Część przywspółczulna zwęża źrenice i oskrzela, zwalnia serce i pobudza trawienie. Pozostałe efekty wywołuje część współczulna.
+
+  - id: bio-nerw-097
+    type: tf
+    cke: XI.2.6.f
+    info: bio-nerw-019
+    difficulty: 2
+    statement: Część współczulna pobudza perystaltykę jelit i wydzielanie soków trawiennych.
+    answer: false
+    explanation: Część współczulna hamuje perystaltykę i wydzielanie soków trawiennych; pobudza je część przywspółczulna.
+
+  - id: bio-nerw-098
+    type: cloze
+    cke: XI.2.6.f
+    info: bio-nerw-019
+    difficulty: 1
+    text: 'Za przygotowanie organizmu do wysiłku i reakcji „walcz lub uciekaj” odpowiada część [[współczulna|wspolczulna]] autonomicznego układu nerwowego.'
+
+  - id: bio-nerw-099
+    type: mcq
+    cke: XI.2.6.f
+    info: bio-nerw-020
+    difficulty: 3
+    question: Gdzie leżą ośrodki części przywspółczulnej autonomicznego układu nerwowego?
+    options:
+      - W pniu mózgu i w odcinku krzyżowym rdzenia kręgowego
+      - W odcinku piersiowym i górnym lędźwiowym rdzenia kręgowego
+      - W móżdżku i w odcinku szyjnym rdzenia kręgowego
+      - Wyłącznie w zwojach leżących przy narządach
+    answer: 0
+    explanation: Ośrodki przywspółczulne leżą w pniu mózgu (włókna m.in. w nerwie błędnym) i w odcinku krzyżowym rdzenia. Odcinek piersiowy i lędźwiowy to ośrodki współczulne.
+
+  - id: bio-nerw-100
+    type: tf
+    cke: XI.2.6.f
+    info: bio-nerw-020
+    difficulty: 3
+    statement: W części współczulnej włókna przedzwojowe są krótkie, a zazwojowe długie.
+    answer: true
+    explanation: Większość zwojów współczulnych leży blisko rdzenia w pniach współczulnych, więc włókno przedzwojowe jest krótkie, a zazwojowe musi dojść aż do narządu.
+
+  - id: bio-nerw-101
+    type: tf
+    cke: XI.2.6.f
+    info: bio-nerw-020
+    difficulty: 3
+    statement: Zwoje części przywspółczulnej tworzą łańcuchy (pnie) biegnące wzdłuż kręgosłupa.
+    answer: false
+    explanation: Pnie wzdłuż kręgosłupa tworzą zwoje współczulne. Zwoje przywspółczulne leżą przy narządach lub w ich ścianach.
+
+  - id: bio-nerw-102
+    type: mcq
+    cke: XI.2.6.f
+    info: bio-nerw-021
+    difficulty: 3
+    question: Jaki neuroprzekaźnik wydziela większość neuronów zazwojowych części współczulnej?
+    options:
+      - Noradrenalinę
+      - Acetylocholinę
+      - Dopaminę
+      - Serotoninę
+    answer: 0
+    explanation: Większość zakończeń zazwojowych współczulnych wydziela noradrenalinę. Acetylocholinę wydzielają neurony przedzwojowe obu części i zazwojowe przywspółczulne.
+
+  - id: bio-nerw-103
+    type: tf
+    cke: XI.2.6.f
+    info: bio-nerw-021
+    difficulty: 3
+    statement: Neurony przedzwojowe części współczulnej wydzielają noradrenalinę.
+    answer: false
+    explanation: Neurony przedzwojowe zarówno części współczulnej, jak i przywspółczulnej wydzielają acetylocholinę.
+
+  - id: bio-nerw-104
+    type: pairs
+    cke: XI.2.6.g
+    info: bio-nerw-022
+    difficulty: 1
+    prompt: Dopasuj rodzaj bodźca do receptorów, które go odbierają.
+    pairs:
+      - [Światło, Fotoreceptory]
+      - [Temperatura, Termoreceptory]
+      - [Substancje chemiczne, Chemoreceptory]
+      - [Dotyk i drgania, Mechanoreceptory]
+      - [Pole elektryczne, Elektroreceptory]
+      - [Bodźce uszkadzające tkanki, Nocyceptory]
+
+  - id: bio-nerw-105
+    type: tf
+    cke: XI.2.6.g
+    info: bio-nerw-022
+    difficulty: 2
+    statement: Receptory słuchu i równowagi należą do mechanoreceptorów.
+    answer: true
+    explanation: 'Odbierają bodźce mechaniczne: drgania (dźwięk) oraz zmiany położenia ciała.'
+
+  - id: bio-nerw-106
+    type: pairs
+    cke: XI.2.6.g
+    info: bio-nerw-023
+    difficulty: 2
+    prompt: Dopasuj narząd zmysłu zwierzęcia do rodzaju jego receptorów.
+    pairs:
+      - [Linia boczna ryb, Mechanoreceptory]
+      - [Ampułki Lorenziniego rekinów, Elektroreceptory]
+      - [Narządy jamkowe grzechotników, Termoreceptory]
+      - [Narząd Jacobsona węży, Chemoreceptory]
+
+  - id: bio-nerw-107
+    type: tf
+    cke: XI.2.6.g
+    info: bio-nerw-023
+    difficulty: 2
+    statement: Linia boczna ryb to zespół chemoreceptorów wykrywających substancje rozpuszczone w wodzie.
+    answer: false
+    explanation: Linia boczna zawiera mechanoreceptory, które wykrywają ruchy i drgania wody.
+
+  - id: bio-nerw-108
+    type: mcq
+    cke: XI.2.6.g
+    info: bio-nerw-023
+    difficulty: 2
+    question: Dzięki czemu grzechotnik wykrywa w ciemności ciepłe ofiary?
+    options:
+      - Dzięki termoreceptorom w narządach jamkowych
+      - Dzięki chemoreceptorom w narządzie Jacobsona
+      - Dzięki elektroreceptorom w ampułkach Lorenziniego
+      - Dzięki mechanoreceptorom w linii bocznej
+    answer: 0
+    explanation: Narządy jamkowe między okiem a nozdrzem wyczuwają promieniowanie podczerwone (cieplne) ofiar.
+
+  - id: bio-nerw-109
+    type: pairs
+    cke: XI.2.6.h
+    info: bio-nerw-024
+    difficulty: 2
+    prompt: Dopasuj grupę receptorów do źródła odbieranych bodźców.
+    pairs:
+      - [Eksteroreceptory, Środowisko zewnętrzne organizmu]
+      - [Interoreceptory, 'Wnętrze ciała, np. skład i ciśnienie krwi']
+      - [Proprioreceptory, Położenie części ciała i napięcie mięśni]
+
+  - id: bio-nerw-110
+    type: mcq
+    cke: XI.2.6.h
+    info: bio-nerw-024
+    difficulty: 2
+    question: Wrzecionka mięśniowe to przykład
+    options:
+      - proprioreceptorów
+      - eksteroreceptorów
+      - termoreceptorów
+      - fotoreceptorów
+    answer: 0
+    explanation: Wrzecionka mięśniowe leżą w mięśniach i informują o ich rozciągnięciu, a więc o położeniu części ciała; to proprioreceptory.
+
+  - id: bio-nerw-111
+    type: tf
+    cke: XI.2.6.h
+    info: bio-nerw-024
+    difficulty: 2
+    statement: 'Chemoreceptory w łuku aorty i tętnicach szyjnych reagują na stężenie $\mathrm{CO_2}$ i pH krwi i przekazują tę informację do ośrodka oddechowego.'
+    answer: true
+    explanation: To interoreceptory; na podstawie ich sygnałów ośrodek oddechowy dostosowuje wentylację płuc.
+
+  - id: bio-nerw-112
+    type: tf
+    cke: XI.2.6.h
+    info: bio-nerw-025
+    difficulty: 1
+    statement: Receptory dotyku są w skórze rozmieszczone równomiernie, z taką samą gęstością na całym ciele.
+    answer: false
+    explanation: Najgęściej występują w opuszkach palców, na wargach i języku, gdzie potrzebne jest dokładne rozpoznawanie przedmiotów; na plecach jest ich mało.
+
+  - id: bio-nerw-113
+    type: mcq
+    cke: XI.2.6.h
+    info: bio-nerw-025
+    difficulty: 2
+    question: Gdzie leżą baroreceptory, które kontrolują ciśnienie krwi?
+    options:
+      - W ścianach dużych tętnic
+      - W ścianach naczyń włosowatych skóry
+      - W mięśniach szkieletowych
+      - W górnej części jamy nosowej
+    answer: 0
+    explanation: Baroreceptory w ścianach dużych tętnic (m.in. łuku aorty i tętnic szyjnych) mierzą ciśnienie krwi.
+
+  - id: bio-nerw-114
+    type: pairs
+    cke: XI.2.6.i
+    info: bio-nerw-026
+    difficulty: 1
+    prompt: Dopasuj element gałki ocznej do jego cechy lub funkcji.
+    pairs:
+      - [Twardówka, Nieprzezroczysta warstwa zewnętrzna]
+      - [Rogówka, Przezroczysta przednia część błony zewnętrznej]
+      - [Naczyniówka, Odżywianie siatkówki]
+      - [Tęczówka, Regulacja ilości wpadającego światła]
+      - [Siatkówka, Warstwa z fotoreceptorami]
+      - [Ciało szkliste, Galaretowate wypełnienie wnętrza gałki]
+
+  - id: bio-nerw-115
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-026
+    difficulty: 2
+    statement: Tęczówka należy do zewnętrznej, włóknistej warstwy gałki ocznej.
+    answer: false
+    explanation: Tęczówka należy do warstwy środkowej (naczyniowej), razem z naczyniówką i ciałem rzęskowym. Warstwę zewnętrzną tworzą twardówka i rogówka.
+
+  - id: bio-nerw-116
+    type: order
+    cke: XI.2.6.i
+    info: bio-nerw-027
+    difficulty: 1
+    prompt: Ułóż struktury oka w kolejności, w jakiej przechodzi przez nie światło.
+    items:
+      - Rogówka
+      - Ciecz wodnista
+      - Źrenica
+      - Soczewka
+      - Ciało szkliste
+      - Siatkówka
+
+  - id: bio-nerw-117
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-027
+    difficulty: 2
+    question: Jaki obraz powstaje na siatkówce oka?
+    options:
+      - Rzeczywisty, pomniejszony i odwrócony
+      - Pozorny, pomniejszony i prosty
+      - Rzeczywisty, powiększony i odwrócony
+      - Pozorny, powiększony i odwrócony
+    answer: 0
+    explanation: Układ optyczny oka daje na siatkówce obraz rzeczywisty, pomniejszony i odwrócony; mózg odbiera go jako prosty.
+
+  - id: bio-nerw-118
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-027
+    difficulty: 3
+    statement: Najsilniej spośród struktur oka załamuje światło soczewka.
+    answer: false
+    explanation: Najsilniej załamuje światło rogówka; soczewka dzięki zmianie kształtu umożliwia precyzyjne nastawienie ostrości.
+
+  - id: bio-nerw-119
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-028
+    difficulty: 3
+    question: Co dzieje się w oku, gdy przenosimy wzrok z odległego przedmiotu na książkę?
+    options:
+      - Mięsień rzęskowy się kurczy, a soczewka staje się bardziej wypukła
+      - Mięsień rzęskowy się rozkurcza, a soczewka się spłaszcza
+      - Mięsień rzęskowy się kurczy, a soczewka się spłaszcza
+      - Mięsień rzęskowy się rozkurcza, a soczewka staje się bardziej wypukła
+    answer: 0
+    explanation: Przy patrzeniu z bliska skurcz mięśnia rzęskowego rozluźnia włókna obwódki rzęskowej, a elastyczna soczewka uwypukla się i silniej załamuje światło.
+
+  - id: bio-nerw-120
+    type: cloze
+    cke: XI.2.6.i
+    info: bio-nerw-028
+    difficulty: 2
+    text: 'Dostosowanie oka do ostrego widzenia z różnych odległości przez zmianę wypukłości soczewki to [[akomodacja|akomodacja oka]].'
+
+  - id: bio-nerw-121
+    type: flashcard
+    cke: XI.2.6.i
+    info: bio-nerw-028
+    difficulty: 2
+    front: Starczowzroczność
+    back: Osłabienie widzenia z bliska z wiekiem, bo soczewka traci elastyczność i słabnie akomodacja.
+
+  - id: bio-nerw-122
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-029
+    difficulty: 2
+    question: Która cecha dotyczy pręcików?
+    options:
+      - Działają przy słabym świetle i nie rozróżniają barw
+      - Odpowiadają za widzenie barwne
+      - Są najgęściej skupione w plamce żółtej
+      - Występują licznie w plamce ślepej
+    answer: 0
+    explanation: Pręciki są bardzo wrażliwe na światło i działają o zmierzchu, ale nie rozróżniają barw. Barwy widzimy dzięki czopkom skupionym w plamce żółtej; w plamce ślepej fotoreceptorów nie ma.
+
+  - id: bio-nerw-123
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-029
+    difficulty: 2
+    statement: Niedobór witaminy A może powodować kurzą ślepotę, bo jest ona potrzebna do wytworzenia rodopsyny w pręcikach.
+    answer: true
+    explanation: Bez rodopsyny pręciki gorzej działają, więc pogarsza się widzenie o zmierzchu.
+
+  - id: bio-nerw-124
+    type: cloze
+    cke: XI.2.6.i
+    info: bio-nerw-029
+    difficulty: 2
+    text: 'Miejsce najostrzejszego widzenia, w którym skupione są czopki, to plamka [[żółta|zolta]], a miejsce wyjścia nerwu wzrokowego bez fotoreceptorów to plamka [[ślepa|slepa]].'
+
+  - id: bio-nerw-125
+    type: pairs
+    cke: XI.2.6.i
+    info: bio-nerw-030
+    difficulty: 2
+    prompt: Dopasuj wadę wzroku do jej przyczyny.
+    pairs:
+      - [Krótkowzroczność, Obraz dalekich przedmiotów powstaje przed siatkówką]
+      - [Dalekowzroczność, Obraz powstaje za siatkówką]
+      - [Astygmatyzm, Nierówna krzywizna rogówki]
+
+  - id: bio-nerw-126
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-030
+    difficulty: 2
+    question: Jakimi soczewkami koryguje się krótkowzroczność?
+    options:
+      - Rozpraszającymi (wklęsłymi)
+      - Skupiającymi (wypukłymi)
+      - Cylindrycznymi
+      - Skupiającymi, bo obraz powstaje przed siatkówką
+    answer: 0
+    explanation: Obraz powstaje przed siatkówką, więc soczewka rozpraszająca osłabia załamanie i przesuwa obraz na siatkówkę. Soczewkami skupiającymi koryguje się dalekowzroczność, a cylindrycznymi astygmatyzm.
+
+  - id: bio-nerw-127
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-031
+    difficulty: 2
+    statement: Podczas długiej pracy przy ekranie warto robić przerwy i patrzeć w dal, bo wtedy rozluźnia się mięsień rzęskowy.
+    answer: true
+    explanation: Patrzenie z bliska wymaga stałego skurczu mięśnia rzęskowego (akomodacji); patrzenie w dal pozwala mu odpocząć.
+
+  - id: bio-nerw-128
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-031
+    difficulty: 1
+    question: Które zachowanie jest zgodne z zasadami higieny wzroku?
+    options:
+      - Noszenie w silnym słońcu okularów z filtrem UV
+      - Czytanie przy słabym świetle, aby ćwiczyć oczy
+      - Wielogodzinna praca przy ekranie bez przerw
+      - Odkładanie badania wzroku, dopóki oczy nie bolą
+    answer: 0
+    explanation: Okulary z filtrem UV chronią oczy przed promieniowaniem. Słabe światło, praca bez przerw i brak badań szkodzą wzrokowi.
+
+  - id: bio-nerw-129
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-032
+    difficulty: 1
+    question: Która struktura łączy ucho środkowe z gardłem?
+    options:
+      - Trąbka słuchowa
+      - Przewód słuchowy zewnętrzny
+      - Ślimak
+      - Kanał półkolisty
+    answer: 0
+    explanation: Trąbka słuchowa (Eustachiusza) łączy jamę bębenkową z gardłem i wyrównuje ciśnienie po obu stronach błony bębenkowej.
+
+  - id: bio-nerw-130
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-032
+    difficulty: 1
+    statement: Narząd równowagi znajduje się w uchu środkowym.
+    answer: false
+    explanation: Narząd równowagi (przedsionek i kanały półkoliste) leży w uchu wewnętrznym; w uchu środkowym są kosteczki słuchowe.
+
+  - id: bio-nerw-131
+    type: order
+    cke: XI.2.6.i
+    info: bio-nerw-033
+    difficulty: 2
+    prompt: Ułóż struktury ucha w kolejności, w jakiej przekazywane są drgania wywołane dźwiękiem.
+    items:
+      - Przewód słuchowy zewnętrzny
+      - Błona bębenkowa
+      - Młoteczek
+      - Kowadełko
+      - Strzemiączko
+      - Okienko owalne
+      - Płyn w ślimaku
+      - Komórki rzęsate narządu spiralnego
+
+  - id: bio-nerw-132
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-033
+    difficulty: 2
+    question: Jaką funkcję pełnią kosteczki słuchowe?
+    options:
+      - Wzmacniają drgania i przekazują je do ucha wewnętrznego
+      - Zamieniają drgania na impulsy nerwowe
+      - Wyrównują ciśnienie po obu stronach błony bębenkowej
+      - Informują o położeniu głowy względem siły ciężkości
+    answer: 0
+    explanation: Kosteczki wzmacniają drgania błony bębenkowej i przekazują je przez okienko owalne na płyn ślimaka. Drgania na impulsy zamieniają komórki rzęsate.
+
+  - id: bio-nerw-133
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-034
+    difficulty: 2
+    question: O czym informują receptory woreczka i łagiewki?
+    options:
+      - O położeniu głowy względem siły ciężkości
+      - O ruchach obrotowych głowy
+      - O drganiach płynu wywołanych dźwiękiem
+      - O ciśnieniu powietrza w jamie bębenkowej
+    answer: 0
+    explanation: Przesuwające się otolity pobudzają komórki zmysłowe woreczka i łagiewki, informując o położeniu głowy i przyspieszeniach prostoliniowych. Ruchy obrotowe wykrywają kanały półkoliste.
+
+  - id: bio-nerw-134
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-034
+    difficulty: 2
+    statement: Kanały półkoliste leżą w trzech prostopadłych płaszczyznach i wykrywają ruchy obrotowe głowy.
+    answer: true
+    explanation: Przy obrocie głowy płyn w kanałach przemieszcza się względem komórek zmysłowych, a ułożenie w trzech płaszczyznach pozwala wykryć obrót w każdym kierunku.
+
+  - id: bio-nerw-135
+    type: flashcard
+    cke: XI.2.6.i
+    info: bio-nerw-034
+    difficulty: 2
+    front: Otolity
+    back: Kryształki węglanu wapnia na galaretowatej błonie w woreczku i łagiewce; ich przesuwanie pobudza komórki zmysłowe narządu równowagi.
+
+  - id: bio-nerw-136
+    type: tf
+    cke: XI.2.6.i
+    info: bio-nerw-035
+    difficulty: 1
+    statement: Komórki rzęsate ślimaka zniszczone przez hałas się odtwarzają, więc wywołany w ten sposób ubytek słuchu jest odwracalny.
+    answer: false
+    explanation: Zniszczone komórki rzęsate się nie odtwarzają, dlatego ubytek słuchu wywołany długotrwałym hałasem jest trwały.
+
+  - id: bio-nerw-137
+    type: mcq
+    cke: XI.2.6.i
+    info: bio-nerw-035
+    difficulty: 1
+    question: Dlaczego nie należy wkładać patyczków higienicznych w głąb przewodu słuchowego?
+    options:
+      - Wpychają woskowinę i mogą uszkodzić błonę bębenkową
+      - Mogą uszkodzić kanały półkoliste
+      - Zatykają trąbkę słuchową
+      - Niszczą komórki rzęsate ślimaka
+    answer: 0
+    explanation: Patyczek sięga tylko do przewodu słuchowego zewnętrznego, który kończy się błoną bębenkową; wpycha woskowinę i może przebić błonę.
+
+  - id: bio-nerw-138
+    type: tf
+    cke: XI.2.6.j
+    info: bio-nerw-036
+    difficulty: 1
+    statement: Smak słodki wyczuwa tylko czubek języka, a gorzki tylko jego tylna część.
+    answer: false
+    explanation: Każdy obszar z kubkami smakowymi wyczuwa wszystkie smaki podstawowe; „mapa języka” to mit.
+
+  - id: bio-nerw-139
+    type: mcq
+    cke: XI.2.6.j
+    info: bio-nerw-036
+    difficulty: 2
+    question: Który z wymienionych smaków należy do smaków podstawowych?
+    options:
+      - Umami
+      - Ostry
+      - Cierpki
+      - Metaliczny
+    answer: 0
+    explanation: Smaki podstawowe to słodki, słony, kwaśny, gorzki i umami (smak glutaminianu).
+
+  - id: bio-nerw-140
+    type: cloze
+    cke: XI.2.6.j
+    info: bio-nerw-036
+    difficulty: 1
+    text: 'Receptory smaku są zebrane w [[kubkach smakowych|kubkach]], położonych głównie w brodawkach języka.'
+
+  - id: bio-nerw-141
+    type: mcq
+    cke: XI.2.6.j
+    info: bio-nerw-037
+    difficulty: 2
+    question: Dlaczego przy katarze jedzenie wydaje się bez smaku?
+    options:
+      - Obrzęk i śluz utrudniają dostęp zapachów do nabłonka węchowego, a smak potraw zależy też od węchu
+      - Wirusy niszczą kubki smakowe na języku
+      - Kubki smakowe leżą w jamie nosowej
+      - Ustaje wydzielanie śliny, w której rozpuszczają się substancje smakowe
+    answer: 0
+    explanation: Wrażenie smaku potraw powstaje z połączenia smaku i węchu; gdy węch nie działa, potrawy wydają się mało wyraziste.
+
+  - id: bio-nerw-142
+    type: tf
+    cke: XI.2.6.j
+    info: bio-nerw-037
+    difficulty: 1
+    statement: Po pewnym czasie przebywania w pomieszczeniu o stałym zapachu przestajemy go czuć, bo węch szybko się adaptuje.
+    answer: true
+    explanation: Receptory węchowe szybko się adaptują do bodźca działającego bez zmian.
+
+  - id: bio-nerw-143
+    type: cloze
+    cke: XI.2.6.j
+    info: bio-nerw-037
+    difficulty: 1
+    text: 'Nabłonek węchowy leży w [[górnej|gornej]] części jamy nosowej, a impulsy z niego biegną nerwem [[węchowym|wechowym]].'
+
+  - id: bio-nerw-144
+    type: mcq
+    cke: XI.2.6.k
+    info: bio-nerw-038
+    difficulty: 2
+    question: Która cecha dotyczy fazy snu REM?
+    options:
+      - Szybkie ruchy gałek ocznych i zwiotczenie większości mięśni szkieletowych
+      - Najgłębszy, wolnofalowy sen
+      - Przewaga w pierwszej części nocy
+      - Brak marzeń sennych i niska aktywność mózgu
+    answer: 0
+    explanation: W fazie REM mózg jest aktywny, pojawiają się żywe marzenia senne, a mięśnie szkieletowe są w większości zwiotczałe. Sen wolnofalowy to głęboki NREM, przeważający na początku nocy.
+
+  - id: bio-nerw-145
+    type: tf
+    cke: XI.2.6.k
+    info: bio-nerw-038
+    difficulty: 2
+    statement: Fazy REM są najdłuższe na początku nocy, a nad ranem przeważa sen głęboki.
+    answer: false
+    explanation: 'Jest odwrotnie: sen głęboki przeważa w pierwszej części nocy, a fazy REM wydłużają się nad ranem.'
+
+  - id: bio-nerw-146
+    type: cloze
+    cke: XI.2.6.k
+    info: bio-nerw-038
+    difficulty: 1
+    text: 'Hormon wydzielany przez szyszynkę w ciemności, który reguluje rytm snu i czuwania, to [[melatonina]].'
+
+  - id: bio-nerw-147
+    type: mcq
+    cke: XI.2.6.k
+    info: bio-nerw-039
+    difficulty: 1
+    question: Ile snu na dobę potrzebuje nastolatek?
+    options:
+      - Ok. 8–10 godzin
+      - Ok. 5–6 godzin
+      - Ok. 6–7 godzin
+      - Ok. 12–14 godzin
+    answer: 0
+    explanation: Nastolatkom zaleca się ok. 8–10 godzin snu na dobę, dorosłym co najmniej 7 godzin.
+
+  - id: bio-nerw-148
+    type: tf
+    cke: XI.2.6.k
+    info: bio-nerw-039
+    difficulty: 1
+    statement: Podczas snu utrwalają się ślady pamięciowe, dlatego niedobór snu utrudnia uczenie się.
+    answer: true
+    explanation: Sen sprzyja konsolidacji pamięci; przewlekły niedobór snu pogarsza koncentrację i pamięć.
+
+  - id: bio-nerw-149
+    type: tf
+    cke: XI.2.6.k
+    info: bio-nerw-039
+    difficulty: 2
+    statement: W czasie głębokiego snu wydzielanie hormonu wzrostu jest najmniejsze w ciągu doby.
+    answer: false
+    explanation: W głębokim śnie wydziela się najwięcej hormonu wzrostu, co wiąże się z regeneracyjną rolą snu.
+
+  - id: bio-nerw-150
+    type: flashcard
+    cke: XI.2.6.l
+    info: bio-nerw-040
+    difficulty: 2
+    front: Tolerancja na substancję psychoaktywną
+    back: Słabnięcie działania substancji przy jej regularnym przyjmowaniu, przez co do uzyskania tego samego efektu potrzebne są coraz większe dawki.
+
+  - id: bio-nerw-151
+    type: tf
+    cke: XI.2.6.l
+    info: bio-nerw-040
+    difficulty: 2
+    statement: Zespół abstynencyjny to osłabienie działania substancji psychoaktywnej przy jej regularnym przyjmowaniu.
+    answer: false
+    explanation: Tak definiuje się tolerancję. Zespół abstynencyjny to przykre objawy fizyczne i psychiczne po odstawieniu substancji.
+
+  - id: bio-nerw-152
+    type: tf
+    cke: XI.2.6.l
+    info: bio-nerw-040
+    difficulty: 2
+    statement: Substancja blokująca wychwyt zwrotny neuroprzekaźnika przedłuża jego działanie w szczelinie synaptycznej.
+    answer: true
+    explanation: Neuroprzekaźnik nie wraca do kolbki presynaptycznej, więc dłużej pobudza receptory błony postsynaptycznej.
+
+  - id: bio-nerw-153
+    type: pairs
+    cke: XI.2.6.l
+    info: bio-nerw-041
+    difficulty: 2
+    prompt: Dopasuj substancję psychoaktywną do jej działania.
+    pairs:
+      - [Alkohol etylowy, Hamuje czynność ośrodkowego układu nerwowego]
+      - [Nikotyna, Pobudza receptory acetylocholiny]
+      - [Kokaina, Zwiększa ilość dopaminy w synapsach]
+      - [Opioidy, W dużej dawce hamują ośrodek oddechowy]
+
+  - id: bio-nerw-154
+    type: tf
+    cke: XI.2.6.l
+    info: bio-nerw-041
+    difficulty: 1
+    statement: Alkohol etylowy działa na ośrodkowy układ nerwowy pobudzająco, dlatego przyspiesza reakcje.
+    answer: false
+    explanation: 'Alkohol działa hamująco (depresyjnie): spowalnia reakcje i zaburza koordynację ruchów.'
+
+  - id: bio-nerw-155
+    type: mcq
+    cke: XI.2.6.l
+    info: bio-nerw-042
+    difficulty: 1
+    question: Dlaczego zatrucia dopalaczami są szczególnie niebezpieczne?
+    options:
+      - Ich skład jest nieznany i zmienny, więc łatwo przedawkować, a trudno dobrać leczenie
+      - Zawsze zawierają tę samą substancję w bardzo dużym stężeniu
+      - Działają tylko na układ pokarmowy, a nie na mózg
+      - Są lekami, które sprzedaje się bez recepty
+    answer: 0
+    explanation: Skład i stężenie dopalaczy często się zmieniają i bywają niezgodne z opisem; na wiele z nich nie ma odtrutki.
+
+  - id: bio-nerw-156
+    type: tf
+    cke: XI.2.6.l
+    info: bio-nerw-042
+    difficulty: 1
+    statement: Napis „produkt kolekcjonerski, nie do spożycia” na opakowaniu dopalacza nie świadczy o tym, że produkt jest bezpieczny.
+    answer: true
+    explanation: Takie opisy tylko maskują produkty z substancjami psychoaktywnymi o nieznanym składzie, które mogą wywołać ciężkie zatrucie.
+
+  - id: bio-nerw-157
+    type: tf
+    cke: XI.2.6.m
+    info: bio-nerw-043
+    difficulty: 1
+    statement: Depresja to krótkotrwały smutek, który zawsze mija bez leczenia.
+    answer: false
+    explanation: Depresja jest chorobą; objawy trwają co najmniej 2 tygodnie, a leczy się ją psychoterapią i lekami.
+
+  - id: bio-nerw-158
+    type: mcq
+    cke: XI.2.6.m
+    info: bio-nerw-043
+    difficulty: 2
+    question: Na czym polega działanie części leków przeciwdepresyjnych?
+    options:
+      - Hamują wychwyt zwrotny serotoniny
+      - Przyspieszają rozkład serotoniny w szczelinie synaptycznej
+      - Hamują wydzielanie noradrenaliny
+      - Niszczą receptory serotoniny
+    answer: 0
+    explanation: W depresji zaburzone jest m.in. przekaźnictwo serotoniny; leki hamujące jej wychwyt zwrotny wydłużają jej działanie w synapsach.
+
+  - id: bio-nerw-159
+    type: flashcard
+    cke: XI.2.6.m
+    info: bio-nerw-043
+    difficulty: 2
+    front: Anhedonia
+    back: Utrata zdolności odczuwania przyjemności i zainteresowań; jeden z głównych objawów depresji.
+
+  - id: bio-nerw-160
+    type: mcq
+    cke: XI.2.6.m
+    info: bio-nerw-044
+    difficulty: 3
+    question: Jakie zmiany zachodzą w mózgu w chorobie Alzheimera?
+    options:
+      - Poza neuronami odkładają się złogi beta-amyloidu, a w ich wnętrzu splątki białka tau
+      - Poza neuronami odkładają się splątki białka tau, a w ich wnętrzu złogi beta-amyloidu
+      - Obumierają neurony istoty czarnej wytwarzające dopaminę
+      - Komórki glejowe wytwarzają nadmiar mieliny wokół aksonów
+    answer: 0
+    explanation: Charakterystyczne są blaszki beta-amyloidu poza neuronami i splątki białka tau wewnątrz nich. Obumieranie neuronów istoty czarnej dotyczy choroby Parkinsona.
+
+  - id: bio-nerw-161
+    type: tf
+    cke: XI.2.6.m
+    info: bio-nerw-044
+    difficulty: 1
+    statement: Pierwszym objawem choroby Alzheimera są zwykle zaburzenia pamięci świeżych zdarzeń.
+    answer: true
+    explanation: Neurony obumierają m.in. w hipokampie, ważnym dla pamięci; później dochodzą zaburzenia orientacji i mowy.
+
+  - id: bio-nerw-162
+    type: mcq
+    cke: XI.2.6.m
+    info: bio-nerw-045
+    difficulty: 3
+    question: Dlaczego chorym na Parkinsona podaje się L-DOPA, a nie samą dopaminę?
+    options:
+      - Dopamina nie przechodzi przez barierę krew-mózg, a L-DOPA przechodzi i w mózgu zmienia się w dopaminę
+      - L-DOPA odbudowuje obumarłe neurony istoty czarnej
+      - Dopamina działa w mózgu hamująco, a L-DOPA pobudzająco
+      - L-DOPA blokuje wychwyt zwrotny serotoniny
+    answer: 0
+    explanation: Lewodopa jest prekursorem dopaminy, który przenika do mózgu; nie zatrzymuje jednak obumierania neuronów, więc choroba pozostaje nieuleczalna.
+
+  - id: bio-nerw-163
+    type: tf
+    cke: XI.2.6.m
+    info: bio-nerw-045
+    difficulty: 2
+    statement: W chorobie Parkinsona obumierają neurony kory płata skroniowego wytwarzające acetylocholinę.
+    answer: false
+    explanation: Obumierają neurony istoty czarnej w śródmózgowiu, wytwarzające dopaminę.
+
+  - id: bio-nerw-164
+    type: cloze
+    cke: XI.2.6.m
+    info: bio-nerw-045
+    difficulty: 2
+    text: 'W chorobie Parkinsona obumierają neurony [[istoty czarnej]] w śródmózgowiu, które wytwarzają [[dopaminę|dopamine]].'
+
+  - id: bio-nerw-165
+    type: pairs
+    cke: XI.2.6.m
+    info: bio-nerw-046
+    difficulty: 1
+    prompt: Dopasuj objaw, który powinien skłonić do wizyty u lekarza, do choroby, na którą może wskazywać.
+    pairs:
+      - [Ponad 2 tygodnie obniżonego nastroju i anhedonii, Depresja]
+      - [Narastające kłopoty z pamięcią świeżych zdarzeń, Choroba Alzheimera]
+      - [Drżenie spoczynkowe rąk i spowolnienie ruchów, Choroba Parkinsona]
+
+  - id: bio-nerw-166
+    type: tf
+    cke: XI.2.6.m
+    info: bio-nerw-046
+    difficulty: 1
+    statement: Wczesne rozpoznanie choroby Alzheimera nie wyleczy choroby, ale pozwala dłużej utrzymać samodzielność chorego i zaplanować opiekę.
+    answer: true
+    explanation: Leczenie rozpoczęte wcześnie łagodzi objawy, a rodzina zyskuje czas na przygotowanie opieki, co ogranicza społeczne skutki choroby.

@@ -1,0 +1,905 @@
+# Biologia (rozszerzona), Bakterie i archeowce: budowa komórki, ściana Gram+ i Gram-, archeowce, formy, odżywianie,
+# oddychanie, rozmnażanie, procesy płciowe, znaczenie, choroby bakteryjne.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-bakterie
+subject: biologia
+title: Bakterie i archeowce
+cke: VI. Bakterie i archeowce
+order: 51
+items:
+  - id: bio-bakt-001
+    type: card
+    cke: VI.1
+    difficulty: 1
+    title: Budowa komórki prokariotycznej
+    body: |-
+      Komórka prokariotyczna **nie ma jądra komórkowego** ani organelli otoczonych błonami (mitochondriów, chloroplastów, siateczki śródplazmatycznej, aparatu Golgiego).
+
+      - **nukleoid**: obszar cytoplazmy z głównym materiałem genetycznym, zwykle jedną kolistą cząsteczką DNA,
+      - **plazmidy**: małe, koliste cząsteczki DNA poza nukleoidem,
+      - **rybosomy 70S** (mniejsze niż cytoplazmatyczne rybosomy eukariontów),
+      - błona komórkowa, a na zewnątrz zwykle **ściana komórkowa**.
+
+  - id: bio-bakt-002
+    type: mcq
+    cke: VI.1
+    info: bio-bakt-001
+    difficulty: 1
+    question: Która struktura występuje w komórce bakterii?
+    options:
+      - Rybosom 70S
+      - Mitochondrium
+      - Otoczka jądrowa
+      - Aparat Golgiego
+    answer: 0
+    explanation: Bakterie mają rybosomy 70S. Nie mają jądra (więc i otoczki jądrowej) ani organelli otoczonych błonami, takich jak mitochondria i aparat Golgiego.
+
+  - id: bio-bakt-003
+    type: tf
+    cke: VI.1
+    info: bio-bakt-001
+    difficulty: 2
+    statement: Nukleoid bakterii jest oddzielony od cytoplazmy błoną.
+    answer: false
+    explanation: Nukleoid to obszar cytoplazmy, w którym leży DNA; nie otacza go żadna błona. Brak otoczki jądrowej odróżnia prokarionty od eukariontów.
+
+  - id: bio-bakt-004
+    type: flashcard
+    cke: VI.1
+    info: bio-bakt-001
+    difficulty: 1
+    front: Plazmid
+    back: Mała, kolista cząsteczka DNA w komórce bakterii, występująca poza nukleoidem (poza głównym materiałem genetycznym).
+
+  - id: bio-bakt-005
+    type: card
+    cke: VI.1
+    difficulty: 1
+    title: Struktury na powierzchni komórki bakterii
+    body: |-
+      Nie u wszystkich bakterii występują:
+      - **otoczka śluzowa**: chroni przed wysychaniem i ułatwia przyleganie; u bakterii chorobotwórczych utrudnia ich pochłanianie przez komórki odpornościowe (fagocytozę),
+      - **rzęski** (wici bakteryjne): służą do ruchu,
+      - **fimbrie**: krótkie, liczne wyrostki do przylegania do podłoża i komórek gospodarza,
+      - **pile płciowe**: łączą komórki podczas koniugacji (przekazywania DNA).
+
+  - id: bio-bakt-006
+    type: pairs
+    cke: VI.1
+    info: bio-bakt-005
+    difficulty: 1
+    prompt: Dopasuj strukturę komórki bakterii do jej funkcji.
+    pairs:
+      - ['Rzęska', 'Ruch komórki']
+      - ['Fimbrie', 'Przyleganie do podłoża i komórek gospodarza']
+      - ['Pile płciowe', 'Połączenie komórek podczas koniugacji']
+      - ['Otoczka śluzowa', 'Ochrona przed wysychaniem i fagocytozą']
+
+  - id: bio-bakt-007
+    type: tf
+    cke: VI.1
+    info: bio-bakt-005
+    difficulty: 2
+    statement: Otoczka śluzowa utrudnia komórkom odpornościowym pochłanianie bakterii chorobotwórczych.
+    answer: true
+    explanation: Otoczka śluzowa chroni bakterie przed fagocytozą, dlatego bakterie otoczkowe są często groźniejsze dla gospodarza.
+
+  - id: bio-bakt-008
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Ściana komórkowa bakterii Gram-dodatnich i Gram-ujemnych
+    body: |-
+      Głównym składnikiem ściany bakterii jest **mureina** (peptydoglikan).
+
+      **Gram-dodatnie**: gruba ściana z wielu warstw mureiny (zawiera też kwasy tejchojowe), **bez błony zewnętrznej**.
+
+      **Gram-ujemne**: cienka warstwa mureiny, a na zewnątrz od niej **błona zewnętrzna** zawierająca **lipopolisacharyd** (LPS). Między błoną komórkową a zewnętrzną jest przestrzeń peryplazmatyczna. Błona zewnętrzna utrudnia przenikanie wielu substancji, w tym części antybiotyków; LPS działa toksycznie na organizm człowieka (endotoksyna).
+
+  - id: bio-bakt-009
+    type: mcq
+    cke: VI.1
+    info: bio-bakt-008
+    difficulty: 2
+    question: Która cecha odróżnia ścianę komórkową bakterii Gram-ujemnych od ściany bakterii Gram-dodatnich?
+    options:
+      - Obecność błony zewnętrznej z lipopolisacharydem
+      - Gruba, wielowarstwowa warstwa mureiny
+      - Obecność kwasów tejchojowych
+      - Brak mureiny w ścianie
+    answer: 0
+    explanation: Bakterie Gram-ujemne mają cienką warstwę mureiny i błonę zewnętrzną z LPS. Gruba mureina i kwasy tejchojowe cechują bakterie Gram-dodatnie; mureinę mają obie grupy.
+
+  - id: bio-bakt-010
+    type: tf
+    cke: VI.1
+    info: bio-bakt-008
+    difficulty: 2
+    statement: Bakterie Gram-dodatnie mają grubszą warstwę mureiny niż bakterie Gram-ujemne.
+    answer: true
+    explanation: U Gram-dodatnich mureina tworzy grubą, wielowarstwową sieć; u Gram-ujemnych jest jej cienka warstwa pod błoną zewnętrzną.
+
+  - id: bio-bakt-011
+    type: cloze
+    cke: VI.1
+    info: bio-bakt-008
+    difficulty: 2
+    text: 'Błona zewnętrzna bakterii Gram-ujemnych zawiera [[lipopolisacharyd|LPS|lipopolisacharydy]], który działa na organizm człowieka jako endotoksyna.'
+
+  - id: bio-bakt-012
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Barwienie metodą Grama
+    body: |-
+      Kolejne etapy (w tej kolejności):
+      - barwienie fioletem krystalicznym,
+      - utrwalenie płynem Lugola (jodem),
+      - odbarwianie alkoholem,
+      - barwienie kontrastowe czerwonym barwnikiem (safranina lub fuksyna).
+
+      Gruba mureina **Gram-dodatnich** zatrzymuje fioletowy barwnik, więc są **fioletowe**. Z cienkiej mureiny **Gram-ujemnych** alkohol wypłukuje fiolet, więc przyjmują barwnik kontrastowy i są **różowoczerwone**.
+
+  - id: bio-bakt-013
+    type: order
+    cke: VI.1
+    info: bio-bakt-012
+    difficulty: 2
+    prompt: Uporządkuj etapy barwienia bakterii metodą Grama.
+    items:
+      - Barwienie fioletem krystalicznym
+      - Działanie płynem Lugola (jodem)
+      - Odbarwianie alkoholem
+      - Barwienie kontrastowe safraniną lub fuksyną
+
+  - id: bio-bakt-014
+    type: mcq
+    cke: VI.1
+    info: bio-bakt-012
+    difficulty: 2
+    question: Dlaczego bakterie Gram-ujemne po barwieniu metodą Grama są różowoczerwone?
+    options:
+      - Alkohol wypłukuje fiolet z ich cienkiej mureiny, więc przyjmują barwnik kontrastowy
+      - Ich gruba mureina zatrzymuje barwnik kontrastowy zamiast fioletu
+      - Nie mają ściany komórkowej, więc fiolet do nich nie wnika
+      - Lipopolisacharyd zmienia barwę fioletu na czerwoną
+    answer: 0
+    explanation: Cienka warstwa mureiny nie zatrzymuje kompleksu fioletu z jodem podczas odbarwiania alkoholem. Odbarwione komórki wybarwia potem safranina lub fuksyna.
+
+  - id: bio-bakt-015
+    type: card
+    cke: VI.1
+    difficulty: 3
+    title: Bakterie o nietypowej ścianie lub bez ściany
+    body: |-
+      **Prątki** (np. prątek gruźlicy) mają ścianę odmienną od ściany Gram-dodatnich i Gram-ujemnych: warstwę lipidów złożonych głównie z kwasów mykolowych, na której leży stosunkowo gruba błona zewnętrzna. Te dwie warstwy tworzą barierę, przez którą nie przenika wiele leków przeciwbakteryjnych.
+
+      **Mykoplazmy** nie mają ściany komórkowej. Są więc niewrażliwe na antybiotyki hamujące syntezę mureiny, np. penicylinę.
+
+  - id: bio-bakt-016
+    type: tf
+    cke: VI.1
+    info: bio-bakt-015
+    difficulty: 3
+    statement: Penicylina, która hamuje syntezę mureiny, jest skuteczna przeciwko mykoplazmom.
+    answer: false
+    explanation: Mykoplazmy nie mają ściany komórkowej, a więc i mureiny; antybiotyk działający na syntezę ściany nie ma w nich celu.
+
+  - id: bio-bakt-017
+    type: mcq
+    cke: VI.1
+    info: bio-bakt-015
+    difficulty: 3
+    question: Co sprawia, że wiele leków przeciwbakteryjnych nie przenika do komórek prątka gruźlicy?
+    options:
+      - Warstwa lipidów (kwasów mykolowych) i leżąca na niej błona zewnętrzna
+      - Brak ściany komórkowej
+      - Gruba otoczka śluzowa zbudowana z białek
+      - Obecność błony jądrowej wokół nukleoidu
+    answer: 0
+    explanation: Ściana prątków ma nietypową budowę. Warstwa lipidów, głównie kwasów mykolowych, wraz z błoną zewnętrzną tworzy barierę dla wielu leków.
+
+  - id: bio-bakt-018
+    type: card
+    cke: VI.2
+    difficulty: 2
+    title: Archeowce a bakterie
+    body: |-
+      Archeowce są prokariontami jak bakterie, ale różnią się od nich:
+      - **ściana komórkowa** nie zawiera typowej bakteryjnej mureiny (zbudowana jest np. z białek lub pseudomureiny),
+      - **lipidy błony** mają wiązania **eterowe** i rozgałęzione łańcuchy (u bakterii i eukariontów są wiązania estrowe),
+      - wiele archeowców ma białka **histonowe** wiążące DNA, a ich polimeraza RNA bardziej przypomina polimerazę eukariontów niż bakterii.
+
+      Pod względem mechanizmów ekspresji genów archeowce są bliższe eukariontom niż bakteriom.
+
+  - id: bio-bakt-019
+    type: mcq
+    cke: VI.2
+    info: bio-bakt-018
+    difficulty: 2
+    question: Która cecha odróżnia archeowce od bakterii?
+    options:
+      - Wiązania eterowe w lipidach błony komórkowej
+      - Brak jądra komórkowego
+      - Obecność rybosomów
+      - Kolista cząsteczka DNA w cytoplazmie
+    answer: 0
+    explanation: Lipidy błon archeowców mają wiązania eterowe, a bakterii estrowe. Brak jądra, rybosomy i koliste DNA mają zarówno archeowce, jak i bakterie.
+
+  - id: bio-bakt-020
+    type: tf
+    cke: VI.2
+    info: bio-bakt-018
+    difficulty: 2
+    statement: Ściana komórkowa archeowców, podobnie jak ściana bakterii, zbudowana jest z typowej mureiny.
+    answer: false
+    explanation: Ściana archeowców nie zawiera typowej bakteryjnej mureiny; buduje ją np. białko lub pseudomureina.
+
+  - id: bio-bakt-021
+    type: tf
+    cke: VI.2
+    info: bio-bakt-018
+    difficulty: 3
+    statement: Pod względem mechanizmów ekspresji genów (np. budowy polimerazy RNA) archeowce bardziej przypominają eukarionty niż bakterie.
+    answer: true
+    explanation: Polimeraza RNA archeowców jest podobna do eukariotycznej, a wiele z nich ma histony, których bakterie nie mają.
+
+  - id: bio-bakt-022
+    type: card
+    cke: VI.2
+    difficulty: 2
+    title: Znaczenie archeowców
+    body: |-
+      - **Metanogeny** wytwarzają metan; metanogeneza jako sposób pozyskiwania energii występuje tylko u archeowców. Żyją w warunkach beztlenowych: w osadach bagien, w przewodzie pokarmowym przeżuwaczy i człowieka, w komorach biogazowni (udział w produkcji biogazu).
+      - Wiele archeowców to **ekstremofile**: termofile (gorące źródła), halofile (wody bardzo słone). Archeowce żyją jednak także w zwykłych środowiskach, np. w oceanach i glebie.
+      - Ich enzymy odporne na wysoką temperaturę wykorzystuje biotechnologia.
+      - Nie są znane archeowce wywołujące choroby człowieka.
+
+  - id: bio-bakt-023
+    type: mcq
+    cke: VI.2
+    info: bio-bakt-022
+    difficulty: 2
+    question: Jaką rolę pełnią archeowce metanogenne?
+    options:
+      - Wytwarzają metan w warunkach beztlenowych, np. w przewodzie pokarmowym przeżuwaczy
+      - Utleniają metan do dwutlenku węgla w warunkach tlenowych
+      - Wiążą azot atmosferyczny w brodawkach korzeniowych roślin bobowatych
+      - Przeprowadzają fotosyntezę z wydzielaniem tlenu
+    answer: 0
+    explanation: Metanogeny to archeowce wytwarzające metan; żyją w środowiskach beztlenowych, m.in. w przewodzie pokarmowym przeżuwaczy i w biogazowniach.
+
+  - id: bio-bakt-024
+    type: tf
+    cke: VI.2
+    info: bio-bakt-022
+    difficulty: 2
+    statement: Archeowce żyją wyłącznie w środowiskach ekstremalnych, takich jak gorące źródła i słone jeziora.
+    answer: false
+    explanation: Wiele archeowców to ekstremofile, ale żyją one także w zwykłych środowiskach, np. w oceanach, glebie i przewodzie pokarmowym zwierząt.
+
+  - id: bio-bakt-025
+    type: card
+    cke: VI.2
+    difficulty: 1
+    title: Formy morfologiczne bakterii
+    body: |-
+      - **ziarniaki** (kuliste): pojedyncze lub w układach: dwoinki (po dwa), paciorkowce (łańcuszki), gronkowce (nieregularne skupienia), pakietowce (pakiety),
+      - **cylindryczne**: pałeczki, laseczki (wytwarzają przetrwalniki, np. laseczka tężca), prątki (np. prątek gruźlicy),
+      - **spiralne** i zakrzywione: przecinkowce, śrubowce (sztywne spirale), krętki (giętkie, ciasno skręcone, np. krętek kiły).
+
+  - id: bio-bakt-026
+    type: pairs
+    cke: VI.2
+    info: bio-bakt-025
+    difficulty: 1
+    prompt: Dopasuj formę morfologiczną bakterii do opisu.
+    pairs:
+      - ['Dwoinki', 'Ziarniaki ułożone po dwa']
+      - ['Paciorkowce', 'Ziarniaki ułożone w łańcuszki']
+      - ['Gronkowce', 'Ziarniaki w nieregularnych skupieniach']
+      - ['Przecinkowce', 'Komórki zakrzywione jak przecinek']
+      - ['Krętki', 'Komórki giętkie, ciasno skręcone']
+
+  - id: bio-bakt-027
+    type: mcq
+    cke: VI.2
+    info: bio-bakt-025
+    difficulty: 2
+    question: Do której formy morfologicznej należy czynnik wywołujący kiłę?
+    options:
+      - Krętki
+      - Dwoinki
+      - Prątki
+      - Laseczki
+    answer: 0
+    explanation: Kiłę wywołuje krętek blady, bakteria spiralna o giętkiej komórce. Dwoinką jest np. dwoinka rzeżączki, prątkiem prątek gruźlicy, laseczką laseczka tężca.
+
+  - id: bio-bakt-028
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: Sposoby odżywiania się bakterii
+    body: |-
+      **Autotrofy** wytwarzają związki organiczne z $\mathrm{CO_2}$:
+      - **fotoautotrofy** czerpią energię ze światła,
+      - **chemoautotrofy** czerpią energię z utleniania prostych związków nieorganicznych.
+
+      **Heterotrofy** pobierają gotowe związki organiczne:
+      - **saprotrofy** rozkładają martwą materię organiczną,
+      - **pasożyty** żyją kosztem gospodarza, często wywołując choroby,
+      - **symbionty** żyją w związkach korzystnych dla obu stron.
+
+  - id: bio-bakt-029
+    type: mcq
+    cke: VI.3
+    info: bio-bakt-028
+    difficulty: 1
+    question: Bakteria wytwarza związki organiczne z dwutlenku węgla, a energię czerpie z utleniania związków nieorganicznych. Jakim jest organizmem?
+    options:
+      - Chemoautotrofem
+      - Fotoautotrofem
+      - Saprotrofem
+      - Pasożytem
+    answer: 0
+    explanation: Autotrof wiążący CO2 dzięki energii z utleniania związków nieorganicznych to chemoautotrof. Fotoautotrof korzysta ze światła, a saprotrof i pasożyt są heterotrofami.
+
+  - id: bio-bakt-030
+    type: flashcard
+    cke: VI.3
+    info: bio-bakt-028
+    difficulty: 1
+    front: Saprotrof
+    back: Heterotrof odżywiający się martwą materią organiczną, którą rozkłada (np. bakterie gnilne).
+
+  - id: bio-bakt-031
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Fotoautotrofia u bakterii
+    body: |-
+      **Sinice** (cyjanobakterie) mają chlorofil a. Dawcą elektronów (wodoru) jest u nich **woda**, więc w fotosyntezie wydzielają **tlen**, jak rośliny.
+
+      **Bakterie zielone i purpurowe siarkowe** mają **bakteriochlorofil**. Dawcą elektronów jest **siarkowodór** ($\mathrm{H_2S}$), a nie woda, dlatego **nie wydzielają tlenu**, a produktem ubocznym jest siarka.
+
+  - id: bio-bakt-032
+    type: tf
+    cke: VI.3
+    info: bio-bakt-031
+    difficulty: 2
+    statement: Purpurowe bakterie siarkowe wydzielają tlen w procesie fotosyntezy.
+    answer: false
+    explanation: Dawcą elektronów jest dla nich siarkowodór, a nie woda, więc zamiast tlenu powstaje siarka. Tlen wydzielają sinice.
+
+  - id: bio-bakt-033
+    type: mcq
+    cke: VI.3
+    info: bio-bakt-031
+    difficulty: 2
+    question: Dlaczego sinice w fotosyntezie wydzielają tlen?
+    options:
+      - Dawcą elektronów jest dla nich woda
+      - Dawcą elektronów jest dla nich siarkowodór
+      - Mają bakteriochlorofil zamiast chlorofilu
+      - Utleniają amoniak do azotynów
+    answer: 0
+    explanation: Tlen powstaje z rozkładu wody, która jest dawcą elektronów u sinic. Bakterie siarkowe korzystają z siarkowodoru i nie wydzielają tlenu.
+
+  - id: bio-bakt-034
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Chemoautotrofia u bakterii
+    body: |-
+      Chemoautotrofy utleniają związki nieorganiczne, a uwolnioną energię zużywają na wiązanie $\mathrm{CO_2}$. Przykłady:
+      - **bakterie nitryfikacyjne**: *Nitrosomonas* utlenia amoniak do azotynów, *Nitrobacter* azotyny do azotanów,
+      - **bakterie siarkowe**: utleniają siarkowodór do siarki,
+      - **bakterie żelazowe**: utleniają związki żelaza(II) do związków żelaza(III),
+      - **bakterie wodorowe**: utleniają wodór.
+
+  - id: bio-bakt-035
+    type: pairs
+    cke: VI.3
+    info: bio-bakt-034
+    difficulty: 2
+    prompt: Dopasuj bakterie chemoautotroficzne do utlenianego przez nie substratu.
+    pairs:
+      - ['*Nitrosomonas*', 'Amoniak']
+      - ['*Nitrobacter*', 'Azotyny']
+      - ['Bakterie siarkowe', 'Siarkowodór']
+      - ['Bakterie żelazowe', 'Związki żelaza(II)']
+
+  - id: bio-bakt-036
+    type: cloze
+    cke: VI.3
+    info: bio-bakt-034
+    difficulty: 2
+    text: 'W procesie nitryfikacji bakterie z rodzaju *Nitrosomonas* utleniają amoniak do [[azotynów|azotanów(III)]], a bakterie z rodzaju *Nitrobacter* utleniają je do [[azotanów|azotanów(V)]].'
+
+  - id: bio-bakt-037
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Bakterie a tlen
+    body: |-
+      - **bezwzględne tlenowce** potrzebują tlenu, oddychają tylko tlenowo (np. prątek gruźlicy),
+      - **względne beztlenowce** w obecności tlenu oddychają tlenowo, a bez tlenu przeprowadzają procesy beztlenowe (np. pałeczka okrężnicy *Escherichia coli*),
+      - **bezwzględne beztlenowce** żyją tylko bez tlenu, który jest dla nich szkodliwy (np. laseczka tężca).
+
+      W oddychaniu tlenowym końcowym akceptorem elektronów jest tlen.
+
+  - id: bio-bakt-038
+    type: mcq
+    cke: VI.3
+    info: bio-bakt-037
+    difficulty: 2
+    question: Laseczka tężca rozwija się w głębokich, zanieczyszczonych ziemią ranach, a w ranach dobrze dostępnych dla powietrza zwykle nie. Do której grupy należy?
+    options:
+      - Bezwzględnych beztlenowców
+      - Bezwzględnych tlenowców
+      - Względnych beztlenowców
+      - Fotoautotrofów
+    answer: 0
+    explanation: Dla bezwzględnych beztlenowców tlen jest szkodliwy, dlatego laseczka tężca rozwija się w głębokich ranach z ograniczonym dostępem powietrza.
+
+  - id: bio-bakt-039
+    type: tf
+    cke: VI.3
+    info: bio-bakt-037
+    difficulty: 2
+    statement: Względne beztlenowce mogą żyć zarówno w obecności tlenu, jak i bez niego.
+    answer: true
+    explanation: Względne beztlenowce, np. *Escherichia coli*, oddychają tlenowo, gdy tlen jest dostępny, a bez tlenu przechodzą na procesy beztlenowe.
+
+  - id: bio-bakt-040
+    type: card
+    cke: VI.3
+    difficulty: 3
+    title: 'Oddychanie beztlenowe: denitryfikacja i fermentacja'
+    body: |-
+      **Denitryfikacja**: bakterie (np. *Pseudomonas*) w warunkach beztlenowych używają **azotanów** jako końcowego akceptora elektronów zamiast tlenu i redukują je do **azotu cząsteczkowego** ($\mathrm{N_2}$), który uchodzi do atmosfery. Zachodzi w glebach podmokłych i zbitych; zubaża glebę w azot, ale zamyka obieg azotu.
+
+      **Fermentacja**: nie ma zewnętrznego akceptora elektronów, a ATP powstaje przez fosforylację substratową. W fermentacji mlekowej bakterii kwasu mlekowego ATP powstaje tylko w glikolizie, a pirogronian przekształca się w mleczan.
+
+  - id: bio-bakt-041
+    type: mcq
+    cke: VI.3
+    info: bio-bakt-040
+    difficulty: 3
+    question: Co jest końcowym akceptorem elektronów w denitryfikacji?
+    options:
+      - Azotany
+      - Tlen cząsteczkowy
+      - Pirogronian
+      - Azot cząsteczkowy
+    answer: 0
+    explanation: W denitryfikacji bakterie zamiast tlenu używają azotanów i redukują je do azotu cząsteczkowego, który jest produktem, a nie akceptorem.
+
+  - id: bio-bakt-042
+    type: tf
+    cke: VI.3
+    info: bio-bakt-040
+    difficulty: 2
+    statement: Denitryfikacja zachodzi głównie w glebach dobrze napowietrzonych i zwiększa w nich zawartość azotu dostępnego dla roślin.
+    answer: false
+    explanation: Denitryfikacja jest procesem beztlenowym, zachodzi w glebach podmokłych i zbitych, a jej produkt, azot cząsteczkowy, uchodzi do atmosfery, więc gleba traci azot.
+
+  - id: bio-bakt-043
+    type: flashcard
+    cke: VI.3
+    info: bio-bakt-040
+    difficulty: 2
+    front: Denitryfikacja
+    back: Beztlenowy proces, w którym bakterie redukują azotany do azotu cząsteczkowego, używając ich zamiast tlenu jako końcowego akceptora elektronów.
+
+  - id: bio-bakt-044
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: Rozmnażanie bakterii i przetrwalniki
+    body: |-
+      Bakterie rozmnażają się bezpłciowo, głównie przez **podział komórki** na dwie komórki potomne; podział poprzedza replikacja DNA. W dobrych warunkach podział może następować nawet co ok. 20 minut, dlatego bakterie bardzo szybko zwiększają liczebność.
+
+      W niekorzystnych warunkach niektóre bakterie (np. laseczki) wytwarzają **przetrwalniki** (endospory) odporne na wysoką temperaturę i wysychanie. Z jednej komórki powstaje jeden przetrwalnik, więc **nie jest to rozmnażanie**.
+
+  - id: bio-bakt-045
+    type: tf
+    cke: VI.3
+    info: bio-bakt-044
+    difficulty: 2
+    statement: Wytwarzanie przetrwalników jest u bakterii sposobem rozmnażania, bo z przetrwalnika powstaje nowa komórka.
+    answer: false
+    explanation: Z jednej komórki powstaje jeden przetrwalnik, a z niego jedna komórka, więc liczba komórek nie rośnie. Przetrwalnik służy przetrwaniu niekorzystnych warunków.
+
+  - id: bio-bakt-046
+    type: mcq
+    cke: VI.3
+    info: bio-bakt-044
+    difficulty: 1
+    question: Jak rozmnażają się bakterie?
+    options:
+      - Bezpłciowo, głównie przez podział komórki poprzedzony replikacją DNA
+      - Płciowo, przez łączenie się gamet powstałych w mejozie
+      - Wyłącznie przez wytwarzanie przetrwalników
+      - Przez koniugację, w której z dwóch komórek powstają cztery
+    answer: 0
+    explanation: Bakterie dzielą się na dwie komórki potomne. Nie mają mejozy ani gamet, a koniugacja i przetrwalniki nie zwiększają liczby komórek.
+
+  - id: bio-bakt-047
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Procesy płciowe u bakterii
+    body: |-
+      Procesy płciowe to wymiana materiału genetycznego między komórkami, **bez** powstawania gamet:
+      - **koniugacja**: przekazanie DNA (zwykle plazmidu) z komórki dawcy do biorcy przez pilus płciowy przy bezpośrednim kontakcie komórek,
+      - **transformacja**: pobranie przez komórkę wolnego DNA z otoczenia (np. z rozpadłych komórek),
+      - **transdukcja**: przeniesienie fragmentu DNA bakterii do innej komórki przez wirusa bakteryjnego (bakteriofaga).
+
+  - id: bio-bakt-048
+    type: pairs
+    cke: VI.4
+    info: bio-bakt-047
+    difficulty: 2
+    prompt: Dopasuj proces płciowy bakterii do sposobu przekazania DNA.
+    pairs:
+      - ['Koniugacja', 'Przez pilus płciowy przy kontakcie komórek']
+      - ['Transformacja', 'Pobranie wolnego DNA z otoczenia']
+      - ['Transdukcja', 'Za pośrednictwem bakteriofaga']
+
+  - id: bio-bakt-049
+    type: mcq
+    cke: VI.4
+    info: bio-bakt-047
+    difficulty: 2
+    question: Bakterie pobrały z pożywki DNA pochodzące z martwych komórek innego szczepu i nabyły jego cechy. Jaki to proces?
+    options:
+      - Transformacja
+      - Koniugacja
+      - Transdukcja
+      - Podział komórki
+    answer: 0
+    explanation: Pobranie wolnego DNA z otoczenia to transformacja. Koniugacja wymaga kontaktu żywych komórek, a transdukcja udziału bakteriofaga.
+
+  - id: bio-bakt-050
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Znaczenie procesów płciowych bakterii
+    body: |-
+      Procesy płciowe **nie zwiększają liczby komórek**, więc nie są rozmnażaniem. Prowadzą do **rekombinacji**: komórka zyskuje nowe geny, co zwiększa **zmienność genetyczną** populacji.
+
+      DNA może być przekazywane także między różnymi gatunkami. W ten sposób szybko rozprzestrzeniają się np. geny **oporności na antybiotyki**, często leżące w plazmidach.
+
+  - id: bio-bakt-051
+    type: tf
+    cke: VI.4
+    info: bio-bakt-050
+    difficulty: 2
+    statement: Koniugacja zwiększa liczbę komórek bakterii w populacji.
+    answer: false
+    explanation: Koniugacja tylko przekazuje DNA między istniejącymi komórkami. Zwiększa zmienność genetyczną, a nie liczebność.
+
+  - id: bio-bakt-052
+    type: mcq
+    cke: VI.4
+    info: bio-bakt-050
+    difficulty: 2
+    question: Dlaczego oporność na antybiotyki może się szybko szerzyć wśród bakterii, także różnych gatunków?
+    options:
+      - Geny oporności, często w plazmidach, są przekazywane w procesach płciowych
+      - Bakterie oporne rozmnażają się wyłącznie przez koniugację
+      - Antybiotyki wywołują u bakterii mejozę, która tworzy nowe geny
+      - Przetrwalniki przenoszą oporność z gatunku na gatunek
+    answer: 0
+    explanation: Plazmidy z genami oporności mogą być przekazywane m.in. przez koniugację, również między gatunkami. Bakterie nie przechodzą mejozy, a przetrwalniki nie przenoszą genów do innych komórek.
+
+  - id: bio-bakt-053
+    type: card
+    cke: VI.5
+    difficulty: 1
+    title: Znaczenie bakterii w przyrodzie
+    body: |-
+      - **reducenci**: rozkładają martwą materię organiczną, dzięki czemu pierwiastki wracają do obiegu,
+      - **obieg azotu**: wiązanie azotu atmosferycznego (np. *Rhizobium* w brodawkach korzeniowych roślin bobowatych, wolno żyjący *Azotobacter*, sinice), nitryfikacja, denitryfikacja,
+      - **producenci**: sinice wytwarzają materię organiczną i tlen,
+      - **symbionty**: np. bakterie rozkładające celulozę w przewodzie pokarmowym przeżuwaczy, bakterie jelitowe człowieka wytwarzające witaminę K.
+
+  - id: bio-bakt-054
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-053
+    difficulty: 2
+    question: Które bakterie żyją w symbiozie z roślinami bobowatymi i wiążą azot atmosferyczny?
+    options:
+      - Bakterie z rodzaju *Rhizobium*
+      - Bakterie z rodzaju *Nitrobacter*
+      - Bakterie z rodzaju *Pseudomonas*
+      - Bakterie z rodzaju *Nitrosomonas*
+    answer: 0
+    explanation: '*Rhizobium* tworzy brodawki korzeniowe bobowatych i wiąże azot atmosferyczny. *Nitrosomonas* i *Nitrobacter* przeprowadzają nitryfikację, a *Pseudomonas* m.in. denitryfikację.'
+
+  - id: bio-bakt-055
+    type: tf
+    cke: VI.5
+    info: bio-bakt-053
+    difficulty: 1
+    statement: Bakterie jako reducenci umożliwiają powrót pierwiastków z martwej materii organicznej do obiegu w przyrodzie.
+    answer: true
+    explanation: Rozkładając szczątki i odchody, bakterie uwalniają związki nieorganiczne, które znów mogą pobierać producenci.
+
+  - id: bio-bakt-056
+    type: card
+    cke: VI.5
+    difficulty: 1
+    title: Znaczenie bakterii dla człowieka
+    body: |-
+      **Korzystne**:
+      - przemysł spożywczy: bakterie fermentacji mlekowej (jogurty, kefiry, sery, kiszonki),
+      - biotechnologia: np. zmodyfikowane genetycznie *Escherichia coli* wytwarzają ludzką insulinę,
+      - antybiotyki z promieniowców (np. streptomycyna z *Streptomyces*),
+      - oczyszczanie ścieków, wytwarzanie biogazu.
+
+      **Szkodliwe**: choroby ludzi, zwierząt i roślin, psucie się żywności, toksyny sinic w czasie zakwitów wód.
+
+  - id: bio-bakt-057
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-056
+    difficulty: 1
+    question: Które zastosowanie bakterii opiera się na fermentacji mlekowej?
+    options:
+      - Kiszenie ogórków i kapusty
+      - Produkcja ludzkiej insuliny przez *Escherichia coli*
+      - Wytwarzanie streptomycyny
+      - Oczyszczanie ścieków w warunkach tlenowych
+    answer: 0
+    explanation: Bakterie fermentacji mlekowej zakwaszają żywność kwasem mlekowym, co wykorzystuje się w kiszonkach i przetworach mlecznych.
+
+  - id: bio-bakt-058
+    type: tf
+    cke: VI.5
+    info: bio-bakt-056
+    difficulty: 2
+    statement: Streptomycyna jest antybiotykiem wytwarzanym przez promieniowce, czyli bakterie.
+    answer: true
+    explanation: Streptomycynę wytwarzają promieniowce z rodzaju *Streptomyces*, które są bakteriami.
+
+  - id: bio-bakt-059
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Gruźlica
+    body: |-
+      Wywołuje ją **prątek gruźlicy** (*Mycobacterium tuberculosis*). Zakażenie szerzy się głównie **drogą kropelkową** (powietrzno-kropelkową), od osoby chorej na gruźlicę płuc. Najczęściej atakuje płuca, ale może objąć inne narządy. Większość zakażeń przebiega bezobjawowo, a choroba rozwija się tylko u części zakażonych.
+
+      Profilaktyka: szczepionka **BCG** z żywymi, osłabionymi prątkami (chroni dzieci głównie przed najcięższymi postaciami gruźlicy), wczesne wykrywanie i leczenie chorych. Leczenie trwa wiele miesięcy i wymaga kilku leków naraz.
+
+  - id: bio-bakt-060
+    type: tf
+    cke: VI.5
+    info: bio-bakt-059
+    difficulty: 2
+    statement: Szczepionka BCG zawiera żywe, osłabione prątki i nie powinna być podawana osobom z obniżoną odpornością.
+    answer: true
+    explanation: Szczepionka zawierająca żywe bakterie może u osób z osłabioną odpornością wywołać zakażenie.
+
+  - id: bio-bakt-061
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-059
+    difficulty: 1
+    question: Jaką drogą najczęściej dochodzi do zakażenia prątkiem gruźlicy?
+    options:
+      - Kropelkową, od osoby chorej na gruźlicę płuc
+      - Przez ukłucie kleszcza
+      - Przez zanieczyszczenie rany ziemią
+      - Przez spożycie surowych jaj
+    answer: 0
+    explanation: Prątki są wydalane z wydzieliną dróg oddechowych chorego i wdychane przez inne osoby. Kleszcze przenoszą boreliozę, rany zanieczyszczone ziemią grożą tężcem, a jaja salmonellozą.
+
+  - id: bio-bakt-062
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Tężec
+    body: |-
+      Wywołuje go **laseczka tężca** (*Clostridium tetani*), bezwzględny beztlenowiec. Jej przetrwalniki są w glebie i dostają się do organizmu przez **rany zanieczyszczone ziemią**, szczególnie głębokie, z ograniczonym dostępem tlenu.
+
+      Bakterie wytwarzają **toksynę** działającą na układ nerwowy, która powoduje bolesne skurcze mięśni (m.in. szczękościsk). Tężec nie przenosi się z człowieka na człowieka.
+
+      Profilaktyka: **szczepienia** (z dawkami przypominającymi), staranne oczyszczanie ran, po zranieniu u osób nieuodpornionych podanie gotowych przeciwciał.
+
+  - id: bio-bakt-063
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-062
+    difficulty: 2
+    question: Co bezpośrednio wywołuje objawy tężca, takie jak skurcze mięśni?
+    options:
+      - Toksyna wytwarzana przez laseczki tężca i działająca na układ nerwowy
+      - Namnażanie się bakterii w mięśniach i niszczenie włókien mięśniowych
+      - Przetrwalniki krążące we krwi
+      - Odpowiedź alergiczna na białka gleby
+    answer: 0
+    explanation: Objawy tężca są skutkiem działania toksyny na układ nerwowy, a nie niszczenia mięśni przez same bakterie.
+
+  - id: bio-bakt-064
+    type: tf
+    cke: VI.5
+    info: bio-bakt-062
+    difficulty: 1
+    statement: Tężcem można zarazić się przez kontakt z chorym człowiekiem.
+    answer: false
+    explanation: Do zakażenia dochodzi, gdy przetrwalniki z gleby dostaną się do rany. Tężec nie przenosi się między ludźmi.
+
+  - id: bio-bakt-065
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Borelioza
+    body: |-
+      Wywołują ją **krętki** z rodzaju *Borrelia*. Przenoszą je **kleszcze** podczas żerowania na skórze człowieka. Częstym wczesnym objawem jest **rumień wędrujący**: powiększająca się czerwona plama wokół miejsca ukłucia. Nieleczona może atakować stawy, serce i układ nerwowy. Leczy się ją antybiotykami.
+
+      Profilaktyka: odzież zakrywająca ciało i środki odstraszające podczas pobytu w lesie i na łąkach, oglądanie skóry po powrocie, jak najszybsze prawidłowe usunięcie kleszcza.
+
+  - id: bio-bakt-066
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-065
+    difficulty: 1
+    question: W jaki sposób człowiek zaraża się boreliozą?
+    options:
+      - Przez ukłucie kleszcza
+      - Przez ukłucie komara
+      - Drogą kropelkową
+      - Przez spożycie skażonej żywności
+    answer: 0
+    explanation: Krętki *Borrelia* przenoszą kleszcze żerujące na skórze człowieka.
+
+  - id: bio-bakt-067
+    type: flashcard
+    cke: VI.5
+    info: bio-bakt-065
+    difficulty: 2
+    front: Rumień wędrujący
+    back: Częsty wczesny objaw boreliozy; powiększająca się czerwona plama na skórze wokół miejsca ukłucia przez kleszcza.
+
+  - id: bio-bakt-068
+    type: card
+    cke: VI.5
+    difficulty: 1
+    title: Salmonelloza
+    body: |-
+      Wywołują ją pałeczki z rodzaju *Salmonella*. Zakażenie następuje **drogą pokarmową**: przez żywność skażoną bakteriami, najczęściej jaja, drób, mięso i potrawy z surowymi jajami (np. kremy, majonez, lody), a także przez brudne ręce. Objawy to biegunka, wymioty, gorączka, bóle brzucha.
+
+      Profilaktyka: dokładna obróbka termiczna jaj i mięsa, przechowywanie żywności w lodówce, mycie rąk, oddzielanie surowego mięsa od gotowych potraw.
+
+  - id: bio-bakt-069
+    type: tf
+    cke: VI.5
+    info: bio-bakt-068
+    difficulty: 1
+    statement: Dokładne gotowanie lub smażenie jaj i drobiu zmniejsza ryzyko salmonellozy.
+    answer: true
+    explanation: Pałeczki *Salmonella* giną w wysokiej temperaturze, a salmonelloza szerzy się drogą pokarmową, głównie przez jaja, drób i mięso.
+
+  - id: bio-bakt-070
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-068
+    difficulty: 1
+    question: Który produkt jest typowym źródłem zakażenia pałeczkami *Salmonella*?
+    options:
+      - Krem z surowych jaj
+      - Pieczywo pszenne
+      - Gotowany ryż
+      - Pasteryzowany sok owocowy
+    answer: 0
+    explanation: Salmonelloza szerzy się przez skażoną żywność, najczęściej jaja, drób, mięso i potrawy z surowych jaj.
+
+  - id: bio-bakt-071
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Kiła
+    body: |-
+      Wywołuje ją **krętek blady** (*Treponema pallidum*). Zakażenie następuje głównie **drogą płciową**; chora matka może zarazić płód przez łożysko (kiła wrodzona).
+
+      W pierwszym okresie w miejscu wniknięcia bakterii pojawia się niebolesne owrzodzenie, które samo się goi, choć choroba trwa dalej. Nieleczona po latach może uszkodzić m.in. układ nerwowy i krwionośny. Leczy się ją antybiotykami (penicyliną).
+
+      Profilaktyka: unikanie przypadkowych kontaktów seksualnych, prezerwatywa, badania kobiet w ciąży.
+
+  - id: bio-bakt-072
+    type: tf
+    cke: VI.5
+    info: bio-bakt-071
+    difficulty: 2
+    statement: Zagojenie się owrzodzenia w pierwszym okresie kiły oznacza, że choroba minęła.
+    answer: false
+    explanation: Owrzodzenie goi się samo, ale krętki pozostają w organizmie i nieleczona choroba przechodzi w kolejne okresy.
+
+  - id: bio-bakt-073
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-071
+    difficulty: 2
+    question: Którą drogą, oprócz kontaktów płciowych, może się szerzyć kiła?
+    options:
+      - Od chorej matki do płodu przez łożysko
+      - Przez ukłucie kleszcza
+      - Przez spożycie surowych jaj
+      - Przez zanieczyszczenie rany ziemią
+    answer: 0
+    explanation: Krętek blady przechodzi przez łożysko, dlatego istnieje kiła wrodzona; z tego powodu bada się kobiety w ciąży.
+
+  - id: bio-bakt-074
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Rzeżączka
+    body: |-
+      Wywołuje ją **dwoinka rzeżączki** (*Neisseria gonorrhoeae*), bakteria Gram-ujemna. Zakażenie następuje głównie **drogą płciową**. Noworodek może zarazić się od matki podczas porodu, co grozi ropnym zapaleniem spojówek.
+
+      Objawy to m.in. ropna wydzielina z cewki moczowej i pieczenie przy oddawaniu moczu. Nieleczona może prowadzić do **niepłodności**. Leczy się ją antybiotykami.
+
+      Profilaktyka: unikanie przypadkowych kontaktów seksualnych, prezerwatywa.
+
+  - id: bio-bakt-075
+    type: mcq
+    cke: VI.5
+    info: bio-bakt-074
+    difficulty: 2
+    question: Który czynnik wywołuje rzeżączkę?
+    options:
+      - Dwoinka *Neisseria gonorrhoeae*
+      - Krętek *Treponema pallidum*
+      - Prątek *Mycobacterium tuberculosis*
+      - Laseczka *Clostridium tetani*
+    answer: 0
+    explanation: Rzeżączkę wywołuje dwoinka rzeżączki. Krętek blady wywołuje kiłę, prątek gruźlicę, a laseczka tężec.
+
+  - id: bio-bakt-076
+    type: tf
+    cke: VI.5
+    info: bio-bakt-074
+    difficulty: 2
+    statement: Nieleczona rzeżączka może prowadzić do niepłodności.
+    answer: true
+    explanation: Zakażenie może szerzyć się w obrębie narządów płciowych i prowadzić do stanów zapalnych powodujących niepłodność.
+
+  - id: bio-bakt-077
+    type: card
+    cke: P.V.10.6
+    difficulty: 2
+    title: Chlamydioza
+    body: |-
+      Wywołuje ją bakteria *Chlamydia trachomatis*, która namnaża się wyłącznie wewnątrz komórek gospodarza. Zakażenie następuje głównie **drogą płciową**, możliwe jest też zakażenie noworodka podczas porodu.
+
+      Często przebiega **bezobjawowo**, więc zakażona osoba może nieświadomie zarażać innych. Nieleczona może prowadzić do **niepłodności**. Leczy się ją antybiotykami.
+
+      Profilaktyka: prezerwatywa, unikanie przypadkowych kontaktów seksualnych, badania w kierunku chorób przenoszonych drogą płciową.
+
+  - id: bio-bakt-078
+    type: tf
+    cke: P.V.10.6
+    info: bio-bakt-077
+    difficulty: 2
+    statement: Chlamydioza często przebiega bezobjawowo, co sprzyja jej rozprzestrzenianiu się.
+    answer: true
+    explanation: Osoba bez objawów zwykle nie wie o zakażeniu i może przekazać bakterie partnerom.
+
+  - id: bio-bakt-079
+    type: mcq
+    cke: P.V.10.6
+    info: bio-bakt-077
+    difficulty: 2
+    question: Która informacja o chlamydiozie jest prawdziwa?
+    options:
+      - Wywołuje ją bakteria namnażająca się wyłącznie wewnątrz komórek gospodarza
+      - Wywołuje ją grzyb z rodzaju *Candida*
+      - Zakażenie następuje głównie przez ukłucie kleszcza
+      - Zawsze daje silne objawy już w pierwszych dniach zakażenia
+    answer: 0
+    explanation: '*Chlamydia trachomatis* to bakteria wewnątrzkomórkowa przenoszona głównie drogą płciową; zakażenie często przebiega bezobjawowo.'

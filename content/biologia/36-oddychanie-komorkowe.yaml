@@ -1,0 +1,659 @@
+# Biologia (rozszerzona), III.5 Pozyskiwanie energii użytecznej biologicznie: mitochondrium, glikoliza, reakcja
+# pomostowa, cykl Krebsa, łańcuch oddechowy i chemiosmoza, fosforylacja substratowa, fermentacje, glukoneogeneza, glikogenoliza.
+id: bio-oddychanie
+subject: biologia
+title: Oddychanie komórkowe i fermentacja
+cke: III. Energia i metabolizm
+order: 36
+items:
+  - id: bio-okom-001
+    type: card
+    cke: P.III.3.1
+    difficulty: 1
+    title: Oddychanie komórkowe i jego etapy
+    body: |-
+      Oddychanie komórkowe to proces kataboliczny: związki organiczne (głównie glukoza) są utleniane, a część uwolnionej energii zostaje zmagazynowana w ATP; reszta rozprasza się jako ciepło. Oddychanie tlenowe sumarycznie:
+      $\mathrm{C_6H_{12}O_6 + 6\,O_2 \rightarrow 6\,CO_2 + 6\,H_2O}$ + energia.
+
+      Etapy w komórce eukariotycznej:
+      - glikoliza: cytozol,
+      - reakcja pomostowa i cykl Krebsa: macierz mitochondrium,
+      - łańcuch oddechowy i synteza ATP: wewnętrzna błona mitochondrium.
+
+  - id: bio-okom-002
+    type: card
+    cke: III.5.1
+    difficulty: 2
+    title: Budowa mitochondrium a oddychanie komórkowe
+    body: |-
+      - Mitochondrium ma dwie błony. Wewnętrzna tworzy **grzebienie**, które zwiększają jej powierzchnię; w niej leżą przenośniki łańcucha oddechowego i syntaza ATP.
+      - Błona wewnętrzna nie przepuszcza swobodnie protonów, więc może się utrzymać gradient protonów między przestrzenią międzybłonową a macierzą.
+      - **Macierz** zawiera enzymy reakcji pomostowej i cyklu Krebsa (a także DNA i rybosomy mitochondrium).
+
+      Komórki o dużym zapotrzebowaniu na energię (np. mięśniowe) mają wiele mitochondriów z licznymi grzebieniami.
+
+  - id: bio-okom-003
+    type: card
+    cke: III.5.2
+    difficulty: 2
+    title: Glikoliza
+    body: |-
+      Glikoliza zachodzi w cytozolu, nie wymaga tlenu i przebiega w niemal wszystkich komórkach.
+      - **Etap nakładu energii**: glukoza zostaje dwukrotnie ufosforylowana kosztem 2 ATP, a powstały cukier sześciowęglowy rozpada się ostatecznie na dwie cząsteczki aldehydu 3-fosfoglicerynowego.
+      - **Etap uzyskiwania energii**: każda trioza jest utleniana ($\mathrm{NAD^+}$ przechodzi w NADH) i przekształcana w pirogronian; powstają łącznie 4 ATP.
+
+      Bilans na 1 glukozę: 2 pirogronian, 2 NADH, zysk netto 2 ATP.
+
+  - id: bio-okom-004
+    type: card
+    cke: III.5.2
+    difficulty: 2
+    title: Reakcja pomostowa
+    body: |-
+      Pirogronian (3 atomy węgla) przechodzi z cytozolu do macierzy mitochondrium. Tam zachodzi **oksydacyjna dekarboksylacja**: odłącza się $\mathrm{CO_2}$, reszta dwuwęglowa zostaje utleniona ($\mathrm{NAD^+}$ przechodzi w NADH) i połączona z koenzymem A. Powstaje **acetylo-CoA**, który wchodzi do cyklu Krebsa.
+
+      Na 1 pirogronian: 1 acetylo-CoA, 1 $\mathrm{CO_2}$, 1 NADH; na 1 glukozę wszystko razy dwa. W tej reakcji nie powstaje ATP.
+
+  - id: bio-okom-005
+    type: card
+    cke: III.5.2
+    difficulty: 2
+    title: Cykl Krebsa
+    body: |-
+      W macierzy mitochondrium dwuwęglowa grupa acetylowa z acetylo-CoA łączy się z czterowęglowym **szczawiooctanem**; powstaje sześciowęglowy **cytrynian**. W kolejnych reakcjach odłączają się 2 $\mathrm{CO_2}$, a szczawiooctan zostaje odtworzony, więc może przyjąć następną grupę acetylową.
+
+      Jeden obrót cyklu daje: 2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$ i 1 ATP (lub GTP). Na 1 glukozę przypadają 2 obroty.
+
+      Acetylo-CoA powstaje też z kwasów tłuszczowych, więc w cyklu Krebsa utleniane są produkty rozkładu cukrów i tłuszczów.
+
+  - id: bio-okom-006
+    type: card
+    cke: III.5.4
+    difficulty: 2
+    title: Łańcuch oddechowy
+    body: |-
+      W wewnętrznej błonie mitochondrium NADH i $\mathrm{FADH_2}$ oddają elektrony przenośnikom **łańcucha oddechowego**. Elektrony przechodzą przez kolejne przenośniki do **tlenu**, ostatecznego akceptora elektronów; tlen z elektronami i protonami tworzy wodę. Energia uwalniana przy tym przepływie służy do przepompowania protonów z macierzy do przestrzeni międzybłonowej.
+
+      Odtworzone $\mathrm{NAD^+}$ i FAD wracają do reakcji pomostowej i cyklu Krebsa. Gdy brakuje tlenu, łańcuch staje, brakuje utlenionych przenośników i zatrzymuje się też cykl Krebsa.
+
+  - id: bio-okom-007
+    type: card
+    cke: III.5.4
+    difficulty: 3
+    title: Chemiosmoza w mitochondrium (fosforylacja oksydacyjna)
+    body: |-
+      Przepompowane protony gromadzą się w **przestrzeni międzybłonowej**, więc powstaje gradient protonów między nią a macierzą. Protony wracają do macierzy przez kanał **syntazy ATP**, a ich przepływ napędza syntezę ATP z ADP i fosforanu po stronie macierzy. To **fosforylacja oksydacyjna**, która daje większość ATP w oddychaniu tlenowym.
+
+      W chloroplaście mechanizm jest podobny, ale protony gromadzą się we wnętrzu tylakoidu, a energię do ich pompowania dostarcza światło (wzbudzone elektrony).
+
+  - id: bio-okom-008
+    type: card
+    cke: III.5.3
+    difficulty: 2
+    title: Fosforylacja substratowa
+    body: |-
+      W **fosforylacji substratowej** enzym przenosi resztę fosforanową z bogatego w energię, ufosforylowanego związku (substratu) bezpośrednio na ADP. Nie potrzeba do tego błony, gradientu protonów, syntazy ATP ani tlenu.
+
+      Zachodzi w glikolizie (cytozol) i w cyklu Krebsa (macierz mitochondrium). W fermentacji to jedyny sposób powstawania ATP.
+
+      W fosforylacji oksydacyjnej i fotofosforylacji ATP wytwarza syntaza ATP, wykorzystując gradient protonów (chemiosmoza).
+
+  - id: bio-okom-009
+    type: card
+    cke: III.5.5
+    difficulty: 2
+    title: Fermentacja alkoholowa
+    body: |-
+      Przeprowadzają ją m.in. drożdże i niektóre bakterie, a także komórki roślin w warunkach beztlenowych (np. korzenie w zalanej glebie). Zachodzi w cytozolu.
+
+      Pirogronian z glikolizy traci $\mathrm{CO_2}$ (dekarboksylacja) i przechodzi w **aldehyd octowy**, który NADH redukuje do **etanolu**; NADH utlenia się przy tym do $\mathrm{NAD^+}$.
+
+      Bilans na 1 glukozę: 2 etanol, 2 $\mathrm{CO_2}$, 2 ATP (z glikolizy).
+
+  - id: bio-okom-010
+    type: card
+    cke: III.5.5
+    difficulty: 2
+    title: Fermentacja mleczanowa
+    body: |-
+      Pirogronian zostaje bezpośrednio zredukowany przez NADH do **mleczanu** (kwasu mlekowego); NADH utlenia się do $\mathrm{NAD^+}$. Nie wydziela się $\mathrm{CO_2}$. Bilans na 1 glukozę: 2 mleczan, 2 ATP (z glikolizy).
+
+      Zachodzi w cytozolu:
+      - u bakterii fermentacji mlekowej (kiszenie, wyrób jogurtów),
+      - w mięśniach szkieletowych przy intensywnym wysiłku, gdy dopływ tlenu jest za mały,
+      - w erytrocytach ssaków, które nie mają mitochondriów.
+
+  - id: bio-okom-011
+    type: card
+    cke: III.5.5
+    difficulty: 2
+    title: Trzy drogi przemiany pirogronianu
+    body: |-
+      - **Oddychanie tlenowe**: pirogronian trafia do mitochondrium i przechodzi w acetylo-CoA i $\mathrm{CO_2}$; $\mathrm{NAD^+}$ odtwarza łańcuch oddechowy (potrzebny tlen).
+      - **Fermentacja alkoholowa**: w cytozolu przez aldehyd octowy powstają etanol i $\mathrm{CO_2}$.
+      - **Fermentacja mleczanowa**: w cytozolu powstaje mleczan, bez $\mathrm{CO_2}$.
+
+      W fermentacjach przemiana pirogronianu nie daje ATP. Służy odtworzeniu $\mathrm{NAD^+}$ z NADH: bez tego glikoliza by stanęła, a to ona dostarcza 2 ATP.
+
+  - id: bio-okom-012
+    type: card
+    cke: III.5.6
+    difficulty: 2
+    title: Dlaczego oddychanie tlenowe daje więcej energii niż fermentacja
+    body: |-
+      W oddychaniu tlenowym glukoza zostaje całkowicie utleniona do $\mathrm{CO_2}$ i $\mathrm{H_2O}$. Elektrony z NADH i $\mathrm{FADH_2}$ trafiają przez łańcuch oddechowy do tlenu, co uwalnia dużo energii wykorzystanej w fosforylacji oksydacyjnej. Zysk to ok. 30–32 ATP z cząsteczki glukozy (to szacunek; starsze źródła podają 36–38).
+
+      W fermentacji glukoza rozkłada się tylko częściowo: etanol i mleczan zawierają jeszcze dużo energii chemicznej, a ATP powstaje tylko w glikolizie (2 ATP).
+
+  - id: bio-okom-013
+    type: card
+    cke: III.5.7
+    difficulty: 2
+    title: Glikogenoliza
+    body: |-
+      **Glikogenoliza** to rozkład glikogenu do glukozy. Enzym fosforylaza glikogenowa odłącza reszty glukozy jako glukozo-1-fosforan, który przechodzi w glukozo-6-fosforan.
+      - **Wątroba**: glukozo-6-fosfataza odłącza fosforan, a wolna glukoza trafia do krwi; tak wątroba utrzymuje stężenie glukozy we krwi, np. między posiłkami.
+      - **Mięśnie**: nie mają tego enzymu, więc glukozo-6-fosforan wchodzi wprost do glikolizy i dostarcza energii pracującemu mięśniowi.
+
+      Gdy stężenie glukozy we krwi spada, glikogenolizę w wątrobie pobudza glukagon; pobudza ją też adrenalina.
+
+  - id: bio-okom-014
+    type: card
+    cke: III.5.7
+    difficulty: 3
+    title: Glukoneogeneza
+    body: |-
+      **Glukoneogeneza** to synteza glukozy ze związków niecukrowych: mleczanu, glicerolu (z rozkładu tłuszczów) i aminokwasów glukogennych. Zachodzi przede wszystkim w wątrobie, w mniejszym stopniu w nerkach.
+
+      To proces anaboliczny, zużywający energię z ATP (i GTP). Nie jest prostym odwróceniem glikolizy: trzy nieodwracalne reakcje glikolizy są w nim zastąpione innymi.
+
+      Znaczenie: dostarcza glukozy przy długim głodzeniu, gdy glikogen się wyczerpie; mleczan z pracujących mięśni wątroba przekształca z powrotem w glukozę.
+
+  # Pytania
+  - id: bio-okom-015
+    type: pairs
+    cke: III.5.1
+    info: bio-okom-001
+    difficulty: 1
+    prompt: Dopasuj etap oddychania tlenowego do miejsca, w którym zachodzi w komórce eukariotycznej.
+    pairs:
+      - ['Glikoliza', 'Cytozol']
+      - ['Cykl Krebsa', 'Macierz mitochondrium']
+      - ['Łańcuch oddechowy', 'Wewnętrzna błona mitochondrium']
+
+  - id: bio-okom-016
+    type: tf
+    cke: P.III.3.1
+    info: bio-okom-001
+    difficulty: 1
+    statement: Cała energia uwalniana w oddychaniu komórkowym zostaje zmagazynowana w ATP.
+    answer: false
+    explanation: Tylko część energii z utleniania związków organicznych zostaje zmagazynowana w ATP, reszta rozprasza się jako ciepło.
+
+  - id: bio-okom-017
+    type: mcq
+    cke: P.III.3.1
+    info: bio-okom-001
+    difficulty: 1
+    question: Które związki są końcowymi produktami oddychania tlenowego glukozy?
+    options:
+      - Dwutlenek węgla i woda
+      - Dwutlenek węgla i etanol
+      - Kwas mlekowy i woda
+      - Tlen i woda
+    answer: 0
+    explanation: W oddychaniu tlenowym glukoza zostaje utleniona do dwutlenku węgla i wody, a tlen jest substratem. Etanol i kwas mlekowy to produkty fermentacji.
+
+  - id: bio-okom-018
+    type: mcq
+    cke: III.5.1
+    info: bio-okom-002
+    difficulty: 2
+    question: Jakie znaczenie ma pofałdowanie wewnętrznej błony mitochondrium w grzebienie?
+    options:
+      - Zwiększa powierzchnię, na której leżą przenośniki łańcucha oddechowego i syntaza ATP
+      - Zwiększa przepuszczalność błony dla protonów
+      - Zwiększa objętość przestrzeni międzybłonowej, w której zachodzi cykl Krebsa
+      - Oddziela enzymy reakcji pomostowej od enzymów cyklu Krebsa
+    answer: 0
+    explanation: Grzebienie zwiększają powierzchnię błony wewnętrznej z łańcuchem oddechowym i syntazą ATP. Cykl Krebsa i reakcja pomostowa zachodzą razem w macierzy, a błona wewnętrzna nie przepuszcza swobodnie protonów.
+
+  - id: bio-okom-019
+    type: tf
+    cke: III.5.1
+    info: bio-okom-002
+    difficulty: 2
+    statement: Gradient protonów może się utrzymać, ponieważ wewnętrzna błona mitochondrium nie przepuszcza swobodnie protonów.
+    answer: true
+    explanation: Gdyby protony swobodnie przenikały przez błonę wewnętrzną, ich stężenia po obu stronach szybko by się wyrównały i synteza ATP przez syntazę byłaby niemożliwa.
+
+  - id: bio-okom-020
+    type: tf
+    cke: III.5.1
+    info: bio-okom-002
+    difficulty: 1
+    statement: Komórki mięśniowe mają zwykle mniej mitochondriów niż komórki o małym zapotrzebowaniu na energię.
+    answer: false
+    explanation: Komórki o dużym zapotrzebowaniu na energię, np. mięśniowe, mają wiele mitochondriów z licznymi grzebieniami.
+
+  - id: bio-okom-021
+    type: mcq
+    cke: III.5.2
+    info: bio-okom-003
+    difficulty: 1
+    question: Jaki jest zysk netto ATP z glikolizy jednej cząsteczki glukozy?
+    options:
+      - 2 ATP
+      - 4 ATP
+      - 6 ATP
+      - 0 ATP, bo glikoliza tylko zużywa ATP
+    answer: 0
+    explanation: W glikolizie powstają 4 ATP, ale 2 ATP zużywa etap nakładu energii, więc zysk netto to 2 ATP.
+
+  - id: bio-okom-022
+    type: tf
+    cke: III.5.2
+    info: bio-okom-003
+    difficulty: 1
+    statement: Glikoliza wymaga obecności tlenu, dlatego nie zachodzi w komórkach przeprowadzających fermentację.
+    answer: false
+    explanation: Glikoliza nie wymaga tlenu i jest pierwszym etapem zarówno oddychania tlenowego, jak i fermentacji.
+
+  - id: bio-okom-023
+    type: cloze
+    cke: III.5.2
+    info: bio-okom-003
+    difficulty: 1
+    text: 'Z jednej cząsteczki glukozy w glikolizie powstają dwie cząsteczki [[pirogronianu|kwasu pirogronowego]] i dwie cząsteczki zredukowanego przenośnika [[NADH|NADH+H+]].'
+    explanation: Utlenianie trioz w glikolizie redukuje NAD+ do NADH, a końcowym produktem jest pirogronian.
+
+  - id: bio-okom-024
+    type: order
+    cke: III.5.2
+    info: bio-okom-003
+    difficulty: 2
+    prompt: Ułóż etapy glikolizy w kolejności.
+    items:
+      - Fosforylacja glukozy kosztem ATP
+      - Rozpad cukru sześciowęglowego na dwie triozy
+      - Utlenienie trioz z redukcją NAD+
+      - Powstanie pirogronianu
+    explanation: Najpierw komórka inwestuje ATP w fosforylację glukozy, potem cukier sześciowęglowy rozpada się na triozy, które są utleniane i przekształcane w pirogronian.
+
+  - id: bio-okom-025
+    type: mcq
+    cke: III.5.2
+    info: bio-okom-004
+    difficulty: 2
+    question: Które produkty powstają w reakcji pomostowej z jednej cząsteczki pirogronianu?
+    options:
+      - 'Acetylo-CoA, $\mathrm{CO_2}$ i NADH'
+      - 'Acetylo-CoA, $\mathrm{CO_2}$ i ATP'
+      - 'Szczawiooctan, $\mathrm{CO_2}$ i $\mathrm{FADH_2}$'
+      - 'Mleczan i $\mathrm{NAD^+}$'
+    answer: 0
+    explanation: Oksydacyjna dekarboksylacja pirogronianu uwalnia dwutlenek węgla, redukuje NAD+ do NADH i daje acetylo-CoA. ATP w tej reakcji nie powstaje.
+
+  - id: bio-okom-026
+    type: tf
+    cke: III.5.2
+    info: bio-okom-004
+    difficulty: 1
+    statement: Reakcja pomostowa zachodzi w cytozolu, zanim pirogronian trafi do mitochondrium.
+    answer: false
+    explanation: Pirogronian najpierw przechodzi do macierzy mitochondrium i dopiero tam ulega oksydacyjnej dekarboksylacji do acetylo-CoA.
+
+  - id: bio-okom-027
+    type: mcq
+    cke: III.5.2
+    info: bio-okom-005
+    difficulty: 2
+    question: Który zestaw produktów odpowiada jednemu obrotowi cyklu Krebsa?
+    options:
+      - '2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 1 ATP'
+      - '3 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 1 ATP'
+      - '2 $\mathrm{CO_2}$, 2 NADH, 2 $\mathrm{FADH_2}$, 1 ATP'
+      - '2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 2 ATP'
+    answer: 0
+    explanation: Jeden obrót cyklu Krebsa utlenia jedną grupę acetylową i daje 2 cząsteczki dwutlenku węgla, 3 NADH, 1 FADH2 oraz 1 ATP (lub GTP).
+
+  - id: bio-okom-028
+    type: cloze
+    cke: III.5.2
+    info: bio-okom-005
+    difficulty: 2
+    text: 'Grupa acetylowa łączy się ze [[szczawiooctanem]], w wyniku czego powstaje [[cytrynian|kwas cytrynowy]].'
+    explanation: Szczawiooctan jest czterowęglowy, cytrynian sześciowęglowy; po dwóch dekarboksylacjach szczawiooctan zostaje odtworzony.
+
+  - id: bio-okom-029
+    type: tf
+    cke: III.5.2
+    info: bio-okom-005
+    difficulty: 2
+    statement: Szczawiooctan jest w cyklu Krebsa odtwarzany, dlatego może przyjmować kolejne grupy acetylowe.
+    answer: true
+    explanation: Dzięki odtwarzaniu szczawiooctanu przemiany tworzą cykl, a nie szlak kończący się zużyciem substratu.
+
+  - id: bio-okom-030
+    type: tf
+    cke: III.5.2
+    info: bio-okom-005
+    difficulty: 2
+    statement: W cyklu Krebsa utleniane są wyłącznie produkty rozkładu glukozy.
+    answer: false
+    explanation: Acetylo-CoA powstaje także z kwasów tłuszczowych, więc w cyklu Krebsa utleniane są produkty rozkładu zarówno cukrów, jak i tłuszczów.
+
+  - id: bio-okom-031
+    type: mcq
+    cke: III.5.4
+    info: bio-okom-006
+    difficulty: 1
+    question: Jaką rolę pełni tlen w oddychaniu tlenowym?
+    options:
+      - Jest ostatecznym akceptorem elektronów w łańcuchu oddechowym
+      - Utlenia glukozę bezpośrednio w glikolizie
+      - Łączy się z węglem, tworząc dwutlenek węgla w cyklu Krebsa
+      - Przyjmuje grupę acetylową w reakcji pomostowej
+    answer: 0
+    explanation: Tlen przyjmuje elektrony na końcu łańcucha oddechowego i wraz z protonami tworzy wodę. Dwutlenek węgla powstaje w reakcji pomostowej i cyklu Krebsa bez udziału tlenu cząsteczkowego.
+
+  - id: bio-okom-032
+    type: tf
+    cke: III.5.4
+    info: bio-okom-006
+    difficulty: 2
+    statement: Po zablokowaniu łańcucha oddechowego cykl Krebsa przebiega nadal z niezmienioną intensywnością.
+    answer: false
+    explanation: Bez działania łańcucha oddechowego NADH i FADH2 nie są utleniane, brakuje NAD+ i FAD, więc cykl Krebsa się zatrzymuje.
+
+  - id: bio-okom-033
+    type: tf
+    cke: III.5.4
+    info: bio-okom-006
+    difficulty: 2
+    statement: Woda powstająca w oddychaniu tlenowym tworzy się w łańcuchu oddechowym z tlenu, elektronów i protonów.
+    answer: true
+    explanation: Tlen jako ostateczny akceptor przyjmuje elektrony z łańcucha oddechowego i łączy się z protonami, dając wodę.
+
+  - id: bio-okom-034
+    type: mcq
+    cke: III.5.4
+    info: bio-okom-007
+    difficulty: 2
+    question: Gdzie w mitochondrium stężenie protonów jest najwyższe podczas pracy łańcucha oddechowego?
+    options:
+      - W przestrzeni międzybłonowej
+      - W macierzy
+      - Wewnątrz tylakoidów
+      - Po obu stronach błony wewnętrznej jednakowo
+    answer: 0
+    explanation: Łańcuch oddechowy pompuje protony z macierzy do przestrzeni międzybłonowej. Tylakoidy występują w chloroplastach, nie w mitochondriach, a jednakowe stężenie po obu stronach błony oznaczałoby brak gradientu.
+
+  - id: bio-okom-035
+    type: pairs
+    cke: III.5.4
+    info: bio-okom-007
+    difficulty: 3
+    prompt: Porównaj chemiosmozę w mitochondrium i w chloroplaście. Dopasuj pary.
+    pairs:
+      - ['Miejsce gromadzenia protonów w mitochondrium', 'Przestrzeń międzybłonowa']
+      - ['Miejsce gromadzenia protonów w chloroplaście', 'Wnętrze tylakoidu']
+      - ['Miejsce syntezy ATP w mitochondrium', 'Macierz']
+      - ['Źródło energii do pompowania protonów w chloroplaście', 'Światło (wzbudzone elektrony)']
+
+  - id: bio-okom-036
+    type: tf
+    cke: III.5.4
+    info: bio-okom-007
+    difficulty: 2
+    statement: W fosforylacji oksydacyjnej protony przepływają przez syntazę ATP z macierzy do przestrzeni międzybłonowej.
+    answer: false
+    explanation: Kierunek jest odwrotny. Protony wypompowane do przestrzeni międzybłonowej wracają przez syntazę ATP do macierzy, gdzie powstaje ATP.
+
+  - id: bio-okom-037
+    type: mcq
+    cke: III.5.3
+    info: bio-okom-008
+    difficulty: 2
+    question: Który proces jest przykładem fosforylacji substratowej?
+    options:
+      - Synteza ATP w glikolizie
+      - Synteza ATP przez syntazę ATP w grzebieniach mitochondrium
+      - Synteza ATP w błonach tylakoidów w czasie fazy zależnej od światła
+      - Synteza ATP napędzana przepływem protonów zgodnie z gradientem
+    answer: 0
+    explanation: W glikolizie enzym przenosi fosforan z ufosforylowanego substratu wprost na ADP. Pozostałe przykłady to chemiosmoza z udziałem syntazy ATP.
+
+  - id: bio-okom-038
+    type: tf
+    cke: III.5.3
+    info: bio-okom-008
+    difficulty: 1
+    statement: Fosforylacja substratowa może zachodzić w warunkach beztlenowych.
+    answer: true
+    explanation: Fosforylacja substratowa nie wymaga tlenu ani gradientu protonów, dlatego jest źródłem ATP w fermentacji.
+
+  - id: bio-okom-039
+    type: tf
+    cke: III.5.3
+    info: bio-okom-008
+    difficulty: 2
+    statement: ATP powstające w samym cyklu Krebsa jest wytwarzane przez syntazę ATP.
+    answer: false
+    explanation: W cyklu Krebsa ATP (lub GTP) powstaje na drodze fosforylacji substratowej. Syntaza ATP działa w błonie wewnętrznej, wykorzystując gradient protonów.
+
+  - id: bio-okom-040
+    type: order
+    cke: III.5.5
+    info: bio-okom-009
+    difficulty: 1
+    prompt: Ułóż związki w kolejności ich powstawania w fermentacji alkoholowej.
+    items:
+      - Glukoza
+      - Pirogronian
+      - Aldehyd octowy
+      - Etanol
+    explanation: Glukoza w glikolizie daje pirogronian, który po odłączeniu dwutlenku węgla przechodzi w aldehyd octowy, redukowany przez NADH do etanolu.
+
+  - id: bio-okom-041
+    type: mcq
+    cke: III.5.5
+    info: bio-okom-009
+    difficulty: 1
+    question: Które produkty powstają z pirogronianu w fermentacji alkoholowej?
+    options:
+      - 'Etanol i $\mathrm{CO_2}$'
+      - 'Etanol i $\mathrm{O_2}$'
+      - 'Mleczan i $\mathrm{CO_2}$'
+      - 'Etanol i $\mathrm{H_2O}$'
+    answer: 0
+    explanation: Pirogronian traci dwutlenek węgla i przechodzi w aldehyd octowy, a ten zostaje zredukowany do etanolu.
+
+  - id: bio-okom-042
+    type: tf
+    cke: III.5.5
+    info: bio-okom-009
+    difficulty: 2
+    statement: W fermentacji alkoholowej dwutlenek węgla uwalnia się podczas przekształcania pirogronianu w aldehyd octowy.
+    answer: true
+    explanation: Ten etap to dekarboksylacja pirogronianu. Kolejny etap, redukcja aldehydu octowego do etanolu, utlenia NADH do NAD+.
+
+  - id: bio-okom-043
+    type: tf
+    cke: III.5.5
+    info: bio-okom-010
+    difficulty: 1
+    statement: W fermentacji mleczanowej wydziela się dwutlenek węgla.
+    answer: false
+    explanation: W fermentacji mleczanowej pirogronian jest bezpośrednio redukowany do mleczanu, bez odłączania dwutlenku węgla. Dwutlenek węgla wydziela się w fermentacji alkoholowej.
+
+  - id: bio-okom-044
+    type: mcq
+    cke: III.5.5
+    info: bio-okom-010
+    difficulty: 2
+    question: Dlaczego erytrocyty ssaków uzyskują ATP wyłącznie z glikolizy połączonej z fermentacją mleczanową?
+    options:
+      - Nie mają mitochondriów
+      - Hemoglobina wiąże cały tlen, który do nich trafia
+      - Mleczan jest im potrzebny do wiązania tlenu
+      - Nie mają w cytozolu enzymów glikolizy
+    answer: 0
+    explanation: Bez mitochondriów nie zachodzą reakcja pomostowa, cykl Krebsa ani łańcuch oddechowy, więc erytrocyt korzysta tylko z procesów zachodzących w cytozolu.
+
+  - id: bio-okom-045
+    type: mcq
+    cke: III.5.5
+    info: bio-okom-010
+    difficulty: 1
+    question: W jakich warunkach komórki mięśni szkieletowych człowieka przeprowadzają fermentację mleczanową?
+    options:
+      - Przy intensywnym wysiłku, gdy dopływ tlenu jest za mały
+      - W spoczynku, gdy tlenu jest pod dostatkiem
+      - Wyłącznie po całkowitym wyczerpaniu glikogenu
+      - Tylko wtedy, gdy we krwi brakuje glukozy
+    answer: 0
+    explanation: Gdy tlenu jest za mało dla łańcucha oddechowego, mięśnie odtwarzają NAD+, redukując pirogronian do mleczanu, i dalej uzyskują ATP z glikolizy.
+
+  - id: bio-okom-046
+    type: pairs
+    cke: III.5.5
+    info: bio-okom-011
+    difficulty: 2
+    prompt: Dopasuj drogę przemiany pirogronianu do jej produktów.
+    pairs:
+      - ['Oddychanie tlenowe', 'Acetylo-CoA i dwutlenek węgla']
+      - ['Fermentacja alkoholowa', 'Etanol i dwutlenek węgla']
+      - ['Fermentacja mleczanowa', 'Mleczan, bez dwutlenku węgla']
+
+  - id: bio-okom-047
+    type: mcq
+    cke: III.5.5
+    info: bio-okom-011
+    difficulty: 2
+    question: Jakie jest główne znaczenie przemiany pirogronianu w fermentacji?
+    options:
+      - 'Odtworzenie $\mathrm{NAD^+}$ potrzebnego do glikolizy'
+      - Synteza dodatkowych cząsteczek ATP
+      - Wytworzenie acetylo-CoA dla cyklu Krebsa
+      - Usunięcie nadmiaru tlenu z komórki
+    answer: 0
+    explanation: Redukując pirogronian lub aldehyd octowy, komórka utlenia NADH do NAD+. Bez NAD+ glikoliza zatrzymałaby się, a to ona dostarcza ATP w fermentacji.
+
+  - id: bio-okom-048
+    type: tf
+    cke: III.5.5
+    info: bio-okom-011
+    difficulty: 2
+    statement: Przekształcenie pirogronianu w mleczan dostarcza komórce dodatkowych cząsteczek ATP.
+    answer: false
+    explanation: W fermentacji całe ATP pochodzi z glikolizy. Redukcja pirogronianu do mleczanu odtwarza tylko NAD+.
+
+  - id: bio-okom-049
+    type: mcq
+    cke: III.5.6
+    info: bio-okom-012
+    difficulty: 2
+    question: Dlaczego fermentacja dostarcza znacznie mniej ATP z cząsteczki glukozy niż oddychanie tlenowe?
+    options:
+      - Glukoza nie zostaje całkowicie utleniona, a produkty fermentacji zawierają jeszcze dużo energii
+      - Fermentacja zachodzi w mitochondriach, które bez tlenu są nieaktywne
+      - W fermentacji nie zachodzi glikoliza
+      - W fermentacji ATP jest zużywane do redukcji pirogronianu
+    answer: 0
+    explanation: W fermentacji ATP powstaje tylko w glikolizie (2 ATP), a etanol czy mleczan zachowują dużą część energii glukozy. W oddychaniu tlenowym glukoza jest utleniana do dwutlenku węgla i wody.
+
+  - id: bio-okom-050
+    type: tf
+    cke: III.5.6
+    info: bio-okom-012
+    difficulty: 1
+    statement: Większość ATP w oddychaniu tlenowym powstaje w wyniku fosforylacji oksydacyjnej.
+    answer: true
+    explanation: Glikoliza i cykl Krebsa dają łącznie tylko kilka ATP, a reszta (ok. 30–32 ATP łącznie z glukozy) powstaje dzięki łańcuchowi oddechowemu i syntazie ATP.
+
+  - id: bio-okom-051
+    type: tf
+    cke: III.5.6
+    info: bio-okom-012
+    difficulty: 2
+    statement: Fermentacja alkoholowa daje z jednej cząsteczki glukozy więcej ATP niż fermentacja mleczanowa, bo dodatkowo uwalnia się w niej dwutlenek węgla.
+    answer: false
+    explanation: Obie fermentacje dają 2 ATP z glukozy, pochodzące z glikolizy. Odłączenie dwutlenku węgla nie dostarcza ATP.
+
+  - id: bio-okom-052
+    type: mcq
+    cke: III.5.7
+    info: bio-okom-013
+    difficulty: 2
+    question: Dlaczego glikogen mięśniowy nie podnosi stężenia glukozy we krwi?
+    options:
+      - Mięśnie nie mają glukozo-6-fosfatazy, więc glukozo-6-fosforan zostaje w komórce i wchodzi do glikolizy
+      - Mięśnie nie mają fosforylazy glikogenowej, więc nie rozkładają glikogenu
+      - Glikogen mięśniowy jest rozkładany wyłącznie pod wpływem insuliny
+      - Glukoza z glikogenu mięśniowego jest wydzielana do krwi dopiero po przejściu przez wątrobę
+    answer: 0
+    explanation: Mięśnie rozkładają glikogen do glukozo-6-fosforanu, ale nie mają enzymu odłączającego fosforan, więc nie uwalniają wolnej glukozy do krwi. Robi to wątroba.
+
+  - id: bio-okom-053
+    type: tf
+    cke: III.5.7
+    info: bio-okom-013
+    difficulty: 1
+    statement: Gdy stężenie glukozy we krwi spada, glukagon pobudza glikogenolizę w wątrobie.
+    answer: true
+    explanation: Glukoza uwolniona z glikogenu wątrobowego trafia do krwi i przywraca jej prawidłowe stężenie.
+
+  - id: bio-okom-054
+    type: cloze
+    cke: III.5.7
+    info: bio-okom-013
+    difficulty: 2
+    text: 'Fosforylaza glikogenowa odłącza reszty glukozy od glikogenu w postaci [[glukozo-1-fosforanu|glukozo 1-fosforanu]].'
+    explanation: Glukozo-1-fosforan przechodzi w glukozo-6-fosforan, który w wątrobie daje wolną glukozę, a w mięśniach wchodzi do glikolizy.
+
+  - id: bio-okom-055
+    type: mcq
+    cke: III.5.7
+    info: bio-okom-014
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie substraty glukoneogenezy?
+    options:
+      - Mleczan, glicerol, aminokwasy glukogenne
+      - Glikogen, skrobia, celuloza
+      - Glukoza, fruktoza, galaktoza
+      - 'Etanol, $\mathrm{CO_2}$, $\mathrm{O_2}$'
+    answer: 0
+    explanation: Glukoneogeneza to synteza glukozy ze związków niecukrowych. Polisacharydy i monosacharydy nie są jej substratami.
+
+  - id: bio-okom-056
+    type: tf
+    cke: III.5.7
+    info: bio-okom-014
+    difficulty: 2
+    statement: Glukoneogeneza to dokładne odwrócenie wszystkich reakcji glikolizy.
+    answer: false
+    explanation: Trzy nieodwracalne reakcje glikolizy są w glukoneogenezie zastąpione innymi reakcjami, katalizowanymi przez inne enzymy.
+
+  - id: bio-okom-057
+    type: tf
+    cke: III.5.7
+    info: bio-okom-014
+    difficulty: 1
+    statement: Glukoneogeneza jest procesem anabolicznym, który wymaga nakładu energii.
+    answer: true
+    explanation: Synteza glukozy z prostszych związków zużywa energię z ATP (i GTP).
+
+  - id: bio-okom-058
+    type: mcq
+    cke: III.5.7
+    info: bio-okom-014
+    difficulty: 2
+    question: W jakiej sytuacji glukoneogeneza ma największe znaczenie dla utrzymania stężenia glukozy we krwi?
+    options:
+      - Przy długim głodzeniu, gdy zapasy glikogenu są wyczerpane
+      - Tuż po posiłku bogatym w cukry
+      - W spoczynku, gdy glikogen wątrobowy jest w pełni uzupełniony
+      - Gdy we krwi jest nadmiar glukozy
+    answer: 0
+    explanation: Gdy glikogen się wyczerpie, wątroba wytwarza glukozę ze związków niecukrowych, np. glicerolu i aminokwasów. Po posiłku glukozy jest pod dostatkiem.

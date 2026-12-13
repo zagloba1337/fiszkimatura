@@ -1,0 +1,626 @@
+# Biologia (rozszerzona), XVI. Ewolucja, punkty 4–9: dobór naturalny i jego rodzaje, adaptacje,
+# dryf genetyczny, przyczyny zmian częstości alleli, prawo Hardy'ego-Weinberga (bez zadań obliczeniowych).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-ewolucja-dobor
+subject: biologia
+title: 'Dobór naturalny, dryf i genetyka populacji'
+cke: XVI. Ewolucja
+order: 253
+items:
+  - id: bio-ewol-101
+    type: card
+    cke: XVI.4
+    difficulty: 1
+    title: Mechanizm doboru naturalnego
+    body: |-
+      - Organizmy wydają więcej potomstwa, niż może przeżyć przy ograniczonych zasobach.
+      - Osobniki różnią się cechami, a część tych różnic jest dziedziczna.
+      - Osobniki o cechach lepiej dopasowanych do warunków częściej przeżywają i zostawiają więcej potomstwa.
+      - Dzięki temu w kolejnych pokoleniach rośnie w populacji częstość alleli warunkujących te cechy.
+
+      Dobór działa na fenotypy osobników, ale ewoluuje populacja, nie pojedynczy osobnik.
+
+  - id: bio-ewol-102
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Dostosowanie (sukces rozrodczy)
+    body: |-
+      Miarą **dostosowania** osobnika jest jego **sukces rozrodczy**: liczba potomstwa zdolnego do rozrodu, które przekazuje jego allele następnym pokoleniom.
+
+      Długie życie, siła czy wielkość mają znaczenie dla doboru tylko wtedy, gdy przekładają się na liczbę płodnego potomstwa. Osobnik, który przeżył, ale się nie rozmnożył, nie wnosi swoich alleli do puli genowej następnego pokolenia.
+
+  - id: bio-ewol-103
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Dobór stabilizujący
+    body: |-
+      **Dobór stabilizujący** faworyzuje osobniki o wartościach cechy zbliżonych do średniej, a eliminuje oba skrajne fenotypy.
+      - średnia wartość cechy się nie zmienia, a zmienność cechy w populacji maleje,
+      - działa głównie w stałych warunkach środowiska.
+
+      Przykład: noworodki o średniej masie urodzeniowej mają większe szanse przeżycia niż noworodki bardzo małe lub bardzo duże.
+
+  - id: bio-ewol-104
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Dobór kierunkowy
+    body: |-
+      **Dobór kierunkowy** faworyzuje osobniki o jednej skrajnej wartości cechy, więc średnia wartość cechy przesuwa się z pokolenia na pokolenie w jedną stronę. Działa zwykle przy stopniowej zmianie warunków.
+
+      Przykłady:
+      - **melanizm przemysłowy**: gdy w XIX-wiecznej Anglii pnie drzew poczerniały od sadzy, wśród ćmy krępaka nabrzozaka (*Biston betularia*) wzrosła częstość ciemnych osobników, mniej widocznych dla ptaków,
+      - narastanie oporności bakterii na antybiotyki.
+
+  - id: bio-ewol-105
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Dobór różnicujący
+    body: |-
+      **Dobór różnicujący** (rozrywający) faworyzuje oba skrajne fenotypy, a eliminuje osobniki o wartościach pośrednich. Populacja rozdziela się na dwie grupy fenotypów, a zmienność cechy rośnie.
+
+      Działa, gdy populacja zajmuje środowisko mozaikowe, np. teren z jasnym i ciemnym podłożem: jasne osobniki są mniej widoczne na jasnym tle, ciemne na ciemnym, a pośrednie dobrze widać na obu. Może prowadzić do powstania nowych gatunków.
+
+  - id: bio-ewol-106
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Dobór płciowy i dobór sztuczny
+    body: |-
+      **Dobór płciowy** jest odmianą doboru naturalnego: o sukcesie decyduje zdobycie partnera do rozrodu. Utrwala cechy przyciągające partnerów lub pomagające w rywalizacji (barwne upierzenie, ogon pawia, poroże), nawet jeśli utrudniają przeżycie.
+
+      **Dobór sztuczny** prowadzi człowiek, który sam wybiera do rozmnażania osobniki o pożądanych cechach (hodowla zwierząt, uprawa roślin). Gdy wyboru dokonują drapieżniki lub partnerzy, a nie człowiek, jest to dobór naturalny.
+
+  - id: bio-ewol-107
+    type: card
+    cke: XVI.5
+    difficulty: 2
+    title: Jak dobór tworzy cechy adaptacyjne
+    body: |-
+      Nowe warianty cech powstają losowo (mutacje, rekombinacja), niezależnie od potrzeb organizmu. Dobór zwiększa częstość tych wariantów, które w danych warunkach dają większy sukces rozrodczy. Przez wiele pokoleń korzystne zmiany się kumulują i powstaje **cecha adaptacyjna**.
+
+      Przykład: antybiotyk nie wywołuje oporności. Bakterie z allelami oporności były w populacji wcześniej; antybiotyk zabija wrażliwe, więc oporne się namnażają.
+
+  - id: bio-ewol-108
+    type: card
+    cke: XVI.5
+    difficulty: 3
+    title: Adaptacja jako kompromis
+    body: |-
+      Na tę samą cechę mogą działać przeciwne kierunki doboru. Przykład z badań nad gupikami: samice częściej wybierają barwne samce (dobór płciowy sprzyja barwności), ale barwne samce łatwiej dostrzegają drapieżniki.
+      - w zbiornikach bez drapieżników samce w kolejnych pokoleniach stają się barwniejsze,
+      - w zbiornikach z drapieżnikami przeważają samce mniej barwne.
+
+      Ubarwienie w naturze jest więc kompromisem zależnym od warunków.
+
+  - id: bio-ewol-109
+    type: card
+    cke: XVI.6
+    difficulty: 2
+    title: Dryf genetyczny
+    body: |-
+      **Dryf genetyczny** to losowe zmiany częstości alleli z pokolenia na pokolenie, niezależne od tego, czy allele są korzystne. Wynikają z przypadku: które osobniki przeżyją zdarzenie losowe i które gamety dadzą potomstwo.
+      - działa najsilniej w **małych populacjach**; w bardzo dużych jego wpływ jest znikomy,
+      - może doprowadzić do utrwalenia allelu albo do jego całkowitej utraty, nawet allelu korzystnego,
+      - zmniejsza zmienność genetyczną populacji i różnicuje izolowane populacje.
+
+  - id: bio-ewol-110
+    type: card
+    cke: XVI.6
+    difficulty: 2
+    title: Efekt założyciela
+    body: |-
+      **Efekt założyciela** zachodzi, gdy nową populację zakłada niewielka grupa osobników. Niesie ona tylko przypadkową część alleli populacji wyjściowej, często w innych proporcjach, więc pula genowa nowej populacji różni się od pierwotnej. To szczególny przypadek dryfu genetycznego.
+
+      Przykład: wśród amiszów z Pensylwanii, wywodzących się od niewielkiej grupy osadników i zawierających małżeństwa we własnej społeczności, rzadki zespół Ellisa-van Crevelda występuje znacznie częściej niż w innych populacjach.
+
+  - id: bio-ewol-111
+    type: card
+    cke: XVI.6
+    difficulty: 2
+    title: Efekt wąskiego gardła
+    body: |-
+      **Efekt wąskiego gardła** zachodzi, gdy liczebność populacji gwałtownie spada (katastrofa, choroba, polowania). Ocalałe osobniki przypadkowo niosą tylko część alleli dawnej populacji. Gdy populacja się odbuduje, ma dużą liczebność, ale niską zmienność genetyczną. To także szczególny przypadek dryfu genetycznego.
+
+      Przykład: słoń morski północny (*Mirounga angustirostris*) pod koniec XIX wieku został wybity prawie całkowicie: przetrwało prawdopodobnie tylko 20–40 osobników. Dziś populacja liczy ponad 200 tys. zwierząt, ale jej zmienność genetyczna jest bardzo mała.
+
+  - id: bio-ewol-112
+    type: card
+    cke: XVI.7
+    difficulty: 1
+    title: Pula genowa i ewolucja populacji
+    body: |-
+      **Pula genowa** to wszystkie allele wszystkich osobników populacji. **Częstość allelu** to jego udział wśród wszystkich alleli danego genu w populacji.
+
+      W ujęciu genetyki populacji **ewolucja** to zmiana częstości alleli w puli genowej populacji z pokolenia na pokolenie.
+
+  - id: bio-ewol-113
+    type: card
+    cke: XVI.7
+    difficulty: 2
+    title: Przyczyny zmian częstości alleli
+    body: |-
+      Częstość alleli w populacji zmieniają:
+      - **mutacje**: wprowadzają nowe allele,
+      - **dobór naturalny**: zwiększa częstość alleli dających większy sukces rozrodczy,
+      - **dryf genetyczny**: zmienia częstości losowo, najsilniej w małych populacjach,
+      - **przepływ genów** (migracje): wnosi allele do populacji albo je z niej wynosi.
+
+      **Nielosowe kojarzenie się**, np. kojarzenie krewniaczych osobników, zmienia przede wszystkim częstość genotypów: zwiększa udział homozygot.
+
+  - id: bio-ewol-114
+    type: card
+    cke: XVI.7
+    difficulty: 2
+    title: Przepływ genów
+    body: |-
+      **Przepływ genów** to przenoszenie alleli między populacjami tego samego gatunku przez migrujące osobniki albo ich gamety (np. pyłek niesiony przez wiatr).
+      - wnosi do populacji nowe allele i zwiększa jej zmienność,
+      - upodabnia do siebie pule genowe populacji, więc przeciwdziała ich różnicowaniu się.
+
+      Przerwanie przepływu genów między populacjami umożliwia ich rozejście się w odrębne gatunki.
+
+  - id: bio-ewol-115
+    type: card
+    cke: XVI.8
+    difficulty: 2
+    title: Założenia prawa Hardy'ego-Weinberga
+    body: |-
+      Prawo Hardy'ego-Weinberga: w populacji idealnej częstości alleli i genotypów nie zmieniają się z pokolenia na pokolenie (stan **równowagi genetycznej**). Prawo dotyczy organizmów diploidalnych rozmnażających się płciowo. Populacja idealna spełnia warunki:
+      - jest bardzo liczna,
+      - osobniki kojarzą się losowo (panmiksja),
+      - nie zachodzą mutacje,
+      - nie ma migracji (przepływu genów),
+      - nie działa dobór naturalny, czyli wszystkie genotypy mają jednakowe szanse przeżycia i rozrodu.
+
+  - id: bio-ewol-116
+    type: card
+    cke: XVI.8
+    difficulty: 2
+    title: Znaczenie prawa Hardy'ego-Weinberga
+    body: |-
+      Populacja w równowadze Hardy'ego-Weinberga **nie ewoluuje**. Żadna populacja naturalna nie spełnia wszystkich założeń, ale prawo służy jako punkt odniesienia.
+
+      Jeśli zaobserwowane częstości genotypów wyraźnie odbiegają od oczekiwanych albo częstości alleli zmieniają się w kolejnych pokoleniach, w populacji działa któryś z czynników ewolucji: dobór, dryf, mutacje, migracje albo nielosowe kojarzenie. Sama równość $p + q = 1$ niczego tu nie dowodzi, bo jest spełniona zawsze.
+
+  - id: bio-ewol-117
+    type: card
+    cke: XVI.9
+    difficulty: 2
+    title: Równanie Hardy'ego-Weinberga
+    body: |-
+      Dla genu o dwóch allelach, A (częstość $p$) i a (częstość $q$):
+      $$p + q = 1$$
+      $$p^2 + 2pq + q^2 = 1$$
+      gdzie:
+      - $p^2$: częstość homozygot dominujących AA,
+      - $2pq$: częstość heterozygot Aa,
+      - $q^2$: częstość homozygot recesywnych aa.
+
+  - id: bio-ewol-118
+    type: card
+    cke: XVI.9
+    difficulty: 3
+    title: Jak stosować równanie Hardy'ego-Weinberga
+    body: |-
+      W populacji w równowadze obliczenia zaczyna się zwykle od **fenotypu recesywnego**, bo ma go tylko jeden genotyp (aa):
+      - częstość fenotypu recesywnego to $q^2$, więc $q = \sqrt{q^2}$,
+      - $p = 1 - q$,
+      - częstość heterozygot (nosicieli allelu recesywnego) to $2pq$,
+      - częstość fenotypu dominującego to $p^2 + 2pq$, czyli $1 - q^2$.
+
+      Z samej częstości fenotypu dominującego nie da się od razu wyznaczyć $p$, bo obejmuje on dwa genotypy: AA i Aa.
+
+  # pytania
+
+  - id: bio-ewol-119
+    type: order
+    cke: XVI.4
+    info: bio-ewol-101
+    difficulty: 2
+    prompt: Ułóż w kolejności etapy działania doboru naturalnego.
+    items:
+      - W populacji występuje dziedziczna zmienność cech
+      - Osobniki konkurują o ograniczone zasoby
+      - Osobniki o korzystnych cechach częściej przeżywają i mają więcej potomstwa
+      - W następnym pokoleniu rośnie częstość alleli warunkujących korzystne cechy
+    explanation: Dobór wymaga zmienności dziedzicznej i ograniczonych zasobów; zróżnicowany sukces rozrodczy zmienia częstość alleli w kolejnym pokoleniu.
+
+  - id: bio-ewol-120
+    type: tf
+    cke: XVI.4
+    info: bio-ewol-101
+    difficulty: 1
+    statement: W wyniku doboru naturalnego ewoluują pojedyncze osobniki, które w ciągu życia przystosowują się do środowiska.
+    answer: false
+    explanation: 'Ewoluuje populacja: zmienia się częstość alleli w kolejnych pokoleniach. Osobnik nie zmienia swojego genotypu pod wpływem doboru.'
+
+  - id: bio-ewol-121
+    type: mcq
+    cke: XVI.4
+    info: bio-ewol-102
+    difficulty: 2
+    question: Który osobnik ma największe dostosowanie w rozumieniu doboru naturalnego?
+    options:
+      - Ten, który pozostawił najwięcej potomstwa zdolnego do rozrodu
+      - Ten, który żył najdłużej
+      - Ten, który był największy i najsilniejszy w populacji
+      - Ten, który zjadał najwięcej pokarmu
+    answer: 0
+    explanation: Miarą dostosowania jest sukces rozrodczy. Długie życie czy siła liczą się tylko wtedy, gdy przekładają się na liczbę płodnego potomstwa.
+
+  - id: bio-ewol-122
+    type: flashcard
+    cke: XVI.4
+    info: bio-ewol-102
+    difficulty: 1
+    front: Dostosowanie (w ewolucji)
+    back: Sukces rozrodczy osobnika, czyli liczba potomstwa zdolnego do rozrodu, które przekazuje jego allele kolejnym pokoleniom.
+
+  - id: bio-ewol-123
+    type: mcq
+    cke: XVI.4
+    info: bio-ewol-103
+    difficulty: 2
+    question: Jak dobór stabilizujący zmienia rozkład cechy w populacji?
+    options:
+      - Średnia się nie zmienia, a zmienność cechy maleje
+      - Średnia przesuwa się w stronę jednej skrajnej wartości
+      - Rozkład rozdziela się na dwie grupy skrajnych fenotypów
+      - Średnia się nie zmienia, a zmienność cechy rośnie
+    answer: 0
+    explanation: Dobór stabilizujący eliminuje oba skrajne fenotypy, więc rozkład zwęża się wokół niezmienionej średniej.
+
+  - id: bio-ewol-124
+    type: tf
+    cke: XVI.4
+    info: bio-ewol-103
+    difficulty: 2
+    statement: Większa przeżywalność noworodków o średniej masie urodzeniowej niż bardzo małych i bardzo dużych jest przykładem doboru stabilizującego.
+    answer: true
+    explanation: Eliminowane są oba skrajne fenotypy (bardzo mała i bardzo duża masa), a faworyzowane wartości pośrednie.
+
+  - id: bio-ewol-125
+    type: mcq
+    cke: XVI.4
+    info: bio-ewol-104
+    difficulty: 2
+    question: Jaki rodzaj doboru wyjaśnia wzrost częstości ciemnych krępaków nabrzozaków w uprzemysłowionej Anglii XIX wieku?
+    options:
+      - Dobór kierunkowy
+      - Dobór stabilizujący
+      - Dobór różnicujący
+      - Dobór sztuczny
+    answer: 0
+    explanation: Faworyzowany był jeden skrajny fenotyp (ciemny), mniej widoczny dla ptaków na zaczernionych pniach, więc średnie ubarwienie populacji przesunęło się w jedną stronę.
+
+  - id: bio-ewol-126
+    type: cloze
+    cke: XVI.4
+    info: bio-ewol-104
+    difficulty: 2
+    text: 'Dobór [[kierunkowy]] przesuwa średnią wartość cechy w populacji w stronę jednej skrajnej wartości; działa zwykle przy stopniowej [[zmianie]] warunków środowiska.'
+
+  - id: bio-ewol-127
+    type: mcq
+    cke: XVI.4
+    info: bio-ewol-105
+    difficulty: 2
+    question: W populacji ślimaków żyjących na przemian na jasnych i ciemnych skałach ptaki najczęściej zjadają osobniki o muszli pośredniej barwy. Jaki to rodzaj doboru?
+    options:
+      - Różnicujący
+      - Stabilizujący
+      - Kierunkowy
+      - Płciowy
+    answer: 0
+    explanation: Faworyzowane są oba skrajne fenotypy (jasny i ciemny), a eliminowane pośrednie, co jest istotą doboru różnicującego.
+
+  - id: bio-ewol-128
+    type: tf
+    cke: XVI.4
+    info: bio-ewol-105
+    difficulty: 3
+    statement: Dobór różnicujący zmniejsza zmienność cechy w populacji, ponieważ eliminuje część fenotypów.
+    answer: false
+    explanation: Eliminowane są fenotypy pośrednie, a zostają oba skrajne, więc rozrzut wartości cechy rośnie. Zmienność zmniejsza dobór stabilizujący.
+
+  - id: bio-ewol-130
+    type: mcq
+    cke: XVI.4
+    info: bio-ewol-106
+    difficulty: 2
+    question: Samice gupików częściej wybierają do rozrodu barwniejsze samce. Jak należy określić ten dobór?
+    options:
+      - Jako dobór płciowy, który jest odmianą doboru naturalnego
+      - Jako dobór sztuczny, bo wyboru dokonuje osobnik, a nie środowisko
+      - Jako dryf genetyczny, bo wybór partnera jest losowy
+      - Jako dobór stabilizujący, bo samice wybierają samce o średnim ubarwieniu
+    answer: 0
+    explanation: Wybór partnera przez samice to dobór płciowy, odmiana doboru naturalnego. Dobór sztuczny prowadzi tylko człowiek.
+
+  - id: bio-ewol-131
+    type: tf
+    cke: XVI.4
+    info: bio-ewol-106
+    difficulty: 2
+    statement: Dobór płciowy może utrwalić cechę, która zmniejsza szanse przeżycia osobnika.
+    answer: true
+    explanation: Jeśli cecha (np. ogon pawia) zwiększa szansę zdobycia partnera bardziej, niż zmniejsza przeżywalność, rośnie sukces rozrodczy i cecha się utrwala.
+
+  - id: bio-ewol-132
+    type: mcq
+    cke: XVI.5
+    info: bio-ewol-107
+    difficulty: 2
+    question: Które wyjaśnienie powstania oporności bakterii na antybiotyk jest poprawne?
+    options:
+      - Bakterie oporne były w populacji przed kontaktem z antybiotykiem i namnożyły się, gdy wrażliwe zginęły
+      - Antybiotyk wywołał w bakteriach mutacje zapewniające oporność
+      - Bakterie przyzwyczaiły się do antybiotyku i przekazały tę cechę potomstwu
+      - Każda bakteria wytworzyła oporność w odpowiedzi na zagrożenie
+    answer: 0
+    explanation: 'Mutacje są losowe i powstają niezależnie od antybiotyku. Antybiotyk działa jak czynnik doboru: eliminuje bakterie wrażliwe.'
+
+  - id: bio-ewol-133
+    type: tf
+    cke: XVI.5
+    info: bio-ewol-107
+    difficulty: 2
+    statement: Cecha adaptacyjna zwykle powstaje stopniowo, przez kumulowanie się w wielu pokoleniach korzystnych zmian utrwalanych przez dobór.
+    answer: true
+    explanation: Dobór zwiększa częstość korzystnych wariantów w kolejnych pokoleniach, a nowe korzystne mutacje i rekombinacje się sumują.
+
+  - id: bio-ewol-134
+    type: mcq
+    cke: XVI.5
+    info: bio-ewol-108
+    difficulty: 3
+    question: Gupiki z populacji żyjącej z drapieżnikami przeniesiono do zbiornika bez drapieżników. Czego należy oczekiwać po wielu pokoleniach?
+    options:
+      - Samce staną się barwniejsze, bo przeważy dobór płciowy
+      - Samce staną się mniej barwne, bo nadal będzie działać presja drapieżników
+      - Ubarwienie samców się nie zmieni, bo jest cechą dziedziczną
+      - Samice staną się tak barwne jak samce
+    answer: 0
+    explanation: Bez drapieżników barwność nie zmniejsza przeżywalności, a zwiększa szansę wyboru przez samice, więc częstość barwnych samców rośnie.
+
+  - id: bio-ewol-135
+    type: tf
+    cke: XVI.5
+    info: bio-ewol-108
+    difficulty: 2
+    statement: Ubarwienie samców gupików w naturze jest kompromisem między doborem płciowym a presją drapieżników.
+    answer: true
+    explanation: Samice wolą barwne samce, a drapieżniki łatwiej je dostrzegają; przeciwne kierunki doboru ustalają ubarwienie zależne od warunków.
+
+  - id: bio-ewol-136
+    type: mcq
+    cke: XVI.6
+    info: bio-ewol-109
+    difficulty: 2
+    question: W której populacji dryf genetyczny najsilniej zmieni częstość alleli?
+    options:
+      - W małej, izolowanej populacji
+      - W bardzo licznej populacji z dużym przepływem genów
+      - W licznej populacji o losowym kojarzeniu
+      - W populacji, w której działa silny dobór stabilizujący
+    answer: 0
+    explanation: Dryf to skutek przypadku, a przypadek ma największe znaczenie, gdy osobników jest mało. W dużych populacjach losowe odchylenia się wyrównują.
+
+  - id: bio-ewol-137
+    type: tf
+    cke: XVI.6
+    info: bio-ewol-109
+    difficulty: 2
+    statement: Dryf genetyczny może doprowadzić do utraty z populacji allelu korzystnego.
+    answer: true
+    explanation: Dryf działa losowo, niezależnie od wartości przystosowawczej allelu, więc w małej populacji może zniknąć także allel korzystny.
+
+  - id: bio-ewol-138
+    type: tf
+    cke: XVI.6
+    info: bio-ewol-109
+    difficulty: 2
+    statement: Dryf genetyczny zwiększa zmienność genetyczną populacji.
+    answer: false
+    explanation: Dryf prowadzi do utrwalania jednych alleli i utraty innych, więc zmienność genetyczna populacji maleje.
+
+  - id: bio-ewol-139
+    type: mcq
+    cke: XVI.6
+    info: bio-ewol-110
+    difficulty: 2
+    question: Dlaczego w eksperymencie z zakładaniem nowej populacji należy przenieść liczną grupę osobników, a nie jedną parę?
+    options:
+      - Przy małej grupie założycielskiej silnie działa dryf genetyczny, który mógłby zniekształcić wynik
+      - Przy małej grupie założycielskiej silniej działa dobór naturalny, który utrwala korzystne cechy
+      - Jedna para nie może dać potomstwa w nowych warunkach
+      - Przy dużej grupie nie zachodzą mutacje
+    answer: 0
+    explanation: Mała grupa niesie przypadkową część alleli populacji wyjściowej (efekt założyciela), więc zmiany mogą wynikać z przypadku, a nie z badanego czynnika.
+
+  - id: bio-ewol-140
+    type: flashcard
+    cke: XVI.6
+    info: bio-ewol-110
+    difficulty: 1
+    front: Efekt założyciela
+    back: Odmienność puli genowej nowej populacji założonej przez niewielką grupę osobników, która niesie tylko część alleli populacji wyjściowej, często w innych proporcjach.
+
+  - id: bio-ewol-141
+    type: mcq
+    cke: XVI.6
+    info: bio-ewol-111
+    difficulty: 2
+    question: Populacja słonia morskiego północnego odbudowała się do ponad 200 tys. osobników po spadku do zaledwie kilkudziesięciu osobników. Co cechuje jej pulę genową?
+    options:
+      - Bardzo mała zmienność genetyczna mimo dużej liczebności
+      - Duża zmienność genetyczna, bo populacja jest znów liczna
+      - Taka sama zmienność jak przed spadkiem liczebności
+      - Brak alleli recesywnych
+    answer: 0
+    explanation: 'To efekt wąskiego gardła: ocalałe osobniki niosły tylko część alleli, a odbudowa liczebności nie przywraca utraconych alleli.'
+
+  - id: bio-ewol-142
+    type: tf
+    cke: XVI.6
+    info: bio-ewol-111
+    difficulty: 2
+    statement: Gdy populacja po efekcie wąskiego gardła odbuduje swoją liczebność, szybko odzyskuje dawną zmienność genetyczną.
+    answer: false
+    explanation: Allele utracone podczas spadku liczebności nie wracają wraz ze wzrostem liczby osobników. Nowe allele mogą powstawać tylko przez mutacje lub napłynąć z innych populacji, co trwa długo.
+
+  - id: bio-ewol-143
+    type: cloze
+    cke: XVI.7
+    info: bio-ewol-112
+    difficulty: 1
+    text: 'Wszystkie allele wszystkich osobników populacji tworzą jej [[pulę genową|pula genowa]]. Ewolucja to zmiana [[częstości|częstość]] alleli w populacji z pokolenia na pokolenie.'
+
+  - id: bio-ewol-144
+    type: mcq
+    cke: XVI.7
+    info: bio-ewol-113
+    difficulty: 2
+    question: Który z czynników przede wszystkim zmienia częstość genotypów, a nie alleli?
+    options:
+      - Kojarzenie się osobników spokrewnionych
+      - Dryf genetyczny
+      - Napływ osobników z innej populacji
+      - Dobór naturalny przeciwko homozygotom recesywnym
+    answer: 0
+    explanation: Kojarzenie krewniacze zwiększa udział homozygot, ale samo nie zmienia częstości alleli. Dryf, migracje i dobór zmieniają częstość alleli.
+
+  - id: bio-ewol-145
+    type: pairs
+    cke: XVI.7
+    info: bio-ewol-113
+    difficulty: 2
+    prompt: Dopasuj czynnik do sposobu, w jaki zmienia pulę genową.
+    pairs:
+      - [Mutacje, Wprowadzają nowe allele]
+      - [Dobór naturalny, Zwiększa częstość alleli dających większy sukces rozrodczy]
+      - [Dryf genetyczny, Losowo zmienia częstość alleli]
+      - [Przepływ genów, Wnosi allele z innych populacji lub je wynosi]
+
+  - id: bio-ewol-146
+    type: tf
+    cke: XVI.7
+    info: bio-ewol-114
+    difficulty: 2
+    statement: Przepływ genów między populacjami upodabnia do siebie ich pule genowe.
+    answer: true
+    explanation: Migrujące osobniki lub gamety wymieniają allele między populacjami, co przeciwdziała ich różnicowaniu.
+
+  - id: bio-ewol-147
+    type: mcq
+    cke: XVI.7
+    info: bio-ewol-114
+    difficulty: 2
+    question: Jaki jest skutek przerwania przepływu genów między dwiema populacjami tego samego gatunku?
+    options:
+      - Ich pule genowe mogą się coraz bardziej różnić
+      - Ich pule genowe stają się identyczne
+      - Ustaje w nich działanie doboru naturalnego
+      - Przestają w nich zachodzić mutacje
+    answer: 0
+    explanation: Bez wymiany alleli mutacje, dobór i dryf działają w każdej populacji osobno, więc pule genowe się rozchodzą. To warunek specjacji.
+
+  - id: bio-ewol-148
+    type: mcq
+    cke: XVI.8
+    info: bio-ewol-115
+    difficulty: 2
+    question: Który warunek NIE jest założeniem prawa Hardy'ego-Weinberga?
+    options:
+      - Populacja jest nieliczna
+      - Osobniki kojarzą się losowo
+      - Nie zachodzą mutacje
+      - Nie działa dobór naturalny
+    answer: 0
+    explanation: Prawo zakłada populację bardzo liczną. W małej populacji działa dryf genetyczny, który zmienia częstość alleli.
+
+  - id: bio-ewol-149
+    type: flashcard
+    cke: XVI.8
+    info: bio-ewol-115
+    difficulty: 2
+    front: Założenia prawa Hardy'ego-Weinberga
+    back: Bardzo liczna populacja, losowe kojarzenie (panmiksja), brak mutacji, brak migracji (przepływu genów), brak doboru naturalnego.
+
+  - id: bio-ewol-150
+    type: tf
+    cke: XVI.8
+    info: bio-ewol-116
+    difficulty: 2
+    statement: Populacja, która pozostaje w równowadze Hardy'ego-Weinberga, nie ewoluuje.
+    answer: true
+    explanation: W równowadze częstości alleli nie zmieniają się z pokolenia na pokolenie, a ewolucja to właśnie zmiana tych częstości.
+
+  - id: bio-ewol-151
+    type: mcq
+    cke: XVI.8
+    info: bio-ewol-116
+    difficulty: 3
+    question: W kolejnych pokoleniach pewnej populacji częstość jednego allelu wyraźnie maleje. Jaki wniosek jest poprawny?
+    options:
+      - Populacja nie jest w równowadze, działa w niej co najmniej jeden czynnik ewolucji
+      - Populacja jest w równowadze, bo suma częstości alleli nadal wynosi 1
+      - Allel musi być recesywny, bo allele recesywne zawsze zanikają
+      - Populacja spełnia założenia prawa, bo jest liczna
+    answer: 0
+    explanation: Zmiana częstości alleli oznacza odejście od równowagi Hardy'ego-Weinberga. Suma $p + q = 1$ jest spełniona zawsze, więc niczego nie dowodzi.
+
+  - id: bio-ewol-152
+    type: pairs
+    cke: XVI.9
+    info: bio-ewol-117
+    difficulty: 2
+    prompt: Dopasuj wyrażenie z równania Hardy'ego-Weinberga do tego, co oznacza.
+    pairs:
+      - ['$p^2$', Częstość homozygot dominujących]
+      - ['$2pq$', Częstość heterozygot]
+      - ['$q^2$', Częstość homozygot recesywnych]
+      - ['$q$', Częstość allelu recesywnego]
+
+  - id: bio-ewol-153
+    type: tf
+    cke: XVI.9
+    info: bio-ewol-117
+    difficulty: 1
+    statement: W równaniu Hardy'ego-Weinberga suma częstości obu alleli danego genu wynosi 1.
+    answer: true
+    explanation: Dla genu o dwóch allelach $p + q = 1$, bo każdy allel tego genu w populacji to A albo a.
+
+  - id: bio-ewol-154
+    type: mcq
+    cke: XVI.9
+    info: bio-ewol-118
+    difficulty: 3
+    question: Znana jest częstość osób z fenotypem recesywnym w populacji w równowadze. Jak wyznaczyć częstość allelu recesywnego?
+    options:
+      - Obliczyć pierwiastek kwadratowy z częstości fenotypu recesywnego
+      - Podzielić częstość fenotypu recesywnego przez 2
+      - Odjąć częstość fenotypu recesywnego od 1
+      - Przyjąć, że jest równa częstości fenotypu recesywnego
+    answer: 0
+    explanation: Fenotyp recesywny ma tylko genotyp aa, którego częstość to $q^2$. Zatem $q = \sqrt{q^2}$.
+
+  - id: bio-ewol-155
+    type: tf
+    cke: XVI.9
+    info: bio-ewol-118
+    difficulty: 3
+    statement: Częstość fenotypu dominującego w populacji jest równa $p^2$.
+    answer: false
+    explanation: Fenotyp dominujący mają homozygoty AA i heterozygoty Aa, więc jego częstość to $p^2 + 2pq$, czyli $1 - q^2$.
+
+  - id: bio-ewol-156
+    type: cloze
+    cke: XVI.9
+    info: bio-ewol-118
+    difficulty: 2
+    text: 'Częstość nosicieli allelu recesywnego, czyli heterozygot, oblicza się z wyrażenia [[2pq]].'

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { topicsOf } from '../src/content';
-import { challengePool, challengeQuestions, COUNTS, decodeChallenge, encodeChallenge, formatCode } from '../src/lib/challenge';
+import { challengePool, challengeQuestions, COUNTS, decodeChallenge, encodeChallenge, formatCode, SEED_RANGE } from '../src/lib/challenge';
 import { mergeProgress } from '../src/lib/merge';
 import { savedIds, type ProgressState } from '../src/lib/progress';
 
@@ -10,9 +10,10 @@ describe('wyzwanie', () => {
     for (const s of [
       { subjects: ['fizyka', 'geografia'] as const, count: 10 as const },
       { subjects: ['fizyka'] as const, topicId: topic.id, count: 5 as const },
-      { subjects: ['matematyka', 'polski', 'angielski', 'fizyka', 'geografia'] as const, count: 20 as const },
+      { subjects: ['matematyka', 'polski', 'angielski', 'fizyka', 'geografia', 'biologia', 'chemia'] as const, count: 20 as const },
+      { subjects: ['chemia'] as const, count: 15 as const },
     ]) {
-      for (const seed of [0, 1, 777_777, 2 ** 20 - 1]) {
+      for (const seed of [0, 1, 77_777, SEED_RANGE - 1]) {
         const c = encodeChallenge({ ...s, subjects: [...s.subjects] }, seed);
         expect(c.code).toMatch(/^[0-9A-HJKMNP-TV-Z]{8}$/);
         const d = decodeChallenge(c.code)!;
@@ -22,6 +23,15 @@ describe('wyzwanie', () => {
         expect(d.topicId).toBe('topicId' in s ? s.topicId : undefined);
       }
     }
+  });
+
+  it('stare kody (sprzed biologii i chemii) dalej działają', () => {
+    // utworzony 13.12.2026: fizyka, dział Kinematyka, 10 pytań
+    const old = decodeChallenge('0891-0X3P')!;
+    expect(old.subjects).toEqual(['fizyka']);
+    expect(old.count).toBe(10);
+    expect(old.topicId).toBe(topicsOf('fizyka')[1].id);
+    expect(challengeQuestions(old)).toHaveLength(10);
   });
 
   it('kod można wpisać byle jak (małe litery, myślnik, O zamiast 0), a literówkę wykrywa', () => {
@@ -50,7 +60,7 @@ describe('wyzwanie', () => {
       expect([...q.order].sort()).toEqual([0, 1, 2, 3]);
       expect(['geografia', 'angielski']).toContain(q.entry.topic.subject);
     }
-    const b = encodeChallenge({ subjects: ['geografia', 'angielski'], count: 10 }, (a.seed + 1) % 2 ** 20);
+    const b = encodeChallenge({ subjects: ['geografia', 'angielski'], count: 10 }, (a.seed + 1) % SEED_RANGE);
     expect(challengeQuestions(b).map((q) => q.entry.item.id)).not.toEqual(q1.map((q) => q.entry.item.id));
   });
 

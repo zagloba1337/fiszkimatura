@@ -1,0 +1,325 @@
+# Chemia (rozszerzona), Równowaga chemiczna: stan równowagi dynamicznej, stała równowagi, reguła przekory.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-rownowaga
+subject: chemia
+title: Równowaga chemiczna
+cke: IV. Kinetyka i statyka chemiczna. Energetyka reakcji chemicznych
+order: 44
+items:
+  - id: chem-rown-001
+    type: card
+    cke: IV.6
+    difficulty: 1
+    title: Stan równowagi dynamicznej
+    body: |-
+      W reakcji odwracalnej $\mathrm{A + B \rightleftarrows C + D}$ zachodzą jednocześnie reakcja wprost i reakcja odwrotna. W układzie zamkniętym po pewnym czasie ich szybkości stają się **równe**: ustala się **stan równowagi dynamicznej**.
+
+      - obie reakcje **nadal zachodzą** (równowaga jest dynamiczna, nie statyczna)
+      - stężenia wszystkich reagentów są **stałe**, ale zwykle **nie są sobie równe**
+
+  - id: chem-rown-002
+    type: tf
+    cke: IV.6
+    info: chem-rown-001
+    difficulty: 1
+    statement: W stanie równowagi chemicznej reakcje wprost i odwrotna ustają, dlatego stężenia reagentów się nie zmieniają.
+    answer: false
+    explanation: 'Obie reakcje nadal zachodzą, tylko z jednakową szybkością; dlatego stężenia są stałe. Stąd nazwa: równowaga dynamiczna.'
+
+  - id: chem-rown-003
+    type: tf
+    cke: IV.6
+    info: chem-rown-001
+    difficulty: 2
+    statement: W stanie równowagi stężenia substratów są równe stężeniom produktów.
+    answer: false
+    explanation: W stanie równowagi stężenia są stałe w czasie, ale nie muszą być sobie równe; ich stosunek opisuje stała równowagi.
+
+  - id: chem-rown-004
+    type: mcq
+    cke: IV.6
+    info: chem-rown-001
+    difficulty: 2
+    question: 'Do zamkniętego naczynia wprowadzono tylko wodór i jod, które reagują według równania $\mathrm{H_2(g) + I_2(g) \rightleftarrows 2HI(g)}$. Jak zmieniają się szybkości reakcji, zanim ustali się równowaga?'
+    options:
+      - Szybkość reakcji wprost maleje, a szybkość reakcji odwrotnej rośnie, aż się zrównają.
+      - Szybkość reakcji wprost rośnie, a szybkość reakcji odwrotnej maleje, aż się zrównają.
+      - Obie szybkości maleją, aż obie reakcje się zatrzymają.
+      - Szybkości są równe od początku, bo reakcja jest odwracalna.
+    answer: 0
+    explanation: Na początku stężenia substratów są największe, a produktu brak. Substraty się zużywają (reakcja wprost zwalnia), a przybywa HI (reakcja odwrotna przyspiesza).
+
+  - id: chem-rown-005
+    type: card
+    cke: IV.6
+    difficulty: 2
+    title: Wyrażenie na stałą równowagi
+    body: |-
+      Dla reakcji $\mathrm{aA + bB \rightleftarrows cC + dD}$:
+      $$K = \frac{[\mathrm{C}]^{c}\cdot[\mathrm{D}]^{d}}{[\mathrm{A}]^{a}\cdot[\mathrm{B}]^{b}}$$
+      - w nawiasach kwadratowych **stężenia równowagowe**
+      - produkty w liczniku, substraty w mianowniku
+      - wykładniki to **współczynniki stechiometryczne** z równania
+      - nie wpisuje się substancji stałych, czystych cieczy ani wody, która jest rozpuszczalnikiem w rozcieńczonym roztworze: dla $\mathrm{CaCO_3(s) \rightleftarrows CaO(s) + CO_2(g)}$ jest $K = [\mathrm{CO_2}]$
+
+  - id: chem-rown-006
+    type: mcq
+    cke: IV.6
+    info: chem-rown-005
+    difficulty: 2
+    question: 'Które wyrażenie jest stałą równowagi reakcji $\mathrm{N_2(g) + 3H_2(g) \rightleftarrows 2NH_3(g)}$?'
+    options:
+      - '$K = \dfrac{[\mathrm{NH_3}]^2}{[\mathrm{N_2}]\cdot[\mathrm{H_2}]^3}$'
+      - '$K = \dfrac{[\mathrm{N_2}]\cdot[\mathrm{H_2}]^3}{[\mathrm{NH_3}]^2}$'
+      - '$K = \dfrac{2[\mathrm{NH_3}]}{[\mathrm{N_2}]\cdot 3[\mathrm{H_2}]}$'
+      - '$K = \dfrac{[\mathrm{NH_3}]^2}{[\mathrm{N_2}]+[\mathrm{H_2}]^3}$'
+    answer: 0
+    explanation: Stężenia produktów w liczniku, substratów w mianowniku, a współczynniki stechiometryczne są wykładnikami potęg (nie mnożnikami); stężenia się mnoży.
+
+  - id: chem-rown-007
+    type: tf
+    cke: IV.6
+    info: chem-rown-005
+    difficulty: 2
+    statement: 'Dla reakcji $\mathrm{CaCO_3(s) \rightleftarrows CaO(s) + CO_2(g)}$ stała równowagi ma postać $K = [\mathrm{CO_2}]$.'
+    answer: true
+    explanation: Substancji stałych nie wpisuje się do wyrażenia na stałą równowagi; zostaje tylko stężenie gazowego $\mathrm{CO_2}$.
+
+  - id: chem-rown-008
+    type: card
+    cke: IV.6
+    difficulty: 2
+    title: Co mówi wartość stałej równowagi
+    body: |-
+      - $K$ dla danej reakcji zależy **tylko od temperatury**; nie zmieniają jej stężenia, ciśnienie ani katalizator.
+      - Duża wartość $K$ ($K \gg 1$): w stanie równowagi przeważają produkty; mała ($K \ll 1$): przeważają substraty.
+      - Stała równowagi reakcji odwrotnej jest odwrotnością stałej reakcji wprost: $K' = \dfrac{1}{K}$.
+
+  - id: chem-rown-009
+    type: tf
+    cke: IV.6
+    info: chem-rown-008
+    difficulty: 2
+    statement: Dodanie do układu w stanie równowagi większej ilości substratu zwiększa wartość stałej równowagi.
+    answer: false
+    explanation: Zmienia się położenie równowagi (stężenia równowagowe), ale stała równowagi zależy tylko od temperatury.
+
+  - id: chem-rown-010
+    type: mcq
+    cke: IV.6
+    info: chem-rown-008
+    difficulty: 2
+    question: 'W pewnej temperaturze stała równowagi reakcji $\mathrm{A \rightleftarrows B}$ wynosi 4. Ile wynosi w tej temperaturze stała równowagi reakcji $\mathrm{B \rightleftarrows A}$?'
+    options:
+      - '0,25'
+      - '4'
+      - '−4'
+      - '16'
+    answer: 0
+    explanation: 'Stała reakcji odwrotnej to odwrotność stałej reakcji wprost: $1/4 = 0{,}25$.'
+
+  - id: chem-rown-011
+    type: card
+    cke: IV.7
+    difficulty: 2
+    title: Bilans stężeń w drodze do równowagi
+    body: |-
+      Stężenia reagentów zmieniają się zgodnie ze **stechiometrią**. Dla $\mathrm{A(g) \rightleftarrows 2B(g)}$: jeśli do równowagi przereagowało $x\ \mathrm{mol\cdot dm^{-3}}$ substancji A, to powstało $2x\ \mathrm{mol\cdot dm^{-3}}$ substancji B.
+
+      W obliczeniach: stężenie równowagowe = stężenie początkowe − ubytek (substraty) albo początkowe + przyrost (produkty). Do wyrażenia na $K$ wstawia się **stężenia równowagowe**.
+
+  - id: chem-rown-012
+    type: mcq
+    cke: IV.7
+    info: chem-rown-011
+    difficulty: 2
+    question: 'Do pustego reaktora wprowadzono gaz A o stężeniu $1{,}0\ \mathrm{mol\cdot dm^{-3}}$. Po ustaleniu równowagi $\mathrm{A(g) \rightleftarrows 2B(g)}$ stężenie A wynosiło $0{,}45\ \mathrm{mol\cdot dm^{-3}}$. Jakie było stężenie B?'
+    options:
+      - '$1{,}10\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$0{,}55\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$0{,}90\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$2{,}00\ \mathrm{mol\cdot dm^{-3}}$'
+    answer: 0
+    explanation: 'Przereagowało $1{,}0 - 0{,}45 = 0{,}55\ \mathrm{mol\cdot dm^{-3}}$ A, więc powstało $2\cdot 0{,}55 = 1{,}10\ \mathrm{mol\cdot dm^{-3}}$ B.'
+
+  - id: chem-rown-013
+    type: mcq
+    cke: IV.7
+    info: chem-rown-011
+    difficulty: 2
+    question: 'W stanie równowagi $\mathrm{H_2(g) + I_2(g) \rightleftarrows 2HI(g)}$ stężenia wynoszą: $[\mathrm{H_2}] = [\mathrm{I_2}] = 0{,}2\ \mathrm{mol\cdot dm^{-3}}$, $[\mathrm{HI}] = 1{,}4\ \mathrm{mol\cdot dm^{-3}}$. Ile wynosi stała równowagi?'
+    options:
+      - '49'
+      - '35'
+      - '7'
+      - '0,02'
+    answer: 0
+    explanation: '$K = \dfrac{1{,}4^2}{0{,}2\cdot 0{,}2} = \dfrac{1{,}96}{0{,}04} = 49$. Wynik 35 daje pominięcie potęgi przy $[\mathrm{HI}]$.'
+
+  - id: chem-rown-014
+    type: card
+    cke: IV.8
+    difficulty: 1
+    title: Reguła przekory
+    body: |-
+      **Reguła Le Chateliera-Brauna (reguła przekory)**: jeśli na układ w stanie równowagi zadziała czynnik zewnętrzny, w układzie zachodzą zmiany, które **zmniejszają skutki** tego działania; ustala się nowy stan równowagi.
+
+      Na stan równowagi wpływają: **stężenia** reagentów, **ciśnienie** (gdy zmienia się liczba moli gazów) i **temperatura**. Katalizator nie przesuwa równowagi.
+
+  - id: chem-rown-015
+    type: flashcard
+    cke: IV.8
+    info: chem-rown-014
+    difficulty: 1
+    front: Reguła przekory (Le Chateliera-Brauna)
+    back: Układ w stanie równowagi poddany działaniu czynnika zewnętrznego reaguje tak, aby zmniejszyć skutki tego działania.
+
+  - id: chem-rown-016
+    type: card
+    cke: IV.8
+    difficulty: 1
+    title: Wpływ stężenia na stan równowagi
+    body: |-
+      - **dodanie substratu** albo **usunięcie produktu**: równowaga przesuwa się w prawo (w stronę produktów), wydajność rośnie
+      - **dodanie produktu** albo usunięcie substratu: równowaga przesuwa się w lewo
+
+      Wartość stałej równowagi przy tym się nie zmienia; zmieniają się stężenia równowagowe.
+
+  - id: chem-rown-017
+    type: mcq
+    cke: IV.8
+    info: chem-rown-016
+    difficulty: 1
+    question: 'Jak można zwiększyć wydajność otrzymywania estru w reakcji $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$?'
+    options:
+      - usuwając wodę z mieszaniny reakcyjnej
+      - dodając wody do mieszaniny reakcyjnej
+      - dodając katalizatora
+      - dodając estru na początku reakcji
+    answer: 0
+    explanation: Usunięcie produktu przesuwa równowagę w prawo. Dodanie wody lub estru przesuwa ją w lewo, a katalizator nie zmienia położenia równowagi.
+
+  - id: chem-rown-018
+    type: card
+    cke: IV.8
+    difficulty: 2
+    title: Wpływ ciśnienia na stan równowagi
+    body: |-
+      Dotyczy reakcji z udziałem gazów. **Wzrost ciśnienia** (np. zmniejszenie objętości) przesuwa równowagę w stronę **mniejszej liczby moli gazów**, spadek ciśnienia w stronę większej.
+
+      - $\mathrm{N_2 + 3H_2 \rightleftarrows 2NH_3}$: 4 mole gazów → 2 mole; wzrost ciśnienia przesuwa równowagę w prawo
+      - $\mathrm{H_2 + I_2 \rightleftarrows 2HI}$: po obu stronach 2 mole gazów; zmiana ciśnienia **nie wpływa** na stan równowagi
+
+  - id: chem-rown-019
+    type: mcq
+    cke: IV.8
+    info: chem-rown-018
+    difficulty: 2
+    question: Dla której reakcji wzrost ciśnienia (przy stałej temperaturze) przesunie stan równowagi w stronę substratów?
+    options:
+      - '$\mathrm{N_2O_4(g) \rightleftarrows 2NO_2(g)}$'
+      - '$\mathrm{2SO_2(g) + O_2(g) \rightleftarrows 2SO_3(g)}$'
+      - '$\mathrm{N_2(g) + O_2(g) \rightleftarrows 2NO(g)}$'
+      - '$\mathrm{N_2(g) + 3H_2(g) \rightleftarrows 2NH_3(g)}$'
+    answer: 0
+    explanation: 'Wzrost ciśnienia sprzyja stronie z mniejszą liczbą moli gazów. Tylko w rozkładzie $\mathrm{N_2O_4}$ po stronie substratów jest mniej moli gazu (1 < 2). Dla syntezy NO ciśnienie nie ma wpływu.'
+
+  - id: chem-rown-020
+    type: tf
+    cke: IV.8
+    info: chem-rown-018
+    difficulty: 2
+    statement: 'Zwiększenie ciśnienia w układzie $\mathrm{H_2(g) + I_2(g) \rightleftarrows 2HI(g)}$ zwiększa wydajność otrzymywania jodowodoru.'
+    answer: false
+    explanation: Po obu stronach równania są 2 mole gazów, więc zmiana ciśnienia nie przesuwa stanu równowagi.
+
+  - id: chem-rown-021
+    type: card
+    cke: IV.8
+    difficulty: 2
+    title: Wpływ temperatury na stan równowagi
+    body: |-
+      **Wzrost temperatury** przesuwa równowagę w stronę reakcji **endoenergetycznej**, spadek w stronę egzoenergetycznej.
+
+      - reakcja wprost egzotermiczna ($\Delta H < 0$): ogrzanie przesuwa równowagę w lewo, wydajność i stała $K$ **maleją**
+      - reakcja wprost endotermiczna ($\Delta H > 0$): ogrzanie przesuwa równowagę w prawo, $K$ **rośnie**
+
+      Temperatura to jedyny z tych czynników, który zmienia wartość stałej równowagi.
+
+  - id: chem-rown-022
+    type: mcq
+    cke: IV.8
+    info: chem-rown-021
+    difficulty: 2
+    question: 'Dla reakcji $\mathrm{2SO_2(g) + O_2(g) \rightleftarrows 2SO_3(g)}$ $\Delta H < 0$. Które warunki sprzyjają dużej wydajności $\mathrm{SO_3}$ w stanie równowagi?'
+    options:
+      - niska temperatura i wysokie ciśnienie
+      - wysoka temperatura i wysokie ciśnienie
+      - niska temperatura i niskie ciśnienie
+      - wysoka temperatura i niskie ciśnienie
+    answer: 0
+    explanation: 'Reakcja egzotermiczna: niższa temperatura przesuwa równowagę w prawo. Z 3 moli gazów powstają 2 mole, więc wyższe ciśnienie także sprzyja produktowi.'
+
+  - id: chem-rown-023
+    type: tf
+    cke: IV.8
+    info: chem-rown-021
+    difficulty: 2
+    statement: 'Dla reakcji endotermicznej podwyższenie temperatury zwiększa wartość stałej równowagi.'
+    answer: true
+    explanation: Wzrost temperatury przesuwa równowagę w stronę reakcji endoenergetycznej, czyli w prawo, więc stosunek stężeń produktów do substratów (K) rośnie.
+
+  - id: chem-rown-024
+    type: mcq
+    cke: IV.8
+    info: chem-rown-021
+    difficulty: 3
+    question: 'Badano reakcję gazów. Gdy w stałej temperaturze zwiększano ciśnienie, zawartość produktu w mieszaninie równowagowej rosła; gdy przy stałym ciśnieniu podwyższano temperaturę, malała. Którą reakcję badano?'
+    options:
+      - '$\mathrm{N_2 + 3H_2 \rightleftarrows 2NH_3}$, $\Delta H^\circ = -91{,}8\ \mathrm{kJ}$'
+      - '$\mathrm{N_2 + O_2 \rightleftarrows 2NO}$, $\Delta H^\circ = 182{,}6\ \mathrm{kJ}$'
+      - '$\mathrm{H_2 + Cl_2 \rightleftarrows 2HCl}$, $\Delta H^\circ = -184{,}6\ \mathrm{kJ}$'
+      - '$\mathrm{2F_2 + O_2 \rightleftarrows 2F_2O}$, $\Delta H^\circ = 49{,}0\ \mathrm{kJ}$'
+    answer: 0
+    explanation: 'Spadek wydajności z temperaturą oznacza reakcję egzotermiczną, a wzrost z ciśnieniem: mniej moli gazów po stronie produktów. Oba warunki spełnia tylko synteza amoniaku (4 mole → 2 mole). Synteza HCl jest egzotermiczna, ale ciśnienie na nią nie wpływa.'
+
+  - id: chem-rown-025
+    type: card
+    cke: IV.8
+    difficulty: 2
+    title: Katalizator a stan równowagi
+    body: |-
+      Katalizator obniża energię aktywacji **reakcji wprost i odwrotnej** i przyspiesza obie w tym samym stopniu. Dlatego stan równowagi ustala się **szybciej**, ale jego położenie się nie zmienia: katalizator **nie zwiększa wydajności** reakcji ani nie zmienia stałej równowagi.
+
+  - id: chem-rown-026
+    type: tf
+    cke: IV.8
+    info: chem-rown-025
+    difficulty: 2
+    statement: Dodanie katalizatora do układu w stanie równowagi przesuwa równowagę w stronę produktów, bo przyspiesza reakcję wprost.
+    answer: false
+    explanation: Katalizator przyspiesza w tym samym stopniu reakcję wprost i odwrotną, więc położenie równowagi i wydajność się nie zmieniają.
+
+  - id: chem-rown-027
+    type: mcq
+    cke: IV.8
+    info: chem-rown-025
+    difficulty: 2
+    question: Jaki jest skutek użycia katalizatora w reakcji odwracalnej?
+    options:
+      - Stan równowagi ustala się szybciej, a skład mieszaniny równowagowej jest taki sam.
+      - Stan równowagi ustala się szybciej, a w mieszaninie równowagowej jest więcej produktów.
+      - Stała równowagi rośnie, bo maleje energia aktywacji.
+      - Reakcja przestaje być odwracalna i biegnie do końca.
+    answer: 0
+    explanation: Katalizator skraca czas dojścia do równowagi, ale nie zmienia jej położenia ani wartości stałej równowagi.
+
+  - id: chem-rown-028
+    type: tf
+    cke: IV.8
+    info: chem-rown-016
+    difficulty: 1
+    statement: 'Usuwanie produktu z układu w stanie równowagi przesuwa równowagę w stronę produktów.'
+    answer: true
+    explanation: 'Zgodnie z regułą przekory układ odtwarza część usuniętego produktu, więc równowaga przesuwa się w prawo, a wydajność rośnie.'

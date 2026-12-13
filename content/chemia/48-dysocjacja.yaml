@@ -1,0 +1,319 @@
+# Chemia (rozszerzona), Dysocjacja elektrolityczna: równania dysocjacji, dysocjacja stopniowa, stopień i stała dysocjacji, prawo rozcieńczeń Ostwalda.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+# Wartości stałych dysocjacji wg tablic CKE „Wybrane wzory i stałe fizykochemiczne…” (25°C).
+id: chem-dysocjacja
+subject: chemia
+title: Dysocjacja elektrolityczna
+cke: VI. Reakcje w roztworach wodnych
+order: 48
+items:
+  - id: chem-dys-001
+    type: card
+    cke: VI.1
+    difficulty: 1
+    title: Elektrolity i nieelektrolity
+    body: |-
+      **Dysocjacja elektrolityczna** to rozpad substancji na jony pod wpływem rozpuszczalnika (np. wody). Polarne cząsteczki wody otaczają jony (hydratacja) i oddzielają je od siebie.
+
+      - **elektrolity** (ich roztwory przewodzą prąd): kwasy, rozpuszczalne wodorotlenki, rozpuszczalne sole
+      - **nieelektrolity**: np. glukoza, sacharoza, etanol, glicerol; rozpuszczają się w wodzie jako cząsteczki, a ich roztwory nie przewodzą prądu
+
+  - id: chem-dys-002
+    type: mcq
+    cke: VI.1
+    info: chem-dys-001
+    difficulty: 1
+    question: Wodny roztwór której substancji nie przewodzi prądu elektrycznego?
+    options:
+      - sacharozy
+      - chlorku potasu
+      - kwasu octowego
+      - wodorotlenku sodu
+    answer: 0
+    explanation: 'Sacharoza jest nieelektrolitem: rozpuszcza się w postaci cząsteczek. Kwas octowy jest elektrolitem słabym, ale jego roztwór zawiera jony i przewodzi prąd.'
+
+  - id: chem-dys-003
+    type: card
+    cke: VI.1
+    difficulty: 1
+    title: Równania dysocjacji
+    body: |-
+      - kwas: $\mathrm{HNO_3 \rightarrow H^+ + NO_3^-}$ (dokładniej: $\mathrm{HNO_3 + H_2O \rightarrow H_3O^+ + NO_3^-}$)
+      - wodorotlenek: $\mathrm{Ca(OH)_2 \rightarrow Ca^{2+} + 2OH^-}$
+      - sól: $\mathrm{Al_2(SO_4)_3 \rightarrow 2Al^{3+} + 3SO_4^{2-}}$
+      - związki organiczne: $\mathrm{CH_3COOH \rightleftarrows CH_3COO^- + H^+}$, $\mathrm{HCOONa \rightarrow HCOO^- + Na^+}$
+
+      Elektrolity mocne zapisuje się strzałką w jedną stronę, słabe strzałką równowagi. Suma ładunków po prawej stronie musi być równa zeru.
+
+  - id: chem-dys-004
+    type: mcq
+    cke: VI.1
+    info: chem-dys-003
+    difficulty: 1
+    question: Które równanie poprawnie opisuje dysocjację siarczanu(VI) żelaza(III)?
+    options:
+      - '$\mathrm{Fe_2(SO_4)_3 \rightarrow 2Fe^{3+} + 3SO_4^{2-}}$'
+      - '$\mathrm{Fe_2(SO_4)_3 \rightarrow 3Fe^{2+} + 2SO_4^{3-}}$'
+      - '$\mathrm{Fe_2(SO_4)_3 \rightarrow Fe_2^{3+} + (SO_4)_3^{2-}}$'
+      - '$\mathrm{Fe_2(SO_4)_3 \rightarrow 2Fe^{3+} + 3S^{2-} + 6O_2}$'
+    answer: 0
+    explanation: 'Powstają 2 kationy $\mathrm{Fe^{3+}}$ (ładunek +6) i 3 aniony $\mathrm{SO_4^{2-}}$ (ładunek −6). Jon siarczanowy(VI) nie rozpada się na mniejsze drobiny.'
+
+  - id: chem-dys-005
+    type: tf
+    cke: VI.1
+    info: chem-dys-003
+    difficulty: 1
+    statement: 'Dysocjację kwasu octowego w wodzie zapisuje się strzałką równowagi, bo jest on elektrolitem słabym.'
+    answer: true
+    explanation: 'Tylko część cząsteczek $\mathrm{CH_3COOH}$ ulega dysocjacji, a w roztworze ustala się równowaga między cząsteczkami a jonami.'
+
+  - id: chem-dys-006
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Dysocjacja stopniowa
+    body: |-
+      Kwasy wieloprotonowe dysocjują **stopniowo**, za każdym razem odszczepiając jeden kation wodoru:
+      $$\mathrm{H_3PO_4 \rightleftarrows H^+ + H_2PO_4^-}$$
+      $$\mathrm{H_2PO_4^- \rightleftarrows H^+ + HPO_4^{2-}}$$
+      $$\mathrm{HPO_4^{2-} \rightleftarrows H^+ + PO_4^{3-}}$$
+      Każdy kolejny etap zachodzi w **mniejszym stopniu** ($K_{a1} > K_{a2} > K_{a3}$), bo trudniej oderwać $\mathrm{H^+}$ od jonu ujemnego. Dlatego w roztworze $\mathrm{H_3PO_4}$ jonów $\mathrm{PO_4^{3-}}$ jest bardzo mało.
+
+  - id: chem-dys-007
+    type: order
+    cke: VI.1
+    info: chem-dys-006
+    difficulty: 2
+    prompt: 'Uszereguj drobiny tak, aby każda następna powstawała z poprzedniej w kolejnym etapie dysocjacji kwasu ortofosforowego(V).'
+    items:
+      - '$\mathrm{H_3PO_4}$'
+      - '$\mathrm{H_2PO_4^-}$'
+      - '$\mathrm{HPO_4^{2-}}$'
+      - '$\mathrm{PO_4^{3-}}$'
+
+  - id: chem-dys-008
+    type: tf
+    cke: VI.1
+    info: chem-dys-006
+    difficulty: 2
+    statement: 'W wodnym roztworze kwasu ortofosforowego(V) spośród anionów najwięcej jest jonów $\mathrm{PO_4^{3-}}$.'
+    answer: false
+    explanation: 'Dysocjacja zachodzi głównie w pierwszym etapie, więc najwięcej jest jonów $\mathrm{H_2PO_4^-}$; jony $\mathrm{PO_4^{3-}}$ powstają dopiero w trzecim, najsłabszym etapie.'
+
+  - id: chem-dys-009
+    type: mcq
+    cke: VI.1
+    info: chem-dys-006
+    difficulty: 2
+    question: 'Które równanie opisuje drugi etap dysocjacji kwasu siarkowodorowego?'
+    options:
+      - '$\mathrm{HS^- \rightleftarrows H^+ + S^{2-}}$'
+      - '$\mathrm{H_2S \rightleftarrows H^+ + HS^-}$'
+      - '$\mathrm{H_2S \rightleftarrows 2H^+ + S^{2-}}$'
+      - '$\mathrm{HS^- + H^+ \rightleftarrows H_2S}$'
+    answer: 0
+    explanation: 'W pierwszym etapie powstaje jon $\mathrm{HS^-}$, który w drugim etapie odszczepia kolejny kation wodoru.'
+
+  - id: chem-dys-010
+    type: card
+    cke: VI.2
+    difficulty: 1
+    title: Stopień dysocjacji
+    body: |-
+      **Stopień dysocjacji** $\alpha$ to stosunek liczby cząsteczek (moli), które uległy dysocjacji, do liczby cząsteczek (moli) wprowadzonych do roztworu:
+      $$\alpha = \frac{n_{\text{zdysocjowanych}}}{n_{\text{wprowadzonych}}} = \frac{c_{\text{zdysocjowana}}}{c_0}$$
+      Przyjmuje wartości od 0 do 1 (od 0 do 100%).
+
+      - **elektrolity mocne**: w rozcieńczonych roztworach $\alpha \approx 1$
+      - **elektrolity słabe**: $\alpha$ znacznie mniejsze od 1
+
+  - id: chem-dys-011
+    type: mcq
+    cke: VI.2
+    info: chem-dys-010
+    difficulty: 1
+    question: 'Do roztworu wprowadzono 0,5 mola słabego kwasu HA, z czego 0,01 mola uległo dysocjacji. Ile wynosi stopień dysocjacji?'
+    options:
+      - '2%'
+      - '0,5%'
+      - '5%'
+      - '50%'
+    answer: 0
+    explanation: '$\alpha = 0{,}01 : 0{,}5 = 0{,}02 = 2\%$.'
+
+  - id: chem-dys-012
+    type: card
+    cke: VI.2
+    difficulty: 2
+    title: Mocne i słabe elektrolity
+    body: |-
+      - **mocne kwasy**: $\mathrm{HCl}$, $\mathrm{HBr}$, $\mathrm{HI}$, $\mathrm{HNO_3}$, $\mathrm{HClO_4}$, $\mathrm{H_2SO_4}$ (pierwszy etap)
+      - **słabe kwasy**: np. $\mathrm{HF}$, $\mathrm{H_2S}$, $\mathrm{HNO_2}$, $\mathrm{H_2CO_3}$, $\mathrm{CH_3COOH}$
+      - **mocne zasady**: wodorotlenki litowców oraz $\mathrm{Ca(OH)_2}$, $\mathrm{Sr(OH)_2}$, $\mathrm{Ba(OH)_2}$
+      - **słaba zasada**: amoniak w wodzie
+      - prawie wszystkie **rozpuszczalne sole** to elektrolity mocne
+
+  - id: chem-dys-013
+    type: mcq
+    cke: VI.2
+    info: chem-dys-012
+    difficulty: 1
+    question: Który kwas jest elektrolitem słabym?
+    options:
+      - '$\mathrm{HF}$'
+      - '$\mathrm{HCl}$'
+      - '$\mathrm{HBr}$'
+      - '$\mathrm{HNO_3}$'
+    answer: 0
+    explanation: 'Kwas fluorowodorowy jest słaby ($K_a = 6{,}31\cdot 10^{-4}$), w przeciwieństwie do pozostałych kwasów fluorowcowodorowych i kwasu azotowego(V).'
+
+  - id: chem-dys-014
+    type: card
+    cke: VI.2
+    difficulty: 2
+    title: Od czego zależy stopień dysocjacji
+    body: |-
+      Stopień dysocjacji słabego elektrolitu zależy od:
+      - **rodzaju** elektrolitu i rozpuszczalnika
+      - **stężenia**: im roztwór bardziej rozcieńczony, tym $\alpha$ **większe**
+      - **temperatury**
+      - **obecności wspólnego jonu**: dodanie mocnego elektrolitu z takim samym jonem (np. $\mathrm{CH_3COONa}$ do roztworu $\mathrm{CH_3COOH}$) przesuwa równowagę dysocjacji w lewo i **zmniejsza** $\alpha$
+
+  - id: chem-dys-015
+    type: tf
+    cke: VI.2
+    info: chem-dys-014
+    difficulty: 2
+    statement: Dodanie octanu sodu do roztworu kwasu octowego zwiększa stopień dysocjacji kwasu octowego.
+    answer: false
+    explanation: 'Octan sodu wprowadza wspólny jon $\mathrm{CH_3COO^-}$, więc zgodnie z regułą przekory równowaga $\mathrm{CH_3COOH \rightleftarrows CH_3COO^- + H^+}$ przesuwa się w lewo i stopień dysocjacji maleje.'
+
+  - id: chem-dys-016
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Stała dysocjacji Ka i Kb
+    body: |-
+      Dla słabego kwasu $\mathrm{HA \rightleftarrows H^+ + A^-}$ i słabej zasady $\mathrm{B + H_2O \rightleftarrows BH^+ + OH^-}$:
+      $$K_a = \frac{[\mathrm{H^+}]\cdot[\mathrm{A^-}]}{[\mathrm{HA}]}\qquad K_b = \frac{[\mathrm{BH^+}]\cdot[\mathrm{OH^-}]}{[\mathrm{B}]}$$
+      Stała dysocjacji zależy od rodzaju elektrolitu i **temperatury**, ale **nie od stężenia** (w przeciwieństwie do stopnia dysocjacji). Często podaje się $\mathrm{p}K = -\log K$.
+
+  - id: chem-dys-017
+    type: tf
+    cke: VI.3
+    info: chem-dys-016
+    difficulty: 2
+    statement: Po rozcieńczeniu roztworu kwasu octowego wodą rośnie jego stała dysocjacji.
+    answer: false
+    explanation: Stała dysocjacji nie zależy od stężenia (tylko od temperatury). Po rozcieńczeniu rośnie stopień dysocjacji.
+
+  - id: chem-dys-018
+    type: mcq
+    cke: VI.3
+    info: chem-dys-016
+    difficulty: 2
+    question: 'Które wyrażenie jest stałą dysocjacji amoniaku w wodzie?'
+    options:
+      - '$K_b = \dfrac{[\mathrm{NH_4^+}]\cdot[\mathrm{OH^-}]}{[\mathrm{NH_3}]}$'
+      - '$K_b = \dfrac{[\mathrm{NH_3}]}{[\mathrm{NH_4^+}]\cdot[\mathrm{OH^-}]}$'
+      - '$K_b = \dfrac{[\mathrm{NH_4^+}]\cdot[\mathrm{H^+}]}{[\mathrm{NH_3}]}$'
+      - '$K_b = \dfrac{[\mathrm{NH_3}]\cdot[\mathrm{H_2O}]}{[\mathrm{NH_4^+}]\cdot[\mathrm{OH^-}]}$'
+    answer: 0
+    explanation: 'Dla $\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$ produkty są w liczniku, a stężenia wody (rozpuszczalnika) się nie wpisuje.'
+
+  - id: chem-dys-019
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Porównywanie mocy elektrolitów
+    body: |-
+      Im **większa** stała dysocjacji $K_a$ (im **mniejsze** $\mathrm{p}K_a$), tym kwas jest **mocniejszy**; analogicznie dla zasad i $K_b$.
+
+      Przykłady (25°C, tablice CKE):
+      - $\mathrm{HNO_2}$: $K_a = 5{,}62\cdot 10^{-4}$
+      - $\mathrm{HCOOH}$: $K_a = 1{,}78\cdot 10^{-4}$
+      - $\mathrm{CH_3COOH}$: $K_a = 1{,}75\cdot 10^{-5}$
+      - $\mathrm{HClO}$: $K_a = 3{,}98\cdot 10^{-8}$
+
+      Porównując roztwory o jednakowym stężeniu, mocniejszy kwas daje większe stężenie jonów $\mathrm{H^+}$ (niższe pH).
+
+  - id: chem-dys-020
+    type: order
+    cke: VI.5
+    info: chem-dys-019
+    difficulty: 2
+    prompt: Uszereguj kwasy od najmocniejszego do najsłabszego.
+    items:
+      - '$\mathrm{HNO_2}$ ($K_a = 5{,}62\cdot 10^{-4}$)'
+      - '$\mathrm{HCOOH}$ ($K_a = 1{,}78\cdot 10^{-4}$)'
+      - '$\mathrm{CH_3COOH}$ ($K_a = 1{,}75\cdot 10^{-5}$)'
+      - '$\mathrm{HClO}$ ($K_a = 3{,}98\cdot 10^{-8}$)'
+
+  - id: chem-dys-021
+    type: mcq
+    cke: VI.5
+    info: chem-dys-019
+    difficulty: 2
+    question: 'Kwas X ma $\mathrm{p}K_a = 3{,}25$, a kwas Y $\mathrm{p}K_a = 4{,}76$. Który wniosek jest poprawny dla roztworów o jednakowym stężeniu?'
+    options:
+      - Kwas X jest mocniejszy i jego roztwór ma niższe pH.
+      - Kwas Y jest mocniejszy, bo ma większe pKa.
+      - Kwas X jest mocniejszy, ale jego roztwór ma wyższe pH.
+      - Oba kwasy mają tę samą moc, bo oba są słabe.
+    answer: 0
+    explanation: 'Mniejsze $\mathrm{p}K_a$ oznacza większe $K_a$, czyli mocniejszy kwas, który przy tym samym stężeniu daje więcej jonów $\mathrm{H^+}$.'
+
+  - id: chem-dys-022
+    type: card
+    cke: VI.4
+    difficulty: 3
+    title: Prawo rozcieńczeń Ostwalda
+    body: |-
+      Dla słabego elektrolitu typu HA o stężeniu $c_0$:
+      $$K = \frac{\alpha^2 c_0}{1-\alpha}$$
+      Gdy $\alpha$ jest małe (zwykle przyjmuje się $\alpha < 5\%$), $1 - \alpha \approx 1$, więc:
+      $$K \approx \alpha^2 c_0 \qquad \alpha \approx \sqrt{\frac{K}{c_0}}$$
+      Wniosek: rozcieńczenie roztworu 100 razy zwiększa $\alpha$ około 10 razy (np. dla $\mathrm{CH_3COOH}$: przy $c_0 = 1\ \mathrm{mol\cdot dm^{-3}}$ $\alpha \approx 0{,}42\%$, przy $0{,}01\ \mathrm{mol\cdot dm^{-3}}$ $\alpha \approx 4{,}2\%$), a stała $K$ się nie zmienia.
+
+  - id: chem-dys-023
+    type: mcq
+    cke: VI.4
+    info: chem-dys-022
+    difficulty: 3
+    question: 'W roztworze słabego kwasu HA o stężeniu $0{,}1\ \mathrm{mol\cdot dm^{-3}}$ stopień dysocjacji wynosi 1%. Ile wynosi (w przybliżeniu) stała dysocjacji tego kwasu?'
+    options:
+      - '$1\cdot 10^{-5}$'
+      - '$1\cdot 10^{-3}$'
+      - '$1\cdot 10^{-4}$'
+      - '$1\cdot 10^{-6}$'
+    answer: 0
+    explanation: '$K \approx \alpha^2 c_0 = (0{,}01)^2\cdot 0{,}1 = 1\cdot 10^{-5}$. Wynik $10^{-3}$ daje pominięcie kwadratu przy $\alpha$.'
+
+  - id: chem-dys-024
+    type: tf
+    cke: VI.4
+    info: chem-dys-022
+    difficulty: 3
+    statement: 'Gdy stopień dysocjacji słabego kwasu jest mały, czterokrotne rozcieńczenie roztworu zwiększa stopień dysocjacji około 2 razy.'
+    answer: true
+    explanation: '$\alpha \approx \sqrt{K/c_0}$: stężenie maleje 4 razy, więc $\alpha$ rośnie $\sqrt{4} = 2$ razy.'
+
+  - id: chem-dys-025
+    type: tf
+    cke: VI.4
+    info: chem-dys-022
+    difficulty: 3
+    statement: Ponieważ stopień dysocjacji słabego kwasu rośnie po rozcieńczeniu, stężenie jonów wodorowych w roztworze po rozcieńczeniu także rośnie.
+    answer: false
+    explanation: '$[\mathrm{H^+}] = \alpha c_0 \approx \sqrt{K c_0}$, więc po rozcieńczeniu stężenie jonów wodorowych maleje (pH rośnie), mimo że rośnie $\alpha$.'
+
+  - id: chem-dys-026
+    type: tf
+    cke: VI.2
+    info: chem-dys-010
+    difficulty: 1
+    statement: 'W rozcieńczonym roztworze kwasu solnego stopień dysocjacji HCl jest bliski 1 (100%).'
+    answer: true
+    explanation: 'HCl jest elektrolitem mocnym, więc w rozcieńczonym roztworze praktycznie wszystkie cząsteczki ulegają dysocjacji.'

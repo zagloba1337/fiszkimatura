@@ -1,0 +1,636 @@
+# Chemia (rozszerzona), dział XVI: kwasy karboksylowe. Budowa i nazwy, otrzymywanie, dysocjacja,
+# sole, estry i amidy, czynniki wpływające na moc kwasów, porównywanie mocy kwasów, zastosowania,
+# hydroksykwasy, laktony i laktydy. Status draft = czeka na sprawdzenie przez człowieka.
+id: chem-kwasy-karboksylowe
+subject: chemia
+title: Kwasy karboksylowe
+cke: 'XVI. Kwasy karboksylowe'
+order: 160
+items:
+  - id: chem-kwas-001
+    type: card
+    cke: XVI.1
+    difficulty: 1
+    title: Grupa karboksylowa i reszta kwasowa
+    body: |-
+      Kwasy karboksylowe mają grupę karboksylową $\mathrm{{-}COOH}$: przy jednym atomie węgla są grupa $\mathrm{C{=}O}$ i grupa $\mathrm{{-}OH}$. Wzór ogólny $\mathrm{R{-}COOH}$, gdzie R to atom wodoru, grupa węglowodorowa alifatyczna, np. alkilowa (kwasy alifatyczne), albo aromatyczna (np. kwas benzoesowy $\mathrm{C_6H_5COOH}$).
+
+      Jako kation $\mathrm{H^+}$ odłącza się tylko atom wodoru grupy $\mathrm{{-}COOH}$. To, co zostaje, $\mathrm{R{-}COO}$, to **reszta kwasowa**; w solach występuje jako anion $\mathrm{R{-}COO^-}$.
+
+  - id: chem-kwas-002
+    type: tf
+    cke: XVI.1
+    info: chem-kwas-001
+    difficulty: 1
+    statement: 'W kwasie etanowym $\mathrm{CH_3COOH}$ resztą kwasową jest grupa $\mathrm{CH_3}$.'
+    answer: false
+    explanation: 'Reszta kwasowa to część pozostała po odłączeniu atomu wodoru grupy karboksylowej, czyli $\mathrm{CH_3COO}$.'
+
+  - id: chem-kwas-003
+    type: mcq
+    cke: XVI.1
+    info: chem-kwas-001
+    difficulty: 1
+    question: 'Ile atomów wodoru z cząsteczki kwasu etanowego $\mathrm{CH_3COOH}$ może odłączyć się w roztworze wodnym jako kation $\mathrm{H^+}$?'
+    options:
+      - '1'
+      - '2'
+      - '3'
+      - '4'
+    answer: 0
+    explanation: 'Odłącza się tylko atom wodoru grupy karboksylowej. Atomy wodoru grupy metylowej nie mają właściwości kwasowych.'
+
+  - id: chem-kwas-004
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Nazwy kwasów karboksylowych
+    body: |-
+      Nazwa: kwas + nazwa węglowodoru o tej samej liczbie atomów C (z atomem C grupy $\mathrm{{-}COOH}$, który ma numer 1) + **-owy**:
+      - $\mathrm{HCOOH}$ kwas metanowy (mrówkowy), $\mathrm{CH_3COOH}$ kwas etanowy (octowy),
+      - $\mathrm{C_2H_5COOH}$ kwas propanowy, $\mathrm{C_3H_7COOH}$ kwas butanowy (masłowy),
+      - $\mathrm{C_6H_5COOH}$ kwas benzenokarboksylowy (benzoesowy), $\mathrm{HOOC{-}COOH}$ kwas etanodiowy (szczawiowy).
+
+      Np. $\mathrm{CH_3{-}CH(CH_3){-}COOH}$ to kwas 2-metylopropanowy.
+
+  - id: chem-kwas-005
+    type: pairs
+    cke: XII.1
+    info: chem-kwas-004
+    difficulty: 1
+    prompt: Dopasuj nazwę systematyczną kwasu do nazwy zwyczajowej.
+    pairs:
+      - [kwas metanowy, kwas mrówkowy]
+      - [kwas etanowy, kwas octowy]
+      - [kwas butanowy, kwas masłowy]
+      - [kwas etanodiowy, kwas szczawiowy]
+      - [kwas benzenokarboksylowy, kwas benzoesowy]
+
+  - id: chem-kwas-006
+    type: mcq
+    cke: XII.1
+    info: chem-kwas-004
+    difficulty: 2
+    question: 'Jaka jest nazwa systematyczna związku $\mathrm{CH_3{-}CH_2{-}CH(CH_3){-}COOH}$?'
+    options:
+      - kwas 2-metylobutanowy
+      - kwas 3-metylobutanowy
+      - kwas 2-etylopropanowy
+      - kwas pentanowy
+    answer: 0
+    explanation: 'Łańcuch główny ma 4 atomy C, numerowane od atomu węgla grupy $\mathrm{{-}COOH}$ (C1); grupa metylowa jest przy C2. Kwas pentanowy to izomer o łańcuchu prostym.'
+
+  - id: chem-kwas-007
+    type: card
+    cke: XII.6
+    difficulty: 1
+    title: Właściwości fizyczne kwasów karboksylowych
+    body: |-
+      Kwasy od metanowego do butanowego to ciecze o ostrym lub nieprzyjemnym zapachu, mieszające się z wodą bez ograniczeń (wiązania wodorowe z cząsteczkami wody). Ze wzrostem długości łańcucha rozpuszczalność w wodzie maleje. Wyższe kwasy tłuszczowe (np. palmitynowy, stearynowy) są ciałami stałymi nierozpuszczalnymi w wodzie. Kwas benzoesowy jest ciałem stałym słabo rozpuszczalnym w zimnej wodzie.
+
+  - id: chem-kwas-008
+    type: tf
+    cke: XII.6
+    info: chem-kwas-007
+    difficulty: 1
+    statement: 'Kwas stearynowy, w przeciwieństwie do kwasu octowego, jest nierozpuszczalny w wodzie.'
+    answer: true
+    explanation: 'Długi łańcuch węglowodorowy (część hydrofobowa) sprawia, że wyższe kwasy tłuszczowe nie rozpuszczają się w wodzie, a kwas octowy miesza się z nią bez ograniczeń.'
+
+  - id: chem-kwas-009
+    type: card
+    cke: XVI.2
+    difficulty: 2
+    title: Otrzymywanie kwasów karboksylowych
+    body: |-
+      - utlenianie alkoholi I-rzędowych (przez aldehyd), np. $\mathrm{K_2Cr_2O_7}$ lub $\mathrm{KMnO_4}$ w środowisku kwasowym,
+      - utlenianie aldehydów, np. tlenem wobec katalizatora: $\mathrm{2CH_3CHO + O_2 \xrightarrow{\text{kat.}} 2CH_3COOH}$,
+      - **fermentacja octowa**: bakterie octowe utleniają etanol tlenem z powietrza: $\mathrm{C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O}$,
+      - wypieranie kwasu z jego soli mocniejszym kwasem: $\mathrm{CH_3COONa + HCl \rightarrow CH_3COOH + NaCl}$.
+
+      Alkohole II-rzędowe utleniają się do ketonów, nie do kwasów.
+
+  - id: chem-kwas-010
+    type: mcq
+    cke: XVI.2
+    info: chem-kwas-009
+    difficulty: 2
+    question: Z którego związku można otrzymać kwas propanowy przez utlenienie?
+    options:
+      - propan-1-ol
+      - propan-2-ol
+      - propanon
+      - etanal
+    answer: 0
+    explanation: 'Alkohol I-rzędowy propan-1-ol utlenia się przez propanal do kwasu propanowego. Propan-2-ol daje propanon, a etanal kwas etanowy.'
+
+  - id: chem-kwas-011
+    type: tf
+    cke: XVI.2
+    info: chem-kwas-009
+    difficulty: 2
+    statement: 'Fermentacja octowa polega na beztlenowym przekształceniu glukozy w kwas octowy.'
+    answer: false
+    explanation: 'W fermentacji octowej bakterie octowe utleniają etanol tlenem z powietrza do kwasu octowego.'
+
+  - id: chem-kwas-012
+    type: flashcard
+    cke: XVI.2
+    info: chem-kwas-009
+    difficulty: 1
+    front: Jak otrzymać kwas octowy z octanu sodu?
+    back: 'Działając mocniejszym kwasem, np. kwasem solnym: $\mathrm{CH_3COONa + HCl \rightarrow CH_3COOH + NaCl}$.'
+
+  - id: chem-kwas-013
+    type: card
+    cke: XVI.2
+    difficulty: 3
+    title: Utlenianie do kwasów, równania jonowe
+    body: |-
+      Aldehyd utleniany dichromianem(VI) w środowisku kwasowym (pomarańczowy roztwór zmienia barwę na zieloną):
+
+      $\mathrm{3CH_3CHO + Cr_2O_7^{2-} + 8H^+ \rightarrow 3CH_3COOH + 2Cr^{3+} + 4H_2O}$
+
+      Alkohol I-rzędowy utleniany manganianem(VII) w środowisku kwasowym (fioletowy roztwór się odbarwia):
+
+      $\mathrm{5CH_3CH_2CH_2OH + 4MnO_4^- + 12H^+ \rightarrow 5CH_3CH_2COOH + 4Mn^{2+} + 11H_2O}$
+
+      Aldehyd oddaje 2 elektrony, alkohol I-rzędowy utleniany do kwasu 4 elektrony.
+
+  - id: chem-kwas-014
+    type: tf
+    cke: XVI.2
+    info: chem-kwas-013
+    difficulty: 3
+    statement: 'W reakcji etanalu z jonami dichromianowymi(VI) w środowisku kwasowym na jeden jon $\mathrm{Cr_2O_7^{2-}}$ przypadają trzy cząsteczki etanalu.'
+    answer: true
+    explanation: 'Jon dichromianowy(VI) przyjmuje 6 elektronów (2 atomy Cr: +VI na +III), a cząsteczka etanalu oddaje 2, więc stosunek wynosi 3 : 1.'
+
+  - id: chem-kwas-015
+    type: mcq
+    cke: XVI.2
+    info: chem-kwas-013
+    difficulty: 3
+    question: 'Ile elektronów oddaje cząsteczka propan-1-olu utleniana do kwasu propanowego?'
+    options:
+      - '4'
+      - '2'
+      - '5'
+      - '6'
+    answer: 0
+    explanation: 'Atom węgla grupy $\mathrm{{-}CH_2OH}$ zmienia stopień utlenienia z −I na +III. Stąd stosunek 5 cząsteczek alkoholu do 4 jonów $\mathrm{MnO_4^-}$, z których każdy przyjmuje 5 elektronów.'
+
+  - id: chem-kwas-016
+    type: card
+    cke: XVI.3
+    difficulty: 1
+    title: Dysocjacja kwasów karboksylowych
+    body: |-
+      Typowe rozpuszczalne w wodzie kwasy karboksylowe (np. metanowy, etanowy, propanowy) to **słabe elektrolity**: dysocjują częściowo i odwracalnie, np.
+
+      $\mathrm{CH_3COOH \rightleftarrows CH_3COO^- + H^+}$ albo $\mathrm{CH_3COOH + H_2O \rightleftarrows CH_3COO^- + H_3O^+}$
+
+      Powstają kationy wodoru (oksoniowe) i aniony karboksylanowe: etanianowe (octanowe), metanianowe (mrówczanowe), propanianowe. Kwas etanodiowy (szczawiowy) dysocjuje dwustopniowo.
+
+  - id: chem-kwas-017
+    type: tf
+    cke: XVI.3
+    info: chem-kwas-016
+    difficulty: 1
+    statement: 'Kwas etanowy w roztworze wodnym dysocjuje tylko częściowo, a dysocjacja jest odwracalna.'
+    answer: true
+    explanation: 'To słaby elektrolit: w roztworze ustala się równowaga między cząsteczkami kwasu a jonami.'
+
+  - id: chem-kwas-018
+    type: mcq
+    cke: XVI.3
+    info: chem-kwas-016
+    difficulty: 2
+    question: Które równanie poprawnie opisuje dysocjację kwasu propanowego?
+    options:
+      - '$\mathrm{C_2H_5COOH \rightleftarrows C_2H_5COO^- + H^+}$'
+      - '$\mathrm{C_2H_5COOH \rightleftarrows C_2H_5CO^+ + OH^-}$'
+      - '$\mathrm{C_2H_5COOH \rightleftarrows C_2H_4COOH^- + H^+}$'
+      - '$\mathrm{C_2H_5COOH \rightarrow C_2H_5COO^- + H^+}$'
+    answer: 0
+    explanation: 'Kation wodoru odłącza się od grupy karboksylowej, a dysocjacja słabego kwasu jest odwracalna. Kwasy nie odszczepiają jonów $\mathrm{OH^-}$, a atomy wodoru grupy alkilowej się nie odłączają.'
+
+  - id: chem-kwas-019
+    type: cloze
+    cke: XVI.3
+    info: chem-kwas-016
+    difficulty: 1
+    text: 'W wyniku dysocjacji kwasu metanowego powstają kationy wodoru i aniony [[metanianowe|mrówczanowe]].'
+
+  - id: chem-kwas-020
+    type: tf
+    cke: XVI.3
+    info: chem-kwas-016
+    difficulty: 2
+    statement: 'Kwas etanodiowy (szczawiowy) dysocjuje dwustopniowo.'
+    answer: true
+    explanation: 'Ma dwie grupy karboksylowe, więc odłącza kolejno dwa kationy wodoru: $\mathrm{HOOC{-}COOH \rightleftarrows HOOC{-}COO^- + H^+}$, potem $\mathrm{HOOC{-}COO^- \rightleftarrows {^-}OOC{-}COO^- + H^+}$.'
+
+  - id: chem-kwas-021
+    type: card
+    cke: XVI.4
+    difficulty: 1
+    title: 'Sole: reakcje z metalami i tlenkami metali'
+    body: |-
+      - z metalami aktywniejszymi od wodoru (np. Mg, Zn) powstają sól i wodór: $\mathrm{2CH_3COOH + Mg \rightarrow (CH_3COO)_2Mg + H_2\uparrow}$ (etanian magnezu); miedź, metal mniej aktywny od wodoru, nie reaguje,
+      - z tlenkami metali powstają sól i woda: $\mathrm{2CH_3COOH + CuO \rightarrow (CH_3COO)_2Cu + H_2O}$ (etanian miedzi(II)); czarny tlenek roztwarza się, najszybciej podczas ogrzewania.
+
+  - id: chem-kwas-022
+    type: mcq
+    cke: XVI.4
+    info: chem-kwas-021
+    difficulty: 1
+    question: Który metal nie reaguje z kwasem octowym?
+    options:
+      - miedź
+      - magnez
+      - cynk
+      - wapń
+    answer: 0
+    explanation: 'Miedź jest metalem mniej aktywnym od wodoru, więc nie wypiera go z kwasu. Magnez, cynk i wapń reagują z wydzieleniem wodoru.'
+
+  - id: chem-kwas-023
+    type: mcq
+    cke: XVI.4
+    info: chem-kwas-021
+    difficulty: 1
+    question: Jaki jest wzór etanianu magnezu?
+    options:
+      - '$\mathrm{(CH_3COO)_2Mg}$'
+      - '$\mathrm{CH_3COOMg}$'
+      - '$\mathrm{(CH_3COO)Mg_2}$'
+      - '$\mathrm{(CH_3)_2COOMg}$'
+    answer: 0
+    explanation: 'Magnez tworzy kation $\mathrm{Mg^{2+}}$, a reszta kwasowa $\mathrm{CH_3COO^-}$ ma ładunek 1−, więc na jeden kation przypadają dwie reszty kwasowe.'
+
+  - id: chem-kwas-024
+    type: tf
+    cke: XVI.4
+    info: chem-kwas-021
+    difficulty: 1
+    statement: 'W reakcji kwasu etanowego z tlenkiem miedzi(II) wydziela się wodór.'
+    answer: false
+    explanation: 'Z tlenkiem metalu powstają sól i woda. Wodór wydziela się w reakcji kwasu z metalem aktywniejszym od wodoru.'
+
+  - id: chem-kwas-025
+    type: card
+    cke: XVI.4
+    difficulty: 1
+    title: 'Sole: zobojętnianie i reakcja z solami słabszych kwasów'
+    body: |-
+      - z wodorotlenkami: $\mathrm{CH_3COOH + NaOH \rightarrow CH_3COONa + H_2O}$; w zapisie jonowym skróconym słaby kwas zapisuje się w formie cząsteczkowej: $\mathrm{CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O}$,
+      - z solami słabszych kwasów, np. z węglanami (kwas octowy jest mocniejszy od kwasu węglowego): $\mathrm{2CH_3COOH + Na_2CO_3 \rightarrow 2CH_3COONa + H_2O + CO_2\uparrow}$; widać pienienie się, wydziela się bezbarwny gaz.
+
+  - id: chem-kwas-026
+    type: tf
+    cke: XVI.4
+    info: chem-kwas-025
+    difficulty: 2
+    statement: 'W skróconym zapisie jonowym reakcji kwasu octowego z NaOH kwas zapisuje się w postaci jonów $\mathrm{CH_3COO^-}$ i $\mathrm{H^+}$.'
+    answer: false
+    explanation: 'Kwas octowy jest słabym elektrolitem, więc zapisuje się go w formie cząsteczkowej: $\mathrm{CH_3COOH + OH^- \rightarrow CH_3COO^- + H_2O}$.'
+
+  - id: chem-kwas-027
+    type: mcq
+    cke: XVI.4
+    info: chem-kwas-025
+    difficulty: 1
+    question: Co widać po dodaniu octu do węglanu sodu?
+    options:
+      - wydzielają się pęcherzyki bezbarwnego gazu
+      - wytrąca się biały osad
+      - roztwór barwi się na niebiesko
+      - nie widać żadnych objawów reakcji
+    answer: 0
+    explanation: 'Kwas octowy jest mocniejszy od kwasu węglowego i wypiera go z soli; kwas węglowy rozkłada się na wodę i tlenek węgla(IV), który się wydziela.'
+
+  - id: chem-kwas-028
+    type: flashcard
+    cke: XVI.4
+    info: chem-kwas-025
+    difficulty: 2
+    front: Równanie jonowe skrócone reakcji kwasu octowego z węglanem sodu
+    back: '$\mathrm{2CH_3COOH + CO_3^{2-} \rightarrow 2CH_3COO^- + H_2O + CO_2\uparrow}$'
+
+  - id: chem-kwas-029
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Kwasy karboksylowe tworzą estry
+    body: |-
+      Kwas karboksylowy reaguje z alkoholem w obecności stężonego kwasu siarkowego(VI), podczas ogrzewania; reakcja jest odwracalna:
+
+      $\mathrm{CH_3COOH + CH_3CH_2OH \rightleftarrows CH_3COOCH_2CH_3 + H_2O}$ (etanian etylu)
+
+      Grupa $\mathrm{{-}OH}$ odłącza się od kwasu, a atom wodoru od grupy hydroksylowej alkoholu. Nazwa estru: nazwa anionu kwasu + nazwa grupy alkilowej alkoholu w dopełniaczu.
+
+  - id: chem-kwas-030
+    type: mcq
+    cke: XVI.4
+    info: chem-kwas-029
+    difficulty: 1
+    question: Jaki ester powstaje z kwasu propanowego i metanolu?
+    options:
+      - propanian metylu
+      - metanian propylu
+      - etanian propylu
+      - propanian etylu
+    answer: 0
+    explanation: 'Pierwsza część nazwy pochodzi od kwasu (propanian), druga od alkoholu (metyl).'
+
+  - id: chem-kwas-031
+    type: tf
+    cke: XVI.4
+    info: chem-kwas-029
+    difficulty: 2
+    statement: 'Woda powstająca w reakcji estryfikacji zawiera atom tlenu z grupy hydroksylowej alkoholu.'
+    answer: false
+    explanation: 'Grupa $\mathrm{{-}OH}$ odłącza się od kwasu karboksylowego, a od alkoholu tylko atom wodoru, więc atom tlenu cząsteczki wody pochodzi z kwasu.'
+
+  - id: chem-kwas-032
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Amidy kwasów karboksylowych
+    body: |-
+      Kwas karboksylowy z amoniakiem tworzy najpierw sól amonową, która podczas ogrzewania odłącza wodę i przechodzi w **amid**:
+
+      $\mathrm{CH_3COOH + NH_3 \rightarrow CH_3COONH_4}$
+
+      $\mathrm{CH_3COONH_4 \xrightarrow{T} CH_3CONH_2 + H_2O}$
+
+      Amidy mają grupę $\mathrm{{-}CONH_2}$; ten związek to etanoamid (acetamid).
+
+  - id: chem-kwas-033
+    type: tf
+    cke: XVI.4
+    info: chem-kwas-032
+    difficulty: 2
+    statement: 'Po zmieszaniu kwasu etanowego z amoniakiem w temperaturze pokojowej od razu powstaje etanoamid.'
+    answer: false
+    explanation: 'Najpierw zachodzi reakcja kwasu z zasadą i powstaje etanian amonu. Amid tworzy się dopiero podczas ogrzewania tej soli, z odłączeniem wody.'
+
+  - id: chem-kwas-034
+    type: mcq
+    cke: XVI.4
+    info: chem-kwas-032
+    difficulty: 2
+    question: Jaki związek organiczny powstaje podczas ogrzewania metanianu amonu $\mathrm{HCOONH_4}$?
+    options:
+      - metanoamid
+      - etanoamid
+      - metanian metylu
+      - metyloamina
+    answer: 0
+    explanation: 'Sól amonowa kwasu metanowego odłącza wodę: $\mathrm{HCOONH_4 \xrightarrow{T} HCONH_2 + H_2O}$; powstaje amid tego samego kwasu.'
+
+  - id: chem-kwas-035
+    type: card
+    cke: XVI.5
+    difficulty: 2
+    title: Moc kwasów a długość łańcucha
+    body: |-
+      Im mniejsze $\mathrm{p}K_a$ (większe $K_a$), tym mocniejszy kwas. Według tablic CKE: kwas metanowy 3,75, etanowy 4,76, propanowy 4,87, benzoesowy 4,20.
+
+      Kwas metanowy jest ok. 10 razy mocniejszy od etanowego: grupa alkilowa przesuwa elektrony w stronę grupy karboksylowej i utrudnia odłączenie $\mathrm{H^+}$. Przy dalszym wydłużaniu łańcucha różnice są już niewielkie.
+
+      Kwasy karboksylowe są słabsze od HCl, ale mocniejsze od kwasu węglowego ($\mathrm{p}K_{a1}$ 6,35) i fenolu (9,99).
+
+  - id: chem-kwas-036
+    type: order
+    cke: XVI.5
+    info: chem-kwas-035
+    difficulty: 2
+    prompt: Uszereguj kwasy od najsłabszego do najmocniejszego.
+    items:
+      - fenol
+      - kwas węglowy
+      - kwas etanowy
+      - kwas metanowy
+    explanation: 'Wartości $\mathrm{p}K_a$ maleją w tej kolejności: 9,99; 6,35; 4,76; 3,75.'
+
+  - id: chem-kwas-037
+    type: tf
+    cke: XVI.5
+    info: chem-kwas-035
+    difficulty: 1
+    statement: 'Kwas propanowy jest mocniejszy od kwasu metanowego.'
+    answer: false
+    explanation: 'Kwas metanowy ma najmniejsze $\mathrm{p}K_a$ (3,75) w tym szeregu; grupa etylowa w kwasie propanowym osłabia kwas ($\mathrm{p}K_a$ 4,87).'
+
+  - id: chem-kwas-038
+    type: mcq
+    cke: XVI.5
+    info: chem-kwas-035
+    difficulty: 2
+    question: Który z kwasów jest najmocniejszy?
+    options:
+      - kwas metanowy
+      - kwas etanowy
+      - kwas propanowy
+      - kwas benzoesowy
+    answer: 0
+    explanation: 'Kwas metanowy ma najmniejsze $\mathrm{p}K_a$ (3,75); kwas benzoesowy (4,20) jest od niego słabszy, ale mocniejszy od etanowego i propanowego.'
+
+  - id: chem-kwas-039
+    type: card
+    cke: XVI.5
+    difficulty: 3
+    title: Moc kwasów a podstawniki polarne
+    body: |-
+      Silnie elektroujemny atom (np. Cl) w pobliżu grupy $\mathrm{{-}COOH}$ odciąga elektrony, stabilizuje anion i zwiększa moc kwasu:
+      - im więcej atomów chloru, tym mocniejszy kwas ($\mathrm{p}K_a$): etanowy 4,76, chloroetanowy 2,86, dichloroetanowy 1,29, trichloroetanowy 0,65,
+      - im bliżej grupy karboksylowej, tym silniejszy efekt: kwas 2-chlorobutanowy (2,84) jest mocniejszy od 3-chlorobutanowego (4,06), a ten od 4-chlorobutanowego (4,52).
+
+  - id: chem-kwas-040
+    type: order
+    cke: XVI.5
+    info: chem-kwas-039
+    difficulty: 2
+    prompt: Uszereguj kwasy od najsłabszego do najmocniejszego.
+    items:
+      - kwas etanowy
+      - kwas chloroetanowy
+      - kwas dichloroetanowy
+      - kwas trichloroetanowy
+    explanation: 'Każdy kolejny atom chloru silniej odciąga elektrony od grupy karboksylowej, więc moc kwasu rośnie.'
+
+  - id: chem-kwas-041
+    type: mcq
+    cke: XVI.5
+    info: chem-kwas-039
+    difficulty: 3
+    question: Który kwas jest najmocniejszy?
+    options:
+      - kwas 2-chlorobutanowy
+      - kwas 3-chlorobutanowy
+      - kwas 4-chlorobutanowy
+      - kwas butanowy
+    answer: 0
+    explanation: 'Wpływ atomu chloru słabnie z odległością od grupy karboksylowej, więc najsilniej działa przy C2.'
+
+  - id: chem-kwas-042
+    type: tf
+    cke: XVI.5
+    info: chem-kwas-039
+    difficulty: 2
+    statement: 'Kwas chloroetanowy jest mocniejszy od kwasu etanowego.'
+    answer: true
+    explanation: 'Atom chloru odciąga elektrony od grupy karboksylowej i stabilizuje anion ($\mathrm{p}K_a$ 2,86 wobec 4,76).'
+
+  - id: chem-kwas-043
+    type: card
+    cke: XVI.6
+    difficulty: 2
+    title: Doświadczalne porównanie mocy kwasów
+    body: |-
+      - **wypieranie**: mocniejszy kwas wypiera słabszy z jego soli. Kwas octowy z wodorowęglanem sodu wydziela $\mathrm{CO_2}$ ($\mathrm{CH_3COOH + HCO_3^- \rightarrow CH_3COO^- + H_2O + CO_2}$), więc jest mocniejszy od kwasu węglowego. Kwas solny dodany do octanu sodu daje kwas octowy (zapach octu), więc HCl jest mocniejszy od kwasu octowego.
+      - **przy jednakowym stężeniu**: roztwór mocniejszego kwasu ma niższe pH, a magnez reaguje w nim szybciej (szybciej wydziela się wodór).
+
+  - id: chem-kwas-044
+    type: mcq
+    cke: XVI.6
+    info: chem-kwas-043
+    difficulty: 2
+    question: Do roztworu wodorowęglanu sodu dodano roztwór kwasu X i wydzielił się bezbarwny gaz. Jaki wniosek jest poprawny?
+    options:
+      - kwas X jest mocniejszy od kwasu węglowego
+      - kwas X jest słabszy od kwasu węglowego
+      - kwas X jest mocniejszy od kwasu solnego
+      - kwas X jest kwasem nieorganicznym
+    answer: 0
+    explanation: 'Wydzielił się $\mathrm{CO_2}$, więc kwas X wyparł kwas węglowy z jego soli. Takie wypieranie świadczy tylko o tym, że X jest mocniejszy od kwasu węglowego; tak reagują też kwasy karboksylowe.'
+
+  - id: chem-kwas-045
+    type: tf
+    cke: XVI.6
+    info: chem-kwas-043
+    difficulty: 2
+    statement: 'Przy jednakowym stężeniu molowym roztwór kwasu metanowego ma wyższe pH niż roztwór kwasu etanowego.'
+    answer: false
+    explanation: 'Kwas metanowy jest mocniejszy, więc przy tym samym stężeniu jego roztwór zawiera więcej jonów $\mathrm{H^+}$ i ma niższe pH.'
+
+  - id: chem-kwas-046
+    type: tf
+    cke: XVI.6
+    info: chem-kwas-043
+    difficulty: 1
+    statement: 'Reakcja kwasu solnego z octanem sodu, w której powstaje kwas octowy, świadczy o tym, że kwas solny jest mocniejszy od kwasu octowego.'
+    answer: true
+    explanation: 'Mocniejszy kwas wypiera słabszy z jego soli.'
+
+  - id: chem-kwas-047
+    type: card
+    cke: XVI.7
+    difficulty: 1
+    title: Zastosowania kwasów karboksylowych
+    body: |-
+      - kwas octowy: jego rozcieńczony roztwór wodny to **ocet**, przyprawa i środek konserwujący żywność; surowiec do produkcji octanów i estrów,
+      - kwas mrówkowy: występuje w jadzie mrówek; ma działanie bakteriobójcze,
+      - kwas benzoesowy i benzoesan sodu: środki konserwujące żywność,
+      - wyższe kwasy tłuszczowe: ich sole sodowe i potasowe to mydła.
+
+  - id: chem-kwas-048
+    type: mcq
+    cke: XVI.7
+    info: chem-kwas-047
+    difficulty: 1
+    question: Ocet to rozcieńczony wodny roztwór którego kwasu?
+    options:
+      - kwasu etanowego
+      - kwasu metanowego
+      - kwasu propanowego
+      - kwasu benzoesowego
+    answer: 0
+    explanation: 'Ocet to rozcieńczony wodny roztwór kwasu etanowego (octowego).'
+
+  - id: chem-kwas-049
+    type: tf
+    cke: XVI.7
+    info: chem-kwas-047
+    difficulty: 1
+    statement: 'Benzoesan sodu jest stosowany jako środek konserwujący żywność.'
+    answer: true
+    explanation: 'Kwas benzoesowy i jego sól sodowa hamują rozwój drobnoustrojów, dlatego stosuje się je jako konserwanty.'
+
+  - id: chem-kwas-050
+    type: card
+    cke: XVI.8
+    difficulty: 2
+    title: 'Hydroksykwasy: budowa i występowanie'
+    body: |-
+      Hydroksykwasy mają w cząsteczce grupy $\mathrm{{-}OH}$ i $\mathrm{{-}COOH}$.
+      - kwas mlekowy (2-hydroksypropanowy) $\mathrm{CH_3{-}CH(OH){-}COOH}$: powstaje w fermentacji mlekowej (kwaśne mleko, kiszonki) i w mięśniach podczas intensywnego wysiłku; jego cząsteczka jest chiralna,
+      - kwas salicylowy (2-hydroksybenzoesowy): surowiec do otrzymywania aspiryny (kwasu acetylosalicylowego),
+      - kwas cytrynowy (owoce cytrusowe), winowy (winogrona), jabłkowy (jabłka).
+
+  - id: chem-kwas-051
+    type: mcq
+    cke: XVI.8
+    info: chem-kwas-050
+    difficulty: 1
+    question: Który wzór przedstawia kwas 2-hydroksypropanowy (mlekowy)?
+    options:
+      - '$\mathrm{CH_3{-}CH(OH){-}COOH}$'
+      - '$\mathrm{HO{-}CH_2{-}CH_2{-}COOH}$'
+      - '$\mathrm{CH_3{-}CO{-}COOH}$'
+      - '$\mathrm{CH_3{-}CH(NH_2){-}COOH}$'
+    answer: 0
+    explanation: 'Grupa $\mathrm{{-}OH}$ jest przy C2, czyli przy atomie węgla sąsiadującym z grupą karboksylową. Drugi wzór to kwas 3-hydroksypropanowy, trzeci ma grupę karbonylową, czwarty to aminokwas.'
+
+  - id: chem-kwas-052
+    type: pairs
+    cke: XVI.8
+    info: chem-kwas-050
+    difficulty: 1
+    prompt: Dopasuj hydroksykwas do miejsca występowania lub zastosowania.
+    pairs:
+      - [kwas mlekowy, kwaśne mleko i kiszonki]
+      - [kwas cytrynowy, owoce cytrusowe]
+      - [kwas winowy, winogrona]
+      - [kwas salicylowy, surowiec do produkcji aspiryny]
+
+  - id: chem-kwas-053
+    type: card
+    cke: XVI.8
+    difficulty: 3
+    title: Laktony, laktydy i poliestry
+    body: |-
+      Hydroksykwas ma obie grupy potrzebne do estryfikacji, więc tworzy estry:
+      - **wewnątrzcząsteczkowe**: grupa $\mathrm{{-}OH}$ reaguje z grupą $\mathrm{{-}COOH}$ tej samej cząsteczki i powstaje cykliczny ester, **lakton**; trwałe są zwłaszcza pierścienie pięcio- i sześcioczłonowe (np. kwas 4-hydroksybutanowy łatwo tworzy lakton pięcioczłonowy),
+      - **międzycząsteczkowe**: dwie cząsteczki kwasu mlekowego tworzą cykliczny diester, **laktyd** (odłączają się 2 cząsteczki wody); w polikondensacji wielu cząsteczek kwasu mlekowego powstaje poliester, **polilaktyd** (poli(kwas mlekowy), PLA), tworzywo ulegające biodegradacji.
+
+  - id: chem-kwas-054
+    type: tf
+    cke: XVI.8
+    info: chem-kwas-053
+    difficulty: 2
+    statement: 'Lakton powstaje w reakcji dwóch cząsteczek hydroksykwasu.'
+    answer: false
+    explanation: 'Lakton to ester wewnątrzcząsteczkowy (reagują grupy jednej cząsteczki). Z dwóch cząsteczek kwasu mlekowego powstaje laktyd.'
+
+  - id: chem-kwas-055
+    type: mcq
+    cke: XVI.8
+    info: chem-kwas-053
+    difficulty: 3
+    question: Ile cząsteczek wody odłącza się podczas tworzenia laktydu z dwóch cząsteczek kwasu mlekowego?
+    options:
+      - '2'
+      - '1'
+      - '3'
+      - '4'
+    answer: 0
+    explanation: 'Laktyd jest diestrem: powstają dwa wiązania estrowe, a przy każdym odłącza się jedna cząsteczka wody ($\mathrm{2C_3H_6O_3 \rightarrow C_6H_8O_4 + 2H_2O}$).'
+
+  - id: chem-kwas-056
+    type: cloze
+    cke: XVI.8
+    info: chem-kwas-053
+    difficulty: 2
+    text: 'W reakcji polikondensacji kwasu mlekowego powstaje poliester ulegający biodegradacji, [[polilaktyd|PLA|poli(kwas mlekowy)]].'

@@ -1,0 +1,690 @@
+# Chemia (rozszerzona), Elektrochemia. Ogniwa: półogniwo, ogniwo galwaniczne, anoda i katoda, klucz elektrolityczny,
+# potencjał standardowy, szereg elektrochemiczny, schematy ogniw, SEM, korozja i ochrona przed nią, źródła prądu.
+# Potencjały standardowe wyłącznie z tablic CKE „Wybrane wzory i stałe fizykochemiczne” (EM2023).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-elektrochemia
+subject: chemia
+title: Elektrochemia. Ogniwa
+cke: IX. Elektrochemia. Ogniwa
+order: 85
+items:
+  - id: chem-elchem-001
+    type: card
+    cke: IX.1
+    difficulty: 1
+    title: Półogniwo i ogniwo galwaniczne
+    body: |-
+      **Półogniwo** to elektroda (przewodnik elektronowy) zanurzona w roztworze elektrolitu (przewodniku jonowym), np. płytka cynku w roztworze soli cynku. Metal w roztworze swoich jonów to półogniwo metaliczne (I rodzaju).
+
+      **Ogniwo galwaniczne** to układ dwóch półogniw połączonych tak, że samorzutna reakcja utleniania i redukcji przebiega w nich osobno: utlenianie w jednym półogniwie, redukcja w drugim. Energia chemiczna tej reakcji zamienia się w energię elektryczną.
+
+  - id: chem-elchem-002
+    type: mcq
+    cke: IX.1
+    info: chem-elchem-001
+    difficulty: 1
+    question: Jaka przemiana energii zachodzi w pracującym ogniwie galwanicznym?
+    options:
+      - Energia chemiczna zamienia się w energię elektryczną
+      - Energia elektryczna zamienia się w energię chemiczną
+      - Energia cieplna zamienia się w energię elektryczną
+      - Energia elektryczna zamienia się w energię cieplną
+    answer: 0
+    explanation: W ogniwie galwanicznym samorzutna reakcja redoks, rozdzielona na dwa półogniwa, wymusza przepływ elektronów w obwodzie zewnętrznym. Odwrotna przemiana (energia elektryczna w chemiczną) zachodzi np. podczas ładowania akumulatora.
+
+  - id: chem-elchem-003
+    type: tf
+    cke: IX.1
+    info: chem-elchem-001
+    difficulty: 1
+    statement: W ogniwie galwanicznym utlenianie i redukcja zachodzą w tym samym półogniwie.
+    answer: false
+    explanation: Istotą ogniwa jest rozdzielenie procesów, utlenianie przebiega w jednym półogniwie, a redukcja w drugim. Dzięki temu elektrony płyną przez obwód zewnętrzny.
+
+  - id: chem-elchem-004
+    type: card
+    cke: IX.1
+    difficulty: 1
+    title: Anoda i katoda w ogniwie
+    body: |-
+      - **Anoda**: elektroda, na której zachodzi **utlenianie**; w ogniwie galwanicznym jest biegunem **ujemnym** $(-)$.
+      - **Katoda**: elektroda, na której zachodzi **redukcja**; w ogniwie galwanicznym jest biegunem **dodatnim** $(+)$.
+
+      Elektrony płyną w obwodzie zewnętrznym (przewodem) **od anody do katody**.
+
+      Anodą jest półogniwo o **niższym** potencjale, katodą półogniwo o **wyższym** potencjale.
+
+  - id: chem-elchem-005
+    type: pairs
+    cke: IX.1
+    info: chem-elchem-004
+    difficulty: 1
+    prompt: Dopasuj elektrodę ogniwa galwanicznego do jej cech.
+    pairs:
+      - ['Anoda: proces', 'utlenianie']
+      - ['Katoda: proces', 'redukcja']
+      - ['Anoda: biegun', 'ujemny']
+      - ['Katoda: biegun', 'dodatni']
+
+  - id: chem-elchem-006
+    type: mcq
+    cke: IX.1
+    info: chem-elchem-004
+    difficulty: 2
+    question: Jak płyną elektrony w pracującym ogniwie galwanicznym?
+    options:
+      - Przewodem zewnętrznym od anody do katody
+      - Przewodem zewnętrznym od katody do anody
+      - Przez klucz elektrolityczny od anody do katody
+      - Przez klucz elektrolityczny od katody do anody
+    answer: 0
+    explanation: Elektrony oddane na anodzie (utlenianie) płyną przewodem do katody, gdzie są pobierane (redukcja). Przez klucz elektrolityczny płyną jony, nie elektrony.
+
+  - id: chem-elchem-007
+    type: tf
+    cke: IX.1
+    info: chem-elchem-004
+    difficulty: 2
+    statement: W ogniwie galwanicznym anodą jest półogniwo o wyższym potencjale.
+    answer: false
+    explanation: Anodą jest półogniwo o niższym potencjale; w nim zachodzi utlenianie. Półogniwo o wyższym potencjale jest katodą.
+
+  - id: chem-elchem-008
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Klucz elektrolityczny
+    body: |-
+      **Klucz elektrolityczny** (mostek solny) to rurka wypełniona roztworem elektrolitu, np. $\mathrm{KCl}$ albo $\mathrm{KNO_3}$ (często w żelu agarowym), łącząca roztwory obu półogniw.
+
+      - zamyka obwód elektryczny: przez klucz płyną **jony**,
+      - wyrównuje ładunek w półogniwach: aniony wędrują w stronę półogniwa anodowego (tam przybywa kationów metalu), kationy w stronę półogniwa katodowego,
+      - zapobiega mieszaniu się roztworów obu półogniw.
+
+      W schemacie ogniwa klucz oznacza się podwójną kreską $\|$.
+
+  - id: chem-elchem-009
+    type: mcq
+    cke: IX.1
+    info: chem-elchem-008
+    difficulty: 2
+    question: Jaką funkcję pełni klucz elektrolityczny w ogniwie Daniella?
+    options:
+      - Umożliwia przepływ jonów między roztworami i zamyka obwód
+      - Przewodzi elektrony z anody do katody
+      - Dostarcza jonów miedzi do półogniwa miedziowego
+      - Umożliwia swobodne mieszanie się roztworów obu półogniw
+    answer: 0
+    explanation: Przez klucz płyną jony, które wyrównują ładunek w półogniwach. Elektrony płyną przewodem zewnętrznym, a klucz zapobiega mieszaniu się roztworów.
+
+  - id: chem-elchem-010
+    type: tf
+    cke: IX.1
+    info: chem-elchem-008
+    difficulty: 3
+    statement: Podczas pracy ogniwa aniony z klucza elektrolitycznego wędrują w stronę półogniwa anodowego.
+    answer: true
+    explanation: W półogniwie anodowym metal przechodzi do roztworu jako kationy, więc rośnie tam ładunek dodatni. Aniony z klucza go równoważą.
+
+  - id: chem-elchem-011
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Potencjał standardowy półogniwa
+    body: |-
+      Potencjału pojedynczego półogniwa nie da się zmierzyć; mierzy się go względem **standardowej elektrody wodorowej** (platyna omywana wodorem w roztworze jonów $\mathrm{H^+}$), której potencjał umownie przyjęto za $0$ V.
+
+      **Potencjał standardowy** $E^\circ$ to potencjał półogniwa w warunkach standardowych: stężenie jonów biorących udział w reakcji elektrodowej $1\ \mathrm{mol\cdot dm^{-3}}$, temperatura 25 °C (298 K), gazy pod ciśnieniem standardowym.
+
+      W tablicach podaje się **potencjały redukcji**, np. $\mathrm{Cu^{2+} + 2e^- \rightleftarrows Cu}$, $E^\circ = 0{,}342$ V.
+
+  - id: chem-elchem-012
+    type: flashcard
+    cke: IX.1
+    info: chem-elchem-011
+    difficulty: 1
+    front: Względem jakiej elektrody wyznacza się potencjały standardowe półogniw i jaki ma ona potencjał?
+    back: Względem standardowej elektrody wodorowej, której potencjał umownie przyjęto za 0 V.
+
+  - id: chem-elchem-013
+    type: tf
+    cke: IX.1
+    info: chem-elchem-011
+    difficulty: 2
+    statement: Potencjał standardowy półogniwa metalicznego dotyczy roztworu, w którym stężenie jonów tego metalu wynosi $1\ \mathrm{mol\cdot dm^{-3}}$.
+    answer: true
+    explanation: Warunki standardowe to m.in. stężenie jonów biorących udział w reakcji elektrodowej $1\ \mathrm{mol\cdot dm^{-3}}$ i temperatura 298 K.
+
+  - id: chem-elchem-014
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Szereg elektrochemiczny metali
+    body: |-
+      **Szereg elektrochemiczny** to uporządkowanie półogniw według potencjałów standardowych. Wybrane wartości (tablice CKE, V): $\mathrm{K}$ $-2{,}931$; $\mathrm{Mg}$ $-2{,}372$; $\mathrm{Al}$ $-1{,}676$; $\mathrm{Zn}$ $-0{,}762$; $\mathrm{Fe}$ ($\mathrm{Fe^{2+}}$) $-0{,}447$; $\mathrm{H_2}$ $0{,}000$; $\mathrm{Cu}$ $0{,}342$; $\mathrm{Ag}$ $0{,}800$.
+
+      - im niższy potencjał, tym łatwiej metal się utlenia (jest silniejszym reduktorem, aktywniejszym metalem),
+      - metale o ujemnym potencjale mogą wypierać wodór z roztworów kwasów nieutleniających (np. $\mathrm{HCl}$); metale o dodatnim potencjale (np. $\mathrm{Cu}$, $\mathrm{Ag}$) wodoru z nich nie wypierają,
+      - metal o niższym potencjale wypiera z roztworu soli metal o wyższym potencjale (nie dotyczy najaktywniejszych metali, np. K, Na, Ca: reagują one z wodą zawartą w roztworze).
+
+  - id: chem-elchem-015
+    type: mcq
+    cke: IX.1
+    info: chem-elchem-014
+    difficulty: 2
+    question: Płytkę z którego metalu trzeba zanurzyć w roztworze siarczanu(VI) cynku, aby na płytce wydzielił się cynk?
+    options:
+      - Magnezu
+      - Żelaza
+      - Miedzi
+      - Srebra
+    answer: 0
+    explanation: 'Metal wypiera z roztworu soli metal o wyższym potencjale. Tylko magnez ($-2{,}372$ V) ma potencjał niższy niż cynk ($-0{,}762$ V); żelazo, miedź i srebro mają wyższy.'
+
+  - id: chem-elchem-016
+    type: tf
+    cke: IX.1
+    info: chem-elchem-014
+    difficulty: 1
+    statement: Miedź reaguje z kwasem solnym, wypierając z niego wodór.
+    answer: false
+    explanation: 'Miedź ma dodatni potencjał standardowy ($0{,}342$ V), więc nie wypiera wodoru z roztworów kwasów nieutleniających.'
+
+  - id: chem-elchem-017
+    type: order
+    cke: IX.1
+    info: chem-elchem-014
+    difficulty: 2
+    prompt: Uszereguj metale od najsilniejszego do najsłabszego reduktora (według potencjałów standardowych).
+    items:
+      - potas
+      - magnez
+      - cynk
+      - żelazo
+      - miedź
+      - srebro
+    explanation: 'Im niższy potencjał standardowy, tym silniejszy reduktor: K ($-2{,}931$ V), Mg ($-2{,}372$ V), Zn ($-0{,}762$ V), Fe ($-0{,}447$ V), Cu ($0{,}342$ V), Ag ($0{,}800$ V).'
+
+  - id: chem-elchem-018
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Schemat ogniwa
+    body: |-
+      Zapis schematu ogniwa:
+      - po lewej stronie **anoda** $(-)$, po prawej **katoda** $(+)$,
+      - pojedyncza kreska $|$ oznacza granicę faz (np. metal i roztwór),
+      - podwójna kreska $\|$ oznacza klucz elektrolityczny.
+
+      Ogniwo Daniella (cynk w roztworze soli cynku, miedź w roztworze soli miedzi(II)):
+      $$\mathrm{(-)\ Zn\,|\,Zn^{2+}\,\|\,Cu^{2+}\,|\,Cu\ (+)}$$
+      Zamiast jonów można podać roztwory soli, np. $\mathrm{Zn\,|\,ZnSO_4\,\|\,CuSO_4\,|\,Cu}$.
+
+  - id: chem-elchem-019
+    type: mcq
+    cke: IX.2
+    info: chem-elchem-018
+    difficulty: 2
+    question: Co oznacza podwójna kreska w schemacie ogniwa $\mathrm{Zn\,|\,Zn^{2+}\,\|\,Cu^{2+}\,|\,Cu}$?
+    options:
+      - Klucz elektrolityczny
+      - Granicę między metalem a roztworem
+      - Przewód zewnętrzny łączący elektrody
+      - Kierunek przepływu elektronów
+    answer: 0
+    explanation: Podwójna kreska oznacza klucz elektrolityczny, a pojedyncza granicę faz, np. metal i roztwór.
+
+  - id: chem-elchem-020
+    type: tf
+    cke: IX.2
+    info: chem-elchem-018
+    difficulty: 1
+    statement: W schemacie ogniwa anodę zapisuje się po prawej stronie.
+    answer: false
+    explanation: Anodę (biegun ujemny) zapisuje się po lewej stronie schematu, a katodę (biegun dodatni) po prawej.
+
+  - id: chem-elchem-021
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Ogniwa odwracalne i nieodwracalne
+    body: |-
+      - **Ogniwa nieodwracalne (pierwotne)**: działają jednokierunkowo; po wyczerpaniu substratów nie da się ich naładować. Przykłady: ogniwo cynkowo-węglowe (Leclanchégo), ogniwo alkaliczne, czyli zwykłe „baterie”.
+      - **Ogniwa odwracalne (wtórne), czyli akumulatory**: po rozładowaniu można je naładować, przepuszczając prąd z zewnętrznego źródła; reakcje elektrodowe przebiegają wtedy w przeciwnym kierunku. Przykłady: akumulator ołowiowy, akumulator litowo-jonowy, akumulator niklowo-metalowodorkowy.
+
+      Schemat ogniwa Leclanchégo: $\mathrm{(-)\ Zn\,|\,NH_4Cl,\,ZnCl_2\,|\,MnO_2,\,C\ (+)}$.
+
+  - id: chem-elchem-022
+    type: mcq
+    cke: IX.2
+    info: chem-elchem-021
+    difficulty: 1
+    question: Które z wymienionych źródeł prądu jest ogniwem odwracalnym (wtórnym)?
+    options:
+      - Akumulator ołowiowy
+      - Ogniwo cynkowo-węglowe (Leclanchégo)
+      - Ogniwo alkaliczne
+      - Ogniwo Leclanchégo połączone szeregowo z drugim takim ogniwem
+    answer: 0
+    explanation: Akumulator ołowiowy można wielokrotnie ładować, bo reakcje elektrodowe dają się odwrócić prądem z zewnętrznego źródła. Ogniwa cynkowo-węglowe i alkaliczne są pierwotne, a połączenie ich w baterię tego nie zmienia.
+
+  - id: chem-elchem-023
+    type: tf
+    cke: IX.2
+    info: chem-elchem-021
+    difficulty: 2
+    statement: Podczas ładowania akumulatora reakcje elektrodowe przebiegają w kierunku przeciwnym niż podczas jego pracy.
+    answer: true
+    explanation: Prąd z zewnętrznego źródła wymusza odwrócenie reakcji, dzięki czemu odtwarzają się substraty potrzebne do ponownej pracy ogniwa.
+
+  - id: chem-elchem-024
+    type: card
+    cke: IX.3
+    difficulty: 2
+    title: Reakcje elektrodowe w ogniwie Daniella
+    body: |-
+      W ogniwie $\mathrm{Zn\,|\,Zn^{2+}\,\|\,Cu^{2+}\,|\,Cu}$:
+      - anoda (cynk): $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$
+      - katoda (miedź): $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$
+      - sumarycznie: $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$
+
+      Podczas pracy ogniwa masa elektrody cynkowej maleje, a miedzianej rośnie. Stężenie jonów $\mathrm{Cu^{2+}}$ maleje, więc niebieska barwa roztworu w półogniwie katodowym słabnie; stężenie jonów $\mathrm{Zn^{2+}}$ rośnie.
+
+  - id: chem-elchem-025
+    type: mcq
+    cke: IX.3
+    info: chem-elchem-024
+    difficulty: 2
+    question: Które równanie opisuje proces zachodzący na katodzie pracującego ogniwa Daniella?
+    options:
+      - '$\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$'
+      - '$\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$'
+      - '$\mathrm{Cu \rightarrow Cu^{2+} + 2e^-}$'
+      - '$\mathrm{Zn^{2+} + 2e^- \rightarrow Zn}$'
+    answer: 0
+    explanation: Na katodzie zachodzi redukcja; w ogniwie Daniella redukcji ulegają jony miedzi(II), bo półogniwo miedziowe ma wyższy potencjał. Cynk ulega utlenieniu na anodzie.
+
+  - id: chem-elchem-026
+    type: tf
+    cke: IX.3
+    info: chem-elchem-024
+    difficulty: 2
+    statement: Podczas pracy ogniwa Daniella masa elektrody cynkowej rośnie.
+    answer: false
+    explanation: Cynk się utlenia i przechodzi do roztworu jako jony $\mathrm{Zn^{2+}}$, więc masa elektrody cynkowej maleje. Rośnie masa elektrody miedzianej, na której wydziela się miedź.
+
+  - id: chem-elchem-027
+    type: card
+    cke: IX.3
+    difficulty: 3
+    title: Projektowanie ogniwa dla danej reakcji
+    body: |-
+      Aby zbudować ogniwo, w którym zachodzi dana reakcja redoks:
+      - półogniwo, w którym reagent się **utlenia**, jest **anodą** (lewa strona schematu),
+      - półogniwo, w którym reagent się **redukuje**, jest **katodą** (prawa strona).
+
+      Przykład: reakcja $\mathrm{Fe + 2Ag^+ \rightarrow Fe^{2+} + 2Ag}$ zachodzi w ogniwie
+      $$\mathrm{(-)\ Fe\,|\,Fe^{2+}\,\|\,Ag^+\,|\,Ag\ (+)}$$
+      Gdy w półogniwie obie formy są jonami (np. $\mathrm{Fe^{3+}}$ i $\mathrm{Fe^{2+}}$), elektrodą jest metal obojętny, zwykle platyna: $\mathrm{Pt\,|\,Fe^{3+},\,Fe^{2+}}$.
+
+  - id: chem-elchem-028
+    type: mcq
+    cke: IX.3
+    info: chem-elchem-027
+    difficulty: 2
+    question: 'Który schemat przedstawia ogniwo, w którym zachodzi reakcja $\mathrm{Fe + 2Ag^+ \rightarrow Fe^{2+} + 2Ag}$?'
+    options:
+      - '$\mathrm{Fe\,|\,Fe^{2+}\,\|\,Ag^+\,|\,Ag}$'
+      - '$\mathrm{Ag\,|\,Ag^+\,\|\,Fe^{2+}\,|\,Fe}$'
+      - '$\mathrm{Fe\,|\,Ag^+\,\|\,Fe^{2+}\,|\,Ag}$'
+      - '$\mathrm{Ag\,|\,Fe^{2+}\,\|\,Ag^+\,|\,Fe}$'
+    answer: 0
+    explanation: Żelazo się utlenia, więc półogniwo żelazne jest anodą i stoi po lewej stronie. Jony srebra się redukują, więc półogniwo srebrowe jest katodą (prawa strona). Każda elektroda jest zanurzona w roztworze własnych jonów.
+
+  - id: chem-elchem-029
+    type: tf
+    cke: IX.3
+    info: chem-elchem-027
+    difficulty: 3
+    statement: W półogniwie zawierającym jony $\mathrm{Fe^{3+}}$ i $\mathrm{Fe^{2+}}$ elektrodą jest zwykle płytka żelazna.
+    answer: false
+    explanation: Gdy utleniona i zredukowana forma są jonami w roztworze, elektrodą jest metal obojętny (zwykle platyna), który tylko przekazuje elektrony.
+
+  - id: chem-elchem-030
+    type: card
+    cke: IX.4
+    difficulty: 2
+    title: Siła elektromotoryczna ogniwa (SEM)
+    body: |-
+      **SEM** to różnica potencjałów katody i anody ogniwa, gdy przez ogniwo nie płynie prąd:
+      $$\mathrm{SEM} = E_{\text{katody}} - E_{\text{anody}}$$
+      Jest zawsze dodatnia. Dla ogniwa Daniella w warunkach standardowych:
+      $\mathrm{SEM} = 0{,}342\ \mathrm{V} - (-0{,}762\ \mathrm{V}) = 1{,}104\ \mathrm{V}$.
+
+      Potencjałów **nie mnoży się** przez współczynniki stechiometryczne w równaniu reakcji: dla ogniwa $\mathrm{Fe\,|\,Fe^{2+}\,\|\,Ag^+\,|\,Ag}$ $\mathrm{SEM} = 0{,}800\ \mathrm{V} - (-0{,}447\ \mathrm{V}) = 1{,}247\ \mathrm{V}$, choć w równaniu są 2 jony srebra.
+
+  - id: chem-elchem-031
+    type: mcq
+    cke: IX.4
+    info: chem-elchem-030
+    difficulty: 2
+    question: Ile wynosi SEM ogniwa Daniella w warunkach standardowych ($E^\circ_{\mathrm{Cu}} = 0{,}342$ V, $E^\circ_{\mathrm{Zn}} = -0{,}762$ V)?
+    options:
+      - '1,104 V'
+      - '0,420 V'
+      - '−0,420 V'
+      - '−1,104 V'
+    answer: 0
+    explanation: 'SEM = E katody − E anody = 0,342 V − (−0,762 V) = 1,104 V. SEM ogniwa jest zawsze dodatnia.'
+
+  - id: chem-elchem-032
+    type: tf
+    cke: IX.4
+    info: chem-elchem-030
+    difficulty: 3
+    statement: 'Obliczając SEM ogniwa, w którym zachodzi reakcja $\mathrm{Fe + 2Ag^+ \rightarrow Fe^{2+} + 2Ag}$, potencjał półogniwa srebrowego należy pomnożyć przez 2.'
+    answer: false
+    explanation: Potencjał jest wielkością niezależną od ilości reagentów, więc nie mnoży się go przez współczynniki stechiometryczne. SEM = 0,800 V − (−0,447 V) = 1,247 V.
+
+  - id: chem-elchem-033
+    type: cloze
+    cke: IX.4
+    info: chem-elchem-030
+    difficulty: 1
+    text: 'SEM ogniwa oblicza się, odejmując od potencjału [[katody]] potencjał [[anody]].'
+
+  - id: chem-elchem-034
+    type: card
+    cke: IX.5.a
+    difficulty: 2
+    title: Korozja elektrochemiczna stali i żeliwa
+    body: |-
+      Stal i żeliwo to stopy żelaza z węglem; zawierają m.in. kryształy cementytu $\mathrm{Fe_3C}$, a żeliwo często także grafitu. W obecności wody z rozpuszczonymi gazami i solami (elektrolitu) tworzą się **mikroogniwa**: żelazo jest **anodą**, a cementyt lub grafit **katodą**.
+
+      - anoda: $\mathrm{Fe \rightarrow Fe^{2+} + 2e^-}$
+      - katoda (środowisko obojętne, dostęp tlenu): $\mathrm{O_2 + 2H_2O + 4e^- \rightarrow 4OH^-}$
+      - sumarycznie: $\mathrm{2Fe + O_2 + 2H_2O \rightarrow 2Fe(OH)_2}$
+
+      W środowisku kwasowym na katodzie redukują się jony wodoru: $\mathrm{2H^+ + 2e^- \rightarrow H_2}$.
+
+  - id: chem-elchem-035
+    type: mcq
+    cke: IX.5.a
+    info: chem-elchem-034
+    difficulty: 2
+    question: Jaki proces zachodzi na katodzie mikroogniwa podczas korozji stali w wilgotnym powietrzu (środowisko obojętne)?
+    options:
+      - '$\mathrm{O_2 + 2H_2O + 4e^- \rightarrow 4OH^-}$'
+      - '$\mathrm{Fe \rightarrow Fe^{2+} + 2e^-}$'
+      - '$\mathrm{Fe^{2+} + 2e^- \rightarrow Fe}$'
+      - '$\mathrm{4OH^- \rightarrow O_2 + 2H_2O + 4e^-}$'
+    answer: 0
+    explanation: Na katodzie (cementyt lub grafit) redukuje się tlen rozpuszczony w wodzie. Utlenianie żelaza zachodzi na anodzie.
+
+  - id: chem-elchem-036
+    type: tf
+    cke: IX.5.a
+    info: chem-elchem-034
+    difficulty: 2
+    statement: W mikroogniwie korozyjnym w stali żelazo pełni funkcję katody, a cementyt funkcję anody.
+    answer: false
+    explanation: Żelazo ma niższy potencjał i jest anodą, ulega utlenieniu. Cementyt lub grafit są katodami, na których redukuje się tlen.
+
+  - id: chem-elchem-037
+    type: card
+    cke: IX.5.a
+    difficulty: 2
+    title: Powstawanie rdzy i czynniki przyspieszające korozję
+    body: |-
+      Wodorotlenek żelaza(II) powstały w mikroogniwach utlenia się tlenem z powietrza do związków żelaza(III). Powstaje **rdza**, czyli uwodniony tlenek żelaza(III) $\mathrm{Fe_2O_3\cdot nH_2O}$, np.:
+      $$\mathrm{4Fe(OH)_2 + O_2 \rightarrow 2Fe_2O_3\cdot H_2O + 2H_2O}$$
+      Rdza jest porowata i nie chroni metalu, więc korozja postępuje w głąb.
+
+      Do rdzewienia stali (w środowisku obojętnym) potrzebne są **woda i tlen**. Przyspieszają ją sole rozpuszczone w wodzie (np. chlorek sodu w wodzie morskiej i z soli drogowej), które zwiększają przewodnictwo elektrolitu, oraz środowisko kwasowe.
+
+  - id: chem-elchem-038
+    type: mcq
+    cke: IX.5.a
+    info: chem-elchem-037
+    difficulty: 2
+    question: W którym środowisku gwóźdź stalowy skoroduje najszybciej?
+    options:
+      - W wodzie z rozpuszczonym chlorkiem sodu, z dostępem powietrza
+      - W wodzie przegotowanej, pod warstwą oleju
+      - W suchym powietrzu nad środkiem osuszającym
+      - W suchym oleju
+    answer: 0
+    explanation: Korozja elektrochemiczna wymaga wody i tlenu, a rozpuszczone sole zwiększają przewodnictwo elektrolitu i przyspieszają ją. W wodzie przegotowanej pod olejem brakuje tlenu, w suchym powietrzu i oleju brakuje elektrolitu.
+
+  - id: chem-elchem-039
+    type: tf
+    cke: IX.5.a
+    info: chem-elchem-037
+    difficulty: 1
+    statement: Warstwa rdzy chroni żelazo przed dalszą korozją, podobnie jak warstwa tlenku chroni glin.
+    answer: false
+    explanation: Rdza jest porowata i łatwo się kruszy, więc woda i tlen docierają do metalu i korozja postępuje w głąb.
+
+  - id: chem-elchem-040
+    type: card
+    cke: IX.5.a
+    difficulty: 2
+    title: Powłoki ochronne na stali
+    body: |-
+      Najprostsza ochrona to odcięcie metalu od wody i tlenu powłoką: **niemetaliczną** (farby, lakiery, emalie, smary, tworzywa sztuczne) albo **metaliczną**.
+
+      - **Powłoka anodowa**: z metalu o **niższym** potencjale niż żelazo, np. cynk ($-0{,}762$ V; blacha ocynkowana). Po uszkodzeniu powłoki powstaje ogniwo, w którym anodą jest cynk: utlenia się cynk, a żelazo jest chronione.
+      - **Powłoka katodowa**: z metalu o **wyższym** potencjale niż żelazo ($-0{,}447$ V), np. cyna ($-0{,}138$ V; blacha biała), nikiel ($-0{,}257$ V). Chroni tylko, gdy jest szczelna; po uszkodzeniu anodą staje się żelazo i koroduje **szybciej** niż bez powłoki.
+
+  - id: chem-elchem-041
+    type: mcq
+    cke: IX.5.a
+    info: chem-elchem-040
+    difficulty: 2
+    question: Co się dzieje po zarysowaniu powłoki cynowej na blasze stalowej (blasze białej) w wilgotnym powietrzu?
+    options:
+      - Żelazo staje się anodą i koroduje szybciej niż bez powłoki
+      - Cyna staje się anodą i koroduje, chroniąc żelazo
+      - Żelazo staje się katodą i nie koroduje
+      - Korozja nie zachodzi, bo cyna ma wyższy potencjał niż wodór
+    answer: 0
+    explanation: Cyna ($-0{,}138$ V) ma wyższy potencjał niż żelazo ($-0{,}447$ V), więc w powstałym ogniwie anodą jest żelazo. To powłoka katodowa, chroni tylko wtedy, gdy jest szczelna.
+
+  - id: chem-elchem-042
+    type: tf
+    cke: IX.5.a
+    info: chem-elchem-040
+    difficulty: 2
+    statement: Powłoka cynkowa nadal chroni stal przed korozją, nawet gdy zostanie miejscowo uszkodzona.
+    answer: true
+    explanation: Cynk ma niższy potencjał niż żelazo, więc w powstałym ogniwie to on jest anodą i ulega utlenieniu, a żelazo pełni funkcję katody.
+
+  - id: chem-elchem-043
+    type: pairs
+    cke: IX.5.a
+    info: chem-elchem-040
+    difficulty: 2
+    prompt: Dopasuj metal powłoki na stali do rodzaju powłoki.
+    pairs:
+      - ['cynk', 'powłoka anodowa']
+      - ['cyna', 'powłoka katodowa']
+      - ['farba olejna', 'powłoka niemetaliczna']
+
+  - id: chem-elchem-044
+    type: card
+    cke: IX.5.a
+    difficulty: 2
+    title: Ochrona protektorowa i katodowa
+    body: |-
+      **Ochrona protektorowa**: do chronionej konstrukcji stalowej (kadłub statku, rurociąg, zbiornik podziemny) przyłącza się przewodząco blok metalu o niższym potencjale niż żelazo, np. **magnezu** lub **cynku** (protektor). Powstaje ogniwo, w którym anodą jest protektor: to on się utlenia, a stal jest katodą i nie koroduje. Zużyte protektory wymienia się na nowe.
+
+      **Ochrona katodowa z zewnętrznym źródłem prądu**: chronioną konstrukcję łączy się z **ujemnym** biegunem źródła prądu stałego, dzięki czemu staje się ona katodą.
+
+  - id: chem-elchem-045
+    type: mcq
+    cke: IX.5.a
+    info: chem-elchem-044
+    difficulty: 2
+    question: Który metal może być protektorem chroniącym stalowy kadłub statku przed korozją?
+    options:
+      - Magnez
+      - Miedź
+      - Cyna
+      - Srebro
+    answer: 0
+    explanation: Protektor musi mieć niższy potencjał niż żelazo, aby to on był anodą i się utleniał. Magnez ($-2{,}372$ V) spełnia ten warunek; miedź, cyna i srebro mają potencjały wyższe niż żelazo.
+
+  - id: chem-elchem-046
+    type: tf
+    cke: IX.5.a
+    info: chem-elchem-044
+    difficulty: 2
+    statement: W ochronie katodowej z zewnętrznym źródłem prądu chronioną konstrukcję łączy się z dodatnim biegunem źródła.
+    answer: false
+    explanation: Konstrukcję łączy się z biegunem ujemnym, aby była katodą. Dołączona do bieguna dodatniego stałaby się anodą i szybciej by się utleniała.
+
+  - id: chem-elchem-047
+    type: card
+    cke: IX.5.b
+    difficulty: 2
+    title: Akumulator ołowiowy
+    body: |-
+      Elektrody: **ołów** $\mathrm{Pb}$ (anoda, biegun ujemny) i **tlenek ołowiu(IV)** $\mathrm{PbO_2}$ (katoda, biegun dodatni); elektrolit: wodny roztwór **kwasu siarkowego(VI)**.
+
+      Podczas pracy (rozładowania):
+      - anoda: $\mathrm{Pb + SO_4^{2-} \rightarrow PbSO_4 + 2e^-}$
+      - katoda: $\mathrm{PbO_2 + SO_4^{2-} + 4H^+ + 2e^- \rightarrow PbSO_4 + 2H_2O}$
+      - sumarycznie: $\mathrm{Pb + PbO_2 + 2H_2SO_4 \rightarrow 2PbSO_4 + 2H_2O}$
+
+      Na obu elektrodach powstaje $\mathrm{PbSO_4}$, a stężenie kwasu maleje. Ładowanie odwraca te reakcje. SEM jednego ogniwa wynosi ok. 2 V; akumulator samochodowy 12 V ma 6 ogniw połączonych szeregowo.
+
+  - id: chem-elchem-048
+    type: mcq
+    cke: IX.5.b
+    info: chem-elchem-047
+    difficulty: 2
+    question: Jak zmienia się elektrolit podczas rozładowywania akumulatora ołowiowego?
+    options:
+      - Stężenie kwasu siarkowego(VI) maleje
+      - Stężenie kwasu siarkowego(VI) rośnie
+      - Stężenie kwasu siarkowego(VI) się nie zmienia
+      - Kwas siarkowy(VI) zamienia się w tlenek ołowiu(IV)
+    answer: 0
+    explanation: Podczas pracy kwas siarkowy(VI) jest zużywany (na obu elektrodach powstaje $\mathrm{PbSO_4}$) i powstaje woda, więc stężenie kwasu maleje.
+
+  - id: chem-elchem-049
+    type: tf
+    cke: IX.5.b
+    info: chem-elchem-047
+    difficulty: 2
+    statement: W pracującym akumulatorze ołowiowym na obu elektrodach powstaje siarczan(VI) ołowiu(II).
+    answer: true
+    explanation: 'Ołów utlenia się, a $\mathrm{PbO_2}$ redukuje; w obu procesach ołów na stopniu utlenienia +II wiąże się z jonami siarczanowymi(VI) w $\mathrm{PbSO_4}$.'
+
+  - id: chem-elchem-050
+    type: cloze
+    cke: IX.5.b
+    info: chem-elchem-047
+    difficulty: 2
+    text: 'W akumulatorze ołowiowym anodą jest [[ołów]], katodą tlenek ołowiu(IV), a elektrolitem roztwór kwasu [[siarkowego(VI)|siarkowego]].'
+
+  - id: chem-elchem-051
+    type: card
+    cke: IX.5.b
+    difficulty: 1
+    title: Ogniwo cynkowo-węglowe i alkaliczne
+    body: |-
+      **Ogniwo Leclanchégo (cynkowo-węglowe)**: anodą $(-)$ jest cynkowy kubek, który jest jednocześnie obudową; katodą $(+)$ pręt grafitowy otoczony tlenkiem manganu(IV) $\mathrm{MnO_2}$; elektrolit to pasta z chlorkiem amonu $\mathrm{NH_4Cl}$. Na anodzie: $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$. Napięcie ok. 1,5 V.
+
+      **Ogniwo alkaliczne**: także cynk i $\mathrm{MnO_2}$, ale elektrolitem jest roztwór wodorotlenku potasu $\mathrm{KOH}$; pracuje dłużej niż ogniwo Leclanchégo.
+
+      Oba są ogniwami pierwotnymi (nie ładuje się ich).
+
+  - id: chem-elchem-052
+    type: mcq
+    cke: IX.5.b
+    info: chem-elchem-051
+    difficulty: 2
+    question: Który element ogniwa Leclanchégo jest anodą?
+    options:
+      - Cynkowy kubek (obudowa)
+      - Pręt grafitowy
+      - Tlenek manganu(IV)
+      - Pasta z chlorkiem amonu
+    answer: 0
+    explanation: Cynk utlenia się do jonów $\mathrm{Zn^{2+}}$, więc cynkowy kubek jest anodą (biegunem ujemnym). Pręt grafitowy z $\mathrm{MnO_2}$ jest katodą, a pasta z $\mathrm{NH_4Cl}$ elektrolitem.
+
+  - id: chem-elchem-053
+    type: tf
+    cke: IX.5.b
+    info: chem-elchem-051
+    difficulty: 2
+    statement: W ogniwie alkalicznym elektrolitem jest chlorek amonu, a w ogniwie Leclanchégo wodorotlenek potasu.
+    answer: false
+    explanation: Jest odwrotnie, w ogniwie Leclanchégo elektrolitem jest pasta z chlorkiem amonu, a w ogniwie alkalicznym wodorotlenek potasu.
+
+  - id: chem-elchem-054
+    type: card
+    cke: IX.5.b
+    difficulty: 2
+    title: Ogniwo paliwowe wodorowo-tlenowe
+    body: |-
+      W **ogniwie paliwowym** substraty (paliwo i utleniacz) są **dostarczane w sposób ciągły** z zewnątrz, więc ogniwo pracuje, dopóki się je doprowadza; nie trzeba go ładować.
+
+      W ogniwie wodorowo-tlenowym (z elektrolitem kwasowym):
+      - anoda: $\mathrm{2H_2 \rightarrow 4H^+ + 4e^-}$
+      - katoda: $\mathrm{O_2 + 4H^+ + 4e^- \rightarrow 2H_2O}$
+      - sumarycznie: $\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$
+
+      Jedynym produktem jest woda. Standardowa SEM: $1{,}229\ \mathrm{V} - 0\ \mathrm{V} = 1{,}229$ V. Zastosowania: m.in. pojazdy z napędem wodorowym, statki kosmiczne.
+
+  - id: chem-elchem-055
+    type: mcq
+    cke: IX.5.b
+    info: chem-elchem-054
+    difficulty: 2
+    question: Który proces zachodzi na anodzie wodorowo-tlenowego ogniwa paliwowego z elektrolitem kwasowym?
+    options:
+      - '$\mathrm{2H_2 \rightarrow 4H^+ + 4e^-}$'
+      - '$\mathrm{O_2 + 4H^+ + 4e^- \rightarrow 2H_2O}$'
+      - '$\mathrm{4H^+ + 4e^- \rightarrow 2H_2}$'
+      - '$\mathrm{2H_2O \rightarrow O_2 + 4H^+ + 4e^-}$'
+    answer: 0
+    explanation: Na anodzie utlenia się paliwo, czyli wodór. Tlen redukuje się na katodzie, a jedynym produktem całej reakcji jest woda.
+
+  - id: chem-elchem-056
+    type: tf
+    cke: IX.5.b
+    info: chem-elchem-054
+    difficulty: 1
+    statement: Ogniwo paliwowe trzeba, podobnie jak akumulator, ładować z zewnętrznego źródła prądu.
+    answer: false
+    explanation: Ogniwo paliwowe pracuje, dopóki dostarcza się do niego paliwo (wodór) i utleniacz (tlen); nie ładuje się go prądem.
+
+  - id: chem-elchem-057
+    type: card
+    cke: IX.5.b
+    difficulty: 2
+    title: Akumulator litowo-jonowy
+    body: |-
+      **Akumulator litowo-jonowy** to ogniwo wtórne (można je wielokrotnie ładować). Podczas pracy jony litu $\mathrm{Li^+}$ przemieszczają się przez elektrolit od elektrody grafitowej, w której jest zmagazynowany lit (anoda), do elektrody z tlenku metalu zawierającego lit, np. $\mathrm{LiCoO_2}$ (katoda); podczas ładowania wędrują w przeciwną stronę.
+
+      Zalety: małe masa i rozmiar przy dużej ilości zgromadzonej energii, wysokie napięcie pojedynczego ogniwa. Zasila telefony, laptopy i samochody elektryczne.
+
+  - id: chem-elchem-058
+    type: tf
+    cke: IX.5.b
+    info: chem-elchem-057
+    difficulty: 2
+    statement: W pracującym akumulatorze litowo-jonowym jony litu przemieszczają się przez elektrolit od elektrody grafitowej do elektrody z tlenku metalu.
+    answer: true
+    explanation: Podczas rozładowania jony $\mathrm{Li^+}$ opuszczają grafit (anodę) i trafiają do tlenku metalu (katody); ładowanie odwraca ten kierunek.
+
+  - id: chem-elchem-059
+    type: flashcard
+    cke: IX.5.b
+    info: chem-elchem-057
+    difficulty: 1
+    front: Dlaczego akumulatory litowo-jonowe zasilają telefony, laptopy i samochody elektryczne?
+    back: Można je wielokrotnie ładować, a przy małej masie i rozmiarze gromadzą dużo energii i mają wysokie napięcie pojedynczego ogniwa.

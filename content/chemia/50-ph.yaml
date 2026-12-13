@@ -1,0 +1,284 @@
+# Chemia (rozszerzona), pH: iloczyn jonowy wody, pH i pOH, pH mocnych i słabych elektrolitów, wskaźniki kwasowo-zasadowe.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+# Barwy i zakresy wskaźników wg tablic CKE „Wybrane wzory i stałe fizykochemiczne…”.
+id: chem-ph
+subject: chemia
+title: pH i wskaźniki kwasowo-zasadowe
+cke: VI. Reakcje w roztworach wodnych
+order: 50
+items:
+  - id: chem-ph-001
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: Iloczyn jonowy wody
+    body: |-
+      Woda w niewielkim stopniu ulega **autodysocjacji**:
+      $$\mathrm{2H_2O \rightleftarrows H_3O^+ + OH^-}\quad(\text{w skrócie } \mathrm{H_2O \rightleftarrows H^+ + OH^-})$$
+      **Iloczyn jonowy wody**: $K_w = [\mathrm{H^+}]\cdot[\mathrm{OH^-}]$. W temperaturze 25°C $K_w = 1\cdot 10^{-14}$, czyli $\mathrm{p}K_w = 14$.
+
+      W każdym roztworze wodnym w 25°C iloczyn stężeń jonów $\mathrm{H^+}$ i $\mathrm{OH^-}$ jest równy $10^{-14}$: gdy jednych przybywa, drugich ubywa.
+
+  - id: chem-ph-002
+    type: mcq
+    cke: VI.3
+    info: chem-ph-001
+    difficulty: 2
+    question: 'W roztworze w temperaturze 25°C stężenie jonów $\mathrm{H^+}$ wynosi $10^{-3}\ \mathrm{mol\cdot dm^{-3}}$. Jakie jest stężenie jonów $\mathrm{OH^-}$?'
+    options:
+      - '$10^{-11}\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$10^{-3}\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$10^{-7}\ \mathrm{mol\cdot dm^{-3}}$'
+      - '$10^{11}\ \mathrm{mol\cdot dm^{-3}}$'
+    answer: 0
+    explanation: '$[\mathrm{OH^-}] = K_w : [\mathrm{H^+}] = 10^{-14} : 10^{-3} = 10^{-11}\ \mathrm{mol\cdot dm^{-3}}$.'
+
+  - id: chem-ph-003
+    type: tf
+    cke: VI.3
+    info: chem-ph-001
+    difficulty: 1
+    statement: W wodnym roztworze kwasu solnego nie ma jonów wodorotlenkowych.
+    answer: false
+    explanation: 'W każdym roztworze wodnym są jony $\mathrm{H^+}$ i $\mathrm{OH^-}$ (autodysocjacja wody); w roztworze kwasu jonów $\mathrm{OH^-}$ jest bardzo mało, bo ich stężenie wynika z $K_w$.'
+
+  - id: chem-ph-004
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: pH i pOH
+    body: |-
+      $$\mathrm{pH} = -\log[\mathrm{H^+}]\qquad \mathrm{pOH} = -\log[\mathrm{OH^-}]$$
+      W 25°C: $\mathrm{pH} + \mathrm{pOH} = 14$.
+
+      - odczyn **kwasowy**: $[\mathrm{H^+}] > [\mathrm{OH^-}]$, pH < 7
+      - odczyn **obojętny**: $[\mathrm{H^+}] = [\mathrm{OH^-}]$, pH = 7
+      - odczyn **zasadowy**: $[\mathrm{H^+}] < [\mathrm{OH^-}]$, pH > 7
+
+      Zmiana pH o 1 oznacza **10-krotną** zmianę stężenia jonów $\mathrm{H^+}$.
+
+  - id: chem-ph-005
+    type: mcq
+    cke: VI.3
+    info: chem-ph-004
+    difficulty: 2
+    question: Roztwór A ma pH = 3, a roztwór B pH = 5. Jak mają się do siebie stężenia jonów wodorowych w tych roztworach?
+    options:
+      - W roztworze A jest 100 razy większe niż w B.
+      - W roztworze A jest 2 razy większe niż w B.
+      - W roztworze B jest 100 razy większe niż w A.
+      - W roztworze A jest 20 razy większe niż w B.
+    answer: 0
+    explanation: 'Różnica 2 jednostek pH to $10^2 = 100$ razy. Niższe pH oznacza większe stężenie $\mathrm{H^+}$.'
+
+  - id: chem-ph-006
+    type: tf
+    cke: VI.3
+    info: chem-ph-004
+    difficulty: 1
+    statement: Roztwór o pH = 9 ma w temperaturze 25°C pOH = 5 i odczyn zasadowy.
+    answer: true
+    explanation: 'pOH = 14 − 9 = 5. Skoro pH > 7, stężenie $\mathrm{OH^-}$ przewyższa stężenie $\mathrm{H^+}$: odczyn zasadowy.'
+
+  - id: chem-ph-007
+    type: card
+    cke: VI.3
+    difficulty: 3
+    title: pKw zależy od temperatury
+    body: |-
+      Autodysocjacja wody jest procesem endoenergetycznym, więc ze wzrostem temperatury $K_w$ **rośnie**, a $\mathrm{p}K_w$ **maleje** (np. w 50°C $\mathrm{p}K_w \approx 13{,}3$).
+
+      Woda czysta i każdy roztwór obojętny mają $[\mathrm{H^+}] = [\mathrm{OH^-}]$, więc ich $\mathrm{pH} = \tfrac{1}{2}\mathrm{p}K_w$. W temperaturze wyższej niż 25°C pH roztworu obojętnego jest **mniejsze od 7**, a mimo to odczyn jest obojętny. Granica pH = 7 obowiązuje dla 25°C.
+
+  - id: chem-ph-008
+    type: tf
+    cke: VI.3
+    info: chem-ph-007
+    difficulty: 3
+    statement: Czysta woda w temperaturze 50°C ma pH mniejsze od 7, ale jej odczyn jest obojętny.
+    answer: true
+    explanation: 'W 50°C $\mathrm{p}K_w \approx 13{,}3$, więc pH czystej wody wynosi ok. 6,6, a stężenia $\mathrm{H^+}$ i $\mathrm{OH^-}$ są nadal równe.'
+
+  - id: chem-ph-009
+    type: mcq
+    cke: VI.3
+    info: chem-ph-007
+    difficulty: 3
+    question: Jak zmienia się wartość pKw wody wraz ze wzrostem temperatury i dlaczego?
+    options:
+      - maleje, bo autodysocjacja wody jest endoenergetyczna i Kw rośnie
+      - rośnie, bo autodysocjacja wody jest endoenergetyczna i Kw rośnie
+      - maleje, bo autodysocjacja wody jest egzoenergetyczna i Kw maleje
+      - nie zmienia się, bo pKw zawsze wynosi 14
+    answer: 0
+    explanation: 'Dla procesu endoenergetycznego stała równowagi rośnie z temperaturą; skoro $K_w$ rośnie, to $\mathrm{p}K_w = -\log K_w$ maleje.'
+
+  - id: chem-ph-010
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: pH roztworów mocnych kwasów i zasad
+    body: |-
+      Mocne elektrolity dysocjują praktycznie całkowicie, więc stężenie jonów wynika wprost ze stężenia substancji:
+      - $\mathrm{HCl}$ o stężeniu $0{,}01\ \mathrm{mol\cdot dm^{-3}}$: $[\mathrm{H^+}] = 10^{-2}$, pH = 2
+      - $\mathrm{NaOH}$ o stężeniu $0{,}001\ \mathrm{mol\cdot dm^{-3}}$: $[\mathrm{OH^-}] = 10^{-3}$, pOH = 3, pH = 11
+      - $\mathrm{Ba(OH)_2}$ o stężeniu $0{,}005\ \mathrm{mol\cdot dm^{-3}}$: $[\mathrm{OH^-}] = 2\cdot 0{,}005 = 10^{-2}$, pH = 12
+
+      Rozcieńczenie roztworu mocnego kwasu 10 razy zwiększa pH o 1 (dopóki pH jest wyraźnie niższe od 7).
+
+  - id: chem-ph-011
+    type: mcq
+    cke: VI.4
+    info: chem-ph-010
+    difficulty: 2
+    question: 'Jakie pH ma w 25°C roztwór $\mathrm{KOH}$ o stężeniu $0{,}01\ \mathrm{mol\cdot dm^{-3}}$?'
+    options:
+      - '12'
+      - '2'
+      - '10'
+      - '13'
+    answer: 0
+    explanation: '$[\mathrm{OH^-}] = 10^{-2}$, więc pOH = 2 i pH = 14 − 2 = 12.'
+
+  - id: chem-ph-012
+    type: tf
+    cke: VI.4
+    info: chem-ph-010
+    difficulty: 2
+    statement: Roztwory NaOH i Ba(OH)₂ o jednakowym stężeniu molowym mają takie samo pH.
+    answer: false
+    explanation: 'Z 1 mola $\mathrm{Ba(OH)_2}$ powstają 2 mole jonów $\mathrm{OH^-}$, a z 1 mola NaOH jeden, więc roztwór $\mathrm{Ba(OH)_2}$ ma wyższe pH.'
+
+  - id: chem-ph-013
+    type: mcq
+    cke: VI.4
+    info: chem-ph-010
+    difficulty: 2
+    question: 'Roztwór kwasu solnego o pH = 1 rozcieńczono wodą 10 razy. Jakie pH ma otrzymany roztwór?'
+    options:
+      - '2'
+      - '0,1'
+      - '10'
+      - '1'
+    answer: 0
+    explanation: 'Stężenie jonów $\mathrm{H^+}$ zmalało 10 razy (z $10^{-1}$ do $10^{-2}$), więc pH wzrosło o 1.'
+
+  - id: chem-ph-014
+    type: card
+    cke: VI.4
+    difficulty: 3
+    title: pH roztworu słabego kwasu
+    body: |-
+      W roztworze słabego kwasu dysocjuje tylko część cząsteczek: $[\mathrm{H^+}] = \alpha c_0$. Przy małym $\alpha$:
+      $$[\mathrm{H^+}] \approx \sqrt{K_a\cdot c_0}$$
+      Przykład: dla $\mathrm{CH_3COOH}$ ($K_a = 1{,}75\cdot 10^{-5}$) o stężeniu $0{,}1\ \mathrm{mol\cdot dm^{-3}}$ $[\mathrm{H^+}] \approx 1{,}3\cdot 10^{-3}$, pH ≈ 2,9. Roztwór HCl o tym samym stężeniu ma pH = 1.
+
+      Rozcieńczanie roztworu kwasu podwyższa pH, ale nigdy powyżej 7: roztwór kwasu nie staje się zasadowy.
+
+  - id: chem-ph-015
+    type: mcq
+    cke: VI.4
+    info: chem-ph-014
+    difficulty: 2
+    question: 'Porównano roztwory HCl i $\mathrm{CH_3COOH}$, oba o stężeniu $0{,}1\ \mathrm{mol\cdot dm^{-3}}$. Który wniosek jest poprawny?'
+    options:
+      - Roztwór HCl ma niższe pH, bo HCl dysocjuje praktycznie całkowicie.
+      - Oba roztwory mają pH = 1, bo mają to samo stężenie kwasu.
+      - Roztwór kwasu octowego ma niższe pH, bo jego cząsteczka jest większa.
+      - Roztwór HCl ma wyższe pH, bo HCl jest gazem.
+    answer: 0
+    explanation: 'Kwas solny jest mocny ($[\mathrm{H^+}] = 0{,}1$, pH = 1), a kwas octowy słaby (pH ≈ 2,9), bo dysocjuje w nim ok. 1,3% cząsteczek.'
+
+  - id: chem-ph-016
+    type: tf
+    cke: VI.4
+    info: chem-ph-014
+    difficulty: 2
+    statement: Wielokrotne rozcieńczanie roztworu kwasu octowego wodą może doprowadzić do roztworu o pH wyższym niż 7.
+    answer: false
+    explanation: 'Po rozcieńczeniu pH kwasu rośnie i zbliża się do 7, ale go nie przekracza: dodawanie wody nie wprowadza nadmiaru jonów OH⁻.'
+
+  - id: chem-ph-017
+    type: card
+    cke: VI.3
+    difficulty: 1
+    title: Oranż metylowy i fenoloftaleina
+    body: |-
+      Wskaźnik zmienia barwę w określonym **zakresie pH** (tablice CKE):
+      - **oranż metylowy**: zakres 3,1–4,4; poniżej **czerwony**, powyżej **żółty**
+      - **fenoloftaleina**: zakres 8,0–10,0; poniżej **bezbarwna**, powyżej **różowoczerwona** (malinowa)
+      - **błękit bromotymolowy**: zakres 6,0–7,6; poniżej **żółty**, powyżej **niebieski**
+
+      W zakresie zmiany barwy wskaźnik ma barwę przejściową.
+
+  - id: chem-ph-018
+    type: pairs
+    cke: VI.3
+    info: chem-ph-017
+    difficulty: 1
+    prompt: Dopasuj barwę do wskaźnika i roztworu.
+    pairs:
+      - ['oranż metylowy w roztworze o pH = 1', 'czerwona']
+      - ['oranż metylowy w roztworze o pH = 12', 'żółta']
+      - ['fenoloftaleina w roztworze o pH = 12', 'różowoczerwona']
+      - ['fenoloftaleina w roztworze o pH = 1', 'bezbarwna']
+      - ['błękit bromotymolowy w roztworze o pH = 12', 'niebieska']
+
+  - id: chem-ph-019
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Co można wywnioskować z barwy wskaźnika
+    body: |-
+      Barwa wskaźnika mówi tylko, czy pH jest **poniżej czy powyżej** jego zakresu zmiany barwy:
+      - **fenoloftaleina bezbarwna**: pH < 8, czyli odczyn kwasowy, obojętny albo słabo zasadowy; nie odróżnia ona roztworu kwasowego od obojętnego
+      - **oranż metylowy żółty**: pH > 4,4, czyli odczyn słabo kwasowy, obojętny albo zasadowy; nie odróżnia on roztworu obojętnego od zasadowego
+
+      Łącząc kilka wskaźników, można zawęzić przedział pH roztworu.
+
+  - id: chem-ph-020
+    type: tf
+    cke: VI.3
+    info: chem-ph-019
+    difficulty: 2
+    statement: Jeśli roztwór po dodaniu fenoloftaleiny pozostał bezbarwny, to jego odczyn jest na pewno kwasowy.
+    answer: false
+    explanation: Fenoloftaleina jest bezbarwna dla pH poniżej 8, więc także w roztworze obojętnym i bardzo słabo zasadowym.
+
+  - id: chem-ph-021
+    type: mcq
+    cke: VI.3
+    info: chem-ph-019
+    difficulty: 2
+    question: Roztwór X zabarwił oranż metylowy na żółto, a fenoloftaleina pozostała w nim bezbarwna. W jakim przedziale leży pH roztworu X?
+    options:
+      - między 4,4 a 8,0
+      - poniżej 3,1
+      - powyżej 10,0
+      - między 3,1 a 4,4
+    answer: 0
+    explanation: Żółta barwa oranżu metylowego oznacza pH > 4,4, a bezbarwna fenoloftaleina pH < 8,0.
+
+  - id: chem-ph-022
+    type: mcq
+    cke: VI.3
+    info: chem-ph-019
+    difficulty: 2
+    question: Do roztworu o pH = 7 i do roztworu o pH = 12 dodano oranżu metylowego. Co zaobserwowano?
+    options:
+      - Oba roztwory zabarwiły się na żółto.
+      - Roztwór o pH = 7 zabarwił się na czerwono, a o pH = 12 na żółto.
+      - Roztwór o pH = 7 pozostał bezbarwny, a o pH = 12 zabarwił się na żółto.
+      - Oba roztwory zabarwiły się na czerwono.
+    answer: 0
+    explanation: Oba roztwory mają pH powyżej 4,4, czyli powyżej zakresu zmiany barwy oranżu metylowego, więc w obu jest on żółty. Do ich odróżnienia nadaje się fenoloftaleina.
+
+  - id: chem-ph-023
+    type: tf
+    cke: VI.3
+    info: chem-ph-017
+    difficulty: 1
+    statement: 'Fenoloftaleina w roztworze o pH = 11 ma barwę różowoczerwoną.'
+    answer: true
+    explanation: 'pH = 11 leży powyżej zakresu zmiany barwy fenoloftaleiny (8,0–10,0), więc występuje ona w formie zasadowej, różowoczerwonej.'

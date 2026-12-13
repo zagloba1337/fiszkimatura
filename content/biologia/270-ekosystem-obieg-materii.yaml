@@ -1,0 +1,449 @@
+# Biologia (rozszerzona), XVII. Ekologia: 3. Ekologia ekosystemu (punkty 6–9).
+# Łańcuchy i sieci pokarmowe, przepływ energii i obieg materii, produkcja, piramidy ekologiczne,
+# obieg węgla i azotu, sukcesja.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-ekologia-ekosystem
+subject: biologia
+title: Ekosystem, obieg materii i sukcesja
+cke: XVII. Ekologia
+order: 270
+items:
+  # ---------- KARTY ----------
+  - id: bio-ekol-201
+    type: card
+    cke: XVII.3.6
+    difficulty: 1
+    title: Poziomy troficzne
+    body: |-
+      - **Producenci** (autotrofy: rośliny, glony, sinice, bakterie chemosyntetyzujące) wytwarzają związki organiczne z nieorganicznych; to pierwszy poziom troficzny.
+      - **Konsumenci** (heterotrofy) zjadają inne organizmy: konsumenci I rzędu to roślinożercy, II rzędu zjadają roślinożerców, III rzędu zjadają konsumentów II rzędu.
+      - **Destruenci** (głównie bakterie i grzyby) rozkładają martwą materię organiczną do związków nieorganicznych (mineralizacja), które znów mogą pobrać producenci.
+
+  - id: bio-ekol-202
+    type: card
+    cke: XVII.3.6
+    difficulty: 2
+    title: Łańcuch spasania i łańcuch detrytusowy
+    body: |-
+      **Łańcuch pokarmowy** to szereg organizmów, z których każdy jest pokarmem następnego.
+      - **Łańcuch spasania** zaczyna się od żywych producentów, np. trawa, zając, lis.
+      - **Łańcuch detrytusowy** zaczyna się od martwej materii organicznej (detrytusu), np. opadłe liście, dżdżownica, kret.
+
+      Zjadacze martwej materii organicznej (np. dżdżownice, wije) to **detrytusofagi**; rozdrabniają ją i ułatwiają destruentom rozkład.
+
+  - id: bio-ekol-203
+    type: card
+    cke: XVII.3.6
+    difficulty: 2
+    title: Sieć pokarmowa
+    body: |-
+      Łańcuchy pokarmowe w biocenozie łączą się w **sieć pokarmową**, bo większość gatunków ma kilka źródeł pokarmu i kilku wrogów.
+
+      W sieci ten sam gatunek może zajmować **różne poziomy troficzne**: np. sowa płomykówka zjadająca nornika (roślinożercę) jest konsumentem II rzędu, a zjadając ryjówkę, która zjadła owady roślinożerne, jest konsumentem III rzędu. Wszystkożercy zjadający rośliny są też konsumentami I rzędu.
+
+      Im bardziej złożona sieć, tym stabilniejszy ekosystem: zanik jednego gatunku konsumenci mogą zastąpić innym pokarmem.
+
+  - id: bio-ekol-204
+    type: card
+    cke: XVII.3.7
+    difficulty: 2
+    title: Przepływ energii i obieg materii
+    body: |-
+      **Energia przepływa** przez ekosystem **jednokierunkowo**: energia światła jest wiązana przez producentów w związkach organicznych, przekazywana kolejnym poziomom troficznym, a na każdym poziomie jej część jest uwalniana w oddychaniu komórkowym i rozpraszana jako ciepło. Energia nie wraca do producentów, więc ekosystem potrzebuje jej stałego dopływu (głównie ze Słońca).
+
+      **Materia krąży**: pierwiastki (C, N, P i inne) przechodzą od producentów przez konsumentów do destruentów, którzy mineralizują martwą materię, a związki nieorganiczne znów pobierają producenci.
+
+  - id: bio-ekol-205
+    type: card
+    cke: XVII.3.7
+    difficulty: 2
+    title: Produkcja pierwotna brutto i netto
+    body: |-
+      - **Produkcja pierwotna brutto** to cała materia organiczna (energia) wytworzona przez producentów w danym czasie na danej powierzchni.
+      - **Produkcja pierwotna netto** to produkcja brutto pomniejszona o to, co producenci zużyli w oddychaniu komórkowym. Tylko ona przyrasta jako biomasa producentów i jest dostępna dla konsumentów i destruentów.
+      - **Produkcja wtórna** to przyrost biomasy konsumentów.
+
+  - id: bio-ekol-206
+    type: card
+    cke: XVII.3.7
+    difficulty: 2
+    title: Straty energii między poziomami troficznymi
+    body: |-
+      Do następnego poziomu troficznego trafia tylko niewielka część energii zawartej w biomasie poziomu niższego, w przybliżeniu ok. 10% (zwykle od kilku do kilkunastu procent). Reszta jest rozpraszana jako ciepło w oddychaniu komórkowym albo trafia do destruentów z martwymi szczątkami, odchodami i niezjedzonymi częściami.
+
+      Dlatego łańcuchy pokarmowe są krótkie (zwykle kilka ogniw), a na wyższych poziomach troficznych żyje mniejsza biomasa organizmów.
+
+  - id: bio-ekol-207
+    type: card
+    cke: XVII.3.7
+    difficulty: 3
+    title: Piramidy ekologiczne
+    body: |-
+      Piramidy przedstawiają kolejne poziomy troficzne jako warstwy:
+      - **piramida energii** (produkcji): zawsze zwęża się ku górze, bo na każdym poziomie energia jest tracona; nie może być odwrócona,
+      - **piramida biomasy**: zwykle zwęża się ku górze, ale w wodach bywa odwrócona, gdy szybko namnażający się i szybko zjadany fitoplankton ma w danej chwili mniejszą biomasę niż zjadające go zwierzęta (np. zooplankton),
+      - **piramida liczebności**: bywa odwrócona, np. jedno drzewo żywi tysiące owadów, a jeden żywiciel wiele pasożytów.
+
+  - id: bio-ekol-208
+    type: card
+    cke: XVII.3.8
+    difficulty: 2
+    title: Obieg węgla
+    body: |-
+      - **Producenci** pobierają $\mathrm{CO_2}$ z atmosfery lub wody i w fotosyntezie wbudowują węgiel w związki organiczne.
+      - **Konsumenci** przyswajają węgiel z pokarmu.
+      - Wszystkie organizmy w **oddychaniu komórkowym** uwalniają $\mathrm{CO_2}$; **destruenci** rozkładają martwą materię organiczną, także uwalniając $\mathrm{CO_2}$.
+      - Część węgla na długo wypada z obiegu: w złożach paliw kopalnych (węgiel, ropa, gaz, torf) i w skałach wapiennych z muszli i szkieletów organizmów morskich.
+      - Spalanie paliw kopalnych i wylesianie zwiększają stężenie $\mathrm{CO_2}$ w atmosferze.
+
+  - id: bio-ekol-209
+    type: card
+    cke: XVII.3.8
+    difficulty: 2
+    title: Wiązanie azotu atmosferycznego
+    body: |-
+      Azot cząsteczkowy ($\mathrm{N_2}$) stanowi większość powietrza, ale rośliny i zwierzęta nie potrafią go wykorzystać. Wiążą go (redukują do amoniaku) tylko niektóre prokarionty:
+      - **bakterie brodawkowe** (np. *Rhizobium*) w brodawkach korzeniowych roślin bobowatych,
+      - wolno żyjące bakterie glebowe, np. *Azotobacter*,
+      - **sinice** (np. *Nostoc*, *Anabaena*).
+
+      Dzięki nim azot trafia do związków organicznych, a potem do kolejnych ogniw łańcuchów pokarmowych.
+
+  - id: bio-ekol-210
+    type: card
+    cke: XVII.3.8
+    difficulty: 3
+    title: Amonifikacja, nitryfikacja, denitryfikacja
+    body: |-
+      - **Amonifikacja**: destruenci (bakterie, grzyby) rozkładają białka i inne związki azotowe ze szczątków i odchodów, uwalniając amoniak (jony amonowe).
+      - **Nitryfikacja**: bakterie nitryfikacyjne (chemosyntetyzujące) utleniają amoniak do azotanów(III), czyli azotynów (*Nitrosomonas*), a te do azotanów(V) (*Nitrobacter*).
+      - **Przyswajanie**: rośliny pobierają azotany(V) i jony amonowe i budują z nich m.in. aminokwasy; zwierzęta pobierają azot z pokarmem.
+      - **Denitryfikacja**: bakterie denitryfikacyjne w warunkach beztlenowych redukują azotany(V) do $\mathrm{N_2}$, który wraca do atmosfery; gleba traci wtedy przyswajalny azot.
+
+  - id: bio-ekol-211
+    type: card
+    cke: XVII.3.9
+    difficulty: 1
+    title: Sukcesja pierwotna i wtórna
+    body: |-
+      **Sukcesja** to stopniowe, kierunkowe zmiany składu gatunkowego i struktury ekosystemu w czasie, w których kolejne zbiorowiska zastępują poprzednie.
+      - **Sukcesja pierwotna** zachodzi na terenie bez gleby, wcześniej niezasiedlonym, np. na nagiej skale, zastygłej lawie, ruchomych wydmach. Zaczynają ją **organizmy pionierskie** (np. porosty), które zapoczątkowują tworzenie gleby. Trwa bardzo długo.
+      - **Sukcesja wtórna** zachodzi tam, gdzie zniszczono wcześniejszą biocenozę, ale pozostała gleba, np. na porzuconym polu, pożarzysku, wyrębie. Przebiega szybciej.
+
+  - id: bio-ekol-212
+    type: card
+    cke: XVII.3.9
+    difficulty: 2
+    title: Przebieg sukcesji i klimaks
+    body: |-
+      W toku sukcesji zwykle rośnie biomasa, grubość i żyzność gleby oraz liczba gatunków, a sieci pokarmowe stają się bardziej złożone. Organizmy zmieniają warunki (np. zacieniają, tworzą glebę), przez co ustępują miejsca innym gatunkom.
+
+      Sukcesja dąży do **klimaksu**: względnie stabilnego zbiorowiska, dostosowanego do klimatu i gleby, które bez zakłóceń długo się utrzymuje. Na większości obszaru Polski klimaksem jest las, np. porzucone pole zarasta kolejno roślinami zielnymi, krzewami i drzewami.
+
+  # ---------- PYTANIA ----------
+  - id: bio-ekol-213
+    type: pairs
+    cke: XVII.3.6
+    info: bio-ekol-201
+    difficulty: 1
+    prompt: Dopasuj organizm do jego roli w ekosystemie.
+    pairs:
+      - [Sosna, Producent]
+      - [Sarna, Konsument I rzędu]
+      - [Ryś polujący na sarny, Konsument II rzędu]
+      - [Grzyb rozkładający martwe drewno, Destruent]
+
+  - id: bio-ekol-214
+    type: tf
+    cke: XVII.3.6
+    info: bio-ekol-201
+    difficulty: 2
+    statement: Destruenci zamieniają martwą materię organiczną w związki nieorganiczne, które mogą znów pobrać producenci.
+    answer: true
+    explanation: To mineralizacja; dzięki destruentom pierwiastki wracają do obiegu.
+
+  - id: bio-ekol-215
+    type: mcq
+    cke: XVII.3.6
+    info: bio-ekol-201
+    difficulty: 2
+    question: W łańcuchu pokarmowym liście dębu, gąsienica, sikora, krogulec, który organizm jest konsumentem II rzędu?
+    options:
+      - Sikora
+      - Gąsienica
+      - Krogulec
+      - Dąb
+    answer: 0
+    explanation: Dąb jest producentem, gąsienica (roślinożerca) konsumentem I rzędu, sikora II rzędu, a krogulec III rzędu.
+
+  - id: bio-ekol-216
+    type: mcq
+    cke: XVII.3.6
+    info: bio-ekol-202
+    difficulty: 2
+    question: Który łańcuch pokarmowy jest łańcuchem detrytusowym?
+    options:
+      - Opadłe liście, dżdżownica, kret
+      - Trawa, zając, lis
+      - Glony, rozwielitka, płoć
+      - Liście kapusty, gąsienica, sikora
+    answer: 0
+    explanation: Łańcuch detrytusowy zaczyna się od martwej materii organicznej; pozostałe zaczynają się od żywych producentów (łańcuchy spasania).
+
+  - id: bio-ekol-217
+    type: tf
+    cke: XVII.3.6
+    info: bio-ekol-202
+    difficulty: 2
+    statement: Łańcuch spasania zaczyna się od martwej materii organicznej.
+    answer: false
+    explanation: Łańcuch spasania zaczyna się od żywych producentów; od martwej materii organicznej zaczyna się łańcuch detrytusowy.
+
+  - id: bio-ekol-218
+    type: mcq
+    cke: XVII.3.6
+    info: bio-ekol-203
+    difficulty: 3
+    question: W sieci pokarmowej płomykówka zjada norniki (roślinożerne) oraz ryjówki (zjadające owady roślinożerne). Na których poziomach troficznych jest płomykówka?
+    options:
+      - Jest konsumentem II i III rzędu
+      - Jest tylko konsumentem II rzędu
+      - Jest tylko konsumentem III rzędu
+      - Jest konsumentem I i II rzędu
+    answer: 0
+    explanation: Zjadając roślinożernego nornika, płomykówka jest konsumentem II rzędu, a zjadając ryjówkę (konsumenta II rzędu), konsumentem III rzędu.
+
+  - id: bio-ekol-219
+    type: tf
+    cke: XVII.3.6
+    info: bio-ekol-203
+    difficulty: 2
+    statement: Ekosystem o złożonej sieci pokarmowej jest zwykle mniej stabilny niż ekosystem z kilkoma prostymi łańcuchami.
+    answer: false
+    explanation: W złożonej sieci konsumenci mają kilka źródeł pokarmu, więc zanik jednego gatunku łatwiej zrównoważyć; taki ekosystem jest stabilniejszy.
+
+  - id: bio-ekol-220
+    type: tf
+    cke: XVII.3.7
+    info: bio-ekol-204
+    difficulty: 2
+    statement: Energia, podobnie jak pierwiastki, krąży w ekosystemie i wraca do producentów.
+    answer: false
+    explanation: Materia krąży, a energia przepływa jednokierunkowo i jest rozpraszana jako ciepło, więc ekosystem potrzebuje jej stałego dopływu.
+
+  - id: bio-ekol-221
+    type: mcq
+    cke: XVII.3.7
+    info: bio-ekol-204
+    difficulty: 2
+    question: Dlaczego ekosystem wymaga stałego dopływu energii z zewnątrz?
+    options:
+      - Na każdym poziomie troficznym część energii jest rozpraszana jako ciepło i nie wraca do producentów
+      - Destruenci zamieniają energię cieplną z powrotem w energię chemiczną
+      - Producenci zużywają całą wytworzoną energię i nic nie przekazują konsumentom
+      - Pierwiastki biogenne nie krążą w ekosystemie
+    answer: 0
+    explanation: Przepływ energii jest jednokierunkowy; energia rozproszona jako ciepło nie może zostać ponownie wykorzystana przez organizmy.
+
+  - id: bio-ekol-222
+    type: cloze
+    cke: XVII.3.7
+    info: bio-ekol-205
+    difficulty: 2
+    text: 'Produkcja pierwotna [[netto]] to produkcja pierwotna [[brutto]] pomniejszona o straty na oddychanie komórkowe producentów.'
+
+  - id: bio-ekol-223
+    type: mcq
+    cke: XVII.3.7
+    info: bio-ekol-205
+    difficulty: 2
+    question: Która wielkość określa ilość materii organicznej dostępnej dla roślinożerców w ekosystemie?
+    options:
+      - Produkcja pierwotna netto
+      - Produkcja pierwotna brutto
+      - Produkcja wtórna
+      - Biomasa destruentów
+    answer: 0
+    explanation: Część produkcji brutto producenci zużywają sami w oddychaniu; konsumentom może przypaść tylko produkcja netto.
+
+  - id: bio-ekol-224
+    type: mcq
+    cke: XVII.3.7
+    info: bio-ekol-206
+    difficulty: 2
+    question: Dlaczego łańcuchy pokarmowe składają się zwykle tylko z kilku ogniw?
+    options:
+      - Na każdym poziomie troficznym większość energii jest tracona, więc na wyższych poziomach jest jej za mało
+      - Drapieżniki szczytowe nie mają wrogów naturalnych
+      - Destruenci rozkładają organizmy wyższych poziomów troficznych
+      - Producenci wytwarzają za mało tlenu dla dłuższych łańcuchów
+    answer: 0
+    explanation: Do kolejnego poziomu przechodzi w przybliżeniu ok. 10% energii, więc po kilku ogniwach nie wystarcza jej do utrzymania kolejnej populacji.
+
+  - id: bio-ekol-225
+    type: tf
+    cke: XVII.3.7
+    info: bio-ekol-206
+    difficulty: 2
+    statement: Większość energii zawartej w pokarmie zjedzonym przez roślinożercę jest wbudowywana w jego ciało i przekazywana drapieżnikom.
+    answer: false
+    explanation: Większość energii zostaje rozproszona jako ciepło w oddychaniu albo trafia do destruentów z odchodami; do kolejnego poziomu przechodzi tylko niewielka część.
+
+  - id: bio-ekol-226
+    type: mcq
+    cke: XVII.3.7
+    info: bio-ekol-207
+    difficulty: 3
+    question: Która piramida ekologiczna nigdy nie może być odwrócona?
+    options:
+      - Piramida energii
+      - Piramida biomasy
+      - Piramida liczebności
+      - Każda z nich może być odwrócona
+    answer: 0
+    explanation: Na każdym poziomie troficznym część energii jest tracona, więc wyższy poziom nie może mieć jej więcej niż niższy. Piramidy biomasy i liczebności bywają odwrócone.
+
+  - id: bio-ekol-227
+    type: tf
+    cke: XVII.3.7
+    info: bio-ekol-207
+    difficulty: 3
+    statement: W piramidzie liczebności dla łańcucha jeden dąb, owady żerujące na jego liściach, ptaki owadożerne poziom producentów jest węższy niż poziom konsumentów I rzędu.
+    answer: true
+    explanation: Jedno duże drzewo żywi tysiące owadów, więc poziom producentów jest liczebnie najmniejszy.
+
+  - id: bio-ekol-228
+    type: mcq
+    cke: XVII.3.8
+    info: bio-ekol-208
+    difficulty: 2
+    question: Który proces usuwa dwutlenek węgla z atmosfery i wprowadza węgiel do związków organicznych?
+    options:
+      - Fotosynteza
+      - Oddychanie komórkowe
+      - Rozkład martwej materii przez destruentów
+      - Spalanie paliw kopalnych
+    answer: 0
+    explanation: Producenci w fotosyntezie wiążą CO2. Pozostałe procesy uwalniają CO2 do atmosfery.
+
+  - id: bio-ekol-229
+    type: tf
+    cke: XVII.3.8
+    info: bio-ekol-208
+    difficulty: 2
+    statement: Złoża węgla kamiennego i skały wapienne z muszli organizmów morskich to miejsca, w których węgiel na długo wypada z obiegu.
+    answer: true
+    explanation: Węgiel zgromadzony w złożach i skałach wraca do obiegu dopiero po bardzo długim czasie albo np. po spaleniu paliw przez człowieka.
+
+  - id: bio-ekol-230
+    type: mcq
+    cke: XVII.3.8
+    info: bio-ekol-209
+    difficulty: 2
+    question: Dlaczego rośliny bobowate mogą rosnąć na glebach ubogich w związki azotu?
+    options:
+      - W ich brodawkach korzeniowych żyją bakterie wiążące azot atmosferyczny
+      - Same pobierają azot cząsteczkowy przez aparaty szparkowe
+      - Nie potrzebują azotu do budowy białek
+      - Pobierają azot wyłącznie z azotanów powstałych w denitryfikacji
+    answer: 0
+    explanation: Rośliny nie wiążą N2 samodzielnie; robią to bakterie brodawkowe (np. Rhizobium) żyjące w ich korzeniach.
+
+  - id: bio-ekol-231
+    type: tf
+    cke: XVII.3.8
+    info: bio-ekol-209
+    difficulty: 2
+    statement: Azot cząsteczkowy z powietrza mogą wiązać niektóre sinice.
+    answer: true
+    explanation: Obok bakterii brodawkowych i wolno żyjących bakterii glebowych (np. Azotobacter) azot wiążą też sinice, np. Nostoc i Anabaena.
+
+  - id: bio-ekol-232
+    type: order
+    cke: XVII.3.8
+    info: bio-ekol-210
+    difficulty: 3
+    prompt: Ułóż etapy przemian azotu od martwego szczątka do azotu wracającego do atmosfery.
+    items:
+      - Rozkład białek szczątków i uwolnienie amoniaku
+      - Utlenianie amoniaku do azotanów(III)
+      - Utlenianie azotanów(III) do azotanów(V)
+      - Redukcja azotanów(V) do azotu cząsteczkowego
+    explanation: Kolejno amonifikacja, dwa etapy nitryfikacji (Nitrosomonas, Nitrobacter) i denitryfikacja w warunkach beztlenowych.
+
+  - id: bio-ekol-233
+    type: pairs
+    cke: XVII.3.8
+    info: bio-ekol-210
+    difficulty: 3
+    prompt: Dopasuj proces do jego przebiegu.
+    pairs:
+      - [Amonifikacja, Uwolnienie amoniaku z rozkładanych związków organicznych]
+      - [Nitryfikacja, 'Utlenianie amoniaku do azotanów(III), a potem do azotanów(V)']
+      - [Denitryfikacja, Redukcja azotanów(V) do azotu cząsteczkowego]
+
+  - id: bio-ekol-234
+    type: mcq
+    cke: XVII.3.8
+    info: bio-ekol-210
+    difficulty: 3
+    question: Dlaczego na glebach podmokłych i ubitych, słabo napowietrzonych, rośliny mogą cierpieć na niedobór azotu?
+    options:
+      - W warunkach beztlenowych bakterie denitryfikacyjne przekształcają azotany(V) w azot cząsteczkowy
+      - Brak tlenu przyspiesza nitryfikację i powstaje za dużo azotanów(V)
+      - W wodzie azot cząsteczkowy rozpuszcza się i jest pobierany przez korzenie
+      - Bakterie brodawkowe pracują tylko na glebach podmokłych
+    answer: 0
+    explanation: Denitryfikacja zachodzi bez tlenu i powoduje utratę przyswajalnego azotu z gleby. Nitryfikacja to utlenianie, więc wymaga tlenu.
+
+  - id: bio-ekol-235
+    type: mcq
+    cke: XVII.3.9
+    info: bio-ekol-211
+    difficulty: 2
+    question: Który przykład przedstawia sukcesję pierwotną?
+    options:
+      - Zasiedlanie zastygłej lawy przez porosty
+      - Zarastanie porzuconego pola
+      - Odnawianie się lasu po pożarze
+      - Zarastanie wyrębu
+    answer: 0
+    explanation: Na zastygłej lawie nie ma gleby ani wcześniejszej biocenozy. Pozostałe przykłady to sukcesja wtórna, na glebie pozostałej po zniszczonej biocenozie.
+
+  - id: bio-ekol-236
+    type: tf
+    cke: XVII.3.9
+    info: bio-ekol-211
+    difficulty: 2
+    statement: Sukcesja wtórna przebiega zwykle szybciej niż pierwotna, bo zaczyna się na istniejącej glebie.
+    answer: true
+    explanation: W sukcesji pierwotnej gleba musi dopiero powstać, co trwa bardzo długo.
+
+  - id: bio-ekol-237
+    type: flashcard
+    cke: XVII.3.9
+    info: bio-ekol-212
+    difficulty: 1
+    front: Klimaks
+    back: Końcowe, względnie stabilne stadium sukcesji, dostosowane do klimatu i gleby; na większości obszaru Polski jest nim las.
+
+  - id: bio-ekol-238
+    type: order
+    cke: XVII.3.9
+    info: bio-ekol-212
+    difficulty: 1
+    prompt: Ułóż stadia zarastania porzuconego pola na niżu Polski w kolejności.
+    items:
+      - Rośliny zielne
+      - Krzewy
+      - Las
+    explanation: Sukcesja wtórna prowadzi od roślin zielnych przez krzewy do lasu, który jest klimaksem na większości obszaru Polski.
+
+  - id: bio-ekol-239
+    type: tf
+    cke: XVII.3.9
+    info: bio-ekol-212
+    difficulty: 2
+    statement: W toku sukcesji biomasa ekosystemu zwykle maleje, a sieci pokarmowe się upraszczają.
+    answer: false
+    explanation: W toku sukcesji zwykle rośnie biomasa i liczba gatunków, a sieci pokarmowe stają się bardziej złożone.

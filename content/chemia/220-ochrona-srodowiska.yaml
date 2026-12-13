@@ -1,0 +1,696 @@
+# Chemia (rozszerzona), XXII. Elementy ochrony środowiska: sorpcja i kwasowość gleby, zanieczyszczenia
+# powietrza, wód i gleby, sposoby ochrony środowiska, zielona chemia.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-ochrona-srodowiska
+subject: chemia
+title: Elementy ochrony środowiska
+cke: 'XXII. Elementy ochrony środowiska'
+order: 220
+items:
+  - id: chem-srod-001
+    type: card
+    cke: XXII.1
+    difficulty: 2
+    title: Sorpcja w glebie i jej rodzaje
+    body: |-
+      **Sorpcja** to zdolność gleby do zatrzymywania gazów, cząsteczek i jonów. Odpowiadają za nią głównie **koloidy glebowe**: próchnica i minerały ilaste (piasek praktycznie ich nie ma). Rodzaje sorpcji:
+      - mechaniczna: zatrzymywanie cząstek większych niż pory gleby,
+      - fizyczna: przyciąganie cząsteczek do powierzchni koloidów,
+      - chemiczna: tworzenie trudno rozpuszczalnych związków,
+      - wymienna (jonowymienna): wymiana jonów między roztworem glebowym a koloidami,
+      - biologiczna: pobieranie składników przez organizmy glebowe i rośliny.
+
+  - id: chem-srod-002
+    type: pairs
+    cke: XXII.1
+    info: chem-srod-001
+    difficulty: 2
+    prompt: 'Dopasuj rodzaj sorpcji glebowej do jej opisu.'
+    pairs:
+      - ['mechaniczna', 'zatrzymywanie cząstek większych niż pory gleby']
+      - ['fizyczna', 'przyciąganie cząsteczek do powierzchni koloidów']
+      - ['chemiczna', 'powstawanie trudno rozpuszczalnych związków']
+      - ['wymienna', 'wymiana jonów między roztworem glebowym a koloidami']
+      - ['biologiczna', 'pobieranie składników przez organizmy i rośliny']
+
+  - id: chem-srod-003
+    type: tf
+    cke: XXII.1
+    info: chem-srod-001
+    difficulty: 1
+    statement: 'Piasek ma większe zdolności sorpcyjne niż gleba bogata w próchnicę i minerały ilaste.'
+    answer: false
+    explanation: 'Za sorpcję odpowiadają głównie koloidy glebowe (próchnica, minerały ilaste); piasek praktycznie ich nie ma.'
+
+  - id: chem-srod-004
+    type: card
+    cke: XXII.1
+    difficulty: 2
+    title: Znaczenie sorpcji w uprawie roślin i ochronie środowiska
+    body: |-
+      Koloidy glebowe mają głównie **ładunek ujemny**, więc zatrzymują przede wszystkim **kationy**, np. $\mathrm{K^+}$, $\mathrm{Ca^{2+}}$, $\mathrm{Mg^{2+}}$, $\mathrm{NH_4^+}$. Dzięki temu składniki pokarmowe nie są wymywane przez wodę opadową i stopniowo trafiają do roślin. Aniony, np. azotany(V), są zatrzymywane słabo i łatwo przenikają do wód.
+
+      Sorpcja wiąże też jony metali ciężkich i pestycydy, więc gleba działa jak filtr chroniący wody gruntowe. W glebach kwaśnych metale ciężkie są bardziej ruchliwe.
+
+  - id: chem-srod-005
+    type: mcq
+    cke: XXII.1
+    info: chem-srod-004
+    difficulty: 2
+    question: 'Które jony gleba zatrzymuje najsłabiej, przez co łatwo przedostają się one do wód?'
+    options:
+      - '$\mathrm{NO_3^-}$'
+      - '$\mathrm{K^+}$'
+      - '$\mathrm{Ca^{2+}}$'
+      - '$\mathrm{NH_4^+}$'
+    answer: 0
+    explanation: 'Koloidy glebowe mają ładunek ujemny i zatrzymują kationy; aniony azotanowe(V) są wiązane słabo i łatwo wymywane.'
+
+  - id: chem-srod-006
+    type: tf
+    cke: XXII.1
+    info: chem-srod-004
+    difficulty: 2
+    statement: 'Koloidy glebowe mają głównie ładunek dodatni, dlatego zatrzymują przede wszystkim aniony.'
+    answer: false
+    explanation: 'Koloidy glebowe mają głównie ładunek ujemny i zatrzymują przede wszystkim kationy.'
+
+  - id: chem-srod-007
+    type: tf
+    cke: XXII.1
+    info: chem-srod-004
+    difficulty: 2
+    statement: 'W glebach kwaśnych metale ciężkie są bardziej ruchliwe niż w glebach o odczynie obojętnym.'
+    answer: true
+    explanation: 'Zakwaszenie zwiększa ruchliwość metali ciężkich, więc łatwiej przenikają one do roślin i wód.'
+
+  - id: chem-srod-008
+    type: card
+    cke: XXII.1
+    difficulty: 2
+    title: Badanie kwasowości gleby
+    body: |-
+      Próbkę gleby wytrząsa się z **wodą destylowaną**, odstawia, a ciecz znad osadu sączy. pH przesączu bada się papierkiem uniwersalnym (albo pehametrem). Tak mierzy się **kwasowość czynną**, czyli jony $\mathrm{H^+}$ w roztworze glebowym.
+
+      Wytrząsanie gleby z roztworem **KCl** pozwala zbadać **kwasowość wymienną**: jony $\mathrm{K^+}$ wypierają z koloidów związane jony $\mathrm{H^+}$ i $\mathrm{Al^{3+}}$, dlatego pH zmierzone w KCl jest zwykle niższe niż w wodzie.
+
+  - id: chem-srod-009
+    type: order
+    cke: XXII.1
+    info: chem-srod-008
+    difficulty: 1
+    prompt: 'Ułóż etapy badania odczynu gleby w kolejności.'
+    items:
+      - wytrząśnięcie próbki gleby z wodą destylowaną
+      - odstawienie mieszaniny do opadnięcia gleby
+      - przesączenie cieczy znad osadu
+      - zbadanie pH przesączu papierkiem uniwersalnym
+    explanation: 'Odczyn bada się w przesączu (wyciągu wodnym) uzyskanym po wytrząsaniu gleby z wodą destylowaną.'
+
+  - id: chem-srod-010
+    type: mcq
+    cke: XXII.1
+    info: chem-srod-008
+    difficulty: 3
+    question: 'Dlaczego pH gleby zmierzone w roztworze KCl jest zwykle niższe niż zmierzone w wodzie destylowanej?'
+    options:
+      - 'jony $\mathrm{K^+}$ wypierają z koloidów glebowych jony $\mathrm{H^+}$ i $\mathrm{Al^{3+}}$'
+      - 'jony $\mathrm{K^+}$ ulegają hydrolizie, zakwaszając roztwór'
+      - 'jony $\mathrm{Cl^-}$ tworzą z wodą kwas solny'
+      - 'jony $\mathrm{Cl^-}$ wypierają z koloidów glebowych jony $\mathrm{OH^-}$'
+    answer: 0
+    explanation: 'Roztwór KCl uwalnia do roztworu jony wodoru i glinu związane przez kompleks sorpcyjny; mierzy się wtedy kwasowość wymienną.'
+
+  - id: chem-srod-011
+    type: card
+    cke: XXII.1
+    difficulty: 1
+    title: Badanie właściwości sorpcyjnych gleby
+    body: |-
+      Do jednej próbki gleby próchnicznej i jednej próbki piasku dodaje się rozcieńczony roztwór barwnika (np. atramentu), miesza, odstawia i sączy.
+
+      Obserwacja: przesącz z gleby jest odbarwiony albo wyraźnie jaśniejszy, a przesącz z piasku pozostaje zabarwiony.
+
+      Wniosek: gleba (dzięki próchnicy i minerałom ilastym) ma właściwości sorpcyjne, a piasek praktycznie ich nie ma. Piasek służy tu jako **próba porównawcza**.
+
+  - id: chem-srod-012
+    type: mcq
+    cke: XXII.1
+    info: chem-srod-011
+    difficulty: 1
+    question: 'Którą obserwację uzyskuje się w doświadczeniu, w którym roztwór atramentu miesza się z glebą próchniczną i z piaskiem, a potem sączy?'
+    options:
+      - przesącz z gleby jest jaśniejszy niż przesącz z piasku
+      - przesącz z piasku jest jaśniejszy niż przesącz z gleby
+      - oba przesącze są całkowicie bezbarwne
+      - oba przesącze są zabarwione tak samo intensywnie
+    answer: 0
+    explanation: 'Gleba adsorbuje barwnik dzięki koloidom (próchnica, minerały ilaste); piasek praktycznie nie ma właściwości sorpcyjnych.'
+
+  - id: chem-srod-013
+    type: tf
+    cke: XXII.1
+    info: chem-srod-011
+    difficulty: 1
+    statement: 'W doświadczeniu porównującym sorpcję gleby i piasku piasek pełni rolę próby porównawczej.'
+    answer: true
+    explanation: 'Piasek praktycznie nie ma właściwości sorpcyjnych, więc pokazuje, jak wygląda przesącz bez sorpcji.'
+
+  - id: chem-srod-014
+    type: card
+    cke: XXII.1
+    difficulty: 2
+    title: Wapnowanie gleb kwaśnych
+    body: |-
+      Zbyt kwaśne gleby odkwasza się **wapnowaniem**, czyli nawozami wapniowymi (np. $\mathrm{CaCO_3}$, $\mathrm{CaO}$, dolomit). Węglan wapnia zobojętnia jony wodorowe:
+      $$\mathrm{CaCO_3 + 2H^+ \rightarrow Ca^{2+} + H_2O + CO_2}$$
+      Wapnowanie podnosi pH gleby, poprawia przyswajalność wielu składników pokarmowych i zmniejsza ruchliwość metali ciężkich. Zakwaszeniu gleb sprzyjają kwaśne opady i nawozy amonowe.
+
+  - id: chem-srod-015
+    type: cloze
+    cke: XXII.1
+    info: chem-srod-014
+    difficulty: 1
+    text: 'Zabieg odkwaszania gleby nawozami wapniowymi, np. węglanem wapnia, nazywa się [[wapnowaniem|wapnowanie]].'
+
+  - id: chem-srod-016
+    type: tf
+    cke: XXII.1
+    info: chem-srod-014
+    difficulty: 1
+    statement: 'Wapnowanie obniża pH gleby.'
+    answer: false
+    explanation: 'Nawozy wapniowe zobojętniają jony wodorowe, więc pH gleby rośnie.'
+
+  - id: chem-srod-017
+    type: tf
+    cke: XXII.1
+    info: chem-srod-014
+    difficulty: 2
+    statement: 'Wapnowanie zmniejsza ruchliwość metali ciężkich w glebie.'
+    answer: true
+    explanation: 'Po podniesieniu pH metale ciężkie są słabiej ruchliwe i trudniej przenikają do roślin.'
+
+  - id: chem-srod-018
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Tlenki siarki i azotu, kwaśne opady
+    body: |-
+      Tlenek siarki(IV) pochodzi głównie ze **spalania węgla** i innych paliw zawierających siarkę, a tlenki azotu ze spalania w wysokiej temperaturze (silniki, elektrownie). W atmosferze tworzą kwasy, np.:
+      $$\mathrm{SO_2 + H_2O \rightarrow H_2SO_3}$$
+      $$\mathrm{2SO_2 + O_2 \rightarrow 2SO_3, \quad SO_3 + H_2O \rightarrow H_2SO_4}$$
+      $$\mathrm{4NO_2 + O_2 + 2H_2O \rightarrow 4HNO_3}$$
+      **Kwaśne opady** zakwaszają gleby i wody, uszkadzają lasy i niszczą budowle z wapienia i marmuru (kwasy reagują z $\mathrm{CaCO_3}$).
+
+  - id: chem-srod-019
+    type: mcq
+    cke: XXII.2
+    info: chem-srod-018
+    difficulty: 1
+    question: 'Co jest głównym źródłem tlenku siarki(IV) w powietrzu?'
+    options:
+      - spalanie węgla zawierającego siarkę
+      - hodowla bydła i składowiska odpadów
+      - stosowanie nawozów azotowych
+      - spalanie gazu ziemnego bez dostępu powietrza
+    answer: 0
+    explanation: 'Tlenek siarki(IV) powstaje głównie podczas spalania węgla i innych paliw zawierających siarkę.'
+
+  - id: chem-srod-020
+    type: tf
+    cke: XXII.2
+    info: chem-srod-018
+    difficulty: 1
+    statement: 'Kwaśne opady niszczą budowle z wapienia i marmuru, bo zawarte w nich kwasy reagują z węglanem wapnia.'
+    answer: true
+    explanation: 'Wapień i marmur to głównie $\mathrm{CaCO_3}$, który reaguje z kwasami.'
+
+  - id: chem-srod-021
+    type: flashcard
+    cke: XXII.2
+    info: chem-srod-018
+    difficulty: 1
+    front: 'Tlenki których pierwiastków są główną przyczyną kwaśnych opadów?'
+    back: 'Tlenki siarki ($\mathrm{SO_2}$, $\mathrm{SO_3}$) i tlenki azotu.'
+
+  - id: chem-srod-022
+    type: card
+    cke: XXII.2
+    difficulty: 1
+    title: Gazy cieplarniane i klimat
+    body: |-
+      **Gazy cieplarniane** (m.in. $\mathrm{CO_2}$, $\mathrm{CH_4}$, para wodna, $\mathrm{N_2O}$, freony) przepuszczają promieniowanie słoneczne, ale pochłaniają promieniowanie podczerwone wysyłane przez powierzchnię Ziemi. Wzrost ich stężenia przez działalność człowieka nasila efekt cieplarniany i ociepla klimat.
+
+      Źródła: $\mathrm{CO_2}$ ze spalania paliw kopalnych i wylesiania, $\mathrm{CH_4}$ z hodowli bydła, upraw ryżu, składowisk odpadów i wycieków gazu ziemnego.
+
+  - id: chem-srod-023
+    type: mcq
+    cke: XXII.2
+    info: chem-srod-022
+    difficulty: 1
+    question: 'Który gaz cieplarniany pochodzi m.in. z hodowli bydła, upraw ryżu i składowisk odpadów?'
+    options:
+      - metan
+      - tlenek siarki(IV)
+      - tlenek węgla(II)
+      - ozon
+    answer: 0
+    explanation: 'Metan wydziela się m.in. z hodowli bydła, pól ryżowych i składowisk odpadów oraz z wycieków gazu ziemnego.'
+
+  - id: chem-srod-024
+    type: tf
+    cke: XXII.2
+    info: chem-srod-022
+    difficulty: 2
+    statement: 'Gazy cieplarniane pochłaniają promieniowanie podczerwone wysyłane przez powierzchnię Ziemi.'
+    answer: true
+    explanation: 'Przepuszczają promieniowanie słoneczne, a zatrzymują podczerwone, co ogrzewa dolną atmosferę.'
+
+  - id: chem-srod-025
+    type: tf
+    cke: XXII.2
+    info: chem-srod-022
+    difficulty: 1
+    statement: 'Głównym źródłem tlenku węgla(IV) pochodzącego z działalności człowieka jest hodowla bydła.'
+    answer: false
+    explanation: 'Tlenek węgla(IV) pochodzi głównie ze spalania paliw kopalnych (i z wylesiania); z hodowli bydła pochodzi metan.'
+
+  - id: chem-srod-026
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Freony i warstwa ozonowa
+    body: |-
+      **Freony** to chlorofluoropochodne węglowodorów (np. $\mathrm{CCl_2F_2}$), dawniej stosowane w lodówkach, aerozolach i do produkcji pianek. W stratosferze promieniowanie UV odrywa z nich **atomy chloru**, które katalitycznie rozkładają ozon.
+
+      **Warstwa ozonowa** pochłania szkodliwe promieniowanie UV, więc jej zubożenie (dziura ozonowa) zwiększa m.in. ryzyko nowotworów skóry. Produkcję freonów ograniczył protokół montrealski (1987).
+
+  - id: chem-srod-027
+    type: mcq
+    cke: XXII.2
+    info: chem-srod-026
+    difficulty: 2
+    question: 'Które drobiny uwalniane z freonów w stratosferze rozkładają ozon?'
+    options:
+      - atomy chloru
+      - cząsteczki tlenku węgla(IV)
+      - cząsteczki tlenku siarki(IV)
+      - cząsteczki metanu
+    answer: 0
+    explanation: 'Promieniowanie UV odrywa z cząsteczek freonów atomy chloru, które katalitycznie rozkładają ozon.'
+
+  - id: chem-srod-028
+    type: tf
+    cke: XXII.2
+    info: chem-srod-026
+    difficulty: 1
+    statement: 'Warstwa ozonowa w stratosferze chroni Ziemię, pochłaniając promieniowanie podczerwone.'
+    answer: false
+    explanation: 'Warstwa ozonowa pochłania szkodliwe promieniowanie UV.'
+
+  - id: chem-srod-029
+    type: cloze
+    cke: XXII.2
+    info: chem-srod-026
+    difficulty: 1
+    text: 'Freony niszczą warstwę [[ozonową|ozonu]] w stratosferze.'
+
+  - id: chem-srod-030
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Azotany(V), fosforany(V) i eutrofizacja
+    body: |-
+      Azotany(V) i fosforany(V) trafiają do wód ze spływem nawozów z pól, ze ściekami komunalnymi (m.in. ze środków piorących z fosforanami) i z hodowli. Nadmiar tych biogenów powoduje **eutrofizację**: masowy rozwój glonów i sinic (zakwity), a po ich obumarciu rozkład biomasy zużywa tlen rozpuszczony w wodzie. Powstają strefy beztlenowe, giną ryby.
+
+      Azotany(V) w wodzie pitnej są też szkodliwe dla zdrowia, zwłaszcza niemowląt.
+
+  - id: chem-srod-031
+    type: order
+    cke: XXII.2
+    info: chem-srod-030
+    difficulty: 2
+    prompt: 'Ułóż etapy eutrofizacji zbiornika wodnego w kolejności.'
+    items:
+      - dopływ azotanów(V) i fosforanów(V) do wody
+      - masowy rozwój glonów i sinic
+      - obumieranie glonów i sinic
+      - rozkład biomasy zużywający tlen
+      - powstanie stref beztlenowych i śnięcie ryb
+
+  - id: chem-srod-032
+    type: mcq
+    cke: XXII.2
+    info: chem-srod-030
+    difficulty: 1
+    question: 'Które jony są główną przyczyną eutrofizacji wód?'
+    options:
+      - azotany(V) i fosforany(V)
+      - chlorki i siarczany(VI)
+      - jony sodu i potasu
+      - węglany i wodorowęglany
+    answer: 0
+    explanation: 'Azotany(V) i fosforany(V) to biogeny, których nadmiar powoduje masowy rozwój glonów i sinic.'
+
+  - id: chem-srod-033
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Metale ciężkie
+    body: |-
+      Metale ciężkie, np. **ołów, kadm i rtęć**, pochodzą z przemysłu, górnictwa i hutnictwa, spalania węgla, zużytych baterii i akumulatorów (ołów dawniej także z benzyny).
+
+      Nie ulegają rozkładowi biologicznemu i kumulują się w organizmach (**bioakumulacja**). Niektóre, zwłaszcza rtęć, osiągają coraz wyższe stężenia w kolejnych ogniwach łańcucha pokarmowego. Działają toksycznie, m.in. powodują denaturację białek (także enzymów).
+
+  - id: chem-srod-034
+    type: tf
+    cke: XXII.2
+    info: chem-srod-033
+    difficulty: 1
+    statement: 'Stężenie rtęci w organizmach rośnie w kolejnych ogniwach łańcucha pokarmowego.'
+    answer: true
+    explanation: 'Rtęć kumuluje się w organizmach (bioakumulacja) i jest przekazywana dalej w łańcuchu pokarmowym, osiągając coraz wyższe stężenia.'
+
+  - id: chem-srod-035
+    type: tf
+    cke: XXII.2
+    info: chem-srod-033
+    difficulty: 1
+    statement: 'Metale ciężkie są z czasem usuwane z gleby w wyniku rozkładu przez bakterie.'
+    answer: false
+    explanation: 'Metale ciężkie nie ulegają rozkładowi biologicznemu, dlatego pozostają w środowisku.'
+
+  - id: chem-srod-036
+    type: flashcard
+    cke: XXII.2
+    info: chem-srod-033
+    difficulty: 1
+    front: 'Dlaczego zużytych baterii nie wyrzuca się do zwykłych odpadów?'
+    back: 'Zawierają metale ciężkie (np. kadm, ołów, rtęć), które nie ulegają rozkładowi, przenikają do gleby i wód i kumulują się w organizmach.'
+
+  - id: chem-srod-037
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Pyły i smog
+    body: |-
+      **Pyły zawieszone** (PM10, PM2,5) pochodzą ze spalania paliw stałych w domowych piecach, z transportu i przemysłu; najdrobniejsze cząstki wnikają głęboko do płuc.
+
+      **Smog typu londyńskiego** powstaje zimą: dym, sadza i $\mathrm{SO_2}$ łączą się z mgłą. **Smog fotochemiczny** powstaje w słoneczne, upalne dni: z tlenków azotu i węglowodorów ze spalin pod wpływem promieniowania UV tworzy się m.in. ozon.
+
+  - id: chem-srod-038
+    type: pairs
+    cke: XXII.2
+    info: chem-srod-037
+    difficulty: 2
+    prompt: 'Dopasuj zanieczyszczenie do jego opisu.'
+    pairs:
+      - ['smog londyński', 'zima, dym, sadza, tlenek siarki(IV) i mgła']
+      - ['smog fotochemiczny', 'słoneczne lato, tlenki azotu, węglowodory, ozon']
+      - ['pył PM2,5', 'drobne cząstki wnikające głęboko do płuc']
+
+  - id: chem-srod-039
+    type: tf
+    cke: XXII.2
+    info: chem-srod-037
+    difficulty: 2
+    statement: 'Ozon jest jednym ze składników smogu fotochemicznego.'
+    answer: true
+    explanation: 'W smogu fotochemicznym ozon tworzy się z tlenków azotu i węglowodorów pod wpływem promieniowania UV.'
+
+  - id: chem-srod-040
+    type: card
+    cke: XXII.2
+    difficulty: 1
+    title: Tlenek węgla(II) i ropa naftowa
+    body: |-
+      **Tlenek węgla(II)** (czad) powstaje przy niecałkowitym spalaniu paliw, np. w źle wentylowanych piecach. Jest trujący, bo wiąże się z hemoglobiną trwalej niż tlen, przez co krew przenosi mniej tlenu.
+
+      **Ropa naftowa** z wycieków (np. z tankowców) jest nierozpuszczalna w wodzie i lżejsza od niej, więc tworzy na powierzchni warstwę utrudniającą wymianę gazów między wodą a powietrzem; oblepia też pióra ptaków.
+
+  - id: chem-srod-041
+    type: mcq
+    cke: XXII.2
+    info: chem-srod-040
+    difficulty: 1
+    question: 'Dlaczego tlenek węgla(II) jest trujący?'
+    options:
+      - wiąże się z hemoglobiną trwalej niż tlen
+      - tworzy z wodą we krwi kwas węglowy
+      - niszczy warstwę ozonową w płucach
+      - utlenia hemoglobinę do tlenku węgla(IV)
+    answer: 0
+    explanation: 'CO wiąże się z hemoglobiną trwalej niż tlen, więc krew przenosi mniej tlenu.'
+
+  - id: chem-srod-042
+    type: tf
+    cke: XXII.2
+    info: chem-srod-040
+    difficulty: 1
+    statement: 'Ropa naftowa po wycieku dobrze miesza się z wodą morską, dlatego szybko się rozcieńcza.'
+    answer: false
+    explanation: 'Ropa nie rozpuszcza się w wodzie i jest od niej lżejsza, więc tworzy warstwę na powierzchni.'
+
+  - id: chem-srod-043
+    type: card
+    cke: XXII.3
+    difficulty: 2
+    title: Odsiarczanie spalin i katalizatory samochodowe
+    body: |-
+      W elektrowniach **odsiarcza się spaliny**, np. zawiesiną wapienia; produktem jest siarczan(VI) wapnia, który w postaci gipsu wykorzystuje się w budownictwie:
+      $$\mathrm{2CaCO_3 + 2SO_2 + O_2 \rightarrow 2CaSO_4 + 2CO_2}$$
+      W samochodach **katalizator trójdrożny** (Pt, Pd, Rh) utlenia $\mathrm{CO}$ do $\mathrm{CO_2}$ i niespalone węglowodory do $\mathrm{CO_2}$ i $\mathrm{H_2O}$, a tlenki azotu redukuje do azotu, np.:
+      $$\mathrm{2CO + 2NO \rightarrow 2CO_2 + N_2}$$
+
+  - id: chem-srod-044
+    type: mcq
+    cke: XXII.3
+    info: chem-srod-043
+    difficulty: 2
+    question: 'Jaki produkt powstaje podczas odsiarczania spalin zawiesiną wapienia i jest wykorzystywany w budownictwie?'
+    options:
+      - siarczan(VI) wapnia
+      - siarczek wapnia
+      - tlenek wapnia
+      - siarczan(IV) sodu
+    answer: 0
+    explanation: '$\mathrm{2CaCO_3 + 2SO_2 + O_2 \rightarrow 2CaSO_4 + 2CO_2}$; siarczan(VI) wapnia w postaci gipsu wykorzystuje się w budownictwie.'
+
+  - id: chem-srod-045
+    type: tf
+    cke: XXII.3
+    info: chem-srod-043
+    difficulty: 2
+    statement: 'W katalizatorze samochodowym tlenki azotu są redukowane do azotu cząsteczkowego.'
+    answer: true
+    explanation: 'Np. $\mathrm{2CO + 2NO \rightarrow 2CO_2 + N_2}$: tlenek azotu(II) jest redukowany, a tlenek węgla(II) utleniany.'
+
+  - id: chem-srod-046
+    type: tf
+    cke: XXII.3
+    info: chem-srod-043
+    difficulty: 2
+    statement: 'W katalizatorze samochodowym tlenek węgla(II) jest redukowany do węgla.'
+    answer: false
+    explanation: 'Tlenek węgla(II) jest w katalizatorze utleniany do tlenku węgla(IV).'
+
+  - id: chem-srod-047
+    type: card
+    cke: XXII.3
+    difficulty: 1
+    title: Oczyszczanie ścieków
+    body: |-
+      Ścieki oczyszcza się w kilku etapach:
+      - **mechanicznie**: kraty, piaskowniki i osadniki zatrzymują ciała stałe,
+      - **biologicznie**: mikroorganizmy (np. w osadzie czynnym) rozkładają związki organiczne,
+      - **chemicznie**: m.in. strąca się fosforany(V) solami żelaza lub glinu w postaci trudno rozpuszczalnych soli.
+
+      Usuwanie związków azotu i fosforu ze ścieków ogranicza eutrofizację wód.
+
+  - id: chem-srod-048
+    type: pairs
+    cke: XXII.3
+    info: chem-srod-047
+    difficulty: 1
+    prompt: 'Dopasuj etap oczyszczania ścieków do tego, co się w nim dzieje.'
+    pairs:
+      - ['mechaniczny', 'kraty i osadniki zatrzymują ciała stałe']
+      - ['biologiczny', 'mikroorganizmy rozkładają związki organiczne']
+      - ['chemiczny', 'strącanie fosforanów(V) solami żelaza lub glinu']
+
+  - id: chem-srod-049
+    type: tf
+    cke: XXII.3
+    info: chem-srod-047
+    difficulty: 1
+    statement: 'Usuwanie fosforanów(V) ze ścieków ogranicza eutrofizację wód.'
+    answer: true
+    explanation: 'Fosforany(V) są biogenami powodującymi zakwity glonów; ich strącanie w oczyszczalni zmniejsza ten problem.'
+
+  - id: chem-srod-050
+    type: card
+    cke: XXII.3
+    difficulty: 2
+    title: Odpady z tworzyw i polimery biodegradowalne
+    body: |-
+      Tworzywa takie jak polietylen, polistyren czy poli(chlorek winylu) rozkładają się w środowisku bardzo wolno. Rozwiązaniem są segregacja i **recykling** oraz **polimery biodegradowalne**, np. **polilaktyd** (PLA): poliester, który można otrzymać w polikondensacji kwasu mlekowego (z wydzieleniem wody); kwas mlekowy można wytwarzać z surowców odnawialnych.
+
+      Biodegradacji sprzyjają grupy funkcyjne podatne na hydrolizę enzymatyczną (np. estrowe) i właściwości hydrofilowe. Produktami całkowitej biodegradacji są głównie $\mathrm{CO_2}$, $\mathrm{H_2O}$, a bez dostępu tlenu także $\mathrm{CH_4}$.
+
+  - id: chem-srod-051
+    type: mcq
+    cke: XXII.3
+    info: chem-srod-050
+    difficulty: 2
+    question: 'Który polimer najłatwiej ulega biodegradacji?'
+    options:
+      - polilaktyd
+      - polietylen
+      - polistyren
+      - poli(chlorek winylu)
+    answer: 0
+    explanation: 'Polilaktyd to poliester; jego wiązania estrowe ulegają hydrolizie enzymatycznej. Polietylen, polistyren i PVC rozkładają się bardzo wolno.'
+
+  - id: chem-srod-052
+    type: tf
+    cke: XXII.3
+    info: chem-srod-050
+    difficulty: 2
+    statement: 'Polilaktyd można otrzymać w polikondensacji kwasu mlekowego, w której wydziela się woda.'
+    answer: true
+    explanation: 'Grupa karboksylowa jednej cząsteczki kwasu mlekowego tworzy wiązanie estrowe z grupą hydroksylową drugiej, a przy każdym takim wiązaniu odłącza się cząsteczka wody.'
+
+  - id: chem-srod-053
+    type: card
+    cke: XXII.3
+    difficulty: 1
+    title: Zrównoważony rozwój
+    body: |-
+      **Zrównoważony rozwój** to zaspokajanie potrzeb obecnego pokolenia bez ograniczania możliwości zaspokojenia potrzeb przyszłych pokoleń. W ochronie środowiska oznacza m.in.:
+      - oszczędzanie energii i surowców,
+      - korzystanie z odnawialnych źródeł energii (słońce, wiatr, woda, biomasa),
+      - ograniczanie emisji zanieczyszczeń już u źródła,
+      - segregację, ponowne wykorzystanie i recykling odpadów.
+
+  - id: chem-srod-054
+    type: mcq
+    cke: XXII.3
+    info: chem-srod-053
+    difficulty: 1
+    question: 'Które źródło energii jest odnawialne?'
+    options:
+      - biomasa
+      - węgiel brunatny
+      - gaz ziemny
+      - ropa naftowa
+    answer: 0
+    explanation: 'Do odnawialnych źródeł energii należą słońce, wiatr, woda i biomasa; paliwa kopalne są nieodnawialne.'
+
+  - id: chem-srod-055
+    type: tf
+    cke: XXII.3
+    info: chem-srod-053
+    difficulty: 1
+    statement: 'Zasada zrównoważonego rozwoju każe zaspokajać obecne potrzeby bez ograniczania możliwości zaspokojenia potrzeb przyszłych pokoleń.'
+    answer: true
+    explanation: 'To definicja zrównoważonego rozwoju.'
+
+  - id: chem-srod-056
+    type: card
+    cke: XXII.4
+    difficulty: 1
+    title: 'Przemysł chemiczny: potrzeby i zagrożenia'
+    body: |-
+      Przemysł chemiczny dostarcza **leków**, nawozów, paliw i **źródeł energii** (np. ogniw i akumulatorów) oraz **materiałów** (tworzywa, włókna, metale), bez których nie da się zaspokoić potrzeb ludzi.
+
+      Źle zaplanowane lub prowadzone procesy grożą awariami, wyciekami toksycznych substancji, skażeniem wód i gleby oraz emisją zanieczyszczeń. Dlatego projektuje się procesy, które **ograniczają lub eliminują** używanie i wytwarzanie substancji niebezpiecznych.
+
+  - id: chem-srod-057
+    type: flashcard
+    cke: XXII.4
+    info: chem-srod-056
+    difficulty: 1
+    front: 'Po co projektuje się procesy chemiczne ograniczające używanie i wytwarzanie substancji niebezpiecznych?'
+    back: 'Aby zapobiegać awariom i wyciekom toksycznych substancji, skażeniu wód i gleby oraz emisji zanieczyszczeń.'
+
+  - id: chem-srod-058
+    type: card
+    cke: XXII.4
+    difficulty: 2
+    title: Zasady zielonej chemii
+    body: |-
+      **Zielona chemia** (12 zasad P. Anastasa i J. Warnera) to projektowanie procesów i produktów tak, by były jak najmniej szkodliwe dla ludzi i środowiska. Najważniejsze zasady:
+      - lepiej zapobiegać powstawaniu odpadów, niż je potem unieszkodliwiać,
+      - jak najwięcej atomów substratów w produkcie (ekonomia atomowa),
+      - bezpieczniejsze substancje i rozpuszczalniki (np. woda zamiast toksycznych),
+      - oszczędzanie energii (procesy w temperaturze i pod ciśnieniem otoczenia),
+      - surowce odnawialne,
+      - katalizatory zamiast reagentów zużywanych w ilościach stechiometrycznych,
+      - produkty rozkładające się po użyciu do nieszkodliwych substancji,
+      - zapobieganie awariom.
+
+  - id: chem-srod-059
+    type: mcq
+    cke: XXII.4
+    info: chem-srod-058
+    difficulty: 2
+    question: 'Które działanie jest zgodne z zasadami zielonej chemii?'
+    options:
+      - zastąpienie toksycznego rozpuszczalnika organicznego wodą
+      - prowadzenie procesu w wyższej temperaturze, by skrócić jego czas
+      - użycie reagenta w ilości stechiometrycznej zamiast katalizatora
+      - unieszkodliwianie odpadów zamiast zapobiegania ich powstawaniu
+    answer: 0
+    explanation: 'Zielona chemia zaleca bezpieczniejsze rozpuszczalniki, oszczędzanie energii, katalizatory i zapobieganie powstawaniu odpadów.'
+
+  - id: chem-srod-060
+    type: tf
+    cke: XXII.4
+    info: chem-srod-058
+    difficulty: 1
+    statement: 'Według zasad zielonej chemii lepiej unieszkodliwiać odpady po zakończeniu procesu, niż zapobiegać ich powstawaniu.'
+    answer: false
+    explanation: 'Pierwsza zasada zielonej chemii: lepiej zapobiegać powstawaniu odpadów, niż je unieszkodliwiać.'
+
+  - id: chem-srod-061
+    type: tf
+    cke: XXII.4
+    info: chem-srod-058
+    difficulty: 1
+    statement: 'Zielona chemia zaleca korzystanie z surowców odnawialnych.'
+    answer: true
+    explanation: 'Surowce odnawialne to jedna z 12 zasad zielonej chemii.'
+
+  - id: chem-srod-062
+    type: card
+    cke: XXII.4
+    difficulty: 3
+    title: Ekonomia atomowa
+    body: |-
+      **Ekonomia atomowa** mówi, jaka część atomów (masy) substratów trafia do pożądanego produktu.
+
+      Reakcje **addycji** mają ekonomię atomową 100%, bo wszystkie atomy substratów tworzą produkt, np.:
+      $$\mathrm{CH_2{=}CH_2 + H_2O \rightarrow CH_3CH_2OH}$$
+      W reakcjach **substytucji** i **eliminacji** powstają też produkty uboczne (np. HCl, $\mathrm{H_2O}$, NaCl), więc część atomów substratów trafia do odpadów.
+
+  - id: chem-srod-063
+    type: mcq
+    cke: XXII.4
+    info: chem-srod-062
+    difficulty: 3
+    question: 'Która reakcja ma ekonomię atomową 100%?'
+    options:
+      - '$\mathrm{CH_2{=}CH_2 + H_2O \rightarrow CH_3CH_2OH}$'
+      - '$\mathrm{CH_3CH_2Cl + NaOH \rightarrow CH_3CH_2OH + NaCl}$'
+      - '$\mathrm{CH_3CH_2OH \rightarrow CH_2{=}CH_2 + H_2O}$'
+      - '$\mathrm{CH_4 + Cl_2 \rightarrow CH_3Cl + HCl}$'
+    answer: 0
+    explanation: 'W addycji wszystkie atomy substratów trafiają do produktu; w substytucji (NaCl, HCl) i eliminacji (woda) powstają produkty uboczne.'
+
+  - id: chem-srod-064
+    type: cloze
+    cke: XXII.4
+    info: chem-srod-062
+    difficulty: 2
+    text: 'Reakcje [[addycji|przyłączania]] mają ekonomię atomową 100%, bo wszystkie atomy substratów trafiają do produktu.'

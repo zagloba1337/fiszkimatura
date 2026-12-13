@@ -1,0 +1,1465 @@
+# Biologia (rozszerzona), Krążenie: transport gazów we krwi, krzepnięcie, układy krążenia zwierząt,
+# naczynia krwionośne, serca kręgowców, serce człowieka i obiegi krwi, automatyzm serca,
+# choroby układu krążenia i ich diagnostyka, układ limfatyczny (XI.2.3.k–s; P.V.4.6–P.V.4.11).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-krazenie
+subject: biologia
+title: Krążenie
+cke: XI.2.3. Wymiana gazowa i krążenie
+order: 140
+items:
+  - id: bio-krz-001
+    type: card
+    cke: XI.2.3.k
+    difficulty: 1
+    title: Transport tlenu we krwi
+    body: |-
+      Tlen słabo rozpuszcza się w osoczu: w postaci rozpuszczonej krew przenosi tylko ok. 1,5% tlenu. Pozostałe ok. 98,5% przenosi **hemoglobina** w erytrocytach.
+
+      Hemoglobina to białko złożone z czterech łańcuchów (globin); każdy z nich ma **hem** z jonem żelaza (Fe²⁺), który wiąże cząsteczkę tlenu. Jedna cząsteczka hemoglobiny może więc związać **4 cząsteczki O₂**. Połączenie hemoglobiny z tlenem to **oksyhemoglobina**; wiązanie jest odwracalne, dlatego tlen jest przyłączany w płucach i oddawany w tkankach.
+
+  - id: bio-krz-002
+    type: mcq
+    cke: XI.2.3.k
+    info: bio-krz-001
+    difficulty: 1
+    question: W jakiej postaci krew człowieka transportuje większość tlenu?
+    options:
+      - Jako oksyhemoglobinę w erytrocytach
+      - Jako tlen rozpuszczony w osoczu
+      - Jako karbaminohemoglobinę
+      - Jako jony wodorowęglanowe w osoczu
+    answer: 0
+    explanation: 'Ok. 98,5% tlenu jest związane z hemoglobiną (oksyhemoglobina). W osoczu rozpuszcza się tylko ok. 1,5% tlenu, a karbaminohemoglobina i jony wodorowęglanowe to postacie transportu CO₂.'
+
+  - id: bio-krz-003
+    type: tf
+    cke: XI.2.3.k
+    info: bio-krz-001
+    difficulty: 1
+    statement: Jedna cząsteczka hemoglobiny może związać cztery cząsteczki tlenu.
+    answer: true
+    explanation: Hemoglobina ma cztery łańcuchy, a każdy z nich ma hem z jonem żelaza, który wiąże jedną cząsteczkę O₂.
+
+  - id: bio-krz-004
+    type: cloze
+    cke: XI.2.3.k
+    info: bio-krz-001
+    difficulty: 2
+    text: 'Tlen wiąże się z jonem [[żelaza|Fe]], który znajduje się w [[hemie|hem]] każdego łańcucha hemoglobiny.'
+
+  - id: bio-krz-005
+    type: card
+    cke: XI.2.3.k
+    difficulty: 2
+    title: Erytrocyty a transport gazów
+    body: |-
+      Budowa erytrocytu człowieka sprzyja transportowi gazów:
+      - kształt **dwuwklęsłego krążka** zwiększa powierzchnię wymiany gazowej w stosunku do objętości komórki,
+      - brak jądra i większości organelli zostawia miejsce na hemoglobinę,
+      - brak mitochondriów: erytrocyty uzyskują energię w procesach beztlenowych, więc nie zużywają przenoszonego tlenu,
+      - zawierają enzym **anhydrazę węglanową**, potrzebny do transportu CO₂.
+
+      Erytrocyty żyją do ok. 120 dni; zużyte usuwają makrofagi, głównie w śledzionie, wątrobie i szpiku kostnym.
+
+  - id: bio-krz-006
+    type: mcq
+    cke: XI.2.3.k
+    info: bio-krz-005
+    difficulty: 2
+    question: Dlaczego erytrocyty człowieka nie zużywają tlenu, który przenoszą?
+    options:
+      - Nie mają mitochondriów i uzyskują energię w procesach beztlenowych
+      - Hemoglobina wiąże tlen tak trwale, że nie może on zostać zużyty
+      - Nie mają jądra komórkowego, więc nie zachodzi w nich żaden metabolizm
+      - Tlen jest przenoszony w osoczu, poza erytrocytami
+    answer: 0
+    explanation: 'Bez mitochondriów nie zachodzi oddychanie tlenowe, więc erytrocyty korzystają z procesów beztlenowych. Mają metabolizm (np. działa w nich anhydraza węglanowa), a wiązanie tlenu z hemoglobiną jest odwracalne.'
+
+  - id: bio-krz-007
+    type: tf
+    cke: XI.2.3.k
+    info: bio-krz-005
+    difficulty: 1
+    statement: Kształt dwuwklęsłego krążka zwiększa powierzchnię erytrocytu w stosunku do jego objętości.
+    answer: true
+    explanation: Większa powierzchnia w stosunku do objętości ułatwia dyfuzję gazów do erytrocytu i z niego.
+
+  - id: bio-krz-008
+    type: card
+    cke: XI.2.3.k
+    difficulty: 2
+    title: Transport dwutlenku węgla
+    body: |-
+      CO₂ z tkanek płynie do płuc w trzech postaciach:
+      - ok. 70% jako **jony wodorowęglanowe** (HCO₃⁻) w osoczu: CO₂ dyfunduje do erytrocytów, gdzie **anhydraza węglanowa** przyspiesza reakcję CO₂ z wodą; powstały kwas węglowy dysocjuje na H⁺ i HCO₃⁻, a jony HCO₃⁻ przechodzą do osocza,
+      - ok. 20% jako **karbaminohemoglobina** (CO₂ związany z hemoglobiną),
+      - ok. 7–10% jako CO₂ rozpuszczony w osoczu.
+
+      W płucach reakcje przebiegają w przeciwną stronę i uwolniony CO₂ dyfunduje do pęcherzyków płucnych.
+
+  - id: bio-krz-009
+    type: mcq
+    cke: XI.2.3.k
+    info: bio-krz-008
+    difficulty: 2
+    question: W jakiej postaci krew przenosi najwięcej dwutlenku węgla?
+    options:
+      - Jako jony wodorowęglanowe w osoczu
+      - Jako karbaminohemoglobinę
+      - Jako CO₂ rozpuszczony w osoczu
+      - Jako karboksyhemoglobinę
+    answer: 0
+    explanation: 'Ok. 70% CO₂ płynie jako HCO₃⁻ w osoczu, ok. 20% jako karbaminohemoglobina, a ok. 7–10% w postaci rozpuszczonej. Karboksyhemoglobina to połączenie hemoglobiny z tlenkiem węgla (CO), nie z CO₂.'
+
+  - id: bio-krz-010
+    type: order
+    cke: XI.2.3.k
+    info: bio-krz-008
+    difficulty: 2
+    prompt: Ułóż etapy powstawania jonów wodorowęglanowych z CO₂ wytworzonego w tkankach.
+    items:
+      - CO₂ dyfunduje z tkanek do osocza i do erytrocytów
+      - Anhydraza węglanowa przyspiesza łączenie CO₂ z wodą
+      - Powstaje kwas węglowy
+      - Kwas węglowy dysocjuje na H⁺ i HCO₃⁻
+      - Jony HCO₃⁻ przechodzą z erytrocytów do osocza
+    explanation: Reakcja CO₂ z wodą zachodzi głównie w erytrocytach, bo tam działa anhydraza węglanowa; wodorowęglany są przenoszone w osoczu.
+
+  - id: bio-krz-011
+    type: tf
+    cke: XI.2.3.k
+    info: bio-krz-008
+    difficulty: 2
+    statement: Anhydraza węglanowa, która przyspiesza reakcję CO₂ z wodą, działa głównie w osoczu krwi.
+    answer: false
+    explanation: Anhydraza węglanowa działa w erytrocytach. Tam powstają jony HCO₃⁻, które potem przechodzą do osocza.
+
+  - id: bio-krz-012
+    type: tf
+    cke: XI.2.3.k
+    info: bio-krz-008
+    difficulty: 1
+    statement: Karbaminohemoglobina to połączenie hemoglobiny z dwutlenkiem węgla.
+    answer: true
+    explanation: W tej postaci krew przenosi ok. 20% dwutlenku węgla.
+
+  - id: bio-krz-013
+    type: card
+    cke: XI.2.3.l
+    difficulty: 1
+    title: Etapy zatrzymania krwawienia
+    body: |-
+      Po uszkodzeniu naczynia krwawienie zatrzymują kolejno:
+      - **skurcz naczynia**: zmniejsza wypływ krwi,
+      - **czop płytkowy**: płytki krwi przylegają do odsłoniętej ściany naczynia i do siebie nawzajem, prowizorycznie zamykając niewielkie uszkodzenie,
+      - **krzepnięcie krwi**: rozpuszczony w osoczu **fibrynogen** zmienia się w nierozpuszczalną **fibrynę**, której włókna oplatają krwinki i tworzą trwały **skrzep**.
+
+  - id: bio-krz-014
+    type: order
+    cke: XI.2.3.l
+    info: bio-krz-013
+    difficulty: 1
+    prompt: Ułóż etapy zatrzymania krwawienia po uszkodzeniu naczynia.
+    items:
+      - Skurcz uszkodzonego naczynia
+      - Powstanie czopu płytkowego
+      - Krzepnięcie krwi i powstanie skrzepu z włókien fibryny
+
+  - id: bio-krz-015
+    type: tf
+    cke: XI.2.3.l
+    info: bio-krz-013
+    difficulty: 2
+    statement: Czop płytkowy powstaje dopiero wtedy, gdy fibrynogen zostanie przekształcony w fibrynę.
+    answer: false
+    explanation: Czop płytkowy powstaje wcześniej i tylko prowizorycznie zamyka uszkodzenie. Przekształcenie fibrynogenu w fibrynę to ostatni etap, krzepnięcie, które tworzy trwały skrzep.
+
+  - id: bio-krz-016
+    type: card
+    cke: XI.2.3.l
+    difficulty: 2
+    title: Przebieg krzepnięcia krwi
+    body: |-
+      Uszkodzone tkanki uwalniają **tromboplastynę** (czynnik tkankowy), a płytki krwi dostarczają kolejnych czynników krzepnięcia. Przy udziale **jonów wapnia** (Ca²⁺) i czynników krzepnięcia osocza nieczynna **protrombina** zmienia się w aktywny enzym **trombinę**. Trombina przekształca rozpuszczalny **fibrynogen** w nierozpuszczalną **fibrynę**, której sieć tworzy skrzep.
+
+      Większość czynników krzepnięcia, w tym protrombina i fibrynogen, powstaje w **wątrobie**. Do wytwarzania wielu z nich potrzebna jest **witamina K**, dlatego jej niedobór sprzyja krwawieniom.
+
+  - id: bio-krz-017
+    type: order
+    cke: XI.2.3.l
+    info: bio-krz-016
+    difficulty: 2
+    prompt: Ułóż etapy krzepnięcia krwi we właściwej kolejności.
+    items:
+      - Uwolnienie tromboplastyny z uszkodzonych tkanek
+      - Przekształcenie protrombiny w trombinę przy udziale jonów wapnia
+      - Przekształcenie fibrynogenu w fibrynę przez trombinę
+      - Oplecenie krwinek przez włókna fibryny i powstanie skrzepu
+
+  - id: bio-krz-018
+    type: mcq
+    cke: XI.2.3.l
+    info: bio-krz-016
+    difficulty: 2
+    question: Jaką funkcję pełni trombina w krzepnięciu krwi?
+    options:
+      - Przekształca fibrynogen w fibrynę
+      - Sama tworzy włókna oplatające krwinki
+      - Uwalnia tromboplastynę z uszkodzonych tkanek
+      - Wiąże jony wapnia i w ten sposób hamuje krzepnięcie
+    answer: 0
+    explanation: 'Trombina to enzym, który zmienia rozpuszczalny fibrynogen w nierozpuszczalną fibrynę. Włókna skrzepu tworzy fibryna, a tromboplastynę uwalniają uszkodzone tkanki; jony wapnia są do krzepnięcia potrzebne.'
+
+  - id: bio-krz-019
+    type: tf
+    cke: XI.2.3.l
+    info: bio-krz-016
+    difficulty: 2
+    statement: Niedobór witaminy K może powodować skłonność do krwawień.
+    answer: true
+    explanation: Witamina K jest potrzebna wątrobie do wytwarzania wielu czynników krzepnięcia, m.in. protrombiny.
+
+  - id: bio-krz-020
+    type: cloze
+    cke: XI.2.3.l
+    info: bio-krz-016
+    difficulty: 1
+    text: 'Podczas krzepnięcia rozpuszczalny w osoczu [[fibrynogen]] zostaje przekształcony w nierozpuszczalną [[fibrynę|fibryna]].'
+
+  - id: bio-krz-021
+    type: card
+    cke: XI.2.3.l
+    difficulty: 2
+    title: Krzepnięcie a homeostaza
+    body: |-
+      Krzepnięcie chroni przed utratą krwi, a więc przed spadkiem jej objętości i ciśnienia, i zamyka drogę drobnoustrojom. Musi jednak zachodzić tylko w miejscu uszkodzenia:
+      - zbyt słabe krzepnięcie grozi krwotokami, np. w **hemofilii** (dziedziczny niedobór czynnika krzepnięcia VIII lub IX) albo przy niedoborze witaminy K,
+      - nadmierne krzepnięcie prowadzi do powstawania **zakrzepów** w naczyniach; oderwany fragment zakrzepu, przeniesiony z prądem krwi, może zamknąć naczynie w innym miejscu (**zator**), np. w płucach lub w mózgu.
+
+  - id: bio-krz-022
+    type: mcq
+    cke: XI.2.3.l
+    info: bio-krz-021
+    difficulty: 1
+    question: Dlaczego krzepnięcie krwi ma znaczenie dla utrzymania homeostazy?
+    options:
+      - Zapobiega utracie krwi, a więc spadkowi jej objętości i ciśnienia
+      - Utrzymuje stałe stężenie glukozy we krwi
+      - Zwiększa zdolność krwi do przenoszenia tlenu
+      - Usuwa z krwi nadmiar jonów wapnia
+    answer: 0
+    explanation: Skrzep zamyka uszkodzone naczynie. Dzięki temu objętość krwi i ciśnienie krwi nie spadają, a drobnoustroje nie wnikają przez ranę.
+
+  - id: bio-krz-023
+    type: tf
+    cke: XI.2.3.l
+    info: bio-krz-021
+    difficulty: 1
+    statement: Hemofilia to choroba, w której krew krzepnie zbyt szybko, co prowadzi do zakrzepów.
+    answer: false
+    explanation: W hemofilii brakuje czynnika krzepnięcia (VIII lub IX), więc krew krzepnie zbyt słabo i łatwo dochodzi do krwotoków.
+
+  - id: bio-krz-024
+    type: flashcard
+    cke: XI.2.3.l
+    info: bio-krz-021
+    difficulty: 2
+    front: Zator
+    back: Zamknięcie naczynia przez materiał przyniesiony z prądem krwi, np. oderwany fragment zakrzepu; może dotyczyć np. płuc lub mózgu.
+
+  - id: bio-krz-025
+    type: card
+    cke: XI.2.3.l
+    difficulty: 2
+    title: Osocze, surowica i hamowanie krzepnięcia
+    body: |-
+      **Surowica** to płyn, który zostaje po wykrzepnięciu krwi: osocze pozbawione fibrynogenu i części innych czynników krzepnięcia.
+
+      Krzepnięcie wymaga jonów wapnia. Do krwi pobieranej do badań lub do przetoczenia dodaje się np. **cytrynian sodu**, który wiąże jony Ca²⁺, więc krew nie krzepnie.
+
+      W organizmie krzepnięciu wewnątrz naczyń przeciwdziała m.in. **heparyna** (obecna na powierzchni śródbłonka i uwalniana przez niektóre leukocyty).
+
+  - id: bio-krz-026
+    type: tf
+    cke: XI.2.3.l
+    info: bio-krz-025
+    difficulty: 2
+    statement: Surowica krwi różni się od osocza brakiem fibrynogenu.
+    answer: true
+    explanation: Surowica powstaje po wykrzepnięciu krwi, więc fibrynogen i część innych czynników krzepnięcia zostały zużyte na skrzep.
+
+  - id: bio-krz-027
+    type: mcq
+    cke: XI.2.3.l
+    info: bio-krz-025
+    difficulty: 2
+    question: Do probówki z pobraną krwią dodano cytrynian sodu i krew nie skrzepła. Dlaczego?
+    options:
+      - Cytrynian wiąże jony wapnia, które są niezbędne do krzepnięcia
+      - Cytrynian niszczy płytki krwi
+      - Cytrynian rozkłada włókna fibryny
+      - Cytrynian hamuje wytwarzanie fibrynogenu w wątrobie
+    answer: 0
+    explanation: 'Bez jonów Ca²⁺ nie zachodzi przekształcenie protrombiny w trombinę, więc nie powstaje fibryna. W probówce nie ma wątroby, a cytrynian nie działa przez niszczenie płytek ani fibryny.'
+
+  - id: bio-krz-028
+    type: card
+    cke: XI.2.3.m
+    difficulty: 1
+    title: Układ krwionośny otwarty i zamknięty
+    body: |-
+      **Otwarty**: płyn ustrojowy (**hemolimfa**) wypływa z naczyń do jamy ciała, bezpośrednio omywa narządy i wraca do serca (u stawonogów przez otwory w jego ścianie). Występuje u **stawonogów** i większości **mięczaków** (np. ślimaki, małże).
+
+      **Zamknięty**: krew płynie cały czas w naczyniach, a substancje wymienia z komórkami przez ściany naczyń włosowatych. Występuje u **pierścienic**, **głowonogów** i **kręgowców**.
+
+      Parzydełkowce, płazińce i nicienie nie mają układu krwionośnego; substancje są u nich rozprowadzane głównie przez dyfuzję.
+
+  - id: bio-krz-029
+    type: mcq
+    cke: XI.2.3.m
+    info: bio-krz-028
+    difficulty: 1
+    question: Które z wymienionych zwierząt ma zamknięty układ krwionośny?
+    options:
+      - Kałamarnica
+      - Ślimak winniczek
+      - Szczeżuja (małż)
+      - Rak
+    answer: 0
+    explanation: Kałamarnica to głowonóg, a głowonogi mają układ zamknięty. Ślimaki i małże, jak większość mięczaków, oraz stawonogi (np. rak) mają układ otwarty.
+
+  - id: bio-krz-030
+    type: tf
+    cke: XI.2.3.m
+    info: bio-krz-028
+    difficulty: 2
+    statement: Wszystkie mięczaki mają otwarty układ krwionośny.
+    answer: false
+    explanation: Głowonogi (np. kałamarnice, ośmiornice) mają układ zamknięty. Otwarty występuje u większości mięczaków, np. u ślimaków i małży.
+
+  - id: bio-krz-031
+    type: tf
+    cke: XI.2.3.m
+    info: bio-krz-028
+    difficulty: 1
+    statement: Płazińce nie mają układu krwionośnego.
+    answer: true
+    explanation: Podobnie jak parzydełkowce i nicienie, płazińce nie mają układu krwionośnego, a substancje są u nich rozprowadzane głównie przez dyfuzję.
+
+  - id: bio-krz-032
+    type: flashcard
+    cke: XI.2.3.m
+    info: bio-krz-028
+    difficulty: 1
+    front: Hemolimfa
+    back: Płyn ustrojowy zwierząt z otwartym układem krwionośnym (np. stawonogów), który wypływa z naczyń do jamy ciała i bezpośrednio omywa narządy.
+
+  - id: bio-krz-033
+    type: card
+    cke: XI.2.3.m
+    difficulty: 2
+    title: Budowa układu krążenia a jego funkcja
+    body: |-
+      W układzie zamkniętym krew może płynąć pod wyższym ciśnieniem i szybciej, a zwężanie i rozszerzanie naczyń pozwala kierować więcej krwi tam, gdzie jest akurat potrzebna. Sprzyja to dużym rozmiarom ciała i dużej aktywności (np. szybko pływające głowonogi wśród mięczaków).
+
+      U **owadów** wystarcza układ otwarty, bo tlen dociera do komórek głównie przez **tchawki**. Hemolimfa, tłoczona przez rurkowate serce po grzbietowej stronie ciała, rozprowadza przede wszystkim składniki odżywcze, hormony i produkty przemiany materii.
+
+  - id: bio-krz-034
+    type: mcq
+    cke: XI.2.3.m
+    info: bio-krz-033
+    difficulty: 2
+    question: Dlaczego owady mogą być bardzo aktywne, choć mają otwarty układ krwionośny?
+    options:
+      - Tlen dociera do ich komórek głównie przez tchawki, a nie z hemolimfą
+      - Ich hemolimfa płynie pod tak wysokim ciśnieniem jak krew ssaków
+      - Mają gęstą sieć naczyń włosowatych we wszystkich tkankach
+      - Ich serce ma cztery jamy, które oddzielają hemolimfę natlenowaną od odtlenowanej
+    answer: 0
+    explanation: U owadów wymiana gazowa nie zależy od układu krwionośnego, bo tchawki doprowadzają tlen do komórek. Hemolimfa rozprowadza głównie składniki odżywcze, hormony i produkty przemiany materii.
+
+  - id: bio-krz-035
+    type: tf
+    cke: XI.2.3.m
+    info: bio-krz-033
+    difficulty: 1
+    statement: Układ zamknięty umożliwia szybszy przepływ krwi pod wyższym ciśnieniem niż układ otwarty.
+    answer: true
+    explanation: Krew zamknięta w naczyniach nie rozlewa się po jamie ciała, więc serce może wytworzyć wyższe ciśnienie, a przepływ jest szybszy i łatwiej go kierować do narządów.
+
+  - id: bio-krz-036
+    type: card
+    cke: XI.2.3.m
+    difficulty: 2
+    title: Układ krwionośny dżdżownicy
+    body: |-
+      Dżdżownica (pierścienica) ma zamknięty układ krwionośny. Główne naczynia to **naczynie grzbietowe**, w którym krew płynie ku przodowi ciała, i **naczynie brzuszne**, w którym płynie ku tyłowi. Łączą je naczynia okrężne. Krew tłoczą kurczliwe naczynie grzbietowe i kilka par kurczliwych naczyń okrężnych w przedniej części ciała, zwanych **sercami**.
+
+      Hemoglobina jest u dżdżownicy rozpuszczona w osoczu. Wymiana gazowa zachodzi przez wilgotną skórę, pod którą leży gęsta sieć naczyń włosowatych.
+
+  - id: bio-krz-037
+    type: tf
+    cke: XI.2.3.m
+    info: bio-krz-036
+    difficulty: 2
+    statement: U dżdżownicy krew w naczyniu grzbietowym płynie w kierunku tylnego końca ciała.
+    answer: false
+    explanation: W naczyniu grzbietowym krew płynie ku przodowi ciała, a w naczyniu brzusznym ku tyłowi.
+
+  - id: bio-krz-038
+    type: mcq
+    cke: XI.2.3.m
+    info: bio-krz-036
+    difficulty: 2
+    question: Które zdanie poprawnie opisuje układ krwionośny dżdżownicy?
+    options:
+      - Jest zamknięty, a hemoglobina jest rozpuszczona w osoczu
+      - Jest otwarty, a hemolimfa omywa narządy w jamie ciała
+      - Jest zamknięty, a hemoglobina znajduje się w erytrocytach
+      - Nie występuje, bo substancje rozprowadza wyłącznie dyfuzja
+    answer: 0
+    explanation: Pierścienice mają układ zamknięty z naczyniem grzbietowym, brzusznym i naczyniami okrężnymi; barwnik oddechowy (hemoglobina) jest u dżdżownicy rozpuszczony w osoczu.
+
+  - id: bio-krz-039
+    type: card
+    cke: XI.2.3.o
+    difficulty: 1
+    title: Serce i krążenie ryb
+    body: |-
+      Serce ryb ma **jeden przedsionek i jedną komorę**. Ryby mają **jeden obieg krwi**: krew z serca płynie do skrzeli, tam się natlenia, potem płynie do narządów ciała i wraca do serca. Przez serce ryby płynie więc wyłącznie **krew odtlenowana**.
+
+      Po przejściu przez naczynia włosowate skrzeli ciśnienie krwi jest już niskie, co ogranicza tempo jej przepływu przez narządy.
+
+  - id: bio-krz-040
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-039
+    difficulty: 1
+    statement: Przez serce ryby przepływa zarówno krew natlenowana, jak i odtlenowana.
+    answer: false
+    explanation: Ryby mają jeden obieg krwi. Krew natlenia się w skrzelach dopiero po wypłynięciu z serca, a do serca wraca z narządów już odtlenowana.
+
+  - id: bio-krz-041
+    type: mcq
+    cke: XI.2.3.o
+    info: bio-krz-039
+    difficulty: 1
+    question: Jaką drogę pokonuje krew u ryby, zaczynając od serca?
+    options:
+      - Serce, skrzela, narządy ciała, serce
+      - Serce, narządy ciała, skrzela, serce
+      - Serce, skrzela, serce, narządy ciała, serce
+      - Serce, narządy ciała, serce, skrzela, serce
+    answer: 0
+    explanation: Ryby mają jeden obieg. Krew z serca płynie do skrzeli, stamtąd bezpośrednio do narządów i wraca do serca; nie wraca do serca między skrzelami a narządami.
+
+  - id: bio-krz-042
+    type: card
+    cke: XI.2.3.o
+    difficulty: 2
+    title: Serce płazów i gadów
+    body: |-
+      Od płazów kręgowce mają **dwa obiegi krwi**: płucny (mały) i ustrojowy (duży).
+      - **Płazy**: dwa przedsionki i jedna komora. Do lewego przedsionka wraca krew natlenowana z płuc, do prawego krew z ciała (także natlenowana w skórze). W komorze krew częściowo się miesza.
+      - **Gady**: dwa przedsionki i komora z **niepełną przegrodą**, więc krew miesza się w mniejszym stopniu niż u płazów.
+      - **Krokodyle**: przegroda między komorami jest pełna, więc serce ma cztery jamy, jak u ptaków i ssaków.
+
+  - id: bio-krz-043
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-042
+    difficulty: 1
+    statement: U płazów krew natlenowana z płuc wpływa do lewego przedsionka.
+    answer: true
+    explanation: Lewy przedsionek płazów odbiera krew z płuc, a prawy krew z ciała. Obie trafiają do jednej komory, gdzie częściowo się mieszają.
+
+  - id: bio-krz-044
+    type: mcq
+    cke: XI.2.3.o
+    info: bio-krz-042
+    difficulty: 2
+    question: Czym różni się serce jaszczurki od serca żaby?
+    options:
+      - Komora serca jaszczurki ma niepełną przegrodę
+      - Serce jaszczurki ma tylko jeden przedsionek
+      - Serce jaszczurki ma dwie całkowicie oddzielone komory
+      - Przez serce jaszczurki płynie wyłącznie krew odtlenowana
+    answer: 0
+    explanation: Gady (poza krokodylami) mają dwa przedsionki i komorę z niepełną przegrodą, a płazy dwa przedsionki i komorę bez przegrody. Pełną przegrodę między komorami mają krokodyle, ptaki i ssaki.
+
+  - id: bio-krz-045
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-042
+    difficulty: 3
+    statement: U krokodyli, tak jak u jaszczurek, przegroda w komorze serca jest niepełna.
+    answer: false
+    explanation: Krokodyle, w odróżnieniu od jaszczurek, mają pełną przegrodę między komorami, czyli serce z dwoma przedsionkami i dwiema komorami.
+
+  - id: bio-krz-046
+    type: card
+    cke: XI.2.3.o
+    difficulty: 2
+    title: Serce ptaków i ssaków
+    body: |-
+      Ptaki i ssaki mają serce z **dwoma przedsionkami i dwiema komorami** oddzielonymi pełną przegrodą. Krew natlenowana (lewa połowa serca) nie miesza się z odtlenowaną (prawa połowa), więc do narządów płynie krew bogata w tlen, pod wysokim ciśnieniem. Umożliwia to intensywny metabolizm, potrzebny m.in. do utrzymania stałej temperatury ciała.
+
+      Od serca ptaków odchodzi **prawy łuk aorty**, a od serca ssaków **lewy**. Czterojamowe serce powstało w obu grupach niezależnie.
+
+  - id: bio-krz-047
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-046
+    difficulty: 2
+    statement: U ssaków występuje prawy łuk aorty, a u ptaków lewy.
+    answer: false
+    explanation: Jest odwrotnie, ptaki mają prawy łuk aorty, a ssaki lewy.
+
+  - id: bio-krz-048
+    type: mcq
+    cke: XI.2.3.o
+    info: bio-krz-046
+    difficulty: 2
+    question: Jakie znaczenie ma całkowite oddzielenie krwi natlenowanej od odtlenowanej w sercu ptaków i ssaków?
+    options:
+      - Do narządów płynie krew bogata w tlen, co umożliwia intensywny metabolizm i stałocieplność
+      - Serce może pracować bez układu bodźcoprzewodzącego
+      - Większa część wymiany gazowej może zachodzić przez skórę
+      - Ciśnienie krwi w obiegu ustrojowym jest niższe niż u płazów
+    answer: 0
+    explanation: Brak mieszania krwi sprawia, że narządy dostają krew bogatą w tlen, pod wysokim ciśnieniem. To warunek intensywnego metabolizmu, a więc i utrzymania stałej temperatury ciała.
+
+  - id: bio-krz-049
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-046
+    difficulty: 3
+    statement: Ptaki i ssaki odziedziczyły czterojamowe serce po wspólnym przodku, który już takie serce miał.
+    answer: false
+    explanation: Czterojamowe serce powstało w obu grupach niezależnie, co widać m.in. po różnym łuku aorty (u ptaków prawy, u ssaków lewy).
+
+  - id: bio-krz-050
+    type: card
+    cke: XI.2.3.o
+    difficulty: 2
+    title: Tendencje ewolucyjne w budowie serca kręgowców
+    body: |-
+      Porównanie serc kręgowców:
+      - ryby: jeden przedsionek i jedna komora, jeden obieg krwi,
+      - płazy: dwa przedsionki i jedna komora bez przegrody, dwa obiegi,
+      - gady (poza krokodylami): dwa przedsionki i komora z niepełną przegrodą,
+      - ptaki, ssaki (i krokodyle): dwa przedsionki i dwie komory.
+
+      Tendencje: przybywa jam serca, pojawia się drugi (płucny) obieg krwi związany z oddychaniem płucami, a krew natlenowana jest coraz lepiej oddzielona od odtlenowanej.
+
+  - id: bio-krz-051
+    type: pairs
+    cke: XI.2.3.o
+    info: bio-krz-050
+    difficulty: 1
+    prompt: Dopasuj zwierzę do budowy jego serca.
+    pairs:
+      - ['Karp', 'Jeden przedsionek i jedna komora']
+      - ['Żaba', 'Dwa przedsionki i jedna komora bez przegrody']
+      - ['Jaszczurka', 'Dwa przedsionki i komora z niepełną przegrodą']
+      - ['Pies', 'Dwa przedsionki i dwie komory']
+
+  - id: bio-krz-052
+    type: tf
+    cke: XI.2.3.o
+    info: bio-krz-050
+    difficulty: 1
+    statement: Drugi, płucny obieg krwi występuje już u płazów.
+    answer: true
+    explanation: Ryby mają jeden obieg krwi, a od płazów kręgowce mają dwa obiegi, płucny i ustrojowy, co wiąże się z oddychaniem płucami.
+
+  - id: bio-krz-053
+    type: card
+    cke: XI.2.3.n
+    difficulty: 1
+    title: Budowa ściany tętnic i żył
+    body: |-
+      Ściany tętnic i żył mają trzy warstwy: wewnętrzną (**śródbłonek**), środkową (mięśnie gładkie i włókna sprężyste) i zewnętrzną (tkanka łączna).
+      - **Tętnice** prowadzą krew od serca pod wysokim ciśnieniem: mają grubą, sprężystą i umięśnioną ścianę. Sprężystość dużych tętnic sprawia, że krew płynie także między skurczami serca.
+      - **Żyły** prowadzą krew do serca pod niskim ciśnieniem: mają cienką ścianę i szerokie światło, a wiele z nich (zwłaszcza w kończynach) ma **zastawki**, które nie pozwalają krwi się cofać.
+
+      O nazwie naczynia decyduje kierunek przepływu (od serca lub do serca), a nie natlenowanie krwi.
+
+  - id: bio-krz-054
+    type: mcq
+    cke: XI.2.3.n
+    info: bio-krz-053
+    difficulty: 1
+    question: Która cecha odróżnia żyły kończyn od tętnic?
+    options:
+      - Obecność zastawek
+      - Trzy warstwy ściany
+      - Śródbłonek wyściełający światło naczynia
+      - Grubsza warstwa mięśni gładkich
+    answer: 0
+    explanation: 'Zastawki mają żyły, zwłaszcza w kończynach. Trzy warstwy ściany i śródbłonek mają oba rodzaje naczyń, a grubszą warstwę mięśniową mają tętnice.'
+
+  - id: bio-krz-055
+    type: tf
+    cke: XI.2.3.n
+    info: bio-krz-053
+    difficulty: 2
+    statement: Tętnice to naczynia prowadzące krew natlenowaną, a żyły to naczynia prowadzące krew odtlenowaną.
+    answer: false
+    explanation: Tętnice prowadzą krew od serca, a żyły do serca, niezależnie od natlenowania. Np. tętnice płucne niosą krew odtlenowaną, a żyły płucne natlenowaną.
+
+  - id: bio-krz-056
+    type: tf
+    cke: XI.2.3.n
+    info: bio-krz-053
+    difficulty: 2
+    statement: Dzięki sprężystości ścian dużych tętnic krew płynie w nich także między skurczami komór.
+    answer: true
+    explanation: Rozciągnięta podczas skurczu ściana tętnicy wraca potem do pierwotnego kształtu i dalej przesuwa krew.
+
+  - id: bio-krz-057
+    type: card
+    cke: XI.2.3.n
+    difficulty: 1
+    title: Naczynia włosowate
+    body: |-
+      Naczynia włosowate łączą najmniejsze tętnice z najmniejszymi żyłami; przez ich ściany zachodzi wymiana substancji między krwią a płynem tkankowym. Przystosowania:
+      - ścianę tworzy jedna warstwa komórek **śródbłonka**, więc droga dyfuzji jest bardzo krótka,
+      - są bardzo cienkie i bardzo liczne, co daje ogromną powierzchnię wymiany,
+      - ich łączny przekrój jest największy w całym układzie krążenia, dlatego krew płynie w nich **najwolniej**, co daje czas na wymianę.
+
+  - id: bio-krz-058
+    type: mcq
+    cke: XI.2.3.n
+    info: bio-krz-057
+    difficulty: 2
+    question: Dlaczego krew płynie najwolniej w naczyniach włosowatych?
+    options:
+      - Ich łączny przekrój jest największy ze wszystkich rodzajów naczyń
+      - Mają najgrubsze ściany ze wszystkich naczyń
+      - Mają zastawki, które spowalniają przepływ
+      - Ciśnienie krwi jest w nich wyższe niż w aorcie
+    answer: 0
+    explanation: Ta sama objętość krwi rozdziela się na ogromną liczbę naczyń o dużym łącznym przekroju, więc prędkość przepływu spada. Ściana naczyń włosowatych jest najcieńsza, nie mają one zastawek, a ciśnienie jest w nich niższe niż w aorcie.
+
+  - id: bio-krz-059
+    type: tf
+    cke: XI.2.3.n
+    info: bio-krz-057
+    difficulty: 1
+    statement: Ścianę naczynia włosowatego tworzy jedna warstwa komórek śródbłonka.
+    answer: true
+    explanation: Tak cienka ściana skraca drogę dyfuzji między krwią a płynem tkankowym.
+
+  - id: bio-krz-060
+    type: card
+    cke: XI.2.3.n
+    difficulty: 2
+    title: Ciśnienie krwi i powrót krwi żylnej
+    body: |-
+      Ciśnienie krwi jest najwyższe w aorcie i dużych tętnicach, spada w małych tętnicach i naczyniach włosowatych, a w dużych żyłach przy sercu jest bliskie zeru. Powrót krwi z kończyn dolnych do serca wspomagają:
+      - **pompa mięśniowa**: kurczące się mięśnie szkieletowe uciskają żyły,
+      - **zastawki żylne**: pozwalają krwi płynąć tylko w stronę serca,
+      - **ruchy oddechowe**: przy wdechu spada ciśnienie w klatce piersiowej, co zasysa krew do dużych żył.
+
+      **Tętno** to rytmiczne rozciąganie ścian tętnic przez krew wtłaczaną przy każdym skurczu komór.
+
+  - id: bio-krz-061
+    type: mcq
+    cke: XI.2.3.n
+    info: bio-krz-060
+    difficulty: 1
+    question: W których naczyniach ciśnienie krwi jest najniższe?
+    options:
+      - W dużych żyłach uchodzących do serca
+      - W naczyniach włosowatych
+      - W aorcie
+      - W małych tętnicach
+    answer: 0
+    explanation: Ciśnienie spada wzdłuż całej drogi krwi od lewej komory. Najwyższe jest w aorcie, a w dużych żyłach przy sercu jest bliskie zeru.
+
+  - id: bio-krz-062
+    type: tf
+    cke: XI.2.3.n
+    info: bio-krz-060
+    difficulty: 2
+    statement: Długie stanie bez ruchu utrudnia powrót krwi żylnej z nóg, bo słabo działa wtedy pompa mięśniowa.
+    answer: true
+    explanation: Krew w żyłach nóg płynie pod niskim ciśnieniem i musi pokonać grawitację. Skurcze mięśni łydek uciskają żyły i wraz z zastawkami przesuwają krew w stronę serca.
+
+  - id: bio-krz-063
+    type: flashcard
+    cke: XI.2.3.n
+    info: bio-krz-060
+    difficulty: 1
+    front: Tętno
+    back: Rytmiczne rozciąganie ścian tętnic przez krew wtłaczaną do nich przy każdym skurczu komór serca.
+
+  - id: bio-krz-064
+    type: card
+    cke: XI.2.3.p
+    difficulty: 1
+    title: Budowa serca człowieka
+    body: |-
+      Serce leży w śródpiersiu, w worku **osierdziowym**. Jego ścianę tworzą: **wsierdzie** (od wewnątrz), gruby **mięsień sercowy** i **nasierdzie** (od zewnątrz). Ma cztery jamy: dwa przedsionki i dwie komory; przegroda całkowicie oddziela prawą połowę (krew odtlenowana) od lewej (krew natlenowana).
+
+      Obie komory wyrzucają w jednym skurczu podobną objętość krwi, ale ściana **lewej komory** jest znacznie grubsza, bo lewa komora tłoczy krew do obiegu ustrojowego, który stawia większy opór niż obieg płucny.
+
+  - id: bio-krz-065
+    type: mcq
+    cke: XI.2.3.p
+    info: bio-krz-064
+    difficulty: 1
+    question: Dlaczego ściana lewej komory serca jest grubsza niż ściana prawej komory?
+    options:
+      - Lewa komora tłoczy krew do obiegu ustrojowego, który stawia większy opór
+      - Lewa komora wyrzuca w jednym skurczu znacznie więcej krwi niż prawa
+      - Lewa komora odbiera krew z żył głównych
+      - Lewa komora zawiera krew natlenowaną, która jest gęstsza od odtlenowanej
+    answer: 0
+    explanation: 'Obie komory wyrzucają podobną objętość krwi, ale lewa musi wytworzyć wyższe ciśnienie, by przepchnąć krew przez cały obieg ustrojowy. Krew z żył głównych odbiera prawy przedsionek.'
+
+  - id: bio-krz-066
+    type: order
+    cke: XI.2.3.p
+    info: bio-krz-064
+    difficulty: 1
+    prompt: Ułóż warstwy ściany serca od strony jam serca na zewnątrz.
+    items:
+      - Wsierdzie
+      - Mięsień sercowy
+      - Nasierdzie
+
+  - id: bio-krz-067
+    type: tf
+    cke: XI.2.3.p
+    info: bio-krz-064
+    difficulty: 1
+    statement: W prawej połowie serca człowieka płynie krew natlenowana.
+    answer: false
+    explanation: Prawa połowa serca zawiera krew odtlenowaną (z ciała, kierowaną do płuc), a lewa krew natlenowaną (z płuc, kierowaną do ciała).
+
+  - id: bio-krz-068
+    type: card
+    cke: XI.2.3.p
+    difficulty: 2
+    title: Zastawki serca
+    body: |-
+      Zastawki zapewniają jednokierunkowy przepływ krwi przez serce:
+      - **przedsionkowo-komorowe**: po prawej stronie **trójdzielna**, po lewej **dwudzielna** (mitralna); są połączone **nićmi ścięgnistymi** z **mięśniami brodawkowatymi**, które podczas skurczu komór nie pozwalają płatkom wywinąć się do przedsionków,
+      - **półksiężycowate**: u ujścia **aorty** (z lewej komory) i **pnia płucnego** (z prawej komory); nie pozwalają krwi cofać się z tych tętnic do komór.
+
+  - id: bio-krz-069
+    type: pairs
+    cke: XI.2.3.p
+    info: bio-krz-068
+    difficulty: 1
+    prompt: Dopasuj zastawkę do jej położenia.
+    pairs:
+      - ['Zastawka trójdzielna', 'Między prawym przedsionkiem a prawą komorą']
+      - ['Zastawka dwudzielna', 'Między lewym przedsionkiem a lewą komorą']
+      - ['Zastawka półksiężycowata aorty', 'Ujście lewej komory do aorty']
+      - ['Zastawka półksiężycowata pnia płucnego', 'Ujście prawej komory do pnia płucnego']
+
+  - id: bio-krz-070
+    type: mcq
+    cke: XI.2.3.p
+    info: bio-krz-068
+    difficulty: 2
+    question: Jaką funkcję pełnią nici ścięgniste w sercu?
+    options:
+      - Nie pozwalają płatkom zastawek przedsionkowo-komorowych wywinąć się do przedsionków
+      - Przewodzą pobudzenie z węzła zatokowo-przedsionkowego do komór
+      - Zamykają zastawki półksiężycowate
+      - Łączą serce z workiem osierdziowym
+    answer: 0
+    explanation: 'Nici ścięgniste łączą płatki zastawek przedsionkowo-komorowych z mięśniami brodawkowatymi; podczas skurczu komór utrzymują płatki, więc krew nie cofa się do przedsionków.'
+
+  - id: bio-krz-071
+    type: card
+    cke: XI.2.3.p
+    difficulty: 2
+    title: Cykl pracy serca
+    body: |-
+      Przy ok. 75 skurczach na minutę jeden cykl pracy serca trwa ok. 0,8 s. Obejmuje:
+      - **skurcz przedsionków**: dopełnia komory krwią (większość krwi wpływa do komór biernie, jeszcze przed tym skurczem),
+      - **skurcz komór**: zamykają się zastawki przedsionkowo-komorowe; gdy ciśnienie w komorach przewyższy ciśnienie w tętnicach, otwierają się zastawki półksiężycowate i krew jest wyrzucana do aorty i pnia płucnego,
+      - **rozkurcz**: zastawki półksiężycowate się zamykają, a krew napływa przez przedsionki do komór.
+
+  - id: bio-krz-072
+    type: order
+    cke: XI.2.3.p
+    info: bio-krz-071
+    difficulty: 2
+    prompt: Ułóż zdarzenia jednego cyklu pracy serca, zaczynając od skurczu przedsionków.
+    items:
+      - Skurcz przedsionków dopełnia komory krwią
+      - Zamknięcie zastawek przedsionkowo-komorowych na początku skurczu komór
+      - Otwarcie zastawek półksiężycowatych i wyrzut krwi do tętnic
+      - Zamknięcie zastawek półksiężycowatych na początku rozkurczu
+      - Napływ krwi przez przedsionki do komór
+
+  - id: bio-krz-073
+    type: tf
+    cke: XI.2.3.p
+    info: bio-krz-071
+    difficulty: 2
+    statement: Podczas wyrzutu krwi z komór zastawki przedsionkowo-komorowe są otwarte.
+    answer: false
+    explanation: Na początku skurczu komór zastawki przedsionkowo-komorowe się zamykają, dzięki czemu krew płynie do aorty i pnia płucnego, a nie z powrotem do przedsionków.
+
+  - id: bio-krz-074
+    type: tf
+    cke: XI.2.3.p
+    info: bio-krz-071
+    difficulty: 3
+    statement: Większość krwi napływa do komór biernie, zanim nastąpi skurcz przedsionków.
+    answer: true
+    explanation: Skurcz przedsionków tylko dopełnia komory; większość krwi wpływa do nich wcześniej, w czasie rozkurczu.
+
+  - id: bio-krz-075
+    type: card
+    cke: XI.2.3.p
+    difficulty: 1
+    title: Obieg płucny (mały)
+    body: |-
+      Obieg płucny zaczyna się w **prawej komorze**. Krew odtlenowana płynie **pniem płucnym** i **tętnicami płucnymi** do naczyń włosowatych płuc, gdzie oddaje CO₂ i pobiera O₂. Krew natlenowana wraca **żyłami płucnymi** do **lewego przedsionka**.
+
+      Po urodzeniu tętnice płucne są jedynymi tętnicami niosącymi krew odtlenowaną, a żyły płucne jedynymi żyłami niosącymi krew natlenowaną.
+
+  - id: bio-krz-076
+    type: order
+    cke: XI.2.3.p
+    info: bio-krz-075
+    difficulty: 1
+    prompt: Ułóż elementy obiegu płucnego w kolejności przepływu krwi.
+    items:
+      - Prawa komora
+      - Pień płucny
+      - Tętnice płucne
+      - Naczynia włosowate płuc
+      - Żyły płucne
+      - Lewy przedsionek
+
+  - id: bio-krz-077
+    type: mcq
+    cke: XI.2.3.p
+    info: bio-krz-075
+    difficulty: 1
+    question: Którymi naczyniami płynie krew natlenowana?
+    options:
+      - Żyłami płucnymi
+      - Tętnicami płucnymi
+      - Pniem płucnym
+      - Żyłą główną górną
+    answer: 0
+    explanation: Żyły płucne niosą krew natlenowaną z płuc do lewego przedsionka. Pień płucny i tętnice płucne niosą krew odtlenowaną z prawej komory do płuc, a żyły główne krew odtlenowaną z ciała.
+
+  - id: bio-krz-078
+    type: cloze
+    cke: XI.2.3.p
+    info: bio-krz-075
+    difficulty: 1
+    text: 'Obieg płucny zaczyna się w [[prawej komorze]], a kończy w [[lewym przedsionku]].'
+
+  - id: bio-krz-079
+    type: card
+    cke: XI.2.3.p
+    difficulty: 1
+    title: Obieg ustrojowy (duży)
+    body: |-
+      Obieg ustrojowy zaczyna się w **lewej komorze**. Krew natlenowana płynie **aortą** i tętnicami do naczyń włosowatych wszystkich narządów, gdzie oddaje O₂ i składniki odżywcze, a pobiera CO₂ i inne produkty przemiany materii. Krew odtlenowana wraca żyłami, które uchodzą do **żyły głównej górnej** (z górnej części ciała) i **żyły głównej dolnej** (z dolnej części ciała), a te uchodzą do **prawego przedsionka**.
+
+  - id: bio-krz-080
+    type: order
+    cke: XI.2.3.p
+    info: bio-krz-079
+    difficulty: 1
+    prompt: Ułóż elementy obiegu ustrojowego w kolejności przepływu krwi.
+    items:
+      - Lewa komora
+      - Aorta
+      - Tętnice narządów
+      - Naczynia włosowate narządów
+      - Żyły narządów
+      - Żyły główne
+      - Prawy przedsionek
+
+  - id: bio-krz-081
+    type: tf
+    cke: XI.2.3.p
+    info: bio-krz-079
+    difficulty: 1
+    statement: Żyła główna dolna uchodzi do lewego przedsionka.
+    answer: false
+    explanation: Obie żyły główne, górna i dolna, uchodzą do prawego przedsionka. Do lewego przedsionka uchodzą żyły płucne.
+
+  - id: bio-krz-082
+    type: mcq
+    cke: XI.2.3.p
+    info: bio-krz-079
+    difficulty: 1
+    question: Z której części serca krew wypływa do aorty?
+    options:
+      - Z lewej komory
+      - Z prawej komory
+      - Z lewego przedsionka
+      - Z prawego przedsionka
+    answer: 0
+    explanation: Aorta odchodzi od lewej komory i rozpoczyna obieg ustrojowy. Z prawej komory wychodzi pień płucny.
+
+  - id: bio-krz-083
+    type: card
+    cke: XI.2.3.q
+    difficulty: 2
+    title: Automatyzm serca
+    body: |-
+      Serce kurczy się rytmicznie bez pobudzeń z układu nerwowego, bo impulsy do skurczu powstają w nim samym: to **automatyzm serca**. Dlatego serce po przeszczepie, pozbawione dawnych połączeń nerwowych, nadal bije.
+
+      Impulsy wytwarza i przewodzi **układ bodźcoprzewodzący**, zbudowany ze zmienionych komórek mięśnia sercowego (nie z neuronów). Nadrzędnym rozrusznikiem jest **węzeł zatokowo-przedsionkowy** w ścianie prawego przedsionka.
+
+  - id: bio-krz-084
+    type: tf
+    cke: XI.2.3.q
+    info: bio-krz-083
+    difficulty: 2
+    statement: Układ bodźcoprzewodzący serca jest zbudowany z komórek nerwowych.
+    answer: false
+    explanation: Układ bodźcoprzewodzący tworzą wyspecjalizowane komórki mięśnia sercowego, a nie neurony.
+
+  - id: bio-krz-085
+    type: mcq
+    cke: XI.2.3.q
+    info: bio-krz-083
+    difficulty: 2
+    question: Dlaczego przeszczepione serce bije, choć zostało pozbawione dawnych połączeń nerwowych?
+    options:
+      - Impulsy do skurczu powstają w samym sercu, w układzie bodźcoprzewodzącym
+      - Przecięte nerwy odrastają w ciągu kilku godzin po zabiegu
+      - Skurcze wywołuje wyłącznie adrenalina krążąca we krwi
+      - Rytm skurczów narzucają mięśnie oddechowe
+    answer: 0
+    explanation: Serce ma automatyzm, czyli samo wytwarza impulsy do skurczu w węźle zatokowo-przedsionkowym. Układ nerwowy i hormony tylko zmieniają częstość jego pracy.
+
+  - id: bio-krz-086
+    type: flashcard
+    cke: XI.2.3.q
+    info: bio-krz-083
+    difficulty: 1
+    front: Węzeł zatokowo-przedsionkowy
+    back: Nadrzędny rozrusznik serca w ścianie prawego przedsionka; wytwarza impulsy, które wyznaczają rytm skurczów serca.
+
+  - id: bio-krz-087
+    type: card
+    cke: XI.2.3.q
+    difficulty: 2
+    title: Przewodzenie pobudzenia w sercu
+    body: |-
+      Pobudzenie z **węzła zatokowo-przedsionkowego** obejmuje mięsień przedsionków i dociera do **węzła przedsionkowo-komorowego**. Tam jest opóźniane (ok. 0,1 s), dzięki czemu przedsionki kończą skurcz, zanim zaczną się kurczyć komory. Dalej biegnie **pęczkiem przedsionkowo-komorowym (Hisa)** w przegrodzie międzykomorowej, jego **odnogami** i **włóknami Purkinjego** do mięśnia komór.
+
+      Gdy węzeł zatokowo-przedsionkowy przestanie działać, rozrusznikiem staje się węzeł przedsionkowo-komorowy, ale narzuca wolniejszy rytm (ok. 40–60 skurczów na minutę).
+
+  - id: bio-krz-088
+    type: order
+    cke: XI.2.3.q
+    info: bio-krz-087
+    difficulty: 2
+    prompt: Ułóż elementy w kolejności, w jakiej dociera do nich pobudzenie w sercu.
+    items:
+      - Węzeł zatokowo-przedsionkowy
+      - Węzeł przedsionkowo-komorowy
+      - Pęczek Hisa
+      - Odnogi pęczka Hisa
+      - Włókna Purkinjego
+      - Mięsień komór
+
+  - id: bio-krz-089
+    type: mcq
+    cke: XI.2.3.q
+    info: bio-krz-087
+    difficulty: 2
+    question: Jakie znaczenie ma opóźnienie przewodzenia pobudzenia w węźle przedsionkowo-komorowym?
+    options:
+      - Przedsionki kończą skurcz, zanim zaczną się kurczyć komory
+      - Komory kurczą się przed przedsionkami
+      - Zastawki przedsionkowo-komorowe nie zamykają się podczas skurczu komór
+      - Serce może się kurczyć bez udziału węzła zatokowo-przedsionkowego
+    answer: 0
+    explanation: Opóźnienie (ok. 0,1 s) sprawia, że przedsionki zdążą dopełnić komory krwią, zanim te zaczną się kurczyć.
+
+  - id: bio-krz-090
+    type: tf
+    cke: XI.2.3.q
+    info: bio-krz-087
+    difficulty: 2
+    statement: Po ustaniu pracy węzła zatokowo-przedsionkowego serce może się dalej kurczyć, ale wolniej.
+    answer: true
+    explanation: Rolę rozrusznika przejmuje wtedy węzeł przedsionkowo-komorowy, który narzuca wolniejszy rytm, ok. 40–60 skurczów na minutę.
+
+  - id: bio-krz-091
+    type: cloze
+    cke: XI.2.3.q
+    info: bio-krz-087
+    difficulty: 2
+    text: 'Z węzła przedsionkowo-komorowego pobudzenie biegnie pęczkiem [[Hisa]], a potem przez włókna [[Purkinjego|Purkiniego]] do mięśnia komór.'
+
+  - id: bio-krz-092
+    type: card
+    cke: XI.2.3.q
+    difficulty: 2
+    title: Nerwowa i hormonalna regulacja pracy serca
+    body: |-
+      Układ nerwowy i hormony nie wywołują skurczów serca, tylko zmieniają ich częstość i siłę:
+      - **układ współczulny** (neuroprzekaźnik noradrenalina) i **adrenalina** z rdzenia nadnerczy przyspieszają pracę serca,
+      - **układ przywspółczulny**, przez **nerw błędny** (neuroprzekaźnik acetylocholina), zwalnia pracę serca.
+
+      Spoczynkowa częstość skurczów serca dorosłego człowieka wynosi zwykle 60–100 na minutę.
+
+  - id: bio-krz-093
+    type: mcq
+    cke: XI.2.3.q
+    info: bio-krz-092
+    difficulty: 1
+    question: Który czynnik zwalnia pracę serca?
+    options:
+      - Pobudzenie nerwu błędnego
+      - Adrenalina
+      - Pobudzenie układu współczulnego
+      - Noradrenalina
+    answer: 0
+    explanation: Nerw błędny należy do układu przywspółczulnego i przez acetylocholinę zwalnia pracę serca. Adrenalina, noradrenalina i układ współczulny ją przyspieszają.
+
+  - id: bio-krz-094
+    type: tf
+    cke: XI.2.3.q
+    info: bio-krz-092
+    difficulty: 1
+    statement: Adrenalina zwiększa częstość skurczów serca.
+    answer: true
+    explanation: Adrenalina z rdzenia nadnerczy działa podobnie jak układ współczulny i przyspiesza pracę serca.
+
+  - id: bio-krz-095
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Miażdżyca
+    body: |-
+      **Miażdżyca** to przewlekła choroba tętnic: w ich ścianie odkładają się cholesterol (dostarczany głównie przez lipoproteiny **LDL**) i inne lipidy, tworząc **blaszki miażdżycowe**. Blaszki zwężają światło tętnic i zmniejszają ich elastyczność; na pękniętej blaszce może powstać zakrzep, który zamyka naczynie. Miażdżyca jest główną przyczyną choroby wieńcowej, zawału serca i udaru niedokrwiennego.
+
+      Sprzyjają jej m.in. dieta bogata w tłuszcze nasycone, palenie tytoniu, nadciśnienie, cukrzyca, otyłość i brak ruchu.
+
+  - id: bio-krz-096
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-095
+    difficulty: 1
+    statement: Blaszki miażdżycowe zwężają światło tętnic i zmniejszają ich elastyczność.
+    answer: true
+    explanation: Odkładające się w ścianie tętnicy lipidy tworzą blaszkę, która utrudnia przepływ krwi i usztywnia naczynie.
+
+  - id: bio-krz-097
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-095
+    difficulty: 1
+    question: Który z wymienionych czynników sprzyja rozwojowi miażdżycy?
+    options:
+      - Palenie tytoniu
+      - Regularna aktywność fizyczna
+      - Dieta uboga w tłuszcze nasycone
+      - Prawidłowa masa ciała
+    answer: 0
+    explanation: Palenie tytoniu jest jednym z głównych czynników ryzyka miażdżycy. Ruch, ograniczenie tłuszczów nasyconych i prawidłowa masa ciała zmniejszają to ryzyko.
+
+  - id: bio-krz-098
+    type: flashcard
+    cke: XI.2.3.r
+    info: bio-krz-095
+    difficulty: 1
+    front: Blaszka miażdżycowa
+    back: Złogi cholesterolu i innych lipidów w ścianie tętnicy, które zwężają jej światło i zmniejszają elastyczność; na pękniętej blaszce może powstać zakrzep.
+
+  - id: bio-krz-099
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Choroba wieńcowa i zawał serca
+    body: |-
+      Mięsień sercowy zaopatrują w krew **tętnice wieńcowe**, odchodzące od aorty tuż nad zastawką aortalną.
+      - **Choroba wieńcowa** (niedokrwienna choroba serca): miażdżyca zwęża tętnice wieńcowe, więc zwłaszcza podczas wysiłku mięsień sercowy dostaje za mało tlenu; typowym objawem jest ból w klatce piersiowej, czyli **dławica piersiowa**.
+      - **Zawał mięśnia sercowego**: nagłe zamknięcie tętnicy wieńcowej (najczęściej przez zakrzep na blaszce miażdżycowej) powoduje **martwicę** zaopatrywanego przez nią fragmentu mięśnia. Obumarły mięsień zastępuje blizna.
+
+  - id: bio-krz-100
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-099
+    difficulty: 2
+    question: Co jest bezpośrednią przyczyną zawału mięśnia sercowego?
+    options:
+      - Nagłe zamknięcie tętnicy wieńcowej i niedotlenienie fragmentu mięśnia
+      - Niedomykanie się zastawki dwudzielnej
+      - Zamknięcie żyły głównej dolnej
+      - Niewydolność zastawek w żyłach kończyn dolnych
+    answer: 0
+    explanation: Zawał to martwica fragmentu mięśnia sercowego, który przestał dostawać krew z zamkniętej (najczęściej przez zakrzep) tętnicy wieńcowej.
+
+  - id: bio-krz-101
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-099
+    difficulty: 1
+    statement: Tętnice wieńcowe odchodzą od pnia płucnego.
+    answer: false
+    explanation: Tętnice wieńcowe odchodzą od aorty tuż nad zastawką aortalną, więc niosą krew natlenowaną.
+
+  - id: bio-krz-102
+    type: cloze
+    cke: XI.2.3.r
+    info: bio-krz-099
+    difficulty: 2
+    text: 'Ból w klatce piersiowej wywołany niedokrwieniem mięśnia sercowego, np. podczas wysiłku, to [[dławica piersiowa|dusznica bolesna]].'
+
+  - id: bio-krz-103
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Ciśnienie tętnicze i nadciśnienie
+    body: |-
+      Wynik pomiaru ciśnienia tętniczego to dwie liczby w mmHg: ciśnienie **skurczowe** (podczas skurczu komór) i **rozkurczowe** (podczas rozkurczu), u zdrowego dorosłego typowo ok. 120/80 mmHg.
+
+      **Nadciśnienie tętnicze** rozpoznaje się, gdy ciśnienie mierzone w gabinecie lekarskim wynosi 140/90 mmHg lub więcej. Często długo nie daje objawów, a uszkadza naczynia, serce, nerki i mózg; sprzyja miażdżycy, zawałowi, udarowi oraz niewydolności serca i nerek. Sprzyjają mu m.in. nadmiar soli w diecie, otyłość, alkohol, palenie tytoniu, brak ruchu i stres.
+
+  - id: bio-krz-104
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-103
+    difficulty: 1
+    question: Co oznacza pierwsza, wyższa liczba w wyniku pomiaru ciśnienia 120/80 mmHg?
+    options:
+      - Ciśnienie w tętnicach podczas skurczu komór
+      - Ciśnienie w tętnicach podczas rozkurczu serca
+      - Liczbę skurczów serca na minutę
+      - Ciśnienie krwi w żyłach
+    answer: 0
+    explanation: Wyższa liczba to ciśnienie skurczowe, a niższa (80) to ciśnienie rozkurczowe. Częstość skurczów serca podaje się osobno.
+
+  - id: bio-krz-105
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-103
+    difficulty: 1
+    statement: Ciśnienie 150/95 mmHg, stwierdzane w kolejnych pomiarach w gabinecie, spełnia kryterium nadciśnienia tętniczego.
+    answer: true
+    explanation: Nadciśnienie rozpoznaje się przy wartościach 140/90 mmHg lub wyższych.
+
+  - id: bio-krz-106
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-103
+    difficulty: 2
+    statement: Nadciśnienie tętnicze zwykle od początku daje wyraźne objawy, więc łatwo je zauważyć bez pomiaru ciśnienia.
+    answer: false
+    explanation: Nadciśnienie często długo nie daje objawów, dlatego wykrywa się je dzięki regularnym pomiarom ciśnienia.
+
+  - id: bio-krz-107
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Udar mózgu
+    body: |-
+      **Udar** to nagłe zaburzenie pracy mózgu spowodowane zaburzeniem krążenia mózgowego:
+      - **niedokrwienny** (zdecydowana większość, ok. 80% przypadków): tętnicę zamyka zakrzep na blaszce miażdżycowej albo zator, np. skrzep powstały w sercu,
+      - **krwotoczny**: pęka naczynie i krew wylewa się do mózgu.
+
+      Najważniejszym modyfikowalnym czynnikiem ryzyka obu rodzajów udaru jest **nadciśnienie tętnicze**; inne to m.in. miażdżyca, palenie tytoniu, cukrzyca i otyłość.
+
+  - id: bio-krz-108
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-107
+    difficulty: 1
+    statement: Większość udarów mózgu to udary krwotoczne, spowodowane pęknięciem naczynia.
+    answer: false
+    explanation: Ok. 80% udarów to udary niedokrwienne, w których tętnicę zamyka zakrzep albo zator.
+
+  - id: bio-krz-109
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-107
+    difficulty: 1
+    question: Który z wymienionych czynników jest najważniejszym modyfikowalnym czynnikiem ryzyka udaru mózgu?
+    options:
+      - Nadciśnienie tętnicze
+      - Niskie ciśnienie tętnicze
+      - Niedokrwistość
+      - Żylaki kończyn dolnych
+    answer: 0
+    explanation: Nadciśnienie jest najważniejszym modyfikowalnym czynnikiem ryzyka zarówno udaru niedokrwiennego, jak i krwotocznego.
+
+  - id: bio-krz-110
+    type: card
+    cke: XI.2.3.r
+    difficulty: 1
+    title: Żylaki
+    body: |-
+      **Żylaki** to trwale poszerzone, kręte żyły, najczęściej powierzchowne żyły kończyn dolnych. Powstają, gdy **zastawki żylne** przestają się szczelnie zamykać: krew cofa się i zalega, rozciągając ściany żył.
+
+      Sprzyjają im: długotrwałe stanie lub siedzenie (słabo działa wtedy pompa mięśniowa), otyłość, ciąża, wiek, płeć żeńska i skłonność dziedziczna. Zapobiega im ruch (spacery, pływanie, jazda na rowerze) i przerywanie długiego stania lub siedzenia ćwiczeniami łydek.
+
+  - id: bio-krz-111
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-110
+    difficulty: 1
+    question: Co jest bezpośrednią przyczyną powstawania żylaków?
+    options:
+      - Niewydolność zastawek żylnych i zaleganie krwi w żyłach
+      - Odkładanie się blaszek miażdżycowych w ścianach żył
+      - Zbyt wysokie ciśnienie krwi w tętnicach płucnych
+      - Zakrzep w tętnicy wieńcowej
+    answer: 0
+    explanation: Gdy zastawki żylne nie domykają się, krew cofa się i zalega w żyłach, które się rozciągają. Blaszki miażdżycowe powstają w tętnicach.
+
+  - id: bio-krz-112
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-110
+    difficulty: 1
+    statement: Praca w pozycji stojącej sprzyja powstawaniu żylaków kończyn dolnych.
+    answer: true
+    explanation: W bezruchu słabo działa pompa mięśniowa, więc krew zalega w żyłach nóg i rozciąga ich ściany.
+
+  - id: bio-krz-113
+    type: card
+    cke: XI.2.3.r
+    difficulty: 1
+    title: Styl życia a choroby układu krążenia
+    body: |-
+      Ryzyko miażdżycy, choroby wieńcowej, zawału, nadciśnienia i udaru zmniejszają:
+      - dieta z ograniczeniem soli i tłuszczów nasyconych, bogata w warzywa, owoce i błonnik,
+      - regularna aktywność fizyczna,
+      - niepalenie tytoniu i ograniczenie alkoholu,
+      - utrzymanie prawidłowej masy ciała,
+      - unikanie przewlekłego stresu,
+      - regularne badania profilaktyczne (pomiar ciśnienia, badania krwi).
+
+  - id: bio-krz-114
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-113
+    difficulty: 1
+    statement: Regularna aktywność fizyczna zmniejsza ryzyko chorób układu krążenia, takich jak nadciśnienie i miażdżyca.
+    answer: true
+    explanation: Ruch należy do podstawowych zaleceń profilaktyki chorób układu krążenia, obok właściwej diety, niepalenia i prawidłowej masy ciała.
+
+  - id: bio-krz-115
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-113
+    difficulty: 1
+    statement: Ograniczanie soli w diecie nie ma znaczenia w profilaktyce chorób układu krążenia.
+    answer: false
+    explanation: Nadmiar soli sprzyja nadciśnieniu, a nadciśnienie zwiększa ryzyko miażdżycy, zawału i udaru, dlatego ograniczenie soli jest jednym z głównych zaleceń.
+
+  - id: bio-krz-116
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Elektrokardiogram (EKG)
+    body: |-
+      **EKG** to zapis elektrycznej aktywności serca, rejestrowany elektrodami umieszczonymi na skórze. Główne elementy zapisu:
+      - **załamek P**: depolaryzacja (pobudzenie) przedsionków,
+      - **zespół QRS**: depolaryzacja komór (w tym czasie zachodzi też repolaryzacja przedsionków, niewidoczna w zapisie),
+      - **załamek T**: repolaryzacja komór.
+
+      EKG pozwala wykryć zaburzenia rytmu i przewodzenia pobudzeń, niedokrwienie mięśnia sercowego i zawał.
+
+  - id: bio-krz-117
+    type: pairs
+    cke: XI.2.3.r
+    info: bio-krz-116
+    difficulty: 2
+    prompt: Dopasuj element zapisu EKG do zjawiska w sercu.
+    pairs:
+      - ['Załamek P', 'Depolaryzacja przedsionków']
+      - ['Zespół QRS', 'Depolaryzacja komór']
+      - ['Załamek T', 'Repolaryzacja komór']
+
+  - id: bio-krz-118
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-116
+    difficulty: 1
+    question: Co można wykryć w badaniu EKG?
+    options:
+      - Zaburzenia rytmu serca i zawał mięśnia sercowego
+      - Podwyższone stężenie cholesterolu we krwi
+      - Nadciśnienie tętnicze
+      - Żylaki kończyn dolnych
+    answer: 0
+    explanation: EKG rejestruje elektryczną aktywność serca, więc pokazuje zaburzenia rytmu, przewodzenia i zmiany wywołane niedokrwieniem lub zawałem. Cholesterol ocenia się w badaniu krwi, a nadciśnienie w pomiarze ciśnienia.
+
+  - id: bio-krz-119
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-116
+    difficulty: 1
+    statement: EKG mierzy ciśnienie krwi w jamach serca.
+    answer: false
+    explanation: EKG rejestruje zmiany elektryczne towarzyszące pobudzeniu serca, a nie ciśnienie krwi.
+
+  - id: bio-krz-120
+    type: card
+    cke: XI.2.3.r
+    difficulty: 2
+    title: Pomiar ciśnienia i badania krwi w profilaktyce
+    body: |-
+      Regularny **pomiar ciśnienia tętniczego** pozwala wcześnie wykryć nadciśnienie, które często nie daje objawów.
+
+      **Badania krwi** ważne w profilaktyce chorób układu krążenia:
+      - **lipidogram**: cholesterol całkowity, cholesterol **LDL** (jego nadmiar sprzyja miażdżycy), cholesterol **HDL** (przenosi cholesterol z tkanek do wątroby; wysokie stężenie wiąże się z mniejszym ryzykiem miażdżycy) i triglicerydy,
+      - **stężenie glukozy**: wykrywa cukrzycę, która sprzyja miażdżycy,
+      - **morfologia**: m.in. liczba krwinek i stężenie hemoglobiny.
+
+  - id: bio-krz-121
+    type: tf
+    cke: XI.2.3.r
+    info: bio-krz-120
+    difficulty: 2
+    statement: Wysokie stężenie cholesterolu HDL we krwi zwiększa ryzyko miażdżycy.
+    answer: false
+    explanation: HDL przenosi cholesterol z tkanek do wątroby, a jego wysokie stężenie wiąże się z mniejszym ryzykiem miażdżycy. Ryzyko zwiększa nadmiar cholesterolu LDL.
+
+  - id: bio-krz-122
+    type: mcq
+    cke: XI.2.3.r
+    info: bio-krz-120
+    difficulty: 1
+    question: Które badanie pozwala ocenić stężenie cholesterolu LDL i HDL we krwi?
+    options:
+      - Lipidogram
+      - Morfologia krwi
+      - EKG
+      - Pomiar ciśnienia tętniczego
+    answer: 0
+    explanation: Lipidogram obejmuje cholesterol całkowity, LDL, HDL i triglicerydy. Morfologia dotyczy krwinek i hemoglobiny, a EKG i pomiar ciśnienia nie badają składu krwi.
+
+  - id: bio-krz-123
+    type: card
+    cke: XI.2.3.s
+    difficulty: 2
+    title: Powstawanie limfy
+    body: |-
+      W naczyniach włosowatych część osocza przesącza się do tkanek i tworzy **płyn tkankowy**. Większość tego płynu wraca do naczyń krwionośnych, a nadmiar (ok. 3 litry na dobę) zbierają ślepo zakończone **naczynia limfatyczne włosowate**. Płyn w naczyniach limfatycznych to **limfa** (chłonka); zawiera m.in. limfocyty.
+
+      Bez odpływu limfy płyn gromadziłby się w tkankach, powodując **obrzęk**.
+
+  - id: bio-krz-124
+    type: mcq
+    cke: XI.2.3.s
+    info: bio-krz-123
+    difficulty: 1
+    question: Jakie znaczenie mają naczynia limfatyczne dla gospodarki płynami ustrojowymi?
+    options:
+      - Odprowadzają nadmiar płynu tkankowego, zapobiegając obrzękom
+      - Doprowadzają tlen do komórek tkanek
+      - Tłoczą krew do prawego przedsionka
+      - Wytwarzają osocze krwi
+    answer: 0
+    explanation: Naczynia limfatyczne zbierają płyn tkankowy, który nie wrócił do naczyń krwionośnych; bez tego w tkankach powstawałyby obrzęki.
+
+  - id: bio-krz-125
+    type: tf
+    cke: XI.2.3.s
+    info: bio-krz-123
+    difficulty: 1
+    statement: Naczynia limfatyczne włosowate są ślepo zakończone.
+    answer: true
+    explanation: Zaczynają się ślepo w tkankach i zbierają z nich nadmiar płynu tkankowego.
+
+  - id: bio-krz-126
+    type: tf
+    cke: XI.2.3.s
+    info: bio-krz-123
+    difficulty: 2
+    statement: Cały płyn tkankowy wraca do krwi bezpośrednio przez ściany naczyń włosowatych krwionośnych.
+    answer: false
+    explanation: Większość płynu tkankowego wraca do naczyń krwionośnych, ale jego nadmiar zbierają naczynia limfatyczne i doprowadzają do krwi jako limfę.
+
+  - id: bio-krz-127
+    type: card
+    cke: XI.2.3.s
+    difficulty: 2
+    title: Droga limfy
+    body: |-
+      Limfa płynie naczyniami limfatycznymi o coraz większej średnicy, przechodząc po drodze przez **węzły chłonne**. Największe naczynie, **przewód piersiowy**, uchodzi do krwi żylnej w lewym kącie żylnym (połączenie lewej żyły szyjnej wewnętrznej z lewą żyłą podobojczykową); z prawej górnej części ciała limfa trafia do prawego kąta żylnego.
+
+      Układ limfatyczny nie ma narządu tłoczącego, takiego jak serce: limfę przesuwają m.in. skurcze mięśni szkieletowych i ruchy oddechowe, a **zastawki** w naczyniach nie pozwalają jej się cofać.
+
+  - id: bio-krz-128
+    type: order
+    cke: XI.2.3.s
+    info: bio-krz-127
+    difficulty: 1
+    prompt: Ułóż etapy drogi limfy z kończyny dolnej do krwi.
+    items:
+      - Naczynia limfatyczne włosowate w tkankach
+      - Większe naczynia limfatyczne z węzłami chłonnymi
+      - Przewód piersiowy
+      - Krew żylna w lewym kącie żylnym
+
+  - id: bio-krz-129
+    type: tf
+    cke: XI.2.3.s
+    info: bio-krz-127
+    difficulty: 1
+    statement: Limfę przez naczynia limfatyczne tłoczy serce.
+    answer: false
+    explanation: Układ limfatyczny nie ma narządu tłoczącego. Limfę przesuwają m.in. skurcze mięśni szkieletowych i ruchy oddechowe, a zastawki zapobiegają jej cofaniu się.
+
+  - id: bio-krz-130
+    type: mcq
+    cke: XI.2.3.s
+    info: bio-krz-127
+    difficulty: 2
+    question: Dokąd ostatecznie trafia limfa?
+    options:
+      - Do krwi w dużych żyłach u podstawy szyi
+      - Do jamy otrzewnej
+      - Do tętnic płucnych
+      - Do pęcherza moczowego
+    answer: 0
+    explanation: Przewód piersiowy i prawy przewód limfatyczny uchodzą do kątów żylnych, czyli połączeń żył szyjnych wewnętrznych z żyłami podobojczykowymi.
+
+  - id: bio-krz-131
+    type: card
+    cke: XI.2.3.s
+    difficulty: 1
+    title: Funkcje układu limfatycznego
+    body: |-
+      - **Drenaż**: naczynia limfatyczne zbierają z tkanek nadmiar płynu tkankowego wraz z białkami i zwracają go do krwi.
+      - **Transport tłuszczów**: produkty trawienia tłuszczów (w postaci chylomikronów) trafiają w kosmkach jelitowych do naczyń limfatycznych i z limfą do krwi.
+      - **Obrona organizmu**: w **węzłach chłonnych** limfa jest oczyszczana z drobnoustrojów i resztek komórek, a obecne tam limfocyty mogą rozpocząć odpowiedź odpornościową. **Śledziona** w podobny sposób filtruje krew i usuwa zużyte erytrocyty.
+
+  - id: bio-krz-132
+    type: pairs
+    cke: XI.2.3.s
+    info: bio-krz-131
+    difficulty: 1
+    prompt: Dopasuj element układu limfatycznego do jego funkcji.
+    pairs:
+      - ['Węzły chłonne', 'Oczyszczanie limfy z drobnoustrojów']
+      - ['Śledziona', 'Filtrowanie krwi i usuwanie zużytych erytrocytów']
+      - ['Naczynia limfatyczne kosmków jelitowych', 'Odbiór produktów trawienia tłuszczów']
+      - ['Naczynia limfatyczne w tkankach', 'Zbieranie nadmiaru płynu tkankowego']
+
+  - id: bio-krz-133
+    type: tf
+    cke: XI.2.3.s
+    info: bio-krz-131
+    difficulty: 2
+    statement: Układ limfatyczny bierze udział zarówno w transporcie tłuszczów z jelita, jak i w obronie organizmu.
+    answer: true
+    explanation: Naczynia limfatyczne kosmków odbierają chylomikrony, a w węzłach chłonnych limfa jest oczyszczana i mogą się w nich aktywować limfocyty.

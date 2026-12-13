@@ -1,0 +1,626 @@
+# Chemia (rozszerzona), Związki organiczne zawierające azot: aminy (budowa, rzędowość, zasadowość, reakcje),
+# α-aminokwasy (szereg L, jon obojnaczy, właściwości kwasowo-zasadowe), peptydy (wiązanie peptydowe,
+# kondensacja, hydroliza, reakcja biuretowa).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: chem-zwiazki-azotu
+subject: chemia
+title: Związki organiczne zawierające azot
+cke: XVIII. Związki organiczne zawierające azot
+order: 180
+items:
+  - id: chem-azot-001
+    type: card
+    cke: XVIII.1
+    difficulty: 1
+    title: Budowa i rzędowość amin
+    body: |-
+      **Aminy** to pochodne amoniaku, w którym atomy wodoru zastąpiono grupami węglowodorowymi. **Rzędowość aminy** to liczba atomów węgla połączonych z atomem azotu:
+      - pierwszorzędowa $\mathrm{R{-}NH_2}$, np. metyloamina $\mathrm{CH_3NH_2}$,
+      - drugorzędowa $\mathrm{R_2NH}$, np. dimetyloamina $\mathrm{(CH_3)_2NH}$,
+      - trzeciorzędowa $\mathrm{R_3N}$, np. trimetyloamina $\mathrm{(CH_3)_3N}$.
+
+      Inaczej niż w alkoholach rzędowość nie zależy od tego, z jakim atomem węgla łączy się grupa funkcyjna.
+
+  - id: chem-azot-002
+    type: mcq
+    cke: XVIII.1
+    info: chem-azot-001
+    difficulty: 2
+    question: 'Którego rzędu jest amina o wzorze $\mathrm{(CH_3)_3C{-}NH_2}$?'
+    options:
+      - pierwszorzędowa
+      - drugorzędowa
+      - trzeciorzędowa
+      - czwartorzędowa
+    answer: 0
+    explanation: 'Z atomem azotu łączy się tylko jeden atom węgla, więc amina jest pierwszorzędowa. To, że ten atom węgla jest połączony z trzema innymi, ma znaczenie dla rzędowości alkoholi, nie amin.'
+
+  - id: chem-azot-003
+    type: pairs
+    cke: XVIII.1
+    info: chem-azot-001
+    difficulty: 1
+    prompt: Dopasuj aminę do jej rzędowości.
+    pairs:
+      - ['$\mathrm{CH_3CH_2NH_2}$', 'pierwszorzędowa']
+      - ['$\mathrm{CH_3NHCH_2CH_3}$', 'drugorzędowa']
+      - ['$\mathrm{(CH_3)_2NCH_2CH_3}$', 'trzeciorzędowa']
+
+  - id: chem-azot-004
+    type: tf
+    cke: XVIII.1
+    info: chem-azot-001
+    difficulty: 1
+    statement: 'Trimetyloamina jest aminą trzeciorzędową.'
+    answer: true
+    explanation: 'W $\mathrm{(CH_3)_3N}$ atom azotu jest połączony z trzema atomami węgla (trzema grupami metylowymi).'
+
+  - id: chem-azot-005
+    type: card
+    cke: XVIII.2
+    difficulty: 2
+    title: Budowa amoniaku i metyloaminy
+    body: |-
+      W cząsteczce amoniaku $\mathrm{NH_3}$ atom azotu tworzy trzy wiązania pojedyncze $\mathrm{N{-}H}$ i ma **jedną wolną parę elektronową**; cząsteczka ma kształt piramidy trygonalnej.
+
+      W metyloaminie $\mathrm{CH_3{-}NH_2}$ jeden atom wodoru amoniaku zastąpiono grupą metylową. Atom azotu nadal tworzy trzy wiązania pojedyncze i ma jedną wolną parę elektronową, a jego otoczenie jest takie jak w amoniaku. Ta wolna para odpowiada za zasadowe właściwości obu związków.
+
+  - id: chem-azot-006
+    type: mcq
+    cke: XVIII.2
+    info: chem-azot-005
+    difficulty: 1
+    question: 'Ile wolnych par elektronowych ma atom azotu w cząsteczce metyloaminy?'
+    options:
+      - '1'
+      - '0'
+      - '2'
+      - '3'
+    answer: 0
+    explanation: 'Azot ma 5 elektronów walencyjnych: 3 tworzą wiązania (z atomem C i dwoma atomami H), a 2 tworzą jedną wolną parę, jak w amoniaku.'
+
+  - id: chem-azot-007
+    type: tf
+    cke: XVIII.2
+    info: chem-azot-005
+    difficulty: 2
+    statement: 'W cząsteczce metyloaminy atom azotu nie ma wolnej pary elektronowej, ponieważ jest połączony z grupą metylową.'
+    answer: false
+    explanation: 'Atom azotu w metyloaminie tworzy trzy wiązania i ma jedną wolną parę elektronową, tak jak w amoniaku.'
+
+  - id: chem-azot-008
+    type: card
+    cke: XVIII.3
+    difficulty: 2
+    title: Aminy alifatyczne i aromatyczne
+    body: |-
+      W **aminie aromatycznej** atom azotu jest połączony bezpośrednio z pierścieniem aromatycznym; przykładem jest **fenyloamina (anilina)** $\mathrm{C_6H_5NH_2}$. W aminie alifatycznej, np. metyloaminie, azot łączy się z grupą alkilową.
+
+      Podobieństwa: obie są aminami pierwszorzędowymi z grupą $\mathrm{{-}NH_2}$, azot ma wolną parę elektronową, obie reagują z kwasami.
+
+      Różnice: w anilinie wolna para azotu oddziałuje z elektronami pierścienia (jest częściowo zdelokalizowana), więc anilina jest znacznie słabszą zasadą. Metyloamina jest gazem dobrze rozpuszczalnym w wodzie, anilina cieczą słabo rozpuszczalną w wodzie.
+
+  - id: chem-azot-009
+    type: mcq
+    cke: XVIII.3
+    info: chem-azot-008
+    difficulty: 1
+    question: 'Który związek jest aminą aromatyczną?'
+    options:
+      - '$\mathrm{C_6H_5NH_2}$'
+      - '$\mathrm{CH_3NH_2}$'
+      - '$\mathrm{(CH_3)_2NH}$'
+      - '$\mathrm{C_6H_{11}NH_2}$ (cykloheksyloamina)'
+    answer: 0
+    explanation: 'W fenyloaminie (anilinie) atom azotu łączy się bezpośrednio z pierścieniem aromatycznym. Pierścień cykloheksylowy jest nasycony, a nie aromatyczny.'
+
+  - id: chem-azot-010
+    type: tf
+    cke: XVIII.3
+    info: chem-azot-008
+    difficulty: 2
+    statement: 'Anilina jest mocniejszą zasadą niż metyloamina, bo pierścień aromatyczny zwiększa gęstość elektronową na atomie azotu.'
+    answer: false
+    explanation: 'Jest odwrotnie: wolna para elektronowa azotu w anilinie jest częściowo zdelokalizowana w pierścieniu, przez co słabiej przyłącza proton; anilina jest znacznie słabszą zasadą.'
+
+  - id: chem-azot-011
+    type: flashcard
+    cke: XVIII.3
+    info: chem-azot-008
+    difficulty: 1
+    front: 'Czym różni się amina aromatyczna od alifatycznej?'
+    back: 'W aminie aromatycznej (np. anilinie $\mathrm{C_6H_5NH_2}$) atom azotu łączy się bezpośrednio z pierścieniem aromatycznym, w alifatycznej (np. $\mathrm{CH_3NH_2}$) z grupą alkilową.'
+
+  - id: chem-azot-012
+    type: card
+    cke: XVIII.4
+    difficulty: 2
+    title: Zasadowość amoniaku i amin
+    body: |-
+      Amoniak i aminy są **zasadami Brønsteda**: atom azotu przyłącza wolną parą elektronową jon $\mathrm{H^+}$. W wodzie:
+
+      $\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$
+
+      $\mathrm{CH_3NH_2 + H_2O \rightleftarrows CH_3NH_3^+ + OH^-}$
+
+      Moc zasady rośnie w kolejności: **anilina < amoniak < metyloamina**. Grupa metylowa zwiększa gęstość elektronową na atomie azotu, a w anilinie wolna para jest częściowo zdelokalizowana w pierścieniu.
+
+  - id: chem-azot-013
+    type: order
+    cke: XVIII.4
+    info: chem-azot-012
+    difficulty: 2
+    prompt: Uszereguj związki od najsłabszej do najmocniejszej zasady.
+    items:
+      - fenyloamina (anilina)
+      - amoniak
+      - metyloamina
+    explanation: 'Wolna para azotu w anilinie jest częściowo zdelokalizowana w pierścieniu (najsłabsza zasada), a grupa metylowa w metyloaminie zwiększa gęstość elektronową na azocie (mocniejsza zasada niż amoniak).'
+
+  - id: chem-azot-014
+    type: mcq
+    cke: XVIII.4
+    info: chem-azot-012
+    difficulty: 2
+    question: 'Co jest przyczyną zasadowych właściwości amin?'
+    options:
+      - 'wolna para elektronowa atomu azotu, która przyłącza jon $\mathrm{H^+}$'
+      - 'odszczepianie jonów $\mathrm{OH^-}$ z cząsteczki aminy'
+      - 'obecność polarnych wiązań $\mathrm{C{-}H}$ w grupie alkilowej'
+      - 'oddawanie protonu przez grupę $\mathrm{{-}NH_2}$ cząsteczkom wody'
+    answer: 0
+    explanation: 'Aminy nie zawierają grup $\mathrm{OH}$; jony $\mathrm{OH^-}$ powstają, bo azot przyłącza proton od cząsteczki wody.'
+
+  - id: chem-azot-015
+    type: cloze
+    cke: XVIII.4
+    info: chem-azot-012
+    difficulty: 2
+    text: "W reakcji metyloaminy z wodą powstają kation [[metyloamoniowy]] i anion [[wodorotlenkowy]], dlatego roztwór ma odczyn [[zasadowy]]."
+
+  - id: chem-azot-016
+    type: card
+    cke: XVIII.5
+    difficulty: 2
+    title: Aminy w reakcjach z kwasami nieorganicznymi
+    body: |-
+      Aminy, jak amoniak, reagują z kwasami, tworząc sole:
+
+      $\mathrm{CH_3NH_2 + HCl \rightarrow CH_3NH_3Cl}$ (chlorek metyloamoniowy)
+
+      $\mathrm{C_6H_5NH_2 + HCl \rightarrow C_6H_5NH_3Cl}$ (chlorek fenyloamoniowy)
+
+      Anilina słabo rozpuszcza się w wodzie, ale rozpuszcza się w kwasie solnym, bo powstaje rozpuszczalna sól. Po dodaniu do roztworu tej soli mocnej zasady (np. $\mathrm{NaOH}$) wydziela się z powrotem anilina (roztwór mętnieje):
+
+      $\mathrm{C_6H_5NH_3^+ + OH^- \rightarrow C_6H_5NH_2 + H_2O}$
+
+  - id: chem-azot-017
+    type: mcq
+    cke: XVIII.5
+    info: chem-azot-016
+    difficulty: 1
+    question: 'Jaki produkt powstaje w reakcji fenyloaminy z kwasem solnym?'
+    options:
+      - chlorek fenyloamoniowy
+      - chlorobenzen i amoniak
+      - chlorek amonu i fenol
+      - chlorek metyloamoniowy
+    answer: 0
+    explanation: 'Atom azotu aniliny przyłącza jon $\mathrm{H^+}$: $\mathrm{C_6H_5NH_2 + HCl \rightarrow C_6H_5NH_3Cl}$. Chlorek metyloamoniowy powstaje z metyloaminy.'
+
+  - id: chem-azot-018
+    type: tf
+    cke: XVIII.5
+    info: chem-azot-016
+    difficulty: 2
+    statement: 'Anilina słabo rozpuszczalna w wodzie rozpuszcza się po dodaniu kwasu solnego, a po dodaniu nadmiaru zasady sodowej do powstałego roztworu ponownie się wydziela.'
+    answer: true
+    explanation: 'Z kwasem powstaje rozpuszczalny chlorek fenyloamoniowy; mocna zasada odbiera jonowi $\mathrm{C_6H_5NH_3^+}$ proton i wydziela się anilina.'
+
+  - id: chem-azot-019
+    type: card
+    cke: XVIII.5
+    difficulty: 3
+    title: Aminy w reakcjach z kwasami karboksylowymi
+    body: |-
+      Amina reaguje z kwasem karboksylowym jak zasada z kwasem: w temperaturze pokojowej powstaje **sól**, np.:
+
+      $\mathrm{CH_3COOH + CH_3NH_2 \rightarrow CH_3COO^-\,CH_3NH_3^+}$ (etanian metyloamoniowy)
+
+      Podczas ogrzewania taka sól traci cząsteczkę wody i przechodzi w **amid** z wiązaniem $\mathrm{{-}CO{-}NH{-}}$:
+
+      $\mathrm{CH_3COO^-\,CH_3NH_3^+ \rightarrow CH_3CONHCH_3 + H_2O}$ (N-metyloetanoamid)
+
+  - id: chem-azot-020
+    type: mcq
+    cke: XVIII.5
+    info: chem-azot-019
+    difficulty: 2
+    question: 'Co powstaje po zmieszaniu kwasu etanowego z metyloaminą w temperaturze pokojowej?'
+    options:
+      - etanian metyloamoniowy
+      - N-metyloetanoamid i woda
+      - etanian metylu i amoniak
+      - metanol i etanoamid
+    answer: 0
+    explanation: 'W temperaturze pokojowej zachodzi reakcja kwasu z zasadą i powstaje sól. Amid (N-metyloetanoamid) tworzy się dopiero podczas ogrzewania soli, z odłączeniem wody.'
+
+  - id: chem-azot-021
+    type: tf
+    cke: XVIII.5
+    info: chem-azot-019
+    difficulty: 3
+    statement: 'Podczas ogrzewania etanianu metyloamoniowego powstają N-metyloetanoamid i woda.'
+    answer: true
+    explanation: 'Sól kwasu karboksylowego i aminy pierwszo- lub drugorzędowej podczas ogrzewania odłącza wodę i przechodzi w amid.'
+
+  - id: chem-azot-022
+    type: card
+    cke: XVIII.6
+    difficulty: 1
+    title: α-Aminokwasy
+    body: |-
+      Aminokwasy mają w cząsteczce grupę aminową $\mathrm{{-}NH_2}$ i karboksylową $\mathrm{{-}COOH}$. Wzór ogólny **α-aminokwasów**: $\mathrm{RCH(NH_2)COOH}$.
+
+      „α” oznacza, że grupa aminowa jest przy atomie węgla α, czyli sąsiadującym z grupą karboksylową. Aminokwasy budujące białka (białkowe) są α-aminokwasami i różnią się podstawnikiem R. Najprostszy z nich to glicyna $\mathrm{H_2N{-}CH_2{-}COOH}$ (R = H), a kolejny alanina (R = $\mathrm{CH_3}$).
+
+  - id: chem-azot-023
+    type: mcq
+    cke: XVIII.6
+    info: chem-azot-022
+    difficulty: 2
+    question: 'Który związek jest α-aminokwasem?'
+    options:
+      - '$\mathrm{CH_3CH(NH_2)COOH}$'
+      - '$\mathrm{H_2NCH_2CH_2COOH}$'
+      - '$\mathrm{CH_3CH(NH_2)CH_2COOH}$'
+      - '$\mathrm{CH_3CH(OH)COOH}$'
+    answer: 0
+    explanation: 'Tylko w alaninie $\mathrm{CH_3CH(NH_2)COOH}$ grupa aminowa jest przy atomie węgla sąsiadującym z grupą karboksylową. W dwóch kolejnych związkach jest ona przy dalszym atomie węgla, a ostatni to hydroksykwas (kwas mlekowy).'
+
+  - id: chem-azot-024
+    type: flashcard
+    cke: XVIII.6
+    info: chem-azot-022
+    difficulty: 1
+    front: 'Wzór ogólny α-aminokwasów i znaczenie oznaczenia α'
+    back: '$\mathrm{RCH(NH_2)COOH}$; grupa aminowa jest przy atomie węgla α, czyli sąsiadującym z grupą karboksylową.'
+
+  - id: chem-azot-025
+    type: card
+    cke: XVIII.6
+    difficulty: 2
+    title: Aminokwasy białkowe należą do szeregu L
+    body: |-
+      Z wyjątkiem glicyny atom węgla α aminokwasów jest połączony z czterema różnymi podstawnikami ($\mathrm{{-}H}$, $\mathrm{{-}NH_2}$, $\mathrm{{-}COOH}$, $\mathrm{{-}R}$), więc jest **centrum stereogenicznym** i aminokwas występuje jako para enancjomerów. Glicyna (R = H) nie jest chiralna.
+
+      W projekcji Fischera (grupa $\mathrm{{-}COOH}$ u góry, łańcuch z R w dół) aminokwas szeregu **L** ma grupę $\mathrm{{-}NH_2}$ **po lewej** stronie, a szeregu D po prawej. Aminokwasy białkowe należą do szeregu L. Litera L nie mówi o kierunku skręcania płaszczyzny światła spolaryzowanego.
+
+  - id: chem-azot-026
+    type: mcq
+    cke: XVIII.6
+    info: chem-azot-025
+    difficulty: 2
+    question: 'Co oznacza, że aminokwas białkowy należy do szeregu L?'
+    options:
+      - 'w projekcji Fischera z grupą COOH u góry grupa aminowa jest po lewej stronie'
+      - 'skręca płaszczyznę światła spolaryzowanego w lewo'
+      - 'w projekcji Fischera z grupą COOH u góry grupa aminowa jest po prawej stronie'
+      - 'ma grupę aminową przy ostatnim atomie węgla łańcucha'
+    answer: 0
+    explanation: 'Przynależność do szeregu L wynika z położenia grupy $\mathrm{{-}NH_2}$ w projekcji Fischera (po lewej). Kierunku skręcania światła nie da się z niej odczytać.'
+
+  - id: chem-azot-027
+    type: tf
+    cke: XVIII.6
+    info: chem-azot-025
+    difficulty: 2
+    statement: 'Glicyna występuje w postaci dwóch enancjomerów: L i D.'
+    answer: false
+    explanation: 'W glicynie podstawnikiem R jest atom wodoru, więc atom węgla α ma dwa jednakowe podstawniki i nie jest centrum stereogenicznym; glicyna nie jest chiralna.'
+
+  - id: chem-azot-028
+    type: tf
+    cke: XVIII.6
+    info: chem-azot-025
+    difficulty: 3
+    statement: 'Każdy aminokwas szeregu L skręca płaszczyznę światła spolaryzowanego w lewo.'
+    answer: false
+    explanation: 'Oznaczenie L dotyczy konfiguracji (położenia grupy aminowej w projekcji Fischera), a nie kierunku skręcania; są aminokwasy L prawoskrętne i lewoskrętne.'
+
+  - id: chem-azot-029
+    type: card
+    cke: XVIII.7
+    difficulty: 2
+    title: Jon obojnaczy aminokwasu
+    body: |-
+      W cząsteczce aminokwasu jest grupa kwasowa ($\mathrm{{-}COOH}$) i zasadowa ($\mathrm{{-}NH_2}$). Proton z grupy karboksylowej przechodzi na grupę aminową i powstaje **jon obojnaczy** (amfion):
+
+      $\mathrm{H_2N{-}CH(R){-}COOH \rightarrow {}^+H_3N{-}CH(R){-}COO^-}$
+
+      W tej postaci aminokwasy występują w stanie stałym; aminokwasy takie jak glicyna przeważają w tej postaci także w roztworach wodnych o odczynie zbliżonym do obojętnego. Dlatego są krystalicznymi ciałami stałymi o wysokich temperaturach topnienia (często topią się z rozkładem), zwykle dobrze rozpuszczalnymi w wodzie, a słabo w rozpuszczalnikach niepolarnych.
+
+  - id: chem-azot-030
+    type: mcq
+    cke: XVIII.7
+    info: chem-azot-029
+    difficulty: 1
+    question: 'Który wzór przedstawia jon obojnaczy glicyny?'
+    options:
+      - '$\mathrm{{}^+H_3N{-}CH_2{-}COO^-}$'
+      - '$\mathrm{{}^+H_3N{-}CH_2{-}COOH}$'
+      - '$\mathrm{H_2N{-}CH_2{-}COO^-}$'
+      - '$\mathrm{H_2N{-}CH_2{-}COOH}$'
+    answer: 0
+    explanation: 'W jonie obojnaczym grupa karboksylowa oddała proton ($\mathrm{{-}COO^-}$), a grupa aminowa go przyjęła ($\mathrm{{-}NH_3^+}$); ładunek całkowity jest równy zeru. Pozostałe wzory to kation, anion i cząsteczka obojętna.'
+
+  - id: chem-azot-031
+    type: tf
+    cke: XVIII.7
+    info: chem-azot-029
+    difficulty: 2
+    statement: 'Aminokwasy mają wysokie temperatury topnienia, ponieważ w stanie stałym występują jako jony obojnacze.'
+    answer: true
+    explanation: 'Jony obojnacze przyciągają się elektrostatycznie jak jony w krysztale soli, dlatego aminokwasy są krystaliczne i topią się (często z rozkładem) w wysokiej temperaturze.'
+
+  - id: chem-azot-032
+    type: cloze
+    cke: XVIII.7
+    info: chem-azot-029
+    difficulty: 2
+    text: "Jon obojnaczy powstaje, gdy proton z grupy [[karboksylowej]] przechodzi na grupę [[aminową]] tej samej cząsteczki aminokwasu."
+
+  - id: chem-azot-033
+    type: card
+    cke: XVIII.7
+    difficulty: 2
+    title: Aminokwasy jako związki amfoteryczne
+    body: |-
+      Aminokwasy reagują zarówno z kwasami, jak i z zasadami (są **amfoteryczne**):
+      - w środowisku silnie kwasowym grupa $\mathrm{{-}COO^-}$ przyłącza proton i powstaje **kation**: $\mathrm{{}^+H_3N{-}CH_2{-}COO^- + H_3O^+ \rightarrow {}^+H_3N{-}CH_2{-}COOH + H_2O}$,
+      - w środowisku silnie zasadowym grupa $\mathrm{{-}NH_3^+}$ oddaje proton i powstaje **anion**: $\mathrm{{}^+H_3N{-}CH_2{-}COO^- + OH^- \rightarrow H_2N{-}CH_2{-}COO^- + H_2O}$.
+
+      Przykłady dotyczą glicyny. Jon obojnaczy jest więc i kwasem, i zasadą Brønsteda.
+
+  - id: chem-azot-034
+    type: pairs
+    cke: XVIII.7
+    info: chem-azot-033
+    difficulty: 2
+    prompt: Dopasuj postać glicyny do środowiska, w którym przeważa.
+    pairs:
+      - ['środowisko silnie kwasowe', '$\mathrm{{}^+H_3N{-}CH_2{-}COOH}$']
+      - ['środowisko silnie zasadowe', '$\mathrm{H_2N{-}CH_2{-}COO^-}$']
+      - ['stan stały (kryształ)', '$\mathrm{{}^+H_3N{-}CH_2{-}COO^-}$']
+
+  - id: chem-azot-035
+    type: tf
+    cke: XVIII.7
+    info: chem-azot-033
+    difficulty: 2
+    statement: 'W roztworze o odczynie silnie zasadowym glicyna występuje głównie jako kation.'
+    answer: false
+    explanation: 'W środowisku zasadowym grupa $\mathrm{{-}NH_3^+}$ oddaje proton jonom $\mathrm{OH^-}$, więc przeważa anion $\mathrm{H_2N{-}CH_2{-}COO^-}$. Kation przeważa w środowisku silnie kwasowym.'
+
+  - id: chem-azot-036
+    type: card
+    cke: XVIII.7
+    difficulty: 3
+    title: Punkt izoelektryczny
+    body: |-
+      **Punkt izoelektryczny (pI)** to takie pH roztworu, przy którym aminokwas występuje głównie jako jon obojnaczy, a jego wypadkowy ładunek jest równy zeru. W polu elektrycznym aminokwas nie przemieszcza się wtedy do żadnej elektrody.
+
+      Przy pH niższym od pI przeważa kation, który wędruje do katody (elektrody ujemnej); przy pH wyższym od pI przeważa anion, wędrujący do anody (elektrody dodatniej).
+
+  - id: chem-azot-037
+    type: mcq
+    cke: XVIII.7
+    info: chem-azot-036
+    difficulty: 3
+    question: 'Aminokwas umieszczono w polu elektrycznym w roztworze o pH niższym od jego punktu izoelektrycznego. Jak się zachowa?'
+    options:
+      - 'będzie wędrował do katody, bo przeważa jego kation'
+      - 'będzie wędrował do anody, bo przeważa jego anion'
+      - 'nie będzie się przemieszczał, bo jest jonem obojnaczym'
+      - 'będzie wędrował do katody, bo przeważa jego anion'
+    answer: 0
+    explanation: 'Przy pH < pI nadmiar jonów $\mathrm{H^+}$ protonuje grupę karboksylanową, więc przeważa kation, który przemieszcza się do elektrody ujemnej (katody).'
+
+  - id: chem-azot-038
+    type: tf
+    cke: XVIII.7
+    info: chem-azot-036
+    difficulty: 2
+    statement: 'W roztworze o pH równym punktowi izoelektrycznemu aminokwas nie przemieszcza się w polu elektrycznym.'
+    answer: true
+    explanation: 'W punkcie izoelektrycznym przeważa jon obojnaczy o wypadkowym ładunku równym zeru.'
+
+  - id: chem-azot-039
+    type: card
+    cke: XVIII.8
+    difficulty: 1
+    title: Wiązanie peptydowe
+    body: |-
+      Grupa karboksylowa jednego aminokwasu reaguje z grupą aminową drugiego; odłącza się cząsteczka wody i powstaje **wiązanie peptydowe** $\mathrm{{-}CO{-}NH{-}}$ (reakcja kondensacji). Przykład, glicyna + alanina:
+
+      $\mathrm{H_2N{-}CH_2{-}COOH + H_2N{-}CH(CH_3){-}COOH \rightarrow H_2N{-}CH_2{-}CO{-}NH{-}CH(CH_3){-}COOH + H_2O}$
+
+      Dipeptyd ma jedno wiązanie peptydowe, tripeptyd dwa. Peptyd z $n$ reszt aminokwasów ma $n-1$ wiązań peptydowych, a przy jego tworzeniu odłącza się $n-1$ cząsteczek wody.
+
+  - id: chem-azot-040
+    type: mcq
+    cke: XVIII.8
+    info: chem-azot-039
+    difficulty: 1
+    question: 'Ile wiązań peptydowych ma tripeptyd?'
+    options:
+      - '2'
+      - '3'
+      - '1'
+      - '4'
+    answer: 0
+    explanation: 'Trzy reszty aminokwasów łączą się dwoma wiązaniami peptydowymi ($n-1$).'
+
+  - id: chem-azot-041
+    type: tf
+    cke: XVIII.8
+    info: chem-azot-039
+    difficulty: 2
+    statement: 'Podczas tworzenia wiązania peptydowego cząsteczka wody powstaje z grupy OH grupy karboksylowej jednego aminokwasu i atomu wodoru grupy aminowej drugiego.'
+    answer: true
+    explanation: 'Atom węgla grupy karboksylowej łączy się z atomem azotu grupy aminowej, a odłączają się $\mathrm{{-}OH}$ i $\mathrm{{-}H}$ jako woda.'
+
+  - id: chem-azot-042
+    type: cloze
+    cke: XVIII.8
+    info: chem-azot-039
+    difficulty: 1
+    text: "Wiązanie peptydowe powstaje w reakcji [[kondensacji]] grupy karboksylowej jednego aminokwasu z grupą [[aminową]] drugiego, z odłączeniem cząsteczki [[wody]]."
+
+  - id: chem-azot-043
+    type: card
+    cke: XVIII.9
+    difficulty: 2
+    title: Zapis peptydów i liczba możliwych peptydów
+    body: |-
+      Peptyd zapisuje się od **N-końca** (reszta z wolną grupą $\mathrm{{-}NH_2}$) z lewej do **C-końca** (wolna grupa $\mathrm{{-}COOH}$) z prawej, np. Gly-Ala (glicyloalanina). Gly-Ala i Ala-Gly to **różne związki**: w pierwszym wolną grupę aminową ma reszta glicyny, w drugim reszta alaniny.
+
+      Z dwóch różnych aminokwasów, użytych po jednym razie, powstają 2 dipeptydy; gdy każdy może wystąpić dwukrotnie, 4 (Gly-Gly, Ala-Ala, Gly-Ala, Ala-Gly). Z trzech różnych aminokwasów, każdy po jednym razie, powstaje 6 tripeptydów.
+
+  - id: chem-azot-044
+    type: mcq
+    cke: XVIII.9
+    info: chem-azot-043
+    difficulty: 2
+    question: 'Ile różnych tripeptydów można utworzyć z glicyny, alaniny i seryny, jeśli każdy aminokwas występuje w cząsteczce dokładnie raz?'
+    options:
+      - '6'
+      - '3'
+      - '9'
+      - '27'
+    answer: 0
+    explanation: 'Liczy się kolejność reszt od N-końca: 3 · 2 · 1 = 6 (Gly-Ala-Ser, Gly-Ser-Ala, Ala-Gly-Ser, Ala-Ser-Gly, Ser-Gly-Ala, Ser-Ala-Gly).'
+
+  - id: chem-azot-045
+    type: tf
+    cke: XVIII.9
+    info: chem-azot-043
+    difficulty: 1
+    statement: 'Gly-Ala i Ala-Gly to dwa zapisy tego samego dipeptydu.'
+    answer: false
+    explanation: 'To różne związki (izomery): w Gly-Ala wolną grupę aminową ma reszta glicyny, a w Ala-Gly reszta alaniny.'
+
+  - id: chem-azot-046
+    type: card
+    cke: XVIII.9
+    difficulty: 2
+    title: Rozpoznawanie reszt aminokwasów w peptydzie
+    body: |-
+      Aby rozpoznać reszty aminokwasów, „przecina się” peptyd na wiązaniach peptydowych między $\mathrm{C{=}O}$ a $\mathrm{N{-}H}$. Każda reszta wewnątrz łańcucha ma postać $\mathrm{{-}NH{-}CH(R){-}CO{-}}$, a aminokwas rozpoznaje się po podstawniku R, np.:
+      - glicyna: R = $\mathrm{{-}H}$,
+      - alanina: R = $\mathrm{{-}CH_3}$,
+      - seryna: R = $\mathrm{{-}CH_2OH}$,
+      - cysteina: R = $\mathrm{{-}CH_2SH}$.
+
+  - id: chem-azot-047
+    type: pairs
+    cke: XVIII.9
+    info: chem-azot-046
+    difficulty: 2
+    prompt: Dopasuj podstawnik R do aminokwasu.
+    pairs:
+      - ['$\mathrm{{-}H}$', glicyna]
+      - ['$\mathrm{{-}CH_3}$', alanina]
+      - ['$\mathrm{{-}CH_2OH}$', seryna]
+      - ['$\mathrm{{-}CH_2SH}$', cysteina]
+
+  - id: chem-azot-048
+    type: mcq
+    cke: XVIII.9
+    info: chem-azot-046
+    difficulty: 2
+    question: 'Z reszt jakich aminokwasów zbudowany jest dipeptyd $\mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH(CH_2OH){-}COOH}$ (w kolejności od N-końca)?'
+    options:
+      - 'alaniny i seryny'
+      - 'seryny i alaniny'
+      - 'glicyny i seryny'
+      - 'alaniny i cysteiny'
+    answer: 0
+    explanation: 'Reszta z wolną grupą aminową ma R = $\mathrm{CH_3}$ (alanina), a reszta z wolną grupą karboksylową R = $\mathrm{CH_2OH}$ (seryna); to Ala-Ser.'
+
+  - id: chem-azot-049
+    type: card
+    cke: XVIII.10
+    difficulty: 2
+    title: Hydroliza peptydów
+    body: |-
+      **Hydroliza peptydu** to rozerwanie wiązań peptydowych z przyłączeniem wody; zachodzi podczas ogrzewania z roztworem kwasu lub zasady albo z udziałem enzymów. Produktami są aminokwasy, które budowały peptyd:
+
+      $\mathrm{H_2N{-}CH_2{-}CO{-}NH{-}CH(CH_3){-}COOH + H_2O \rightarrow H_2N{-}CH_2{-}COOH + H_2N{-}CH(CH_3){-}COOH}$
+
+      W nadmiarze kwasu (np. $\mathrm{HCl}$) aminokwasy powstają w postaci kationów (soli z kwasem), a w nadmiarze $\mathrm{NaOH}$ w postaci anionów (soli sodowych).
+
+  - id: chem-azot-050
+    type: mcq
+    cke: XVIII.10
+    info: chem-azot-049
+    difficulty: 2
+    question: 'W jakiej postaci powstaje glicyna podczas hydrolizy peptydu ogrzewanego z nadmiarem roztworu NaOH?'
+    options:
+      - '$\mathrm{H_2N{-}CH_2{-}COO^-}$ (jako sól sodowa)'
+      - '$\mathrm{{}^+H_3N{-}CH_2{-}COOH}$'
+      - '$\mathrm{{}^+H_3N{-}CH_2{-}COO^-}$'
+      - '$\mathrm{H_2N{-}CH_3}$ i $\mathrm{CO_2}$'
+    answer: 0
+    explanation: 'W nadmiarze zasady grupa karboksylowa jest zobojętniona, więc aminokwas powstaje jako anion (sól sodowa). Kation powstaje w nadmiarze kwasu.'
+
+  - id: chem-azot-051
+    type: tf
+    cke: XVIII.10
+    info: chem-azot-049
+    difficulty: 1
+    statement: 'Całkowita hydroliza tripeptydu wymaga dwóch cząsteczek wody i daje trzy cząsteczki aminokwasów.'
+    answer: true
+    explanation: 'Tripeptyd ma dwa wiązania peptydowe; rozerwanie każdego zużywa jedną cząsteczkę wody, a uwalniają się trzy aminokwasy.'
+
+  - id: chem-azot-052
+    type: card
+    cke: XVIII.11
+    difficulty: 2
+    title: Reakcja biuretowa
+    body: |-
+      **Reakcja biuretowa** wykrywa wiązania peptydowe. Do badanej próbki dodaje się roztwór $\mathrm{NaOH}$ i kilka kropli roztworu $\mathrm{CuSO_4}$ (powstaje $\mathrm{Cu(OH)_2}$ w środowisku zasadowym).
+
+      Wynik pozytywny to **fioletowe zabarwienie** (związek kompleksowy jonów miedzi(II)). Dają go związki mające **co najmniej dwa wiązania peptydowe**: tripeptydy, dłuższe peptydy i białka. Aminokwasy i dipeptydy (jedno wiązanie peptydowe) nie dają fioletowego zabarwienia.
+
+  - id: chem-azot-053
+    type: mcq
+    cke: XVIII.11
+    info: chem-azot-052
+    difficulty: 2
+    question: 'Który związek da pozytywny wynik reakcji biuretowej?'
+    options:
+      - 'Gly-Ala-Gly'
+      - 'Gly-Ala'
+      - 'alanina'
+      - 'glicyna'
+    answer: 0
+    explanation: 'Fioletowe zabarwienie dają związki mające co najmniej dwa wiązania peptydowe; tripeptyd ma dwa, dipeptyd tylko jedno, a aminokwasy żadnego.'
+
+  - id: chem-azot-054
+    type: tf
+    cke: XVIII.11
+    info: chem-azot-052
+    difficulty: 2
+    statement: 'Dipeptyd Gly-Ala w reakcji biuretowej daje fioletowe zabarwienie.'
+    answer: false
+    explanation: 'Dipeptyd ma tylko jedno wiązanie peptydowe, a do pozytywnego wyniku potrzebne są co najmniej dwa.'
+
+  - id: chem-azot-055
+    type: flashcard
+    cke: XVIII.11
+    info: chem-azot-052
+    difficulty: 1
+    front: 'Reakcja biuretowa: odczynniki i wynik pozytywny'
+    back: 'Roztwór $\mathrm{NaOH}$ i $\mathrm{CuSO_4}$ (czyli $\mathrm{Cu(OH)_2}$ w środowisku zasadowym); fioletowe zabarwienie świadczy o co najmniej dwóch wiązaniach peptydowych.'

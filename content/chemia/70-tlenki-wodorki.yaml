@@ -1,0 +1,685 @@
+# Chemia (rozszerzona), VII. Systematyka związków nieorganicznych, cz. 1: klasy związków, nazewnictwo,
+# otrzymywanie i charakter chemiczny tlenków, charakter chemiczny wodorków (VII.1–VII.6).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-tlenki-wodorki
+subject: chemia
+title: Klasy związków, tlenki i wodorki
+cke: VII. Systematyka związków nieorganicznych
+order: 70
+items:
+  - id: chem-nieorg-001
+    type: card
+    cke: VII.1
+    difficulty: 1
+    title: Klasy związków nieorganicznych
+    body: |-
+      - **tlenki**: związki dwupierwiastkowe z tlenem na stopniu utlenienia -II, np. $\mathrm{CaO}$, $\mathrm{SO_2}$,
+      - **wodorki**: związki dwupierwiastkowe z wodorem, np. $\mathrm{NH_3}$, $\mathrm{HCl}$, $\mathrm{LiH}$,
+      - **wodorotlenki**: kation metalu i aniony wodorotlenkowe $\mathrm{OH^-}$, np. $\mathrm{NaOH}$, $\mathrm{Al(OH)_3}$,
+      - **kwasy**: atomy wodoru, które w wodzie odszczepiają się jako kationy, i reszta kwasowa, np. $\mathrm{HNO_3}$, $\mathrm{H_2S}$,
+      - **sole**: kation metalu (lub amonowy $\mathrm{NH_4^+}$) i anion reszty kwasowej, np. $\mathrm{K_2SO_4}$, $\mathrm{NH_4Cl}$.
+
+      Chlorowodór $\mathrm{HCl}$ to wodorek; jego roztwór wodny (kwas solny) jest kwasem.
+
+  - id: chem-nieorg-002
+    type: mcq
+    cke: VII.1
+    info: chem-nieorg-001
+    difficulty: 1
+    question: Który zestaw zawiera wyłącznie wodorki?
+    options:
+      - '$\mathrm{NH_3}$, $\mathrm{H_2S}$, $\mathrm{LiH}$'
+      - '$\mathrm{NH_3}$, $\mathrm{NH_4Cl}$, $\mathrm{H_2S}$'
+      - '$\mathrm{LiH}$, $\mathrm{LiOH}$, $\mathrm{HCl}$'
+      - '$\mathrm{H_2O}$, $\mathrm{HF}$, $\mathrm{NaOH}$'
+    answer: 0
+    explanation: 'Wodorki to związki dwupierwiastkowe z wodorem. $\mathrm{NH_4Cl}$ jest solą, a $\mathrm{LiOH}$ i $\mathrm{NaOH}$ to wodorotlenki.'
+
+  - id: chem-nieorg-003
+    type: tf
+    cke: VII.1
+    info: chem-nieorg-001
+    difficulty: 1
+    statement: 'Chlorowodór $\mathrm{HCl}$ jest wodorkiem, a jego roztwór wodny jest kwasem.'
+    answer: true
+    explanation: 'Gazowy $\mathrm{HCl}$ to związek wodoru z chlorem, czyli wodorek. W wodzie odszczepia kation wodoru, więc jego roztwór (kwas solny) jest kwasem.'
+
+  - id: chem-nieorg-004
+    type: card
+    cke: VII.1
+    difficulty: 2
+    title: Wodorosole, hydroksosole i hydraty
+    body: |-
+      **Wodorosole** mają w anionie atomy wodoru pochodzące z niecałkowicie zobojętnionego kwasu wieloprotonowego, np. $\mathrm{NaHCO_3}$, $\mathrm{KH_2PO_4}$, $\mathrm{NaHSO_4}$.
+
+      **Hydroksosole** zawierają oprócz reszty kwasowej aniony $\mathrm{OH^-}$ (niecałkowicie zobojętniony wodorotlenek), np. $\mathrm{Mg(OH)Cl}$, $\mathrm{Al(OH)_2Cl}$.
+
+      **Hydraty** to sole z cząsteczkami wody wbudowanymi w kryształ (woda krystalizacyjna), zapisywanymi po kropce, np. $\mathrm{CuSO_4\cdot 5H_2O}$.
+
+  - id: chem-nieorg-005
+    type: pairs
+    cke: VII.1
+    info: chem-nieorg-004
+    difficulty: 1
+    prompt: Dopasuj wzór do rodzaju soli.
+    pairs:
+      - ['$\mathrm{NaHCO_3}$', 'wodorosól']
+      - ['$\mathrm{Mg(OH)Cl}$', 'hydroksosól']
+      - ['$\mathrm{CuSO_4\cdot 5H_2O}$', 'hydrat']
+
+  - id: chem-nieorg-006
+    type: tf
+    cke: VII.1
+    info: chem-nieorg-004
+    difficulty: 2
+    statement: '$\mathrm{NaHSO_4}$ jest hydroksosolą.'
+    answer: false
+    explanation: 'Wodór w anionie $\mathrm{HSO_4^-}$ pochodzi z niecałkowicie zobojętnionego kwasu siarkowego(VI), więc to wodorosól. Hydroksosole zawierają aniony $\mathrm{OH^-}$.'
+
+  - id: chem-nieorg-007
+    type: mcq
+    cke: VII.1
+    info: chem-nieorg-004
+    difficulty: 2
+    question: Który wzór przedstawia hydroksosól?
+    options:
+      - '$\mathrm{Al(OH)_2Cl}$'
+      - '$\mathrm{Al(OH)_3}$'
+      - '$\mathrm{Mg(HSO_4)_2}$'
+      - '$\mathrm{MgCl_2\cdot 6H_2O}$'
+    answer: 0
+    explanation: '$\mathrm{Al(OH)_2Cl}$ ma i aniony $\mathrm{OH^-}$, i resztę kwasową. $\mathrm{Al(OH)_3}$ to wodorotlenek, $\mathrm{Mg(HSO_4)_2}$ wodorosól, a $\mathrm{MgCl_2\cdot 6H_2O}$ hydrat.'
+
+  - id: chem-nieorg-008
+    type: card
+    cke: VII.2
+    difficulty: 1
+    title: Stopień utlenienia w nazwie związku
+    body: |-
+      Gdy pierwiastek tworzy związki na różnych stopniach utlenienia, stopień ten podaje się w nazwie cyfrą rzymską w nawiasie, bez spacji:
+      - $\mathrm{FeO}$: tlenek żelaza(II), $\mathrm{Fe_2O_3}$: tlenek żelaza(III),
+      - $\mathrm{CuCl}$: chlorek miedzi(I), $\mathrm{Cr(OH)_3}$: wodorotlenek chromu(III),
+      - $\mathrm{SO_2}$: tlenek siarki(IV), $\mathrm{Mn_2O_7}$: tlenek manganu(VII).
+
+      Przy metalach występujących w związkach na jednym stopniu utlenienia (np. Na, Ca, Al, Zn) cyfry się nie podaje: tlenek glinu, chlorek cynku.
+
+  - id: chem-nieorg-009
+    type: mcq
+    cke: VII.2
+    info: chem-nieorg-008
+    difficulty: 1
+    question: 'Jaką nazwę ma związek o wzorze $\mathrm{Mn_2O_7}$?'
+    options:
+      - tlenek manganu(VII)
+      - tlenek manganu(II)
+      - tlenek manganu(IV)
+      - tlenek manganu(VI)
+    answer: 0
+    explanation: 'Tlen ma stopień utlenienia -II, więc 7 atomów tlenu daje -14, a każdy z dwóch atomów manganu ma +VII.'
+
+  - id: chem-nieorg-010
+    type: tf
+    cke: VII.2
+    info: chem-nieorg-008
+    difficulty: 2
+    statement: 'Wzór $\mathrm{CuCl}$ odpowiada nazwie chlorek miedzi(II).'
+    answer: false
+    explanation: 'W $\mathrm{CuCl}$ jeden anion chlorkowy przypada na jeden atom miedzi, więc miedź ma stopień utlenienia +I: to chlorek miedzi(I). Chlorek miedzi(II) to $\mathrm{CuCl_2}$.'
+
+  - id: chem-nieorg-011
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Nazwy kwasów tlenowych i ich soli
+    body: |-
+      Cyfra w nawiasie to stopień utlenienia atomu centralnego; sól tworzy nazwę od kwasu:
+      - $\mathrm{H_2SO_4}$ kwas siarkowy(VI): siarczany(VI); $\mathrm{H_2SO_3}$ siarkowy(IV): siarczany(IV),
+      - $\mathrm{HNO_3}$ azotowy(V): azotany(V); $\mathrm{HNO_2}$ azotowy(III): azotany(III),
+      - $\mathrm{H_3PO_4}$ fosforowy(V): fosforany(V),
+      - $\mathrm{H_2CO_3}$ węglowy: węglany; $\mathrm{H_2SiO_3}$ krzemowy: krzemiany,
+      - $\mathrm{HClO_4}$ chlorowy(VII): chlorany(VII); $\mathrm{HClO}$ chlorowy(I): chlorany(I),
+      - $\mathrm{KMnO_4}$ manganian(VII) potasu, $\mathrm{K_2CrO_4}$ chromian(VI) potasu, $\mathrm{K_2Cr_2O_7}$ dichromian(VI) potasu.
+
+      Przykład z metalem: $\mathrm{Fe_2(SO_4)_3}$ to siarczan(VI) żelaza(III).
+
+  - id: chem-nieorg-012
+    type: mcq
+    cke: VII.2
+    info: chem-nieorg-011
+    difficulty: 1
+    question: 'Jaką nazwę ma związek o wzorze $\mathrm{K_2SO_3}$?'
+    options:
+      - siarczan(IV) potasu
+      - siarczan(VI) potasu
+      - siarczek potasu
+      - wodorosiarczan(IV) potasu
+    answer: 0
+    explanation: 'Anion $\mathrm{SO_3^{2-}}$ pochodzi od kwasu siarkowego(IV), w którym siarka ma stopień utlenienia +IV. Siarczek to $\mathrm{K_2S}$, siarczan(VI) to $\mathrm{K_2SO_4}$, a wodorosiarczan(IV) to $\mathrm{KHSO_3}$.'
+
+  - id: chem-nieorg-013
+    type: flashcard
+    cke: VII.2
+    info: chem-nieorg-011
+    difficulty: 2
+    front: '$\mathrm{Fe_2(SO_4)_3}$'
+    back: siarczan(VI) żelaza(III)
+
+  - id: chem-nieorg-014
+    type: flashcard
+    cke: VII.2
+    info: chem-nieorg-011
+    difficulty: 2
+    front: 'Wzór chloranu(VII) potasu'
+    back: '$\mathrm{KClO_4}$ (reszta kwasu chlorowego(VII) $\mathrm{HClO_4}$)'
+
+  - id: chem-nieorg-015
+    type: tf
+    cke: VII.2
+    info: chem-nieorg-011
+    difficulty: 1
+    statement: Cyfra rzymska w nazwie kwas siarkowy(VI) oznacza liczbę atomów tlenu w cząsteczce.
+    answer: false
+    explanation: 'Oznacza stopień utlenienia atomu centralnego (siarki). W $\mathrm{H_2SO_4}$ są cztery atomy tlenu, a siarka ma stopień utlenienia +VI.'
+
+  - id: chem-nieorg-016
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Nazwy wodorosoli, hydroksosoli i hydratów
+    body: |-
+      - wodorosole: przedrostek wodoro- lub diwodoro- przed nazwą anionu, np. $\mathrm{NaHCO_3}$ wodorowęglan sodu, $\mathrm{Na_2HPO_4}$ wodorofosforan(V) sodu, $\mathrm{Ca(H_2PO_4)_2}$ diwodorofosforan(V) wapnia,
+      - hydroksosole: między nazwą anionu reszty kwasowej a nazwą metalu wstawia się słowo „wodorotlenek” (z przedrostkiem di-, gdy są dwie grupy $\mathrm{OH}$), np. $\mathrm{Mg(OH)Cl}$ chlorek wodorotlenek magnezu, $\mathrm{Al(OH)_2Cl}$ chlorek diwodorotlenek glinu,
+      - hydraty: liczba cząsteczek wody w przedrostku, np. $\mathrm{CuSO_4\cdot 5H_2O}$ pentahydrat siarczanu(VI) miedzi(II), $\mathrm{CaSO_4\cdot 2H_2O}$ dihydrat siarczanu(VI) wapnia.
+
+  - id: chem-nieorg-017
+    type: mcq
+    cke: VII.2
+    info: chem-nieorg-016
+    difficulty: 2
+    question: Jaki wzór ma diwodorofosforan(V) wapnia?
+    options:
+      - '$\mathrm{Ca(H_2PO_4)_2}$'
+      - '$\mathrm{CaHPO_4}$'
+      - '$\mathrm{Ca_3(PO_4)_2}$'
+      - '$\mathrm{CaH_2PO_4}$'
+    answer: 0
+    explanation: 'Anion diwodorofosforanowy(V) $\mathrm{H_2PO_4^-}$ ma ładunek 1-, więc na jeden kation $\mathrm{Ca^{2+}}$ przypadają dwa takie aniony. $\mathrm{CaHPO_4}$ to wodorofosforan(V), a $\mathrm{Ca_3(PO_4)_2}$ fosforan(V) wapnia.'
+
+  - id: chem-nieorg-018
+    type: cloze
+    cke: VII.2
+    info: chem-nieorg-016
+    difficulty: 1
+    text: 'Hydrat o wzorze $\mathrm{CuSO_4\cdot 5H_2O}$ to [[pentahydrat]] siarczanu(VI) miedzi(II).'
+
+  - id: chem-nieorg-019
+    type: card
+    cke: VII.3
+    difficulty: 1
+    title: 'Otrzymywanie tlenków: synteza z tlenem'
+    body: |-
+      Wiele tlenków powstaje w reakcji pierwiastka z tlenem:
+      - $\mathrm{2Mg + O_2 \rightarrow 2MgO}$, $\mathrm{4Al + 3O_2 \rightarrow 2Al_2O_3}$,
+      - $\mathrm{S + O_2 \rightarrow SO_2}$ (spalanie siarki daje tlenek siarki(IV), nie (VI)),
+      - $\mathrm{C + O_2 \rightarrow CO_2}$, a przy niedomiarze tlenu $\mathrm{2C + O_2 \rightarrow 2CO}$,
+      - $\mathrm{P_4 + 5O_2 \rightarrow P_4O_{10}}$ (w nadmiarze tlenu),
+      - $\mathrm{2Cu + O_2 \rightarrow 2CuO}$ (ogrzewana w powietrzu miedź pokrywa się czarnym nalotem).
+
+  - id: chem-nieorg-020
+    type: tf
+    cke: VII.3
+    info: chem-nieorg-019
+    difficulty: 1
+    statement: Spalanie siarki w tlenie daje tlenek siarki(VI).
+    answer: false
+    explanation: 'Produktem spalania siarki jest tlenek siarki(IV): $\mathrm{S + O_2 \rightarrow SO_2}$.'
+
+  - id: chem-nieorg-021
+    type: mcq
+    cke: VII.3
+    info: chem-nieorg-019
+    difficulty: 1
+    question: Które równanie syntezy tlenku jest poprawnie zapisane i uzgodnione?
+    options:
+      - '$\mathrm{4Al + 3O_2 \rightarrow 2Al_2O_3}$'
+      - '$\mathrm{2Al + O_2 \rightarrow Al_2O_3}$'
+      - '$\mathrm{2Mg + O_2 \rightarrow Mg_2O_2}$'
+      - '$\mathrm{P_4 + 5O_2 \rightarrow 4PO_5}$'
+    answer: 0
+    explanation: 'Tlenek glinu ma wzór $\mathrm{Al_2O_3}$, a równanie $\mathrm{4Al + 3O_2 \rightarrow 2Al_2O_3}$ ma po obu stronach 4 atomy glinu i 6 atomów tlenu. Wzór tlenku magnezu to $\mathrm{MgO}$, a fosforu(V) $\mathrm{P_4O_{10}}$.'
+
+  - id: chem-nieorg-022
+    type: card
+    cke: VII.3
+    difficulty: 1
+    title: 'Otrzymywanie tlenków: rozkład termiczny'
+    body: |-
+      Węglany podczas prażenia rozkładają się na tlenek metalu i tlenek węgla(IV):
+      $\mathrm{CaCO_3 \xrightarrow{T} CaO + CO_2}$, $\mathrm{MgCO_3 \xrightarrow{T} MgO + CO_2}$.
+
+      Trudno rozpuszczalne wodorotlenki podczas ogrzewania tracą wodę:
+      - $\mathrm{Cu(OH)_2 \xrightarrow{T} CuO + H_2O}$ (niebieski osad czernieje),
+      - $\mathrm{2Fe(OH)_3 \xrightarrow{T} Fe_2O_3 + 3H_2O}$,
+      - $\mathrm{2Al(OH)_3 \xrightarrow{T} Al_2O_3 + 3H_2O}$.
+
+  - id: chem-nieorg-023
+    type: mcq
+    cke: VII.3
+    info: chem-nieorg-022
+    difficulty: 1
+    question: Co się obserwuje podczas ogrzewania osadu wodorotlenku miedzi(II)?
+    options:
+      - Niebieski osad zmienia barwę na czarną
+      - Niebieski osad zmienia barwę na białą
+      - Biały osad zmienia barwę na niebieską
+      - Niebieski osad roztwarza się i wydziela się gaz
+    answer: 0
+    explanation: 'Zachodzi rozkład $\mathrm{Cu(OH)_2 \rightarrow CuO + H_2O}$; niebieski wodorotlenek miedzi(II) przechodzi w czarny tlenek miedzi(II).'
+
+  - id: chem-nieorg-024
+    type: tf
+    cke: VII.3
+    info: chem-nieorg-022
+    difficulty: 1
+    statement: Produktami prażenia węglanu wapnia są tlenek wapnia i tlenek węgla(IV).
+    answer: true
+    explanation: '$\mathrm{CaCO_3 \rightarrow CaO + CO_2}$: tak otrzymuje się m.in. wapno palone.'
+
+  - id: chem-nieorg-025
+    type: card
+    cke: VII.5
+    difficulty: 1
+    title: Charakter chemiczny tlenków
+    body: |-
+      - **kwasowe**: reagują z zasadami; wiele z nich z wodą tworzy kwasy: $\mathrm{CO_2}$, $\mathrm{SO_2}$, $\mathrm{SO_3}$, $\mathrm{N_2O_5}$, $\mathrm{P_4O_{10}}$; $\mathrm{SiO_2}$ jest kwasowy, choć z wodą nie reaguje,
+      - **zasadowe**: reagują z kwasami, a z zasadami nie: $\mathrm{Na_2O}$, $\mathrm{K_2O}$, $\mathrm{CaO}$, $\mathrm{MgO}$, $\mathrm{MnO}$ ($\mathrm{CuO}$ zwykle też zalicza się do zasadowych, choć w stężonych zasadach nieco się roztwarza i bywa uznawany za słabo amfoteryczny),
+      - **amfoteryczne**: reagują i z kwasami, i z mocnymi zasadami: $\mathrm{Al_2O_3}$, $\mathrm{ZnO}$, $\mathrm{BeO}$, $\mathrm{Cr_2O_3}$,
+      - **obojętne**: nie reagują ani z wodą, ani z kwasami, ani z zasadami: $\mathrm{CO}$, $\mathrm{NO}$, $\mathrm{N_2O}$.
+
+  - id: chem-nieorg-026
+    type: pairs
+    cke: VII.5
+    info: chem-nieorg-025
+    difficulty: 1
+    prompt: Dopasuj tlenek do jego charakteru chemicznego.
+    pairs:
+      - ['$\mathrm{SO_3}$', 'kwasowy']
+      - ['$\mathrm{CaO}$', 'zasadowy']
+      - ['$\mathrm{ZnO}$', 'amfoteryczny']
+      - ['$\mathrm{CO}$', 'obojętny']
+
+  - id: chem-nieorg-027
+    type: mcq
+    cke: VII.5
+    info: chem-nieorg-025
+    difficulty: 2
+    question: 'Który tlenek reaguje zarówno z kwasem solnym, jak i z wodnym roztworem $\mathrm{NaOH}$?'
+    options:
+      - '$\mathrm{Al_2O_3}$'
+      - '$\mathrm{MgO}$'
+      - '$\mathrm{SiO_2}$'
+      - '$\mathrm{NO}$'
+    answer: 0
+    explanation: 'Tlenek glinu jest amfoteryczny. $\mathrm{MgO}$ (zasadowy) reaguje tylko z kwasem, $\mathrm{SiO_2}$ (kwasowy) nie reaguje z kwasem solnym, a $\mathrm{NO}$ jest tlenkiem obojętnym.'
+
+  - id: chem-nieorg-028
+    type: tf
+    cke: VII.5
+    info: chem-nieorg-025
+    difficulty: 2
+    statement: Tlenek węgla(II) jest tlenkiem kwasowym, bo z wodą tworzy kwas węglowy.
+    answer: false
+    explanation: '$\mathrm{CO}$ jest tlenkiem obojętnym: nie reaguje z wodą, kwasami ani zasadami. Bezwodnikiem kwasu węglowego jest $\mathrm{CO_2}$.'
+
+  - id: chem-nieorg-029
+    type: tf
+    cke: VII.5
+    info: chem-nieorg-025
+    difficulty: 2
+    statement: Tlenek krzemu(IV) ma charakter kwasowy, choć nie reaguje z wodą.
+    answer: true
+    explanation: 'O charakterze kwasowym świadczy reakcja z zasadami (np. ze stopionym $\mathrm{NaOH}$), a nie z wodą.'
+
+  - id: chem-nieorg-030
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Tlenki kwasowe w reakcji z wodą
+    body: |-
+      - $\mathrm{SO_3 + H_2O \rightarrow H_2SO_4}$, $\mathrm{SO_2 + H_2O \rightleftarrows H_2SO_3}$,
+      - $\mathrm{N_2O_5 + H_2O \rightarrow 2HNO_3}$,
+      - $\mathrm{P_4O_{10} + 6H_2O \rightarrow 4H_3PO_4}$,
+      - $\mathrm{CO_2 + H_2O \rightleftarrows H_2CO_3}$,
+      - $\mathrm{Cl_2O_7 + H_2O \rightarrow 2HClO_4}$.
+
+      Tlenek, z którego powstaje kwas tlenowy, to **bezwodnik** tego kwasu; atom centralny ma w obu ten sam stopień utlenienia. Wyjątek: $\mathrm{NO_2}$ daje z wodą dwa kwasy: $\mathrm{2NO_2 + H_2O \rightarrow HNO_3 + HNO_2}$.
+
+  - id: chem-nieorg-031
+    type: mcq
+    cke: VII.4
+    info: chem-nieorg-030
+    difficulty: 2
+    question: Który tlenek jest bezwodnikiem kwasu azotowego(V)?
+    options:
+      - '$\mathrm{N_2O_5}$'
+      - '$\mathrm{NO_2}$'
+      - '$\mathrm{N_2O_3}$'
+      - '$\mathrm{NO}$'
+    answer: 0
+    explanation: 'Azot ma w $\mathrm{N_2O_5}$ i w $\mathrm{HNO_3}$ stopień utlenienia +V: $\mathrm{N_2O_5 + H_2O \rightarrow 2HNO_3}$. $\mathrm{NO_2}$ (azot +IV) daje z wodą mieszaninę dwóch kwasów.'
+
+  - id: chem-nieorg-032
+    type: tf
+    cke: VII.4
+    info: chem-nieorg-030
+    difficulty: 1
+    statement: Bezwodnikiem kwasu siarkowego(VI) jest tlenek siarki(IV).
+    answer: false
+    explanation: 'Bezwodnikiem kwasu siarkowego(VI) jest $\mathrm{SO_3}$. Tlenek siarki(IV) z wodą tworzy kwas siarkowy(IV).'
+
+  - id: chem-nieorg-033
+    type: cloze
+    cke: VII.4
+    info: chem-nieorg-030
+    difficulty: 1
+    text: 'Tlenek fosforu(V) reaguje z wodą, tworząc kwas [[fosforowy(V)|fosforowy (V)|fosforowy|ortofosforowy(V)]].'
+
+  - id: chem-nieorg-034
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Tlenki kwasowe w reakcji z zasadami
+    body: |-
+      Tlenek kwasowy z zasadą daje sól i wodę:
+      $\mathrm{CO_2 + 2NaOH \rightarrow Na_2CO_3 + H_2O}$, jonowo $\mathrm{CO_2 + 2OH^- \rightarrow CO_3^{2-} + H_2O}$.
+
+      Przy nadmiarze tlenku powstaje wodorosól: $\mathrm{CO_2 + NaOH \rightarrow NaHCO_3}$.
+
+      Tlenki kwasowe reagują też z tlenkami zasadowymi, dając sole: $\mathrm{CaO + CO_2 \rightarrow CaCO_3}$.
+
+  - id: chem-nieorg-035
+    type: mcq
+    cke: VII.4
+    info: chem-nieorg-034
+    difficulty: 2
+    question: 'Które równanie w formie jonowej skróconej opisuje reakcję $\mathrm{CO_2}$ z nadmiarem roztworu $\mathrm{NaOH}$?'
+    options:
+      - '$\mathrm{CO_2 + 2OH^- \rightarrow CO_3^{2-} + H_2O}$'
+      - '$\mathrm{CO_2 + OH^- \rightarrow HCO_3^-}$'
+      - '$\mathrm{CO_2 + 2Na^+ + 2OH^- \rightarrow Na_2CO_3 + H_2O}$'
+      - '$\mathrm{CO_2 + H_2O \rightarrow 2H^+ + CO_3^{2-}}$'
+    answer: 0
+    explanation: 'Przy nadmiarze zasady powstaje węglan. Wodorowęglan tworzy się przy nadmiarze $\mathrm{CO_2}$, a $\mathrm{Na_2CO_3}$ jest rozpuszczalny, więc w równaniu jonowym zapisuje się go w postaci jonów.'
+
+  - id: chem-nieorg-036
+    type: tf
+    cke: VII.4
+    info: chem-nieorg-034
+    difficulty: 2
+    statement: 'Gdy przez roztwór $\mathrm{NaOH}$ przepuszcza się nadmiar $\mathrm{CO_2}$, powstaje wodorowęglan sodu.'
+    answer: true
+    explanation: 'Przy nadmiarze tlenku węgla(IV) zachodzi reakcja $\mathrm{CO_2 + NaOH \rightarrow NaHCO_3}$.'
+
+  - id: chem-nieorg-037
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Tlenki zasadowe w reakcji z wodą i kwasami
+    body: |-
+      Tlenki litowców oraz $\mathrm{CaO}$, $\mathrm{SrO}$ i $\mathrm{BaO}$ reagują z wodą, tworząc wodorotlenki:
+      $\mathrm{Na_2O + H_2O \rightarrow 2NaOH}$ (jonowo $\mathrm{Na_2O + H_2O \rightarrow 2Na^+ + 2OH^-}$), $\mathrm{CaO + H_2O \rightarrow Ca(OH)_2}$.
+
+      Tlenki metali przejściowych, np. $\mathrm{CuO}$, $\mathrm{FeO}$, z wodą nie reagują, ale roztwarzają się w kwasach (właściwości zasadowe):
+      $\mathrm{CuO + H_2SO_4 \rightarrow CuSO_4 + H_2O}$, jonowo $\mathrm{CuO + 2H^+ \rightarrow Cu^{2+} + H_2O}$ (czarny proszek znika, roztwór staje się niebieski).
+
+  - id: chem-nieorg-038
+    type: tf
+    cke: VII.4
+    info: chem-nieorg-037
+    difficulty: 1
+    statement: Tlenek miedzi(II) reaguje z wodą, tworząc wodorotlenek miedzi(II).
+    answer: false
+    explanation: '$\mathrm{CuO}$ z wodą nie reaguje. Jego właściwości zasadowe widać w reakcji z kwasami.'
+
+  - id: chem-nieorg-039
+    type: mcq
+    cke: VII.4
+    info: chem-nieorg-037
+    difficulty: 2
+    question: 'Które równanie w formie jonowej skróconej opisuje reakcję tlenku miedzi(II) z kwasem siarkowym(VI)?'
+    options:
+      - '$\mathrm{CuO + 2H^+ \rightarrow Cu^{2+} + H_2O}$'
+      - '$\mathrm{O^{2-} + 2H^+ \rightarrow H_2O}$'
+      - '$\mathrm{Cu^{2+} + SO_4^{2-} \rightarrow CuSO_4}$'
+      - '$\mathrm{CuO + H_2O \rightarrow Cu^{2+} + 2OH^-}$'
+    answer: 0
+    explanation: 'Tlenek miedzi(II) jest ciałem stałym nierozpuszczalnym w wodzie, więc zapisuje się go wzorem $\mathrm{CuO}$, a nie jonami. Powstały $\mathrm{CuSO_4}$ jest rozpuszczalny i pozostaje w roztworze w postaci jonów.'
+
+  - id: chem-nieorg-040
+    type: card
+    cke: VII.4
+    difficulty: 3
+    title: Tlenki amfoteryczne w reakcjach z kwasem i zasadą
+    body: |-
+      Z kwasem: $\mathrm{ZnO + 2HCl \rightarrow ZnCl_2 + H_2O}$, jonowo $\mathrm{ZnO + 2H^+ \rightarrow Zn^{2+} + H_2O}$.
+
+      Z mocną zasadą powstaje rozpuszczalny hydroksokompleks: $\mathrm{ZnO + 2NaOH + H_2O \rightarrow Na_2[Zn(OH)_4]}$, jonowo $\mathrm{ZnO + 2OH^- + H_2O \rightarrow [Zn(OH)_4]^{2-}}$.
+
+      Analogicznie tlenek glinu: $\mathrm{Al_2O_3 + 6H^+ \rightarrow 2Al^{3+} + 3H_2O}$ oraz $\mathrm{Al_2O_3 + 2OH^- + 3H_2O \rightarrow 2[Al(OH)_4]^-}$.
+
+  - id: chem-nieorg-041
+    type: mcq
+    cke: VII.4
+    info: chem-nieorg-040
+    difficulty: 3
+    question: 'Które równanie, obok reakcji z kwasem, potwierdza amfoteryczny charakter $\mathrm{ZnO}$?'
+    options:
+      - '$\mathrm{ZnO + 2OH^- + H_2O \rightarrow [Zn(OH)_4]^{2-}}$'
+      - '$\mathrm{ZnO + H_2O \rightarrow Zn(OH)_2}$'
+      - '$\mathrm{ZnO + 2H^+ \rightarrow Zn^{2+} + H_2O}$'
+      - '$\mathrm{ZnO + 2OH^- \rightarrow Zn^{2+} + 2O^{2-} + H_2O}$'
+    answer: 0
+    explanation: 'Amfoteryczność oznacza reakcję i z kwasem, i z mocną zasadą. Z zasadą tlenek cynku tworzy jon tetrahydroksocynkanowy. $\mathrm{ZnO}$ nie reaguje z wodą, a równanie z kationem $\mathrm{H^+}$ to właśnie reakcja z kwasem.'
+
+  - id: chem-nieorg-042
+    type: tf
+    cke: VII.4
+    info: chem-nieorg-040
+    difficulty: 2
+    statement: 'Tlenek glinu roztwarza się w roztworze $\mathrm{NaOH}$, bo powstaje rozpuszczalny jon $\mathrm{[Al(OH)_4]^-}$.'
+    answer: true
+    explanation: '$\mathrm{Al_2O_3 + 2OH^- + 3H_2O \rightarrow 2[Al(OH)_4]^-}$: tlenek amfoteryczny reaguje z mocną zasadą, tworząc hydroksokompleks.'
+
+  - id: chem-nieorg-043
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Tlenki chromu, manganu, żelaza, miedzi i cynku
+    body: |-
+      Charakter tlenków metalu tworzącego kilka tlenków zależy od stopnia utlenienia: im wyższy, tym bardziej kwasowy.
+      - chrom: $\mathrm{CrO}$ zasadowy, $\mathrm{Cr_2O_3}$ amfoteryczny, $\mathrm{CrO_3}$ kwasowy (z wodą daje kwas chromowy(VI) $\mathrm{H_2CrO_4}$),
+      - mangan: $\mathrm{MnO}$ zasadowy, $\mathrm{MnO_2}$ amfoteryczny, $\mathrm{Mn_2O_7}$ kwasowy ($\mathrm{Mn_2O_7 + H_2O \rightarrow 2HMnO_4}$),
+      - $\mathrm{FeO}$ jest zasadowy, $\mathrm{ZnO}$ amfoteryczny, a $\mathrm{CuO}$ roztwarza się w kwasach, ale nie w rozcieńczonych roztworach zasad.
+
+  - id: chem-nieorg-044
+    type: order
+    cke: VII.4
+    info: chem-nieorg-043
+    difficulty: 2
+    prompt: Ułóż tlenki manganu od tlenku o charakterze zasadowym do tlenku o charakterze kwasowym.
+    items:
+      - '$\mathrm{MnO}$'
+      - '$\mathrm{MnO_2}$'
+      - '$\mathrm{Mn_2O_7}$'
+    explanation: 'Stopień utlenienia manganu rośnie (+II, +IV, +VII), a z nim charakter kwasowy: zasadowy, amfoteryczny, kwasowy.'
+
+  - id: chem-nieorg-045
+    type: mcq
+    cke: VII.4
+    info: chem-nieorg-043
+    difficulty: 2
+    question: Który z tlenków ma charakter kwasowy?
+    options:
+      - '$\mathrm{CrO_3}$'
+      - '$\mathrm{CrO}$'
+      - '$\mathrm{Cr_2O_3}$'
+      - '$\mathrm{MnO}$'
+    answer: 0
+    explanation: 'Chrom ma w $\mathrm{CrO_3}$ najwyższy stopień utlenienia (+VI), a tlenek ten z wodą daje kwas chromowy(VI). $\mathrm{CrO}$ i $\mathrm{MnO}$ są zasadowe, $\mathrm{Cr_2O_3}$ amfoteryczny.'
+
+  - id: chem-nieorg-046
+    type: tf
+    cke: VII.4
+    info: chem-nieorg-043
+    difficulty: 2
+    statement: Tlenek chromu(III), podobnie jak tlenek chromu(II), ma charakter zasadowy.
+    answer: false
+    explanation: '$\mathrm{Cr_2O_3}$ jest amfoteryczny. Zasadowy jest tlenek chromu(II), a kwasowy tlenek chromu(VI).'
+
+  - id: chem-nieorg-047
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Doświadczalne ustalanie charakteru tlenku
+    body: |-
+      Tlenek nierozpuszczalny w wodzie umieszcza się w dwóch probówkach: do jednej dodaje się kwasu (np. $\mathrm{HCl}$), do drugiej roztworu mocnej zasady (np. $\mathrm{NaOH}$).
+      - roztwarza się tylko w kwasie: charakter zasadowy,
+      - w obu odczynnikach: amfoteryczny,
+      - tylko w zasadzie: kwasowy.
+
+      Tlenek reagujący z wodą bada się wskaźnikiem: $\mathrm{CaO}$ w wodzie z fenoloftaleiną daje barwę malinową (różowoczerwoną), a roztwór $\mathrm{SO_2}$ barwi oranż metylowy na czerwono.
+
+  - id: chem-nieorg-048
+    type: mcq
+    cke: VII.5
+    info: chem-nieorg-047
+    difficulty: 2
+    question: 'Tlenek nierozpuszczalny w wodzie roztworzył się zarówno w kwasie solnym, jak i w roztworze $\mathrm{NaOH}$. Który to mógł być tlenek?'
+    options:
+      - '$\mathrm{ZnO}$'
+      - '$\mathrm{MgO}$'
+      - '$\mathrm{SiO_2}$'
+      - '$\mathrm{MnO}$'
+    answer: 0
+    explanation: 'Reakcja z kwasem i z mocną zasadą świadczy o charakterze amfoterycznym. $\mathrm{MgO}$ i $\mathrm{MnO}$ (tlenki zasadowe) roztwarzają się tylko w kwasie, a $\mathrm{SiO_2}$ nie reaguje z kwasem solnym.'
+
+  - id: chem-nieorg-049
+    type: tf
+    cke: VII.5
+    info: chem-nieorg-047
+    difficulty: 2
+    statement: 'Jeśli tlenek roztwarza się w roztworze $\mathrm{NaOH}$, a w kwasie solnym nie, to ma charakter zasadowy.'
+    answer: false
+    explanation: 'Reakcja wyłącznie z zasadą świadczy o charakterze kwasowym. Tlenek zasadowy reaguje z kwasem, a nie z zasadą.'
+
+  - id: chem-nieorg-050
+    type: mcq
+    cke: VII.5
+    info: chem-nieorg-047
+    difficulty: 1
+    question: Do wody z fenoloftaleiną wsypano tlenek i roztwór zabarwił się na malinowo. Który to tlenek?
+    options:
+      - '$\mathrm{CaO}$'
+      - '$\mathrm{P_4O_{10}}$'
+      - '$\mathrm{CO}$'
+      - '$\mathrm{SO_3}$'
+    answer: 0
+    explanation: 'Fenoloftaleina barwi się w środowisku zasadowym. $\mathrm{CaO}$ z wodą daje $\mathrm{Ca(OH)_2}$; $\mathrm{P_4O_{10}}$ i $\mathrm{SO_3}$ dają kwasy, a $\mathrm{CO}$ nie reaguje z wodą.'
+
+  - id: chem-nieorg-051
+    type: card
+    cke: VII.6
+    difficulty: 2
+    title: Charakter chemiczny wodorków
+    body: |-
+      - **kwasowy**: $\mathrm{HF}$, $\mathrm{HCl}$, $\mathrm{HBr}$, $\mathrm{HI}$, $\mathrm{H_2S}$; w wodzie odszczepiają kation wodoru, np. $\mathrm{HCl + H_2O \rightarrow H_3O^+ + Cl^-}$ ($\mathrm{HF}$ i $\mathrm{H_2S}$ to kwasy słabe),
+      - **zasadowy**: $\mathrm{NH_3}$ ($\mathrm{NH_3 + H_2O \rightleftarrows NH_4^+ + OH^-}$) oraz $\mathrm{LiH}$, wodorek jonowy z anionem $\mathrm{H^-}$, który z wodą daje zasadę i wodór: $\mathrm{LiH + H_2O \rightarrow LiOH + H_2}$,
+      - **obojętny**: $\mathrm{CH_4}$ (nie reaguje z wodą i praktycznie się w niej nie rozpuszcza) oraz $\mathrm{H_2O}$.
+
+  - id: chem-nieorg-052
+    type: pairs
+    cke: VII.6
+    info: chem-nieorg-051
+    difficulty: 1
+    prompt: Dopasuj wodorek do jego charakteru chemicznego.
+    pairs:
+      - ['$\mathrm{H_2S}$', 'kwasowy']
+      - ['$\mathrm{NH_3}$', 'zasadowy']
+      - ['$\mathrm{CH_4}$', 'obojętny']
+
+  - id: chem-nieorg-053
+    type: mcq
+    cke: VII.6
+    info: chem-nieorg-051
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie wodorki o charakterze kwasowym?
+    options:
+      - '$\mathrm{HCl}$, $\mathrm{H_2S}$, $\mathrm{HI}$'
+      - '$\mathrm{HCl}$, $\mathrm{NH_3}$, $\mathrm{HBr}$'
+      - '$\mathrm{H_2S}$, $\mathrm{CH_4}$, $\mathrm{HF}$'
+      - '$\mathrm{HF}$, $\mathrm{LiH}$, $\mathrm{HI}$'
+    answer: 0
+    explanation: '$\mathrm{NH_3}$ i $\mathrm{LiH}$ mają charakter zasadowy, a $\mathrm{CH_4}$ obojętny.'
+
+  - id: chem-nieorg-054
+    type: tf
+    cke: VII.6
+    info: chem-nieorg-051
+    difficulty: 2
+    statement: 'Wodorek litu zawiera aniony $\mathrm{H^-}$ i w reakcji z wodą tworzy zasadę oraz wodór.'
+    answer: true
+    explanation: '$\mathrm{LiH + H_2O \rightarrow LiOH + H_2}$: powstaje wodorotlenek litu, dlatego $\mathrm{LiH}$ zalicza się do wodorków o charakterze zasadowym.'
+
+  - id: chem-nieorg-055
+    type: tf
+    cke: VII.6
+    info: chem-nieorg-051
+    difficulty: 1
+    statement: Metan, podobnie jak amoniak, ma charakter zasadowy.
+    answer: false
+    explanation: 'Metan jest wodorkiem obojętnym: nie reaguje z wodą. Zasadowy charakter ma amoniak, który z wodą tworzy jony $\mathrm{OH^-}$.'
+
+  - id: chem-nieorg-056
+    type: card
+    cke: VII.6
+    difficulty: 2
+    title: Doświadczalne ustalanie charakteru wodorku
+    body: |-
+      Wodorek (gaz lub roztwór) wprowadza się do wody ze wskaźnikiem:
+      - chlorowodór: oranż metylowy zmienia barwę na czerwoną (odczyn kwasowy),
+      - amoniak: fenoloftaleina barwi się na malinowo (odczyn zasadowy),
+      - metan: barwa wskaźnika się nie zmienia.
+
+      Wodorek litu w wodzie z fenoloftaleiną: wydziela się gaz (wodór), a roztwór barwi się na malinowo.
+
+      Zasadowy charakter amoniaku potwierdza też reakcja z chlorowodorem: $\mathrm{NH_3 + HCl \rightarrow NH_4Cl}$ (biały dym).
+
+  - id: chem-nieorg-057
+    type: mcq
+    cke: VII.6
+    info: chem-nieorg-056
+    difficulty: 2
+    question: Co zaobserwujemy po wrzuceniu wodorku litu do wody z dodatkiem fenoloftaleiny?
+    options:
+      - Wydziela się gaz, a roztwór barwi się na malinowo
+      - Wydziela się gaz, a roztwór pozostaje bezbarwny
+      - Gaz się nie wydziela, a roztwór pozostaje bezbarwny
+      - Gaz się nie wydziela, a roztwór barwi się na malinowo
+    answer: 0
+    explanation: 'Zachodzi reakcja $\mathrm{LiH + H_2O \rightarrow LiOH + H_2}$: wydziela się wodór, a powstały wodorotlenek litu nadaje roztworowi odczyn zasadowy.'
+
+  - id: chem-nieorg-058
+    type: tf
+    cke: VII.6
+    info: chem-nieorg-056
+    difficulty: 1
+    statement: Po wprowadzeniu chlorowodoru do wody z oranżem metylowym roztwór barwi się na czerwono.
+    answer: true
+    explanation: 'Roztwór chlorowodoru ma odczyn kwasowy, a oranż metylowy w środowisku kwasowym jest czerwony.'
+
+  - id: chem-nieorg-059
+    type: cloze
+    cke: VII.6
+    info: chem-nieorg-056
+    difficulty: 2
+    text: 'Amoniak reaguje z chlorowodorem, tworząc biały dym, czyli chlorek [[amonu]]; ta reakcja potwierdza [[zasadowy]] charakter amoniaku.'

@@ -1,0 +1,1653 @@
+# Biologia (rozszerzona), Genetyka klasyczna: prawa Mendla, krzyżówki, współdziałanie genów, teoria Morgana,
+# sprzężenia, dziedziczenie pozajądrowe i płci, rodowody, kariotyp, zmienność, mutacje, choroby genetyczne, nowotwory.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-genetyka
+subject: biologia
+title: Genetyka klasyczna
+cke: 'XIV. Genetyka klasyczna'
+order: 230
+items:
+  - id: bio-gen-001
+    type: card
+    cke: XIV.1.1
+    difficulty: 1
+    title: Podstawowe pojęcia genetyki
+    body: |-
+      - **allele**: różne wersje tego samego genu, zajmujące to samo miejsce (**locus**) w chromosomach homologicznych,
+      - **homozygota**: ma dwa jednakowe allele danego genu (AA albo aa), **heterozygota**: dwa różne (Aa),
+      - **genotyp**: zestaw alleli osobnika, **fenotyp**: jego cechy, które ujawniają się w wyniku działania genotypu i środowiska,
+      - allel **dominujący** (A) ujawnia się w fenotypie także u heterozygoty, allel **recesywny** (a) tylko u homozygoty recesywnej (aa).
+
+  - id: bio-gen-002
+    type: pairs
+    cke: XIV.1.1
+    info: bio-gen-001
+    difficulty: 1
+    prompt: Dopasuj pojęcie do opisu.
+    pairs:
+      - [homozygota, osobnik o dwóch jednakowych allelach danego genu]
+      - [heterozygota, osobnik o dwóch różnych allelach danego genu]
+      - [locus, miejsce genu w chromosomie]
+      - [genotyp, zestaw alleli osobnika]
+      - [fenotyp, cechy osobnika ujawniające się w wyniku działania genów i środowiska]
+
+  - id: bio-gen-003
+    type: tf
+    cke: XIV.1.1
+    info: bio-gen-001
+    difficulty: 1
+    statement: Przy dominacji pełnej allel recesywny ujawnia się w fenotypie heterozygoty.
+    answer: false
+    explanation: Przy dominacji pełnej allel recesywny ujawnia się tylko u homozygoty recesywnej (aa). U heterozygoty (Aa) fenotyp wyznacza allel dominujący.
+
+  - id: bio-gen-004
+    type: card
+    cke: XIV.1.2
+    difficulty: 1
+    title: I prawo Mendla i krzyżówka jednogenowa
+    body: |-
+      **I prawo Mendla (prawo czystości gamet)**: każda gameta otrzymuje tylko jeden allel z pary alleli danego genu, bo allele rozchodzą się do różnych gamet.
+
+      Krzyżówka dwóch heterozygot przy dominacji pełnej: Aa × Aa. Każdy rodzic tworzy gamety A i a w stosunku 1 : 1. W potomstwie:
+      - genotypy AA : Aa : aa w stosunku **1 : 2 : 1**,
+      - fenotypy dominujący : recesywny w stosunku **3 : 1**.
+
+      Przykład Mendla: groch o nasionach żółtych (dominujący) i zielonych (recesywny).
+
+  - id: bio-gen-005
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-004
+    difficulty: 1
+    question: Jaki jest stosunek fenotypów w potomstwie dwóch heterozygot Aa, jeśli A dominuje nad a w sposób pełny?
+    options:
+      - '1 : 2 : 1'
+      - '3 : 1'
+      - '1 : 1'
+      - '9 : 3 : 3 : 1'
+    answer: 1
+    explanation: 'Genotypy AA, Aa i aa występują w stosunku 1 : 2 : 1, ale AA i Aa mają ten sam fenotyp (dominujący), więc fenotypy układają się w stosunku 3 : 1.'
+
+  - id: bio-gen-006
+    type: cloze
+    cke: XIV.1.2
+    info: bio-gen-004
+    difficulty: 1
+    text: 'Zgodnie z I prawem Mendla, czyli prawem [[czystości gamet]], każda gameta otrzymuje [[jeden|1]] allel z pary alleli danego genu.'
+
+  - id: bio-gen-007
+    type: tf
+    cke: XIV.1.1
+    info: bio-gen-004
+    difficulty: 2
+    statement: W potomstwie krzyżówki Aa × Aa prawdopodobieństwo, że osobnik o fenotypie dominującym jest heterozygotą, wynosi 2/3.
+    answer: true
+    explanation: 'Wśród osobników o fenotypie dominującym genotypy AA i Aa występują w stosunku 1 : 2, więc heterozygoty stanowią 2/3 z nich.'
+
+  - id: bio-gen-008
+    type: card
+    cke: XIV.1.1
+    difficulty: 1
+    title: Krzyżówka testowa
+    body: |-
+      **Krzyżówka testowa** służy do ustalenia genotypu osobnika o fenotypie dominującym (AA czy Aa). Krzyżuje się go z **homozygotą recesywną** (aa), która daje tylko gamety a, więc fenotyp potomka zdradza allel otrzymany od badanego rodzica:
+      - całe potomstwo ma fenotyp dominujący: badany osobnik to najpewniej homozygota AA,
+      - fenotypy dominujący i recesywny w stosunku 1 : 1: badany osobnik to heterozygota Aa.
+
+  - id: bio-gen-009
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-008
+    difficulty: 1
+    question: Z jakim osobnikiem należy skrzyżować roślinę o fenotypie dominującym, aby ustalić, czy jest homozygotą, czy heterozygotą?
+    options:
+      - Z homozygotą dominującą
+      - Z heterozygotą
+      - Z homozygotą recesywną
+      - Z dowolnym osobnikiem o fenotypie dominującym
+    answer: 2
+    explanation: W krzyżówce testowej partnerem jest homozygota recesywna (aa). Daje ona tylko gamety a, więc fenotyp potomstwa zależy wyłącznie od allelu przekazanego przez badaną roślinę.
+
+  - id: bio-gen-010
+    type: tf
+    cke: XIV.1.1
+    info: bio-gen-008
+    difficulty: 2
+    statement: 'Jeśli w potomstwie krzyżówki testowej fenotypy dominujący i recesywny wystąpiły w stosunku 1 : 1, badany osobnik był heterozygotą.'
+    answer: true
+    explanation: Homozygota recesywna daje tylko gamety a, więc potomstwo o fenotypie recesywnym (aa) świadczy, że badany osobnik ma allel a, czyli jest heterozygotą Aa.
+
+  - id: bio-gen-011
+    type: card
+    cke: XIV.1.2
+    difficulty: 2
+    title: II prawo Mendla i krzyżówka dwugenowa
+    body: |-
+      **II prawo Mendla (prawo niezależnej segregacji cech)**: allele różnych genów trafiają do gamet niezależnie od siebie. Dotyczy genów leżących w różnych parach chromosomów (niesprzężonych).
+
+      Dwuheterozygota AaBb tworzy 4 rodzaje gamet w równych proporcjach: AB, Ab, aB, ab. Ogólnie heterozygota pod względem n niezależnych genów tworzy $2^n$ rodzajów gamet.
+
+      Krzyżówka AaBb × AaBb przy dominacji pełnej daje fenotypy w stosunku **9 : 3 : 3 : 1** (9 A_B_, 3 A_bb, 3 aaB_, 1 aabb).
+
+  - id: bio-gen-012
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-011
+    difficulty: 2
+    question: Ile rodzajów gamet wytwarza osobnik o genotypie AaBbCc, jeśli wszystkie trzy geny leżą w różnych parach chromosomów?
+    options:
+      - '3'
+      - '6'
+      - '8'
+      - '9'
+    answer: 2
+    explanation: Heterozygota pod względem n niezależnie dziedziczonych genów tworzy $2^n$ rodzajów gamet; dla trzech genów to $2^3 = 8$.
+
+  - id: bio-gen-013
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-011
+    difficulty: 2
+    statement: II prawo Mendla dotyczy genów leżących blisko siebie w tym samym chromosomie.
+    answer: false
+    explanation: Niezależnie dziedziczą się geny leżące w różnych parach chromosomów. Geny leżące blisko siebie w jednym chromosomie są sprzężone i zwykle przechodzą do gamet razem.
+
+  - id: bio-gen-014
+    type: cloze
+    cke: XIV.1.1
+    info: bio-gen-011
+    difficulty: 1
+    text: 'W krzyżówce dwóch dwuheterozygot AaBb, przy dominacji pełnej i niezależnym dziedziczeniu genów, fenotypy występują w stosunku [[9 : 3 : 3 : 1|9:3:3:1]].'
+
+  - id: bio-gen-015
+    type: card
+    cke: XIV.1.1
+    difficulty: 2
+    title: Prawdopodobieństwo w krzyżówkach
+    body: |-
+      Wynik krzyżówki to prawdopodobieństwo dla **każdego** potomka z osobna; kolejne dzieci są zdarzeniami niezależnymi.
+
+      **Reguła mnożenia**: prawdopodobieństwo jednoczesnego zajścia zdarzeń niezależnych jest iloczynem ich prawdopodobieństw. Dla genów dziedziczonych niezależnie można więc liczyć każdy gen osobno i mnożyć wyniki. Przykład: w krzyżówce AaBb × AaBb prawdopodobieństwo potomka aabb wynosi $\frac{1}{4} \cdot \frac{1}{4} = \frac{1}{16}$.
+
+      **Reguła dodawania**: prawdopodobieństwo zajścia jednego z wykluczających się zdarzeń jest sumą ich prawdopodobieństw (np. potomek AA lub Aa: $\frac{1}{4} + \frac{1}{2} = \frac{3}{4}$).
+
+  - id: bio-gen-016
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-015
+    difficulty: 2
+    question: Rodzice są heterozygotami Aa (a jest allelem recesywnym warunkującym chorobę). Mają już jedno chore dziecko. Jakie jest prawdopodobieństwo, że ich kolejne dziecko będzie chore?
+    options:
+      - '0'
+      - '1/16'
+      - '1/4'
+      - '1/2'
+    answer: 2
+    explanation: Każde dziecko to niezależne zdarzenie, więc wcześniejsze dziecko nie zmienia ryzyka. Dla krzyżówki Aa × Aa prawdopodobieństwo genotypu aa wynosi 1/4.
+
+  - id: bio-gen-017
+    type: tf
+    cke: XIV.1.1
+    info: bio-gen-015
+    difficulty: 2
+    statement: W krzyżówce AaBb × aabb (geny dziedziczone niezależnie) prawdopodobieństwo potomka aabb wynosi 1/4.
+    answer: true
+    explanation: Dla każdego genu osobno Aa × aa daje aa z prawdopodobieństwem 1/2, a Bb × bb daje bb z prawdopodobieństwem 1/2. Z reguły mnożenia $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$.
+
+  - id: bio-gen-018
+    type: card
+    cke: XIV.1.2
+    difficulty: 2
+    title: Dominacja niepełna
+    body: |-
+      Przy **dominacji niepełnej** heterozygota ma fenotyp pośredni między fenotypami obu homozygot.
+
+      Przykład: dziwaczek (*Mirabilis jalapa*). Skrzyżowanie roślin o kwiatach czerwonych (RR) i białych (rr) daje w F1 rośliny o kwiatach różowych (Rr). W F2 (Rr × Rr) pojawiają się kwiaty czerwone, różowe i białe w stosunku **1 : 2 : 1**, czyli stosunek fenotypów jest taki sam jak stosunek genotypów, bo każdy genotyp ma inny fenotyp.
+
+  - id: bio-gen-019
+    type: mcq
+    cke: XIV.1.2
+    info: bio-gen-018
+    difficulty: 2
+    question: Skrzyżowano dziwaczki o kwiatach różowych (heterozygoty, dominacja niepełna). Jaki stosunek fenotypów wystąpi w potomstwie?
+    options:
+      - '3 różowe : 1 biały'
+      - '1 czerwony : 1 biały'
+      - '3 czerwone : 1 biały'
+      - '1 czerwony : 2 różowe : 1 biały'
+    answer: 3
+    explanation: 'Rr × Rr daje RR : Rr : rr = 1 : 2 : 1. Przy dominacji niepełnej każdy genotyp ma inny fenotyp (czerwony, różowy, biały), więc fenotypy też są w stosunku 1 : 2 : 1.'
+
+  - id: bio-gen-020
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-018
+    difficulty: 1
+    statement: Przy dominacji niepełnej fenotyp heterozygoty jest pośredni między fenotypami obu homozygot.
+    answer: true
+    explanation: Tak, np. różowe kwiaty heterozygot dziwaczka są pośrednie między czerwonymi (RR) i białymi (rr).
+
+  - id: bio-gen-021
+    type: card
+    cke: XIV.1.2
+    difficulty: 2
+    title: Kodominacja
+    body: |-
+      Przy **kodominacji** u heterozygoty ujawniają się **oba** allele w pełni i niezależnie od siebie: powstają produkty obu alleli, a fenotyp nie jest pośredni, tylko łączy cechy obu homozygot.
+
+      Przykład: grupa krwi AB. Osoba o genotypie $I^A I^B$ ma na erytrocytach jednocześnie antygen A i antygen B.
+
+      Różnica: przy dominacji niepełnej heterozygota ma cechę „pośrednią” (różowy kwiat), przy kodominacji ma obie cechy naraz (oba antygeny).
+
+  - id: bio-gen-022
+    type: mcq
+    cke: XIV.1.2
+    info: bio-gen-021
+    difficulty: 2
+    question: Który przykład ilustruje kodominację?
+    options:
+      - Heterozygoty dziwaczka mają kwiaty różowe, a homozygoty czerwone lub białe
+      - Osoba o genotypie IAIB ma na erytrocytach antygen A i antygen B
+      - Heterozygota Aa grochu ma nasiona żółte, jak homozygota AA
+      - Fenotyp ujawnia się tylko u homozygot recesywnych
+    answer: 1
+    explanation: Przy kodominacji oba allele heterozygoty ujawniają się w pełni, jak antygeny A i B u osoby z grupą krwi AB. Różowe kwiaty to dominacja niepełna, żółte nasiona heterozygoty to dominacja pełna.
+
+  - id: bio-gen-023
+    type: flashcard
+    cke: XIV.1.2
+    info: bio-gen-021
+    difficulty: 2
+    front: Czym kodominacja różni się od dominacji niepełnej?
+    back: Przy kodominacji heterozygota ma jednocześnie w pełni ujawnione cechy obu alleli (np. antygeny A i B), a przy dominacji niepełnej ma cechę pośrednią (np. różowy kwiat).
+
+  - id: bio-gen-024
+    type: card
+    cke: XIV.1.1
+    difficulty: 2
+    title: Allele wielokrotne, grupy krwi AB0
+    body: |-
+      **Allele wielokrotne**: gen występuje w populacji w więcej niż dwóch wersjach (allelach), choć każdy osobnik diploidalny ma najwyżej dwa z nich.
+
+      Grupy krwi układu AB0 warunkują trzy allele: $I^A$, $I^B$ oraz $i$. Allele $I^A$ i $I^B$ są względem siebie kodominujące, a oba dominują nad $i$. Daje to 6 genotypów i 4 fenotypy:
+      - grupa A: $I^A I^A$ albo $I^A i$,
+      - grupa B: $I^B I^B$ albo $I^B i$,
+      - grupa AB: $I^A I^B$,
+      - grupa 0: $ii$.
+
+  - id: bio-gen-025
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-024
+    difficulty: 2
+    question: Matka ma grupę krwi A (genotyp IAi), a ojciec grupę B (genotyp IBi). Jakie jest prawdopodobieństwo, że ich dziecko będzie miało grupę krwi 0?
+    options:
+      - '0'
+      - '1/4'
+      - '1/2'
+      - '3/4'
+    answer: 1
+    explanation: Każdy z rodziców przekazuje allel i z prawdopodobieństwem 1/2, więc genotyp ii ma prawdopodobieństwo $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$. W tej krzyżówce każda z grup A, B, AB i 0 ma po 1/4.
+
+  - id: bio-gen-026
+    type: tf
+    cke: XIV.1.1
+    info: bio-gen-024
+    difficulty: 2
+    statement: Rodzice o grupach krwi AB i 0 mogą mieć dziecko z grupą krwi AB.
+    answer: false
+    explanation: Rodzic z grupą 0 (ii) przekazuje zawsze allel i, a rodzic AB przekazuje IA albo IB. Dzieci mają więc genotyp IAi (grupa A) albo IBi (grupa B).
+
+  - id: bio-gen-027
+    type: cloze
+    cke: XIV.1.1
+    info: bio-gen-024
+    difficulty: 1
+    text: 'Grupy krwi układu AB0 warunkują trzy allele jednego genu, co jest przykładem [[alleli wielokrotnych|allele wielokrotne]]. Układ ten ma [[6|sześć]] genotypów i 4 fenotypy.'
+
+  - id: bio-gen-028
+    type: card
+    cke: XIV.1.2
+    difficulty: 3
+    title: Współdziałanie genów, geny dopełniające się
+    body: |-
+      Jedna cecha może zależeć od dwóch lub więcej genów (**współdziałanie genów**). Wtedy w krzyżówce dwóch dwuheterozygot zamiast 9 : 3 : 3 : 1 pojawiają się inne stosunki fenotypów, ale zawsze w 16 częściach.
+
+      **Geny dopełniające się (komplementarne)**: cecha ujawnia się tylko wtedy, gdy obecny jest co najmniej jeden allel dominujący **każdego** z dwóch genów (np. oba geny kodują enzymy kolejnych etapów syntezy barwnika). U groszku pachnącego (*Lathyrus odoratus*) skrzyżowanie dwóch odmian o kwiatach białych (CCpp i ccPP) dało w F1 kwiaty barwne (CcPp), a w F2 barwne : białe = **9 : 7**.
+
+  - id: bio-gen-029
+    type: mcq
+    cke: XIV.1.2
+    info: bio-gen-028
+    difficulty: 3
+    question: Barwa kwiatu wymaga co najmniej jednego allelu dominującego każdego z dwóch niezależnie dziedziczonych genów (C i P). Jaki stosunek barwnych do białych wystąpi w potomstwie CcPp × CcPp?
+    options:
+      - '9 : 7'
+      - '15 : 1'
+      - '3 : 1'
+      - '9 : 3 : 4'
+    answer: 0
+    explanation: Barwę ma tylko klasa C_P_, czyli 9/16 potomstwa. Klasy C_pp (3), ccP_ (3) i ccpp (1) są białe, razem 7/16.
+
+  - id: bio-gen-030
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-028
+    difficulty: 3
+    statement: Skrzyżowanie dwóch roślin o białych kwiatach może dać potomstwo wyłącznie o kwiatach barwnych, jeśli barwa zależy od dwóch genów dopełniających się.
+    answer: true
+    explanation: 'Tak było u groszku pachnącego: białe CCpp × białe ccPP dają w F1 wyłącznie CcPp, które mają allele dominujące obu genów, więc mają kwiaty barwne.'
+
+  - id: bio-gen-031
+    type: card
+    cke: XIV.1.2
+    difficulty: 3
+    title: Epistaza
+    body: |-
+      **Epistaza**: allele jednego genu (**epistatycznego**) maskują działanie innego genu (**hipostatycznego**).
+
+      Przykład epistazy recesywnej, umaszczenie labradorów: gen B decyduje o barwie barwnika (B: czarny, b: brązowy), a gen E o tym, czy ten barwnik odkłada się w sierści. Psy ee są żółte niezależnie od genotypu genu B. Krzyżówka EeBb × EeBb daje:
+      - **9** czarnych (E_B_),
+      - **3** brązowe (E_bb),
+      - **4** żółte (eeB_ i eebb).
+
+  - id: bio-gen-032
+    type: mcq
+    cke: XIV.1.2
+    info: bio-gen-031
+    difficulty: 3
+    question: 'Jaki stosunek fenotypów (czarne : brązowe : żółte) daje krzyżówka dwóch labradorów o genotypie EeBb?'
+    options:
+      - '9 : 3 : 3 : 1'
+      - '9 : 3 : 4'
+      - '9 : 6 : 1'
+      - '12 : 3 : 1'
+    answer: 1
+    explanation: 'Czarne są E_B_ (9/16), brązowe E_bb (3/16), a wszystkie psy ee są żółte bez względu na gen B: eeB_ (3/16) i eebb (1/16), razem 4/16.'
+
+  - id: bio-gen-033
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-031
+    difficulty: 2
+    statement: W epistazie gen hipostatyczny maskuje działanie genu epistatycznego.
+    answer: false
+    explanation: 'Odwrotnie: gen epistatyczny maskuje działanie genu hipostatycznego (u labradorów genotyp ee maskuje gen B).'
+
+  - id: bio-gen-034
+    type: card
+    cke: XIV.1.2
+    difficulty: 3
+    title: Umaszczenie świń rasy duroc
+    body: |-
+      Przykład współdziałania genów z Informatora CKE. Umaszczenie świń rasy duroc zależy od dwóch niezależnie dziedziczonych genów (B, b oraz D, d):
+      - **ciemnorude**: co najmniej jeden allel dominujący każdego genu (B_D_),
+      - **piaskowe**: dwa allele recesywne tylko jednego genu (B_dd albo bbD_),
+      - **białe**: podwójna homozygota recesywna (bbdd).
+
+      Krzyżówka BbDd × BbDd daje ciemnorude : piaskowe : białe = **9 : 6 : 1**. Piaskowe BBdd × bbDD dają wyłącznie ciemnorude potomstwo (BbDd).
+
+  - id: bio-gen-035
+    type: mcq
+    cke: XIV.1.1
+    info: bio-gen-034
+    difficulty: 3
+    question: Ciemnorudą świnię duroc BbDd skrzyżowano z białą (bbdd). Jakie jest prawdopodobieństwo, że prosię będzie piaskowe?
+    options:
+      - '1/4'
+      - '3/4'
+      - '1/2'
+      - '6/16'
+    answer: 2
+    explanation: Potomstwo BbDd × bbdd to BbDd, Bbdd, bbDd i bbdd po 1/4. Piaskowe są Bbdd i bbDd, razem 1/2 (tak jak w rozwiązaniu zadania z Informatora CKE).
+
+  - id: bio-gen-036
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-034
+    difficulty: 3
+    statement: Skrzyżowanie dwóch piaskowych świń duroc o genotypach BBdd i bbDD daje potomstwo wyłącznie ciemnorude.
+    answer: true
+    explanation: Wszystkie prosięta mają genotyp BbDd, czyli co najmniej jeden allel dominujący każdego genu, a to warunkuje umaszczenie ciemnorude.
+
+  - id: bio-gen-037
+    type: card
+    cke: XIV.1.2
+    difficulty: 2
+    title: Dziedziczenie wielogenowe (poligeniczne)
+    body: |-
+      Przy **dziedziczeniu wielogenowym** cechę warunkuje wiele genów, a każdy allel „aktywny” dodaje się do efektu pozostałych (działanie **addytywne**, kumulatywne; tradycyjna nazwa: polimeria). Im więcej takich alleli, tym silniej cecha się ujawnia.
+
+      Przykład modelowy: dwa geny, osobniki AaBb × AaBb. Liczba alleli dominujących u potomka (4, 3, 2, 1, 0) rozkłada się w stosunku **1 : 4 : 6 : 4 : 1**, więc najwięcej jest form pośrednich.
+
+      Tak dziedziczą się np. wzrost i barwa skóry człowieka. Na takie cechy silnie wpływa też środowisko, a ich zmienność jest ciągła.
+
+  - id: bio-gen-038
+    type: mcq
+    cke: XIV.1.2
+    info: bio-gen-037
+    difficulty: 2
+    question: Która cecha człowieka jest przykładem cechy dziedziczonej wielogenowo?
+    options:
+      - Grupa krwi w układzie AB0
+      - Wzrost
+      - Hemofilia
+      - Mukowiscydoza
+    answer: 1
+    explanation: Wzrost zależy od wielu genów o działaniu addytywnym i od środowiska, dlatego zmienia się w sposób ciągły. Grupę krwi AB0, hemofilię i mukowiscydozę warunkuje pojedynczy gen.
+
+  - id: bio-gen-039
+    type: tf
+    cke: XIV.1.2
+    info: bio-gen-037
+    difficulty: 3
+    statement: Przy addytywnym działaniu dwóch genów w potomstwie AaBb × AaBb najliczniejsze są osobniki z dwoma allelami dominującymi.
+    answer: true
+    explanation: 'Liczby alleli dominujących 4 : 3 : 2 : 1 : 0 występują w stosunku 1 : 4 : 6 : 4 : 1, więc klasa z dwoma allelami (6/16) jest najliczniejsza.'
+
+  - id: bio-gen-040
+    type: card
+    cke: XIV.1.3
+    difficulty: 2
+    title: Chromosomowa teoria dziedziczności Morgana
+    body: |-
+      Główne założenia (Thomas H. Morgan, badania na muszce owocowej *Drosophila melanogaster*):
+      - geny leżą w chromosomach, ułożone **liniowo**, jeden za drugim,
+      - każdy gen zajmuje w chromosomie określone miejsce (**locus**); allele jednego genu leżą w tych samych loci chromosomów homologicznych,
+      - geny jednego chromosomu tworzą **grupę sprzężeń** i zwykle dziedziczą się razem,
+      - sprzężenie może zostać przerwane przez **crossing-over** w mejozie,
+      - częstość crossing-over między dwoma genami rośnie wraz z odległością między nimi.
+
+  - id: bio-gen-041
+    type: tf
+    cke: XIV.1.3
+    info: bio-gen-040
+    difficulty: 2
+    statement: Według teorii Morgana geny są ułożone w chromosomie liniowo, a każdy zajmuje określone miejsce, czyli locus.
+    answer: true
+    explanation: To jedno z głównych założeń chromosomowej teorii dziedziczności.
+
+  - id: bio-gen-042
+    type: mcq
+    cke: XIV.1.3
+    info: bio-gen-040
+    difficulty: 2
+    question: Które stwierdzenie NIE należy do założeń chromosomowej teorii dziedziczności Morgana?
+    options:
+      - Geny leżą w chromosomach w porządku liniowym
+      - Geny jednego chromosomu tworzą grupę sprzężeń
+      - Częstość crossing-over między genami maleje wraz z odległością między nimi
+      - Sprzężenie genów może zostać przerwane przez crossing-over
+    answer: 2
+    explanation: Częstość crossing-over między genami rośnie (a nie maleje) wraz z odległością między nimi. Na tym opiera się tworzenie map genetycznych.
+
+  - id: bio-gen-043
+    type: card
+    cke: XIV.1.4
+    difficulty: 2
+    title: Geny sprzężone i rekombinanty
+    body: |-
+      **Geny sprzężone** leżą w tym samym chromosomie i zwykle przechodzą do gamet razem, więc nie dziedziczą się zgodnie z II prawem Mendla.
+
+      **Crossing-over** (wymiana odcinków między chromatydami chromosomów homologicznych w profazie I mejozy) daje gamety **rekombinowane** z nowym układem alleli.
+
+      Krzyżówka testowa dwuheterozygoty AaBb z aabb:
+      - geny niesprzężone: 4 klasy fenotypów w stosunku 1 : 1 : 1 : 1,
+      - sprzężenie całkowite: tylko 2 klasy rodzicielskie, 1 : 1,
+      - sprzężenie niecałkowite: przeważają 2 klasy rodzicielskie, a 2 klasy rekombinantów są mniej liczne.
+
+  - id: bio-gen-044
+    type: mcq
+    cke: XIV.1.4
+    info: bio-gen-043
+    difficulty: 3
+    question: W krzyżówce testowej dwuheterozygoty AaBb z aabb otrzymano 4 klasy fenotypów, ale dwie z nich były znacznie liczniejsze od pozostałych. O czym to świadczy?
+    options:
+      - Geny A i B leżą w różnych parach chromosomów
+      - Geny A i B są sprzężone całkowicie
+      - Geny A i B są sprzężone, a rzadsze klasy to rekombinanty po crossing-over
+      - Allele A i B dominują w sposób niepełny
+    answer: 2
+    explanation: 'Przy genach niesprzężonych 4 klasy byłyby równie liczne (1 : 1 : 1 : 1), a przy sprzężeniu całkowitym powstałyby tylko 2 klasy. Przewaga klas rodzicielskich nad rekombinantami oznacza sprzężenie niecałkowite.'
+
+  - id: bio-gen-045
+    type: tf
+    cke: XIV.1.4
+    info: bio-gen-043
+    difficulty: 2
+    statement: Crossing-over zachodzi między chromatydami chromosomów homologicznych w profazie I mejozy.
+    answer: true
+    explanation: W profazie I chromosomy homologiczne tworzą biwalenty i wymieniają się odcinkami chromatyd, co daje nowe układy alleli.
+
+  - id: bio-gen-046
+    type: card
+    cke: XIV.1.4
+    difficulty: 3
+    title: Odległość między genami i mapa genetyczna
+    body: |-
+      Częstość rekombinacji = liczba rekombinantów : liczba całego potomstwa krzyżówki testowej × 100%. Częstość ta nie przekracza 50%.
+
+      Jednostką odległości na mapie genetycznej jest **centymorgan** (cM): **1 cM odpowiada 1% rekombinantów**.
+
+      Kolejność genów ustala się tak, by odległości się sumowały. Przykład: odległość genów A i B to 10 cM, B i C 20 cM, a A i C 30 cM. Skoro 10 + 20 = 30, gen B leży między A i C: kolejność A, B, C. Para genów najbardziej oddalonych ma największą częstość rekombinacji.
+
+  - id: bio-gen-047
+    type: mcq
+    cke: XIV.1.4
+    info: bio-gen-046
+    difficulty: 3
+    question: 'Odległości między trzema genami sprzężonymi wynoszą: A i B 12 cM, B i C 5 cM, A i C 7 cM. Który gen leży między dwoma pozostałymi?'
+    options:
+      - Gen A
+      - Gen B
+      - Gen C
+      - Nie da się tego ustalić bez znajomości położenia centromeru
+    answer: 2
+    explanation: 'Największa odległość (12 cM) dzieli geny skrajne, czyli A i B. Gen C leży między nimi, bo 7 + 5 = 12. Kolejność: A, C, B.'
+
+  - id: bio-gen-048
+    type: tf
+    cke: XIV.1.4
+    info: bio-gen-046
+    difficulty: 2
+    statement: Jeśli rekombinanty stanowią 8% potomstwa krzyżówki testowej, geny leżą w odległości 8 cM.
+    answer: true
+    explanation: 1 cM odpowiada 1% rekombinantów, więc 8% rekombinantów oznacza odległość 8 cM.
+
+  - id: bio-gen-049
+    type: cloze
+    cke: XIV.1.4
+    info: bio-gen-046
+    difficulty: 2
+    text: 'Jednostką odległości między genami na mapie genetycznej jest [[centymorgan|cM|centymorgany]], odpowiadający 1% [[rekombinantów|rekombinacji|crossing-over]] w potomstwie.'
+
+  - id: bio-gen-050
+    type: card
+    cke: XIV.1.5
+    difficulty: 2
+    title: Dziedziczenie pozajądrowe
+    body: |-
+      Własne DNA mają też **mitochondria** oraz **plastydy** (u roślin). Geny tego DNA dziedziczą się poza jądrem (**dziedziczenie pozajądrowe**, cytoplazmatyczne) i nie podlegają prawom Mendla.
+
+      Zarodek otrzymuje cytoplazmę, a z nią mitochondria, praktycznie tylko z komórki jajowej, więc takie cechy przekazuje **matka**. U człowieka chorobę wywołaną mutacją w mtDNA (np. dziedziczną neuropatię nerwu wzrokowego Lebera) matka może przekazać dzieciom obu płci, a chory ojciec nie przekazuje jej dzieciom.
+
+      U dziwaczka pstrość liści (dziedziczenie plastydów) zależy wyłącznie od rośliny matecznej, co ujawniają krzyżówki odwrotne.
+
+  - id: bio-gen-051
+    type: mcq
+    cke: XIV.1.5
+    info: bio-gen-050
+    difficulty: 2
+    question: Mężczyzna choruje na chorobę wywołaną mutacją w mitochondrialnym DNA, a jego żona jest zdrowa. Kto z ich dzieci odziedziczy tę mutację?
+    options:
+      - Wszyscy synowie
+      - Wszystkie córki
+      - Połowa dzieci, niezależnie od płci
+      - Żadne z dzieci
+    answer: 3
+    explanation: Mitochondria zarodek otrzymuje praktycznie tylko z komórki jajowej, więc mutację w mtDNA przekazuje matka. Chory ojciec jej nie przekazuje.
+
+  - id: bio-gen-052
+    type: tf
+    cke: XIV.1.5
+    info: bio-gen-050
+    difficulty: 2
+    statement: Cechy warunkowane przez geny plastydowe i mitochondrialne dziedziczą się zgodnie z I prawem Mendla.
+    answer: false
+    explanation: 'To dziedziczenie pozajądrowe: przekazuje je głównie matka wraz z cytoplazmą komórki jajowej, więc nie obserwuje się stosunków mendlowskich.'
+
+  - id: bio-gen-053
+    type: card
+    cke: XIV.1.6
+    difficulty: 1
+    title: Determinacja płci u człowieka
+    body: |-
+      Człowiek ma chromosomową determinację płci typu XY: kobieta ma chromosomy płci XX (płeć **homogametyczna**, wszystkie komórki jajowe mają X), mężczyzna XY (płeć **heterogametyczna**, plemniki z X albo z Y).
+
+      Płeć dziecka zależy więc od plemnika: X daje córkę, Y syna; prawdopodobieństwo każdej płci wynosi 1/2.
+
+      O rozwoju płci męskiej decyduje gen **SRY** w chromosomie Y: jego białko uruchamia rozwój jąder. Dlatego osoba XXY jest mężczyzną, a osoba z jednym X i bez Y (X0) kobietą.
+
+  - id: bio-gen-054
+    type: mcq
+    cke: XIV.1.6
+    info: bio-gen-053
+    difficulty: 1
+    question: Od czego zależy płeć dziecka u człowieka?
+    options:
+      - Od chromosomu płci w komórce jajowej
+      - Od chromosomu płci w plemniku, który zapłodnił komórkę jajową
+      - Od liczby autosomów w gametach obojga rodziców
+      - Od tego, który rodzic ma więcej chromosomów X
+    answer: 1
+    explanation: Komórki jajowe zawsze mają chromosom X, a plemniki X albo Y. Plemnik z X daje zygotę XX (córka), a z Y zygotę XY (syn).
+
+  - id: bio-gen-055
+    type: tf
+    cke: XIV.1.6
+    info: bio-gen-053
+    difficulty: 2
+    statement: O rozwoju jąder u zarodka człowieka decyduje gen SRY leżący w chromosomie X.
+    answer: false
+    explanation: Gen SRY leży w chromosomie Y. Dlatego decyduje obecność chromosomu Y, a nie liczba chromosomów X.
+
+  - id: bio-gen-056
+    type: card
+    cke: XIV.1.6
+    difficulty: 2
+    title: Inne sposoby determinacji płci
+    body: |-
+      - typ **XY**: samiec heterogametyczny (XY), samica XX; ssaki, w tym człowiek,
+      - typ **ZW**: samica heterogametyczna (ZW), samiec ZZ; ptaki, motyle,
+      - typ **X0**: samica XX, samiec ma tylko jeden chromosom X i nie ma Y; niektóre owady, np. koniki polne,
+      - **haplodiploidalność**: samce rozwijają się z niezapłodnionych jaj i są haploidalne, samice są diploidalne; pszczoły, osy, mrówki,
+      - determinacja **środowiskowa**: płeć zależy od temperatury inkubacji jaj; niektóre gady, np. krokodyle i wiele żółwi.
+
+  - id: bio-gen-057
+    type: pairs
+    cke: XIV.1.6
+    info: bio-gen-056
+    difficulty: 2
+    prompt: Dopasuj organizm do sposobu determinacji płci.
+    pairs:
+      - [kura, 'samica ZW, samiec ZZ']
+      - [człowiek, 'samica XX, samiec XY']
+      - [pszczoła miodna, samce haploidalne z niezapłodnionych jaj]
+      - [krokodyl, temperatura inkubacji jaj]
+      - [konik polny, 'samica XX, samiec X0']
+
+  - id: bio-gen-058
+    type: tf
+    cke: XIV.1.6
+    info: bio-gen-056
+    difficulty: 2
+    statement: U ptaków płcią heterogametyczną są samce.
+    answer: false
+    explanation: U ptaków samice mają chromosomy ZW (płeć heterogametyczna), a samce ZZ.
+
+  - id: bio-gen-059
+    type: card
+    cke: XIV.1.7
+    difficulty: 2
+    title: Cechy sprzężone z płcią
+    body: |-
+      Geny leżące w chromosomie X, a nieobecne w Y, warunkują **cechy sprzężone z płcią**. Mężczyzna ma jeden chromosom X, więc jest **hemizygotą**: ujawnia się u niego każdy allel z chromosomu X, także recesywny.
+
+      Dlatego choroby recesywne sprzężone z X (np. hemofilia, daltonizm) występują znacznie częściej u mężczyzn. Kobieta choruje dopiero wtedy, gdy ma allel recesywny w obu chromosomach X; heterozygota (np. $X^H X^h$) zwykle jest zdrową **nosicielką**.
+
+      Syn otrzymuje chromosom X od matki, a Y od ojca, więc ojciec nie przekazuje synom genów z chromosomu X.
+
+  - id: bio-gen-060
+    type: mcq
+    cke: XIV.1.7
+    info: bio-gen-059
+    difficulty: 2
+    question: Dlaczego recesywne choroby sprzężone z chromosomem X występują częściej u mężczyzn niż u kobiet?
+    options:
+      - Mężczyzna ma jeden chromosom X, więc ujawnia się u niego już jeden allel recesywny
+      - Chromosom Y zawiera allele recesywne tych chorób
+      - Allele tych chorób są u mężczyzn dominujące, a u kobiet recesywne
+      - Mężczyźni dziedziczą chromosom X od ojca
+    answer: 0
+    explanation: 'Mężczyzna jest hemizygotą: ma jeden chromosom X, więc nie ma drugiego allelu, który mógłby zamaskować allel recesywny. Chromosom X otrzymuje od matki.'
+
+  - id: bio-gen-061
+    type: tf
+    cke: XIV.1.7
+    info: bio-gen-059
+    difficulty: 1
+    statement: Chory na hemofilię ojciec może przekazać allel hemofilii swojemu synowi.
+    answer: false
+    explanation: Syn otrzymuje od ojca chromosom Y, a allel hemofilii leży w chromosomie X. Synowie chorego ojca odziedziczą chromosom X od matki.
+
+  - id: bio-gen-062
+    type: card
+    cke: XIV.1.7
+    difficulty: 2
+    title: Krzyżówki cech sprzężonych z chromosomem X
+    body: |-
+      Przykład: allel hemofilii $h$ jest recesywny i leży w chromosomie X.
+
+      Matka nosicielka $X^H X^h$ × zdrowy ojciec $X^H Y$:
+      - córki: $X^H X^H$ albo $X^H X^h$, wszystkie zdrowe, połowa to nosicielki,
+      - synowie: $X^H Y$ albo $X^h Y$, połowa synów choruje.
+
+      Zdrowa matka $X^H X^H$ × chory ojciec $X^h Y$:
+      - wszystkie córki są nosicielkami ($X^H X^h$),
+      - wszyscy synowie są zdrowi ($X^H Y$).
+
+  - id: bio-gen-063
+    type: mcq
+    cke: XIV.1.7
+    info: bio-gen-062
+    difficulty: 2
+    question: Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich syn będzie chory?
+    options:
+      - '0'
+      - '1/4'
+      - '1/2'
+      - '1'
+    answer: 2
+    explanation: Syn otrzymuje od matki $X^H$ albo $X^h$ z równym prawdopodobieństwem, a od ojca chromosom Y. Chory jest syn $X^h Y$, czyli połowa synów.
+
+  - id: bio-gen-064
+    type: tf
+    cke: XIV.1.7
+    info: bio-gen-062
+    difficulty: 2
+    statement: Wszystkie córki chorego na hemofilię mężczyzny i zdrowej kobiety niebędącej nosicielką są nosicielkami allelu hemofilii.
+    answer: true
+    explanation: 'Każda córka otrzymuje od ojca jego jedyny chromosom X, a z nim allel $h$, a od matki allel $H$: genotyp $X^H X^h$.'
+
+  - id: bio-gen-065
+    type: mcq
+    cke: XIV.1.7
+    info: bio-gen-062
+    difficulty: 3
+    question: Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich kolejne dziecko (płeć nieznana) będzie chorym chłopcem?
+    options:
+      - '1/2'
+      - '1/4'
+      - '1/8'
+      - '0'
+    answer: 1
+    explanation: Prawdopodobieństwo syna wynosi 1/2, a choroby u syna 1/2, więc chory chłopiec to $\frac{1}{2} \cdot \frac{1}{2} = \frac{1}{4}$ wszystkich dzieci.
+
+  - id: bio-gen-066
+    type: card
+    cke: XIV.1.8
+    difficulty: 1
+    title: Jak czytać rodowód
+    body: |-
+      Rodowód to schemat pokazujący występowanie cechy w kolejnych pokoleniach rodziny:
+      - kwadrat: mężczyzna, koło: kobieta,
+      - symbol zamalowany: osoba z badaną cechą (chora), pusty: bez cechy,
+      - symbol zamalowany do połowy albo z kropką: nosiciel (jeśli rodowód to oznacza),
+      - pozioma linia łącząca kobietę i mężczyznę: para rodziców, od niej pionowa linia do potomstwa,
+      - podwójna linia: związek osób spokrewnionych,
+      - pokolenia oznacza się cyframi rzymskimi, osoby w pokoleniu cyframi arabskimi.
+
+  - id: bio-gen-067
+    type: pairs
+    cke: XIV.1.8
+    info: bio-gen-066
+    difficulty: 1
+    prompt: Dopasuj symbol rodowodu do znaczenia.
+    pairs:
+      - [kwadrat, mężczyzna]
+      - [koło, kobieta]
+      - [symbol zamalowany, osoba z badaną cechą]
+      - [podwójna linia między partnerami, związek osób spokrewnionych]
+      - [cyfra rzymska, numer pokolenia]
+
+  - id: bio-gen-068
+    type: card
+    cke: XIV.1.8
+    difficulty: 2
+    title: Rodowód cechy autosomalnej
+    body: |-
+      **Autosomalna dominująca**:
+      - cecha występuje w każdym pokoleniu, nie „przeskakuje” pokoleń,
+      - osoba chora ma co najmniej jednego chorego rodzica,
+      - **dwoje chorych rodziców może mieć zdrowe dziecko** (oboje są heterozygotami),
+      - kobiety i mężczyźni chorują z podobną częstością.
+
+      **Autosomalna recesywna**:
+      - cecha może przeskakiwać pokolenia,
+      - **dwoje zdrowych rodziców może mieć chore dziecko** (oboje są nosicielami),
+      - choroba częściej ujawnia się w związkach osób spokrewnionych,
+      - kobiety i mężczyźni chorują z podobną częstością.
+
+  - id: bio-gen-069
+    type: mcq
+    cke: XIV.1.8
+    info: bio-gen-068
+    difficulty: 2
+    question: W rodowodzie dwoje chorych rodziców ma zdrową córkę. Jaki sposób dziedziczenia choroby to wskazuje?
+    options:
+      - Autosomalny recesywny
+      - Autosomalny dominujący
+      - Recesywny sprzężony z chromosomem X
+      - Sprzężony z chromosomem Y
+    answer: 1
+    explanation: Zdrowe dziecko dwojga chorych rodziców oznacza, że oboje mieli allel „zdrowy”, który u nich nie ujawnił się, a więc allel choroby jest dominujący. Przy dziedziczeniu recesywnym chorzy rodzice (aa) mogliby mieć tylko chore dzieci.
+
+  - id: bio-gen-070
+    type: tf
+    cke: XIV.1.8
+    info: bio-gen-068
+    difficulty: 2
+    statement: Pojawienie się chorego dziecka u dwojga zdrowych rodziców wskazuje, że allel choroby jest recesywny.
+    answer: true
+    explanation: Zdrowi rodzice muszą być nosicielami allelu, który u nich się nie ujawnia, czyli allelu recesywnego.
+
+  - id: bio-gen-071
+    type: card
+    cke: XIV.1.8
+    difficulty: 3
+    title: Rodowód cechy sprzężonej z płcią
+    body: |-
+      **Recesywna sprzężona z X**: chorują głównie mężczyźni; chorzy synowie mają zwykle zdrowe matki (nosicielki); ojciec nie przekazuje cechy synom.
+
+      **Dominująca sprzężona z X**: chory ojciec przekazuje cechę **wszystkim córkom**, a żadnemu synowi; chora matka heterozygota przekazuje ją połowie dzieci obu płci.
+
+      **Sprzężona z Y**: występuje tylko u mężczyzn i przechodzi z ojca na **wszystkich synów**.
+
+      Przydatna reguła: chora córka zdrowego ojca wyklucza dziedziczenie recesywne sprzężone z X (ojciec musiałby przekazać jej allel choroby, więc sam by chorował). Jeśli oboje rodzice są zdrowi, odpada też każde dziedziczenie dominujące, więc zostaje autosomalne recesywne.
+
+  - id: bio-gen-072
+    type: mcq
+    cke: XIV.1.8
+    info: bio-gen-071
+    difficulty: 3
+    question: W rodowodzie zdrowi rodzice mają chorą córkę. Jaki sposób dziedziczenia choroby wynika z tego fragmentu rodowodu?
+    options:
+      - Recesywny sprzężony z chromosomem X
+      - Dominujący sprzężony z chromosomem X
+      - Autosomalny recesywny
+      - Sprzężony z chromosomem Y
+    answer: 2
+    explanation: Zdrowi rodzice chorego dziecka wykluczają dziedziczenie dominujące. Przy dziedziczeniu recesywnym sprzężonym z X chora córka ($X^a X^a$) musiałaby dostać allel $a$ od ojca, który jako hemizygota $X^a Y$ byłby chory. Cecha sprzężona z Y nie występuje u kobiet. Zostaje dziedziczenie autosomalne recesywne.
+
+  - id: bio-gen-073
+    type: tf
+    cke: XIV.1.8
+    info: bio-gen-071
+    difficulty: 2
+    statement: Przy dziedziczeniu dominującym sprzężonym z chromosomem X chory ojciec przekazuje cechę wszystkim swoim synom.
+    answer: false
+    explanation: Synowie dostają od ojca chromosom Y, więc go nie dziedziczą. Chory ojciec przekazuje cechę dominującą sprzężoną z X wszystkim córkom.
+
+  - id: bio-gen-074
+    type: flashcard
+    cke: XIV.1.8
+    info: bio-gen-071
+    difficulty: 2
+    front: Po czym w rodowodzie rozpoznać cechę sprzężoną z chromosomem Y?
+    back: Występuje tylko u mężczyzn i przechodzi z ojca na wszystkich jego synów.
+
+  - id: bio-gen-075
+    type: card
+    cke: P.VI.1
+    difficulty: 1
+    title: Kariotyp człowieka
+    body: |-
+      **Kariotyp** to zestaw chromosomów komórki somatycznej, uporządkowany według wielkości i położenia centromeru. Ustala się go zwykle z komórek w metafazie (np. limfocytów krwi), gdy chromosomy są najbardziej skondensowane.
+
+      Prawidłowy kariotyp człowieka ma **46 chromosomów**, czyli 23 pary chromosomów homologicznych: **22 pary autosomów** i parę chromosomów płci. Zapis: kobieta 46,XX, mężczyzna 46,XY.
+
+      Analiza kariotypu wykrywa zmiany liczby chromosomów i większe zmiany ich budowy, ale nie wykrywa mutacji pojedynczych nukleotydów.
+
+  - id: bio-gen-076
+    type: mcq
+    cke: P.VI.1
+    info: bio-gen-075
+    difficulty: 1
+    question: Ile par autosomów ma prawidłowy kariotyp człowieka?
+    options:
+      - '22'
+      - '23'
+      - '44'
+      - '46'
+    answer: 0
+    explanation: 'Kariotyp człowieka to 46 chromosomów w 23 parach: 22 pary autosomów i jedna para chromosomów płci.'
+
+  - id: bio-gen-077
+    type: tf
+    cke: P.VI.1
+    info: bio-gen-075
+    difficulty: 2
+    statement: Analiza kariotypu pozwala wykryć mukowiscydozę spowodowaną zmianą kilku nukleotydów w genie CFTR.
+    answer: false
+    explanation: W kariotypie widać zmiany liczby chromosomów i większe zmiany ich budowy. Mutacji genowej obejmującej kilka nukleotydów nie da się w nim zobaczyć.
+
+  - id: bio-gen-078
+    type: card
+    cke: XIV.2.1
+    difficulty: 1
+    title: Zmienność organizmów
+    body: |-
+      **Zmienność** to różnorodność fenotypowa osobników w populacji: osobniki tego samego gatunku różnią się cechami budowy, fizjologii i zachowania.
+
+      Fenotyp zależy od genotypu i od środowiska, dlatego wyróżnia się:
+      - **zmienność genetyczną** (dziedziczną): wynika z różnic w genotypach i jest przekazywana potomstwu,
+      - **zmienność środowiskową** (niedziedziczną, modyfikacyjną): różnice w fenotypie wywołane warunkami środowiska przy tym samym genotypie; nie jest przekazywana potomstwu.
+
+      Przykład zmienności środowiskowej: bliźnięta jednojajowe mają ten sam genotyp, a mogą różnić się np. masą ciała.
+
+  - id: bio-gen-079
+    type: tf
+    cke: XIV.2.1
+    info: bio-gen-078
+    difficulty: 1
+    statement: Zmiany fenotypu wywołane wyłącznie warunkami środowiska są przekazywane potomstwu.
+    answer: false
+    explanation: Zmienność środowiskowa (modyfikacyjna) nie zmienia genotypu, więc nie jest dziedziczona.
+
+  - id: bio-gen-080
+    type: mcq
+    cke: XIV.2.1
+    info: bio-gen-078
+    difficulty: 1
+    question: Bliźnięta jednojajowe wychowywane osobno różnią się masą ciała. Jaki rodzaj zmienności to ilustruje?
+    options:
+      - Zmienność rekombinacyjną
+      - Zmienność mutacyjną
+      - Zmienność środowiskową
+      - Zmienność genetyczną
+    answer: 2
+    explanation: Bliźnięta jednojajowe mają ten sam genotyp, więc różnice między nimi wynikają z warunków środowiska.
+
+  - id: bio-gen-081
+    type: card
+    cke: XIV.2.2
+    difficulty: 1
+    title: Zmienność rekombinacyjna i mutacyjna
+    body: |-
+      Zmienność genetyczna ma dwa źródła:
+      - **zmienność rekombinacyjna**: powstają nowe **kombinacje istniejących alleli** (w mejozie i przy zapłodnieniu); nie powstają nowe allele,
+      - **zmienność mutacyjna**: **mutacje** zmieniają materiał genetyczny i są jedynym źródłem **nowych alleli**.
+
+      Potomstwu przekazywane są tylko mutacje obecne w gametach (i komórkach, z których gamety powstają). Mutacja w komórce somatycznej człowieka nie jest dziedziczona przez potomstwo, choć może np. zapoczątkować nowotwór.
+
+  - id: bio-gen-083
+    type: tf
+    cke: XIV.2.2
+    info: bio-gen-081
+    difficulty: 2
+    statement: Mutacja, która zaszła w komórce naskórka człowieka, może zostać przekazana jego dzieciom.
+    answer: false
+    explanation: Komórki naskórka są komórkami somatycznymi. Potomstwu przekazywane są tylko mutacje obecne w gametach.
+
+  - id: bio-gen-084
+    type: card
+    cke: XIV.2.3
+    difficulty: 2
+    title: Zmienność ciągła i nieciągła
+    body: |-
+      **Zmienność nieciągła**: osobniki dzielą się na kilka wyraźnych klas bez form pośrednich (np. grupa krwi AB0, barwa nasion grochu). Cechę zwykle warunkuje jeden gen lub kilka genów o dużym efekcie, a środowisko ma mały wpływ.
+
+      **Zmienność ciągła**: wartości cechy tworzą płynny szereg, a najwięcej jest osobników o wartościach pośrednich (np. wzrost, masa ciała, barwa skóry). Podłożem jest dziedziczenie **wielogenowe**: wiele genów o małym, addytywnym efekcie, do tego silny wpływ środowiska.
+
+  - id: bio-gen-085
+    type: mcq
+    cke: XIV.2.3
+    info: bio-gen-084
+    difficulty: 2
+    question: Która cecha człowieka wykazuje zmienność ciągłą?
+    options:
+      - Grupa krwi w układzie AB0
+      - Barwa skóry
+      - Obecność antygenu B na erytrocytach
+      - Płeć
+    answer: 1
+    explanation: Barwa skóry zależy od wielu genów o działaniu addytywnym i od środowiska, więc tworzy płynny szereg odcieni. Grupy krwi i obecność antygenu to klasy bez form pośrednich.
+
+  - id: bio-gen-086
+    type: flashcard
+    cke: XIV.2.3
+    info: bio-gen-084
+    difficulty: 2
+    front: Jakie jest genetyczne podłoże zmienności ciągłej?
+    back: Dziedziczenie wielogenowe, czyli wiele genów o małym, addytywnym efekcie, oraz silny wpływ środowiska.
+
+  - id: bio-gen-087
+    type: card
+    cke: XIV.2.4
+    difficulty: 2
+    title: Źródła zmienności rekombinacyjnej
+    body: |-
+      - **niezależna segregacja chromosomów** w mejozie: w anafazie I chromosomy homologiczne każdej pary rozchodzą się losowo, niezależnie od innych par; u człowieka (23 pary) daje to $2^{23}$, czyli ok. 8,4 mln kombinacji chromosomów w gametach,
+      - **crossing-over** w profazie I: wymiana odcinków chromatyd chromosomów homologicznych tworzy nowe układy alleli genów sprzężonych,
+      - **losowe łączenie się gamet** przy zapłodnieniu: każda z ogromnej liczby możliwych komórek jajowych może połączyć się z każdym z możliwych plemników.
+
+  - id: bio-gen-088
+    type: pairs
+    cke: XIV.2.4
+    info: bio-gen-087
+    difficulty: 2
+    prompt: Dopasuj źródło zmienności rekombinacyjnej do etapu, w którym zachodzi.
+    pairs:
+      - [crossing-over, profaza I mejozy]
+      - [niezależna segregacja chromosomów homologicznych, anafaza I mejozy]
+      - [losowe łączenie się gamet, zapłodnienie]
+
+  - id: bio-gen-089
+    type: tf
+    cke: XIV.2.4
+    info: bio-gen-087
+    difficulty: 2
+    statement: Crossing-over tworzy nowe układy alleli genów leżących w tym samym chromosomie.
+    answer: true
+    explanation: Wymiana odcinków chromatyd między chromosomami homologicznymi rozdziela allele sprzężone i łączy je w nowe układy.
+
+  - id: bio-gen-090
+    type: mcq
+    cke: XIV.2.4
+    info: bio-gen-087
+    difficulty: 2
+    question: Ile różnych kombinacji chromosomów w gametach człowieka może powstać w wyniku samej niezależnej segregacji chromosomów (bez crossing-over)?
+    options:
+      - '$2^{23}$'
+      - '$23^2$'
+      - '$2^{46}$'
+      - '46'
+    answer: 0
+    explanation: Każda z 23 par chromosomów homologicznych rozchodzi się na 2 sposoby niezależnie od pozostałych, więc liczba kombinacji wynosi $2^{23}$ (ok. 8,4 mln).
+
+  - id: bio-gen-091
+    type: card
+    cke: XIV.2.5
+    difficulty: 2
+    title: Mutacje genowe, substytucje
+    body: |-
+      **Mutacje genowe** (punktowe) zmieniają sekwencję nukleotydów w obrębie genu. **Substytucja** to zamiana jednej pary nukleotydów na inną. Jej skutki dla białka:
+      - **mutacja cicha (synonimiczna)**: nowy kodon koduje ten sam aminokwas (kod jest zdegenerowany), białko się nie zmienia,
+      - **mutacja zmiany sensu (missense)**: nowy kodon koduje inny aminokwas; skutek zależy od miejsca i rodzaju zmiany,
+      - **mutacja nonsensowna**: powstaje kodon STOP, białko jest skrócone i zwykle niefunkcjonalne.
+
+      Przykład mutacji zmiany sensu: w anemii sierpowatej zamiana jednego nukleotydu w genie β-globiny powoduje, że w pozycji 6 łańcucha zamiast kwasu glutaminowego jest walina.
+
+  - id: bio-gen-092
+    type: pairs
+    cke: XIV.2.5
+    info: bio-gen-091
+    difficulty: 2
+    prompt: Dopasuj rodzaj substytucji do jej skutku.
+    pairs:
+      - [mutacja cicha, kodon koduje ten sam aminokwas]
+      - [mutacja zmiany sensu, kodon koduje inny aminokwas]
+      - [mutacja nonsensowna, powstaje kodon STOP i białko jest skrócone]
+
+  - id: bio-gen-093
+    type: mcq
+    cke: XIV.2.5
+    info: bio-gen-091
+    difficulty: 2
+    question: W sekwencji kodującej genu zaszła substytucja, która nie zmieniła sekwencji aminokwasów białka. Dlaczego jest to możliwe?
+    options:
+      - Substytucja nie zmienia liczby nukleotydów, więc nigdy nie wpływa na białko
+      - Kod genetyczny jest zdegenerowany, więc jeden aminokwas może być kodowany przez kilka kodonów
+      - Zmieniony kodon zawsze staje się kodonem STOP
+      - Rybosom pomija kodony zmienione przez mutację
+    answer: 1
+    explanation: 'To mutacja cicha: nowy kodon jest synonimiczny i koduje ten sam aminokwas. Inne substytucje mogą zmienić aminokwas albo utworzyć kodon STOP.'
+
+  - id: bio-gen-094
+    type: tf
+    cke: XIV.2.5
+    info: bio-gen-091
+    difficulty: 2
+    statement: Anemia sierpowata jest wynikiem mutacji nonsensownej, która skraca łańcuch β-globiny.
+    answer: false
+    explanation: 'To mutacja zmiany sensu: zamiana jednego nukleotydu powoduje, że w pozycji 6 β-globiny zamiast kwasu glutaminowego występuje walina. Łańcuch nie jest skrócony.'
+
+  - id: bio-gen-095
+    type: card
+    cke: XIV.2.5
+    difficulty: 2
+    title: Insercje, delecje i przesunięcie ramki odczytu
+    body: |-
+      **Insercja** to wstawienie, a **delecja** usunięcie nukleotydów. Jeśli ich liczba **nie jest wielokrotnością trzech**, zmienia się ramka odczytu: wszystkie kodony za miejscem mutacji są odczytywane inaczej (**mutacja przesuwająca ramkę odczytu**). Białko ma zmienioną sekwencję i zwykle jest niefunkcjonalne, często skrócone przez przypadkowy kodon STOP.
+
+      Insercja lub delecja trzech nukleotydów (lub ich wielokrotności) nie przesuwa ramki, tylko dodaje lub usuwa aminokwasy. Przykład: najczęstsza mutacja w mukowiscydozie usuwa z białka CFTR jeden aminokwas.
+
+  - id: bio-gen-096
+    type: mcq
+    cke: XIV.2.5
+    info: bio-gen-095
+    difficulty: 2
+    question: Która mutacja blisko początku sekwencji kodującej genu najpewniej najbardziej zmieni budowę białka?
+    options:
+      - Delecja trzech sąsiednich nukleotydów
+      - Substytucja dająca kodon synonimiczny
+      - Delecja jednego nukleotydu
+      - Insercja sześciu nukleotydów
+    answer: 2
+    explanation: Delecja jednego nukleotydu przesuwa ramkę odczytu, więc zmienia wszystkie kolejne kodony. Delecja 3 i insercja 6 nukleotydów nie przesuwają ramki, a mutacja cicha nie zmienia białka.
+
+  - id: bio-gen-097
+    type: cloze
+    cke: XIV.2.5
+    info: bio-gen-095
+    difficulty: 2
+    text: 'Insercja lub delecja liczby nukleotydów niebędącej wielokrotnością [[trzech|3|trójki]] powoduje przesunięcie [[ramki odczytu]].'
+
+  - id: bio-gen-098
+    type: card
+    cke: XIV.2.6
+    difficulty: 2
+    title: Aberracje chromosomowe strukturalne
+    body: |-
+      Aberracje strukturalne zmieniają budowę chromosomu:
+      - **delecja**: utrata fragmentu chromosomu,
+      - **duplikacja**: podwojenie fragmentu,
+      - **inwersja**: fragment zostaje odwrócony i ponownie wbudowany w to samo miejsce,
+      - **translokacja**: fragment przenosi się na inny, niehomologiczny chromosom.
+
+      Skutki zależą od tego, czy materiał genetyczny zostaje utracony lub dodany. Przykład delecji: **zespół kociego krzyku** (brak fragmentu krótkiego ramienia chromosomu 5) z charakterystycznym płaczem niemowlęcia i niepełnosprawnością intelektualną. Translokacja **zrównoważona** (bez utraty i nadmiaru materiału) zwykle nie daje objawów u nosiciela, ale może prowadzić do niezrównoważonego kariotypu u potomstwa.
+
+  - id: bio-gen-099
+    type: pairs
+    cke: XIV.2.6
+    info: bio-gen-098
+    difficulty: 2
+    prompt: Dopasuj aberrację strukturalną do opisu.
+    pairs:
+      - [delecja, utrata fragmentu chromosomu]
+      - [duplikacja, podwojenie fragmentu chromosomu]
+      - [inwersja, odwrócenie fragmentu chromosomu]
+      - [translokacja, przeniesienie fragmentu na chromosom niehomologiczny]
+
+  - id: bio-gen-100
+    type: tf
+    cke: XIV.2.6
+    info: bio-gen-098
+    difficulty: 3
+    statement: Nosiciel zrównoważonej translokacji zwykle jest zdrowy, ale ma podwyższone ryzyko potomstwa z niezrównoważonym kariotypem.
+    answer: true
+    explanation: W translokacji zrównoważonej materiał genetyczny nie ginie ani nie przybywa, więc nosiciel zwykle nie ma objawów. Do jego gamet mogą jednak trafić chromosomy z nadmiarem albo niedoborem materiału.
+
+  - id: bio-gen-101
+    type: mcq
+    cke: XIV.2.6
+    info: bio-gen-098
+    difficulty: 2
+    question: Jaki rodzaj aberracji powoduje zespół kociego krzyku?
+    options:
+      - Trisomia chromosomu 5
+      - Delecja fragmentu chromosomu 5
+      - Inwersja fragmentu chromosomu 5
+      - Duplikacja fragmentu chromosomu 5
+    answer: 1
+    explanation: Zespół kociego krzyku wywołuje utrata (delecja) fragmentu krótkiego ramienia chromosomu 5.
+
+  - id: bio-gen-102
+    type: card
+    cke: XIV.2.6
+    difficulty: 2
+    title: Aberracje liczbowe, aneuploidia
+    body: |-
+      **Aneuploidia** to brak lub nadmiar pojedynczych chromosomów:
+      - **trisomia** (2n + 1): trzy kopie danego chromosomu,
+      - **monosomia** (2n − 1): jedna kopia zamiast dwóch.
+
+      Przyczyną jest najczęściej **nondysjunkcja**, czyli nierozejście się chromosomów homologicznych (w anafazie I) albo chromatyd siostrzanych (w anafazie II) podczas mejozy. Powstają gamety n + 1 i n − 1, a po połączeniu z prawidłową gametą zygoty z trisomią lub monosomią. Ryzyko nondysjunkcji w komórkach jajowych rośnie z wiekiem matki.
+
+  - id: bio-gen-103
+    type: mcq
+    cke: XIV.2.6
+    info: bio-gen-102
+    difficulty: 2
+    question: Gameta z dodatkowym chromosomem (n + 1) połączyła się z prawidłową gametą (n). Co powstanie?
+    options:
+      - Zygota triploidalna (3n)
+      - Zygota z monosomią (2n − 1)
+      - Zygota z trisomią (2n + 1)
+      - Zygota tetraploidalna (4n)
+    answer: 2
+    explanation: n + 1 + n = 2n + 1, czyli trzy kopie jednego chromosomu. Triploidia i tetraploidia dotyczą całych zestawów chromosomów.
+
+  - id: bio-gen-104
+    type: cloze
+    cke: XIV.2.6
+    info: bio-gen-102
+    difficulty: 2
+    text: 'Nierozejście się chromosomów homologicznych lub chromatyd siostrzanych podczas mejozy to [[nondysjunkcja|non-disjunction]]. Prowadzi ona do aneuploidii, czyli braku lub nadmiaru [[pojedynczych chromosomów|pojedynczego chromosomu]].'
+
+  - id: bio-gen-105
+    type: card
+    cke: XIV.2.6
+    difficulty: 2
+    title: Aberracje liczbowe, poliploidia
+    body: |-
+      Aberracje liczbowe mogą też dotyczyć **całych zestawów** chromosomów. Organizmy mające więcej niż dwa zestawy to **poliploidy** (np. 3n, 4n, 6n).
+
+      Poliploidia jest częsta u roślin i ważna w hodowli: wiele roślin uprawnych to poliploidy (np. pszenica zwyczajna ma 6 zestawów chromosomów). Poliploidy często mają większe komórki i organy. Poliploidię można wywołać **kolchicyną**, która blokuje tworzenie wrzeciona podziałowego, więc zreplikowane chromosomy nie rozchodzą się do komórek potomnych.
+
+      U człowieka poliploidia zarodka (np. triploidia) prowadzi zwykle do poronienia.
+
+  - id: bio-gen-106
+    type: mcq
+    cke: XIV.2.6
+    info: bio-gen-105
+    difficulty: 2
+    question: Dlaczego kolchicyna wywołuje poliploidię u roślin?
+    options:
+      - Uszkadza wybrane geny i zmienia ich sekwencję
+      - Blokuje tworzenie wrzeciona podziałowego, więc zreplikowane chromosomy nie rozchodzą się do komórek potomnych
+      - Powoduje nierozejście się jednej pary chromosomów homologicznych
+      - Przyspiesza replikację DNA w interfazie
+    answer: 1
+    explanation: Bez wrzeciona podziałowego chromosomy nie są rozdzielane, więc komórka zachowuje podwojoną liczbę chromosomów (np. 2n przechodzi w 4n). Nierozejście się jednej pary daje aneuploidię, a nie poliploidię.
+
+  - id: bio-gen-107
+    type: tf
+    cke: XIV.2.6
+    info: bio-gen-105
+    difficulty: 2
+    statement: Poliploidia to zmiana liczby pojedynczych chromosomów, np. trisomia.
+    answer: false
+    explanation: Poliploidia dotyczy całych zestawów chromosomów. Brak lub nadmiar pojedynczych chromosomów to aneuploidia.
+
+  - id: bio-gen-108
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Mukowiscydoza
+    body: |-
+      **Mukowiscydoza** jest chorobą **autosomalną recesywną**, wywołaną mutacjami genu **CFTR** w chromosomie 7. Białko CFTR to kanał transportujący jony chlorkowe przez błony komórek wydzielających śluz, pot i soki trawienne. Przy jego wadzie śluz jest gęsty i lepki: zalega w drogach oddechowych (przewlekłe zakażenia płuc) i w przewodach trzustki (zaburzenia trawienia).
+
+      Chorują homozygoty recesywne; heterozygoty są zdrowymi nosicielami. Dwoje nosicieli ma przy każdym dziecku 1/4 szans na chore dziecko.
+
+  - id: bio-gen-109
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-108
+    difficulty: 2
+    question: Który opis podłoża mukowiscydozy jest poprawny?
+    options:
+      - Dziedziczenie autosomalne dominujące, mutacja genu kanału chlorkowego CFTR
+      - Dziedziczenie recesywne sprzężone z chromosomem X, mutacja genu CFTR
+      - Dziedziczenie autosomalne recesywne, mutacja genu enzymu przekształcającego fenyloalaninę
+      - Dziedziczenie autosomalne recesywne, mutacja genu kanału chlorkowego CFTR
+    answer: 3
+    explanation: Mukowiscydoza jest dziedziczona autosomalnie recesywnie, a gen CFTR (chromosom 7) koduje kanał chlorkowy. Mutacje genu enzymu przekształcającego fenyloalaninę powodują fenyloketonurię.
+
+  - id: bio-gen-110
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-108
+    difficulty: 1
+    statement: Zdrowi rodzice mogą mieć dziecko chore na mukowiscydozę.
+    answer: true
+    explanation: Mukowiscydoza jest autosomalna recesywna. Jeśli oboje rodzice są nosicielami (heterozygotami), każde dziecko ma 1/4 szans na genotyp homozygoty recesywnej.
+
+  - id: bio-gen-111
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Fenyloketonuria
+    body: |-
+      **Fenyloketonuria** jest chorobą **autosomalną recesywną**, wywołaną mutacjami genu **PAH** w chromosomie 12. Gen ten koduje enzym hydroksylazę fenyloalaninową, która przekształca aminokwas fenyloalaninę w tyrozynę. Gdy enzym nie działa, fenyloalanina gromadzi się we krwi i tkankach i uszkadza rozwijający się mózg (niepełnosprawność intelektualna).
+
+      Chorobę wykrywa się w **badaniach przesiewowych noworodków**. Leczenie to dieta ubogobiałkowa z ograniczeniem fenyloalaniny (także bez słodzika aspartamu), dzięki której dziecko może rozwijać się prawidłowo.
+
+  - id: bio-gen-112
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-111
+    difficulty: 2
+    question: Na czym polega leczenie fenyloketonurii?
+    options:
+      - Na podawaniu brakującego czynnika krzepnięcia
+      - Na diecie z ograniczeniem fenyloalaniny
+      - Na diecie bogatej w białko zwierzęce
+      - Na podawaniu dodatkowej fenyloalaniny
+    answer: 1
+    explanation: Chorzy nie przekształcają fenyloalaniny, więc ogranicza się jej ilość w diecie (dieta ubogobiałkowa, bez aspartamu). Czynniki krzepnięcia podaje się w hemofilii.
+
+  - id: bio-gen-113
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-111
+    difficulty: 2
+    statement: W fenyloketonurii fenyloalanina gromadzi się w organizmie, bo nie działa enzym przekształcający ją w tyrozynę.
+    answer: true
+    explanation: Mutacje genu PAH powodują brak lub silne obniżenie aktywności hydroksylazy fenyloalaninowej, a nadmiar fenyloalaniny uszkadza mózg.
+
+  - id: bio-gen-114
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Pląsawica Huntingtona
+    body: |-
+      **Pląsawica Huntingtona** (choroba Huntingtona) jest chorobą **autosomalną dominującą**: do zachorowania wystarcza jeden zmutowany allel genu **HTT** w chromosomie 4. Mutacja polega na zwielokrotnieniu powtórzeń trójki nukleotydów **CAG** (prawidłowo ok. 10–35 powtórzeń, przy 40 i więcej choroba rozwija się prawie zawsze).
+
+      Choroba niszczy komórki nerwowe mózgu: pojawiają się mimowolne ruchy, zaburzenia psychiczne i otępienie. Objawy zwykle zaczynają się w wieku ok. 30–50 lat, często już po urodzeniu dzieci. Każde dziecko chorego rodzica (heterozygoty) ma 1/2 szans na odziedziczenie mutacji.
+
+  - id: bio-gen-115
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-114
+    difficulty: 2
+    question: Jaki jest sposób dziedziczenia pląsawicy Huntingtona i rodzaj wywołującej ją mutacji?
+    options:
+      - Autosomalny recesywny, zwielokrotnienie powtórzeń trójki CAG w genie HTT
+      - Autosomalny dominujący, zwielokrotnienie powtórzeń trójki CAG w genie HTT
+      - Recesywny sprzężony z chromosomem X, zwielokrotnienie powtórzeń CAG
+      - Autosomalny dominujący, trisomia chromosomu 4
+    answer: 1
+    explanation: Pląsawicę Huntingtona dziedziczy się autosomalnie dominująco (wystarcza jeden zmutowany allel), a mutacja polega na zwielokrotnieniu powtórzeń CAG w genie HTT w chromosomie 4.
+
+  - id: bio-gen-116
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-114
+    difficulty: 2
+    statement: Dziecko chorego na pląsawicę Huntingtona heterozygoty i zdrowej osoby ma 1/4 szans na odziedziczenie mutacji.
+    answer: false
+    explanation: Choroba jest autosomalna dominująca. Chory heterozygota przekazuje zmutowany allel połowie gamet, więc każde dziecko ma 1/2 szans.
+
+  - id: bio-gen-117
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Hemofilia
+    body: |-
+      **Hemofilia** to zaburzenie krzepnięcia krwi dziedziczone **recesywnie w sprzężeniu z chromosomem X**. Hemofilię A wywołują mutacje genu czynnika krzepnięcia **VIII**, a hemofilię B genu czynnika **IX**; oba geny leżą w chromosomie X.
+
+      Chorują głównie mężczyźni (hemizygoty $X^h Y$). Kobiety heterozygoty są zwykle nosicielkami. Chorym grożą przedłużające się krwawienia i wylewy krwi do stawów; leczenie polega na podawaniu brakującego czynnika krzepnięcia.
+
+  - id: bio-gen-118
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-117
+    difficulty: 2
+    question: Co jest przyczyną hemofilii A?
+    options:
+      - Mutacja genu czynnika krzepnięcia VIII w chromosomie X
+      - Mutacja genu czynnika krzepnięcia VIII w chromosomie Y
+      - Mutacja genu czynnika krzepnięcia IX w chromosomie X
+      - Brak jednego chromosomu X w kariotypie
+    answer: 0
+    explanation: Hemofilia A wynika z mutacji genu czynnika VIII leżącego w chromosomie X. Mutacje genu czynnika IX powodują hemofilię B.
+
+  - id: bio-gen-119
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-117
+    difficulty: 1
+    statement: Hemofilia występuje znacznie częściej u mężczyzn niż u kobiet.
+    answer: true
+    explanation: Geny czynników krzepnięcia VIII i IX leżą w chromosomie X, a mężczyzna jako hemizygota choruje już przy jednym allelu recesywnym.
+
+  - id: bio-gen-120
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Daltonizm
+    body: |-
+      **Daltonizm** (zaburzenie rozróżniania barwy czerwonej i zielonej) wynika z mutacji genów barwników światłoczułych czopków, leżących w chromosomie **X**. Dziedziczy się **recesywnie w sprzężeniu z chromosomem X**.
+
+      Dlatego występuje znacznie częściej u mężczyzn niż u kobiet (w populacjach północnoeuropejskich ok. 1 na 12 mężczyzn i ok. 1 na 200 kobiet). Kobieta daltonistka ma allel daltonizmu w obu chromosomach X, więc jej ojciec jest daltonistą, a wszyscy jej synowie też będą daltonistami.
+
+  - id: bio-gen-121
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-120
+    difficulty: 3
+    question: Kobieta daltonistka ma dzieci z mężczyzną o prawidłowym widzeniu barw. Co można powiedzieć o ich dzieciach?
+    options:
+      - Wszyscy synowie będą daltonistami, a córki nosicielkami
+      - Wszystkie dzieci będą daltonistami
+      - Połowa synów i połowa córek będzie daltonistami
+      - Synowie będą widzieć barwy prawidłowo, a córki będą daltonistkami
+    answer: 0
+    explanation: Matka $X^d X^d$ przekazuje allel $d$ każdemu dziecku. Synowie ($X^d Y$) są daltonistami, a córki dostają od ojca $X^D$, więc są nosicielkami ($X^D X^d$).
+
+  - id: bio-gen-122
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-120
+    difficulty: 2
+    statement: Ojciec kobiety daltonistki musi być daltonistą.
+    answer: true
+    explanation: Kobieta daltonistka ma allel daltonizmu w obu chromosomach X, a jeden z nich otrzymała od ojca. Ojciec ma tylko jeden chromosom X, więc jest daltonistą.
+
+  - id: bio-gen-123
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Zespół Downa
+    body: |-
+      **Zespół Downa** wywołuje nadmiar materiału chromosomu 21. Najczęściej jest to **trisomia 21**: kariotyp 47,XX,+21 lub 47,XY,+21, powstały zwykle wskutek nondysjunkcji w mejozie (głównie przy powstawaniu komórki jajowej). Ryzyko rośnie z wiekiem matki. Ta postać nie jest dziedziczona po rodzicach.
+
+      Rzadziej występuje **postać translokacyjna**: dodatkowa kopia chromosomu 21 (cała lub jej część) jest przyłączona do innego chromosomu (najczęściej 14), więc kariotyp ma 46 chromosomów. Ta postać może być dziedziczona po zdrowym rodzicu, który jest nosicielem zrównoważonej translokacji.
+
+      Objawy: niepełnosprawność intelektualna, charakterystyczne rysy twarzy, często wady serca.
+
+  - id: bio-gen-124
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-123
+    difficulty: 3
+    question: U dziecka z zespołem Downa kariotyp ma 46 chromosomów. Jak to wyjaśnić?
+    options:
+      - Dodatkowa kopia chromosomu 21 jest przyłączona do innego chromosomu (translokacja)
+      - Dziecko ma monosomię chromosomu 21
+      - Zespół Downa jest wywołany mutacją genową, a nie aberracją chromosomową
+      - Dziecko ma delecję fragmentu chromosomu 21
+    answer: 0
+    explanation: W postaci translokacyjnej nadmiarowa kopia chromosomu 21 jest połączona z innym chromosomem, więc liczba chromosomów wynosi 46, a skutki są jak w trisomii 21.
+
+  - id: bio-gen-125
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-123
+    difficulty: 2
+    statement: Ryzyko urodzenia dziecka z trisomią 21 rośnie wraz z wiekiem matki.
+    answer: true
+    explanation: Trisomia 21 powstaje głównie przez nondysjunkcję przy powstawaniu komórek jajowych, a ryzyko tego błędu rośnie z wiekiem kobiety.
+
+  - id: bio-gen-126
+    type: card
+    cke: XIV.2.7
+    difficulty: 2
+    title: Zespoły Klinefeltera i Turnera
+    body: |-
+      Aneuploidie chromosomów płci, powstające zwykle wskutek nondysjunkcji i niedziedziczone po rodzicach:
+      - **zespół Klinefeltera**: kariotyp **47,XXY**, mężczyzna (ma chromosom Y z genem SRY); małe jądra, niedobór testosteronu, zwykle niepłodność,
+      - **zespół Turnera**: kariotyp **45,X** (monosomia chromosomu X), kobieta; niski wzrost, niewykształcone jajniki, zwykle niepłodność i brak samoistnego dojrzewania płciowego, częste wady serca.
+
+  - id: bio-gen-127
+    type: pairs
+    cke: XIV.2.7
+    info: bio-gen-126
+    difficulty: 2
+    prompt: Dopasuj kariotyp do opisu.
+    pairs:
+      - ['47,XXY', 'zespół Klinefeltera, płeć męska']
+      - ['45,X', 'zespół Turnera, płeć żeńska']
+      - ['46,XY', prawidłowy kariotyp mężczyzny]
+      - ['46,XX', prawidłowy kariotyp kobiety]
+
+  - id: bio-gen-128
+    type: tf
+    cke: XIV.2.7
+    info: bio-gen-126
+    difficulty: 2
+    statement: Osoba z zespołem Klinefeltera (47,XXY) jest kobietą, bo ma dwa chromosomy X.
+    answer: false
+    explanation: O płci męskiej decyduje obecność chromosomu Y z genem SRY, więc osoba XXY jest mężczyzną (zwykle niepłodnym).
+
+  - id: bio-gen-129
+    type: mcq
+    cke: XIV.2.7
+    info: bio-gen-126
+    difficulty: 2
+    question: Która cecha jest typowa dla zespołu Turnera?
+    options:
+      - Kariotyp 47,XXY i płeć męska
+      - Kariotyp 45,X, niski wzrost i niewykształcone jajniki
+      - Kariotyp 47,XX,+21 i niepełnosprawność intelektualna
+      - Kariotyp 45,X i płeć męska
+    answer: 1
+    explanation: Zespół Turnera to monosomia chromosomu X (45,X) u kobiet, z niskim wzrostem i niewykształconymi jajnikami. Bez chromosomu Y (genu SRY) nie rozwija się płeć męska; 47,XXY to zespół Klinefeltera.
+
+  - id: bio-gen-130
+    type: card
+    cke: XIV.2.8
+    difficulty: 2
+    title: Czynniki mutagenne
+    body: |-
+      **Mutageny** to czynniki zwiększające częstość mutacji:
+      - **fizyczne**: promieniowanie jonizujące (rentgenowskie, gamma), które m.in. rozrywa nici DNA, oraz promieniowanie UV, które powoduje łączenie się sąsiednich tymin w dimery,
+      - **chemiczne**: np. składniki dymu tytoniowego (m.in. benzo[a]piren), formaldehyd,
+      - **biologiczne**: niektóre wirusy, np. HPV i wirus zapalenia wątroby typu B (HBV).
+
+      Mutacje zachodzą też spontanicznie, np. jako błędy replikacji, ale mutageny znacznie zwiększają ich częstość.
+
+  - id: bio-gen-131
+    type: pairs
+    cke: XIV.2.8
+    info: bio-gen-130
+    difficulty: 1
+    prompt: Dopasuj mutagen do jego rodzaju.
+    pairs:
+      - [promieniowanie UV, mutagen fizyczny]
+      - ['benzo[a]piren z dymu tytoniowego', mutagen chemiczny]
+      - [wirus HPV, mutagen biologiczny]
+
+  - id: bio-gen-132
+    type: tf
+    cke: XIV.2.8
+    info: bio-gen-130
+    difficulty: 2
+    statement: Promieniowanie UV uszkadza DNA głównie przez rozrywanie nici, a promieniowanie jonizujące przez tworzenie dimerów tyminowych.
+    answer: false
+    explanation: 'Jest odwrotnie: UV powoduje tworzenie dimerów sąsiednich tymin, a promieniowanie jonizujące rozrywa nici DNA.'
+
+  - id: bio-gen-133
+    type: card
+    cke: XIV.2.8
+    difficulty: 2
+    title: Mutageny a ryzyko chorób
+    body: |-
+      Im dłuższy i silniejszy kontakt z mutagenem, tym więcej mutacji w komórkach i tym większe ryzyko chorób:
+      - mutacje w komórkach **somatycznych** mogą prowadzić do **nowotworów**, np. UV: nowotwory skóry, w tym czerniak; dym tytoniowy: rak płuca; promieniowanie jonizujące: m.in. białaczki; HPV: rak szyjki macicy; HBV: rak wątroby,
+      - mutacje w komórkach, z których powstają gamety, mogą wywołać choroby genetyczne u potomstwa.
+
+      Profilaktyka: ochrona przed słońcem (filtry UV, unikanie solarium), niepalenie, wykonywanie badań z promieniowaniem tylko wtedy, gdy są potrzebne, ochrona osobista w pracy z substancjami szkodliwymi, szczepienia przeciw HPV i HBV.
+
+  - id: bio-gen-134
+    type: mcq
+    cke: XIV.2.8
+    info: bio-gen-133
+    difficulty: 2
+    question: Które działanie zmniejsza ryzyko raka szyjki macicy związanego z czynnikiem biologicznym?
+    options:
+      - Stosowanie filtrów UV
+      - Szczepienie przeciw HPV
+      - Szczepienie przeciw HBV
+      - Unikanie badań rentgenowskich
+    answer: 1
+    explanation: Zakażenie HPV zwiększa ryzyko raka szyjki macicy, a szczepienie chroni przed zakażeniem. Szczepienie przeciw HBV chroni przed zapaleniem wątroby typu B i związanym z nim rakiem wątroby.
+
+  - id: bio-gen-135
+    type: tf
+    cke: XIV.2.8
+    info: bio-gen-133
+    difficulty: 2
+    statement: Mutacja wywołana promieniowaniem UV w komórce skóry może przyczynić się do rozwoju nowotworu u tej osoby, ale nie zostanie przekazana jej dzieciom.
+    answer: true
+    explanation: 'Komórka skóry jest somatyczna: jej mutacja może zapoczątkować nowotwór, ale nie trafia do gamet.'
+
+  - id: bio-gen-136
+    type: card
+    cke: XIV.2.9
+    difficulty: 2
+    title: Protoonkogeny i onkogeny
+    body: |-
+      **Protoonkogeny** to prawidłowe geny kodujące białka **pobudzające** podziały komórki (np. czynniki wzrostu, ich receptory i białka przekazujące sygnał do podziału).
+
+      Mutacja może zmienić protoonkogen w **onkogen**: białko jest nadmiernie aktywne albo produkowane w nadmiarze i stale pobudza komórkę do podziałów, także bez sygnału z zewnątrz. Wystarczy mutacja **jednego allelu**, bo nadmiernie aktywne białko działa niezależnie od prawidłowego allelu.
+
+  - id: bio-gen-137
+    type: mcq
+    cke: XIV.2.9
+    info: bio-gen-136
+    difficulty: 2
+    question: Jak mutacja protoonkogenu przyczynia się do transformacji nowotworowej?
+    options:
+      - Wyłącza białko hamujące cykl komórkowy
+      - Uniemożliwia naprawę uszkodzeń DNA
+      - Powstaje onkogen, którego produkt stale pobudza komórkę do podziałów
+      - Uruchamia apoptozę komórki
+    answer: 2
+    explanation: Onkogen to zmutowany protoonkogen; jego nadmiernie aktywne białko pobudza podziały. Utrata hamowania cyklu i naprawy DNA to skutki mutacji genów supresorowych i genów naprawy DNA.
+
+  - id: bio-gen-138
+    type: tf
+    cke: XIV.2.9
+    info: bio-gen-136
+    difficulty: 3
+    statement: Aby protoonkogen przyczynił się do niekontrolowanych podziałów komórki, mutacja musi objąć oba jego allele.
+    answer: false
+    explanation: Wystarcza mutacja jednego allelu, bo powstały onkogen daje nadmiernie aktywne białko niezależnie od drugiego, prawidłowego allelu.
+
+  - id: bio-gen-139
+    type: card
+    cke: XIV.2.9
+    difficulty: 2
+    title: Geny supresorowe i geny naprawy DNA
+    body: |-
+      **Geny supresorowe** kodują białka **hamujące** podziały. Przykład: gen **TP53** i białko p53, zwane „strażnikiem genomu”: przy uszkodzeniu DNA zatrzymuje cykl komórkowy do czasu naprawy, a gdy naprawa jest niemożliwa, uruchamia **apoptozę**. Mutacje TP53 występują w ok. połowie nowotworów człowieka. Do utraty hamowania zwykle potrzebna jest mutacja **obu alleli** genu supresorowego.
+
+      **Geny naprawy DNA** (np. BRCA1, BRCA2) kodują białka usuwające uszkodzenia DNA. Gdy nie działają, mutacje w innych genach, w tym w protoonkogenach i genach supresorowych, gromadzą się szybciej. Odziedziczenie zmutowanego allelu BRCA1 lub BRCA2 znacznie zwiększa ryzyko raka piersi.
+
+  - id: bio-gen-140
+    type: mcq
+    cke: XIV.2.9
+    info: bio-gen-139
+    difficulty: 2
+    question: Jaką rolę pełni białko p53 w komórce z uszkodzonym DNA?
+    options:
+      - Pobudza komórkę do szybszych podziałów
+      - Zatrzymuje cykl komórkowy do czasu naprawy, a gdy naprawa jest niemożliwa, uruchamia apoptozę
+      - Przyspiesza replikację, aby komórka szybciej zastąpiła uszkodzone DNA
+      - Przenosi uszkodzony fragment DNA do innego chromosomu
+    answer: 1
+    explanation: p53, produkt genu supresorowego TP53, zatrzymuje podziały komórki z uszkodzonym DNA i uruchamia apoptozę, gdy uszkodzenia nie da się naprawić.
+
+  - id: bio-gen-141
+    type: tf
+    cke: XIV.2.9
+    info: bio-gen-139
+    difficulty: 2
+    statement: Niesprawność genów naprawy DNA zwiększa ryzyko nowotworu, bo w komórce szybciej gromadzą się mutacje innych genów.
+    answer: true
+    explanation: Białka naprawy DNA usuwają uszkodzenia. Bez nich mutacje, także w protoonkogenach i genach supresorowych, utrwalają się częściej.
+
+  - id: bio-gen-142
+    type: cloze
+    cke: XIV.2.9
+    info: bio-gen-139
+    difficulty: 2
+    text: 'Gen TP53 jest genem [[supresorowym|supresorowy]], a jego białko p53 przy uszkodzeniu DNA niemożliwym do naprawy uruchamia [[apoptozę|apoptoza]] komórki.'
+
+  - id: bio-gen-143
+    type: card
+    cke: XIV.2.9
+    difficulty: 2
+    title: Transformacja nowotworowa
+    body: |-
+      **Transformacja nowotworowa** to przekształcenie prawidłowej komórki w nowotworową. Zwykle wymaga **nagromadzenia kilku mutacji** w jednej linii komórek (dlatego ryzyko większości nowotworów rośnie z wiekiem), obejmujących:
+      - protoonkogeny (przekształcenie w onkogeny),
+      - geny supresorowe (utrata hamowania podziałów i apoptozy),
+      - geny naprawy DNA (szybsze gromadzenie się kolejnych mutacji).
+
+      Komórka nowotworowa dzieli się w sposób niekontrolowany i unika apoptozy, a w nowotworach złośliwych nacieka sąsiednie tkanki i tworzy przerzuty.
+
+  - id: bio-gen-144
+    type: mcq
+    cke: XIV.2.9
+    info: bio-gen-143
+    difficulty: 2
+    question: Która zmiana NIE sprzyja transformacji nowotworowej komórki?
+    options:
+      - Przekształcenie protoonkogenu w onkogen
+      - Utrata funkcji obu alleli genu supresorowego
+      - Mutacja wyłączająca gen naprawy DNA
+      - Sprawne działanie białka p53 po uszkodzeniu DNA
+    answer: 3
+    explanation: Sprawne białko p53 zatrzymuje podziały komórek z uszkodzonym DNA i uruchamia ich apoptozę, więc przeciwdziała nowotworom. Pozostałe zmiany sprzyjają transformacji.
+
+  - id: bio-gen-145
+    type: tf
+    cke: XIV.2.9
+    info: bio-gen-143
+    difficulty: 2
+    statement: Do transformacji nowotworowej zwykle wystarcza pojedyncza mutacja jednego genu.
+    answer: false
+    explanation: Transformacja zwykle wymaga nagromadzenia kilku mutacji (w protoonkogenach, genach supresorowych i genach naprawy DNA), dlatego ryzyko nowotworów rośnie z wiekiem.

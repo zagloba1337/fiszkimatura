@@ -1,0 +1,367 @@
+# Biologia (rozszerzona), Tkanki roślinne: twórcze, okrywające, miękisze, wzmacniające, przewodzące, wiązki przewodzące,
+# rozpoznawanie tkanek i związek budowy z funkcją, połączenia międzykomórkowe (blaszka środkowa, plazmodesmy, jamki).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-tkanki-roslinne
+subject: biologia
+title: Tkanki roślinne
+cke: 'IX. Różnorodność roślin: tkanki roślinne'
+order: 56
+items:
+  - id: bio-rtk-001
+    type: card
+    cke: IX.2.3
+    difficulty: 1
+    title: Tkanki twórcze (merystemy)
+    body: |-
+      **Merystemy** zbudowane są z małych, żywych komórek o cienkich ścianach, z dużym jądrem, gęstą cytoplazmą i bez dużej wakuoli. Komórki te intensywnie się dzielą.
+      - **merystemy pierwotne**: stożki wzrostu na szczytach pędu i korzenia (wzrost na długość) oraz merystemy wstawowe u nasady międzywęźli traw,
+      - **merystemy wtórne**: **kambium** (przyrost na grubość) i **felogen** (wytwarzanie korka).
+
+      Pozostałe tkanki to **tkanki stałe**, których komórki zwykle już się nie dzielą.
+
+  - id: bio-rtk-002
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-001
+    difficulty: 1
+    question: "Który opis pasuje do komórek tkanki twórczej?"
+    options:
+      - "Małe, cienkościenne, z dużym jądrem i bez dużej wakuoli"
+      - "Martwe, o grubych, zdrewniałych ścianach"
+      - "Żywe, z dużą wakuolą i licznymi chloroplastami"
+      - "Żywe, bez jądra, połączone płytkami sitowymi"
+    answer: 0
+    explanation: "Komórki merystemu stale się dzielą: są małe, mają duże jądro, gęstą cytoplazmę i cienkie ściany. Pozostałe opisy dotyczą kolejno sklerenchymy, miękiszu asymilacyjnego i rurek sitowych."
+
+  - id: bio-rtk-003
+    type: pairs
+    cke: IX.2.3
+    info: bio-rtk-001
+    difficulty: 2
+    prompt: "Dopasuj merystem do jego funkcji."
+    pairs:
+      - ['Stożek wzrostu korzenia', 'Wzrost korzenia na długość']
+      - ['Kambium', 'Przyrost łodygi na grubość']
+      - ['Felogen', 'Wytwarzanie korka']
+      - ['Merystem wstawowy', 'Wydłużanie się międzywęźli traw']
+
+  - id: bio-rtk-004
+    type: card
+    cke: IX.2.3
+    difficulty: 1
+    title: Skórka i skórka korzenia
+    body: |-
+      **Skórka (epiderma)** okrywa młode organy. To zwykle jedna warstwa ściśle przylegających, żywych komórek bez chloroplastów (wyjątek: komórki szparkowe). Ściany zewnętrzne pokrywa **kutykula** (kutyna i woski), ograniczająca parowanie i chroniąca przed patogenami. Wytwory skórki to **aparaty szparkowe** (wymiana gazowa) i **włoski** (np. ograniczają parowanie, chronią przed roślinożercami).
+
+      **Skórka korzenia (ryzoderma)** nie ma kutykuli, a jej komórki tworzą **włośniki**, które zwiększają powierzchnię pobierania wody i soli mineralnych.
+
+  - id: bio-rtk-005
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-004
+    difficulty: 1
+    statement: "Skórka korzenia w strefie włośnikowej, podobnie jak skórka liścia, jest pokryta kutykulą."
+    answer: false
+    explanation: "Ryzoderma nie ma kutykuli, która utrudniałaby pobieranie wody. Ma za to włośniki."
+
+  - id: bio-rtk-007
+    type: card
+    cke: IX.2.3
+    difficulty: 2
+    title: Korek
+    body: |-
+      **Korek (felema)** zastępuje skórkę na starszych łodygach i korzeniach roślin drzewiastych. Wytwarza go **felogen**. Komórki korka są martwe i ściśle do siebie przylegają, a ich ściany są wysycone **suberyną**, dlatego korek jest nieprzepuszczalny dla wody i gazów. Chroni przed utratą wody, urazami, patogenami i zmianami temperatury.
+
+      Wymianę gazową żywych tkanek pod korkiem umożliwiają **przetchlinki**: miejsca, w których komórki są ułożone luźno, z przestworami.
+
+  - id: bio-rtk-008
+    type: cloze
+    cke: IX.2.3
+    info: bio-rtk-007
+    difficulty: 2
+    text: "Ściany martwych komórek korka są wysycone [[suberyną|suberyna]], a korek wytwarza tkanka twórcza zwana [[felogenem|felogen|fellogenem|fellogen]]."
+
+  - id: bio-rtk-009
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-007
+    difficulty: 2
+    question: "Dlaczego w korku występują przetchlinki?"
+    options:
+      - "Korek jest nieprzepuszczalny dla gazów, a żywe tkanki pod nim muszą wymieniać gazy"
+      - "Przez przetchlinki wyparowuje nadmiar wody z drewna"
+      - "Przez przetchlinki wnikają do pnia sole mineralne"
+      - "Przetchlinki wytwarzają nowe warstwy korka"
+    answer: 0
+    explanation: "Suberyna czyni korek nieprzepuszczalnym dla gazów. Przetchlinki, z luźno ułożonymi komórkami, pozwalają tkankom pod korkiem oddychać."
+
+  - id: bio-rtk-010
+    type: card
+    cke: IX.2.3
+    difficulty: 1
+    title: Miękisze
+    body: |-
+      **Miękisz (parenchyma)** tworzą żywe komórki o cienkich ścianach celulozowych, z dużymi wakuolami i przestworami międzykomórkowymi. Rodzaje:
+      - **asymilacyjny**: z licznymi chloroplastami, w liściach (palisadowy i gąbczasty), przeprowadza fotosyntezę,
+      - **spichrzowy**: gromadzi materiały zapasowe, np. skrobię w bulwach ziemniaka,
+      - **wodny**: komórki z dużymi wakuolami magazynującymi wodę, u sukulentów (np. aloes),
+      - **powietrzny (aerenchyma)**: z bardzo dużymi przestworami, u roślin wodnych i bagiennych; ułatwia przewietrzanie organów i utrzymywanie się na wodzie.
+
+  - id: bio-rtk-011
+    type: pairs
+    cke: IX.2.3
+    info: bio-rtk-010
+    difficulty: 1
+    prompt: "Dopasuj rodzaj miękiszu do miejsca, w którym typowo występuje."
+    pairs:
+      - ['Miękisz asymilacyjny', 'Wnętrze blaszki liścia']
+      - ['Miękisz spichrzowy', 'Bulwa ziemniaka']
+      - ['Miękisz wodny', 'Mięsiste liście aloesu']
+      - ['Miękisz powietrzny', 'Łodyga rośliny wodnej']
+
+  - id: bio-rtk-012
+    type: card
+    cke: IX.2.3
+    difficulty: 2
+    title: Kolenchyma i sklerenchyma
+    body: |-
+      Tkanki wzmacniające:
+      - **Kolenchyma (zwarcica)**: komórki **żywe**, o ścianach celulozowych zgrubiałych nierównomiernie (np. w narożach). Jest wytrzymała, a przy tym elastyczna i nie hamuje wzrostu, dlatego wzmacnia **rosnące** organy: młode łodygi i ogonki liściowe.
+      - **Sklerenchyma (twardzica)**: komórki zwykle **martwe**, o grubych ścianach zgrubiałych równomiernie i zwykle **zdrewniałych**. Wzmacnia organy, które zakończyły wzrost. Tworzy **włókna** (długie, wrzecionowate, np. włókna lnu) i **sklereidy** (komórki kamienne, np. w miąższu gruszki i łupinie orzecha).
+
+  - id: bio-rtk-013
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-012
+    difficulty: 2
+    question: "Czym kolenchyma różni się od sklerenchymy?"
+    options:
+      - "Ma żywe komórki o nierównomiernie zgrubiałych, celulozowych ścianach"
+      - "Ma martwe komórki o równomiernie zgrubiałych, zdrewniałych ścianach"
+      - "Występuje głównie w organach, które zakończyły wzrost"
+      - "Tworzy komórki kamienne w miąższu gruszki"
+    answer: 0
+    explanation: "Żywe komórki i nierównomiernie zgrubiałe ściany celulozowe to cechy kolenchymy. Pozostałe opisy dotyczą sklerenchymy."
+
+  - id: bio-rtk-014
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-012
+    difficulty: 2
+    statement: "Kolenchyma wzmacnia głównie organy, które zakończyły wzrost."
+    answer: false
+    explanation: "Kolenchyma jest elastyczna i nie hamuje wzrostu, dlatego wzmacnia organy rosnące. Organy, które zakończyły wzrost, wzmacnia sklerenchyma."
+
+  - id: bio-rtk-015
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-012
+    difficulty: 1
+    statement: "Sklereidy (komórki kamienne) nadają twardość miąższowi gruszki."
+    answer: true
+    explanation: "Sklereidy to rodzaj sklerenchymy o grubych, zdrewniałych ścianach; w gruszce tworzą twarde grudki."
+
+  - id: bio-rtk-016
+    type: card
+    cke: IX.2.3
+    difficulty: 2
+    title: Drewno (ksylem)
+    body: |-
+      **Drewno** przewodzi wodę z solami mineralnymi od korzeni w górę rośliny. Jego elementy przewodzące są w stanie dojrzałym **martwe** (bez protoplastów), a ich ściany są zgrubiałe i zdrewniałe, co chroni je przed zapadnięciem się:
+      - **cewki**: wydłużone komórki o zaostrzonych końcach; woda przepływa między nimi przez **jamki**; przeważają u paprotników i nagonasiennych,
+      - **naczynia**: rury z członów, których ściany poprzeczne zanikły (perforacje); przewodzą szybciej, są typowe dla okrytonasiennych.
+
+      W drewnie są też żywe komórki **miękiszu drzewnego** i wzmacniające **włókna drzewne**.
+
+  - id: bio-rtk-017
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-016
+    difficulty: 2
+    question: "Który element drewna przewodzi wodę najsprawniej i jest typowy dla roślin okrytonasiennych?"
+    options:
+      - "Naczynie"
+      - "Cewka"
+      - "Rurka sitowa"
+      - "Włókno drzewne"
+    answer: 0
+    explanation: "Naczynia to ciągłe rury z członów o zanikłych ścianach poprzecznych. Cewki przewodzą wolniej, przez jamki; rurki sitowe należą do łyka, a włókna wzmacniają."
+
+  - id: bio-rtk-018
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-016
+    difficulty: 1
+    statement: "Dojrzałe człony naczyń są żywymi komórkami z dużą wakuolą."
+    answer: false
+    explanation: "Elementy przewodzące drewna (naczynia i cewki) są w stanie dojrzałym martwe, mają tylko zdrewniałe ściany."
+
+  - id: bio-rtk-019
+    type: card
+    cke: IX.2.3
+    difficulty: 2
+    title: Łyko (floem)
+    body: |-
+      **Łyko** przewodzi produkty fotosyntezy (głównie sacharozę) z liści do miejsc ich zużycia lub magazynowania, czyli w różnych kierunkach.
+      - **rurki sitowe**: rzędy żywych komórek (członów) bez jądra, o cienkich ścianach celulozowych; ściany poprzeczne mają liczne pory i tworzą **płytki sitowe**,
+      - **komórki przyrurkowe**: żywe, z jądrem i licznymi mitochondriami; połączone z członami rurek licznymi plazmodesmami, kierują ich funkcjonowaniem,
+      - **miękisz łykowy** i **włókna łykowe**.
+
+      Na przekroju człony rurek sitowych rozpoznaje się po cienkich ścianach i towarzyszących im małych komórkach przyrurkowych.
+
+  - id: bio-rtk-020
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-019
+    difficulty: 3
+    question: "Po czym na przekroju poprzecznym wiązki odróżnisz człony rurek sitowych od członów naczyń?"
+    options:
+      - "Mają cienkie ściany i towarzyszą im komórki przyrurkowe"
+      - "Mają grube, zdrewniałe ściany"
+      - "Każdy człon ma duże jądro"
+      - "Nie zawierają cytoplazmy"
+    answer: 0
+    explanation: "Człony rurek sitowych mają cieńsze, celulozowe ściany i sąsiadują z komórkami przyrurkowymi. Grube, zdrewniałe ściany i brak cytoplazmy mają człony naczyń; człony rurek nie mają jądra."
+
+  - id: bio-rtk-021
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-019
+    difficulty: 2
+    statement: "Dojrzałe człony rurek sitowych nie mają jądra, a ich funkcjonowanie wspierają komórki przyrurkowe."
+    answer: true
+    explanation: "Człony rurek są żywe, ale bez jądra; komórki przyrurkowe, połączone z nimi plazmodesmami, kierują ich funkcjonowaniem."
+
+  - id: bio-rtk-022
+    type: card
+    cke: IX.2.3
+    difficulty: 3
+    title: Zdrewnienie ścian a rozpoznawanie tkanek
+    body: |-
+      **Lignina** usztywnia ściany komórkowe. Zdrewniałe ściany mają: człony naczyń, cewki, włókna drzewne i zwykle sklerenchyma. Nie są zdrewniałe ściany miękiszu, kolenchymy, rurek sitowych i komórek przyrurkowych.
+
+      Na preparatach barwi się ściany dwoma barwnikami: **safranina** barwi ściany zdrewniałe na czerwono, a **zieleń świetlista** ściany celulozowe (niezdrewniałe) na niebieskozielono. Dzięki temu na przekroju wiązki elementy drewna i sklerenchymę łatwo odróżnić od łyka i miękiszu.
+
+  - id: bio-rtk-023
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-022
+    difficulty: 3
+    question: "Przekrój wiązki przewodzącej zabarwiono safraniną i zielenią świetlistą. Ściany których elementów będą czerwone?"
+    options:
+      - "Członów naczyń i włókien sklerenchymatycznych"
+      - "Członów rurek sitowych i komórek miękiszu"
+      - "Komórek przyrurkowych i kolenchymy"
+      - "Członów naczyń i członów rurek sitowych"
+    answer: 0
+    explanation: "Safranina barwi na czerwono ściany zdrewniałe, a zdrewniałe są ściany naczyń i sklerenchymy. Rurki sitowe, miękisz i kolenchyma mają ściany celulozowe."
+
+  - id: bio-rtk-024
+    type: card
+    cke: IX.2.3
+    difficulty: 3
+    title: Wiązki przewodzące
+    body: |-
+      Drewno i łyko tworzą zwykle **wiązki przewodzące**:
+      - **kolateralne**: drewno i łyko leżą obok siebie, łyko od strony zewnętrznej organu. **Otwarte**, gdy między nimi jest kambium (dwuliścienne, nagonasienne; umożliwia przyrost na grubość); **zamknięte**, bez kambium (jednoliścienne, np. kukurydza),
+      - **koncentryczne**: jedna tkanka otacza drugą, np. u paproci drewno otoczone łykiem,
+      - **promieniste**: pasma drewna i łyka leżą na przemian, na różnych promieniach; występują w korzeniu.
+
+  - id: bio-rtk-025
+    type: tf
+    cke: IX.2.3
+    info: bio-rtk-024
+    difficulty: 2
+    statement: "Wiązki zamknięte, typowe dla łodyg jednoliściennych, nie zawierają kambium."
+    answer: true
+    explanation: "Brak kambium oznacza, że wiązka nie może wytwarzać drewna i łyka wtórnego; dlatego jednoliścienne zwykle nie przyrastają na grubość jak drzewa dwuliścienne."
+
+  - id: bio-rtk-026
+    type: mcq
+    cke: IX.2.3
+    info: bio-rtk-024
+    difficulty: 2
+    question: "W którym organie występuje wiązka promienista?"
+    options:
+      - "W korzeniu"
+      - "W łodydze kukurydzy"
+      - "W łodydze drzewa liściastego"
+      - "W kłączu paproci"
+    answer: 0
+    explanation: "Wiązka promienista, z pasmami drewna i łyka na przemian, jest typowa dla korzenia. Łodygi mają wiązki kolateralne, a paprocie koncentryczne."
+
+  - id: bio-rtk-027
+    type: card
+    cke: IX.2.4
+    difficulty: 2
+    title: Połączenia między komórkami roślinnymi
+    body: |-
+      - **Blaszka środkowa**, zbudowana głównie z pektyn, skleja ściany sąsiednich komórek.
+      - **Plazmodesmy** to kanały w ścianach komórkowych, wyścielone błoną komórkową, przez które biegnie cytoplazma i pasmo siateczki śródplazmatycznej. Łączą protoplasty sąsiednich komórek.
+      - **Jamki** to cieńsze miejsca w ścianie wtórnej, ułatwiające transport między komórkami. W żywych komórkach skupiają się w nich plazmodesmy, a między martwymi cewkami i naczyniami przez jamki przepływa woda.
+
+  - id: bio-rtk-028
+    type: mcq
+    cke: IX.2.4
+    info: bio-rtk-027
+    difficulty: 1
+    question: "Co skleja ściany sąsiednich komórek roślinnych?"
+    options:
+      - "Blaszka środkowa zbudowana z pektyn"
+      - "Plazmodesmy"
+      - "Jamki"
+      - "Kutykula"
+    answer: 0
+    explanation: "Blaszka środkowa z pektyn to warstwa spajająca ściany komórek. Plazmodesmy i jamki służą do transportu, a kutykula pokrywa skórkę od zewnątrz."
+
+  - id: bio-rtk-029
+    type: flashcard
+    cke: IX.2.4
+    info: bio-rtk-027
+    difficulty: 2
+    front: "Plazmodesmy"
+    back: "Kanały w ścianach komórek roślinnych, wyścielone błoną komórkową, z cytoplazmą i pasmem siateczki śródplazmatycznej; łączą protoplasty sąsiednich komórek."
+
+  - id: bio-rtk-030
+    type: card
+    cke: IX.2.4
+    difficulty: 3
+    title: Znaczenie plazmodesm, symplast i apoplast
+    body: |-
+      Dzięki plazmodesmom cytoplazmy komórek tkanki tworzą ciągłą całość, **symplast**. Przez plazmodesmy przemieszczają się, bez przechodzenia przez błonę komórkową, woda, jony, cukry, aminokwasy, a także niektóre białka, RNA i cząsteczki sygnałowe. Umożliwia to:
+      - transport substancji na krótkie odległości, np. w korzeniu i w liściu,
+      - współpracę komórek, np. komórki przyrurkowe zasilają człony rurek sitowych,
+      - przekazywanie sygnałów i koordynację działania komórek tkanki.
+
+      Ściany komórkowe i przestwory międzykomórkowe tworzą **apoplast**, którym woda przemieszcza się poza protoplastami.
+
+  - id: bio-rtk-031
+    type: cloze
+    cke: IX.2.4
+    info: bio-rtk-030
+    difficulty: 2
+    text: "Cytoplazmy komórek połączonych plazmodesmami tworzą [[symplast]], a ściany komórkowe i przestwory międzykomórkowe [[apoplast]]."
+
+  - id: bio-rtk-032
+    type: mcq
+    cke: IX.2.4
+    info: bio-rtk-030
+    difficulty: 2
+    question: "Przez jakie struktury komórka przyrurkowa przekazuje substancje do członu rurki sitowej?"
+    options:
+      - "Przez plazmodesmy"
+      - "Przez płytki sitowe"
+      - "Przez przestwory międzykomórkowe"
+      - "Przez blaszkę środkową"
+    answer: 0
+    explanation: "Komórki przyrurkowe są połączone z członami rurek licznymi plazmodesmami. Płytki sitowe łączą kolejne człony rurki ze sobą."
+
+  - id: bio-rtk-033
+    type: tf
+    cke: IX.2.4
+    info: bio-rtk-030
+    difficulty: 3
+    statement: "Przez plazmodesmy mogą przemieszczać się nie tylko jony i cukry, ale też niektóre białka i RNA."
+    answer: true
+    explanation: "Dzięki temu plazmodesmy służą także do przekazywania sygnałów między komórkami."

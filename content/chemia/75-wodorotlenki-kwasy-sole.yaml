@@ -1,0 +1,517 @@
+# Chemia (rozszerzona), VII. Systematyka związków nieorganicznych, cz. 2: otrzymywanie wodorotlenków, kwasów
+# i soli, charakter wodorotlenków, właściwości i podział kwasów, reakcje soli z kwasami i zasadami (VII.7–VII.11).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: chem-wodorotlenki-kwasy-sole
+subject: chemia
+title: Wodorotlenki, kwasy i sole
+cke: VII. Systematyka związków nieorganicznych
+order: 75
+items:
+  - id: chem-wks-001
+    type: card
+    cke: VII.7
+    difficulty: 1
+    title: Otrzymywanie wodorotlenków
+    body: |-
+      - aktywny metal z wodą: $\mathrm{2Na + 2H_2O \rightarrow 2NaOH + H_2}$, $\mathrm{Ca + 2H_2O \rightarrow Ca(OH)_2 + H_2}$,
+      - tlenek zasadowy z wodą: $\mathrm{K_2O + H_2O \rightarrow 2KOH}$,
+      - wodorotlenki trudno rozpuszczalne: strącanie z roztworu soli mocną zasadą, np. $\mathrm{CuSO_4 + 2NaOH \rightarrow Cu(OH)_2\downarrow + Na_2SO_4}$, jonowo $\mathrm{Cu^{2+} + 2OH^- \rightarrow Cu(OH)_2\downarrow}$ (niebieski osad); $\mathrm{Fe^{3+} + 3OH^- \rightarrow Fe(OH)_3\downarrow}$ (brunatny osad).
+
+  - id: chem-wks-002
+    type: mcq
+    cke: VII.7
+    info: chem-wks-001
+    difficulty: 1
+    question: Którą metodą można otrzymać wodorotlenek miedzi(II)?
+    options:
+      - 'Zmieszać roztwory $\mathrm{CuSO_4}$ i $\mathrm{NaOH}$'
+      - 'Wsypać tlenek miedzi(II) do wody'
+      - 'Wrzucić miedź do wody'
+      - 'Zmieszać roztwory $\mathrm{CuSO_4}$ i $\mathrm{KCl}$'
+    answer: 0
+    explanation: 'Wodorotlenek miedzi(II) jest trudno rozpuszczalny, więc strąca się go z roztworu soli miedzi(II) mocną zasadą. $\mathrm{CuO}$ i miedź nie reagują z wodą, a z $\mathrm{KCl}$ nie powstaje wodorotlenek.'
+
+  - id: chem-wks-003
+    type: tf
+    cke: VII.7
+    info: chem-wks-001
+    difficulty: 1
+    statement: Po dodaniu roztworu NaOH do roztworu chlorku żelaza(III) wytrąca się brunatny osad wodorotlenku żelaza(III).
+    answer: true
+    explanation: '$\mathrm{Fe^{3+} + 3OH^- \rightarrow Fe(OH)_3\downarrow}$; wodorotlenek żelaza(III) jest trudno rozpuszczalny i ma brunatną barwę.'
+
+  - id: chem-wks-004
+    type: card
+    cke: VII.7
+    difficulty: 2
+    title: Otrzymywanie kwasów
+    body: |-
+      - kwasy tlenowe: tlenek kwasowy z wodą, np. $\mathrm{SO_3 + H_2O \rightarrow H_2SO_4}$,
+      - kwasy beztlenowe: synteza wodorku z pierwiastków i rozpuszczenie go w wodzie, np. $\mathrm{H_2 + Cl_2 \rightarrow 2HCl}$,
+      - reakcja soli z kwasem mocniejszym lub nielotnym: $\mathrm{FeS + 2HCl \rightarrow FeCl_2 + H_2S\uparrow}$, $\mathrm{2NaCl + H_2SO_4 \xrightarrow{T} Na_2SO_4 + 2HCl\uparrow}$ (stężony kwas).
+
+      $\mathrm{SiO_2}$ nie reaguje z wodą, więc kwas krzemowy otrzymuje się z krzemianu: $\mathrm{Na_2SiO_3 + 2HCl \rightarrow H_2SiO_3\downarrow + 2NaCl}$ (galaretowaty osad).
+
+  - id: chem-wks-005
+    type: mcq
+    cke: VII.7
+    info: chem-wks-004
+    difficulty: 2
+    question: Jak można otrzymać kwas krzemowy?
+    options:
+      - 'Dodać kwasu solnego do roztworu krzemianu sodu'
+      - 'Wsypać tlenek krzemu(IV) do wody'
+      - 'Wsypać tlenek krzemu(IV) do kwasu solnego'
+      - 'Dodać roztworu NaOH do roztworu krzemianu sodu'
+    answer: 0
+    explanation: 'Tlenek krzemu(IV) nie reaguje z wodą ani z kwasem solnym. Słaby, trudno rozpuszczalny kwas krzemowy wypiera się z krzemianu mocnym kwasem.'
+
+  - id: chem-wks-006
+    type: tf
+    cke: VII.7
+    info: chem-wks-004
+    difficulty: 1
+    statement: Kwasy beztlenowe, np. HCl, otrzymuje się w reakcji tlenku kwasowego z wodą.
+    answer: false
+    explanation: 'Z tlenków kwasowych i wody powstają kwasy tlenowe. Chlorowodór otrzymuje się m.in. z pierwiastków ($\mathrm{H_2 + Cl_2 \rightarrow 2HCl}$) albo z chlorku i stężonego $\mathrm{H_2SO_4}$, a potem rozpuszcza w wodzie.'
+
+  - id: chem-wks-007
+    type: card
+    cke: VII.7
+    difficulty: 1
+    title: Otrzymywanie soli z udziałem kwasów i zasad
+    body: |-
+      - metal z kwasem: $\mathrm{Zn + 2HCl \rightarrow ZnCl_2 + H_2}$,
+      - tlenek metalu z kwasem: $\mathrm{MgO + 2HNO_3 \rightarrow Mg(NO_3)_2 + H_2O}$,
+      - wodorotlenek z kwasem (zobojętnianie): $\mathrm{NaOH + HCl \rightarrow NaCl + H_2O}$,
+      - tlenek kwasowy z zasadą: $\mathrm{SO_2 + 2KOH \rightarrow K_2SO_3 + H_2O}$,
+      - tlenek kwasowy z tlenkiem zasadowym (bez wody): $\mathrm{CaO + CO_2 \rightarrow CaCO_3}$.
+
+  - id: chem-wks-008
+    type: pairs
+    cke: VII.7
+    info: chem-wks-007
+    difficulty: 1
+    prompt: Dopasuj substraty do produktów reakcji.
+    pairs:
+      - ['$\mathrm{Zn + 2HCl}$', '$\mathrm{ZnCl_2 + H_2}$']
+      - ['$\mathrm{MgO + 2HNO_3}$', '$\mathrm{Mg(NO_3)_2 + H_2O}$']
+      - ['$\mathrm{SO_2 + 2KOH}$', '$\mathrm{K_2SO_3 + H_2O}$']
+      - ['$\mathrm{CaO + CO_2}$', '$\mathrm{CaCO_3}$']
+
+  - id: chem-wks-009
+    type: tf
+    cke: VII.7
+    info: chem-wks-007
+    difficulty: 2
+    statement: W reakcji tlenku kwasowego z tlenkiem zasadowym powstają sól i woda.
+    answer: false
+    explanation: 'Powstaje tylko sól, np. $\mathrm{CaO + CO_2 \rightarrow CaCO_3}$. Sól i woda powstają m.in. w reakcji tlenku kwasowego z zasadą.'
+
+  - id: chem-wks-010
+    type: card
+    cke: VII.7
+    difficulty: 2
+    title: Otrzymywanie soli bez udziału kwasów i zasad
+    body: |-
+      - metal z niemetalem: $\mathrm{2Na + Cl_2 \rightarrow 2NaCl}$, $\mathrm{Fe + S \rightarrow FeS}$,
+      - metal z solą metalu o wyższym potencjale standardowym: $\mathrm{Fe + CuSO_4 \rightarrow FeSO_4 + Cu}$ (miedź nie wyprze żelaza z jego soli),
+      - sól z solą (strącanie): $\mathrm{AgNO_3 + NaCl \rightarrow AgCl\downarrow + NaNO_3}$, $\mathrm{BaCl_2 + Na_2SO_4 \rightarrow BaSO_4\downarrow + 2NaCl}$.
+
+      Przy strącaniu oba substraty muszą być rozpuszczalne, a jeden z produktów trudno rozpuszczalny (sprawdza się to w tabeli rozpuszczalności).
+
+  - id: chem-wks-011
+    type: mcq
+    cke: VII.7
+    info: chem-wks-010
+    difficulty: 2
+    question: Po zmieszaniu których roztworów wytrąci się osad soli?
+    options:
+      - '$\mathrm{AgNO_3}$ i $\mathrm{NaCl}$'
+      - '$\mathrm{KNO_3}$ i $\mathrm{NaCl}$'
+      - '$\mathrm{Na_2SO_4}$ i $\mathrm{KCl}$'
+      - '$\mathrm{NH_4Cl}$ i $\mathrm{NaNO_3}$'
+    answer: 0
+    explanation: 'Jony $\mathrm{Ag^+}$ i $\mathrm{Cl^-}$ tworzą trudno rozpuszczalny $\mathrm{AgCl}$. W pozostałych parach wszystkie możliwe produkty są rozpuszczalne, więc osad nie powstaje.'
+
+  - id: chem-wks-012
+    type: tf
+    cke: VII.7
+    info: chem-wks-010
+    difficulty: 2
+    statement: Miedź zanurzona w roztworze siarczanu(VI) żelaza(II) wypiera z niego żelazo.
+    answer: false
+    explanation: 'Jest odwrotnie: żelazo wypiera miedź z roztworu soli miedzi(II), $\mathrm{Fe + CuSO_4 \rightarrow FeSO_4 + Cu}$. Miedź ma wyższy potencjał standardowy niż żelazo.'
+
+  - id: chem-wks-013
+    type: card
+    cke: VII.8
+    difficulty: 2
+    title: Charakter chemiczny wodorotlenków
+    body: |-
+      - **zasadowe** reagują z kwasami, a z zasadami nie: $\mathrm{NaOH}$, $\mathrm{KOH}$, $\mathrm{Ca(OH)_2}$, $\mathrm{Mg(OH)_2}$ (biały osad),
+      - **amfoteryczne** reagują i z kwasami, i z mocnymi zasadami: $\mathrm{Al(OH)_3}$, $\mathrm{Zn(OH)_2}$ (oba to białe osady), $\mathrm{Cr(OH)_3}$, $\mathrm{Be(OH)_2}$.
+
+      $\mathrm{Cu(OH)_2}$ (niebieski osad) roztwarza się w kwasach, a w rozcieńczonym $\mathrm{NaOH}$ nie; w stężonych zasadach częściowo się roztwarza, dlatego źródła klasyfikują go różnie (zasadowy albo słabo amfoteryczny).
+
+      Doświadczenie: do roztworu soli dodaje się niewielką ilość roztworu $\mathrm{NaOH}$, a powstały osad dzieli na dwie probówki. Do jednej dodaje się kwasu, do drugiej nadmiaru $\mathrm{NaOH}$. Osad roztwarza się w obu: wodorotlenek amfoteryczny; tylko w kwasie: zasadowy.
+
+  - id: chem-wks-014
+    type: mcq
+    cke: VII.8
+    info: chem-wks-013
+    difficulty: 2
+    question: Do roztworu soli dodawano kroplami roztwór NaOH. Wytrącił się biały osad, który w nadmiarze NaOH się roztworzył. Jaki kation zawierał roztwór?
+    options:
+      - '$\mathrm{Zn^{2+}}$'
+      - '$\mathrm{Mg^{2+}}$'
+      - '$\mathrm{Cu^{2+}}$'
+      - '$\mathrm{Ca^{2+}}$'
+    answer: 0
+    explanation: 'Biały $\mathrm{Zn(OH)_2}$ jest amfoteryczny i roztwarza się w nadmiarze zasady. $\mathrm{Mg(OH)_2}$ i $\mathrm{Ca(OH)_2}$ są zasadowe, a $\mathrm{Cu(OH)_2}$ jest niebieski i w rozcieńczonym $\mathrm{NaOH}$ się nie roztwarza.'
+
+  - id: chem-wks-015
+    type: tf
+    cke: VII.8
+    info: chem-wks-013
+    difficulty: 1
+    statement: Wodorotlenek magnezu roztwarza się w nadmiarze roztworu NaOH.
+    answer: false
+    explanation: '$\mathrm{Mg(OH)_2}$ ma charakter zasadowy: roztwarza się w kwasach, ale nie w roztworach zasad.'
+
+  - id: chem-wks-016
+    type: card
+    cke: VII.8
+    difficulty: 3
+    title: Wodorotlenki amfoteryczne i hydroksokompleksy
+    body: |-
+      Glin: $\mathrm{Al(OH)_3 + 3H^+ \rightarrow Al^{3+} + 3H_2O}$ oraz $\mathrm{Al(OH)_3 + OH^- \rightarrow [Al(OH)_4]^-}$; cząsteczkowo $\mathrm{Al(OH)_3 + NaOH \rightarrow Na[Al(OH)_4]}$ (tetrahydroksoglinian sodu).
+
+      Cynk: $\mathrm{Zn(OH)_2 + 2H^+ \rightarrow Zn^{2+} + 2H_2O}$ oraz $\mathrm{Zn(OH)_2 + 2OH^- \rightarrow [Zn(OH)_4]^{2-}}$; cząsteczkowo $\mathrm{Zn(OH)_2 + 2NaOH \rightarrow Na_2[Zn(OH)_4]}$ (tetrahydroksocynkan sodu).
+
+      Hydroksokompleks powstaje tylko w reakcji z zasadą; z kwasem powstaje sól z kationem metalu.
+
+  - id: chem-wks-017
+    type: mcq
+    cke: VII.8
+    info: chem-wks-016
+    difficulty: 3
+    question: Które równanie opisuje roztwarzanie wodorotlenku cynku w nadmiarze roztworu NaOH?
+    options:
+      - '$\mathrm{Zn(OH)_2 + 2OH^- \rightarrow [Zn(OH)_4]^{2-}}$'
+      - '$\mathrm{Zn(OH)_2 + 2OH^- \rightarrow [Zn(OH)_4]^-}$'
+      - '$\mathrm{Zn(OH)_2 + 2H^+ \rightarrow Zn^{2+} + 2H_2O}$'
+      - '$\mathrm{Zn(OH)_2 + 2Na^+ \rightarrow Zn^{2+} + 2NaOH}$'
+    answer: 0
+    explanation: 'Elektrycznie obojętny $\mathrm{Zn(OH)_2}$ przyłącza dwa aniony $\mathrm{OH^-}$, więc kompleks ma ładunek 2-. Równanie z $\mathrm{H^+}$ opisuje reakcję z kwasem.'
+
+  - id: chem-wks-018
+    type: flashcard
+    cke: VII.8
+    info: chem-wks-016
+    difficulty: 2
+    front: '$\mathrm{Na[Al(OH)_4]}$'
+    back: 'Tetrahydroksoglinian sodu; powstaje m.in. w reakcji $\mathrm{Al(OH)_3}$ z roztworem $\mathrm{NaOH}$.'
+
+  - id: chem-wks-019
+    type: tf
+    cke: VII.8
+    info: chem-wks-016
+    difficulty: 2
+    statement: W reakcji wodorotlenku glinu z kwasem solnym powstaje hydroksokompleks.
+    answer: false
+    explanation: 'Z kwasem powstaje sól z kationem glinu: $\mathrm{Al(OH)_3 + 3H^+ \rightarrow Al^{3+} + 3H_2O}$. Hydroksokompleks $\mathrm{[Al(OH)_4]^-}$ tworzy się w reakcji z mocną zasadą.'
+
+  - id: chem-wks-020
+    type: card
+    cke: VII.9
+    difficulty: 1
+    title: Kwasy nieutleniające i metale
+    body: |-
+      Metale o ujemnym potencjale standardowym (w szeregu elektrochemicznym przed wodorem, np. Mg, Al, Zn, Fe) wypierają wodór z kwasów nieutleniających (kwas solny, rozcieńczony kwas siarkowy(VI)):
+      $\mathrm{Mg + 2HCl \rightarrow MgCl_2 + H_2}$, $\mathrm{Zn + H_2SO_4 \rightarrow ZnSO_4 + H_2}$, jonowo $\mathrm{Zn + 2H^+ \rightarrow Zn^{2+} + H_2}$.
+
+      Żelazo przechodzi przy tym na stopień utlenienia +II: $\mathrm{Fe + 2HCl \rightarrow FeCl_2 + H_2}$.
+
+      Metale o dodatnim potencjale (Cu, Ag, Au) z kwasami nieutleniającymi nie reagują.
+
+  - id: chem-wks-021
+    type: mcq
+    cke: VII.9
+    info: chem-wks-020
+    difficulty: 2
+    question: 'Które równanie w formie jonowej skróconej opisuje reakcję cynku z rozcieńczonym kwasem siarkowym(VI)?'
+    options:
+      - '$\mathrm{Zn + 2H^+ \rightarrow Zn^{2+} + H_2}$'
+      - '$\mathrm{Zn + 2H^+ + SO_4^{2-} \rightarrow ZnSO_4 + H_2}$'
+      - '$\mathrm{Zn + 2H_2O \rightarrow Zn(OH)_2 + H_2}$'
+      - '$\mathrm{Zn^{2+} + H_2 \rightarrow Zn + 2H^+}$'
+    answer: 0
+    explanation: 'Utleniaczem są kationy wodoru, a powstały $\mathrm{ZnSO_4}$ jest rozpuszczalny, więc jony siarczanowe(VI) nie biorą udziału w reakcji. Ostatnie równanie opisuje proces odwrotny, który nie zachodzi.'
+
+  - id: chem-wks-022
+    type: tf
+    cke: VII.9
+    info: chem-wks-020
+    difficulty: 1
+    statement: Żelazo roztwarzane w rozcieńczonym kwasie siarkowym(VI) przechodzi na stopień utlenienia +II.
+    answer: true
+    explanation: 'Kationy wodoru utleniają żelazo tylko do +II: $\mathrm{Fe + H_2SO_4 \rightarrow FeSO_4 + H_2}$.'
+
+  - id: chem-wks-023
+    type: card
+    cke: VII.9
+    difficulty: 2
+    title: Kwasy z tlenkami metali i wodorotlenkami
+    body: |-
+      Kwas z tlenkiem metalu daje sól i wodę: $\mathrm{MgO + 2HCl \rightarrow MgCl_2 + H_2O}$.
+
+      Kwas z wodorotlenkiem rozpuszczalnym (zasadą) to zobojętnianie: $\mathrm{H^+ + OH^- \rightarrow H_2O}$.
+
+      Wodorotlenki trudno rozpuszczalne, np. $\mathrm{Mg(OH)_2}$, $\mathrm{Cu(OH)_2}$, zapisuje się w równaniu jonowym wzorem, nie jonami: $\mathrm{Cu(OH)_2 + 2H^+ \rightarrow Cu^{2+} + 2H_2O}$ (niebieski osad roztwarza się, roztwór staje się niebieski).
+
+  - id: chem-wks-024
+    type: mcq
+    cke: VII.9
+    info: chem-wks-023
+    difficulty: 2
+    question: 'Które równanie w formie jonowej skróconej opisuje reakcję $\mathrm{Mg(OH)_2}$ z kwasem solnym?'
+    options:
+      - '$\mathrm{Mg(OH)_2 + 2H^+ \rightarrow Mg^{2+} + 2H_2O}$'
+      - '$\mathrm{H^+ + OH^- \rightarrow H_2O}$'
+      - '$\mathrm{Mg^{2+} + 2Cl^- \rightarrow MgCl_2}$'
+      - '$\mathrm{Mg(OH)_2 + 2Cl^- \rightarrow MgCl_2 + 2OH^-}$'
+    answer: 0
+    explanation: '$\mathrm{Mg(OH)_2}$ jest trudno rozpuszczalny, więc w równaniu jonowym pozostaje w postaci wzoru. Zapis $\mathrm{H^+ + OH^- \rightarrow H_2O}$ dotyczy zasad rozpuszczalnych, a $\mathrm{MgCl_2}$ jest rozpuszczalny i pozostaje w postaci jonów.'
+
+  - id: chem-wks-025
+    type: tf
+    cke: VII.9
+    info: chem-wks-023
+    difficulty: 1
+    statement: 'Po dodaniu kwasu siarkowego(VI) do niebieskiego osadu $\mathrm{Cu(OH)_2}$ osad się roztwarza, a roztwór barwi się na niebiesko.'
+    answer: true
+    explanation: 'Zachodzi reakcja $\mathrm{Cu(OH)_2 + 2H^+ \rightarrow Cu^{2+} + 2H_2O}$; niebieską barwę roztworu nadają jony miedzi(II).'
+
+  - id: chem-wks-026
+    type: card
+    cke: VII.11
+    difficulty: 2
+    title: 'Mocny kwas i sól: kwasy nietrwałe'
+    body: |-
+      Mocny kwas wypiera z soli kwas słabszy. Gdy wypierany kwas jest nietrwały lub lotny, wydziela się gaz:
+      - z węglanów $\mathrm{CO_2}$: $\mathrm{Na_2CO_3 + 2HCl \rightarrow 2NaCl + H_2O + CO_2\uparrow}$, jonowo $\mathrm{CO_3^{2-} + 2H^+ \rightarrow H_2O + CO_2\uparrow}$,
+      - z siarczanów(IV) $\mathrm{SO_2}$: $\mathrm{SO_3^{2-} + 2H^+ \rightarrow H_2O + SO_2\uparrow}$,
+      - z siarczków $\mathrm{H_2S}$ o zapachu zgniłych jaj: $\mathrm{S^{2-} + 2H^+ \rightarrow H_2S\uparrow}$.
+
+  - id: chem-wks-027
+    type: mcq
+    cke: VII.11
+    info: chem-wks-026
+    difficulty: 2
+    question: Jaki gaz wydziela się po dodaniu kwasu solnego do siarczanu(IV) sodu?
+    options:
+      - '$\mathrm{SO_2}$'
+      - '$\mathrm{H_2S}$'
+      - '$\mathrm{SO_3}$'
+      - '$\mathrm{H_2}$'
+    answer: 0
+    explanation: 'Wyparty kwas siarkowy(IV) jest nietrwały i rozkłada się na wodę i tlenek siarki(IV): $\mathrm{SO_3^{2-} + 2H^+ \rightarrow H_2O + SO_2}$. Siarkowodór wydziela się z siarczków.'
+
+  - id: chem-wks-028
+    type: tf
+    cke: VII.11
+    info: chem-wks-026
+    difficulty: 1
+    statement: Po dodaniu kwasu solnego do roztworu siarczku sodu wydziela się gaz o zapachu zgniłych jaj.
+    answer: true
+    explanation: 'Mocny kwas wypiera słaby siarkowodór: $\mathrm{S^{2-} + 2H^+ \rightarrow H_2S}$.'
+
+  - id: chem-wks-029
+    type: cloze
+    cke: VII.11
+    info: chem-wks-026
+    difficulty: 1
+    text: 'Gaz wydzielający się w reakcji węglanu sodu z kwasem solnym to tlenek węgla([[IV|4]]), produkt rozkładu nietrwałego kwasu [[węglowego]].'
+
+  - id: chem-wks-030
+    type: card
+    cke: VII.11
+    difficulty: 2
+    title: 'Mocny kwas i sól: kwasy słabe, trudno rozpuszczalne i lotne'
+    body: |-
+      - słaby kwas octowy: $\mathrm{CH_3COO^- + H^+ \rightarrow CH_3COOH}$ (np. octan sodu z kwasem solnym),
+      - trudno rozpuszczalny kwas krzemowy wytrąca się: $\mathrm{SiO_3^{2-} + 2H^+ \rightarrow H_2SiO_3\downarrow}$,
+      - nielotny stężony kwas siarkowy(VI) wypiera z chlorków lotny chlorowodór (przy ogrzewaniu), choć oba kwasy w roztworze wodnym są mocne.
+
+      Kwas słabszy nie wypiera mocniejszego: kwas octowy nie reaguje z chlorkiem sodu.
+
+  - id: chem-wks-031
+    type: tf
+    cke: VII.11
+    info: chem-wks-030
+    difficulty: 1
+    statement: Kwas octowy wypiera kwas solny z chlorku sodu.
+    answer: false
+    explanation: 'Słabszy kwas nie wypiera mocniejszego. Reakcja zachodzi odwrotnie: kwas solny wypiera kwas octowy z octanów.'
+
+  - id: chem-wks-032
+    type: mcq
+    cke: VII.11
+    info: chem-wks-030
+    difficulty: 3
+    question: Dlaczego stężony kwas siarkowy(VI) wypiera chlorowodór ze stałego chlorku sodu podczas ogrzewania?
+    options:
+      - Chlorowodór jest lotny i uchodzi z mieszaniny, a kwas siarkowy(VI) jest nielotny
+      - Chlorowodór jest kwasem słabym, a kwas siarkowy(VI) mocnym
+      - Chlorek sodu jest trudno rozpuszczalny w kwasie siarkowym(VI)
+      - Kwas siarkowy(VI) utlenia jony chlorkowe do chloru
+    answer: 0
+    explanation: 'Kwas solny jest mocny, więc nie chodzi o moc. Lotny $\mathrm{HCl}$ opuszcza układ, co przesuwa reakcję w stronę produktów.'
+
+  - id: chem-wks-033
+    type: card
+    cke: VII.10
+    difficulty: 2
+    title: 'Podział kwasów: skład i moc'
+    body: |-
+      - beztlenowe: $\mathrm{HF}$, $\mathrm{HCl}$, $\mathrm{HBr}$, $\mathrm{HI}$, $\mathrm{H_2S}$; tlenowe: np. $\mathrm{H_2SO_4}$, $\mathrm{HNO_3}$, $\mathrm{H_3PO_4}$, $\mathrm{H_2CO_3}$,
+      - mocne (w wodzie praktycznie całkowicie zdysocjowane): $\mathrm{HCl}$, $\mathrm{HBr}$, $\mathrm{HI}$, $\mathrm{HNO_3}$, $\mathrm{H_2SO_4}$, $\mathrm{HClO_4}$,
+      - słabe: m.in. $\mathrm{HF}$, $\mathrm{H_2S}$, $\mathrm{H_2CO_3}$, $\mathrm{HNO_2}$, $\mathrm{H_2SO_3}$, $\mathrm{H_3PO_4}$ (dwa ostatnie bywają nazywane kwasami średniej mocy).
+
+      Kwasy tlenowe tego samego pierwiastka są tym mocniejsze, im wyższy stopień utlenienia atomu centralnego: $\mathrm{HNO_2}$ jest słabszy od $\mathrm{HNO_3}$, a $\mathrm{H_2SO_3}$ od $\mathrm{H_2SO_4}$.
+
+  - id: chem-wks-034
+    type: mcq
+    cke: VII.10
+    info: chem-wks-033
+    difficulty: 2
+    question: Który zestaw zawiera wyłącznie kwasy mocne?
+    options:
+      - '$\mathrm{HCl}$, $\mathrm{HNO_3}$, $\mathrm{HClO_4}$'
+      - '$\mathrm{HCl}$, $\mathrm{HF}$, $\mathrm{HNO_3}$'
+      - '$\mathrm{H_2SO_4}$, $\mathrm{H_2CO_3}$, $\mathrm{HBr}$'
+      - '$\mathrm{HI}$, $\mathrm{H_2S}$, $\mathrm{HNO_3}$'
+    answer: 0
+    explanation: '$\mathrm{HF}$, $\mathrm{H_2CO_3}$ i $\mathrm{H_2S}$ to kwasy słabe.'
+
+  - id: chem-wks-035
+    type: tf
+    cke: VII.10
+    info: chem-wks-033
+    difficulty: 2
+    statement: Kwas azotowy(III) jest mocniejszy od kwasu azotowego(V).
+    answer: false
+    explanation: 'Wśród kwasów tlenowych tego samego pierwiastka mocniejszy jest ten z wyższym stopniem utlenienia atomu centralnego: $\mathrm{HNO_3}$ jest mocny, $\mathrm{HNO_2}$ słaby.'
+
+  - id: chem-wks-036
+    type: tf
+    cke: VII.10
+    info: chem-wks-033
+    difficulty: 1
+    statement: Kwas węglowy jest kwasem tlenowym i słabym.
+    answer: true
+    explanation: '$\mathrm{H_2CO_3}$ zawiera tlen w reszcie kwasowej i w wodzie dysocjuje w niewielkim stopniu.'
+
+  - id: chem-wks-037
+    type: card
+    cke: VII.10
+    difficulty: 2
+    title: Kwasy utleniające
+    body: |-
+      W kwasach nieutleniających (kwas solny, rozcieńczony $\mathrm{H_2SO_4}$) utleniaczem jest tylko kation wodoru, dlatego roztwarzają one metale o ujemnym potencjale z wydzieleniem wodoru.
+
+      Kwasy utleniające, przede wszystkim $\mathrm{HNO_3}$ (stężony i rozcieńczony) oraz stężony $\mathrm{H_2SO_4}$, utleniają też niektóre metale o dodatnim potencjale, np. miedź i srebro. Produktem redukcji nie jest wtedy wodór, lecz np. $\mathrm{NO}$, $\mathrm{NO_2}$ albo $\mathrm{SO_2}$:
+      $\mathrm{Cu + 2H_2SO_4 \rightarrow CuSO_4 + SO_2\uparrow + 2H_2O}$ (stężony kwas, ogrzewanie).
+
+  - id: chem-wks-038
+    type: mcq
+    cke: VII.10
+    info: chem-wks-037
+    difficulty: 1
+    question: Który z kwasów ma właściwości utleniające niezależnie od stężenia?
+    options:
+      - kwas azotowy(V)
+      - kwas solny
+      - kwas siarkowy(VI)
+      - kwas fosforowy(V)
+    answer: 0
+    explanation: 'Kwas azotowy(V) utlenia (np. miedź) zarówno stężony, jak i rozcieńczony. Kwas siarkowy(VI) jest utleniający tylko stężony, a kwas solny i fosforowy(V) są nieutleniające.'
+
+  - id: chem-wks-039
+    type: tf
+    cke: VII.10
+    info: chem-wks-037
+    difficulty: 2
+    statement: W reakcji miedzi ze stężonym kwasem siarkowym(VI) wydziela się wodór.
+    answer: false
+    explanation: 'Utleniaczem jest tu siarka(VI), która redukuje się do $\mathrm{SO_2}$: $\mathrm{Cu + 2H_2SO_4 \rightarrow CuSO_4 + SO_2 + 2H_2O}$.'
+
+  - id: chem-wks-040
+    type: card
+    cke: VII.11
+    difficulty: 2
+    title: Reakcje soli z zasadami
+    body: |-
+      Sól reaguje z zasadą, gdy powstaje osad (np. trudno rozpuszczalnego wodorotlenku) albo gaz:
+      - $\mathrm{MgCl_2 + 2NaOH \rightarrow Mg(OH)_2\downarrow + 2NaCl}$, jonowo $\mathrm{Mg^{2+} + 2OH^- \rightarrow Mg(OH)_2\downarrow}$,
+      - sole amonowe z mocną zasadą (przy ogrzewaniu) wydzielają amoniak: $\mathrm{NH_4Cl + NaOH \rightarrow NaCl + NH_3\uparrow + H_2O}$, jonowo $\mathrm{NH_4^+ + OH^- \rightarrow NH_3\uparrow + H_2O}$.
+
+      Amoniak rozpoznaje się po zapachu i po zmianie barwy zwilżonego papierka wskaźnikowego na zasadową. Gdy nie powstaje ani osad, ani gaz (np. $\mathrm{KNO_3}$ i $\mathrm{NaOH}$), reakcja nie zachodzi.
+
+  - id: chem-wks-041
+    type: mcq
+    cke: VII.11
+    info: chem-wks-040
+    difficulty: 2
+    question: 'Którym odczynnikiem (z ogrzewaniem) odróżnisz roztwór $\mathrm{NH_4Cl}$ od roztworu $\mathrm{NaCl}$?'
+    options:
+      - '$\mathrm{NaOH}$'
+      - '$\mathrm{AgNO_3}$'
+      - '$\mathrm{HCl}$'
+      - '$\mathrm{KNO_3}$'
+    answer: 0
+    explanation: 'Tylko sól amonowa wydziela z mocną zasadą amoniak o charakterystycznym zapachu. $\mathrm{AgNO_3}$ da biały osad $\mathrm{AgCl}$ z obiema solami, a $\mathrm{HCl}$ i $\mathrm{KNO_3}$ nie reagują z żadną.'
+
+  - id: chem-wks-042
+    type: tf
+    cke: VII.11
+    info: chem-wks-040
+    difficulty: 1
+    statement: 'Roztwór $\mathrm{KNO_3}$ reaguje z roztworem $\mathrm{NaOH}$, bo oba związki są rozpuszczalne.'
+    answer: false
+    explanation: 'Wszystkie możliwe produkty ($\mathrm{KOH}$, $\mathrm{NaNO_3}$) są rozpuszczalne i nie powstaje gaz, więc reakcja nie zachodzi.'
+
+  - id: chem-wks-043
+    type: card
+    cke: VII.11
+    difficulty: 2
+    title: Kiedy sól reaguje z kwasem
+    body: |-
+      Reakcja soli z kwasem zachodzi, gdy powstaje kwas słabszy, kwas nietrwały (rozkłada się z wydzieleniem gazu), kwas lotny (uchodzi z układu) albo trudno rozpuszczalna sól, np.:
+      $\mathrm{BaCl_2 + H_2SO_4 \rightarrow BaSO_4\downarrow + 2HCl}$, $\mathrm{AgNO_3 + HCl \rightarrow AgCl\downarrow + HNO_3}$.
+
+      Gdy żaden z tych warunków nie jest spełniony, np. $\mathrm{KNO_3}$ z kwasem solnym, w roztworze pozostają tylko jony i reakcja nie zachodzi.
+
+  - id: chem-wks-044
+    type: mcq
+    cke: VII.11
+    info: chem-wks-043
+    difficulty: 2
+    question: W której probówce po zmieszaniu roztworów wytrąci się osad?
+    options:
+      - '$\mathrm{BaCl_2}$ i $\mathrm{H_2SO_4}$'
+      - '$\mathrm{NaCl}$ i $\mathrm{HNO_3}$'
+      - '$\mathrm{KNO_3}$ i $\mathrm{HCl}$'
+      - '$\mathrm{Na_2CO_3}$ i $\mathrm{HCl}$'
+    answer: 0
+    explanation: 'Powstaje trudno rozpuszczalny $\mathrm{BaSO_4}$. W reakcji węglanu z kwasem solnym wydziela się gaz, ale osad nie powstaje; w dwóch pozostałych probówkach reakcja nie zachodzi.'
+
+  - id: chem-wks-045
+    type: tf
+    cke: VII.11
+    info: chem-wks-043
+    difficulty: 3
+    statement: Kwas siarkowy(VI) reaguje z roztworem chlorku baru, choć powstający kwas solny jest mocny, bo tworzy się trudno rozpuszczalny siarczan(VI) baru.
+    answer: true
+    explanation: 'Usunięcie jonów z roztworu w postaci osadu $\mathrm{BaSO_4}$ wystarcza, by reakcja zaszła, nawet gdy nie powstaje kwas słabszy.'

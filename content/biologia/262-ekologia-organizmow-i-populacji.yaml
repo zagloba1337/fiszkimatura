@@ -1,0 +1,755 @@
+# Biologia (rozszerzona), XVII. Ekologia: 1. Ekologia organizmów, 2. Ekologia populacji.
+# Czynniki środowiska, nisza i siedlisko, tolerancja ekologiczna, bioindykacja, formy ekologiczne roślin,
+# metapopulacja, cechy populacji i metody ich badania.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: bio-ekologia-organizmow
+subject: biologia
+title: Ekologia organizmów i populacji
+cke: XVII. Ekologia
+order: 262
+items:
+  # ---------- KARTY ----------
+  - id: bio-ekol-001
+    type: card
+    cke: XVII.1.1
+    difficulty: 1
+    title: Czynniki biotyczne i abiotyczne
+    body: |-
+      Na organizm działają dwie grupy czynników środowiska:
+      - **abiotyczne** (nieożywione): fizyczne i chemiczne, np. temperatura, światło, wilgotność, zasolenie, odczyn (pH) i skład gleby, stężenie tlenu, wiatr, ciśnienie,
+      - **biotyczne** (ożywione): oddziaływania innych organizmów tego samego i innych gatunków, np. konkurencja, drapieżnictwo, pasożytnictwo, roślinożerność, mutualizm, komensalizm.
+
+  - id: bio-ekol-002
+    type: card
+    cke: XVII.1.2
+    difficulty: 1
+    title: Nisza ekologiczna a siedlisko
+    body: |-
+      **Siedlisko** to miejsce, w którym organizm żyje, z jego warunkami (np. dno strumienia, kora drzewa). Obrazowo: „adres” gatunku.
+
+      **Nisza ekologiczna** to zespół wszystkich wymagań gatunku wobec środowiska i jego rola w ekosystemie: zakresy tolerancji na czynniki abiotyczne, rodzaj pokarmu i sposób jego zdobywania, miejsce i czas żerowania oraz rozrodu, relacje z innymi gatunkami. Obrazowo: „zawód” gatunku.
+
+      W jednym siedlisku może żyć wiele gatunków, ale każdy zajmuje inną niszę.
+
+  - id: bio-ekol-003
+    type: card
+    cke: XVII.1.2
+    difficulty: 3
+    title: Nisza podstawowa i nisza realizowana
+    body: |-
+      **Nisza podstawowa** (fundamentalna) to pełen zakres warunków i zasobów, w którym gatunek mógłby żyć, gdyby nie oddziaływania innych gatunków.
+
+      **Nisza realizowana** to część niszy podstawowej, którą gatunek zajmuje naprawdę, ograniczony przez konkurentów, drapieżniki czy pasożyty. Nisza realizowana jest więc zwykle węższa niż podstawowa.
+
+  - id: bio-ekol-004
+    type: card
+    cke: XVII.1.3
+    difficulty: 2
+    title: Tolerancja ekologiczna i prawo Shelforda
+    body: |-
+      **Tolerancja ekologiczna** to zakres natężenia danego czynnika środowiska (np. temperatury), w którym organizm może żyć. Wyznaczają go **minimum** i **maksimum**, czyli granice tolerancji; poza nimi organizm ginie. Natężenie najkorzystniejsze to **optimum**, a strefy blisko granic, gdzie organizm przeżywa, ale słabo się rozwija i nie rozmnaża, to strefy **pesimum**.
+
+      **Prawo tolerancji Shelforda**: czynnikiem ograniczającym może być zarówno niedobór, jak i nadmiar danego czynnika.
+
+  - id: bio-ekol-005
+    type: card
+    cke: XVII.1.3
+    difficulty: 2
+    title: Prawo minimum Liebiga
+    body: |-
+      **Prawo minimum Liebiga**: o wzroście i rozwoju organizmu decyduje ten czynnik, którego jest najmniej w stosunku do potrzeb (czynnik w minimum), nawet gdy pozostałych jest pod dostatkiem.
+
+      Przykład: jeśli w glebie brakuje fosforu, roślina nie urośnie lepiej po dodaniu azotu. Obrazem tego prawa jest beczka z klepek różnej długości: wody zmieści się w niej tylko do wysokości najkrótszej klepki.
+
+  - id: bio-ekol-006
+    type: card
+    cke: XVII.1.3
+    difficulty: 2
+    title: Stenobionty i eurybionty
+    body: |-
+      - **Stenobionty** mają wąski zakres tolerancji na dany czynnik, np. organizmy stenotermiczne znoszą tylko niewielkie wahania temperatury, a stenohalinowe niewielkie wahania zasolenia.
+      - **Eurybionty** mają szeroki zakres tolerancji (eurytermiczne, euryhalinowe itd.).
+
+      Ten sam gatunek może być stenobiontem wobec jednego czynnika i eurybiontem wobec innego. Eurybionty są zwykle szeroko rozprzestrzenione, stenobionty występują tylko tam, gdzie dany czynnik ma odpowiednie natężenie.
+
+  - id: bio-ekol-007
+    type: card
+    cke: XVII.1.4
+    difficulty: 2
+    title: Bioindykacja
+    body: |-
+      **Bioindykacja** to ocena stanu środowiska na podstawie obecności, liczebności lub stanu organizmów wskaźnikowych (**bioindykatorów**).
+
+      Najlepszymi bioindykatorami są **stenobionty**, czyli organizmy o wąskim zakresie tolerancji na dany czynnik: ich obecność albo brak wskazuje, w jakim zakresie mieści się natężenie tego czynnika. Eurybiont występuje w szerokim zakresie warunków, więc niewiele o nich mówi.
+
+      Bioindykacja pokazuje łączny, długotrwały wpływ warunków na organizmy i jest tania, ale daje wynik przybliżony, bez dokładnych wartości stężeń.
+
+  - id: bio-ekol-008
+    type: card
+    cke: XVII.1.4
+    difficulty: 2
+    title: Porosty i skala porostowa
+    body: |-
+      Porosty są wrażliwe na zanieczyszczenie powietrza, zwłaszcza **dwutlenkiem siarki** ($\mathrm{SO_2}$): nie mają kutykuli i pobierają wodę oraz rozpuszczone w niej substancje całą powierzchnią plechy.
+
+      **Skala porostowa** pozwala szacować stężenie $\mathrm{SO_2}$ na podstawie porostów rosnących w danym miejscu:
+      - przy największym zanieczyszczeniu porostów brak (**pustynia porostowa**),
+      - najbardziej odporne są porosty **skorupiaste**,
+      - mniej odporne **listkowate**,
+      - najwrażliwsze są porosty **krzaczkowate**, rosnące tylko przy czystym powietrzu.
+
+  - id: bio-ekol-009
+    type: card
+    cke: XVII.1.4
+    difficulty: 2
+    title: Bioindykatory czystości wód
+    body: |-
+      Stan wód płynących ocenia się m.in. na podstawie bezkręgowców dna:
+      - larwy **widelnic** i **jętek** potrzebują wody czystej i dobrze natlenionej (podobnie jak np. pstrąg potokowy), więc ich obecność wskazuje na dobrą jakość wody,
+      - **rureczniki** (skąposzczety z rodzaju *Tubifex*) znoszą bardzo mało tlenu i licznie występują w wodach silnie zanieczyszczonych materią organiczną.
+
+  - id: bio-ekol-010
+    type: card
+    cke: XVII.1.5
+    difficulty: 2
+    title: Środowisko życia a tolerancja ekologiczna
+    body: |-
+      Z zakresu tolerancji można wnioskować o środowisku, w którym żyje organizm:
+      - wąski zakres tolerancji na zasolenie z optimum ok. 35‰ wskazuje na morze o stałym zasoleniu (organizm stenohalinowy),
+      - szeroki zakres tolerancji na zasolenie pasuje do wód o zmiennym zasoleniu, np. ujść rzek do morza (organizm euryhalinowy),
+      - wąski zakres tolerancji na temperaturę przy niskim optimum i duże zapotrzebowanie na tlen wskazują na zimne, dobrze natlenione wody, np. górskie potoki.
+
+      Organizm żyje tam, gdzie natężenie czynnika mieści się w jego zakresie tolerancji, najliczniej blisko optimum.
+
+  - id: bio-ekol-011
+    type: card
+    cke: XVII.1.6
+    difficulty: 2
+    title: Hydrofity
+    body: |-
+      **Hydrofity** to rośliny wodne, całkowicie lub częściowo zanurzone (np. grzybienie, moczarka kanadyjska). Przystosowania:
+      - silnie rozwinięty **miękisz powietrzny** (aerenchyma), który ułatwia unoszenie się w wodzie i zaopatruje tkanki w tlen,
+      - słabo rozwinięte tkanki wzmacniające i przewodzące oraz korzenie (mogą być silnie zredukowane albo ich brak),
+      - liście zanurzone cienkie, często silnie podzielone, bez aparatów szparkowych; liście pływające mają aparaty szparkowe na górnej stronie blaszki.
+
+  - id: bio-ekol-012
+    type: card
+    cke: XVII.1.6
+    difficulty: 2
+    title: Higrofity i mezofity
+    body: |-
+      **Higrofity** rosną w miejscach o dużej wilgotności gleby i powietrza (np. w wilgotnych, cienistych lasach). Mają duże, cienkie liście z cienką kutykulą, aparaty szparkowe często wyniesione ponad powierzchnię skórki i słabo rozwinięty system korzeniowy, co ułatwia transpirację w wilgotnym powietrzu.
+
+      **Mezofity** rosną w siedliskach umiarkowanie wilgotnych; mają dobrze rozwinięte korzenie, tkanki okrywające i przewodzące i potrafią ograniczać transpirację podczas suszy. To większość roślin strefy umiarkowanej.
+
+  - id: bio-ekol-013
+    type: card
+    cke: XVII.1.6
+    difficulty: 2
+    title: Kserofity, sklerofity i sukulenty
+    body: |-
+      **Kserofity** żyją w siedliskach suchych. Dzielą się na dwie główne grupy:
+      - **sklerofity**: twarde, skórzaste, często drobne liście z grubą kutykulą i wielowarstwową skórką, aparaty szparkowe w zagłębieniach, osłonięte włoskami, rozbudowany system korzeniowy (np. oleander),
+      - **sukulenty**: gromadzą wodę w miękiszu wodnym mięsistych liści lub łodyg (np. kaktusy, agawy, aloesy); wiele z nich przeprowadza fotosyntezę typu CAM i otwiera aparaty szparkowe nocą, co ogranicza utratę wody.
+
+  - id: bio-ekol-014
+    type: card
+    cke: XVII.1.6
+    difficulty: 3
+    title: Halofity
+    body: |-
+      **Halofity** rosną na glebach zasolonych (wybrzeża mórz, solniska), np. soliród zielny.
+
+      Gromadzą w soku komórkowym dużo soli, więc ich potencjał wodny jest niższy niż roztworu glebowego. Dzięki temu woda może napływać do korzeni mimo dużego stężenia soli w glebie. Nadmiar soli niektóre halofity usuwają przez **gruczoły solne**, a wiele z nich ma mięsiste, sukulentowe organy.
+
+  - id: bio-ekol-015
+    type: card
+    cke: XVII.1.6
+    difficulty: 2
+    title: Heliofity i skiofity
+    body: |-
+      **Heliofity** (rośliny światłolubne) rosną w pełnym słońcu. Mają liście z grubą skórką, często z nalotem woskowym, wielowarstwowy miękisz palisadowy i dużo aparatów szparkowych.
+
+      **Skiofity** (rośliny cieniolubne) rosną w cieniu, np. w runie lasu. Mają duże, cienkie, ciemnozielone liście (dużo chlorofilu), zwykle jednowarstwowy miękisz palisadowy i mniej aparatów szparkowych. Dzięki temu wykorzystują słabe światło.
+
+  - id: bio-ekol-016
+    type: card
+    cke: XVII.2.1
+    difficulty: 2
+    title: Metapopulacja
+    body: |-
+      **Metapopulacja** to zespół lokalnych populacji (subpopulacji) tego samego gatunku, zajmujących rozdzielone płaty odpowiedniego siedliska i połączonych migracjami osobników.
+
+      Istota teorii metapopulacji: populacje lokalne, zwłaszcza małe, mogą wymierać, ale puste płaty są ponownie zasiedlane (**rekolonizacja**) przez migrantów z płatów zajętych. Dlatego gatunek trwa w krajobrazie, choć poszczególne populacje lokalne zanikają i powstają na nowo. Warunkiem jest wystarczająca łączność między płatami.
+
+  - id: bio-ekol-017
+    type: card
+    cke: XVII.2.1
+    difficulty: 2
+    title: Migracje i przepływ genów
+    body: |-
+      Migracje osobników między populacjami lokalnymi to **przepływ genów**. Jego znaczenie:
+      - przeciwdziała skutkom izolacji małych populacji: chowowi wsobnemu i utracie zmienności przez dryf genetyczny,
+      - wnosi nowe allele, co zwiększa zdolność populacji do przystosowania się do zmian środowiska,
+      - umożliwia rekolonizację płatów, w których populacja wymarła.
+
+      Fragmentacja siedlisk (drogi, pola, zabudowa) ogranicza migracje; łączność przywracają **korytarze ekologiczne**, np. pasy zadrzewień czy przejścia dla zwierząt nad drogami.
+
+  - id: bio-ekol-018
+    type: card
+    cke: XVII.2.2
+    difficulty: 1
+    title: Liczebność i zagęszczenie populacji
+    body: |-
+      **Liczebność** to liczba osobników populacji. **Zagęszczenie** to liczba osobników (albo ich biomasa) na jednostkę powierzchni lub objętości, np. 20 osobników na 1 ha.
+
+      Liczebność rośnie dzięki **rozrodczości** (narodzinom) i **imigracji**, a maleje przez **śmiertelność** i **emigrację**.
+
+  - id: bio-ekol-019
+    type: card
+    cke: XVII.2.2
+    difficulty: 2
+    title: Struktura przestrzenna populacji
+    body: |-
+      Struktura przestrzenna to sposób rozmieszczenia osobników:
+      - **skupiskowe**: najczęstsze; osobniki gromadzą się tam, gdzie są zasoby, albo żyją w stadach i koloniach, albo rosną blisko rośliny macierzystej,
+      - **równomierne**: osobniki w podobnych odstępach; wynika z silnej konkurencji lub terytorializmu (np. krzewy pustynne konkurujące o wodę, zwierzęta broniące swoich terytoriów),
+      - **losowe** (przypadkowe): rzadkie; gdy środowisko jest jednorodne, a osobniki nie przyciągają się ani nie odpychają.
+
+  - id: bio-ekol-020
+    type: card
+    cke: XVII.2.2
+    difficulty: 2
+    title: Struktura wiekowa i płciowa
+    body: |-
+      **Struktura wiekowa** to udział osobników w poszczególnych grupach wieku; przedstawia się ją jako piramidę wieku:
+      - **populacja rozwijająca się**: szeroka podstawa, przewaga osobników młodych, liczebność rośnie,
+      - **populacja stabilna** (ustalona): udział grup wieku podobny, liczebność zbliżona do stałej,
+      - **populacja zanikająca** (wymierająca): wąska podstawa, przewaga osobników starych, liczebność maleje.
+
+      **Struktura płciowa** to stosunek liczby samic do samców; wpływa na tempo rozrodu populacji.
+
+  - id: bio-ekol-021
+    type: card
+    cke: XVII.2.2
+    difficulty: 2
+    title: Badanie liczebności populacji
+    body: |-
+      - **Liczenie wszystkich osobników**: gdy są duże, nieliczne i łatwe do zauważenia.
+      - **Metoda powierzchni próbnych**: liczy się osobniki na kilku wylosowanych poletkach i przelicza na całą powierzchnię; dla roślin i zwierząt mało ruchliwych.
+      - **Metoda „złów, oznacz, wypuść”** (wielokrotnych odłowów): dla zwierząt ruchliwych. Łowi się i znakuje $M$ osobników, wypuszcza je, potem łowi $C$ osobników, wśród których $R$ jest oznakowanych; liczebność szacuje się jako $N \approx \frac{M \cdot C}{R}$. Założenia: znak nie wpływa na przeżywalność ani na szansę złowienia, oznakowane osobniki mieszają się z resztą, a między odłowami nie ma migracji, narodzin ani śmierci.
+
+  # ---------- PYTANIA ----------
+  - id: bio-ekol-022
+    type: tf
+    cke: XVII.1.1
+    info: bio-ekol-001
+    difficulty: 1
+    statement: Konkurencja o pokarm między osobnikami tego samego gatunku jest czynnikiem abiotycznym.
+    answer: false
+    explanation: Konkurencja to oddziaływanie między organizmami, więc jest czynnikiem biotycznym. Abiotyczne są czynniki fizyczne i chemiczne, np. temperatura czy zasolenie.
+
+  - id: bio-ekol-023
+    type: mcq
+    cke: XVII.1.1
+    info: bio-ekol-001
+    difficulty: 1
+    question: Który z wymienionych czynników działających na sosnę jest czynnikiem biotycznym?
+    options:
+      - Żerowanie gąsienic na igłach
+      - Mrozy w czasie zimy
+      - Niska zawartość azotu w glebie
+      - Silne wiatry na odsłoniętym stoku
+    answer: 0
+    explanation: Żerowanie gąsienic to oddziaływanie innego organizmu, czyli czynnik biotyczny. Temperatura, skład gleby i wiatr to czynniki abiotyczne.
+
+  - id: bio-ekol-024
+    type: tf
+    cke: XVII.1.2
+    info: bio-ekol-002
+    difficulty: 1
+    statement: Nisza ekologiczna gatunku to miejsce, w którym ten gatunek żyje.
+    answer: false
+    explanation: Miejsce życia to siedlisko („adres”). Nisza to zespół wymagań gatunku i jego rola w ekosystemie („zawód”).
+
+  - id: bio-ekol-025
+    type: mcq
+    cke: XVII.1.2
+    info: bio-ekol-002
+    difficulty: 2
+    question: Dwa gatunki ptaków żyją w tym samym lesie, ale jeden żeruje na owadach w koronach drzew, a drugi zbiera nasiona na ziemi. Co można o nich powiedzieć?
+    options:
+      - Mają wspólne siedlisko, ale różne nisze ekologiczne
+      - Mają tę samą niszę ekologiczną, ale różne siedliska
+      - Mają tę samą niszę ekologiczną i to samo siedlisko
+      - Mają różne siedliska i różne nisze ekologiczne
+    answer: 0
+    explanation: Las jest ich wspólnym siedliskiem, ale różny pokarm i miejsce żerowania to elementy niszy, więc ich nisze są różne.
+
+  - id: bio-ekol-026
+    type: flashcard
+    cke: XVII.1.2
+    info: bio-ekol-002
+    difficulty: 2
+    front: Wymień elementy niszy ekologicznej gatunku.
+    back: Zakresy tolerancji na czynniki abiotyczne, rodzaj pokarmu i sposób jego zdobywania, miejsce i czas żerowania oraz rozrodu, relacje z innymi gatunkami (rola w ekosystemie).
+
+  - id: bio-ekol-027
+    type: tf
+    cke: XVII.1.2
+    info: bio-ekol-003
+    difficulty: 3
+    statement: Nisza realizowana gatunku jest zwykle szersza niż jego nisza podstawowa, bo gatunek korzysta z zasobów zdobytych od konkurentów.
+    answer: false
+    explanation: Nisza realizowana to część niszy podstawowej; konkurenci, drapieżniki i pasożyty ograniczają ją, więc jest zwykle węższa.
+
+  - id: bio-ekol-028
+    type: mcq
+    cke: XVII.1.2
+    info: bio-ekol-003
+    difficulty: 3
+    question: Pewien gatunek pąkli osiada na skałach tylko w górnej części strefy pływów, bo niżej wypiera go inny, silniejszy gatunek. Po usunięciu konkurenta zasiedla także dolną część strefy. Jak nazywa się zakres zajmowany w obecności konkurenta?
+    options:
+      - Nisza realizowana
+      - Nisza podstawowa
+      - Zakres tolerancji ekologicznej
+      - Siedlisko optymalne
+    answer: 0
+    explanation: Konkurent ogranicza gatunek do części warunków, w których mógłby żyć, czyli do niszy realizowanej. Cały zakres zajmowany bez konkurenta odpowiada niszy podstawowej.
+
+  - id: bio-ekol-029
+    type: cloze
+    cke: XVII.1.3
+    info: bio-ekol-004
+    difficulty: 1
+    text: 'Dolną granicą zakresu tolerancji ekologicznej jest [[minimum]], górną [[maksimum]], a najkorzystniejsze natężenie czynnika to [[optimum]].'
+
+  - id: bio-ekol-030
+    type: mcq
+    cke: XVII.1.3
+    info: bio-ekol-004
+    difficulty: 2
+    question: Co głosi prawo tolerancji Shelforda?
+    options:
+      - Czynnikiem ograniczającym może być zarówno niedobór, jak i nadmiar danego czynnika
+      - O rozwoju organizmu decyduje czynnik, którego jest najmniej w stosunku do potrzeb
+      - Organizmy o szerokim zakresie tolerancji są najlepszymi bioindykatorami
+      - Każdy gatunek zajmuje inną niszę ekologiczną niż jego konkurenci
+    answer: 0
+    explanation: 'Shelford rozszerzył myśl Liebiga: ograniczać może także nadmiar czynnika. Drugie zdanie to prawo minimum Liebiga.'
+
+  - id: bio-ekol-031
+    type: tf
+    cke: XVII.1.3
+    info: bio-ekol-004
+    difficulty: 2
+    statement: W strefie pesimum organizm przeżywa, ale słabo się rozwija i zwykle się nie rozmnaża.
+    answer: true
+    explanation: 'Pesimum to strefy przy granicach tolerancji: przeżycie jest możliwe, ale warunki są niekorzystne.'
+
+  - id: bio-ekol-032
+    type: mcq
+    cke: XVII.1.3
+    info: bio-ekol-005
+    difficulty: 2
+    question: Na polu brakuje fosforu, a azotu i potasu jest pod dostatkiem. Rolnik dosypał nawozu azotowego, ale plon się nie zwiększył. Które prawo to wyjaśnia?
+    options:
+      - Prawo minimum Liebiga
+      - Prawo tolerancji Shelforda
+      - Zasada konkurencyjnego wypierania Gausego
+      - Prawo Hardy'ego i Weinberga
+    answer: 0
+    explanation: Wzrost ogranicza czynnik w minimum (fosfor); dodanie czynnika, którego jest dość, nic nie zmienia.
+
+  - id: bio-ekol-033
+    type: flashcard
+    cke: XVII.1.3
+    info: bio-ekol-005
+    difficulty: 1
+    front: Prawo minimum Liebiga
+    back: O wzroście i rozwoju organizmu decyduje czynnik, którego jest najmniej w stosunku do potrzeb, nawet gdy pozostałych jest pod dostatkiem.
+
+  - id: bio-ekol-034
+    type: tf
+    cke: XVII.1.3
+    info: bio-ekol-006
+    difficulty: 2
+    statement: Gatunek stenotermiczny może być jednocześnie euryhalinowy.
+    answer: true
+    explanation: Zakres tolerancji określa się osobno dla każdego czynnika; ten sam gatunek może mieć wąski zakres wobec temperatury i szeroki wobec zasolenia.
+
+  - id: bio-ekol-035
+    type: mcq
+    cke: XVII.1.3
+    info: bio-ekol-006
+    difficulty: 2
+    question: Który opis dotyczy eurybionta?
+    options:
+      - Znosi duże wahania danego czynnika i zwykle występuje na rozległym obszarze
+      - Znosi tylko małe wahania danego czynnika i występuje w nielicznych miejscach
+      - Ma optimum przy bardzo wysokim natężeniu danego czynnika
+      - Ma najwęższy zakres tolerancji spośród gatunków danego siedliska
+    answer: 0
+    explanation: Eurybionty mają szeroki zakres tolerancji, więc mogą żyć w różnych warunkach i są szeroko rozprzestrzenione.
+
+  - id: bio-ekol-036
+    type: mcq
+    cke: XVII.1.4
+    info: bio-ekol-007
+    difficulty: 2
+    question: Dlaczego jako bioindykatory wybiera się organizmy o wąskim zakresie tolerancji na dany czynnik?
+    options:
+      - Ich obecność lub brak wskazuje, w jakim zakresie mieści się natężenie tego czynnika
+      - Występują w niemal każdych warunkach, więc łatwo je znaleźć
+      - Szybko się rozmnażają, więc łatwo je policzyć
+      - Pozwalają dokładnie zmierzyć stężenie zanieczyszczenia
+    answer: 0
+    explanation: Stenobiont żyje tylko w wąskim zakresie warunków, więc jego obecność coś mówi o środowisku. Bioindykacja daje wynik przybliżony, nie dokładny pomiar.
+
+  - id: bio-ekol-037
+    type: tf
+    cke: XVII.1.4
+    info: bio-ekol-007
+    difficulty: 2
+    statement: Bioindykacja pokazuje łączny wpływ warunków środowiska na organizmy w dłuższym czasie, ale nie podaje dokładnych stężeń zanieczyszczeń.
+    answer: true
+    explanation: Stan organizmów odzwierciedla długotrwałe działanie warunków; dokładne wartości stężeń dają pomiary fizykochemiczne.
+
+  - id: bio-ekol-038
+    type: order
+    cke: XVII.1.4
+    info: bio-ekol-008
+    difficulty: 2
+    prompt: Ułóż grupy porostów od najbardziej odpornej na zanieczyszczenie powietrza dwutlenkiem siarki do najbardziej wrażliwej.
+    items:
+      - Porosty skorupiaste
+      - Porosty listkowate
+      - Porosty krzaczkowate
+    explanation: Skorupiaste rosną nawet przy dość dużym stężeniu SO2, krzaczkowate tylko przy czystym powietrzu.
+
+  - id: bio-ekol-039
+    type: mcq
+    cke: XVII.1.4
+    info: bio-ekol-008
+    difficulty: 2
+    question: Na pniach drzew w parku miejskim rosną tylko porosty skorupiaste, a w odległym lesie także liczne porosty krzaczkowate. Jaki wniosek jest poprawny?
+    options:
+      - Powietrze w parku jest bardziej zanieczyszczone dwutlenkiem siarki niż w lesie
+      - Powietrze w parku jest czystsze niż w lesie
+      - W parku jest za mało światła dla porostów krzaczkowatych
+      - Porosty krzaczkowate są najbardziej odporne na zanieczyszczenia
+    answer: 0
+    explanation: Porosty krzaczkowate są najwrażliwsze na SO2; ich brak przy obecności skorupiastych wskazuje na większe zanieczyszczenie.
+
+  - id: bio-ekol-040
+    type: cloze
+    cke: XVII.1.4
+    info: bio-ekol-008
+    difficulty: 2
+    text: 'Obszar, na którym z powodu silnego zanieczyszczenia powietrza nie rosną żadne porosty, nazywamy [[pustynią porostową|pustynia porostowa]].'
+
+  - id: bio-ekol-041
+    type: tf
+    cke: XVII.1.4
+    info: bio-ekol-009
+    difficulty: 2
+    statement: Liczne larwy widelnic i jętek w potoku wskazują, że woda jest silnie zanieczyszczona materią organiczną.
+    answer: false
+    explanation: Larwy widelnic i jętek wymagają wody czystej i dobrze natlenionej. Na silne zanieczyszczenie organiczne wskazują np. liczne rureczniki.
+
+  - id: bio-ekol-042
+    type: mcq
+    cke: XVII.1.4
+    info: bio-ekol-009
+    difficulty: 2
+    question: Który organizm licznie występujący na dnie rzeki wskazuje na silne zanieczyszczenie wody materią organiczną i mało tlenu?
+    options:
+      - Rurecznik
+      - Larwa widelnicy
+      - Larwa jętki
+      - Pstrąg potokowy
+    answer: 0
+    explanation: Rureczniki znoszą bardzo niską zawartość tlenu. Larwy widelnic i jętek oraz pstrąg wymagają wody czystej i natlenionej.
+
+  - id: bio-ekol-043
+    type: mcq
+    cke: XVII.1.5
+    info: bio-ekol-010
+    difficulty: 2
+    question: Pewien skorupiak przeżywa tylko przy zasoleniu 33–37‰, z optimum ok. 35‰. Gdzie najprawdopodobniej żyje?
+    options:
+      - W morzu o stałym, oceanicznym zasoleniu
+      - W ujściu rzeki do morza
+      - W jeziorze słodkowodnym
+      - W przybrzeżnej lagunie o zmiennym zasoleniu
+    answer: 0
+    explanation: Wąski zakres tolerancji z optimum ok. 35‰ wskazuje na organizm stenohalinowy z wód o stałym zasoleniu morskim.
+
+  - id: bio-ekol-044
+    type: tf
+    cke: XVII.1.5
+    info: bio-ekol-010
+    difficulty: 2
+    statement: Organizm, który znosi zasolenie od wody słodkiej do morskiej, może żyć w ujściu rzeki, gdzie zasolenie wciąż się zmienia.
+    answer: true
+    explanation: Szeroki zakres tolerancji na zasolenie (euryhalinowość) pozwala żyć w wodach o zmiennym zasoleniu, np. w estuariach.
+
+  - id: bio-ekol-045
+    type: mcq
+    cke: XVII.1.6
+    info: bio-ekol-011
+    difficulty: 2
+    question: Która cecha jest przystosowaniem hydrofitów do życia w wodzie?
+    options:
+      - Silnie rozwinięty miękisz powietrzny
+      - Gruba kutykula i aparaty szparkowe w zagłębieniach
+      - Silnie rozwinięte tkanki wzmacniające
+      - Rozbudowany, głęboki system korzeniowy
+    answer: 0
+    explanation: Aerenchyma ułatwia unoszenie się i zaopatruje tkanki w tlen. Gruba kutykula i szparki w zagłębieniach to cechy kserofitów, a woda podtrzymuje roślinę, więc tkanki wzmacniające są słabe.
+
+  - id: bio-ekol-046
+    type: tf
+    cke: XVII.1.6
+    info: bio-ekol-011
+    difficulty: 3
+    statement: Liście grzybieni pływające po powierzchni wody mają aparaty szparkowe głównie na dolnej stronie blaszki.
+    answer: false
+    explanation: Dolna strona liścia pływającego styka się z wodą, więc aparaty szparkowe są na górnej stronie, od strony powietrza.
+
+  - id: bio-ekol-048
+    type: mcq
+    cke: XVII.1.6
+    info: bio-ekol-012
+    difficulty: 2
+    question: Roślina ma duże, cienkie liście z cienką kutykulą i aparatami szparkowymi wyniesionymi ponad skórkę oraz słabo rozwinięte korzenie. Do jakiej formy ekologicznej należy?
+    options:
+      - Higrofit
+      - Sklerofit
+      - Sukulent
+      - Heliofit
+    answer: 0
+    explanation: To cechy roślin siedlisk bardzo wilgotnych, ułatwiające transpirację w wilgotnym powietrzu.
+
+  - id: bio-ekol-049
+    type: tf
+    cke: XVII.1.6
+    info: bio-ekol-012
+    difficulty: 1
+    statement: Mezofity to rośliny siedlisk umiarkowanie wilgotnych, do których należy większość roślin strefy umiarkowanej.
+    answer: true
+    explanation: Mezofity rosną przy średniej, zmiennej wilgotności i potrafią ograniczać transpirację podczas suszy.
+
+  - id: bio-ekol-050
+    type: mcq
+    cke: XVII.1.6
+    info: bio-ekol-013
+    difficulty: 2
+    question: Jak kaktusy ograniczają utratę wody?
+    options:
+      - Magazynują wodę w miękiszu wodnym i otwierają aparaty szparkowe nocą
+      - Mają rozbudowany miękisz powietrzny i liście bez kutykuli
+      - Wydzielają nadmiar wody przez gruczoły solne
+      - Mają duże, cienkie liście z licznymi aparatami szparkowymi
+    answer: 0
+    explanation: 'Kaktusy to sukulenty: gromadzą wodę w mięsistej łodydze, a fotosynteza typu CAM pozwala otwierać szparki w chłodniejszej nocy.'
+
+  - id: bio-ekol-051
+    type: tf
+    cke: XVII.1.6
+    info: bio-ekol-013
+    difficulty: 2
+    statement: Sklerofity gromadzą duże zapasy wody w mięsistych liściach.
+    answer: false
+    explanation: Magazynowanie wody to cecha sukulentów. Sklerofity mają twarde, skórzaste liście z grubą kutykulą i szparkami w zagłębieniach.
+
+  - id: bio-ekol-052
+    type: mcq
+    cke: XVII.1.6
+    info: bio-ekol-014
+    difficulty: 3
+    question: Dlaczego soliród może pobierać wodę z silnie zasolonej gleby?
+    options:
+      - Ma w soku komórkowym dużo soli, więc jego potencjał wodny jest niższy niż roztworu glebowego
+      - Ma w soku komórkowym mało soli, więc woda łatwo przenika do korzeni
+      - Pobiera wodę wyłącznie przez liście z powietrza
+      - Jego korzenie wydzielają sól do gleby, obniżając jej zasolenie
+    answer: 0
+    explanation: Woda przepływa w stronę niższego potencjału wodnego. Duże stężenie soli w komórkach halofitu sprawia, że woda napływa z zasolonej gleby.
+
+  - id: bio-ekol-053
+    type: flashcard
+    cke: XVII.1.6
+    info: bio-ekol-014
+    difficulty: 2
+    front: Halofity
+    back: Rośliny gleb zasolonych (np. soliród zielny). Duże stężenie soli w soku komórkowym, często gruczoły solne i mięsiste organy.
+
+  - id: bio-ekol-054
+    type: mcq
+    cke: XVII.1.6
+    info: bio-ekol-015
+    difficulty: 2
+    question: Która cecha liści jest typowa dla rośliny cieniolubnej?
+    options:
+      - Duże, cienkie, ciemnozielone liście z jednowarstwowym miękiszem palisadowym
+      - Grube liście z nalotem woskowym i wielowarstwowym miękiszem palisadowym
+      - Drobne liście z bardzo grubą kutykulą
+      - Mięsiste liście magazynujące wodę
+    answer: 0
+    explanation: Skiofity mają dużą powierzchnię liści i dużo chlorofilu, co pozwala wykorzystać słabe światło. Wielowarstwowy miękisz palisadowy i nalot woskowy to cechy heliofitów.
+
+  - id: bio-ekol-055
+    type: tf
+    cke: XVII.1.6
+    info: bio-ekol-015
+    difficulty: 2
+    statement: Heliofity mają zwykle wielowarstwowy miękisz palisadowy.
+    answer: true
+    explanation: W pełnym słońcu dużo światła wnika w głąb liścia, więc gruby miękisz palisadowy może je wykorzystać.
+
+  - id: bio-ekol-056
+    type: mcq
+    cke: XVII.2.1
+    info: bio-ekol-016
+    difficulty: 2
+    question: Co jest istotą teorii metapopulacji?
+    options:
+      - Populacje lokalne mogą wymierać, a puste płaty siedliska są ponownie zasiedlane przez migrantów, więc gatunek trwa w krajobrazie
+      - Każda populacja lokalna jest całkowicie izolowana i trwa niezależnie od pozostałych
+      - Gatunek przetrwa tylko wtedy, gdy żadna populacja lokalna nie wymrze
+      - Wszystkie osobniki gatunku tworzą jedną populację o równomiernym rozmieszczeniu
+    answer: 0
+    explanation: Metapopulacja to sieć populacji lokalnych połączonych migracjami; wymieranie lokalne jest równoważone rekolonizacją.
+
+  - id: bio-ekol-057
+    type: cloze
+    cke: XVII.2.1
+    info: bio-ekol-016
+    difficulty: 2
+    text: 'Zespół lokalnych populacji jednego gatunku połączonych migracjami to [[metapopulacja]]. Ponowne zasiedlenie płatu, w którym populacja wymarła, to [[rekolonizacja]].'
+
+  - id: bio-ekol-058
+    type: mcq
+    cke: XVII.2.1
+    info: bio-ekol-017
+    difficulty: 2
+    question: Jakie jest znaczenie migracji osobników między populacjami lokalnymi dla przetrwania gatunku?
+    options:
+      - Przepływ genów przeciwdziała chowowi wsobnemu i utracie zmienności genetycznej
+      - Migracje zmniejszają zmienność genetyczną, więc populacje są lepiej przystosowane
+      - Migracje zwiększają izolację populacji i przyspieszają ich wymieranie
+      - Migracje nie wpływają na pulę genową populacji
+    answer: 0
+    explanation: Migranci wnoszą allele do populacji lokalnych, co chroni małe populacje przed skutkami dryfu i chowu wsobnego.
+
+  - id: bio-ekol-059
+    type: tf
+    cke: XVII.2.1
+    info: bio-ekol-017
+    difficulty: 2
+    statement: Budowa przejść dla zwierząt nad autostradami zwiększa przepływ genów między populacjami rozdzielonymi drogą.
+    answer: true
+    explanation: 'Przejścia są korytarzami ekologicznymi: umożliwiają migracje osobników, a z nimi przepływ genów.'
+
+  - id: bio-ekol-060
+    type: tf
+    cke: XVII.2.2
+    info: bio-ekol-018
+    difficulty: 1
+    statement: Zagęszczenie populacji to liczba osobników przypadająca na jednostkę powierzchni lub objętości.
+    answer: true
+    explanation: Liczebność to liczba wszystkich osobników, a zagęszczenie to ich liczba na jednostkę powierzchni (lub objętości).
+
+  - id: bio-ekol-061
+    type: mcq
+    cke: XVII.2.2
+    info: bio-ekol-018
+    difficulty: 1
+    question: Które dwa procesy zwiększają liczebność populacji?
+    options:
+      - Rozrodczość i imigracja
+      - Rozrodczość i emigracja
+      - Śmiertelność i imigracja
+      - Śmiertelność i emigracja
+    answer: 0
+    explanation: Liczebność rośnie dzięki narodzinom i przybywaniu osobników (imigracji), maleje przez śmierć i odpływ (emigrację).
+
+  - id: bio-ekol-062
+    type: pairs
+    cke: XVII.2.2
+    info: bio-ekol-019
+    difficulty: 2
+    prompt: Dopasuj typ rozmieszczenia osobników do jego typowej przyczyny.
+    pairs:
+      - [Skupiskowe, Zasoby występujące płatami lub życie w stadach]
+      - [Równomierne, Terytorializm lub silna konkurencja]
+      - [Losowe, 'Jednorodne środowisko, brak przyciągania i odpychania']
+
+  - id: bio-ekol-063
+    type: tf
+    cke: XVII.2.2
+    info: bio-ekol-019
+    difficulty: 2
+    statement: W przyrodzie najczęściej spotyka się losowe rozmieszczenie osobników w populacji.
+    answer: false
+    explanation: Najczęstsze jest rozmieszczenie skupiskowe. Losowe jest rzadkie, bo wymaga jednorodnego środowiska i braku oddziaływań między osobnikami.
+
+  - id: bio-ekol-064
+    type: mcq
+    cke: XVII.2.2
+    info: bio-ekol-020
+    difficulty: 2
+    question: Piramida wieku populacji ma wąską podstawę, a przeważają w niej osobniki stare. Jak zmieni się liczebność tej populacji?
+    options:
+      - Będzie maleć
+      - Będzie szybko rosnąć
+      - Pozostanie stała
+      - Najpierw spadnie, a potem gwałtownie wzrośnie
+    answer: 0
+    explanation: Mało osobników młodych oznacza mało przyszłych rodziców, a osobniki stare wkrótce umrą; to piramida populacji zanikającej.
+
+  - id: bio-ekol-065
+    type: flashcard
+    cke: XVII.2.2
+    info: bio-ekol-020
+    difficulty: 1
+    front: Jak wygląda piramida wieku populacji rozwijającej się?
+    back: Ma szeroką podstawę, czyli przewagę osobników młodych; liczebność populacji rośnie.
+
+  - id: bio-ekol-066
+    type: mcq
+    cke: XVII.2.2
+    info: bio-ekol-021
+    difficulty: 2
+    question: Którą metodą najlepiej oszacować liczebność populacji myszy polnej na dużej łące?
+    options:
+      - Metodą „złów, oznacz, wypuść”
+      - Metodą powierzchni próbnych z liczeniem osobników widocznych na poletkach
+      - Policzeniem wszystkich osobników
+      - Obserwacją piramidy wieku
+    answer: 0
+    explanation: Myszy są ruchliwe i ukryte, więc nie da się ich policzyć bezpośrednio; stosuje się wielokrotne odłowy ze znakowaniem.
+
+  - id: bio-ekol-067
+    type: tf
+    cke: XVII.2.2
+    info: bio-ekol-021
+    difficulty: 3
+    statement: Jeśli znakowanie zwiększa szansę, że zwierzę zostanie zjedzone przez drapieżnika, metoda „złów, oznacz, wypuść” zawyży oszacowaną liczebność populacji.
+    answer: true
+    explanation: Część oznakowanych osobników zginie, więc w drugim odłowie będzie ich za mało (R mniejsze), a $N \approx \frac{M \cdot C}{R}$ wyjdzie za duże.
+
+  - id: bio-ekol-068
+    type: mcq
+    cke: XVII.2.2
+    info: bio-ekol-021
+    difficulty: 2
+    question: Do badania liczebności populacji zawilca gajowego w lesie najlepiej użyć
+    options:
+      - metody powierzchni próbnych
+      - metody „złów, oznacz, wypuść”
+      - obrączkowania
+      - odłowu do pułapek glebowych
+    answer: 0
+    explanation: Rośliny są nieruchome i liczne, więc liczy się je na wylosowanych poletkach i przelicza na całą powierzchnię.

@@ -1,0 +1,1010 @@
+# Biologia (rozszerzona), XI.2.3 a–j: dyfuzja gazów, narządy wymiany gazowej zwierząt, płuca kręgowców,
+# skrzela i mechanizm przeciwprądowy, wentylacja płuc, układ oddechowy człowieka, wymiana gazowa i powinowactwo
+# hemoglobiny do tlenu, czynniki szkodliwe, badania diagnostyczne. Transport gazów we krwi (XI.2.3.k) i dalej: plik 140.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-wymiana-gazowa
+subject: biologia
+title: Wymiana gazowa
+cke: 'XI.2.3. Wymiana gazowa i krążenie'
+order: 130
+items:
+  - id: bio-odd-001
+    type: card
+    cke: XI.2.3.a
+    difficulty: 1
+    title: Warunki sprawnej dyfuzji gazów
+    body: |-
+      Gazy oddechowe przechodzą przez powierzchnię wymiany gazowej na drodze **dyfuzji**: z miejsca o wyższym do miejsca o niższym ciśnieniu parcjalnym. Dyfuzję umożliwiają i ułatwiają:
+      - **wilgotna** powierzchnia (gazy najpierw rozpuszczają się w wodzie),
+      - **cienka** ściana (często jedna warstwa komórek), czyli krótka droga dyfuzji,
+      - **duża** powierzchnia (fałdy, blaszki, pęcherzyki, rozgałęzienia),
+      - **silne ukrwienie** i **wentylacja**, które stale utrzymują różnicę ciśnień parcjalnych.
+
+  - id: bio-odd-002
+    type: mcq
+    cke: XI.2.3.a
+    info: bio-odd-001
+    difficulty: 1
+    question: Która cecha NIE ułatwia dyfuzji gazów przez powierzchnię wymiany gazowej?
+    options:
+      - Gruba, wielowarstwowa ściana
+      - Wilgotna powierzchnia
+      - Gęsta sieć naczyń włosowatych
+      - Silne pofałdowanie powierzchni
+    answer: 0
+    explanation: 'Gruba ściana wydłuża drogę dyfuzji i ją spowalnia. Wilgotność, silne ukrwienie i duża powierzchnia dyfuzję ułatwiają.'
+
+  - id: bio-odd-003
+    type: tf
+    cke: XI.2.3.a
+    info: bio-odd-001
+    difficulty: 2
+    statement: Stałe odprowadzanie tlenu przez krew płynącą w naczyniach włosowatych ułatwia jego dyfuzję przez powierzchnię wymiany gazowej.
+    answer: true
+    explanation: 'Krew zabiera tlen, więc po jej stronie ciśnienie parcjalne tlenu pozostaje niższe i różnica ciśnień, która napędza dyfuzję, się nie wyrównuje.'
+
+  - id: bio-odd-004
+    type: cloze
+    cke: XI.2.3.a
+    info: bio-odd-001
+    difficulty: 1
+    text: 'Gazy dyfundują z miejsca o [[wyższym]] do miejsca o [[niższym]] ciśnieniu parcjalnym. Powierzchnia wymiany gazowej musi być [[wilgotna]], bo gazy najpierw rozpuszczają się w wodzie.'
+
+  - id: bio-odd-005
+    type: card
+    cke: XI.2.3.b
+    difficulty: 2
+    title: Powierzchnie zewnętrzne i wewnętrzne
+    body: |-
+      W wodzie powierzchnie wymiany gazowej mogą być **zewnętrzne** (skrzela, powierzchnia ciała): woda stale je zwilża i podtrzymuje delikatne blaszki skrzelowe. Woda zawiera jednak znacznie mniej tlenu niż powietrze, a tlen dyfunduje w niej wolniej, dlatego skrzela mają bardzo dużą powierzchnię i są stale omywane świeżą wodą.
+
+      Na lądzie powierzchnie są **wewnętrzne** (płuca, tchawki, płucotchawki): ukryte w ciele, są chronione przed wysychaniem. Skrzela na powietrzu zlepiają się i wysychają, więc ich powierzchnia wymiany gwałtownie maleje.
+
+  - id: bio-odd-006
+    type: mcq
+    cke: XI.2.3.b
+    info: bio-odd-005
+    difficulty: 2
+    question: Dlaczego ryba wyjęta z wody dusi się, choć powietrze zawiera więcej tlenu niż woda?
+    options:
+      - Blaszki skrzelowe zlepiają się i wysychają, więc powierzchnia wymiany gazowej gwałtownie maleje
+      - Hemoglobina ryb nie wiąże tlenu pochodzącego z powietrza
+      - Na powietrzu skrzela zaczynają wydzielać tlen zamiast go pobierać
+      - W powietrzu brakuje dwutlenku węgla potrzebnego do wymiany gazowej
+    answer: 0
+    explanation: 'Delikatne blaszki skrzelowe podtrzymuje woda. Na powietrzu zlepiają się i wysychają, a sucha, mała powierzchnia nie zapewnia dyfuzji tlenu.'
+
+  - id: bio-odd-007
+    type: tf
+    cke: XI.2.3.b
+    info: bio-odd-005
+    difficulty: 1
+    statement: U zwierząt lądowych powierzchnie wymiany gazowej leżą zwykle wewnątrz ciała, co chroni je przed wysychaniem.
+    answer: true
+    explanation: 'Płuca, tchawki i płucotchawki są ukryte w ciele. Wilgotna powierzchnia wymiany gazowej wystawiona na powietrze szybko by wyschła.'
+
+  - id: bio-odd-008
+    type: tf
+    cke: XI.2.3.b
+    info: bio-odd-005
+    difficulty: 2
+    statement: Skrzela sprawdzają się w wodzie dlatego, że woda zawiera więcej tlenu niż powietrze.
+    answer: false
+    explanation: 'Jest odwrotnie: w wodzie tlenu jest znacznie mniej niż w powietrzu i dyfunduje on w niej wolniej. Skrzela radzą sobie dzięki bardzo dużej powierzchni i stałemu przepływowi świeżej wody.'
+
+  - id: bio-odd-009
+    type: card
+    cke: XI.2.3.c
+    difficulty: 1
+    title: Narządy wymiany gazowej w grupach zwierząt
+    body: |-
+      - **powierzchnia ciała**: płazińce, pierścienice (np. dżdżownica); u płazów skóra uzupełnia oddychanie płucami,
+      - **skrzela**: ryby, larwy płazów, skorupiaki, wodne mięczaki (małże, głowonogi, część ślimaków), wiele wieloszczetów,
+      - **tchawki**: owady, wije, niektóre pajęczaki,
+      - **płucotchawki**: pająki i skorpiony,
+      - **płuca**: kręgowce lądowe (płazy, gady, ptaki, ssaki) oraz ślimaki płucodyszne (np. winniczek).
+
+  - id: bio-odd-010
+    type: pairs
+    cke: XI.2.3.c
+    info: bio-odd-009
+    difficulty: 1
+    prompt: Dopasuj zwierzę do jego głównego narządu wymiany gazowej.
+    pairs:
+      - [Pszczoła miodna, tchawki]
+      - [Krzyżak ogrodowy (pająk), płucotchawki]
+      - [Rak (skorupiak), skrzela]
+      - [Dżdżownica, powierzchnia ciała]
+      - [Ślimak winniczek, płuco]
+
+  - id: bio-odd-011
+    type: mcq
+    cke: XI.2.3.c
+    info: bio-odd-009
+    difficulty: 1
+    question: U której grupy zwierząt występują płucotchawki?
+    options:
+      - Pająki
+      - Owady
+      - Skorupiaki
+      - Ślimaki płucodyszne
+    answer: 0
+    explanation: 'Płucotchawki mają pająki i skorpiony. Owady oddychają tchawkami, skorupiaki skrzelami, a ślimaki płucodyszne płucem.'
+
+  - id: bio-odd-012
+    type: tf
+    cke: XI.2.3.c
+    info: bio-odd-009
+    difficulty: 1
+    statement: U płazów wymiana gazowa zachodzi wyłącznie w płucach.
+    answer: false
+    explanation: 'Płazy oddychają też przez wilgotną skórę, która uzupełnia wymianę gazową w płucach.'
+
+  - id: bio-odd-013
+    type: card
+    cke: XI.2.3.c
+    difficulty: 2
+    title: Tchawki owadów
+    body: |-
+      **Tchawki** to system rozgałęzionych rurek wysłanych chityną, które zaczynają się **przetchlinkami** na bokach ciała. Przetchlinki mogą się zamykać, co ogranicza utratę wody.
+
+      Najcieńsze odgałęzienia, **tracheole**, nie mają chitynowej wyściółki, są wypełnione płynem i docierają do pojedynczych komórek: tu zachodzi wymiana gazowa. Tlen trafia więc do komórek bezpośrednio przez tchawki, a układ krwionośny owadów nie musi go rozprowadzać.
+
+  - id: bio-odd-014
+    type: tf
+    cke: XI.2.3.c
+    info: bio-odd-013
+    difficulty: 2
+    statement: U owadów wymiana gazowa zachodzi w tracheolach, które docierają do pojedynczych komórek.
+    answer: true
+    explanation: 'Tracheole to najcieńsze, wypełnione płynem odgałęzienia tchawek, bez chitynowej wyściółki. Grubsze tchawki tylko przewodzą powietrze.'
+
+  - id: bio-odd-015
+    type: mcq
+    cke: XI.2.3.c
+    info: bio-odd-013
+    difficulty: 2
+    question: Co wynika z tego, że u owadów tlen jest doprowadzany do komórek przez tchawki?
+    options:
+      - Układ krwionośny owadów nie musi rozprowadzać tlenu
+      - Owady nie usuwają dwutlenku węgla z organizmu
+      - Owady oddychają głównie przez skórę
+      - Tchawki muszą mieć grubą, nieprzepuszczalną ścianę na całej długości
+    answer: 0
+    explanation: 'Tracheole dochodzą do samych komórek, więc tlen nie musi być przenoszony przez hemolimfę. Wymiana gazowa zachodzi w cienkich tracheolach, a nie przez skórę.'
+
+  - id: bio-odd-016
+    type: order
+    cke: XI.2.3.c
+    info: bio-odd-013
+    difficulty: 1
+    prompt: Ułóż w kolejności drogę tlenu z powietrza do komórek owada.
+    items:
+      - Przetchlinka
+      - Tchawki z chitynową wyściółką
+      - Tracheola
+      - Komórka ciała
+
+  - id: bio-odd-017
+    type: card
+    cke: XI.2.3.d
+    difficulty: 2
+    title: Porównanie płuc kręgowców
+    body: |-
+      - **płazy**: płuca workowate o gładkich lub słabo pofałdowanych ścianach i małej powierzchni; dużą rolę ma też wymiana gazowa przez skórę,
+      - **gady**: ściany płuc silniej pofałdowane, wnętrze podzielone licznymi przegrodami, więc powierzchnia jest większa,
+      - **ptaki**: płuca małe, mało elastyczne (prawie nie zmieniają objętości), zbudowane z cienkich rurek, **parabronchów**, połączone z **workami powietrznymi**,
+      - **ssaki**: płuca **pęcherzykowe**, z rozgałęzionym drzewem oskrzelowym i ogromną powierzchnią wymiany gazowej.
+
+  - id: bio-odd-018
+    type: pairs
+    cke: XI.2.3.d
+    info: bio-odd-017
+    difficulty: 2
+    prompt: Dopasuj gromadę kręgowców do cechy budowy jej płuc.
+    pairs:
+      - [Płazy, 'workowate, o gładkich lub słabo pofałdowanych ścianach']
+      - [Gady, 'ściany silniej pofałdowane, liczne przegrody']
+      - [Ptaki, parabronchy i worki powietrzne]
+      - [Ssaki, pęcherzyki płucne]
+
+  - id: bio-odd-019
+    type: mcq
+    cke: XI.2.3.d
+    info: bio-odd-017
+    difficulty: 2
+    question: U której gromady kręgowców płuca prawie nie zmieniają objętości podczas oddychania?
+    options:
+      - Ptaki
+      - Ssaki
+      - Gady
+      - Płazy
+    answer: 0
+    explanation: 'Płuca ptaków są małe i mało elastyczne. Objętość zmieniają worki powietrzne, które przepychają powietrze przez parabronchy.'
+
+  - id: bio-odd-020
+    type: tf
+    cke: XI.2.3.d
+    info: bio-odd-017
+    difficulty: 2
+    statement: Płuca płazów mają gładkie lub słabo pofałdowane ściany, dlatego ważną część wymiany gazowej przejmuje u nich skóra.
+    answer: true
+    explanation: 'Workowate płuca płazów mają małą powierzchnię, więc wymiana gazowa przez wilgotną skórę jest dla nich istotnym uzupełnieniem.'
+
+  - id: bio-odd-021
+    type: card
+    cke: XI.2.3.e
+    difficulty: 2
+    title: Budowa i wentylacja skrzeli ryb
+    body: |-
+      U ryb kostnoszkieletowych skrzela leżą w komorach skrzelowych przykrytych **pokrywami skrzelowymi**. Na każdym **łuku skrzelowym** są **listki skrzelowe**, a na nich liczne, cienkie, silnie ukrwione **blaszki skrzelowe**: to one są powierzchnią wymiany gazowej.
+
+      Woda płynie jednokierunkowo: wpływa otworem gębowym, przepływa między blaszkami i wypływa spod pokryw skrzelowych. Przepływ wymuszają rytmiczne ruchy dna jamy gębowej i pokryw skrzelowych.
+
+  - id: bio-odd-022
+    type: order
+    cke: XI.2.3.e
+    info: bio-odd-021
+    difficulty: 1
+    prompt: Ułóż elementy skrzeli ryby kostnoszkieletowej od największego do najmniejszego.
+    items:
+      - Łuk skrzelowy
+      - Listek skrzelowy
+      - Blaszka skrzelowa
+
+  - id: bio-odd-023
+    type: tf
+    cke: XI.2.3.e
+    info: bio-odd-021
+    difficulty: 1
+    statement: U ryb kostnoszkieletowych woda wpływa otworem gębowym i wypływa spod pokryw skrzelowych, czyli przez skrzela płynie jednokierunkowo.
+    answer: true
+    explanation: 'Ruchy dna jamy gębowej i pokryw skrzelowych przepychają wodę w jedną stronę, między blaszkami skrzelowymi.'
+
+  - id: bio-odd-024
+    type: card
+    cke: XI.2.3.e
+    difficulty: 3
+    title: Mechanizm przeciwprądowy w skrzelach
+    body: |-
+      W blaszkach skrzelowych krew płynie w kierunku **przeciwnym** do wody. Krew uboga w tlen styka się z wodą, która oddała już część tlenu, a krew prawie wysycona z wodą świeżo napływającą. Dzięki temu na całej długości blaszki ciśnienie parcjalne tlenu w wodzie jest wyższe niż we krwi i tlen stale dyfunduje do krwi; ryba pobiera większość tlenu z wody.
+
+      Gdyby krew i woda płynęły w tę samą stronę, ich ciśnienia parcjalne szybko wyrównałyby się na poziomie pośrednim i dyfuzja by ustała.
+
+  - id: bio-odd-025
+    type: mcq
+    cke: XI.2.3.e
+    info: bio-odd-024
+    difficulty: 2
+    question: Na czym polega przewaga przeciwprądowego przepływu krwi i wody w skrzelach?
+    options:
+      - Różnica ciśnień parcjalnych tlenu między wodą a krwią utrzymuje się na całej długości blaszki skrzelowej
+      - Woda i krew bardzo szybko wyrównują ciśnienia parcjalne tlenu
+      - Tlen jest aktywnie pompowany z wody do krwi
+      - Krew w skrzelach nie zawiera hemoglobiny, więc łatwiej przyjmuje tlen
+    answer: 0
+    explanation: 'Krew na każdym odcinku spotyka wodę bogatszą w tlen od siebie, więc dyfuzja trwa na całej długości blaszki. Szybkie wyrównanie ciśnień byłoby wadą przepływu współprądowego.'
+
+  - id: bio-odd-026
+    type: tf
+    cke: XI.2.3.e
+    info: bio-odd-024
+    difficulty: 3
+    statement: Gdyby krew i woda płynęły w skrzelach w tym samym kierunku, krew mogłaby osiągnąć wyższe wysycenie tlenem niż przy przepływie przeciwprądowym.
+    answer: false
+    explanation: 'Przy przepływie w tę samą stronę ciśnienia parcjalne tlenu szybko wyrównałyby się na poziomie pośrednim i dyfuzja by ustała. Przeciwprąd pozwala pobrać więcej tlenu.'
+
+  - id: bio-odd-027
+    type: flashcard
+    cke: XI.2.3.e
+    info: bio-odd-024
+    difficulty: 2
+    front: Mechanizm przeciwprądowy w skrzelach ryb
+    back: 'Krew w blaszkach skrzelowych płynie przeciwnie do wody, więc na całej długości blaszki ciśnienie parcjalne tlenu w wodzie jest wyższe niż we krwi i tlen stale dyfunduje do krwi.'
+
+  - id: bio-odd-028
+    type: card
+    cke: XI.2.3.f
+    difficulty: 2
+    title: Wentylacja płuc płazów
+    body: |-
+      Płazy nie mają klatki piersiowej, więc powietrze **wtłaczają** do płuc ruchami dna jamy gębowej (**pompa ustno-gardłowa**, wentylacja tłocząca):
+      - przy otwartych nozdrzach i zamkniętym otworze gębowym dno jamy gębowej opada i zasysa powietrze do jamy gębowej,
+      - zużyte powietrze uchodzi z płuc dzięki sprężystości ich ścian,
+      - nozdrza się zamykają, dno jamy gębowej unosi się i wtłacza powietrze do płuc.
+
+      Uzupełnieniem jest wymiana gazowa przez wilgotną skórę i błonę śluzową jamy gębowej.
+
+  - id: bio-odd-029
+    type: order
+    cke: XI.2.3.f
+    info: bio-odd-028
+    difficulty: 2
+    prompt: Ułóż etapy wentylacji płuc żaby w poprawnej kolejności.
+    items:
+      - Opuszczenie dna jamy gębowej przy otwartych nozdrzach
+      - Usunięcie zużytego powietrza z płuc dzięki sprężystości ich ścian
+      - Zamknięcie nozdrzy
+      - Uniesienie dna jamy gębowej i wtłoczenie powietrza do płuc
+
+  - id: bio-odd-030
+    type: mcq
+    cke: XI.2.3.f
+    info: bio-odd-028
+    difficulty: 2
+    question: Dlaczego wentylację płuc płazów nazywa się tłoczącą?
+    options:
+      - Powietrze jest wpychane do płuc przez unoszące się dno jamy gębowej
+      - Płaz rozszerza klatkę piersiową ruchami żeber
+      - Skurcz przepony zasysa powietrze do płuc
+      - Worki powietrzne przepychają powietrze przez płuca
+    answer: 0
+    explanation: 'Płazy nie mają klatki piersiowej ani przepony, więc nie mogą zasysać powietrza. Wtłaczają je do płuc ruchem dna jamy gębowej.'
+
+  - id: bio-odd-031
+    type: tf
+    cke: XI.2.3.f
+    info: bio-odd-028
+    difficulty: 2
+    statement: Gdy płaz wtłacza powietrze do płuc, jego nozdrza są otwarte.
+    answer: false
+    explanation: 'Nozdrza muszą być wtedy zamknięte; inaczej unoszące się dno jamy gębowej wypchnęłoby powietrze przez nozdrza zamiast do płuc.'
+
+  - id: bio-odd-032
+    type: card
+    cke: XI.2.3.f
+    difficulty: 2
+    title: Wentylacja płuc gadów
+    body: |-
+      Skóra gadów, pokryta zrogowaciałymi łuskami, jest praktycznie nieprzepuszczalna dla gazów, więc gady oddychają płucami.
+
+      Wentylacja jest **ssąca**: mięśnie międzyżebrowe poruszają żebrami, klatka piersiowa się rozszerza, ciśnienie w płucach spada i powietrze napływa do płuc.
+
+      U żółwi sztywny pancerz uniemożliwia ruchy żeber; objętość jamy ciała zmieniają mięśnie brzucha i ruchy kończyn.
+
+  - id: bio-odd-033
+    type: tf
+    cke: XI.2.3.f
+    info: bio-odd-032
+    difficulty: 1
+    statement: U jaszczurek wdech następuje dzięki rozszerzeniu klatki piersiowej przez ruchy żeber.
+    answer: true
+    explanation: 'Gady mają wentylację ssącą: mięśnie międzyżebrowe poruszają żebrami, rośnie objętość klatki piersiowej i powietrze jest zasysane do płuc.'
+
+  - id: bio-odd-034
+    type: mcq
+    cke: XI.2.3.f
+    info: bio-odd-032
+    difficulty: 2
+    question: Dlaczego żółwie nie wentylują płuc ruchami żeber?
+    options:
+      - Sztywny pancerz uniemożliwia ruchy żeber
+      - Oddychają głównie przez skórę
+      - Wentylację zapewnia u nich przepona
+      - Wtłaczają powietrze ruchami dna jamy gębowej, jak płazy
+    answer: 0
+    explanation: 'Żebra żółwi są związane z pancerzem. Objętość jamy ciała zmieniają mięśnie brzucha i ruchy kończyn. Skóra gadów praktycznie nie przepuszcza gazów, a przeponę mają ssaki.'
+
+  - id: bio-odd-035
+    type: card
+    cke: XI.2.3.f
+    difficulty: 3
+    title: Wentylacja płuc ptaków
+    body: |-
+      Płuca ptaków są połączone z **workami powietrznymi** (przednimi i tylnymi), które dzięki ruchom mostka i żeber działają jak miechy, ale same nie uczestniczą w wymianie gazowej. Porcja powietrza przechodzi przez układ w dwóch cyklach:
+      - 1. wdech: do tylnych worków,
+      - 1. wydech: z tylnych worków do płuc,
+      - 2. wdech: z płuc do przednich worków,
+      - 2. wydech: z przednich worków na zewnątrz.
+
+      W parabronchach powietrze płynie jednokierunkowo, a świeże powietrze jest w płucach podczas wdechu i wydechu (**podwójne oddychanie**).
+
+  - id: bio-odd-036
+    type: order
+    cke: XI.2.3.f
+    info: bio-odd-035
+    difficulty: 3
+    prompt: Ułóż w kolejności drogę jednej porcji powietrza przez układ oddechowy ptaka.
+    items:
+      - 'Pierwszy wdech: powietrze trafia do tylnych worków powietrznych'
+      - 'Pierwszy wydech: z tylnych worków do płuc'
+      - 'Drugi wdech: z płuc do przednich worków powietrznych'
+      - 'Drugi wydech: z przednich worków na zewnątrz'
+
+  - id: bio-odd-037
+    type: tf
+    cke: XI.2.3.f
+    info: bio-odd-035
+    difficulty: 2
+    statement: Worki powietrzne są u ptaków głównym miejscem wymiany gazowej.
+    answer: false
+    explanation: 'Worki powietrzne działają jak miechy przepychające powietrze. Wymiana gazowa zachodzi w płucach, w parabronchach.'
+
+  - id: bio-odd-038
+    type: flashcard
+    cke: XI.2.3.f
+    info: bio-odd-035
+    difficulty: 2
+    front: Podwójne oddychanie ptaków
+    back: 'Dzięki workom powietrznym świeże powietrze przepływa przez płuca (parabronchy) jednokierunkowo zarówno podczas wdechu, jak i wydechu, więc wymiana gazowa zachodzi w obu fazach.'
+
+  - id: bio-odd-039
+    type: card
+    cke: XI.2.3.f
+    difficulty: 2
+    title: Wentylacja płuc ssaków
+    body: |-
+      Ssaki mają wentylację **ssącą**.
+
+      **Wdech** (czynny): kurczy się **przepona** (spłaszcza się i obniża) oraz mięśnie międzyżebrowe zewnętrzne (unoszą żebra). Objętość klatki piersiowej i płuc rośnie, ciśnienie w płucach spada poniżej atmosferycznego i powietrze napływa.
+
+      **Wydech** spokojny jest bierny: mięśnie się rozkurczają, sprężyste płuca zmniejszają objętość, a ciśnienie w nich rośnie powyżej atmosferycznego. Przy wydechu nasilonym pracują mięśnie międzyżebrowe wewnętrzne i mięśnie brzucha.
+
+  - id: bio-odd-040
+    type: mcq
+    cke: XI.2.3.f
+    info: bio-odd-039
+    difficulty: 2
+    question: Co bezpośrednio powoduje napływ powietrza do płuc podczas wdechu u człowieka?
+    options:
+      - Spadek ciśnienia w płucach poniżej ciśnienia atmosferycznego
+      - Rozkurcz przepony
+      - Wtłaczanie powietrza ruchami dna jamy gębowej
+      - Skurcz mięśni brzucha
+    answer: 0
+    explanation: 'Skurcz przepony i mięśni międzyżebrowych zewnętrznych zwiększa objętość płuc, więc ciśnienie w nich spada i powietrze napływa. Mięśnie brzucha pracują przy nasilonym wydechu.'
+
+  - id: bio-odd-041
+    type: tf
+    cke: XI.2.3.f
+    info: bio-odd-039
+    difficulty: 1
+    statement: Podczas spokojnego wydechu przepona się kurczy.
+    answer: false
+    explanation: 'Spokojny wydech jest bierny: przepona się rozkurcza, a sprężyste płuca zmniejszają objętość.'
+
+  - id: bio-odd-042
+    type: cloze
+    cke: XI.2.3.f
+    info: bio-odd-039
+    difficulty: 1
+    text: 'Podczas wdechu przepona [[kurczy się|kurczy]] i obniża się, a objętość klatki piersiowej [[rośnie|zwiększa się|wzrasta]]. Spokojny wydech jest [[bierny]].'
+
+  - id: bio-odd-043
+    type: card
+    cke: XI.2.3.g
+    difficulty: 2
+    title: Opłucna
+    body: |-
+      Każde płuco otacza **opłucna**: blaszka płucna pokrywa płuco, a blaszka ścienna wyściela klatkę piersiową. Między nimi jest wąska **jama opłucnej** z niewielką ilością płynu, który zmniejsza tarcie podczas ruchów oddechowych.
+
+      Ciśnienie w jamie opłucnej jest niższe od atmosferycznego, dlatego płuca pozostają rozciągnięte i podążają za ruchami klatki piersiowej. Gdy do jamy opłucnej dostanie się powietrze (**odma**), płuco się zapada.
+
+  - id: bio-odd-044
+    type: tf
+    cke: XI.2.3.g
+    info: bio-odd-043
+    difficulty: 2
+    statement: Gdy do jamy opłucnej dostanie się powietrze, płuco zapada się i przestaje prawidłowo uczestniczyć w wentylacji.
+    answer: true
+    explanation: 'Płuco jest rozciągnięte dzięki ciśnieniu w jamie opłucnej niższemu od atmosferycznego. Odma znosi tę różnicę i sprężyste płuco się zapada.'
+
+  - id: bio-odd-045
+    type: mcq
+    cke: XI.2.3.g
+    info: bio-odd-043
+    difficulty: 1
+    question: Jaką rolę pełni płyn w jamie opłucnej?
+    options:
+      - Zmniejsza tarcie między blaszkami opłucnej podczas ruchów oddechowych
+      - Jest miejscem wymiany gazowej
+      - Nawilża powietrze przed dotarciem do pęcherzyków
+      - Wytwarza śluz zatrzymujący pyły
+    answer: 0
+    explanation: 'Płyn opłucnowy pozwala blaszkom opłucnej przesuwać się po sobie. Wymiana gazowa zachodzi w pęcherzykach, a powietrze nawilżają drogi oddechowe.'
+
+  - id: bio-odd-046
+    type: card
+    cke: XI.2.3.g
+    difficulty: 1
+    title: Drogi oddechowe człowieka
+    body: |-
+      Drogi oddechowe przewodzą powietrze do pęcherzyków płucnych i je przygotowują:
+      - **jama nosowa**: ogrzewa i nawilża powietrze (bogate ukrwienie, śluz), zatrzymuje pyły (włoski, śluz); są w niej receptory węchowe,
+      - **gardło**: wspólny odcinek dróg oddechowych i pokarmowych,
+      - **krtań**: zbudowana z chrząstek; **nagłośnia** zamyka wejście do krtani podczas połykania, a **fałdy (struny) głosowe** wytwarzają głos,
+      - **tchawica** i **oskrzela**: chrząstki utrzymują je stale otwarte; oskrzela dzielą się na coraz drobniejsze oskrzeliki.
+
+  - id: bio-odd-047
+    type: pairs
+    cke: XI.2.3.g
+    info: bio-odd-046
+    difficulty: 1
+    prompt: Dopasuj odcinek dróg oddechowych do jego funkcji.
+    pairs:
+      - [Jama nosowa, 'ogrzewanie, nawilżanie i oczyszczanie powietrza']
+      - [Gardło, wspólny odcinek dróg oddechowych i pokarmowych]
+      - [Krtań, wytwarzanie głosu]
+      - [Tchawica, przewodzenie powietrza do oskrzeli]
+
+  - id: bio-odd-049
+    type: tf
+    cke: XI.2.3.g
+    info: bio-odd-046
+    difficulty: 1
+    statement: Oddychanie przez nos jest korzystniejsze niż przez usta, bo w jamie nosowej powietrze jest ogrzewane, nawilżane i oczyszczane.
+    answer: true
+    explanation: 'Jama nosowa jest bogato ukrwiona i wysłana śluzem, a włoski i śluz zatrzymują pyły. Powietrze wciągane ustami omija te mechanizmy.'
+
+  - id: bio-odd-050
+    type: card
+    cke: XI.2.3.g
+    difficulty: 2
+    title: Nabłonek dróg oddechowych i chrząstki tchawicy
+    body: |-
+      Tchawicę i oskrzela wyściela **nabłonek wielorzędowy migawkowy** z **komórkami kubkowymi**. Śluz z komórek kubkowych wyłapuje pyły i drobnoustroje, a ruch migawek przesuwa go w stronę gardła, skąd jest połykany lub odkrztuszany.
+
+      W ścianie tchawicy są **chrząstki w kształcie podkowy**, otwarte od tyłu, gdzie przylega przełyk. Chrząstki zapobiegają zapadaniu się tchawicy, a jej tylna, miękka ściana nie utrudnia przesuwania się kęsów pokarmu w przełyku.
+
+  - id: bio-odd-051
+    type: tf
+    cke: XI.2.3.g
+    info: bio-odd-050
+    difficulty: 1
+    statement: Migawki nabłonka tchawicy przesuwają śluz z pyłami w kierunku płuc.
+    answer: false
+    explanation: 'Migawki przesuwają śluz w stronę gardła, skąd jest połykany lub odkrztuszany. Dzięki temu pyły i drobnoustroje są usuwane z dróg oddechowych.'
+
+  - id: bio-odd-052
+    type: mcq
+    cke: XI.2.3.g
+    info: bio-odd-050
+    difficulty: 2
+    question: Dlaczego chrząstki tchawicy mają kształt podkowy otwartej od tyłu?
+    options:
+      - Tylna, miękka ściana tchawicy nie utrudnia przesuwania się pokarmu w przylegającym przełyku
+      - Dzięki temu tchawica zamyka się całkowicie podczas wydechu
+      - Przez tylną ścianę tchawicy zachodzi wymiana gazowa
+      - W tym miejscu komórki kubkowe wydzielają śluz
+    answer: 0
+    explanation: 'Chrząstki utrzymują tchawicę otwartą, a miękka tylna ściana przylega do przełyku i ustępuje kęsom pokarmu. Wymiana gazowa zachodzi dopiero w pęcherzykach.'
+
+  - id: bio-odd-053
+    type: flashcard
+    cke: XI.2.3.g
+    info: bio-odd-050
+    difficulty: 1
+    front: Komórki kubkowe w drogach oddechowych
+    back: Komórki nabłonka wydzielające śluz, który wyłapuje pyły i drobnoustroje; ruch migawek przesuwa ten śluz w stronę gardła.
+
+  - id: bio-odd-054
+    type: card
+    cke: XI.2.3.g
+    difficulty: 2
+    title: Pęcherzyki płucne
+    body: |-
+      Oskrzeliki kończą się **pęcherzykami płucnymi**. Jest ich bardzo dużo, więc powierzchnia wymiany gazowej jest ogromna.
+
+      Ścianę pęcherzyka tworzy **nabłonek jednowarstwowy płaski**, ściśle przylegający do naczyń włosowatych, więc droga dyfuzji jest bardzo krótka. Wnętrze pęcherzyków pokrywa cienka warstwa płynu z **surfaktantem**: zmniejsza on napięcie powierzchniowe i zapobiega zapadaniu się pęcherzyków. W pęcherzykach są też **makrofagi**, które pochłaniają cząstki pyłu i drobnoustroje.
+
+  - id: bio-odd-055
+    type: pairs
+    cke: XI.2.3.g
+    info: bio-odd-054
+    difficulty: 2
+    prompt: Dopasuj cechę pęcherzyków płucnych do jej znaczenia.
+    pairs:
+      - [Bardzo duża liczba pęcherzyków, ogromna powierzchnia wymiany gazowej]
+      - [Nabłonek jednowarstwowy płaski, krótka droga dyfuzji]
+      - [Surfaktant, zapobieganie zapadaniu się pęcherzyków]
+      - [Makrofagi, usuwanie pyłów i drobnoustrojów]
+
+  - id: bio-odd-056
+    type: tf
+    cke: XI.2.3.g
+    info: bio-odd-054
+    difficulty: 2
+    statement: Surfaktant zwiększa napięcie powierzchniowe w pęcherzykach płucnych, dzięki czemu pęcherzyki się nie zapadają.
+    answer: false
+    explanation: 'Surfaktant zmniejsza napięcie powierzchniowe płynu wyściełającego pęcherzyki i właśnie dlatego zapobiega ich zapadaniu się.'
+
+  - id: bio-odd-057
+    type: card
+    cke: XI.2.3.h
+    difficulty: 2
+    title: Wymiana gazowa w płucach i tkankach
+    body: |-
+      Tlen i CO₂ dyfundują zgodnie z różnicą ciśnień parcjalnych (wartości przybliżone, w mm Hg):
+      - **w płucach** (wymiana zewnętrzna): powietrze pęcherzykowe ma pO₂ ok. 100 i pCO₂ ok. 40, a napływająca krew odtlenowana pO₂ ok. 40 i pCO₂ ok. 45; tlen przechodzi do krwi, CO₂ do pęcherzyków,
+      - **w tkankach** (wymiana wewnętrzna): krew natlenowana ma pO₂ ok. 100, a w komórkach, które zużywają tlen i wytwarzają CO₂, pO₂ wynosi ok. 40 lub mniej, a pCO₂ 45 i więcej; tlen przechodzi do komórek, CO₂ do krwi.
+
+  - id: bio-odd-058
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-057
+    difficulty: 1
+    statement: W tkankach tlen dyfunduje z krwi do komórek, bo ciśnienie parcjalne tlenu we krwi jest tam wyższe niż w komórkach.
+    answer: true
+    explanation: 'Komórki stale zużywają tlen w oddychaniu komórkowym, więc pO₂ w nich jest niższe niż w napływającej krwi natlenowanej.'
+
+  - id: bio-odd-059
+    type: mcq
+    cke: XI.2.3.h
+    info: bio-odd-057
+    difficulty: 2
+    question: W którą stronę przemieszcza się CO₂ w płucach i dlaczego?
+    options:
+      - Z krwi do pęcherzyków, bo pCO₂ we krwi napływającej do płuc jest wyższe niż w powietrzu pęcherzykowym
+      - Z pęcherzyków do krwi, bo pCO₂ w powietrzu pęcherzykowym jest wyższe niż we krwi
+      - Z krwi do pęcherzyków dzięki transportowi aktywnemu
+      - Z pęcherzyków do krwi dzięki transportowi aktywnemu
+    answer: 0
+    explanation: 'Krew odtlenowana ma pCO₂ ok. 45 mm Hg, a powietrze pęcherzykowe ok. 40 mm Hg, więc CO₂ dyfunduje do pęcherzyków. Wymiana gazowa to dyfuzja, a nie transport aktywny.'
+
+  - id: bio-odd-060
+    type: cloze
+    cke: XI.2.3.h
+    info: bio-odd-057
+    difficulty: 1
+    text: 'Wymiana gazowa w płucach to wymiana [[zewnętrzna]], a między krwią a komórkami tkanek wymiana [[wewnętrzna]]. Obie zachodzą na drodze [[dyfuzji]].'
+
+  - id: bio-odd-061
+    type: card
+    cke: XI.2.3.h
+    difficulty: 3
+    title: Krzywa wysycenia hemoglobiny tlenem
+    body: |-
+      Wysycenie hemoglobiny tlenem zależy od ciśnienia parcjalnego tlenu, a wykres tej zależności (**krzywa dysocjacji oksyhemoglobiny**) ma kształt litery **S**. Jedna cząsteczka hemoglobiny wiąże do 4 cząsteczek O₂, a przyłączenie pierwszej ułatwia przyłączanie kolejnych.
+
+      Skutki:
+      - w płucach (wysokie pO₂) hemoglobina jest prawie całkowicie wysycona (ok. 98%),
+      - w tkankach (niskie pO₂) krzywa jest stroma: niewielki spadek pO₂ powoduje oddanie dużej ilości tlenu.
+
+  - id: bio-odd-062
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-061
+    difficulty: 2
+    statement: Wykres wysycenia hemoglobiny tlenem w zależności od pO₂ jest linią prostą, czyli wysycenie rośnie proporcjonalnie do pO₂.
+    answer: false
+    explanation: 'Krzywa ma kształt litery S, bo przyłączenie pierwszej cząsteczki tlenu ułatwia wiązanie kolejnych.'
+
+  - id: bio-odd-063
+    type: mcq
+    cke: XI.2.3.h
+    info: bio-odd-061
+    difficulty: 3
+    question: Jakie znaczenie ma esowaty kształt krzywej dysocjacji oksyhemoglobiny?
+    options:
+      - Niewielki spadek pO₂ w tkankach powoduje uwolnienie dużej ilości tlenu
+      - Hemoglobina wiąże tlen tylko przy bardzo niskim pO₂
+      - W płucach hemoglobina oddaje tlen do pęcherzyków
+      - Hemoglobina wiąże tlen tak samo silnie niezależnie od pO₂
+    answer: 0
+    explanation: 'W zakresie ciśnień panujących w tkankach krzywa jest stroma, więc mała zmiana pO₂ daje dużą zmianę wysycenia. W płucach, przy wysokim pO₂, hemoglobina tlen wiąże.'
+
+  - id: bio-odd-064
+    type: card
+    cke: XI.2.3.h
+    difficulty: 3
+    title: Efekt Bohra i wpływ temperatury
+    body: |-
+      Powinowactwo hemoglobiny do tlenu **maleje**, gdy:
+      - spada pH krwi (więcej jonów H⁺, np. z CO₂ i kwasu mlekowego),
+      - rośnie stężenie CO₂,
+      - rośnie temperatura.
+
+      Krzywa dysocjacji przesuwa się wtedy **w prawo**: przy tym samym pO₂ hemoglobina oddaje więcej tlenu, jak w intensywnie pracujących mięśniach. Wpływ pH i CO₂ na powinowactwo to **efekt Bohra**. W płucach CO₂ jest usuwany, pH rośnie i hemoglobina łatwiej wiąże tlen.
+
+  - id: bio-odd-065
+    type: mcq
+    cke: XI.2.3.h
+    info: bio-odd-064
+    difficulty: 2
+    question: Jak zmienia się powinowactwo hemoglobiny do tlenu w intensywnie pracującym mięśniu, w którym spada pH i rośnie temperatura?
+    options:
+      - Maleje, więc hemoglobina oddaje więcej tlenu
+      - Rośnie, więc hemoglobina oddaje więcej tlenu
+      - Maleje, więc hemoglobina oddaje mniej tlenu
+      - Nie zmienia się, bo zależy wyłącznie od pO₂
+    answer: 0
+    explanation: 'Spadek pH i wzrost temperatury zmniejszają powinowactwo hemoglobiny do tlenu (krzywa przesuwa się w prawo), więc pracujący mięsień dostaje więcej tlenu.'
+
+  - id: bio-odd-066
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-064
+    difficulty: 2
+    statement: Spadek pH krwi przesuwa krzywą dysocjacji oksyhemoglobiny w lewo.
+    answer: false
+    explanation: 'Spadek pH zmniejsza powinowactwo hemoglobiny do tlenu, więc krzywa przesuwa się w prawo (efekt Bohra).'
+
+  - id: bio-odd-067
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-064
+    difficulty: 2
+    statement: Przy tym samym ciśnieniu parcjalnym tlenu hemoglobina w niższej temperaturze jest bardziej wysycona tlenem niż w wyższej.
+    answer: true
+    explanation: 'Wzrost temperatury zmniejsza powinowactwo hemoglobiny do tlenu, a spadek temperatury je zwiększa.'
+
+  - id: bio-odd-068
+    type: flashcard
+    cke: XI.2.3.h
+    info: bio-odd-064
+    difficulty: 2
+    front: Efekt Bohra
+    back: 'Spadek powinowactwa hemoglobiny do tlenu przy spadku pH krwi (wzroście stężenia CO₂ i jonów H⁺); ułatwia oddawanie tlenu w aktywnych tkankach.'
+
+  - id: bio-odd-069
+    type: card
+    cke: XI.2.3.h
+    difficulty: 3
+    title: Hemoglobina płodowa i mioglobina
+    body: |-
+      Krzywa białka o **większym powinowactwie** do tlenu leży na wykresie bardziej **w lewo**: przy tym samym pO₂ białko jest bardziej wysycone tlenem.
+      - **Hemoglobina płodowa (HbF)** ma większe powinowactwo do tlenu niż hemoglobina dorosłego (HbA), dlatego krew płodu przejmuje tlen od krwi matki w łożysku.
+      - **Mioglobina** w mięśniach ma większe powinowactwo do tlenu niż hemoglobina: magazynuje tlen i oddaje go dopiero przy niskim pO₂, np. podczas intensywnej pracy mięśnia.
+
+  - id: bio-odd-070
+    type: mcq
+    cke: XI.2.3.h
+    info: bio-odd-069
+    difficulty: 2
+    question: Dlaczego krew płodu może pobierać tlen z krwi matki w łożysku?
+    options:
+      - Hemoglobina płodowa ma większe powinowactwo do tlenu niż hemoglobina dorosłego
+      - Hemoglobina płodowa ma mniejsze powinowactwo do tlenu niż hemoglobina dorosłego
+      - Krew płodu zawiera mioglobinę zamiast hemoglobiny
+      - Tlen jest przenoszony przez łożysko transportem aktywnym
+    answer: 0
+    explanation: 'HbF silniej wiąże tlen niż HbA, więc przy tym samym pO₂ jest bardziej wysycona i przejmuje tlen od hemoglobiny matki.'
+
+  - id: bio-odd-071
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-069
+    difficulty: 3
+    statement: Krzywa wysycenia mioglobiny tlenem leży na wykresie na prawo od krzywej hemoglobiny.
+    answer: false
+    explanation: 'Mioglobina ma większe powinowactwo do tlenu niż hemoglobina, więc jej krzywa leży w lewo: oddaje tlen dopiero przy niskim pO₂.'
+
+  - id: bio-odd-072
+    type: card
+    cke: XI.2.3.h
+    difficulty: 2
+    title: Niskie pO₂ na dużych wysokościach
+    body: |-
+      Wraz z wysokością spada ciśnienie atmosferyczne, a z nim **ciśnienie parcjalne tlenu**, choć tlen nadal stanowi ok. 21% powietrza. Niższe pO₂ w pęcherzykach oznacza mniejsze wysycenie hemoglobiny i gorsze zaopatrzenie tkanek w tlen.
+
+      Organizm się przystosowuje (aklimatyzacja):
+      - oddycha szybciej i głębiej,
+      - nerki wydzielają więcej **erytropoetyny**, która pobudza szpik kostny czerwony do wytwarzania erytrocytów, więc rośnie ilość hemoglobiny (trwa to tygodnie).
+
+  - id: bio-odd-073
+    type: tf
+    cke: XI.2.3.h
+    info: bio-odd-072
+    difficulty: 2
+    statement: W wysokich górach trudniej oddychać, bo powietrze zawiera tam mniejszy procent tlenu niż na poziomie morza.
+    answer: false
+    explanation: 'Tlen nadal stanowi ok. 21% powietrza. Spada ciśnienie atmosferyczne, a z nim ciśnienie parcjalne tlenu, więc hemoglobina jest słabiej wysycona.'
+
+  - id: bio-odd-074
+    type: mcq
+    cke: XI.2.3.h
+    info: bio-odd-072
+    difficulty: 1
+    question: Który hormon odpowiada za wzrost liczby erytrocytów podczas aklimatyzacji w wysokich górach?
+    options:
+      - Erytropoetyna
+      - Adrenalina
+      - Insulina
+      - Tyroksyna
+    answer: 0
+    explanation: 'Przy niskim pO₂ nerki wydzielają więcej erytropoetyny, która pobudza szpik kostny czerwony do wytwarzania erytrocytów.'
+
+  - id: bio-odd-075
+    type: card
+    cke: XI.2.3.i
+    difficulty: 2
+    title: Tlenek węgla (czad)
+    body: |-
+      **Tlenek węgla (CO)** to gaz bezbarwny i bezwonny, powstający przy niecałkowitym spalaniu (piecyki gazowe i węglowe przy złej wentylacji, spaliny, dym tytoniowy).
+
+      Hemoglobina wiąże CO ok. 200–250 razy silniej niż tlen, tworząc trwałą **karboksyhemoglobinę** (HbCO). Zablokowana hemoglobina nie przenosi tlenu, więc dochodzi do niedotlenienia tkanek, zwłaszcza mózgu i serca. Zatrutego trzeba jak najszybciej wynieść na świeże powietrze; leczenie polega na podawaniu tlenu.
+
+  - id: bio-odd-076
+    type: mcq
+    cke: XI.2.3.i
+    info: bio-odd-075
+    difficulty: 2
+    question: Dlaczego zatrucie tlenkiem węgla prowadzi do niedotlenienia tkanek?
+    options:
+      - CO wiąże się z hemoglobiną znacznie silniej niż tlen i blokuje jej zdolność przenoszenia tlenu
+      - CO niszczy ściany pęcherzyków płucnych
+      - CO powoduje rozpad erytrocytów
+      - CO zamyka światło oskrzeli
+    answer: 0
+    explanation: 'Powstaje trwała karboksyhemoglobina, która nie przenosi tlenu, choć płuca i erytrocyty pozostają nieuszkodzone.'
+
+  - id: bio-odd-077
+    type: tf
+    cke: XI.2.3.i
+    info: bio-odd-075
+    difficulty: 1
+    statement: Obecność tlenku węgla w mieszkaniu łatwo wyczuć po charakterystycznym zapachu.
+    answer: false
+    explanation: 'CO jest bezbarwny i bezwonny, dlatego jest tak groźny; do jego wykrywania służą czujniki.'
+
+  - id: bio-odd-078
+    type: flashcard
+    cke: XI.2.3.i
+    info: bio-odd-075
+    difficulty: 1
+    front: Karboksyhemoglobina (HbCO)
+    back: Trwałe połączenie hemoglobiny z tlenkiem węgla; taka hemoglobina nie przenosi tlenu.
+
+  - id: bio-odd-079
+    type: card
+    cke: XI.2.3.i
+    difficulty: 2
+    title: Dym tytoniowy a układ oddechowy
+    body: |-
+      Dym tytoniowy zawiera m.in. tlenek węgla, substancje drażniące i rakotwórcze (np. wielopierścieniowe węglowodory aromatyczne, w tym benzo[a]piren). Skutki:
+      - uszkodzenie migawek nabłonka i nadmierne wydzielanie śluzu: drogi oddechowe słabiej się oczyszczają, pojawia się przewlekły kaszel i częstsze infekcje,
+      - **przewlekła obturacyjna choroba płuc (POChP)**, w tym **rozedma**: niszczenie ścian pęcherzyków, które zmniejsza powierzchnię wymiany gazowej,
+      - **rak płuca**: palenie jest jego główną przyczyną.
+
+      Szkodzi także bierne palenie.
+
+  - id: bio-odd-080
+    type: tf
+    cke: XI.2.3.i
+    info: bio-odd-079
+    difficulty: 2
+    statement: Rozedma płuc polega na niszczeniu ścian pęcherzyków płucnych, co zmniejsza powierzchnię wymiany gazowej.
+    answer: true
+    explanation: 'Zniszczone ściany pęcherzyków łączą się w większe przestrzenie o mniejszej łącznej powierzchni, więc wymiana gazowa jest mniej wydajna.'
+
+  - id: bio-odd-081
+    type: mcq
+    cke: XI.2.3.i
+    info: bio-odd-079
+    difficulty: 2
+    question: Dlaczego palacze częściej chorują na infekcje dróg oddechowych?
+    options:
+      - Dym uszkadza migawki nabłonka, więc śluz z drobnoustrojami jest słabiej usuwany
+      - Dym zwiększa liczbę pęcherzyków płucnych
+      - Dym zwiększa powinowactwo hemoglobiny do tlenu
+      - Dym zmniejsza wydzielanie śluzu w drogach oddechowych
+    answer: 0
+    explanation: 'Bez sprawnych migawek śluz zalega w drogach oddechowych, a z nim drobnoustroje. Dym zwiększa, a nie zmniejsza, wydzielanie śluzu.'
+
+  - id: bio-odd-082
+    type: card
+    cke: XI.2.3.i
+    difficulty: 2
+    title: Pyły zawieszone i smog
+    body: |-
+      **Pyły zawieszone** dzieli się według średnicy cząstek: PM10 (do 10 µm) i drobniejsze PM2,5 (do 2,5 µm). Im mniejsze cząstki, tym głębiej wnikają: PM2,5 docierają do pęcherzyków płucnych, a najdrobniejsze cząstki mogą przenikać do krwi. Pyły nasilają astmę i POChP, zwiększają ryzyko raka płuca i chorób układu krążenia.
+
+      Zimowy **smog** w Polsce powstaje głównie z niskiej emisji (ogrzewanie domów, m.in. węglem) i zawiera pyły oraz benzo[a]piren. Długotrwałe wdychanie pyłu w pracy (np. przez górników) wywołuje **pylicę płuc**.
+
+  - id: bio-odd-083
+    type: tf
+    cke: XI.2.3.i
+    info: bio-odd-082
+    difficulty: 2
+    statement: Pyły PM2,5 są groźniejsze od większych cząstek pyłu, bo docierają aż do pęcherzyków płucnych.
+    answer: true
+    explanation: 'Im mniejsze cząstki, tym głębiej wnikają. Frakcja PM2,5 dociera do pęcherzyków, a najdrobniejsze cząstki mogą przenikać do krwi.'
+
+  - id: bio-odd-084
+    type: mcq
+    cke: XI.2.3.i
+    info: bio-odd-082
+    difficulty: 1
+    question: Co jest główną przyczyną zimowego smogu w Polsce?
+    options:
+      - Niska emisja z ogrzewania domów, m.in. węglem
+      - Pyłki roślin
+      - Para wodna z elektrowni wodnych
+      - Freony z lodówek
+    answer: 0
+    explanation: 'Zimą w powietrzu zalegają pyły i benzo[a]piren ze spalania paliw w domowych piecach i kotłach, czyli z niskiej emisji.'
+
+  - id: bio-odd-085
+    type: flashcard
+    cke: XI.2.3.i
+    info: bio-odd-082
+    difficulty: 1
+    front: Pylica płuc
+    back: Choroba płuc wywołana długotrwałym wdychaniem pyłu w pracy, np. u górników.
+
+  - id: bio-odd-086
+    type: card
+    cke: XI.2.3.j
+    difficulty: 2
+    title: Badania diagnostyczne układu oddechowego
+    body: |-
+      - **RTG klatki piersiowej**: zdjęcie rentgenowskie uwidaczniające zmiany w płucach, np. zapalenie, gruźlicę, guzy nowotworowe, płyn lub powietrze w jamie opłucnej.
+      - **Spirometria**: pacjent oddycha przez ustnik aparatu, który mierzy objętości wdychanego i wydychanego powietrza oraz szybkość jego przepływu; służy do rozpoznawania i oceny **astmy** i **POChP**.
+      - **Bronchoskopia**: przez nos lub usta wprowadza się do tchawicy i oskrzeli giętki wziernik z kamerą; pozwala obejrzeć drogi oddechowe od środka, pobrać wycinek do badania (np. przy podejrzeniu raka) i usunąć ciało obce.
+
+  - id: bio-odd-087
+    type: pairs
+    cke: XI.2.3.j
+    info: bio-odd-086
+    difficulty: 1
+    prompt: Dopasuj badanie do tego, co pozwala ocenić lub wykonać.
+    pairs:
+      - [RTG klatki piersiowej, 'obraz płuc (np. zapalenie, guzy)']
+      - [Spirometria, objętości i przepływ powietrza]
+      - [Bronchoskopia, ogląd oskrzeli od środka i pobranie wycinka]
+
+  - id: bio-odd-088
+    type: mcq
+    cke: XI.2.3.j
+    info: bio-odd-086
+    difficulty: 1
+    question: Które badanie służy przede wszystkim do rozpoznawania i oceny astmy oraz POChP?
+    options:
+      - Spirometria
+      - Bronchoskopia
+      - RTG klatki piersiowej
+      - USG jamy brzusznej
+    answer: 0
+    explanation: 'Spirometria mierzy objętości i przepływ powietrza, więc wykrywa zwężenie oskrzeli typowe dla astmy i POChP.'
+
+  - id: bio-odd-089
+    type: tf
+    cke: XI.2.3.j
+    info: bio-odd-086
+    difficulty: 1
+    statement: Podczas bronchoskopii można pobrać wycinek ze ściany oskrzela do badania.
+    answer: true
+    explanation: 'Wziernik wprowadzony do tchawicy i oskrzeli pozwala obejrzeć je od środka, pobrać wycinek (np. przy podejrzeniu raka) i usunąć ciało obce.'
+
+  - id: bio-odd-090
+    type: card
+    cke: XI.2.3.j
+    difficulty: 2
+    title: Objętości płuc w spirometrii
+    body: |-
+      - **objętość oddechowa**: powietrze wdychane i wydychane w spokojnym oddechu (ok. 500 ml),
+      - **objętość zapasowa wdechowa** i **wydechowa**: ile można dodatkowo wciągnąć po spokojnym wdechu i wydmuchać po spokojnym wydechu,
+      - **pojemność życiowa płuc**: suma tych trzech objętości, czyli powietrze wydmuchane po najgłębszym wdechu.
+
+      Po maksymalnym wydechu w płucach zostaje **objętość zalegająca**, której spirometria nie mierzy. **FEV1** to objętość wydmuchana w pierwszej sekundzie natężonego wydechu; maleje przy zwężeniu oskrzeli (astma, POChP).
+
+  - id: bio-odd-091
+    type: tf
+    cke: XI.2.3.j
+    info: bio-odd-090
+    difficulty: 2
+    statement: Pojemność życiowa płuc obejmuje objętość zalegającą.
+    answer: false
+    explanation: 'Pojemność życiowa to suma objętości oddechowej, zapasowej wdechowej i zapasowej wydechowej. Objętość zalegająca zostaje w płucach nawet po maksymalnym wydechu.'
+
+  - id: bio-odd-092
+    type: cloze
+    cke: XI.2.3.j
+    info: bio-odd-090
+    difficulty: 2
+    text: 'Pojemność życiowa płuc to suma objętości [[oddechowej]], objętości zapasowej [[wdechowej]] i objętości zapasowej [[wydechowej]].'
+
+  - id: bio-odd-093
+    type: mcq
+    cke: XI.2.3.j
+    info: bio-odd-090
+    difficulty: 3
+    question: Na co może wskazywać zmniejszona wartość FEV1 w spirometrii?
+    options:
+      - Na zwężenie oskrzeli utrudniające wydech, np. w astmie lub POChP
+      - Na zatrucie tlenkiem węgla
+      - Na zwiększoną liczbę erytrocytów
+      - Na prawidłową, bardzo dobrą wydolność płuc
+    answer: 0
+    explanation: 'FEV1 to objętość wydmuchana w pierwszej sekundzie natężonego wydechu. Gdy oskrzela są zwężone, powietrze wypływa wolniej i FEV1 maleje.'

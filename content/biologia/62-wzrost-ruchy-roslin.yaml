@@ -1,0 +1,667 @@
+# Biologia (rozszerzona), IX.6. Wzrost i rozwój roślin oraz IX.7. Reakcja na bodźce: nasienie bielmowe,
+# kiełkowanie i doświadczenia, rola liścieni, auksyny i etylen, tropizmy i nastie, auksyny w ruchach wzrostowych.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# Każde pytanie ma pole info: id karty (informacji), której treść sprawdza.
+id: bio-wzrost-ruchy-roslin
+subject: biologia
+title: Wzrost i ruchy roślin
+cke: IX.6–IX.7. Wzrost, rozwój i reakcje roślin na bodźce
+order: 62
+items:
+  # ---------- IX.6.1 Nasienie bielmowe ----------
+  - id: bio-rwzr-001
+    type: card
+    cke: IX.6.1
+    difficulty: 1
+    title: Budowa nasienia bielmowego
+    body: |-
+      - **łupina nasienna**: powstaje z osłonek zalążka, chroni wnętrze przed wyschnięciem i uszkodzeniami,
+      - **bielmo**: tkanka spichrzowa z substancjami zapasowymi (skrobia, białka, tłuszcze), z których korzysta zarodek podczas kiełkowania,
+      - **zarodek**: **korzeń zarodkowy** (korzonek), **hipokotyl** (część podliścieniowa), **liścienie** (jeden u jednoliściennych, dwa u dwuliściennych) i **pączek szczytowy** ze stożkiem wzrostu pędu.
+
+      Nasiona bielmowe mają np. rącznik (bielmo z tłuszczami) i zboża.
+
+  - id: bio-rwzr-002
+    type: card
+    cke: IX.6.1
+    difficulty: 2
+    title: Nasiona bielmowe i bezbielmowe
+    body: |-
+      W nasieniu **bielmowym** bielmo zachowuje się do dojrzałości nasienia i to ono magazynuje substancje zapasowe (np. rącznik, zboża).
+
+      W nasieniu **bezbielmowym** bielmo zostaje zużyte przez rozwijający się zarodek jeszcze przed dojrzeniem nasienia, a substancje zapasowe gromadzą **liścienie**, które są wtedy duże i mięsiste (np. fasola, groch).
+
+  - id: bio-rwzr-003
+    type: pairs
+    cke: IX.6.1
+    info: bio-rwzr-001
+    difficulty: 1
+    prompt: Dopasuj element nasienia do jego funkcji lub przyszłego losu.
+    pairs:
+      - [Łupina nasienna, Chroni przed wyschnięciem i uszkodzeniami]
+      - [Bielmo, Magazynuje substancje zapasowe]
+      - [Korzeń zarodkowy, Daje początek korzeniowi]
+      - [Pączek szczytowy, Daje początek pędowi]
+
+  - id: bio-rwzr-004
+    type: mcq
+    cke: IX.6.1
+    info: bio-rwzr-001
+    difficulty: 2
+    question: Który element nasienia bielmowego NIE należy do zarodka?
+    options:
+      - Bielmo
+      - Hipokotyl
+      - Liścień
+      - Korzeń zarodkowy
+    answer: 0
+    explanation: Zarodek składa się z korzenia zarodkowego, hipokotylu, liścieni i pączka szczytowego. Bielmo to odrębna tkanka spichrzowa, z której zarodek korzysta.
+
+  - id: bio-rwzr-005
+    type: tf
+    cke: IX.6.1
+    info: bio-rwzr-002
+    difficulty: 2
+    statement: W nasieniu fasoli substancje zapasowe gromadzą głównie liścienie.
+    answer: true
+    explanation: Fasola ma nasiona bezbielmowe; bielmo zostaje zużyte przez zarodek, a zapasy magazynują duże, mięsiste liścienie.
+
+  - id: bio-rwzr-006
+    type: mcq
+    cke: IX.6.1
+    info: bio-rwzr-002
+    difficulty: 2
+    question: Czym różni się nasienie bezbielmowe od bielmowego?
+    options:
+      - Bielmo zostaje zużyte przez zarodek, a zapasy gromadzą liścienie
+      - Nie ma łupiny nasiennej, więc zapasy chroni owocnia
+      - Zarodek nie ma liścieni, a zapasy gromadzi hipokotyl
+      - Bielmo jest haploidalne, bo powstało przed zapłodnieniem
+    answer: 0
+    explanation: Nasiona bezbielmowe (np. fasola, groch) mają łupinę i zarodek z liścieniami, ale bielmo zostaje zużyte jeszcze przed dojrzeniem nasienia, a rolę spichrzową przejmują liścienie.
+
+  # ---------- IX.6.2 Kiełkowanie ----------
+  - id: bio-rwzr-007
+    type: card
+    cke: IX.6.2
+    difficulty: 2
+    title: Przebieg kiełkowania
+    body: |-
+      Nasienie **pęcznieje**, pobierając wodę; rośnie intensywność oddychania, a enzymy rozkładają substancje zapasowe (np. amylazy skrobię) do związków, które zarodek wykorzystuje do wzrostu. Łupina pęka i jako pierwszy wyrasta **korzeń zarodkowy**, potem pęd.
+
+      - **kiełkowanie nadziemne**: wydłuża się hipokotyl i wynosi liścienie nad ziemię (np. fasola zwykła),
+      - **kiełkowanie podziemne**: wydłuża się część nadliścieniowa (epikotyl), a liścienie zostają w glebie (np. groch, fasola wielokwiatowa).
+
+  - id: bio-rwzr-008
+    type: card
+    cke: IX.6.2
+    difficulty: 1
+    title: Zewnętrzne warunki kiełkowania
+    body: |-
+      - **woda**: nasienie pęcznieje, uaktywniają się enzymy rozkładające substancje zapasowe,
+      - **tlen**: potrzebny do oddychania tlenowego, które dostarcza energii (ATP) do wzrostu zarodka; w zalanym, nienapowietrzonym podłożu nasiona kiełkują słabo,
+      - **odpowiednia temperatura**: każdy gatunek ma swój zakres; zbyt niska spowalnia reakcje enzymatyczne, zbyt wysoka może uszkodzić enzymy i zarodek,
+      - **światło**: nasiona niektórych gatunków kiełkują tylko na świetle, innych tylko w ciemności, a wielu niezależnie od światła.
+
+  - id: bio-rwzr-009
+    type: card
+    cke: IX.6.2
+    difficulty: 3
+    title: Wewnętrzne czynniki kiełkowania
+    body: |-
+      Nasienie skiełkuje tylko wtedy, gdy ma **żywy i w pełni rozwinięty zarodek**. Nawet w dobrych warunkach może nie kiełkować, gdy jest w stanie **spoczynku**, którego przyczynami są np.:
+      - twarda łupina nieprzepuszczalna dla wody i gazów,
+      - niedojrzały zarodek,
+      - inhibitory kiełkowania, głównie **kwas abscysynowy**.
+
+      **Gibereliny** sprzyjają kiełkowaniu. Spoczynek przerywa np. okres chłodu w wilgotnym podłożu (stratyfikacja) albo uszkodzenie łupiny (skaryfikacja).
+
+  - id: bio-rwzr-010
+    type: card
+    cke: IX.6.2
+    difficulty: 2
+    title: Doświadczenie z kiełkowaniem nasion
+    body: |-
+      Aby zbadać wpływ jednego czynnika (np. wody, temperatury, światła):
+      - w **próbie badawczej** zmienia się tylko ten czynnik, a w **próbie kontrolnej** zapewnia się warunki sprzyjające kiełkowaniu,
+      - wszystkie inne warunki są jednakowe (gatunek, liczba i wielkość nasion, podłoże, czas),
+      - używa się wielu nasion i powtórzeń,
+      - wynikiem jest odsetek nasion, które skiełkowały po określonym czasie.
+
+      Przykład: przy badaniu temperatury w lodówce panuje też ciemność, więc próbę kontrolną w temperaturze pokojowej również trzeba trzymać w ciemności.
+
+  - id: bio-rwzr-011
+    type: order
+    cke: IX.6.2
+    info: bio-rwzr-007
+    difficulty: 1
+    prompt: Ułóż etapy kiełkowania nasienia we właściwej kolejności.
+    items:
+      - Pobieranie wody i pęcznienie nasienia
+      - Uaktywnienie enzymów rozkładających substancje zapasowe
+      - Pęknięcie łupiny nasiennej
+      - Wyrastanie korzenia zarodkowego
+      - Wyrastanie pędu
+    explanation: Kiełkowanie zaczyna się od pęcznienia; woda uaktywnia enzymy, a produkty rozkładu zapasów zasilają wzrost zarodka. Po pęknięciu łupiny jako pierwszy wyrasta korzeń.
+
+  - id: bio-rwzr-012
+    type: tf
+    cke: IX.6.2
+    info: bio-rwzr-007
+    difficulty: 2
+    statement: Przy kiełkowaniu podziemnym, np. u grochu, liścienie zostają w glebie.
+    answer: true
+    explanation: W kiełkowaniu podziemnym wydłuża się część nadliścieniowa (epikotyl), a liścienie pozostają w glebie. W nadziemnym, np. u fasoli zwykłej, wydłużający się hipokotyl wynosi je nad ziemię.
+
+  - id: bio-rwzr-013
+    type: mcq
+    cke: IX.6.2
+    info: bio-rwzr-007
+    difficulty: 2
+    question: Która część siewki wynosi liścienie nad powierzchnię gleby przy kiełkowaniu nadziemnym?
+    options:
+      - Wydłużający się hipokotyl
+      - Wydłużający się epikotyl
+      - Korzeń zarodkowy
+      - Pączek szczytowy
+    answer: 0
+    explanation: W kiełkowaniu nadziemnym wydłuża się hipokotyl, czyli część podliścieniowa. Wydłużanie epikotylu jest typowe dla kiełkowania podziemnego, w którym liścienie zostają w glebie.
+
+  - id: bio-rwzr-014
+    type: mcq
+    cke: IX.6.2
+    info: bio-rwzr-008
+    difficulty: 2
+    question: Dlaczego nasiona słabo kiełkują w podłożu stale zalanym wodą?
+    options:
+      - Brakuje tlenu do oddychania tlenowego, które dostarcza energii zarodkowi
+      - Nadmiar wody wypłukuje z nasion enzymy
+      - Woda zatrzymuje światło niezbędne wszystkim nasionom
+      - Nasiona nie mogą w takich warunkach pęcznieć
+    answer: 0
+    explanation: W zalanym podłożu jest mało tlenu, a kiełkujący zarodek potrzebuje dużo energii z oddychania tlenowego. Nasiona w wodzie pęcznieją, a nie wszystkie wymagają światła do kiełkowania.
+
+  - id: bio-rwzr-015
+    type: tf
+    cke: IX.6.2
+    info: bio-rwzr-008
+    difficulty: 1
+    statement: Nasiona wszystkich gatunków roślin do kiełkowania wymagają światła.
+    answer: false
+    explanation: Nasiona niektórych gatunków kiełkują tylko na świetle, innych tylko w ciemności, a wielu niezależnie od światła.
+
+  - id: bio-rwzr-016
+    type: cloze
+    cke: IX.6.2
+    info: bio-rwzr-008
+    difficulty: 1
+    text: 'Do kiełkowania nasiona potrzebują wody, odpowiedniej [[temperatury]] oraz [[tlenu]], który umożliwia oddychanie tlenowe.'
+
+  - id: bio-rwzr-017
+    type: mcq
+    cke: IX.6.2
+    info: bio-rwzr-009
+    difficulty: 3
+    question: Żywe, dojrzałe nasiona umieszczone w optymalnej temperaturze, wilgotności i z dostępem tlenu nie kiełkują. Co jest najbardziej prawdopodobną przyczyną?
+    options:
+      - Stan spoczynku, np. z powodu nieprzepuszczalnej łupiny lub inhibitorów
+      - Zbyt duża ilość giberelin w nasionach
+      - Zbyt mała ilość kwasu abscysynowego w nasionach
+      - Zbyt niska temperatura podłoża
+    answer: 0
+    explanation: Nasiona w stanie spoczynku nie kiełkują nawet w dobrych warunkach. Gibereliny sprzyjają kiełkowaniu, kwas abscysynowy je hamuje (więc jego niedobór nie blokuje kiełkowania), a temperatura była optymalna.
+
+  - id: bio-rwzr-018
+    type: tf
+    cke: IX.6.2
+    info: bio-rwzr-009
+    difficulty: 2
+    statement: Kwas abscysynowy pobudza kiełkowanie nasion, a gibereliny je hamują.
+    answer: false
+    explanation: Jest odwrotnie. Kwas abscysynowy jest głównym inhibitorem kiełkowania i podtrzymuje spoczynek, a gibereliny sprzyjają kiełkowaniu.
+
+  - id: bio-rwzr-019
+    type: flashcard
+    cke: IX.6.2
+    info: bio-rwzr-009
+    difficulty: 3
+    front: Stratyfikacja nasion
+    back: Przetrzymywanie nasion przez pewien czas w chłodzie w wilgotnym podłożu, które przerywa ich spoczynek.
+
+  - id: bio-rwzr-020
+    type: mcq
+    cke: IX.6.2
+    info: bio-rwzr-010
+    difficulty: 3
+    question: Uczeń bada wpływ niskiej temperatury na kiełkowanie. Próbę badawczą umieścił w lodówce (ciemno, ok. 4 °C). Jak powinna wyglądać próba kontrolna?
+    options:
+      - Taka sama, ale w temperaturze pokojowej i także w ciemności
+      - Taka sama, ale w temperaturze pokojowej na nasłonecznionym parapecie
+      - Taka sama, ale w lodówce i na suchym podłożu
+      - Bez nasion, w temperaturze pokojowej
+    answer: 0
+    explanation: Próba kontrolna ma się różnić od badawczej tylko badanym czynnikiem. Lodówka to również ciemność, więc w kontroli też musi być ciemno, inaczej nie wiadomo, czy wynik zależy od temperatury, czy od światła.
+
+  - id: bio-rwzr-021
+    type: tf
+    cke: IX.6.2
+    info: bio-rwzr-010
+    difficulty: 2
+    statement: W doświadczeniu dotyczącym wpływu wody na kiełkowanie w próbie badawczej i kontrolnej powinna być ta sama liczba nasion tego samego gatunku.
+    answer: true
+    explanation: Wszystkie warunki poza badanym czynnikiem muszą być jednakowe, by różnice w kiełkowaniu można było przypisać tylko wodzie.
+
+  - id: bio-rwzr-022
+    type: flashcard
+    cke: IX.6.2
+    info: bio-rwzr-010
+    difficulty: 1
+    front: Próba kontrolna w doświadczeniu z kiełkowaniem
+    back: Zestaw, w którym nasiona mają warunki sprzyjające kiełkowaniu; od próby badawczej różni się tylko badanym czynnikiem i służy do porównania wyników.
+
+  # ---------- IX.6.3 Rola liścieni ----------
+  - id: bio-rwzr-023
+    type: card
+    cke: IX.6.3
+    difficulty: 2
+    title: Rola liścieni i jak ją zbadać
+    body: |-
+      Liścienie zaopatrują siewkę w substancje odżywcze: w nasionach bezbielmowych same je magazynują, a w bielmowych mogą pobierać je z bielma. Przy kiełkowaniu nadziemnym liścienie wielu gatunków zielenieją i przez pewien czas prowadzą fotosyntezę.
+
+      **Doświadczenie**: siewki jednego gatunku i podobnej wielkości (np. fasoli) dzieli się na zestawy. W badawczych usuwa się jeden albo oba liścienie, w kontrolnym liścienie zostają. Warunki są takie same. Przez kilka dni mierzy się przyrost długości lub masy. Oczekiwany wynik: siewki pozbawione liścieni rosną wolniej niż kontrolne, bo brakuje im substancji zapasowych.
+
+  - id: bio-rwzr-024
+    type: mcq
+    cke: IX.6.3
+    info: bio-rwzr-023
+    difficulty: 2
+    question: Co jest próbą kontrolną w doświadczeniu badającym rolę liścieni we wzroście siewki fasoli?
+    options:
+      - Siewki z nieuszkodzonymi liścieniami, rosnące w tych samych warunkach
+      - Siewki z usuniętymi oboma liścieniami
+      - Siewki z usuniętym jednym liścieniem
+      - Siewki z nieuszkodzonymi liścieniami, rosnące w ciemności
+    answer: 0
+    explanation: Kontrola różni się od prób badawczych tylko badanym czynnikiem, czyli obecnością liścieni. Zmiana światła wprowadziłaby drugi czynnik.
+
+  - id: bio-rwzr-025
+    type: tf
+    cke: IX.6.3
+    info: bio-rwzr-023
+    difficulty: 2
+    statement: Siewki, którym usunięto liścienie, rosną szybciej, bo cała energia trafia do rosnącego pędu.
+    answer: false
+    explanation: Liścienie dostarczają siewce substancji odżywczych, więc ich usunięcie spowalnia wzrost.
+
+  - id: bio-rwzr-026
+    type: tf
+    cke: IX.6.3
+    info: bio-rwzr-023
+    difficulty: 3
+    statement: Przy kiełkowaniu nadziemnym liścienie wielu gatunków mogą przez pewien czas prowadzić fotosyntezę.
+    answer: true
+    explanation: Wyniesione nad ziemię liścienie wielu gatunków zielenieją i fotosyntetyzują, zanim rozwiną się pierwsze liście właściwe.
+
+  # ---------- IX.6.4 Auksyny i etylen ----------
+  - id: bio-rwzr-027
+    type: card
+    cke: IX.6.4
+    difficulty: 2
+    title: Auksyny
+    body: |-
+      Główną naturalną auksyną jest **kwas indolilo-3-octowy (IAA)**. Powstaje głównie w wierzchołkach pędów, młodych liściach i rozwijających się nasionach. Jest transportowana **polarnie**, w pędzie od wierzchołka ku podstawie.
+
+      Auksyny:
+      - pobudzają **wydłużanie komórek**, m.in. przez rozluźnianie ściany komórkowej,
+      - pobudzają różnicowanie tkanek przewodzących (ksylemu i floemu),
+      - pobudzają tworzenie **korzeni bocznych i przybyszowych**,
+      - są potrzebne do wzrostu owoców.
+
+      Korzeń jest wrażliwszy na auksynę niż pęd: stężenie pobudzające wzrost pędu hamuje wydłużanie komórek korzenia.
+
+  - id: bio-rwzr-028
+    type: card
+    cke: IX.6.4
+    difficulty: 2
+    title: Dominacja wierzchołkowa i zastosowania auksyn
+    body: |-
+      **Dominacja wierzchołkowa**: auksyna wytwarzana w wierzchołku pędu hamuje rozwój pąków bocznych. Po usunięciu wierzchołka (ogłowieniu) pąki boczne się rozwijają i roślina się rozkrzewia; wykorzystuje się to np. przy przycinaniu żywopłotów.
+
+      Zastosowania:
+      - **ukorzeniacze** z auksyną ułatwiają ukorzenianie sadzonek,
+      - auksyny pozwalają uzyskać owoce bez zapłodnienia, a więc beznasienne (partenokarpia),
+      - syntetyczne auksyny w dużych stężeniach służą jako **herbicydy**: silniej działają na rośliny dwuliścienne niż na jednoliścienne trawy i zboża.
+
+  - id: bio-rwzr-029
+    type: card
+    cke: IX.6.4
+    difficulty: 2
+    title: Etylen
+    body: |-
+      **Etylen** to hormon roślinny w postaci **gazu**. Wytwarzają go m.in. dojrzewające owoce oraz starzejące się tkanki.
+      - przyspiesza **dojrzewanie owoców** (np. przemianę skrobi w cukry, mięknięcie),
+      - pobudza **opadanie liści, kwiatów i owoców** oraz więdnięcie kwiatów i starzenie się organów.
+
+      Ponieważ jest gazem, owoc dojrzewający wydziela etylen, który przyspiesza dojrzewanie owoców leżących obok. Dlatego w przechowalniach ogranicza się działanie etylenu, by spowolnić dojrzewanie, a w dojrzewalniach owoców podaje się etylen, by je przyspieszyć. Wysokie stężenie auksyny pobudza wytwarzanie etylenu.
+
+  - id: bio-rwzr-030
+    type: mcq
+    cke: IX.6.4
+    info: bio-rwzr-027
+    difficulty: 2
+    question: Jak auksyny działają na roślinę?
+    options:
+      - Pobudzają wydłużanie komórek pędu
+      - Hamują tworzenie korzeni bocznych i przybyszowych
+      - Hamują różnicowanie ksylemu i floemu
+      - Hamują wzrost owoców
+    answer: 0
+    explanation: Auksyny pobudzają wydłużanie komórek, a także tworzenie korzeni bocznych i przybyszowych, różnicowanie tkanek przewodzących i wzrost owoców, więc pozostałe opcje opisują działanie odwrotne.
+
+  - id: bio-rwzr-031
+    type: tf
+    cke: IX.6.4
+    info: bio-rwzr-027
+    difficulty: 3
+    statement: Stężenie auksyny optymalne dla wzrostu pędu hamuje wydłużanie komórek korzenia.
+    answer: true
+    explanation: Korzeń jest znacznie wrażliwszy na auksynę niż pęd, więc stężenie pobudzające pęd działa na korzeń hamująco.
+
+  - id: bio-rwzr-032
+    type: flashcard
+    cke: IX.6.4
+    info: bio-rwzr-027
+    difficulty: 2
+    front: Polarny transport auksyny
+    back: Przemieszczanie się auksyny z komórki do komórki w określonym kierunku; w pędzie od wierzchołka ku podstawie.
+
+  - id: bio-rwzr-033
+    type: mcq
+    cke: IX.6.4
+    info: bio-rwzr-028
+    difficulty: 2
+    question: Ogrodnik przyciął wierzchołki pędów krzewu. Co nastąpi i dlaczego?
+    options:
+      - Rozwiną się pąki boczne, bo ustanie hamujące działanie auksyny z wierzchołka
+      - Rozwiną się pąki boczne, bo wzrośnie w nich stężenie auksyny z wierzchołka
+      - Pąki boczne zostaną zahamowane, bo zabraknie auksyny potrzebnej do ich wzrostu
+      - Krzew zacznie szybciej wydłużać główny pęd, bo wzrośnie wytwarzanie etylenu
+    answer: 0
+    explanation: Auksyna z wierzchołka pędu hamuje rozwój pąków bocznych (dominacja wierzchołkowa). Usunięcie wierzchołka znosi to hamowanie i roślina się rozkrzewia.
+
+  - id: bio-rwzr-034
+    type: pairs
+    cke: IX.6.4
+    info: bio-rwzr-028
+    difficulty: 2
+    prompt: Dopasuj zastosowanie auksyn do jego skutku.
+    pairs:
+      - [Ukorzeniacz, Szybsze tworzenie korzeni przez sadzonki]
+      - [Herbicyd z syntetyczną auksyną, Niszczenie chwastów dwuliściennych w zbożach]
+      - [Opryskanie kwiatów auksyną, Owoce beznasienne bez zapłodnienia]
+
+  - id: bio-rwzr-035
+    type: tf
+    cke: IX.6.4
+    info: bio-rwzr-028
+    difficulty: 2
+    statement: Herbicydy zawierające syntetyczne auksyny silniej działają na trawy i zboża niż na rośliny dwuliścienne.
+    answer: false
+    explanation: Jest odwrotnie. Rośliny dwuliścienne są bardziej wrażliwe, dlatego takie herbicydy stosuje się do zwalczania chwastów dwuliściennych w uprawach zbóż.
+
+  - id: bio-rwzr-036
+    type: mcq
+    cke: IX.6.4
+    info: bio-rwzr-029
+    difficulty: 2
+    question: Dlaczego zielone banany szybciej dojrzewają, gdy leżą w zamkniętej torbie razem z dojrzałymi owocami?
+    options:
+      - Dojrzałe owoce wydzielają gazowy etylen, który przyspiesza dojrzewanie
+      - Dojrzałe owoce wydzielają auksyny, które przyspieszają dojrzewanie
+      - Dojrzałe owoce pochłaniają tlen, co przyspiesza rozkład skrobi
+      - Dojrzałe owoce zatrzymują wilgoć, która pobudza wydłużanie komórek
+    answer: 0
+    explanation: Etylen jest gazem wytwarzanym przez dojrzewające owoce; gromadzi się w zamkniętej torbie i przyspiesza dojrzewanie owoców leżących obok.
+
+  - id: bio-rwzr-037
+    type: tf
+    cke: IX.6.4
+    info: bio-rwzr-029
+    difficulty: 1
+    statement: Etylen pobudza opadanie liści i owoców.
+    answer: true
+    explanation: Etylen przyspiesza starzenie się organów oraz opadanie liści, kwiatów i owoców.
+
+  - id: bio-rwzr-038
+    type: cloze
+    cke: IX.6.4
+    info: bio-rwzr-029
+    difficulty: 1
+    text: 'Hormonem roślinnym w postaci gazu, który przyspiesza dojrzewanie owoców, jest [[etylen]].'
+
+  # ---------- IX.7.1 Tropizmy i nastie ----------
+  - id: bio-rwzr-039
+    type: card
+    cke: IX.7.1
+    difficulty: 1
+    title: Tropizmy
+    body: |-
+      **Tropizmy** to ruchy wzrostowe, których **kierunek zależy od kierunku bodźca**: dodatnie (ku bodźcowi) lub ujemne (od bodźca).
+      - **fototropizm** (światło): pęd wygina się ku światłu (dodatni),
+      - **geotropizm**, czyli grawitropizm (grawitacja): korzeń główny rośnie w dół (dodatni), pęd główny w górę (ujemny),
+      - **chemotropizm** (substancje chemiczne): łagiewka pyłkowa rośnie ku woreczkowi zalążkowemu, kierowana substancjami z synergid,
+      - **tigmotropizm**, czyli haptotropizm (dotyk): wąsy czepne, np. grochu, owijają się wokół podpory.
+
+  - id: bio-rwzr-040
+    type: card
+    cke: IX.7.1
+    difficulty: 2
+    title: Nastie
+    body: |-
+      **Nastie** to ruchy, których **kierunek nie zależy od kierunku bodźca**, lecz od budowy organu. Mogą być wzrostowe albo turgorowe (wynikać ze zmian turgoru komórek).
+      - **termonastie** (temperatura): otwieranie się kwiatów tulipana i krokusa w cieple,
+      - **fotonastie** (światło): otwieranie i zamykanie się kwiatów,
+      - **sejsmonastie** (wstrząs): mimoza wstydliwa składa listki po wstrząśnięciu lub dotknięciu, bo komórki poduszeczek (zgrubień u nasady liści i listków) tracą turgor,
+      - **tigmonastie** (dotyk): muchołówka zamyka liść pułapkowy po podrażnieniu włosków czuciowych.
+
+  - id: bio-rwzr-041
+    type: card
+    cke: IX.7.1
+    difficulty: 2
+    title: Doświadczenie z geotropizmem korzenia i pędu
+    body: |-
+      Kilkudniowe siewki (np. fasoli lub grochu) układa się **poziomo** na wilgotnym podłożu i trzyma **w ciemności**, aby na kierunek wzrostu nie wpłynęło światło. Po kilku dniach **korzeń wygina się w dół**, a **pęd w górę**.
+
+      Próba kontrolna: takie same siewki na **klinostacie**, czyli urządzeniu powoli obracającym je wokół osi poziomej. Grawitacja działa wtedy kolejno na wszystkie strony organów, więc korzeń i pęd się nie wyginają.
+
+  - id: bio-rwzr-042
+    type: mcq
+    cke: IX.7.1
+    info: bio-rwzr-039
+    difficulty: 2
+    question: Który ruch jest chemotropizmem?
+    options:
+      - Wzrost łagiewki pyłkowej ku woreczkowi zalążkowemu
+      - Owijanie się wąsów czepnych grochu wokół podpory
+      - Wyginanie się pędu ku oknu
+      - Wzrost korzenia głównego w dół
+    answer: 0
+    explanation: Łagiewkę pyłkową kierują substancje chemiczne wydzielane przez synergidy. Owijanie wąsów to tigmotropizm, wyginanie pędu ku światłu to fototropizm, a wzrost korzenia w dół to geotropizm.
+
+  - id: bio-rwzr-043
+    type: pairs
+    cke: IX.7.1
+    info: bio-rwzr-039
+    difficulty: 1
+    prompt: Dopasuj reakcję rośliny do rodzaju tropizmu.
+    pairs:
+      - [Pęd rośliny doniczkowej wygina się ku oknu, Fototropizm dodatni]
+      - [Korzeń główny rośnie w dół, Geotropizm dodatni]
+      - [Pęd główny rośnie w górę, Geotropizm ujemny]
+      - [Wąs czepny owija się wokół podpory, Tigmotropizm]
+
+  - id: bio-rwzr-044
+    type: tf
+    cke: IX.7.1
+    info: bio-rwzr-039
+    difficulty: 2
+    statement: Pęd główny wykazuje geotropizm dodatni.
+    answer: false
+    explanation: Pęd główny rośnie przeciwnie do kierunku działania grawitacji, czyli wykazuje geotropizm ujemny. Dodatni geotropizm wykazuje korzeń główny.
+
+  - id: bio-rwzr-045
+    type: mcq
+    cke: IX.7.1
+    info: bio-rwzr-040
+    difficulty: 2
+    question: Czym nastie różnią się od tropizmów?
+    options:
+      - Ich kierunek nie zależy od kierunku działania bodźca
+      - Zachodzą tylko pod wpływem światła
+      - Zawsze są ruchami wzrostowymi
+      - Dotyczą tylko korzeni
+    answer: 0
+    explanation: Kierunek nastii wynika z budowy organu, a nie z kierunku bodźca. Nastie wywołują różne bodźce i mogą być wzrostowe lub turgorowe.
+
+  - id: bio-rwzr-046
+    type: pairs
+    cke: IX.7.1
+    info: bio-rwzr-040
+    difficulty: 2
+    prompt: Dopasuj przykład do rodzaju nastii.
+    pairs:
+      - [Otwieranie się kwiatów tulipana w cieple, Termonastia]
+      - [Składanie listków mimozy po wstrząśnięciu, Sejsmonastia]
+      - [Zamykanie liścia muchołówki po podrażnieniu włosków, Tigmonastia]
+      - [Otwieranie się kwiatów pod wpływem światła, Fotonastia]
+
+  - id: bio-rwzr-047
+    type: tf
+    cke: IX.7.1
+    info: bio-rwzr-040
+    difficulty: 3
+    statement: Składanie się listków mimozy wstydliwej po dotknięciu jest ruchem wzrostowym.
+    answer: false
+    explanation: 'To sejsmonastia turgorowa: komórki zgrubień u nasady liści tracą turgor, dlatego listki szybko się składają, a potem wracają do położenia wyjściowego.'
+
+  - id: bio-rwzr-048
+    type: mcq
+    cke: IX.7.1
+    info: bio-rwzr-041
+    difficulty: 2
+    question: Dlaczego w doświadczeniu z geotropizmem siewki trzyma się w ciemności?
+    options:
+      - Aby na kierunek wzrostu nie wpływało światło
+      - Aby auksyna nie była wytwarzana w wierzchołku pędu
+      - Aby siewki nie prowadziły oddychania
+      - Aby przyspieszyć pęcznienie nasion
+    answer: 0
+    explanation: Jednostronne światło wywołałoby fototropizm pędu, co zaburzyłoby wynik. W ciemności kierunek wzrostu zależy tylko od grawitacji.
+
+  - id: bio-rwzr-049
+    type: tf
+    cke: IX.7.1
+    info: bio-rwzr-041
+    difficulty: 3
+    statement: Siewki obracane powoli na klinostacie wokół osi poziomej rosną bez wyginania się korzenia i pędu.
+    answer: true
+    explanation: Na klinostacie grawitacja działa kolejno na wszystkie strony organów, więc nie ma jednostronnego bodźca, który wywołałby wygięcie.
+
+  - id: bio-rwzr-050
+    type: cloze
+    cke: IX.7.1
+    info: bio-rwzr-041
+    difficulty: 1
+    text: 'W siewce ułożonej poziomo w ciemności po kilku dniach korzeń wygina się w [[dół]], a pęd w [[górę]].'
+
+  # ---------- IX.7.2 Auksyny w ruchach wzrostowych ----------
+  - id: bio-rwzr-051
+    type: card
+    cke: IX.7.2
+    difficulty: 2
+    title: Auksyna a fototropizm
+    body: |-
+      Przy świetle padającym z jednej strony auksyna przemieszcza się w pędzie ku stronie **zacienionej**. Tam komórki wydłużają się szybciej niż po stronie oświetlonej, więc pęd **wygina się ku światłu**.
+
+      Doświadczenia na koleoptylach traw:
+      - światło odbiera **wierzchołek**, a wygina się strefa poniżej; po usunięciu wierzchołka lub nakryciu go nieprzezroczystym kapturkiem koleoptyl się nie wygina,
+      - nieprzepuszczalna płytka wsunięta po stronie zacienionej blokuje wygięcie, a po oświetlonej nie,
+      - bloczek agaru z substancją z wierzchołków, położony z jednej strony ściętego koleoptylu, wywołuje wygięcie w stronę przeciwną, także w ciemności.
+
+  - id: bio-rwzr-052
+    type: card
+    cke: IX.7.2
+    difficulty: 3
+    title: Auksyna a geotropizm
+    body: |-
+      Grawitację odbierają **statolity**, czyli plastydy wypełnione skrobią (amyloplasty), które opadają na dolną stronę komórek, np. w czapeczce korzenia. W poziomo ułożonym organie auksyna gromadzi się po jego **dolnej stronie**:
+      - w **pędzie** pobudza tam wydłużanie komórek, dolna strona rośnie szybciej i pęd wygina się **w górę**,
+      - w **korzeniu**, wrażliwszym na auksynę, to stężenie **hamuje** wydłużanie komórek dolnej strony; szybciej rośnie strona górna i korzeń wygina się **w dół**.
+
+  - id: bio-rwzr-053
+    type: mcq
+    cke: IX.7.2
+    info: bio-rwzr-051
+    difficulty: 2
+    question: Dlaczego pęd oświetlony z jednej strony wygina się ku światłu?
+    options:
+      - Auksyna gromadzi się po stronie zacienionej, gdzie komórki szybciej się wydłużają
+      - Auksyna gromadzi się po stronie oświetlonej, gdzie komórki szybciej się wydłużają
+      - Światło rozkłada całą auksynę i pęd przestaje rosnąć po stronie oświetlonej
+      - Komórki strony oświetlonej tracą turgor
+    answer: 0
+    explanation: Auksyna przemieszcza się ku stronie zacienionej; tamtejsze komórki wydłużają się szybciej niż po stronie oświetlonej, co wygina pęd ku światłu. Jest to ruch wzrostowy, a nie turgorowy.
+
+  - id: bio-rwzr-054
+    type: tf
+    cke: IX.7.2
+    info: bio-rwzr-051
+    difficulty: 2
+    statement: Koleoptyl z wierzchołkiem nakrytym nieprzezroczystym kapturkiem wygina się ku światłu tak samo jak koleoptyl nienakryty.
+    answer: false
+    explanation: Światło odbiera wierzchołek koleoptylu. Gdy jest zasłonięty, auksyna nie przemieszcza się ku stronie zacienionej i koleoptyl się nie wygina.
+
+  - id: bio-rwzr-055
+    type: mcq
+    cke: IX.7.2
+    info: bio-rwzr-051
+    difficulty: 3
+    question: Na ścięty koleoptyl położono z lewej strony bloczek agaru, w którym wcześniej leżały wierzchołki koleoptyli. Doświadczenie prowadzono w ciemności. Co zaobserwowano?
+    options:
+      - Koleoptyl wygiął się w prawo, bo lewa strona rosła szybciej
+      - Koleoptyl wygiął się w lewo, bo lewa strona rosła szybciej
+      - Koleoptyl rósł prosto, bo w ciemności auksyna nie działa
+      - Koleoptyl nie rósł, bo nie ma wierzchołka
+    answer: 0
+    explanation: Substancja z bloczka (auksyna) przechodzi do komórek po lewej stronie i pobudza ich wydłużanie, więc koleoptyl wygina się w stronę przeciwną do bloczka. Do tego nie jest potrzebne światło.
+
+  - id: bio-rwzr-056
+    type: mcq
+    cke: IX.7.2
+    info: bio-rwzr-052
+    difficulty: 3
+    question: Dlaczego poziomo ułożony korzeń wygina się w dół, mimo że auksyna gromadzi się po jego dolnej stronie?
+    options:
+      - W korzeniu takie stężenie auksyny hamuje wydłużanie komórek, więc szybciej rośnie strona górna
+      - W korzeniu auksyna pobudza wydłużanie komórek dolnej strony
+      - Auksyna przechodzi w korzeniu na stronę górną i tam hamuje wzrost
+      - Korzeń wygina się wyłącznie pod własnym ciężarem, bez udziału auksyny
+    answer: 0
+    explanation: Korzeń jest wrażliwszy na auksynę niż pęd. Jej podwyższone stężenie po dolnej stronie hamuje tam wydłużanie komórek, więc strona górna rośnie szybciej i korzeń wygina się w dół.
+
+  - id: bio-rwzr-057
+    type: flashcard
+    cke: IX.7.2
+    info: bio-rwzr-052
+    difficulty: 3
+    front: Statolity
+    back: Plastydy wypełnione skrobią (amyloplasty), które opadają na dolną stronę komórek, np. w czapeczce korzenia; dzięki nim roślina odbiera kierunek działania grawitacji.
+
+  - id: bio-rwzr-058
+    type: tf
+    cke: IX.7.2
+    info: bio-rwzr-052
+    difficulty: 2
+    statement: W poziomo ułożonym pędzie auksyna gromadzi się po stronie dolnej i pobudza tam wydłużanie komórek, więc pęd wygina się w górę.
+    answer: true
+    explanation: W pędzie podwyższone stężenie auksyny przyspiesza wydłużanie komórek dolnej strony, która rośnie szybciej od górnej.
