@@ -1,0 +1,494 @@
+# Historia (matura), dział XXXVII: I wojna światowa. Przyczyny, fronty, USA, rewolucje w Rosji,
+# klęska państw centralnych i Rosji, ludność cywilna.
+id: hist-i-wojna-swiatowa
+subject: historia
+title: I wojna światowa
+cke: 'XXXVII. I wojna światowa'
+order: 370
+items:
+  - id: hist-37-001
+    type: card
+    cke: P.XXXVII.1
+    difficulty: 1
+    title: Dwa bloki mocarstw przed 1914 r.
+    body: |-
+      Na przełomie XIX i XX w. mocarstwa podzieliły się na dwa wrogie bloki:
+      - **trójprzymierze** (1882): Niemcy, Austro-Węgry, Włochy,
+      - **trójporozumienie (ententa)**: sojusz Francji i Rosji (1892–1894), *entente cordiale* Francji i Wielkiej Brytanii (1904), porozumienie brytyjsko-rosyjskie (1907).
+
+      Włochy, choć związane z trójprzymierzem, w 1914 r. ogłosiły neutralność, a w 1915 r. przystąpiły do wojny po stronie ententy.
+
+  - id: hist-37-002
+    type: pairs
+    cke: P.XXXVII.1
+    info: hist-37-001
+    difficulty: 2
+    prompt: Dopasuj porozumienie do daty jego zawarcia.
+    pairs:
+      - ['trójprzymierze Niemiec, Austro-Węgier i Włoch', '1882']
+      - [entente cordiale Francji i Wielkiej Brytanii, '1904']
+      - [porozumienie brytyjsko-rosyjskie, '1907']
+
+  - id: hist-37-003
+    type: tf
+    cke: P.XXXVII.1
+    info: hist-37-001
+    difficulty: 2
+    statement: Włochy, członek trójprzymierza, przystąpiły do I wojny światowej w 1914 r. po stronie Niemiec i Austro-Węgier.
+    answer: false
+    explanation: W 1914 r. Włochy ogłosiły neutralność, a w 1915 r. weszły do wojny po stronie ententy.
+
+  - id: hist-37-004
+    type: card
+    cke: P.XXXVII.1
+    difficulty: 2
+    title: Pośrednie przyczyny wojny
+    body: |-
+      - **rywalizacja kolonialna i gospodarcza** mocarstw, zwłaszcza Niemiec, które domagały się „miejsca pod słońcem”,
+      - **wyścig zbrojeń**, w tym rywalizacja niemiecko-brytyjska w budowie floty wojennej,
+      - **nacjonalizmy** i dążenia narodowe, szczególnie na Bałkanach,
+      - konflikt interesów **Rosji i Austro-Węgier na Bałkanach**,
+      - francuskie dążenie do odzyskania **Alzacji i Lotaryngii** utraconych w 1871 r.,
+      - system sojuszy, który sprawiał, że lokalny konflikt wciągał kolejne mocarstwa.
+
+  - id: hist-37-005
+    type: mcq
+    cke: P.XXXVII.1
+    info: hist-37-004
+    difficulty: 2
+    question: Który z czynników był pośrednią przyczyną wybuchu I wojny światowej?
+    options:
+      - rywalizacja niemiecko-brytyjska w budowie floty wojennej
+      - zamach na arcyksięcia Franciszka Ferdynanda w Sarajewie
+      - ultimatum Austro-Węgier wobec Serbii z lipca 1914 r.
+      - wypowiedzenie wojny Serbii przez Austro-Węgry
+    answer: 0
+    explanation: Wyścig zbrojeń morskich to długotrwały czynnik (przyczyna pośrednia). Zamach, ultimatum i wypowiedzenie wojny należą do bezpośredniego łańcucha wydarzeń z lata 1914 r.
+
+  - id: hist-37-006
+    type: tf
+    cke: P.XXXVII.1
+    info: hist-37-004
+    difficulty: 1
+    statement: Jednym z celów Francji była rewizja skutków wojny z 1870–1871 r., czyli odzyskanie Alzacji i Lotaryngii.
+    answer: true
+    explanation: Francja utraciła Alzację i Lotaryngię na rzecz Niemiec w 1871 r., co stale napędzało antagonizm francusko-niemiecki.
+
+  - id: hist-37-007
+    type: card
+    cke: XXXVII.1
+    difficulty: 2
+    title: Kryzysy przed wojną
+    body: |-
+      - **kryzysy marokańskie** (1905–1906 i 1911): Niemcy próbowały podważyć wpływy Francji w Maroku, co zacieśniło współpracę Francji i Wielkiej Brytanii,
+      - **aneksja Bośni i Hercegowiny** przez Austro-Węgry (1908): oburzenie Serbii i Rosji,
+      - **wojny bałkańskie** (1912–1913): w pierwszej państwa bałkańskie odebrały Turcji niemal całe posiadłości w Europie, w drugiej pokonana została Bułgaria. Serbia wzmocniła się, co zaniepokoiło Austro-Węgry.
+
+      Bałkany nazywano **„beczką prochu Europy”**.
+
+  - id: hist-37-008
+    type: order
+    cke: XXXVII.1
+    info: hist-37-007
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - pierwszy kryzys marokański
+      - aneksja Bośni i Hercegowiny przez Austro-Węgry
+      - drugi kryzys marokański
+      - wojny bałkańskie
+      - zamach w Sarajewie
+
+  - id: hist-37-009
+    type: mcq
+    cke: XXXVII.1
+    info: hist-37-007
+    difficulty: 2
+    question: Które wydarzenie z 1908 r. zaostrzyło konflikt Austro-Węgier z Serbią i Rosją?
+    options:
+      - aneksja Bośni i Hercegowiny przez Austro-Węgry
+      - wybuch drugiej wojny bałkańskiej
+      - zajęcie Maroka przez Francję
+      - utworzenie niepodległej Albanii
+    answer: 0
+    explanation: W 1908 r. Austro-Węgry formalnie przyłączyły Bośnię i Hercegowinę, do której aspirowała Serbia popierana przez Rosję.
+
+  - id: hist-37-010
+    type: card
+    cke: P.XXXVII.1
+    difficulty: 1
+    title: Bezpośrednia przyczyna wojny
+    body: |-
+      **28 czerwca 1914 r.** w **Sarajewie** zamordowano następcę tronu Austro-Węgier, arcyksięcia **Franciszka Ferdynanda**. Zamachowcem był bośniacki Serb **Gawriło Princip** z organizacji Młoda Bośnia.
+
+      Austro-Węgry, wsparte przez Niemcy, postawiły Serbii ultimatum i **28 lipca 1914 r.** wypowiedziały jej wojnę. Wkrótce Niemcy wypowiedziały wojnę Rosji (1 sierpnia) i Francji (3 sierpnia), a Wielka Brytania przystąpiła do wojny (4 sierpnia) po naruszeniu przez Niemcy neutralności Belgii.
+
+  - id: hist-37-011
+    type: cloze
+    cke: P.XXXVII.1
+    info: hist-37-010
+    difficulty: 1
+    text: 'Zamach na arcyksięcia Franciszka Ferdynanda miał miejsce 28 czerwca 1914 r. w mieście [[Sarajewo|Sarajewie]].'
+
+  - id: hist-37-012
+    type: mcq
+    cke: P.XXXVII.1
+    info: hist-37-010
+    difficulty: 2
+    question: Co bezpośrednio skłoniło Wielką Brytanię do przystąpienia do wojny w sierpniu 1914 r.?
+    options:
+      - naruszenie przez Niemcy neutralności Belgii
+      - wypowiedzenie wojny Serbii przez Austro-Węgry
+      - zatopienie statku Lusitania przez niemiecki okręt podwodny
+      - atak floty niemieckiej na wybrzeża Anglii
+    answer: 0
+    explanation: Niemcy, realizując plan ataku na Francję, wkroczyły do neutralnej Belgii; 4 sierpnia 1914 r. Wielka Brytania wypowiedziała im wojnę. Lusitanię zatopiono dopiero w 1915 r.
+
+  - id: hist-37-013
+    type: card
+    cke: P.XXXVII.2
+    difficulty: 2
+    title: Front zachodni
+    body: |-
+      Niemcy realizowały **plan Schlieffena**: szybkie pokonanie Francji przez Belgię, potem uderzenie na Rosję. Plan załamał się w **bitwie nad Marną** (wrzesień 1914).
+
+      Odtąd na zachodzie trwała **wojna pozycyjna**: linie okopów od Morza Północnego po Szwajcarię, krwawe i bezowocne próby przełamania frontu. Największe bitwy: **Verdun** (1916, „piekło Verdun”) i **nad Sommą** (1916).
+
+  - id: hist-37-014
+    type: mcq
+    cke: P.XXXVII.2
+    info: hist-37-013
+    difficulty: 2
+    question: Jaki był skutek bitwy nad Marną we wrześniu 1914 r.?
+    options:
+      - załamanie planu Schlieffena i przejście do wojny pozycyjnej na froncie zachodnim
+      - zajęcie Paryża przez wojska niemieckie i wycofanie się Francji z wojny
+      - przełamanie frontu niemieckiego i szybkie zakończenie wojny
+      - wejście Stanów Zjednoczonych do wojny po stronie ententy
+    answer: 0
+    explanation: Zatrzymanie Niemców nad Marną przekreśliło plan szybkiego pokonania Francji; front zachodni zamarł w okopach na kolejne lata.
+
+  - id: hist-37-015
+    type: tf
+    cke: P.XXXVII.2
+    info: hist-37-013
+    difficulty: 1
+    statement: Bitwy pod Verdun i nad Sommą toczyły się w 1916 r. na froncie zachodnim.
+    answer: true
+    explanation: Obie bitwy z 1916 r. były symbolem wojny na wyczerpanie na froncie zachodnim.
+
+  - id: hist-37-016
+    type: card
+    cke: P.XXXVII.2
+    difficulty: 2
+    title: Nowe środki walki
+    body: |-
+      I wojna była pierwszą wojną totalną epoki przemysłowej. Nowością były:
+      - **broń chemiczna** (gazy bojowe), pierwszy raz masowo użyta przez Niemców pod **Ypres** w 1915 r.,
+      - **czołgi**, wprowadzone przez Brytyjczyków nad Sommą w 1916 r.,
+      - **lotnictwo** (rozpoznanie, walki powietrzne, bombardowania),
+      - **okręty podwodne**, zwłaszcza niemieckie (np. zatopienie statku pasażerskiego **Lusitania** w 1915 r.),
+      - masowe użycie **karabinów maszynowych** i artylerii.
+
+  - id: hist-37-017
+    type: pairs
+    cke: P.XXXVII.2
+    info: hist-37-016
+    difficulty: 2
+    prompt: Dopasuj nowy środek walki do wydarzenia z nim związanego.
+    pairs:
+      - [gazy bojowe, bitwa pod Ypres (1915)]
+      - [czołgi, bitwa nad Sommą (1916)]
+      - [okręt podwodny, zatopienie Lusitanii (1915)]
+
+  - id: hist-37-018
+    type: tf
+    cke: P.XXXVII.2
+    info: hist-37-016
+    difficulty: 2
+    statement: Czołgi pierwszy raz użyli w walce Niemcy w bitwie pod Verdun.
+    answer: false
+    explanation: Pierwszy raz czołgi zastosowali Brytyjczycy w bitwie nad Sommą w 1916 r.
+
+  - id: hist-37-019
+    type: card
+    cke: P.XXXVII.2
+    difficulty: 2
+    title: Front wschodni
+    body: |-
+      Na wschodzie działania były bardziej **manewrowe** niż na zachodzie.
+      - 1914: Rosjanie wkroczyli do Prus Wschodnich, ale ponieśli klęskę pod **Tannenbergiem**; w Galicji zajęli znaczną część kraju.
+      - 1915: po przełamaniu frontu pod **Gorlicami** (maj) państwa centralne wyparły Rosjan z Galicji i całego Królestwa Polskiego.
+      - 1916: **ofensywa Brusiłowa** odebrała Austro-Węgrom część Wołynia i Bukowiny.
+
+  - id: hist-37-020
+    type: mcq
+    cke: P.XXXVII.2
+    info: hist-37-019
+    difficulty: 2
+    question: Które wydarzenie z 1915 r. doprowadziło do wyparcia Rosjan z Królestwa Polskiego?
+    options:
+      - przełamanie frontu pod Gorlicami
+      - bitwa pod Tannenbergiem
+      - ofensywa Brusiłowa
+      - bitwa nad Marną
+    answer: 0
+    explanation: Po przełamaniu pod Gorlicami (maj 1915) armie niemiecka i austro-węgierska zmusiły Rosjan do odwrotu z Galicji i Królestwa Polskiego.
+
+  - id: hist-37-021
+    type: order
+    cke: P.XXXVII.2
+    info: hist-37-019
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia na froncie wschodnim chronologicznie.
+    items:
+      - bitwa pod Tannenbergiem
+      - przełamanie frontu pod Gorlicami
+      - ofensywa Brusiłowa
+
+  - id: hist-37-022
+    type: card
+    cke: XXXVII.2
+    difficulty: 3
+    title: Inne fronty i zależności między nimi
+    body: |-
+      - **front włoski** (od 1915), m.in. klęska Włochów pod **Caporetto** (1917),
+      - **front bałkański**: w 1915 r. do państw centralnych dołączyła **Bułgaria**, Serbia została zajęta,
+      - **Turcja** walczyła po stronie Niemiec; nieudany desant ententy na **Gallipoli** (1915),
+      - **wojna na morzu**: brytyjska blokada Niemiec, bitwa jutlandzka (1916), niemiecka wojna podwodna.
+
+      Fronty się wiązały: rosyjska ofensywa w Prusach Wschodnich w 1914 r. zmusiła Niemców do przerzucenia części wojsk z zachodu przed bitwą nad Marną, a ofensywa Brusiłowa (1916) zmusiła państwa centralne do przerzucenia sił z innych frontów i odciążyła m.in. Włochów.
+
+  - id: hist-37-023
+    type: mcq
+    cke: XXXVII.2
+    info: hist-37-022
+    difficulty: 3
+    question: Jaki wpływ na front zachodni miała rosyjska ofensywa w Prusach Wschodnich w sierpniu 1914 r.?
+    options:
+      - Niemcy przerzucili część wojsk z zachodu na wschód, co osłabiło ich przed bitwą nad Marną.
+      - Niemcy wycofali się z Belgii, aby bronić Prus Wschodnich.
+      - Francja zawarła z Niemcami rozejm, aby wesprzeć Rosję na wschodzie.
+      - Wielka Brytania wysłała armię do Prus Wschodnich, opóźniając walki we Francji.
+    answer: 0
+    explanation: Zagrożenie Prus Wschodnich skłoniło dowództwo niemieckie do przerzucenia części sił z frontu zachodniego, co przyczyniło się do niepowodzenia nad Marną.
+
+  - id: hist-37-024
+    type: tf
+    cke: XXXVII.2
+    info: hist-37-022
+    difficulty: 2
+    statement: Bułgaria przystąpiła do I wojny światowej po stronie ententy.
+    answer: false
+    explanation: Bułgaria w 1915 r. dołączyła do państw centralnych (Niemiec, Austro-Węgier i Turcji), co umożliwiło zajęcie Serbii.
+
+  - id: hist-37-025
+    type: card
+    cke: P.XXXVII.3
+    difficulty: 2
+    title: Przystąpienie USA do wojny
+    body: |-
+      Początkowo USA były neutralne, ale handlowały z ententą i udzielały jej kredytów. Przyczyny przystąpienia do wojny:
+      - niemiecka **nieograniczona wojna podwodna** (zatopienie **Lusitanii** w 1915 r., wznowienie ataków na wszystkie statki w lutym 1917 r.),
+      - **depesza Zimmermanna** (1917): Niemcy namawiały Meksyk do wojny z USA w zamian za utracone terytoria.
+
+      USA wypowiedziały wojnę Niemcom **6 kwietnia 1917 r.** Wniosły zasoby, kredyty i świeże wojska (masowo od 1918 r.), co przesądziło o przewadze ententy.
+
+  - id: hist-37-026
+    type: mcq
+    cke: P.XXXVII.3
+    info: hist-37-025
+    difficulty: 2
+    question: Które wydarzenie bezpośrednio przyczyniło się do przystąpienia USA do wojny w 1917 r.?
+    options:
+      - wznowienie przez Niemcy nieograniczonej wojny podwodnej
+      - wybuch rewolucji październikowej w Rosji
+      - podpisanie pokoju brzeskiego
+      - klęska Włochów pod Caporetto
+    answer: 0
+    explanation: Ogłoszenie w lutym 1917 r. nieograniczonej wojny podwodnej (wraz z depeszą Zimmermanna) skłoniło USA do wypowiedzenia wojny 6 kwietnia 1917 r. Pozostałe wydarzenia nastąpiły później.
+
+  - id: hist-37-027
+    type: cloze
+    cke: P.XXXVII.3
+    info: hist-37-025
+    difficulty: 2
+    text: 'Stany Zjednoczone przystąpiły do wojny przeciw Niemcom w roku [[1917]].'
+
+  - id: hist-37-028
+    type: tf
+    cke: P.XXXVII.3
+    info: hist-37-025
+    difficulty: 2
+    statement: W depeszy Zimmermanna Niemcy proponowały Meksykowi sojusz przeciw USA.
+    answer: true
+    explanation: Ujawnienie depeszy w 1917 r. wzburzyło opinię amerykańską i przyspieszyło wejście USA do wojny.
+
+  - id: hist-37-029
+    type: card
+    cke: P.XXXVII.4
+    difficulty: 2
+    title: Rewolucja lutowa 1917
+    body: |-
+      Przyczyny: klęski na froncie, ogromne straty, głód i drożyzna, niewydolność władz carskich.
+
+      W **lutym 1917 r.** (według kalendarza juliańskiego; w marcu według gregoriańskiego) w Piotrogrodzie wybuchły strajki i bunt garnizonu. Car **Mikołaj II abdykował**. Władzę przejął **Rząd Tymczasowy**, ale obok niego działały **rady (sowiety)** delegatów robotniczych i żołnierskich: powstała **dwuwładza**. Rząd Tymczasowy kontynuował wojnę po stronie ententy.
+
+  - id: hist-37-030
+    type: mcq
+    cke: P.XXXVII.4
+    info: hist-37-029
+    difficulty: 2
+    question: Jak nazywa się sytuację w Rosji po rewolucji lutowej, gdy obok Rządu Tymczasowego działały rady delegatów robotniczych i żołnierskich?
+    options:
+      - dwuwładza
+      - komunizm wojenny
+      - Nowa Ekonomiczna Polityka
+      - samodzierżawie
+    answer: 0
+    explanation: Rząd Tymczasowy i rady (sowiety) rywalizowały o władzę, stąd nazwa dwuwładza. Komunizm wojenny i NEP to późniejsza polityka bolszewików.
+
+  - id: hist-37-031
+    type: tf
+    cke: P.XXXVII.4
+    info: hist-37-029
+    difficulty: 2
+    statement: Rząd Tymczasowy po rewolucji lutowej wycofał Rosję z wojny.
+    answer: false
+    explanation: Rząd Tymczasowy kontynuował wojnę po stronie ententy, co osłabiało jego poparcie. Z wojny wyprowadzili Rosję bolszewicy (pokój brzeski, 1918).
+
+  - id: hist-37-032
+    type: card
+    cke: P.XXXVII.4
+    difficulty: 2
+    title: Rewolucja październikowa 1917
+    body: |-
+      **Bolszewicy** (Lenin, Trocki) obiecywali „pokój, ziemię, chleb” i władzę rad. **25 października 1917 r.** wg kalendarza juliańskiego (**7 listopada** wg gregoriańskiego) przejęli władzę w Piotrogrodzie, zajęli Pałac Zimowy i obalili Rząd Tymczasowy.
+
+      Utworzyli **Radę Komisarzy Ludowych** z Leninem na czele, wydali **dekret o pokoju** i **dekret o ziemi**. Skutki: dyktatura bolszewików, wojna domowa, wyjście Rosji z wojny.
+
+  - id: hist-37-033
+    type: mcq
+    cke: P.XXXVII.4
+    info: hist-37-032
+    difficulty: 2
+    question: Kto stanął na czele Rady Komisarzy Ludowych utworzonej po rewolucji październikowej?
+    options:
+      - Włodzimierz Lenin
+      - Aleksander Kiereński
+      - Józef Stalin
+      - Mikołaj II
+    answer: 0
+    explanation: Przewodniczącym Rady Komisarzy Ludowych był Lenin. Kiereński kierował obalonym Rządem Tymczasowym.
+
+  - id: hist-37-034
+    type: cloze
+    cke: P.XXXVII.4
+    info: hist-37-032
+    difficulty: 2
+    text: 'Po przejęciu władzy bolszewicy wydali dekret o [[pokoju]] i dekret o [[ziemi]].'
+
+  - id: hist-37-035
+    type: card
+    cke: P.XXXVII.5
+    difficulty: 2
+    title: Klęska Rosji
+    body: |-
+      Przyczyny: zacofanie gospodarcze i słabe zaopatrzenie armii, ogromne straty i klęski (1915), kryzys władzy i rewolucje 1917 r., rozkład armii (dezercje).
+
+      Bolszewicy zawarli z państwami centralnymi **pokój w Brześciu** (**3 marca 1918 r.**). Rosja zrzekła się zwierzchności nad ziemiami polskimi, Litwą i Kurlandią, zobowiązała się wycofać wojska z Finlandii i Ukrainy oraz zawrzeć pokój z Ukraińską Republiką Ludową.
+
+  - id: hist-37-036
+    type: mcq
+    cke: P.XXXVII.5
+    info: hist-37-035
+    difficulty: 2
+    question: Na mocy jakiego traktatu Rosja sowiecka wycofała się z I wojny światowej?
+    options:
+      - pokoju w Brześciu z 1918 r.
+      - traktatu w Rapallo z 1922 r.
+      - pokoju w Rydze z 1921 r.
+      - traktatu wersalskiego z 1919 r.
+    answer: 0
+    explanation: Pokój brzeski (3 marca 1918 r.) zakończył wojnę między Rosją sowiecką a państwami centralnymi.
+
+  - id: hist-37-037
+    type: tf
+    cke: P.XXXVII.5
+    info: hist-37-035
+    difficulty: 2
+    statement: Na mocy pokoju brzeskiego Rosja sowiecka zrzekła się zwierzchności nad ziemiami polskimi.
+    answer: true
+    explanation: W Brześciu (3 marca 1918 r.) Rosja oddała państwom centralnym decyzję o losie ziem polskich, Litwy i Kurlandii.
+
+  - id: hist-37-038
+    type: card
+    cke: P.XXXVII.5
+    difficulty: 2
+    title: Klęska państw centralnych
+    body: |-
+      Przyczyny:
+      - wojna na dwa fronty i **przewaga ententy** w ludziach, surowcach i przemyśle (zwłaszcza po wejściu **USA**),
+      - **blokada morska** prowadząca do głodu w Niemczech i Austro-Węgrzech,
+      - niepowodzenie niemieckiej **ofensywy wiosennej 1918 r.** i kontrofensywa ententy,
+      - kapitulacje sojuszników (Bułgaria, Turcja), **rozpad Austro-Węgier**, **rewolucja w Niemczech** (abdykacja Wilhelma II).
+
+      **11 listopada 1918 r.** Niemcy podpisały rozejm w **Compiègne**.
+
+  - id: hist-37-039
+    type: mcq
+    cke: P.XXXVII.5
+    info: hist-37-038
+    difficulty: 1
+    question: Gdzie podpisano rozejm kończący działania wojenne Niemiec 11 listopada 1918 r.?
+    options:
+      - w Compiègne
+      - w Wersalu
+      - w Brześciu
+      - w Spa
+    answer: 0
+    explanation: Rozejm podpisano w wagonie kolejowym w lesie pod Compiègne. W Wersalu w 1919 r. podpisano traktat pokojowy.
+
+  - id: hist-37-040
+    type: tf
+    cke: P.XXXVII.5
+    info: hist-37-038
+    difficulty: 2
+    statement: Brytyjska blokada morska była jedną z przyczyn klęski państw centralnych.
+    answer: true
+    explanation: Blokada odcięła Niemcy i Austro-Węgry od surowców i żywności, co doprowadziło do głodu i wyczerpania.
+
+  - id: hist-37-041
+    type: card
+    cke: XXXVII.3
+    difficulty: 2
+    title: Ludność cywilna podczas wojny
+    body: |-
+      - **reglamentacja** żywności (kartki), głód, zwłaszcza w państwach centralnych objętych blokadą,
+      - masowa **praca kobiet** w przemyśle i służbach w miejsce mężczyzn powołanych do wojska,
+      - **okupacja** i rekwizycje, przesiedlenia i ewakuacje (np. w 1915 r. Rosjanie wywieźli lub wypędzili w głąb Rosji miliony ludzi, w tym ok. miliona Polaków, tzw. bieżeństwo),
+      - zbrodnie na cywilach, np. niemieckie represje w Belgii w 1914 r.,
+      - **ludobójstwo Ormian** (od 1915) w Imperium Osmańskim: deportacje, marsze śmierci i masowe mordy; szacunki ofiar sięgają od kilkuset tysięcy do ponad miliona.
+
+  - id: hist-37-042
+    type: mcq
+    cke: XXXVII.3
+    info: hist-37-041
+    difficulty: 2
+    question: Przykładem eksterminacji ludności cywilnej podczas I wojny światowej było
+    options:
+      - ludobójstwo Ormian w Imperium Osmańskim
+      - Wielki Głód na Ukrainie
+      - operacja polska NKWD
+      - noc kryształowa w Niemczech
+    answer: 0
+    explanation: Ludobójstwo Ormian rozpoczęło się w 1915 r. Wielki Głód (1932–1933), operacja polska NKWD (1937–1938) i noc kryształowa (1938) to wydarzenia okresu międzywojennego.
+
+  - id: hist-37-043
+    type: tf
+    cke: XXXVII.3
+    info: hist-37-041
+    difficulty: 1
+    statement: Podczas I wojny światowej w wielu krajach wprowadzono kartki na żywność, a kobiety masowo zastępowały mężczyzn w fabrykach.
+    answer: true
+    explanation: 'Wojna totalna wymagała mobilizacji całego społeczeństwa: reglamentacji i pracy kobiet w przemyśle zbrojeniowym.'

@@ -1,0 +1,576 @@
+# WOS (rozszerzony), dział IX: komunikacja społeczna, media, socjotechnika, propaganda, marketing polityczny,
+# dyfamacja, soft power i wizerunek państwa, ograniczanie i granice wolności słowa.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-komunikowanie
+subject: wos
+title: Komunikowanie społeczne
+cke: 'IX. Komunikowanie społeczne'
+order: 90
+items:
+  - id: wos-09-001
+    type: card
+    cke: IX.1
+    difficulty: 1
+    title: Komunikacja społeczna
+    body: |-
+      **Komunikacja społeczna** to proces przekazywania informacji, znaczeń i emocji między ludźmi za pomocą znaków (słów, gestów, obrazów), dzięki któremu ludzie porozumiewają się, wpływają na siebie i tworzą wspólnoty.
+
+      Rodzaje ze względu na liczbę uczestników: **interpersonalna** (między dwiema osobami), **grupowa**, **masowa** (jeden nadawca, np. telewizja, i ogromna, rozproszona publiczność).
+
+      Ze względu na środki: **werbalna** (słowa mówione i pisane) i **niewerbalna** (mimika, gesty, ton głosu, postawa ciała, dystans).
+
+  - id: wos-09-002
+    type: pairs
+    cke: IX.1
+    info: wos-09-001
+    difficulty: 1
+    prompt: Dopasuj sytuację do rodzaju komunikacji.
+    pairs:
+      - ['rozmowa dwóch przyjaciół', 'interpersonalna']
+      - ['zebranie klasy z wychowawcą', 'grupowa']
+      - ['wieczorny serwis informacyjny w telewizji', 'masowa']
+
+  - id: wos-09-003
+    type: tf
+    cke: IX.1
+    info: wos-09-001
+    difficulty: 1
+    statement: 'Ton głosu i postawa ciała mówcy należą do komunikacji werbalnej.'
+    answer: false
+    explanation: 'Ton głosu, mimika, gesty i postawa ciała to środki komunikacji niewerbalnej. Komunikacja werbalna posługuje się słowami.'
+
+  - id: wos-09-004
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Model komunikacji Lasswella
+    body: |-
+      Harold Lasswell (1948) opisał akt komunikacji pięcioma pytaniami:
+      - **kto** (nadawca),
+      - **mówi co** (komunikat),
+      - **jakim kanałem** (środek przekazu),
+      - **do kogo** (odbiorca),
+      - **z jakim skutkiem** (efekt).
+
+      Ważnym elementem procesu jest też **szum**, czyli wszystko, co zakłóca przekaz, oraz **sprzężenie zwrotne**, czyli reakcja odbiorcy.
+
+  - id: wos-09-005
+    type: order
+    cke: IX.1
+    info: wos-09-004
+    difficulty: 2
+    prompt: Ułóż elementy modelu komunikacji Lasswella w kolejności, w jakiej je wymienił.
+    items:
+      - 'kto (nadawca)'
+      - 'mówi co (komunikat)'
+      - 'jakim kanałem (środek przekazu)'
+      - 'do kogo (odbiorca)'
+      - 'z jakim skutkiem (efekt)'
+
+  - id: wos-09-006
+    type: mcq
+    cke: IX.1
+    info: wos-09-004
+    difficulty: 2
+    question: 'W modelu komunikacji reakcję odbiorcy, która wraca do nadawcy, nazywamy:'
+    options:
+      - 'sprzężeniem zwrotnym'
+      - 'szumem'
+      - 'kanałem'
+      - 'komunikatem'
+    answer: 0
+    explanation: 'Sprzężenie zwrotne to odpowiedź odbiorcy. Szum to czynniki zakłócające przekaz, a kanał to środek, którym komunikat płynie.'
+
+  - id: wos-09-007
+    type: card
+    cke: IX.2
+    difficulty: 1
+    title: Funkcje mediów
+    body: |-
+      Najważniejsze funkcje mediów w państwie demokratycznym:
+      - **informacyjna**: przekazywanie wiadomości o wydarzeniach,
+      - **kontrolna**: patrzenie władzy na ręce, ujawnianie nadużyć; dlatego media nazywa się **czwartą władzą**,
+      - **opiniotwórcza**: kształtowanie poglądów odbiorców,
+      - **edukacyjna** i **socjalizacyjna**,
+      - **rozrywkowa** (rekreacyjna).
+
+  - id: wos-09-008
+    type: mcq
+    cke: IX.2
+    info: wos-09-007
+    difficulty: 1
+    question: 'Media ujawniły, że minister wydał publiczne pieniądze niezgodnie z prawem. Którą funkcję mediów spełniły przede wszystkim?'
+    options:
+      - 'kontrolną'
+      - 'rozrywkową'
+      - 'integracyjną'
+      - 'edukacyjną'
+    answer: 0
+    explanation: 'Patrzenie władzy na ręce i ujawnianie nadużyć to funkcja kontrolna; z jej powodu media nazywa się czwartą władzą.'
+
+  - id: wos-09-009
+    type: cloze
+    cke: IX.2
+    info: wos-09-007
+    difficulty: 1
+    text: 'Ze względu na funkcję kontrolną wobec władzy media nazywa się [[czwartą władzą|czwarta władza|IV władzą]].'
+
+  - id: wos-09-010
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Media w epoce Internetu
+    body: |-
+      Zmiany we współczesnym krajobrazie medialnym:
+      - **cyfryzacja** i **konwergencja**: tekst, dźwięk i obraz w jednym urządzeniu, zacieranie granic między prasą, radiem i telewizją,
+      - spadek nakładów prasy drukowanej, przenoszenie się odbiorców do Internetu,
+      - **media społecznościowe**: każdy może być nadawcą (dziennikarstwo obywatelskie), komunikacja dwukierunkowa i natychmiastowa,
+      - rola **algorytmów** platform, które dobierają treści do użytkownika,
+      - informacja dostępna szybciej i taniej, ale trudniej ocenić jej wiarygodność.
+
+  - id: wos-09-011
+    type: tf
+    cke: IX.2
+    info: wos-09-010
+    difficulty: 1
+    statement: 'Media społecznościowe pozwalają każdemu użytkownikowi stać się nadawcą treści, co sprzyja dziennikarstwu obywatelskiemu.'
+    answer: true
+    explanation: 'Komunikacja w Internecie jest dwukierunkowa: odbiorcy sami tworzą i rozpowszechniają treści.'
+
+  - id: wos-09-012
+    type: mcq
+    cke: IX.2
+    info: wos-09-010
+    difficulty: 2
+    question: 'Połączenie w jednym urządzeniu i jednej usłudze tekstu, dźwięku i obrazu oraz zacieranie się granic między prasą, radiem i telewizją to:'
+    options:
+      - 'konwergencja mediów'
+      - 'dyfamacja'
+      - 'socjotechnika'
+      - 'koncesjonowanie mediów'
+    answer: 0
+    explanation: 'Konwergencja to łączenie się różnych mediów dzięki cyfryzacji.'
+
+  - id: wos-09-013
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Zagrożenia w cyfrowym obiegu informacji
+    body: |-
+      - **dezinformacja** i **fake news**: celowo fałszywe lub zmanipulowane informacje, szybko rozpowszechniane w sieci,
+      - **bańki informacyjne** (filtrujące): algorytmy pokazują użytkownikowi treści zgodne z jego poglądami, przez co rzadziej styka się z innymi opiniami,
+      - **komory pogłosowe**: grupy, w których te same opinie wzajemnie się wzmacniają,
+      - polaryzacja debaty, trolle i boty internetowe zwiększające zasięg dezinformacji.
+
+      Przeciwdziałanie: **weryfikacja faktów** (fact-checking), sprawdzanie źródeł, edukacja medialna.
+
+  - id: wos-09-014
+    type: mcq
+    cke: IX.2
+    info: wos-09-013
+    difficulty: 2
+    question: 'Użytkownik portalu widzi głównie treści zgodne z jego poglądami, bo algorytm dobiera je na podstawie jego wcześniejszej aktywności. To zjawisko to:'
+    options:
+      - 'bańka informacyjna'
+      - 'sprzężenie zwrotne'
+      - 'konwergencja mediów'
+      - 'soft power'
+    answer: 0
+    explanation: 'Bańka informacyjna (filtrująca) powstaje, gdy algorytmy odcinają użytkownika od odmiennych opinii.'
+
+  - id: wos-09-015
+    type: tf
+    cke: IX.2
+    info: wos-09-013
+    difficulty: 1
+    statement: 'Dezinformacja to przypadkowy błąd dziennikarza, który nie miał zamiaru wprowadzić odbiorców w błąd.'
+    answer: false
+    explanation: 'Dezinformacja to celowe rozpowszechnianie fałszywych lub zmanipulowanych informacji.'
+
+  - id: wos-09-016
+    type: card
+    cke: IX.3
+    difficulty: 2
+    title: Socjotechnika
+    body: |-
+      **Socjotechnika** to ogół metod i działań zmierzających do uzyskania pożądanego zachowania jednostek i grup ludzkich, oparty na wiedzy z socjologii i psychologii. Często kojarzy się z manipulacją, czyli wpływem, który ukrywa swój cel.
+
+      Przykładowe techniki wpływu: odwoływanie się do autorytetu, presja czasu („tylko dziś”), społeczny dowód słuszności („wszyscy tak robią”), stopa w drzwiach (najpierw mała prośba, potem większa).
+
+  - id: wos-09-018
+    type: mcq
+    cke: IX.3
+    info: wos-09-016
+    difficulty: 2
+    question: 'Akwizytor najpierw prosi o podpisanie krótkiej ankiety, a potem namawia na zakup drogiego produktu. Którą technikę wpływu stosuje?'
+    options:
+      - 'stopa w drzwiach'
+      - 'odwołanie do autorytetu'
+      - 'społeczny dowód słuszności'
+      - 'presja czasu'
+    answer: 0
+    explanation: 'Technika „stopy w drzwiach” polega na tym, że zgoda na małą prośbę zwiększa szansę zgody na następną, większą.'
+
+  - id: wos-09-019
+    type: card
+    cke: IX.3
+    difficulty: 2
+    title: Propaganda i marketing polityczny
+    body: |-
+      **Propaganda**: celowe, natarczywe oddziaływanie na poglądy i zachowania zbiorowości w interesie nadawcy (zwykle władzy lub organizacji), często jednostronne i z użyciem manipulacji, półprawd i kłamstw. Szczególnie rozbudowana w państwach totalitarnych.
+
+      **Marketing polityczny**: stosowanie metod marketingu w polityce: badania opinii (sondaże), budowanie **wizerunku** kandydata, wyróżnianie go na tle rywali, planowanie kampanii; działa w warunkach **rywalizacji** na rynku politycznym w demokracji.
+
+      **Socjotechnika** jest pojęciem najszerszym: obejmuje techniki wpływu stosowane i w propagandzie, i w marketingu.
+
+  - id: wos-09-020
+    type: mcq
+    cke: IX.3
+    info: wos-09-019
+    difficulty: 2
+    question: Co przede wszystkim odróżnia marketing polityczny od propagandy?
+    options:
+      - 'działa w warunkach rywalizacji z innymi nadawcami w systemie demokratycznym'
+      - 'nie stosuje żadnych technik wpływu na odbiorców'
+      - 'jest stosowany tylko przez państwa totalitarne'
+      - 'nie korzysta z badań opinii publicznej'
+    answer: 0
+    explanation: 'Marketing polityczny to rywalizacja o wyborców na rynku politycznym, z badaniami opinii i budowaniem wizerunku. Propaganda to natarczywe, często jednostronne i manipulacyjne oddziaływanie w interesie nadawcy, szczególnie rozbudowane w państwach totalitarnych.'
+
+  - id: wos-09-021
+    type: pairs
+    cke: IX.3
+    info: wos-09-019
+    difficulty: 2
+    prompt: Dopasuj pojęcie do opisu.
+    pairs:
+      - ['propaganda', 'natarczywe, często manipulacyjne oddziaływanie na zbiorowość w interesie nadawcy']
+      - ['marketing polityczny', 'badania opinii i budowanie wizerunku kandydata w rywalizacji wyborczej']
+      - ['socjotechnika', 'ogół metod wpływania na zachowania ludzi i grup']
+
+  - id: wos-09-022
+    type: card
+    cke: IX.4
+    difficulty: 2
+    title: Dyfamacja
+    body: |-
+      **Dyfamacja** (łac. *diffamatio*) to zniesławienie, oszczerstwo: rozpowszechnianie nieprawdziwych informacji, które szkodzą dobremu imieniu osoby lub grupy, także całego narodu i państwa.
+
+      Przykłady propagandy zniesławiającej Polskę:
+      - sformułowania typu **„polskie obozy śmierci”**, sugerujące, że niemieckie obozy zagłady w okupowanej Polsce były polskie,
+      - **kłamstwo katyńskie**: przez dziesięciolecia ZSRS przypisywał zbrodnię katyńską (1940) Niemcom; dopiero w 1990 r. przyznał się do niej.
+
+  - id: wos-09-023
+    type: mcq
+    cke: IX.4
+    info: wos-09-022
+    difficulty: 2
+    question: Który przykład jest dyfamacją wymierzoną w państwo i naród?
+    options:
+      - 'nazywanie niemieckich obozów zagłady na terenie okupowanej Polski „polskimi obozami śmierci”'
+      - 'krytyka projektu ustawy w artykule prasowym opartym na faktach'
+      - 'rządowa kampania promująca polską kulturę za granicą'
+      - 'sprostowanie nieprawdziwej informacji w gazecie'
+    answer: 0
+    explanation: 'Dyfamacja to zniesławianie nieprawdziwymi informacjami. Rzetelna krytyka oparta na faktach nią nie jest.'
+
+  - id: wos-09-024
+    type: tf
+    cke: IX.4
+    info: wos-09-022
+    difficulty: 2
+    statement: 'Przez dziesięciolecia propaganda ZSRS przypisywała zbrodnię katyńską Niemcom.'
+    answer: true
+    explanation: 'Było to tzw. kłamstwo katyńskie; ZSRS przyznał się do zbrodni dopiero w 1990 r.'
+
+  - id: wos-09-025
+    type: card
+    cke: IX.4
+    difficulty: 2
+    title: Walka z dyfamacją
+    body: |-
+      Sposoby przeciwdziałania zniesławieniu:
+      - **prawo karne**: przestępstwo zniesławienia (art. 212 Kodeksu karnego), ściągane z oskarżenia prywatnego; surowsze, gdy popełnione w środkach masowego komunikowania,
+      - **prawo cywilne**: ochrona **dóbr osobistych** (np. czci, dobrego imienia): żądanie przeprosin, zadośćuczynienia,
+      - **sprostowanie** nieścisłej lub nieprawdziwej informacji w prasie (prawo prasowe),
+      - działania **państwa**: interwencje dyplomatyczne, kampanie informacyjne i edukacyjne, upowszechnianie rzetelnej wiedzy historycznej za granicą.
+
+  - id: wos-09-026
+    type: mcq
+    cke: IX.4
+    info: wos-09-025
+    difficulty: 2
+    question: 'Gazeta opublikowała nieprawdziwe informacje o pewnej osobie. Który środek pozwala tej osobie na drodze cywilnej żądać przeprosin i zadośćuczynienia?'
+    options:
+      - 'powództwo o ochronę dóbr osobistych'
+      - 'skarga konstytucyjna do Trybunału Konstytucyjnego'
+      - 'wniosek o referendum lokalne'
+      - 'petycja do Senatu'
+    answer: 0
+    explanation: 'Cześć i dobre imię to dobra osobiste chronione przez prawo cywilne; ich naruszenie daje prawo do żądania przeprosin i zadośćuczynienia.'
+
+  - id: wos-09-027
+    type: tf
+    cke: IX.4
+    info: wos-09-025
+    difficulty: 3
+    statement: 'Zniesławienie z art. 212 Kodeksu karnego jest ścigane z oskarżenia publicznego, czyli prokurator wszczyna postępowanie z urzędu.'
+    answer: false
+    explanation: 'Zniesławienie jest ścigane z oskarżenia prywatnego: akt oskarżenia składa sam pokrzywdzony.'
+
+  - id: wos-09-028
+    type: card
+    cke: IX.5
+    difficulty: 1
+    title: Soft power
+    body: |-
+      Pojęcie **soft power** (miękkiej siły) spopularyzował **Joseph Nye** (książka z 1990 r.). To zdolność państwa do osiągania celów przez **przyciąganie** i przekonywanie, a nie przymus czy zapłatę.
+
+      Źródła soft power według Nye’a:
+      - **kultura** (atrakcyjna dla innych),
+      - **wartości polityczne** (gdy państwo przestrzega ich w kraju i za granicą),
+      - **polityka zagraniczna** (postrzegana jako uprawniona i moralna).
+
+      Przeciwieństwo: **hard power**, czyli siła militarna i gospodarcza (groźby, sankcje, korzyści materialne).
+
+  - id: wos-09-029
+    type: mcq
+    cke: IX.5
+    info: wos-09-028
+    difficulty: 1
+    question: Które działanie jest przykładem wykorzystania soft power?
+    options:
+      - 'zdobywanie sympatii innych narodów dzięki popularności własnej muzyki, filmów i stypendiów'
+      - 'nałożenie sankcji gospodarczych na sąsiada'
+      - 'rozmieszczenie wojsk przy granicy innego państwa'
+      - 'grożenie wstrzymaniem dostaw surowców'
+    answer: 0
+    explanation: 'Soft power działa przez atrakcyjność kultury i wartości. Sankcje, wojsko i groźby to narzędzia hard power.'
+
+  - id: wos-09-030
+    type: cloze
+    cke: IX.5
+    info: wos-09-028
+    difficulty: 2
+    text: 'Pojęcie soft power spopularyzował Joseph [[Nye]]; jej przeciwieństwem jest [[hard power|twarda siła]], czyli siła militarna i gospodarcza.'
+
+  - id: wos-09-031
+    type: card
+    cke: IX.5
+    difficulty: 2
+    title: Wizerunek państwa w polityce międzynarodowej
+    body: |-
+      Dobry **wizerunek** państwa przyciąga turystów, inwestorów i utalentowanych pracowników, sprzyja eksportowi i zwiększa wpływy kulturalne i polityczne państwa w świecie. Zły wizerunek utrudnia realizację interesów.
+
+      Narzędzia budowania wizerunku:
+      - **dyplomacja publiczna**: zwracanie się bezpośrednio do społeczeństw innych państw, a nie tylko do ich rządów,
+      - **dyplomacja kulturalna**: promocja kultury, języka, nauki,
+      - **marka narodowa** (nation branding): stosowanie metod marketingu do budowania reputacji kraju, np. kampanie i wydarzenia promocyjne.
+
+  - id: wos-09-032
+    type: mcq
+    cke: IX.5
+    info: wos-09-031
+    difficulty: 2
+    question: 'Działania państwa skierowane bezpośrednio do społeczeństw innych krajów (a nie tylko do ich rządów), mające budować przychylność dla tego państwa, to:'
+    options:
+      - 'dyplomacja publiczna'
+      - 'hard power'
+      - 'propaganda totalitarna'
+      - 'dyfamacja'
+    answer: 0
+    explanation: 'Dyplomacja publiczna kieruje przekaz do zagranicznej opinii publicznej, np. przez wymiany, media i promocję kultury.'
+
+  - id: wos-09-033
+    type: tf
+    cke: IX.5
+    info: wos-09-031
+    difficulty: 1
+    statement: 'Pozytywny wizerunek państwa może przyciągać zagraniczne inwestycje i turystów.'
+    answer: true
+    explanation: 'Wizerunek to zasób w polityce międzynarodowej: wpływa na decyzje inwestorów, turystów i partnerów politycznych.'
+
+  - id: wos-09-034
+    type: card
+    cke: IX.6
+    difficulty: 2
+    title: Instytucje promujące kulturę za granicą
+    body: |-
+      Państwa tworzą instytucje upowszechniające ich język i kulturę:
+      - **Wielka Brytania**: British Council,
+      - **Niemcy**: Goethe-Institut,
+      - **Francja**: Alliance française i Institut français,
+      - **Hiszpania**: Instituto Cervantes,
+      - **Chiny**: Instytuty Konfucjusza (często przy zagranicznych uczelniach),
+      - **Polska**: **Instytut Adama Mickiewicza** (promocja polskiej kultury, portal Culture.pl), **Instytuty Polskie** (placówki podległe MSZ, promujące Polskę za granicą), Narodowa Agencja Wymiany Akademickiej (wymiana akademicka, promocja języka polskiego).
+
+  - id: wos-09-035
+    type: pairs
+    cke: IX.6
+    info: wos-09-034
+    difficulty: 1
+    prompt: Dopasuj instytucję do państwa, którego kulturę promuje.
+    pairs:
+      - ['British Council', 'Wielka Brytania']
+      - ['Goethe-Institut', 'Niemcy']
+      - ['Instituto Cervantes', 'Hiszpania']
+      - ['Instytut Konfucjusza', 'Chiny']
+      - ['Instytut Adama Mickiewicza', 'Polska']
+      - ['Alliance française', 'Francja']
+
+  - id: wos-09-036
+    type: mcq
+    cke: IX.6
+    info: wos-09-034
+    difficulty: 2
+    question: Która instytucja promuje kulturę polską za granicą, m.in. przez portal Culture.pl?
+    options:
+      - 'Instytut Adama Mickiewicza'
+      - 'Instytut Pamięci Narodowej'
+      - 'Krajowa Rada Radiofonii i Telewizji'
+      - 'Najwyższa Izba Kontroli'
+    answer: 0
+    explanation: 'Instytut Adama Mickiewicza to państwowa instytucja kultury zajmująca się promocją polskiej kultury za granicą.'
+
+  - id: wos-09-037
+    type: card
+    cke: IX.7
+    difficulty: 2
+    title: Ograniczanie swobody wypowiedzi w państwach niedemokratycznych
+    body: |-
+      Współczesne przykłady:
+      - **Chiny**: cenzura Internetu (tzw. Wielki Firewall), blokowanie wybranych zagranicznych serwisów,
+      - **Rosja**: przepisy o „agentach zagranicznych”, od 2022 r. kary za „dyskredytowanie” armii i rozpowszechnianie o niej „niewiarygodnych informacji”, przez co niezależne media zawieszały działalność,
+      - **Korea Północna**: media należą do najściślej kontrolowanych na świecie,
+      - **Białoruś**: zastraszanie i zatrzymywanie dziennikarzy,
+      - **Iran**: wyłączenie Internetu w czasie protestów (2019).
+
+  - id: wos-09-038
+    type: mcq
+    cke: IX.7
+    info: wos-09-037
+    difficulty: 2
+    question: Z którym państwem łączy się system cenzury Internetu nazywany Wielkim Firewallem?
+    options:
+      - 'z Chinami'
+      - 'z Japonią'
+      - 'z Indiami'
+      - 'z Koreą Południową'
+    answer: 0
+    explanation: 'Wielki Firewall to połączenie przepisów i technologii, którymi Chiny kontrolują Internet, m.in. blokując wybrane zagraniczne serwisy.'
+
+  - id: wos-09-039
+    type: tf
+    cke: IX.7
+    info: wos-09-037
+    difficulty: 2
+    statement: 'Wyłączanie Internetu w czasie protestów (np. Iran) i zatrzymywanie dziennikarzy (np. Białoruś) to przykłady ograniczania swobody wypowiedzi.'
+    answer: true
+    explanation: 'Takie działania odcinają obywateli od informacji i zastraszają krytyków władzy.'
+
+  - id: wos-09-040
+    type: card
+    cke: IX.7
+    difficulty: 2
+    title: Granice wolności wypowiedzi w państwie demokratycznym
+    body: |-
+      Także w demokracjach wolność słowa ma granice, określone w ustawie i uzasadnione ochroną innych wartości. W Polsce m.in.:
+      - zakaz publicznego **propagowania** nazistowskiego, komunistycznego, faszystowskiego lub innego totalitarnego ustroju i **nawoływania do nienawiści** na tle narodowościowym, etnicznym, rasowym, wyznaniowym (art. 256 Kodeksu karnego),
+      - zakaz publicznego i sprzecznego z faktami **zaprzeczania** zbrodniom nazistowskim i komunistycznym (art. 55 ustawy o IPN),
+      - kary za **zniesławienie** i **znieważenie** (art. 212 i 216 Kodeksu karnego).
+
+  - id: wos-09-041
+    type: mcq
+    cke: IX.7
+    info: wos-09-040
+    difficulty: 2
+    question: Które zachowanie jest w Polsce przestępstwem i stanowi ustawowe ograniczenie wolności wypowiedzi?
+    options:
+      - 'publiczne nawoływanie do nienawiści na tle różnic narodowościowych'
+      - 'ostra krytyka rządu w artykule prasowym'
+      - 'udział w pokojowej demonstracji przeciw ustawie'
+      - 'prowadzenie bloga z satyrą polityczną'
+    answer: 0
+    explanation: 'Nawoływanie do nienawiści na tle narodowościowym, etnicznym, rasowym lub wyznaniowym zakazuje art. 256 Kodeksu karnego. Krytyka władzy i satyra mieszczą się w wolności słowa.'
+
+  - id: wos-09-042
+    type: tf
+    cke: IX.7
+    info: wos-09-040
+    difficulty: 2
+    statement: 'Polskie prawo karze publiczne i sprzeczne z faktami zaprzeczanie zbrodniom nazistowskim i komunistycznym.'
+    answer: true
+    explanation: 'Przewiduje to art. 55 ustawy o Instytucie Pamięci Narodowej.'
+
+  - id: wos-09-043
+    type: card
+    cke: IX.8
+    difficulty: 1
+    title: Wolność słowa w prawie
+    body: |-
+      **Konstytucja RP, art. 54**: każdemu zapewnia się wolność wyrażania swoich poglądów oraz pozyskiwania i rozpowszechniania informacji. **Cenzura prewencyjna** środków społecznego przekazu oraz **koncesjonowanie prasy** są zakazane (radio i telewizja mogą wymagać koncesji).
+
+      Art. 14 Konstytucji gwarantuje **wolność prasy**.
+
+      Wolność słowa chroni też **Europejska Konwencja Praw Człowieka** (art. 10), która pozwala ją ograniczać tylko ustawą i tylko gdy jest to konieczne w społeczeństwie demokratycznym (np. dla ochrony dobrego imienia innych).
+
+  - id: wos-09-044
+    type: tf
+    cke: IX.8
+    info: wos-09-043
+    difficulty: 2
+    statement: 'Konstytucja RP zakazuje cenzury prewencyjnej, ale dopuszcza obowiązek uzyskania koncesji na prowadzenie stacji radiowej lub telewizyjnej.'
+    answer: true
+    explanation: 'Art. 54 ust. 2 zakazuje cenzury prewencyjnej i koncesjonowania prasy; ustawa może wprowadzić obowiązek uprzedniego uzyskania koncesji na prowadzenie stacji radiowej lub telewizyjnej.'
+
+  - id: wos-09-045
+    type: mcq
+    cke: IX.8
+    info: wos-09-043
+    difficulty: 2
+    question: 'Na czym polega cenzura prewencyjna, zakazana przez Konstytucję RP?'
+    options:
+      - 'na kontroli treści przez władzę przed ich publikacją'
+      - 'na karaniu za zniesławienie po publikacji'
+      - 'na żądaniu sprostowania nieprawdziwej informacji'
+      - 'na obowiązku podawania źródeł przez dziennikarza'
+    answer: 0
+    explanation: 'Cenzura prewencyjna to uprzednia kontrola: władza decyduje, co wolno opublikować. Odpowiedzialność za treść już opublikowaną nie jest cenzurą prewencyjną.'
+
+  - id: wos-09-046
+    type: card
+    cke: IX.8
+    difficulty: 2
+    title: Odpowiedzialność za słowo
+    body: |-
+      Wolność słowa nie oznacza braku odpowiedzialności. Kto nadużywa wolności wypowiedzi, odpowiada:
+      - **karnie**: np. za zniesławienie, znieważenie, nawoływanie do nienawiści,
+      - **cywilnie**: za naruszenie dóbr osobistych (przeprosiny, zadośćuczynienie, odszkodowanie),
+      - **zawodowo i etycznie**: dziennikarzy obowiązuje szczególna staranność i rzetelność w zbieraniu i wykorzystywaniu materiałów (art. 12 prawa prasowego).
+
+      Granicą wolności słowa są wolności i prawa innych osób (art. 31 Konstytucji).
+
+  - id: wos-09-047
+    type: mcq
+    cke: IX.8
+    info: wos-09-046
+    difficulty: 2
+    question: Które stwierdzenie najlepiej oddaje związek wolności słowa z odpowiedzialnością za słowo?
+    options:
+      - 'można swobodnie wyrażać poglądy, ale za naruszenie praw innych odpowiada się karnie lub cywilnie'
+      - 'wolność słowa oznacza, że za żadną wypowiedź nie można ponieść konsekwencji'
+      - 'każda wypowiedź publiczna wymaga uprzedniej zgody władzy'
+      - 'odpowiedzialność za słowo dotyczy wyłącznie polityków'
+    answer: 0
+    explanation: 'Wolność słowa jest chroniona, ale jej granicą są prawa innych osób; ich naruszenie rodzi odpowiedzialność karną, cywilną lub zawodową.'
+
+  - id: wos-09-048
+    type: pairs
+    cke: IX.8
+    info: wos-09-046
+    difficulty: 2
+    prompt: Dopasuj rodzaj odpowiedzialności do jej przykładu.
+    pairs:
+      - ['karna', 'wyrok za zniesławienie w prasie']
+      - ['cywilna', 'zasądzenie przeprosin i zadośćuczynienia za naruszenie dobrego imienia']
+      - ['zawodowa i etyczna', 'naruszenie zasad rzetelności dziennikarskiej']

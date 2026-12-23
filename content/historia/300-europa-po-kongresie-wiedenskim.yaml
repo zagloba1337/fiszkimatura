@@ -1,0 +1,661 @@
+# Historia: Europa i świat po kongresie wiedeńskim (1815–1856).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-europa-po-kongresie-wiedenskim
+subject: historia
+title: Europa po kongresie wiedeńskim
+cke: XXX. Europa i świat po kongresie wiedeńskim
+order: 300
+items:
+  - id: hist-30-001
+    type: card
+    cke: P.XXX.1
+    difficulty: 2
+    title: Kongres wiedeński (1814–1815)
+    body: |-
+      Po upadku Napoleona mocarstwa obradowały w **Wiedniu od jesieni 1814 do czerwca 1815 r.**; akt końcowy podpisano **9 czerwca 1815 r.** Główną rolę grali: **Metternich** (Austria), **car Aleksander I**, **Castlereagh** (Wielka Brytania), **Talleyrand** (Francja).
+
+      Zasady:
+      - **legitymizm**: przywrócenie władzy „prawowitym” dynastiom,
+      - **restauracja** porządku sprzed rewolucji,
+      - **równowaga sił**: żadne mocarstwo nie może dominować w Europie.
+
+  - id: hist-30-002
+    type: pairs
+    cke: P.XXX.1
+    info: hist-30-001
+    difficulty: 2
+    prompt: Dopasuj zasadę kongresu wiedeńskiego do jej treści.
+    pairs:
+      - ['legitymizm', 'władza dla prawowitych dynastii']
+      - ['restauracja', 'przywrócenie porządku sprzed rewolucji']
+      - ['równowaga sił', 'żadne mocarstwo nie dominuje w Europie']
+
+  - id: hist-30-003
+    type: mcq
+    cke: P.XXX.1
+    info: hist-30-001
+    difficulty: 2
+    question: Kto reprezentował Austrię i odegrał kluczową rolę na kongresie wiedeńskim?
+    options:
+      - Klemens von Metternich
+      - Charles-Maurice de Talleyrand
+      - Robert Castlereagh
+      - Karl August von Hardenberg
+    answer: 0
+    explanation: 'Metternich, kanclerz Austrii, był gospodarzem i głównym twórcą ładu wiedeńskiego. Talleyrand reprezentował Francję, Castlereagh Wielką Brytanię, Hardenberg Prusy.'
+
+  - id: hist-30-004
+    type: card
+    cke: P.XXX.1
+    difficulty: 2
+    title: Postanowienia terytorialne kongresu
+    body: |-
+      - **Francja** wróciła do granic sprzed wojen rewolucyjnych; tron objęli Burbonowie (Ludwik XVIII).
+      - **Związek Niemiecki** pod przewodnictwem Austrii zamiast Świętego Cesarstwa Rzymskiego.
+      - **Austria**: Lombardia i Wenecja; panowała w praktyce nad Włochami.
+      - **Prusy**: Nadrenia i część Saksonii.
+      - **Królestwo Zjednoczonych Niderlandów** (Holandia z Belgią).
+      - **Szwajcaria**: wieczysta neutralność.
+      - **Rosja**: zatrzymała Finlandię i dostała większość Księstwa Warszawskiego.
+      - **Wielka Brytania**: m.in. Malta, Kolonia Przylądkowa, Cejlon, czyli punkty na szlakach morskich.
+
+  - id: hist-30-005
+    type: mcq
+    cke: P.XXX.1
+    info: hist-30-004
+    difficulty: 2
+    question: Które państwo otrzymało na kongresie wiedeńskim Lombardię i Wenecję?
+    options:
+      - Austria
+      - Prusy
+      - Francja
+      - Królestwo Sardynii
+    answer: 0
+    explanation: 'Lombardia i Wenecja przypadły Austrii, co dało jej dominację we Włoszech.'
+
+  - id: hist-30-006
+    type: tf
+    cke: P.XXX.1
+    info: hist-30-004
+    difficulty: 2
+    statement: Kongres wiedeński połączył Belgię z Holandią w Królestwo Zjednoczonych Niderlandów.
+    answer: true
+    explanation: 'Miało ono stanowić zaporę przed Francją na północy.'
+
+  - id: hist-30-007
+    type: mcq
+    cke: P.XXX.1
+    info: hist-30-004
+    difficulty: 2
+    question: Jakie zyski uzyskała na kongresie wiedeńskim Wielka Brytania?
+    options:
+      - bazy i kolonie na szlakach morskich, np. Maltę i Kolonię Przylądkową
+      - Nadrenię i część Saksonii
+      - Finlandię i Królestwo Polskie
+      - Lombardię i Wenecję
+    answer: 0
+    explanation: 'Wielka Brytania zabiegała o punkty strategiczne na morzach (Malta, Kolonia Przylądkowa, Cejlon). Nadrenia przypadła Prusom, Finlandia i Królestwo Polskie Rosji, Lombardia i Wenecja Austrii.'
+
+  - id: hist-30-008
+    type: card
+    cke: P.XXX.1
+    difficulty: 2
+    title: Kongres wiedeński a ziemie polskie
+    body: |-
+      Księstwo Warszawskie podzielono:
+      - **Królestwo Polskie** (tzw. Kongresowe) połączone z Rosją **unią personalną**: królem był car,
+      - **Wielkie Księstwo Poznańskie**: w składzie Prus, z pewną autonomią,
+      - **Wolne Miasto Kraków** (Rzeczpospolita Krakowska) pod opieką trzech zaborców.
+
+      Austria zachowała **Galicję**; Prusy odzyskały m.in. Gdańsk i Toruń.
+
+  - id: hist-30-009
+    type: pairs
+    cke: P.XXX.1
+    info: hist-30-008
+    difficulty: 2
+    prompt: Dopasuj twór polityczny z 1815 r. do państwa, z którym był związany.
+    pairs:
+      - ['Królestwo Polskie', 'unia personalna z Rosją']
+      - ['Wielkie Księstwo Poznańskie', 'w składzie Prus']
+      - ['Wolne Miasto Kraków', 'opieka trzech zaborców']
+      - ['Galicja', 'w składzie Austrii']
+
+  - id: hist-30-010
+    type: tf
+    cke: P.XXX.1
+    info: hist-30-008
+    difficulty: 2
+    statement: Na kongresie wiedeńskim Kraków przyłączono do Królestwa Polskiego.
+    answer: false
+    explanation: 'Kraków stał się Wolnym Miastem (Rzecząpospolitą Krakowską) pod opieką Rosji, Prus i Austrii.'
+
+  - id: hist-30-011
+    type: card
+    cke: XXX.1
+    difficulty: 2
+    title: Święte Przymierze (1815)
+    body: |-
+      Zawarte **26 września 1815 r.** z inicjatywy **cara Aleksandra I** przez **Rosję, Austrię i Prusy**. Monarchowie zobowiązali się rządzić według zasad chrześcijańskich i wspierać się wzajemnie.
+
+      W praktyce stało się narzędziem **tłumienia ruchów rewolucyjnych i narodowych** (interwencje: Austria w Neapolu 1821, Francja w Hiszpanii 1823). W 1818 r. przystąpiła do niego Francja, a **Wielka Brytania nie przystąpiła.**
+
+      Ocena: pomogło utrzymać pokój między mocarstwami, ale hamowało dążenia liberalne i narodowe.
+
+  - id: hist-30-012
+    type: mcq
+    cke: XXX.1
+    info: hist-30-011
+    difficulty: 2
+    question: Które państwa zawarły Święte Przymierze w 1815 r.?
+    options:
+      - Rosja, Austria i Prusy
+      - Rosja, Wielka Brytania i Austria
+      - Austria, Prusy i Francja
+      - Wielka Brytania, Prusy i Rosja
+    answer: 0
+    explanation: 'Przymierze zawarły trzy monarchie: Rosja, Austria i Prusy. Wielka Brytania do niego nie przystąpiła.'
+
+  - id: hist-30-013
+    type: tf
+    cke: XXX.1
+    info: hist-30-011
+    difficulty: 2
+    statement: Święte Przymierze służyło w praktyce tłumieniu ruchów rewolucyjnych i narodowych w Europie.
+    answer: true
+    explanation: 'Przykłady to interwencje w Neapolu (1821) i Hiszpanii (1823).'
+
+  - id: hist-30-014
+    type: card
+    cke: XXX.2
+    difficulty: 2
+    title: System wiedeński i próby jego podważenia
+    body: |-
+      Ład wiedeński utrzymywały **kongresy mocarstw** i interwencje zbrojne. Próby jego podważenia:
+      - **rewolucje 1820–1821** w Hiszpanii, Neapolu, Piemoncie (stłumione),
+      - **powstanie dekabrystów** w Rosji (grudzień 1825, stłumione),
+      - **powstanie greckie (od 1821)**: z pomocą Wielkiej Brytanii, Francji i Rosji (bitwa pod Navarino 1827) **Grecja uzyskała niepodległość (1830)**,
+      - **rewolucja lipcowa 1830** we Francji: obalenie Karola X, królem został **Ludwik Filip**,
+      - **rewolucja belgijska 1830**: **Belgia** oderwała się od Niderlandów,
+      - **powstanie listopadowe 1830–1831**,
+      - **Wiosna Ludów 1848–1849**.
+
+  - id: hist-30-015
+    type: order
+    cke: XXX.2
+    info: hist-30-014
+    difficulty: 2
+    prompt: Ułóż wydarzenia chronologicznie.
+    items:
+      - wybuch powstania greckiego
+      - powstanie dekabrystów
+      - rewolucja lipcowa we Francji
+      - Wiosna Ludów
+    explanation: '1821, 1825, 1830, 1848.'
+
+  - id: hist-30-016
+    type: mcq
+    cke: XXX.2
+    info: hist-30-014
+    difficulty: 2
+    question: Które państwa uzyskały niepodległość w wyniku wystąpień przeciw ładowi wiedeńskiemu do 1831 r.?
+    options:
+      - Grecja i Belgia
+      - Węgry i Belgia
+      - Grecja i Polska
+      - Włochy i Węgry
+    answer: 0
+    explanation: 'Grecja (1830) i Belgia (1830, uznana przez mocarstwa) wywalczyły niepodległość. Powstanie listopadowe upadło, a Węgry i Włochy walczyły dopiero w czasie Wiosny Ludów.'
+
+  - id: hist-30-017
+    type: tf
+    cke: XXX.2
+    info: hist-30-014
+    difficulty: 2
+    statement: W wyniku rewolucji lipcowej 1830 r. we Francji obalono Karola X, a królem został Ludwik Filip.
+    answer: true
+    explanation: 'Rewolucja lipcowa zakończyła rządy Karola X; nastała monarchia lipcowa Ludwika Filipa.'
+
+  - id: hist-30-018
+    type: card
+    cke: XXX.4
+    difficulty: 2
+    title: Doktryna Monroego (1823)
+    body: |-
+      Ogłosił ją prezydent USA **James Monroe** w orędziu do Kongresu **2 grudnia 1823 r.** Tło: obawa, że Święte Przymierze pomoże Hiszpanii odzyskać kolonie w Ameryce Łacińskiej.
+
+      Założenia (skrót: **„Ameryka dla Amerykanów”**):
+      - państwa europejskie **nie mogą zakładać nowych kolonii** w obu Amerykach ani **ingerować** w sprawy niepodległych państw amerykańskich,
+      - USA **nie będą się mieszać w sprawy Europy**.
+
+  - id: hist-30-019
+    type: mcq
+    cke: XXX.4
+    info: hist-30-018
+    difficulty: 2
+    question: Co zakładała doktryna Monroego?
+    options:
+      - sprzeciw wobec ingerencji Europy w Ameryce i nieingerencję USA w sprawy Europy
+      - pomoc USA dla ruchów narodowych w Europie
+      - przyłączenie Kanady do Stanów Zjednoczonych
+      - przystąpienie USA do Świętego Przymierza
+    answer: 0
+    explanation: 'Doktryna z 1823 r. głosiła zasadę „Ameryka dla Amerykanów”: Europa nie kolonizuje i nie interweniuje w Ameryce, USA nie mieszają się w sprawy europejskie.'
+
+  - id: hist-30-020
+    type: cloze
+    cke: XXX.4
+    info: hist-30-018
+    difficulty: 1
+    text: 'Hasło doktryny Monroego (1823) brzmi: „Ameryka dla [[Amerykanów]]”.'
+
+  - id: hist-30-021
+    type: card
+    cke: XXX.3
+    difficulty: 2
+    title: Niepodległość Ameryki Łacińskiej
+    body: |-
+      Kolonie hiszpańskie i portugalskie wywalczyły niepodległość głównie w latach **1810–1825**, wykorzystując osłabienie Hiszpanii w czasie wojen napoleońskich.
+
+      - **Simón Bolívar**: wyzwolił północ Ameryki Południowej (Wenezuela, Kolumbia), nazywany „Libertador” (wyzwoliciel),
+      - **José de San Martín**: wyzwolił Argentynę i Chile, walczył w Peru,
+      - **Meksyk**: niepodległość 1821,
+      - **Brazylia**: w 1822 r. ogłosiła niepodległość od Portugalii jako cesarstwo.
+
+  - id: hist-30-022
+    type: pairs
+    cke: XXX.3
+    info: hist-30-021
+    difficulty: 2
+    prompt: Dopasuj postać lub państwo do opisu (niepodległość Ameryki Łacińskiej).
+    pairs:
+      - ['Simón Bolívar', 'wyzwolenie Wenezueli i Kolumbii']
+      - ['José de San Martín', 'wyzwolenie Argentyny i Chile']
+      - ['Brazylia', 'cesarstwo niezależne od Portugalii od 1822 r.']
+
+  - id: hist-30-023
+    type: tf
+    cke: XXX.3
+    info: hist-30-021
+    difficulty: 2
+    statement: Kolonie hiszpańskie w Ameryce wykorzystały do walki o niepodległość osłabienie Hiszpanii w czasie wojen napoleońskich.
+    answer: true
+    explanation: 'Zajęcie Hiszpanii przez Napoleona (od 1808 r.) osłabiło władzę metropolii i ułatwiło ruchy niepodległościowe.'
+
+  - id: hist-30-024
+    type: card
+    cke: XXX.3
+    difficulty: 2
+    title: Ruchy społeczne I połowy XIX w.
+    body: |-
+      - **luddyzm**: robotnicy w Anglii (1811–1816) niszczyli maszyny, które odbierały im pracę,
+      - **związki zawodowe (trade unions)**: walka o płace i warunki pracy,
+      - **czartyzm** w Wielkiej Brytanii: **Karta Ludowa (1838)** z żądaniem m.in. powszechnego prawa wyborczego dla mężczyzn i tajnego głosowania,
+      - bunty robotników, np. **tkaczy śląskich (1844)**.
+
+  - id: hist-30-025
+    type: mcq
+    cke: XXX.3
+    info: hist-30-024
+    difficulty: 2
+    question: Czego żądali czartyści w Karcie Ludowej z 1838 r.?
+    options:
+      - powszechnego prawa wyborczego dla mężczyzn i tajnego głosowania
+      - zniszczenia maszyn w fabrykach włókienniczych
+      - uspołecznienia fabryk i ziemi
+      - niepodległości Irlandii
+    answer: 0
+    explanation: 'Czartyzm był ruchem o reformę wyborczą. Niszczenie maszyn to luddyzm, uspołecznienie własności to postulat socjalistów.'
+
+  - id: hist-30-026
+    type: pairs
+    cke: XXX.3
+    info: hist-30-024
+    difficulty: 2
+    prompt: Dopasuj ruch społeczny do jego cechy.
+    pairs:
+      - ['luddyzm', 'niszczenie maszyn']
+      - ['czartyzm', 'Karta Ludowa i reforma wyborcza']
+      - ['trade unions', 'związki zawodowe walczące o płace']
+
+  - id: hist-30-027
+    type: card
+    cke: P.XXX.2
+    difficulty: 2
+    title: Rewolucja przemysłowa, przyczyny i przebieg
+    body: |-
+      Zaczęła się w **Anglii w II połowie XVIII w.** Sprzyjały jej: kapitał z handlu i kolonii, złoża **węgla i rudy żelaza**, tania siła robocza z wsi (grodzenia, wzrost wydajności rolnictwa), rynki zbytu, stabilny ustrój.
+
+      Kluczowe wynalazki:
+      - **maszyna parowa** udoskonalona przez **Jamesa Watta** (patent 1769),
+      - maszyny włókiennicze (przędzarki, **krosno mechaniczne** Cartwrighta),
+      - **parowóz** George’a **Stephensona** i pierwsze koleje (**Stockton-Darlington, 1825**),
+      - **statek parowy** Roberta Fultona (1807).
+
+      Manufaktury zastępowały **fabryki** z maszynami.
+
+  - id: hist-30-028
+    type: pairs
+    cke: P.XXX.2
+    info: hist-30-027
+    difficulty: 2
+    prompt: Dopasuj wynalazcę do wynalazku.
+    pairs:
+      - ['James Watt', 'udoskonalona maszyna parowa']
+      - ['George Stephenson', 'parowóz']
+      - ['Robert Fulton', 'statek parowy']
+      - ['Edmund Cartwright', 'krosno mechaniczne']
+
+  - id: hist-30-029
+    type: mcq
+    cke: P.XXX.2
+    info: hist-30-027
+    difficulty: 2
+    question: W którym kraju rozpoczęła się rewolucja przemysłowa?
+    options:
+      - w Wielkiej Brytanii (Anglii)
+      - we Francji
+      - w Prusach
+      - w Stanach Zjednoczonych
+    answer: 0
+    explanation: 'Anglia miała kapitał, węgiel i żelazo, siłę roboczą i rynki zbytu; rewolucja przemysłowa ruszyła tam w II połowie XVIII w.'
+
+  - id: hist-30-030
+    type: card
+    cke: P.XXX.2
+    difficulty: 2
+    title: Skutki rewolucji przemysłowej
+    body: |-
+      - **urbanizacja**: szybki rozwój miast przemysłowych, napływ ludności ze wsi,
+      - nowe grupy społeczne: **burżuazja** (właściciele fabryk) i **robotnicy** (proletariat),
+      - **kwestia robotnicza**: długi dzień pracy, niskie płace, praca dzieci, złe warunki mieszkaniowe,
+      - wzrost produkcji i rozwój transportu (koleje, statki parowe),
+      - zanieczyszczenie środowiska,
+      - narodziny nowych idei (socjalizm) i ruchów robotniczych.
+
+  - id: hist-30-031
+    type: tf
+    cke: P.XXX.2
+    info: hist-30-030
+    difficulty: 1
+    statement: Rewolucja przemysłowa przyczyniła się do szybkiego wzrostu liczby mieszkańców miast.
+    answer: true
+    explanation: 'Fabryki przyciągały ludność wiejską do miast; nastąpiła urbanizacja.'
+
+  - id: hist-30-032
+    type: mcq
+    cke: P.XXX.2
+    info: hist-30-030
+    difficulty: 2
+    question: Co określano mianem „kwestii robotniczej”?
+    options:
+      - problemy robotników fabrycznych, m.in. długi dzień pracy, niskie płace i praca dzieci
+      - spór o prawo robotników do posiadania ziemi
+      - konflikt robotników z chłopami o ceny żywności
+      - brak rąk do pracy w fabrykach angielskich
+    answer: 0
+    explanation: 'Kwestia robotnicza to zespół problemów społecznych nowej klasy robotników fabrycznych.'
+
+  - id: hist-30-033
+    type: card
+    cke: P.XXX.3
+    difficulty: 2
+    title: Romantyzm
+    body: |-
+      Prąd kulturowy I połowy XIX w., reakcja na racjonalizm oświecenia:
+      - **uczucie i wyobraźnia** ponad rozum, **indywidualizm**, bohater zbuntowany,
+      - zainteresowanie **historią narodową, ludowością**, folklorem, średniowieczem,
+      - związek z **dążeniami narodowowyzwoleńczymi**.
+
+      Przedstawiciele: George Byron, Victor Hugo; w malarstwie **Eugène Delacroix** (*Wolność wiodąca lud na barykady*, 1830).
+
+  - id: hist-30-034
+    type: mcq
+    cke: P.XXX.3
+    info: hist-30-033
+    difficulty: 2
+    question: Która cecha jest charakterystyczna dla romantyzmu?
+    options:
+      - przewaga uczucia i wyobraźni nad rozumem
+      - wiara, że rozum i nauka rozwiążą wszystkie problemy
+      - naśladowanie wzorów antycznych i dążenie do harmonii
+      - odrzucenie tradycji ludowej jako zabobonu
+    answer: 0
+    explanation: 'Romantycy przeciwstawili się racjonalizmowi oświecenia; cenili uczucia, wyobraźnię i kulturę ludową. Wzory antyczne to klasycyzm.'
+
+  - id: hist-30-035
+    type: card
+    cke: P.XXX.3
+    difficulty: 2
+    title: Nurty ideowe I połowy XIX w.
+    body: |-
+      - **liberalizm**: wolność jednostki, konstytucja i rządy prawa, wolny rynek (**Adam Smith**), ograniczona rola państwa,
+      - **konserwatyzm**: tradycja, religia, ostrożne zmiany zamiast rewolucji (**Edmund Burke**),
+      - **socjalizm utopijny**: sprawiedliwe społeczeństwo bez wyzysku, wspólnoty wzorcowe (**Saint-Simon, Fourier, Owen**),
+      - **komunizm (socjalizm naukowy)**: walka klas, rewolucja proletariatu, likwidacja własności prywatnej (**Marks i Engels**, *Manifest komunistyczny*, 1848),
+      - **nacjonalizm**: naród jako wspólnota mająca prawo do własnego państwa.
+
+  - id: hist-30-036
+    type: pairs
+    cke: P.XXX.3
+    info: hist-30-035
+    difficulty: 2
+    prompt: Dopasuj ideologię do jej przedstawiciela.
+    pairs:
+      - ['liberalizm', 'Adam Smith']
+      - ['konserwatyzm', 'Edmund Burke']
+      - ['socjalizm utopijny', 'Robert Owen']
+      - ['komunizm', 'Karol Marks']
+
+  - id: hist-30-037
+    type: tf
+    cke: P.XXX.3
+    info: hist-30-035
+    difficulty: 2
+    statement: Konserwatyści opowiadali się za szybkimi, rewolucyjnymi zmianami społecznymi.
+    answer: false
+    explanation: 'Konserwatyzm ceni tradycję i religię oraz dopuszcza jedynie ostrożne, stopniowe zmiany; rewolucję odrzuca.'
+
+  - id: hist-30-038
+    type: mcq
+    cke: P.XXX.3
+    info: hist-30-035
+    difficulty: 2
+    question: Który nurt ideowy głosił walkę klas i rewolucję proletariatu?
+    options:
+      - komunizm (Marks i Engels)
+      - socjalizm utopijny
+      - liberalizm
+      - konserwatyzm
+    answer: 0
+    explanation: 'Walkę klas i rewolucję proletariacką głosił *Manifest komunistyczny* (1848). Socjaliści utopijni liczyli na pokojowe tworzenie wzorcowych wspólnot.'
+
+  - id: hist-30-039
+    type: card
+    cke: P.XXX.4
+    difficulty: 2
+    title: Geneza Wiosny Ludów
+    body: |-
+      Wiosna Ludów (**1848–1849**) to fala rewolucji w Europie. Przyczyny:
+      - **kryzys gospodarczy i głód** (nieurodzaje, zaraza ziemniaków w latach 40.),
+      - dążenia **liberalne**: konstytucje, swobody obywatelskie, poszerzenie praw wyborczych,
+      - dążenia **narodowe**: zjednoczenie Niemiec i Włoch, autonomia lub niepodległość narodów w monarchii Habsburgów,
+      - postulaty **społeczne**: zniesienie pańszczyzny, prawa robotników.
+
+      Iskrą była **rewolucja lutowa 1848 r. w Paryżu**: obalenie Ludwika Filipa i proklamowanie **II Republiki**.
+
+  - id: hist-30-040
+    type: mcq
+    cke: P.XXX.4
+    info: hist-30-039
+    difficulty: 2
+    question: Które wydarzenie zapoczątkowało Wiosnę Ludów?
+    options:
+      - rewolucja lutowa 1848 r. w Paryżu
+      - rewolucja lipcowa 1830 r. w Paryżu
+      - powstanie krakowskie 1846 r.
+      - wojna krymska
+    answer: 0
+    explanation: 'Obalenie Ludwika Filipa w lutym 1848 r. i proklamowanie II Republiki dało sygnał do rewolucji w innych krajach.'
+
+  - id: hist-30-041
+    type: tf
+    cke: P.XXX.4
+    info: hist-30-039
+    difficulty: 2
+    statement: Wśród przyczyn Wiosny Ludów był kryzys gospodarczy i głód w latach 40. XIX w.
+    answer: true
+    explanation: 'Nieurodzaje i zaraza ziemniaczana pogłębiły niezadowolenie społeczne.'
+
+  - id: hist-30-042
+    type: card
+    cke: XXX.5
+    difficulty: 2
+    title: Przebieg Wiosny Ludów w Europie
+    body: |-
+      - **Francja**: II Republika; prezydentem wybrano **Ludwika Napoleona Bonapartego** (grudzień 1848).
+      - **Austria**: rewolucja w **Wiedniu** (marzec 1848), dymisja **Metternicha**; zniesienie pańszczyzny.
+      - **Węgry**: walka o niepodległość (**Lajos Kossuth**); stłumiona w 1849 r. z pomocą **Rosji**.
+      - **Prusy i Niemcy**: rewolucja w Berlinie; **parlament frankfurcki** przygotował zjednoczenie Niemiec, ale król pruski odrzucił koronę cesarską (1849).
+      - **Włochy**: wojna Sardynii z Austrią (przegrana), **Republika Rzymska** (Mazzini, Garibaldi), obalona w 1849 r.
+
+  - id: hist-30-043
+    type: mcq
+    cke: XXX.5
+    info: hist-30-042
+    difficulty: 2
+    question: Z czyją pomocą Austria stłumiła powstanie węgierskie w 1849 r.?
+    options:
+      - Rosji
+      - Prus
+      - Francji
+      - Wielkiej Brytanii
+    answer: 0
+    explanation: 'Na prośbę Austrii car Mikołaj I wysłał armię, która przesądziła o klęsce Węgrów w 1849 r.'
+
+  - id: hist-30-044
+    type: tf
+    cke: XXX.5
+    info: hist-30-042
+    difficulty: 2
+    statement: Parlament frankfurcki doprowadził do zjednoczenia Niemiec w 1849 r.
+    answer: false
+    explanation: 'Król pruski odrzucił koronę cesarską z rąk parlamentu i próba zjednoczenia się nie powiodła.'
+
+  - id: hist-30-045
+    type: card
+    cke: XXX.5
+    difficulty: 2
+    title: Polacy w Wiośnie Ludów w Europie
+    body: |-
+      - **Józef Bem**: bronił rewolucyjnego **Wiednia** (1848), potem był jednym z najlepszych generałów armii **węgierskiej** (Siedmiogród).
+      - **Henryk Dembiński**: dowodził armią węgierską.
+      - **Adam Mickiewicz**: utworzył **Legion Polski we Włoszech** (1848), walczący z Austrią.
+      - **Ludwik Mierosławski**: kierował walkami w **Wielkopolsce** (1848), potem na **Sycylii** i w **Badenii** (1849).
+
+  - id: hist-30-046
+    type: pairs
+    cke: XXX.5
+    info: hist-30-045
+    difficulty: 2
+    prompt: Dopasuj Polaka do miejsca jego działalności w czasie Wiosny Ludów.
+    pairs:
+      - ['Józef Bem', 'Wiedeń i Węgry']
+      - ['Adam Mickiewicz', 'Legion we Włoszech']
+      - ['Ludwik Mierosławski', 'Wielkopolska, Sycylia i Badenia']
+
+  - id: hist-30-047
+    type: mcq
+    cke: XXX.5
+    info: hist-30-045
+    difficulty: 2
+    question: Który Polak był jednym z najwybitniejszych generałów powstania węgierskiego 1848–1849?
+    options:
+      - Józef Bem
+      - Adam Mickiewicz
+      - Józef Chłopicki
+      - Ludwik Mierosławski
+    answer: 0
+    explanation: 'Gen. Józef Bem po obronie Wiednia dowodził armią węgierską w Siedmiogrodzie. Mickiewicz tworzył Legion we Włoszech, Mierosławski walczył w Wielkopolsce, na Sycylii i w Badenii, a Chłopicki był dyktatorem powstania listopadowego.'
+
+  - id: hist-30-048
+    type: card
+    cke: P.XXX.4
+    difficulty: 2
+    title: Skutki Wiosny Ludów
+    body: |-
+      - **zniesienie pańszczyzny i uwłaszczenie chłopów** w Austrii (1848), także w Galicji,
+      - **konstytucja w Prusach** (oktrojowana, 1848/1850), parlamenty w kilku państwach,
+      - we Francji **II Republika**, przekształcona w **II Cesarstwo** (Napoleon III, 1852),
+      - **klęska dążeń narodowych**: Węgry, Włosi i Niemcy nie osiągnęli celów,
+      - zmierzch systemu Metternicha, choć monarchie utrzymały władzę.
+
+  - id: hist-30-049
+    type: mcq
+    cke: P.XXX.4
+    info: hist-30-048
+    difficulty: 2
+    question: Który trwały skutek przyniosła Wiosna Ludów w monarchii Habsburgów?
+    options:
+      - zniesienie pańszczyzny i uwłaszczenie chłopów
+      - niepodległość Węgier
+      - zjednoczenie Włoch pod berłem Habsburgów
+      - przekształcenie Austrii w republikę
+    answer: 0
+    explanation: 'Reformy agrarne z 1848 r. przetrwały; dążenia narodowe Węgrów i Włochów zostały stłumione, a Austria pozostała monarchią.'
+
+  - id: hist-30-050
+    type: tf
+    cke: P.XXX.4
+    info: hist-30-048
+    difficulty: 2
+    statement: Po Wiośnie Ludów we Francji ustanowiono II Cesarstwo z Napoleonem III na czele.
+    answer: true
+    explanation: 'Ludwik Napoleon Bonaparte, prezydent II Republiki, w 1852 r. ogłosił się cesarzem Napoleonem III.'
+
+  - id: hist-30-051
+    type: card
+    cke: P.XXX.5
+    difficulty: 2
+    title: Wojna krymska (1853–1856)
+    body: |-
+      **Rosja** walczyła z **Turcją**, którą wsparły **Wielka Brytania i Francja**, a od 1855 r. **Królestwo Sardynii**. Głównym punktem walk było oblężenie **Sewastopola** na Krymie.
+
+      **Pokój paryski (1856)**: **neutralizacja Morza Czarnego** (zakaz floty wojennej), Rosja straciła ujście Dunaju.
+
+      Znaczenie: klęska ujawniła **zacofanie Rosji** i skłoniła **Aleksandra II** do reform (m.in. uwłaszczenie chłopów, 1861); upadła solidarność Świętego Przymierza (Austria nie poparła Rosji); wzrosła pozycja Francji Napoleona III i Sardynii.
+
+  - id: hist-30-052
+    type: mcq
+    cke: P.XXX.5
+    info: hist-30-051
+    difficulty: 2
+    question: Jakie znaczenie dla Rosji miała klęska w wojnie krymskiej?
+    options:
+      - ujawniła zacofanie państwa i skłoniła Aleksandra II do reform
+      - dała Rosji kontrolę nad cieśninami czarnomorskimi
+      - umocniła sojusz Rosji z Austrią
+      - doprowadziła do utraty Królestwa Polskiego
+    answer: 0
+    explanation: 'Przegrana pokazała słabość Rosji; Aleksander II przeprowadził reformy, w tym uwłaszczenie chłopów (1861). Austria nie wsparła Rosji, co rozbiło dawną solidarność.'
+
+  - id: hist-30-053
+    type: tf
+    cke: P.XXX.5
+    info: hist-30-051
+    difficulty: 2
+    statement: Na mocy pokoju paryskiego z 1856 r. Morze Czarne zostało zneutralizowane.
+    answer: true
+    explanation: 'Rosja (i Turcja) nie mogły utrzymywać na nim floty wojennej.'
+
+  - id: hist-30-054
+    type: pairs
+    cke: P.XXX.5
+    info: hist-30-051
+    difficulty: 2
+    prompt: Dopasuj element do wojny krymskiej.
+    pairs:
+      - ['Sewastopol', 'główny punkt walk']
+      - ['Wielka Brytania i Francja', 'sojusznicy Turcji']
+      - ['pokój paryski', 'neutralizacja Morza Czarnego']
+      - ['Aleksander II', 'reformy po klęsce']

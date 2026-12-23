@@ -1,0 +1,435 @@
+# Historia (matura, poziom rozszerzony): dział XXII podstawy programowej.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-rzeczpospolita-xvii-wojny
+subject: historia
+title: 'Rzeczpospolita w XVII w.: wojny i granice'
+cke: XXII. Polityka wewnętrzna i zagraniczna Rzeczypospolitej Obojga Narodów w XVII w.
+order: 220
+items:
+  - id: hist-22-001
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Wojny ze Szwecją (1600–1635)
+    body: |-
+      Przyczyny: spór dynastyczny Wazów (Zygmunt III stracił tron szwedzki w 1599 r.) i rywalizacja o Inflanty.
+
+      - **1605 Kircholm**: hetman Jan Karol Chodkiewicz rozbija armię szwedzką,
+      - **1621**: Gustaw II Adolf zdobywa Rygę,
+      - **rozejm w Altmarku (1629)**: Szwecja zachowuje większość Inflant i pobiera cła w portach pruskich,
+      - **rozejm w Sztumskiej Wsi (1635)**: Szwecja oddaje porty pruskie, ale Inflanty zostają przy niej.
+
+  - id: hist-22-002
+    type: mcq
+    cke: P.XXII.1
+    info: hist-22-001
+    difficulty: 2
+    question: Na mocy którego rozejmu Szwecja uzyskała prawo pobierania ceł w portach pruskich?
+    options:
+      - rozejmu w Altmarku (1629)
+      - rozejmu w Sztumskiej Wsi (1635)
+      - pokoju w Oliwie (1660)
+      - rozejmu w Dywilinie (1618)
+    answer: 0
+    explanation: 'Rozejm w Altmarku dał Szwecji większość Inflant i cła w portach pruskich. W Sztumskiej Wsi (1635) Szwecja z ceł zrezygnowała, a Dywilino dotyczyło Rosji.'
+
+  - id: hist-22-003
+    type: tf
+    cke: XXII.1
+    info: hist-22-001
+    difficulty: 1
+    statement: W bitwie pod Kircholmem (1605) wojskami Rzeczypospolitej dowodził hetman Stanisław Żółkiewski.
+    answer: false
+    explanation: Pod Kircholmem dowodził hetman Jan Karol Chodkiewicz. Żółkiewski to zwycięzca spod Kłuszyna (1610).
+
+  - id: hist-22-004
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Wojny z Rosją (1609–1634)
+    body: |-
+      W czasie wielkiej smuty w Rosji magnaci popierali Samozwańców, a w 1609 r. Zygmunt III obległ Smoleńsk.
+
+      - **1610 Kłuszyn**: hetman Stanisław Żółkiewski pokonuje armię rosyjsko-szwedzką; bojarzy obierają carem królewicza Władysława, polska załoga zajmuje Kreml (do 1612),
+      - **1611**: zdobycie Smoleńska,
+      - **rozejm w Dywilinie (1618)**: Rzeczpospolita uzyskuje ziemie smoleńską, czernihowską i siewierską,
+      - **pokój w Polanowie (1634)**: po wojnie smoleńskiej Władysław IV zrzeka się tytułu cara, Rzeczpospolita zachowuje zdobycze.
+
+  - id: hist-22-005
+    type: cloze
+    cke: XXII.1
+    info: hist-22-004
+    difficulty: 1
+    text: "Pod [[Kłuszynem|Kluszynem]] w 1610 r. hetman Stanisław [[Żółkiewski|Zolkiewski]] pokonał armię rosyjsko-szwedzką."
+
+  - id: hist-22-006
+    type: mcq
+    cke: P.XXII.1
+    info: hist-22-004
+    difficulty: 2
+    question: Co postanowiono w pokoju w Polanowie (1634)?
+    options:
+      - Władysław IV zrzekł się tytułu cara, a Rzeczpospolita zachowała ziemię smoleńską.
+      - Rzeczpospolita oddała Rosji ziemie smoleńską i czernihowską.
+      - Rosja uzyskała lewobrzeżną Ukrainę z Kijowem.
+      - Władysław IV został koronowany na cara w Moskwie.
+    answer: 0
+    explanation: 'Pokój w Polanowie zakończył wojnę smoleńską: król zrzekł się pretensji do tronu carskiego, a Rzeczpospolita zachowała nabytki z Dywilina. Lewobrzeżną Ukrainę Rosja uzyskała dopiero w Andruszowie (1667).'
+
+  - id: hist-22-007
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Wojny z Turcją w I połowie XVII w.
+    body: |-
+      Źródła konfliktu: interwencje magnatów w Mołdawii, najazdy tatarskie oraz wyprawy kozackie na tureckie wybrzeża Morza Czarnego.
+
+      - **1620 Cecora**: klęska wojsk koronnych, ginie hetman Stanisław Żółkiewski,
+      - **1621 Chocim**: obrona obozu przed armią sułtana Osmana II pod wodzą Jana Karola Chodkiewicza (zmarł w czasie oblężenia); pokój chocimski utrzymał granicę na Dniestrze.
+
+  - id: hist-22-008
+    type: tf
+    cke: XXII.1
+    info: hist-22-007
+    difficulty: 1
+    statement: W bitwie pod Cecorą (1620) zginął hetman Stanisław Żółkiewski.
+    answer: true
+    explanation: Wyprawa mołdawska zakończyła się klęską pod Cecorą, a hetman Żółkiewski zginął w czasie odwrotu.
+
+  - id: hist-22-009
+    type: mcq
+    cke: XXII.1
+    info: hist-22-007
+    difficulty: 2
+    question: Kto dowodził obroną obozu pod Chocimiem w 1621 r. aż do swojej śmierci w czasie oblężenia?
+    options:
+      - Jan Karol Chodkiewicz
+      - Stanisław Żółkiewski
+      - Stefan Czarniecki
+      - Jan Sobieski
+    answer: 0
+    explanation: Chodkiewicz dowodził pod Chocimiem w 1621 r. Żółkiewski zginął rok wcześniej pod Cecorą, a Sobieski zwyciężył pod Chocimiem w 1673 r.
+
+  - id: hist-22-010
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Powstanie Chmielnickiego (1648)
+    body: |-
+      Przyczyny: ograniczanie rejestru i swobód kozackich, ucisk chłopów w magnackich dobrach na Ukrainie, napięcia religijne (prawosławie, unia brzeska 1596).
+
+      Bohdan Chmielnicki w sojuszu z Tatarami krymskimi wygrał w 1648 r. pod Żółtymi Wodami, Korsuniem i Piławcami. Potem: ugoda zborowska (1649), klęska Kozaków pod Beresteczkiem (1651).
+
+      **Ugoda w Perejasławiu (1654)**: Kozacy poddali się carowi, co wywołało wojnę Rzeczypospolitej z Rosją (1654–1667).
+
+  - id: hist-22-011
+    type: order
+    cke: P.XXII.1
+    info: hist-22-010
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - bitwa pod Żółtymi Wodami
+      - ugoda zborowska
+      - bitwa pod Beresteczkiem
+      - ugoda w Perejasławiu
+      - rozejm w Andruszowie
+    explanation: 'Żółte Wody 1648, Zborów 1649, Beresteczko 1651, Perejasław 1654, Andruszów 1667.'
+
+  - id: hist-22-012
+    type: mcq
+    cke: P.XXII.1
+    info: hist-22-010
+    difficulty: 2
+    question: Bezpośrednim skutkiem ugody w Perejasławiu (1654) był
+    options:
+      - wybuch wojny Rzeczypospolitej z Rosją.
+      - zawarcie sojuszu Chmielnickiego z Tatarami krymskimi.
+      - utworzenie Księstwa Ruskiego w ramach Rzeczypospolitej.
+      - klęska Kozaków pod Beresteczkiem.
+    answer: 0
+    explanation: Poddanie się Kozaków carowi dało Rosji pretekst do wojny o Ukrainę (1654–1667). Sojusz z Tatarami i Beresteczko były wcześniej, a projekt Księstwa Ruskiego (unia hadziacka) później.
+
+  - id: hist-22-013
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Potop szwedzki (1655–1660)
+    body: |-
+      W 1655 r. najechał Rzeczpospolitą Karol X Gustaw. Pospolite ruszenie skapitulowało pod Ujściem, w Kiejdanach Janusz Radziwiłł zawarł unię Litwy ze Szwecją, a Jan Kazimierz schronił się na Śląsku.
+
+      Przełom: obrona Jasnej Góry (1655), śluby lwowskie króla (1656), wojna szarpana Stefana Czarnieckiego.
+
+      **Pokój w Oliwie (1660)**: Jan Kazimierz zrzekł się praw do tronu szwedzkiego, Inflanty (bez Inflant polskich) pozostały przy Szwecji.
+
+  - id: hist-22-014
+    type: tf
+    cke: P.XXII.1
+    info: hist-22-013
+    difficulty: 2
+    statement: W Kiejdanach (1655) Janusz Radziwiłł zawarł unię Wielkiego Księstwa Litewskiego ze Szwecją.
+    answer: true
+    explanation: Ugoda kiejdańska oddawała Litwę pod protekcję Szwecji; była przykładem zdrady części magnaterii w czasie potopu.
+
+  - id: hist-22-015
+    type: mcq
+    cke: P.XXII.1
+    info: hist-22-013
+    difficulty: 2
+    question: Które postanowienie zawierał pokój w Oliwie (1660)?
+    options:
+      - Jan Kazimierz zrzekł się praw do tronu szwedzkiego.
+      - Szwecja zwróciła Rzeczypospolitej całe Inflanty.
+      - Szwecja uzyskała prawo pobierania ceł w portach pruskich.
+      - Rzeczpospolita oddała Szwecji Pomorze Gdańskie.
+    answer: 0
+    explanation: W Oliwie Wazowie polscy zrzekli się pretensji do Szwecji, a Szwecja zachowała Inflanty. Cła w portach pruskich to postanowienie z Altmarku (1629).
+
+  - id: hist-22-016
+    type: card
+    cke: P.XXII.3
+    difficulty: 2
+    title: Traktaty welawsko-bydgoskie (1657)
+    body: |-
+      W czasie potopu elektor brandenburski Fryderyk Wilhelm (Hohenzollern) porzucił Szwecję w zamian za ustępstwo Jana Kazimierza: Rzeczpospolita zrzekła się zwierzchnictwa lennego nad **Prusami Książęcymi**, które Hohenzollernowie otrzymali w pełnej suwerenności.
+
+      Skończyła się zależność ustanowiona hołdem pruskim (1525). Było to podstawą późniejszej potęgi Prus (Królestwo w Prusach od 1701 r.).
+
+  - id: hist-22-017
+    type: cloze
+    cke: P.XXII.3
+    info: hist-22-016
+    difficulty: 2
+    text: "Na mocy traktatów welawsko-bydgoskich z [[1657]] r. Hohenzollernowie uzyskali suwerenność w Prusach Książęcych."
+
+  - id: hist-22-018
+    type: tf
+    cke: P.XXII.3
+    info: hist-22-016
+    difficulty: 3
+    statement: Traktaty welawsko-bydgoskie zakończyły zależność lenną Prus Królewskich od Polski.
+    answer: false
+    explanation: 'Chodziło o Prusy Książęce (lenno od 1525 r.). Prusy Królewskie (Pomorze Gdańskie, Warmia) były częścią Korony, a nie lennem.'
+
+  - id: hist-22-019
+    type: card
+    cke: P.XXII.3
+    difficulty: 2
+    title: Andruszów i utrata lewobrzeżnej Ukrainy
+    body: |-
+      W czasie wojny z Rosją (1654–1667) próbowano odzyskać Kozaków **unią hadziacką (1658)**: Ukraina miała tworzyć Księstwo Ruskie, trzeci człon Rzeczypospolitej. Unia nie weszła w życie.
+
+      **Rozejm w Andruszowie (1667)**: Rosja uzyskała lewobrzeżną Ukrainę, ziemie smoleńską i czernihowską oraz Kijów (formalnie na dwa lata). Granicą na Ukrainie stał się Dniepr.
+
+      **Pokój Grzymułtowskiego (1686)** potwierdził te straty, z Kijowem włącznie.
+
+  - id: hist-22-020
+    type: mcq
+    cke: P.XXII.3
+    info: hist-22-019
+    difficulty: 2
+    question: Które ziemie przeszły pod władzę Rosji na mocy rozejmu w Andruszowie (1667)?
+    options:
+      - lewobrzeżna Ukraina, ziemia smoleńska i Kijów
+      - Podole z Kamieńcem Podolskim
+      - Inflanty z Rygą
+      - Prusy Książęce z Królewcem
+    answer: 0
+    explanation: Andruszów oddał Rosji ziemie na wschód od Dniepru, Smoleńszczyznę i Kijów. Podole zabrała Turcja (1672), Inflanty Szwecja, a Prusy Książęce wyszły spod zwierzchnictwa Polski w 1657 r.
+
+  - id: hist-22-021
+    type: tf
+    cke: P.XXII.1
+    info: hist-22-019
+    difficulty: 2
+    statement: Unia hadziacka z 1658 r. trwale włączyła Księstwo Ruskie jako trzeci człon Rzeczypospolitej.
+    answer: false
+    explanation: Unia hadziacka przewidywała Księstwo Ruskie, ale nigdy nie weszła w życie.
+
+  - id: hist-22-022
+    type: card
+    cke: P.XXII.1
+    difficulty: 2
+    title: Wojny z Turcją (1672–1699)
+    body: |-
+      - **1672**: Turcy zdobywają Kamieniec Podolski; **pokój w Buczaczu**: Rzeczpospolita traci Podole,
+      - **1673 Chocim**: zwycięstwo hetmana Jana Sobieskiego (w 1674 r. obrany królem),
+      - **1683**: odsiecz Wiednia,
+      - **1684**: Liga Święta (cesarz, Rzeczpospolita, Wenecja; od 1686 r. Rosja),
+      - **pokój w Karłowicach (1699)**: Rzeczpospolita odzyskuje Podole z Kamieńcem.
+
+  - id: hist-22-023
+    type: order
+    cke: P.XXII.1
+    info: hist-22-022
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - pokój w Buczaczu
+      - bitwa pod Chocimiem pod wodzą Jana Sobieskiego
+      - odsiecz Wiednia
+      - zawiązanie Ligi Świętej
+      - pokój w Karłowicach
+    explanation: 'Buczacz 1672, Chocim 1673, Wiedeń 1683, Liga Święta 1684, Karłowice 1699.'
+
+  - id: hist-22-024
+    type: mcq
+    cke: P.XXII.3
+    info: hist-22-022
+    difficulty: 1
+    question: Jaki skutek terytorialny dla Rzeczypospolitej miał pokój w Karłowicach (1699)?
+    options:
+      - odzyskanie Podola z Kamieńcem Podolskim
+      - utrata Podola na rzecz Turcji
+      - odzyskanie Kijowa
+      - przyłączenie Mołdawii
+    answer: 0
+    explanation: Karłowice zakończyły wojnę Ligi Świętej z Turcją i przywróciły Rzeczypospolitej Podole, utracone w Buczaczu (1672).
+
+  - id: hist-22-025
+    type: card
+    cke: P.XXII.2
+    difficulty: 2
+    title: Bitwa pod Wiedniem (12 września 1683)
+    body: |-
+      Armia turecka wezyra Kara Mustafy oblegała Wiedeń. Na mocy sojuszu z cesarzem Leopoldem I Jan III Sobieski przybył z odsieczą i dowodził połączonymi wojskami polskimi i cesarskimi; do zwycięstwa przyczyniła się szarża husarii.
+
+      **Dla Europy**: koniec tureckiej ekspansji w Europie Środkowej, początek odwrotu Turków z Węgier i wzrost potęgi Habsburgów.
+
+      **Dla Rzeczypospolitej**: wielki prestiż króla, ale korzyści terytorialne przyszły dopiero w 1699 r. (Podole).
+
+  - id: hist-22-026
+    type: tf
+    cke: P.XXII.2
+    info: hist-22-025
+    difficulty: 2
+    statement: Odsiecz Wiednia od razu przyniosła Rzeczypospolitej zwrot Podola.
+    answer: false
+    explanation: Podole wróciło dopiero na mocy pokoju w Karłowicach (1699), po długiej wojnie Ligi Świętej.
+
+  - id: hist-22-027
+    type: mcq
+    cke: P.XXII.2
+    info: hist-22-025
+    difficulty: 2
+    question: Które stwierdzenie najlepiej oddaje znaczenie bitwy pod Wiedniem dla Europy?
+    options:
+      - Zahamowała ekspansję Imperium Osmańskiego w Europie Środkowej.
+      - Doprowadziła do upadku Imperium Osmańskiego.
+      - Zakończyła wojny Rzeczypospolitej z Turcją.
+      - Dała Rzeczypospolitej zwierzchnictwo nad Węgrami.
+    answer: 0
+    explanation: Po 1683 r. Turcja przeszła do obrony i traciła ziemie na rzecz Habsburgów. Wojna trwała jednak do 1699 r., a imperium przetrwało do XX w.
+
+  - id: hist-22-028
+    type: cloze
+    cke: P.XXII.2
+    info: hist-22-025
+    difficulty: 1
+    text: "Bitwa pod Wiedniem rozegrała się [[12]] września [[1683]] r."
+
+  - id: hist-22-029
+    type: card
+    cke: P.XXII.3
+    difficulty: 2
+    title: Zmiany granic w XVII w.
+    body: |-
+      Największy zasięg (prawie 1 mln km²) Rzeczpospolita osiągnęła po rozejmie w Dywilinie (1618). Potem:
+
+      - **Inflanty** (bez Inflant polskich) dla Szwecji: Altmark 1629, Oliwa 1660,
+      - **Prusy Książęce** wychodzą spod zwierzchnictwa Polski: 1657,
+      - **lewobrzeżna Ukraina, Smoleńszczyzna, Kijów** dla Rosji: Andruszów 1667, pokój Grzymułtowskiego 1686,
+      - **Podole** pod władzą Turcji w latach 1672–1699.
+
+  - id: hist-22-030
+    type: pairs
+    cke: P.XXII.3
+    info: hist-22-029
+    difficulty: 2
+    prompt: Dopasuj traktat do jego skutku terytorialnego.
+    pairs:
+      - ['rozejm w Dywilinie (1618)', 'Smoleńszczyzna przy Rzeczypospolitej']
+      - ['rozejm w Altmarku (1629)', 'większość Inflant pod władzą Szwecji']
+      - ['traktaty welawsko-bydgoskie (1657)', 'suwerenność Prus Książęcych']
+      - ['rozejm w Andruszowie (1667)', 'lewobrzeżna Ukraina dla Rosji']
+      - ['pokój w Buczaczu (1672)', 'Podole dla Turcji']
+      - ['pokój w Karłowicach (1699)', 'powrót Podola do Rzeczypospolitej']
+
+  - id: hist-22-031
+    type: tf
+    cke: P.XXII.3
+    info: hist-22-029
+    difficulty: 2
+    statement: Największy zasięg terytorialny Rzeczpospolita osiągnęła po rozejmie w Andruszowie.
+    answer: false
+    explanation: Największy zasięg przyniósł rozejm w Dywilinie (1618). Andruszów (1667) oznaczał duże straty na rzecz Rosji.
+
+  - id: hist-22-032
+    type: card
+    cke: XXII.1
+    difficulty: 2
+    title: Wybitni dowódcy XVII w.
+    body: |-
+      - **Stanisław Żółkiewski**: zwycięstwo pod Kłuszynem (1610), zginął pod Cecorą (1620),
+      - **Jan Karol Chodkiewicz**: zwycięstwo pod Kircholmem (1605), obrona Chocimia (1621),
+      - **Stefan Czarniecki**: w czasie potopu wojna szarpana (podjazdowa) przeciw Szwedom, wyprawa do Danii (1658–1659), zwycięstwa nad Rosjanami (1660),
+      - **Jan III Sobieski**: zwycięstwo pod Chocimiem (1673) i pod Wiedniem (1683).
+
+  - id: hist-22-033
+    type: pairs
+    cke: XXII.1
+    info: hist-22-032
+    difficulty: 1
+    prompt: Dopasuj dowódcę do jego dokonania.
+    pairs:
+      - ['Stanisław Żółkiewski', 'zwycięstwo pod Kłuszynem']
+      - ['Jan Karol Chodkiewicz', 'zwycięstwo pod Kircholmem']
+      - ['Stefan Czarniecki', 'wojna szarpana w czasie potopu']
+      - ['Jan III Sobieski', 'odsiecz Wiednia']
+
+  - id: hist-22-034
+    type: mcq
+    cke: XXII.1
+    info: hist-22-032
+    difficulty: 2
+    question: Z którym dowódcą wiąże się prowadzenie wojny szarpanej przeciw Szwedom oraz wyprawa do Danii?
+    options:
+      - Stefan Czarniecki
+      - Jan Karol Chodkiewicz
+      - Stanisław Żółkiewski
+      - Jan Sobieski
+    answer: 0
+    explanation: Czarniecki nękał Szwedów podjazdami w czasie potopu, a w latach 1658–1659 walczył z nimi w Danii. Chodkiewicz pokonał Szwedów wcześniej, pod Kircholmem.
+
+  - id: hist-22-035
+    type: card
+    cke: XXII.2
+    difficulty: 2
+    title: Przedmurze chrześcijaństwa
+    body: |-
+      Szlachta wierzyła, że Rzeczpospolita jest **przedmurzem chrześcijaństwa** (łac. *antemurale christianitatis*), czyli broni Europy przed islamem (Turcja, Tatarzy), a także przed prawosławną Moskwą.
+
+      Okoliczności: niemal stałe wojny z Turcją i Tatarami w XVII w., utożsamienie szlachty z katolicyzmem w dobie kontrreformacji, poczucie misji dziejowej. Ideę umocniły Chocim (1621) i Wiedeń (1683). Była częścią ideologii sarmackiej.
+
+  - id: hist-22-036
+    type: mcq
+    cke: XXII.2
+    info: hist-22-035
+    difficulty: 1
+    question: Przed kim według idei przedmurza chrześcijaństwa Rzeczpospolita miała przede wszystkim bronić Europy?
+    options:
+      - przed Imperium Osmańskim i Tatarami
+      - przed Francją i Anglią
+      - przed Habsburgami i Wenecją
+      - przed Danią i Niderlandami
+    answer: 0
+    explanation: Idea przedmurza wiązała się z obroną chrześcijańskiej Europy przed islamem, czyli Turcją i Tatarami krymskimi.
+
+  - id: hist-22-037
+    type: tf
+    cke: XXII.2
+    info: hist-22-035
+    difficulty: 2
+    statement: Idea przedmurza chrześcijaństwa wzmocniła się po zwycięstwach nad Turkami pod Chocimiem (1621) i Wiedniem (1683).
+    answer: true
+    explanation: Zwycięstwa nad Turcją utwierdzały szlachtę w przekonaniu o misji obrony chrześcijańskiej Europy.

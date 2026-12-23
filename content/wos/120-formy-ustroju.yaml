@@ -1,0 +1,754 @@
+# WOS (rozszerzony): formy ustroju współczesnych państw.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-formy-ustroju
+subject: wos
+title: Formy ustroju współczesnych państw
+cke: XII. Formy ustroju współczesnych państw
+order: 120
+items:
+  # XII.1 Głowa państwa w republice
+  - id: wos-12-001
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Jednoosobowa i kolegialna głowa państwa
+    body: |-
+      W większości republik głowa państwa jest **jednoosobowa** (prezydent).
+
+      **Kolegialna** głowa państwa to organ wieloosobowy. Przykład: w Szwajcarii funkcję tę pełni 7-osobowa **Rada Związkowa** (Rada Federalna); jej przewodniczący (prezydent Konfederacji) jest wybierany na rok i jest tylko „pierwszym wśród równych”.
+
+  - id: wos-12-002
+    type: mcq
+    cke: XII.1
+    info: wos-12-001
+    difficulty: 1
+    question: W którym państwie głowa państwa ma charakter kolegialny?
+    options:
+      - Szwajcaria
+      - Niemcy
+      - Austria
+      - Francja
+    answer: 0
+    explanation: 'W Szwajcarii głową państwa jest 7-osobowa Rada Związkowa. W Niemczech, Austrii i Francji głową państwa jest jednoosobowy prezydent.'
+
+  - id: wos-12-003
+    type: tf
+    cke: XII.1
+    info: wos-12-001
+    difficulty: 2
+    statement: Prezydent Konfederacji Szwajcarskiej jest jednoosobową głową państwa wybieraną na 4 lata.
+    answer: false
+    explanation: 'Prezydent Konfederacji jest wybierany na rok spośród członków Rady Związkowej i jest tylko „pierwszym wśród równych”. Głową państwa jest cała Rada Związkowa.'
+
+  - id: wos-12-004
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Sposoby wyboru prezydenta
+    body: |-
+      - **wybory powszechne i bezpośrednie**: Polska, Francja,
+      - **wybory pośrednie przez kolegium elektorów** wyłonione w wyborach powszechnych: USA,
+      - **wybór przez parlament** albo zgromadzenie z udziałem parlamentu: Niemcy (Zgromadzenie Federalne), Włochy (parlament z delegatami regionów).
+
+  - id: wos-12-005
+    type: pairs
+    cke: XII.1
+    info: wos-12-004
+    difficulty: 2
+    prompt: Dopasuj państwo do sposobu wyboru prezydenta.
+    pairs:
+      - ['Polska', 'wybory powszechne i bezpośrednie']
+      - ['USA', 'kolegium elektorów']
+      - ['Niemcy', 'Zgromadzenie Federalne']
+      - ['Włochy', 'parlament z delegatami regionów']
+
+  - id: wos-12-006
+    type: tf
+    cke: XII.1
+    info: wos-12-004
+    difficulty: 1
+    statement: Prezydent Niemiec jest wybierany w wyborach powszechnych i bezpośrednich.
+    answer: false
+    explanation: 'Prezydenta federalnego wybiera Zgromadzenie Federalne (członkowie Bundestagu i tyle samo przedstawicieli krajów związkowych).'
+
+  - id: wos-12-007
+    type: card
+    cke: XII.1
+    difficulty: 1
+    title: Wybór Prezydenta RP
+    body: |-
+      Prezydent RP jest wybierany przez Naród w wyborach **powszechnych, równych, bezpośrednich i w głosowaniu tajnym** (art. 127).
+
+      - kadencja **5 lat**, ponowny wybór tylko **raz**,
+      - kandydat: obywatel polski, który najpóźniej w dniu wyborów kończy **35 lat** i ma pełnię praw wyborczych do Sejmu,
+      - kandydata zgłasza co najmniej **100 000** obywateli,
+      - wygrywa ten, kto zdobędzie **ponad połowę ważnych głosów**; jeśli nikt jej nie uzyska, 14. dnia odbywa się ponowne głosowanie między dwoma najlepszymi kandydatami.
+
+  - id: wos-12-008
+    type: cloze
+    cke: XII.1
+    info: wos-12-007
+    difficulty: 1
+    text: 'Kandydat na Prezydenta RP musi najpóźniej w dniu wyborów kończyć [[35|trzydzieści pięć]] lat, a jego kandydaturę zgłasza co najmniej [[100 000|100000|100 tys.|sto tysięcy]] obywateli.'
+
+  - id: wos-12-009
+    type: mcq
+    cke: XII.1
+    info: wos-12-007
+    difficulty: 2
+    question: Kiedy w Polsce przeprowadza się ponowne głosowanie (drugą turę) w wyborach prezydenckich?
+    options:
+      - gdy żaden kandydat nie uzyskał ponad połowy ważnie oddanych głosów
+      - gdy frekwencja w pierwszej turze nie przekroczyła 50%
+      - gdy żaden kandydat nie uzyskał 2/3 ważnie oddanych głosów
+      - gdy dwaj kandydaci uzyskali równą liczbę głosów
+    answer: 0
+    explanation: 'Wybrany zostaje kandydat, który otrzymał więcej niż połowę ważnie oddanych głosów. W przeciwnym razie 14. dnia po pierwszym głosowaniu odbywa się ponowne głosowanie między dwoma kandydatami z największą liczbą głosów. Konstytucja nie przewiduje progu frekwencji.'
+
+  - id: wos-12-010
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Kontrasygnata i prerogatywy
+    body: |-
+      Akty urzędowe Prezydenta RP co do zasady wymagają **kontrasygnaty**, czyli podpisu Prezesa Rady Ministrów, który przez to ponosi za nie odpowiedzialność przed Sejmem (art. 144 ust. 2).
+
+      **Prerogatywy** to osobiste uprawnienia prezydenta, które kontrasygnaty nie wymagają. Konstytucja wylicza je w zamkniętym katalogu 30 punktów (art. 144 ust. 3). Prezydent korzysta z nich samodzielnie.
+
+  - id: wos-12-011
+    type: flashcard
+    cke: XII.1
+    info: wos-12-010
+    difficulty: 1
+    front: Czym jest kontrasygnata?
+    back: Podpis Prezesa Rady Ministrów pod aktem urzędowym prezydenta, warunek jego ważności; premier przejmuje przez to odpowiedzialność przed Sejmem.
+
+  - id: wos-12-012
+    type: tf
+    cke: XII.1
+    info: wos-12-010
+    difficulty: 2
+    statement: Za akt urzędowy Prezydenta RP opatrzony kontrasygnatą odpowiedzialność przed Sejmem ponosi Prezes Rady Ministrów.
+    answer: true
+    explanation: 'Art. 144 ust. 2: premier, podpisując akt, ponosi za niego odpowiedzialność przed Sejmem. Prezydent nie odpowiada politycznie przed Sejmem.'
+
+  - id: wos-12-013
+    type: card
+    cke: XII.1
+    difficulty: 2
+    title: Przykłady prerogatyw Prezydenta RP
+    body: |-
+      Bez kontrasygnaty prezydent m.in.:
+      - zarządza wybory do Sejmu i Senatu, skraca kadencję Sejmu w przypadkach z Konstytucji,
+      - ma inicjatywę ustawodawczą, podpisuje ustawę albo odmawia podpisu (weto), kieruje wniosek do Trybunału Konstytucyjnego,
+      - desygnuje i powołuje Prezesa Rady Ministrów, przyjmuje dymisję rządu,
+      - stosuje prawo łaski, nadaje obywatelstwo, ordery i odznaczenia,
+      - powołuje sędziów, Pierwszego Prezesa SN, Prezesa i Wiceprezesa TK, Prezesa NSA,
+      - wnioskuje do Sejmu o powołanie Prezesa NBP.
+
+  - id: wos-12-014
+    type: card
+    cke: XII.1
+    difficulty: 3
+    title: Uprawnienia wymagające kontrasygnaty
+    body: |-
+      Akty spoza katalogu prerogatyw wymagają podpisu premiera. Przykłady:
+      - **ratyfikacja umów międzynarodowych**,
+      - mianowanie i odwoływanie przedstawicieli dyplomatycznych (ambasadorów),
+      - mianowanie Szefa Sztabu Generalnego i dowódców rodzajów Sił Zbrojnych,
+      - wprowadzenie **stanu wojennego** lub **wyjątkowego** (na wniosek Rady Ministrów),
+      - zarządzenie powszechnej mobilizacji.
+
+  - id: wos-12-015
+    type: mcq
+    cke: XII.1
+    info: wos-12-013
+    difficulty: 2
+    question: Które z wymienionych uprawnień Prezydenta RP jest prerogatywą?
+    options:
+      - stosowanie prawa łaski
+      - ratyfikacja umowy międzynarodowej
+      - mianowanie ambasadora
+      - wprowadzenie stanu wyjątkowego
+    answer: 0
+    explanation: 'Prawo łaski jest w katalogu prerogatyw (art. 144 ust. 3). Ratyfikacja umów, mianowanie przedstawicieli dyplomatycznych i wprowadzenie stanu wyjątkowego wymagają kontrasygnaty premiera.'
+
+  - id: wos-12-016
+    type: mcq
+    cke: XII.1
+    info: wos-12-014
+    difficulty: 3
+    question: Który akt Prezydenta RP wymaga kontrasygnaty Prezesa Rady Ministrów?
+    options:
+      - mianowanie Szefa Sztabu Generalnego Wojska Polskiego
+      - nadanie obywatelstwa polskiego
+      - powołanie Pierwszego Prezesa Sądu Najwyższego
+      - skierowanie wniosku do Trybunału Konstytucyjnego
+    answer: 0
+    explanation: 'Mianowanie Szefa Sztabu Generalnego nie jest w katalogu prerogatyw, więc wymaga podpisu premiera. Pozostałe trzy akty są prerogatywami.'
+
+  - id: wos-12-017
+    type: tf
+    cke: XII.1
+    info: wos-12-013
+    difficulty: 2
+    statement: Odmowa podpisania ustawy (weto) przez Prezydenta RP wymaga kontrasygnaty premiera.
+    answer: false
+    explanation: 'Podpisanie albo odmowa podpisania ustawy jest prerogatywą (art. 144 ust. 3 pkt 6), więc kontrasygnata nie jest potrzebna.'
+
+  - id: wos-12-018
+    type: tf
+    cke: XII.1
+    info: wos-12-014
+    difficulty: 3
+    statement: Ratyfikacja umowy międzynarodowej przez Prezydenta RP jest prerogatywą i nie wymaga podpisu premiera.
+    answer: false
+    explanation: 'Ratyfikacji nie ma w katalogu prerogatyw (art. 144 ust. 3), więc wymaga kontrasygnaty Prezesa Rady Ministrów.'
+
+  # XII.2 Monarchie
+  - id: wos-12-019
+    type: card
+    cke: XII.2
+    difficulty: 1
+    title: Typy monarchii
+    body: |-
+      Ze względu na pozycję monarchy wyróżniamy monarchie:
+      - **absolutną**: monarcha skupia pełnię władzy, nie ogranicza go konstytucja ani parlament; np. **Arabia Saudyjska**,
+      - **konstytucyjną**: władzę monarchy ogranicza konstytucja, ale zachowuje on realną władzę wykonawczą (np. powołuje i odwołuje rząd); np. **Maroko**, **Jordania**,
+      - **parlamentarną**: monarcha „panuje, ale nie rządzi”, ma funkcje reprezentacyjne, a rząd odpowiada przed parlamentem; np. **Wielka Brytania**, **Hiszpania**, **Szwecja**, **Japonia**.
+
+  - id: wos-12-020
+    type: pairs
+    cke: XII.2
+    info: wos-12-019
+    difficulty: 2
+    prompt: Dopasuj państwo do typu monarchii.
+    pairs:
+      - ['Arabia Saudyjska', 'absolutna']
+      - ['Maroko', 'konstytucyjna']
+      - ['Szwecja', 'parlamentarna']
+
+  - id: wos-12-021
+    type: mcq
+    cke: XII.2
+    info: wos-12-019
+    difficulty: 2
+    question: Która cecha odróżnia monarchię parlamentarną od konstytucyjnej?
+    options:
+      - rząd odpowiada politycznie przed parlamentem, a monarcha nie sprawuje realnej władzy wykonawczej
+      - władza monarchy jest ograniczona konstytucją
+      - tron jest dziedziczny
+      - istnieje parlament wybierany w wyborach powszechnych
+    answer: 0
+    explanation: 'W monarchii parlamentarnej monarcha „panuje, ale nie rządzi”, a rząd zależy od parlamentu. Konstytucja, dziedziczność tronu i wybieralny parlament występują także w monarchii konstytucyjnej.'
+
+  - id: wos-12-022
+    type: tf
+    cke: XII.2
+    info: wos-12-019
+    difficulty: 1
+    statement: W monarchii absolutnej władzę monarchy ogranicza parlament wybierany przez obywateli.
+    answer: false
+    explanation: 'W monarchii absolutnej monarcha skupia pełnię władzy i nie ogranicza go ani konstytucja, ani parlament (np. Arabia Saudyjska).'
+
+  # XII.3 Systemy parlamentarne: Wielka Brytania i RFN
+  - id: wos-12-023
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Wielka Brytania, parlament
+    body: |-
+      - **Izba Gmin**: 650 posłów wybieranych w okręgach jednomandatowych większością względną; kadencja najwyżej 5 lat. To izba decydująca: przed nią odpowiada rząd.
+      - **Izba Lordów**: nie pochodzi z wyborów; zasiadają w niej lordowie dożywotni oraz biskupi Kościoła Anglii; od 2026 r. nie ma w niej już lordów dziedzicznych. Może jedynie opóźniać ustawy (najwyżej o rok).
+
+      Wielka Brytania nie ma jednolitej konstytucji pisanej: ustrój opiera się na ustawach (np. *Magna Charta*, *Bill of Rights*), orzecznictwie i konwenansach.
+
+  - id: wos-12-024
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: Wielka Brytania, gabinet i premier
+    body: |-
+      Monarcha powołuje na premiera osobę mającą poparcie Izby Gmin, zwykle **lidera partii mającej w niej większość**. Premier dobiera ministrów, zwykle spośród parlamentarzystów, i kieruje gabinetem.
+
+      Gabinet odpowiada politycznie przed Izbą Gmin, która może wyrazić mu wotum nieufności. Na wniosek premiera monarcha rozwiązuje Izbę Gmin.
+
+      Tradycyjnie dominują dwie partie (konserwatyści i laburzyści). Największa partia opozycyjna tworzy **gabinet cieni**.
+
+  - id: wos-12-025
+    type: mcq
+    cke: XII.3
+    info: wos-12-024
+    difficulty: 1
+    question: Kogo monarcha brytyjski powołuje na premiera?
+    options:
+      - lidera partii mającej większość w Izbie Gmin
+      - kandydata wybranego w wyborach powszechnych na premiera
+      - polityka wskazanego przez Izbę Lordów
+      - najstarszego stażem członka Izby Gmin
+    answer: 0
+    explanation: 'Zgodnie z konwenansem premierem zostaje osoba mająca poparcie Izby Gmin, zwykle lider partii, która ma w niej większość.'
+
+  - id: wos-12-026
+    type: tf
+    cke: XII.3
+    info: wos-12-023
+    difficulty: 2
+    statement: Członkowie Izby Lordów są wybierani w wyborach powszechnych w okręgach jednomandatowych.
+    answer: false
+    explanation: 'Izba Lordów nie pochodzi z wyborów. W okręgach jednomandatowych wybiera się 650 członków Izby Gmin.'
+
+  - id: wos-12-027
+    type: flashcard
+    cke: XII.3
+    info: wos-12-024
+    difficulty: 1
+    front: Gabinet cieni
+    back: Zespół polityków największej partii opozycyjnej w Wielkiej Brytanii, którzy śledzą pracę poszczególnych ministrów i są gotowi przejąć rząd.
+
+  - id: wos-12-028
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: RFN, system kanclerski
+    body: |-
+      Kanclerza wybiera **Bundestag** bezwzględną większością głosów, na wniosek prezydenta federalnego. Ministrów powołuje prezydent na wniosek kanclerza.
+
+      Kanclerz **wyznacza wytyczne polityki** rządu i za nie odpowiada; to on, a nie poszczególni ministrowie, odpowiada przed Bundestagiem.
+
+      Bundestag może odwołać kanclerza tylko przez **konstruktywne wotum nieufności**: wybierając jednocześnie jego następcę.
+
+  - id: wos-12-029
+    type: card
+    cke: XII.3
+    difficulty: 2
+    title: RFN, parlament i prezydent
+    body: |-
+      - **Bundestag**: wybierany na 4 lata w systemie mieszanym (głos na kandydata w okręgu i na listę partii), z progiem 5%.
+      - **Bundesrat**: reprezentuje kraje związkowe; zasiadają w nim członkowie rządów krajów, a nie osoby wybrane w wyborach.
+      - **Prezydent federalny**: wybierany przez Zgromadzenie Federalne na 5 lat, ma głównie funkcje reprezentacyjne.
+
+  - id: wos-12-030
+    type: flashcard
+    cke: XII.3
+    info: wos-12-028
+    difficulty: 1
+    front: Konstruktywne wotum nieufności
+    back: Odwołanie szefa rządu możliwe tylko przez jednoczesny wybór jego następcy (RFN, a także Polska).
+
+  - id: wos-12-031
+    type: mcq
+    cke: XII.3
+    info: wos-12-028
+    difficulty: 2
+    question: Przed kim w RFN politycznie odpowiada rząd federalny?
+    options:
+      - kanclerz odpowiada przed Bundestagiem, ministrowie nie mogą być odwołani wotum nieufności
+      - każdy minister odpowiada indywidualnie przed Bundestagiem
+      - rząd odpowiada przed prezydentem federalnym
+      - rząd odpowiada przed Bundesratem
+    answer: 0
+    explanation: 'Bundestag może odwołać tylko kanclerza (konstruktywnym wotum nieufności). Nie ma wotum nieufności wobec pojedynczego ministra, co odróżnia RFN od Polski.'
+
+  - id: wos-12-032
+    type: tf
+    cke: XII.3
+    info: wos-12-029
+    difficulty: 2
+    statement: Członkowie Bundesratu są wybierani w wyborach powszechnych na 4 lata.
+    answer: false
+    explanation: 'Bundesrat składa się z członków rządów krajów związkowych. W wyborach powszechnych wybiera się Bundestag.'
+
+  - id: wos-12-033
+    type: card
+    cke: XII.3
+    difficulty: 3
+    title: Elementy systemów parlamentarnych w RP
+    body: |-
+      - **rząd odpowiada politycznie przed Sejmem** (wotum zaufania, wotum nieufności); to cecha systemu parlamentarno-gabinetowego,
+      - posłowie mogą być jednocześnie ministrami, jak w Wielkiej Brytanii,
+      - **konstruktywne wotum nieufności** wobec rządu (art. 158: większość ustawowej liczby posłów, wniosek co najmniej 46 posłów z imiennie wskazanym kandydatem na premiera), wzorowane na RFN,
+      - silna pozycja **premiera**, który kieruje pracami rządu.
+
+      W odróżnieniu od RFN Sejm może też wyrazić wotum nieufności pojedynczemu ministrowi.
+
+  - id: wos-12-034
+    type: tf
+    cke: XII.3
+    info: wos-12-033
+    difficulty: 2
+    statement: Konstruktywne wotum nieufności wobec Rady Ministrów w Polsce jest elementem zaczerpniętym z systemu kanclerskiego RFN.
+    answer: true
+    explanation: 'Jak w RFN, Sejm odwołuje rząd tylko, gdy jednocześnie wybiera nowego premiera (art. 158 Konstytucji RP).'
+
+  - id: wos-12-035
+    type: cloze
+    cke: XII.3
+    info: wos-12-033
+    difficulty: 3
+    text: 'Wniosek o konstruktywne wotum nieufności wobec Rady Ministrów musi zgłosić co najmniej [[46|czterdziestu sześciu]] posłów, a uchwałę Sejm podejmuje większością [[ustawowej liczby posłów|ustawowej liczby]].'
+
+  # XII.4 USA i Francja
+  - id: wos-12-036
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: USA, system prezydencki
+    body: |-
+      Prezydent jest jednocześnie **głową państwa i szefem rządu** (jednolita egzekutywa). Wybiera go kolegium elektorów na **4 lata**, najwyżej na dwie kadencje.
+
+      Sekretarze (ministrowie) odpowiadają tylko przed prezydentem. **Kongres nie może odwołać** prezydenta z przyczyn politycznych, a prezydent **nie może rozwiązać** Kongresu. To **sztywny podział władz** z systemem wzajemnych hamulców i równowagi.
+
+  - id: wos-12-037
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: USA, Kongres i hamulce
+    body: |-
+      - **Izba Reprezentantów**: 435 członków, kadencja 2 lata.
+      - **Senat**: 100 senatorów (po 2 z każdego stanu), kadencja 6 lat, co 2 lata wybiera się 1/3.
+
+      Hamulce: prezydent ma **weto**, które Kongres odrzuca większością 2/3 w obu izbach; Senat zatwierdza nominacje (np. sędziów Sądu Najwyższego) i ratyfikację traktatów (2/3 głosów). **Impeachment**: Izba Reprezentantów stawia zarzuty, Senat sądzi i może usunąć prezydenta większością 2/3.
+
+  - id: wos-12-038
+    type: mcq
+    cke: XII.4
+    info: wos-12-036
+    difficulty: 2
+    question: Która cecha jest typowa dla systemu prezydenckiego w USA?
+    options:
+      - prezydent nie może rozwiązać Kongresu, a Kongres nie może go odwołać wotum nieufności
+      - rząd odpowiada politycznie przed Izbą Reprezentantów
+      - prezydent powołuje premiera, który kieruje rządem
+      - prezydenta wybiera Kongres na wspólnym posiedzeniu izb
+    answer: 0
+    explanation: 'W USA obowiązuje sztywny podział władz: brak wotum nieufności i brak prawa rozwiązania parlamentu. Nie ma premiera, a prezydenta wybiera kolegium elektorów.'
+
+  - id: wos-12-039
+    type: pairs
+    cke: XII.4
+    info: wos-12-037
+    difficulty: 2
+    prompt: Dopasuj instytucję USA do jej cechy.
+    pairs:
+      - ['Izba Reprezentantów', 'kadencja 2 lata, stawia zarzuty w procedurze impeachmentu']
+      - ['Senat', 'po 2 przedstawicieli każdego stanu, kadencja 6 lat']
+      - ['Prezydent', 'kadencja 4 lata, prawo weta']
+      - ['Kolegium elektorów', 'wybiera prezydenta']
+
+  - id: wos-12-040
+    type: tf
+    cke: XII.4
+    info: wos-12-037
+    difficulty: 2
+    statement: Kongres USA może odrzucić weto prezydenta większością 2/3 głosów w każdej z izb.
+    answer: true
+    explanation: 'Weto prezydenta jest zawieszające: Izba Reprezentantów i Senat mogą je odrzucić, każda większością 2/3.'
+
+  - id: wos-12-041
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: Francja, system parlamentarno-prezydencki
+    body: |-
+      V Republika (konstytucja z 1958 r.) ma **dwuczłonową egzekutywę**: prezydenta i rząd z premierem.
+
+      Prezydent jest wybierany w wyborach powszechnych na **5 lat**. Powołuje premiera, przewodniczy posiedzeniom Rady Ministrów, może **rozwiązać Zgromadzenie Narodowe** i zarządzić referendum.
+
+      Rząd odpowiada politycznie przed **Zgromadzeniem Narodowym** (izba niższa, 577 deputowanych). Izba wyższa to Senat wybierany pośrednio.
+
+  - id: wos-12-042
+    type: card
+    cke: XII.4
+    difficulty: 2
+    title: Kohabitacja
+    body: |-
+      **Kohabitacja** to sytuacja, w której prezydent i premier wywodzą się z **przeciwnych obozów politycznych**. Dochodzi do niej, gdy większość w parlamencie zdobywa ugrupowanie wrogie prezydentowi, a premier musi mieć poparcie tej większości.
+
+      We Francji wystąpiła np. w latach 1986–1988, 1993–1995 i 1997–2002. W czasie kohabitacji rośnie rola premiera.
+
+  - id: wos-12-043
+    type: flashcard
+    cke: XII.4
+    info: wos-12-042
+    difficulty: 1
+    front: Kohabitacja
+    back: Współrządzenie prezydenta i premiera wywodzących się z przeciwnych obozów politycznych (np. Francja 1986–1988).
+
+  - id: wos-12-044
+    type: mcq
+    cke: XII.4
+    info: wos-12-041
+    difficulty: 2
+    question: Przed którym organem odpowiada politycznie rząd Francji?
+    options:
+      - Zgromadzeniem Narodowym
+      - Senatem
+      - prezydentem i Senatem łącznie
+      - Radą Konstytucyjną
+    answer: 0
+    explanation: 'Wotum nieufności wobec rządu może uchwalić Zgromadzenie Narodowe, izba niższa. Senat francuski jest wybierany pośrednio i nie odwołuje rządu.'
+
+  - id: wos-12-045
+    type: card
+    cke: XII.4
+    difficulty: 3
+    title: Elementy systemu francuskiego w RP
+    body: |-
+      - **dwuczłonowa egzekutywa**: Prezydent RP i Rada Ministrów,
+      - prezydent wybierany w **wyborach powszechnych** (mandat pochodzi bezpośrednio od narodu),
+      - prezydent może w określonych przypadkach **skrócić kadencję Sejmu** i zarządzić referendum (za zgodą Senatu),
+      - możliwa **kohabitacja**, gdy prezydent i większość sejmowa pochodzą z różnych obozów.
+
+      W odróżnieniu od Francji Prezydent RP nie przewodniczy stale rządowi; może zwołać Radę Gabinetową, która nie ma kompetencji rządu.
+
+  - id: wos-12-046
+    type: tf
+    cke: XII.4
+    info: wos-12-045
+    difficulty: 2
+    statement: Wybór Prezydenta RP w wyborach powszechnych to element zbliżający polski ustrój do systemu parlamentarno-prezydenckiego Francji.
+    answer: true
+    explanation: 'Jak we Francji, prezydent jest wybierany przez naród, a władza wykonawcza jest dwuczłonowa (prezydent i rząd).'
+
+  - id: wos-12-047
+    type: mcq
+    cke: XII.4
+    info: wos-12-045
+    difficulty: 3
+    question: Czym jest Rada Gabinetowa w Polsce?
+    options:
+      - posiedzeniem Rady Ministrów zwołanym przez prezydenta, bez kompetencji rządu
+      - organem doradczym prezydenta w sprawach bezpieczeństwa
+      - kolegium ministrów kierowanym przez wicepremiera
+      - posiedzeniem rządu, na którym prezydent może uchwalić rozporządzenie
+    answer: 0
+    explanation: 'Radę Gabinetową tworzy Rada Ministrów obradująca pod przewodnictwem prezydenta; nie przysługują jej kompetencje rządu. Organem doradczym w sprawach bezpieczeństwa jest Rada Bezpieczeństwa Narodowego.'
+
+  # XII.5 Szwajcaria i Rosja
+  - id: wos-12-048
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Szwajcaria, system parlamentarno-komitetowy
+    body: |-
+      **Zgromadzenie Federalne** (Rada Narodowa i Rada Kantonów) wybiera na 4 lata 7-osobową **Radę Związkową**, która jest rządem i kolegialną głową państwa.
+
+      Parlament **nie może odwołać** Rady Związkowej wotum nieufności, a ona **nie może rozwiązać** parlamentu. Rada działa jak „komitet wykonawczy” parlamentu, co oznacza przewagę legislatywy, czyli **zachwiany podział władz**.
+
+      Skład Rady odzwierciedla największe partie (rząd ponadpartyjnej zgody).
+
+  - id: wos-12-049
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Szwajcaria, demokracja bezpośrednia
+    body: |-
+      Demokracja w Szwajcarii opiera się na **federalizmie** (26 kantonów), konsensusie i szerokiej **demokracji bezpośredniej**:
+      - **referendum obligatoryjne**: każda zmiana konstytucji,
+      - **referendum fakultatywne**: przeciw uchwalonej ustawie, na żądanie 50 000 obywateli (podpisy zebrane w 100 dni),
+      - **inicjatywa ludowa**: 100 000 podpisów zebranych w 18 miesięcy prowadzi do głosowania nad zmianą konstytucji.
+
+  - id: wos-12-050
+    type: mcq
+    cke: XII.5
+    info: wos-12-048
+    difficulty: 2
+    question: Dlaczego system Szwajcarii nazywa się systemem z zachwianym podziałem władzy?
+    options:
+      - rząd jest wybierany przez parlament, nie może go rozwiązać ani nie odpowiada przed nim wotum nieufności, działając jak jego organ wykonawczy
+      - prezydent Konfederacji może rozwiązać parlament i rządzić dekretami
+      - parlament może w każdej chwili odwołać Radę Związkową zwykłą większością
+      - sądy kantonalne powołują członków rządu federalnego
+    answer: 0
+    explanation: 'Rada Związkowa jest wybierana przez Zgromadzenie Federalne i pełni rolę jego „komitetu wykonawczego”. Brak wotum nieufności i brak prawa rozwiązania parlamentu: przewaga legislatywy.'
+
+  - id: wos-12-051
+    type: pairs
+    cke: XII.5
+    info: wos-12-049
+    difficulty: 3
+    prompt: Dopasuj instytucję demokracji bezpośredniej w Szwajcarii do jej opisu.
+    pairs:
+      - ['referendum obligatoryjne', 'zawsze przy zmianie konstytucji']
+      - ['referendum fakultatywne', '50 000 podpisów przeciw ustawie']
+      - ['inicjatywa ludowa', '100 000 podpisów za zmianą konstytucji']
+
+  - id: wos-12-052
+    type: card
+    cke: XII.5
+    difficulty: 2
+    title: Rosja, system superprezydencki
+    body: |-
+      Konstytucja Federacji Rosyjskiej z 1993 r. (zmieniona m.in. w 2020 r.) daje prezydentowi dominującą pozycję:
+      - wybierany w wyborach powszechnych na **6 lat**,
+      - określa główne kierunki polityki wewnętrznej i zagranicznej,
+      - przedstawia Dumie kandydata na premiera; jeśli Duma trzykrotnie go odrzuci, prezydent sam powołuje premiera i może **rozwiązać Dumę**,
+      - wydaje **dekrety (ukazy)**, dowodzi siłami zbrojnymi.
+
+      Parlament to Zgromadzenie Federalne: **Duma Państwowa** i **Rada Federacji**.
+
+  - id: wos-12-053
+    type: card
+    cke: XII.5
+    difficulty: 3
+    title: Warunki demokracji przy zachwianym podziale władzy
+    body: |-
+      Ustrój z przewagą jednego organu może pozostać demokratyczny, jeśli istnieją instytucjonalne zabezpieczenia: **wolne i uczciwe wybory**, realna **opozycja i pluralizm partyjny**, **niezależne sądy**, wolne media, kontrola obywatelska.
+
+      W Szwajcarii przewagę parlamentu równoważą referenda i federalizm. W Rosji brak tych warunków (m.in. cenzura i ograniczanie niezależnych mediów) sprawia, że system superprezydencki ma charakter autorytarny.
+
+  - id: wos-12-054
+    type: tf
+    cke: XII.5
+    info: wos-12-052
+    difficulty: 2
+    statement: Prezydent Federacji Rosyjskiej może rozwiązać Dumę Państwową, jeśli trzykrotnie odrzuci ona kandydata na premiera.
+    answer: true
+    explanation: 'Takie uprawnienie przewiduje konstytucja Federacji Rosyjskiej; to jeden z przejawów dominacji prezydenta.'
+
+  - id: wos-12-055
+    type: mcq
+    cke: XII.5
+    info: wos-12-053
+    difficulty: 3
+    question: Co w Szwajcarii równoważy przewagę parlamentu nad rządem?
+    options:
+      - referenda i inicjatywa ludowa oraz federalizm
+      - prawo weta prezydenta Konfederacji
+      - możliwość rozwiązania parlamentu przez Radę Związkową
+      - wybór Rady Związkowej w wyborach powszechnych
+    answer: 0
+    explanation: 'Obywatele mogą zablokować ustawę w referendum fakultatywnym i zmieniać konstytucję przez inicjatywę ludową; władzę dzielą też kantony. Rada Związkowa nie może rozwiązać parlamentu, a wybiera ją Zgromadzenie Federalne.'
+
+  - id: wos-12-056
+    type: flashcard
+    cke: XII.5
+    info: wos-12-052
+    difficulty: 1
+    front: Izby parlamentu Federacji Rosyjskiej
+    back: Duma Państwowa (izba niższa) i Rada Federacji (izba wyższa); razem tworzą Zgromadzenie Federalne.
+
+  # XII.6 Funkcje parlamentu
+  - id: wos-12-057
+    type: card
+    cke: XII.6
+    difficulty: 1
+    title: Funkcje parlamentu
+    body: |-
+      - **ustrojodawcza**: uchwalanie i zmiana konstytucji,
+      - **ustawodawcza**: stanowienie ustaw, w tym ustawy budżetowej,
+      - **kontrolna**: kontrola rządu i administracji,
+      - **kreacyjna**: wybór i powoływanie członków innych organów państwa.
+
+  - id: wos-12-058
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Funkcja ustrojodawcza w RP
+    body: |-
+      Projekt zmiany Konstytucji może złożyć **1/5 ustawowej liczby posłów**, **Senat** lub **Prezydent**.
+
+      Sejm uchwala zmianę większością **2/3 głosów** w obecności co najmniej połowy ustawowej liczby posłów, a Senat **bezwzględną większością** w obecności co najmniej połowy senatorów, najpóźniej w 60 dni.
+
+      Zmiana rozdziałów **I, II lub XII** może zostać poddana **referendum zatwierdzającemu** na żądanie tych samych podmiotów (w ciągu 45 dni od uchwalenia przez Senat).
+
+  - id: wos-12-059
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Kompetencje kontrolne Sejmu
+    body: |-
+      - **wotum nieufności** wobec rządu (konstruktywne) i wobec ministra; wotum zaufania,
+      - **interpelacje** i **zapytania** poselskie,
+      - **komisje śledcze**,
+      - **absolutorium**: po zapoznaniu się z opinią NIK Sejm udziela lub odmawia rządowi absolutorium za wykonanie budżetu,
+      - rozpatrywanie sprawozdań m.in. NIK i Rzecznika Praw Obywatelskich.
+
+      Kontrolę nad rządem sprawuje **Sejm**, nie Senat.
+
+  - id: wos-12-060
+    type: card
+    cke: XII.6
+    difficulty: 2
+    title: Kompetencje kreacyjne parlamentu RP
+    body: |-
+      Sejm m.in.:
+      - wybiera premiera i proponowany przez niego skład rządu, gdy zawiedzie pierwszy krok tworzenia rządu (art. 154 ust. 3),
+      - wybiera **sędziów Trybunału Konstytucyjnego** i członków Trybunału Stanu,
+      - powołuje **Prezesa NBP** (na wniosek prezydenta),
+      - powołuje **Prezesa NIK** i **Rzecznika Praw Obywatelskich** za zgodą Senatu.
+
+      Senat i Sejm powołują też części członków Rady Polityki Pieniężnej i KRRiT.
+
+  - id: wos-12-061
+    type: pairs
+    cke: XII.6
+    info: wos-12-057
+    difficulty: 2
+    prompt: Przyporządkuj kompetencję Sejmu do funkcji parlamentu.
+    pairs:
+      - ['uchwalenie zmiany Konstytucji', 'ustrojodawcza']
+      - ['uchwalenie ustawy budżetowej', 'ustawodawcza']
+      - ['udzielenie rządowi absolutorium', 'kontrolna']
+      - ['wybór sędziów Trybunału Konstytucyjnego', 'kreacyjna']
+
+  - id: wos-12-062
+    type: mcq
+    cke: XII.6
+    info: wos-12-058
+    difficulty: 2
+    question: Jaką większością Sejm uchwala ustawę o zmianie Konstytucji RP?
+    options:
+      - co najmniej 2/3 głosów w obecności co najmniej połowy ustawowej liczby posłów
+      - co najmniej 3/5 głosów w obecności co najmniej połowy ustawowej liczby posłów
+      - bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów
+      - większością ustawowej liczby posłów
+    answer: 0
+    explanation: 'Art. 235 ust. 4: Sejm 2/3 głosów, Senat bezwzględną większością, w obu przypadkach przy kworum połowy ustawowej liczby członków izby.'
+
+  - id: wos-12-063
+    type: tf
+    cke: XII.6
+    info: wos-12-058
+    difficulty: 3
+    statement: Referendum zatwierdzające zmianę Konstytucji RP można przeprowadzić przy zmianie każdego jej rozdziału.
+    answer: false
+    explanation: 'Referendum zatwierdzające dotyczy tylko zmian rozdziałów I (Rzeczpospolita), II (wolności i prawa) i XII (zmiana Konstytucji).'
+
+  - id: wos-12-064
+    type: mcq
+    cke: XII.6
+    info: wos-12-059
+    difficulty: 2
+    question: Które działanie jest przejawem funkcji kontrolnej Sejmu?
+    options:
+      - interpelacja poselska skierowana do ministra
+      - wybór Rzecznika Praw Obywatelskich
+      - uchwalenie ustawy o zmianie Konstytucji
+      - uchwalenie ustawy budżetowej
+    answer: 0
+    explanation: 'Interpelacja służy kontroli działalności rządu. Wybór RPO to funkcja kreacyjna, zmiana Konstytucji ustrojodawcza, a uchwalenie budżetu ustawodawcza.'
+
+  - id: wos-12-065
+    type: tf
+    cke: XII.6
+    info: wos-12-060
+    difficulty: 2
+    statement: Prezesa Najwyższej Izby Kontroli powołuje Sejm za zgodą Senatu.
+    answer: true
+    explanation: 'Prezesa NIK (podobnie jak RPO) powołuje Sejm za zgodą Senatu.'
+
+  - id: wos-12-066
+    type: mcq
+    cke: XII.6
+    info: wos-12-060
+    difficulty: 2
+    question: Kto w Polsce wybiera sędziów Trybunału Konstytucyjnego?
+    options:
+      - Sejm
+      - Prezydent RP
+      - Senat
+      - Krajowa Rada Sądownictwa
+    answer: 0
+    explanation: 'Sędziów TK wybiera Sejm na 9-letnią kadencję. Prezydent powołuje spośród nich Prezesa i Wiceprezesa TK.'

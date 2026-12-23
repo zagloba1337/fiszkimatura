@@ -1,0 +1,296 @@
+# WOS (rozszerzony), dział I: człowiek, koncepcje i aspekty.
+id: wos-czlowiek
+subject: wos
+title: Człowiek, koncepcje i aspekty
+cke: 'I. Człowiek: koncepcje i aspekty'
+order: 10
+items:
+  - id: wos-01-001
+    type: card
+    cke: I.1
+    difficulty: 2
+    title: Człowiek w filozofii starożytnej
+    body: |-
+      **Platon**: człowiek to przede wszystkim nieśmiertelna **dusza**, która jest uwięziona w ciele (dualizm). Dusza ma trzy części: rozumną, popędliwą i pożądliwą; rozum powinien panować nad pozostałymi.
+
+      **Arystoteles**: dusza jest **formą ciała**, nie istnieje od niego oddzielnie. Człowiek to **zwierzę rozumne**, a zarazem z natury istota społeczna i polityczna (*zoon politikon*).
+
+  - id: wos-01-002
+    type: mcq
+    cke: I.1
+    info: wos-01-001
+    difficulty: 2
+    question: Który pogląd na człowieka należy do Platona?
+    options:
+      - Dusza jest nieśmiertelna i uwięziona w ciele, a rozum ma panować nad częścią popędliwą i pożądliwą.
+      - Dusza jest formą ciała i nie istnieje od niego oddzielnie.
+      - Człowiek jest z natury dobry, a psuje go dopiero życie w społeczeństwie.
+      - Człowiek jest myślącą substancją, która poznaje świat dzięki wątpieniu.
+    answer: 0
+    explanation: 'Platon był dualistą: nieśmiertelna dusza, złożona z trzech części, jest w ciele jak w więzieniu. Dusza jako forma ciała to pogląd Arystotelesa, dobra natura człowieka to Rousseau, a substancja myśląca to Kartezjusz.'
+
+  - id: wos-01-003
+    type: tf
+    cke: I.1
+    info: wos-01-001
+    difficulty: 1
+    statement: Określenie człowieka jako zwierzęcia rozumnego i istoty z natury politycznej (*zoon politikon*) pochodzi od Arystotelesa.
+    answer: true
+    explanation: 'To dwa kluczowe określenia człowieka u Arystotelesa: zwierzę rozumne oraz istota z natury społeczna i polityczna.'
+
+  - id: wos-01-004
+    type: card
+    cke: I.1
+    difficulty: 2
+    title: Człowiek w myśli chrześcijańskiej
+    body: |-
+      W ujęciu chrześcijańskim (**św. Augustyn**, **św. Tomasz z Akwinu**) człowiek jest stworzony **na obraz i podobieństwo Boga**, jest jednością duszy i ciała i ma **wolną wolę**, więc odpowiada za swoje czyny.
+
+      Augustyn podkreślał skutki **grzechu pierworodnego** i potrzebę łaski. Tomasz, korzystając z Arystotelesa, ujmował duszę jako formę ciała, a rozum jako drogę do poznania prawdy, zgodną z wiarą.
+
+  - id: wos-01-005
+    type: mcq
+    cke: I.1
+    info: wos-01-004
+    difficulty: 2
+    question: Który myśliciel, opisując człowieka jako jedność duszy i ciała, połączył naukę chrześcijańską z filozofią Arystotelesa?
+    options:
+      - św. Augustyn
+      - św. Tomasz z Akwinu
+      - Kartezjusz
+      - Platon
+    answer: 1
+    explanation: 'Tomasz z Akwinu przejął od Arystotelesa ujęcie duszy jako formy ciała. Augustyn czerpał z myśli Platona, Kartezjusz był dualistą, a Platon żył przed chrześcijaństwem.'
+
+  - id: wos-01-006
+    type: tf
+    cke: I.1
+    info: wos-01-004
+    difficulty: 1
+    statement: Według koncepcji chrześcijańskiej człowiek nie ma wolnej woli, bo jego czyny z góry określa Bóg.
+    answer: false
+    explanation: 'Myśl chrześcijańska przypisuje człowiekowi wolną wolę, a więc i odpowiedzialność za czyny.'
+
+  - id: wos-01-007
+    type: card
+    cke: I.1
+    difficulty: 2
+    title: Kartezjusz, Hobbes, Rousseau
+    body: |-
+      - **Kartezjusz**: człowiek to połączenie dwóch substancji, myślącej (umysł) i rozciągłej (ciało). Pewnik: *Myślę, więc jestem*.
+      - **Thomas Hobbes**: człowiek jest z natury **egoistą**; w stanie natury trwa wojna wszystkich przeciw wszystkim.
+      - **Jean-Jacques Rousseau**: człowiek jest z natury **dobry**, a psuje go cywilizacja i nierówności społeczne.
+
+  - id: wos-01-008
+    type: pairs
+    cke: I.1
+    info: wos-01-007
+    difficulty: 2
+    prompt: Połącz myśliciela z jego poglądem na człowieka.
+    pairs:
+      - ['Kartezjusz', 'człowiek to połączenie substancji myślącej i rozciągłej']
+      - ['Thomas Hobbes', 'człowiek z natury jest egoistą, w stanie natury toczy wojnę wszystkich przeciw wszystkim']
+      - ['Jean-Jacques Rousseau', 'człowiek z natury jest dobry, psuje go cywilizacja']
+
+  - id: wos-01-009
+    type: cloze
+    cke: I.1
+    info: wos-01-007
+    difficulty: 1
+    text: 'Zdanie *Myślę, więc jestem* to pewnik filozofii [[Kartezjusza|Kartezjusz|Descartes''a|Descartesa]].'
+
+  - id: wos-01-010
+    type: card
+    cke: I.1
+    difficulty: 2
+    title: Koncepcje człowieka XIX i XX w.
+    body: |-
+      - **Karol Marks**: człowiek jest istotą społeczną, kształtowaną przez **pracę** i stosunki produkcji (byt określa świadomość).
+      - **Fryderyk Nietzsche**: wola mocy, ideał **nadczłowieka** tworzącego własne wartości.
+      - **Zygmunt Freud** (psychoanaliza): zachowaniem kieruje w dużej mierze **nieświadomość**; osobowość tworzą id, ego i superego.
+      - **Egzystencjalizm** (Jean-Paul Sartre): egzystencja poprzedza esencję, człowiek sam się stwarza, jest radykalnie wolny i odpowiada za swoje wybory.
+
+  - id: wos-01-011
+    type: pairs
+    cke: I.1
+    info: wos-01-010
+    difficulty: 2
+    prompt: Połącz kierunek lub myśliciela z koncepcją człowieka.
+    pairs:
+      - ['Karol Marks', 'człowieka kształtują praca i stosunki produkcji']
+      - ['Fryderyk Nietzsche', 'wola mocy i ideał nadczłowieka']
+      - ['Zygmunt Freud', 'zachowaniem kieruje w dużej mierze nieświadomość']
+      - ['Jean-Paul Sartre', 'egzystencja poprzedza esencję, człowiek sam się stwarza przez wybory']
+
+  - id: wos-01-012
+    type: mcq
+    cke: I.1
+    info: wos-01-010
+    difficulty: 2
+    question: Twierdzenie, że człowiek nie ma z góry danej natury, lecz sam stwarza siebie przez wybory, jest charakterystyczne dla
+    options:
+      - psychoanalizy.
+      - marksizmu.
+      - egzystencjalizmu.
+      - tomizmu.
+    answer: 2
+    explanation: 'Egzystencjalizm (Sartre) głosi, że egzystencja poprzedza esencję: człowiek najpierw istnieje, a potem przez wolne wybory staje się kimś.'
+
+  - id: wos-01-013
+    type: card
+    cke: I.2
+    difficulty: 2
+    title: Obszary filozoficznej refleksji o człowieku
+    body: |-
+      Pytanie „kim jest człowiek?” stawia **antropologia filozoficzna**. Refleksja o człowieku obejmuje kilka obszarów:
+      - **ontologiczny** (metafizyczny): czym jest człowiek, jaka jest jego natura (dusza, ciało),
+      - **epistemologiczny**: jak człowiek poznaje świat i czy może poznać prawdę,
+      - **etyczny**: co jest dobre, jak człowiek powinien postępować,
+      - **społeczno-polityczny**: jak człowiek żyje z innymi, czym jest wspólnota i władza.
+
+  - id: wos-01-014
+    type: pairs
+    cke: I.2
+    info: wos-01-013
+    difficulty: 2
+    prompt: Połącz pytanie z obszarem refleksji filozoficznej.
+    pairs:
+      - ['Jaka jest natura człowieka, czy ma on duszę?', 'ontologia (metafizyka)']
+      - ['Czy człowiek może poznać prawdę o świecie?', 'epistemologia']
+      - ['Jak człowiek powinien postępować?', 'etyka']
+      - ['Na czym polega prawowita władza we wspólnocie?', 'filozofia społeczna i polityczna']
+
+  - id: wos-01-015
+    type: tf
+    cke: I.2
+    info: wos-01-013
+    difficulty: 2
+    statement: Pytanie o źródła i granice ludzkiego poznania należy do etyki.
+    answer: false
+    explanation: 'Poznaniem zajmuje się epistemologia (teoria poznania). Etyka pyta o dobro i o to, jak należy postępować.'
+
+  - id: wos-01-016
+    type: card
+    cke: I.3
+    difficulty: 2
+    title: Społeczna natura człowieka
+    body: |-
+      Od starożytności kultura europejska uznaje, że człowiek jest **z natury istotą społeczną**, która realizuje się tylko we wspólnocie.
+
+      **Arystoteles** (*Polityka*): człowiek to *zoon politikon*; kto nie potrzebuje wspólnoty, jest albo zwierzęciem, albo bogiem. Wspólnota rozwija się od rodziny przez wieś do **polis**.
+
+      Myśl tę rozwijał **Cyceron** (państwo jako wspólnota ludzi połączonych zgodą co do prawa i wspólnym pożytkiem), a potem **Tomasz z Akwinu** (człowiek to istota społeczna i polityczna).
+
+  - id: wos-01-017
+    type: mcq
+    cke: I.3
+    info: wos-01-016
+    difficulty: 2
+    question: Według Arystotelesa ten, kto nie potrzebuje żadnej wspólnoty, jest
+    options:
+      - obywatelem doskonałym.
+      - albo zwierzęciem, albo bogiem.
+      - filozofem żyjącym zgodnie z naturą.
+      - tyranem, który przejął władzę.
+    answer: 1
+    explanation: 'Arystoteles uznał życie we wspólnocie za naturalne dla człowieka; poza nią może żyć tylko istota niższa (zwierzę) albo wyższa (bóg).'
+
+  - id: wos-01-018
+    type: order
+    cke: I.3
+    info: wos-01-016
+    difficulty: 2
+    prompt: Ułóż wspólnoty w kolejności, w jakiej według Arystotelesa rozwijają się w ludzkim życiu.
+    items:
+      - rodzina
+      - wieś
+      - polis
+    explanation: 'Wspólnota zaczyna się od rodziny, rodziny tworzą wieś, a połączone wsie tworzą polis, wspólnotę samowystarczalną.'
+
+  - id: wos-01-019
+    type: tf
+    cke: I.3
+    info: wos-01-016
+    difficulty: 2
+    statement: Przekonanie o społecznej naturze człowieka, sformułowane przez Arystotelesa, przejęła myśl chrześcijańska, m.in. Tomasz z Akwinu.
+    answer: true
+    explanation: 'Tomasz z Akwinu, opierając się na Arystotelesie, opisywał człowieka jako istotę społeczną i polityczną.'
+
+  - id: wos-01-020
+    type: card
+    cke: I.4
+    difficulty: 2
+    title: Pojęcie osoby
+    body: |-
+      Słowo **osoba** pochodzi od łacińskiego *persona* (grecki *prosopon*), czyli **maski** aktora w teatrze.
+
+      Klasyczna definicja **Boecjusza** (VI w.): osoba to **indywidualna substancja natury rozumnej**.
+
+      Osoba ma rozum, wolę i samoświadomość, jest kimś, a nie czymś; dlatego przysługuje jej **godność**.
+
+  - id: wos-01-021
+    type: cloze
+    cke: I.4
+    info: wos-01-020
+    difficulty: 2
+    text: 'Według definicji [[Boecjusza|Boecjusz|Boethiusa]] osoba to indywidualna substancja natury [[rozumnej]].'
+
+  - id: wos-01-022
+    type: mcq
+    cke: I.4
+    info: wos-01-020
+    difficulty: 1
+    question: Łacińskie słowo *persona*, od którego pochodzi pojęcie osoby, pierwotnie oznaczało
+    options:
+      - obywatela państwa.
+      - duszę człowieka.
+      - maskę aktora.
+      - wolnego człowieka.
+    answer: 2
+    explanation: '*Persona* (grecki odpowiednik: *prosopon*) to maska, przez którą aktor przemawiał w teatrze; dopiero później słowo zaczęło oznaczać rozumną jednostkę.'
+
+  - id: wos-01-023
+    type: card
+    cke: I.4
+    difficulty: 3
+    title: Tło pojęcia osoby
+    body: |-
+      - **religijne**: pojęcie osoby rozwinęło **chrześcijaństwo** w sporach o Trójcę Świętą (jeden Bóg w trzech osobach) i o Chrystusa (jedna osoba, dwie natury). Każdy człowiek, stworzony na obraz Boga, ma niezbywalną wartość.
+      - **filozoficzne**: **Immanuel Kant**: człowieka trzeba traktować zawsze jako **cel**, nigdy tylko jako środek. **Personalizm** XX w. (Emmanuel Mounier, Jacques Maritain, Karol Wojtyła) stawia osobę w centrum życia społecznego.
+      - **psychologiczne**: osoba to podmiot o świadomości siebie, tożsamości i osobowości.
+      - **kulturowe**: z idei osoby wyrasta pojęcie **godności** i praw człowieka.
+
+  - id: wos-01-024
+    type: mcq
+    cke: I.4
+    info: wos-01-023
+    difficulty: 2
+    question: Który myśliciel sformułował zasadę, by człowieka traktować zawsze jako cel, nigdy tylko jako środek?
+    options:
+      - Thomas Hobbes
+      - Immanuel Kant
+      - Karol Marks
+      - Arystoteles
+    answer: 1
+    explanation: 'To jedno ze sformułowań imperatywu kategorycznego Kanta, ważne źródło idei godności osoby.'
+
+  - id: wos-01-025
+    type: tf
+    cke: I.4
+    info: wos-01-023
+    difficulty: 2
+    statement: Pojęcie osoby rozwinęło się w chrześcijaństwie m.in. w sporach teologicznych o Trójcę Świętą.
+    answer: true
+    explanation: 'Formuła „jeden Bóg w trzech osobach” i spory o osobę Chrystusa wymusiły precyzyjne określenie, czym jest osoba.'
+
+  - id: wos-01-026
+    type: pairs
+    cke: I.4
+    info: wos-01-023
+    difficulty: 3
+    prompt: Połącz tło pojęcia osoby z jego przykładem.
+    pairs:
+      - ['religijne', 'spory o Trójcę Świętą i osobę Chrystusa']
+      - ['filozoficzne', 'personalizm Mouniera i Wojtyły']
+      - ['psychologiczne', 'świadomość siebie i tożsamość jednostki']
+      - ['kulturowe', 'idea godności jako źródła praw człowieka']

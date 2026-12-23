@@ -1,0 +1,433 @@
+# Historia (matura, poziom rozszerzony): dział XXV podstawy programowej.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-rewolucje-xviii
+subject: historia
+title: Rewolucje XVIII w.
+cke: XXV. Rewolucje XVIII w.
+order: 250
+items:
+  - id: hist-25-001
+    type: card
+    cke: P.XXV.1
+    difficulty: 2
+    title: Geneza rewolucji amerykańskiej
+    body: |-
+      Po wojnie siedmioletniej (1763) Wielka Brytania obciążyła 13 kolonii w Ameryce Północnej nowymi podatkami i cłami (np. **ustawa stemplowa**, 1765) i ograniczyła osadnictwo na zachód od Appalachów.
+
+      Koloniści nie mieli posłów w brytyjskim parlamencie: „nie ma opodatkowania bez reprezentacji”.
+
+      **Bostońska herbatka (1773)**: protest przeciw ustawie herbacianej (monopol Kompanii Wschodnioindyjskiej). Po represjach zebrał się **I Kongres Kontynentalny (1774)**. Kolonistów inspirowały idee oświecenia, zwłaszcza Locke’a.
+
+  - id: hist-25-002
+    type: mcq
+    cke: P.XXV.1
+    info: hist-25-001
+    difficulty: 2
+    question: Co wyrażało hasło kolonistów „nie ma opodatkowania bez reprezentacji”?
+    options:
+      - Kolonie nie miały posłów w brytyjskim parlamencie, więc odrzucały uchwalane przez niego podatki.
+      - Koloniści żądali zniesienia wszystkich podatków w imperium brytyjskim.
+      - Koloniści domagali się prawa wyboru króla Wielkiej Brytanii.
+      - Podatki w koloniach miały pobierać wyłącznie władze kościelne.
+    answer: 0
+    explanation: Koloniści uważali, że podatki może nakładać tylko przedstawicielstwo, w którym mają swoich wybranych reprezentantów.
+
+  - id: hist-25-003
+    type: tf
+    cke: P.XXV.1
+    info: hist-25-001
+    difficulty: 1
+    statement: Bostońska herbatka (1773) była protestem przeciw brytyjskiej polityce podatkowej i monopolowi herbacianemu.
+    answer: true
+    explanation: Koloniści zatopili w porcie bostońskim herbatę Kompanii Wschodnioindyjskiej, co doprowadziło do represji i zaostrzenia konfliktu.
+
+  - id: hist-25-004
+    type: card
+    cke: P.XXV.1
+    difficulty: 1
+    title: Wojna o niepodległość Stanów Zjednoczonych
+    body: |-
+      - **1775**: starcia pod Lexington i Concord, naczelnym wodzem zostaje Jerzy Waszyngton,
+      - **4 lipca 1776**: **Deklaracja Niepodległości** (główny autor Thomas Jefferson): ludzie są równi, mają prawo do życia, wolności i dążenia do szczęścia, a lud może obalić rząd, który łamie te prawa,
+      - **1777 Saratoga**: zwycięstwo Amerykanów, potem sojusz z Francją (1778),
+      - **1781 Yorktown**: kapitulacja Brytyjczyków,
+      - **1783**: pokój paryski (wersalski), Wielka Brytania uznaje niepodległość USA.
+
+  - id: hist-25-005
+    type: order
+    cke: P.XXV.1
+    info: hist-25-004
+    difficulty: 1
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - starcia pod Lexington i Concord
+      - ogłoszenie Deklaracji Niepodległości
+      - bitwa pod Saratogą
+      - kapitulacja Brytyjczyków pod Yorktown
+      - uznanie niepodległości USA przez Wielką Brytanię
+    explanation: 'Lexington 1775, Deklaracja 1776, Saratoga 1777, Yorktown 1781, pokój 1783.'
+
+  - id: hist-25-006
+    type: cloze
+    cke: P.XXV.1
+    info: hist-25-004
+    difficulty: 1
+    text: "Deklarację Niepodległości ogłoszono [[4]] lipca [[1776]] r.; jej głównym autorem był Thomas [[Jefferson]]."
+
+  - id: hist-25-007
+    type: card
+    cke: P.XXV.1
+    difficulty: 2
+    title: Skutki rewolucji amerykańskiej
+    body: |-
+      - powstało pierwsze nowoczesne państwo oparte na ideach oświecenia: republika z suwerennością ludu i pisaną konstytucją,
+      - wzór i inspiracja dla Europy, zwłaszcza Francji,
+      - koszty wsparcia Amerykanów pogłębiły zadłużenie Francji, co przyczyniło się do kryzysu przed 1789 r.
+
+      Ograniczenia: utrzymano niewolnictwo, a prawa polityczne mieli tylko niektórzy mężczyźni.
+
+  - id: hist-25-008
+    type: tf
+    cke: P.XXV.1
+    info: hist-25-007
+    difficulty: 2
+    statement: Rewolucja amerykańska zniosła niewolnictwo we wszystkich stanach USA.
+    answer: false
+    explanation: Niewolnictwo przetrwało, zwłaszcza na Południu; zniesiono je dopiero po wojnie secesyjnej (XIII poprawka, 1865).
+
+  - id: hist-25-009
+    type: mcq
+    cke: P.XXV.1
+    info: hist-25-007
+    difficulty: 2
+    question: Jak wojna o niepodległość USA wpłynęła na sytuację Francji?
+    options:
+      - Koszty pomocy Amerykanom pogłębiły zadłużenie Francji przed 1789 r.
+      - Francja odzyskała od Wielkiej Brytanii Kanadę.
+      - Francja stała się monarchią konstytucyjną już w 1783 r.
+      - Francja uzyskała zwierzchnictwo nad nowym państwem amerykańskim.
+    answer: 0
+    explanation: Udział w wojnie przeciw Wielkiej Brytanii był bardzo kosztowny i zaostrzył kryzys finansowy monarchii, który doprowadził do zwołania Stanów Generalnych.
+
+  - id: hist-25-010
+    type: card
+    cke: P.XXV.4
+    difficulty: 1
+    title: Polacy w walce o niepodległość USA
+    body: |-
+      - **Tadeusz Kościuszko**: inżynier wojskowy, wychowanek Szkoły Rycerskiej; umocnienia pod Saratogą (1777) i twierdza West Point,
+      - **Kazimierz Pułaski**: wcześniej konfederat barski; organizator kawalerii amerykańskiej (nazywany jej ojcem), śmiertelnie ranny pod Savannah (1779).
+
+  - id: hist-25-011
+    type: mcq
+    cke: P.XXV.4
+    info: hist-25-010
+    difficulty: 1
+    question: Który Polak, organizator kawalerii amerykańskiej, został śmiertelnie ranny pod Savannah w 1779 r.?
+    options:
+      - Kazimierz Pułaski
+      - Tadeusz Kościuszko
+      - Józef Poniatowski
+      - Jan Henryk Dąbrowski
+    answer: 0
+    explanation: Pułaski, wcześniej przywódca konfederacji barskiej, zginął w walce o niepodległość USA. Kościuszko przeżył wojnę i wrócił do Polski.
+
+  - id: hist-25-012
+    type: tf
+    cke: P.XXV.4
+    info: hist-25-010
+    difficulty: 1
+    statement: Tadeusz Kościuszko odznaczył się w wojnie o niepodległość USA jako inżynier wojskowy, m.in. przy umocnieniach West Point.
+    answer: true
+    explanation: Kościuszko projektował fortyfikacje pod Saratogą i w West Point.
+
+  - id: hist-25-013
+    type: card
+    cke: P.XXV.2
+    difficulty: 2
+    title: Konstytucja USA (1787)
+    body: |-
+      **Republika federalna**: stany zachowują własne władze, wspólne sprawy należą do władz federalnych. Trójpodział władzy i wzajemna kontrola (ang. *checks and balances*):
+      - **ustawodawcza**: Kongres = Izba Reprezentantów (liczba posłów zależy od ludności stanu) + Senat (po dwóch senatorów z każdego stanu),
+      - **wykonawcza**: prezydent, wybierany przez elektorów na 4 lata, ma prawo weta,
+      - **sądownicza**: Sąd Najwyższy.
+
+      **Karta Praw (1791)**: pierwsze 10 poprawek (prawa obywatelskie). Pierwszy prezydent: Jerzy Waszyngton (1789).
+
+  - id: hist-25-014
+    type: pairs
+    cke: P.XXV.2
+    info: hist-25-013
+    difficulty: 2
+    prompt: Dopasuj organ władzy USA do jego cechy według konstytucji z 1787 r.
+    pairs:
+      - ['Izba Reprezentantów', 'liczba posłów zależy od ludności stanu']
+      - ['Senat', 'po dwóch przedstawicieli z każdego stanu']
+      - ['prezydent', 'władza wykonawcza, kadencja 4 lata']
+      - ['Sąd Najwyższy', 'najwyższa władza sądownicza']
+
+  - id: hist-25-015
+    type: mcq
+    cke: P.XXV.2
+    info: hist-25-013
+    difficulty: 1
+    question: Jaki ustrój wprowadziła konstytucja USA z 1787 r.?
+    options:
+      - republikę federalną z trójpodziałem władzy
+      - monarchię konstytucyjną z dwuizbowym parlamentem
+      - republikę unitarną z jednoizbowym parlamentem
+      - konfederację stanów pod władzą wspólnego monarchy
+    answer: 0
+    explanation: USA to republika złożona ze stanów (federacja), z władzą podzieloną między Kongres, prezydenta i sądy.
+
+  - id: hist-25-016
+    type: tf
+    cke: P.XXV.2
+    info: hist-25-013
+    difficulty: 2
+    statement: Karta Praw (Bill of Rights) to pierwsze dziesięć poprawek do konstytucji USA.
+    answer: true
+    explanation: Karta Praw z 1791 r. zagwarantowała m.in. wolność słowa, prasy i wyznania.
+
+  - id: hist-25-017
+    type: card
+    cke: P.XXV.3
+    difficulty: 2
+    title: Przyczyny rewolucji francuskiej
+    body: |-
+      - **kryzys finansowy**: ogromne długi, m.in. po wojnie o niepodległość USA,
+      - **nierówności stanowe**: duchowieństwo i szlachta uprzywilejowane, ciężar podatków na stanie trzecim,
+      - **nieurodzaj 1788 r.** i drożyzna chleba,
+      - **idee oświecenia**: krytyka absolutyzmu i przywilejów,
+      - słabość Ludwika XVI.
+
+      By ratować finanse, król zwołał **Stany Generalne** (5 maja 1789), pierwszy raz od 1614 r.
+
+  - id: hist-25-018
+    type: mcq
+    cke: P.XXV.3
+    info: hist-25-017
+    difficulty: 2
+    question: Co bezpośrednio skłoniło Ludwika XVI do zwołania Stanów Generalnych w 1789 r.?
+    options:
+      - kryzys finansowy państwa
+      - wybuch wojny z Austrią
+      - ucieczka rodziny królewskiej do Varennes
+      - powstanie w Wandei
+    answer: 0
+    explanation: Król potrzebował zgody na nowe podatki. Wojna z Austrią (1792), Varennes (1791) i Wandea (1793) to późniejsze wydarzenia rewolucji.
+
+  - id: hist-25-019
+    type: tf
+    cke: P.XXV.3
+    info: hist-25-017
+    difficulty: 2
+    statement: Stany Generalne zebrały się w 1789 r. po raz pierwszy od 1614 r.
+    answer: true
+    explanation: W okresie absolutyzmu królowie Francji nie zwoływali Stanów Generalnych przez 175 lat.
+
+  - id: hist-25-020
+    type: card
+    cke: P.XXV.3
+    difficulty: 2
+    title: Rok 1789 we Francji
+    body: |-
+      - **17 czerwca**: stan trzeci ogłasza się Zgromadzeniem Narodowym; 20 czerwca przysięga w sali do gry w piłkę (nie rozejdą się bez konstytucji),
+      - **14 lipca**: zdobycie **Bastylii**,
+      - **noc 4 sierpnia**: zniesienie przywilejów stanowych i powinności feudalnych,
+      - **26 sierpnia**: **Deklaracja Praw Człowieka i Obywatela**: wolność, równość wobec prawa, własność, suwerenność narodu.
+
+  - id: hist-25-021
+    type: order
+    cke: P.XXV.3
+    info: hist-25-020
+    difficulty: 2
+    prompt: Ułóż wydarzenia 1789 r. w kolejności chronologicznej.
+    items:
+      - ogłoszenie się stanu trzeciego Zgromadzeniem Narodowym
+      - zdobycie Bastylii
+      - zniesienie przywilejów stanowych i powinności feudalnych
+      - uchwalenie Deklaracji Praw Człowieka i Obywatela
+    explanation: '17 czerwca, 14 lipca, noc 4 sierpnia, 26 sierpnia 1789 r.'
+
+  - id: hist-25-022
+    type: cloze
+    cke: P.XXV.3
+    info: hist-25-020
+    difficulty: 1
+    text: "Symbolem wybuchu rewolucji stało się zdobycie [[Bastylii]] 14 lipca 1789 r."
+
+  - id: hist-25-023
+    type: card
+    cke: XXV.1
+    difficulty: 2
+    title: Radykalizacja rewolucji (1790–1793)
+    body: |-
+      - **1790**: cywilna konstytucja kleru, duchowni mają przysięgać wierność państwu; wcześniej (1789) przejęto dobra Kościoła,
+      - **1791**: ucieczka króla do Varennes; konstytucja wrześniowa: **monarchia konstytucyjna**,
+      - **1792**: wojna z Austrią i Prusami; **10 sierpnia** szturm na Tuileries i obalenie monarchii; Konwent proklamuje **republikę** (wrzesień),
+      - **21 stycznia 1793**: stracenie Ludwika XVI.
+
+  - id: hist-25-024
+    type: tf
+    cke: XXV.1
+    info: hist-25-023
+    difficulty: 2
+    statement: Ludwik XVI został stracony w styczniu 1793 r., już po proklamowaniu republiki.
+    answer: true
+    explanation: Republikę proklamował Konwent we wrześniu 1792 r., a król został skazany i zgilotynowany 21 stycznia 1793 r.
+
+  - id: hist-25-025
+    type: mcq
+    cke: XXV.1
+    info: hist-25-023
+    difficulty: 2
+    question: Jaki ustrój Francji wprowadziła konstytucja z 1791 r.?
+    options:
+      - monarchię konstytucyjną
+      - republikę z Konwentem
+      - monarchię absolutną
+      - dyktaturę Komitetu Ocalenia Publicznego
+    answer: 0
+    explanation: Konstytucja z 1791 r. zachowała króla, ale ograniczyła jego władzę. Republika powstała w 1792 r., a Komitet Ocalenia Publicznego rządził w latach 1793–1794.
+
+  - id: hist-25-026
+    type: card
+    cke: XXV.1
+    difficulty: 2
+    title: Jakobini, Dyrektoriat, Napoleon
+    body: |-
+      - **1793–1794: dyktatura jakobinów**: władzę sprawował Komitet Ocalenia Publicznego z Maksymilianem Robespierre’em; masowy terror wobec wrogów rewolucji, pobór masowy, kontrola cen,
+      - **27 lipca 1794 (9 thermidora)**: obalenie Robespierre’a (stracony następnego dnia), koniec terroru,
+      - **1795–1799: Dyrektoriat** (pięciu dyrektorów), rządy umiarkowanych,
+      - **9 listopada 1799 (18 brumaire’a)**: zamach stanu Napoleona Bonapartego, początek konsulatu.
+
+  - id: hist-25-027
+    type: order
+    cke: XXV.1
+    info: hist-25-026
+    difficulty: 2
+    prompt: Ułóż etapy rewolucji francuskiej w kolejności chronologicznej.
+    items:
+      - monarchia konstytucyjna
+      - proklamowanie republiki
+      - dyktatura jakobinów
+      - Dyrektoriat
+      - konsulat Napoleona
+    explanation: 'Monarchia konstytucyjna 1791, republika 1792, jakobini 1793–1794, Dyrektoriat 1795–1799, konsulat od 1799.'
+
+  - id: hist-25-028
+    type: mcq
+    cke: XXV.1
+    info: hist-25-026
+    difficulty: 2
+    question: Co charakteryzuje okres dyktatury jakobinów (1793–1794)?
+    options:
+      - masowy terror wobec rzeczywistych i domniemanych wrogów rewolucji
+      - rządy pięciu dyrektorów
+      - przywrócenie monarchii Burbonów
+      - zamach stanu Napoleona Bonapartego
+    answer: 0
+    explanation: Komitet Ocalenia Publicznego Robespierre’a stosował terror. Dyrektoriat to lata 1795–1799, a zamach Napoleona nastąpił w 1799 r.
+
+  - id: hist-25-029
+    type: tf
+    cke: XXV.1
+    info: hist-25-026
+    difficulty: 2
+    statement: Przewrót 9 thermidora (1794) zakończył się przejęciem władzy przez Napoleona Bonapartego.
+    answer: false
+    explanation: Przewrót 9 thermidora obalił Robespierre’a, a w 1795 r. władzę objął Dyrektoriat. Napoleon przejął władzę dopiero 18 brumaire’a (1799).
+
+  - id: hist-25-030
+    type: card
+    cke: XXV.1
+    difficulty: 3
+    title: Wojna w Wandei (1793–1796)
+    body: |-
+      W marcu 1793 r. wybuchło powstanie w Wandei (zachodnia Francja).
+
+      Przyczyny: dekret o poborze 300 tys. żołnierzy, polityka wobec Kościoła (cywilna konstytucja kleru, prześladowanie księży, którzy odmówili przysięgi), stracenie króla; przywiązanie chłopów do religii i tradycji.
+
+      Chłopi i szlachta utworzyli **Armię Katolicką i Królewską**. Po jej klęskach (grudzień 1793) w 1794 r. **kolumny piekielne** gen. Turreau pacyfikowały region, mordując ludność cywilną. Walki wygasły ok. 1796 r.
+
+  - id: hist-25-031
+    type: mcq
+    cke: XXV.1
+    info: hist-25-030
+    difficulty: 2
+    question: Co wywołało powstanie w Wandei w 1793 r.?
+    options:
+      - pobór do armii i antykościelna polityka rewolucji
+      - zamach stanu Napoleona Bonapartego
+      - przywrócenie przywilejów szlachty przez Konwent
+      - ogłoszenie przez Konwent monarchii konstytucyjnej
+    answer: 0
+    explanation: Wandejczycy sprzeciwiali się poborowi 300 tys. żołnierzy i prześladowaniu Kościoła. Konwent nie przywrócił ani przywilejów, ani monarchii.
+
+  - id: hist-25-032
+    type: tf
+    cke: XXV.1
+    info: hist-25-030
+    difficulty: 1
+    statement: Powstańcy wandejscy walczyli w obronie religii katolickiej i monarchii.
+    answer: true
+    explanation: 'Świadczy o tym nazwa ich wojska: Armia Katolicka i Królewska.'
+
+  - id: hist-25-033
+    type: card
+    cke: P.XXV.3
+    difficulty: 2
+    title: Skutki rewolucji francuskiej
+    body: |-
+      - koniec absolutyzmu i społeczeństwa stanowego, **równość wobec prawa**,
+      - zniesienie powinności feudalnych,
+      - suwerenność narodu, konstytucje i prawa obywatela,
+      - laicyzacja: przejęcie dóbr kościelnych, śluby cywilne,
+      - hasło **„wolność, równość, braterstwo”**,
+      - podział sceny politycznej na **lewicę i prawicę** (od miejsc w sali obrad),
+      - wojsko z masowego poboru, rozwój nacjonalizmu; wojny rewolucyjne, w końcu dyktatura Napoleona.
+
+  - id: hist-25-034
+    type: mcq
+    cke: P.XXV.3
+    info: hist-25-033
+    difficulty: 2
+    question: Skąd wziął się podział sceny politycznej na lewicę i prawicę?
+    options:
+      - z rozmieszczenia deputowanych w sali obrad zgromadzenia rewolucyjnej Francji
+      - z podziału angielskiego parlamentu na torysów i wigów
+      - z układu ław w Kongresie USA
+      - z podziału sejmu polskiego na izbę poselską i senat
+    answer: 0
+    explanation: Zwolennicy zmian siadali po lewej, a obrońcy władzy króla po prawej stronie przewodniczącego zgromadzenia.
+
+  - id: hist-25-035
+    type: tf
+    cke: P.XXV.3
+    info: hist-25-033
+    difficulty: 1
+    statement: Rewolucja francuska utrwaliła podział społeczeństwa na stany.
+    answer: false
+    explanation: Rewolucja zniosła przywileje stanowe i wprowadziła równość obywateli wobec prawa.
+
+  - id: hist-25-036
+    type: card
+    cke: XXV.2
+    difficulty: 3
+    title: Znaczenie rewolucji amerykańskiej i francuskiej
+    body: |-
+      - **politycznie**: republika i pisana konstytucja (USA), upadek absolutyzmu we Francji, zasady suwerenności narodu i trójpodziału władzy; wzór dla ruchów liberalnych i narodowych XIX w.,
+      - **gospodarczo**: zniesienie ograniczeń feudalnych, cechów i ceł wewnętrznych we Francji, wolność gospodarcza; niezależny rynek USA,
+      - **społecznie**: obywatel zamiast poddanego, awans mieszczaństwa (burżuazji), uwolnienie chłopów francuskich od powinności feudalnych.
+
+  - id: hist-25-037
+    type: pairs
+    cke: XXV.2
+    info: hist-25-036
+    difficulty: 2
+    prompt: Dopasuj skutek rewolucji do perspektywy, z której go oceniamy.
+    pairs:
+      - ['polityczna', 'zasada suwerenności narodu w pisanej konstytucji']
+      - ['gospodarcza', 'zniesienie cechów i ceł wewnętrznych']
+      - ['społeczna', 'zniesienie przywilejów stanowych i awans mieszczaństwa']

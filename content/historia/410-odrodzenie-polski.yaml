@@ -1,0 +1,676 @@
+# Historia (matura), dział XLI: walka o odrodzenie państwa polskiego po I wojnie światowej.
+# Uwarunkowania niepodległości, ośrodki władzy, konferencja paryska, granice zachodnia, wschodnia i południowa.
+id: hist-odrodzenie-polski
+subject: historia
+title: Odrodzenie Polski i walka o granice
+cke: 'XLI. Walka o odrodzenie państwa polskiego po I wojnie światowej'
+order: 410
+items:
+  - id: hist-41-001
+    type: card
+    cke: XLI.1
+    difficulty: 2
+    title: Uwarunkowania odzyskania niepodległości
+    body: |-
+      Międzynarodowe:
+      - **klęska wszystkich trzech zaborców**: Rosji (rewolucje, wojna domowa), Niemiec i Austro-Węgier (które się rozpadły),
+      - poparcie ententy i USA dla niepodległej Polski (13 punkt Wilsona, deklaracja z czerwca 1918 r.), prawo narodów do samostanowienia.
+
+      Wewnętrzne:
+      - działalność polityczna Polaków (Piłsudski, Dmowski, Paderewski) i własne siły zbrojne (Legiony, POW, Błękitna Armia),
+      - silna świadomość narodowa podtrzymywana przez cały okres zaborów.
+
+  - id: hist-41-002
+    type: mcq
+    cke: XLI.1
+    info: hist-41-001
+    difficulty: 2
+    question: Które z wymienionych było międzynarodowym uwarunkowaniem odzyskania niepodległości przez Polskę w 1918 r.?
+    options:
+      - klęska wszystkich trzech państw zaborczych w I wojnie światowej
+      - zwycięstwo Niemiec na froncie zachodnim
+      - utrzymanie się monarchii Habsburgów
+      - sojusz Rosji sowieckiej z ententą
+    answer: 0
+    explanation: Po raz pierwszy od rozbiorów wszyscy trzej zaborcy jednocześnie ponieśli klęskę, co umożliwiło odbudowę państwa.
+
+  - id: hist-41-003
+    type: tf
+    cke: XLI.1
+    info: hist-41-001
+    difficulty: 1
+    statement: Odzyskaniu niepodległości przez Polskę sprzyjał rozpad Austro-Węgier pod koniec 1918 r.
+    answer: true
+    explanation: Rozpad monarchii austro-węgierskiej pozwolił Polakom przejąć władzę w Galicji (np. Polska Komisja Likwidacyjna w Krakowie).
+
+  - id: hist-41-004
+    type: card
+    cke: P.XLI.1
+    difficulty: 2
+    title: Ośrodki władzy jesienią 1918
+    body: |-
+      - **Rada Regencyjna** (Warszawa): **7 października 1918 r.** ogłosiła niepodległość Polski,
+      - **Polska Komisja Likwidacyjna** (Kraków, od 28 października 1918 r.), z **Wincentym Witosem** na czele,
+      - **Tymczasowy Rząd Ludowy Republiki Polskiej** w **Lublinie** (7 listopada 1918 r.), z **Ignacym Daszyńskim** na czele,
+      - **Naczelna Rada Ludowa** w **Poznaniu** (w byłym zaborze pruskim),
+      - **Komitet Narodowy Polski** w Paryżu, uznawany przez ententę.
+
+  - id: hist-41-005
+    type: pairs
+    cke: P.XLI.1
+    info: hist-41-004
+    difficulty: 2
+    prompt: Dopasuj ośrodek władzy do miasta, w którym działał.
+    pairs:
+      - [Polska Komisja Likwidacyjna, Kraków]
+      - [Tymczasowy Rząd Ludowy Republiki Polskiej, Lublin]
+      - [Naczelna Rada Ludowa, Poznań]
+      - [Komitet Narodowy Polski, Paryż]
+      - [Rada Regencyjna, Warszawa]
+
+  - id: hist-41-006
+    type: mcq
+    cke: P.XLI.1
+    info: hist-41-004
+    difficulty: 2
+    question: Kto stanął na czele Tymczasowego Rządu Ludowego Republiki Polskiej w Lublinie w listopadzie 1918 r.?
+    options:
+      - Ignacy Daszyński
+      - Wincenty Witos
+      - Jędrzej Moraczewski
+      - Ignacy Jan Paderewski
+    answer: 0
+    explanation: Rząd lubelski powołał socjalista Ignacy Daszyński. Witos kierował Polską Komisją Likwidacyjną w Krakowie.
+
+  - id: hist-41-007
+    type: card
+    cke: P.XLI.1
+    difficulty: 1
+    title: Piłsudski Naczelnikiem Państwa
+    body: |-
+      **10 listopada 1918 r.** Piłsudski, zwolniony z Magdeburga, przyjechał do Warszawy. **11 listopada** Rada Regencyjna przekazała mu **naczelne dowództwo** nad wojskiem, a **14 listopada** całą władzę i się rozwiązała. Rząd lubelski podporządkował się Piłsudskiemu.
+
+      Dekretem z **22 listopada 1918 r.** Piłsudski został **Tymczasowym Naczelnikiem Państwa**. Premierem został Jędrzej Moraczewski, a w styczniu 1919 r. **Ignacy Jan Paderewski** (rząd porozumienia z KNP). **26 stycznia 1919 r.** odbyły się wybory do **Sejmu Ustawodawczego**, który w lutym uchwalił **małą konstytucję**.
+
+  - id: hist-41-008
+    type: order
+    cke: P.XLI.1
+    info: hist-41-007
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - ogłoszenie niepodległości przez Radę Regencyjną
+      - przekazanie Piłsudskiemu dowództwa nad wojskiem
+      - dekret o Tymczasowym Naczelniku Państwa
+      - wybory do Sejmu Ustawodawczego
+      - uchwalenie małej konstytucji
+
+  - id: hist-41-009
+    type: mcq
+    cke: P.XLI.1
+    info: hist-41-007
+    difficulty: 2
+    question: Jaki był cel powołania rządu Ignacego Jana Paderewskiego w styczniu 1919 r.?
+    options:
+      - porozumienie obozu Piłsudskiego z Komitetem Narodowym Polskim uznawanym przez ententę
+      - przejęcie władzy przez Radę Regencyjną
+      - zjednoczenie Polski z Litwą w federację
+      - przygotowanie powstania wielkopolskiego
+    answer: 0
+    explanation: Bezpartyjny Paderewski, ceniony na Zachodzie, łączył obóz Piłsudskiego i KNP, co ułatwiło uznanie państwa przez ententę.
+
+  - id: hist-41-010
+    type: cloze
+    cke: P.XLI.1
+    info: hist-41-007
+    difficulty: 1
+    text: '11 listopada 1918 r. Rada Regencyjna przekazała Józefowi [[Piłsudskiemu|Piłsudski]] naczelne dowództwo nad wojskiem.'
+
+  - id: hist-41-011
+    type: card
+    cke: P.XLI.2
+    difficulty: 2
+    title: Konferencja paryska a Polska
+    body: |-
+      Polskę reprezentowali **Roman Dmowski** i **Ignacy Jan Paderewski**. Traktat wersalski (28 czerwca 1919 r.) przyznał Polsce:
+      - większość **Wielkopolski** i **Pomorze Gdańskie** (z dostępem do morza),
+      - **plebiscyty** na **Górnym Śląsku** oraz na **Warmii, Mazurach i Powiślu**.
+
+      **Gdańsk** został **Wolnym Miastem** pod opieką Ligi Narodów, z uprawnieniami Polski (m.in. unia celna, korzystanie z portu). Polska podpisała **mały traktat wersalski**, zobowiązujący do ochrony praw mniejszości narodowych. Granicy wschodniej nie ustalono.
+
+  - id: hist-41-012
+    type: mcq
+    cke: P.XLI.2
+    info: hist-41-011
+    difficulty: 2
+    question: Do czego zobowiązywał Polskę mały traktat wersalski?
+    options:
+      - do ochrony praw mniejszości narodowych
+      - do przeprowadzenia plebiscytu na Pomorzu Gdańskim
+      - do uznania niepodległości Litwy w granicach z Wilnem
+      - do płacenia reparacji Niemcom
+    answer: 0
+    explanation: Mały traktat wersalski (traktat mniejszościowy) nakładał na Polskę obowiązek ochrony praw mniejszości pod kontrolą Ligi Narodów.
+
+  - id: hist-41-013
+    type: tf
+    cke: P.XLI.2
+    info: hist-41-011
+    difficulty: 2
+    statement: Na konferencji paryskiej ustalono przebieg wschodniej granicy Polski.
+    answer: false
+    explanation: Konferencja zajmowała się granicą z Niemcami; granica wschodnia rozstrzygnęła się w wojnie z Rosją sowiecką i pokoju ryskim (1921).
+
+  - id: hist-41-014
+    type: card
+    cke: XLI.2
+    difficulty: 2
+    title: Powstanie wielkopolskie 1918–1919
+    body: |-
+      Geneza: polskie społeczeństwo Wielkopolski było dobrze zorganizowane (Naczelna Rada Ludowa, organizacje paramilitarne), a decyzja o granicy z Niemcami jeszcze nie zapadła. Iskrą był przyjazd **Paderewskiego** do Poznania.
+
+      Powstanie wybuchło **27 grudnia 1918 r.** w **Poznaniu**. Dowodzili kolejno **Stanisław Taczak** i **Józef Dowbor-Muśnicki**. Walki zakończył **rozejm w Trewirze** (16 lutego 1919 r.), który objął front wielkopolski.
+
+  - id: hist-41-015
+    type: cloze
+    cke: XLI.2
+    info: hist-41-014
+    difficulty: 1
+    text: 'Powstanie wielkopolskie wybuchło w Poznaniu [[27 grudnia|27.12]] 1918 r.'
+
+  - id: hist-41-016
+    type: mcq
+    cke: XLI.2
+    info: hist-41-014
+    difficulty: 2
+    question: Które wydarzenie stało się iskrą wybuchu powstania wielkopolskiego?
+    options:
+      - przyjazd Ignacego Jana Paderewskiego do Poznania
+      - przybycie Józefa Piłsudskiego do Warszawy
+      - podpisanie traktatu wersalskiego
+      - wynik plebiscytu na Górnym Śląsku
+    answer: 0
+    explanation: Manifestacje towarzyszące przyjazdowi Paderewskiego 27 grudnia 1918 r. przerodziły się w walki. Traktat wersalski i plebiscyt były później.
+
+  - id: hist-41-017
+    type: card
+    cke: XLI.2
+    difficulty: 2
+    title: Znaczenie powstania wielkopolskiego
+    body: |-
+      - jedno z nielicznych **zwycięskich** polskich powstań,
+      - Polacy opanowali większość Wielkopolski, co ułatwiło przyznanie jej Polsce w **traktacie wersalskim**,
+      - armia wielkopolska była dobrze wyszkolona i wsparła walki o **Lwów** oraz w **wojnie polsko-bolszewickiej**,
+      - wzmocniło pozycję polskiej delegacji na konferencji pokojowej.
+
+  - id: hist-41-018
+    type: tf
+    cke: XLI.2
+    info: hist-41-017
+    difficulty: 2
+    statement: Powstanie wielkopolskie zakończyło się klęską Polaków, a Wielkopolska pozostała w granicach Niemiec.
+    answer: false
+    explanation: Powstanie zakończyło się zwycięstwem; traktat wersalski przyznał Polsce większość Wielkopolski.
+
+  - id: hist-41-019
+    type: mcq
+    cke: XLI.2
+    info: hist-41-017
+    difficulty: 2
+    question: Na czym polegało znaczenie powstania wielkopolskiego dla walki o granice?
+    options:
+      - opanowanie regionu wzmocniło polskie starania na konferencji pokojowej, a wojsko wielkopolskie walczyło potem na innych frontach
+      - doprowadziło do przyłączenia Gdańska do Polski
+      - zapewniło Polsce cały Górny Śląsk bez plebiscytu
+      - zakończyło wojnę polsko-bolszewicką
+    answer: 0
+    explanation: Zajęcie Wielkopolski tworzyło fakty dokonane przed decyzjami konferencji, a armia wielkopolska wsparła m.in. walki o Lwów i z bolszewikami.
+
+  - id: hist-41-020
+    type: card
+    cke: P.XLI.3
+    difficulty: 2
+    title: 'Górny Śląsk: powstania i plebiscyt'
+    body: |-
+      - **I powstanie śląskie**: sierpień 1919,
+      - **II powstanie śląskie**: sierpień 1920,
+      - **plebiscyt**: **20 marca 1921 r.**, ok. 60% głosów za Niemcami, ok. 40% za Polską,
+      - **III powstanie śląskie** (maj 1921), kierowane przez **Wojciecha Korfantego**, wymusiło korzystniejszy podział.
+
+      W październiku 1921 r. Rada Ambasadorów podzieliła obszar plebiscytowy: Polska otrzymała mniejszą część terytorium (ok. 1/3), ale większość przemysłu, zwłaszcza kopalń.
+
+  - id: hist-41-021
+    type: mcq
+    cke: P.XLI.3
+    info: hist-41-020
+    difficulty: 2
+    question: Kto kierował III powstaniem śląskim w 1921 r.?
+    options:
+      - Wojciech Korfanty
+      - Józef Haller
+      - Stanisław Taczak
+      - Lucjan Żeligowski
+    answer: 0
+    explanation: Korfanty, polski komisarz plebiscytowy, stanął na czele III powstania. Taczak dowodził w powstaniu wielkopolskim, Żeligowski zajął Wilno.
+
+  - id: hist-41-022
+    type: order
+    cke: P.XLI.3
+    info: hist-41-020
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia na Górnym Śląsku chronologicznie.
+    items:
+      - I powstanie śląskie
+      - II powstanie śląskie
+      - plebiscyt
+      - III powstanie śląskie
+      - podział Górnego Śląska przez Radę Ambasadorów
+
+  - id: hist-41-023
+    type: tf
+    cke: P.XLI.3
+    info: hist-41-020
+    difficulty: 2
+    statement: Po podziale Górnego Śląska Polska otrzymała mniejszą część obszaru plebiscytowego, ale większość jego przemysłu.
+    answer: true
+    explanation: Polsce przypadła ok. 1/3 terytorium, ale z większością kopalń i hut.
+
+  - id: hist-41-024
+    type: card
+    cke: P.XLI.3
+    difficulty: 2
+    title: Pomorze oraz Warmia i Mazury
+    body: |-
+      Na mocy traktatu wersalskiego **Pomorze Gdańskie** przejęło w **styczniu i lutym 1920 r.** wojsko gen. **Józefa Hallera**. **10 lutego 1920 r.** w **Pucku** odbyły się symboliczne **zaślubiny Polski z morzem**.
+
+      **Plebiscyt na Warmii, Mazurach i Powiślu** (**11 lipca 1920 r.**) Polska przegrała zdecydowanie: odbył się w czasie ofensywy bolszewików, a większość ludności, w tym protestanccy Mazurzy, czuła się związana z Prusami. Polsce przypadły tylko niewielkie przygraniczne skrawki terenu.
+
+  - id: hist-41-025
+    type: mcq
+    cke: P.XLI.3
+    info: hist-41-024
+    difficulty: 2
+    question: Gdzie w 1920 r. odbyły się zaślubiny Polski z morzem?
+    options:
+      - w Pucku
+      - w Gdańsku
+      - w Gdyni
+      - w Helu
+    answer: 0
+    explanation: Gen. Józef Haller dokonał zaślubin z morzem 10 lutego 1920 r. w Pucku. Gdańsk był Wolnym Miastem, a budowę portu w Gdyni rozpoczęto dopiero w 1921 r.
+
+  - id: hist-41-026
+    type: tf
+    cke: P.XLI.3
+    info: hist-41-024
+    difficulty: 2
+    statement: Na wynik plebiscytu na Warmii, Mazurach i Powiślu wpłynęła trwająca wówczas ofensywa bolszewicka na Polskę.
+    answer: true
+    explanation: Głosowanie w lipcu 1920 r. odbyło się w chwili, gdy Armia Czerwona szła na Warszawę i los Polski wydawał się przesądzony.
+
+  - id: hist-41-027
+    type: card
+    cke: P.XLI.4
+    difficulty: 2
+    title: Koncepcje granicy wschodniej
+    body: |-
+      - **koncepcja inkorporacyjna** (**Roman Dmowski**, endecja): bezpośrednie przyłączenie (inkorporacja) ziem z przewagą ludności polskiej lub polską elitą i asymilacja mniejszości,
+      - **koncepcja federacyjna** (**Józef Piłsudski**): niepodległe Litwa, Białoruś i Ukraina związane z Polską federacją lub sojuszem, jako bariera oddzielająca Polskę od Rosji.
+
+  - id: hist-41-028
+    type: mcq
+    cke: P.XLI.4
+    info: hist-41-027
+    difficulty: 2
+    question: Co zakładała federacyjna koncepcja granicy wschodniej Józefa Piłsudskiego?
+    options:
+      - utworzenie związku Polski z niepodległymi Litwą, Białorusią i Ukrainą, oddzielającego Polskę od Rosji
+      - przyłączenie do Polski ziem wschodnich i asymilację ich mieszkańców
+      - przywrócenie granicy z 1772 r. w ramach jednolitego państwa polskiego
+      - przekazanie ziem wschodnich Rosji w zamian za zrzeczenie się Galicji
+    answer: 0
+    explanation: Piłsudski chciał bariery z państw sprzymierzonych z Polską. Przyłączenie i asymilację postulowała koncepcja inkorporacyjna Dmowskiego.
+
+  - id: hist-41-029
+    type: tf
+    cke: P.XLI.4
+    info: hist-41-027
+    difficulty: 1
+    statement: Koncepcję federacyjną granicy wschodniej głosił Roman Dmowski.
+    answer: false
+    explanation: Koncepcję federacyjną głosił Józef Piłsudski. Dmowski był zwolennikiem koncepcji inkorporacyjnej.
+
+  - id: hist-41-030
+    type: card
+    cke: P.XLI.4
+    difficulty: 2
+    title: Walki o Lwów i Galicję Wschodnią
+    body: |-
+      **1 listopada 1918 r.** Ukraińcy opanowali większą część **Lwowa**, który chcieli uczynić stolicą swojego państwa. Polscy mieszkańcy, w tym młodzież (**Orlęta Lwowskie**), podjęli walkę i z pomocą odsieczy Wojska Polskiego **22 listopada 1918 r.** opanowali miasto.
+
+      Wojna polsko-ukraińska trwała do **lipca 1919 r.**; wojsko polskie (wsparte m.in. Błękitną Armią) opanowało całą **Galicję Wschodnią**.
+
+  - id: hist-41-031
+    type: mcq
+    cke: P.XLI.4
+    info: hist-41-030
+    difficulty: 2
+    question: Kogo nazywano Orlętami Lwowskimi?
+    options:
+      - młodych obrońców polskiego Lwowa w walkach z Ukraińcami w 1918 r.
+      - legionistów I Brygady walczących pod Kostiuchnówką
+      - uczestników powstania wielkopolskiego
+      - lotników broniących Warszawy w 1920 r.
+    answer: 0
+    explanation: Orlęta Lwowskie to młodzież (uczniowie, studenci) walcząca o polski Lwów od listopada 1918 r.
+
+  - id: hist-41-032
+    type: tf
+    cke: P.XLI.4
+    info: hist-41-030
+    difficulty: 2
+    statement: W wyniku wojny polsko-ukraińskiej w 1919 r. wojsko polskie opanowało całą Galicję Wschodnią.
+    answer: true
+    explanation: Do lipca 1919 r. Polacy zajęli Galicję Wschodnią; jej przynależność ostatecznie uznała Rada Ambasadorów w 1923 r.
+
+  - id: hist-41-033
+    type: card
+    cke: XLI.3
+    difficulty: 2
+    title: 'Wojna polsko-bolszewicka: geneza i wyprawa kijowska'
+    body: |-
+      Geneza: bolszewicy chcieli przenieść rewolucję do Europy Zachodniej przez Polskę, a Polska dążyła do korzystnej granicy wschodniej. Pierwsze starcia nastąpiły w **lutym 1919 r.** W kwietniu 1919 r. Polacy zajęli **Wilno**.
+
+      W **kwietniu 1920 r.** Piłsudski zawarł sojusz z **Symonem Petlurą** (Ukraińska Republika Ludowa). Wojska polskie i ukraińskie ruszyły na **wyprawę kijowską** i **7 maja 1920 r.** zajęły **Kijów**. Nie udało się jednak zbudować silnej armii ukraińskiej, a bolszewicy szykowali kontrofensywę.
+
+  - id: hist-41-034
+    type: mcq
+    cke: XLI.3
+    info: hist-41-033
+    difficulty: 2
+    question: Z kim Józef Piłsudski zawarł w 1920 r. sojusz przed wyprawą kijowską?
+    options:
+      - z Symonem Petlurą
+      - z Antanasem Smetoną
+      - z Antonem Denikinem
+      - z Lwem Trockim
+    answer: 0
+    explanation: Petlura kierował Ukraińską Republiką Ludową; sojusz z nim miał doprowadzić do powstania niepodległej Ukrainy związanej z Polską.
+
+  - id: hist-41-035
+    type: tf
+    cke: XLI.3
+    info: hist-41-033
+    difficulty: 2
+    statement: Wyprawa kijowska wiązała się z koncepcją federacyjną Piłsudskiego.
+    answer: true
+    explanation: Celem było utworzenie niepodległej Ukrainy sprzymierzonej z Polską, co odpowiadało idei federacyjnej.
+
+  - id: hist-41-036
+    type: card
+    cke: XLI.3
+    difficulty: 2
+    title: Ofensywa bolszewicka 1920
+    body: |-
+      Latem 1920 r. Armia Czerwona przeszła do ofensywy: na północy front **Michaiła Tuchaczewskiego** szedł na Warszawę, na południu działała **1 Armia Konna Siemiona Budionnego**.
+
+      W Polsce powołano **Radę Obrony Państwa** i rząd **Wincentego Witosa** (obrony narodowej), trwał zaciąg ochotników. Na konferencji w **Spa** (lipiec 1920) Polska prosiła o pomoc ententę. W Białymstoku bolszewicy utworzyli **Tymczasowy Komitet Rewolucyjny Polski** (na czele z Julianem Marchlewskim), przyszły rząd sowieckiej Polski.
+
+  - id: hist-41-037
+    type: mcq
+    cke: XLI.3
+    info: hist-41-036
+    difficulty: 2
+    question: Czym był Tymczasowy Komitet Rewolucyjny Polski utworzony w 1920 r. w Białymstoku?
+    options:
+      - zalążkiem rządu sowieckiej Polski, utworzonym przez bolszewików
+      - polskim rządem obrony narodowej
+      - organem dowodzącym obroną Warszawy
+      - komisją plebiscytową na Warmii i Mazurach
+    answer: 0
+    explanation: Komitet z Marchlewskim na czele miał objąć władzę w Polsce po zwycięstwie Armii Czerwonej. Rząd obrony narodowej utworzył Witos.
+
+  - id: hist-41-038
+    type: pairs
+    cke: XLI.3
+    info: hist-41-036
+    difficulty: 2
+    prompt: Dopasuj postać do jej roli w 1920 r.
+    pairs:
+      - [Michaił Tuchaczewski, dowódca frontu bolszewickiego idącego na Warszawę]
+      - [Siemion Budionny, dowódca 1 Armii Konnej]
+      - [Wincenty Witos, premier rządu obrony narodowej]
+      - [Julian Marchlewski, przewodniczący Tymczasowego Komitetu Rewolucyjnego Polski]
+
+  - id: hist-41-039
+    type: card
+    cke: XLI.4
+    difficulty: 1
+    title: Bitwa warszawska 1920
+    body: |-
+      W dniach **13–25 sierpnia 1920 r.** pod Warszawą rozegrała się bitwa nazywana **„cudem nad Wisłą”**. Po ciężkich walkach na przedpolach stolicy (**Radzymin**, **Ossów**) **16 sierpnia** wojska polskie wyprowadziły **kontruderzenie znad Wieprza**, zaplanowane pod kierunkiem **Piłsudskiego**. Armie Tuchaczewskiego zostały rozbite. Pomogło rozszyfrowanie przez polski wywiad radiowych depesz bolszewików.
+
+      Zwycięstwo potwierdziły bitwy pod **Komarowem** (**31 sierpnia 1920**, największa bitwa kawalerii XX w.) i **nad Niemnem** (wrzesień 1920).
+
+  - id: hist-41-040
+    type: cloze
+    cke: XLI.4
+    info: hist-41-039
+    difficulty: 1
+    text: 'Bitwę warszawską z sierpnia 1920 r. nazywa się „[[cudem nad Wisłą|cud nad Wisłą]]”.'
+
+  - id: hist-41-041
+    type: mcq
+    cke: XLI.4
+    info: hist-41-039
+    difficulty: 2
+    question: Skąd wyszło polskie kontruderzenie, które przesądziło o zwycięstwie w bitwie warszawskiej?
+    options:
+      - znad Wieprza
+      - znad Niemna
+      - spod Komarowa
+      - z Pomorza
+    answer: 0
+    explanation: 16 sierpnia 1920 r. zgrupowanie znad Wieprza uderzyło na skrzydło i tyły armii Tuchaczewskiego. Bitwy pod Komarowem i nad Niemnem nastąpiły później.
+
+  - id: hist-41-042
+    type: card
+    cke: XLI.4
+    difficulty: 2
+    title: Znaczenie bitwy warszawskiej
+    body: |-
+      - **ocaliła niepodległość** Polski, która miała stać się republiką sowiecką,
+      - **zatrzymała pochód rewolucji** bolszewickiej na Europę Zachodnią (zwłaszcza na Niemcy),
+      - umożliwiła ustalenie korzystnej **granicy wschodniej** w pokoju ryskim,
+      - zaliczana do decydujących bitew w dziejach świata, umocniła autorytet Piłsudskiego.
+
+  - id: hist-41-043
+    type: tf
+    cke: XLI.4
+    info: hist-41-042
+    difficulty: 1
+    statement: Zwycięstwo w bitwie warszawskiej powstrzymało marsz Armii Czerwonej na zachód Europy.
+    answer: true
+    explanation: Klęska Tuchaczewskiego przekreśliła plany przeniesienia rewolucji przez Polskę do Niemiec i dalej na zachód.
+
+  - id: hist-41-044
+    type: mcq
+    cke: XLI.4
+    info: hist-41-042
+    difficulty: 2
+    question: Które stwierdzenie trafnie ocenia znaczenie bitwy warszawskiej?
+    options:
+      - ocaliła niepodległość Polski i zatrzymała pochód rewolucji na zachód
+      - przyniosła Polsce Wilno i Wileńszczyznę bez dalszych walk
+      - doprowadziła do upadku władzy bolszewików w Rosji
+      - zakończyła się zajęciem Moskwy przez wojsko polskie
+    answer: 0
+    explanation: Bitwa uratowała państwo polskie, ale nie obaliła bolszewików; sprawa Wilna rozstrzygnęła się osobno (akcja Żeligowskiego).
+
+  - id: hist-41-045
+    type: card
+    cke: P.XLI.4
+    difficulty: 2
+    title: Pokój ryski 1921
+    body: |-
+      Rozejm zawarto w październiku 1920 r., a **pokój w Rydze** podpisano **18 marca 1921 r.** (z Rosją sowiecką i Ukrainą sowiecką). Postanowienia:
+      - granica wschodnia przebiegała kilkadziesiąt kilometrów na zachód od **Mińska**, który pozostał po stronie sowieckiej,
+      - strona sowiecka miała zwrócić zagrabione **dobra kultury** i wypłacić **30 mln rubli w złocie** (zobowiązań w dużej części nie wykonano).
+
+      Oznaczało to koniec koncepcji federacyjnej: Ukrainę i Białoruś podzielono między Polskę a państwo sowieckie, a sojusznicy Petlury zostali bez państwa.
+
+  - id: hist-41-046
+    type: cloze
+    cke: P.XLI.4
+    info: hist-41-045
+    difficulty: 1
+    text: 'Wojnę polsko-bolszewicką zakończył pokój podpisany w [[Rydze|Ryga]] w 1921 r.'
+
+  - id: hist-41-047
+    type: mcq
+    cke: XLI.3
+    info: hist-41-045
+    difficulty: 3
+    question: Jakie znaczenie miał pokój ryski dla kwestii ukraińskiej?
+    options:
+      - Ukraina została podzielona między Polskę a państwo sowieckie, co przekreśliło plan niepodległej Ukrainy sprzymierzonej z Polską.
+      - Polska uznała niepodległą Ukraińską Republikę Ludową Petlury w granicach z Kijowem.
+      - Cała Ukraina weszła w skład Polski na zasadzie autonomii.
+      - O przynależności Ukrainy miał rozstrzygnąć plebiscyt pod nadzorem Ligi Narodów.
+    answer: 0
+    explanation: W Rydze Polska zawarła pokój także z Ukrainą sowiecką; ziemie ukraińskie podzielono, a koncepcja federacyjna upadła.
+
+  - id: hist-41-048
+    type: card
+    cke: XLI.5
+    difficulty: 2
+    title: Spór o Wilno i granica z Litwą
+    body: |-
+      Litwa uważała **Wilno** za swoją stolicę, choć mieszkali w nim głównie Polacy i Żydzi. W lipcu 1920 r. bolszewicy zajęli Wilno i przekazali je Litwie.
+
+      Po bitwie warszawskiej, w **październiku 1920 r.**, gen. **Lucjan Żeligowski** z ukrytą zgodą Piłsudskiego pozorował „bunt” i zajął Wilno; utworzono **Litwę Środkową**. W **1922 r.** jej sejm uchwalił przyłączenie do Polski. Litwa tego nie uznała i aż do 1938 r. nie utrzymywała z Polską stosunków dyplomatycznych.
+
+  - id: hist-41-049
+    type: mcq
+    cke: XLI.5
+    info: hist-41-048
+    difficulty: 2
+    question: Kto w październiku 1920 r. zajął Wilno, tworząc Litwę Środkową?
+    options:
+      - gen. Lucjan Żeligowski
+      - gen. Józef Haller
+      - gen. Józef Dowbor-Muśnicki
+      - Wojciech Korfanty
+    answer: 0
+    explanation: Żeligowski upozorował bunt podległych mu oddziałów, aby Polska formalnie nie odpowiadała za zajęcie Wilna.
+
+  - id: hist-41-050
+    type: tf
+    cke: XLI.5
+    info: hist-41-048
+    difficulty: 2
+    statement: Po przyłączeniu Wileńszczyzny do Polski Litwa szybko nawiązała z Polską stosunki dyplomatyczne.
+    answer: false
+    explanation: Litwa nie uznała utraty Wilna i do 1938 r. nie utrzymywała z Polską stosunków dyplomatycznych.
+
+  - id: hist-41-051
+    type: card
+    cke: XLI.5
+    difficulty: 2
+    title: Granica z Czechosłowacją
+    body: |-
+      Spór dotyczył **Śląska Cieszyńskiego**, **Spisza** i **Orawy**. W **listopadzie 1918 r.** lokalne rady narodowe (polska i czeska) tymczasowo podzieliły Śląsk Cieszyński, ale w **styczniu 1919 r.** wojska czechosłowackie zaatakowały polską część.
+
+      **28 lipca 1920 r.**, gdy Polska walczyła z bolszewikami, **Rada Ambasadorów** podzieliła sporne ziemie. Granica na Śląsku Cieszyńskim biegła wzdłuż rzeki **Olzy**: zachodnia część (**Zaolzie**), z licznymi Polakami i przemysłem, przypadła Czechosłowacji. Polska otrzymała niewielkie części Spisza i Orawy.
+
+  - id: hist-41-052
+    type: mcq
+    cke: XLI.5
+    info: hist-41-051
+    difficulty: 2
+    question: Dlaczego decyzja Rady Ambasadorów z lipca 1920 r. w sprawie Śląska Cieszyńskiego została w Polsce uznana za krzywdzącą?
+    options:
+      - Zaolzie, zamieszkane przez wielu Polaków i bogate w przemysł, przypadło Czechosłowacji.
+      - Cały Śląsk Cieszyński przyznano Niemcom.
+      - Polska utraciła na rzecz Czechosłowacji cały Spisz i Orawę oraz Kraków.
+      - Śląsk Cieszyński został Wolnym Miastem pod opieką Ligi Narodów.
+    answer: 0
+    explanation: Granica na Olzie oddała Czechosłowacji Zaolzie z dużą polską ludnością. Decyzję podjęto, gdy Polska była osłabiona wojną z bolszewikami.
+
+  - id: hist-41-053
+    type: cloze
+    cke: XLI.5
+    info: hist-41-051
+    difficulty: 2
+    text: 'Granica polsko-czechosłowacka na Śląsku Cieszyńskim biegła wzdłuż rzeki [[Olzy|Olza]].'
+
+  - id: hist-41-054
+    type: card
+    cke: P.XLI.5
+    difficulty: 2
+    title: 'I i II Rzeczpospolita: porównanie terytorium'
+    body: |-
+      - **I Rzeczpospolita** przed I rozbiorem (1772): ok. **730 tys. km²** (tyle łącznie zabrały trzy rozbiory),
+      - **II Rzeczpospolita**: ok. **390 tys. km²**, czyli nieco ponad połowa.
+
+      II RP nie objęła m.in. ziem dawnego Wielkiego Księstwa Litewskiego i Ukrainy położonych dalej na wschód (np. Mińska) ani Gdańska. Objęła za to część **Górnego Śląska**, który nie należał do I Rzeczypospolitej. Dostęp do morza był wąski (Pomorze Gdańskie).
+
+  - id: hist-41-055
+    type: tf
+    cke: P.XLI.5
+    info: hist-41-054
+    difficulty: 2
+    statement: Górny Śląsk z Katowicami należał zarówno do I, jak i do II Rzeczypospolitej.
+    answer: false
+    explanation: Górny Śląsk nie wchodził w skład I Rzeczypospolitej; część tego regionu przyłączono do Polski dopiero w 1922 r.
+
+  - id: hist-41-056
+    type: mcq
+    cke: P.XLI.5
+    info: hist-41-054
+    difficulty: 2
+    question: Które miasto należało do I Rzeczypospolitej w 1772 r., ale znalazło się poza granicami II Rzeczypospolitej?
+    options:
+      - Mińsk
+      - Wilno
+      - Lwów
+      - Katowice
+    answer: 0
+    explanation: Mińsk pozostał po pokoju ryskim po stronie sowieckiej. Wilno i Lwów należały do obu Rzeczypospolitych, a Katowice tylko do II RP.
+
+  - id: hist-41-057
+    type: card
+    cke: XLI.6
+    difficulty: 2
+    title: Upamiętnienie walk o niepodległość
+    body: |-
+      - **Grób Nieznanego Żołnierza** w Warszawie (pod kolumnadą Pałacu Saskiego): **2 listopada 1925 r.** złożono w nim szczątki nieznanego obrońcy Lwowa, przeniesione z cmentarza Orląt; trumnę wybrała Jadwiga Zarugiewiczowa, matka poległego żołnierza,
+      - **Cmentarz Obrońców Lwowa (Orląt Lwowskich)**: miejsce spoczynku obrońców Lwowa z lat 1918–1920,
+      - **Muzeum Powstań Śląskich** w **Świętochłowicach**,
+      - **Muzeum Powstania Wielkopolskiego 1918–1919** w **Poznaniu** (w Odwachu na Starym Rynku).
+
+  - id: hist-41-058
+    type: mcq
+    cke: XLI.6
+    info: hist-41-057
+    difficulty: 2
+    question: Skąd pochodziły szczątki żołnierza złożone w 1925 r. w Grobie Nieznanego Żołnierza w Warszawie?
+    options:
+      - z cmentarza obrońców Lwowa
+      - z pola bitwy pod Radzyminem
+      - z cmentarza powstańców wielkopolskich w Poznaniu
+      - z pola bitwy pod Kostiuchnówką
+    answer: 0
+    explanation: Szczątki nieznanego obrońcy Lwowa ekshumowano na cmentarzu Orląt Lwowskich i 2 listopada 1925 r. złożono pod kolumnadą Pałacu Saskiego.
+
+  - id: hist-41-059
+    type: pairs
+    cke: XLI.6
+    info: hist-41-057
+    difficulty: 2
+    prompt: Dopasuj miejsce pamięci do miasta.
+    pairs:
+      - [Grób Nieznanego Żołnierza, Warszawa]
+      - [Cmentarz Obrońców Lwowa, Lwów]
+      - [Muzeum Powstań Śląskich, Świętochłowice]
+      - [Muzeum Powstania Wielkopolskiego 1918–1919, Poznań]

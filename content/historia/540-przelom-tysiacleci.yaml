@@ -1,0 +1,404 @@
+# Historia (matura, poziom rozszerzony): świat na przełomie tysiącleci.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-przelom-tysiacleci
+subject: historia
+title: Świat na przełomie tysiącleci
+cke: LIV. Świat na przełomie tysiącleci.
+order: 540
+items:
+  # P.LIV.1 przemiany 1989–1991
+  - id: hist-54-001
+    type: card
+    cke: P.LIV.1
+    difficulty: 2
+    title: Gorbaczow i kryzys bloku wschodniego
+    body: |-
+      W latach 80. ZSRS pogrążał się w kryzysie gospodarczym, kosztownym wyścigu zbrojeń z USA i wojnie w Afganistanie.
+
+      Od **1985 r.** przywódca ZSRS **Michaił Gorbaczow** prowadził reformy: **pierestrojkę** (przebudowa gospodarki) i **głasnost** (jawność, ograniczenie cenzury). Odszedł od doktryny Breżniewa: ZSRS nie interweniował zbrojnie, gdy w 1989 r. upadały rządy komunistyczne w Europie Środkowej.
+
+  - id: hist-54-002
+    type: pairs
+    cke: P.LIV.1
+    info: hist-54-001
+    difficulty: 2
+    prompt: Połącz pojęcie z jego znaczeniem.
+    pairs:
+      - ['pierestrojka', 'przebudowa gospodarki i systemu w ZSRS']
+      - ['głasnost', 'jawność życia publicznego, złagodzenie cenzury']
+      - ['doktryna Breżniewa', 'prawo do interwencji w państwach bloku']
+
+  - id: hist-54-003
+    type: tf
+    cke: P.LIV.1
+    info: hist-54-001
+    difficulty: 2
+    statement: 'W 1989 r. ZSRS pod rządami Gorbaczowa wysłał wojska, aby powstrzymać upadek komunizmu w Europie Środkowej.'
+    answer: false
+    explanation: 'Gorbaczow odstąpił od doktryny Breżniewa i nie interweniował. Dzięki temu przemiany w Polsce, na Węgrzech, w NRD i Czechosłowacji przebiegły pokojowo.'
+
+  - id: hist-54-004
+    type: card
+    cke: P.LIV.1
+    difficulty: 2
+    title: Jesień Ludów 1989
+    body: |-
+      - **Polska**: obrady **Okrągłego Stołu** (od lutego do kwietnia 1989), częściowo wolne wybory **4 czerwca 1989 r.**, rząd **Tadeusza Mazowieckiego**,
+      - **Węgry**: porozumienie władz z opozycją, otwarcie granicy z Austrią (1989),
+      - **NRD**: masowe ucieczki na Zachód i demonstracje; **9 listopada 1989 r.** otwarto **mur berliński**; **3 października 1990 r.** zjednoczenie Niemiec,
+      - **Czechosłowacja**: **aksamitna rewolucja** (listopad 1989), prezydentem został **Václav Havel**,
+      - **Bułgaria**: odsunięcie Todora Żiwkowa (listopad 1989),
+      - **Rumunia**: krwawa rewolucja w grudniu 1989 r., rozstrzelanie **Nicolae Ceaușescu**.
+
+  - id: hist-54-005
+    type: pairs
+    cke: P.LIV.1
+    info: hist-54-004
+    difficulty: 2
+    prompt: Połącz państwo z wydarzeniem Jesieni Ludów.
+    pairs:
+      - ['NRD', 'otwarcie muru berlińskiego']
+      - ['Czechosłowacja', 'aksamitna rewolucja']
+      - ['Rumunia', 'krwawe obalenie Ceaușescu']
+      - ['Polska', 'obrady Okrągłego Stołu']
+
+  - id: hist-54-006
+    type: order
+    cke: P.LIV.1
+    info: hist-54-004
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - wybory do Sejmu i Senatu w Polsce
+      - otwarcie muru berlińskiego
+      - zjednoczenie Niemiec
+      - rozpad Związku Sowieckiego
+    explanation: '4 czerwca 1989, 9 listopada 1989, 3 października 1990, grudzień 1991.'
+
+  - id: hist-54-007
+    type: cloze
+    cke: P.LIV.1
+    info: hist-54-004
+    difficulty: 1
+    text: 'Mur berliński otwarto w [[1989]] r., a Niemcy zjednoczyły się w [[1990]] r.'
+
+  - id: hist-54-008
+    type: card
+    cke: P.LIV.1
+    difficulty: 2
+    title: Rozpad ZSRS
+    body: |-
+      Republiki sowieckie zaczęły ogłaszać niepodległość; pierwsza była **Litwa (11 marca 1990 r.)**. W 1991 r. rozwiązano **RWPG** i **Układ Warszawski**.
+
+      W **sierpniu 1991 r.** twardogłowi komuniści próbowali obalić Gorbaczowa (**pucz Janajewa**); opór pokierował **Borys Jelcyn**. Po klęsce puczu przywódcy Rosji, Ukrainy i Białorusi podpisali **układ białowieski (8 grudnia 1991 r.)** o rozwiązaniu ZSRS i utworzeniu **Wspólnoty Niepodległych Państw**. **25 grudnia 1991 r.** Gorbaczow ustąpił, a następnego dnia ZSRS formalnie przestał istnieć.
+
+  - id: hist-54-009
+    type: mcq
+    cke: P.LIV.1
+    info: hist-54-008
+    difficulty: 2
+    question: Który akt z grudnia 1991 r. stwierdzał rozwiązanie ZSRS i tworzył Wspólnotę Niepodległych Państw?
+    options:
+      - układ białowieski
+      - układ o rozwiązaniu RWPG
+      - porozumienie z Dayton
+      - traktat z Maastricht
+    answer: 0
+    explanation: 'Przywódcy Rosji, Ukrainy i Białorusi podpisali go w Puszczy Białowieskiej 8 grudnia 1991 r. Porozumienie z Dayton (1995) zakończyło wojnę w Bośni.'
+
+  - id: hist-54-010
+    type: tf
+    cke: P.LIV.1
+    info: hist-54-008
+    difficulty: 2
+    statement: 'Pierwszą republiką sowiecką, która ogłosiła niepodległość, była Litwa.'
+    answer: true
+    explanation: 'Litwa ogłosiła niepodległość 11 marca 1990 r. Moskwa próbowała ją powstrzymać blokadą gospodarczą i użyciem wojska w Wilnie w styczniu 1991 r.'
+
+  # LIV.1 porównanie obalania komunizmu i transformacji
+  - id: hist-54-011
+    type: card
+    cke: LIV.1
+    difficulty: 3
+    title: Drogi obalania komunizmu
+    body: |-
+      - **negocjacje władzy z opozycją** (okrągły stół): **Polska** i **Węgry**; przemiana stopniowa, kompromisowa,
+      - **masowe pokojowe demonstracje**, pod których naciskiem władza ustępuje: **NRD**, **Czechosłowacja**,
+      - **zmiana przeprowadzona w łonie partii** (odsunięcie przywódcy przez kolegów): **Bułgaria**,
+      - **gwałtowna rewolucja** z ofiarami: **Rumunia**.
+
+      Wspólne: brak sowieckiej interwencji, kryzys gospodarczy, efekt domina (przykład sąsiadów).
+
+  - id: hist-54-012
+    type: mcq
+    cke: LIV.1
+    info: hist-54-011
+    difficulty: 3
+    question: W którym państwie obalenie komunizmu w 1989 r. przebiegło w sposób najbardziej gwałtowny, z wieloma ofiarami?
+    options:
+      - w Rumunii
+      - w Czechosłowacji
+      - na Węgrzech
+      - w Bułgarii
+    answer: 0
+    explanation: 'W Rumunii w grudniu 1989 r. walki pochłonęły ponad tysiąc ofiar, a Ceaușescu został rozstrzelany. W pozostałych państwach przemiany były pokojowe.'
+
+  - id: hist-54-013
+    type: tf
+    cke: LIV.1
+    info: hist-54-011
+    difficulty: 2
+    statement: 'Podobnie jak w Polsce, na Węgrzech przejście od komunizmu do demokracji poprzedziły rozmowy władz z opozycją przy okrągłym stole.'
+    answer: true
+    explanation: 'Na Węgrzech w 1989 r. obradował Narodowy Okrągły Stół. W NRD i Czechosłowacji decydujące były masowe demonstracje.'
+
+  - id: hist-54-014
+    type: card
+    cke: LIV.1
+    difficulty: 3
+    title: Transformacja ustrojowa
+    body: |-
+      **Polityka**: wolne wybory, wielopartyjność, demokracja parlamentarna.
+
+      **Gospodarka**: przejście do **gospodarki rynkowej**, **prywatyzacja**, uwolnienie cen. W Polsce zastosowano **„terapię szokową”** (**plan Balcerowicza**, od 1 stycznia 1990 r.): szybkie zahamowanie hiperinflacji, ale wzrost bezrobocia i upadek wielu zakładów.
+
+      **Polityka zagraniczna**: zwrot ku **NATO** i **Wspólnotom Europejskim**.
+
+  - id: hist-54-015
+    type: mcq
+    cke: LIV.1
+    info: hist-54-014
+    difficulty: 2
+    question: Który był bezpośredni negatywny skutek społeczny „terapii szokowej” w Polsce na początku lat 90.?
+    options:
+      - wzrost bezrobocia
+      - hiperinflacja
+      - puste półki w sklepach
+      - kartki na żywność
+    answer: 0
+    explanation: 'Plan Balcerowicza zahamował hiperinflację i zlikwidował niedobory towarów, ale upadek nierentownych zakładów państwowych spowodował masowe bezrobocie. Hiperinflacja, kartki i puste półki to cechy schyłku PRL.'
+
+  # P.LIV.2 integracja i dezintegracja
+  - id: hist-54-016
+    type: card
+    cke: P.LIV.2
+    difficulty: 2
+    title: Poszerzanie NATO i Unii Europejskiej
+    body: |-
+      - **NATO**: **1999** Polska, Czechy, Węgry; **2004** m.in. Litwa, Łotwa, Estonia, Słowacja, Słowenia, Rumunia, Bułgaria; później kolejne państwa (np. Finlandia 2023, Szwecja 2024).
+      - **Unia Europejska**: **1 maja 2004 r.** przystąpiło dziesięć państw, w tym **Polska**, Czechy, Słowacja, Węgry, Litwa, Łotwa, Estonia, Słowenia, Cypr i Malta; **2007** Rumunia i Bułgaria; **2013** Chorwacja.
+
+  - id: hist-54-017
+    type: pairs
+    cke: P.LIV.2
+    info: hist-54-016
+    difficulty: 1
+    prompt: Połącz wydarzenie z rokiem.
+    pairs:
+      - ['przystąpienie Polski do NATO', '1999']
+      - ['przystąpienie Polski do Unii Europejskiej', '2004']
+      - ['przystąpienie Rumunii i Bułgarii do UE', '2007']
+
+  - id: hist-54-018
+    type: tf
+    cke: P.LIV.2
+    info: hist-54-016
+    difficulty: 2
+    statement: 'Polska przystąpiła do NATO i do Unii Europejskiej w tym samym roku.'
+    answer: false
+    explanation: 'Do NATO Polska weszła w 1999 r. (razem z Czechami i Węgrami), a do Unii Europejskiej w 2004 r.'
+
+  - id: hist-54-019
+    type: card
+    cke: P.LIV.2
+    difficulty: 2
+    title: Rozpad Jugosławii
+    body: |-
+      Po śmierci Tity (1980) narastały konflikty narodowościowe. W **1991 r.** niepodległość ogłosiły **Słowenia** i **Chorwacja**, w **1992 r.** **Bośnia i Hercegowina**. Serbia (Slobodan Miloševič) walczyła o utrzymanie wpływów i serbskich terenów.
+
+      **Wojna w Bośni (1992–1995)** przyniosła czystki etniczne; w **Srebrenicy (1995)** Serbowie bośniaccy zamordowali ok. 8 tys. muzułmańskich mężczyzn. Wojnę zakończył **układ z Dayton (1995)**. W **1999 r.** NATO bombardowało Jugosławię w obronie Albańczyków w **Kosowie**.
+
+  - id: hist-54-020
+    type: mcq
+    cke: P.LIV.2
+    info: hist-54-019
+    difficulty: 2
+    question: Które porozumienie zakończyło wojnę w Bośni i Hercegowinie?
+    options:
+      - układ z Dayton z 1995 r.
+      - porozumienia z Oslo z 1993 r.
+      - układ białowieski z 1991 r.
+      - traktat z Maastricht z 1992 r.
+    answer: 0
+    explanation: 'Układ wynegocjowany w Dayton (USA) i podpisany w 1995 r. utworzył Bośnię i Hercegowinę złożoną z federacji muzułmańsko-chorwackiej i Republiki Serbskiej.'
+
+  - id: hist-54-021
+    type: tf
+    cke: P.LIV.2
+    info: hist-54-019
+    difficulty: 2
+    statement: 'W 1999 r. NATO przeprowadziło operację lotniczą przeciw Jugosławii w obronie Albańczyków z Kosowa.'
+    answer: true
+    explanation: 'Celem było powstrzymanie czystek etnicznych w Kosowie prowadzonych przez siły serbskie. Kosowo ogłosiło niepodległość w 2008 r.'
+
+  - id: hist-54-022
+    type: card
+    cke: P.LIV.2
+    difficulty: 2
+    title: Inne procesy dezintegracyjne
+    body: |-
+      - **rozpad Czechosłowacji**: pokojowy podział na **Czechy i Słowację** z dniem **1 stycznia 1993 r.** (tzw. aksamitny rozwód),
+      - **rozpad ZSRS** na 15 państw (1991),
+      - **brexit**: w referendum w **2016 r.** Brytyjczycy opowiedzieli się za wyjściem z UE; Wielka Brytania opuściła Unię **31 stycznia 2020 r.**,
+      - ruchy separatystyczne w państwach UE (np. Katalonia, Szkocja).
+
+  - id: hist-54-023
+    type: mcq
+    cke: P.LIV.2
+    info: hist-54-022
+    difficulty: 2
+    question: Który rozpad państwa w Europie po 1989 r. przebiegł w sposób całkowicie pokojowy?
+    options:
+      - rozpad Czechosłowacji
+      - rozpad Jugosławii
+      - oderwanie Kosowa od Serbii
+      - oderwanie Krymu od Ukrainy
+    answer: 0
+    explanation: 'Czechy i Słowacja rozdzieliły się 1 stycznia 1993 r. na mocy decyzji parlamentu, bez walk. Rozpadowi Jugosławii i oderwaniu Kosowa towarzyszyły wojny, a Krym zaanektowała siłą Rosja w 2014 r.'
+
+  - id: hist-54-024
+    type: cloze
+    cke: P.LIV.2
+    info: hist-54-022
+    difficulty: 2
+    text: 'Wielka Brytania opuściła Unię Europejską w [[2020]] r. po referendum przeprowadzonym w [[2016]] r.'
+
+  # LIV.2 Chiny
+  - id: hist-54-025
+    type: card
+    cke: LIV.2
+    difficulty: 2
+    title: Reformy Deng Xiaopinga
+    body: |-
+      Po śmierci Mao (1976) władzę przejął **Deng Xiaoping**. Od **1978 r.** wprowadzał reformy gospodarcze: rodzinne gospodarstwa rolne zamiast komun, **specjalne strefy ekonomiczne** otwarte dla kapitału zagranicznego, dopuszczenie prywatnej przedsiębiorczości. Powstała **„socjalistyczna gospodarka rynkowa”**.
+
+      Reformy nie objęły polityki: partia komunistyczna zachowała monopol władzy. W **czerwcu 1989 r.** wojsko krwawo stłumiło protest studentów na **placu Tiananmen** w Pekinie.
+
+  - id: hist-54-026
+    type: tf
+    cke: LIV.2
+    info: hist-54-025
+    difficulty: 2
+    statement: 'Reformy Deng Xiaopinga połączyły elementy gospodarki rynkowej z utrzymaniem monopolu władzy partii komunistycznej.'
+    answer: true
+    explanation: 'Chiny otworzyły się na rynek i kapitał zagraniczny, ale nie dopuściły demokratyzacji, czego dowodem było stłumienie protestów na placu Tiananmen (1989).'
+
+  - id: hist-54-027
+    type: mcq
+    cke: LIV.2
+    info: hist-54-025
+    difficulty: 2
+    question: Co wydarzyło się na placu Tiananmen w Pekinie w czerwcu 1989 r.?
+    options:
+      - wojsko krwawo stłumiło demonstracje studentów domagających się demokratyzacji
+      - Mao Zedong proklamował Chińską Republikę Ludową
+      - rozpoczęła się rewolucja kulturalna
+      - Chiny przejęły Hongkong od Wielkiej Brytanii
+    answer: 0
+    explanation: 'ChRL proklamowano w 1949 r., rewolucja kulturalna zaczęła się w 1966 r., a Hongkong wrócił do Chin w 1997 r.'
+
+  - id: hist-54-028
+    type: card
+    cke: LIV.2
+    difficulty: 2
+    title: Rosnące znaczenie Chin
+    body: |-
+      Przyczyny wzrostu znaczenia Chin:
+      - wieloletni bardzo szybki **wzrost gospodarczy**; Chiny stały się „fabryką świata” opartą na eksporcie,
+      - ogromna liczba ludności (rynek i tania siła robocza),
+      - wejście do **Światowej Organizacji Handlu (2001)**,
+      - odzyskanie **Hongkongu (1997)** na zasadzie „jeden kraj, dwa systemy”,
+      - rozbudowa armii i inwestycje zagraniczne (**Nowy Jedwabny Szlak**, od 2013 r.); stałe miejsce z prawem weta w Radzie Bezpieczeństwa ONZ.
+
+      Chiny są dziś drugą gospodarką świata i głównym rywalem USA.
+
+  - id: hist-54-029
+    type: pairs
+    cke: LIV.2
+    info: hist-54-028
+    difficulty: 2
+    prompt: Połącz wydarzenie z dziejów Chin z rokiem.
+    pairs:
+      - ['początek reform Deng Xiaopinga', '1978']
+      - ['przejęcie Hongkongu', '1997']
+      - ['wejście do Światowej Organizacji Handlu', '2001']
+
+  - id: hist-54-030
+    type: cloze
+    cke: LIV.2
+    info: hist-54-028
+    difficulty: 2
+    text: 'Hongkong wrócił do Chin w 1997 r. na zasadzie „jeden kraj, dwa [[systemy]]”.'
+
+  # LIV.3 nowe zagrożenia dla ładu międzynarodowego
+  - id: hist-54-031
+    type: card
+    cke: LIV.3
+    difficulty: 2
+    title: Nowe zagrożenia dla ładu międzynarodowego
+    body: |-
+      - **terroryzm międzynarodowy** (zamachy z 11 września 2001 r.),
+      - **proliferacja broni jądrowej**: programy Korei Północnej i Iranu,
+      - **państwa upadłe**, w których władza centralna nie kontroluje terytorium (np. Somalia), wojny domowe (np. Syria od 2011 r.),
+      - **cyberataki** i dezinformacja, **wojna hybrydowa**,
+      - **rywalizacja mocarstw** (USA i Chiny) i rewizjonizm Rosji.
+
+  - id: hist-54-032
+    type: flashcard
+    cke: LIV.3
+    info: hist-54-031
+    difficulty: 2
+    front: Proliferacja broni jądrowej
+    back: 'Rozprzestrzenianie się broni jądrowej na kolejne państwa (np. program Korei Północnej). Ogranicza ją układ o nierozprzestrzenianiu broni jądrowej (1968).'
+
+  - id: hist-54-033
+    type: flashcard
+    cke: LIV.3
+    info: hist-54-031
+    difficulty: 2
+    front: Państwo upadłe
+    back: 'Państwo, którego władze nie kontrolują własnego terytorium ani nie zapewniają podstawowego bezpieczeństwa (np. Somalia); bywa schronieniem dla terrorystów i przestępców.'
+
+  - id: hist-54-034
+    type: card
+    cke: LIV.3
+    difficulty: 2
+    title: Agresywna polityka Rosji
+    body: |-
+      Rosja pod rządami **Władimira Putina** dąży do odbudowy strefy wpływów na obszarze dawnego ZSRS:
+      - **2008**: wojna z **Gruzją**,
+      - **2014**: aneksja **Krymu** i wsparcie separatystów w **Donbasie**,
+      - **24 lutego 2022 r.**: pełnoskalowa **inwazja na Ukrainę**, największa wojna w Europie od 1945 r.
+
+      Zachód odpowiedział sankcjami i pomocą dla Ukrainy; do NATO przystąpiły Finlandia i Szwecja.
+
+  - id: hist-54-035
+    type: order
+    cke: LIV.3
+    info: hist-54-034
+    difficulty: 2
+    prompt: Ułóż w kolejności chronologicznej działania zbrojne Rosji.
+    items:
+      - wojna z Gruzją
+      - aneksja Krymu
+      - pełnoskalowa inwazja na Ukrainę
+    explanation: '2008, 2014, 2022.'
+
+  - id: hist-54-036
+    type: tf
+    cke: LIV.3
+    info: hist-54-034
+    difficulty: 1
+    statement: 'Rosja zaanektowała Krym w 2014 r.'
+    answer: true
+    explanation: 'Po zajęciu półwyspu przez wojska rosyjskie przeprowadzono nieuznane przez społeczność międzynarodową „referendum” i włączono Krym do Rosji.'

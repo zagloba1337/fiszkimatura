@@ -13,7 +13,7 @@ describe('wyzwanie', () => {
       { subjects: ['matematyka', 'polski', 'angielski', 'fizyka', 'geografia', 'biologia', 'chemia'] as const, count: 20 as const },
       { subjects: ['chemia'] as const, count: 15 as const },
     ]) {
-      for (const seed of [0, 1, 77_777, SEED_RANGE - 1]) {
+      for (const seed of [0, 1, 33_333, SEED_RANGE - 1]) {
         const c = encodeChallenge({ ...s, subjects: [...s.subjects] }, seed);
         expect(c.code).toMatch(/^[0-9A-HJKMNP-TV-Z]{8}$/);
         const d = decodeChallenge(c.code)!;
@@ -32,6 +32,14 @@ describe('wyzwanie', () => {
     expect(old.count).toBe(10);
     expect(old.topicId).toBe(topicsOf('fizyka')[1].id);
     expect(challengeQuestions(old)).toHaveLength(10);
+  });
+
+  it('kody z wersji 1 (biologia i chemia, przed historią i WOS) dalej działają', () => {
+    const v1 = decodeChallenge('E00G-471X')!;
+    expect(v1.subjects).toEqual(['biologia', 'chemia']);
+    expect(v1.count).toBe(15);
+    expect(v1.seed).toBe(4321);
+    expect(challengeQuestions(v1)).toHaveLength(15);
   });
 
   it('kod można wpisać byle jak (małe litery, myślnik, O zamiast 0), a literówkę wykrywa', () => {

@@ -1,0 +1,422 @@
+# Historia (matura, poziom rozszerzony): dział XIV podstawy programowej, odkrycia geograficzne i europejski kolonializm.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-odkrycia-geograficzne
+subject: historia
+title: Odkrycia geograficzne i kolonializm
+cke: 'XIV. Odkrycia geograficzne i europejski kolonializm doby nowożytnej'
+order: 140
+items:
+  - id: hist-14-001
+    type: card
+    cke: P.XIV.1
+    difficulty: 1
+    title: Przyczyny wypraw odkrywczych
+    body: |-
+      - **Gospodarcze**: popyt na **przyprawy** i towary ze Wschodu, sprowadzane drogo przez pośredników (Arabowie, Wenecjanie); brak **złota i srebra** w Europie; Turcy panujący nad szlakami na wschodzie Morza Śródziemnego.
+      - **Religijne**: chęć szerzenia chrześcijaństwa.
+      - **Poznawcze**: ciekawość świata, przekonanie o **kulistości Ziemi**.
+      - **Techniczne**: **karawela**, **kompas**, **astrolabium**, dokładniejsze mapy.
+
+  - id: hist-14-002
+    type: mcq
+    cke: P.XIV.1
+    info: hist-14-001
+    difficulty: 1
+    question: Która z wymienionych była gospodarczą przyczyną wypraw odkrywczych?
+    options:
+      - chęć ominięcia pośredników w handlu przyprawami
+      - chęć szerzenia chrześcijaństwa
+      - przekonanie o kulistości Ziemi
+      - wynalezienie karaweli
+    answer: 0
+    explanation: Pozostałe odpowiedzi to przyczyny religijna, poznawcza i techniczna.
+
+  - id: hist-14-003
+    type: pairs
+    cke: P.XIV.1
+    info: hist-14-001
+    difficulty: 1
+    prompt: Dopasuj wynalazek do jego zastosowania w żegludze.
+    pairs:
+      - ['kompas', 'wyznaczanie kierunków świata']
+      - ['astrolabium', 'określanie położenia statku według ciał niebieskich']
+      - ['karawela', 'zwrotny statek do dalekich rejsów oceanicznych']
+
+  - id: hist-14-004
+    type: card
+    cke: P.XIV.1
+    difficulty: 1
+    title: Wyprawy portugalskie
+    body: |-
+      Portugalczycy, wspierani przez księcia **Henryka Żeglarza**, posuwali się wzdłuż wybrzeży Afryki, szukając drogi morskiej do Indii:
+      - **Bartłomiej Diaz** (**1488**) opłynął **Przylądek Dobrej Nadziei**,
+      - **Vasco da Gama** (**1498**) dotarł opływając Afrykę do **Indii** (Kalikat),
+      - **Pedro Cabral** (**1500**) dotarł do **Brazylii**.
+
+  - id: hist-14-005
+    type: pairs
+    cke: P.XIV.1
+    info: hist-14-004
+    difficulty: 1
+    prompt: Dopasuj żeglarza do jego dokonania.
+    pairs:
+      - ['Bartłomiej Diaz', 'opłynięcie Przylądka Dobrej Nadziei']
+      - ['Vasco da Gama', 'dotarcie drogą morską do Indii']
+      - ['Pedro Cabral', 'dotarcie do Brazylii']
+
+  - id: hist-14-006
+    type: cloze
+    cke: P.XIV.1
+    info: hist-14-004
+    difficulty: 1
+    text: 'Vasco da Gama dotarł drogą morską do Indii w [[1498]] r., opływając [[Afrykę|Afryka]].'
+
+  - id: hist-14-007
+    type: card
+    cke: P.XIV.1
+    difficulty: 1
+    title: Wyprawy w służbie Hiszpanii
+    body: |-
+      - **Krzysztof Kolumb**, szukając drogi do Indii na zachód, dopłynął **12 października 1492** r. do wysp **Bahama**; do śmierci uważał, że dotarł do Azji.
+      - **Amerigo Vespucci** uznał nowe ziemie za odrębny kontynent; od jego imienia pochodzi nazwa **Ameryka**.
+      - **Ferdynand Magellan** (**1519–1522**) poprowadził pierwszą wyprawę **dookoła świata**; zginął na Filipinach, rejs dokończył **Juan Sebastián Elcano**.
+
+      Chronologia wielkich wypraw: Diaz 1488, Kolumb 1492, Vasco da Gama 1498, Magellan 1519–1522.
+
+  - id: hist-14-008
+    type: order
+    cke: P.XIV.1
+    info: hist-14-007
+    difficulty: 1
+    prompt: Ułóż wyprawy w kolejności chronologicznej.
+    items:
+      - opłynięcie Przylądka Dobrej Nadziei przez Diaza
+      - pierwsza wyprawa Kolumba
+      - dotarcie Vasco da Gamy do Indii
+      - wyprawa dookoła świata Magellana
+    explanation: 1488, 1492, 1498, 1519–1522.
+
+  - id: hist-14-009
+    type: tf
+    cke: P.XIV.1
+    info: hist-14-007
+    difficulty: 1
+    statement: Krzysztof Kolumb był przekonany, że dotarł do Azji.
+    answer: true
+    explanation: Kolumb do śmierci uważał, że odkrył zachodnią drogę do Indii; za nowy kontynent uznał te ziemie Amerigo Vespucci.
+
+  - id: hist-14-010
+    type: mcq
+    cke: P.XIV.1
+    info: hist-14-007
+    difficulty: 2
+    question: Kto dokończył pierwszą wyprawę dookoła świata po śmierci Magellana?
+    options:
+      - Juan Sebastián Elcano
+      - Amerigo Vespucci
+      - Vasco da Gama
+      - Bartłomiej Diaz
+    answer: 0
+    explanation: Magellan zginął na Filipinach w 1521 r.; jedyny statek, który wrócił do Hiszpanii w 1522 r., przyprowadził Elcano.
+
+  - id: hist-14-011
+    type: card
+    cke: P.XIV.1
+    difficulty: 2
+    title: Traktat w Tordesillas (1494)
+    body: |-
+      Spór o nowe ziemie rozstrzygnął **traktat w Tordesillas** (**1494**) między **Hiszpanią** a **Portugalią**. Linia demarkacyjna na Atlantyku dzieliła strefy wpływów: ziemie na **zachód** od niej przypadały Hiszpanii, na **wschód** Portugalii.
+
+      Dlatego **Brazylia**, leżąca na wschód od linii, stała się kolonią portugalską, a reszta Ameryki Południowej i Środkowej hiszpańską.
+
+  - id: hist-14-012
+    type: mcq
+    cke: P.XIV.1
+    info: hist-14-011
+    difficulty: 2
+    question: Dlaczego Brazylia stała się kolonią portugalską?
+    options:
+      - leżała na wschód od linii wyznaczonej w traktacie z Tordesillas
+      - Portugalia kupiła ją od Hiszpanii
+      - odkrył ją Kolumb na zlecenie króla Portugalii
+      - przypadła Portugalii po wojnie siedmioletniej
+    answer: 0
+    explanation: Traktat z 1494 r. przyznawał Portugalii ziemie na wschód od linii demarkacyjnej, a w tej strefie znalazła się wschodnia część Ameryki Południowej.
+
+  - id: hist-14-013
+    type: tf
+    cke: P.XIV.1
+    info: hist-14-011
+    difficulty: 2
+    statement: Traktat w Tordesillas podzielił strefy wpływów między Hiszpanię i Anglię.
+    answer: false
+    explanation: Traktat z 1494 r. zawarły Hiszpania i Portugalia.
+
+  - id: hist-14-014
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Majowie
+    body: |-
+      **Majowie** zamieszkiwali półwysep **Jukatan** i sąsiednie obszary Ameryki Środkowej. Tworzyli **miasta-państwa**, nie jedno imperium.
+
+      Osiągnięcia: **pismo hieroglificzne**, dokładny **kalendarz**, znajomość **zera** w systemie liczbowym, obserwacje astronomiczne, **piramidy schodkowe** ze świątyniami na szczycie.
+
+  - id: hist-14-015
+    type: mcq
+    cke: XIV.1
+    info: hist-14-014
+    difficulty: 2
+    question: Która cecha odróżniała organizację polityczną Majów od Azteków i Inków?
+    options:
+      - Majowie tworzyli miasta-państwa, a nie jedno imperium.
+      - Majowie mieli stolicę na wyspie na jeziorze.
+      - Majowie nie znali pisma.
+      - Majowie zamieszkiwali Andy.
+    answer: 0
+    explanation: Majowie żyli w miastach-państwach na Jukatanie i znali pismo hieroglificzne. Stolica na wyspie to cecha Azteków, Andy to obszar Inków.
+
+  - id: hist-14-016
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Aztekowie
+    body: |-
+      **Aztekowie** stworzyli w XIV–XVI w. państwo w środkowym **Meksyku**. Stolicą był **Tenochtitlan**, zbudowany na wyspie na jeziorze Texcoco (dziś w tym miejscu leży miasto Meksyk).
+
+      Mieli pismo obrazkowe, rozbudowany kult bogów, w którym składano **ofiary z ludzi**. Państwo podbili w latach **1519–1521** Hiszpanie pod wodzą **Hernána Cortésa**; na początku podboju władcą Azteków był **Montezuma II**.
+
+  - id: hist-14-017
+    type: pairs
+    cke: XIV.1
+    info: hist-14-016
+    difficulty: 2
+    prompt: Dopasuj pojęcie do cywilizacji lub konkwistadora.
+    pairs:
+      - ['Tenochtitlan', 'stolica Azteków']
+      - ['Montezuma II', 'władca Azteków na początku podboju']
+      - ['Hernán Cortés', 'zdobywca państwa Azteków']
+
+  - id: hist-14-018
+    type: tf
+    cke: XIV.1
+    info: hist-14-016
+    difficulty: 1
+    statement: Stolica Azteków Tenochtitlan leżała w Andach.
+    answer: false
+    explanation: Tenochtitlan zbudowano na wyspie na jeziorze Texcoco w środkowym Meksyku; w Andach leżało państwo Inków.
+
+  - id: hist-14-019
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Inkowie
+    body: |-
+      **Inkowie** stworzyli w XV–XVI w. rozległe imperium w **Andach** (Ameryka Południowa) ze stolicą w **Cuzco**. Była to monarchia teokratyczna.
+
+      Zbudowali sieć dróg z mostami, uprawiali ziemię na **tarasach**. Nie znali pisma w europejskim rozumieniu; informacje (głównie liczby) zapisywali na sznurkach z węzłami (**kipu**). Zabytkiem ich kultury jest **Machu Picchu**. Imperium podbili w latach **1532–1533** Hiszpanie pod wodzą **Francisca Pizarra**.
+
+  - id: hist-14-020
+    type: mcq
+    cke: XIV.1
+    info: hist-14-019
+    difficulty: 2
+    question: Do czego Inkowie używali kipu?
+    options:
+      - do zapisywania informacji na sznurkach z węzłami
+      - do budowy mostów wiszących
+      - do składania ofiar z ludzi
+      - do obliczania kalendarza na piramidach
+    answer: 0
+    explanation: Inkowie liczby i inne informacje utrwalali za pomocą węzłów na sznurkach (kipu).
+
+  - id: hist-14-021
+    type: cloze
+    cke: XIV.1
+    info: hist-14-019
+    difficulty: 1
+    text: 'Stolicą imperium Inków było [[Cuzco|Kuzco]], a ich państwo podbił Francisco [[Pizarro]].'
+
+  - id: hist-14-023
+    type: card
+    cke: P.XIV.2
+    difficulty: 2
+    title: Skutki odkryć dla Europy
+    body: |-
+      - **Rewolucja cen**: napływ złota i **srebra** z Ameryki spowodował w XVI w. wzrost cen.
+      - **Przesunięcie szlaków handlowych** z Morza Śródziemnego na **Atlantyk**; wzrosło znaczenie portów atlantyckich (Lizbona, Sewilla, Antwerpia), a Wenecji i Genui spadło.
+      - Rozwój handlu i bogacenie się kupców sprzyjały **kapitalizmowi**.
+      - Wzrost popytu na żywność na Zachodzie sprzyjał wywozowi zboża z Europy Środkowo-Wschodniej, gdzie rozwijały się **folwarki** pańszczyźniane.
+
+  - id: hist-14-025
+    type: tf
+    cke: P.XIV.2
+    info: hist-14-023
+    difficulty: 2
+    statement: Po wielkich odkryciach geograficznych wzrosło znaczenie Wenecji i Genui kosztem portów atlantyckich.
+    answer: false
+    explanation: 'Było odwrotnie: centra handlu przesunęły się nad Atlantyk (Lizbona, Sewilla, Antwerpia), a znaczenie miast włoskich spadło.'
+
+  - id: hist-14-026
+    type: card
+    cke: P.XIV.2
+    difficulty: 2
+    title: Wymiana roślin i zwierząt
+    body: |-
+      Odkrycia zapoczątkowały wymianę między Starym a Nowym Światem:
+      - **z Ameryki do Europy**: ziemniaki, kukurydza, pomidory, kakao,
+      - **z Europy do Ameryki**: konie, bydło, świnie, zboża (np. pszenica); Europejczycy założyli też w Ameryce plantacje **trzciny cukrowej**,
+      - Europejczycy przywlekli do Ameryki choroby (np. **ospę**), na które Indianie nie byli odporni.
+
+  - id: hist-14-027
+    type: mcq
+    cke: P.XIV.2
+    info: hist-14-026
+    difficulty: 1
+    question: Która roślina trafiła do Europy z Ameryki?
+    options:
+      - ziemniak
+      - pszenica
+      - trzcina cukrowa
+      - jęczmień
+    answer: 0
+    explanation: Ziemniak pochodzi z Ameryki Południowej; pszenicę i trzcinę cukrową Europejczycy przywieźli do Ameryki.
+
+  - id: hist-14-028
+    type: tf
+    cke: P.XIV.2
+    info: hist-14-026
+    difficulty: 1
+    statement: 'Konie trafiły do Europy z Ameryki dzięki wyprawom Hiszpanów.'
+    answer: false
+    explanation: 'Było odwrotnie: konie, bydło i świnie przywieźli do Ameryki Europejczycy.'
+
+  - id: hist-14-029
+    type: card
+    cke: P.XIV.2
+    difficulty: 2
+    title: Skutki odkryć dla ludów pozaeuropejskich
+    body: |-
+      - **Upadek cywilizacji** Azteków i Inków podbitych przez konkwistadorów.
+      - **Katastrofa demograficzna** Indian: choroby przywleczone z Europy, wojny i niewolnicza praca w kopalniach i na plantacjach.
+      - **Handel niewolnikami** z Afryki: brak rąk do pracy na plantacjach uzupełniano Afrykanami przewożonymi przez Atlantyk.
+      - **Chrystianizacja** i europeizacja podbitych ludów, napływ osadników.
+
+  - id: hist-14-030
+    type: mcq
+    cke: P.XIV.2
+    info: hist-14-029
+    difficulty: 2
+    question: Co było główną przyczyną gwałtownego spadku liczby ludności indiańskiej po przybyciu Europejczyków?
+    options:
+      - choroby przywleczone z Europy, na które Indianie nie byli odporni
+      - masowe migracje Indian do Europy
+      - epidemia czarnej śmierci z XIV w.
+      - klęski głodu wywołane wprowadzeniem ziemniaków
+    answer: 0
+    explanation: Ospa i inne choroby, a także wojny i przymusowa praca, spowodowały katastrofę demograficzną Indian.
+
+  - id: hist-14-031
+    type: tf
+    cke: P.XIV.2
+    info: hist-14-029
+    difficulty: 2
+    statement: Niewolników z Afryki sprowadzano do Ameryki do pracy na plantacjach.
+    answer: true
+    explanation: Brak rąk do pracy po wyludnieniu Indian uzupełniano niewolnikami z Afryki.
+
+  - id: hist-14-032
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Imperia kolonialne Hiszpanii i Portugalii
+    body: |-
+      W XVI w. dominowały dwa imperia:
+      - **Hiszpania**: większość Ameryki Środkowej i Południowej (po podbojach Azteków i Inków), kopalnie srebra, a także **Filipiny**,
+      - **Portugalia**: **Brazylia** oraz sieć **faktorii** (punktów handlowych) na wybrzeżach Afryki i Azji, m.in. **Goa** w Indiach i **Makau** w Chinach.
+
+  - id: hist-14-033
+    type: mcq
+    cke: XIV.2
+    info: hist-14-032
+    difficulty: 2
+    question: Która posiadłość należała w XVI w. do Portugalii?
+    options:
+      - Goa w Indiach
+      - Filipiny
+      - Meksyk
+      - Peru
+    answer: 0
+    explanation: Goa była portugalską faktorią; Filipiny, Meksyk i Peru należały do Hiszpanii.
+
+  - id: hist-14-034
+    type: tf
+    cke: XIV.2
+    info: hist-14-032
+    difficulty: 2
+    statement: Portugalczycy w Afryce i Azji opierali się głównie na sieci faktorii handlowych na wybrzeżach.
+    answer: true
+    explanation: Portugalia zakładała punkty handlowe (faktorie), np. Goa i Makau, zamiast podbijać rozległe obszary w głębi lądu.
+
+  - id: hist-14-035
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Holandia, Anglia i Francja w XVII w.
+    body: |-
+      - **Holandia**: **Kompania Wschodnioindyjska** (1602), kolonie w **Indonezji** (Batawia), Kapsztad w Afryce; w Ameryce Nowy Amsterdam, który w XVII w. przejęli Anglicy (Nowy Jork).
+      - **Anglia**: Kompania Wschodnioindyjska (1600); pierwsza stała osada w Ameryce Północnej **Jamestown** (1607), z czasem **13 kolonii** na wschodnim wybrzeżu.
+      - **Francja**: **Kanada** (Quebec, 1608) i **Luizjana** w dorzeczu Missisipi.
+
+  - id: hist-14-036
+    type: pairs
+    cke: XIV.2
+    info: hist-14-035
+    difficulty: 2
+    prompt: Dopasuj kolonię do państwa, które ją założyło.
+    pairs:
+      - ['Batawia', 'Holandia']
+      - ['Jamestown', 'Anglia']
+      - ['Quebec', 'Francja']
+
+  - id: hist-14-037
+    type: tf
+    cke: XIV.2
+    info: hist-14-035
+    difficulty: 2
+    statement: Nowy Jork powstał jako holenderski Nowy Amsterdam.
+    answer: true
+    explanation: Anglicy przejęli holenderski Nowy Amsterdam i nazwali go Nowym Jorkiem.
+
+  - id: hist-14-038
+    type: card
+    cke: XIV.2
+    difficulty: 3
+    title: Rywalizacja kolonialna w XVIII w.
+    body: |-
+      W XVIII w. o kolonie rywalizowały głównie **Wielka Brytania** i **Francja**. Rozstrzygnęła **wojna siedmioletnia** (**1756–1763**):
+      - na mocy **pokoju paryskiego** (**1763**) Francja utraciła na rzecz Wielkiej Brytanii **Kanadę**,
+      - w **Indiach** Brytyjczycy zwyciężyli pod **Plassey** (1757) i zaczęli podporządkowywać sobie ten kraj przez Kompanię Wschodnioindyjską.
+
+      Wielka Brytania stała się największą potęgą kolonialną świata.
+
+  - id: hist-14-039
+    type: mcq
+    cke: XIV.2
+    info: hist-14-038
+    difficulty: 3
+    question: Które państwo utraciło Kanadę na rzecz Wielkiej Brytanii po wojnie siedmioletniej?
+    options:
+      - Francja
+      - Hiszpania
+      - Holandia
+      - Portugalia
+    answer: 0
+    explanation: Na mocy pokoju paryskiego z 1763 r. Francja oddała Kanadę Wielkiej Brytanii.
+
+  - id: hist-14-040
+    type: cloze
+    cke: XIV.2
+    info: hist-14-038
+    difficulty: 2
+    text: 'Wojna siedmioletnia trwała od 1756 do [[1763]] r., a o przewadze Brytyjczyków w Indiach przesądziła bitwa pod [[Plassey]] (1757).'

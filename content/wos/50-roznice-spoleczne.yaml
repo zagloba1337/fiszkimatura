@@ -1,0 +1,552 @@
+# WOS (rozszerzony), dział V: różnice społeczne.
+id: wos-roznice-spoleczne
+subject: wos
+title: Różnice społeczne
+cke: V. Różnice społeczne
+order: 50
+items:
+  # V.1
+  - id: wos-05-001
+    type: card
+    cke: V.1
+    difficulty: 2
+    title: Ruchliwość społeczna
+    body: |-
+      **Ruchliwość społeczna** (mobilność, pojęcie **Pitirima Sorokina**) to zmiana pozycji społecznej jednostki lub grupy.
+      - **pionowa**: zmiana na wyższą (**awans**) albo niższą (**degradacja**) pozycję,
+      - **pozioma**: zmiana pozycji na inną na **tym samym poziomie** (np. zmiana zawodu na równie ceniony, przeprowadzka),
+      - **międzypokoleniowa**: porównanie pozycji dzieci z pozycją rodziców,
+      - **wewnątrzpokoleniowa**: zmiany w ciągu życia jednej osoby,
+      - dotyczyć może **jednostki** albo całej **grupy** (kategorii społecznej).
+
+  - id: wos-05-002
+    type: pairs
+    cke: V.1
+    info: wos-05-001
+    difficulty: 2
+    prompt: Połącz przykład z rodzajem ruchliwości społecznej.
+    pairs:
+      - ['córka rolnika zostaje profesorem uniwersytetu', 'pionowa, awans międzypokoleniowy']
+      - ['nauczyciel matematyki zostaje nauczycielem fizyki w innej szkole', 'pozioma']
+      - ['kierownik po upadku firmy pracuje jako robotnik niewykwalifikowany', 'pionowa, degradacja']
+      - ['po reformie cała grupa zawodowa traci przywileje i prestiż', 'grupowa']
+
+  - id: wos-05-003
+    type: tf
+    cke: V.1
+    info: wos-05-001
+    difficulty: 1
+    statement: Ruchliwość pozioma oznacza awans społeczny na wyższą pozycję.
+    answer: false
+    explanation: 'Awans i degradacja to ruchliwość pionowa. Ruchliwość pozioma to zmiana pozycji na tym samym poziomie hierarchii.'
+
+  - id: wos-05-004
+    type: card
+    cke: V.1
+    difficulty: 2
+    title: Uwarunkowania ruchliwości
+    body: |-
+      Na ruchliwość wpływają:
+      - **typ społeczeństwa**: w społeczeństwach tradycyjnych, zwłaszcza **kastowych**, więcej pozycji jest **przypisanych z urodzenia**; w nowoczesnych więcej pozycji się **osiąga**; wysoka ruchliwość świadczy o **otwartości** społeczeństwa,
+      - **wykształcenie** i podnoszenie kwalifikacji,
+      - **pochodzenie** i majątek rodziny,
+      - **płeć** (w większości społeczeństw mężczyźni mają większe szanse awansu), uprzedzenia wobec mniejszości,
+      - **sytuacja na rynku pracy**, typ gospodarki, **zmiany ustrojowe** (rewolucje, reformy).
+
+      Sorokin nazwał instytucje umożliwiające awans **kanałami ruchliwości** (np. szkoła, armia, Kościół, organizacje polityczne i zawodowe, rodzina).
+
+  - id: wos-05-005
+    type: mcq
+    cke: V.1
+    info: wos-05-004
+    difficulty: 2
+    question: W którym typie społeczeństwa ruchliwość pionowa jest najmniejsza?
+    options:
+      - kastowym
+      - klasowym
+      - poprzemysłowym
+      - demokratycznym
+    answer: 0
+    explanation: 'Społeczeństwo kastowe jest zamknięte: pozycja wynika z urodzenia i praktycznie nie da się jej zmienić.'
+
+  - id: wos-05-006
+    type: tf
+    cke: V.1
+    info: wos-05-004
+    difficulty: 1
+    statement: We współczesnym społeczeństwie jednym z ważnych kanałów awansu społecznego jest wykształcenie.
+    answer: true
+    explanation: 'Zdobywanie wyższego wykształcenia i kwalifikacji pozwala przejść na wyższą pozycję w hierarchii; szkoła jest jednym z kanałów ruchliwości.'
+
+  # V.2
+  - id: wos-05-007
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Klasy społeczne po 1989 r.
+    body: |-
+      Transformacja ustrojowa po 1989 r. zmieniła pozycję wielu grup:
+      - **degradacja** dotknęła m.in. robotników wielkich zakładów przemysłowych (likwidacja i restrukturyzacja kopalń, hut, stoczni), pracowników **PGR-ów** (zlikwidowanych na początku lat 90.) i mieszkańców małych miast z upadłymi zakładami,
+      - **awans** osiągnęli m.in. **przedsiębiorcy**, wykształceni **specjaliści** i menedżerowie,
+      - kształtowała się nowa **klasa średnia**.
+
+  - id: wos-05-008
+    type: mcq
+    cke: V.2
+    info: wos-05-007
+    difficulty: 2
+    question: Która grupa w największym stopniu doświadczyła degradacji społecznej w pierwszych latach transformacji?
+    options:
+      - pracownicy państwowych gospodarstw rolnych (PGR)
+      - informatycy i specjaliści finansowi
+      - właściciele prywatnych firm handlowych
+      - absolwenci studiów prawniczych
+    answer: 0
+    explanation: 'Likwidacja PGR-ów pozbawiła pracy i mieszkań wiele osób o niskich kwalifikacjach w małych miejscowościach. Pozostałe grupy były raczej beneficjentami zmian.'
+
+  - id: wos-05-009
+    type: card
+    cke: V.2
+    difficulty: 2
+    title: Przyczyny awansu i degradacji
+    body: |-
+      **Przyczyny degradacji**: bezrobocie strukturalne, niskie lub nieprzydatne kwalifikacje, mieszkanie w regionach upadających zakładów, wiek utrudniający przekwalifikowanie, brak kapitału.
+
+      **Przyczyny awansu**: wyższe wykształcenie, poszukiwane kwalifikacje, przedsiębiorczość, mieszkanie w dużym mieście.
+
+      **Sposoby adaptacji** do zmian: przekwalifikowanie, przejście do sektora prywatnego lub założenie własnej firmy, praca w szarej strefie, emigracja zarobkowa, korzystanie z zasiłków i pomocy państwa.
+
+  - id: wos-05-010
+    type: tf
+    cke: V.2
+    info: wos-05-009
+    difficulty: 2
+    statement: Bezrobocie strukturalne po upadku wielkich zakładów przemysłowych było jedną z głównych przyczyn degradacji społecznej w Polsce po 1989 r.
+    answer: true
+    explanation: 'Upadek zakładów, zwłaszcza w regionach monoprzemysłowych, pozostawił wielu ludzi bez pracy, której nie mogli znaleźć ze swoimi kwalifikacjami.'
+
+  - id: wos-05-011
+    type: pairs
+    cke: V.2
+    info: wos-05-009
+    difficulty: 2
+    prompt: Przyporządkuj czynnik do skutku, któremu sprzyjał po 1989 r.
+    pairs:
+      - ['ukończenie studiów i znajomość języków obcych', 'awans społeczny']
+      - ['niskie kwalifikacje w regionie upadłego zakładu', 'degradacja społeczna']
+      - ['przekwalifikowanie lub założenie własnej firmy', 'adaptacja do zmian']
+
+  # V.3
+  - id: wos-05-012
+    type: card
+    cke: V.3
+    difficulty: 2
+    title: Stratyfikacja społeczna
+    body: |-
+      **Stratyfikacja** (uwarstwienie) to podział społeczeństwa na **poziomy** pozostające w relacjach nadrzędności i podporządkowania.
+
+      Mierzy się ją dostępem do podstawowych zasobów: **władzy**, **pieniędzy** (dochód, majątek), **prestiżu**, **wykształcenia** i zdrowia.
+
+      **Karol Marks** dzielił społeczeństwo na klasy według stosunku do **środków produkcji** (właściciele i robotnicy). **Max Weber** uwzględniał oprócz położenia ekonomicznego (klasy) także **prestiż** (stan) i **władzę** (partia).
+
+      Historyczne systemy stratyfikacji: niewolnictwo, kasty, stany, klasy.
+
+  - id: wos-05-013
+    type: mcq
+    cke: V.3
+    info: wos-05-012
+    difficulty: 2
+    question: Który badacz dzielił społeczeństwo na klasy wyłącznie według stosunku do środków produkcji?
+    options:
+      - Max Weber
+      - Karol Marks
+      - Pitirim Sorokin
+      - Ferdinand Tönnies
+    answer: 1
+    explanation: 'Marks wyróżniał klasy właścicieli środków produkcji i ludzi pozbawionych ich (robotników). Weber dodał wymiary prestiżu i władzy.'
+
+  - id: wos-05-014
+    type: pairs
+    cke: V.3
+    info: wos-05-012
+    difficulty: 2
+    prompt: Połącz przykład z wymiarem stratyfikacji według Webera.
+    pairs:
+      - ['wysokość zarobków i majątek', 'położenie ekonomiczne (klasa)']
+      - ['szacunek, jakim społeczeństwo darzy zawód', 'prestiż (stan)']
+      - ['możliwość wpływania na decyzje polityczne', 'władza (partia)']
+
+  - id: wos-05-015
+    type: card
+    cke: V.3
+    difficulty: 2
+    title: Struktura warstwowa społeczeństwa polskiego
+    body: |-
+      Socjolodzy (np. Henryk Domański) badają w Polsce **grupy społeczno-zawodowe**, np. inteligencję, pracowników biurowych, właścicieli firm, robotników i rolników. Grupy te różnią się dochodami, warunkami życia i postawami, a pozycja jest w dużej mierze **dziedziczona**.
+
+      Pozycję wyznaczają razem m.in. dochód, wykształcenie, prestiż zawodu i władza.
+
+      Na samym dole hierarchii jest **podklasa społeczna** (ang. **underclass**): ludzie trwale pozostawieni poza nawiasem społeczeństwa (np. bezdomni, uzależnieni, ludzie w skrajnej biedzie).
+
+  - id: wos-05-016
+    type: tf
+    cke: V.3
+    info: wos-05-015
+    difficulty: 2
+    statement: Pozycję w strukturze warstwowej współczesnej Polski wyznacza wyłącznie wysokość dochodu.
+    answer: false
+    explanation: 'Liczą się łącznie dochód, wykształcenie, prestiż zawodu i władza; np. nauczyciel akademicki ma wysoki prestiż przy przeciętnych zarobkach.'
+
+  - id: wos-05-017
+    type: mcq
+    cke: V.3
+    info: wos-05-015
+    difficulty: 2
+    question: Jak nazywa się grupę na samym dole hierarchii, trwale wykluczoną z rynku pracy i życia społecznego?
+    options:
+      - klasa średnia
+      - inteligencja
+      - underclass
+      - elita
+    answer: 2
+    explanation: 'Underclass (podklasa społeczna) to ludzie trwale pozostawieni poza nawiasem społeczeństwa, na najniższym szczeblu drabiny społecznej.'
+
+  # V.4
+  - id: wos-05-018
+    type: card
+    cke: V.4
+    difficulty: 2
+    title: Pomiar nierówności
+    body: |-
+      Najczęściej stosowaną miarą nierówności dochodów jest **współczynnik Giniego**: przyjmuje wartości od **0** (pełna równość, wszyscy mają tyle samo) do **1** (pełna nierówność, cały dochód ma jedna osoba); bywa podawany w skali 0–100.
+
+      Niskie nierówności mają państwa **skandynawskie** (rozbudowane państwo opiekuńcze i redystrybucja), wyższe np. **USA**, a bardzo wysokie państwa Ameryki Łacińskiej (np. Brazylia) i **RPA**, która ma jeden z najwyższych współczynników na świecie.
+
+  - id: wos-05-019
+    type: mcq
+    cke: V.4
+    info: wos-05-018
+    difficulty: 2
+    question: Co oznacza wzrost współczynnika Giniego w danym państwie?
+    options:
+      - spadek nierówności dochodów
+      - wzrost nierówności dochodów
+      - wzrost przeciętnego dochodu
+      - spadek bezrobocia
+    answer: 1
+    explanation: 'Im bliżej 1 (albo 100), tym większa nierówność; wzrost współczynnika oznacza więc pogłębianie się nierówności, niezależnie od poziomu dochodów.'
+
+  - id: wos-05-020
+    type: tf
+    cke: V.4
+    info: wos-05-018
+    difficulty: 2
+    statement: Państwa skandynawskie należą do państw o najniższych nierównościach dochodowych, m.in. dzięki rozbudowanej redystrybucji.
+    answer: true
+    explanation: 'Państwa nordyckie, jako rozbudowane państwa opiekuńcze, dzięki redystrybucji osiągają niższe nierówności dochodowe niż inne kraje.'
+
+  - id: wos-05-021
+    type: card
+    cke: V.4
+    difficulty: 2
+    title: Nierówność szans życiowych
+    body: |-
+      **Nierówności społeczne** (w dochodach, majątku, wykształceniu) przekładają się na **nierówność szans życiowych**: dostępu do dobrej edukacji, opieki zdrowotnej, pracy i kultury.
+
+      Pochodzenie z rodziny ubogiej lub słabo wykształconej utrudnia awans, więc nierówności są **dziedziczone** (mechanizm błędnego koła ubóstwa).
+
+      Państwo może je ograniczać przez **wyrównywanie szans**: bezpłatną edukację, stypendia, opiekę zdrowotną, świadczenia, programy dla regionów zaniedbanych.
+
+  - id: wos-05-022
+    type: mcq
+    cke: V.4
+    info: wos-05-021
+    difficulty: 2
+    question: Które działanie państwa przede wszystkim wyrównuje szanse życiowe dzieci z rodzin uboższych?
+    options:
+      - obniżenie podatków dla najbogatszych
+      - stypendia i bezpłatne zajęcia edukacyjne
+      - likwidacja szkół w małych miejscowościach
+      - wprowadzenie opłat za studia
+    answer: 1
+    explanation: 'Stypendia i bezpłatna edukacja zmniejszają wpływ pochodzenia na wykształcenie, a więc i na przyszłą pozycję społeczną.'
+
+  - id: wos-05-023
+    type: tf
+    cke: V.4
+    info: wos-05-021
+    difficulty: 2
+    statement: Duże nierówności społeczne sprzyjają dziedziczeniu pozycji społecznej przez kolejne pokolenia.
+    answer: true
+    explanation: 'Gdy różnice w dostępie do edukacji, zdrowia i kontaktów są duże, dzieci z rodzin ubogich mają mniejsze szanse na awans.'
+
+  # V.5
+  - id: wos-05-024
+    type: card
+    cke: V.5
+    difficulty: 2
+    title: Bezrobocie
+    body: |-
+      **Bezrobotny** to osoba zdolna i gotowa do pracy, która jej nie ma i aktywnie jej szuka. **Stopa bezrobocia** to odsetek bezrobotnych wśród **aktywnych zawodowo** (pracujących i bezrobotnych).
+
+      Rodzaje bezrobocia:
+      - **strukturalne**: kwalifikacje ludzi nie pasują do potrzeb rynku (np. po upadku przemysłu),
+      - **frykcyjne**: krótkotrwałe, przy zmianie pracy,
+      - **koniunkturalne** (cykliczne): wynika ze spowolnienia gospodarki,
+      - **sezonowe**: w okresach przerwy w pracy (rolnictwo, budownictwo, turystyka),
+      - **ukryte**: ludzie formalnie zatrudnieni, ale zbędni (zwłaszcza w gospodarce centralnie planowanej).
+
+  - id: wos-05-025
+    type: pairs
+    cke: V.5
+    info: wos-05-024
+    difficulty: 2
+    prompt: Połącz przykład z rodzajem bezrobocia.
+    pairs:
+      - ['górnik z zamkniętej kopalni nie znajduje pracy w swoim zawodzie', 'strukturalne']
+      - ['ratownik nad morzem nie pracuje zimą', 'sezonowe']
+      - ['absolwent przez miesiąc szuka pierwszej pracy', 'frykcyjne']
+      - ['w czasie recesji firmy masowo zwalniają pracowników', 'koniunkturalne']
+
+  - id: wos-05-026
+    type: tf
+    cke: V.5
+    info: wos-05-024
+    difficulty: 3
+    statement: Stopę bezrobocia oblicza się jako odsetek bezrobotnych wśród wszystkich mieszkańców kraju, łącznie z dziećmi i emerytami.
+    answer: false
+    explanation: 'Stopa bezrobocia to odsetek bezrobotnych wśród aktywnych zawodowo, czyli pracujących i bezrobotnych.'
+
+  - id: wos-05-027
+    type: card
+    cke: V.5
+    difficulty: 2
+    title: Polityka wobec bezrobocia
+    body: |-
+      **Pasywna polityka rynku pracy** łagodzi skutki bezrobocia: **zasiłki** dla bezrobotnych, świadczenia przedemerytalne.
+
+      **Aktywna polityka rynku pracy** pomaga wrócić do pracy:
+      - **szkolenia** i przekwalifikowanie,
+      - **staże** u pracodawców finansowane ze środków publicznych,
+      - **prace interwencyjne** i **roboty publiczne**,
+      - **dotacje** na założenie własnej firmy,
+      - doradztwo zawodowe i pośrednictwo pracy (urzędy pracy).
+
+  - id: wos-05-028
+    type: mcq
+    cke: V.5
+    info: wos-05-027
+    difficulty: 2
+    question: Które działanie należy do pasywnej polityki rynku pracy?
+    options:
+      - wypłata zasiłku dla bezrobotnych
+      - dotacja na założenie własnej firmy
+      - finansowany przez urząd pracy staż u pracodawcy
+      - kurs przekwalifikowujący
+    answer: 0
+    explanation: 'Zasiłek łagodzi skutki bezrobocia, ale nie pomaga znaleźć pracy. Dotacje, staże i szkolenia to aktywna polityka rynku pracy.'
+
+  - id: wos-05-029
+    type: tf
+    cke: V.5
+    info: wos-05-027
+    difficulty: 1
+    statement: Roboty publiczne i prace interwencyjne należą do aktywnych form przeciwdziałania bezrobociu.
+    answer: true
+    explanation: 'Dają bezrobotnym zatrudnienie i doświadczenie, więc pomagają wrócić na rynek pracy.'
+
+  - id: wos-05-030
+    type: card
+    cke: V.5
+    difficulty: 2
+    title: Ubóstwo i wykluczenie społeczne
+    body: |-
+      - **ubóstwo skrajne** (absolutne): poziom życia poniżej **minimum egzystencji**, czyli zaspokojenia podstawowych potrzeb biologicznych (jedzenie, mieszkanie),
+      - **minimum socjalne**: poziom pozwalający także na skromne uczestnictwo w życiu społecznym (np. kultura, edukacja),
+      - **ubóstwo relatywne**: dochód znacznie niższy od przeciętnego w danym społeczeństwie.
+
+      **Wykluczenie społeczne** to brak możliwości pełnego uczestnictwa w życiu społecznym (pracy, edukacji, kulturze, polityce), np. z powodu ubóstwa, bezdomności, niepełnosprawności czy uzależnień.
+
+  - id: wos-05-031
+    type: mcq
+    cke: V.5
+    info: wos-05-030
+    difficulty: 2
+    question: Rodzina ma dochód pozwalający jedynie na jedzenie i opłacenie mieszkania, bez wydatków na kulturę i edukację. Jej dochód
+    options:
+      - przekracza minimum socjalne.
+      - jest poniżej minimum egzystencji.
+      - jest między minimum egzystencji a minimum socjalnym.
+      - świadczy o ubóstwie relatywnym, ale nie o niedostatku.
+    answer: 2
+    explanation: 'Zaspokaja podstawowe potrzeby biologiczne (powyżej minimum egzystencji), ale nie pozwala uczestniczyć w życiu społecznym (poniżej minimum socjalnego).'
+
+  - id: wos-05-032
+    type: tf
+    cke: V.5
+    info: wos-05-030
+    difficulty: 2
+    statement: Wykluczenie społeczne dotyczy wyłącznie osób o najniższych dochodach.
+    answer: false
+    explanation: 'Wykluczenie może wynikać także z niepełnosprawności, bezdomności, uzależnień, wieku czy miejsca zamieszkania, nie tylko z ubóstwa.'
+
+  - id: wos-05-033
+    type: card
+    cke: V.5
+    difficulty: 3
+    title: Starzenie się a emerytury
+    body: |-
+      Problemem społecznym Polski jest **starzenie się społeczeństwa**: rośnie odsetek osób w wieku poprodukcyjnym, a maleje liczba pracujących.
+
+      W systemie emerytalnym, w którym składki pracujących finansują bieżące emerytury, oznacza to rosnące obciążenie. Ważną miarą jest **stopa zastąpienia**: stosunek emerytury do ostatniego wynagrodzenia.
+
+      Możliwe rozwiązania: dłuższa aktywność zawodowa, dobrowolne dodatkowe oszczędzanie (np. **IKE, IKZE, PPK**), polityka prorodzinna, aktywizacja zawodowa, imigracja zarobkowa.
+
+  - id: wos-05-034
+    type: mcq
+    cke: V.5
+    info: wos-05-033
+    difficulty: 2
+    question: Stopa zastąpienia to
+    options:
+      - odsetek emerytów w całej ludności.
+      - stosunek emerytury do ostatniego wynagrodzenia przed przejściem na emeryturę.
+      - liczba pracujących przypadająca na jednego emeryta.
+      - wysokość składki emerytalnej w stosunku do pensji.
+    answer: 1
+    explanation: 'Stopa zastąpienia mówi, jaką część ostatniej pensji stanowi emerytura; im niższa, tym większy spadek dochodu po przejściu na emeryturę.'
+
+  - id: wos-05-035
+    type: tf
+    cke: V.5
+    info: wos-05-033
+    difficulty: 2
+    statement: Starzenie się społeczeństwa zwiększa obciążenie systemu emerytalnego, w którym składki pracujących finansują bieżące emerytury.
+    answer: true
+    explanation: 'Coraz mniej pracujących musi utrzymać coraz więcej emerytów.'
+
+  # V.6
+  - id: wos-05-036
+    type: card
+    cke: V.6
+    difficulty: 2
+    title: Globalne nierówności
+    body: |-
+      Świat dzieli się na **bogatą Północ** (m.in. Ameryka Północna, Europa, Japonia, Australia) i **biedniejsze Południe** (Afryka, Ameryka Łacińska, większość Azji).
+
+      Poziom rozwoju mierzy m.in. **wskaźnik rozwoju społecznego HDI** (ONZ), który łączy: **długość życia**, **wykształcenie** i **dochód** na mieszkańca.
+
+
+
+  - id: wos-05-037
+    type: mcq
+    cke: V.6
+    info: wos-05-036
+    difficulty: 2
+    question: Które składniki tworzą wskaźnik rozwoju społecznego (HDI)?
+    options:
+      - długość życia, wykształcenie, dochód na mieszkańca
+      - liczba ludności, powierzchnia, PKB
+      - stopa bezrobocia, inflacja, dług publiczny
+      - wydatki na wojsko, eksport, import
+    answer: 0
+    explanation: 'HDI łączy zdrowie (oczekiwana długość życia), edukację i poziom życia (dochód na mieszkańca).'
+
+  - id: wos-05-038
+    type: card
+    cke: V.6
+    difficulty: 2
+    title: Przyczyny i skutki globalnych nierówności
+    body: |-
+      **Przyczyny**: dziedzictwo **kolonializmu**, **konflikty zbrojne** i niestabilność polityczna, słabe instytucje i **korupcja**, zadłużenie, niski poziom edukacji, szybki przyrost ludności, niekorzystne warunki naturalne (susze), uzależnienie od eksportu surowców.
+
+      **Skutki**: **głód** i niedożywienie, choroby i krótsze życie, **migracje** do bogatych państw, **drenaż mózgów**, konflikty i terroryzm, degradacja środowiska.
+
+      Odpowiedź społeczności międzynarodowej: **Cele Zrównoważonego Rozwoju** ONZ (Agenda 2030), pomoc rozwojowa, oddłużanie.
+
+  - id: wos-05-039
+    type: mcq
+    cke: V.6
+    info: wos-05-038
+    difficulty: 2
+    question: Które zjawisko jest skutkiem, a nie przyczyną globalnych nierówności rozwojowych?
+    options:
+      - masowe migracje z państw biednych do bogatych
+      - dziedzictwo kolonializmu
+      - korupcja i słabe instytucje państwa
+      - konflikty zbrojne i niestabilność polityczna
+    answer: 0
+    explanation: 'Migracje do bogatych państw są skutkiem różnic w poziomie życia. Kolonializm, korupcja i konflikty należą do przyczyn zacofania.'
+
+  - id: wos-05-040
+    type: tf
+    cke: V.6
+    info: wos-05-038
+    difficulty: 2
+    statement: Drenaż mózgów, czyli wyjazd wykształconych ludzi z krajów biednych do bogatych, pogłębia nierówności między nimi.
+    answer: true
+    explanation: 'Kraje biedne tracą lekarzy, inżynierów i naukowców, w których kształcenie zainwestowały, co utrudnia ich rozwój.'
+
+  - id: wos-05-041
+    type: cloze
+    cke: V.6
+    info: wos-05-038
+    difficulty: 2
+    text: 'Program ONZ zawierający 17 Celów Zrównoważonego Rozwoju nazywa się Agenda [[2030]].'
+
+  # V.7
+  - id: wos-05-042
+    type: card
+    cke: V.7
+    difficulty: 2
+    title: Konflikt społeczno-ekonomiczny
+    body: |-
+      **Konflikt społeczno-ekonomiczny** to spór grup społecznych o podział dóbr, warunki życia i pracy (płace, ceny, podatki, świadczenia).
+
+      Typowe **przyczyny**: wzrost cen i kosztów życia, podwyżki podatków, cięcia wydatków socjalnych (**polityka oszczędności**), bezrobocie, poczucie niesprawiedliwości i nierówności.
+
+      Typowe **przejawy i skutki**: strajki, demonstracje, blokady, zamieszki, ustępstwa władz, zmiany polityki.
+
+  - id: wos-05-043
+    type: tf
+    cke: V.7
+    info: wos-05-042
+    difficulty: 1
+    statement: Konflikt społeczno-ekonomiczny to przede wszystkim spór państw o granice i terytoria.
+    answer: false
+    explanation: 'Konflikt społeczno-ekonomiczny toczy się między grupami społecznymi (lub między nimi a władzą) o płace, ceny, podatki i świadczenia; jego typowe przyczyny to m.in. podwyżki podatków i cięcia wydatków socjalnych.'
+
+  - id: wos-05-044
+    type: card
+    cke: V.7
+    difficulty: 3
+    title: '„Żółte kamizelki” we Francji'
+    body: |-
+      **Ruch „żółtych kamizelek”** we Francji (od listopada **2018** r.):
+      - **przyczyna bezpośrednia**: zapowiedź podwyżki podatku od paliw, uderzającej w mieszkańców prowincji, którzy dojeżdżają samochodem,
+      - **przyczyny głębsze**: koszty życia, poczucie niesprawiedliwości podatkowej i lekceważenia „Francji peryferyjnej” przez elity,
+      - **przejawy**: blokady dróg i rond, cotygodniowe demonstracje, także gwałtowne zamieszki w Paryżu,
+      - **skutki**: rząd wycofał się z podwyżki, wprowadzono dodatkowe świadczenia dla najmniej zarabiających i ogólnokrajową debatę.
+
+  - id: wos-05-045
+    type: mcq
+    cke: V.7
+    info: wos-05-044
+    difficulty: 2
+    question: Co było bezpośrednią przyczyną protestów „żółtych kamizelek” we Francji w 2018 r.?
+    options:
+      - podwyżka wieku emerytalnego
+      - zapowiedź podwyżki podatku od paliw
+      - zamknięcie kopalń węgla
+      - wprowadzenie opłat za studia
+    answer: 1
+    explanation: 'Iskrą zapalną była zapowiedź podwyżki podatku paliwowego, odczuwalnej zwłaszcza dla mieszkańców prowincji zależnych od samochodu.'
+
+  - id: wos-05-046
+    type: tf
+    cke: V.7
+    info: wos-05-044
+    difficulty: 2
+    statement: Pod wpływem protestów „żółtych kamizelek” francuski rząd wycofał się z planowanej podwyżki podatku od paliw.
+    answer: true
+    explanation: 'Rząd zrezygnował z podwyżki i ogłosił m.in. dodatkowe świadczenia dla osób najmniej zarabiających.'

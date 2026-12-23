@@ -1,0 +1,363 @@
+# Historia (matura): XLIV. Kultura i nauka w okresie II Rzeczypospolitej.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-ii-rp-kultura
+subject: historia
+title: II RP, kultura i nauka
+cke: XLIV. Kultura i nauka w okresie II Rzeczypospolitej
+order: 440
+items:
+  - id: hist-44-001
+    type: card
+    cke: P.XLIV.1
+    difficulty: 1
+    title: Literatura lat 20.
+    body: |-
+      - **Władysław Reymont**: Literacka Nagroda Nobla (1924) za powieść *Chłopi*,
+      - **Stefan Żeromski**: *Przedwiośnie*, powieść o problemach społecznych odrodzonego państwa,
+      - **Skamander**: grupa poetów (Julian Tuwim, Antoni Słonimski, Jan Lechoń, Jarosław Iwaszkiewicz, Kazimierz Wierzyński) piszących o codzienności i współczesnym mieście,
+      - **Awangarda Krakowska** (Tadeusz Peiper, Julian Przyboś): poezja nowoczesności, „miasto, masa, maszyna”.
+
+  - id: hist-44-002
+    type: pairs
+    cke: P.XLIV.1
+    info: hist-44-001
+    difficulty: 1
+    prompt: Dopasuj twórcę do dokonania.
+    pairs:
+      - [Władysław Reymont, Nagroda Nobla za *Chłopów*]
+      - [Stefan Żeromski, powieść *Przedwiośnie*]
+      - [Julian Tuwim, grupa poetycka Skamander]
+      - [Tadeusz Peiper, Awangarda Krakowska]
+
+  - id: hist-44-003
+    type: tf
+    cke: P.XLIV.1
+    info: hist-44-001
+    difficulty: 1
+    statement: Władysław Reymont otrzymał Literacką Nagrodę Nobla za powieść *Chłopi*.
+    answer: true
+    explanation: Reymont dostał Nagrodę Nobla w 1924 r., głównie za *Chłopów*.
+
+  - id: hist-44-004
+    type: card
+    cke: P.XLIV.1
+    difficulty: 2
+    title: Literatura lat 30.
+    body: |-
+      - **Witold Gombrowicz**: *Ferdydurke* (1937),
+      - **Bruno Schulz**: *Sklepy cynamonowe*,
+      - **Stanisław Ignacy Witkiewicz (Witkacy)**: dramaty, teoria **Czystej Formy**, także malarstwo,
+      - **Zofia Nałkowska**: *Granica* (1935),
+      - **Maria Dąbrowska**: *Noce i dnie*.
+
+  - id: hist-44-005
+    type: mcq
+    cke: P.XLIV.1
+    info: hist-44-004
+    difficulty: 1
+    question: Kto jest autorem powieści *Ferdydurke*?
+    options:
+      - Witold Gombrowicz
+      - Bruno Schulz
+      - Stanisław Ignacy Witkiewicz
+      - Stefan Żeromski
+    answer: 0
+    explanation: '*Ferdydurke* (1937) napisał Gombrowicz. Schulz to autor *Sklepów cynamonowych*, Witkacy twórca teorii Czystej Formy, a Żeromski autor *Przedwiośnia*.'
+
+  - id: hist-44-006
+    type: tf
+    cke: P.XLIV.1
+    info: hist-44-004
+    difficulty: 2
+    statement: Teorię Czystej Formy stworzył Bruno Schulz.
+    answer: false
+    explanation: Teoria Czystej Formy to dzieło Stanisława Ignacego Witkiewicza (Witkacego). Schulz napisał *Sklepy cynamonowe*.
+
+  - id: hist-44-007
+    type: card
+    cke: P.XLIV.1
+    difficulty: 2
+    title: Muzyka, plastyka, architektura
+    body: |-
+      - **Karol Szymanowski**: najwybitniejszy kompozytor epoki, m.in. balet *Harnasie* inspirowany folklorem Podhala,
+      - od **1927 r.** Międzynarodowy Konkurs Pianistyczny im. **Fryderyka Chopina** w Warszawie,
+      - w plastyce m.in. kapiści i Witkacy,
+      - w architekturze: **modernizm**, którego symbolem stała się Gdynia.
+
+  - id: hist-44-008
+    type: mcq
+    cke: P.XLIV.1
+    info: hist-44-007
+    difficulty: 1
+    question: Który kompozytor II RP stworzył balet *Harnasie*?
+    options:
+      - Karol Szymanowski
+      - Stanisław Moniuszko
+      - Ignacy Jan Paderewski
+      - Fryderyk Chopin
+    answer: 0
+    explanation: '*Harnasie* skomponował Karol Szymanowski, inspirując się muzyką Podhala. Moniuszko i Chopin żyli w XIX w.'
+
+  - id: hist-44-009
+    type: cloze
+    cke: P.XLIV.1
+    info: hist-44-007
+    difficulty: 2
+    text: 'Pierwszy Międzynarodowy Konkurs Pianistyczny im. Fryderyka Chopina odbył się w [[1927|1927 r.]] roku.'
+
+  - id: hist-44-010
+    type: card
+    cke: P.XLIV.1
+    difficulty: 1
+    title: Złamanie Enigmy
+    body: |-
+      Matematycy z Biura Szyfrów Sztabu Głównego, absolwenci Uniwersytetu Poznańskiego, **Marian Rejewski, Jerzy Różycki i Henryk Zygalski**, złamali szyfr niemieckiej maszyny **Enigma**. Pierwsze wiadomości odczytali na przełomie 1932 i 1933 r.
+
+      W **lipcu 1939 r.** w Pyrach pod Warszawą przekazali swoje metody i kopie maszyny wywiadom **Francji i Wielkiej Brytanii**. Pomogło to aliantom odczytywać niemieckie depesze w czasie II wojny.
+
+  - id: hist-44-011
+    type: mcq
+    cke: P.XLIV.1
+    info: hist-44-010
+    difficulty: 1
+    question: Którzy kryptolodzy złamali szyfr Enigmy?
+    options:
+      - Marian Rejewski, Jerzy Różycki, Henryk Zygalski
+      - Stefan Banach, Hugo Steinhaus, Wacław Sierpiński
+      - Kazimierz Twardowski, Tadeusz Kotarbiński, Alfred Tarski
+      - Franciszek Żwirko, Stanisław Wigura, Eugeniusz Kwiatkowski
+    answer: 0
+    explanation: 'Enigmę złamali Rejewski, Różycki i Zygalski z Biura Szyfrów. Banach, Steinhaus i Sierpiński to matematycy szkół lwowskiej i warszawskiej, a Twardowski, Kotarbiński i Tarski to filozofowie i logicy.'
+
+  - id: hist-44-012
+    type: tf
+    cke: P.XLIV.1
+    info: hist-44-010
+    difficulty: 2
+    statement: Polscy kryptolodzy przekazali metody łamania Enigmy aliantom dopiero po klęsce Francji w 1940 r.
+    answer: false
+    explanation: Przekazali je wywiadom Francji i Wielkiej Brytanii w lipcu 1939 r., jeszcze przed wybuchem wojny.
+
+  - id: hist-44-013
+    type: card
+    cke: P.XLIV.1
+    difficulty: 2
+    title: Nauka w II RP
+    body: |-
+      - **lwowska szkoła matematyczna** (Stefan Banach, Hugo Steinhaus): analiza funkcjonalna,
+      - **warszawska szkoła matematyczna** (Wacław Sierpiński, Kazimierz Kuratowski): teoria mnogości i topologia,
+      - **szkoła lwowsko-warszawska** w filozofii i logice (Kazimierz Twardowski, Tadeusz Kotarbiński, Jan Łukasiewicz, Alfred Tarski),
+      - **Rudolf Weigl** (Lwów): szczepionka przeciw tyfusowi plamistemu,
+      - **Instytut Radowy** w Warszawie (1932), założony z inicjatywy Marii Skłodowskiej-Curie.
+
+  - id: hist-44-014
+    type: pairs
+    cke: P.XLIV.1
+    info: hist-44-013
+    difficulty: 2
+    prompt: Dopasuj uczonego do osiągnięcia.
+    pairs:
+      - [Stefan Banach, lwowska szkoła matematyczna]
+      - [Wacław Sierpiński, warszawska szkoła matematyczna]
+      - [Rudolf Weigl, szczepionka przeciw tyfusowi plamistemu]
+      - [Maria Skłodowska-Curie, Instytut Radowy w Warszawie]
+      - [Kazimierz Twardowski, szkoła lwowsko-warszawska w filozofii]
+
+  - id: hist-44-015
+    type: mcq
+    cke: P.XLIV.1
+    info: hist-44-013
+    difficulty: 2
+    question: Z jakim osiągnięciem naukowym jest związany Rudolf Weigl?
+    options:
+      - szczepionką przeciw tyfusowi plamistemu
+      - złamaniem szyfru Enigmy
+      - założeniem Instytutu Radowego
+      - analizą funkcjonalną
+    answer: 0
+    explanation: 'Weigl opracował we Lwowie szczepionkę przeciw tyfusowi plamistemu. Analiza funkcjonalna to dziedzina Banacha, Instytut Radowy powstał z inicjatywy Skłodowskiej-Curie.'
+
+  - id: hist-44-016
+    type: card
+    cke: XLIV.1
+    difficulty: 1
+    title: Obowiązek szkolny i analfabetyzm
+    body: |-
+      Dekret Naczelnika Państwa z **7 lutego 1919 r.** wprowadził obowiązek nauki dla dzieci od **7 do 14 lat** (7-letnia szkoła powszechna).
+
+      Brakowało szkół i nauczycieli, zwłaszcza na wsi i na wschodzie. Odsetek analfabetów (osoby od 10 lat) spadł z ok. **33% (1921)** do ok. **23% (1931)**. Najwięcej analfabetów było na wsi i w województwach wschodnich.
+
+  - id: hist-44-017
+    type: cloze
+    cke: XLIV.1
+    info: hist-44-016
+    difficulty: 1
+    text: 'Dekret z 1919 r. wprowadził obowiązek nauki dla dzieci w wieku od [[7]] do [[14]] lat.'
+
+  - id: hist-44-018
+    type: tf
+    cke: XLIV.1
+    info: hist-44-016
+    difficulty: 2
+    statement: Analfabetyzm w II RP był najwyższy w województwach zachodnich, w byłym zaborze pruskim.
+    answer: false
+    explanation: Najwięcej analfabetów było na wsi i w województwach wschodnich.
+
+  - id: hist-44-019
+    type: mcq
+    cke: XLIV.1
+    info: hist-44-016
+    difficulty: 2
+    question: Jak zmienił się odsetek analfabetów wśród osób od 10 lat w latach 1921–1931?
+    options:
+      - spadł z ok. 33% do ok. 23%
+      - spadł z ok. 23% do ok. 5%
+      - wzrósł z ok. 23% do ok. 33%
+      - utrzymywał się na poziomie ok. 50%
+    answer: 0
+    explanation: Spisy powszechne wykazały spadek z ok. 33% w 1921 r. do ok. 23% w 1931 r.
+
+  - id: hist-44-020
+    type: card
+    cke: XLIV.1
+    difficulty: 2
+    title: Reforma jędrzejewiczowska
+    body: |-
+      Ustawa z **11 marca 1932 r.** (minister **Janusz Jędrzejewicz**) ustaliła system szkolny:
+      - **7-letnia szkoła powszechna** (obowiązkowa),
+      - **4-letnie gimnazjum**, zakończone tzw. małą maturą,
+      - **2-letnie liceum**, zakończone maturą dającą prawo do studiów.
+
+      Szkoła miała wychowywać obywateli w duchu państwowym.
+
+  - id: hist-44-021
+    type: order
+    cke: XLIV.1
+    info: hist-44-020
+    difficulty: 1
+    prompt: Ułóż etapy kształcenia po reformie z 1932 r. w kolejności.
+    items:
+      - szkoła powszechna
+      - gimnazjum
+      - liceum
+      - studia wyższe
+    explanation: 'Szkoła powszechna (7 lat), gimnazjum (4 lata, mała matura), liceum (2 lata, matura), studia.'
+
+  - id: hist-44-022
+    type: mcq
+    cke: XLIV.1
+    info: hist-44-020
+    difficulty: 2
+    question: Ile lat trwała nauka w gimnazjum po reformie jędrzejewiczowskiej?
+    options:
+      - '4'
+      - '2'
+      - '6'
+      - '8'
+    answer: 0
+    explanation: Gimnazjum trwało 4 lata i kończyło się małą maturą, liceum 2 lata.
+
+  - id: hist-44-023
+    type: card
+    cke: XLIV.1
+    difficulty: 2
+    title: Szkoły wyższe
+    body: |-
+      Działały m.in. Uniwersytet Jagielloński, Uniwersytet Jana Kazimierza we Lwowie i Uniwersytet Warszawski. Po 1918 r. powstały lub zostały odnowione:
+      - **Katolicki Uniwersytet Lubelski** (1918),
+      - **Uniwersytet Stefana Batorego w Wilnie** (1919),
+      - **Uniwersytet Poznański** (1919).
+
+      Liczba studentów rosła, ale studia były dostępne głównie dla zamożnych.
+
+  - id: hist-44-024
+    type: mcq
+    cke: XLIV.1
+    info: hist-44-023
+    difficulty: 1
+    question: Jaka uczelnia rozpoczęła działalność w Wilnie w 1919 r.?
+    options:
+      - Uniwersytet Stefana Batorego
+      - Uniwersytet Jana Kazimierza
+      - Katolicki Uniwersytet Lubelski
+      - Uniwersytet Poznański
+    answer: 0
+    explanation: 'W Wilnie odnowiono uniwersytet jako Uniwersytet Stefana Batorego. Uniwersytet Jana Kazimierza działał we Lwowie, KUL w Lublinie.'
+
+  - id: hist-44-025
+    type: card
+    cke: XLIV.2
+    difficulty: 1
+    title: Radio i prasa
+    body: |-
+      **Polskie Radio** rozpoczęło regularne nadawanie **18 kwietnia 1926 r.** Liczba abonentów szybko rosła; radio dawało informacje, muzykę, słuchowiska i transmisje sportowe.
+
+      Popularna była prasa masowa, np. krakowski **„Ilustrowany Kuryer Codzienny”** (IKC), największy dziennik II RP, oraz tanie gazety sensacyjne.
+
+  - id: hist-44-026
+    type: tf
+    cke: XLIV.2
+    info: hist-44-025
+    difficulty: 1
+    statement: Polskie Radio rozpoczęło regularne nadawanie w 1926 r.
+    answer: true
+    explanation: Regularny program Polskiego Radia nadawano od 18 kwietnia 1926 r.
+
+  - id: hist-44-027
+    type: mcq
+    cke: XLIV.2
+    info: hist-44-025
+    difficulty: 2
+    question: Który dziennik był największą gazetą codzienną II RP?
+    options:
+      - „Ilustrowany Kuryer Codzienny”
+      - „Gazeta Wyborcza”
+      - „Trybuna Ludu”
+      - „Kurier Lwowski”
+    answer: 0
+    explanation: 'IKC wydawany w Krakowie był największym dziennikiem okresu międzywojennego. „Gazeta Wyborcza” i „Trybuna Ludu” to gazety z czasów PRL i III RP.'
+
+  - id: hist-44-028
+    type: card
+    cke: XLIV.2
+    difficulty: 1
+    title: Kino i rozrywka
+    body: |-
+      **Kino** było najpopularniejszą rozrywką, od 1930 r. także dźwiękowe.
+
+      Gwiazdami byli m.in. **Eugeniusz Bodo**, **Jadwiga Smosarska**, **Hanka Ordonówna**. W miastach popularne były kabarety (np. warszawskie Qui Pro Quo), dancingi i przeboje filmowe.
+
+  - id: hist-44-029
+    type: mcq
+    cke: XLIV.2
+    info: hist-44-028
+    difficulty: 1
+    question: Kto był jedną z największych gwiazd polskiego kina międzywojennego?
+    options:
+      - Eugeniusz Bodo
+      - Julian Tuwim
+      - Karol Szymanowski
+      - Janusz Kusociński
+    answer: 0
+    explanation: 'Bodo był aktorem i piosenkarzem, gwiazdą filmów lat 30. Tuwim był poetą, Szymanowski kompozytorem, a Kusociński lekkoatletą.'
+
+  - id: hist-44-030
+    type: card
+    cke: XLIV.2
+    difficulty: 1
+    title: Sport i lotnictwo
+    body: |-
+      Sport stał się rozrywką masową. Na igrzyskach olimpijskich w **Los Angeles (1932)** złote medale zdobyli **Janusz Kusociński** (bieg na 10 000 m) i **Stanisława Walasiewicz** (bieg na 100 m).
+
+      **Franciszek Żwirko i Stanisław Wigura** wygrali w 1932 r. międzynarodowe zawody lotnicze Challenge na polskim samolocie RWD-6.
+
+  - id: hist-44-031
+    type: pairs
+    cke: XLIV.2
+    info: hist-44-030
+    difficulty: 1
+    prompt: Dopasuj sportowca do osiągnięcia.
+    pairs:
+      - [Janusz Kusociński, złoto olimpijskie w biegu na 10 000 m]
+      - [Stanisława Walasiewicz, złoto olimpijskie w biegu na 100 m]
+      - [Żwirko i Wigura, zwycięstwo w zawodach lotniczych Challenge]

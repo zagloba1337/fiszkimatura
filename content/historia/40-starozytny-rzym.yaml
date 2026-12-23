@@ -1,0 +1,1054 @@
+# Historia (rozszerzona): dział IV podstawy programowej.
+id: hist-starozytny-rzym
+subject: historia
+title: Starożytny Rzym
+cke: IV. Społeczeństwo, życie polityczne i kultura starożytnego Rzymu
+order: 40
+items:
+  - id: hist-04-001
+    type: card
+    cke: IV.1
+    difficulty: 1
+    title: Początki Rzymu
+    body: |-
+      Rzym powstał w **Lacjum**, w środkowej Italii, nad **Tybrem**. Według legendy założyli go **Romulus i Remus** w **753 p.n.e.**; od tej daty rzymscy historycy (np. Liwiusz) liczyli lata *ab urbe condita* („od założenia miasta”).
+
+      W **okresie królewskim** rządziło siedmiu królów, ostatni z nich pochodzili z **Etrusków**; od Etrusków Rzymianie przejęli m.in. wróżenie z wnętrzności zwierząt i insygnia władzy.
+
+      W **509 p.n.e.** wypędzono ostatniego króla, **Tarkwiniusza Pysznego**, i ustanowiono **republikę**.
+
+  - id: hist-04-002
+    type: cloze
+    cke: IV.1
+    info: hist-04-001
+    difficulty: 1
+    text: 'Według legendy Rzym założono w [[753|753 r.]] roku p.n.e., a republikę ustanowiono po wypędzeniu ostatniego króla w [[509|509 r.]] roku p.n.e.'
+
+  - id: hist-04-003
+    type: mcq
+    cke: IV.1
+    info: hist-04-001
+    difficulty: 2
+    question: Który lud rządził Rzymem pod koniec okresu królewskiego i wywarł silny wpływ na kulturę rzymską?
+    options:
+      - Etruskowie
+      - Kartagińczycy
+      - Galowie
+      - Macedończycy
+    answer: 0
+    explanation: Ostatni królowie Rzymu, w tym Tarkwiniusz Pyszny, byli Etruskami. Z Kartagińczykami, Galami i Macedończykami Rzym walczył później.
+
+  - id: hist-04-004
+    type: card
+    cke: P.IV.1
+    difficulty: 1
+    title: Ustrój republiki rzymskiej
+    body: |-
+      Zasady sprawowania urzędów:
+      - **wybieralność** (wybierały zgromadzenia ludowe),
+      - **kadencyjność** (zwykle na rok),
+      - **kolegialność** (co najmniej dwie osoby na urzędzie, z prawem sprzeciwu wobec siebie),
+      - **bezpłatność**.
+
+      Władzę sprawowali: **konsulowie** (2, najwyższa władza cywilna i dowództwo armii), **senat** (rada byłych urzędników, zasiadali dożywotnio; decydował o polityce zagranicznej i finansach) oraz **zgromadzenia ludowe** (komicja), które wybierały urzędników i uchwalały prawa.
+
+  - id: hist-04-005
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-004
+    difficulty: 2
+    question: Na czym polegała zasada kolegialności urzędów w republice rzymskiej?
+    options:
+      - ten sam urząd sprawowało co najmniej dwóch urzędników mogących się wzajemnie blokować
+      - urzędników wybierano na roczną kadencję
+      - urzędnicy nie otrzymywali wynagrodzenia
+      - urzędnicy byli wybierani przez zgromadzenia ludowe
+    answer: 0
+    explanation: Kolegialność to wspólne sprawowanie urzędu przez kilka osób (np. dwóch konsulów). Pozostałe odpowiedzi opisują kadencyjność, bezpłatność i wybieralność.
+
+  - id: hist-04-006
+    type: tf
+    cke: P.IV.1
+    info: hist-04-004
+    difficulty: 2
+    statement: Senatorowie w republice rzymskiej byli wybierani na roczną kadencję, tak jak konsulowie.
+    answer: false
+    explanation: Senat składał się z byłych urzędników zasiadających w nim dożywotnio; roczną kadencję mieli urzędnicy, np. konsulowie.
+
+  - id: hist-04-007
+    type: card
+    cke: P.IV.1
+    difficulty: 2
+    title: Urzędy republiki rzymskiej
+    body: |-
+      Kolejne szczeble kariery (**cursus honorum**):
+      - **kwestor**: finanse,
+      - **edyl**: porządek w mieście, targi, igrzyska,
+      - **pretor**: sądownictwo,
+      - **konsul**: najwyższa władza cywilna i wojskowa.
+
+      Ponadto:
+      - **cenzor**: spis obywateli i ich majątku, lista senatorów, nadzór nad obyczajami,
+      - **dyktator**: w razie zagrożenia państwa, z pełnią władzy, najwyżej na **6 miesięcy**,
+      - **trybun ludowy**: obrońca plebejuszy, **nietykalny**, mógł zgłosić **weto** (sprzeciw) wobec decyzji urzędników i senatu.
+
+  - id: hist-04-008
+    type: pairs
+    cke: P.IV.1
+    info: hist-04-007
+    difficulty: 2
+    prompt: Dopasuj urząd rzymski do jego kompetencji.
+    pairs:
+      - [kwestor, zarządzanie finansami]
+      - [pretor, sądownictwo]
+      - [cenzor, spis obywateli i majątku]
+      - [dyktator, pełnia władzy w zagrożeniu na najwyżej pół roku]
+      - [trybun ludowy, weto w obronie plebejuszy]
+      - [konsul, najwyższa władza cywilna i dowództwo armii]
+
+  - id: hist-04-009
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-007
+    difficulty: 2
+    question: Który urzędnik republiki rzymskiej był nietykalny i mógł zgłosić weto wobec decyzji konsulów i senatu?
+    options:
+      - trybun ludowy
+      - pretor
+      - cenzor
+      - edyl
+    answer: 0
+    explanation: Trybun ludowy bronił plebejuszy, był nietykalny i miał prawo weta. Pretor sądził, cenzor sporządzał spis obywateli, a edyl dbał o porządek w mieście.
+
+  - id: hist-04-010
+    type: order
+    cke: P.IV.1
+    info: hist-04-007
+    difficulty: 2
+    prompt: Ułóż urzędy cursus honorum od najniższego do najwyższego.
+    items:
+      - kwestor
+      - edyl
+      - pretor
+      - konsul
+
+  - id: hist-04-011
+    type: card
+    cke: P.IV.1
+    difficulty: 2
+    title: Walka plebejuszy z patrycjuszami
+    body: |-
+      **Patrycjusze** (arystokracja rodowa) początkowo sami sprawowali urzędy; **plebejusze** byli wolni, ale pozbawieni pełni praw.
+
+      - **494 p.n.e.**: secesja (odejście) plebejuszy z miasta; ustanowiono **trybunów ludowych**,
+      - **ok. 450 p.n.e.**: spisanie **Prawa XII tablic**, jawnego dla wszystkich,
+      - **367 p.n.e.**: **ustawy Licyniusza i Sekstiusza** otworzyły plebejuszom drogę do konsulatu,
+      - **287 p.n.e.**: **ustawa Hortensjusza**: uchwały zgromadzenia plebejuszy (plebiscyty) obowiązują wszystkich obywateli.
+
+      Skutkiem było zrównanie praw politycznych i powstanie nowej elity, **nobilitas**, złożonej z rodów patrycjuszowskich i bogatych plebejskich.
+
+  - id: hist-04-012
+    type: order
+    cke: P.IV.1
+    info: hist-04-011
+    difficulty: 3
+    prompt: Ułóż etapy walki plebejuszy o równouprawnienie w kolejności chronologicznej.
+    items:
+      - ustanowienie trybunów ludowych
+      - spisanie Prawa XII tablic
+      - dopuszczenie plebejuszy do konsulatu
+      - uznanie plebiscytów za obowiązujące wszystkich obywateli
+    explanation: 494, ok. 450, 367, 287 p.n.e.
+
+  - id: hist-04-013
+    type: tf
+    cke: P.IV.1
+    info: hist-04-011
+    difficulty: 2
+    statement: Spisanie Prawa XII tablic ograniczało dowolność patrycjuszy w sądzeniu, bo prawo stało się jawne.
+    answer: true
+    explanation: Wcześniej prawo zwyczajowe znali i stosowali patrycjusze; spisanie go chroniło plebejuszy przed dowolnością.
+
+  - id: hist-04-014
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-011
+    difficulty: 2
+    question: Kim byli plebejusze w republice rzymskiej?
+    options:
+      - wolnymi obywatelami spoza arystokracji rodowej, początkowo bez dostępu do urzędów
+      - niewolnikami pracującymi w gospodarstwach rolnych
+      - potomkami najstarszych rodów, którzy zasiadali w senacie
+      - cudzoziemcami bez obywatelstwa rzymskiego
+    answer: 0
+    explanation: Plebejusze byli wolni, ale długo nie mieli dostępu do urzędów. Arystokracją rodową byli patrycjusze.
+
+  - id: hist-04-015
+    type: card
+    cke: P.IV.1
+    difficulty: 2
+    title: Niewolnictwo w Rzymie
+    body: |-
+      Niewolnik był w świetle prawa **rzeczą** (własnością pana), bez praw.
+
+      **Źródła niewolników**: przede wszystkim **jeńcy wojenni** (podboje), dzieci niewolnic, handel, piractwo.
+
+      **Praca**: wielkie majątki ziemskie (**latyfundia**), kopalnie, rzemiosło, służba domowa, walki gladiatorów; wykształceni niewolnicy (często Grecy) byli nauczycielami i sekretarzami. Niewolnika można było wyzwolić (**wyzwoleniec**).
+
+      Największym buntem było **powstanie Spartakusa** (**73–71 p.n.e.**), stłumione przez Krassusa.
+
+  - id: hist-04-016
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-015
+    difficulty: 1
+    question: Co było głównym źródłem niewolników w republice rzymskiej?
+    options:
+      - wojny i podboje, z których pochodzili jeńcy
+      - zakup niewolników od Persów
+      - dobrowolne sprzedawanie się obywateli
+      - kary nakładane na plebejuszy przez trybunów
+    answer: 0
+    explanation: Masowy napływ niewolników wynikał z podbojów; jeńcy wojenni byli sprzedawani w niewolę.
+
+  - id: hist-04-017
+    type: cloze
+    cke: P.IV.1
+    info: hist-04-015
+    difficulty: 1
+    text: 'Największe powstanie niewolników w Rzymie (73–71 p.n.e.) prowadził [[Spartakus]]. Niewolnika, który uzyskał wolność, nazywano [[wyzwoleńcem|wyzwoleniec]].'
+
+  - id: hist-04-018
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Społeczne przyczyny kryzysu republiki
+    body: |-
+      Podboje II w. p.n.e. zmieniły społeczeństwo:
+      - napływ **niewolników** i taniego zboża z prowincji; rozwój **latyfundiów** pracujących dzięki niewolnikom,
+      - **upadek drobnych chłopów**, którzy przez lata służyli w wojsku, a potem nie wytrzymywali konkurencji; tracili ziemię i przenosili się do Rzymu,
+      - wzrost **proletariatu** miejskiego żyjącego z rozdawnictwa („chleba i igrzysk”), którego głosy kupowali politycy,
+      - **zmniejszenie liczby rekrutów**, bo do legionów powoływano posiadaczy ziemi,
+      - bogacenie się nielicznych, korupcja i rywalizacja wodzów.
+
+  - id: hist-04-019
+    type: mcq
+    cke: IV.2
+    info: hist-04-018
+    difficulty: 2
+    question: Dlaczego upadek drobnych chłopów osłabił armię republiki rzymskiej?
+    options:
+      - do legionów powoływano posiadaczy ziemi, więc ubywało rekrutów
+      - chłopi przenieśli się do prowincji i przestali być obywatelami
+      - armię zaczęli tworzyć wyłącznie niewolnicy
+      - senat zakazał chłopom służby wojskowej
+    answer: 0
+    explanation: Służba wojskowa zależała od posiadania majątku; zubożali chłopi tracący ziemię przestawali się do niej kwalifikować.
+
+  - id: hist-04-020
+    type: tf
+    cke: IV.2
+    info: hist-04-018
+    difficulty: 2
+    statement: Rozwój latyfundiów opartych na pracy niewolników przyczynił się do ruiny drobnych gospodarstw chłopskich w Italii.
+    answer: true
+    explanation: Wielkie majątki z tanią siłą roboczą i tanie zboże z prowincji wypierały drobnych rolników.
+
+  - id: hist-04-021
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Grakchowie, Mariusz, Sulla
+    body: |-
+      - **Tyberiusz Grakchus** (trybun **133 p.n.e.**) przeprowadził **reformę rolną**: ograniczył posiadanie ziemi państwowej i rozdzielał ją ubogim; zginął w zamieszkach. Jego brat **Gajusz** (123–122 p.n.e.) kontynuował reformy i także zginął,
+      - **Gajusz Mariusz** (koniec II w. p.n.e.) zaczął przyjmować do legionów **ochotników bez majątku**; żołnierze służyli wiele lat za żołd i nadział ziemi, więc byli wierni **wodzowi**, a nie senatowi,
+      - **Sulla** wkroczył z wojskiem do Rzymu (88 p.n.e.), a potem rządził jako dyktator (82–79 p.n.e.).
+
+      Armia lojalna wobec wodzów stała się narzędziem w wojnach domowych.
+
+  - id: hist-04-022
+    type: mcq
+    cke: IV.2
+    info: hist-04-021
+    difficulty: 2
+    question: Jaki był polityczny skutek zmian w armii wprowadzonych przez Mariusza?
+    options:
+      - żołnierze stali się lojalni wobec swoich wodzów, co ułatwiało im walkę o władzę
+      - armia przestała uczestniczyć w życiu politycznym
+      - senat uzyskał pełną kontrolę nad legionami
+      - do wojska mogli wstępować tylko najbogatsi obywatele
+    answer: 0
+    explanation: Ubodzy ochotnicy oczekiwali od wodza żołdu i ziemi, więc wspierali go także przeciw senatowi; prowadziło to do wojen domowych.
+
+  - id: hist-04-023
+    type: pairs
+    cke: IV.2
+    info: hist-04-021
+    difficulty: 2
+    prompt: Dopasuj polityka do jego działań.
+    pairs:
+      - [Tyberiusz Grakchus, reforma rolna na rzecz ubogich]
+      - [Gajusz Mariusz, przyjmowanie do legionów ochotników bez majątku]
+      - [Sulla, marsz z wojskiem na Rzym i dyktatura]
+
+  - id: hist-04-024
+    type: card
+    cke: P.IV.1
+    difficulty: 1
+    title: Juliusz Cezar
+    body: |-
+      - **60 p.n.e.**: **I triumwirat** (Cezar, Pompejusz, Krassus), nieformalne porozumienie trzech polityków,
+      - **58–51 p.n.e.**: podbój **Galii**, sława, bogactwo i oddana armia,
+      - **49 p.n.e.**: przekroczenie z wojskiem rzeki **Rubikon** („kości zostały rzucone”); wojna domowa z Pompejuszem,
+      - **dyktatura**, w 44 p.n.e. dożywotnia; reforma kalendarza (**kalendarz juliański**),
+      - **15 marca 44 p.n.e.** (**idy marcowe**): zamordowany przez spiskowców (m.in. **Brutus** i Kasjusz), którzy chcieli ocalić republikę.
+
+  - id: hist-04-025
+    type: order
+    cke: P.IV.1
+    info: hist-04-024
+    difficulty: 2
+    prompt: Ułóż wydarzenia z życia Juliusza Cezara w kolejności chronologicznej.
+    items:
+      - zawarcie I triumwiratu
+      - podbój Galii
+      - przekroczenie Rubikonu
+      - zamach w idy marcowe
+
+  - id: hist-04-026
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-024
+    difficulty: 2
+    question: Co oznaczało przekroczenie przez Cezara Rubikonu w 49 p.n.e.?
+    options:
+      - rozpoczęcie wojny domowej, bo wódz wkroczył z armią do Italii wbrew senatowi
+      - zakończenie podboju Galii
+      - zawarcie porozumienia z Pompejuszem i Krassusem
+      - objęcie przez Cezara dożywotniej dyktatury
+    answer: 0
+    explanation: Wprowadzenie armii do Italii bez zgody senatu było aktem buntu i rozpoczęło wojnę domową z Pompejuszem.
+
+  - id: hist-04-027
+    type: tf
+    cke: P.IV.1
+    info: hist-04-024
+    difficulty: 1
+    statement: Spiskowcy, którzy zabili Juliusza Cezara w idy marcowe, chcieli ocalić republikę przed jedynowładztwem.
+    answer: true
+    explanation: Brutus, Kasjusz i inni obawiali się, że dożywotni dyktator zostanie królem i zniszczy republikę.
+
+  - id: hist-04-028
+    type: card
+    cke: P.IV.1
+    difficulty: 1
+    title: Oktawian August i początek cesarstwa
+    body: |-
+      - **43 p.n.e.**: **II triumwirat** (Oktawian, Marek Antoniusz, Lepidus),
+      - **31 p.n.e.**: Oktawian pokonał Antoniusza i Kleopatrę pod **Akcjum**,
+      - **30 p.n.e.**: przyłączenie **Egiptu**,
+      - **27 p.n.e.**: senat nadał Oktawianowi tytuł **Augustus** (Wzniosły); początek **pryncypatu**.
+
+      Oktawian nazywał siebie **princepsem** (pierwszym obywatelem, pierwszym wśród senatorów). Zachował instytucje republiki (senat, urzędy), ale faktycznie skupił władzę: dowództwo armii, władzę trybuńską, godność najwyższego kapłana. Rozpoczął się okres pokoju, **pax Romana**.
+
+  - id: hist-04-029
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-028
+    difficulty: 2
+    question: Co charakteryzowało pryncypat wprowadzony przez Oktawiana Augusta?
+    options:
+      - zachowanie instytucji republikańskich przy faktycznym skupieniu władzy w rękach princepsa
+      - jawne zniesienie senatu i ogłoszenie się królem
+      - podział władzy między czterech współrządzących cesarzy
+      - przekazanie pełni władzy zgromadzeniom ludowym
+    answer: 0
+    explanation: August zachował senat i urzędy, ale kontrolował armię i najważniejsze uprawnienia. Podział między czterech władców (tetrarchia) wprowadził Dioklecjan.
+
+  - id: hist-04-030
+    type: cloze
+    cke: P.IV.1
+    info: hist-04-028
+    difficulty: 1
+    text: 'W [[27|27 r.]] roku p.n.e. Oktawian otrzymał tytuł [[Augustus|August]], co uznaje się za początek cesarstwa.'
+
+  - id: hist-04-031
+    type: tf
+    cke: P.IV.1
+    info: hist-04-028
+    difficulty: 2
+    statement: Bitwa pod Akcjum zakończyła się zwycięstwem Marka Antoniusza i Kleopatry nad Oktawianem.
+    answer: false
+    explanation: Pod Akcjum w 31 p.n.e. zwyciężył Oktawian, co dało mu jedynowładztwo; rok później przyłączył Egipt.
+
+  - id: hist-04-032
+    type: card
+    cke: P.IV.1
+    difficulty: 2
+    title: Dominat i przemiany społeczne późnego cesarstwa
+    body: |-
+      **Dioklecjan** (od 284) wprowadził **dominat**: cesarz był **panem** (*dominus*) poddanych, władcą absolutnym otoczonym wschodnim ceremoniałem; senat stracił znaczenie. Wprowadził **tetrarchię** (rządy dwóch augustów i dwóch cezarów) i reformy podatkowe.
+
+      **Kolonat**: po zakończeniu podbojów ubyło niewolników; ziemię uprawiali **kolonowie**, dzierżawcy przywiązani do ziemi, a ich status stał się dziedziczny. Państwo przywiązywało też inne grupy do zawodów.
+
+      **Konstantyn Wielki** przeniósł stolicę do **Konstantynopola** (330).
+
+  - id: hist-04-033
+    type: pairs
+    cke: P.IV.1
+    info: hist-04-032
+    difficulty: 2
+    prompt: Dopasuj pojęcie do jego znaczenia.
+    pairs:
+      - [pryncypat, władza „pierwszego obywatela” z zachowaniem fasady republiki]
+      - [dominat, absolutna władza cesarza jako pana poddanych]
+      - [tetrarchia, rządy dwóch augustów i dwóch cezarów]
+      - [kolonat, przywiązanie dzierżawców do uprawianej ziemi]
+
+  - id: hist-04-034
+    type: mcq
+    cke: P.IV.1
+    info: hist-04-032
+    difficulty: 3
+    question: Dlaczego w późnym cesarstwie rosło znaczenie kolonatu?
+    options:
+      - po zakończeniu podbojów zmniejszył się napływ niewolników
+      - cesarze zakazali uprawy ziemi przez wolnych obywateli
+      - niewolnicy masowo uzyskali obywatelstwo w okresie pryncypatu
+      - edykt mediolański zniósł niewolnictwo
+    answer: 0
+    explanation: Gdy podboje ustały, zabrakło taniej siły roboczej z jeńców; ziemię zaczęli uprawiać przywiązani do niej kolonowie.
+
+  - id: hist-04-035
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Podbój Italii
+    body: |-
+      W V–III w. p.n.e. Rzym podporządkował sobie **Italię**: walczył z sąsiednimi ludami (Latynowie, Etruskowie, Samnici), a na koniec z greckimi miastami południa. Wojna z **Tarentem** i wspierającym go królem **Pyrrusem** (stąd „pyrrusowe zwycięstwo”) zakończyła się zajęciem Tarentu w **272 p.n.e.**
+
+      Podbitymi rządzono przez **sojusze**: miasta italskie zachowywały samorząd, ale musiały dostarczać wojsko. Rzym zakładał **kolonie** i budował **drogi** (np. **Via Appia**).
+
+  - id: hist-04-036
+    type: tf
+    cke: IV.3
+    info: hist-04-035
+    difficulty: 2
+    statement: Podbite miasta Italii zachowywały samorząd, ale musiały dostarczać Rzymowi oddziały wojska.
+    answer: true
+    explanation: Rzym wiązał podbitych sojuszami; dzięki temu dysponował ogromnymi rezerwami żołnierzy.
+
+  - id: hist-04-037
+    type: mcq
+    cke: IV.3
+    info: hist-04-035
+    difficulty: 2
+    question: Z którym władcą walczył Rzym podczas wojny o Tarent?
+    options:
+      - Pyrrusem
+      - Hannibalem
+      - Filipem II
+      - Kserksesem
+    answer: 0
+    explanation: Tarent wspierał król Epiru Pyrrus. Hannibal był wodzem Kartaginy, Filip II królem Macedonii, a Kserkses królem Persji.
+
+  - id: hist-04-038
+    type: card
+    cke: IV.3
+    difficulty: 1
+    title: Wojny punickie
+    body: |-
+      Rzym walczył z **Kartaginą** o panowanie w zachodniej części Morza Śródziemnego:
+      - **I wojna** (264–241 p.n.e.): Rzym zbudował flotę i zdobył **Sycylię**, swoją pierwszą prowincję,
+      - **II wojna** (218–201 p.n.e.): **Hannibal** przeszedł przez Alpy do Italii i rozbił Rzymian pod **Kannami** (216 p.n.e.); Rzymianie przenieśli wojnę do Afryki, a **Scypion Afrykański** pokonał Hannibala pod **Zamą** (202 p.n.e.),
+      - **III wojna** (149–146 p.n.e.): zburzenie **Kartaginy** (146 p.n.e.); powstała prowincja **Afryka**.
+
+  - id: hist-04-039
+    type: order
+    cke: IV.3
+    info: hist-04-038
+    difficulty: 2
+    prompt: Ułóż wydarzenia wojen punickich w kolejności chronologicznej.
+    items:
+      - zdobycie Sycylii przez Rzym
+      - przejście Hannibala przez Alpy
+      - bitwa pod Kannami
+      - bitwa pod Zamą
+      - zburzenie Kartaginy
+
+  - id: hist-04-040
+    type: pairs
+    cke: IV.3
+    info: hist-04-038
+    difficulty: 2
+    prompt: Dopasuj wydarzenie do daty.
+    pairs:
+      - [bitwa pod Kannami, 216 p.n.e.]
+      - [bitwa pod Zamą, 202 p.n.e.]
+      - [zburzenie Kartaginy, 146 p.n.e.]
+
+  - id: hist-04-041
+    type: tf
+    cke: IV.3
+    info: hist-04-038
+    difficulty: 2
+    statement: W bitwie pod Kannami Scypion Afrykański ostatecznie pokonał Hannibala.
+    answer: false
+    explanation: Pod Kannami (216 p.n.e.) Hannibal rozbił Rzymian; Scypion pokonał go pod Zamą w 202 p.n.e.
+
+  - id: hist-04-042
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Ekspansja na wschód i największy zasięg
+    body: |-
+      - **II w. p.n.e.**: podbój **Macedonii** i **Grecji** (zburzenie Koryntu w **146 p.n.e.**), przejęcie królestwa Pergamonu (133 p.n.e., prowincja Azja),
+      - **I w. p.n.e.**: podboje **Pompejusza** na Wschodzie (Syria, Judea), **Galia** zdobyta przez Cezara, **Egipt** (30 p.n.e.),
+      - **I–II w. n.e.**: **Brytania** (od 43 n.e.), **Dacja** zdobyta przez **Trajana**; za Trajana (zm. 117) imperium osiągnęło **największy zasięg**.
+
+      Później granice umacniano; system umocnień granicznych to **limes** (wzdłuż Renu i Dunaju).
+
+  - id: hist-04-043
+    type: order
+    cke: IV.3
+    info: hist-04-042
+    difficulty: 2
+    prompt: Ułóż podboje rzymskie w kolejności chronologicznej.
+    items:
+      - zburzenie Kartaginy i Koryntu
+      - podbój Galii przez Cezara
+      - przyłączenie Egiptu
+      - podbój Dacji przez Trajana
+
+  - id: hist-04-044
+    type: mcq
+    cke: IV.3
+    info: hist-04-042
+    difficulty: 2
+    question: Za panowania którego cesarza imperium rzymskie osiągnęło największy zasięg terytorialny?
+    options:
+      - Trajana
+      - Oktawiana Augusta
+      - Dioklecjana
+      - Konstantyna Wielkiego
+    answer: 0
+    explanation: Po podboju Dacji i wojnach na Wschodzie imperium za Trajana (zm. 117) było największe w dziejach.
+
+  - id: hist-04-045
+    type: cloze
+    cke: IV.3
+    info: hist-04-042
+    difficulty: 2
+    text: 'System umocnień na granicach cesarstwa rzymskiego nazywamy [[limesem|limes]].'
+
+  - id: hist-04-046
+    type: card
+    cke: P.IV.2
+    difficulty: 2
+    title: Imperium i charakter ekspansji rzymskiej
+    body: |-
+      **Imperium** oznaczało w Rzymie najpierw **najwyższą władzę urzędnika** (konsula, pretora, dyktatora): dowodzenie wojskiem i sądzenie. Potem także **obszar podległy władzy Rzymu**, a ogólnie: wielkie, wielonarodowe państwo, podporządkowujące sobie wiele ludów.
+
+      Charakter ekspansji: z obrony przed sąsiadami przerodziła się w **zaborczą** walkę o łupy, ziemię, niewolników i daniny. Ziemie poza Italią stawały się **prowincjami** rządzonymi przez **namiestników** i płacącymi podatki. Skutkiem była **romanizacja**: przejmowanie łaciny, prawa i kultury rzymskiej.
+
+  - id: hist-04-047
+    type: mcq
+    cke: P.IV.2
+    info: hist-04-046
+    difficulty: 2
+    question: Co pierwotnie oznaczało w Rzymie pojęcie imperium?
+    options:
+      - najwyższą władzę urzędnika obejmującą dowodzenie wojskiem i sądzenie
+      - zgromadzenie wszystkich obywateli rzymskich
+      - podatek płacony przez prowincje
+      - urząd cesarza wprowadzony przez Augusta
+    answer: 0
+    explanation: Imperium to najpierw władza konsula, pretora czy dyktatora; dopiero później słowo oznaczało obszar panowania Rzymu i wielkie państwo.
+
+  - id: hist-04-048
+    type: cloze
+    cke: P.IV.2
+    info: hist-04-046
+    difficulty: 1
+    text: 'Ziemie podbite przez Rzym poza Italią stawały się [[prowincjami|prowincje]] rządzonymi przez namiestników. Przejmowanie przez podbite ludy łaciny i kultury rzymskiej to [[romanizacja|romanizacją]].'
+
+  - id: hist-04-049
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Obywatel w Atenach i w Rzymie
+    body: |-
+      **Ateny**: obywatelem był wolny, dorosły mężczyzna urodzony z rodziców obywateli. Uczestniczył osobiście w zgromadzeniu, sądach i urzędach, bronił polis. Obywatelstwo było **zamknięte** i związane z jednym miastem (od 451 p.n.e. tylko dla dzieci dwojga rodziców Ateńczyków).
+
+      **Rzym**: obywatelstwo można było **nadawać**: wyzwoleńcom, sprzymierzeńcom, całym społecznościom. W czasie i po **wojnie ze sprzymierzeńcami** (91–87 p.n.e.) otrzymali je wolni mieszkańcy Italii, a **edykt Karakalli (212 n.e.)** nadał je niemal wszystkim wolnym mieszkańcom imperium. Obywatelstwo rzymskie było więc **otwarte** i oderwane od miejsca zamieszkania.
+
+  - id: hist-04-050
+    type: tf
+    cke: IV.4
+    info: hist-04-049
+    difficulty: 2
+    statement: W przeciwieństwie do ateńskiego obywatelstwo rzymskie mogło być nadawane całym społecznościom, a w 212 n.e. otrzymali je niemal wszyscy wolni mieszkańcy imperium.
+    answer: true
+    explanation: Rzym nadawał obywatelstwo sojusznikom i wyzwoleńcom; edykt Karakalli objął prawie wszystkich wolnych mieszkańców państwa.
+
+  - id: hist-04-051
+    type: mcq
+    cke: IV.4
+    info: hist-04-049
+    difficulty: 2
+    question: Który akt nadał obywatelstwo rzymskie niemal wszystkim wolnym mieszkańcom imperium?
+    options:
+      - edykt Karakalli z 212 r.
+      - edykt mediolański z 313 r.
+      - Prawo XII tablic
+      - ustawa Hortensjusza z 287 p.n.e.
+    answer: 0
+    explanation: Edykt Karakalli (212) rozszerzył obywatelstwo na ogół wolnych mieszkańców. Edykt mediolański dotyczył tolerancji religijnej, a ustawa Hortensjusza mocy plebiscytów.
+
+  - id: hist-04-052
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Prawa i obowiązki obywatela rzymskiego
+    body: |-
+      Obywatel rzymski miał m.in. prawo:
+      - **głosowania** w zgromadzeniach i **kandydowania** na urzędy,
+      - zawierania ważnego **małżeństwa** i **zawierania umów**, posiadania własności według prawa rzymskiego,
+      - **odwołania się** od wyroku (do ludu, w cesarstwie do cesarza); był chroniony przed karami poniżającymi, np. chłostą i ukrzyżowaniem.
+
+      Głównym obowiązkiem była **służba wojskowa** (legiony przyjmowały tylko obywateli). Słowa *civis Romanus sum* („jestem obywatelem rzymskim”) wyrażały te przywileje.
+
+  - id: hist-04-053
+    type: mcq
+    cke: IV.4
+    info: hist-04-052
+    difficulty: 2
+    question: Które uprawnienie przysługiwało obywatelowi rzymskiemu, a nie przysługiwało mieszkańcowi prowincji bez obywatelstwa?
+    options:
+      - prawo odwołania się od wyroku i ochrona przed karą ukrzyżowania
+      - prawo posiadania niewolników
+      - prawo do udziału w igrzyskach jako widz
+      - prawo do wyznawania własnej religii
+    answer: 0
+    explanation: Ochrona przed karami poniżającymi i prawo odwołania były przywilejami obywateli. Pozostałe możliwości mieli także nieobywatele.
+
+  - id: hist-04-054
+    type: tf
+    cke: IV.4
+    info: hist-04-052
+    difficulty: 2
+    statement: Służba w legionach rzymskich była obowiązkiem obywateli, a legiony przyjmowały tylko obywateli.
+    answer: true
+    explanation: Legion był wojskiem obywatelskim; mieszkańcy prowincji bez obywatelstwa służyli w oddziałach pomocniczych.
+
+  - id: hist-04-055
+    type: card
+    cke: IV.4
+    difficulty: 3
+    title: Recepcja antycznej idei obywatela
+    body: |-
+      Antyczne pojęcie obywatela, czyli członka wspólnoty mającego prawa polityczne i obowiązki wobec państwa, powracało w późniejszych epokach:
+      - w **średniowiecznych miastach-republikach** (np. włoskich) i w samorządzie mieszczan,
+      - w **Rzeczypospolitej szlacheckiej**, gdzie szlachta odwoływała się do republikańskiego Rzymu (wolność, cnoty obywatelskie),
+      - w **oświeceniu** i rewolucjach: amerykańskiej i francuskiej; **Deklaracja praw człowieka i obywatela** (1789) uczyniła z poddanych obywateli,
+      - we współczesnych demokracjach, gdzie obywatelstwo daje prawa polityczne ogółowi dorosłych.
+
+  - id: hist-04-056
+    type: mcq
+    cke: IV.4
+    info: hist-04-055
+    difficulty: 2
+    question: Który dokument z 1789 r. nawiązywał do antycznej idei obywatela, zastępując pojęcie poddanego?
+    options:
+      - Deklaracja praw człowieka i obywatela
+      - edykt Karakalli
+      - Prawo XII tablic
+      - Wielka karta swobód
+    answer: 0
+    explanation: Deklaracja z 1789 r. była dokumentem rewolucji francuskiej. Edykt Karakalli i Prawo XII tablic to akty starożytne, a Wielka karta swobód pochodzi z 1215 r.
+
+  - id: hist-04-057
+    type: tf
+    cke: IV.4
+    info: hist-04-055
+    difficulty: 2
+    statement: Szlachta Rzeczypospolitej chętnie odwoływała się do wzorów republikańskiego Rzymu, podkreślając wolność i cnoty obywatelskie.
+    answer: true
+    explanation: Republikański Rzym był dla szlachty wzorem państwa wolnych obywateli.
+
+  - id: hist-04-058
+    type: card
+    cke: P.IV.3
+    difficulty: 1
+    title: Geneza chrześcijaństwa
+    body: |-
+      Chrześcijaństwo powstało w **Palestynie** (Judei) pod panowaniem rzymskim, wśród Żydów oczekujących **Mesjasza**.
+
+      **Jezus z Nazaretu** nauczał o miłości Boga i bliźniego oraz o Królestwie Bożym. Został **ukrzyżowany** w Jerozolimie (ok. 30 n.e.) z wyroku namiestnika **Poncjusza Piłata**. Uczniowie głosili jego zmartwychwstanie.
+
+      **Apostołowie** zakładali gminy chrześcijańskie. **Św. Paweł z Tarsu** szerzył naukę wśród **pogan** (nie-Żydów) w Azji Mniejszej i Grecji; **św. Piotr** działał w Rzymie, gdzie według tradycji obaj zginęli.
+
+  - id: hist-04-059
+    type: mcq
+    cke: P.IV.3
+    info: hist-04-058
+    difficulty: 2
+    question: Który apostoł szczególnie przyczynił się do szerzenia chrześcijaństwa wśród pogan?
+    options:
+      - św. Paweł z Tarsu
+      - św. Piotr
+      - św. Hieronim
+      - św. Augustyn
+    answer: 0
+    explanation: Paweł prowadził misje wśród nie-Żydów w Azji Mniejszej i Grecji. Hieronim i Augustyn to późniejsi Ojcowie Kościoła.
+
+  - id: hist-04-060
+    type: tf
+    cke: P.IV.3
+    info: hist-04-058
+    difficulty: 1
+    statement: Jezus z Nazaretu został skazany na śmierć przez rzymskiego namiestnika Poncjusza Piłata.
+    answer: true
+    explanation: Judea była pod władzą Rzymu, a wyrok śmierci wydał namiestnik Poncjusz Piłat.
+
+  - id: hist-04-061
+    type: card
+    cke: P.IV.3
+    difficulty: 2
+    title: Prześladowania chrześcijan
+    body: |-
+      **Przyczyny**: chrześcijanie odmawiali składania ofiar bogom rzymskim i **czci boskiej cesarzowi**, co uznawano za nielojalność wobec państwa; unikali życia publicznego związanego z kultami; krążyły o nich oszczercze pogłoski.
+
+      Najważniejsze prześladowania:
+      - **Neron** (64 n.e.): po pożarze Rzymu obwinił chrześcijan,
+      - **Decjusz** (250): pierwsze prześladowanie w całym państwie,
+      - **Dioklecjan** (od 303): największe prześladowanie.
+
+  - id: hist-04-062
+    type: mcq
+    cke: P.IV.3
+    info: hist-04-061
+    difficulty: 2
+    question: Co było główną przyczyną prześladowań chrześcijan przez państwo rzymskie?
+    options:
+      - odmowa oddawania czci bogom rzymskim i cesarzowi
+      - odmowa płacenia wszelkich podatków
+      - zbrojne powstania organizowane przez biskupów
+      - sojusz chrześcijan z Partami przeciw Rzymowi
+    answer: 0
+    explanation: Państwo traktowało udział w kultach i cześć dla cesarza jako wyraz lojalności; chrześcijanie, czcząc jednego Boga, odmawiali tego.
+
+  - id: hist-04-063
+    type: order
+    cke: P.IV.3
+    info: hist-04-061
+    difficulty: 2
+    prompt: Ułóż prześladowania chrześcijan w kolejności chronologicznej.
+    items:
+      - prześladowanie za Nerona
+      - prześladowanie za Decjusza
+      - prześladowanie za Dioklecjana
+
+  - id: hist-04-064
+    type: card
+    cke: P.IV.3
+    difficulty: 1
+    title: Od tolerancji do religii państwowej
+    body: |-
+      - **313**: **edykt mediolański** cesarzy **Konstantyna** i Licyniusza: wolność wyznania dla chrześcijan,
+      - **325**: **sobór w Nicei**, zwołany przez Konstantyna; potępiono **arianizm** (naukę Ariusza, że Syn Boży nie jest równy Ojcu), przyjęto wyznanie wiary,
+      - **380**: cesarz **Teodozjusz Wielki** uznał chrześcijaństwo (w wersji nicejskiej) za **religię państwową**,
+      - koniec IV w.: Teodozjusz wydał edykty zakazujące pogańskich ofiar i odwiedzania świątyń (389–391).
+
+  - id: hist-04-065
+    type: pairs
+    cke: P.IV.3
+    info: hist-04-064
+    difficulty: 1
+    prompt: Dopasuj wydarzenie do daty.
+    pairs:
+      - [edykt mediolański, '313']
+      - [sobór w Nicei, '325']
+      - [uznanie chrześcijaństwa za religię państwową, '380']
+
+  - id: hist-04-066
+    type: mcq
+    cke: P.IV.3
+    info: hist-04-064
+    difficulty: 2
+    question: Który cesarz uznał chrześcijaństwo za religię państwową cesarstwa?
+    options:
+      - Teodozjusz Wielki
+      - Konstantyn Wielki
+      - Dioklecjan
+      - Neron
+    answer: 0
+    explanation: Teodozjusz w 380 r. uczynił chrześcijaństwo religią państwową. Konstantyn wprowadził tolerancję (313), a Dioklecjan i Neron prześladowali chrześcijan.
+
+  - id: hist-04-067
+    type: tf
+    cke: P.IV.3
+    info: hist-04-064
+    difficulty: 2
+    statement: Edykt mediolański z 313 r. uczynił chrześcijaństwo jedyną dozwoloną religią w cesarstwie.
+    answer: false
+    explanation: Edykt mediolański dał chrześcijanom wolność wyznania obok innych religii. Religią państwową chrześcijaństwo stało się w 380 r., a pogańskie ofiary i odwiedzanie świątyń zakazano pod koniec IV w.
+
+  - id: hist-04-068
+    type: cloze
+    cke: P.IV.3
+    info: hist-04-064
+    difficulty: 2
+    text: 'Na soborze w Nicei w 325 r. potępiono [[arianizm]], czyli naukę głoszącą, że Syn Boży nie jest równy Ojcu.'
+
+  - id: hist-04-069
+    type: card
+    cke: P.IV.4
+    difficulty: 2
+    title: Kulturowe znaczenie chrześcijaństwa
+    body: |-
+      - **nowy system wartości**: równość ludzi wobec Boga, miłość bliźniego (także nieprzyjaciela), miłosierdzie, wartość ubóstwa i cierpienia,
+      - **uniwersalizm**: religia skierowana do wszystkich ludów, co ułatwiło jej szerzenie w imperium,
+      - **Biblia**: przekład na łacinę dokonany przez **św. Hieronima** (**Wulgata**), podstawowy tekst Kościoła zachodniego,
+      - **Ojcowie Kościoła** łączyli wiarę z filozofią antyczną; **św. Augustyn** napisał *Państwo Boże*,
+      - **rachuba lat** od narodzenia Chrystusa (zaproponował ją w VI w. mnich Dionizy Mały), **niedziela** dniem świątecznym,
+      - **sztuka**: malowidła w **katakumbach**, symbole (ryba, krzyż), kościoły na planie **bazyliki**.
+
+  - id: hist-04-070
+    type: mcq
+    cke: P.IV.4
+    info: hist-04-069
+    difficulty: 2
+    question: Jak nazywa się łaciński przekład Biblii dokonany przez św. Hieronima?
+    options:
+      - Wulgata
+      - Septuaginta
+      - Tora
+      - Państwo Boże
+    answer: 0
+    explanation: 'Wulgata to łaciński przekład św. Hieronima. *Państwo Boże* to dzieło św. Augustyna, a Tora to część Biblii hebrajskiej.'
+
+  - id: hist-04-071
+    type: pairs
+    cke: P.IV.4
+    info: hist-04-069
+    difficulty: 2
+    prompt: Dopasuj postać do dokonania.
+    pairs:
+      - [św. Hieronim, przekład Biblii na łacinę]
+      - [św. Augustyn, dzieło Państwo Boże]
+      - [Dionizy Mały, rachuba lat od narodzenia Chrystusa]
+
+  - id: hist-04-072
+    type: tf
+    cke: P.IV.4
+    info: hist-04-069
+    difficulty: 2
+    statement: Uniwersalizm chrześcijaństwa, czyli skierowanie go do wszystkich ludów, ułatwiał jego szerzenie w wielonarodowym imperium.
+    answer: true
+    explanation: Chrześcijaństwo nie było religią jednego narodu; mogli je przyjąć mieszkańcy wszystkich prowincji.
+
+  - id: hist-04-073
+    type: card
+    cke: P.IV.5
+    difficulty: 2
+    title: Wewnętrzne przyczyny upadku cesarstwa
+    body: |-
+      - **kryzys polityczny III w.**: częste zmiany cesarzy obwoływanych przez wojsko („cesarze żołnierscy”), wojny domowe,
+      - **kryzys gospodarczy**: psucie monety i drożyzna, upadek handlu i miast, wysokie podatki, ucieczka ludności na wieś,
+      - **spadek liczby ludności** (wojny, epidemie),
+      - **barbaryzacja armii**: coraz więcej żołnierzy i dowódców z ludów germańskich,
+      - **podział cesarstwa** (395) na **wschodnie** i **zachodnie**; zachodnie było słabsze gospodarczo.
+
+  - id: hist-04-074
+    type: mcq
+    cke: P.IV.5
+    info: hist-04-073
+    difficulty: 2
+    question: Która z wymienionych przyczyn upadku cesarstwa zachodniorzymskiego ma charakter wewnętrzny?
+    options:
+      - psucie monety i upadek handlu
+      - najazd Hunów na Europę
+      - zdobycie Rzymu przez Wizygotów
+      - wędrówka ludów germańskich
+    answer: 0
+    explanation: Kryzys gospodarczy był przyczyną wewnętrzną. Najazdy Hunów, Wizygotów i wędrówka ludów to przyczyny zewnętrzne.
+
+  - id: hist-04-075
+    type: tf
+    cke: P.IV.5
+    info: hist-04-073
+    difficulty: 2
+    statement: Barbaryzacja armii rzymskiej polegała na przyjmowaniu do wojska coraz większej liczby żołnierzy z ludów germańskich.
+    answer: true
+    explanation: Z braku rekrutów cesarstwo coraz częściej powierzało obronę Germanom, także jako dowódcom.
+
+  - id: hist-04-076
+    type: card
+    cke: P.IV.5
+    difficulty: 1
+    title: Zewnętrzne przyczyny i upadek cesarstwa zachodniorzymskiego
+    body: |-
+      - **375**: najazd **Hunów** na Europę rozpoczyna **wielką wędrówkę ludów**,
+      - **378**: **Wizygoci** rozbijają armię rzymską pod **Adrianopolem** (ginie cesarz Walens),
+      - **395**: po śmierci Teodozjusza trwały **podział cesarstwa**,
+      - **410**: Wizygoci (**Alaryk**) zdobywają i łupią **Rzym**,
+      - **451**: Rzymianie i Wizygoci zatrzymują Hunów **Attyli** na **Polach Katalaunijskich**,
+      - **455**: **Wandalowie** łupią Rzym,
+      - **476**: germański wódz **Odoaker** detronizuje cesarza **Romulusa Augustulusa**; koniec cesarstwa zachodniorzymskiego.
+
+      Cesarstwo wschodnie (bizantyjskie) przetrwało do 1453.
+
+  - id: hist-04-077
+    type: order
+    cke: P.IV.5
+    info: hist-04-076
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - bitwa pod Adrianopolem
+      - podział cesarstwa po śmierci Teodozjusza
+      - zdobycie Rzymu przez Alaryka
+      - bitwa na Polach Katalaunijskich
+      - detronizacja Romulusa Augustulusa
+    explanation: 378, 395, 410, 451, 476.
+
+  - id: hist-04-078
+    type: pairs
+    cke: P.IV.5
+    info: hist-04-076
+    difficulty: 2
+    prompt: Dopasuj wydarzenie do ludu, który w nim uczestniczył.
+    pairs:
+      - [zdobycie Rzymu w 410 r., Wizygoci]
+      - [najazd zatrzymany na Polach Katalaunijskich (451), Hunowie]
+      - [złupienie Rzymu w 455 r., Wandalowie]
+
+  - id: hist-04-079
+    type: mcq
+    cke: P.IV.5
+    info: hist-04-076
+    difficulty: 1
+    question: Kto w 476 r. pozbawił władzy ostatniego cesarza zachodniorzymskiego?
+    options:
+      - Odoaker
+      - Alaryk
+      - Attyla
+      - Teodozjusz
+    answer: 0
+    explanation: Germański wódz Odoaker zdetronizował Romulusa Augustulusa. Alaryk zdobył Rzym w 410 r., Attyla był wodzem Hunów, a Teodozjusz cesarzem.
+
+  - id: hist-04-080
+    type: card
+    cke: P.IV.6
+    difficulty: 1
+    title: Prawo rzymskie i łacina
+    body: |-
+      **Prawo rzymskie**: od Prawa XII tablic rozwijane przez urzędników i prawników; szczegółowo regulowało własność, umowy, spadki i rodzinę. Stało się podstawą **prawa cywilnego** w Europie.
+
+      **Łacina**: język administracji imperium, potem Kościoła zachodniego, nauki i dyplomacji przez całe średniowiecze i nowożytność. Wywodzą się z niej **języki romańskie** (włoski, francuski, hiszpański, portugalski, rumuński).
+
+      **Kalendarz juliański** (od 45 p.n.e.), wprowadzony przez Cezara, obowiązywał w Europie do reformy gregoriańskiej (1582), a w części krajów dłużej.
+
+  - id: hist-04-081
+    type: tf
+    cke: P.IV.6
+    info: hist-04-080
+    difficulty: 1
+    statement: Języki włoski, francuski i hiszpański wywodzą się z łaciny.
+    answer: true
+    explanation: To języki romańskie, które powstały z łaciny używanej w prowincjach imperium.
+
+  - id: hist-04-082
+    type: mcq
+    cke: P.IV.6
+    info: hist-04-080
+    difficulty: 2
+    question: Którą dziedzinę prawa europejskiego najsilniej ukształtowało prawo rzymskie?
+    options:
+      - prawo cywilne (własność, umowy, spadki)
+      - prawo konstytucyjne (podział władz)
+      - prawo międzynarodowe (organizacje państw)
+      - prawo wyborcze (powszechne głosowanie)
+    answer: 0
+    explanation: Rzymianie rozbudowali przede wszystkim przepisy o własności, umowach, spadkach i rodzinie, które przejęło prawo cywilne Europy.
+
+  - id: hist-04-083
+    type: card
+    cke: P.IV.6
+    difficulty: 2
+    title: Architektura i budownictwo rzymskie
+    body: |-
+      Rzymianie stosowali **łuk**, **sklepienie** i **kopułę** oraz **beton**, co pozwalało budować wielkie i trwałe gmachy.
+
+      - **akwedukty** (doprowadzanie wody), **drogi** (np. Via Appia), mosty,
+      - **amfiteatry** na walki gladiatorów (**Koloseum**), **termy** (łaźnie publiczne), teatry,
+      - **Panteon** w Rzymie (świątynia wszystkich bogów z wielką kopułą),
+      - **łuki triumfalne** i **kolumny** upamiętniające zwycięstwa (kolumna Trajana),
+      - **forum** (centralny plac miasta), **bazylika** (budynek sądowy i handlowy; jej plan przejęły kościoły).
+
+  - id: hist-04-084
+    type: pairs
+    cke: P.IV.6
+    info: hist-04-083
+    difficulty: 1
+    prompt: Dopasuj budowlę rzymską do jej funkcji.
+    pairs:
+      - [akwedukt, doprowadzanie wody do miasta]
+      - [amfiteatr, walki gladiatorów]
+      - [termy, łaźnie publiczne]
+      - [łuk triumfalny, upamiętnienie zwycięstwa]
+      - [bazylika, budynek sądowy i handlowy]
+
+  - id: hist-04-085
+    type: tf
+    cke: P.IV.6
+    info: hist-04-083
+    difficulty: 2
+    statement: Wczesnochrześcijańskie kościoły przejęły plan rzymskiej bazyliki, która była budynkiem sądowym i handlowym.
+    answer: true
+    explanation: Bazylika była świeckim gmachem publicznym; jej podłużny plan wykorzystano przy budowie kościołów.
+
+  - id: hist-04-086
+    type: card
+    cke: P.IV.6
+    difficulty: 2
+    title: Literatura i historiografia rzymska
+    body: |-
+      - **Wergiliusz**: *Eneida*, epos o Eneaszu, przodku Rzymian, gloryfikujący Rzym i Augusta,
+      - **Horacy**: *Pieśni* (ody), m.in. o przemijaniu i sławie poety,
+      - **Owidiusz**: *Metamorfozy*, zbiór mitów,
+      - **Cyceron**: mówca i filozof, obrońca republiki,
+      - **Juliusz Cezar**: *O wojnie galijskiej*,
+      - **Tytus Liwiusz**: *Dzieje Rzymu od założenia miasta*,
+      - **Tacyt**: *Roczniki*, *Germania*,
+      - **Seneka**: filozof stoik.
+
+      Złoty wiek literatury łacińskiej przypadł na czasy Augusta.
+
+  - id: hist-04-087
+    type: pairs
+    cke: P.IV.6
+    info: hist-04-086
+    difficulty: 2
+    prompt: Dopasuj autora do dzieła.
+    pairs:
+      - [Wergiliusz, Eneida]
+      - [Owidiusz, Metamorfozy]
+      - [Juliusz Cezar, O wojnie galijskiej]
+      - [Tytus Liwiusz, Dzieje Rzymu od założenia miasta]
+      - [Tacyt, Germania]
+
+  - id: hist-04-088
+    type: mcq
+    cke: P.IV.6
+    info: hist-04-086
+    difficulty: 2
+    question: Który utwór był rzymskim eposem narodowym opowiadającym o przodku Rzymian?
+    options:
+      - Eneida Wergiliusza
+      - Metamorfozy Owidiusza
+      - Pieśni Horacego
+      - Roczniki Tacyta
+    answer: 0
+    explanation: '*Eneida* opowiada o Eneaszu i wywodzi od niego Rzymian oraz ród Augusta. *Metamorfozy* to zbiór mitów, *Pieśni* to liryka, a *Roczniki* to dzieło historyczne.'

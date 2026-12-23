@@ -1,0 +1,547 @@
+# Historia (matura, poziom rozszerzony): dział IX wymagań, Polska w okresie wczesnopiastowskim.
+id: hist-polska-wczesnopiastowska
+subject: historia
+title: Polska wczesnopiastowska
+cke: IX. Polska w okresie wczesnopiastowskim
+order: 90
+items:
+  - id: hist-09-001
+    type: card
+    cke: P.IX.1
+    difficulty: 1
+    title: Plemiona i początki państwa
+    body: |-
+      Na ziemiach polskich żyły m.in. plemiona:
+      - **Polanie**: Wielkopolska (Gniezno, Poznań),
+      - **Wiślanie**: Małopolska (Kraków),
+      - **Ślężanie**: Śląsk,
+      - **Mazowszanie** i **Pomorzanie**.
+
+      Państwo powstało w X w. w **Wielkopolsce**, gdzie książęta z dynastii **Piastów** podporządkowali sąsiednie plemiona. Opierali się na silnej drużynie i sieci grodów.
+
+  - id: hist-09-002
+    type: pairs
+    cke: P.IX.1
+    info: hist-09-001
+    difficulty: 1
+    prompt: Połącz plemię z obszarem, który zamieszkiwało.
+    pairs:
+      - [Polanie, Wielkopolska]
+      - [Wiślanie, Małopolska]
+      - [Ślężanie, Śląsk]
+      - [Mazowszanie, Mazowsze]
+
+  - id: hist-09-003
+    type: tf
+    cke: P.IX.1
+    info: hist-09-001
+    difficulty: 1
+    statement: 'Ośrodkiem, z którego Piastowie rozpoczęli budowę państwa, była Małopolska z Krakowem.'
+    answer: false
+    explanation: 'Państwo Piastów powstało w Wielkopolsce (Gniezno, Poznań). Małopolska została przyłączona później.'
+
+  - id: hist-09-004
+    type: card
+    cke: P.IX.1
+    difficulty: 1
+    title: Chrzest Mieszka I
+    body: |-
+      **Mieszko I** (zm. 992) jest pierwszym znanym ze źródeł władcą Polski. W **965 r.** poślubił czeską księżniczkę **Dobrawę**, a w **966 r.** przyjął chrzest w obrządku łacińskim.
+
+      Przyczyny chrztu:
+      - odebranie Niemcom pretekstu do podboju pod hasłem chrystianizacji,
+      - sojusz z Czechami,
+      - wzmocnienie władzy księcia i jedności państwa,
+      - wejście do wspólnoty państw chrześcijańskich i pozyskanie piśmiennych duchownych.
+
+      W **968 r.** powstało pierwsze (misyjne) biskupstwo w **Poznaniu** (biskup Jordan).
+
+  - id: hist-09-005
+    type: cloze
+    cke: P.IX.1
+    info: hist-09-004
+    difficulty: 1
+    text: 'Mieszko I przyjął chrzest w [[966|966 r.]] r., a w [[968|968 r.]] r. powstało biskupstwo w Poznaniu.'
+
+  - id: hist-09-006
+    type: mcq
+    cke: P.IX.1
+    info: hist-09-004
+    difficulty: 2
+    question: Która z przyczyn chrztu Mieszka I miała charakter polityki zagranicznej?
+    options:
+      - odebranie Niemcom pretekstu do podboju pod hasłem chrystianizacji
+      - pozyskanie piśmiennych duchownych do kancelarii
+      - zastąpienie kultów plemiennych jedną religią
+      - umocnienie władzy księcia nad poddanymi
+    answer: 0
+    explanation: 'Chrzest uczynił Polskę państwem chrześcijańskim, więc sąsiedzi nie mogli uzasadniać wypraw przeciw niej misją. Pozostałe przyczyny dotyczą spraw wewnętrznych.'
+
+  - id: hist-09-007
+    type: card
+    cke: P.IX.1
+    difficulty: 2
+    title: Polityka Mieszka I
+    body: |-
+      - **972 r.**: pod **Cedynią** Mieszko pokonał margrabiego **Hodona**, który najechał jego ziemie,
+      - wcześniej podporządkował Pomorze, a ok. 990 r. przyłączył **Śląsk** i prawdopodobnie **Małopolskę**,
+      - ok. **991 r.** dokument **Dagome iudex**: Mieszko i jego żona Oda oddali państwo pod opiekę Stolicy Apostolskiej; dokument opisuje granice państwa.
+
+  - id: hist-09-008
+    type: mcq
+    cke: P.IX.1
+    info: hist-09-007
+    difficulty: 2
+    question: Czym był dokument Dagome iudex?
+    options:
+      - aktem oddania państwa Mieszka I pod opiekę Stolicy Apostolskiej
+      - aktem utworzenia metropolii gnieźnieńskiej
+      - traktatem pokojowym z margrabią Hodonem
+      - statutem dzielącym państwo między synów Mieszka I
+    answer: 0
+    explanation: 'Dagome iudex (ok. 991) to regest dokumentu, w którym Mieszko oddał państwo pod opiekę papieża. Metropolię utworzono w 1000 r.'
+
+  - id: hist-09-009
+    type: cloze
+    cke: P.IX.1
+    info: hist-09-007
+    difficulty: 1
+    text: 'W 972 r. Mieszko I pokonał margrabiego Hodona w bitwie pod [[Cedynią|Cedynia]].'
+
+  - id: hist-09-010
+    type: card
+    cke: P.IX.1
+    difficulty: 1
+    title: Święty Wojciech
+    body: |-
+      Biskup praski **Wojciech** wyruszył w **997 r.**, wspierany przez **Bolesława Chrobrego**, na misję do pogańskich **Prusów** i zginął śmiercią męczeńską. Chrobry wykupił jego ciało i pochował je w **Gnieźnie**.
+
+      Już w **999 r.** Wojciech został ogłoszony świętym. Posiadanie relikwii męczennika pozwoliło utworzyć w Gnieźnie metropolię.
+
+  - id: hist-09-011
+    type: tf
+    cke: P.IX.1
+    info: hist-09-010
+    difficulty: 1
+    statement: 'Święty Wojciech zginął podczas misji wśród pogańskich Prusów.'
+    answer: true
+    explanation: 'Wojciech zginął w 997 r. w czasie misji do Prusów; jego relikwie spoczęły w Gnieźnie.'
+
+  - id: hist-09-012
+    type: mcq
+    cke: P.IX.1
+    info: hist-09-010
+    difficulty: 2
+    question: Dlaczego kanonizacja Wojciecha miała znaczenie polityczne dla Bolesława Chrobrego?
+    options:
+      - Grób świętego męczennika w Gnieźnie umożliwił utworzenie tam metropolii
+      - Dała Chrobremu prawo do korony czeskiej
+      - Zmusiła Prusów do uznania zwierzchnictwa Polski
+      - Uczyniła Gniezno siedzibą papieża
+    answer: 0
+    explanation: 'Relikwie świętego w Gnieźnie podniosły rangę miasta i były podstawą do utworzenia metropolii w 1000 r.'
+
+  - id: hist-09-013
+    type: card
+    cke: P.IX.2
+    difficulty: 2
+    title: Zjazd gnieźnieński (1000)
+    body: |-
+      W **1000 r.** cesarz **Otton III** przybył z pielgrzymką do grobu św. Wojciecha. Utworzono wtedy **metropolię gnieźnieńską** (pierwszy arcybiskup: **Radzim Gaudenty**, brat Wojciecha) i podległe jej biskupstwa w **Krakowie, Wrocławiu i Kołobrzegu**.
+
+      Otton nałożył Chrobremu na głowę swój diadem i przekazał mu kopię **włóczni św. Maurycego**, uznając go za partnera w budowie cesarstwa.
+
+  - id: hist-09-014
+    type: pairs
+    cke: P.IX.2
+    info: hist-09-013
+    difficulty: 2
+    prompt: Połącz postać z jej rolą w wydarzeniach roku 1000.
+    pairs:
+      - [Otton III, 'cesarz, pielgrzym do grobu św. Wojciecha']
+      - [Bolesław Chrobry, 'gospodarz zjazdu, władca Polski']
+      - [Radzim Gaudenty, 'pierwszy arcybiskup gnieźnieński']
+
+  - id: hist-09-015
+    type: mcq
+    cke: P.IX.2
+    info: hist-09-013
+    difficulty: 2
+    question: Które biskupstwa utworzono w 1000 r. jako podległe metropolii gnieźnieńskiej?
+    options:
+      - w Krakowie, Wrocławiu i Kołobrzegu
+      - w Poznaniu, Płocku i Krakowie
+      - w Krakowie, Wrocławiu i Płocku
+      - w Poznaniu, Wrocławiu i Kołobrzegu
+    answer: 0
+    explanation: 'W 1000 r. powstały biskupstwa w Krakowie, Wrocławiu i Kołobrzegu. Biskupstwo poznańskie istniało od 968 r.'
+
+  - id: hist-09-016
+    type: card
+    cke: P.IX.2
+    difficulty: 2
+    title: Znaczenie organizacji kościelnej
+    body: |-
+      - własna metropolia uniezależniła Kościół w Polsce od niemieckich arcybiskupstw (np. Magdeburga),
+      - Kościół uświęcał władzę panującego i umacniał jedność kraju, bo wszystkie dzielnice podlegały jednemu arcybiskupowi,
+      - duchowni byli **kadrą piśmienną**: prowadzili kancelarię, uczestniczyli w dyplomacji, zakładali szkoły,
+      - Kościół wprowadzał kraj w krąg kultury łacińskiej.
+
+  - id: hist-09-017
+    type: tf
+    cke: P.IX.2
+    info: hist-09-016
+    difficulty: 2
+    statement: 'Utworzenie metropolii gnieźnieńskiej uniezależniło Kościół w Polsce od niemieckich arcybiskupstw.'
+    answer: true
+    explanation: 'Bez własnej metropolii polskie biskupstwa mogły zostać podporządkowane np. Magdeburgowi, co dawało Niemcom wpływ na Polskę.'
+
+  - id: hist-09-018
+    type: mcq
+    cke: P.IX.2
+    info: hist-09-016
+    difficulty: 2
+    question: W jaki sposób duchowni wspierali funkcjonowanie państwa wczesnopiastowskiego?
+    options:
+      - jako ludzie piśmienni prowadzili kancelarię i dyplomację
+      - dowodzili drużyną książęcą w czasie wojen
+      - zarządzali okręgami grodowymi jako kasztelanowie
+      - wybierali księcia na wiecu
+    answer: 0
+    explanation: 'Duchowni byli niemal jedynymi ludźmi umiejącymi pisać, dlatego służyli władcy w kancelarii i poselstwach.'
+
+  - id: hist-09-019
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Bolesław Chrobry (992–1025)
+    body: |-
+      - wojny z królem Niemiec Henrykiem II zakończył **pokój w Budziszynie (1018)**: przy Polsce zostały **Łużyce i Milsko**,
+      - w **1018 r.** wyprawa na **Kijów**, przyłączenie **Grodów Czerwieńskich**,
+      - na krótko opanował też Czechy i Morawy,
+      - w **1025 r.** koronował się na **pierwszego króla Polski**.
+
+  - id: hist-09-020
+    type: cloze
+    cke: IX.2
+    info: hist-09-019
+    difficulty: 1
+    text: 'Bolesław Chrobry koronował się na króla w [[1025|1025 r.]] r.'
+
+  - id: hist-09-021
+    type: mcq
+    cke: IX.2
+    info: hist-09-019
+    difficulty: 2
+    question: Jakie ziemie zachował Bolesław Chrobry na mocy pokoju w Budziszynie (1018)?
+    options:
+      - Łużyce i Milsko
+      - Czechy i Morawy
+      - Grody Czerwieńskie
+      - Pomorze Zachodnie
+    answer: 0
+    explanation: 'Pokój z Henrykiem II w Budziszynie pozostawił Polsce Łużyce i Milsko. Grody Czerwieńskie Chrobry zajął w wyprawie kijowskiej, Czechy utrzymał tylko krótko.'
+
+  - id: hist-09-022
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Mieszko II i kryzys państwa
+    body: |-
+      **Mieszko II** (1025–1034) koronował się w 1025 r. W **1031 r.** państwo zaatakowali jednocześnie cesarz Konrad II i ruski książę Jarosław Mądry, a przeciw królowi wystąpili jego bracia, m.in. **Bezprym**. Mieszko uciekł do Czech; Polska utraciła **Łużyce, Milsko i Grody Czerwieńskie**.
+
+      Po jego śmierci wybuchł **bunt ludności i reakcja pogańska**, a czeski książę **Brzetysław** (1038/1039) złupił Gniezno, wywiózł relikwie św. Wojciecha i zajął Śląsk.
+
+  - id: hist-09-023
+    type: tf
+    cke: IX.2
+    info: hist-09-022
+    difficulty: 2
+    statement: 'Podczas najazdu na Polskę po śmierci Mieszka II czeski książę Brzetysław wywiózł z Gniezna relikwie św. Wojciecha.'
+    answer: true
+    explanation: 'Najazd Brzetysława (1038/1039) zniszczył Gniezno, a relikwie św. Wojciecha zabrano do Pragi.'
+
+  - id: hist-09-024
+    type: mcq
+    cke: IX.2
+    info: hist-09-022
+    difficulty: 2
+    question: Które ziemie Polska utraciła w kryzysie 1031 r.?
+    options:
+      - Łużyce, Milsko i Grody Czerwieńskie
+      - Pomorze Gdańskie i Mazowsze
+      - Małopolskę i Śląsk
+      - Kujawy i ziemię chełmińską
+    answer: 0
+    explanation: 'W 1031 r. cesarz zajął Łużyce i Milsko, a Jarosław Mądry Grody Czerwieńskie. Śląsk zajął Brzetysław dopiero kilka lat później.'
+
+  - id: hist-09-025
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Kazimierz Odnowiciel (1039–1058)
+    body: |-
+      Wrócił do kraju z pomocą cesarza i odbudował państwo i organizację kościelną. Głównym ośrodkiem władzy uczynił **Kraków**, bo Wielkopolska była zniszczona.
+
+      Z pomocą Rusi pokonał **Masława** i odzyskał **Mazowsze (1047)**, a w **1050 r.** odzyskał **Śląsk**. Nie koronował się na króla.
+
+  - id: hist-09-026
+    type: mcq
+    cke: IX.2
+    info: hist-09-025
+    difficulty: 2
+    question: Dlaczego Kazimierz Odnowiciel uczynił Kraków głównym ośrodkiem państwa?
+    options:
+      - bo Wielkopolska z Gnieznem została zniszczona w czasie kryzysu i najazdu czeskiego
+      - bo w Krakowie znajdowała się siedziba arcybiskupa
+      - bo Kraków należał do Rzeszy i dawał opiekę cesarza
+      - bo tam przechowywano relikwie św. Wojciecha
+    answer: 0
+    explanation: 'Wielkopolska ucierpiała najbardziej podczas buntu i najazdu Brzetysława. Arcybiskupstwo pozostało w Gnieźnie.'
+
+  - id: hist-09-027
+    type: tf
+    cke: IX.2
+    info: hist-09-025
+    difficulty: 2
+    statement: 'Kazimierz Odnowiciel koronował się na króla Polski.'
+    answer: false
+    explanation: 'Kazimierz Odnowiciel nie koronował się. Kolejnym królem był jego syn Bolesław Śmiały (1076).'
+
+  - id: hist-09-028
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Bolesław Śmiały (1058–1079)
+    body: |-
+      W sporze o inwestyturę poparł papieża **Grzegorza VII**, dzięki czemu w **1076 r.** koronował się na króla. Odbudowywał organizację kościelną.
+
+      Popadł w konflikt z biskupem krakowskim **Stanisławem**, którego w **1079 r.** skazał na śmierć. Wywołało to bunt możnych; król musiał uciekać na Węgry. Władzę objął jego brat **Władysław Herman**.
+
+  - id: hist-09-029
+    type: mcq
+    cke: IX.2
+    info: hist-09-028
+    difficulty: 2
+    question: Co umożliwiło Bolesławowi Śmiałemu koronację w 1076 r.?
+    options:
+      - poparcie papieża Grzegorza VII, z którym król trzymał w sporze o inwestyturę
+      - zgoda cesarza Henryka IV, sojusznika króla
+      - zwycięstwo nad biskupem Stanisławem
+      - przyłączenie Pomorza Zachodniego
+    answer: 0
+    explanation: 'Bolesław Śmiały stanął po stronie papieża przeciw Henrykowi IV i za to uzyskał zgodę na koronację.'
+
+  - id: hist-09-030
+    type: cloze
+    cke: IX.2
+    info: hist-09-028
+    difficulty: 2
+    text: 'Konflikt Bolesława Śmiałego z biskupem krakowskim [[Stanisławem|Stanisław]] doprowadził w 1079 r. do wygnania króla.'
+
+  - id: hist-09-031
+    type: card
+    cke: IX.2
+    difficulty: 2
+    title: Władysław Herman i Bolesław Krzywousty
+    body: |-
+      **Władysław Herman** (1079–1102) był słabym władcą; faktycznie rządził palatyn **Sieciech**, przeciw któremu zbuntowali się synowie księcia, **Zbigniew** i **Bolesław**.
+
+      **Bolesław Krzywousty** (1102–1138) wygnał brata Zbigniewa i rządził sam. W **1109 r.** obronił kraj przed najazdem cesarza Henryka V (obrona **Głogowa**). Przyłączył **Pomorze**. W **1138 r.** zostawił **statut sukcesyjny** (testament), który zapoczątkował rozbicie dzielnicowe.
+
+  - id: hist-09-032
+    type: tf
+    cke: IX.2
+    info: hist-09-031
+    difficulty: 2
+    statement: 'Za panowania Władysława Hermana faktyczną władzę sprawował palatyn Sieciech.'
+    answer: true
+    explanation: 'Rządy Sieciecha wywołały bunt synów Hermana, Zbigniewa i Bolesława.'
+
+  - id: hist-09-033
+    type: order
+    cke: IX.2
+    info: hist-09-047
+    difficulty: 2
+    prompt: Uporządkuj władców Polski chronologicznie.
+    items:
+      - Mieszko II
+      - Kazimierz Odnowiciel
+      - Bolesław Śmiały
+      - Władysław Herman
+      - Bolesław Krzywousty
+
+  - id: hist-09-034
+    type: card
+    cke: P.IX.3
+    difficulty: 2
+    title: Zmiany terytorialne w X–XI w.
+    body: |-
+      - **Mieszko I**: Wielkopolska, Kujawy, Mazowsze, Pomorze, a ok. 990 r. Śląsk i prawdopodobnie Małopolska,
+      - **Bolesław Chrobry**: Łużyce i Milsko (1018), Grody Czerwieńskie (1018), czasowo Czechy i Morawy,
+      - **kryzys 1031–1039**: utrata Łużyc, Milska, Grodów Czerwieńskich, zajęcie Śląska przez Czechów, oderwanie się Mazowsza i Pomorza,
+      - **Kazimierz Odnowiciel**: odzyskał Mazowsze (1047) i Śląsk (1050).
+
+  - id: hist-09-035
+    type: pairs
+    cke: P.IX.3
+    info: hist-09-034
+    difficulty: 2
+    prompt: Połącz władcę z ziemią, którą przyłączył lub odzyskał.
+    pairs:
+      - [Mieszko I, Śląsk]
+      - [Bolesław Chrobry, Łużyce]
+      - [Kazimierz Odnowiciel, Mazowsze]
+
+  - id: hist-09-036
+    type: card
+    cke: P.IX.3
+    difficulty: 2
+    title: Pomorze za Bolesława Krzywoustego
+    body: |-
+      Pomorze odpadło od Polski w czasie kryzysu XI w. **Bolesław Krzywousty** w kilku wyprawach przyłączył **Pomorze Gdańskie** (bezpośrednio do państwa, do ok. 1119 r.), a w latach **1121–1122** podporządkował **Pomorze Zachodnie**: książę **Warcisław** został lennikiem Polski.
+
+      Krzywousty zorganizował chrystianizację Pomorza przez misję biskupa **Ottona z Bambergu**.
+
+  - id: hist-09-037
+    type: mcq
+    cke: P.IX.3
+    info: hist-09-036
+    difficulty: 2
+    question: Jaki był status Pomorza Zachodniego po wyprawach Bolesława Krzywoustego?
+    options:
+      - zależność lenna, książę Warcisław stał się lennikiem Polski
+      - bezpośrednie włączenie do państwa i rządy kasztelanów książęcych
+      - lenno cesarstwa, w którym Polska miała tylko prawo przemarszu
+      - samodzielne państwo podległe arcybiskupstwu gnieźnieńskiemu
+    answer: 0
+    explanation: 'Pomorze Gdańskie zostało włączone bezpośrednio, a Pomorze Zachodnie pod rządami Warcisława uznało zwierzchnictwo lenne Polski.'
+
+  - id: hist-09-038
+    type: tf
+    cke: P.IX.3
+    info: hist-09-036
+    difficulty: 2
+    statement: 'Chrystianizację Pomorza za Bolesława Krzywoustego prowadził biskup Otton z Bambergu.'
+    answer: true
+    explanation: 'Krzywousty powierzył misję na Pomorzu Ottonowi z Bambergu, nazywanemu apostołem Pomorza.'
+
+  - id: hist-09-039
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Monarchia patrymonialna
+    body: |-
+      Państwo pierwszych Piastów było **monarchią patrymonialną**: traktowano je jak **ojcowiznę** (własność) dynastii. Władca dysponował ziemią i ludźmi, nadawał dobra i mógł dzielić państwo między synów.
+
+      Podstawą siły księcia była **drużyna**: zawodowi wojownicy utrzymywani przez władcę, stale gotowi do walki.
+
+  - id: hist-09-040
+    type: mcq
+    cke: IX.1
+    info: hist-09-039
+    difficulty: 2
+    question: Co oznacza, że państwo wczesnopiastowskie było monarchią patrymonialną?
+    options:
+      - Państwo traktowano jak dziedziczną własność dynastii
+      - Władcę wybierał wiec wolnych mężczyzn
+      - Władza monarchy była ograniczona przez sejm
+      - Państwo było lennem papieża
+    answer: 0
+    explanation: 'Patrimonium to ojcowizna: władca rozporządzał państwem jak własnym majątkiem i dzielił je między synów.'
+
+  - id: hist-09-041
+    type: tf
+    cke: IX.1
+    info: hist-09-039
+    difficulty: 1
+    statement: 'Drużyna książęca składała się z wojowników utrzymywanych przez władcę.'
+    answer: true
+    explanation: 'Drużynnicy byli zawodowymi wojownikami na utrzymaniu księcia, stanowiącymi podstawę jego siły.'
+
+  - id: hist-09-042
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Grody i urzędnicy
+    body: |-
+      Państwo dzieliło się na **okręgi grodowe** (kasztelanie). W grodzie urzędował **komes grodowy**, później zwany **kasztelanem**: zarządzał okręgiem, sądził, zbierał daniny i dowodził obroną.
+
+      Najwyższym urzędnikiem był **wojewoda (palatyn)**: zastępca księcia i dowódca wojska.
+
+  - id: hist-09-043
+    type: mcq
+    cke: IX.1
+    info: hist-09-042
+    difficulty: 2
+    question: Który urzędnik państwa wczesnopiastowskiego zarządzał okręgiem grodowym, sądził i zbierał daniny?
+    options:
+      - kasztelan (komes grodowy)
+      - wojewoda (palatyn)
+      - sołtys
+      - burmistrz
+    answer: 0
+    explanation: 'Okręgiem grodowym (kasztelanią) zarządzał kasztelan, wcześniej zwany komesem grodowym. Wojewoda był zastępcą księcia i dowódcą wojska, a sołtys i burmistrz to urzędy wsi i miast lokowanych później na prawie niemieckim.'
+
+  - id: hist-09-044
+    type: card
+    cke: IX.1
+    difficulty: 2
+    title: Prawo książęce
+    body: |-
+      **Prawo książęce** (*ius ducale*) obciążało ludność na rzecz władcy:
+      - **daniny** w płodach rolnych i zwierzętach,
+      - **posługi**: stróża (pilnowanie grodów), podwody (dostarczanie koni i wozów), przewód (eskortowanie), budowa i naprawa grodów i mostów, utrzymywanie księcia i jego ludzi w podróży.
+
+      Wyspecjalizowane usługi dla dworu świadczyły **osady służebne**; ślady to nazwy miejscowości, np. Kowale, Szczytniki, Bartniki.
+
+  - id: hist-09-045
+    type: mcq
+    cke: IX.1
+    info: hist-09-044
+    difficulty: 2
+    question: Czym były podwody w systemie prawa książęcego?
+    options:
+      - obowiązkiem dostarczania koni i wozów na potrzeby władcy i urzędników
+      - obowiązkiem pilnowania grodów
+      - daniną płaconą w zbożu
+      - sądem sprawowanym przez kasztelana
+    answer: 0
+    explanation: 'Podwody to posługa transportowa. Pilnowanie grodów to stróża, a daniny w zbożu należały do danin w płodach.'
+
+  - id: hist-09-046
+    type: tf
+    cke: IX.1
+    info: hist-09-044
+    difficulty: 2
+    statement: 'Nazwy miejscowości takie jak Kowale czy Szczytniki są śladem osad służebnych z czasów pierwszych Piastów.'
+    answer: true
+    explanation: 'Osady służebne wykonywały wyspecjalizowane usługi dla dworu, a ich zawód przetrwał w nazwach miejscowości.'
+
+  - id: hist-09-047
+    type: card
+    cke: IX.2
+    difficulty: 1
+    title: Władcy Polski do 1138 r.
+    body: |-
+      - **Mieszko I** (do 992)
+      - **Bolesław Chrobry** (992–1025), pierwszy król
+      - **Mieszko II** (1025–1034), król
+      - **Kazimierz Odnowiciel** (1039–1058)
+      - **Bolesław Śmiały** (1058–1079), król od 1076
+      - **Władysław Herman** (1079–1102)
+      - **Bolesław Krzywousty** (1102–1138)
+
+  - id: hist-09-048
+    type: mcq
+    cke: IX.2
+    info: hist-09-047
+    difficulty: 2
+    question: Który z władców piastowskich do 1138 r. NIE nosił korony królewskiej?
+    options:
+      - Kazimierz Odnowiciel
+      - Bolesław Chrobry
+      - Mieszko II
+      - Bolesław Śmiały
+    answer: 0
+    explanation: 'Koronowali się Bolesław Chrobry (1025), Mieszko II (1025) i Bolesław Śmiały (1076). Kazimierz Odnowiciel był tylko księciem.'

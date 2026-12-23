@@ -1,0 +1,609 @@
+# WOS (rozszerzony): Rzeczpospolita i problem wychodzenia z komunizmu.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+# XIII.5 (partie w obecnym parlamencie i ich liderzy) celowo bez kart: dane zmienne w czasie.
+id: wos-wychodzenie-z-komunizmu
+subject: wos
+title: Wychodzenie z komunizmu
+cke: XIII. Rzeczpospolita i problem wychodzenia z komunizmu
+order: 130
+items:
+  # XIII.1 Bilans rządów komunistycznych
+  - id: wos-13-001
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Bilans PRL, polityka i gospodarka
+    body: |-
+      **Polityka**: brak pełnej suwerenności (zależność od ZSRS), kierownicza rola PZPR, brak wolnych wyborów, cenzura, represje wobec opozycji i Kościoła.
+
+      **Gospodarka**: upaństwowienie przemysłu i gospodarka **centralnie planowana** prowadziły do niedoborów towarów, kolejek, kartek, niskiej wydajności i przestarzałej technologii. W latach 70. Polska mocno się zadłużyła za granicą, a pod koniec lat 80. inflacja wymknęła się spod kontroli.
+
+  - id: wos-13-002
+    type: card
+    cke: XIII.1
+    difficulty: 2
+    title: Bilans PRL, społeczeństwo i kultura
+    body: |-
+      **Społeczeństwo**: industrializacja i urbanizacja, masowy awans społeczny ludzi ze wsi i środowisk robotniczych, upowszechnienie oświaty; jednocześnie likwidacja ziemiaństwa i znacznej części dawnych elit oraz nieufność obywateli wobec państwa.
+
+      **Kultura**: kontrola państwa i cenzura, w latach 1949–1955 obowiązek **socrealizmu**, indoktrynacja i laicyzacja; rozwijał się też drugi obieg wydawniczy i kultura niezależna.
+
+  - id: wos-13-003
+    type: mcq
+    cke: XIII.1
+    info: wos-13-001
+    difficulty: 2
+    question: Co było typowym skutkiem gospodarki centralnie planowanej w PRL?
+    options:
+      - chroniczne niedobory towarów na rynku
+      - nadprodukcja towarów konsumpcyjnych
+      - wysokie bezrobocie jawne w latach 70.
+      - przewaga własności prywatnej w przemyśle
+    answer: 0
+    explanation: 'Ceny i produkcję ustalało państwo, więc rynek był niezrównoważony: brakowało towarów, były kolejki i kartki. Przemysł był państwowy, a jawnego bezrobocia praktycznie nie było.'
+
+  - id: wos-13-004
+    type: tf
+    cke: XIII.1
+    info: wos-13-002
+    difficulty: 2
+    statement: Do pozytywnych zjawisk społecznych w PRL zalicza się awans społeczny części mieszkańców wsi i upowszechnienie oświaty.
+    answer: true
+    explanation: 'Industrializacja i urbanizacja umożliwiły masowy awans społeczny, a dostęp do szkół się upowszechnił. Bilans obejmuje też koszty: likwidację dawnych elit, represje i niską jakość życia.'
+
+  # XIII.2 Przełom 1989 r.
+  - id: wos-13-005
+    type: card
+    cke: XIII.2
+    difficulty: 1
+    title: Okrągły Stół i wybory 4 czerwca 1989 r.
+    body: |-
+      **Okrągły Stół** (od 6 lutego do 5 kwietnia 1989 r.): rozmowy władz PRL z opozycją solidarnościową. Ustalono m.in. ponowną legalizację „Solidarności”, utworzenie Senatu i urzędu prezydenta oraz częściowo wolne wybory.
+
+      **Wybory 4 czerwca 1989 r.**: wolne wybory do Senatu i do **35%** mandatów w Sejmie. Komitet Obywatelski „Solidarność” zdobył wszystkie 161 mandatów, o które mógł walczyć w Sejmie, i 99 ze 100 miejsc w Senacie.
+
+  - id: wos-13-006
+    type: card
+    cke: XIII.2
+    difficulty: 1
+    title: Polska 1989–1991
+    body: |-
+      - 19 VII 1989: Zgromadzenie Narodowe wybrało na prezydenta Wojciecha Jaruzelskiego,
+      - 24 VIII 1989: Sejm wybrał **Tadeusza Mazowieckiego**, pierwszego od ponad 40 lat niekomunistycznego premiera w bloku wschodnim,
+      - 29 XII 1989: nowela konstytucji: nazwa **Rzeczpospolita Polska**, korona dla orła, usunięcie kierowniczej roli PZPR,
+      - I 1990: rozwiązanie PZPR; V 1990: pierwsze wolne wybory samorządowe,
+      - XII 1990: Lech Wałęsa prezydentem z wyborów powszechnych,
+      - X 1991: pierwsze w pełni wolne wybory do Sejmu.
+
+  - id: wos-13-007
+    type: order
+    cke: XIII.2
+    info: wos-13-006
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - obrady Okrągłego Stołu
+      - częściowo wolne wybory do Sejmu i wolne do Senatu
+      - wybór Tadeusza Mazowieckiego na premiera
+      - nowela grudniowa przywracająca nazwę Rzeczpospolita Polska
+      - pierwsze w pełni wolne wybory do Sejmu
+    explanation: 'Okrągły Stół (II–IV 1989), wybory 4 VI 1989, Mazowiecki 24 VIII 1989, nowela 29 XII 1989, wybory do Sejmu 27 X 1991.'
+
+  - id: wos-13-008
+    type: cloze
+    cke: XIII.2
+    info: wos-13-005
+    difficulty: 1
+    text: 'W wyborach 4 czerwca 1989 r. wolna konkurencja dotyczyła [[35]]% mandatów w Sejmie oraz wszystkich mandatów w [[Senacie|Senat]].'
+
+  - id: wos-13-009
+    type: tf
+    cke: XIII.2
+    info: wos-13-006
+    difficulty: 2
+    statement: Pierwszym prezydentem PRL wybranym po Okrągłym Stole był Lech Wałęsa, wybrany przez Zgromadzenie Narodowe w 1989 r.
+    answer: false
+    explanation: 'W lipcu 1989 r. Zgromadzenie Narodowe wybrało Wojciecha Jaruzelskiego. Lech Wałęsa wygrał pierwsze powszechne wybory prezydenckie w grudniu 1990 r.'
+
+  - id: wos-13-010
+    type: card
+    cke: XIII.2
+    difficulty: 1
+    title: Jesień Ludów 1989 w Europie Środkowej
+    body: |-
+      - **Węgry**: rozmowy władzy z opozycją, otwarcie granicy z Austrią (1989), proklamacja Republiki Węgierskiej (23 X 1989),
+      - **NRD**: masowe protesty i **upadek muru berlińskiego** (9 XI 1989),
+      - **Czechosłowacja**: **aksamitna rewolucja** (od 17 XI 1989); Václav Havel prezydentem (XII 1989),
+      - **Bułgaria**: odsunięcie Todora Żiwkowa (10 XI 1989),
+      - **Rumunia**: krwawa rewolucja i egzekucja Nicolae Ceaușescu (XII 1989).
+
+  - id: wos-13-011
+    type: pairs
+    cke: XIII.2
+    info: wos-13-010
+    difficulty: 2
+    prompt: Dopasuj państwo do wydarzenia z 1989 r.
+    pairs:
+      - ['NRD', 'upadek muru berlińskiego']
+      - ['Czechosłowacja', 'aksamitna rewolucja']
+      - ['Rumunia', 'obalenie i egzekucja Ceaușescu']
+      - ['Węgry', 'otwarcie granicy z Austrią']
+
+  - id: wos-13-012
+    type: mcq
+    cke: XIII.2
+    info: wos-13-010
+    difficulty: 2
+    question: W którym państwie bloku wschodniego zmiana ustroju w 1989 r. miała przebieg krwawy?
+    options:
+      - Rumunia
+      - Czechosłowacja
+      - Węgry
+      - Bułgaria
+    answer: 0
+    explanation: 'W Rumunii w grudniu 1989 r. doszło do walk i ofiar, a dyktator Ceaușescu został stracony. W pozostałych państwach przemiany przebiegły pokojowo.'
+
+  # XIII.3 Spór o dziedzictwo komunizmu
+  - id: wos-13-013
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Gruba linia
+    body: |-
+      W przemówieniu w Sejmie 24 VIII 1989, w dniu wyboru na premiera, Tadeusz Mazowiecki zapowiedział, że jego rząd „grubą linią” oddziela przeszłość: odpowiada tylko za to, co sam zrobi.
+
+      Krytycy uznali to za rezygnację z rozliczenia PRL (z karania winnych i usuwania ludzi dawnego systemu). To początek trwałego sporu: **rozliczyć** komunizm czy **pojednać się** i skupić na przyszłości.
+
+  - id: wos-13-014
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Lustracja i dekomunizacja
+    body: |-
+      **Lustracja**: sprawdzanie, czy osoby pełniące funkcje publiczne współpracowały z organami bezpieczeństwa PRL; w Polsce kandydaci i urzędnicy składają **oświadczenia lustracyjne** (ustawa z 1997 r.; od 2007 r. oświadczenia analizuje Biuro Lustracyjne IPN).
+
+      **Dekomunizacja**: odsunięcie od władzy i funkcji publicznych osób odpowiedzialnych za system komunistyczny, usuwanie symboli komunizmu. Ogólnej ustawy o dekomunizacji kadr w Polsce nie uchwalono.
+
+  - id: wos-13-015
+    type: card
+    cke: XIII.3
+    difficulty: 2
+    title: Rozliczenia z PRL po 1989 r.
+    body: |-
+      - **4 VI 1992**: wykonanie uchwały lustracyjnej przez ministra Antoniego Macierewicza (lista domniemanych współpracowników), po czym Sejm odwołał rząd Jana Olszewskiego („noc teczek”),
+      - **1998**: ustawa o **Instytucie Pamięci Narodowej** (gromadzi archiwa bezpieki, ściga zbrodnie komunistyczne i nazistowskie, prowadzi edukację; od 2007 r. także lustrację),
+      - **2016**: obniżenie emerytur byłych funkcjonariuszy organów bezpieczeństwa i nakaz zmiany nazw ulic upamiętniających komunizm.
+
+  - id: wos-13-016
+    type: flashcard
+    cke: XIII.3
+    info: wos-13-014
+    difficulty: 1
+    front: Lustracja
+    back: Ujawnianie i sprawdzanie, czy osoby pełniące funkcje publiczne współpracowały z organami bezpieczeństwa PRL (oświadczenia lustracyjne).
+
+  - id: wos-13-017
+    type: mcq
+    cke: XIII.3
+    info: wos-13-014
+    difficulty: 2
+    question: Czym dekomunizacja różni się od lustracji?
+    options:
+      - polega na odsunięciu od funkcji publicznych osób odpowiedzialnych za system komunistyczny, a nie tylko na ujawnieniu współpracy ze służbami
+      - dotyczy wyłącznie tajnych współpracowników służb bezpieczeństwa PRL
+      - polega na składaniu oświadczeń majątkowych przez posłów
+      - jest procedurą sądową prowadzoną przez Trybunał Stanu
+    answer: 0
+    explanation: 'Lustracja sprawdza współpracę z bezpieką, a dekomunizacja ma usunąć z życia publicznego funkcjonariuszy systemu i jego symbole.'
+
+  - id: wos-13-018
+    type: tf
+    cke: XIII.3
+    info: wos-13-013
+    difficulty: 2
+    statement: Pojęcie „grubej linii” wiąże się z sejmowym przemówieniem premiera Tadeusza Mazowieckiego z 1989 r.
+    answer: true
+    explanation: 'Mazowiecki mówił 24 VIII 1989 w Sejmie o oddzieleniu przeszłości grubą linią; sformułowanie stało się symbolem sporu o rozliczenie PRL.'
+
+  - id: wos-13-019
+    type: mcq
+    cke: XIII.3
+    info: wos-13-015
+    difficulty: 2
+    question: Z jakim wydarzeniem wiąże się określenie „noc teczek” (4/5 czerwca 1992 r.)?
+    options:
+      - z wykonaniem uchwały lustracyjnej i odwołaniem rządu Jana Olszewskiego
+      - z otwarciem archiwów IPN dla historyków
+      - z rozwiązaniem PZPR
+      - z uchwaleniem pierwszej ustawy lustracyjnej
+    answer: 0
+    explanation: 'Minister Macierewicz przekazał listę domniemanych współpracowników, a w nocy Sejm odwołał rząd Olszewskiego. IPN powstał na podstawie ustawy z 1998 r., ustawa lustracyjna pochodzi z 1997 r.'
+
+  - id: wos-13-020
+    type: flashcard
+    cke: XIII.3
+    info: wos-13-015
+    difficulty: 1
+    front: Instytut Pamięci Narodowej (ustawa z 1998 r.)
+    back: Gromadzi akta organów bezpieczeństwa PRL, ściga zbrodnie komunistyczne i nazistowskie, prowadzi lustrację i działalność edukacyjną.
+
+  # XIII.4 Partie polityczne
+  - id: wos-13-021
+    type: card
+    cke: XIII.4
+    difficulty: 1
+    title: Partia polityczna
+    body: |-
+      Według Konstytucji (art. 11) partie zrzeszają **na zasadach dobrowolności i równości** obywateli polskich **w celu wpływania metodami demokratycznymi na kształtowanie polityki państwa**. Finansowanie partii jest **jawne**.
+
+      Partię rejestruje się w **ewidencji partii politycznych** prowadzonej przez Sąd Okręgowy w Warszawie; zgłoszenie musi poprzeć co najmniej 1000 obywateli.
+
+      Partia dąży do zdobycia i sprawowania władzy, czym różni się od innych organizacji.
+
+  - id: wos-13-022
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Odbudowa wielopartyjności po 1989 r.
+    body: |-
+      - **1990**: rozwiązanie PZPR (powstaje SdRP), rozpad obozu „Solidarności” na rywalizujące ugrupowania („wojna na górze”),
+      - **1991**: wybory bez progu, bardzo rozdrobniony Sejm,
+      - **1993**: progi wyborcze (5% dla partii, 8% dla koalicji) ograniczają rozdrobnienie,
+      - **1997**: ustawa o partiach politycznych,
+      - **2001**: powstają m.in. PO i PiS, które od 2005 r. dominują w rywalizacji.
+
+  - id: wos-13-023
+    type: card
+    cke: XIII.4
+    difficulty: 2
+    title: Finansowanie partii politycznych
+    body: |-
+      Zmiany z 2001 r. wprowadziły finansowanie partii głównie z **budżetu państwa**:
+      - **subwencja** na działalność statutową dla partii, która w wyborach do Sejmu zdobyła co najmniej **3%** ważnych głosów (w koalicji **6%**),
+      - **dotacja podmiotowa** za każdy zdobyty mandat posła i senatora, obliczana od wydatków na kampanię (najwyżej do ich wysokości).
+
+      Wpłacać mogą tylko **obywatele polscy** mieszkający w Polsce, z rocznym limitem; partia nie może prowadzić działalności gospodarczej. Sprawozdania kontroluje **PKW**.
+
+  - id: wos-13-024
+    type: flashcard
+    cke: XIII.4
+    info: wos-13-021
+    difficulty: 1
+    front: Partia polityczna (art. 11 Konstytucji RP)
+    back: Dobrowolne zrzeszenie obywateli polskich, którego celem jest wpływanie metodami demokratycznymi na kształtowanie polityki państwa; jej finansowanie jest jawne.
+
+  - id: wos-13-025
+    type: mcq
+    cke: XIII.4
+    info: wos-13-023
+    difficulty: 2
+    question: Jaki wynik w wyborach do Sejmu daje partii startującej samodzielnie prawo do subwencji z budżetu państwa?
+    options:
+      - co najmniej 3% ważnie oddanych głosów
+      - co najmniej 5% ważnie oddanych głosów
+      - co najmniej 1% ważnie oddanych głosów
+      - co najmniej jeden zdobyty mandat
+    answer: 0
+    explanation: 'Próg subwencji to 3% (dla koalicji 6%). Próg 5% dotyczy podziału mandatów, a zdobyte mandaty dają dotację podmiotową związaną z wydatkami na kampanię.'
+
+  - id: wos-13-026
+    type: tf
+    cke: XIII.4
+    info: wos-13-023
+    difficulty: 2
+    statement: Partia polityczna w Polsce może przyjmować wpłaty od spółek prawa handlowego, jeśli są one jawne.
+    answer: false
+    explanation: 'Środki finansowe mogą przekazywać partii tylko obywatele polscy stale mieszkający w Polsce; firmy nie mogą jej finansować.'
+
+  - id: wos-13-027
+    type: tf
+    cke: XIII.4
+    info: wos-13-022
+    difficulty: 2
+    statement: Wprowadzenie progów wyborczych w 1993 r. zmniejszyło rozdrobnienie Sejmu.
+    answer: true
+    explanation: 'W 1991 r. nie było progu i do Sejmu weszło bardzo wiele ugrupowań. Od 1993 r. progi 5% i 8% ograniczyły ich liczbę.'
+
+  # XIII.6 Transformacja gospodarcza
+  - id: wos-13-028
+    type: card
+    cke: XIII.6
+    difficulty: 2
+    title: Plan Balcerowicza
+    body: |-
+      Program ministra finansów **Leszka Balcerowicza** (ustawy z grudnia 1989 r., w życie od **1 I 1990**) to tzw. **terapia szokowa**:
+      - uwolnienie cen i radykalne ograniczenie dotacji,
+      - wewnętrzna wymienialność złotego i jego stały kurs wobec dolara,
+      - ograniczenie płac (podatek od ponadnormatywnych wynagrodzeń, „popiwek”) i deficytu,
+      - otwarcie na handel zagraniczny, wspieranie prywatyzacji.
+
+      Wcześniej ustawa Wilczka (1988) wprowadziła swobodę działalności gospodarczej.
+
+  - id: wos-13-029
+    type: card
+    cke: XIII.6
+    difficulty: 2
+    title: Skutki transformacji
+    body: |-
+      **Pozytywne**: opanowanie hiperinflacji, koniec niedoborów (pełne półki), szybki rozwój firm prywatnych, napływ kapitału zagranicznego, Giełda Papierów Wartościowych w Warszawie (1991).
+
+      **Negatywne**: upadek wielu zakładów przemysłowych i **PGR-ów**, masowe **bezrobocie** (wcześniej nieznane), spadek realnych płac na początku lat 90., rozwarstwienie społeczne i regiony problemowe.
+
+  - id: wos-13-030
+    type: mcq
+    cke: XIII.6
+    info: wos-13-028
+    difficulty: 2
+    question: Który element należał do planu Balcerowicza?
+    options:
+      - uwolnienie cen i ograniczenie dotacji
+      - przywrócenie gospodarki kartkowej
+      - nacjonalizacja banków zagranicznych
+      - sztywne ustalanie cen przez państwo
+    answer: 0
+    explanation: 'Plan miał zrównoważyć rynek i zatrzymać hiperinflację: ceny uwolniono, dotacje ograniczono, złoty stał się wymienialny wewnętrznie.'
+
+  - id: wos-13-031
+    type: tf
+    cke: XIII.6
+    info: wos-13-029
+    difficulty: 1
+    statement: Jednym z negatywnych skutków transformacji gospodarczej było masowe bezrobocie, m.in. po likwidacji państwowych gospodarstw rolnych.
+    answer: true
+    explanation: 'Upadek nierentownych zakładów i PGR-ów oznaczał utratę pracy przez wiele osób; bezrobocie stało się trwałym problemem lat 90.'
+
+  - id: wos-13-032
+    type: flashcard
+    cke: XIII.6
+    info: wos-13-028
+    difficulty: 2
+    front: Terapia szokowa
+    back: Szybkie, jednoczesne wprowadzenie reform rynkowych (uwolnienie cen, cięcie dotacji, wymienialność waluty, dyscyplina budżetowa) zamiast stopniowych zmian; w Polsce plan Balcerowicza od 1 I 1990.
+
+  # XIII.7 Prywatyzacja, reprywatyzacja, uwłaszczenie
+  - id: wos-13-033
+    type: card
+    cke: XIII.7
+    difficulty: 1
+    title: Prywatyzacja
+    body: |-
+      **Prywatyzacja** to przekazanie majątku państwowego (przedsiębiorstw, udziałów) w ręce prywatne, zwykle przez **sprzedaż**.
+
+      Odmiany w Polsce:
+      - **pośrednia (kapitałowa)**: przekształcenie przedsiębiorstwa w spółkę Skarbu Państwa (komercjalizacja) i sprzedaż jej akcji, np. na giełdzie lub inwestorowi,
+      - **bezpośrednia**: rozporządzenie całym majątkiem przedsiębiorstwa, np. jego sprzedaż, wniesienie do spółki lub oddanie do odpłatnego korzystania.
+
+      Prywatyzacji nie należy mylić z **reprywatyzacją** (zwrot mienia dawnym właścicielom) ani z **powszechnym uwłaszczeniem** (nieodpłatne lub symboliczne przekazanie majątku obywatelom).
+
+  - id: wos-13-034
+    type: card
+    cke: XIII.7
+    difficulty: 2
+    title: Reprywatyzacja
+    body: |-
+      **Reprywatyzacja** to zwrot dawnym właścicielom lub ich spadkobiercom mienia przejętego przez państwo po 1944 r. (np. nacjonalizacja przemysłu, reforma rolna, dekret o gruntach warszawskich) albo wypłata odszkodowania.
+
+      W Polsce nie uchwalono ogólnej ustawy reprywatyzacyjnej (ustawę z 2001 r. zawetował prezydent). Zwroty odbywały się w postępowaniach administracyjnych i sądowych, co sprzyjało nadużyciom, np. przy reprywatyzacji nieruchomości w Warszawie.
+
+  - id: wos-13-035
+    type: card
+    cke: XIII.7
+    difficulty: 2
+    title: Powszechne uwłaszczenie
+    body: |-
+      **Powszechne uwłaszczenie** to nieodpłatne lub symboliczne przekazanie obywatelom części majątku państwowego.
+
+      W Polsce realizował je **Program Powszechnej Prywatyzacji** (ustawa z 1993 r.): powstało 15 **Narodowych Funduszy Inwestycyjnych**, do których wniesiono ponad 500 przedsiębiorstw, a dorośli obywatele mogli w latach 1995–1996 za symboliczną opłatą odebrać **powszechne świadectwo udziałowe**, wymieniane potem na akcje funduszy.
+
+  - id: wos-13-036
+    type: pairs
+    cke: XIII.7
+    info: wos-13-033
+    difficulty: 2
+    prompt: Dopasuj pojęcie do definicji.
+    pairs:
+      - ['prywatyzacja', 'sprzedaż majątku państwowego podmiotom prywatnym']
+      - ['reprywatyzacja', 'zwrot znacjonalizowanego mienia dawnym właścicielom']
+      - ['powszechne uwłaszczenie', 'nieodpłatne lub symboliczne przekazanie obywatelom majątku państwa']
+      - ['komercjalizacja', 'przekształcenie przedsiębiorstwa państwowego w spółkę Skarbu Państwa']
+
+  - id: wos-13-037
+    type: mcq
+    cke: XIII.7
+    info: wos-13-035
+    difficulty: 2
+    question: Którym przedsięwzięciem w Polsce realizowano ideę powszechnego uwłaszczenia?
+    options:
+      - Programem Powszechnej Prywatyzacji z Narodowymi Funduszami Inwestycyjnymi
+      - sprzedażą akcji banków inwestorom zagranicznym
+      - likwidacją państwowych gospodarstw rolnych
+      - zwrotem kamienic spadkobiercom przedwojennych właścicieli
+    answer: 0
+    explanation: 'Powszechne świadectwa udziałowe NFI mógł za symboliczną opłatą odebrać każdy dorosły obywatel. Sprzedaż inwestorom to prywatyzacja, a zwrot kamienic to reprywatyzacja.'
+
+  - id: wos-13-038
+    type: tf
+    cke: XIII.7
+    info: wos-13-034
+    difficulty: 2
+    statement: Reprywatyzacja w Polsce została przeprowadzona na podstawie jednej ogólnej ustawy reprywatyzacyjnej uchwalonej w 1990 r.
+    answer: false
+    explanation: 'Ogólnej ustawy reprywatyzacyjnej nie uchwalono; zwroty odbywały się w indywidualnych postępowaniach administracyjnych i sądowych.'
+
+  # XIII.8 Postkomunizm
+  - id: wos-13-039
+    type: card
+    cke: XIII.8
+    difficulty: 2
+    title: Postkomunizm
+    body: |-
+      **Postkomunizm** to zjawiska w państwach po upadku komunizmu wynikające z ciągłości dawnego systemu.
+
+      **Politycznie**: utrzymanie wpływów przez dawne elity, partie wywodzące się z partii komunistycznych (w Polsce SdRP i SLD, które wygrały wybory w 1993 i 2001 r.), ciągłość kadr w administracji i służbach.
+
+      **Gospodarczo**: zamiana wpływów politycznych na majątek, nieformalne sieci powiązań, słabość instytucji rynkowych i prawa.
+
+  - id: wos-13-040
+    type: mcq
+    cke: XIII.8
+    info: wos-13-039
+    difficulty: 2
+    question: Które zjawisko jest przejawem postkomunizmu w sferze politycznej?
+    options:
+      - zwycięstwa wyborcze partii wywodzących się z dawnej partii komunistycznej
+      - wejście Polski do NATO
+      - wprowadzenie progów wyborczych
+      - powołanie Rzecznika Praw Obywatelskich
+    answer: 0
+    explanation: 'Postkomunizm polityczny to ciągłość dawnych elit i ich ugrupowań, np. sukcesy SLD w 1993 i 2001 r.'
+
+  - id: wos-13-041
+    type: tf
+    cke: XIII.8
+    info: wos-13-039
+    difficulty: 2
+    statement: Postkomunizm jako zjawisko gospodarcze oznacza m.in. przekształcanie wpływów politycznych dawnych elit w kapitał ekonomiczny.
+    answer: true
+    explanation: 'Dawne elity wykorzystywały kontakty i wiedzę do budowania pozycji majątkowej w nowym systemie.'
+
+  # XIII.9 Uwłaszczenie nomenklatury, kapitalizm polityczny
+  - id: wos-13-042
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: Uwłaszczenie nomenklatury
+    body: |-
+      **Uwłaszczenie nomenklatury** to przejmowanie majątku państwowego przez członków dawnej elity partyjno-państwowej (nomenklatury PZPR) na przełomie lat 80. i 90.
+
+      Mechanizm: zakładanie prywatnych **spółek nomenklaturowych**, które przejmowały zyski i majątek państwowych przedsiębiorstw kierowanych przez tych samych ludzi. Sprzyjały temu luki w prawie i słaba kontrola.
+
+  - id: wos-13-043
+    type: card
+    cke: XIII.9
+    difficulty: 2
+    title: Kapitalizm polityczny
+    body: |-
+      **Kapitalizm polityczny** to układ, w którym sukces gospodarczy zależy przede wszystkim od powiązań z władzą (dostępu do decyzji, koncesji, przetargów, kredytów), a nie od konkurencji rynkowej. Zjawisko analizowała m.in. Jadwiga Staniszkis.
+
+      Przykład z Polski: **afera FOZZ** (Fundusz Obsługi Zadłużenia Zagranicznego, działalność w latach 1989–1990), jedna z największych defraudacji środków publicznych w III RP: pieniądze państwowego funduszu trafiały m.in. do prywatnych firm.
+
+  - id: wos-13-044
+    type: flashcard
+    cke: XIII.9
+    info: wos-13-042
+    difficulty: 1
+    front: Uwłaszczenie nomenklatury
+    back: Przejmowanie majątku państwowego przez dawną elitę PZPR na przełomie lat 80. i 90., np. przez spółki nomenklaturowe.
+
+  - id: wos-13-045
+    type: mcq
+    cke: XIII.9
+    info: wos-13-043
+    difficulty: 2
+    question: Które zjawisko najlepiej ilustruje kapitalizm polityczny?
+    options:
+      - firma wygrywa przetargi dzięki powiązaniom z politykami, a nie lepszej ofercie
+      - firma zdobywa rynek dzięki niższym cenom i lepszej jakości
+      - państwo sprzedaje akcje spółki na giełdzie
+      - pracownicy kupują akcje swojego zakładu
+    answer: 0
+    explanation: 'Kapitalizm polityczny to zależność sukcesu gospodarczego od dostępu do władzy. Wygrana dzięki cenie i jakości to zwykła konkurencja rynkowa, a sprzedaż akcji to prywatyzacja.'
+
+  - id: wos-13-046
+    type: tf
+    cke: XIII.9
+    info: wos-13-042
+    difficulty: 2
+    statement: Spółki nomenklaturowe były zakładane przez członków dawnej elity PZPR i przejmowały zyski przedsiębiorstw państwowych.
+    answer: true
+    explanation: 'To główny mechanizm uwłaszczenia nomenklatury na przełomie lat 80. i 90.'
+
+  - id: wos-13-047
+    type: tf
+    cke: XIII.9
+    info: wos-13-043
+    difficulty: 2
+    statement: Afera FOZZ dotyczyła wyprowadzania pieniędzy z funduszu, który miał obsługiwać zadłużenie zagraniczne Polski.
+    answer: true
+    explanation: 'Fundusz Obsługi Zadłużenia Zagranicznego (1989–1990) stał się symbolem afer okresu transformacji; doszło w nim do jednej z największych defraudacji środków publicznych w III RP.'
+
+  # XIII.10 Sejmowa komisja śledcza
+  - id: wos-13-048
+    type: card
+    cke: XIII.10
+    difficulty: 1
+    title: Sejmowa komisja śledcza
+    body: |-
+      **Komisję śledczą** Sejm może powołać **do zbadania określonej sprawy** (art. 111 Konstytucji; ustawa z 1999 r.). Jest instrumentem **kontroli** Sejmu.
+
+      - liczy najwyżej **11 członków**, a skład odzwierciedla reprezentację klubów i kół,
+      - może wzywać **świadków** (mają obowiązek stawić się i zeznawać) i żądać dokumentów,
+      - kończy pracę **sprawozdaniem**, które rozpatruje Sejm; nie wydaje wyroków.
+
+      Pierwsza komisja badała **aferę Rywina** (2003).
+
+  - id: wos-13-049
+    type: mcq
+    cke: XIII.10
+    info: wos-13-048
+    difficulty: 2
+    question: Jaką funkcję Sejmu realizuje sejmowa komisja śledcza?
+    options:
+      - kontrolną
+      - kreacyjną
+      - ustawodawczą
+      - ustrojodawczą
+    answer: 0
+    explanation: 'Komisja śledcza bada określoną sprawę, najczęściej działania organów państwa, więc służy kontroli.'
+
+  - id: wos-13-050
+    type: tf
+    cke: XIII.10
+    info: wos-13-048
+    difficulty: 2
+    statement: Sejmowa komisja śledcza może wydać wyrok skazujący osobę winną nieprawidłowości.
+    answer: false
+    explanation: 'Komisja przygotowuje sprawozdanie dla Sejmu. Wyroki wydają tylko sądy; komisja może np. zwrócić się do Prokuratora Generalnego albo wystąpić ze wstępnym wnioskiem o postawienie osoby przed Trybunałem Stanu.'
+
+  - id: wos-13-051
+    type: cloze
+    cke: XIII.10
+    info: wos-13-048
+    difficulty: 2
+    text: 'Sejmowa komisja śledcza liczy najwyżej [[11|jedenastu|jedenaście]] członków, a pierwsza w historii III RP zajmowała się aferą [[Rywina]].'
+
+  # XIII.11 Debata i spór polityczny do 2015 r.
+  - id: wos-13-052
+    type: card
+    cke: XIII.11
+    difficulty: 2
+    title: Linie sporu politycznego do 2015 r.
+    body: |-
+      - **do ok. 2005 r.**: podział **postkomunistyczny**: obóz postsolidarnościowy przeciw lewicy wywodzącej się z PZPR (SdRP, SLD); spór o rozliczenie PRL, lustrację, ocenę Okrągłego Stołu,
+      - **od 2005 r.**: rywalizacja dwóch ugrupowań postsolidarnościowych, **PiS** i **PO**: „Polska solidarna” przeciw „Polsce liberalnej”, spór o projekt **IV RP** (naprawa państwa, walka z korupcją, rozliczenia),
+      - po **katastrofie smoleńskiej** (10 IV 2010) silna polaryzacja.
+
+      Stałe osie sporu: rola państwa w gospodarce, sprawy światopoglądowe, stosunek do UE i polityka wobec Rosji.
+
+  - id: wos-13-053
+    type: mcq
+    cke: XIII.11
+    info: wos-13-052
+    difficulty: 2
+    question: Jaki podział dominował w polskiej polityce w pierwszych latach po 1989 r.?
+    options:
+      - obóz postsolidarnościowy przeciw ugrupowaniom wywodzącym się z PZPR
+      - zwolennicy przeciw przeciwnikom członkostwa w NATO
+      - rywalizacja PO i PiS
+      - partie miejskie przeciw partiom wiejskim
+    answer: 0
+    explanation: 'Do ok. 2005 r. główną osią był podział postkomunistyczny. Rywalizacja PO i PiS zdominowała scenę od 2005 r.'
+
+  - id: wos-13-054
+    type: tf
+    cke: XIII.11
+    info: wos-13-052
+    difficulty: 2
+    statement: Hasło „Polska solidarna przeciw Polsce liberalnej” odnosi się do sporu PiS i PO z kampanii 2005 r.
+    answer: true
+    explanation: 'W 2005 r. PiS przeciwstawiało „Polskę solidarną” „Polsce liberalnej” utożsamianej z PO; od tej pory te dwie partie zdominowały scenę.'

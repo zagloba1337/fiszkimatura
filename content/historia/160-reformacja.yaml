@@ -1,0 +1,506 @@
+# Historia (matura, poziom rozszerzony): reformacja i reforma katolicka w XVI w.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-reformacja
+subject: historia
+title: Reformacja i jej skutki
+cke: XVI. Reformacja i jej skutki.
+order: 160
+items:
+  - id: hist-16-001
+    type: card
+    cke: P.XVI.1
+    difficulty: 2
+    title: Przyczyny reformacji
+    body: |-
+      - **religijne**: kryzys Kościoła, czyli handel odpustami, symonia (handel godnościami kościelnymi), nepotyzm, łączenie beneficjów, niski poziom moralny i wykształcenia części duchowieństwa,
+      - **kulturowe**: humanistyczna krytyka Kościoła (Erazm z Rotterdamu), wcześniejsze wystąpienia Wiklifa i Husa, druk, który szybko rozpowszechniał nowe idee,
+      - **polityczne i gospodarcze**: dążenie władców i szlachty do przejęcia dóbr kościelnych i uniezależnienia od papieża, niechęć do opłat na rzecz Rzymu.
+
+  - id: hist-16-002
+    type: mcq
+    cke: P.XVI.1
+    info: hist-16-001
+    difficulty: 1
+    question: Jak nazywano handel godnościami i urzędami kościelnymi, krytykowany przez reformatorów?
+    options:
+      - symonia
+      - nepotyzm
+      - celibat
+      - sekularyzacja
+    answer: 0
+    explanation: 'Symonia to kupczenie urzędami i godnościami kościelnymi. Nepotyzm to obsadzanie urzędów krewnymi, sekularyzacja to przejęcie dóbr kościelnych przez władzę świecką.'
+
+  - id: hist-16-003
+    type: tf
+    cke: P.XVI.1
+    info: hist-16-001
+    difficulty: 2
+    statement: Jedną z politycznych przyczyn poparcia reformacji przez władców było dążenie do przejęcia majątków kościelnych.
+    answer: true
+    explanation: 'Sekularyzacja dóbr kościelnych wzbogacała władców i uniezależniała ich od papiestwa, dlatego wielu książąt poparło reformację.'
+
+  - id: hist-16-004
+    type: card
+    cke: P.XVI.1
+    difficulty: 1
+    title: Wystąpienie Marcina Lutra
+    body: |-
+      - **1517**: augustianin Marcin Luter ogłosił w Wittenberdze **95 tez** przeciw nadużyciom przy sprzedaży odpustów.
+      - **1520**: spalił papieską bullę, która groziła mu ekskomuniką; w 1521 r. został ekskomunikowany.
+      - **1521**: na sejmie Rzeszy w **Wormacji** odmówił odwołania poglądów i został objęty banicją cesarską.
+
+      Ukrywany przez elektora saskiego Fryderyka Mądrego na zamku Wartburg, przetłumaczył Nowy Testament na język niemiecki.
+
+  - id: hist-16-005
+    type: order
+    cke: P.XVI.1
+    info: hist-16-004
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - ogłoszenie 95 tez przez Lutra
+      - spalenie bulli papieskiej przez Lutra
+      - banicja cesarska nałożona na Lutra w Wormacji
+    explanation: 'Tezy ogłoszono w 1517 r., bullę spalono w 1520 r., a banicję nałożono na sejmie Rzeszy w Wormacji w 1521 r.'
+
+  - id: hist-16-006
+    type: cloze
+    cke: P.XVI.1
+    info: hist-16-004
+    difficulty: 1
+    text: 'Marcin Luter ogłosił 95 tez w roku [[1517]] w mieście [[Wittenberga|Wittenberdze|Wittenberg]].'
+
+  - id: hist-16-007
+    type: card
+    cke: XVI.1
+    difficulty: 2
+    title: Zasady luteranizmu
+    body: |-
+      - **usprawiedliwienie przez wiarę**: zbawienie zależy od wiary i łaski Boga, nie od uczynków,
+      - **Pismo Święte** jedynym źródłem wiary (odrzucenie autorytetu Tradycji i papieża),
+      - **powszechne kapłaństwo** wiernych, duchowny nie jest pośrednikiem między Bogiem a ludźmi, lecz nauczycielem i kaznodzieją,
+      - dwa sakramenty: **chrzest i komunia** (pod dwiema postaciami),
+      - odrzucenie celibatu, zakonów, kultu świętych i czyśćca, nabożeństwo w języku narodowym,
+      - w państwach luterańskich o wyznaniu i organizacji Kościoła decydowali władcy świeccy.
+
+      Zasady luteranizmu zebrano w **wyznaniu augsburskim** (1530, Filip Melanchton).
+
+  - id: hist-16-008
+    type: mcq
+    cke: XVI.1
+    info: hist-16-007
+    difficulty: 2
+    question: Która zasada jest charakterystyczna dla luteranizmu?
+    options:
+      - zbawienie dzięki wierze i łasce Boga, nie dzięki uczynkom
+      - zbawienie zależne od uczynków i odpustów
+      - siedem sakramentów i celibat duchownych
+      - nieomylność papieża w sprawach wiary
+    answer: 0
+    explanation: 'Luter głosił usprawiedliwienie przez wiarę. Siedem sakramentów, celibat i autorytet papieża utrzymał Kościół katolicki, a Luter je odrzucił.'
+
+  - id: hist-16-009
+    type: tf
+    cke: XVI.1
+    info: hist-16-007
+    difficulty: 2
+    statement: Luteranie uznawali siedem sakramentów, tak jak katolicy.
+    answer: false
+    explanation: 'Luteranizm uznaje dwa sakramenty: chrzest i komunię (pod dwiema postaciami).'
+
+  - id: hist-16-010
+    type: flashcard
+    cke: XVI.1
+    info: hist-16-007
+    difficulty: 2
+    front: Jak nazywa się wykład zasad luteranizmu z 1530 r. i kto go przygotował?
+    back: Wyznanie augsburskie, przygotowane przez Filipa Melanchtona.
+
+  - id: hist-16-011
+    type: card
+    cke: XVI.1
+    difficulty: 2
+    title: Zasady kalwinizmu
+    body: |-
+      Twórcą był **Jan Kalwin**, działający w **Genewie**.
+
+      - **predestynacja**: Bóg z góry przeznaczył ludzi do zbawienia albo potępienia; bogactwo zdobyte pracą uważano za możliwy dar Boży,
+      - surowa moralność, pracowitość i oszczędność (zakaz zbytku i rozrywek),
+      - dwa sakramenty: chrzest i komunia (Chrystus obecny w niej duchowo),
+      - skromne świątynie (zbory) bez obrazów i ołtarzy,
+      - zborem kierują pastor i starsi wybierani przez wiernych.
+
+      Kalwinizm szerzył się we Francji (hugenoci), Niderlandach, Szkocji i w Rzeczypospolitej (głównie wśród szlachty).
+
+  - id: hist-16-012
+    type: mcq
+    cke: XVI.1
+    info: hist-16-011
+    difficulty: 2
+    question: Która zasada wyróżnia kalwinizm spośród wyznań protestanckich?
+    options:
+      - predestynacja
+      - komunia pod dwiema postaciami
+      - odrzucenie celibatu duchownych
+      - nabożeństwo w języku narodowym
+    answer: 0
+    explanation: 'Wiara w predestynację jest cechą kalwinizmu. Komunia pod dwiema postaciami, brak celibatu i język narodowy w liturgii były wspólne dla różnych wyznań protestanckich.'
+
+  - id: hist-16-013
+    type: tf
+    cke: XVI.1
+    info: hist-16-011
+    difficulty: 1
+    statement: Kalwini urządzali bogato zdobione świątynie z licznymi obrazami świętych.
+    answer: false
+    explanation: 'Zbory kalwińskie były skromne, bez obrazów i ołtarzy, zgodnie z surowością tego wyznania.'
+
+  - id: hist-16-014
+    type: card
+    cke: XVI.1
+    difficulty: 2
+    title: Anglikanizm
+    body: |-
+      Powstał z przyczyn politycznych. Papież nie zgodził się na unieważnienie małżeństwa **Henryka VIII** z Katarzyną Aragońską.
+
+      **Akt supremacji (1534)** uznał króla za zwierzchnika Kościoła w Anglii, niezależnego od papieża. Henryk VIII skasował klasztory i przejął ich majątki.
+
+      Ostateczny kształt nadała anglikanizmowi **Elżbieta I**: doktryna bliska protestantyzmowi (zwłaszcza kalwinizmowi), a hierarchia biskupia i bogata liturgia bliskie katolicyzmowi.
+
+  - id: hist-16-015
+    type: mcq
+    cke: XVI.1
+    info: hist-16-014
+    difficulty: 2
+    question: Co uczynił w Anglii Akt supremacji z 1534 r.?
+    options:
+      - uznał króla za zwierzchnika Kościoła w Anglii
+      - zakazał wyznawania katolicyzmu pod karą śmierci
+      - zrównał w prawach wszystkie wyznania chrześcijańskie
+      - wprowadził w Anglii zasady kalwinizmu genewskiego
+    answer: 0
+    explanation: 'Akt supremacji zerwał zależność Kościoła angielskiego od papieża i oddał zwierzchnictwo nad nim królowi Henrykowi VIII.'
+
+  - id: hist-16-016
+    type: tf
+    cke: XVI.1
+    info: hist-16-014
+    difficulty: 3
+    statement: Anglikanizm zachował hierarchię biskupią i bogatą liturgię, choć jego doktryna była bliska protestantyzmowi.
+    answer: true
+    explanation: 'Kościół anglikański łączy protestancką (zwłaszcza kalwińską) doktrynę z elementami katolickimi: hierarchią biskupią i bogatą liturgią.'
+
+  - id: hist-16-017
+    type: card
+    cke: P.XVI.1
+    difficulty: 3
+    title: Radykalne nurty reformacji
+    body: |-
+      **Anabaptyści** uznawali tylko chrzest dorosłych, świadomie przyjmujących wiarę. Część z nich łączyła religię z hasłami równości społecznej.
+
+      **Tomasz Münzer** był jednym z przywódców **wojny chłopskiej w Niemczech (1524–1525)**. Luter potępił zbuntowanych chłopów i poparł książąt, którzy krwawo stłumili powstanie.
+
+      W Zurychu reformację przeprowadził **Ulrich Zwingli**, którego poglądy były bliskie późniejszemu kalwinizmowi.
+
+  - id: hist-16-018
+    type: tf
+    cke: P.XVI.1
+    info: hist-16-017
+    difficulty: 2
+    statement: Marcin Luter poparł powstanie chłopów niemieckich, którego jednym z przywódców był Tomasz Münzer.
+    answer: false
+    explanation: 'Luter potępił wojnę chłopską (1524–1525) i wezwał książąt do jej stłumienia.'
+
+  - id: hist-16-019
+    type: flashcard
+    cke: P.XVI.1
+    info: hist-16-017
+    difficulty: 2
+    front: Kim byli anabaptyści?
+    back: Radykalny nurt reformacji, który uznawał tylko chrzest dorosłych; część anabaptystów głosiła hasła równości społecznej.
+
+  - id: hist-16-020
+    type: card
+    cke: P.XVI.1
+    difficulty: 2
+    title: Pokój augsburski (1555)
+    body: |-
+      Protestanccy książęta Rzeszy utworzyli **związek szmalkaldzki** przeciw cesarzowi Karolowi V. Cesarz wygrał **wojnę szmalkaldzką (1546–1547)**, ale nie zdołał przywrócić jedności religijnej.
+
+      **Pokój augsburski (1555)** wprowadził zasadę **cuius regio, eius religio** („czyja władza, tego religia”): wyznanie poddanych określa władca. Dotyczyła tylko katolicyzmu i luteranizmu, kalwinizm nie został uznany.
+
+  - id: hist-16-021
+    type: mcq
+    cke: P.XVI.1
+    info: hist-16-020
+    difficulty: 2
+    question: Co oznaczała zasada cuius regio, eius religio przyjęta w pokoju augsburskim?
+    options:
+      - wyznanie poddanych określa władca danego państwa
+      - każdy poddany może swobodnie wybrać wyznanie
+      - cesarz decyduje o wyznaniu w całej Rzeszy
+      - papież zatwierdza wyznanie każdego księstwa
+    answer: 0
+    explanation: 'Zasada ustalona w 1555 r. przyznawała prawo wyboru wyznania książętom Rzeszy, a nie poddanym ani cesarzowi.'
+
+  - id: hist-16-022
+    type: tf
+    cke: P.XVI.1
+    info: hist-16-020
+    difficulty: 3
+    statement: Pokój augsburski z 1555 r. uznał w Rzeszy luteranizm, ale nie kalwinizm.
+    answer: true
+    explanation: 'Zasada cuius regio, eius religio obejmowała tylko katolicyzm i luteranizm. Kalwinizm uznano dopiero w pokoju westfalskim (1648).'
+
+  - id: hist-16-023
+    type: card
+    cke: P.XVI.2
+    difficulty: 2
+    title: Sobór trydencki (1545–1563)
+    body: |-
+      Zwołany przez papieża Pawła III w odpowiedzi na reformację.
+
+      **Potwierdził naukę Kościoła**: siedem sakramentów, znaczenie Tradycji obok Pisma Świętego, rolę uczynków w zbawieniu, celibat, kult świętych, czyściec. Oficjalnym tekstem Biblii została łacińska **Wulgata**; w liturgii zachowano łacinę.
+
+      **Zreformował Kościół**: seminaria duchowne do kształcenia księży, obowiązek przebywania biskupów w diecezjach, zakaz łączenia beneficjów i nadużyć przy odpustach.
+
+  - id: hist-16-024
+    type: mcq
+    cke: P.XVI.2
+    info: hist-16-023
+    difficulty: 2
+    question: Które postanowienie podjął sobór trydencki?
+    options:
+      - utworzenie seminariów duchownych kształcących księży
+      - zniesienie celibatu duchownych
+      - uznanie Pisma Świętego za jedyne źródło wiary
+      - wprowadzenie języków narodowych do mszy
+    answer: 0
+    explanation: 'Sobór nakazał tworzyć seminaria. Utrzymał celibat i łacinę w liturgii, a obok Pisma Świętego uznał Tradycję za źródło wiary.'
+
+  - id: hist-16-025
+    type: cloze
+    cke: P.XVI.2
+    info: hist-16-023
+    difficulty: 1
+    text: 'Sobór trydencki obradował od roku [[1545]] do 1563 r., a za oficjalny tekst Biblii uznał łacińską [[Wulgatę|Wulgata]].'
+
+  - id: hist-16-026
+    type: card
+    cke: XVI.2
+    difficulty: 2
+    title: Jezuici
+    body: |-
+      **Towarzystwo Jezusowe** założył **Ignacy Loyola**, a papież Paweł III zatwierdził je w **1540 r.**
+
+      Wyróżniała ich gotowość do służby papieżowi. Działali przede wszystkim przez szkolnictwo (kolegia), naukę i misje.
+
+      Do Polski sprowadził ich w **1564 r.** kardynał **Stanisław Hozjusz** (kolegium w Braniewie). Z kolegium jezuickiego w Wilnie powstała w **1579 r.** Akademia Wileńska.
+
+  - id: hist-16-027
+    type: mcq
+    cke: XVI.2
+    info: hist-16-026
+    difficulty: 2
+    question: Kto sprowadził jezuitów do Polski w 1564 r.?
+    options:
+      - kardynał Stanisław Hozjusz
+      - Piotr Skarga
+      - król Stefan Batory
+      - Jan Łaski
+    answer: 0
+    explanation: 'Jezuitów sprowadził biskup warmiński, kardynał Stanisław Hozjusz (Braniewo). Skarga był jezuitą, Batory podniósł kolegium wileńskie do rangi akademii, Jan Łaski był reformatorem protestanckim.'
+
+  - id: hist-16-028
+    type: tf
+    cke: XVI.2
+    info: hist-16-026
+    difficulty: 1
+    statement: Głównym narzędziem działania jezuitów było szkolnictwo, czyli sieć kolegiów.
+    answer: true
+    explanation: 'Kolegia jezuickie kształciły młodzież, zwłaszcza szlachecką, w duchu katolickim, i były jednym z najskuteczniejszych narzędzi kontrreformacji.'
+
+  - id: hist-16-029
+    type: card
+    cke: XVI.2
+    difficulty: 3
+    title: Reforma katolicka a kontrreformacja
+    body: |-
+      **Reforma katolicka** to wewnętrzna odnowa Kościoła: lepiej wykształcone duchowieństwo, karność, nowe zakony, ożywienie religijności.
+
+      **Kontrreformacja** to zwalczanie protestantyzmu:
+      - **inkwizycja rzymska** (od 1542 r.),
+      - **Indeks ksiąg zakazanych** (od 1559 r.), czyli cenzura,
+      - polemika i propaganda, nacisk na władców, a w części państw przymus i wojny.
+
+      Kościół odzyskał część utraconych wpływów, ale kosztem ograniczenia swobody myśli.
+
+  - id: hist-16-030
+    type: tf
+    cke: XVI.2
+    info: hist-16-029
+    difficulty: 2
+    statement: Utworzenie Indeksu ksiąg zakazanych było przykładem działań kontrreformacyjnych.
+    answer: true
+    explanation: 'Indeks (od 1559 r.) służył cenzurze dzieł uznanych za sprzeczne z nauką Kościoła, w tym pism protestanckich, czyli zwalczaniu reformacji.'
+
+  - id: hist-16-031
+    type: mcq
+    cke: XVI.2
+    info: hist-16-029
+    difficulty: 3
+    question: Które działanie należy do reformy katolickiej rozumianej jako wewnętrzna odnowa Kościoła, a nie do zwalczania protestantów?
+    options:
+      - podniesienie poziomu wykształcenia duchowieństwa
+      - wprowadzenie Indeksu ksiąg zakazanych
+      - powołanie inkwizycji rzymskiej
+      - cenzura druków protestanckich
+    answer: 0
+    explanation: 'Kształcenie duchownych to odnowa wewnętrzna. Indeks, inkwizycja i cenzura to narzędzia kontrreformacji.'
+
+  - id: hist-16-032
+    type: card
+    cke: P.XVI.3
+    difficulty: 2
+    title: Mapa wyznaniowa Europy w XVI w.
+    body: |-
+      - **luteranizm**: znaczna część Niemiec, Skandynawia (Dania, Szwecja, Norwegia), Prusy Książęce,
+      - **kalwinizm**: część Szwajcarii, północne Niderlandy, Szkocja, mniejszości we Francji (hugenoci) i w Rzeczypospolitej,
+      - **anglikanizm**: Anglia,
+      - **katolicyzm**: Hiszpania, Portugalia, Włochy, większość Francji, większość Polski i Litwy,
+      - **prawosławie**: państwo moskiewskie, ruskie ziemie Rzeczypospolitej, Bałkany pod panowaniem tureckim.
+
+      **Rzeczpospolita** była krajem wielowyznaniowym z katolicką większością, słynącym z tolerancji (bez wojen religijnych).
+
+  - id: hist-16-033
+    type: pairs
+    cke: P.XVI.3
+    info: hist-16-032
+    difficulty: 2
+    prompt: Dopasuj państwo do wyznania, które w nim dominowało pod koniec XVI w.
+    pairs:
+      - [Szwecja, luteranizm]
+      - [Szkocja, kalwinizm]
+      - [Anglia, anglikanizm]
+      - [Hiszpania, katolicyzm]
+      - [państwo moskiewskie, prawosławie]
+
+  - id: hist-16-034
+    type: tf
+    cke: P.XVI.3
+    info: hist-16-032
+    difficulty: 2
+    statement: W XVI w. Rzeczpospolita była państwem wielowyznaniowym, w którym większość stanowili katolicy.
+    answer: true
+    explanation: 'Obok katolików żyli tu prawosławni, luteranie, kalwini, arianie, a także Żydzi i Tatarzy-muzułmanie.'
+
+  - id: hist-16-035
+    type: card
+    cke: XVI.3
+    difficulty: 2
+    title: Wpływ reformacji i kontrreformacji na kulturę
+    body: |-
+      **Reformacja**:
+      - przekłady Biblii na języki narodowe (Luter) i rozwój piśmiennictwa w tych językach,
+      - rozwój druku, polemik religijnych i szkolnictwa (szkoły protestanckie),
+      - u kalwinów niechęć do obrazów w świątyniach (niszczenie wizerunków, czyli ikonoklazm).
+
+      **Kontrreformacja**:
+      - kolegia jezuickie, cenzura (Indeks),
+      - **barok** jako sztuka umacniająca wiarę: przepych i emocjonalność świątyń miały oddziaływać na wiernych (kościół Il Gesù w Rzymie).
+
+  - id: hist-16-036
+    type: mcq
+    cke: XVI.3
+    info: hist-16-035
+    difficulty: 2
+    question: Który skutek kulturowy wiąże się przede wszystkim z reformacją?
+    options:
+      - rozwój piśmiennictwa w językach narodowych dzięki przekładom Biblii
+      - powstanie sieci kolegiów jezuickich
+      - narodziny sztuki barokowej w Rzymie
+      - wprowadzenie Indeksu ksiąg zakazanych
+    answer: 0
+    explanation: 'Reformatorzy tłumaczyli Biblię na języki narodowe. Kolegia jezuickie, barok i Indeks są związane z kontrreformacją.'
+
+  - id: hist-16-037
+    type: tf
+    cke: XVI.3
+    info: hist-16-035
+    difficulty: 2
+    statement: Barok rozwinął się jako sztuka wspierająca kontrreformację, oddziałującą na emocje wiernych.
+    answer: true
+    explanation: 'Przepych, dynamika i iluzjonizm barokowych świątyń miały umacniać wiarę katolicką; wzorem był kościół Il Gesù w Rzymie.'
+
+  - id: hist-16-038
+    type: card
+    cke: XVI.4
+    difficulty: 2
+    title: Wojny religijne we Francji
+    body: |-
+      **Wojny hugenockie (1562–1598)** toczyli katolicy z kalwinami (hugenotami), a łączyły się one z walką rodów magnackich o wpływy.
+
+      **Noc św. Bartłomieja (1572)**: w Paryżu i innych miastach wymordowano tysiące hugenotów.
+
+      Wojny zakończył **Henryk IV Burbon**, który przeszedł na katolicyzm i wydał **edykt nantejski (1598)**: hugenoci uzyskali wolność wyznania, równe prawa i twierdze gwarancyjne.
+
+  - id: hist-16-039
+    type: mcq
+    cke: XVI.4
+    info: hist-16-038
+    difficulty: 2
+    question: Który akt zakończył wojny religijne we Francji?
+    options:
+      - edykt nantejski z 1598 r.
+      - pokój augsburski z 1555 r.
+      - pokój westfalski z 1648 r.
+      - unia utrechcka z 1579 r.
+    answer: 0
+    explanation: 'Edykt nantejski Henryka IV zapewnił hugenotom wolność wyznania. Pokój augsburski i westfalski dotyczyły Rzeszy, unia utrechcka Niderlandów.'
+
+  - id: hist-16-040
+    type: cloze
+    cke: XVI.4
+    info: hist-16-038
+    difficulty: 2
+    text: 'Rzeź hugenotów w Paryżu w 1572 r. nazywa się nocą świętego [[Bartłomieja]].'
+
+  - id: hist-16-041
+    type: card
+    cke: XVI.4
+    difficulty: 3
+    title: Powstanie w Niderlandach
+    body: |-
+      Niderlandy należały do Hiszpanii. Prześladowania protestantów i absolutyzm **Filipa II** (wysokie podatki, łamanie przywilejów) wywołały powstanie od lat 60. XVI w.
+
+      **Unia utrechcka (1579)** połączyła północne prowincje, w większości kalwińskie. Powstała **Republika Zjednoczonych Prowincji**, której niepodległość Hiszpania uznała w **1648 r.**
+
+      Południe (dzisiejsza Belgia) pozostało katolickie i hiszpańskie.
+
+  - id: hist-16-042
+    type: tf
+    cke: XVI.4
+    info: hist-16-041
+    difficulty: 2
+    statement: Unia utrechcka połączyła katolickie prowincje południowych Niderlandów przeciw Hiszpanii.
+    answer: false
+    explanation: 'Unia utrechcka (1579) połączyła północne, w większości kalwińskie prowincje. Południe pozostało katolickie i pod władzą Hiszpanii.'
+
+  - id: hist-16-043
+    type: order
+    cke: XVI.4
+    info: hist-16-038
+    difficulty: 2
+    prompt: Ułóż wydarzenia z dziejów Francji w kolejności chronologicznej.
+    items:
+      - wybuch wojen hugenockich
+      - noc św. Bartłomieja
+      - edykt nantejski
+    explanation: '1562, 1572, 1598.'
+
+  - id: hist-16-044
+    type: cloze
+    cke: XVI.4
+    info: hist-16-041
+    difficulty: 2
+    text: 'Północne prowincje Niderlandów zawarły przeciw Hiszpanii unię [[utrechcką]] w 1579 r., a ich niepodległość Hiszpania uznała w roku [[1648]].'

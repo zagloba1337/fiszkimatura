@@ -1,0 +1,712 @@
+# WOS (rozszerzony): kulturowe, polityczne i gospodarcze zmiany na świecie po 1989 r.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-swiat-po-1989
+subject: wos
+title: Świat po 1989 r. i Unia Europejska
+cke: XV. Kulturowe, polityczne i gospodarcze zmiany na świecie po 1989 r.
+order: 150
+items:
+  # XV.1 Koniec zimnej wojny
+  - id: wos-15-001
+    type: card
+    cke: XV.1
+    difficulty: 1
+    title: Kto wygrał zimną wojnę i dlaczego
+    body: |-
+      Zimną wojnę wygrały **Stany Zjednoczone i Zachód** (NATO, demokracje liberalne). Zakończył ją rozpad bloku wschodniego (1989) i ZSRS (1991).
+
+      Przyczyny klęski ZSRS:
+      - niewydolna gospodarka planowa, która nie wytrzymała **wyścigu zbrojeń** (polityka Ronalda Reagana),
+      - kosztowna wojna w **Afganistanie** (1979–1989),
+      - reformy **Michaiła Gorbaczowa** (pierestrojka, głasnost), które osłabiły kontrolę partii,
+      - opór społeczeństw Europy Środkowej (**„Solidarność”**) i rola **Jana Pawła II**.
+
+  - id: wos-15-002
+    type: mcq
+    cke: XV.1
+    info: wos-15-001
+    difficulty: 2
+    question: Który czynnik przyczynił się do przegranej ZSRS w zimnej wojnie?
+    options:
+      - niewydolność gospodarki planowej obciążonej wyścigiem zbrojeń
+      - przegrana wojna z Chinami w latach 80.
+      - przystąpienie ZSRS do Wspólnot Europejskich
+      - nadmierny rozwój rynku prywatnego w ZSRS
+    answer: 0
+    explanation: 'Gospodarka centralnie planowana nie nadążała za wydatkami zbrojeniowymi i technologią Zachodu. ZSRS nie toczył w latach 80. wojny z Chinami.'
+
+  - id: wos-15-003
+    type: tf
+    cke: XV.1
+    info: wos-15-001
+    difficulty: 1
+    statement: Reformy Michaiła Gorbaczowa (pierestrojka i głasnost) osłabiły kontrolę partii komunistycznej nad ZSRS.
+    answer: true
+    explanation: 'Jawność i próby reform ujawniły słabość systemu i ośmieliły ruchy niepodległościowe w republikach i państwach bloku.'
+
+  # XV.2 Nadzieje i obawy, Fukuyama i Jan Paweł II
+  - id: wos-15-004
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Nadzieje i obawy po upadku komunizmu
+    body: |-
+      **Nadzieje**: wolność i demokracja, prawa człowieka, dobrobyt i gospodarka rynkowa, powrót do Europy (członkostwo w NATO i UE), koniec podziału kontynentu.
+
+      **Obawy**: bezrobocie i ubóstwo w czasie transformacji, rosnące nierówności, przestępczość i korupcja, wybuch **nacjonalizmów** i konfliktów etnicznych (wojny w byłej Jugosławii), niestabilność na obszarze byłego ZSRS.
+
+  - id: wos-15-005
+    type: card
+    cke: XV.2
+    difficulty: 2
+    title: Koniec historii i demokracja bez wartości
+    body: |-
+      **Francis Fukuyama** (artykuł z 1989 r., książka *Koniec historii i ostatni człowiek*, 1992) twierdził, że po upadku komunizmu **liberalna demokracja** i gospodarka rynkowa okazały się ostatecznym punktem ewolucji ustrojowej; nie pozostała żadna poważna ideologiczna alternatywa.
+
+      **Jan Paweł II** w encyklice *Centesimus annus* (1991) ostrzegał, że **demokracja bez wartości** (oderwana od prawdy i godności osoby) łatwo przemienia się w jawny lub ukryty **totalitaryzm**.
+
+  - id: wos-15-006
+    type: pairs
+    cke: XV.2
+    info: wos-15-005
+    difficulty: 2
+    prompt: Dopasuj autora lub dzieło do opisu.
+    pairs:
+      - ['Francis Fukuyama', 'koniec historii: zwycięstwo liberalnej demokracji']
+      - ['Jan Paweł II', 'demokracja bez wartości może przerodzić się w totalitaryzm']
+      - ['*Centesimus annus*', 'encyklika z 1991 r.']
+      - ['*Koniec historii i ostatni człowiek*', 'książka z 1992 r.']
+
+  - id: wos-15-007
+    type: mcq
+    cke: XV.2
+    info: wos-15-005
+    difficulty: 2
+    question: Co według Francisa Fukuyamy oznaczał „koniec historii”?
+    options:
+      - liberalna demokracja nie ma już poważnej ideologicznej alternatywy
+      - zanikną państwa narodowe i powstanie rząd światowy
+      - świat podzieli się na rywalizujące cywilizacje
+      - nie będzie już żadnych wojen ani konfliktów
+    answer: 0
+    explanation: 'Fukuyama mówił o końcu sporu ideologicznego, a nie o końcu wydarzeń i konfliktów. Podział na cywilizacje to koncepcja Samuela Huntingtona.'
+
+  - id: wos-15-008
+    type: tf
+    cke: XV.2
+    info: wos-15-005
+    difficulty: 2
+    statement: Ostrzeżenie przed „demokracją bez wartości” Jan Paweł II sformułował w encyklice Centesimus annus.
+    answer: true
+    explanation: 'Encyklika z 1991 r. ostrzega, że demokracja bez wartości łatwo przechodzi w jawny lub zakamuflowany totalitaryzm.'
+
+  - id: wos-15-009
+    type: tf
+    cke: XV.2
+    info: wos-15-004
+    difficulty: 1
+    statement: Jedną z obaw po upadku komunizmu w Europie Środkowo-Wschodniej było odrodzenie nacjonalizmów i konfliktów etnicznych.
+    answer: true
+    explanation: 'Obawy potwierdziły wojny w byłej Jugosławii w latach 90.'
+
+  # XV.3 Ludobójstwo
+  - id: wos-15-010
+    type: card
+    cke: XV.3
+    difficulty: 1
+    title: Pojęcie ludobójstwa
+    body: |-
+      Termin stworzył polski prawnik **Rafał Lemkin**. Według konwencji ONZ z 1948 r. ludobójstwo to czyny popełnione **w zamiarze zniszczenia w całości lub części grupy narodowej, etnicznej, rasowej lub religijnej**, np.:
+      - zabijanie członków grupy, ciężkie uszkodzenie ich zdrowia,
+      - tworzenie warunków życia prowadzących do zagłady grupy,
+      - zapobieganie urodzeniom, przymusowe odbieranie dzieci.
+
+      Kluczowy jest **zamiar** zniszczenia grupy.
+
+  - id: wos-15-011
+    type: card
+    cke: XV.3
+    difficulty: 1
+    title: Rwanda 1994 i Srebrenica 1995
+    body: |-
+      **Rwanda (1994)**: w ok. 100 dni (IV–VII 1994) ekstremiści z ludu **Hutu** zamordowali setki tysięcy ludzi (według ONZ nawet milion), głównie **Tutsi** (także umiarkowanych Hutu). ONZ powołała Międzynarodowy Trybunał Karny dla Rwandy.
+
+      **Srebrenica (lipiec 1995)**: w czasie wojny w Bośni siły **Serbów bośniackich** dowodzone przez Ratka Mladicia zamordowały ok. 8 tys. **Boszniaków** (muzułmańskich mężczyzn i chłopców) w „strefie bezpieczeństwa” ONZ. Międzynarodowe trybunały uznały to za ludobójstwo.
+
+  - id: wos-15-012
+    type: mcq
+    cke: XV.3
+    info: wos-15-010
+    difficulty: 2
+    question: Co odróżnia ludobójstwo od innych zbrodni masowych?
+    options:
+      - zamiar zniszczenia w całości lub części grupy narodowej, etnicznej, rasowej lub religijnej
+      - liczba ofiar przekraczająca milion
+      - użycie broni masowego rażenia
+      - popełnienie zbrodni w czasie wojny między państwami
+    answer: 0
+    explanation: 'Definicja z konwencji ONZ z 1948 r. opiera się na zamiarze zniszczenia grupy. Liczba ofiar, rodzaj broni i stan wojny nie przesądzają o ludobójstwie.'
+
+  - id: wos-15-013
+    type: mcq
+    cke: XV.3
+    info: wos-15-011
+    difficulty: 2
+    question: Członkowie której grupy byli głównymi ofiarami ludobójstwa w Rwandzie w 1994 r.?
+    options:
+      - Tutsi
+      - Hutu
+      - Kurdowie
+      - Boszniacy
+    answer: 0
+    explanation: 'Ekstremiści Hutu mordowali przede wszystkim Tutsi (oraz umiarkowanych Hutu). Boszniacy byli ofiarami ludobójstwa w Srebrenicy w 1995 r.'
+
+  - id: wos-15-014
+    type: tf
+    cke: XV.3
+    info: wos-15-011
+    difficulty: 2
+    statement: Masakra w Srebrenicy w 1995 r. została dokonana przez siły Serbów bośniackich w strefie bezpieczeństwa ONZ.
+    answer: true
+    explanation: 'Oddziały Ratka Mladicia zajęły enklawę chronioną przez ONZ i zamordowały ok. 8 tys. Boszniaków.'
+
+  - id: wos-15-015
+    type: flashcard
+    cke: XV.3
+    info: wos-15-010
+    difficulty: 1
+    front: Kto stworzył pojęcie ludobójstwa?
+    back: Rafał Lemkin, polski prawnik pochodzenia żydowskiego; pojęcie przyjęła konwencja ONZ z 1948 r.
+
+  # XV.4 Chiny
+  - id: wos-15-016
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: Przyczyny wzrostu znaczenia Chin
+    body: |-
+      - **reformy Deng Xiaopinga** od 1978 r.: „reformy i otwarcie”, elementy rynku przy zachowaniu władzy partii komunistycznej,
+      - **specjalne strefy ekonomiczne** (od 1980 r.) przyciągające kapitał zagraniczny,
+      - tania i liczna siła robocza, inwestycje w przemysł i infrastrukturę: Chiny „fabryką świata”,
+      - wejście do **Światowej Organizacji Handlu** (2001), eksport na cały świat.
+
+      Chiny są **drugą gospodarką świata** (po USA).
+
+  - id: wos-15-017
+    type: card
+    cke: XV.4
+    difficulty: 2
+    title: Przejawy potęgi Chin
+    body: |-
+      - **stały członek Rady Bezpieczeństwa ONZ** z prawem weta,
+      - **Inicjatywa Pasa i Szlaku** (od 2013 r., „Nowy Jedwabny Szlak”): inwestycje i kredyty na infrastrukturę w Azji, Afryce i Europie,
+      - modernizacja armii, ekspansja na Morzu Południowochińskim,
+      - **soft power**: m.in. pomoc gospodarcza,
+      - **zasada jednych Chin**: państwa utrzymujące stosunki dyplomatyczne z ChRL nie mogą ich mieć z **Tajwanem** (Republiką Chińską).
+
+  - id: wos-15-018
+    type: mcq
+    cke: XV.4
+    info: wos-15-017
+    difficulty: 2
+    question: Na czym polega zasada jednych Chin w polityce zagranicznej ChRL?
+    options:
+      - państwo utrzymujące stosunki dyplomatyczne z ChRL nie może ich utrzymywać z Republiką Chińską (Tajwanem)
+      - Chiny mają tylko jedną partię polityczną
+      - w Chinach obowiązuje jedna oficjalna waluta dla Hongkongu i Makau
+      - ChRL nie zawiera sojuszy wojskowych z innymi państwami
+    answer: 0
+    explanation: 'ChRL uważa Tajwan za część swojego terytorium i wymaga od partnerów, by nie uznawali Republiki Chińskiej.'
+
+  - id: wos-15-019
+    type: tf
+    cke: XV.4
+    info: wos-15-016
+    difficulty: 1
+    statement: Początek szybkiego rozwoju gospodarczego Chin wiąże się z reformami Deng Xiaopinga zapoczątkowanymi w 1978 r.
+    answer: true
+    explanation: 'Polityka „reform i otwarcia” wprowadziła elementy rynku i otworzyła Chiny na kapitał zagraniczny.'
+
+  - id: wos-15-020
+    type: mcq
+    cke: XV.4
+    info: wos-15-017
+    difficulty: 2
+    question: Który program jest przejawem rosnących wpływów gospodarczych Chin na świecie?
+    options:
+      - Inicjatywa Pasa i Szlaku
+      - Partnerstwo dla Pokoju
+      - Plan Marshalla
+      - Partnerstwo Wschodnie
+    answer: 0
+    explanation: 'Inicjatywa Pasa i Szlaku (od 2013 r.) to chińskie inwestycje w infrastrukturę na kilku kontynentach. Pozostałe programy prowadzą NATO, USA i UE.'
+
+  # XV.5 Wojna hybrydowa
+  - id: wos-15-021
+    type: card
+    cke: XV.5
+    difficulty: 2
+    title: Wojna hybrydowa
+    body: |-
+      **Wojna hybrydowa** łączy działania militarne z niemilitarnymi: dezinformację i propagandę, cyberataki, presję gospodarczą i energetyczną, wspieranie separatystów, użycie żołnierzy bez oznaczeń, instrumentalizację migracji. Agresor działa często poniżej progu otwartej wojny i zaprzecza swojemu udziałowi.
+
+      Przykłady: **aneksja Krymu przez Rosję** (2014, „zielone ludziki”), wsparcie separatystów w Donbasie (2014); **kryzys na granicy polsko-białoruskiej** (od 2021 r.).
+
+  - id: wos-15-022
+    type: mcq
+    cke: XV.5
+    info: wos-15-021
+    difficulty: 2
+    question: Które działanie jest przykładem metod wojny hybrydowej?
+    options:
+      - kierowanie przez reżim migrantów na granicę sąsiedniego państwa w celu wywarcia presji
+      - oficjalne wypowiedzenie wojny i atak regularnej armii
+      - zawarcie traktatu pokojowego
+      - wspólne manewry państw sojuszniczych
+    answer: 0
+    explanation: 'Instrumentalizacja migracji (jak na granicy z Białorusią od 2021 r.) to typowa metoda poniżej progu otwartej wojny.'
+
+  - id: wos-15-023
+    type: tf
+    cke: XV.5
+    info: wos-15-021
+    difficulty: 2
+    statement: Aneksja Krymu w 2014 r. z udziałem żołnierzy bez oznaczeń jest uznawana za przykład wojny hybrydowej.
+    answer: true
+    explanation: 'Rosja użyła żołnierzy bez oznaczeń („zielone ludziki”), propagandy i pozornego referendum, długo zaprzeczając udziałowi swoich wojsk.'
+
+  # XV.6 Cyberwojna
+  - id: wos-15-024
+    type: card
+    cke: XV.6
+    difficulty: 2
+    title: Cyberwojna
+    body: |-
+      **Cyberwojna** to atakowanie systemów informatycznych przeciwnika (administracji, banków, mediów, infrastruktury krytycznej: energetyki, łączności) w celu ich zablokowania, zniszczenia lub kradzieży danych. Środki: ataki DDoS, złośliwe oprogramowanie, włamania.
+
+      Przykłady:
+      - **Estonia 2007**: zmasowane ataki DDoS na instytucje państwa i banki po przeniesieniu pomnika żołnierza radzieckiego,
+      - **Stuxnet** (ujawniony w 2010 r.): wirus niszczący wirówki irańskiego programu atomowego,
+      - **Ukraina 2015**: atak, który odciął prąd w części kraju.
+
+  - id: wos-15-025
+    type: pairs
+    cke: XV.6
+    info: wos-15-024
+    difficulty: 2
+    prompt: Dopasuj cyberatak do jego celu.
+    pairs:
+      - ['Estonia 2007', 'instytucje państwa i banki (DDoS)']
+      - ['Stuxnet', 'wirówki irańskiego programu atomowego']
+      - ['Ukraina 2015', 'sieć energetyczna']
+
+  - id: wos-15-026
+    type: tf
+    cke: XV.6
+    info: wos-15-024
+    difficulty: 2
+    statement: Cyberataki na Estonię w 2007 r. polegały głównie na zbombardowaniu serwerowni.
+    answer: false
+    explanation: 'Były to głównie ataki DDoS, które przeciążały strony i usługi instytucji państwowych, banków i mediów.'
+
+  - id: wos-15-027
+    type: flashcard
+    cke: XV.6
+    info: wos-15-024
+    difficulty: 1
+    front: Infrastruktura krytyczna (cel cyberataków)
+    back: Systemy niezbędne dla państwa i obywateli, np. energetyka, łączność, transport, finanse, zaopatrzenie w wodę.
+
+  # XV.7 Integracja europejska
+  - id: wos-15-028
+    type: card
+    cke: XV.7
+    difficulty: 1
+    title: Traktat z Maastricht
+    body: |-
+      **Traktat o Unii Europejskiej** podpisano w Maastricht 7 II 1992 r. (w życie **1 XI 1993 r.**).
+      - powołał **Unię Europejską** opartą na **trzech filarach**: Wspólnoty Europejskie; wspólna polityka zagraniczna i bezpieczeństwa; współpraca w sprawach wymiaru sprawiedliwości i spraw wewnętrznych,
+      - wprowadził **obywatelstwo Unii**,
+      - zaplanował **unię gospodarczą i walutową** (wspólna waluta euro, kryteria konwergencji),
+      - wprowadził zasadę **pomocniczości**.
+
+  - id: wos-15-029
+    type: card
+    cke: XV.7
+    difficulty: 1
+    title: Od Maastricht do Lizbony
+    body: |-
+      - **1993**: w życie traktat z Maastricht; **1995**: do UE wchodzą Austria, Finlandia i Szwecja,
+      - **1999**: euro w obrocie bezgotówkowym (gotówka od 2002 r.); w życie traktat amsterdamski,
+      - **2003**: w życie traktat nicejski,
+      - **2004**: największe rozszerzenie (10 państw, m.in. Polska); traktat konstytucyjny podpisany, ale w 2005 r. odrzucony w referendach we **Francji i Holandii**,
+      - **2007**: Bułgaria i Rumunia; **2009**: w życie traktat lizboński; **2013**: Chorwacja,
+      - **2020**: wyjście Wielkiej Brytanii (brexit).
+
+  - id: wos-15-030
+    type: card
+    cke: XV.7
+    difficulty: 2
+    title: Traktat lizboński
+    body: |-
+      Podpisany 13 XII 2007 r., w życie **1 XII 2009 r.**:
+      - likwidacja filarów, UE uzyskała **osobowość prawną**,
+      - **Rada Europejska** instytucją UE ze stałym **przewodniczącym** (2,5 roku),
+      - **Wysoki Przedstawiciel** do spraw zagranicznych i polityki bezpieczeństwa,
+      - głosowanie w Radzie UE **podwójną większością** (55% państw, 65% ludności),
+      - wiążąca **Karta praw podstawowych**, większa rola Parlamentu Europejskiego i parlamentów narodowych,
+      - **europejska inicjatywa obywatelska** (1 mln podpisów) i procedura wystąpienia z UE (**art. 50**).
+
+  - id: wos-15-031
+    type: pairs
+    cke: XV.7
+    info: wos-15-029
+    difficulty: 2
+    prompt: Dopasuj traktat do roku wejścia w życie.
+    pairs:
+      - ['traktat z Maastricht', '1993']
+      - ['traktat amsterdamski', '1999']
+      - ['traktat nicejski', '2003']
+      - ['traktat lizboński', '2009']
+
+  - id: wos-15-060
+    type: mcq
+    cke: XV.7
+    info: wos-15-028
+    difficulty: 2
+    question: Którą zmianę wprowadził traktat z Maastricht?
+    options:
+      - obywatelstwo Unii Europejskiej
+      - osobowość prawną Unii Europejskiej
+      - europejską inicjatywę obywatelską
+      - wiążącą moc Karty praw podstawowych
+    answer: 0
+    explanation: 'Obywatelstwo Unii wprowadził traktat z Maastricht (1993). Osobowość prawna UE, inicjatywa obywatelska i wiążąca Karta praw podstawowych to zmiany traktatu lizbońskiego (2009).'
+
+  - id: wos-15-061
+    type: tf
+    cke: XV.7
+    info: wos-15-028
+    difficulty: 2
+    statement: Wspólna polityka zagraniczna i bezpieczeństwa była jednym z trzech filarów Unii Europejskiej utworzonej traktatem z Maastricht.
+    answer: true
+    explanation: 'Filary to: Wspólnoty Europejskie, wspólna polityka zagraniczna i bezpieczeństwa oraz współpraca w sprawach wymiaru sprawiedliwości i spraw wewnętrznych.'
+
+  - id: wos-15-032
+    type: order
+    cke: XV.7
+    info: wos-15-029
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - wejście w życie traktatu z Maastricht
+      - wprowadzenie euro w obrocie bezgotówkowym
+      - przystąpienie Polski do UE
+      - wejście w życie traktatu lizbońskiego
+      - przystąpienie Chorwacji do UE
+      - wyjście Wielkiej Brytanii z UE
+    explanation: '1993, 1999, 2004, 2009, 2013, 2020.'
+
+  - id: wos-15-033
+    type: mcq
+    cke: XV.7
+    info: wos-15-030
+    difficulty: 2
+    question: Którą zmianę wprowadził traktat lizboński?
+    options:
+      - stanowisko stałego przewodniczącego Rady Europejskiej
+      - obywatelstwo Unii Europejskiej
+      - podział UE na trzy filary
+      - plan wprowadzenia wspólnej waluty
+    answer: 0
+    explanation: 'Obywatelstwo Unii, filary i plan unii walutowej to zmiany z traktatu z Maastricht. Lizbona zlikwidowała filary.'
+
+  - id: wos-15-034
+    type: tf
+    cke: XV.7
+    info: wos-15-029
+    difficulty: 2
+    statement: Traktat ustanawiający konstytucję dla Europy odrzucili w 2005 r. w referendach wyborcy w Polsce i Czechach.
+    answer: false
+    explanation: 'Traktat konstytucyjny odrzucili w 2005 r. wyborcy we Francji i Holandii, przez co nie wszedł w życie; jego część przeniesiono potem do traktatu lizbońskiego.'
+
+  - id: wos-15-035
+    type: cloze
+    cke: XV.7
+    info: wos-15-030
+    difficulty: 2
+    text: 'Procedurę dobrowolnego wystąpienia państwa z UE wprowadził traktat [[lizboński|z Lizbony]], w art. [[50]] Traktatu o Unii Europejskiej.'
+
+  # XV.8 Organy UE
+  - id: wos-15-036
+    type: card
+    cke: XV.8
+    difficulty: 1
+    title: Rada Europejska i Rada UE
+    body: |-
+      **Rada Europejska**: szefowie państw lub rządów, jej przewodniczący i przewodniczący Komisji. Wyznacza **ogólne kierunki polityki** UE; nie stanowi prawa.
+
+      **Rada Unii Europejskiej** (Rada): **ministrowie** państw członkowskich w składach zależnych od tematu. Razem z Parlamentem Europejskim **uchwala prawo i budżet**. Przewodnictwo (**prezydencja**) zmienia się co 6 miesięcy; Polska sprawowała je w II połowie 2011 r. i w I połowie 2025 r.
+
+  - id: wos-15-037
+    type: card
+    cke: XV.8
+    difficulty: 1
+    title: Komisja Europejska i Parlament Europejski
+    body: |-
+      **Komisja Europejska**: po jednym komisarzu z każdego państwa (na mocy decyzji Rady Europejskiej z 2013 r.), kadencja 5 lat. Ma niemal wyłączną **inicjatywę prawodawczą**, wykonuje budżet, czuwa nad przestrzeganiem traktatów („strażniczka traktatów”).
+
+      **Parlament Europejski**: posłowie wybierani w **wyborach powszechnych i bezpośrednich** we wszystkich państwach co 5 lat (jedyna taka instytucja UE). Współuchwala prawo i budżet, wybiera przewodniczącego Komisji, może uchwalić wotum nieufności wobec Komisji. Siedziby: Strasburg (sesje plenarne), Bruksela, Luksemburg.
+
+  - id: wos-15-038
+    type: card
+    cke: XV.8
+    difficulty: 2
+    title: Inne organy UE
+    body: |-
+      - **Trybunał Sprawiedliwości UE** (Luksemburg): wykłada prawo Unii i rozstrzyga spory, np. ze skarg Komisji na państwa,
+      - **Europejski Bank Centralny** (Frankfurt nad Menem): polityka pieniężna strefy euro,
+      - **Trybunał Obrachunkowy** (Luksemburg): kontrola finansów UE.
+
+  - id: wos-15-039
+    type: pairs
+    cke: XV.8
+    info: wos-15-037
+    difficulty: 2
+    prompt: Dopasuj instytucję UE do jej cechy.
+    pairs:
+      - ['Komisja Europejska', 'inicjatywa prawodawcza, strażniczka traktatów']
+      - ['Parlament Europejski', 'wybierany w wyborach bezpośrednich']
+      - ['Rada Unii Europejskiej', 'ministrowie państw członkowskich']
+      - ['Rada Europejska', 'szefowie państw lub rządów, ogólne kierunki polityki']
+
+  - id: wos-15-040
+    type: mcq
+    cke: XV.8
+    info: wos-15-037
+    difficulty: 2
+    question: Dlaczego mówi się, że Parlament Europejski ma bezpośrednią legitymację demokratyczną?
+    options:
+      - jest jedyną instytucją UE wybieraną w wyborach powszechnych i bezpośrednich we wszystkich państwach członkowskich
+      - zasiadają w nim ministrowie wybranych demokratycznie rządów
+      - jego członkowie są delegowani przez parlamenty narodowe
+      - jego przewodniczącego wybierają obywatele w głosowaniu ogólnounijnym
+    answer: 0
+    explanation: 'Posłów do PE wybierają bezpośrednio obywatele. Ministrowie zasiadają w Radzie UE, a delegowanie przez parlamenty narodowe obowiązywało przed 1979 r.'
+
+  - id: wos-15-041
+    type: tf
+    cke: XV.8
+    info: wos-15-036
+    difficulty: 2
+    statement: Rada Europejska uchwala akty prawne Unii razem z Parlamentem Europejskim.
+    answer: false
+    explanation: 'Współprawodawcą z PE jest Rada Unii Europejskiej (ministrowie). Rada Europejska wyznacza tylko ogólne kierunki polityki.'
+
+  - id: wos-15-042
+    type: mcq
+    cke: XV.8
+    info: wos-15-038
+    difficulty: 2
+    question: Który organ UE rozstrzyga spory o stosowanie prawa Unii, np. ze skargi Komisji przeciwko państwu członkowskiemu?
+    options:
+      - Trybunał Sprawiedliwości UE
+      - Trybunał Obrachunkowy
+      - Europejski Trybunał Praw Człowieka
+      - Rada Europejska
+    answer: 0
+    explanation: 'TSUE w Luksemburgu wykłada prawo Unii. Trybunał Obrachunkowy kontroluje finanse, a ETPCz w Strasburgu działa w ramach Rady Europy, nie UE.'
+
+  # XV.9 Budżet i fundusze UE
+  - id: wos-15-043
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Budżet UE, dochody
+    body: |-
+      Budżet planuje się w **wieloletnich ramach finansowych** (7 lat, obecnie 2021–2027). Roczny budżet uchwalają Parlament Europejski i Rada; nie może mieć deficytu.
+
+      Dochody to głównie **zasoby własne**:
+      - **tradycyjne**: cła od towarów spoza UE,
+      - część **VAT** pobieranego w państwach,
+      - wpłaty zależne od **dochodu narodowego brutto (DNB)** państw: największe źródło,
+      - od 2021 r. opłata od niepoddanych recyklingowi odpadów z **plastikowych opakowań**.
+
+  - id: wos-15-044
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Budżet UE, wydatki i fundusze
+    body: |-
+      Duże pozycje wydatków to **polityka spójności** i **wspólna polityka rolna**. Główne fundusze:
+      - **Europejski Fundusz Rozwoju Regionalnego**: infrastruktura, innowacje, przedsiębiorczość,
+      - **Europejski Fundusz Społeczny Plus**: zatrudnienie, edukacja, włączenie społeczne,
+      - **Fundusz Spójności**: duże inwestycje w transport i środowisko w państwach o DNB na mieszkańca poniżej 90% średniej UE,
+      - **fundusze rolne**: dopłaty bezpośrednie i rozwój obszarów wiejskich.
+
+      Po pandemii dodatkowo uruchomiono **Krajowy Plan Odbudowy** (instrument NextGenerationEU).
+
+  - id: wos-15-045
+    type: card
+    cke: XV.9
+    difficulty: 2
+    title: Fundusze UE w Polsce
+    body: |-
+      Polska jest największym beneficjentem polityki spójności. Środkami zarządzają:
+      - **na poziomie centralnym** (ministerstwa): programy krajowe, np. Fundusze Europejskie na Infrastrukturę, Klimat, Środowisko (drogi ekspresowe, kolej, energetyka), dla Nowoczesnej Gospodarki, dla Rozwoju Społecznego, dla Polski Wschodniej,
+      - **na poziomie regionalnym**: **16 programów regionalnych**, którymi zarządzają **zarządy województw** (np. drogi wojewódzkie, rewitalizacja miast, wsparcie szkół i firm).
+
+  - id: wos-15-046
+    type: mcq
+    cke: XV.9
+    info: wos-15-043
+    difficulty: 2
+    question: Które źródło dostarcza największej części dochodów budżetu UE?
+    options:
+      - wpłaty państw zależne od dochodu narodowego brutto
+      - cła od towarów importowanych spoza UE
+      - podatek dochodowy płacony bezpośrednio przez obywateli UE
+      - opłata od odpadów z plastikowych opakowań
+    answer: 0
+    explanation: 'Zasób oparty na DNB jest największy i wyrównuje budżet. UE nie pobiera od obywateli podatku dochodowego.'
+
+  - id: wos-15-047
+    type: tf
+    cke: XV.9
+    info: wos-15-045
+    difficulty: 2
+    statement: Regionalnymi programami funduszy unijnych w Polsce zarządzają wojewodowie jako przedstawiciele rządu.
+    answer: false
+    explanation: 'Programami regionalnymi zarządzają zarządy województw (organ samorządu województwa z marszałkiem na czele), a nie wojewodowie.'
+
+  - id: wos-15-048
+    type: pairs
+    cke: XV.9
+    info: wos-15-044
+    difficulty: 2
+    prompt: Dopasuj fundusz UE do typowego celu.
+    pairs:
+      - ['Europejski Fundusz Społeczny Plus', 'szkolenia i aktywizacja bezrobotnych']
+      - ['Fundusz Spójności', 'duże inwestycje w transport i ochronę środowiska']
+      - ['Europejski Fundusz Rozwoju Regionalnego', 'innowacje i infrastruktura w regionach']
+      - ['wspólna polityka rolna', 'dopłaty bezpośrednie dla rolników']
+
+  - id: wos-15-049
+    type: flashcard
+    cke: XV.9
+    info: wos-15-043
+    difficulty: 1
+    front: Wieloletnie ramy finansowe
+    back: Siedmioletni plan budżetowy UE (obecnie 2021–2027) wyznaczający limity wydatków; na jego podstawie uchwala się budżety roczne.
+
+  # XV.10 Siły polityczne w PE
+  - id: wos-15-050
+    type: card
+    cke: XV.10
+    difficulty: 2
+    title: Grupy polityczne w Parlamencie Europejskim
+    body: |-
+      Posłowie do PE działają w **grupach (frakcjach) politycznych** łączących ugrupowania o podobnych poglądach z różnych państw, a nie w delegacjach narodowych. Grupa musi liczyć co najmniej **23 posłów** z co najmniej **1/4 państw** członkowskich.
+
+      Od 1999 r. największą grupą jest **Europejska Partia Ludowa** (chadecy), a drugą po wyborach w 2024 r. pozostała grupa **Socjalistów i Demokratów** (S&D). W kadencji 2024–2029 PE liczy 720 posłów.
+
+  - id: wos-15-051
+    type: card
+    cke: XV.10
+    difficulty: 2
+    title: Polscy eurodeputowani
+    body: |-
+      W kadencji 2024–2029 Polska ma **53** posłów do PE, wybieranych w wyborach proporcjonalnych w 13 okręgach.
+
+      Ich znaczenie zależy od przynależności do dużych grup politycznych, pracy w komisjach (sprawozdawcy projektów aktów prawnych) i obejmowanych stanowisk. **Jerzy Buzek** był **przewodniczącym Parlamentu Europejskiego** w latach 2009–2012.
+
+  - id: wos-15-052
+    type: tf
+    cke: XV.10
+    info: wos-15-050
+    difficulty: 2
+    statement: Posłowie do Parlamentu Europejskiego zasiadają w grupach według państw, z których zostali wybrani.
+    answer: false
+    explanation: 'Grupy polityczne są ponadnarodowe: łączą posłów o podobnych poglądach z różnych państw.'
+
+  - id: wos-15-053
+    type: mcq
+    cke: XV.10
+    info: wos-15-051
+    difficulty: 1
+    question: Który Polak był przewodniczącym Parlamentu Europejskiego?
+    options:
+      - Jerzy Buzek
+      - Donald Tusk
+      - Janusz Lewandowski
+      - Danuta Hübner
+    answer: 0
+    explanation: 'Jerzy Buzek kierował PE w latach 2009–2012 (w styczniu 2012 r. zastąpił go Martin Schulz). Pozostałe osoby nie pełniły tej funkcji.'
+
+  - id: wos-15-054
+    type: mcq
+    cke: XV.10
+    info: wos-15-050
+    difficulty: 2
+    question: Która grupa polityczna jest największa w Parlamencie Europejskim od 1999 r.?
+    options:
+      - Europejska Partia Ludowa (chadecy)
+      - Socjaliści i Demokraci
+      - Zieloni / Wolny Sojusz Europejski
+      - Odnowić Europę (liberałowie)
+    answer: 0
+    explanation: 'EPL wygrywa wybory do PE od 1999 r.; po wyborach w 2024 r. drugą grupą pozostali Socjaliści i Demokraci.'
+
+  # XV.11 Europejska polityka klimatyczna
+  - id: wos-15-055
+    type: card
+    cke: XV.11
+    difficulty: 2
+    title: Europejska polityka klimatyczna
+    body: |-
+      To działania UE na rzecz ograniczenia emisji gazów cieplarnianych:
+      - **Europejski Zielony Ład** (2019),
+      - **europejskie prawo o klimacie** (2021): **neutralność klimatyczna do 2050 r.** i redukcja emisji netto o co najmniej **55% do 2030 r.** (względem 1990 r.),
+      - pakiet **Fit for 55** (od 2021 r.),
+      - **system handlu uprawnieniami do emisji** (EU ETS, od 2005 r.): firmy płacą za emisję CO₂,
+      - **mechanizm CBAM** (rozporządzenie z 2023 r.): importerzy niektórych towarów spoza UE mają kupować certyfikaty odpowiadające emisjom CO₂, co ma ograniczać ucieczkę emisji.
+
+  - id: wos-15-056
+    type: card
+    cke: XV.11
+    difficulty: 2
+    title: Konsekwencje polityki klimatycznej
+    body: |-
+      **Gospodarcze**: wyższe koszty energii z paliw kopalnych, inwestycje w OZE, efektywność energetyczną, elektromobilność; zamykanie kopalń i elektrowni węglowych; nowe branże i miejsca pracy.
+
+      **Społeczne**: ryzyko **ubóstwa energetycznego** i wyższych cen dla gospodarstw domowych, utrata pracy w regionach węglowych; stąd instrumenty łagodzące: **Fundusz na rzecz Sprawiedliwej Transformacji** i **Społeczny Fundusz Klimatyczny**.
+
+  - id: wos-15-057
+    type: cloze
+    cke: XV.11
+    info: wos-15-055
+    difficulty: 1
+    text: 'Zgodnie z europejskim prawem o klimacie UE ma osiągnąć neutralność klimatyczną do [[2050]] r., a do 2030 r. ograniczyć emisje netto o co najmniej [[55]]% względem 1990 r.'
+
+  - id: wos-15-058
+    type: mcq
+    cke: XV.11
+    info: wos-15-055
+    difficulty: 2
+    question: Na czym polega unijny system handlu uprawnieniami do emisji (EU ETS)?
+    options:
+      - przedsiębiorstwa muszą mieć uprawnienia do emisji CO₂, które można kupować i sprzedawać
+      - każde państwo płaci do budżetu UE stałą opłatę za każdego mieszkańca
+      - obywatele dostają bony na zakup samochodów elektrycznych
+      - zakazuje się emisji CO₂ przez wszystkie elektrownie od 2030 r.
+    answer: 0
+    explanation: 'ETS nakłada na emitentów obowiązek posiadania uprawnień; ich cena zachęca do ograniczania emisji.'
+
+  - id: wos-15-059
+    type: tf
+    cke: XV.11
+    info: wos-15-056
+    difficulty: 2
+    statement: Jednym ze społecznych zagrożeń związanych z polityką klimatyczną UE jest ubóstwo energetyczne.
+    answer: true
+    explanation: 'Wyższe ceny energii z paliw kopalnych najmocniej dotykają ubogie gospodarstwa domowe; ma temu przeciwdziałać m.in. Społeczny Fundusz Klimatyczny.'

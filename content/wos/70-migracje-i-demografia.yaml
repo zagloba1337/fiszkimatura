@@ -1,0 +1,714 @@
+# WOS (rozszerzony), dział VII: migracje i kwestia demograficzna.
+# Stan prawny: grudzień 2026.
+id: wos-migracje-demografia
+subject: wos
+title: Migracje i demografia
+cke: VII. Migracje i kwestia demograficzna w Polsce i we współczesnym świecie
+order: 70
+items:
+  # VII.1
+  - id: wos-07-001
+    type: card
+    cke: VII.1
+    difficulty: 1
+    title: Migracja, emigracja, imigracja, repatriacja
+    body: |-
+      - **migracja**: przemieszczanie się ludzi połączone ze zmianą miejsca zamieszkania (stałą lub czasową),
+      - **emigracja**: **wyjazd** z własnego kraju, by zamieszkać w innym,
+      - **imigracja**: **przyjazd** do danego kraju, by w nim zamieszkać,
+      - **repatriacja**: **powrót do ojczyzny** osób (lub ich potomków), które znalazły się poza granicami swojego kraju, zwykle z przyczyn od nich niezależnych (np. wskutek deportacji lub zmiany granic).
+
+      Migracje bywają **wewnętrzne** lub **zewnętrzne** (międzynarodowe), **dobrowolne** lub **przymusowe**, **stałe** lub **czasowe**.
+
+  - id: wos-07-002
+    type: pairs
+    cke: VII.1
+    info: wos-07-001
+    difficulty: 1
+    prompt: Połącz pojęcie z przykładem.
+    pairs:
+      - ['emigracja', 'Polak wyjeżdża na stałe do Kanady']
+      - ['imigracja', 'Wietnamczyk przyjeżdża zamieszkać w Polsce']
+      - ['repatriacja', 'potomek zesłańców z Kazachstanu osiedla się w Polsce, ojczyźnie przodków']
+      - ['migracja wewnętrzna', 'mieszkaniec wsi przeprowadza się do Krakowa']
+
+  - id: wos-07-003
+    type: tf
+    cke: VII.1
+    info: wos-07-001
+    difficulty: 1
+    statement: Z punktu widzenia Polski Ukrainka, która przeprowadziła się do Warszawy, jest imigrantką.
+    answer: true
+    explanation: 'Imigracja to przyjazd do danego kraju w celu zamieszkania; z perspektywy Ukrainy ta sama osoba jest emigrantką.'
+
+  - id: wos-07-004
+    type: mcq
+    cke: VII.1
+    info: wos-07-001
+    difficulty: 2
+    question: Czym repatriacja różni się od zwykłej imigracji?
+    options:
+      - Repatriant przybywa do kraju pochodzenia swoich przodków, do swojej ojczyzny.
+      - Repatriacja zawsze dotyczy migracji wewnątrz jednego państwa.
+      - Repatriacja to czasowy wyjazd w celach zarobkowych.
+      - Repatriant zawsze wyjeżdża z ojczyzny.
+    answer: 0
+    explanation: 'Repatriacja to powrót do ojczyzny osób (lub ich potomków), które znalazły się poza jej granicami; imigrant przybywa do obcego kraju.'
+
+  # VII.2
+  - id: wos-07-005
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Migracje z ziem polskich do 1939 r.
+    body: |-
+      - **od połowy XIX w. do 1914 r.**: masowa **emigracja zarobkowa** („za chlebem”; w latach 1870–1914 ok. 3,5 mln osób), m.in. do **USA**, **Brazylii** i **Niemiec** (duże skupisko Polaków w **Zagłębiu Ruhry**),
+      - **II Rzeczpospolita**: emigracja zarobkowa trwała, zwłaszcza do **Francji** (na podstawie umowy z 1919 r.; Polacy pracowali głównie w górnictwie, hutnictwie i rolnictwie); w latach 1921–1924 do Polski wróciło z Rosji sowieckiej ok. 300 tys. Polaków.
+
+  - id: wos-07-006
+    type: tf
+    cke: VII.2
+    info: wos-07-005
+    difficulty: 2
+    statement: Na przełomie XIX i XX w. emigracja z ziem polskich miała przede wszystkim charakter zarobkowy.
+    answer: true
+    explanation: 'Od połowy XIX w. Polacy masowo wyjeżdżali „za chlebem”, m.in. do USA, Brazylii i Niemiec.'
+
+  - id: wos-07-007
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Przemieszczenia w czasie II wojny światowej i po niej
+    body: |-
+      **II wojna światowa** (migracje przymusowe):
+      - **deportacje** obywateli polskich w głąb ZSRS (1940–1941),
+      - wysiedlenia przez Niemców z ziem wcielonych do Rzeszy (do Generalnego Gubernatorstwa) i z **Zamojszczyzny** (1942–1943), wywózki na **roboty przymusowe**.
+
+      **Po 1945 r.**:
+      - przesiedlenie Polaków z **Kresów Wschodnich** (tzw. repatriacja),
+      - **wysiedlenie Niemców** (decyzja konferencji poczdamskiej; w latach 1945–1950 ok. 3,3 mln osób),
+      - przesiedlenie Ukraińców do USRS (1944–1946) i **akcja „Wisła”** (1947): przesiedlenie Ukraińców i Łemków na Ziemie Zachodnie i Północne.
+
+  - id: wos-07-008
+    type: mcq
+    cke: VII.2
+    info: wos-07-007
+    difficulty: 2
+    question: Które przemieszczenie ludności miało charakter przymusowy i zostało przeprowadzone przez władze komunistycznej Polski?
+    options:
+      - akcja „Wisła” w 1947 r.
+      - emigracja zarobkowa do USA na początku XX w.
+      - wyjazdy do Wielkiej Brytanii po 2004 r.
+      - emigracja do Francji w okresie międzywojennym
+    answer: 0
+    explanation: 'W akcji „Wisła” władze przymusowo przesiedliły Ukraińców i Łemków na Ziemie Zachodnie i Północne. Pozostałe migracje były dobrowolne i zarobkowe.'
+
+  - id: wos-07-009
+    type: order
+    cke: VII.2
+    info: wos-07-007
+    difficulty: 2
+    prompt: Ułóż przemieszczenia ludności w kolejności chronologicznej.
+    items:
+      - deportacje obywateli polskich w głąb ZSRS
+      - wysiedlenia z Zamojszczyzny
+      - akcja „Wisła”
+    explanation: 'Deportacje sowieckie: 1940–1941; wysiedlenia z Zamojszczyzny: 1942–1943; akcja „Wisła”: 1947.'
+
+  - id: wos-07-010
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Migracje w PRL i III RP
+    body: |-
+      - **1968**: emigracja ok. kilkunastu tysięcy osób pochodzenia żydowskiego po kampanii antysemickiej (**Marzec ’68**),
+      - **lata 80.**: emigracja polityczna i zarobkowa po wprowadzeniu **stanu wojennego** (szacunkowo ok. miliona osób), m.in. do Europy Zachodniej, Australii i Ameryki,
+      - **po 2004 r.** (wejście do **UE**): masowa emigracja zarobkowa; od razu otwarte były rynki pracy **Wielkiej Brytanii**, **Irlandii** i Szwecji; głównymi kierunkami stały się Niemcy i Wielka Brytania,
+      - **XXI w.**: Polska staje się krajem **imigracji**, głównie z **Ukrainy** (szczególnie po 2014 r. i po rosyjskiej inwazji w **2022 r.**), a także z Białorusi.
+
+  - id: wos-07-011
+    type: mcq
+    cke: VII.2
+    info: wos-07-010
+    difficulty: 2
+    question: Które wydarzenie zapoczątkowało masową emigrację zarobkową Polaków do Wielkiej Brytanii i Irlandii?
+    options:
+      - wprowadzenie stanu wojennego w 1981 r.
+      - wejście Polski do Unii Europejskiej w 2004 r.
+      - wejście Polski do NATO w 1999 r.
+      - wydarzenia Marca 1968 r.
+    answer: 1
+    explanation: 'Po akcesji w 2004 r. Wielka Brytania, Irlandia i Szwecja od razu otworzyły rynki pracy dla Polaków.'
+
+  - id: wos-07-012
+    type: tf
+    cke: VII.2
+    info: wos-07-010
+    difficulty: 2
+    statement: W XXI w. Polska stała się również krajem imigracji, a największą grupę imigrantów stanowią obywatele Ukrainy.
+    answer: true
+    explanation: 'Napływ z Ukrainy wzrósł po 2014 r., a po inwazji Rosji w 2022 r. do Polski przybyły masowo osoby uciekające przed wojną; Ukraińcy są największą grupą cudzoziemców ubezpieczonych w Polsce.'
+
+  # VII.3
+  - id: wos-07-013
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Repatriacja Polaków w XX w.
+    body: |-
+      - **po I wojnie światowej**: powroty Polaków z Rosji sowieckiej do odrodzonej Polski na podstawie układu repatriacyjnego i **traktatu ryskiego** z 1921 r. (do 1924 r. ok. 300 tys. Polaków),
+      - **1944–1946**: na podstawie **porozumień PKWN** z Ukraińską, Białoruską i Litewską SRR przesiedlono Polaków z **Kresów** do Polski w nowych granicach; historycy podkreślają przymusowy, represyjny kontekst tych przesiedleń,
+      - **1955–1959**: tzw. **druga repatriacja** z ZSRS (umowa PRL z ZSRS z 1957 r.).
+
+  - id: wos-07-014
+    type: tf
+    cke: VII.3
+    info: wos-07-013
+    difficulty: 3
+    statement: Przesiedlenia Polaków z Kresów w latach 1944–1946 odbywały się na podstawie porozumień PKWN z Ukraińską, Białoruską i Litewską SRR.
+    answer: true
+    explanation: 'Akcję oparto na porozumieniach PKWN z władzami tych republik; historycy podkreślają jej przymusowy kontekst.'
+
+  - id: wos-07-015
+    type: order
+    cke: VII.3
+    info: wos-07-013
+    difficulty: 2
+    prompt: Ułóż fale repatriacji Polaków w kolejności chronologicznej.
+    items:
+      - powroty z Rosji sowieckiej po traktacie ryskim
+      - przesiedlenia z Kresów na podstawie układów PKWN z republikami sowieckimi
+      - druga repatriacja z ZSRS
+    explanation: 'Kolejno: początek lat 20., lata 1944–1946, lata 1955–1959.'
+
+  - id: wos-07-016
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Repatriacja w XXI w.
+    body: |-
+      **Ustawa o repatriacji z 9 listopada 2000 r.** dotyczy przede wszystkim osób polskiego pochodzenia, które mieszkały na stałe w **Armenii, Azerbejdżanie, Gruzji, Kazachstanie, Kirgistanie, Tadżykistanie, Turkmenistanie, Uzbekistanie** lub w **azjatyckiej części Rosji**, a one same lub ich przodkowie byli **deportowani lub zesłani** przez władze ZSRS (np. do **Kazachstanu**, dokąd w 1936 r. deportowano Polaków z Ukrainy sowieckiej).
+
+      - podstawą jest stwierdzone **polskie pochodzenie** (decyzja konsula),
+      - repatriant przyjeżdża na podstawie **wizy krajowej w celu repatriacji**,
+      - **nabywa obywatelstwo polskie z mocy prawa z dniem przekroczenia granicy**,
+
+
+  - id: wos-07-017
+    type: mcq
+    cke: VII.3
+    info: wos-07-016
+    difficulty: 2
+    question: Do którego państwa (wówczas republiki ZSRS) władze sowieckie deportowały w 1936 r. Polaków z Ukrainy sowieckiej, których potomkowie są dziś repatriantami?
+    options:
+      - z Niemiec
+      - z Kazachstanu
+      - z Litwy
+      - z USA
+    answer: 1
+    explanation: 'W 1936 r. Polaków z Ukrainy sowieckiej deportowano do Kazachstanu; ustawa o repatriacji obejmuje m.in. osoby, które tam mieszkały, a one same lub ich przodkowie byli deportowani.'
+
+  - id: wos-07-018
+    type: tf
+    cke: VII.3
+    info: wos-07-016
+    difficulty: 2
+    statement: Repatriant przybywający na podstawie wizy krajowej w celu repatriacji nabywa obywatelstwo polskie dopiero po pięciu latach mieszkania w Polsce.
+    answer: false
+    explanation: 'Nabywa obywatelstwo polskie z mocy prawa z dniem przekroczenia granicy RP.'
+
+  - id: wos-07-019
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Repatriacja a wysiedlenie
+    body: |-
+      **Repatriacja**: powrót do **ojczyzny** osób (lub ich potomków), które znalazły się poza jej granicami.
+
+      **Wysiedlenie**: **przymusowe** usunięcie ludności z miejsca zamieszkania przez władze (zwykle z powodów politycznych, narodowościowych lub wojennych), często bez prawa powrotu, np. wysiedlenie Niemców po 1945 r., akcja „Wisła”, wysiedlenia z Zamojszczyzny.
+
+  - id: wos-07-020
+    type: mcq
+    cke: VII.3
+    info: wos-07-019
+    difficulty: 2
+    question: Który przykład jest repatriacją, a nie wysiedleniem?
+    options:
+      - osiedlenie się w Polsce potomków polskich zesłańców z Kazachstanu
+      - przymusowe usunięcie Polaków z Zamojszczyzny przez Niemców
+      - przymusowe przesiedlenie Łemków w ramach akcji „Wisła”
+      - usunięcie ludności niemieckiej z Ziem Zachodnich po 1945 r.
+    answer: 0
+    explanation: 'Potomkowie zesłańców wracają do ojczyzny przodków (repatriacja). Pozostałe przykłady to przymusowe usunięcie ludności przez władze, czyli wysiedlenia.'
+
+  - id: wos-07-021
+    type: mcq
+    cke: VII.3
+    info: wos-07-019
+    difficulty: 2
+    question: Co przede wszystkim odróżnia wysiedlenie od repatriacji?
+    options:
+      - wysiedlenie dotyczy zawsze migracji między kontynentami
+      - wysiedlenie jest przymusowym usunięciem ludności przez władze, a repatriacja powrotem do ojczyzny
+      - wysiedlenie jest zawsze czasowe, a repatriacja stała
+      - wysiedlenie dotyczy tylko obywateli danego państwa
+    answer: 1
+    explanation: 'Istotą wysiedlenia jest przymus władz, a repatriacji powrót do kraju ojczystego.'
+
+  # VII.4
+  - id: wos-07-022
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Polonia i Polacy za granicą
+    body: |-
+      **Polonia**: Polacy i osoby polskiego pochodzenia mieszkające na stałe poza Polską, zwłaszcza potomkowie emigrantów. Zwykle nie zalicza się do niej **Polaków na Wschodzie** (np. na **Litwie**, **Białorusi**, Ukrainie): to ludność **autochtoniczna**, która nie wyemigrowała, lecz znalazła się poza Polską wskutek zmian granic.
+
+      Największe skupiska w XXI w.:
+      - **USA** (największa Polonia na świecie; m.in. Chicago, Nowy Jork),
+      - **Niemcy**, **Wielka Brytania**, **Francja**, **Brazylia**, Irlandia,
+      - **Białoruś**, **Litwa** (Wileńszczyzna), **Ukraina**.
+
+  - id: wos-07-023
+    type: mcq
+    cke: VII.4
+    info: wos-07-022
+    difficulty: 1
+    question: W którym państwie mieszka największa Polonia na świecie?
+    options:
+      - w Niemczech
+      - w Stanach Zjednoczonych
+      - w Wielkiej Brytanii
+      - w Brazylii
+    answer: 1
+    explanation: 'Największa Polonia (osoby polskiego pochodzenia) żyje w USA, m.in. w Chicago.'
+
+  - id: wos-07-024
+    type: tf
+    cke: VII.4
+    info: wos-07-022
+    difficulty: 2
+    statement: Większość Polaków na Wileńszczyźnie to potomkowie emigrantów zarobkowych z XX w.
+    answer: false
+    explanation: 'Polacy na Wileńszczyźnie to ludność autochtoniczna, która znalazła się poza Polską wskutek zmian granic w XX w.; nie są emigrantami.'
+
+  # VII.5
+  - id: wos-07-025
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Emigracja a sprawa polska w I połowie XX w.
+    body: |-
+      - w czasie **I wojny światowej** Polonia w Ameryce Północnej wspierała sprawę niepodległości: **Ignacy Jan Paderewski** zabiegał o nią w USA (pod jego wpływem prezydent Wilson poparł niepodległość Polski), a ochotnicy z USA i Kanady wstępowali do **Armii Polskiej we Francji** (Błękitnej Armii gen. Józefa Hallera),
+      - **Komitet Narodowy Polski** w Paryżu (Roman Dmowski) reprezentował sprawę polską wobec państw ententy.
+
+  - id: wos-07-026
+    type: pairs
+    cke: VII.5
+    info: wos-07-025
+    difficulty: 2
+    prompt: Połącz postać lub instytucję z jej rolą.
+    pairs:
+      - ['Ignacy Jan Paderewski', 'zabiegał w USA o poparcie dla niepodległości Polski']
+      - ['gen. Józef Haller', 'dowodził Armią Polską we Francji (Błękitną Armią)']
+      - ['Komitet Narodowy Polski', 'reprezentował sprawę polską wobec ententy w Paryżu']
+
+  - id: wos-07-027
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Emigracja niepodległościowa po 1945 r.
+    body: |-
+      - **rząd RP na uchodźstwie** w Londynie działał do **1990 r.**; jego ostatni prezydent, **Ryszard Kaczorowski**, przekazał insygnia prezydenckie **Lechowi Wałęsie**,
+      - **Instytut Literacki** i miesięcznik **„Kultura”** (Paryż, Maisons-Laffitte), kierowane przez **Jerzego Giedroycia**: wolne słowo, literatura emigracyjna, idea pojednania z Ukrainą, Litwą i Białorusią,
+      - **Rozgłośnia Polska Radia Wolna Europa** (Monachium), kierowana przez **Jana Nowaka-Jeziorańskiego**: niezależne informacje dla Polaków w PRL,
+      - pisarze emigracyjni, m.in. **Czesław Miłosz** (Nagroda Nobla, 1980).
+
+  - id: wos-07-028
+    type: pairs
+    cke: VII.5
+    info: wos-07-027
+    difficulty: 2
+    prompt: Połącz postać z jej emigracyjną działalnością.
+    pairs:
+      - ['Jerzy Giedroyc', 'redaktor paryskiej „Kultury”']
+      - ['Jan Nowak-Jeziorański', 'dyrektor Rozgłośni Polskiej Radia Wolna Europa']
+      - ['Ryszard Kaczorowski', 'ostatni prezydent RP na uchodźstwie']
+      - ['Czesław Miłosz', 'poeta, laureat Nagrody Nobla z 1980 r.']
+
+  - id: wos-07-029
+    type: tf
+    cke: VII.5
+    info: wos-07-027
+    difficulty: 2
+    statement: Ostatni prezydent RP na uchodźstwie, Ryszard Kaczorowski, przekazał insygnia prezydenckie Lechowi Wałęsie w 1990 r.
+    answer: true
+    explanation: 'Przekazanie insygniów w grudniu 1990 r. oznaczało uznanie ciągłości między II i III Rzecząpospolitą i zakończenie misji rządu na uchodźstwie.'
+
+  - id: wos-07-030
+    type: card
+    cke: VII.5
+    difficulty: 2
+    title: Wkład Polonii w XX i XXI w.
+    body: |-
+      - **Kongres Polonii Amerykańskiej** (od 1944 r.) wspierał sprawę polską w USA, m.in. lobbował za przyjęciem Polski do **NATO**,
+      - Polonia wspierała **„Solidarność”** w latach 80. (m.in. pomoc prawna i materialna dla emigrantów, inicjatywy solidarnościowe),
+      - **przekazy pieniężne** emigrantów zarobkowych do rodzin w Polsce.
+
+  - id: wos-07-031
+    type: mcq
+    cke: VII.5
+    info: wos-07-030
+    difficulty: 2
+    question: Która organizacja polonijna lobbowała w USA za przyjęciem Polski do NATO?
+    options:
+      - Kongres Polonii Amerykańskiej
+      - Instytut Literacki „Kultura”
+      - Komitet Narodowy Polski
+      - Radio Wolna Europa
+    answer: 0
+    explanation: 'Kongres Polonii Amerykańskiej, działający od 1944 r., był najważniejszą organizacją Polonii w USA. Komitet Narodowy Polski działał w czasie I wojny światowej, a „Kultura” i RWE w czasach PRL.'
+
+  - id: wos-07-032
+    type: tf
+    cke: VII.5
+    info: wos-07-030
+    difficulty: 1
+    statement: Przekazy pieniężne emigrantów zarobkowych do rodzin w kraju są jednym z ekonomicznych przejawów wkładu emigracji w życie Polski.
+    answer: true
+    explanation: 'Przekazy pieniężne od emigrantów zarobkowych trafiają do rodzin i gospodarki kraju pochodzenia.'
+
+  # VII.6
+  - id: wos-07-033
+    type: card
+    cke: VII.6
+    difficulty: 2
+    title: Karta Polaka
+    body: |-
+      **Karta Polaka** (ustawa z 7 września 2007 r.) to dokument **potwierdzający przynależność do Narodu Polskiego**. Od 2019 r. mogą ją otrzymać osoby z całego świata.
+
+      Warunki m.in.: deklaracja przynależności do Narodu Polskiego, co najmniej **podstawowa znajomość języka polskiego** i kultywowanie polskich tradycji, **polskie pochodzenie** (jedno z rodziców lub dziadków albo dwoje pradziadków) lub zaangażowanie w działalność polonijną. Kartę przyznaje **konsul** (w niektórych przypadkach wojewoda).
+
+      Karta Polaka **nie oznacza nabycia obywatelstwa** i nie uprawnia do przekraczania granicy ani osiedlenia się.
+
+  - id: wos-07-034
+    type: tf
+    cke: VII.6
+    info: wos-07-033
+    difficulty: 1
+    statement: Posiadacz Karty Polaka jest obywatelem polskim.
+    answer: false
+    explanation: 'Karta Polaka potwierdza przynależność do Narodu Polskiego, ale nie oznacza nabycia obywatelstwa polskiego.'
+
+  - id: wos-07-035
+    type: mcq
+    cke: VII.6
+    info: wos-07-033
+    difficulty: 2
+    question: Który organ co do zasady przyznaje Kartę Polaka?
+    options:
+      - Prezydent RP
+      - konsul RP
+      - Marszałek Senatu
+      - starosta
+    answer: 1
+    explanation: 'Kartę Polaka przyznaje konsul właściwy dla miejsca zamieszkania wnioskodawcy; w przypadkach określonych w rozporządzeniu może to być wojewoda.'
+
+  - id: wos-07-036
+    type: card
+    cke: VII.6
+    difficulty: 2
+    title: Uprawnienia posiadacza Karty Polaka
+    body: |-
+      Posiadacz Karty Polaka może m.in.:
+      - **pracować w Polsce bez zezwolenia na pracę**,
+      - prowadzić **działalność gospodarczą** na takich zasadach jak obywatele polscy,
+      - **studiować** i uczyć się w Polsce,
+      - korzystać z opieki zdrowotnej w stanach nagłych,
+      - korzystać z **ulgi 37%** na przejazdy koleją i **bezpłatnego wstępu do muzeów państwowych**,
+      - ubiegać się o **wizę krajową** bez opłat konsularnych za wniosek.
+
+      Osoba, która zamieszkała w Polsce na podstawie zezwolenia na pobyt stały uzyskanego w związku z Kartą Polaka, może po **roku** ubiegać się o uznanie za obywatela polskiego.
+
+  - id: wos-07-037
+    type: mcq
+    cke: VII.6
+    info: wos-07-036
+    difficulty: 2
+    question: Które uprawnienie przysługuje posiadaczowi Karty Polaka?
+    options:
+      - udział w wyborach do Sejmu
+      - podjęcie pracy w Polsce bez zezwolenia na pracę
+      - wjazd do Polski bez wizy na podstawie samej Karty
+      - otrzymanie polskiego paszportu
+    answer: 1
+    explanation: 'Karta Polaka zwalnia z obowiązku uzyskania zezwolenia na pracę. Nie daje praw wyborczych ani paszportu i nie jest dokumentem uprawniającym do przekraczania granicy.'
+
+  - id: wos-07-038
+    type: tf
+    cke: VII.6
+    info: wos-07-036
+    difficulty: 2
+    statement: Posiadacz Karty Polaka ma prawo do bezpłatnego wstępu do muzeów państwowych.
+    answer: true
+    explanation: 'To jedno z uprawnień wymienionych w ustawie o Karcie Polaka.'
+
+  # VII.7
+  - id: wos-07-039
+    type: card
+    cke: VII.7
+    difficulty: 2
+    title: Przyczyny współczesnych migracji
+    body: |-
+      Migracje wyjaśnia się działaniem **czynników wypychających** (*push*) w kraju pochodzenia i **przyciągających** (*pull*) w kraju docelowym, np.:
+      - **ekonomiczne**: bieda, bezrobocie / wyższe płace, praca,
+      - **polityczne**: wojny, prześladowania, brak wolności / bezpieczeństwo, demokracja,
+      - **ekologiczne i klimatyczne**: susze, pustynnienie, powodzie, podnoszenie się poziomu morza,
+      - **demograficzne**: szybki przyrost ludności / starzenie się społeczeństw i braki rąk do pracy,
+      - **społeczne**: łączenie rodzin, edukacja.
+
+      **Uchodźca** w rozumieniu **Konwencji genewskiej** (1951) to osoba prześladowana z powodu rasy, religii, narodowości, przynależności do grupy społecznej lub poglądów politycznych.
+
+  - id: wos-07-040
+    type: pairs
+    cke: VII.7
+    info: wos-07-039
+    difficulty: 2
+    prompt: Przyporządkuj czynnik do jego rodzaju.
+    pairs:
+      - ['wojna domowa w kraju pochodzenia', 'polityczny wypychający']
+      - ['wysokie płace w kraju docelowym', 'ekonomiczny przyciągający']
+      - ['pustynnienie i susze w Sahelu', 'klimatyczny wypychający']
+      - ['brak rąk do pracy w starzejącym się społeczeństwie', 'demograficzny przyciągający']
+
+  - id: wos-07-041
+    type: tf
+    cke: VII.7
+    info: wos-07-039
+    difficulty: 3
+    statement: Osoba uciekająca wyłącznie przed skutkami suszy spełnia definicję uchodźcy z Konwencji genewskiej.
+    answer: false
+    explanation: 'Konwencja genewska chroni osoby prześladowane z powodu rasy, religii, narodowości, grupy społecznej lub poglądów; nie obejmuje tzw. migrantów klimatycznych.'
+
+  - id: wos-07-042
+    type: card
+    cke: VII.7
+    difficulty: 2
+    title: 'Europa: od emigracji do imigracji'
+    body: |-
+      Od końca lat 40. XX w. **Europa przekształciła się z kontynentu emigracji w kontynent imigracji**:
+      - pracownicy z południa Europy i **Turcji** w RFN (gastarbeiterzy, umowy werbunkowe z lat 50. i 60.),
+      - po dekolonizacji imigranci z **byłych kolonii** do dawnych metropolii (m.in. Wielkiej Brytanii, Francji, Belgii, Holandii, Portugalii),
+      - **kryzys migracyjny 2015 r.** (m.in. uchodźcy z Syrii),
+      - napływ uchodźców z **Ukrainy** po 2022 r.,
+      - kryzys na granicy Białorusi z UE, w tym z Polską (od 2021 r.).
+
+  - id: wos-07-043
+    type: mcq
+    cke: VII.7
+    info: wos-07-042
+    difficulty: 2
+    question: Co było główną przyczyną kryzysu migracyjnego w Europie w 2015 r.?
+    options:
+      - wojna w Syrii i niestabilność na Bliskim Wschodzie
+      - rozpad Jugosławii
+      - wejście Polski do Unii Europejskiej
+      - kryzys gospodarczy w Grecji
+    answer: 0
+    explanation: 'W 2015 r. do Europy przybyła rekordowa liczba uchodźców i migrantów, w dużej mierze z ogarniętej wojną Syrii.'
+
+  - id: wos-07-044
+    type: tf
+    cke: VII.7
+    info: wos-07-042
+    difficulty: 2
+    statement: Napływ imigrantów z byłych kolonii do Francji i Wielkiej Brytanii po II wojnie światowej był przejawem przemiany Europy z kontynentu emigracji w kontynent imigracji.
+    answer: true
+    explanation: 'Od końca lat 40. Europa z kontynentu emigracji stała się kontynentem imigracji; dekolonizacja uruchomiła migracje z dawnych kolonii do europejskich metropolii.'
+
+  - id: wos-07-045
+    type: card
+    cke: VII.7
+    difficulty: 2
+    title: Kryzys klimatyczny a migracje
+    body: |-
+      Zmiany klimatu stają się coraz ważniejszą przyczyną migracji:
+      - **susze i pustynnienie** (np. w strefie **Sahelu**) niszczą uprawy i pastwiska,
+      - **podnoszenie się poziomu morza** zagraża niskim wybrzeżom i wyspom (np. nisko położony **Bangladesz**, z którego zmiany klimatu wypychają wielu ludzi),
+      - **ekstremalne zjawiska** pogodowe (huragany, powodzie) wypędzają ludzi z domów.
+
+      Większość migrantów klimatycznych przemieszcza się **wewnątrz swoich państw**; mniejsza część przekracza granice.
+
+  - id: wos-07-046
+    type: mcq
+    cke: VII.7
+    info: wos-07-045
+    difficulty: 2
+    question: Mieszkańcom którego państwa szczególnie zagraża utrata ziemi wskutek podnoszenia się poziomu morza?
+    options:
+      - Bangladeszu
+      - Mongolii
+      - Szwajcarii
+      - Boliwii
+    answer: 0
+    explanation: 'Bangladesz leży w dużej części na niskiej delcie rzek nad Zatoką Bengalską; Mongolia, Szwajcaria i Boliwia nie mają dostępu do morza.'
+
+  - id: wos-07-047
+    type: tf
+    cke: VII.7
+    info: wos-07-045
+    difficulty: 2
+    statement: Większość osób zmuszonych do migracji przez zmiany klimatu przemieszcza się do Europy.
+    answer: false
+    explanation: 'Większość migrantów klimatycznych przemieszcza się wewnątrz swoich państw; mniejsza część przekracza granice.'
+
+  # VII.8
+  - id: wos-07-048
+    type: card
+    cke: VII.8
+    difficulty: 1
+    title: Wyż i niż demograficzny
+    body: |-
+      **Wyż demograficzny**: okresowy wzrost liczby urodzeń, np. po wojnie (**wyż kompensacyjny**); pokolenie wyżowe jest wyraźnie liczniejsze od innych.
+      **Niż demograficzny**: okresowy spadek liczby urodzeń; pokolenie niżowe jest wyraźnie mniej liczne.
+
+      Gdy pokolenie wyżowe wchodzi w wiek rozrodczy, daje kolejny wyż (**echo wyżu**); podobnie niż rodzi kolejny niż.
+
+      W Polsce: **powojenny wyż kompensacyjny** (najwięcej urodzeń w 1955 r.) i jego echo ze **szczytem w 1983 r.**
+
+  - id: wos-07-049
+    type: mcq
+    cke: VII.8
+    info: wos-07-048
+    difficulty: 2
+    question: Dlaczego w Polsce na początku lat 80. nastąpił wyż demograficzny?
+    options:
+      - był to wyż kompensacyjny po II wojnie światowej
+      - w wiek rodzicielski weszło liczne pokolenie urodzone w latach 50. (echo wyżu)
+      - nastąpił masowy napływ imigrantów
+      - wprowadzono program 500+
+    answer: 1
+    explanation: 'Echo wyżu: liczne pokolenie z powojennego wyżu weszło w wiek rozrodczy, więc urodzeń znów było dużo (szczyt w 1983 r.).'
+
+  - id: wos-07-050
+    type: tf
+    cke: VII.8
+    info: wos-07-048
+    difficulty: 1
+    statement: Niż demograficzny to okres, w którym liczba urodzeń jest wyraźnie większa niż w latach sąsiednich.
+    answer: false
+    explanation: 'To opis wyżu demograficznego. Niż to okresowy spadek liczby urodzeń.'
+
+  # VII.9
+  - id: wos-07-051
+    type: card
+    cke: VII.9
+    difficulty: 2
+    title: Znaczenie wzrostu demograficznego
+    body: |-
+      **Współczynnik dzietności** to przeciętna liczba dzieci urodzonych przez kobietę. Dla **zastępowalności pokoleń** (stabilnej liczby ludności bez migracji) potrzeba w krajach rozwiniętych ok. **2,1**.
+
+      Spadek urodzeń i **starzenie się** społeczeństwa oznaczają z czasem mniej osób w wieku produkcyjnym i większe obciążenie **systemu emerytalnego**, w którym składki pracujących finansują bieżące emerytury.
+
+  - id: wos-07-052
+    type: cloze
+    cke: VII.9
+    info: wos-07-051
+    difficulty: 1
+    text: 'Zastępowalność pokoleń zapewnia współczynnik dzietności wynoszący ok. [[2,1|2.1]].'
+
+  - id: wos-07-053
+    type: mcq
+    cke: VII.9
+    info: wos-07-051
+    difficulty: 2
+    question: Jaki jest gospodarczy skutek długotrwałego spadku liczby urodzeń?
+    options:
+      - wzrost liczby osób w wieku produkcyjnym w ciągu kilku lat
+      - zmniejszenie obciążenia systemu emerytalnego
+      - zmniejszenie liczby pracujących przypadających na jednego emeryta
+      - spadek wydatków na ochronę zdrowia osób starszych
+    answer: 2
+    explanation: 'Mniej urodzeń to z czasem mniej osób w wieku produkcyjnym, które muszą utrzymać rosnącą liczbę emerytów.'
+
+  - id: wos-07-054
+    type: card
+    cke: VII.9
+    difficulty: 2
+    title: Sytuacja demograficzna Polski
+    body: |-
+      - **współczynnik dzietności** od lat znacznie **poniżej 2,1**, czyli poziomu zastępowalności pokoleń,
+      - **przyrost naturalny ujemny od 2013 r.** (więcej zgonów niż urodzeń),
+      - **starzenie się** społeczeństwa: rośnie udział osób w wieku poprodukcyjnym,
+      - liczba ludności maleje; dodatnie saldo migracji nie równoważy ubytku naturalnego.
+
+      Odpowiedzią państwa jest **polityka prorodzinna** (np. program „Rodzina 800 plus”, realizowany od 1 kwietnia 2016 r., do 2024 r. jako „Rodzina 500 plus”).
+
+  - id: wos-07-055
+    type: tf
+    cke: VII.9
+    info: wos-07-054
+    difficulty: 2
+    statement: Od 2013 r. w Polsce rodzi się więcej dzieci, niż umiera osób, czyli przyrost naturalny jest dodatni.
+    answer: false
+    explanation: 'Od 2013 r. przyrost naturalny w Polsce jest ujemny: zgonów jest więcej niż urodzeń.'
+
+  - id: wos-07-056
+    type: mcq
+    cke: VII.9
+    info: wos-07-054
+    difficulty: 2
+    question: Który czynnik częściowo łagodzi spadek liczby ludności Polski?
+    options:
+      - emigracja zarobkowa
+      - imigracja
+      - starzenie się społeczeństwa
+      - ujemny przyrost naturalny
+    answer: 1
+    explanation: 'Dodatnie saldo migracji częściowo łagodzi spadek liczby ludności, choć go nie równoważy; pozostałe czynniki ten spadek pogłębiają.'
+
+  # VII.10
+  - id: wos-07-057
+    type: card
+    cke: VII.10
+    difficulty: 2
+    title: Globalne tendencje demograficzne
+    body: |-
+      - **najszybszy wzrost** liczby ludności: **Afryka Subsaharyjska**,
+      - **wzrost**: **Azja**, w tym Azja Południowa; w 2023 r. **Indie** wyprzedziły Chiny jako najludniejsze państwo świata,
+      - **stagnacja lub spadek**: **Europa** oraz państwa Azji Wschodniej: **Japonia** (spadek od ok. 2010 r.) i **Chiny** (spadek od 2022 r.).
+
+  - id: wos-07-058
+    type: mcq
+    cke: VII.10
+    info: wos-07-057
+    difficulty: 1
+    question: Który kontynent ma w ostatnich dekadach najszybszy przyrost liczby ludności?
+    options:
+      - Europa
+      - Afryka
+      - Ameryka Północna
+      - Australia
+    answer: 1
+    explanation: 'Najszybciej rośnie ludność Afryki Subsaharyjskiej, a ludność Europy stoi w miejscu lub maleje.'
+
+  - id: wos-07-059
+    type: tf
+    cke: VII.10
+    info: wos-07-057
+    difficulty: 1
+    statement: Ludność Europy stoi w miejscu lub maleje, a ludność Afryki Subsaharyjskiej rośnie najszybciej na świecie.
+    answer: true
+    explanation: 'Europa to region stagnacji lub spadku liczby ludności, a Afryka Subsaharyjska to region najszybszego wzrostu.'
+
+  - id: wos-07-060
+    type: pairs
+    cke: VII.10
+    info: wos-07-057
+    difficulty: 2
+    prompt: Przyporządkuj region do tendencji demograficznej ostatnich 30 lat.
+    pairs:
+      - ['Afryka Subsaharyjska', 'najszybszy wzrost liczby ludności']
+      - ['Indie', 'od 2023 r. najludniejsze państwo świata']
+      - ['Europa', 'prognozowany spadek liczby ludności']
+      - ['Chiny', 'spadek liczby ludności od 2022 r.']

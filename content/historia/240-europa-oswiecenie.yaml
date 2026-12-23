@@ -1,0 +1,362 @@
+# Historia (matura, poziom rozszerzony): dział XXIV podstawy programowej.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-europa-oswiecenie
+subject: historia
+title: Europa w dobie oświecenia
+cke: XXIV. Europa w dobie oświecenia
+order: 240
+items:
+  - id: hist-24-001
+    type: card
+    cke: P.XXIV.1
+    difficulty: 2
+    title: Przemiany kapitalistyczne w Europie Zachodniej
+    body: |-
+      - **manufaktury**: duże zakłady z podziałem pracy i pracą najemną, ale wciąż z pracą ręczną,
+      - **rewolucja agrarna w Anglii**: grodzenia (ang. *enclosures*) zamieniały pola chłopskie w wielkie gospodarstwa i pastwiska; płodozmian norfolski zastąpił ugór uprawą roślin pastewnych,
+      - **finanse**: banki (Bank Anglii, 1694), giełdy, spółki handlowe,
+      - kapitał z handlu kolonialnego.
+
+  - id: hist-24-002
+    type: mcq
+    cke: P.XXIV.1
+    info: hist-24-001
+    difficulty: 2
+    question: Na czym polegał płodozmian norfolski?
+    options:
+      - na zastąpieniu ugoru uprawą roślin pastewnych, np. koniczyny i rzepy
+      - na podziale pól na trzy części, z których jedna leżała odłogiem
+      - na zakładaniu folwarków opartych na pańszczyźnie
+      - na nawadnianiu pól systemem kanałów
+    answer: 0
+    explanation: Rośliny pastewne użyźniały glebę i dawały paszę dla bydła, więc ugór był zbędny. Podział na trzy pola z ugorem to dawna trójpolówka.
+
+  - id: hist-24-003
+    type: tf
+    cke: P.XXIV.1
+    info: hist-24-001
+    difficulty: 2
+    statement: Manufaktura opierała się na podziale pracy i pracy najemnej, ale głównie na pracy ręcznej.
+    answer: true
+    explanation: Manufaktura poprzedziła fabrykę; maszyny napędzane mechanicznie upowszechniła dopiero rewolucja przemysłowa.
+
+  - id: hist-24-004
+    type: card
+    cke: XXIV.1
+    difficulty: 2
+    title: Rewolucja przemysłowa w Anglii
+    body: |-
+      Przyczyny: kapitał z handlu i kolonii, tania siła robocza (ludzie, którzy przez grodzenia stracili ziemię), złoża węgla, rynki kolonialne, wydajniejsze rolnictwo żywiące rosnące miasta.
+
+      Zaczęła się w drugiej połowie XVIII w. od **przemysłu włókienniczego** (bawełnianego). Wynalazki:
+      - przędzarka „Jenny”: James Hargreaves,
+      - maszyna parowa: udoskonalona przez Jamesa Watta (patent 1769),
+      - mechaniczne krosno tkackie: Edmund Cartwright (1785).
+
+      Skutki: fabryki, rozwój miast, powstanie klasy robotników.
+
+  - id: hist-24-005
+    type: pairs
+    cke: XXIV.1
+    info: hist-24-004
+    difficulty: 2
+    prompt: Dopasuj wynalazcę do wynalazku.
+    pairs:
+      - ['James Watt', 'udoskonalona maszyna parowa']
+      - ['James Hargreaves', 'przędzarka Jenny']
+      - ['Edmund Cartwright', 'mechaniczne krosno tkackie']
+
+  - id: hist-24-006
+    type: mcq
+    cke: XXIV.1
+    info: hist-24-004
+    difficulty: 2
+    question: Która z wymienionych okoliczności sprzyjała rewolucji przemysłowej w Anglii?
+    options:
+      - napływ do miast taniej siły roboczej wypędzonej ze wsi przez grodzenia
+      - utrzymanie pańszczyzny w rolnictwie angielskim
+      - brak złóż węgla kamiennego na Wyspach Brytyjskich
+      - absolutna władza króla nad parlamentem
+    answer: 0
+    explanation: Grodzenia pozbawiały chłopów ziemi, więc szukali pracy w miastach. Anglia miała bogate złoża węgla, a władzę króla ograniczał parlament.
+
+  - id: hist-24-010
+    type: card
+    cke: XXIV.1
+    difficulty: 2
+    title: Monarchia parlamentarna w XVIII w.
+    body: |-
+      W XVIII w. w Wielkiej Brytanii kształtował się **system gabinetowy**: rządem kieruje premier, a gabinet potrzebuje poparcia większości w Izbie Gmin. Za pierwszego premiera uważa się **Roberta Walpole’a** (1721–1742).
+
+      Rywalizowały dwa ugrupowania: **torysi** i **wigowie**. Król coraz bardziej „panował, ale nie rządził”.
+
+  - id: hist-24-011
+    type: tf
+    cke: XXIV.1
+    info: hist-24-010
+    difficulty: 2
+    statement: W XVIII w. w Wielkiej Brytanii kształtował się system, w którym gabinet potrzebował poparcia większości w Izbie Gmin.
+    answer: true
+    explanation: Odpowiedzialność rządu przed parlamentem to istota systemu parlamentarno-gabinetowego.
+
+  - id: hist-24-012
+    type: tf
+    cke: XXIV.1
+    info: hist-24-010
+    difficulty: 2
+    statement: Za pierwszego premiera Wielkiej Brytanii uważa się Williama Pitta Młodszego.
+    answer: false
+    explanation: Za pierwszego premiera uważa się Roberta Walpole’a (1721–1742).
+
+  - id: hist-24-013
+    type: card
+    cke: P.XXIV.2
+    difficulty: 1
+    title: Główne idee oświecenia
+    body: |-
+      - **racjonalizm**: rozum głównym źródłem poznania; **empiryzm**: wiedza z doświadczenia,
+      - wiara w **postęp** i edukację,
+      - krytyka Kościoła i dogmatów, **deizm** (Bóg stworzył świat, ale w niego nie ingeruje), **tolerancja religijna**,
+      - **prawa naturalne** człowieka i **umowa społeczna**,
+      - krytyka absolutyzmu i przywilejów stanowych.
+
+      Symbol epoki: *Encyklopedia* francuska (1751–1772), redagowana przez Denisa Diderota i Jeana d’Alemberta.
+
+  - id: hist-24-014
+    type: mcq
+    cke: P.XXIV.2
+    info: hist-24-013
+    difficulty: 2
+    question: Co głosił deizm?
+    options:
+      - Bóg stworzył świat, ale nie ingeruje w jego dalsze funkcjonowanie.
+      - Bóg nie istnieje, a świat jest wyłącznie materią.
+      - Bóg jest tożsamy z przyrodą i wszystkim, co istnieje.
+      - Prawdy o Bogu poznaje się wyłącznie przez wiarę, a nie rozum.
+    answer: 0
+    explanation: Deizm uznawał Boga-stwórcę, który nie ingeruje w świat, i zwykle odrzucał objawienie. Pozostałe opcje opisują ateizm, panteizm i fideizm.
+
+  - id: hist-24-015
+    type: tf
+    cke: P.XXIV.2
+    info: hist-24-013
+    difficulty: 1
+    statement: Encyklopedię francuską redagowali Denis Diderot i Jean d’Alembert.
+    answer: true
+    explanation: Encyklopedia zbierała wiedzę epoki i upowszechniała idee oświecenia.
+
+  - id: hist-24-016
+    type: card
+    cke: P.XXIV.2
+    difficulty: 2
+    title: Myśliciele oświecenia
+    body: |-
+      - **John Locke**: prawa naturalne (życie, wolność, własność), władza pochodzi z umowy społecznej, prawo oporu wobec tyrana,
+      - **Monteskiusz**: *O duchu praw* (1748), trójpodział władzy na ustawodawczą, wykonawczą i sądowniczą,
+      - **Jean-Jacques Rousseau**: *Umowa społeczna* (1762), suwerenność ludu, wola powszechna,
+      - **Wolter**: tolerancja religijna, ostra krytyka Kościoła,
+      - **Adam Smith**: *Badania nad naturą i przyczynami bogactwa narodów* (1776), liberalizm gospodarczy, „niewidzialna ręka rynku”.
+
+  - id: hist-24-017
+    type: pairs
+    cke: P.XXIV.2
+    info: hist-24-016
+    difficulty: 2
+    prompt: Dopasuj myśliciela do idei.
+    pairs:
+      - ['Monteskiusz', 'trójpodział władzy']
+      - ['Jean-Jacques Rousseau', 'suwerenność ludu i wola powszechna']
+      - ['Wolter', 'tolerancja religijna i krytyka Kościoła']
+      - ['Adam Smith', 'liberalizm gospodarczy']
+      - ['John Locke', 'prawa naturalne: życie, wolność, własność']
+
+  - id: hist-24-018
+    type: mcq
+    cke: P.XXIV.2
+    info: hist-24-016
+    difficulty: 1
+    question: Który myśliciel w dziele „O duchu praw” sformułował zasadę trójpodziału władzy?
+    options:
+      - Monteskiusz
+      - Jean-Jacques Rousseau
+      - Wolter
+      - Denis Diderot
+    answer: 0
+    explanation: Monteskiusz (1748) postulował rozdział władzy ustawodawczej, wykonawczej i sądowniczej. Rousseau głosił suwerenność ludu.
+
+  - id: hist-24-019
+    type: card
+    cke: XXIV.2
+    difficulty: 2
+    title: Klasycyzm
+    body: |-
+      **Klasycyzm** (II połowa XVIII w.) nawiązywał do sztuki starożytnej Grecji i Rzymu; inspiracją były m.in. wykopaliska w Herkulanum i Pompejach.
+
+      Cechy: symetria, harmonia, prostota, kolumny, portyki, tympanony, kopuły.
+
+      Przykłady: Panteon w Paryżu, Brama Brandenburska w Berlinie; rzeźba: Antonio Canova; malarstwo: Jacques-Louis David (*Przysięga Horacjuszy*). W Polsce: Łazienki Królewskie w Warszawie.
+
+  - id: hist-24-020
+    type: mcq
+    cke: XXIV.2
+    info: hist-24-019
+    difficulty: 2
+    question: Która budowla reprezentuje klasycyzm?
+    options:
+      - Brama Brandenburska w Berlinie
+      - pałac w Wersalu
+      - kościół Il Gesù w Rzymie
+      - katedra Notre-Dame w Paryżu
+    answer: 0
+    explanation: Brama Brandenburska to przykład klasycyzmu. Wersal i Il Gesù to barok, a Notre-Dame to gotyk.
+
+  - id: hist-24-021
+    type: tf
+    cke: XXIV.2
+    info: hist-24-019
+    difficulty: 2
+    statement: Jacques-Louis David, autor „Przysięgi Horacjuszy”, był czołowym malarzem baroku.
+    answer: false
+    explanation: David był czołowym malarzem klasycyzmu; jego obrazy nawiązują do tematów i form antycznych.
+
+  - id: hist-24-022
+    type: card
+    cke: P.XXIV.3
+    difficulty: 2
+    title: 'Absolutyzm oświecony: Prusy i Austria'
+    body: |-
+      **Absolutyzm oświecony**: monarcha absolutny reformuje państwo w duchu oświecenia (administracja, prawo, szkolnictwo, gospodarka, tolerancja), ale nie oddaje władzy.
+
+      - **Prusy**: królestwo od 1701 r.; Fryderyk Wilhelm I „król-żołnierz” rozbudował armię; **Fryderyk II Wielki** (1740–1786): sprawna biurokracja, tolerancja religijna, zniesienie tortur,
+      - **Austria**: **Maria Teresa** (obowiązek szkolny, 1774), **Józef II**: patent tolerancyjny (1781), zniesienie poddaństwa osobistego chłopów, kasata części zakonów.
+
+  - id: hist-24-023
+    type: mcq
+    cke: P.XXIV.3
+    info: hist-24-022
+    difficulty: 1
+    question: Czym był absolutyzm oświecony?
+    options:
+      - reformowaniem państwa w duchu oświecenia przy zachowaniu nieograniczonej władzy monarchy
+      - ograniczeniem władzy monarchy przez konstytucję i parlament
+      - wyborem monarchy przez szlachtę w wolnej elekcji
+      - rządami duchowieństwa w imieniu monarchy
+    answer: 0
+    explanation: Władcy oświeceni modernizowali państwo odgórnie, by je wzmocnić, ale nie dzielili się władzą.
+
+  - id: hist-24-024
+    type: tf
+    cke: P.XXIV.3
+    info: hist-24-022
+    difficulty: 2
+    statement: Patent tolerancyjny z 1781 r. wydał w monarchii habsburskiej Józef II.
+    answer: true
+    explanation: Patent tolerancyjny przyznał protestantom i prawosławnym swobodę wyznania w państwie Habsburgów.
+
+  - id: hist-24-025
+    type: card
+    cke: P.XXIV.3
+    difficulty: 2
+    title: Modernizacja Rosji
+    body: |-
+      **Piotr I Wielki** (zm. 1725) zmodernizował Rosję na wzór zachodni:
+      - regularna armia i flota,
+      - nowa stolica **Petersburg** (zał. 1703),
+      - kolegia zamiast dawnych urzędów, Senat, **Tabela rang** (1722): awans za służbę państwu,
+      - Cerkiew podporządkowana państwu: zamiast patriarchy **Święty Synod** (1721),
+      - tytuł cesarza (1721).
+
+      **Katarzyna II** (1762–1796): modernizacja w duchu oświecenia bez ograniczenia władzy absolutnej, ale pogorszenie położenia chłopów w dobrach szlacheckich; ekspansja (Krym 1783, rozbiory Polski).
+
+  - id: hist-24-026
+    type: pairs
+    cke: P.XXIV.3
+    info: hist-24-025
+    difficulty: 2
+    prompt: Dopasuj władcę do reformy lub działania.
+    pairs:
+      - ['Piotr I', 'Tabela rang']
+      - ['Józef II', 'patent tolerancyjny']
+      - ['Fryderyk Wilhelm I', 'rozbudowa armii pruskiej („król-żołnierz”)']
+      - ['Maria Teresa', 'obowiązek szkolny w Austrii']
+
+  - id: hist-24-027
+    type: tf
+    cke: P.XXIV.3
+    info: hist-24-025
+    difficulty: 2
+    statement: Piotr I podporządkował Cerkiew państwu, zastępując patriarchat Świętym Synodem.
+    answer: true
+    explanation: Święty Synod (1721) był urzędem państwowym, co zakończyło samodzielność Cerkwi w Rosji.
+
+  - id: hist-24-028
+    type: card
+    cke: XXIV.3
+    difficulty: 2
+    title: Konflikty XVIII w. (do 1721)
+    body: |-
+      **Wojna o sukcesję hiszpańską (1701–1714)**: po wygaśnięciu hiszpańskich Habsburgów tron objął Burbon Filip V; pokój w Utrechcie (1713) zakazał połączenia Hiszpanii z Francją, Wielka Brytania uzyskała Gibraltar.
+
+      **Wielka wojna północna (1700–1721)**: Rosja, Saksonia Augusta II (króla Polski) i Dania przeciw Szwecji Karola XII. Klęska Szwedów pod Połtawą (1709). **Pokój w Nystad (1721)**: Rosja uzyskała Inflanty i Estonię, szeroki dostęp do Bałtyku i pozycję mocarstwa.
+
+  - id: hist-24-029
+    type: mcq
+    cke: XXIV.3
+    info: hist-24-028
+    difficulty: 2
+    question: Jaki był skutek wielkiej wojny północnej?
+    options:
+      - Rosja uzyskała szeroki dostęp do Bałtyku i stała się mocarstwem.
+      - Szwecja umocniła panowanie nad Bałtykiem.
+      - Prusy przejęły Inflanty szwedzkie.
+      - Rzeczpospolita odzyskała Inflanty szwedzkie.
+    answer: 0
+    explanation: W Nystad (1721) Rosja zabrała Szwecji Inflanty i Estonię. Szwecja straciła pozycję mocarstwa.
+
+  - id: hist-24-030
+    type: card
+    cke: XXIV.3
+    difficulty: 2
+    title: Konflikty XVIII w. (po 1740)
+    body: |-
+      **Wojna o sukcesję austriacką (1740–1748)**: po śmierci Karola VI Fryderyk II zajął **Śląsk**; pokój w Akwizgranie (1748) zostawił go Prusom, Maria Teresa utrzymała tron.
+
+      **Wojna siedmioletnia (1756–1763)**: Prusy i Wielka Brytania przeciw Austrii, Francji i Rosji. Śląsk pozostał przy Prusach (Hubertusburg, 1763); Wielka Brytania przejęła od Francji **Kanadę** i umocniła się w Indiach (Paryż, 1763).
+
+      **Wojny rosyjsko-tureckie**: pokój w Kuczuk-Kajnardży (1774), aneksja Krymu przez Rosję (1783).
+
+  - id: hist-24-031
+    type: mcq
+    cke: XXIV.3
+    info: hist-24-030
+    difficulty: 2
+    question: Który skutek miała wojna siedmioletnia (1756–1763)?
+    options:
+      - Wielka Brytania przejęła od Francji Kanadę.
+      - Austria odzyskała Śląsk.
+      - Rosja zajęła Krym.
+      - Hiszpania odzyskała Gibraltar.
+    answer: 0
+    explanation: Pokój paryski (1763) dał Wielkiej Brytanii Kanadę. Śląsk pozostał przy Prusach, Krym Rosja zajęła w 1783 r., a Gibraltar został przy Wielkiej Brytanii.
+
+  - id: hist-24-032
+    type: order
+    cke: XXIV.3
+    info: hist-24-030
+    difficulty: 3
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - pokój w Akwizgranie
+      - pokój w Hubertusburgu
+      - pokój w Kuczuk-Kajnardży
+      - aneksja Krymu przez Rosję
+    explanation: 'Akwizgran 1748, Hubertusburg 1763, Kuczuk-Kajnardża 1774, aneksja Krymu 1783.'
+
+  - id: hist-24-033
+    type: tf
+    cke: XXIV.3
+    info: hist-24-028
+    difficulty: 1
+    statement: W bitwie pod Połtawą (1709) wojska rosyjskie rozbiły armię szwedzką Karola XII.
+    answer: true
+    explanation: Połtawa przesądziła o klęsce Szwecji w wielkiej wojnie północnej.

@@ -1,0 +1,474 @@
+# Historia: upadek Rzeczypospolitej (wojna 1792, II i III rozbiór, powstanie kościuszkowskie).
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-upadek-rzeczypospolitej
+subject: historia
+title: Upadek Rzeczypospolitej
+cke: XXVII. Upadek Rzeczypospolitej (wojna z Rosją i powstanie kościuszkowskie)
+order: 270
+items:
+  - id: hist-27-001
+    type: card
+    cke: P.XXVII.1
+    difficulty: 2
+    title: Konfederacja targowicka
+    body: |-
+      Przeciwnicy Konstytucji 3 maja zawiązali konfederację **27 kwietnia 1792 r. w Petersburgu**, w porozumieniu z Katarzyną II. Akt ogłoszono z datą **14 maja 1792 r.** w Targowicy, by ukryć, że powstał w Rosji.
+
+      Przywódcy: **Stanisław Szczęsny Potocki**, **Franciszek Ksawery Branicki**, **Seweryn Rzewuski**. Cel: obalić Konstytucję 3 maja i przywrócić dawne prawa szlacheckie („złotą wolność”).
+
+      Konfederaci poprosili carycę o pomoc: **18 maja 1792 r.** wojska rosyjskie wkroczyły do Rzeczypospolitej i wybuchła wojna.
+
+  - id: hist-27-002
+    type: mcq
+    cke: P.XXVII.1
+    info: hist-27-001
+    difficulty: 2
+    question: Jaki był bezpośredni związek konfederacji targowickiej z wybuchem wojny polsko-rosyjskiej w 1792 r.?
+    options:
+      - Konfederaci wezwali Rosję na pomoc i posłużyli jej za pretekst do wkroczenia wojsk
+      - Konfederaci zaatakowali Rosję, by odzyskać ziemie utracone w I rozbiorze
+      - Konfederaci zawarli sojusz z Prusami przeciw Rosji i królowi
+      - Konfederaci ogłosili detronizację Katarzyny II jako gwarantki praw kardynalnych
+    answer: 0
+    explanation: 'Targowiczanie, porozumiani z Katarzyną II, poprosili ją o „pomoc” w obronie dawnych praw. Pod tym pretekstem 18 maja 1792 r. armia rosyjska wkroczyła do Rzeczypospolitej.'
+
+  - id: hist-27-003
+    type: tf
+    cke: P.XXVII.1
+    info: hist-27-001
+    difficulty: 2
+    statement: Konfederację targowicką zawiązano w Targowicy, a dopiero potem jej przywódcy wyjechali do Petersburga po poparcie carycy.
+    answer: false
+    explanation: 'Było odwrotnie: konfederację zawiązano 27 kwietnia 1792 r. w Petersburgu, a akt opatrzono nazwą Targowicy i późniejszą datą 14 maja, by ukryć jej rosyjskie pochodzenie.'
+
+  - id: hist-27-004
+    type: pairs
+    cke: P.XXVII.1
+    info: hist-27-001
+    difficulty: 1
+    prompt: Dopasuj datę do wydarzenia z 1792 r.
+    pairs:
+      - ['27 kwietnia 1792', 'zawiązanie konfederacji w Petersburgu']
+      - ['14 maja 1792', 'data ogłoszenia aktu w Targowicy']
+      - ['18 maja 1792', 'wkroczenie wojsk rosyjskich']
+
+  - id: hist-27-005
+    type: card
+    cke: XXVII.1
+    difficulty: 2
+    title: Wojna w obronie Konstytucji 3 maja (1792)
+    body: |-
+      Wojskami polskimi dowodzili m.in. **książę Józef Poniatowski** i **Tadeusz Kościuszko**.
+
+      - **Zieleńce (18 czerwca 1792)**: zwycięstwo Poniatowskiego; dla uczczenia go król ustanowił order **Virtuti Militari**.
+      - **Dubienka (18 lipca 1792)**: Kościuszko bronił linii Bugu przed przeważającymi siłami rosyjskimi.
+
+      Prusy, mimo przymierza z 1790 r., odmówiły pomocy. Król **Stanisław August przystąpił do konfederacji targowickiej (lipiec 1792)** i przedwcześnie nakazał armii złożyć broń, choć nie została ona rozbita w decydującej bitwie.
+
+  - id: hist-27-006
+    type: mcq
+    cke: XXVII.1
+    info: hist-27-005
+    difficulty: 2
+    question: Po której bitwie Stanisław August ustanowił order Virtuti Militari?
+    options:
+      - pod Zieleńcami
+      - pod Dubienką
+      - pod Racławicami
+      - pod Maciejowicami
+    answer: 0
+    explanation: 'Order ustanowiono w czerwcu 1792 r., by nagrodzić zwycięzców spod Zieleniec (armia ks. Józefa Poniatowskiego). Dubienka to obrona Bugu przez Kościuszkę w lipcu 1792 r., Racławice i Maciejowice to bitwy powstania kościuszkowskiego (1794).'
+
+  - id: hist-27-007
+    type: tf
+    cke: XXVII.1
+    info: hist-27-005
+    difficulty: 2
+    statement: Wojna w obronie Konstytucji 3 maja zakończyła się, gdy wojsko polskie zostało rozbite w decydującej bitwie.
+    answer: false
+    explanation: 'Wojnę przerwał król, który w lipcu 1792 r. przystąpił do konfederacji targowickiej i nakazał przedwcześnie złożyć broń, zanim doszło do decydującej bitwy.'
+
+  - id: hist-27-008
+    type: mcq
+    cke: XXVII.1
+    info: hist-27-005
+    difficulty: 2
+    question: Jak w wojnie 1792 r. zachowały się Prusy, związane z Rzecząpospolitą przymierzem z 1790 r.?
+    options:
+      - Odmówiły pomocy Rzeczypospolitej
+      - Wysłały korpus na pomoc ks. Józefowi Poniatowskiemu
+      - Wypowiedziały wojnę Rosji, lecz nie wkroczyły do akcji
+      - Pośredniczyły w rozejmie, gwarantując Konstytucję 3 maja
+    answer: 0
+    explanation: 'Prusy nie dotrzymały przymierza z 1790 r. i nie udzieliły pomocy; wkrótce porozumiały się z Rosją co do II rozbioru.'
+
+  - id: hist-27-009
+    type: card
+    cke: P.XXVII.3
+    difficulty: 2
+    title: Drugi rozbiór (1793)
+    body: |-
+      Traktat rozbiorowy podpisały **Rosja i Prusy** w Petersburgu **23 stycznia 1793 r.** **Austria nie brała udziału.**
+
+      - **Prusy**: Wielkopolska, Kujawy, część Mazowsza, **Gdańsk i Toruń**.
+      - **Rosja**: ogromne ziemie wschodnie, m.in. Mińszczyzna, Podole, wschodni Wołyń, zachodnia Kijowszczyzna.
+
+      Rozbiór zatwierdził **sejm w Grodnie (1793)**, obradujący pod presją wojsk rosyjskich. Uchylił on też Konstytucję 3 maja. Rzeczpospolitej pozostał niewielki obszar z Warszawą, Krakowem i Wilnem.
+
+  - id: hist-27-010
+    type: tf
+    cke: P.XXVII.3
+    info: hist-27-009
+    difficulty: 1
+    statement: W drugim rozbiorze Rzeczypospolitej uczestniczyły Rosja i Prusy, bez Austrii.
+    answer: true
+    explanation: 'Traktat z 23 stycznia 1793 r. zawarły tylko Rosja i Prusy. Austria brała udział w I i III rozbiorze.'
+
+  - id: hist-27-011
+    type: mcq
+    cke: P.XXVII.3
+    info: hist-27-009
+    difficulty: 2
+    question: Które miasta Prusy przyłączyły w drugim rozbiorze?
+    options:
+      - Gdańsk i Toruń
+      - Warszawę i Białystok
+      - Kraków i Lublin
+      - Wilno i Grodno
+    answer: 0
+    explanation: 'W 1793 r. Prusy zdobyły Gdańsk i Toruń razem z Wielkopolską. Warszawa i Białystok przypadły Prusom w III rozbiorze, Kraków i Lublin Austrii w III rozbiorze, a Wilno i Grodno Rosji w III rozbiorze.'
+
+  - id: hist-27-012
+    type: cloze
+    cke: P.XXVII.3
+    info: hist-27-009
+    difficulty: 2
+    text: 'Drugi rozbiór zatwierdził w 1793 r. sejm obradujący w [[Grodnie|Grodno]].'
+
+  - id: hist-27-013
+    type: card
+    cke: P.XXVII.2
+    difficulty: 2
+    title: Wybuch powstania kościuszkowskiego (1794)
+    body: |-
+      Bezpośrednią przyczyną była nakazana przez zaborców **redukcja wojska**. W marcu 1794 r. brygada gen. **Antoniego Madalińskiego** odmówiła rozwiązania i ruszyła w stronę Krakowa.
+
+      **24 marca 1794 r.** na krakowskim Rynku **Tadeusz Kościuszko** ogłosił akt powstania i złożył przysięgę jako **Najwyższy Naczelnik Siły Zbrojnej Narodowej**.
+
+      **4 kwietnia 1794 r.** wygrał bitwę pod **Racławicami** z Rosjanami. Ważną rolę odegrali chłopi **kosynierzy** (m.in. Wojciech Bartosz Głowacki).
+
+  - id: hist-27-014
+    type: mcq
+    cke: P.XXVII.2
+    info: hist-27-013
+    difficulty: 2
+    question: Co było bezpośrednią przyczyną wybuchu powstania kościuszkowskiego?
+    options:
+      - zarządzona redukcja wojska polskiego
+      - ogłoszenie trzeciego rozbioru Rzeczypospolitej
+      - abdykacja Stanisława Augusta
+      - przystąpienie króla do konfederacji targowickiej
+    answer: 0
+    explanation: 'W 1794 r. nakazano zmniejszyć armię; brygada Madalińskiego odmówiła i ruszyła ku Krakowowi, co przyspieszyło wybuch. III rozbiór i abdykacja nastąpiły w 1795 r., po klęsce powstania, a przystąpienie króla do Targowicy w 1792 r.'
+
+  - id: hist-27-015
+    type: cloze
+    cke: P.XXVII.2
+    info: hist-27-013
+    difficulty: 1
+    text: '24 marca 1794 r. na Rynku w [[Krakowie|Kraków]] Tadeusz Kościuszko ogłosił akt powstania.'
+
+  - id: hist-27-016
+    type: tf
+    cke: P.XXVII.2
+    info: hist-27-013
+    difficulty: 1
+    statement: W bitwie pod Racławicami (4 kwietnia 1794 r.) wojska Kościuszki, z udziałem chłopów kosynierów, pokonały Rosjan.
+    answer: true
+    explanation: 'Racławice to pierwsze zwycięstwo powstania; udział kosynierów stał się jego symbolem.'
+
+  - id: hist-27-017
+    type: card
+    cke: P.XXVII.2
+    difficulty: 2
+    title: Uniwersał połaniecki i władze powstania
+    body: |-
+      **7 maja 1794 r.** Kościuszko wydał **uniwersał połaniecki**:
+      - chłopi otrzymali **wolność osobistą** (mogli opuścić wieś po rozliczeniu się z dworem),
+      - **zmniejszono pańszczyznę**,
+      - chłopów nie wolno było usuwać z uprawianej ziemi; dostali opiekę władz.
+
+      Uniwersał **nie znosił pańszczyzny** i nie dawał chłopom ziemi na własność. Miał przyciągnąć ich do powstania. W maju 1794 r. powołano rząd powstańczy: **Radę Najwyższą Narodową**.
+
+  - id: hist-27-018
+    type: mcq
+    cke: P.XXVII.2
+    info: hist-27-017
+    difficulty: 2
+    question: Co przyznawał chłopom uniwersał połaniecki?
+    options:
+      - wolność osobistą i zmniejszenie pańszczyzny
+      - zniesienie pańszczyzny i uwłaszczenie
+      - ziemię na własność za odszkodowaniem dla dworu
+      - prawo wyboru posłów na sejm
+    answer: 0
+    explanation: 'Uniwersał z 7 maja 1794 r. dawał wolność osobistą, ograniczał pańszczyznę i chronił przed usuwaniem z ziemi. Pańszczyzny nie znosił i ziemi na własność nie dawał.'
+
+  - id: hist-27-019
+    type: tf
+    cke: P.XXVII.2
+    info: hist-27-017
+    difficulty: 2
+    statement: Uniwersał połaniecki znosił pańszczyznę na ziemiach objętych powstaniem.
+    answer: false
+    explanation: 'Uniwersał pańszczyznę tylko zmniejszał; dawał chłopom wolność osobistą i ochronę przed usuwaniem z ziemi.'
+
+  - id: hist-27-020
+    type: card
+    cke: P.XXVII.2
+    difficulty: 2
+    title: Przywódcy powstania kościuszkowskiego
+    body: |-
+      - **Tadeusz Kościuszko**: Najwyższy Naczelnik, wódz i polityk powstania.
+      - **Jan Kiliński**: szewc, przywódca insurekcji w **Warszawie** (17–18 kwietnia 1794).
+      - **Jakub Jasiński**: przywódca insurekcji w **Wilnie** (kwiecień 1794), radykał.
+      - **Hugo Kołłątaj**: członek Rady Najwyższej Narodowej, lider radykalnego skrzydła (lewicy) powstania.
+      - **Jan Henryk Dąbrowski**: wyprawa do Wielkopolski (1794).
+      - **Tomasz Wawrzecki**: naczelnik po wzięciu Kościuszki do niewoli.
+
+  - id: hist-27-021
+    type: pairs
+    cke: P.XXVII.2
+    info: hist-27-020
+    difficulty: 2
+    prompt: Dopasuj postać do jej roli w powstaniu kościuszkowskim.
+    pairs:
+      - ['Jan Kiliński', 'insurekcja w Warszawie']
+      - ['Jakub Jasiński', 'insurekcja w Wilnie']
+      - ['Hugo Kołłątaj', 'przywódca radykałów w Radzie Najwyższej Narodowej']
+      - ['Tomasz Wawrzecki', 'naczelnik po niewoli Kościuszki']
+      - ['Jan Henryk Dąbrowski', 'wyprawa do Wielkopolski']
+
+  - id: hist-27-022
+    type: mcq
+    cke: P.XXVII.2
+    info: hist-27-020
+    difficulty: 1
+    question: Kto przewodził insurekcji warszawskiej w kwietniu 1794 r.?
+    options:
+      - Jan Kiliński
+      - Jakub Jasiński
+      - Antoni Madaliński
+      - Tomasz Wawrzecki
+    answer: 0
+    explanation: 'Warszawskim powstaniem kierował szewc Jan Kiliński. Jasiński przewodził w Wilnie, Madaliński wyruszył ze swoją brygadą ku Krakowowi, Wawrzecki został naczelnikiem po Maciejowicach.'
+
+  - id: hist-27-023
+    type: card
+    cke: P.XXVII.2
+    difficulty: 2
+    title: Klęska powstania kościuszkowskiego
+    body: |-
+      - **Szczekociny (6 czerwca 1794)**: klęska z połączonymi wojskami rosyjskimi i pruskimi; wkrótce Prusacy zajęli **Kraków**.
+      - Lato 1794: Warszawa obroniła się przed oblężeniem.
+      - **Maciejowice (10 października 1794)**: klęska; ranny **Kościuszko trafił do niewoli rosyjskiej**.
+      - **Rzeź Pragi (4 listopada 1794)**: wojska **Suworowa** zdobyły Pragę i wymordowały wielu mieszkańców; Warszawa skapitulowała.
+
+      W listopadzie 1794 r. powstanie upadło.
+
+  - id: hist-27-024
+    type: order
+    cke: P.XXVII.2
+    info: hist-27-023
+    difficulty: 2
+    prompt: Ułóż wydarzenia powstania kościuszkowskiego chronologicznie.
+    items:
+      - akt powstania w Krakowie
+      - bitwa pod Racławicami
+      - klęska pod Szczekocinami
+      - bitwa pod Maciejowicami
+      - rzeź Pragi
+    explanation: 'Kraków 24 III, Racławice 4 IV, Szczekociny 6 VI, Maciejowice 10 X, rzeź Pragi 4 XI 1794.'
+
+  - id: hist-27-025
+    type: mcq
+    cke: P.XXVII.2
+    info: hist-27-023
+    difficulty: 2
+    question: W której bitwie Tadeusz Kościuszko dostał się do niewoli rosyjskiej?
+    options:
+      - pod Maciejowicami
+      - pod Szczekocinami
+      - pod Racławicami
+      - pod Dubienką
+    answer: 0
+    explanation: 'Ranny Kościuszko trafił do niewoli 10 października 1794 r. pod Maciejowicami. Pod Szczekocinami przegrał w czerwcu, pod Racławicami zwyciężył, a Dubienka to bitwa z 1792 r.'
+
+  - id: hist-27-026
+    type: tf
+    cke: P.XXVII.2
+    info: hist-27-023
+    difficulty: 2
+    statement: W powstaniu kościuszkowskim przeciw powstańcom walczyły wojska rosyjskie i pruskie.
+    answer: true
+    explanation: 'Pod Szczekocinami Kościuszko przegrał z połączonymi siłami rosyjskimi i pruskimi, a Prusacy zajęli Kraków.'
+
+  - id: hist-27-027
+    type: card
+    cke: P.XXVII.3
+    difficulty: 2
+    title: Trzeci rozbiór (1795)
+    body: |-
+      Po klęsce powstania **Rosja, Prusy i Austria** zlikwidowały Rzeczpospolitą (porozumienie rosyjsko-austriackie ze stycznia 1795 r., traktat trzech państw z **24 października 1795 r.**).
+
+      - **Rosja**: Kurlandia i ziemie po Bug i Niemen, m.in. **Wilno**, Grodno.
+      - **Prusy**: Mazowsze z **Warszawą**, ziemie po Niemen (z Białymstokiem).
+      - **Austria**: **Kraków**, Sandomierz, **Lublin** (ziemie między Pilicą, Wisłą i Bugiem).
+
+      **25 listopada 1795 r.** w Grodnie **abdykował Stanisław August**.
+
+  - id: hist-27-028
+    type: pairs
+    cke: P.XXVII.3
+    info: hist-27-027
+    difficulty: 2
+    prompt: Dopasuj miasto do państwa, które zajęło je w III rozbiorze.
+    pairs:
+      - ['Warszawa', 'Prusy']
+      - ['Kraków', 'Austria']
+      - ['Wilno', 'Rosja']
+
+  - id: hist-27-029
+    type: tf
+    cke: P.XXVII.3
+    info: hist-27-027
+    difficulty: 2
+    statement: W trzecim rozbiorze Warszawa znalazła się w zaborze austriackim.
+    answer: false
+    explanation: 'W 1795 r. Warszawa przypadła Prusom. Austria zajęła m.in. Kraków i Lublin.'
+
+  - id: hist-27-030
+    type: cloze
+    cke: P.XXVII.3
+    info: hist-27-027
+    difficulty: 1
+    text: 'Stanisław August abdykował w [[1795]] r. w Grodnie.'
+
+  - id: hist-27-031
+    type: order
+    cke: P.XXVII.3
+    info: hist-27-027
+    difficulty: 2
+    prompt: Ułóż wydarzenia chronologicznie.
+    items:
+      - wojna w obronie Konstytucji 3 maja
+      - drugi rozbiór
+      - powstanie kościuszkowskie
+      - trzeci rozbiór
+    explanation: '1792, 1793, 1794, 1795.'
+
+  - id: hist-27-032
+    type: card
+    cke: XXVII.2
+    difficulty: 2
+    title: Tadeusz Kościuszko, bohater dwóch kontynentów
+    body: |-
+      - W wojnie o niepodległość **Stanów Zjednoczonych** służył jako inżynier wojskowy (umocnienia pod **Saratogą**, fortyfikacje **West Point**).
+      - W 1792 r. bronił linii Bugu pod Dubienką.
+      - W 1794 r. był **Najwyższym Naczelnikiem** powstania; uniwersałem połanieckim próbował włączyć chłopów do walki.
+      - Po uwolnieniu z niewoli **nie poparł Napoleona**, któremu nie ufał.
+
+      Walczył o wolność Amerykanów i Polaków, dlatego uważa się go za symbol walki **„za naszą i waszą wolność”**.
+
+  - id: hist-27-033
+    type: mcq
+    cke: XXVII.2
+    info: hist-27-032
+    difficulty: 2
+    question: Dlaczego Tadeusz Kościuszko jest uważany za bohatera walki „za naszą i waszą wolność”?
+    options:
+      - Walczył zarówno o niepodległość Stanów Zjednoczonych, jak i o wolność Polski
+      - Dowodził Legionami Polskimi walczącymi u boku Francji we Włoszech
+      - Jako jedyny generał poparł Napoleona w wyprawie na Rosję
+      - Przewodził powstaniu węgierskiemu w czasie Wiosny Ludów
+    answer: 0
+    explanation: 'Kościuszko walczył w wojnie o niepodległość USA (Saratoga, West Point) i był naczelnikiem powstania 1794 r. Legionami we Włoszech dowodził Dąbrowski, a Napoleona Kościuszko nie poparł.'
+
+  - id: hist-27-034
+    type: tf
+    cke: XXVII.2
+    info: hist-27-032
+    difficulty: 2
+    statement: Kościuszko wstąpił do armii Napoleona i wziął udział w tworzeniu Księstwa Warszawskiego.
+    answer: false
+    explanation: 'Kościuszko nie ufał Napoleonowi i nie związał z nim sprawy polskiej.'
+
+  - id: hist-27-035
+    type: card
+    cke: P.XXVII.4
+    difficulty: 2
+    title: Wewnętrzne przyczyny upadku Rzeczypospolitej
+    body: |-
+      - **słaba władza centralna**: ograniczona władza króla, wolna elekcja otwierająca drogę obcym wpływom,
+      - **liberum veto** i zrywanie sejmów, które blokowały reformy,
+      - **mała armia i ubogi skarb**,
+      - **prywata magnatów** i ich gotowość do współpracy z obcymi dworami (konfederacja targowicka),
+      - **spóźnione reformy**: Sejm Wielki i Konstytucja 3 maja przyszły, gdy sąsiedzi byli już silni i gotowi do interwencji.
+
+  - id: hist-27-036
+    type: mcq
+    cke: P.XXVII.4
+    info: hist-27-035
+    difficulty: 2
+    question: Która z wymienionych przyczyn upadku Rzeczypospolitej jest przyczyną wewnętrzną?
+    options:
+      - liberum veto i paraliż prac sejmu
+      - sojusz Rosji, Prus i Austrii w sprawie polskiej
+      - wzrost potęgi monarchii absolutnych w sąsiedztwie
+      - zaangażowanie Europy Zachodniej w wojny z rewolucyjną Francją
+    answer: 0
+    explanation: 'Liberum veto to wada ustroju samej Rzeczypospolitej. Pozostałe odpowiedzi dotyczą sytuacji międzynarodowej, czyli przyczyn zewnętrznych.'
+
+  - id: hist-27-037
+    type: card
+    cke: XXVII.3
+    difficulty: 2
+    title: Zewnętrzne przyczyny upadku Rzeczypospolitej
+    body: |-
+      - położenie między trzema silnymi **monarchiami absolutnymi**: **Rosją, Prusami i Austrią**, z dużymi armiami,
+      - **ingerencja sąsiadów** w sprawy wewnętrzne, zwłaszcza Rosji (gwarancje praw kardynalnych, wpływ ambasadorów),
+      - **porozumienie zaborców**, którym zależało na słabej Rzeczypospolitej,
+      - **brak sojuszników**: Prusy zerwały przymierze z 1790 r., a państwa zachodnie zajęła wojna z rewolucyjną Francją.
+
+  - id: hist-27-038
+    type: tf
+    cke: XXVII.3
+    info: hist-27-037
+    difficulty: 2
+    statement: Do zewnętrznych przyczyn upadku Rzeczypospolitej zalicza się zerwanie przez Prusy przymierza z 1790 r.
+    answer: true
+    explanation: 'Prusy nie pomogły w 1792 r. i przyłączyły się do rozbiorów; Rzeczpospolita została bez sojusznika.'
+
+  - id: hist-27-040
+    type: card
+    cke: XXVII.4
+    difficulty: 3
+    title: Skutki upadku Rzeczypospolitej dla Europy
+    body: |-
+      - z mapy zniknęło jedno z największych państw Europy; **Rosja przesunęła się daleko na zachód** i zyskała wspólną granicę z Prusami i Austrią,
+      - zaborców łączył **wspólny interes**: utrzymać podział, co zbliżało ich politykę,
+      - **sprawa polska** stała się problemem międzynarodowym XIX w. (emigracja, powstania, legiony u boku Francji).
+
+  - id: hist-27-041
+    type: mcq
+    cke: XXVII.4
+    info: hist-27-040
+    difficulty: 3
+    question: Który skutek upadku Rzeczypospolitej dotyczył układu sił w Europie?
+    options:
+      - Rosja przesunęła granicę daleko na zachód i graniczyła bezpośrednio z Prusami i Austrią
+      - Francja uzyskała dostęp do Bałtyku przez Gdańsk
+      - Austria utraciła Galicję na rzecz Rosji
+      - Prusy zrezygnowały z ekspansji na wschód
+    answer: 0
+    explanation: 'Po rozbiorach Rosja sięgnęła w głąb Europy Środkowej i zetknęła się bezpośrednio z Prusami i Austrią. Pozostałe twierdzenia są nieprawdziwe.'

@@ -1,0 +1,457 @@
+# WOS (rozszerzony): polityka zagraniczna Polski po 1989 r.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-polityka-zagraniczna-polski
+subject: wos
+title: Polityka zagraniczna Polski po 1989 r.
+cke: XIV. Polityka zagraniczna Polski po 1989 r.
+order: 140
+items:
+  # XIV.1 Zmiany geopolityczne
+  - id: wos-14-001
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Zjednoczenie Niemiec i granica polsko-niemiecka
+    body: |-
+      Niemcy zjednoczyły się **3 X 1990 r.** (NRD przyłączono do RFN). Zgodę mocarstw dał **traktat 2+4** (IX 1990).
+
+      Dla Polski kluczowy był **traktat graniczny z 14 XI 1990 r.**, potwierdzający granicę na **Odrze i Nysie Łużyckiej**, oraz traktat o dobrym sąsiedztwie i przyjaznej współpracy (17 VI 1991 r.). Zjednoczone Niemcy stały się najważniejszym partnerem gospodarczym Polski i rzecznikiem jej członkostwa w NATO i UE.
+
+  - id: wos-14-002
+    type: card
+    cke: XIV.1
+    difficulty: 1
+    title: Rozpad ZSRS i Czechosłowacji
+    body: |-
+      **ZSRS** rozpadł się w grudniu 1991 r. (porozumienie w Białowieży 8 XII, ustąpienie Michaiła Gorbaczowa 25 XII). Rok 1991 przyniósł też rozwiązanie Układu Warszawskiego i RWPG. Polska jako **pierwsze państwo uznała niepodległość Ukrainy** (2 XII 1991 r.).
+
+      **Czechosłowacja** podzieliła się pokojowo 1 I 1993 r. na Czechy i Słowację.
+
+      Zamiast 3 sąsiadów (NRD, Czechosłowacja, ZSRS) Polska ma 7: Niemcy, Czechy, Słowację, Ukrainę, Białoruś, Litwę i Rosję (obwód królewiecki).
+
+  - id: wos-14-003
+    type: card
+    cke: XIV.1
+    difficulty: 2
+    title: Znaczenie zmian dla Polski
+    body: |-
+      - odzyskanie pełnej **suwerenności**: rozwiązanie Układu Warszawskiego, wyjście **wojsk rosyjskich** (ostatnie oddziały opuściły Polskę we wrześniu 1993 r.),
+      - **trwałość granicy zachodniej** potwierdzona traktatem z Niemcami,
+      - możliwość wyboru sojuszy: kurs na **NATO i Wspólnoty Europejskie**,
+      - nowe zadanie: dobre relacje z niepodległymi sąsiadami na wschodzie (Ukraina, Litwa, Białoruś), przy stałym zagrożeniu ze strony Rosji.
+
+  - id: wos-14-004
+    type: order
+    cke: XIV.1
+    info: wos-14-002
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - zjednoczenie Niemiec
+      - uznanie przez Polskę niepodległości Ukrainy
+      - ustąpienie Michaiła Gorbaczowa i koniec ZSRS
+      - podział Czechosłowacji na Czechy i Słowację
+    explanation: '3 X 1990, 2 XII 1991, 25 XII 1991, 1 I 1993.'
+
+  - id: wos-14-005
+    type: mcq
+    cke: XIV.1
+    info: wos-14-001
+    difficulty: 2
+    question: Jakie znaczenie dla Polski miał traktat z Niemcami z 14 listopada 1990 r.?
+    options:
+      - potwierdził granicę polsko-niemiecką na Odrze i Nysie Łużyckiej
+      - zapewnił Polsce członkostwo w NATO
+      - ustanowił strefę wolnego handlu z Niemcami
+      - uregulował odszkodowania za II wojnę światową
+    answer: 0
+    explanation: 'Był to traktat graniczny. Członkostwo w NATO Polska uzyskała w 1999 r., a o współpracy mówił traktat o dobrym sąsiedztwie z 1991 r.'
+
+  - id: wos-14-006
+    type: tf
+    cke: XIV.1
+    info: wos-14-002
+    difficulty: 1
+    statement: Polska była pierwszym państwem, które uznało niepodległość Ukrainy.
+    answer: true
+    explanation: 'Polska uznała niepodległość Ukrainy 2 XII 1991 r., dzień po ukraińskim referendum.'
+
+  - id: wos-14-007
+    type: mcq
+    cke: XIV.1
+    info: wos-14-002
+    difficulty: 2
+    question: Z iloma państwami graniczy Polska po zmianach z lat 1990–1993?
+    options:
+      - '7'
+      - '3'
+      - '5'
+      - '6'
+    answer: 0
+    explanation: 'Niemcy, Czechy, Słowacja, Ukraina, Białoruś, Litwa i Rosja (obwód królewiecki). Przed 1990 r. Polska miała 3 sąsiadów: NRD, Czechosłowację i ZSRS.'
+
+  - id: wos-14-008
+    type: tf
+    cke: XIV.1
+    info: wos-14-003
+    difficulty: 2
+    statement: Ostatnie oddziały wojsk rosyjskich opuściły Polskę jeszcze w 1990 r., przed zjednoczeniem Niemiec.
+    answer: false
+    explanation: 'Wycofywanie wojsk trwało kilka lat; ostatnie oddziały opuściły Polskę we wrześniu 1993 r.'
+
+  # XIV.2 NATO i UE
+  - id: wos-14-009
+    type: card
+    cke: XIV.2
+    difficulty: 1
+    title: Droga do NATO
+    body: |-
+      - **1994**: Polska w programie **Partnerstwo dla Pokoju**,
+      - **1997**: na szczycie w **Madrycie** Polska, Czechy i Węgry zaproszone do rozmów o członkostwie,
+      - **12 III 1999 r.**: Polska członkiem NATO (razem z Czechami i Węgrami).
+
+      Najważniejsza konsekwencja: gwarancja wspólnej obrony z **art. 5** traktatu waszyngtońskiego (atak na jednego członka jest atakiem na wszystkich) i obecność wojsk sojuszniczych.
+
+  - id: wos-14-010
+    type: card
+    cke: XIV.2
+    difficulty: 1
+    title: Droga do Unii Europejskiej
+    body: |-
+      - **1991**: Układ Europejski (stowarzyszeniowy) ze Wspólnotami, w życie w 1994 r.,
+      - **1994**: wniosek o członkostwo,
+      - **1998–2002**: negocjacje, zamknięte w Kopenhadze (XII 2002),
+      - **16 IV 2003**: traktat akcesyjny w **Atenach**,
+      - **7–8 VI 2003**: referendum, ok. 77% głosujących za,
+      - **1 V 2004**: Polska członkiem UE (z 9 innymi państwami).
+
+      W **2007 r.** Polska weszła do strefy **Schengen**.
+
+  - id: wos-14-011
+    type: card
+    cke: XIV.2
+    difficulty: 2
+    title: Skutki członkostwa w NATO i UE
+    body: |-
+      - **bezpieczeństwo**: gwarancje sojusznicze, modernizacja armii, udział w misjach sojuszu,
+      - **gospodarka**: dostęp do jednolitego rynku, wzrost eksportu i inwestycji, **fundusze unijne** (Polska największym beneficjentem polityki spójności),
+      - **społeczeństwo**: swoboda podróżowania i pracy, emigracja zarobkowa po 2004 r.,
+      - **polityka**: udział w decyzjach UE, obowiązek stosowania prawa unijnego, część kompetencji przekazana instytucjom UE.
+
+  - id: wos-14-012
+    type: order
+    cke: XIV.2
+    info: wos-14-010
+    difficulty: 2
+    prompt: Uporządkuj etapy integracji Polski z Unią Europejską.
+    items:
+      - podpisanie Układu Europejskiego
+      - złożenie wniosku o członkostwo
+      - podpisanie traktatu akcesyjnego w Atenach
+      - referendum akcesyjne
+      - wejście Polski do UE
+    explanation: '1991, 1994, 16 IV 2003, 7–8 VI 2003, 1 V 2004.'
+
+  - id: wos-14-013
+    type: pairs
+    cke: XIV.2
+    info: wos-14-009
+    difficulty: 2
+    prompt: Dopasuj wydarzenie do roku.
+    pairs:
+      - ['Polska w Partnerstwie dla Pokoju', '1994']
+      - ['zaproszenie do NATO na szczycie w Madrycie', '1997']
+      - ['członkostwo Polski w NATO', '1999']
+      - ['członkostwo Polski w UE', '2004']
+
+  - id: wos-14-014
+    type: tf
+    cke: XIV.2
+    info: wos-14-009
+    difficulty: 1
+    statement: Polska przystąpiła do NATO razem z Czechami i Węgrami.
+    answer: true
+    explanation: '12 III 1999 r. do NATO weszły jednocześnie Polska, Czechy i Węgry.'
+
+  - id: wos-14-015
+    type: mcq
+    cke: XIV.2
+    info: wos-14-009
+    difficulty: 1
+    question: Co mówi art. 5 traktatu waszyngtońskiego?
+    options:
+      - zbrojna napaść na jednego członka NATO jest uważana za napaść na wszystkich
+      - każdy członek NATO musi przeznaczać na obronność co najmniej 2% PKB
+      - decyzje NATO zapadają większością 2/3 głosów
+      - państwa członkowskie nie mogą prowadzić własnej polityki zagranicznej
+    answer: 0
+    explanation: 'Art. 5 to zasada kolektywnej obrony, najważniejsza gwarancja bezpieczeństwa dla Polski.'
+
+  - id: wos-14-016
+    type: tf
+    cke: XIV.2
+    info: wos-14-011
+    difficulty: 2
+    statement: Wejście Polski do UE wiązało się z obowiązkiem stosowania prawa unijnego i przekazaniem części kompetencji instytucjom UE.
+    answer: true
+    explanation: 'Członkostwo oznacza przyjęcie dorobku prawnego UE; Konstytucja (art. 90) pozwala przekazać organizacji międzynarodowej kompetencje w niektórych sprawach.'
+
+  # XIV.3 Współpraca regionalna
+  - id: wos-14-017
+    type: card
+    cke: XIV.3
+    difficulty: 1
+    title: Grupa Wyszehradzka
+    body: |-
+      **15 II 1991 r.** w Wyszehradzie (Węgry) Polska, Czechosłowacja i Węgry zapoczątkowały współpracę (**Trójkąt Wyszehradzki**). Po podziale Czechosłowacji (1993) powstała **Grupa Wyszehradzka (V4)**: Polska, Czechy, Słowacja, Węgry.
+
+      Główny cel w latach 90.: wspólne dążenie do NATO i UE. W 1992 r. państwa wyszehradzkie zawarły w Krakowie umowę o strefie wolnego handlu (CEFTA). Wspólnym projektom służy Międzynarodowy Fundusz Wyszehradzki.
+
+  - id: wos-14-018
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Inicjatywa Trójmorza
+    body: |-
+      **Trójmorze** to współpraca państw Unii Europejskiej położonych między **Morzem Bałtyckim, Adriatykiem i Morzem Czarnym**. Zapoczątkowały ją w 2015 r. **Polska i Chorwacja**; pierwszy szczyt odbył się w **Dubrowniku w 2016 r.**
+
+      Cel: rozbudowa połączeń **z północy na południe** w transporcie, energetyce i cyfryzacji (np. droga Via Carpatia). Projekty finansuje m.in. Fundusz Inwestycyjny Trójmorza.
+
+  - id: wos-14-019
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Relacje z Ukrainą
+    body: |-
+      - 1991: Polska pierwsza uznaje niepodległość Ukrainy; 1992: traktat o dobrym sąsiedztwie,
+      - 2004: poparcie dla **pomarańczowej rewolucji**,
+      - 2009: **Partnerstwo Wschodnie**, program UE zaproponowany przez Polskę i Szwecję, zbliżający do Unii m.in. Ukrainę,
+      - od 2014 r., a zwłaszcza od rosyjskiej inwazji w 2022 r.: wsparcie polityczne i wojskowe, przyjęcie uchodźców, poparcie dla członkostwa Ukrainy w UE.
+
+      Trudnym tematem pozostaje m.in. pamięć o zbrodni wołyńskiej.
+
+  - id: wos-14-020
+    type: card
+    cke: XIV.3
+    difficulty: 2
+    title: Relacje z Białorusią
+    body: |-
+      Od 1994 r. Białorusią rządzi autorytarnie **Alaksandr Łukaszenka**, który zacieśnia związki z Rosją. Stosunki z Polską są złe:
+      - represje wobec **mniejszości polskiej** (np. Związku Polaków na Białorusi) i opozycji,
+      - po sfałszowanych wyborach w 2020 r. Polska wspiera białoruską opozycję i przyjmuje uciekinierów,
+      - od 2021 r. **kryzys na granicy**: reżim kieruje migrantów na granicę z Polską i Litwą, co jest formą presji hybrydowej.
+
+  - id: wos-14-021
+    type: mcq
+    cke: XIV.3
+    info: wos-14-017
+    difficulty: 1
+    question: Jaki był główny cel współpracy wyszehradzkiej w latach 90.?
+    options:
+      - wspólne dążenie do członkostwa w NATO i Wspólnotach Europejskich
+      - utworzenie wspólnej waluty państw Europy Środkowej
+      - zastąpienie Układu Warszawskiego nowym sojuszem wojskowym
+      - budowa połączeń energetycznych między Bałtykiem a Morzem Czarnym
+    answer: 0
+    explanation: 'Państwa V4 koordynowały starania o NATO i UE. Połączenia między trzema morzami to cel Trójmorza.'
+
+  - id: wos-14-022
+    type: tf
+    cke: XIV.3
+    info: wos-14-017
+    difficulty: 2
+    statement: W skład Grupy Wyszehradzkiej wchodzą Polska, Czechy, Słowacja i Węgry.
+    answer: true
+    explanation: 'Trójkąt Wyszehradzki (1991) po rozpadzie Czechosłowacji stał się Grupą Wyszehradzką (V4).'
+
+  - id: wos-14-023
+    type: mcq
+    cke: XIV.3
+    info: wos-14-018
+    difficulty: 2
+    question: Który projekt jest typowy dla Inicjatywy Trójmorza?
+    options:
+      - budowa drogi Via Carpatia łączącej północ i południe Europy Środkowej
+      - utworzenie strefy wolnego handlu CEFTA
+      - wspólny program misji pokojowych ONZ
+      - współorganizacja Euro 2012
+    answer: 0
+    explanation: 'Trójmorze rozwija infrastrukturę na osi północ-południe. CEFTA powstała w 1992 r. z inicjatywy państw wyszehradzkich.'
+
+  - id: wos-14-024
+    type: tf
+    cke: XIV.3
+    info: wos-14-019
+    difficulty: 2
+    statement: Partnerstwo Wschodnie to program Unii Europejskiej zaproponowany przez Polskę i Szwecję.
+    answer: true
+    explanation: 'Projekt Polski i Szwecji zainaugurowano w 2009 r. w Pradze; obejmował m.in. Ukrainę, Mołdawię, Gruzję i Białoruś.'
+
+  - id: wos-14-025
+    type: mcq
+    cke: XIV.3
+    info: wos-14-020
+    difficulty: 2
+    question: Który problem od lat obciąża relacje Polski z Białorusią?
+    options:
+      - represje władz białoruskich wobec mniejszości polskiej
+      - spór o przebieg granicy na Bugu
+      - spór o wspólną organizację mistrzostw Europy
+      - roszczenia Białorusi do Wilna
+    answer: 0
+    explanation: 'Reżim Łukaszenki represjonuje działaczy Związku Polaków na Białorusi. Przebieg granicy nie jest przedmiotem sporu.'
+
+  # XIV.4 Organizacje międzynarodowe
+  - id: wos-14-026
+    type: card
+    cke: XIV.4
+    difficulty: 2
+    title: Polska w misjach ONZ
+    body: |-
+      Wojsko Polskie uczestniczy w operacjach pokojowych ONZ od **1973 r.** (UNEF II w Egipcie). Przykłady:
+      - **UNDOF** na Wzgórzach Golan (do 2009 r.),
+      - **UNIFIL** w Libanie (1992–2009 i ponownie od 2019 r.).
+
+      W latach 2018–2019 Polska była niestałym członkiem **Rady Bezpieczeństwa ONZ**.
+
+  - id: wos-14-027
+    type: card
+    cke: XIV.4
+    difficulty: 2
+    title: Polska w misjach NATO i UE
+    body: |-
+      - **NATO**: **ISAF** w Afganistanie (2002–2014), KFOR w Kosowie, udział we wzmacnianiu wschodniej flanki,
+      - **Unia Europejska**: misje wojskowe i cywilne, np. EUFOR w Bośni i Hercegowinie, EUFOR w Czadzie,
+      - **koalicja** pod przywództwem USA: Irak (od 2003 r.).
+
+  - id: wos-14-028
+    type: pairs
+    cke: XIV.4
+    info: wos-14-026
+    difficulty: 2
+    prompt: Dopasuj misję z udziałem Wojska Polskiego do miejsca.
+    pairs:
+      - ['UNIFIL', 'Liban']
+      - ['UNDOF', 'Wzgórza Golan']
+      - ['UNEF II', 'Egipt']
+
+  - id: wos-14-029
+    type: mcq
+    cke: XIV.4
+    info: wos-14-027
+    difficulty: 2
+    question: W ramach której organizacji Polska prowadziła misję ISAF w Afganistanie?
+    options:
+      - NATO
+      - ONZ jako operacja błękitnych hełmów
+      - Unii Europejskiej
+      - OBWE
+    answer: 0
+    explanation: 'ISAF była misją dowodzoną przez NATO (na podstawie mandatu Rady Bezpieczeństwa ONZ, ale nie jako operacja pokojowa ONZ).'
+
+  - id: wos-14-030
+    type: tf
+    cke: XIV.4
+    info: wos-14-026
+    difficulty: 2
+    statement: Polscy żołnierze wrócili do misji UNIFIL w Libanie w 2019 r. po dziesięcioletniej przerwie.
+    answer: true
+    explanation: 'Polska uczestniczyła w UNIFIL w latach 1992–2009 i wróciła do tej misji jesienią 2019 r.'
+
+  # XIV.5 Pomoc prześladowanym i ofiarom wojen
+  - id: wos-14-031
+    type: card
+    cke: XIV.5
+    difficulty: 2
+    title: Pomoc prześladowanym i ofiarom wojen
+    body: |-
+      - **Pomoc Kościołowi w Potrzebie**: międzynarodowe dzieło katolickie (założone w 1947 r.), wspiera chrześcijan prześladowanych za wiarę; ma sekcję polską,
+      - **Polska Akcja Humanitarna**: organizacja pozarządowa założona przez **Janinę Ochojską**, pomaga ofiarom wojen i katastrof, m.in. w Syrii (woda, sanitacja, żywność) i Afganistanie,
+      - **rząd RP**: pomoc rozwojowa i humanitarna MSZ (program „Polska pomoc”), wspieranie poszkodowanych na miejscu, np. syryjskich szpitali (we współpracy z Pomocą Kościołowi w Potrzebie) i uchodźców w Libanie.
+
+  - id: wos-14-032
+    type: mcq
+    cke: XIV.5
+    info: wos-14-031
+    difficulty: 2
+    question: Która organizacja skupia się na wspieraniu chrześcijan prześladowanych z powodu wiary?
+    options:
+      - Pomoc Kościołowi w Potrzebie
+      - Polska Akcja Humanitarna
+      - Wielka Orkiestra Świątecznej Pomocy
+      - Polski Czerwony Krzyż
+    answer: 0
+    explanation: 'Pomoc Kościołowi w Potrzebie to katolickie dzieło wspierające prześladowanych chrześcijan. PAH i PCK udzielają pomocy humanitarnej bez względu na wyznanie.'
+
+  - id: wos-14-033
+    type: tf
+    cke: XIV.5
+    info: wos-14-031
+    difficulty: 1
+    statement: Założycielką Polskiej Akcji Humanitarnej jest Janina Ochojska.
+    answer: true
+    explanation: 'Janina Ochojska założyła PAH, która pomaga m.in. ofiarom wojen w Syrii i Afganistanie.'
+
+  - id: wos-14-034
+    type: flashcard
+    cke: XIV.5
+    info: wos-14-031
+    difficulty: 2
+    front: „Polska pomoc”
+    back: Rządowy program współpracy rozwojowej i pomocy humanitarnej koordynowany przez MSZ.
+
+  # XIV.6 Transformacja energetyczna
+  - id: wos-14-035
+    type: card
+    cke: XIV.6
+    difficulty: 2
+    title: Polska w debacie o neutralności klimatycznej
+    body: |-
+      Polska ma energetykę opartą w dużej mierze na **węglu**, więc transformacja jest dla niej szczególnie kosztowna. W debatach UE podkreśla:
+      - różny punkt startu państw i potrzebę **sprawiedliwej transformacji** (ochrona regionów górniczych i odbiorców energii),
+      - potrzebę dodatkowych środków na modernizację.
+
+      W XII 2019 r. Rada Europejska przyjęła cel neutralności klimatycznej UE do 2050 r., ale Polska nie zobowiązała się wtedy do jego realizacji na poziomie krajowym.
+
+  - id: wos-14-036
+    type: card
+    cke: XIV.6
+    difficulty: 2
+    title: Realizacja transformacji w Polsce
+    body: |-
+      - **Fundusz na rzecz Sprawiedliwej Transformacji**: Polska jest jego największym beneficjentem (wsparcie regionów węglowych, np. Śląska),
+      - **umowa społeczna** z górnikami (2021): wygaszanie kopalń węgla energetycznego do **2049 r.** z osłonami socjalnymi,
+      - rozwój **odnawialnych źródeł energii** (m.in. morskie farmy wiatrowe na Bałtyku, fotowoltaika),
+      - przygotowanie budowy **pierwszej elektrowni jądrowej** (Pomorze).
+
+  - id: wos-14-037
+    type: mcq
+    cke: XIV.6
+    info: wos-14-035
+    difficulty: 2
+    question: Dlaczego Polska domagała się w UE sprawiedliwej transformacji energetycznej?
+    options:
+      - ponieważ jej energetyka w dużym stopniu opiera się na węglu i koszty odejścia od niego są wysokie
+      - ponieważ nie należy do unijnego systemu handlu uprawnieniami do emisji
+      - ponieważ większość energii wytwarza w elektrowniach jądrowych
+      - ponieważ sprzeciwia się wszelkim inwestycjom w odnawialne źródła energii
+    answer: 0
+    explanation: 'Silna zależność od węgla oznacza wysokie koszty dla gospodarki i regionów górniczych; stąd żądanie wsparcia, np. z Funduszu na rzecz Sprawiedliwej Transformacji.'
+
+  - id: wos-14-038
+    type: tf
+    cke: XIV.6
+    info: wos-14-036
+    difficulty: 2
+    statement: Umowa społeczna z górnikami z 2021 r. przewiduje wygaszenie kopalń węgla energetycznego do 2049 r.
+    answer: true
+    explanation: 'Umowa rządu ze związkami zawodowymi rozkłada zamykanie kopalń na lata do 2049 r. i przewiduje osłony socjalne.'
+
+  - id: wos-14-039
+    type: tf
+    cke: XIV.6
+    info: wos-14-036
+    difficulty: 2
+    statement: Polska jest największym beneficjentem Funduszu na rzecz Sprawiedliwej Transformacji.
+    answer: true
+    explanation: 'Fundusz wspiera regiony najbardziej zależne od węgla, a Polska ma ich najwięcej; środki trafiają m.in. na Śląsk.'

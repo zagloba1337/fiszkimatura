@@ -1,0 +1,1069 @@
+# WOS (rozszerzony), dział III: społeczności i wspólnoty.
+# Stan prawny: grudzień 2026 (ustawa o mniejszościach po zmianie z 30 kwietnia 2026 r., Dz.U. 2026 poz. 780,
+# w mocy od 16 grudnia 2026 r.: dodana mniejszość grecka).
+id: wos-spolecznosci
+subject: wos
+title: Społeczności i wspólnoty
+cke: III. Społeczności i wspólnoty
+order: 30
+items:
+  # III.1 Rodzina
+  - id: wos-03-001
+    type: card
+    cke: III.1
+    difficulty: 1
+    title: Rodzina jako grupa pierwotna
+    body: |-
+      **Rodzina** to podstawowa **grupa pierwotna**: mała, trwała, oparta na bezpośrednich, osobistych i emocjonalnych więziach (pojęcie grupy pierwotnej wprowadził **Charles H. Cooley**).
+
+      W rodzinie zachodzi **socjalizacja pierwotna**: dziecko uczy się języka, norm, wartości i ról społecznych. Tu powstają najważniejsze relacje: między małżonkami, rodzicami i dziećmi, rodzeństwem i pokoleniami.
+
+  - id: wos-03-002
+    type: mcq
+    cke: III.1
+    info: wos-03-001
+    difficulty: 1
+    question: Rodzina jest przykładem grupy pierwotnej, ponieważ
+    options:
+      - ma sformalizowaną strukturę i spisany regulamin.
+      - jej członków łączą bezpośrednie, osobiste i emocjonalne więzi.
+      - powstaje dla osiągnięcia jednego konkretnego celu.
+      - jej członkowie mogą się w ogóle nie znać.
+    answer: 1
+    explanation: 'Grupa pierwotna (Cooley) jest mała i oparta na więziach osobistych. Sformalizowana struktura i cel zadaniowy cechują grupy wtórne.'
+
+  - id: wos-03-003
+    type: tf
+    cke: III.1
+    info: wos-03-001
+    difficulty: 1
+    statement: Socjalizacja pierwotna zachodzi przede wszystkim w szkole i w miejscu pracy.
+    answer: false
+    explanation: 'Socjalizacja pierwotna zachodzi w rodzinie we wczesnym dzieciństwie. Szkoła i praca to środowiska socjalizacji wtórnej.'
+
+  - id: wos-03-004
+    type: card
+    cke: III.1
+    difficulty: 2
+    title: Funkcje rodziny
+    body: |-
+      - **prokreacyjna**: przychodzenie na świat dzieci,
+      - **socjalizacyjna** (wychowawcza): przekazywanie norm, wartości, języka,
+      - **opiekuńcza**: troska o dzieci, chorych i starszych,
+      - **ekonomiczna**: zapewnienie utrzymania, wspólne gospodarstwo domowe,
+      - **emocjonalna** (ekspresyjna): poczucie bezpieczeństwa, miłość, wsparcie,
+      - **kulturowa**: przekazywanie tradycji i dziedzictwa,
+      - **kontrolna**: pilnowanie przestrzegania norm,
+      - **stratyfikacyjna**: przekazywanie dzieciom pozycji społecznej rodziny.
+
+  - id: wos-03-005
+    type: pairs
+    cke: III.1
+    info: wos-03-004
+    difficulty: 1
+    prompt: Połącz przykład z funkcją rodziny.
+    pairs:
+      - ['rodzice uczą dziecko zasad zachowania', 'socjalizacyjna']
+      - ['dorosłe dzieci opiekują się chorym ojcem', 'opiekuńcza']
+      - ['rodzina wspólnie utrzymuje gospodarstwo domowe', 'ekonomiczna']
+      - ['dziecko dziedziczy pozycję społeczną rodziców', 'stratyfikacyjna']
+      - ['bliscy dają sobie poczucie bezpieczeństwa i wsparcie', 'emocjonalna']
+
+  - id: wos-03-006
+    type: tf
+    cke: III.1
+    info: wos-03-004
+    difficulty: 2
+    statement: Funkcja stratyfikacyjna rodziny polega na tym, że dziecko na starcie życia przejmuje pozycję społeczną swojej rodziny.
+    answer: true
+    explanation: 'Rodzina „lokuje” dziecko w strukturze społecznej: pochodzenie wpływa na wykształcenie, kontakty i szanse życiowe.'
+
+  - id: wos-03-007
+    type: card
+    cke: III.1
+    difficulty: 2
+    title: Typy i modele rodziny
+    body: |-
+      Według struktury:
+      - **nuklearna** (mała): rodzice i dzieci, dwa pokolenia,
+      - **rozszerzona**: także dziadkowie lub inni krewni; jej odmianą jest rodzina **wielopokoleniowa** (co najmniej trzy pokolenia),
+      - **niepełna**: jeden rodzic z dziećmi,
+      - **zrekonstruowana**: małżonkowie z dziećmi z poprzednich związków.
+
+      Według podziału ról (badania CBOS): **tradycyjny** (pracuje mąż, żona zajmuje się domem), **odwrócony** (pracuje żona), **partnerski** (oboje pracują i równo dzielą obowiązki domowe), **mieszany** (oboje pracują, ale domem zajmuje się głównie kobieta).
+
+  - id: wos-03-008
+    type: pairs
+    cke: III.1
+    info: wos-03-007
+    difficulty: 2
+    prompt: Połącz typ rodziny z opisem.
+    pairs:
+      - ['nuklearna', 'rodzice i ich dzieci']
+      - ['wielopokoleniowa', 'rodzice, dzieci i dziadkowie we wspólnym gospodarstwie']
+      - ['niepełna', 'jeden rodzic wychowujący dzieci']
+      - ['zrekonstruowana', 'małżonkowie z dziećmi z poprzednich związków']
+
+  - id: wos-03-009
+    type: mcq
+    cke: III.1
+    info: wos-03-007
+    difficulty: 2
+    question: Oboje małżonkowie pracują zawodowo, ale domem i dziećmi zajmuje się wyłącznie żona. To model rodziny
+    options:
+      - partnerski.
+      - tradycyjny.
+      - mieszany.
+      - odwrócony.
+    answer: 2
+    explanation: 'Model mieszany: oboje pracują, a obowiązki domowe spoczywają głównie na kobiecie. W tradycyjnym i odwróconym zawodowo pracuje tylko jedno z małżonków.'
+
+  # III.2 Religia
+  - id: wos-03-010
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Religia w wymiarze społecznym
+    body: |-
+      **Émile Durkheim**: religia to system wierzeń i praktyk związanych z **sacrum** (rzeczami świętymi, oddzielonymi od świeckiego **profanum**), który **jednoczy** wyznawców we wspólnotę.
+
+      **Max Weber** (*Etyka protestancka a duch kapitalizmu*): etyka protestancka (zwłaszcza kalwińska) sprzyjała rozwojowi kapitalizmu.
+
+      **Karol Marks**: religia to „opium ludu”, które usprawiedliwia nierówności i odwraca uwagę od niesprawiedliwości.
+
+      Społeczne funkcje religii: integracyjna, światopoglądowa (nadaje sens), normatywna (moralność), tożsamościowa, kulturotwórcza.
+
+  - id: wos-03-011
+    type: pairs
+    cke: III.2
+    info: wos-03-010
+    difficulty: 2
+    prompt: Połącz badacza z jego poglądem na religię.
+    pairs:
+      - ['Émile Durkheim', 'religia odnosi się do sacrum i integruje wspólnotę wyznawców']
+      - ['Max Weber', 'etyka protestancka sprzyjała rozwojowi kapitalizmu']
+      - ['Karol Marks', 'religia jako „opium ludu” usprawiedliwia nierówności']
+
+  - id: wos-03-012
+    type: tf
+    cke: III.2
+    info: wos-03-010
+    difficulty: 2
+    statement: Podział rzeczywistości na sacrum i profanum jest kluczowy dla socjologicznej definicji religii Émile’a Durkheima.
+    answer: true
+    explanation: 'Durkheim definiował religię jako system wierzeń i praktyk odnoszących się do rzeczy świętych (sacrum), jednoczący ludzi we wspólnotę moralną.'
+
+  - id: wos-03-013
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Religijność i sekularyzacja
+    body: |-
+      **Religijność** ma kilka wymiarów: **wierzenia** (w co się wierzy), **praktyki** (udział w nabożeństwach, modlitwa), **doświadczenie** religijne, **wiedza** religijna i **konsekwencje** (wpływ wiary na codzienne życie i moralność).
+
+      **Sekularyzacja** to proces słabnięcia wpływu religii na życie społeczne, instytucje i postawy ludzi. Jej przejawami są m.in. spadek praktyk, rozdział państwa i Kościoła, **prywatyzacja religii** (wiara staje się sprawą osobistą) i **religijność wybiórcza** (przyjmowanie tylko części zasad).
+
+  - id: wos-03-014
+    type: mcq
+    cke: III.2
+    info: wos-03-013
+    difficulty: 2
+    question: Osoba deklaruje się jako wierząca, chodzi do kościoła na święta, ale nie akceptuje części zasad moralnych swojego Kościoła. To przykład
+    options:
+      - religijności wybiórczej.
+      - fundamentalizmu religijnego.
+      - ateizmu.
+      - fanatyzmu religijnego.
+    answer: 0
+    explanation: 'Religijność wybiórcza polega na przyjmowaniu tylko części wierzeń i norm religii, przy zachowaniu przynależności.'
+
+  - id: wos-03-015
+    type: tf
+    cke: III.2
+    info: wos-03-013
+    difficulty: 2
+    statement: Sekularyzacja oznacza wzrost wpływu instytucji religijnych na politykę i prawo.
+    answer: false
+    explanation: 'Sekularyzacja to odwrotny proces: słabnięcie wpływu religii na życie społeczne, instytucje i postawy.'
+
+  - id: wos-03-016
+    type: card
+    cke: III.2
+    difficulty: 2
+    title: Religijność w Polsce na tle innych społeczeństw
+    body: |-
+      Cechy religijności w Polsce:
+      - przewaga **katolicyzmu**, związanego historycznie z tożsamością narodową,
+      - religijność **masowa** i **obrzędowa** (ważne święta, pielgrzymki, sakramenty jako wydarzenia rodzinne),
+      - wyższa deklaratywność niż praktyki; postępuje **sekularyzacja**, najszybciej wśród młodzieży i w wielkich miastach.
+
+      Dla porównania: **Czechy** należą do najbardziej zsekularyzowanych społeczeństw Europy (w spisie z 2021 r. ok. 68% osób nie deklarowało wyznania).
+
+  - id: wos-03-017
+    type: mcq
+    cke: III.2
+    info: wos-03-016
+    difficulty: 2
+    question: Które państwo Europy Środkowej jest przykładem społeczeństwa silnie zsekularyzowanego, kontrastującego pod tym względem z Polską?
+    options:
+      - Słowacja
+      - Czechy
+      - Litwa
+      - Chorwacja
+    answer: 1
+    explanation: 'Czechy należą do najbardziej zsekularyzowanych społeczeństw Europy: w spisie z 2021 r. ok. 68% osób nie zadeklarowało wyznania.'
+
+  - id: wos-03-018
+    type: tf
+    cke: III.2
+    info: wos-03-016
+    difficulty: 2
+    statement: W Polsce sekularyzacja postępuje najszybciej wśród osób starszych mieszkających na wsi.
+    answer: false
+    explanation: 'Najszybciej sekularyzacja postępuje wśród młodzieży i mieszkańców wielkich miast.'
+
+  # III.3 Władza
+  - id: wos-03-019
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Władza jako fenomen społeczny
+    body: |-
+      **Władza** to możliwość wpływania na zachowania innych ludzi, także wbrew ich woli. **Max Weber**: władza to szansa przeprowadzenia swojej woli nawet mimo oporu.
+
+      Władza występuje w każdej grupie, nie tylko w państwie: mają ją np. rodzice wobec dzieci, dyrektor wobec nauczycieli, szef wobec pracowników. Wyróżnia się władzę **formalną** (wynikającą z przepisów lub zajmowanego stanowiska, np. dyrektor) i **nieformalną** (wynikającą z autorytetu lub pozycji w grupie, np. lider grupy rówieśniczej).
+
+  - id: wos-03-020
+    type: tf
+    cke: III.3
+    info: wos-03-019
+    difficulty: 1
+    statement: Lider grupy rówieśniczej, który bez żadnego stanowiska narzuca innym zdanie, sprawuje władzę nieformalną.
+    answer: true
+    explanation: 'Jego władza wynika z autorytetu i pozycji w grupie, a nie z przepisów czy stanowiska, więc jest nieformalna. Władzę formalną ma np. dyrektor szkoły.'
+
+  - id: wos-03-021
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Cechy władzy politycznej
+    body: |-
+      Władza polityczna (zwłaszcza państwowa) różni się od innych rodzajów władzy tym, że:
+      - jest **powszechna**: obejmuje wszystkich na danym terytorium,
+      - jest **suwerenna**: najwyższa, niezależna od innych podmiotów,
+      - ma **monopol na legalny przymus** (Weber: monopol prawomocnego użycia siły fizycznej),
+      - działa przez **prawo** i jest sformalizowana,
+      - dotyczy spraw całej wspólnoty, a nie jednej grupy.
+
+  - id: wos-03-022
+    type: tf
+    cke: III.3
+    info: wos-03-021
+    difficulty: 2
+    statement: Według Maxa Webera państwo ma monopol na prawomocne (legalne) użycie przymusu fizycznego na swoim terytorium.
+    answer: true
+    explanation: 'To klasyczna definicja państwa u Webera i kluczowa cecha władzy państwowej.'
+
+  - id: wos-03-023
+    type: mcq
+    cke: III.3
+    info: wos-03-021
+    difficulty: 2
+    question: Która cecha odróżnia władzę państwową od władzy np. zarządu stowarzyszenia?
+    options:
+      - opiera się na autorytecie przywódcy
+      - jej decyzje dotyczą tylko członków organizacji
+      - obejmuje wszystkich na danym terytorium i może legalnie stosować przymus
+      - powstaje w wyniku wyborów
+    answer: 2
+    explanation: 'Powszechność i monopol na legalny przymus mają tylko władze państwa. Wybory, autorytet i decyzje wobec członków zdarzają się też w organizacjach.'
+
+  - id: wos-03-024
+    type: card
+    cke: III.3
+    difficulty: 2
+    title: Legitymizacja władzy
+    body: |-
+      **Legitymizacja** to uznanie władzy przez rządzonych za **prawowitą**, czyli mającą prawo rządzić. Władza uznana za prawowitą może rządzić bez ciągłego użycia siły.
+
+      Max Weber wyróżnił trzy typy prawomocnego panowania:
+      - **tradycyjne**: oparte na zwyczaju i dziedziczeniu (np. monarchia dziedziczna),
+      - **charyzmatyczne**: oparte na niezwykłych cechach przywódcy, w które wierzą zwolennicy,
+      - **legalne** (racjonalno-legalne): oparte na prawie i procedurach, np. wyborach.
+
+  - id: wos-03-025
+    type: pairs
+    cke: III.3
+    info: wos-03-024
+    difficulty: 2
+    prompt: Połącz przykład z typem legitymizacji według Webera.
+    pairs:
+      - ['król obejmuje tron po ojcu zgodnie z odwiecznym zwyczajem', 'tradycyjna']
+      - ['przywódca ruchu rewolucyjnego porywa tłumy niezwykłą osobowością', 'charyzmatyczna']
+      - ['premier zostaje powołany zgodnie z procedurą opisaną w konstytucji', 'legalna']
+
+  - id: wos-03-026
+    type: tf
+    cke: III.3
+    info: wos-03-024
+    difficulty: 2
+    statement: Parlament wybrany w wolnych wyborach zgodnie z ustawą ma legitymizację typu legalnego (racjonalno-legalnego).
+    answer: true
+    explanation: 'Podstawą prawomocności jest tu prawo i procedura wyborcza, a nie tradycja ani charyzma.'
+
+  - id: wos-03-027
+    type: mcq
+    cke: III.3
+    info: wos-03-024
+    difficulty: 2
+    question: Legitymizacja władzy to
+    options:
+      - przejęcie władzy siłą.
+      - uznanie władzy przez rządzonych za prawowitą.
+      - ograniczenie władzy przez trójpodział.
+      - nadanie władzy przez organizację międzynarodową.
+    answer: 1
+    explanation: 'Legitymizacja to przekonanie rządzonych, że władza ma prawo rządzić, a jej polecenia należy wykonywać.'
+
+  # III.4 Atrybuty państwa
+  - id: wos-03-028
+    type: card
+    cke: III.4
+    difficulty: 2
+    title: Atrybuty państwa
+    body: |-
+      Według **Georga Jellinka** państwo tworzą trzy elementy: **terytorium**, **ludność** i **suwerenna władza**.
+
+      Atrybuty państwa jako organizacji politycznej:
+      - **terytorialność**: władza państwa sięga do jego granic,
+      - **przymusowość**: państwo może egzekwować swoje decyzje przymusem, a jego władza obejmuje wszystkich przebywających na jego terytorium,
+      - **suwerenność wewnętrzna**: władza państwa jest najwyższa na jego terytorium,
+      - **suwerenność zewnętrzna**: państwo jest niezależne od innych państw w stosunkach międzynarodowych.
+
+  - id: wos-03-029
+    type: pairs
+    cke: III.4
+    info: wos-03-028
+    difficulty: 2
+    prompt: Połącz przykład z atrybutem państwa.
+    pairs:
+      - ['polskie ustawy nie obowiązują na terytorium Niemiec', 'terytorialność']
+      - ['urząd skarbowy przymusowo ściąga niezapłacony podatek', 'przymusowość']
+      - ['żaden podmiot w kraju nie stoi ponad władzą państwa', 'suwerenność wewnętrzna']
+      - ['państwo samo decyduje o zawarciu sojuszu z innym państwem', 'suwerenność zewnętrzna']
+
+  - id: wos-03-030
+    type: tf
+    cke: III.4
+    info: wos-03-028
+    difficulty: 2
+    statement: Suwerenność zewnętrzna oznacza, że władza państwa jest najwyższa wobec wszystkich podmiotów na jego terytorium.
+    answer: false
+    explanation: 'To definicja suwerenności wewnętrznej. Suwerenność zewnętrzna to niezależność państwa od innych państw.'
+
+  - id: wos-03-031
+    type: cloze
+    cke: III.4
+    info: wos-03-028
+    difficulty: 1
+    text: 'Według Georga Jellinka elementami państwa są: terytorium, [[ludność|ludzie]] i suwerenna [[władza]].'
+
+  # III.5 Teorie genezy państwa
+  - id: wos-03-032
+    type: card
+    cke: III.5
+    difficulty: 2
+    title: Teorie genezy państwa (1)
+    body: |-
+      - **Arystotelesa** (naturalistyczna): państwo powstaje naturalnie, bo człowiek jest istotą społeczną; rodziny łączą się we wsie, a wsie w **polis**, wspólnotę samowystarczalną.
+      - **teistyczna** (teokratyczna): państwo i władza pochodzą **od Boga** (św. Paweł: „nie ma władzy, która by nie pochodziła od Boga”; św. Augustyn, św. Tomasz).
+      - **podboju**: państwo powstaje z **podbicia** słabszej grupy przez silniejszą, która narzuca jej swoją władzę (Ludwik Gumplowicz, Franz Oppenheimer).
+
+  - id: wos-03-033
+    type: card
+    cke: III.5
+    difficulty: 2
+    title: Teorie genezy państwa (2)
+    body: |-
+      - **umowy społecznej**: ludzie żyjący w **stanie natury** zawierają umowę i tworzą państwo, aby zapewnić sobie bezpieczeństwo i ochronę praw.
+        - **Thomas Hobbes** (*Lewiatan*): w stanie natury trwa wojna wszystkich przeciw wszystkim; ludzie oddają władzę suwerenowi.
+        - **John Locke** (*Dwa traktaty o rządzie*): państwo ma chronić prawa naturalne: **życie, wolność i własność**; jeśli władza je łamie, lud może się jej przeciwstawić.
+        - **Jean-Jacques Rousseau** (*Umowa społeczna*): suwerenem jest lud, a państwo wyraża **wolę powszechną**.
+      - **marksistowska** (Marks, Engels): państwo powstaje wraz z podziałem społeczeństwa na **klasy** jako narzędzie panowania klasy posiadającej; w społeczeństwie bezklasowym obumrze.
+
+  - id: wos-03-034
+    type: pairs
+    cke: III.5
+    info: wos-03-033
+    difficulty: 2
+    prompt: Połącz myśliciela z jego ujęciem umowy społecznej.
+    pairs:
+      - ['Thomas Hobbes', 'ze strachu przed wojną wszystkich przeciw wszystkim ludzie oddają władzę suwerenowi']
+      - ['John Locke', 'państwo ma chronić życie, wolność i własność, a lud może się przeciwstawić władzy łamiącej te prawa']
+      - ['Jean-Jacques Rousseau', 'suwerenem jest lud, a państwo wyraża wolę powszechną']
+
+  - id: wos-03-035
+    type: mcq
+    cke: III.5
+    info: wos-03-033
+    difficulty: 2
+    question: Według której teorii państwo jest narzędziem panowania klasy posiadającej i zaniknie w społeczeństwie bezklasowym?
+    options:
+      - teistycznej
+      - umowy społecznej
+      - marksistowskiej
+      - Arystotelesa
+    answer: 2
+    explanation: 'Marks i Engels wiązali powstanie państwa z podziałem klasowym i przewidywali jego obumarcie w komunizmie.'
+
+  - id: wos-03-036
+    type: pairs
+    cke: III.5
+    info: wos-03-032
+    difficulty: 2
+    prompt: Połącz teorię genezy państwa z jej główną tezą.
+    pairs:
+      - ['teoria Arystotelesa', 'państwo jest naturalnym wynikiem społecznej natury człowieka']
+      - ['teoria teistyczna', 'władza państwowa pochodzi od Boga']
+      - ['teoria podboju', 'państwo powstaje, gdy silniejsza grupa podporządkowuje sobie słabszą']
+
+  - id: wos-03-037
+    type: tf
+    cke: III.5
+    info: wos-03-032
+    difficulty: 3
+    statement: Ludwik Gumplowicz jest jednym z twórców teorii podboju, według której państwo powstaje z podporządkowania słabszej grupy silniejszej.
+    answer: true
+    explanation: 'Gumplowicz (i Franz Oppenheimer) wyjaśniali powstanie państwa walką grup i podbojem.'
+
+  - id: wos-03-038
+    type: mcq
+    cke: III.5
+    info: wos-03-033
+    difficulty: 3
+    question: 'Autor tekstu pisze: ludzie w stanie natury są wolni i równi, a jedyny sposób, by poddać się władzy politycznej, to umowa z innymi, zawarta dla bezpieczeństwa i pokojowego współżycia. Którą teorię genezy państwa przedstawia?'
+    options:
+      - teorię umowy społecznej
+      - teorię podboju
+      - teorię teistyczną
+      - teorię marksistowską
+    answer: 0
+    explanation: 'Stan natury i dobrowolna umowa tworząca władzę to cechy teorii umowy społecznej (ten fragment pochodzi od Johna Locke’a).'
+
+  # III.6 Obywatelstwo
+  - id: wos-03-039
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Obywatelstwo polskie przez urodzenie
+    body: |-
+      Podstawą jest ustawa z 2 kwietnia 2009 r. o obywatelstwie polskim i art. 34 Konstytucji.
+
+      Dziecko nabywa obywatelstwo polskie **z mocy prawa przez urodzenie**, gdy:
+      - **co najmniej jedno z rodziców** jest obywatelem polskim, bez względu na miejsce urodzenia (**prawo krwi**, *ius sanguinis*, zasada główna),
+      - urodziło się **w Polsce**, a rodzice są nieznani, bezpaństwowi albo ich obywatelstwo jest nieokreślone (**prawo ziemi**, *ius soli*, zasada pomocnicza).
+
+      Obywatelstwo nabywa też z mocy prawa dziecko **znalezione w Polsce**, którego rodzice są nieznani (art. 15 ustawy).
+
+  - id: wos-03-040
+    type: mcq
+    cke: III.6
+    info: wos-03-039
+    difficulty: 2
+    question: Dziecko urodziło się w Kanadzie; jego matka jest obywatelką Polski, a ojciec obywatelem Kanady. Czy nabyło obywatelstwo polskie?
+    options:
+      - tak, z mocy prawa, bo jedno z rodziców jest obywatelem polskim
+      - nie, bo urodziło się poza terytorium Polski
+      - tak, ale tylko jeśli oboje rodzice wyrażą na to zgodę przed sądem
+      - nie, bo obywatelstwo polskie dziedziczy się tylko po ojcu
+    answer: 0
+    explanation: 'Zasada prawa krwi: wystarczy, że co najmniej jedno z rodziców jest obywatelem polskim; miejsce urodzenia nie ma znaczenia.'
+
+  - id: wos-03-041
+    type: tf
+    cke: III.6
+    info: wos-03-039
+    difficulty: 2
+    statement: W polskim prawie zasadą główną nabycia obywatelstwa jest prawo ziemi (ius soli), a prawo krwi (ius sanguinis) ma charakter pomocniczy.
+    answer: false
+    explanation: 'Jest odwrotnie: zasadą główną jest prawo krwi, a prawo ziemi stosuje się pomocniczo (rodzice nieznani lub bezpaństwowi).'
+
+  - id: wos-03-042
+    type: card
+    cke: III.6
+    difficulty: 2
+    title: Inne sposoby nabycia obywatelstwa
+    body: |-
+      Obywatelstwo polskie nabywa się:
+      1. **z mocy prawa** (np. urodzenie, znalezienie dziecka w Polsce, repatriacja),
+      2. przez **nadanie**: decyzję podejmuje **Prezydent RP** (art. 137 Konstytucji); ustawa nie wiąże go żadnymi warunkami, a postanowienie nie wymaga kontrasygnaty premiera,
+      3. przez **uznanie za obywatela**: decyduje **wojewoda**, gdy cudzoziemiec spełnia warunki z ustawy (m.in. nieprzerwany pobyt w Polsce na podstawie zezwolenia na pobyt stały, stabilne i regularne źródło dochodu, tytuł prawny do zajmowanego lokalu, urzędowo potwierdzona znajomość języka polskiego),
+      4. przez **przywrócenie**: dla osób, które straciły obywatelstwo przed 1999 r.; decyduje minister spraw wewnętrznych.
+
+  - id: wos-03-043
+    type: pairs
+    cke: III.6
+    info: wos-03-042
+    difficulty: 2
+    prompt: Połącz sposób nabycia obywatelstwa polskiego z organem, który o nim decyduje.
+    pairs:
+      - ['nadanie obywatelstwa', 'Prezydent RP']
+      - ['uznanie za obywatela polskiego', 'wojewoda']
+      - ['przywrócenie obywatelstwa', 'minister właściwy do spraw wewnętrznych']
+
+  - id: wos-03-044
+    type: mcq
+    cke: III.6
+    info: wos-03-042
+    difficulty: 3
+    question: Czym nadanie obywatelstwa różni się od uznania za obywatela polskiego?
+    options:
+      - Nadanie dotyczy tylko dzieci, a uznanie tylko dorosłych.
+      - O nadaniu decyduje swobodnie Prezydent RP, a uznania dokonuje wojewoda, gdy cudzoziemiec spełnia warunki z ustawy.
+      - Nadania dokonuje wojewoda, a uznania Prezydent RP.
+      - Nadanie wymaga zgody Sejmu, a uznanie nie wymaga żadnej decyzji.
+    answer: 1
+    explanation: 'Nadanie to prerogatywa Prezydenta, niezwiązana warunkami ustawowymi. Uznanie to decyzja administracyjna wojewody, gdy spełnione są warunki ustawy.'
+
+  - id: wos-03-045
+    type: card
+    cke: III.6
+    difficulty: 3
+    title: Utrata obywatelstwa i zasada wyłączności
+    body: |-
+      Obywatelstwo polskie można utracić **tylko przez zrzeczenie się** go, na wniosek obywatela, za **zgodą Prezydenta RP** (art. 34 ust. 2 i art. 137 Konstytucji). Państwo nie może nikogo pozbawić obywatelstwa wbrew jego woli.
+
+      **Zasada wyłączności**: obywatel polski, który ma także obywatelstwo innego państwa, ma wobec Rzeczypospolitej **wyłącznie prawa i obowiązki obywatela polskiego**. Podwójne obywatelstwo jest więc dopuszczalne, ale wobec polskich władz liczy się tylko obywatelstwo polskie.
+
+  - id: wos-03-046
+    type: tf
+    cke: III.6
+    info: wos-03-045
+    difficulty: 2
+    statement: Sąd może pozbawić obywatelstwa polskiego osobę skazaną za zdradę państwa.
+    answer: false
+    explanation: 'Obywatelstwo polskie można utracić wyłącznie przez dobrowolne zrzeczenie się za zgodą Prezydenta RP; nie ma kary pozbawienia obywatelstwa.'
+
+  - id: wos-03-047
+    type: mcq
+    cke: III.6
+    info: wos-03-045
+    difficulty: 2
+    question: Polak ma także obywatelstwo niemieckie. Jak traktują go polskie władze?
+    options:
+      - jako cudzoziemca, bo ma obce obywatelstwo
+      - wyłącznie jako obywatela polskiego, z jego prawami i obowiązkami
+      - jako bezpaństwowca do czasu wyboru jednego obywatelstwa
+      - jako obywatela tego państwa, w którym ma miejsce zamieszkania
+    answer: 1
+    explanation: 'Zasada wyłączności: wobec RP obywatel polski z drugim obywatelstwem ma tylko prawa i obowiązki obywatela polskiego.'
+
+  # III.7 Naród
+  - id: wos-03-048
+    type: card
+    cke: III.7
+    difficulty: 2
+    title: Dwie koncepcje narodu
+    body: |-
+      **Koncepcja polityczna** (obywatelska, model francuski): naród to wspólnota **obywateli państwa**, niezależnie od pochodzenia; łączy ich wola wspólnego życia i lojalność wobec państwa. **Ernest Renan**: naród to „codzienny plebiscyt”.
+
+      **Koncepcja etniczno-kulturowa** (model niemiecki, J.G. Herder): naród to wspólnota **pochodzenia, języka, kultury i historii**, która istnieje także bez własnego państwa. Taką koncepcję narodu przyjmowali Polacy w czasie zaborów.
+
+  - id: wos-03-049
+    type: mcq
+    cke: III.7
+    info: wos-03-048
+    difficulty: 2
+    question: Polacy pod zaborami uważali się za naród, mimo że nie mieli własnego państwa. Która koncepcja narodu to wyjaśnia?
+    options:
+      - polityczna
+      - etniczno-kulturowa
+      - obywatelska
+      - marksistowska
+    answer: 1
+    explanation: 'Według koncepcji etniczno-kulturowej naród tworzą wspólny język, kultura i historia, więc może istnieć bez państwa. Koncepcja polityczna (obywatelska) wiąże naród z państwem.'
+
+  - id: wos-03-050
+    type: tf
+    cke: III.7
+    info: wos-03-048
+    difficulty: 2
+    statement: Określenie narodu jako „codziennego plebiscytu” pochodzi od Ernesta Renana i wyraża koncepcję polityczną narodu.
+    answer: true
+    explanation: 'Renan podkreślał wolę wspólnego życia obywateli, czyli polityczne (obywatelskie) rozumienie narodu.'
+
+  - id: wos-03-051
+    type: card
+    cke: III.7
+    difficulty: 2
+    title: Czynniki narodotwórcze i tożsamość
+    body: |-
+      **Czynniki narodotwórcze**: wspólny **język**, **terytorium**, **historia** i pamięć zbiorowa, **kultura** i tradycje, często **religia**, **państwo**, poczucie wspólnego pochodzenia. Najważniejsza jest **świadomość narodowa**, czyli poczucie przynależności do narodu.
+
+      Tożsamość narodową pomagają zachować: rodzina, szkoła i nauka języka, Kościół, literatura i sztuka, święta i symbole narodowe, pamięć o historii. W Polsce pod zaborami ważną rolę odegrały **Kościół katolicki** i **literatura** (np. romantyzm).
+
+  - id: wos-03-052
+    type: mcq
+    cke: III.7
+    info: wos-03-051
+    difficulty: 2
+    question: Który czynnik uznaje się za niezbędny dla istnienia narodu, bo bez niego pozostałe nie tworzą wspólnoty narodowej?
+    options:
+      - wspólna religia
+      - własne państwo
+      - świadomość narodowa
+      - wspólna waluta
+    answer: 2
+    explanation: 'Bez poczucia przynależności (świadomości narodowej) nie ma narodu. Własne państwo i wspólna religia nie są konieczne, czego przykładem są Polacy pod zaborami i narody wielowyznaniowe.'
+
+  - id: wos-03-053
+    type: tf
+    cke: III.7
+    info: wos-03-051
+    difficulty: 1
+    statement: W okresie zaborów Kościół katolicki i literatura pomagały Polakom zachować tożsamość narodową.
+    answer: true
+    explanation: 'Wobec braku państwa nośnikami polskości były m.in. Kościół, język, literatura i rodzina.'
+
+  # III.8 Struktura narodowościowa po 1939
+  - id: wos-03-054
+    type: card
+    cke: III.8
+    difficulty: 2
+    title: Od państwa wielonarodowego do jednolitego
+    body: |-
+      **II Rzeczpospolita** była państwem **wielonarodowym**: około jednej trzeciej obywateli stanowiły mniejszości, głównie **Ukraińcy**, **Żydzi**, **Białorusini** i **Niemcy**.
+
+      Po II wojnie światowej Polska stała się państwem **niemal jednolitym narodowo**. Przyczyny:
+      - **Zagłada** Żydów (Holokaust),
+      - **zmiana granic**: utrata Kresów Wschodnich, przyłączenie Ziem Zachodnich i Północnych,
+      - **wysiedlenie Niemców** po 1945 r.,
+      - **przesiedlenia** Polaków z Kresów oraz Ukraińców, Białorusinów i Litwinów do republik sowieckich,
+      - **akcja „Wisła”** (1947): przesiedlenie Ukraińców i Łemków na Ziemie Zachodnie i Północne,
+      - emigracja Żydów, m.in. po **Marcu 1968**.
+
+  - id: wos-03-055
+    type: mcq
+    cke: III.8
+    info: wos-03-054
+    difficulty: 2
+    question: Która mniejszość była w II Rzeczypospolitej najliczniejsza?
+    options:
+      - niemiecka
+      - żydowska
+      - ukraińska
+      - białoruska
+    answer: 2
+    explanation: 'Najliczniejsi byli Ukraińcy, a po nich Żydzi. Białorusini i Niemcy stanowili mniejsze grupy.'
+
+  - id: wos-03-056
+    type: cloze
+    cke: III.8
+    info: wos-03-054
+    difficulty: 2
+    text: 'W 1947 r. w ramach akcji [[„Wisła”|Wisła]] przesiedlono Ukraińców i Łemków z południowo-wschodniej Polski na Ziemie Zachodnie i Północne.'
+
+  - id: wos-03-057
+    type: tf
+    cke: III.8
+    info: wos-03-054
+    difficulty: 1
+    statement: Po II wojnie światowej Polska z państwa wielonarodowego stała się państwem niemal jednolitym narodowo.
+    answer: true
+    explanation: 'Zagłada Żydów, zmiana granic, wysiedlenie Niemców i przesiedlenia sprawiły, że mniejszości stanowiły już tylko niewielki odsetek ludności.'
+
+  - id: wos-03-058
+    type: card
+    cke: III.8
+    difficulty: 3
+    title: Skutki zmian narodowościowych
+    body: |-
+      - **kulturowe**: zanik wielokulturowości (m.in. kultury jidysz), przeniesienie ośrodków kultury z Kresów na zachód (np. **Ossolineum** i **Panorama Racławicka** ze Lwowa do Wrocławia), oswajanie poniemieckiego dziedzictwa,
+      - **polityczne**: zniknięcie konfliktów narodowościowych z okresu międzywojennego; władze PRL wykorzystywały w propagandzie obraz państwa jednonarodowego i hasło „Ziem Odzyskanych”,
+      - **społeczne**: wykorzenienie przesiedleńców, budowanie od nowa więzi i społeczności lokalnych na Ziemiach Zachodnich i Północnych, rozproszenie mniejszości (np. Ukraińców po akcji „Wisła”).
+
+  - id: wos-03-059
+    type: pairs
+    cke: III.8
+    info: wos-03-058
+    difficulty: 3
+    prompt: Przyporządkuj skutek zmian narodowościowych po 1945 r. do jego rodzaju.
+    pairs:
+      - ['przeniesienie Ossolineum ze Lwowa do Wrocławia', 'kulturowy']
+      - ['propaganda PRL o „Ziemiach Odzyskanych” i państwie jednonarodowym', 'polityczny']
+      - ['tworzenie od nowa społeczności lokalnych przez przesiedleńców', 'społeczny']
+
+  - id: wos-03-060
+    type: tf
+    cke: III.8
+    info: wos-03-058
+    difficulty: 2
+    statement: Ossolineum i Panorama Racławicka zostały po II wojnie światowej przeniesione z Wilna do Gdańska.
+    answer: false
+    explanation: 'Obie instytucje przeniesiono ze Lwowa do Wrocławia.'
+
+  # III.9 Mniejszości w ustawie
+  - id: wos-03-061
+    type: card
+    cke: III.9
+    difficulty: 2
+    title: Mniejszość narodowa i etniczna w ustawie
+    body: |-
+      Ustawa z 6 stycznia 2005 r. o mniejszościach narodowych i etnicznych oraz o języku regionalnym określa warunki (spełnione łącznie). Mniejszość to grupa **obywateli polskich**, która:
+      - jest mniej liczna od reszty ludności,
+      - istotnie odróżnia się językiem, kulturą lub tradycją i dąży do ich zachowania,
+      - ma świadomość własnej historycznej wspólnoty,
+      - jej przodkowie mieszkali na obecnym terytorium Polski **od co najmniej 100 lat**.
+
+      Różnica: mniejszość **narodowa utożsamia się z narodem zorganizowanym we własnym państwie**, mniejszość **etniczna nie**.
+
+  - id: wos-03-062
+    type: mcq
+    cke: III.9
+    info: wos-03-061
+    difficulty: 2
+    question: Czym według ustawy mniejszość narodowa różni się od mniejszości etnicznej?
+    options:
+      - Mniejszość narodowa jest liczniejsza niż 100 tys. osób.
+      - Mniejszość narodowa utożsamia się z narodem, który ma własne państwo.
+      - Członkowie mniejszości etnicznej nie muszą być obywatelami polskimi.
+      - Mniejszość etniczna mieszka w Polsce krócej niż 100 lat.
+    answer: 1
+    explanation: 'Jedyną różnicą w definicjach jest utożsamianie się z narodem zorganizowanym we własnym państwie. Obie grupy to obywatele polscy, których przodkowie mieszkają tu od co najmniej 100 lat; liczebność nie ma znaczenia.'
+
+  - id: wos-03-063
+    type: tf
+    cke: III.9
+    info: wos-03-061
+    difficulty: 2
+    statement: Grupa cudzoziemców mieszkających w Polsce od kilku lat może zostać uznana za mniejszość narodową, jeśli pielęgnuje swój język.
+    answer: false
+    explanation: 'Mniejszość tworzą obywatele polscy, a ich przodkowie muszą mieszkać na obecnym terytorium Polski od co najmniej 100 lat.'
+
+  - id: wos-03-064
+    type: card
+    cke: III.9
+    difficulty: 2
+    title: Uznane mniejszości i język regionalny
+    body: |-
+      **Mniejszości narodowe** (10): białoruska, czeska, **grecka** (dopisana nowelizacją, obowiązuje od 16 grudnia 2026 r.), litewska, niemiecka, ormiańska, rosyjska, słowacka, ukraińska, żydowska.
+
+      **Mniejszości etniczne** (4): **karaimska, łemkowska, romska, tatarska**.
+
+      **Język regionalny** (1): **kaszubski**.
+
+      Najliczniejsze mniejszości narodowe (według spisu 2021): **niemiecka**, **ukraińska** i **białoruska**. Ślązacy nie mają ustawowego statusu mniejszości.
+
+  - id: wos-03-065
+    type: mcq
+    cke: III.9
+    info: wos-03-064
+    difficulty: 1
+    question: Która z wymienionych grup ma w Polsce status mniejszości etnicznej?
+    options:
+      - Ukraińcy
+      - Romowie
+      - Litwini
+      - Ormianie
+    answer: 1
+    explanation: 'Romowie, obok Karaimów, Łemków i Tatarów, to mniejszość etniczna (nie utożsamiają się z narodem mającym własne państwo). Ukraińcy, Litwini i Ormianie to mniejszości narodowe.'
+
+  - id: wos-03-066
+    type: pairs
+    cke: III.9
+    info: wos-03-064
+    difficulty: 2
+    prompt: Przyporządkuj grupę do jej statusu w polskiej ustawie.
+    pairs:
+      - ['Niemcy', 'mniejszość narodowa']
+      - ['Tatarzy', 'mniejszość etniczna']
+      - ['Kaszubi', 'społeczność posługująca się językiem regionalnym']
+      - ['Ślązacy', 'brak ustawowego statusu mniejszości']
+
+  - id: wos-03-067
+    type: tf
+    cke: III.9
+    info: wos-03-064
+    difficulty: 2
+    statement: Łemkowie są w Polsce uznani za mniejszość narodową.
+    answer: false
+    explanation: 'Łemkowie są mniejszością etniczną (obok Karaimów, Romów i Tatarów).'
+
+  - id: wos-03-068
+    type: cloze
+    cke: III.9
+    info: wos-03-064
+    difficulty: 1
+    text: 'Jedynym językiem regionalnym w rozumieniu polskiej ustawy jest język [[kaszubski]].'
+
+  - id: wos-03-069
+    type: mcq
+    cke: III.9
+    info: wos-03-064
+    difficulty: 2
+    question: Które trzy mniejszości narodowe są w Polsce najliczniejsze?
+    options:
+      - niemiecka, ukraińska, białoruska
+      - litewska, słowacka, czeska
+      - rosyjska, ormiańska, żydowska
+      - niemiecka, czeska, grecka
+    answer: 0
+    explanation: 'Według spisu powszechnego 2021 najliczniejsze są mniejszości niemiecka, ukraińska i białoruska.'
+
+  # III.10 Polityka wobec mniejszości
+  - id: wos-03-070
+    type: card
+    cke: III.10
+    difficulty: 2
+    title: Mniejszości w Konstytucji RP
+    body: |-
+      **Art. 35 Konstytucji**: Polska zapewnia obywatelom należącym do mniejszości narodowych i etnicznych wolność **zachowania i rozwoju własnego języka**, obyczajów i tradycji oraz rozwoju kultury. Mniejszości mają prawo tworzyć własne instytucje **edukacyjne, kulturalne i religijne** oraz uczestniczyć w rozstrzyganiu spraw dotyczących ich tożsamości kulturowej.
+
+      **Art. 27**: językiem urzędowym jest **polski**, co nie narusza praw mniejszości wynikających z ratyfikowanych umów międzynarodowych.
+
+  - id: wos-03-071
+    type: tf
+    cke: III.10
+    info: wos-03-070
+    difficulty: 2
+    statement: Konstytucja RP gwarantuje mniejszościom narodowym i etnicznym prawo do tworzenia własnych instytucji edukacyjnych, kulturalnych i religijnych.
+    answer: true
+    explanation: 'Gwarantuje to art. 35 ust. 2 Konstytucji.'
+
+  - id: wos-03-072
+    type: cloze
+    cke: III.10
+    info: wos-03-070
+    difficulty: 2
+    text: 'Prawa mniejszości narodowych i etnicznych gwarantuje art. [[35|trzydziesty piąty]] Konstytucji RP, a język polski jako urzędowy określa art. [[27|dwudziesty siódmy]].'
+
+  - id: wos-03-073
+    type: card
+    cke: III.10
+    difficulty: 2
+    title: Uprawnienia mniejszości w ustawie
+    body: |-
+      - **język pomocniczy** w urzędzie gminy, jeśli mniejszość stanowi **co najmniej 20%** mieszkańców i gmina jest wpisana do rejestru (np. niemiecki, litewski, białoruski, kaszubski),
+      - **dodatkowe tradycyjne nazwy** miejscowości i ulic w języku mniejszości (dwujęzyczne tablice),
+      - pisownia imion i nazwisk zgodna z językiem mniejszości,
+      - **nauka języka mniejszości** lub w tym języku oraz nauka jej historii i kultury,
+      - dotacje na działalność kulturalną,
+      - **Komisja Wspólna Rządu i Mniejszości Narodowych i Etnicznych**.
+
+      Każdy sam decyduje, czy chce być traktowany jako członek mniejszości.
+
+  - id: wos-03-074
+    type: mcq
+    cke: III.10
+    info: wos-03-073
+    difficulty: 2
+    question: Jaki odsetek mieszkańców gminy musi należeć do mniejszości, aby jej język mógł być wprowadzony jako pomocniczy w urzędzie gminy?
+    options:
+      - co najmniej 5%
+      - co najmniej 10%
+      - co najmniej 20%
+      - ponad 50%
+    answer: 2
+    explanation: 'Ustawa wymaga co najmniej 20% mieszkańców gminy należących do mniejszości oraz wpisu gminy do Urzędowego Rejestru.'
+
+  - id: wos-03-075
+    type: tf
+    cke: III.10
+    info: wos-03-073
+    difficulty: 2
+    statement: Dodatkowa nazwa miejscowości w języku mniejszości może zastąpić nazwę polską i być używana samodzielnie.
+    answer: false
+    explanation: 'Dodatkowa nazwa stoi po nazwie polskiej i nie może być używana samodzielnie.'
+
+  - id: wos-03-076
+    type: card
+    cke: III.10
+    difficulty: 3
+    title: Mniejszości w wyborach i model polityki
+    body: |-
+      Komitety wyborcze organizacji mniejszości narodowych mogą być **zwolnione z progu 5%** w wyborach do Sejmu (muszą to zgłosić do PKW). Dzięki temu mandaty uzyskiwała m.in. **Mniejszość Niemiecka** z Opolszczyzny.
+
+      Polityka Polski wobec mniejszości wychodzi od Konstytucji i opiera się na **ochronie tożsamości i integracji** (nie asymilacji). Polska jest też stroną **Konwencji ramowej o ochronie mniejszości narodowych** Rady Europy i **Europejskiej karty języków regionalnych lub mniejszościowych**.
+
+  - id: wos-03-077
+    type: mcq
+    cke: III.10
+    info: wos-03-076
+    difficulty: 2
+    question: Jakie szczególne uprawnienie mają komitety wyborcze mniejszości narodowych w wyborach do Sejmu?
+    options:
+      - mogą być zwolnione z progu wyborczego 5%
+      - mają zagwarantowaną stałą liczbę mandatów
+      - wystawiają kandydatów bez zbierania podpisów w całym kraju
+      - ich kandydaci mogą mieć 18 lat zamiast 21
+    answer: 0
+    explanation: 'Kodeks wyborczy pozwala komitetom organizacji mniejszości narodowych korzystać ze zwolnienia z progu 5%. Polska nie przewiduje mandatów zarezerwowanych dla mniejszości.'
+
+  - id: wos-03-078
+    type: tf
+    cke: III.10
+    info: wos-03-076
+    difficulty: 2
+    statement: Polityka państwa polskiego wobec mniejszości ma na celu ich asymilację, czyli zatarcie odrębności językowej i kulturowej.
+    answer: false
+    explanation: 'Polska chroni tożsamość mniejszości (język, kultura, edukacja) i wspiera ich integrację, a nie asymilację.'
+
+  # III.11 Postaci
+  - id: wos-03-079
+    type: card
+    cke: III.11
+    difficulty: 2
+    title: Postaci z kręgu mniejszości (1)
+    body: |-
+      - **Papusza** (Bronisława Wajs), **Romka**: poetka pisząca po romsku; jej wiersze przełożył i wydał **Jerzy Ficowski** (*Pieśni Papuszy*, 1956).
+      - **Edward Dębicki**, **Rom**: poeta, kompozytor, założyciel romskiego zespołu **Terno**.
+      - **Nikifor** (Epifaniusz Drowniak), **Łemko**: malarz naiwny z Krynicy.
+      - **Jerzy Nowosielski**, syn Łemka: malarz, twórca ikon oraz wystroju cerkwi i kościołów.
+
+  - id: wos-03-080
+    type: pairs
+    cke: III.11
+    info: wos-03-079
+    difficulty: 2
+    prompt: Połącz postać z jej dokonaniem.
+    pairs:
+      - ['Papusza', 'poetka pisząca w języku romskim']
+      - ['Nikifor', 'malarz naiwny z Krynicy']
+      - ['Edward Dębicki', 'założyciel romskiego zespołu Terno']
+      - ['Jerzy Nowosielski', 'malarz ikon i wystroju świątyń']
+
+  - id: wos-03-081
+    type: mcq
+    cke: III.11
+    info: wos-03-079
+    difficulty: 2
+    question: Z jaką mniejszością związany był malarz naiwny Nikifor z Krynicy?
+    options:
+      - romską
+      - łemkowską
+      - tatarską
+      - karaimską
+    answer: 1
+    explanation: 'Nikifor (Epifaniusz Drowniak), łemkowski malarz naiwny, był związany z Krynicą.'
+
+  - id: wos-03-082
+    type: card
+    cke: III.11
+    difficulty: 2
+    title: Postaci z kręgu mniejszości (2)
+    body: |-
+      - **Magdalena Abakanowicz**, pochodzenia **tatarskiego**: rzeźbiarka, twórczyni **abakanów**, przestrzennych form z tkanin i włókna sizalowego.
+      - **Seraja Szapszał**, **Karaim**: duchowny zwierzchnik (hachan) Karaimów w II RP, uczony, członek Polskiego Towarzystwa Orientalistycznego.
+      - **Aleksander Majkowski**, **Kaszuba**: pisarz i działacz ruchu młodokaszubskiego, autor powieści *Życie i przygody Remusa* (1938), uznawanej za najważniejsze dzieło literatury kaszubskiej.
+
+  - id: wos-03-083
+    type: pairs
+    cke: III.11
+    info: wos-03-082
+    difficulty: 2
+    prompt: Połącz postać ze społecznością, z której się wywodzi.
+    pairs:
+      - ['Magdalena Abakanowicz', 'Tatarzy']
+      - ['Seraja Szapszał', 'Karaimi']
+      - ['Aleksander Majkowski', 'Kaszubi']
+
+  - id: wos-03-084
+    type: cloze
+    cke: III.11
+    info: wos-03-082
+    difficulty: 2
+    text: 'Powieść *Życie i przygody Remusa*, najważniejsze dzieło literatury kaszubskiej, napisał Aleksander [[Majkowski]].'
+
+  # III.12 Akulturacja i asymilacja
+  - id: wos-03-085
+    type: card
+    cke: III.12
+    difficulty: 2
+    title: Akulturacja i asymilacja
+    body: |-
+      **Akulturacja**: zmiany kulturowe wynikające z bliskiego, długotrwałego kontaktu różnych grup (np. migrantów i społeczeństwa przyjmującego); grupa przyswaja elementy innej kultury (język, obyczaje), ale nie musi tracić własnej tożsamości.
+
+      **Asymilacja**: dotyczy **tożsamości**: jednostka lub grupa wchodzi w kulturę i struktury społeczeństwa przyjmującego, a odchodzi od kultury pochodzenia, aż do **utraty odrębności** (np. zmiana języka i poczucia przynależności w kolejnych pokoleniach).
+
+      Asymilacja może być dobrowolna albo **wymuszona**; polska ustawa o mniejszościach zakazuje asymilacji osób należących do mniejszości wbrew ich woli (art. 5).
+
+  - id: wos-03-086
+    type: tf
+    cke: III.12
+    info: wos-03-085
+    difficulty: 2
+    statement: Wnukowie imigrantów, którzy mówią tylko językiem kraju osiedlenia i nie czują więzi z kulturą przodków, są przykładem asymilacji.
+    answer: true
+    explanation: 'Utrata własnego języka i tożsamości oraz pełne wejście w kulturę większości to asymilacja.'
+
+  - id: wos-03-087
+    type: mcq
+    cke: III.12
+    info: wos-03-085
+    difficulty: 2
+    question: Imigranci nauczyli się języka kraju przyjmującego i przyjęli jego obyczaje w pracy, ale w domu kultywują własny język i tradycje. To przykład
+    options:
+      - asymilacji.
+      - akulturacji.
+      - segregacji.
+      - marginalizacji.
+    answer: 1
+    explanation: 'Przyswojenie elementów innej kultury w wyniku kontaktu, bez utraty własnej tożsamości, to akulturacja (u J. Berry’ego: strategia integracji). Asymilacja oznaczałaby odejście od własnej kultury.'
+
+  - id: wos-03-088
+    type: card
+    cke: III.12
+    difficulty: 3
+    title: Strategie akulturacji (J. Berry)
+    body: |-
+      **John Berry** opisał cztery strategie akulturacji jednostki, zależne od odpowiedzi na dwa pytania: czy warto zachować własną kulturę i czy warto uczestniczyć w kulturze kraju przyjmującego:
+      - **integracja**: kultywowanie własnej kultury i otwartość na kulturę kraju przyjmującego,
+      - **asymilacja**: ograniczanie kontaktów z kulturą pochodzenia na rzecz kultury kraju przyjmującego,
+      - **separacja**: życie w grupie z kraju pochodzenia i unikanie kontaktu z kulturą kraju przyjmującego,
+      - **marginalizacja**: odcięcie się zarówno od kultury pochodzenia, jak i od kraju przyjmującego.
+
+  - id: wos-03-089
+    type: pairs
+    cke: III.12
+    info: wos-03-088
+    difficulty: 3
+    prompt: Połącz strategię akulturacji z opisem.
+    pairs:
+      - ['integracja', 'zachowuje własną kulturę i uczestniczy w życiu większości']
+      - ['asymilacja', 'odchodzi od własnej kultury i przyjmuje kulturę większości']
+      - ['separacja', 'zachowuje własną kulturę i unika kontaktu z większością']
+      - ['marginalizacja', 'odcina się zarówno od własnej grupy, jak i od większości']
+
+  - id: wos-03-090
+    type: card
+    cke: III.12
+    difficulty: 3
+    title: Modele polityki wobec migrantów
+    body: |-
+      - **„tygiel narodów”** (*melting pot*, **USA**; nazwa spopularyzowana przez sztukę I. Zangwilla z 1908 r.): grupy zachowują tożsamość etniczną, ale w życiu publicznym tworzą wspólną kulturę,
+      - **mozaika** (*salad bowl*), **wielokulturowość**: kultury współistnieją obok siebie, nie zlewając się; **Kanada** przyjęła oficjalną politykę wielokulturowości w **1971 r.**,
+      - **Francja**: republikański model integracji, oparty na równym obywatelstwie i zasadzie świeckości państwa (*laïcité*),
+      - **RFN**: „gastarbeiterzy” (rekrutacja w latach 1955–1973); zakładano, że ich pobyt jest tymczasowy, dlatego integracja długo nie była priorytetem (zmiany m.in. ustawa imigracyjna z 2005 r., kursy językowe i integracyjne).
+
+  - id: wos-03-091
+    type: mcq
+    cke: III.12
+    info: wos-03-090
+    difficulty: 2
+    question: Które państwo przyjęło w 1971 r. oficjalną politykę wielokulturowości?
+    options:
+      - Francja
+      - Kanada
+      - Niemcy
+      - Polska
+    answer: 1
+    explanation: 'Kanada przyjęła politykę wielokulturowości w 1971 r., a w 1988 r. uchwaliła ustawę o wielokulturowości. Francja opiera integrację na modelu republikańskim, a RFN długo traktowała gastarbeiterów jako czasowych pracowników.'
+
+  - id: wos-03-092
+    type: tf
+    cke: III.12
+    info: wos-03-090
+    difficulty: 3
+    statement: W RFN zakładano, że gastarbeiterzy przebywają w kraju tymczasowo, dlatego integracja imigrantów długo nie była priorytetem.
+    answer: true
+    explanation: 'Integrację zaczęto traktować jako zadanie państwa dopiero później, m.in. dzięki ustawie imigracyjnej z 2005 r. (kursy językowe i integracyjne).'

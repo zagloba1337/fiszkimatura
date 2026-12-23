@@ -1,0 +1,356 @@
+# Historia (matura, poziom rozszerzony): pierwsze wolne elekcje, Stefan Batory, początki panowania Zygmunta III.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-wolne-elekcje
+subject: historia
+title: Pierwsze wolne elekcje
+cke: XX. Pierwsze wolne elekcje i ich następstwa.
+order: 200
+items:
+  - id: hist-20-001
+    type: card
+    cke: P.XX.1
+    difficulty: 2
+    title: Bezkrólewie i zasady wolnej elekcji
+    body: |-
+      Zygmunt August zmarł w **1572 r.** bezpotomnie. W czasie **bezkrólewia** władzę sprawował **interrex**, czyli **prymas** (arcybiskup gnieźnieński).
+
+      Kolejne sejmy bezkrólewia:
+      - **konwokacyjny**: ustalał termin i zasady elekcji,
+      - **elekcyjny**: wybór króla,
+      - **koronacyjny**: koronacja w Krakowie i zaprzysiężenie praw.
+
+      Przyjęto elekcję **viritim**: każdy szlachcic mógł osobiście wziąć udział w wyborze króla (postulat **Jana Zamoyskiego**).
+
+  - id: hist-20-002
+    type: mcq
+    cke: P.XX.1
+    info: hist-20-001
+    difficulty: 2
+    question: Kto sprawował najwyższą władzę w Rzeczypospolitej w czasie bezkrólewia?
+    options:
+      - prymas jako interrex
+      - marszałek wielki koronny
+      - hetman wielki koronny
+      - kanclerz wielki koronny
+    answer: 0
+    explanation: 'Interreksem, czyli zastępcą króla w czasie bezkrólewia, był prymas, arcybiskup gnieźnieński.'
+
+  - id: hist-20-003
+    type: order
+    cke: P.XX.1
+    info: hist-20-001
+    difficulty: 1
+    prompt: Ułóż sejmy okresu bezkrólewia w kolejności.
+    items:
+      - sejm konwokacyjny
+      - sejm elekcyjny
+      - sejm koronacyjny
+
+  - id: hist-20-004
+    type: flashcard
+    cke: P.XX.1
+    info: hist-20-001
+    difficulty: 2
+    front: Co oznaczała elekcja viritim?
+    back: Osobisty udział każdego szlachcica w wyborze króla (nie przez posłów).
+
+  - id: hist-20-005
+    type: card
+    cke: P.XX.1
+    difficulty: 2
+    title: Artykuły henrykowskie
+    body: |-
+      Stałe prawa ustrojowe, które od **1573 r.** zaprzysięgał każdy elekt:
+      - **wolna elekcja**, bez wyznaczania następcy za życia króla,
+      - sejm zwoływany co najmniej **co 2 lata** (na 6 tygodni),
+      - bez zgody sejmu król nie mógł nakładać podatków, wypowiadać wojny ani zwoływać pospolitego ruszenia,
+      - stała rada **16 senatorów rezydentów** przy królu,
+      - przestrzeganie **tolerancji religijnej** (konfederacji warszawskiej),
+      - **prawo wypowiedzenia posłuszeństwa** królowi, który łamie prawa (*de non praestanda oboedientia*).
+
+  - id: hist-20-006
+    type: mcq
+    cke: P.XX.1
+    info: hist-20-005
+    difficulty: 2
+    question: Co odróżniało artykuły henrykowskie od pacta conventa?
+    options:
+      - artykuły były stałymi prawami zaprzysięganymi przez każdego elekta
+      - artykuły zawierały osobiste zobowiązania jednego kandydata
+      - artykuły uchwalano od nowa przy każdej elekcji z innymi postanowieniami
+      - artykuły dotyczyły tylko polityki zagranicznej króla
+    answer: 0
+    explanation: 'Artykuły henrykowskie były stałą „konstytucją” Rzeczypospolitej szlacheckiej, a pacta conventa zmieniały się z każdym elektem.'
+
+  - id: hist-20-007
+    type: tf
+    cke: P.XX.1
+    info: hist-20-005
+    difficulty: 2
+    statement: Zgodnie z artykułami henrykowskimi król mógł bez zgody sejmu nakładać nowe podatki w czasie wojny.
+    answer: false
+    explanation: 'Nakładanie podatków, wypowiadanie wojny i zwoływanie pospolitego ruszenia wymagało zgody sejmu.'
+
+  - id: hist-20-008
+    type: cloze
+    cke: P.XX.1
+    info: hist-20-005
+    difficulty: 2
+    text: 'Według artykułów henrykowskich sejm miał być zwoływany co najmniej co [[2|dwa]] lata, a przy królu miało przebywać [[16|szesnastu]] senatorów rezydentów.'
+
+  - id: hist-20-009
+    type: tf
+    cke: P.XX.1
+    info: hist-20-005
+    difficulty: 3
+    statement: Artykuły henrykowskie dawały szlachcie prawo wypowiedzenia posłuszeństwa królowi, który łamał prawa.
+    answer: true
+    explanation: 'Artykuł de non praestanda oboedientia stał się później podstawą prawną rokoszy.'
+
+  - id: hist-20-010
+    type: card
+    cke: P.XX.1
+    difficulty: 2
+    title: Pacta conventa i elekcja Henryka Walezego
+    body: |-
+      **Pacta conventa** to osobiste zobowiązania konkretnego elekta wobec szlachty (np. sojusze, finansowanie wojska, spłata długów). Były inne przy każdej elekcji.
+
+      Pierwszą wolną elekcję (**1573**) wygrał **Henryk Walezy**, brat króla Francji. W **1574 r.**, po śmierci brata, potajemnie **uciekł** z Polski, by objąć tron francuski.
+
+  - id: hist-20-011
+    type: mcq
+    cke: P.XX.1
+    info: hist-20-010
+    difficulty: 2
+    question: Dlaczego Henryk Walezy opuścił Polskę w 1574 r.?
+    options:
+      - aby objąć tron francuski po śmierci brata
+      - ponieważ sejm go zdetronizował
+      - ponieważ odmówił zaprzysiężenia artykułów henrykowskich
+      - aby stanąć na czele wojny z Turcją
+    answer: 0
+    explanation: 'Po śmierci Karola IX Henryk potajemnie wyjechał z Krakowa, by zostać królem Francji.'
+
+  - id: hist-20-012
+    type: flashcard
+    cke: P.XX.1
+    info: hist-20-010
+    difficulty: 1
+    front: Czym były pacta conventa?
+    back: Osobistymi zobowiązaniami danego elekta wobec szlachty, innymi przy każdej elekcji.
+
+  - id: hist-20-013
+    type: card
+    cke: P.XX.1
+    difficulty: 2
+    title: Druga elekcja (1575)
+    body: |-
+      Senatorzy z prymasem ogłosili królem cesarza **Maksymiliana II Habsburga**, a szlachta wybrała **Annę Jagiellonkę** (siostrę Zygmunta Augusta) z mężem, którym miał zostać **Stefan Batory**, książę Siedmiogrodu.
+
+      Batory szybko przybył do Polski, poślubił Annę i w **1576 r.** został koronowany. Maksymilian nie zdołał objąć tronu.
+
+  - id: hist-20-014
+    type: tf
+    cke: P.XX.1
+    info: hist-20-013
+    difficulty: 2
+    statement: W elekcji 1575 r. szlachta poparła Annę Jagiellonkę i Stefana Batorego, a część senatorów Maksymiliana II Habsburga.
+    answer: true
+    explanation: 'Podwójna elekcja zakończyła się sukcesem Batorego, który szybko przybył do kraju i koronował się w 1576 r.'
+
+  - id: hist-20-015
+    type: mcq
+    cke: P.XX.1
+    info: hist-20-013
+    difficulty: 2
+    question: Kim był Stefan Batory przed elekcją na tron polski?
+    options:
+      - księciem Siedmiogrodu
+      - arcyksięciem austriackim
+      - królewiczem szwedzkim
+      - księciem pruskim
+    answer: 0
+    explanation: 'Batory był księciem Siedmiogrodu; tron polski zyskał dzięki małżeństwu z Anną Jagiellonką.'
+
+  - id: hist-20-016
+    type: card
+    cke: P.XX.2
+    difficulty: 2
+    title: Polityka wewnętrzna Stefana Batorego
+    body: |-
+      - **1576–1577**: wojna z **Gdańskiem**, który nie chciał go uznać; miasto uznało króla i zapłaciło mu wysoką sumę, ale zachowało przywileje,
+      - **1578**: zgodził się na utworzenie **Trybunału Koronnego**, najwyższego sądu odwoławczego dla szlachty z sędziami wybieranymi na sejmikach; król oddał mu swoje najwyższe sądownictwo (w 1581 r. powstał Trybunał Litewski),
+      - **piechota wybraniecka**: chłopi z dóbr królewskich zwolnieni z powinności w zamian za służbę,
+      - **1579**: podniósł kolegium jezuickie w Wilnie do rangi **akademii**,
+      - opierał się na **Janie Zamoyskim** (kanclerz i hetman).
+
+  - id: hist-20-017
+    type: mcq
+    cke: P.XX.2
+    info: hist-20-016
+    difficulty: 2
+    question: Jaka instytucja powstała w 1578 r. za zgodą Stefana Batorego?
+    options:
+      - Trybunał Koronny
+      - wojsko kwarciane
+      - Radę Nieustającą
+      - Akademię Krakowską
+    answer: 0
+    explanation: 'Trybunał Koronny był najwyższym sądem dla szlachty. Wojsko kwarciane powstało za Zygmunta Augusta (1563), a Akademia Krakowska w XIV w.'
+
+  - id: hist-20-018
+    type: tf
+    cke: P.XX.2
+    info: hist-20-016
+    difficulty: 2
+    statement: Utworzenie Trybunału Koronnego zmniejszyło rolę króla w sądownictwie nad szlachtą.
+    answer: true
+    explanation: 'Najwyższym sądem odwoławczym dla szlachty stał się Trybunał z sędziami wybieranymi przez szlachtę, a nie sąd królewski.'
+
+  - id: hist-20-019
+    type: flashcard
+    cke: P.XX.2
+    info: hist-20-016
+    difficulty: 2
+    front: Czym była piechota wybraniecka?
+    back: Formacją utworzoną przez Batorego z chłopów z dóbr królewskich, zwolnionych z powinności w zamian za służbę wojskową.
+
+  - id: hist-20-020
+    type: card
+    cke: P.XX.2
+    difficulty: 2
+    title: Wojna Batorego z Moskwą
+    body: |-
+      Batory podjął wojnę o Inflanty z **Iwanem IV Groźnym** (1579–1582):
+      - **1579**: odzyskanie **Połocka**,
+      - **1580**: zdobycie **Wielkich Łuk**,
+      - **1581–1582**: oblężenie **Pskowa**.
+
+      **Rozejm w Jamie Zapolskim (1582)**: Rzeczpospolita zatrzymała Inflanty (bez części północnej zajętej przez Szwecję) i odzyskała Połock.
+
+      Batory zmarł w **1586 r.**
+
+  - id: hist-20-021
+    type: order
+    cke: P.XX.2
+    info: hist-20-020
+    difficulty: 2
+    prompt: Ułóż etapy wojny Batorego z Moskwą w kolejności chronologicznej.
+    items:
+      - odzyskanie Połocka
+      - zdobycie Wielkich Łuk
+      - oblężenie Pskowa
+      - rozejm w Jamie Zapolskim
+    explanation: '1579, 1580, 1581–1582, 1582.'
+
+  - id: hist-20-022
+    type: mcq
+    cke: P.XX.2
+    info: hist-20-020
+    difficulty: 2
+    question: Co uzyskała Rzeczpospolita na mocy rozejmu w Jamie Zapolskim (1582)?
+    options:
+      - Inflanty i Połock
+      - Smoleńsk i Czernihów
+      - Estonię z Rewlem
+      - Kijów i Zadnieprze
+    answer: 0
+    explanation: 'Moskwa zrzekła się Inflant i Połocka. Estonia była wtedy szwedzka, a Smoleńsk i Czernihów Rzeczpospolita odzyskała dopiero w XVII w.'
+
+  - id: hist-20-023
+    type: card
+    cke: XX.1
+    difficulty: 2
+    title: Elekcja Zygmunta III Wazy
+    body: |-
+      W **1587 r.** doszło do **podwójnej elekcji**: stronnictwo Zamoyskiego wybrało **Zygmunta Wazę**, syna króla Szwecji i Katarzyny Jagiellonki, a stronnictwo Zborowskich arcyksięcia **Maksymiliana Habsburga**.
+
+      W **1588 r.** Zamoyski pokonał i wziął do niewoli Maksymiliana pod **Byczyną**, co przesądziło spór o tron na korzyść Zygmunta III.
+
+  - id: hist-20-024
+    type: mcq
+    cke: XX.1
+    info: hist-20-023
+    difficulty: 2
+    question: Kto był rywalem Zygmunta Wazy w elekcji 1587 r.?
+    options:
+      - arcyksiążę Maksymilian Habsburg
+      - Stefan Batory
+      - Henryk Walezy
+      - car Iwan IV Groźny
+    answer: 0
+    explanation: 'Maksymilian Habsburg przegrał pod Byczyną w 1588 r. Batory zmarł w 1586 r., a Henryk Walezy był królem Francji.'
+
+  - id: hist-20-025
+    type: cloze
+    cke: XX.1
+    info: hist-20-023
+    difficulty: 2
+    text: 'W 1588 r. hetman Jan [[Zamoyski]] pokonał arcyksięcia Maksymiliana pod [[Byczyną|Byczyna]].'
+
+  - id: hist-20-026
+    type: card
+    cke: XX.1
+    difficulty: 3
+    title: Unia ze Szwecją i sprawa Estonii
+    body: |-
+      Po śmierci ojca (**1592**) Zygmunt III został także królem **Szwecji** (unia personalna). Protestanccy Szwedzi nie ufali katolickiemu królowi, a jego stryj **Karol Sudermański** przejął władzę. W **1599 r.** szwedzki sejm zdetronizował Zygmunta.
+
+      W pacta conventa Zygmunt obiecał przyłączyć **Estonię** do Rzeczypospolitej. Po detronizacji w Szwecji ogłosił w **1600 r.** jej przyłączenie, co wciągnęło Rzeczpospolitą w **wojnę ze Szwecją** (1600–1611) o Estonię i Inflanty.
+
+  - id: hist-20-027
+    type: tf
+    cke: XX.1
+    info: hist-20-026
+    difficulty: 2
+    statement: Zygmunt III Waza do końca życia był jednocześnie królem Polski i Szwecji.
+    answer: false
+    explanation: 'Szwedzki sejm zdetronizował go w 1599 r.; władzę w Szwecji objął Karol Sudermański.'
+
+  - id: hist-20-028
+    type: mcq
+    cke: XX.1
+    info: hist-20-026
+    difficulty: 3
+    question: Co zapoczątkowało wojnę Rzeczypospolitej ze Szwecją w 1600 r.?
+    options:
+      - ogłoszenie przez Zygmunta III przyłączenia Estonii do Rzeczypospolitej
+      - hołd pruski złożony przez elektora brandenburskiego
+      - zawarcie przez Szwecję sojuszu z Turcją
+      - przejęcie przez Zygmunta III tronu moskiewskiego
+    answer: 0
+    explanation: 'Zygmunt III, powołując się na pacta conventa, ogłosił w 1600 r. przyłączenie Estonii, którą kontrolował rządzący Szwecją Karol Sudermański. Spór dynastyczny stał się wojną państw.'
+
+  - id: hist-20-029
+    type: card
+    cke: XX.1
+    difficulty: 3
+    title: Sytuacja wewnętrzna na początku panowania Zygmunta III
+    body: |-
+      - król zbliżył się do **Habsburgów** (ślub z Anną Habsburżanką, 1592) i popierał **kontrreformację**,
+      - wyszły na jaw jego rozmowy o odstąpieniu tronu polskiego Habsburgom, co wywołało **sejm inkwizycyjny (1592)**,
+      - przeciw królowi stanęła opozycja z **Janem Zamoyskim**,
+      - w **1596 r.** zawarto **unię brzeską**: część Cerkwi prawosławnej uznała zwierzchnictwo papieża (Kościół unicki, dziś greckokatolicki), co podzieliło prawosławnych.
+
+  - id: hist-20-030
+    type: mcq
+    cke: XX.1
+    info: hist-20-029
+    difficulty: 2
+    question: Czego dotyczyła unia brzeska z 1596 r.?
+    options:
+      - uznania zwierzchnictwa papieża przez część Cerkwi prawosławnej w Rzeczypospolitej
+      - połączenia Korony i Litwy w jedno państwo
+      - porozumienia luteranów, kalwinów i braci czeskich
+      - sojuszu Rzeczypospolitej ze Szwecją przeciw Moskwie
+    answer: 0
+    explanation: 'Unia brzeska utworzyła Kościół unicki, który zachował obrządek wschodni, ale uznał władzę papieża. Połączenie Korony i Litwy to unia lubelska, porozumienie protestantów to zgoda sandomierska.'
+
+  - id: hist-20-031
+    type: tf
+    cke: XX.1
+    info: hist-20-029
+    difficulty: 2
+    statement: Sejm inkwizycyjny z 1592 r. był reakcją na rozmowy Zygmunta III z Habsburgami o odstąpieniu tronu polskiego.
+    answer: true
+    explanation: 'Opozycja z Janem Zamoyskim oskarżała króla o próbę przekazania korony Habsburgom.'

@@ -1,0 +1,541 @@
+# Historia (matura, poziom rozszerzony): dział VII wymagań, Europa w okresie krucjat.
+id: hist-krucjaty
+subject: historia
+title: Europa w okresie krucjat
+cke: VII. Europa w okresie krucjat
+order: 70
+items:
+  - id: hist-07-001
+    type: card
+    cke: VII.1
+    difficulty: 2
+    title: Reforma kluniacka
+    body: |-
+      Ruch odnowy Kościoła wyszedł z benedyktyńskiego opactwa w **Cluny** (Burgundia), założonego w **910 r.** Opactwo podlegało bezpośrednio papieżowi, a nie władcom świeckim ani miejscowemu biskupowi.
+
+      Kluniacy żądali powrotu do surowej reguły św. Benedykta, niezależności Kościoła od świeckich oraz walki z:
+      - **symonią**: kupczeniem urzędami kościelnymi,
+      - **nikolaizmem**: nieprzestrzeganiem celibatu przez duchownych.
+
+  - id: hist-07-002
+    type: pairs
+    cke: VII.1
+    info: hist-07-001
+    difficulty: 2
+    prompt: Połącz pojęcie z jego znaczeniem.
+    pairs:
+      - [symonia, 'kupczenie urzędami kościelnymi']
+      - [nikolaizm, 'nieprzestrzeganie celibatu przez duchownych']
+      - [Cluny, 'opactwo, z którego wyszedł ruch reformy Kościoła']
+
+  - id: hist-07-003
+    type: tf
+    cke: VII.1
+    info: hist-07-001
+    difficulty: 2
+    statement: 'Opactwo w Cluny podlegało bezpośrednio papieżowi, co chroniło je przed wpływem władców świeckich.'
+    answer: true
+    explanation: 'Niezależność od świeckich i od miejscowego biskupa była podstawą reformy kluniackiej.'
+
+  - id: hist-07-004
+    type: card
+    cke: VII.1
+    difficulty: 2
+    title: Reformy gregoriańskie
+    body: |-
+      W XI w. reformę przejęło papiestwo:
+      - **1059**: dekret papieża Mikołaja II, papieża wybierają **kardynałowie** (bez udziału cesarza),
+      - **Grzegorz VII** (papież 1073–1085) nakazał przestrzeganie celibatu, zakazał symonii i **inwestytury świeckiej**,
+      - **Dictatus papae** (1075): papież jest zwierzchnikiem całego Kościoła, stoi ponad władcami i może nawet złożyć cesarza z tronu.
+
+  - id: hist-07-005
+    type: mcq
+    cke: VII.1
+    info: hist-07-004
+    difficulty: 2
+    question: Co ustalił dekret papieża Mikołaja II z 1059 r.?
+    options:
+      - Papieża wybierają kardynałowie, bez udziału cesarza
+      - Biskupów mianuje cesarz, a papież ich tylko zatwierdza
+      - Inwestytura duchowna należy do papieża, a świecka do cesarza
+      - Duchowni mogą zawierać małżeństwa przed święceniami kapłańskimi
+    answer: 0
+    explanation: 'Dekret z 1059 r. uniezależnił wybór papieża od cesarza. Podział inwestytury na duchowną i świecką przyniósł dopiero konkordat wormacki (1122).'
+
+  - id: hist-07-006
+    type: tf
+    cke: VII.1
+    info: hist-07-004
+    difficulty: 2
+    statement: 'W Dictatus papae Grzegorz VII stwierdził, że papież może złożyć cesarza z tronu.'
+    answer: true
+    explanation: 'Dictatus papae (1075) głosił nadrzędność papieża nad wszystkimi władcami, łącznie z prawem do detronizacji cesarza.'
+
+  - id: hist-07-007
+    type: card
+    cke: P.VII.1
+    difficulty: 2
+    title: Spór o inwestyturę
+    body: |-
+      **Inwestytura** to nadanie urzędu kościelnego (biskupstwa, opactwa) wraz z dobrami. Cesarze potrzebowali biskupów jako zaufanych urzędników i dowódców, więc sami ich mianowali.
+
+      Gdy **Grzegorz VII** zakazał inwestytury świeckiej, król **Henryk IV** ogłosił go złożonym (1076). Papież odpowiedział **klątwą** i zwolnił poddanych z przysięgi wierności. Zagrożony buntem książąt Henryk upokorzył się przed papieżem w **Canossie (1077)** i uzyskał zdjęcie klątwy.
+
+  - id: hist-07-008
+    type: mcq
+    cke: P.VII.1
+    info: hist-07-007
+    difficulty: 2
+    question: Dlaczego cesarze tak mocno bronili prawa do inwestytury?
+    options:
+      - Biskupi byli ich zaufanymi urzędnikami i dowódcami, a biskupstwa miały wielkie dobra ziemskie
+      - Tylko cesarz mógł udzielać święceń kapłańskich
+      - Inwestytura dawała cesarzowi prawo wyboru papieża
+      - Biskupi płacili cesarzowi dziesięcinę zamiast papieżowi
+    answer: 0
+    explanation: 'Kościół był oparciem władzy cesarskiej: biskupi zarządzali dobrami i zbierali wojsko. Utrata wpływu na ich obsadę osłabiała cesarza.'
+
+  - id: hist-07-009
+    type: cloze
+    cke: P.VII.1
+    info: hist-07-007
+    difficulty: 1
+    text: 'W 1077 r. Henryk IV upokorzył się przed papieżem Grzegorzem VII w [[Canossie|Canossa]], aby uzyskać zdjęcie klątwy.'
+
+  - id: hist-07-010
+    type: card
+    cke: P.VII.1
+    difficulty: 2
+    title: Konkordat wormacki (1122)
+    body: |-
+      Spór o inwestyturę zakończył kompromis zawarty w **Wormacji w 1122 r.** przez cesarza **Henryka V** i papieża **Kaliksta II**:
+      - biskupa wybiera duchowieństwo (kapituła),
+      - **inwestyturę duchowną** (pierścień i pastorał) daje Kościół,
+      - **inwestyturę świecką** (nadanie dóbr, symbolizowane berłem) daje władca.
+
+  - id: hist-07-011
+    type: mcq
+    cke: P.VII.1
+    info: hist-07-010
+    difficulty: 2
+    question: Jak konkordat wormacki rozstrzygnął spór o inwestyturę?
+    options:
+      - Kościół nadawał urząd duchowny, a władca dobra związane z urzędem
+      - Cesarz zachował prawo mianowania biskupów i wręczania pastorału
+      - Papież uzyskał prawo nadawania cesarzowi korony i lenn
+      - Biskupów odtąd mianował wyłącznie papież, bez udziału władcy
+    answer: 0
+    explanation: 'Konkordat (1122) był kompromisem: inwestytura duchowna (pierścień, pastorał) dla Kościoła, świecka (dobra, berło) dla władcy.'
+
+  - id: hist-07-012
+    type: pairs
+    cke: P.VII.1
+    info: hist-07-010
+    difficulty: 2
+    prompt: Połącz element konkordatu wormackiego z jego znaczeniem.
+    pairs:
+      - [pierścień i pastorał, 'symbole inwestytury duchownej, udzielanej przez Kościół']
+      - [berło, 'symbol inwestytury świeckiej (nadania dóbr), udzielanej przez władcę']
+      - [kapituła, 'duchowieństwo wybierające biskupa']
+
+  - id: hist-07-013
+    type: card
+    cke: P.VII.1
+    difficulty: 3
+    title: O co walczyli papieże i cesarze
+    body: |-
+      Rywalizacja dotyczyła przewodnictwa w **christianitas**, wspólnocie świata chrześcijańskiego:
+      - **stanowisko papieskie**: władza duchowna jest wyższa od świeckiej, papież jako namiestnik Chrystusa może sądzić władców (apogeum za **Innocentego III**, papieża 1198–1216),
+      - **stanowisko cesarskie**: cesarz otrzymuje władzę bezpośrednio od Boga i jest świeckim zwierzchnikiem chrześcijaństwa.
+
+      Spór dotyczył też kontroli nad Italią i Rzymem.
+
+  - id: hist-07-014
+    type: tf
+    cke: P.VII.1
+    info: hist-07-013
+    difficulty: 2
+    statement: 'Zwolennicy cesarza twierdzili, że władca otrzymuje władzę za pośrednictwem papieża, dlatego powinien mu podlegać.'
+    answer: false
+    explanation: 'To stanowisko papieskie. Strona cesarska głosiła, że cesarz otrzymuje władzę bezpośrednio od Boga.'
+
+  - id: hist-07-015
+    type: mcq
+    cke: P.VII.1
+    info: hist-07-013
+    difficulty: 2
+    question: Za pontyfikatu którego papieża władza papieska osiągnęła w średniowieczu apogeum?
+    options:
+      - Innocentego III
+      - Leona III
+      - Sylwestra II
+      - Mikołaja II
+    answer: 0
+    explanation: 'Innocenty III (1198–1216) rozstrzygał spory władców i narzucał im zwierzchnictwo. Leon III koronował Karola Wielkiego, Sylwester II współpracował z Ottonem III.'
+
+  - id: hist-07-016
+    type: card
+    cke: VII.2
+    difficulty: 2
+    title: Kościół a rycerstwo
+    body: |-
+      Reformujący się Kościół chciał ograniczyć przemoc rycerzy:
+      - **pokój Boży**: ochrona duchownych, kupców, chłopów i kościołów przed napaściami,
+      - **rozejm Boży**: zakaz walk w określone dni tygodnia i okresy liturgiczne.
+
+      Promował ideał **rycerza chrześcijańskiego** (*miles Christi*): obrońcy Kościoła, wdów i sierot. Wojowniczość rycerstwa miała zostać skierowana przeciw niewiernym, co przygotowało grunt pod krucjaty.
+
+  - id: hist-07-017
+    type: pairs
+    cke: VII.2
+    info: hist-07-016
+    difficulty: 2
+    prompt: Połącz pojęcie z jego znaczeniem.
+    pairs:
+      - [pokój Boży, 'ochrona bezbronnych i kościołów przed napaściami']
+      - [rozejm Boży, 'zakaz walk w określone dni i okresy']
+      - [miles Christi, 'rycerz walczący w obronie wiary i słabych']
+
+  - id: hist-07-018
+    type: mcq
+    cke: VII.2
+    info: hist-07-016
+    difficulty: 3
+    question: Jaki był związek między ruchem reformy Kościoła a ideą krucjat?
+    options:
+      - Kościół, ograniczając walki między chrześcijanami, kierował wojowniczość rycerstwa przeciw niewiernym
+      - Reforma znosiła celibat, więc rycerze mogli zostawać kapłanami
+      - Reformatorzy uważali każdą wojnę za grzech i potępiali wyprawy zbrojne
+      - Reforma oddała dowództwo nad rycerstwem cesarzowi
+    answer: 0
+    explanation: 'Pokój i rozejm Boży ograniczały przemoc w Europie, a ideał miles Christi uświęcał walkę w obronie wiary. Wyprawa przeciw niewiernym stała się dla rycerza drogą zbawienia.'
+
+  - id: hist-07-019
+    type: card
+    cke: VII.2
+    difficulty: 1
+    title: Synod w Clermont (1095)
+    body: |-
+      W **1095 r.** na synodzie w **Clermont** papież **Urban II** wezwał rycerstwo do wyprawy na pomoc chrześcijanom Wschodu i do wyzwolenia **Grobu Świętego** w Jerozolimie. Uczestnikom obiecał **odpust** (darowanie kar za grzechy).
+
+      Wezwanie pokazywało nową pozycję papiestwa po reformach: to papież, a nie cesarz, przewodził zbrojnemu wysiłkowi chrześcijan.
+
+  - id: hist-07-020
+    type: cloze
+    cke: VII.2
+    info: hist-07-019
+    difficulty: 1
+    text: 'Do pierwszej krucjaty wezwał papież [[Urban II|Urban]] na synodzie w Clermont w [[1095|1095 r.]] r.'
+
+  - id: hist-07-021
+    type: tf
+    cke: VII.2
+    info: hist-07-019
+    difficulty: 2
+    statement: 'Do pierwszej krucjaty wezwał cesarz Henryk IV, a papież jedynie poparł wyprawę.'
+    answer: false
+    explanation: 'Krucjatę ogłosił papież Urban II w Clermont (1095), co pokazywało przywództwo papiestwa w christianitas.'
+
+  - id: hist-07-022
+    type: card
+    cke: P.VII.2
+    difficulty: 2
+    title: Uwarunkowania krucjat
+    body: |-
+      - **Turcy seldżuccy** pokonali Bizancjum pod **Manzikertem (1071)**, opanowali Azję Mniejszą i Jerozolimę; cesarz **Aleksy I Komnen** prosił Zachód o pomoc,
+      - **papiestwo** chciało umocnić przywództwo w christianitas,
+      - **rycerstwo**: pobożność i obietnica odpustu, a także chęć zdobycia ziemi i łupów,
+      - **kupcy włoscy** liczyli na zyski z handlu ze Wschodem.
+
+  - id: hist-07-023
+    type: mcq
+    cke: P.VII.2
+    info: hist-07-022
+    difficulty: 2
+    question: Po której klęsce Bizancjum utraciło Azję Mniejszą na rzecz Turków, co skłoniło je później do proszenia Zachodu o pomoc?
+    options:
+      - klęska z Turkami seldżuckimi pod Manzikertem
+      - zdobycie Jerozolimy przez Saladyna
+      - złupienie Konstantynopola przez krzyżowców
+      - upadek Akki
+    answer: 0
+    explanation: 'Po klęsce pod Manzikertem (1071) Seldżucy opanowali Azję Mniejszą. Saladyn (1187), złupienie Konstantynopola (1204) i upadek Akki (1291) nastąpiły po I krucjacie.'
+
+  - id: hist-07-024
+    type: tf
+    cke: P.VII.2
+    info: hist-07-022
+    difficulty: 2
+    statement: 'Rycerzy do udziału w krucjatach skłaniała obok pobożności także chęć zdobycia ziemi i łupów.'
+    answer: true
+    explanation: 'Obok pobudek religijnych (odpust) ważna była nadzieja na zdobycie ziemi i bogactw na Wschodzie.'
+
+  - id: hist-07-025
+    type: card
+    cke: P.VII.2
+    difficulty: 2
+    title: Przebieg wypraw krzyżowych
+    body: |-
+      - **I krucjata (1096–1099)**: zdobycie Jerozolimy (1099), powstanie Królestwa Jerozolimskiego i innych państw krzyżowców,
+      - **1187**: sułtan **Saladyn** zdobył Jerozolimę,
+      - **III krucjata (1189–1192)**: Fryderyk Barbarossa, Ryszard Lwie Serce, Filip II August; Jerozolimy nie odzyskano,
+      - **IV krucjata**: w **1204 r.** krzyżowcy zdobyli i złupili **Konstantynopol**, tworząc Cesarstwo Łacińskie,
+      - **1291**: upadek **Akki**, ostatniej twierdzy krzyżowców w Ziemi Świętej.
+
+  - id: hist-07-026
+    type: order
+    cke: P.VII.2
+    info: hist-07-025
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - zdobycie Jerozolimy przez uczestników I krucjaty
+      - zdobycie Jerozolimy przez Saladyna
+      - zdobycie Konstantynopola przez krzyżowców
+      - upadek Akki
+    explanation: '1099, 1187, 1204, 1291.'
+
+  - id: hist-07-027
+    type: mcq
+    cke: P.VII.2
+    info: hist-07-025
+    difficulty: 2
+    question: Przeciw komu skierowała się w praktyce IV krucjata?
+    options:
+      - przeciw Bizancjum, którego stolicę krzyżowcy złupili w 1204 r.
+      - przeciw Saladynowi, który niedawno zdobył Jerozolimę
+      - przeciw Arabom na Półwyspie Iberyjskim
+      - przeciw pogańskim Prusom
+    answer: 0
+    explanation: 'Uczestnicy IV krucjaty zdobyli i złupili chrześcijański Konstantynopol, tworząc Cesarstwo Łacińskie.'
+
+  - id: hist-07-028
+    type: card
+    cke: P.VII.2
+    difficulty: 2
+    title: Skutki krucjat
+    body: |-
+      - rozwój **handlu lewantyńskiego**, bogacenie się Wenecji i Genui; napływ przypraw, jedwabiu, cukru,
+      - kontakt z kulturą arabską i bizantyjską,
+      - **osłabienie Bizancjum** (zwłaszcza po 1204 r.) i pogłębienie podziału między Kościołem wschodnim a zachodnim,
+      - powstanie **zakonów rycerskich**,
+      - pogromy Żydów w Europie,
+      - przeniesienie idei krucjaty na walkę z poganami i heretykami (np. w Prusach i nad Bałtykiem).
+
+  - id: hist-07-029
+    type: mcq
+    cke: P.VII.2
+    info: hist-07-028
+    difficulty: 2
+    question: Które miasta najbardziej skorzystały gospodarczo na wyprawach krzyżowych?
+    options:
+      - Wenecja i Genua
+      - Lubeka i Hamburg
+      - Paryż i Londyn
+      - Kraków i Wrocław
+    answer: 0
+    explanation: 'Włoskie miasta portowe przewoziły krzyżowców i rozwinęły handel lewantyński. Lubeka i Hamburg to ośrodki Hanzy na Bałtyku i Morzu Północnym.'
+
+  - id: hist-07-030
+    type: tf
+    cke: P.VII.2
+    info: hist-07-028
+    difficulty: 2
+    statement: 'Wyprawy krzyżowe zbliżyły do siebie Kościół wschodni i zachodni, łagodząc skutki schizmy.'
+    answer: false
+    explanation: 'Zwłaszcza złupienie Konstantynopola w 1204 r. pogłębiło wrogość między chrześcijanami Wschodu i Zachodu.'
+
+  - id: hist-07-031
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Benedyktyni i cystersi
+    body: |-
+      **Benedyktyni**: reguła św. **Benedykta z Nursji** (opactwo Monte Cassino, VI w.), zasada „módl się i pracuj” (*ora et labora*). Prowadzili szkoły i skryptoria, przechowali dorobek antyku.
+
+      **Cystersi**: zakon z **Cîteaux** (1098), rozwinięty przez św. **Bernarda z Clairvaux**. Surowa reguła, praca fizyczna, wzorowe gospodarstwa rolne. Zakładali klasztory na terenach mało zagospodarowanych i szerzyli nowe metody uprawy, także w Polsce.
+
+  - id: hist-07-032
+    type: mcq
+    cke: VII.3
+    info: hist-07-031
+    difficulty: 2
+    question: Z którym zakonem wiąże się przede wszystkim szerzenie nowoczesnych metod gospodarki rolnej w średniowiecznej Europie, także na ziemiach polskich?
+    options:
+      - z cystersami
+      - z dominikanami
+      - z templariuszami
+      - z franciszkanami
+    answer: 0
+    explanation: 'Cystersi łączyli modlitwę z pracą fizyczną i prowadzili wzorowe gospodarstwa. Dominikanie i franciszkanie działali w miastach, templariusze byli zakonem rycerskim.'
+
+  - id: hist-07-033
+    type: cloze
+    cke: VII.3
+    info: hist-07-031
+    difficulty: 1
+    text: 'Zasada reguły benedyktyńskiej brzmi: „módl się i [[pracuj]]”.'
+
+  - id: hist-07-034
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Zakony rycerskie
+    body: |-
+      Powstały w okresie krucjat; zakonnicy składali śluby zakonne i walczyli z niewiernymi, opiekowali się pielgrzymami i chorymi:
+      - **joannici** (szpitalnicy),
+      - **templariusze**: rozwiązani na początku XIV w. z inicjatywy króla Francji Filipa IV Pięknego,
+      - **krzyżacy** (Zakon Szpitala Najświętszej Marii Panny Domu Niemieckiego): powstali w Akce podczas III krucjaty, a w 1198 r. stali się zakonem rycerskim; później przenieśli działalność nad Bałtyk.
+
+  - id: hist-07-035
+    type: tf
+    cke: VII.3
+    info: hist-07-034
+    difficulty: 2
+    statement: 'Zakon krzyżacki powstał w Ziemi Świętej w okresie wypraw krzyżowych.'
+    answer: true
+    explanation: 'Krzyżacy powstali w Akce podczas III krucjaty (jako bractwo szpitalne), w 1198 r. przekształcili się w zakon rycerski.'
+
+  - id: hist-07-036
+    type: mcq
+    cke: VII.3
+    info: hist-07-034
+    difficulty: 2
+    question: Który zakon rycerski został rozwiązany na początku XIV w. z inicjatywy króla Francji Filipa IV Pięknego?
+    options:
+      - templariusze
+      - joannici
+      - krzyżacy
+      - cystersi
+    answer: 0
+    explanation: 'Templariuszy rozwiązano na początku XIV w. Joannici i krzyżacy działali dalej, a cystersi nie byli zakonem rycerskim.'
+
+  - id: hist-07-037
+    type: card
+    cke: VII.3
+    difficulty: 2
+    title: Zakony żebracze
+    body: |-
+      Powstały na początku XIII w. i działały głównie w **miastach**, utrzymując się z jałmużny:
+      - **franciszkanie**: założeni przez **Franciszka z Asyżu**; ideał ubóstwa, kaznodziejstwo, opieka nad ubogimi,
+      - **dominikanie** (Zakon Kaznodziejski): założeni przez **Dominika Guzmana**; kaznodziejstwo, walka z herezjami (inkwizycja), działalność na uniwersytetach (np. **Tomasz z Akwinu**).
+
+  - id: hist-07-038
+    type: mcq
+    cke: VII.3
+    info: hist-07-037
+    difficulty: 2
+    question: Kto założył zakon dominikanów (Zakon Kaznodziejski)?
+    options:
+      - Dominik Guzman
+      - Franciszek z Asyżu
+      - Benedykt z Nursji
+      - Tomasz z Akwinu
+    answer: 0
+    explanation: 'Dominikanów założył Dominik Guzman. Franciszek z Asyżu założył franciszkanów, Benedykt z Nursji był twórcą reguły benedyktyńskiej, a Tomasz z Akwinu był dominikaninem, uczonym na uniwersytecie.'
+
+  - id: hist-07-039
+    type: tf
+    cke: VII.3
+    info: hist-07-037
+    difficulty: 2
+    statement: 'Zakony żebracze zakładały klasztory głównie na odludziu, z dala od miast.'
+    answer: false
+    explanation: 'Franciszkanie i dominikanie działali przede wszystkim w miastach, wśród mieszczan i ubogich. Na odludziu osiedlali się np. cystersi.'
+
+  - id: hist-07-040
+    type: card
+    cke: VII.3
+    difficulty: 3
+    title: Rola zakonów w średniowieczu
+    body: |-
+      - **religijna**: misje, kaznodziejstwo, duszpasterstwo w miastach,
+      - **kulturalna**: skryptoria, szkoły, biblioteki, wykładowcy uniwersytetów,
+      - **gospodarcza**: zagospodarowanie nieużytków, nowe metody uprawy (cystersi),
+      - **społeczna**: szpitale, opieka nad ubogimi i pielgrzymami,
+      - **militarna**: zakony rycerskie w Ziemi Świętej, na Półwyspie Iberyjskim i nad Bałtykiem.
+
+      Negatywnie ocenia się np. udział w prześladowaniu heretyków (inkwizycja) i podboje zakonu krzyżackiego.
+
+  - id: hist-07-041
+    type: pairs
+    cke: VII.3
+    info: hist-07-040
+    difficulty: 2
+    prompt: Połącz dziedzinę z przykładem działalności zakonów.
+    pairs:
+      - [kultura, 'przepisywanie ksiąg w skryptoriach']
+      - [gospodarka, 'zagospodarowanie nieużytków przez cystersów']
+      - [opieka społeczna, 'prowadzenie szpitali']
+      - [działalność militarna, 'walka zakonów rycerskich z niewiernymi']
+
+  - id: hist-07-042
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Uwarunkowania rekonkwisty
+    body: |-
+      W **711 r.** Arabowie i Berberowie podbili niemal cały Półwysep Iberyjski. Na północy przetrwały chrześcijańskie państewka (Asturia, potem m.in. **Kastylia, Aragonia, Nawarra, Portugalia**).
+
+      Rekonkwistę ułatwiły:
+      - rozpad kalifatu Kordoby (1031) na małe państwa (taify),
+      - idea krucjaty i wsparcie papiestwa, przybywanie rycerzy z całej Europy, zakony rycerskie.
+
+      Ważne etapy: zdobycie **Toledo (1085)**, zwycięstwo pod **Las Navas de Tolosa (1212)**.
+
+  - id: hist-07-043
+    type: mcq
+    cke: VII.4
+    info: hist-07-042
+    difficulty: 2
+    question: Co ułatwiło chrześcijanom postępy rekonkwisty w XI w.?
+    options:
+      - rozpad kalifatu Kordoby na małe państwa
+      - zjednoczenie Kastylii i Aragonii
+      - przybycie do Hiszpanii Turków seldżuckich
+      - upadek Królestwa Jerozolimskiego
+    answer: 0
+    explanation: 'Po 1031 r. kalifat Kordoby rozpadł się na taify, co osłabiło muzułmanów. Kastylia i Aragonia połączyły się dopiero w XV w.'
+
+  - id: hist-07-044
+    type: cloze
+    cke: VII.4
+    info: hist-07-042
+    difficulty: 1
+    text: 'Podbój Półwyspu Iberyjskiego przez Arabów rozpoczął się w [[711|711 r.]] r.'
+
+  - id: hist-07-045
+    type: card
+    cke: VII.4
+    difficulty: 2
+    title: Zakończenie i skutki rekonkwisty
+    body: |-
+      Małżeństwo **Izabeli Kastylijskiej i Ferdynanda Aragońskiego** (1469), zwanych Królami Katolickimi, połączyło dwa najsilniejsze państwa. W **1492 r.** zdobyli **Grenadę**, ostatnie państwo muzułmańskie na półwyspie.
+
+      Skutki:
+      - zjednoczenie Hiszpanii i silna władza królewska,
+      - wypędzenie Żydów (1492), działalność inkwizycji hiszpańskiej (od 1478 r.),
+      - przenikanie do Europy dorobku arabskiego (tłumaczenia w Toledo).
+
+  - id: hist-07-046
+    type: mcq
+    cke: VII.4
+    info: hist-07-045
+    difficulty: 1
+    question: Które wydarzenie zakończyło rekonkwistę?
+    options:
+      - zdobycie Grenady w 1492 r.
+      - zdobycie Toledo w 1085 r.
+      - bitwa pod Las Navas de Tolosa w 1212 r.
+      - bitwa pod Poitiers w 732 r.
+    answer: 0
+    explanation: 'Grenada była ostatnim państwem muzułmańskim na Półwyspie Iberyjskim. Toledo i Las Navas de Tolosa to wcześniejsze etapy rekonkwisty, Poitiers dotyczy Franków.'
+
+  - id: hist-07-047
+    type: tf
+    cke: VII.4
+    info: hist-07-045
+    difficulty: 2
+    statement: 'W roku zakończenia rekonkwisty Królowie Katoliccy wydali nakaz wypędzenia Żydów z Hiszpanii.'
+    answer: true
+    explanation: 'W 1492 r. zdobyto Grenadę i nakazano Żydom przyjęcie chrztu albo opuszczenie kraju.'

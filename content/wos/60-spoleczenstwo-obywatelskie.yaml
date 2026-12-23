@@ -1,0 +1,643 @@
+# WOS (rozszerzony), dział VI: społeczeństwo obywatelskie.
+# Stan prawny: grudzień 2026.
+id: wos-spoleczenstwo-obywatelskie
+subject: wos
+title: Społeczeństwo obywatelskie
+cke: VI. Społeczeństwo obywatelskie
+order: 60
+items:
+  # VI.1
+  - id: wos-06-001
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Społeczeństwo obywatelskie
+    body: |-
+      **Społeczeństwo obywatelskie** to niezależna od państwa, aktywna wspólnota obywateli, którzy potrafią się **samoorganizować** i działać na rzecz wspólnych celów. Przejawia się w stowarzyszeniach, fundacjach, inicjatywach lokalnych i nieformalnych ruchach.
+
+      Jego podstawą są **kapitał społeczny** i wzajemne **zaufanie**, a także świadomość obywatelska.
+
+      Konstytucja (art. 12) gwarantuje wolność tworzenia **związków zawodowych, stowarzyszeń, ruchów obywatelskich, fundacji** i innych dobrowolnych zrzeszeń.
+
+  - id: wos-06-002
+    type: mcq
+    cke: VI.1
+    info: wos-06-001
+    difficulty: 2
+    question: Która cecha jest istotą społeczeństwa obywatelskiego?
+    options:
+      - kierowanie aktywnością obywateli przez administrację państwową
+      - dobrowolna samoorganizacja obywateli niezależna od państwa
+      - obowiązkowa przynależność do organizacji społecznych
+      - działalność nastawiona przede wszystkim na zysk
+    answer: 1
+    explanation: 'Społeczeństwo obywatelskie to niezależna od państwa wspólnota obywateli, którzy z własnej inicjatywy samoorganizują się i działają na rzecz wspólnych celów.'
+
+  - id: wos-06-003
+    type: tf
+    cke: VI.1
+    info: wos-06-001
+    difficulty: 2
+    statement: Konstytucja RP gwarantuje wolność tworzenia i działania stowarzyszeń, ruchów obywatelskich i fundacji.
+    answer: true
+    explanation: 'Gwarantuje to art. 12 Konstytucji, obok wolności tworzenia związków zawodowych i organizacji rolników.'
+
+  - id: wos-06-004
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Tradycje I Rzeczypospolitej
+    body: |-
+      Korzenie polskiej aktywności obywatelskiej sięgają **demokracji szlacheckiej**:
+      - szlachta jako **naród polityczny** współrządziła państwem przez **sejmiki** i **sejm**,
+      - **konfederacje**: czasowe związki szlachty (także duchownych, miast lub wojska) zawiązywane dla osiągnięcia określonego celu, w których decydowała większość głosów,
+      - zasada **samorządności**,
+      - **Komisja Edukacji Narodowej** (1773), powołana przez Sejm.
+
+      Słabością był wąski krąg uczestników: z życia politycznego wyłączeni byli chłopi i w dużej mierze mieszczanie.
+
+  - id: wos-06-005
+    type: tf
+    cke: VI.1
+    info: wos-06-004
+    difficulty: 2
+    statement: W I Rzeczypospolitej w życiu politycznym uczestniczyli na równych prawach szlachta, mieszczanie i chłopi.
+    answer: false
+    explanation: 'Naród polityczny stanowiła szlachta; chłopi byli wyłączeni z polityki, a mieszczanie mieli bardzo ograniczone prawa.'
+
+  - id: wos-06-006
+    type: mcq
+    cke: VI.1
+    info: wos-06-004
+    difficulty: 2
+    question: Który element demokracji szlacheckiej był przejawem samoorganizacji szlachty w celu osiągnięcia określonego celu politycznego?
+    options:
+      - konfederacja
+      - pańszczyzna
+      - liberum veto
+      - wolna elekcja
+    answer: 0
+    explanation: 'Konfederacja była czasowym związkiem szlachty (czasem też duchownych, miast lub wojska) zawiązywanym dla osiągnięcia określonego celu.'
+
+  - id: wos-06-007
+    type: card
+    cke: VI.1
+    difficulty: 2
+    title: Praca organiczna w XIX w.
+    body: |-
+      **Praca organiczna** to program wzmacniania polskiego społeczeństwa pod zaborami drogą **legalnej, pokojowej pracy** gospodarczej, oświatowej i społecznej (zamiast powstań). **Praca u podstaw** oznaczała oświatę i pomoc dla warstw najuboższych, zwłaszcza chłopów.
+
+      Przykłady:
+      - **Wielkopolska**: **Karol Marcinkowski** (Bazar Poznański, Towarzystwo Naukowej Pomocy dla młodzieży), **Hipolit Cegielski** (fabryka maszyn rolniczych), ks. **Piotr Wawrzyniak** (spółdzielczość, banki ludowe),
+      - prekursorem był **Stanisław Staszic**: Hrubieszowskie Towarzystwo Rolnicze (1816), fundacja o charakterze spółdzielczym.
+
+  - id: wos-06-008
+    type: pairs
+    cke: VI.1
+    info: wos-06-007
+    difficulty: 2
+    prompt: Połącz postać z jej dokonaniem w ramach pracy organicznej.
+    pairs:
+      - ['Karol Marcinkowski', 'Bazar Poznański i Towarzystwo Naukowej Pomocy']
+      - ['Hipolit Cegielski', 'fabryka maszyn rolniczych w Poznaniu']
+      - ['ks. Piotr Wawrzyniak', 'rozwój spółdzielczości i banków ludowych']
+      - ['Stanisław Staszic', 'Hrubieszowskie Towarzystwo Rolnicze']
+
+  - id: wos-06-009
+    type: mcq
+    cke: VI.1
+    info: wos-06-007
+    difficulty: 2
+    question: Na czym polegał program pracy organicznej?
+    options:
+      - na przygotowywaniu powstania zbrojnego przeciw zaborcom
+      - na legalnym wzmacnianiu gospodarki, oświaty i życia społecznego pod zaborami
+      - na współpracy z zaborcami w zamian za autonomię
+      - na emigracji elit i działaniach dyplomatycznych za granicą
+    answer: 1
+    explanation: 'Organicznicy uważali, że najpierw trzeba wzmocnić społeczeństwo (gospodarkę, oświatę, organizacje) legalnymi, pokojowymi metodami.'
+
+  # VI.2
+  - id: wos-06-010
+    type: card
+    cke: VI.2
+    difficulty: 1
+    title: Społeczeństwo obywatelskie we współczesnej Polsce
+    body: |-
+      Przykłady:
+      - **Wielka Orkiestra Świątecznej Pomocy** (fundacja od 1993 r., współzałożyciel Jerzy Owsiak): coroczne finały i zbiórki na sprzęt medyczny,
+      - **Szlachetna Paczka**: pomoc rodzinom w potrzebie, oparta na pracy wolontariuszy,
+      - **Polska Akcja Humanitarna** (założona w 1992 r. przez Janinę Ochojską),
+      - **budżet obywatelski**, konsultacje społeczne, inicjatywy lokalne,
+      - **wolontariat** i masowa pomoc obywateli dla uchodźców z Ukrainy w 2022 r.,
+      - organizacje strażnicze (*watchdog*) kontrolujące władzę publiczną.
+
+  - id: wos-06-011
+    type: tf
+    cke: VI.2
+    info: wos-06-010
+    difficulty: 1
+    statement: Wielka Orkiestra Świątecznej Pomocy jest instytucją rządową finansowaną z budżetu państwa.
+    answer: false
+    explanation: 'WOŚP to organizacja pozarządowa (fundacja), która zbiera pieniądze od darczyńców; jest przykładem społeczeństwa obywatelskiego.'
+
+  - id: wos-06-012
+    type: mcq
+    cke: VI.2
+    info: wos-06-010
+    difficulty: 1
+    question: Kto był współzałożycielem i wieloletnim prezesem fundacji Wielka Orkiestra Świątecznej Pomocy?
+    options:
+      - Janina Ochojska
+      - Jerzy Owsiak
+      - Jacek Kuroń
+      - Marek Kotański
+    answer: 1
+    explanation: 'Jerzy Owsiak współzałożył WOŚP i był jej prezesem; Janina Ochojska założyła Polską Akcję Humanitarną.'
+
+  - id: wos-06-013
+    type: card
+    cke: VI.2
+    difficulty: 2
+    title: Budżet obywatelski i inicjatywa lokalna
+    body: |-
+      **Budżet obywatelski** (partycypacyjny): mieszkańcy w **bezpośrednim głosowaniu** co roku decydują o części wydatków gminy, wybierając zgłoszone przez siebie projekty. Jest szczególną formą konsultacji społecznych. W **miastach na prawach powiatu** jest **obowiązkowy** i wynosi co najmniej **0,5%** wydatków gminy.
+
+      **Inicjatywa lokalna**: mieszkańcy (bezpośrednio lub przez organizację) składają wniosek, by **wspólnie z samorządem** zrealizować zadanie publiczne (np. remont placu zabaw), wnosząc m.in. własną pracę społeczną.
+
+  - id: wos-06-014
+    type: mcq
+    cke: VI.2
+    info: wos-06-013
+    difficulty: 2
+    question: W których gminach utworzenie budżetu obywatelskiego jest obowiązkowe?
+    options:
+      - we wszystkich gminach
+      - w gminach wiejskich
+      - w miastach na prawach powiatu
+      - tylko w Warszawie
+    answer: 2
+    explanation: 'Ustawa o samorządzie gminnym nakłada obowiązek budżetu obywatelskiego (co najmniej 0,5% wydatków) na miasta na prawach powiatu; inne gminy mogą go tworzyć dobrowolnie.'
+
+  - id: wos-06-015
+    type: tf
+    cke: VI.2
+    info: wos-06-013
+    difficulty: 2
+    statement: Inicjatywa lokalna polega na tym, że mieszkańcy wspólnie z samorządem realizują zadanie publiczne, wnosząc m.in. własną pracę.
+    answer: true
+    explanation: 'To forma współpracy samorządu z mieszkańcami; kryteria oceny wniosków uwzględniają przede wszystkim wkład pracy społecznej.'
+
+  # VI.3
+  - id: wos-06-016
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Organizacje pozarządowe (trzeci sektor)
+    body: |-
+      **Organizacje pozarządowe** (NGO) według ustawy o działalności pożytku publicznego i o wolontariacie to podmioty, które:
+      - **nie należą do sektora finansów publicznych** (nie są częścią administracji),
+      - **nie działają dla zysku**,
+      - np. **stowarzyszenia i fundacje**.
+
+      Tworzą **trzeci sektor**, obok **pierwszego** (państwo i samorząd) i **drugiego** (rynek, firmy). Do partii politycznych, związków zawodowych, organizacji pracodawców i samorządów zawodowych nie stosuje się przepisów ustawy o działalności pożytku publicznego (dział II).
+
+  - id: wos-06-017
+    type: pairs
+    cke: VI.3
+    info: wos-06-016
+    difficulty: 1
+    prompt: Przyporządkuj podmiot do sektora.
+    pairs:
+      - ['urząd gminy', 'pierwszy sektor (publiczny)']
+      - ['spółka produkująca meble', 'drugi sektor (rynkowy)']
+      - ['stowarzyszenie miłośników przyrody', 'trzeci sektor (pozarządowy)']
+
+  - id: wos-06-018
+    type: tf
+    cke: VI.3
+    info: wos-06-016
+    difficulty: 2
+    statement: Organizacja pozarządowa nie może działać w celu osiągnięcia zysku.
+    answer: true
+    explanation: 'Działanie nie dla zysku to jeden z warunków ustawowej definicji organizacji pozarządowej (obok niebycia częścią sektora finansów publicznych).'
+
+  - id: wos-06-019
+    type: card
+    cke: VI.3
+    difficulty: 2
+    title: Kierunki i formy działania NGO
+    body: |-
+      **Kierunki** (dziedziny): według badań Stowarzyszenia Klon/Jawor najczęstszym obszarem działania jest **sport, turystyka, rekreacja i hobby**; inne to m.in. **kultura**, **edukacja**, **usługi socjalne** i pomoc społeczna, **ochrona zdrowia**, **ochrona środowiska**, rozwój lokalny, prawa człowieka.
+
+      **Formy działania**: wolontariat, **zbiórki publiczne**, kampanie społeczne, rzecznictwo (wpływanie na prawo i decyzje władz), działalność **strażnicza** (*watchdog*: kontrola władzy), realizacja **zadań publicznych zlecanych przez samorząd** (w otwartych konkursach ofert, z dotacją).
+
+  - id: wos-06-020
+    type: mcq
+    cke: VI.3
+    info: wos-06-019
+    difficulty: 2
+    question: Fundacja monitoruje, czy władze udostępniają informację publiczną, i nagłaśnia nieprawidłowości. To działalność
+    options:
+      - charytatywna.
+      - strażnicza (watchdog).
+      - gospodarcza.
+      - sportowa.
+    answer: 1
+    explanation: 'Organizacje strażnicze kontrolują działanie władz publicznych i bronią praw obywateli.'
+
+  - id: wos-06-021
+    type: tf
+    cke: VI.3
+    info: wos-06-019
+    difficulty: 2
+    statement: Samorząd może zlecić organizacji pozarządowej realizację zadania publicznego i przekazać jej na to dotację.
+    answer: true
+    explanation: 'Organy administracji wspierają lub powierzają organizacjom pozarządowym realizację zadań publicznych, co do zasady po otwartym konkursie ofert (art. 11 ustawy o działalności pożytku publicznego).'
+
+  - id: wos-06-022
+    type: mcq
+    cke: VI.3
+    info: wos-06-019
+    difficulty: 2
+    question: W jakiej dziedzinie działa w Polsce najwięcej organizacji pozarządowych?
+    options:
+      - sport, turystyka i rekreacja
+      - ochrona praw człowieka
+      - działalność religijna
+      - pomoc międzynarodowa
+    answer: 0
+    explanation: 'Badania Stowarzyszenia Klon/Jawor pokazują, że najczęstszym obszarem działania organizacji jest sport, turystyka, rekreacja i hobby.'
+
+  # VI.4
+  - id: wos-06-023
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Stowarzyszenie
+    body: |-
+      **Stowarzyszenie** (Prawo o stowarzyszeniach z 1989 r.) to **dobrowolne, samorządne, trwałe zrzeszenie o celach niezarobkowych**. Opiera się na **członkach** i ich pracy społecznej.
+
+      **Stowarzyszenie rejestrowe**: zakłada je co najmniej **7 osób**, które uchwalają **statut** i wybierają komitet założycielski lub władze. Uzyskuje **osobowość prawną** z chwilą **wpisu do Krajowego Rejestru Sądowego** (KRS). Może prowadzić działalność gospodarczą, a dochód przeznacza na cele statutowe.
+
+      Nadzór sprawuje **starosta** (nad stowarzyszeniami jednostek samorządu: wojewoda).
+
+  - id: wos-06-024
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Stowarzyszenie zwykłe
+    body: |-
+      **Stowarzyszenie zwykłe** to uproszczona forma stowarzyszenia:
+      - zakładają je co najmniej **3 osoby**, które uchwalają **regulamin działalności**,
+      - powstaje z chwilą **wpisu do ewidencji** prowadzonej przez **starostę** (nie do KRS),
+      - **nie ma osobowości prawnej**,
+      - nie może prowadzić działalności gospodarczej, tworzyć oddziałów ani zrzeszać osób prawnych,
+      - utrzymuje się ze składek, darowizn, dotacji i zbiórek.
+
+  - id: wos-06-025
+    type: mcq
+    cke: VI.4
+    info: wos-06-024
+    difficulty: 2
+    question: Trzy osoby chcą szybko założyć klub miłośników szachów, bez wpisu do KRS. Jaką formę mogą wybrać i jakie ograniczenie je obowiązuje?
+    options:
+      - stowarzyszenie zwykłe, które nie może prowadzić działalności gospodarczej
+      - stowarzyszenie rejestrowe, które nie może przyjmować darowizn
+      - fundację, która nie może mieć statutu
+      - stowarzyszenie zwykłe, które musi mieć co najmniej 7 członków
+    answer: 0
+    explanation: 'Stowarzyszenie zwykłe zakładają co najmniej 3 osoby i wpisuje się je do ewidencji starosty; nie ma osobowości prawnej i nie może prowadzić działalności gospodarczej. 7 założycieli i wpis do KRS dotyczą stowarzyszenia rejestrowego.'
+
+  - id: wos-06-026
+    type: mcq
+    cke: VI.4
+    info: wos-06-023
+    difficulty: 2
+    question: Z jaką chwilą stowarzyszenie rejestrowe uzyskuje osobowość prawną?
+    options:
+      - z chwilą uchwalenia statutu przez założycieli
+      - z chwilą wpisu do Krajowego Rejestru Sądowego
+      - z chwilą zatwierdzenia przez wojewodę
+      - z chwilą przyjęcia setnego członka
+    answer: 1
+    explanation: 'Stowarzyszenie uzyskuje osobowość prawną i może rozpocząć działalność po wpisie do KRS.'
+
+  - id: wos-06-027
+    type: cloze
+    cke: VI.4
+    info: wos-06-023
+    difficulty: 1
+    text: 'Stowarzyszenie rejestrowe może założyć co najmniej [[7|siedem|siedmiu]] osób, a stowarzyszenie zwykłe co najmniej [[3|trzy|trzech]] osoby.'
+
+  - id: wos-06-028
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Fundacja
+    body: |-
+      **Fundacja** (ustawa o fundacjach z 1984 r.) to wyodrębniony **majątek** przeznaczony przez **fundatora** na cel **społecznie lub gospodarczo użyteczny** (np. ochrona zdrowia, nauka, oświata, kultura, pomoc społeczna, ochrona środowiska).
+      - fundator (osoba fizyczna lub prawna) składa **oświadczenie woli w formie aktu notarialnego** (albo w testamencie), wskazując cel i majątek, i nadaje **statut**,
+      - fundacja opiera się na **majątku**, a nie na członkach (jak stowarzyszenie); kieruje nią **zarząd**,
+      - uzyskuje osobowość prawną z chwilą **wpisu do KRS**,
+      - może prowadzić działalność gospodarczą służącą jej celom.
+
+  - id: wos-06-029
+    type: mcq
+    cke: VI.4
+    info: wos-06-028
+    difficulty: 2
+    question: Czym fundacja różni się od stowarzyszenia?
+    options:
+      - Fundacja nie ma osobowości prawnej.
+      - Fundację tworzy majątek przeznaczony przez fundatora na cel, a nie zrzeszenie członków.
+      - Fundacja może działać tylko w celu osiągnięcia zysku.
+      - Fundację rejestruje starosta, a stowarzyszenie sąd.
+    answer: 1
+    explanation: 'Podstawą stowarzyszenia są członkowie, a fundacji majątek i cel określony przez fundatora. Obie formy uzyskują osobowość prawną po wpisie do KRS.'
+
+  - id: wos-06-030
+    type: tf
+    cke: VI.4
+    info: wos-06-028
+    difficulty: 2
+    statement: Oświadczenie woli o ustanowieniu fundacji wymaga formy aktu notarialnego, chyba że fundację ustanowiono w testamencie.
+    answer: true
+    explanation: 'Tak stanowi ustawa o fundacjach (art. 3).'
+
+  - id: wos-06-031
+    type: card
+    cke: VI.4
+    difficulty: 2
+    title: Organizacja pożytku publicznego (OPP)
+    body: |-
+      **Status OPP** to nie odrębna forma prawna, lecz **status**, który może uzyskać np. stowarzyszenie lub fundacja (ustawa z 2003 r. o działalności pożytku publicznego i o wolontariacie). Warunki m.in.:
+      - działalność pożytku publicznego prowadzona nieprzerwanie **co najmniej 2 lata**, na rzecz ogółu lub grupy w trudnej sytuacji,
+      - nadwyżka przychodów przeznaczana na tę działalność,
+      - **kolegialny organ kontroli** odrębny od zarządu,
+      - publikowanie sprawozdań.
+
+      Status uzyskuje się przez **wpis do KRS**. OPP może otrzymywać **1,5% podatku dochodowego** od osób fizycznych, przekazywane przez podatników w zeznaniu rocznym.
+
+  - id: wos-06-032
+    type: mcq
+    cke: VI.4
+    info: wos-06-031
+    difficulty: 2
+    question: Jaki przywilej ma organizacja pożytku publicznego?
+    options:
+      - może otrzymywać 1,5% podatku dochodowego przekazywane przez podatników
+      - nie musi składać żadnych sprawozdań
+      - jest finansowana w całości z budżetu państwa
+      - może wystawiać kandydatów w wyborach do Sejmu
+    answer: 0
+    explanation: 'Podatnik PIT może przekazać 1,5% swojego podatku wybranej OPP; w zamian OPP musi m.in. publikować sprawozdania.'
+
+  - id: wos-06-033
+    type: tf
+    cke: VI.4
+    info: wos-06-031
+    difficulty: 2
+    statement: Nowo założone stowarzyszenie może od razu uzyskać status organizacji pożytku publicznego.
+    answer: false
+    explanation: 'Warunkiem jest prowadzenie działalności pożytku publicznego nieprzerwanie przez co najmniej 2 lata.'
+
+  - id: wos-06-034
+    type: cloze
+    cke: VI.4
+    info: wos-06-031
+    difficulty: 2
+    text: 'Status organizacji pożytku publicznego może uzyskać organizacja, która prowadzi działalność pożytku publicznego nieprzerwanie co najmniej [[2|dwa]] lata; podatnicy mogą jej przekazać [[1,5|1.5]]% podatku dochodowego.'
+
+  # VI.5
+  - id: wos-06-035
+    type: card
+    cke: VI.5
+    difficulty: 2
+    title: Projekt działań na rzecz wspólnoty lokalnej
+    body: |-
+      Kluczowe elementy projektu społecznego:
+      - **diagnoza** problemu i potrzeb grupy docelowej (np. ankieta wśród mieszkańców),
+      - **cele** mierzalne, realne i określone w czasie,
+      - **metody działania** dopasowane do celu,
+      - **harmonogram**,
+      - zaplanowane **produkty i rezultaty**,
+      - potrzebne **zasoby** i **budżet** (źródła finansowania to np. budżet obywatelski, inicjatywa lokalna, dotacja samorządu).
+
+  - id: wos-06-037
+    type: tf
+    cke: VI.5
+    info: wos-06-035
+    difficulty: 1
+    statement: Planowanie projektu społecznego zaczyna się od ustalenia budżetu, a diagnozę potrzeb przeprowadza się dopiero po zakończeniu działań.
+    answer: false
+    explanation: 'Projekt zaczyna się od diagnozy problemu i potrzeb grupy docelowej; na jej podstawie ustala się cele, metody, harmonogram i budżet.'
+
+  # VI.6
+  - id: wos-06-038
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Spółdzielnia
+    body: |-
+      **Spółdzielnia** (Prawo spółdzielcze z 1982 r.) to **dobrowolne zrzeszenie nieograniczonej liczby osób**, o zmiennym składzie i zmiennym funduszu udziałowym, które **w interesie swoich członków** prowadzi **wspólną działalność gospodarczą**.
+
+      - założycieli: co najmniej **10 osób fizycznych** (albo 3 osoby prawne),
+      - organy: **walne zgromadzenie** (najwyższe), **rada nadzorcza**, **zarząd**,
+      - zasada **„jeden członek, jeden głos”**, bez względu na liczbę udziałów,
+      - może też prowadzić działalność społeczną i oświatowo-kulturalną.
+
+  - id: wos-06-039
+    type: mcq
+    cke: VI.6
+    info: wos-06-038
+    difficulty: 2
+    question: Czym spółdzielnia różni się od spółki akcyjnej w podejmowaniu decyzji?
+    options:
+      - W spółdzielni każdy członek ma jeden głos, niezależnie od liczby udziałów.
+      - W spółdzielni decyduje wyłącznie zarząd.
+      - W spółdzielni liczba głosów zależy od wartości wniesionych udziałów.
+      - Spółdzielnia nie ma walnego zgromadzenia.
+    answer: 0
+    explanation: 'Zasada „jeden członek, jeden głos” to podstawa demokracji spółdzielczej; w spółce akcyjnej liczba głosów zależy od liczby akcji.'
+
+  - id: wos-06-040
+    type: tf
+    cke: VI.6
+    info: wos-06-038
+    difficulty: 2
+    statement: Spółdzielnia prowadzi działalność gospodarczą w interesie swoich członków.
+    answer: true
+    explanation: 'Tak definiuje spółdzielnię art. 1 Prawa spółdzielczego.'
+
+  - id: wos-06-041
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Zasady i tradycja spółdzielczości
+    body: |-
+      Za początek nowoczesnej spółdzielczości uznaje się **Stowarzyszenie Sprawiedliwych Pionierów z Rochdale** w Anglii (1844).
+
+      Zasady spółdzielcze (Międzynarodowy Związek Spółdzielczy): **dobrowolne i otwarte członkostwo**, **demokratyczna kontrola** członków, ekonomiczne uczestnictwo członków, **autonomia i niezależność**, kształcenie i informacja, **współpraca między spółdzielniami**, troska o społeczność lokalną.
+
+      Spółdzielczość łączy cel gospodarczy ze społecznym (spółdzielnia może prowadzić także działalność społeczną i oświatowo-kulturalną).
+
+  - id: wos-06-042
+    type: cloze
+    cke: VI.6
+    info: wos-06-041
+    difficulty: 2
+    text: 'Za początek nowoczesnej spółdzielczości uznaje się stowarzyszenie pionierów z angielskiego miasta [[Rochdale]] (1844).'
+
+  - id: wos-06-043
+    type: tf
+    cke: VI.6
+    info: wos-06-041
+    difficulty: 2
+    statement: Celem spółdzielni jest przede wszystkim wypracowanie jak największego zysku dla zewnętrznych inwestorów.
+    answer: false
+    explanation: 'Spółdzielnia prowadzi działalność gospodarczą w interesie swoich członków i podlega ich demokratycznej kontroli.'
+
+  - id: wos-06-044
+    type: card
+    cke: VI.6
+    difficulty: 2
+    title: Rodzaje spółdzielni w Polsce
+    body: |-
+      - **mieszkaniowe**: budują mieszkania i zarządzają nimi,
+      - **spożywców** (np. sieć „Społem”): prowadzą sklepy,
+      - **pracy**: wspólne przedsiębiorstwo oparte na **osobistej pracy członków**,
+      - **rolnicze**: produkcji rolnej, kółek rolniczych (usługi dla rolnictwa),
+      - **spółdzielcze kasy oszczędnościowo-kredytowe** (SKOK): członkowie gromadzą oszczędności i udzielają sobie pożyczek,
+      - **socjalne**: oparte na osobistej pracy członków, służą ich **reintegracji społecznej i zawodowej**.
+
+  - id: wos-06-045
+    type: pairs
+    cke: VI.6
+    info: wos-06-044
+    difficulty: 2
+    prompt: Połącz rodzaj spółdzielni z jej działalnością.
+    pairs:
+      - ['spółdzielnia mieszkaniowa', 'budowa mieszkań i zarządzanie budynkami']
+      - ['spółdzielnia socjalna', 'reintegracja społeczna i zawodowa osób zagrożonych wykluczeniem']
+      - ['spółdzielcza kasa oszczędnościowo-kredytowa', 'oszczędności i pożyczki dla członków']
+      - ['spółdzielnia spożywców', 'prowadzenie sklepów spożywczych']
+
+  - id: wos-06-046
+    type: mcq
+    cke: VI.6
+    info: wos-06-044
+    difficulty: 2
+    question: Grupa osób długotrwale bezrobotnych zakłada wspólne przedsiębiorstwo, by wrócić na rynek pracy. Jaki rodzaj spółdzielni tworzą?
+    options:
+      - mieszkaniową
+      - socjalną
+      - spożywców
+      - kredytową
+    answer: 1
+    explanation: 'Spółdzielnia socjalna opiera się na osobistej pracy członków i służy ich reintegracji społecznej i zawodowej, czyli powrotowi do życia społecznego i na rynek pracy.'
+
+  # VI.7
+  - id: wos-06-047
+    type: card
+    cke: VI.7
+    difficulty: 2
+    title: Związki zawodowe
+    body: |-
+      **Związek zawodowy** (ustawa z 1991 r.) to **dobrowolna i samorządna organizacja ludzi pracy**, powołana do reprezentowania i obrony ich **praw, interesów zawodowych i socjalnych**. Jest niezależny od pracodawców, administracji i samorządu.
+
+      - powstaje z mocy uchwały co najmniej **10 osób**, podlega **rejestracji w KRS**,
+      - **działania**: rokowania z pracodawcami, zawieranie **układów zbiorowych pracy**, opiniowanie przepisów, prowadzenie **sporów zbiorowych**, a w ostateczności **strajk**.
+
+      Konstytucja (art. 59) gwarantuje wolność zrzeszania się w związkach zawodowych i prawo do strajku.
+
+  - id: wos-06-048
+    type: tf
+    cke: VI.7
+    info: wos-06-047
+    difficulty: 2
+    statement: Strajk jest ostatecznym środkiem w sporze zbiorowym, po wyczerpaniu rokowań i mediacji.
+    answer: true
+    explanation: 'Strajk to ostateczność; najpierw prowadzi się rokowania, a potem mediacje z udziałem mediatora.'
+
+  - id: wos-06-049
+    type: mcq
+    cke: VI.7
+    info: wos-06-047
+    difficulty: 2
+    question: Ile co najmniej osób musi podjąć uchwałę o utworzeniu związku zawodowego?
+    options:
+      - '3'
+      - '7'
+      - '10'
+      - '15'
+    answer: 2
+    explanation: 'Ustawa o związkach zawodowych wymaga uchwały co najmniej 10 osób uprawnionych do tworzenia związków (7 osób wystarcza do założenia stowarzyszenia rejestrowego, 3 do stowarzyszenia zwykłego).'
+
+  - id: wos-06-050
+    type: card
+    cke: VI.7
+    difficulty: 2
+    title: Największe centrale związkowe i dialog społeczny
+    body: |-
+      Największe ogólnokrajowe organizacje związkowe:
+      - **NSZZ „Solidarność”**,
+      - **Ogólnopolskie Porozumienie Związków Zawodowych** (OPZZ),
+      - **Forum Związków Zawodowych** (FZZ).
+
+      Reprezentują pracowników w **Radzie Dialogu Społecznego**, gdzie wraz z organizacjami pracodawców i rządem uzgadniają m.in. wysokość płacy minimalnej (forma **dialogu trójstronnego**).
+
+  - id: wos-06-051
+    type: pairs
+    cke: VI.7
+    info: wos-06-050
+    difficulty: 2
+    prompt: Połącz skrót z nazwą organizacji.
+    pairs:
+      - ['NSZZ', 'Niezależny Samorządny Związek Zawodowy „Solidarność”']
+      - ['OPZZ', 'Ogólnopolskie Porozumienie Związków Zawodowych']
+      - ['FZZ', 'Forum Związków Zawodowych']
+
+  - id: wos-06-052
+    type: tf
+    cke: VI.7
+    info: wos-06-050
+    difficulty: 2
+    statement: W Radzie Dialogu Społecznego zasiadają przedstawiciele związków zawodowych, organizacji pracodawców i rządu.
+    answer: true
+    explanation: 'Rada Dialogu Społecznego to forum dialogu trójstronnego.'
+
+  - id: wos-06-053
+    type: card
+    cke: VI.7
+    difficulty: 2
+    title: Inne organizacje społeczno-zawodowe
+    body: |-
+      Interesy różnych grup zawodowych reprezentują także:
+      - **organizacje pracodawców** (np. Konfederacja Lewiatan, Pracodawcy Rzeczypospolitej Polskiej, Związek Rzemiosła Polskiego), reprezentowane w Radzie Dialogu Społecznego,
+      - **samorządy zawodowe** zawodów zaufania publicznego (np. izby lekarskie, adwokackie, radcowskie), które zgodnie z art. 17 Konstytucji **sprawują pieczę nad należytym wykonywaniem zawodu**; członkostwo w nich jest obowiązkowe dla każdej osoby wykonującej dany zawód.
+
+  - id: wos-06-054
+    type: mcq
+    cke: VI.7
+    info: wos-06-053
+    difficulty: 3
+    question: Czym samorząd zawodowy (np. izba lekarska) różni się od związku zawodowego?
+    options:
+      - Samorząd zawodowy sprawuje pieczę nad należytym wykonywaniem zawodu, a przynależność do niego jest obowiązkowa.
+      - Samorząd zawodowy prowadzi strajki, a związek zawodowy nie może tego robić.
+      - Przynależność do samorządu zawodowego jest dobrowolna, a do związku obowiązkowa.
+      - Samorząd zawodowy zrzesza wyłącznie pracodawców.
+    answer: 0
+    explanation: 'Samorząd zawodowy (art. 17 Konstytucji) dba o standardy zawodu zaufania publicznego i jest obowiązkowy; związek zawodowy jest dobrowolny i broni interesów pracowniczych.'
+
+  - id: wos-06-055
+    type: pairs
+    cke: VI.7
+    info: wos-06-053
+    difficulty: 2
+    prompt: Przyporządkuj organizację do jej typu.
+    pairs:
+      - ['Konfederacja Lewiatan', 'organizacja pracodawców']
+      - ['Naczelna Rada Adwokacka', 'samorząd zawodowy']
+      - ['OPZZ', 'związek zawodowy']

@@ -1,0 +1,764 @@
+# WOS (rozszerzony), dział X: źródła norm w systemach prawnych, prawo rzymskie i kanoniczne, zasady systemu
+# prawa, rodzaje prawa, prawa człowieka (pojęcie, generacje, dokumenty), granice wolności.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-prawo
+subject: wos
+title: Prawo
+cke: 'X. Prawo'
+order: 100
+items:
+  - id: wos-10-001
+    type: card
+    cke: X.1
+    difficulty: 1
+    title: Prawo zwyczajowe
+    body: |-
+      **Prawo zwyczajowe** to normy, które powstały z długotrwałego, powszechnego stosowania pewnego zachowania, połączonego z przekonaniem, że jest ono obowiązkowe. Nie są uchwalane przez organ państwa, lecz utrwalają się w praktyce społecznej.
+
+      W najdawniejszych czasach było prawem niepisanym, przekazywanym ustnie z pokolenia na pokolenie; z czasem je spisywano. Dziś szczególną rolę odgrywa w **prawie międzynarodowym** (zwyczaj międzynarodowy).
+
+  - id: wos-10-002
+    type: tf
+    cke: X.1
+    info: wos-10-001
+    difficulty: 1
+    statement: 'Normy prawa zwyczajowego powstają w wyniku uchwalenia ich przez parlament.'
+    answer: false
+    explanation: 'Prawo zwyczajowe tworzy się przez długotrwałą praktykę połączoną z przekonaniem o jej obowiązkowości, a nie przez akt organu państwa.'
+
+  - id: wos-10-003
+    type: mcq
+    cke: X.1
+    info: wos-10-001
+    difficulty: 2
+    question: W której dziedzinie prawa zwyczaj odgrywa dziś szczególnie ważną rolę jako źródło norm?
+    options:
+      - 'w prawie międzynarodowym'
+      - 'w prawie karnym'
+      - 'w prawie podatkowym'
+      - 'w prawie wyborczym'
+    answer: 0
+    explanation: 'Zwyczaj międzynarodowy jest jednym z podstawowych źródeł prawa międzynarodowego. W prawie karnym i podatkowym państw kontynentalnych obowiązuje zasada ustawowej określoności.'
+
+  - id: wos-10-004
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Prawo precedensowe
+    body: |-
+      **Prawo precedensowe** (system *common law*) powstało w Anglii. Ważnym źródłem prawa są w nim **orzeczenia sądów**: rozstrzygnięcie wcześniejszej sprawy (**precedens**) wiąże sądy przy rozpatrywaniu podobnych spraw (zasada *stare decisis*).
+
+      System ten obowiązuje m.in. w Anglii, Stanach Zjednoczonych, Australii i Kanadzie (poza Quebekiem).
+
+      Przeciwieństwem jest **system kontynentalny** (*civil law*, m.in. Polska, Niemcy, Francja), w którym podstawą jest **prawo stanowione**, spisane w ustawach i kodeksach.
+
+  - id: wos-10-005
+    type: mcq
+    cke: X.1
+    info: wos-10-004
+    difficulty: 1
+    question: W którym systemie prawnym orzeczenie sądu w podobnej wcześniejszej sprawie jest wiążącym źródłem prawa?
+    options:
+      - 'w systemie precedensowym (common law)'
+      - 'w systemie kontynentalnym (civil law)'
+      - 'w prawie kanonicznym'
+      - 'w szariacie'
+    answer: 0
+    explanation: 'W common law obowiązuje zasada stare decisis: precedens wiąże sądy w podobnych sprawach.'
+
+  - id: wos-10-006
+    type: pairs
+    cke: X.1
+    info: wos-10-004
+    difficulty: 2
+    prompt: Dopasuj państwo do systemu prawnego, w którym funkcjonuje.
+    pairs:
+      - ['Stany Zjednoczone', 'system precedensowy (common law)']
+      - ['Polska', 'system kontynentalny (civil law)']
+      - ['Anglia', 'kolebka prawa precedensowego']
+
+  - id: wos-10-007
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Prawo religijne
+    body: |-
+      **Prawo religijne** wywodzi normy z objawienia i świętych tekstów, a jego przestrzeganie jest obowiązkiem religijnym.
+      - **szariat** (prawo islamu): Koran i sunna (tradycja Proroka); w niektórych państwach (np. Arabia Saudyjska, Iran) jest podstawą prawa państwowego,
+      - **halacha** (prawo żydowskie): Tora i Talmud,
+      - **prawo kanoniczne**: prawo Kościoła katolickiego.
+
+      W państwach świeckich prawo religijne obowiązuje wiernych jako prawo wspólnoty religijnej, a nie jako prawo państwa.
+
+  - id: wos-10-008
+    type: pairs
+    cke: X.1
+    info: wos-10-007
+    difficulty: 2
+    prompt: Dopasuj system prawa religijnego do religii.
+    pairs:
+      - ['szariat', 'islam']
+      - ['halacha', 'judaizm']
+      - ['prawo kanoniczne', 'Kościół katolicki']
+
+  - id: wos-10-009
+    type: tf
+    cke: X.1
+    info: wos-10-007
+    difficulty: 2
+    statement: 'Podstawami szariatu są Koran i sunna.'
+    answer: true
+    explanation: 'Szariat opiera się na Koranie i sunnie, czyli tradycji przekazującej słowa i czyny Proroka.'
+
+  - id: wos-10-010
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Prawo pozytywne i prawo natury
+    body: |-
+      **Prawo pozytywne (stanowione)** to normy ustanowione przez uprawniony organ państwa w określonej formie (konstytucja, ustawy, rozporządzenia). Obowiązuje dlatego, że zostało prawidłowo ustanowione. **Pozytywizm prawniczy** uznaje za prawo tylko normy stanowione.
+
+      **Prawo natury** to zasady wynikające z natury człowieka lub z porządku moralnego, uznawane za wyższe od prawa stanowionego; prawo stanowione sprzeczne z nimi jest według tej koncepcji niesprawiedliwe. Do idei prawa natury nawiązują prawa człowieka.
+
+  - id: wos-10-011
+    type: mcq
+    cke: X.1
+    info: wos-10-010
+    difficulty: 2
+    question: Który pogląd jest charakterystyczny dla pozytywizmu prawniczego?
+    options:
+      - 'prawem są tylko normy ustanowione przez uprawniony organ państwa'
+      - 'prawem są przede wszystkim zasady wynikające z natury człowieka'
+      - 'źródłem prawa jest objawienie religijne'
+      - 'prawo tworzą głównie wcześniejsze orzeczenia sądów'
+    answer: 0
+    explanation: 'Pozytywizm prawniczy wiąże obowiązywanie prawa z jego ustanowieniem przez państwo, a nie z naturą człowieka, religią czy precedensem.'
+
+  - id: wos-10-012
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Dziedzictwo prawa rzymskiego
+    body: |-
+      Prawo rzymskie to jedno z głównych źródeł kultury prawnej Europy, zwłaszcza **prawa cywilnego**.
+      - **Ustawa XII tablic** (ok. 450 r. p.n.e.): pierwsza spisana kodyfikacja prawa rzymskiego,
+      - **kodyfikacja Justyniana** (VI w. n.e., później zwana *Corpus iuris civilis*): zebrała prawo rzymskie i przekazała je średniowiecznej Europie,
+      - od przełomu XI i XII w. studiowano je na uniwersytetach (Bolonia); wpłynęło na kodeksy nowożytne, np. **Kodeks Napoleona** (1804).
+
+      Z prawa rzymskiego pochodzą m.in. pojęcia własności, umowy, zobowiązania, spadku.
+
+  - id: wos-10-013
+    type: order
+    cke: X.1
+    info: wos-10-012
+    difficulty: 2
+    prompt: Uporządkuj chronologicznie.
+    items:
+      - 'Ustawa XII tablic'
+      - 'kodyfikacja Justyniana'
+      - 'początek studiów prawa rzymskiego w Bolonii'
+      - 'Kodeks Napoleona'
+
+  - id: wos-10-014
+    type: mcq
+    cke: X.1
+    info: wos-10-012
+    difficulty: 2
+    question: Której gałęzi współczesnego prawa prawo rzymskie dostarczyło najwięcej pojęć i rozwiązań?
+    options:
+      - 'prawu cywilnemu'
+      - 'prawu konstytucyjnemu'
+      - 'prawu międzynarodowemu publicznemu'
+      - 'prawu wyborczemu'
+    answer: 0
+    explanation: 'Pojęcia własności, umowy, zobowiązania i spadku to dziedzictwo rzymskiego prawa prywatnego, z którego wyrosło prawo cywilne.'
+
+  - id: wos-10-015
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Łacińskie paremie prawnicze
+    body: |-
+      Łacińskie zasady prawa (paremie), stosowane do dziś:
+      - *pacta sunt servanda*: umów należy dotrzymywać,
+      - *lex retro non agit*: prawo nie działa wstecz,
+      - *audiatur et altera pars*: niech będzie wysłuchana i druga strona,
+      - *nemo iudex in causa sua*: nikt nie może być sędzią we własnej sprawie,
+      - *ignorantia iuris nocet*: nieznajomość prawa szkodzi,
+      - *in dubio pro reo*: wątpliwości rozstrzyga się na korzyść oskarżonego.
+
+  - id: wos-10-016
+    type: pairs
+    cke: X.1
+    info: wos-10-015
+    difficulty: 2
+    prompt: Dopasuj paremię do jej znaczenia.
+    pairs:
+      - ['pacta sunt servanda', 'umów należy dotrzymywać']
+      - ['lex retro non agit', 'prawo nie działa wstecz']
+      - ['audiatur et altera pars', 'niech będzie wysłuchana i druga strona']
+      - ['nemo iudex in causa sua', 'nikt nie jest sędzią we własnej sprawie']
+      - ['ignorantia iuris nocet', 'nieznajomość prawa szkodzi']
+      - ['in dubio pro reo', 'wątpliwości na korzyść oskarżonego']
+
+  - id: wos-10-017
+    type: mcq
+    cke: X.1
+    info: wos-10-015
+    difficulty: 2
+    question: 'Sąd odmówił skazania oskarżonego, bo zebrane dowody budziły niedające się usunąć wątpliwości. Którą zasadę zastosował?'
+    options:
+      - 'in dubio pro reo'
+      - 'pacta sunt servanda'
+      - 'lex retro non agit'
+      - 'ignorantia iuris nocet'
+    answer: 0
+    explanation: 'Zasada in dubio pro reo nakazuje rozstrzygać niedające się usunąć wątpliwości na korzyść oskarżonego.'
+
+  - id: wos-10-018
+    type: card
+    cke: X.1
+    difficulty: 3
+    title: Prawo kanoniczne
+    body: |-
+      **Prawo kanoniczne** to prawo Kościoła katolickiego, regulujące jego ustrój, sakramenty (m.in. małżeństwo) i życie wiernych.
+      - w XII w. **Dekret Gracjana** uporządkował dawne kanony i dał początek nauce prawa kanonicznego,
+      - obecnie obowiązuje **Kodeks prawa kanonicznego** z 1983 r. (Jan Paweł II), który zastąpił kodeks z 1917 r.
+
+      Prawo kanoniczne wpłynęło na prawo europejskie, zwłaszcza na **prawo małżeńskie** (zgoda stron jako podstawa małżeństwa), a także na prawo własności i spadkowe.
+
+  - id: wos-10-019
+    type: tf
+    cke: X.1
+    info: wos-10-018
+    difficulty: 3
+    statement: 'Obecnie obowiązujący Kodeks prawa kanonicznego pochodzi z 1917 r.'
+    answer: false
+    explanation: 'Kodeks z 1917 r. zastąpił w 1983 r. nowy Kodeks prawa kanonicznego, promulgowany przez Jana Pawła II.'
+
+  - id: wos-10-020
+    type: mcq
+    cke: X.1
+    info: wos-10-018
+    difficulty: 3
+    question: Na którą dziedzinę prawa europejskiego prawo kanoniczne wywarło szczególnie silny wpływ?
+    options:
+      - 'na prawo małżeńskie'
+      - 'na prawo podatkowe'
+      - 'na prawo morskie'
+      - 'na prawo wyborcze'
+    answer: 0
+    explanation: 'Prawo kanoniczne ukształtowało europejskie prawo małżeńskie, m.in. zasadę zgody stron jako podstawy małżeństwa.'
+
+  - id: wos-10-021
+    type: card
+    cke: X.2
+    difficulty: 1
+    title: Hierarchiczność systemu prawa
+    body: |-
+      Akty prawne tworzą **hierarchię**: akt niższego rzędu musi być zgodny z aktami wyższego rzędu.
+
+      Źródła powszechnie obowiązującego prawa w Polsce (art. 87 Konstytucji):
+      1. **Konstytucja** (najwyższe prawo, art. 8),
+      2. **ratyfikowane umowy międzynarodowe** i **ustawy** (umowa ratyfikowana za zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą, z którą nie da się jej pogodzić; art. 91),
+      3. **rozporządzenia** (wydawane na podstawie upoważnienia w ustawie i w celu jej wykonania),
+      4. **akty prawa miejscowego**, obowiązujące tylko na obszarze działania organu, który je wydał.
+
+  - id: wos-10-022
+    type: order
+    cke: X.2
+    info: wos-10-021
+    difficulty: 1
+    prompt: Uporządkuj źródła prawa od najwyższego w hierarchii.
+    items:
+      - 'Konstytucja RP'
+      - 'ustawa'
+      - 'rozporządzenie'
+      - 'akt prawa miejscowego'
+
+  - id: wos-10-023
+    type: tf
+    cke: X.2
+    info: wos-10-021
+    difficulty: 2
+    statement: 'Umowa międzynarodowa ratyfikowana za uprzednią zgodą wyrażoną w ustawie ma pierwszeństwo przed ustawą, jeśli ustawy nie da się z nią pogodzić.'
+    answer: true
+    explanation: 'Tak stanowi art. 91 ust. 2 Konstytucji RP.'
+
+  - id: wos-10-024
+    type: mcq
+    cke: X.2
+    info: wos-10-021
+    difficulty: 2
+    question: Które źródło prawa obowiązuje tylko na obszarze działania organu, który je ustanowił?
+    options:
+      - 'akt prawa miejscowego'
+      - 'rozporządzenie'
+      - 'ratyfikowana umowa międzynarodowa'
+      - 'ustawa'
+    answer: 0
+    explanation: 'Akty prawa miejscowego (np. uchwały rady gminy) obowiązują na obszarze danej jednostki. Pozostałe źródła obowiązują w całym państwie.'
+
+  - id: wos-10-025
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Spójność systemu prawa i reguły kolizyjne
+    body: |-
+      **Zasada spójności (niesprzeczności)**: normy jednego systemu nie powinny sobie przeczyć. Gdy dwa przepisy są ze sobą sprzeczne, stosuje się **reguły kolizyjne**:
+      - *lex superior derogat legi inferiori*: akt wyższego rzędu uchyla sprzeczny z nim akt niższego rzędu,
+      - *lex posterior derogat legi priori*: akt późniejszy uchyla wcześniejszy tego samego rzędu,
+      - *lex specialis derogat legi generali*: przepis szczególny ma pierwszeństwo przed ogólnym.
+
+  - id: wos-10-026
+    type: mcq
+    cke: X.2
+    info: wos-10-025
+    difficulty: 2
+    question: 'Rozporządzenie jest sprzeczne z ustawą, na podstawie której je wydano. Którą regułę kolizyjną należy zastosować?'
+    options:
+      - 'lex superior derogat legi inferiori'
+      - 'lex posterior derogat legi priori'
+      - 'lex specialis derogat legi generali'
+      - 'lex retro non agit'
+    answer: 0
+    explanation: 'Ustawa stoi w hierarchii wyżej niż rozporządzenie, więc pierwszeństwo ma akt wyższego rzędu.'
+
+  - id: wos-10-027
+    type: pairs
+    cke: X.2
+    info: wos-10-025
+    difficulty: 2
+    prompt: Dopasuj regułę kolizyjną do jej treści.
+    pairs:
+      - ['lex superior derogat legi inferiori', 'akt wyższego rzędu ma pierwszeństwo przed aktem niższego rzędu']
+      - ['lex posterior derogat legi priori', 'akt późniejszy ma pierwszeństwo przed wcześniejszym tego samego rzędu']
+      - ['lex specialis derogat legi generali', 'przepis szczególny ma pierwszeństwo przed ogólnym']
+
+  - id: wos-10-028
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Zupełność systemu i luka prawna
+    body: |-
+      **Zasada zupełności**: system prawa powinien regulować wszystkie sprawy, które wymagają regulacji prawnej, tak aby każdą sprawę dało się rozstrzygnąć.
+
+      **Luka prawna** to brak regulacji sprawy, która według założeń systemu powinna być uregulowana.
+
+      Luki wypełnia się m.in. przez **analogię**: stosuje się przepis regulujący sprawę podobną (*analogia legis*) albo ogólne zasady prawa (*analogia iuris*). W prawie karnym analogii na niekorzyść oskarżonego stosować nie wolno.
+
+  - id: wos-10-029
+    type: tf
+    cke: X.2
+    info: wos-10-028
+    difficulty: 2
+    statement: 'Luką prawną jest brak regulacji sprawy, która według założeń systemu prawa powinna zostać uregulowana.'
+    answer: true
+    explanation: 'Luka narusza zasadę zupełności systemu; wypełnia się ją m.in. przez analogię.'
+
+  - id: wos-10-030
+    type: mcq
+    cke: X.2
+    info: wos-10-028
+    difficulty: 3
+    question: 'Sąd rozstrzyga sprawę, której żaden przepis nie reguluje, stosując przepis dotyczący sprawy bardzo podobnej. Jak nazywa się ten sposób wypełniania luki?'
+    options:
+      - 'analogia z ustawy (analogia legis)'
+      - 'reguła lex posterior'
+      - 'wykładnia językowa'
+      - 'derogacja'
+    answer: 0
+    explanation: 'Analogia legis polega na zastosowaniu przepisu regulującego sprawę podobną. Analogia iuris odwołuje się do ogólnych zasad prawa.'
+
+  - id: wos-10-031
+    type: card
+    cke: X.2
+    difficulty: 1
+    title: Rodzaje prawa (1)
+    body: |-
+      - **prawo międzynarodowe**: reguluje stosunki między państwami; powstaje m.in. z umów międzynarodowych i zwyczaju,
+      - **prawo krajowe (wewnętrzne)**: obowiązuje w danym państwie,
+      - **prawo miejscowe**: akty organów samorządu terytorialnego i terenowych organów administracji rządowej, obowiązujące na obszarze działania tych organów (art. 94 Konstytucji),
+      - **prawo pisane**: normy zawarte w tekstach aktów prawnych,
+      - **prawo niepisane**: normy niespisane, np. zwyczajowe.
+
+  - id: wos-10-032
+    type: mcq
+    cke: X.2
+    info: wos-10-031
+    difficulty: 1
+    question: 'Uchwała rady gminy o zasadach utrzymania czystości i porządku na terenie gminy należy do prawa:'
+    options:
+      - 'miejscowego'
+      - 'międzynarodowego'
+      - 'niepisanego'
+      - 'kanonicznego'
+    answer: 0
+    explanation: 'Uchwała rady gminy wydana na podstawie ustawy jest aktem prawa miejscowego; obowiązuje na obszarze gminy.'
+
+  - id: wos-10-033
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Rodzaje prawa (2)
+    body: |-
+      - **prawo publiczne**: reguluje stosunki, w których jedną stroną jest państwo lub inny podmiot władzy publicznej, działający władczo (np. prawo konstytucyjne, administracyjne, karne, finansowe),
+      - **prawo prywatne**: reguluje stosunki równorzędnych podmiotów (np. prawo cywilne, rodzinne, handlowe),
+      - **prawo materialne**: określa prawa i obowiązki (np. kodeks cywilny, kodeks karny),
+      - **prawo formalne (procesowe)**: określa tryb dochodzenia praw i postępowania przed sądami i urzędami (np. kodeks postępowania cywilnego, kodeks postępowania karnego).
+
+  - id: wos-10-034
+    type: tf
+    cke: X.2
+    info: wos-10-033
+    difficulty: 2
+    statement: 'Kodeks postępowania karnego jest przykładem prawa materialnego.'
+    answer: false
+    explanation: 'Kodeks postępowania karnego określa tryb postępowania, więc należy do prawa formalnego (procesowego). Prawem materialnym jest kodeks karny.'
+
+  - id: wos-10-035
+    type: pairs
+    cke: X.2
+    info: wos-10-033
+    difficulty: 2
+    prompt: Dopasuj akt do rodzaju prawa.
+    pairs:
+      - ['kodeks cywilny', 'prawo prywatne i materialne']
+      - ['kodeks postępowania cywilnego', 'prawo formalne (procesowe)']
+      - ['kodeks karny', 'prawo publiczne i materialne']
+
+  - id: wos-10-036
+    type: card
+    cke: X.2
+    difficulty: 1
+    title: Prawo cywilne, karne i administracyjne
+    body: |-
+      - **prawo cywilne**: stosunki majątkowe i niemajątkowe równorzędnych osób fizycznych i prawnych (własność, umowy, spadki, dobra osobiste); spory rozstrzygają sądy cywilne,
+      - **prawo karne**: określa przestępstwa i kary; obowiązują zasady *nullum crimen sine lege* (nie ma przestępstwa bez ustawy) i *nulla poena sine lege* (nie ma kary bez ustawy),
+      - **prawo administracyjne**: organizacja i działanie administracji publicznej oraz jej władcze rozstrzygnięcia wobec obywateli (np. decyzja o pozwoleniu na budowę); kontrolę nad decyzjami sprawują sądy administracyjne.
+
+  - id: wos-10-037
+    type: pairs
+    cke: X.2
+    info: wos-10-036
+    difficulty: 1
+    prompt: Dopasuj sprawę do gałęzi prawa.
+    pairs:
+      - ['spór o zapłatę za wykonany remont', 'prawo cywilne']
+      - ['oskarżenie o kradzież', 'prawo karne']
+      - ['odwołanie od odmowy wydania pozwolenia na budowę', 'prawo administracyjne']
+
+  - id: wos-10-038
+    type: cloze
+    cke: X.2
+    info: wos-10-036
+    difficulty: 2
+    text: 'Zasada *nullum crimen sine lege* oznacza, że nie ma przestępstwa bez [[ustawy|prawa]].'
+
+  - id: wos-10-039
+    type: card
+    cke: X.3
+    difficulty: 1
+    title: Prawa człowieka
+    body: |-
+      **Prawa człowieka** to prawa przysługujące każdemu człowiekowi z racji jego człowieczeństwa, niezależnie od obywatelstwa, płci, rasy, religii czy poglądów. Ich źródłem jest **przyrodzona i niezbywalna godność** człowieka (art. 30 Konstytucji RP).
+
+      Cechy praw człowieka:
+      - **przyrodzone** (państwo ich nie nadaje, tylko uznaje),
+      - **powszechne** (przysługują wszystkim),
+      - **niezbywalne** (nie można się ich zrzec),
+      - **nienaruszalne** (istnieją niezależnie od woli władzy, która nie może dowolnie ich regulować),
+      - **niepodzielne** (tworzą całość, wzajemnie się uzupełniają).
+
+  - id: wos-10-040
+    type: pairs
+    cke: X.3
+    info: wos-10-039
+    difficulty: 2
+    prompt: Dopasuj cechę praw człowieka do jej znaczenia.
+    pairs:
+      - ['przyrodzone', 'państwo ich nie nadaje, tylko je uznaje']
+      - ['powszechne', 'przysługują każdemu człowiekowi']
+      - ['niezbywalne', 'nie można się ich zrzec']
+      - ['nienaruszalne', 'istnieją niezależnie od woli władzy']
+      - ['niepodzielne', 'tworzą całość i wzajemnie się uzupełniają']
+
+  - id: wos-10-042
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Prawa człowieka a dziedzictwo Zachodu
+    body: |-
+      Idea praw człowieka wyrosła w kręgu cywilizacji zachodniej:
+      - **filozofia grecka i rzymska** (stoicy): wszyscy ludzie są równi z natury, istnieje prawo natury,
+      - **chrześcijaństwo**: każdy człowiek ma godność jako stworzony na obraz Boga,
+      - **prawo rzymskie**: idea prawa natury (Cyceron),
+      - **oświecenie**: koncepcja praw naturalnych (J. Locke, 1690).
+
+      Niektóre państwa (np. Iran, Arabia Saudyjska) krytykują prawa człowieka jako koncepcję zachodnią, nieprzystającą do ich kultury.
+
+  - id: wos-10-043
+    type: tf
+    cke: X.3
+    info: wos-10-042
+    difficulty: 2
+    statement: 'Chrześcijańska idea godności człowieka stworzonego na obraz Boga należy do źródeł koncepcji praw człowieka.'
+    answer: true
+    explanation: 'Obok filozofii stoickiej, rzymskiej idei prawa natury i oświecenia chrześcijaństwo z ideą godności każdego człowieka jest jednym z korzeni praw człowieka.'
+
+  - id: wos-10-044
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Historyczne dokumenty praw człowieka
+    body: |-
+      - **Wielka Karta Swobód** (*Magna Charta Libertatum*, Anglia 1215): ograniczenie władzy króla, wolnego człowieka nie wolno uwięzić inaczej niż na podstawie prawa i wyroku sądu,
+      - **Habeas Corpus Act** (Anglia 1679): ochrona przed bezprawnym zatrzymaniem,
+      - **Bill of Rights** (Anglia 1689): prawa parlamentu wobec króla,
+      - **Deklaracja niepodległości** Stanów Zjednoczonych (1776): prawo do życia, wolności i dążenia do szczęścia,
+      - **Deklaracja praw człowieka i obywatela** (Francja 1789),
+      - **Karta Praw** (*Bill of Rights*, USA 1791): pierwsze poprawki do konstytucji USA.
+
+  - id: wos-10-045
+    type: order
+    cke: X.3
+    info: wos-10-044
+    difficulty: 2
+    prompt: Uporządkuj dokumenty chronologicznie.
+    items:
+      - 'Wielka Karta Swobód'
+      - 'Habeas Corpus Act'
+      - 'Deklaracja niepodległości Stanów Zjednoczonych'
+      - 'Deklaracja praw człowieka i obywatela'
+
+  - id: wos-10-046
+    type: pairs
+    cke: X.3
+    info: wos-10-044
+    difficulty: 2
+    prompt: Dopasuj dokument do państwa i roku.
+    pairs:
+      - ['Magna Charta Libertatum', 'Anglia, 1215']
+      - ['Habeas Corpus Act', 'Anglia, 1679']
+      - ['Deklaracja praw człowieka i obywatela', 'Francja, 1789']
+      - ['Deklaracja niepodległości', 'Stany Zjednoczone, 1776']
+
+  - id: wos-10-047
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Generacje praw człowieka
+    body: |-
+      - **I generacja**: prawa i wolności **osobiste i polityczne** (np. prawo do życia, wolność słowa, prawo wyborcze),
+      - **II generacja**: prawa **ekonomiczne, socjalne i kulturalne** (np. prawo do pracy, ochrony zdrowia, nauki, zabezpieczenia społecznego); powszechnie uznane po II wojnie światowej,
+      - **III generacja**: prawa **solidarnościowe**, przysługujące wspólnotom (np. prawo do pokoju, rozwoju, czystego środowiska); formułowane od 2. połowy XX w.
+
+  - id: wos-10-048
+    type: pairs
+    cke: X.4
+    info: wos-10-047
+    difficulty: 1
+    prompt: Dopasuj prawo do generacji praw człowieka.
+    pairs:
+      - ['wolność słowa', 'I generacja']
+      - ['prawo do ochrony zdrowia', 'II generacja']
+      - ['prawo do czystego środowiska', 'III generacja']
+
+  - id: wos-10-049
+    type: mcq
+    cke: X.4
+    info: wos-10-047
+    difficulty: 1
+    question: Do której generacji praw człowieka należy prawo do pokoju?
+    options:
+      - 'do III generacji (praw solidarnościowych)'
+      - 'do I generacji (praw osobistych i politycznych)'
+      - 'do II generacji (praw ekonomicznych i socjalnych)'
+      - 'nie należy do praw człowieka'
+    answer: 0
+    explanation: 'Prawo do pokoju, rozwoju i czystego środowiska to prawa III generacji, przysługujące wspólnotom.'
+
+  - id: wos-10-050
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Prawa negatywne i pozytywne, różny stopień ochrony
+    body: |-
+      - **Prawa negatywne** (wolnościowe, głównie I generacja): państwo ma się **powstrzymać** od ingerencji (np. nie cenzurować, nie zatrzymywać bez podstawy).
+      - **Prawa pozytywne** (głównie II generacja): państwo musi **działać** i coś zapewnić (np. opiekę zdrowotną, naukę). Ich zakres zależy od możliwości finansowych państwa i ustaw.
+
+      W Konstytucji RP (art. 81) części praw socjalnych (np. pomocy państwa dla rodzin, ochrony środowiska, polityki mieszkaniowej) można dochodzić tylko **w granicach określonych w ustawie**.
+
+  - id: wos-10-051
+    type: mcq
+    cke: X.4
+    info: wos-10-050
+    difficulty: 2
+    question: Dlaczego prawa socjalne (II generacji) zwykle chroni się słabiej niż wolności osobiste?
+    options:
+      - 'bo wymagają od państwa świadczeń zależnych od jego możliwości finansowych'
+      - 'bo nie są zapisane w żadnym akcie prawnym'
+      - 'bo przysługują tylko obywatelom innych państw'
+      - 'bo wymagają od państwa wyłącznie niedziałania'
+    answer: 0
+    explanation: 'Prawa pozytywne wymagają aktywności i nakładów państwa, dlatego ich zakres określają ustawy (w Polsce art. 81 Konstytucji). Niedziałania wymagają prawa negatywne.'
+
+  - id: wos-10-052
+    type: tf
+    cke: X.4
+    info: wos-10-050
+    difficulty: 2
+    statement: 'Wolność słowa jest przykładem prawa pozytywnego, bo wymaga od państwa zapewnienia obywatelom świadczeń.'
+    answer: false
+    explanation: 'Wolność słowa jest prawem negatywnym: państwo ma powstrzymać się od ingerencji, np. od cenzury.'
+
+  - id: wos-10-053
+    type: card
+    cke: X.4
+    difficulty: 1
+    title: Dokumenty praw człowieka w systemie ONZ
+    body: |-
+      - **Powszechna Deklaracja Praw Człowieka** (Zgromadzenie Ogólne ONZ, Paryż, **10 grudnia 1948**): katalog praw I i II generacji; jako rezolucja nie jest prawnie wiążąca, ale ma ogromne znaczenie moralne i polityczne,
+      - **Międzynarodowe Pakty Praw Człowieka** (1966, weszły w życie w 1976): Pakt Praw Obywatelskich i Politycznych oraz Pakt Praw Gospodarczych, Społecznych i Kulturalnych; są **wiążące** dla państw, które je ratyfikowały,
+      - **Konwencja o prawach dziecka** (1989), przygotowana z inicjatywy Polski.
+
+  - id: wos-10-054
+    type: tf
+    cke: X.4
+    info: wos-10-053
+    difficulty: 2
+    statement: 'Powszechna Deklaracja Praw Człowieka jest umową międzynarodową prawnie wiążącą wszystkie państwa członkowskie ONZ.'
+    answer: false
+    explanation: 'Deklaracja to rezolucja Zgromadzenia Ogólnego ONZ, która nie jest prawnie wiążąca. Wiążące są ratyfikowane pakty z 1966 r.'
+
+  - id: wos-10-055
+    type: cloze
+    cke: X.4
+    info: wos-10-053
+    difficulty: 1
+    text: 'Powszechną Deklarację Praw Człowieka uchwaliło Zgromadzenie Ogólne ONZ [[10 grudnia]] [[1948]] r.'
+
+  - id: wos-10-056
+    type: mcq
+    cke: X.4
+    info: wos-10-053
+    difficulty: 2
+    question: Który dokument praw człowieka powstał z inicjatywy Polski?
+    options:
+      - 'Konwencja o prawach dziecka'
+      - 'Powszechna Deklaracja Praw Człowieka'
+      - 'Europejska Konwencja Praw Człowieka'
+      - 'Karta Praw Podstawowych Unii Europejskiej'
+    answer: 0
+    explanation: 'Projekt Konwencji o prawach dziecka zgłosiła Polska; ONZ przyjęła ją w 1989 r.'
+
+  - id: wos-10-057
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Europejski system ochrony praw człowieka
+    body: |-
+      - **Europejska Konwencja Praw Człowieka** (Konwencja o ochronie praw człowieka i podstawowych wolności, **Rada Europy**, Rzym 1950): prawa osobiste i polityczne. Jej przestrzeganie kontroluje **Europejski Trybunał Praw Człowieka** w **Strasburgu**. Skargę indywidualną można wnieść dopiero po **wyczerpaniu krajowych środków odwoławczych** (art. 35 EKPC).
+      - **Europejska Karta Społeczna** (Rada Europy, 1961): prawa socjalne.
+      - **Karta Praw Podstawowych Unii Europejskiej** (2000): wiążąca od wejścia w życie **traktatu lizbońskiego** (2009).
+
+  - id: wos-10-058
+    type: mcq
+    cke: X.4
+    info: wos-10-057
+    difficulty: 2
+    question: Który organ rozpatruje skargi na naruszenie Europejskiej Konwencji Praw Człowieka?
+    options:
+      - 'Europejski Trybunał Praw Człowieka w Strasburgu'
+      - 'Trybunał Sprawiedliwości Unii Europejskiej w Luksemburgu'
+      - 'Międzynarodowy Trybunał Sprawiedliwości w Hadze'
+      - 'Rada Praw Człowieka ONZ w Genewie'
+    answer: 0
+    explanation: 'EKPC to konwencja Rady Europy; jej przestrzeganie kontroluje ETPC w Strasburgu. TSUE jest sądem Unii Europejskiej.'
+
+  - id: wos-10-059
+    type: tf
+    cke: X.4
+    info: wos-10-057
+    difficulty: 2
+    statement: 'Europejska Konwencja Praw Człowieka została przyjęta w ramach Unii Europejskiej.'
+    answer: false
+    explanation: 'EKPC przyjęła w 1950 r. Rada Europy, odrębna od Unii Europejskiej organizacja. Dokumentem UE jest Karta Praw Podstawowych.'
+
+  - id: wos-10-090
+    type: tf
+    cke: X.4
+    info: wos-10-057
+    difficulty: 2
+    statement: 'Skargę do Europejskiego Trybunału Praw Człowieka można wnieść bezpośrednio, bez korzystania wcześniej z sądów krajowych.'
+    answer: false
+    explanation: 'Zgodnie z art. 35 EKPC skargę indywidualną można wnieść dopiero po wyczerpaniu krajowych środków odwoławczych.'
+
+  - id: wos-10-060
+    type: card
+    cke: X.5
+    difficulty: 2
+    title: Granice wolności człowieka
+    body: |-
+      Wolność człowieka nie jest nieograniczona. Art. 31 Konstytucji RP:
+      - wolność człowieka podlega ochronie prawnej; każdy musi szanować wolności i prawa innych; nikogo nie wolno zmuszać do czynienia tego, czego prawo mu nie nakazuje,
+      - ograniczenia wolności i praw mogą być ustanawiane **tylko w ustawie** i tylko wtedy, gdy są **konieczne w demokratycznym państwie** dla: bezpieczeństwa lub **porządku publicznego**, ochrony środowiska, zdrowia i moralności publicznej albo **wolności i praw innych osób**,
+      - ograniczenia **nie mogą naruszać istoty** wolności i praw (zasada proporcjonalności).
+
+  - id: wos-10-061
+    type: mcq
+    cke: X.5
+    info: wos-10-060
+    difficulty: 2
+    question: W jakim akcie prawnym mogą być ustanawiane ograniczenia konstytucyjnych wolności i praw?
+    options:
+      - 'tylko w ustawie'
+      - 'w rozporządzeniu ministra'
+      - 'w uchwale rady gminy'
+      - 'w zarządzeniu wojewody'
+    answer: 0
+    explanation: 'Art. 31 ust. 3 Konstytucji wymaga formy ustawy; ograniczenie musi też być konieczne w demokratycznym państwie i nie może naruszać istoty wolności.'
+
+  - id: wos-10-062
+    type: tf
+    cke: X.5
+    info: wos-10-060
+    difficulty: 2
+    statement: 'Ustawowe ograniczenie wolności może całkowicie znieść istotę tej wolności, jeśli wymaga tego porządek publiczny.'
+    answer: false
+    explanation: 'Art. 31 ust. 3 Konstytucji zakazuje ograniczeń naruszających istotę wolności i praw.'
+
+  - id: wos-10-063
+    type: card
+    cke: X.5
+    difficulty: 2
+    title: 'Przykład: wolność zgromadzeń i jej granice'
+    body: |-
+      **Wolność zgromadzeń** (art. 57 Konstytucji) obejmuje organizowanie **pokojowych** zgromadzeń i udział w nich.
+
+      Zgodnie z ustawą Prawo o zgromadzeniach organizator **zawiadamia** organ gminy o zgromadzeniu (nie później niż 6 dni przed nim), a nie prosi o zgodę. **Zgromadzenie spontaniczne** odbywa się w związku z nagłym i niemożliwym do wcześniejszego przewidzenia wydarzeniem ze sfery publicznej, gdy odbycie go w innym terminie byłoby niecelowe.
+
+      Organ gminy może zakazać zgromadzenia albo je rozwiązać, m.in. gdy może ono zagrażać życiu lub zdrowiu ludzi albo mieniu w znacznych rozmiarach lub gdy jego cel albo przebieg narusza przepisy karne. To przykład ograniczenia wolności ze względu na **porządek publiczny** i **prawa innych osób**.
+
+  - id: wos-10-064
+    type: tf
+    cke: X.5
+    info: wos-10-063
+    difficulty: 2
+    statement: 'Aby zorganizować w Polsce zgromadzenie publiczne, trzeba uzyskać zezwolenie wojewody.'
+    answer: false
+    explanation: 'Organizator zawiadamia organ gminy o zgromadzeniu; prawo nie wymaga uzyskania zezwolenia.'
+
+  - id: wos-10-065
+    type: mcq
+    cke: X.5
+    info: wos-10-063
+    difficulty: 2
+    question: Z jakiego powodu organ gminy może zakazać zgromadzenia?
+    options:
+      - 'gdy zgromadzenie może zagrażać życiu lub zdrowiu ludzi albo mieniu w znacznych rozmiarach'
+      - 'gdy uczestnicy krytykują władze gminy'
+      - 'gdy cel zgromadzenia jest sprzeczny z programem rządu'
+      - 'gdy organizator nie jest członkiem partii politycznej'
+    answer: 0
+    explanation: 'Zakaz jest możliwy ze względu na bezpieczeństwo i porządek publiczny lub naruszenie ustaw karnych, nie ze względu na treść krytyki władzy.'

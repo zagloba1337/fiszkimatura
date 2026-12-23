@@ -1,0 +1,719 @@
+# Historia (matura): Polska pod okupacją niemiecką i sowiecką.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-polska-pod-okupacja
+subject: historia
+title: Polska pod okupacją
+cke: XLVIII. Polska pod okupacją niemiecką i sowiecką
+order: 480
+items:
+  - id: hist-48-001
+    type: card
+    cke: XLVIII.1
+    difficulty: 2
+    title: Podział ziem polskich przez Niemcy
+    body: |-
+      - **8 X 1939** dekret Hitlera wcielił do Rzeszy ziemie zachodnie i północne: Pomorze, Wielkopolskę (**Kraj Warty**), Górny Śląsk, część Mazowsza (rejencja ciechanowska) i okolice Suwałk,
+      - **12 X 1939** dekret o utworzeniu **Generalnego Gubernatorstwa** (od 26 X 1939); generalny gubernator **Hans Frank**, siedziba w **Krakowie**,
+      - GG dzieliło się na dystrykty: krakowski, warszawski, radomski, lubelski, a od **sierpnia 1941** także **Galicja** (ze Lwowem), zajęta po ataku na ZSRS.
+
+  - id: hist-48-002
+    type: mcq
+    cke: XLVIII.1
+    info: hist-48-001
+    difficulty: 1
+    question: Gdzie znajdowała się siedziba generalnego gubernatora Hansa Franka?
+    options:
+      - w Krakowie
+      - w Warszawie
+      - w Łodzi
+      - w Lublinie
+    answer: 0
+    explanation: Niemcy celowo uczynili stolicą GG Kraków, a Warszawę zdegradowali do roli stolicy dystryktu.
+
+  - id: hist-48-003
+    type: tf
+    cke: XLVIII.1
+    info: hist-48-001
+    difficulty: 2
+    statement: Wielkopolska w czasie okupacji wchodziła w skład Generalnego Gubernatorstwa.
+    answer: false
+    explanation: Wielkopolskę wcielono do Rzeszy jako Kraj Warty (Wartheland); GG obejmowało centralną i południową Polskę.
+
+  - id: hist-48-004
+    type: cloze
+    cke: XLVIII.1
+    info: hist-48-001
+    difficulty: 2
+    text: "Po ataku Niemiec na ZSRS do Generalnego Gubernatorstwa włączono piąty dystrykt: [[Galicja|Galicję|dystrykt Galicja]]."
+
+  - id: hist-48-005
+    type: card
+    cke: XLVIII.1
+    difficulty: 2
+    title: Decyzje okupanta sowieckiego
+    body: |-
+      - **22 X 1939**: sfałszowane „wybory” do Zgromadzeń Ludowych **Zachodniej Ukrainy** i **Zachodniej Białorusi**; zgromadzenia „poprosiły” o przyłączenie do ZSRS, które nastąpiło na początku listopada 1939 r.,
+      - mieszkańcom narzucono **obywatelstwo sowieckie** (z tym wiązał się pobór do Armii Czerwonej),
+      - **Wilno** z okolicą ZSRS przekazał w październiku 1939 r. **Litwie**; w 1940 r. całą Litwę wcielono do ZSRS,
+      - nacjonalizacja przemysłu, banków i handlu, kolektywizacja wsi, walka z Kościołem.
+
+  - id: hist-48-006
+    type: mcq
+    cke: XLVIII.1
+    info: hist-48-005
+    difficulty: 2
+    question: W jaki sposób ZSRS formalnie włączył do swojego terytorium wschodnie ziemie II RP?
+    options:
+      - przez sfałszowane wybory do zgromadzeń ludowych, które „poprosiły” o przyłączenie do ZSRS
+      - przez traktat pokojowy podpisany z rządem RP na uchodźstwie
+      - przez plebiscyt przeprowadzony pod nadzorem Ligi Narodów
+      - przez dekret o utworzeniu Generalnego Gubernatorstwa Wschodniego
+    answer: 0
+    explanation: Zgromadzenia Ludowe Zachodniej Ukrainy i Zachodniej Białorusi, wybrane w sfałszowanych wyborach 22 X 1939 r., wystąpiły o włączenie do ZSRS.
+
+  - id: hist-48-007
+    type: tf
+    cke: XLVIII.1
+    info: hist-48-005
+    difficulty: 2
+    statement: W październiku 1939 r. ZSRS przekazał Wilno Litwie.
+    answer: true
+    explanation: Na mocy umowy sowiecko-litewskiej z października 1939 r. Wilno z okolicą trafiło do Litwy; w 1940 r. Litwę wcielono do ZSRS.
+
+  - id: hist-48-008
+    type: card
+    cke: P.XLVIII.1
+    difficulty: 1
+    title: Codzienność pod okupacją niemiecką
+    body: |-
+      - **łapanki** na ulicach, wywózki na **roboty przymusowe** do Rzeszy, egzekucje uliczne,
+      - **godzina policyjna**, przepustki, lokale i miejsca z napisem „Nur für Deutsche” (tylko dla Niemców),
+      - żywność na **kartki** z głodowymi przydziałami, rozwinięty **czarny rynek** i szmugiel,
+      - w GG zamknięto szkoły średnie ogólnokształcące i uczelnie (zostały szkoły powszechne i zawodowe), nakazano oddać radioodbiorniki,
+      - propaganda w „gadzinówkach”, czyli prasie wydawanej przez okupanta po polsku.
+
+  - id: hist-48-009
+    type: pairs
+    cke: P.XLVIII.1
+    info: hist-48-008
+    difficulty: 1
+    prompt: Dopasuj pojęcie do wyjaśnienia.
+    pairs:
+      - ['łapanka', 'masowe zatrzymanie przypadkowych ludzi na ulicy']
+      - ['gadzinówka', 'polskojęzyczna gazeta wydawana przez okupanta']
+      - ['godzina policyjna', 'zakaz przebywania poza domem w nocy']
+      - ['Nur für Deutsche', 'oznaczenie miejsc tylko dla Niemców']
+
+  - id: hist-48-010
+    type: tf
+    cke: P.XLVIII.1
+    info: hist-48-008
+    difficulty: 2
+    statement: W Generalnym Gubernatorstwie Niemcy zamknęli uczelnie i szkoły średnie ogólnokształcące, pozostawiając szkoły powszechne i zawodowe.
+    answer: true
+    explanation: Polacy mieli być jedynie tanią siłą roboczą, dlatego okupant ograniczył edukację do poziomu podstawowego i zawodowego.
+
+  - id: hist-48-011
+    type: card
+    cke: P.XLVIII.1
+    difficulty: 2
+    title: Codzienność pod okupacją sowiecką
+    body: |-
+      - **sowietyzacja**: wprowadzenie sowieckiego ustroju, języka propagandy, szkół według programu sowieckiego,
+      - **nacjonalizacja** przemysłu, banków i sklepów; wymiana złotego na rubla, zubożenie ludności,
+      - konfiskata ziemi i **kolektywizacja** (kołchozy),
+      - walka z religią, zamykanie kościołów,
+      - aresztowania „wrogów klasowych” przez **NKWD** i masowe **deportacje** w głąb ZSRS.
+
+  - id: hist-48-012
+    type: mcq
+    cke: P.XLVIII.1
+    info: hist-48-011
+    difficulty: 2
+    question: Który element był charakterystyczny dla okupacji sowieckiej, a nie niemieckiej?
+    options:
+      - kolektywizacja rolnictwa i zakładanie kołchozów
+      - wywózki na roboty przymusowe do Rzeszy
+      - utworzenie Generalnego Gubernatorstwa
+      - wpisywanie Polaków na niemiecką listę narodowościową
+    answer: 0
+    explanation: Kolektywizacja była częścią sowietyzacji ziem wschodnich; pozostałe odpowiedzi dotyczą okupacji niemieckiej.
+
+  - id: hist-48-013
+    type: card
+    cke: P.XLVIII.2
+    difficulty: 2
+    title: Zbrodnia katyńska
+    body: |-
+      **5 III 1940** najwyższe władze ZSRS (Biuro Polityczne WKP(b), Stalin) zdecydowały o rozstrzelaniu polskich jeńców i więźniów.
+
+      Wiosną 1940 r. NKWD zamordowało ok. **22 tys.** obywateli polskich, głównie **oficerów**, policjantów i przedstawicieli inteligencji: w **Katyniu**, Charkowie, Twerze (pochowani w Miednoje) oraz w więzieniach na Ukrainie i Białorusi.
+
+      Groby w Katyniu ujawnili Niemcy w **kwietniu 1943 r.** ZSRS do 1990 r. przypisywał zbrodnię Niemcom.
+
+  - id: hist-48-014
+    type: mcq
+    cke: P.XLVIII.2
+    info: hist-48-013
+    difficulty: 2
+    question: Kto podjął decyzję o zamordowaniu polskich jeńców w ramach zbrodni katyńskiej?
+    options:
+      - najwyższe władze ZSRS (Biuro Polityczne WKP(b) ze Stalinem)
+      - dowództwo Wehrmachtu po zajęciu Smoleńszczyzny
+      - dowódcy Armii Czerwonej na własną rękę we wrześniu 1939 r.
+      - władze Litewskiej SRR
+    answer: 0
+    explanation: Decyzję podjęło Biuro Polityczne WKP(b) 5 III 1940 r., a wykonało ją NKWD. Kłamstwo, że zbrodni dokonali Niemcy, ZSRS podtrzymywał do 1990 r.
+
+  - id: hist-48-015
+    type: tf
+    cke: P.XLVIII.2
+    info: hist-48-013
+    difficulty: 2
+    statement: Ofiarami zbrodni katyńskiej padli wyłącznie oficerowie Wojska Polskiego.
+    answer: false
+    explanation: Oprócz oficerów zamordowano m.in. policjantów, funkcjonariuszy Straży Granicznej i Więziennej oraz przedstawicieli inteligencji, łącznie ok. 22 tys. osób.
+
+  - id: hist-48-016
+    type: cloze
+    cke: P.XLVIII.2
+    info: hist-48-013
+    difficulty: 2
+    text: "Groby ofiar zbrodni katyńskiej odkryli i ogłosili światu Niemcy w [[1943]] r."
+
+  - id: hist-48-017
+    type: card
+    cke: P.XLVIII.2
+    difficulty: 2
+    title: Auschwitz-Birkenau
+    body: |-
+      **KL Auschwitz** w Oświęcimiu Niemcy założyli w **1940 r.** jako obóz koncentracyjny dla Polaków (pierwszy transport więźniów politycznych **14 VI 1940**).
+
+      W **Birkenau** (Brzezince) od 1942 r. działał największy ośrodek zagłady: Żydów zabijano w komorach gazowych **cyklonem B**. W całym obozie zginęło co najmniej **1,1 mln** ludzi, w większości (ok. 1 mln) Żydów, a także Polacy, Romowie i jeńcy sowieccy.
+
+      Obóz wyzwoliła Armia Czerwona **27 I 1945**.
+
+  - id: hist-48-018
+    type: mcq
+    cke: P.XLVIII.2
+    info: hist-48-017
+    difficulty: 2
+    question: Kto był pierwszymi więźniami KL Auschwitz w 1940 r.?
+    options:
+      - Polacy, więźniowie polityczni
+      - Żydzi z getta łódzkiego
+      - jeńcy sowieccy
+      - Romowie z Niemiec
+    answer: 0
+    explanation: 14 VI 1940 r. przywieziono do Auschwitz pierwszy transport polskich więźniów politycznych z Tarnowa. Masowa zagłada Żydów w Birkenau zaczęła się w 1942 r.
+
+  - id: hist-48-019
+    type: tf
+    cke: P.XLVIII.2
+    info: hist-48-017
+    difficulty: 1
+    statement: Większość ofiar Auschwitz-Birkenau stanowili Polacy.
+    answer: false
+    explanation: Z ok. 1,1 mln zamordowanych w Auschwitz ok. 1 mln stanowili Żydzi z całej Europy; Polacy byli drugą co do liczebności grupą ofiar.
+
+  - id: hist-48-020
+    type: cloze
+    cke: P.XLVIII.2
+    info: hist-48-017
+    difficulty: 1
+    text: "Obóz Auschwitz-Birkenau został wyzwolony [[27 stycznia 1945|27 I 1945|27.01.1945]] r."
+
+  - id: hist-48-021
+    type: card
+    cke: P.XLVIII.2
+    difficulty: 2
+    title: Zbrodnie regionalne
+    body: |-
+      - **Piaśnica** (Pomorze, 1939–1940): Niemcy zamordowali **kilkanaście tysięcy** ludzi, głównie polską inteligencję Pomorza (Intelligenzaktion),
+      - **Palmiry** (pod Warszawą, 1939–1941): miejsce egzekucji ponad **1700** osób, m.in. marszałka Sejmu **Macieja Rataja** i mistrza olimpijskiego **Janusza Kusocińskiego** (czerwiec 1940, akcja AB),
+      - **Ponary** (pod Wilnem, 1941–1944): Niemcy z pomocą litewskiej formacji kolaboracyjnej zamordowali według szacunków ok. **100 tys.** osób, głównie Żydów, a także Polaków.
+
+  - id: hist-48-022
+    type: pairs
+    cke: P.XLVIII.2
+    info: hist-48-021
+    difficulty: 2
+    prompt: Dopasuj miejsce zbrodni do opisu.
+    pairs:
+      - ['Piaśnica', 'mord na inteligencji Pomorza w 1939–1940']
+      - ['Palmiry', 'egzekucje więźniów z Warszawy, m.in. Macieja Rataja']
+      - ['Ponary', 'mord pod Wilnem, głównie na Żydach, z udziałem kolaborantów litewskich']
+      - ['Katyń', 'mord NKWD na polskich jeńcach w 1940']
+
+  - id: hist-48-023
+    type: mcq
+    cke: P.XLVIII.2
+    info: hist-48-021
+    difficulty: 2
+    question: Który znany Polak zginął w egzekucji w Palmirach w czerwcu 1940 r.?
+    options:
+      - Janusz Kusociński
+      - Witold Pilecki
+      - Maksymilian Kolbe
+      - Jan Bytnar
+    answer: 0
+    explanation: Kusociński, złoty medalista olimpijski z 1932 r., został rozstrzelany w Palmirach razem z m.in. Maciejem Ratajem. Pilecki zginął w 1948 r., Kolbe w Auschwitz w 1941 r., Bytnar w 1943 r.
+
+  - id: hist-48-024
+    type: card
+    cke: P.XLVIII.2
+    difficulty: 2
+    title: Eksterminacja polskiej inteligencji
+    body: |-
+      Obaj okupanci dążyli do zniszczenia polskich elit, by łatwiej zapanować nad narodem:
+      - **Intelligenzaktion** (1939–1940) na ziemiach wcielonych do Rzeszy (m.in. Piaśnica),
+      - **Sonderaktion Krakau** (**6 XI 1939**): aresztowanie profesorów Uniwersytetu Jagiellońskiego i wywiezienie do obozu Sachsenhausen,
+      - **akcja AB** (1940) w GG: mordy na inteligencji i działaczach (m.in. Palmiry),
+      - po stronie sowieckiej: **zbrodnia katyńska** i aresztowania NKWD.
+
+  - id: hist-48-025
+    type: mcq
+    cke: P.XLVIII.2
+    info: hist-48-024
+    difficulty: 2
+    question: Czym była Sonderaktion Krakau?
+    options:
+      - aresztowaniem profesorów Uniwersytetu Jagiellońskiego w listopadzie 1939 r.
+      - likwidacją getta krakowskiego w 1943 r.
+      - wysiedleniem ludności Krakowa na ziemie wcielone do Rzeszy
+      - akcją zbrojną AK w celu odbicia więźniów z Montelupich
+    answer: 0
+    explanation: 6 XI 1939 r. Niemcy podstępem zwabili na wykład i aresztowali profesorów UJ, których wywieziono do Sachsenhausen.
+
+  - id: hist-48-026
+    type: tf
+    cke: P.XLVIII.2
+    info: hist-48-024
+    difficulty: 2
+    statement: Zarówno okupant niemiecki, jak i sowiecki dążył do wyniszczenia polskich elit.
+    answer: true
+    explanation: Niemcy prowadzili Intelligenzaktion i akcję AB, a Sowieci dokonali zbrodni katyńskiej i masowych aresztowań.
+
+  - id: hist-48-027
+    type: card
+    cke: P.XLVIII.3
+    difficulty: 2
+    title: Obozy niemieckie
+    body: |-
+      - **obozy koncentracyjne** (KL): Auschwitz, Stutthof, Gross-Rosen, Majdanek; więźniów wyniszczano pracą, głodem i terrorem,
+      - **obozy zagłady** (ośrodki natychmiastowego zabijania, głównie Żydów): **Kulmhof** (Chełmno nad Nerem), **Bełżec**, **Sobibór**, **Treblinka**; funkcję tę pełniły też Auschwitz II-Birkenau i Majdanek,
+      - obozy pracy przymusowej, obozy przejściowe, obozy dla jeńców.
+
+  - id: hist-48-028
+    type: mcq
+    cke: P.XLVIII.3
+    info: hist-48-027
+    difficulty: 2
+    question: Który obóz był niemieckim obozem zagłady (ośrodkiem natychmiastowego zabijania), a nie tylko obozem koncentracyjnym?
+    options:
+      - Treblinka
+      - Stutthof
+      - Gross-Rosen
+      - Sachsenhausen
+    answer: 0
+    explanation: Treblinka II była ośrodkiem zagłady Żydów w ramach akcji „Reinhardt”. Stutthof, Gross-Rosen i Sachsenhausen to obozy koncentracyjne.
+
+  - id: hist-48-029
+    type: tf
+    cke: P.XLVIII.3
+    info: hist-48-027
+    difficulty: 2
+    statement: Auschwitz II-Birkenau i Majdanek łączyły funkcję obozu koncentracyjnego i ośrodka zagłady.
+    answer: true
+    explanation: W obu obozach przetrzymywano więźniów do pracy, a jednocześnie mordowano w komorach gazowych przywożonych Żydów.
+
+  - id: hist-48-030
+    type: card
+    cke: P.XLVIII.3
+    difficulty: 2
+    title: Sowiecki Gułag a obozy niemieckie
+    body: |-
+      **Gułag** to sowiecki system obozów pracy przymusowej (łagrów), m.in. na Syberii, w Workucie i na Kołymie. Więźniowie pracowali ponad siły w skrajnym klimacie, wielu umierało z głodu, zimna i wyczerpania.
+
+      Różnica: łagry miały przede wszystkim cel **ekonomiczny i represyjny** (śmierć była skutkiem wyniszczenia), a niemieckie **obozy zagłady** służyły natychmiastowemu, przemysłowemu zabijaniu całych grup ludzi.
+
+  - id: hist-48-031
+    type: mcq
+    cke: P.XLVIII.3
+    info: hist-48-030
+    difficulty: 3
+    question: Co zasadniczo odróżniało niemieckie obozy zagłady od sowieckich łagrów?
+    options:
+      - obozy zagłady służyły natychmiastowemu zabijaniu przywożonych ludzi, a łagry wyniszczały więźniów niewolniczą pracą
+      - w łagrach więźniowie nie pracowali, a w obozach zagłady pracowali wszyscy więźniowie
+      - łagry istniały tylko w czasie wojny, a obozy zagłady jeszcze przed 1939 r.
+      - do łagrów trafiali wyłącznie jeńcy wojenni, a do obozów zagłady wyłącznie Polacy
+    answer: 0
+    explanation: Ośrodki zagłady, np. Treblinka, mordowały większość przywiezionych zaraz po przybyciu. Gułag był systemem pracy niewolniczej, w którym śmiertelność wynikała z warunków.
+
+  - id: hist-48-032
+    type: card
+    cke: P.XLVIII.3
+    difficulty: 2
+    title: Sowieckie deportacje 1940–1941
+    body: |-
+      NKWD przeprowadziło cztery masowe deportacje obywateli polskich z ziem wschodnich w głąb ZSRS (Syberia, Kazachstan):
+      - **luty 1940**: osadnicy wojskowi, leśnicy, urzędnicy z rodzinami,
+      - **kwiecień 1940**: rodziny aresztowanych i jeńców (m.in. ofiar zbrodni katyńskiej),
+      - **czerwiec 1940**: głównie **bieżeńcy**, czyli uchodźcy z terenów okupacji niemieckiej,
+      - **maj i czerwiec 1941**: kolejne grupy „wrogów” władzy.
+
+      Według dokumentów NKWD wywieziono ok. 320–340 tys. osób (szacunki polskie są wyższe).
+
+  - id: hist-48-033
+    type: order
+    cke: P.XLVIII.3
+    info: hist-48-032
+    difficulty: 3
+    prompt: Uporządkuj sowieckie deportacje według kolejności.
+    items:
+      - deportacja osadników wojskowych i leśników
+      - deportacja rodzin aresztowanych i jeńców
+      - deportacja bieżeńców
+      - deportacja z maja i czerwca 1941 r.
+    explanation: Luty 1940, kwiecień 1940, czerwiec 1940, maj i czerwiec 1941.
+
+  - id: hist-48-034
+    type: mcq
+    cke: P.XLVIII.3
+    info: hist-48-032
+    difficulty: 2
+    question: Kim byli bieżeńcy deportowani przez władze sowieckie w czerwcu 1940 r.?
+    options:
+      - uchodźcami z terenów zajętych przez Niemców
+      - osadnikami wojskowymi z lat 20.
+      - rodzinami oficerów zamordowanych w Katyniu
+      - jeńcami z kampanii wrześniowej
+    answer: 0
+    explanation: Bieżeńcy to ludzie, którzy w 1939 r. uciekli przed Niemcami na wschód. Osadników wywieziono w lutym, a rodziny jeńców w kwietniu 1940 r.
+
+  - id: hist-48-035
+    type: card
+    cke: P.XLVIII.3
+    difficulty: 2
+    title: Niemieckie wysiedlenia
+    body: |-
+      Z ziem wcielonych do Rzeszy Niemcy wysiedlali Polaków i Żydów do **GG**, a na ich miejsce osiedlali Niemców (germanizacja).
+
+      W latach **1942–1943** przeprowadzili akcję wysiedleńczą na **Zamojszczyźnie**: wyrzucono z domów ok. 110 tys. ludzi, część trafiła do obozów (także Auschwitz), a dzieci „wartościowe rasowo” odbierano rodzinom do germanizacji. Na Zamojszczyźnie osadzano Niemców. Opór stawiały oddziały AK i Batalionów Chłopskich.
+
+  - id: hist-48-036
+    type: tf
+    cke: P.XLVIII.3
+    info: hist-48-035
+    difficulty: 2
+    statement: Wysiedlenia na Zamojszczyźnie miały zrobić miejsce dla niemieckich osadników.
+    answer: true
+    explanation: Zamojszczyzna miała stać się pierwszym obszarem niemieckiej kolonizacji w GG, zgodnie z ideą przestrzeni życiowej.
+
+  - id: hist-48-037
+    type: mcq
+    cke: P.XLVIII.3
+    info: hist-48-035
+    difficulty: 2
+    question: Dokąd Niemcy wysiedlali Polaków z ziem wcielonych do Rzeszy?
+    options:
+      - do Generalnego Gubernatorstwa
+      - do ZSRS
+      - na Litwę
+      - do Prus Wschodnich
+    answer: 0
+    explanation: GG miało być „rezerwuarem” taniej siły roboczej, do którego przesiedlano Polaków z terenów przeznaczonych do germanizacji.
+
+  - id: hist-48-038
+    type: card
+    cke: P.XLVIII.4
+    difficulty: 2
+    title: Rzeź wołyńska
+    body: |-
+      W latach **1943–1945** ukraińscy nacjonaliści z **OUN-B** i jej zbrojnego ramienia **UPA** dokonali ludobójstwa ludności polskiej na **Wołyniu** i w **Małopolsce Wschodniej**. Szacuje się, że zginęło ok. **100 tys.** Polaków.
+
+      Kulminacja nastąpiła **11 VII 1943**: skoordynowany atak UPA na wiele polskich miejscowości jednocześnie, wielu Polaków zginęło w kościołach podczas niedzielnej mszy. Celem było „oczyszczenie” terenu z Polaków przed powstaniem państwa ukraińskiego.
+
+      Sejm RP uznał w **2016 r.** te wydarzenia za **ludobójstwo**, a 11 lipca za Narodowy Dzień Pamięci jego ofiar.
+
+  - id: hist-48-039
+    type: mcq
+    cke: P.XLVIII.4
+    info: hist-48-038
+    difficulty: 2
+    question: Jaki był cel akcji UPA wobec ludności polskiej na Wołyniu?
+    options:
+      - usunięcie Polaków z terenów, na których miało powstać jednolite etnicznie państwo ukraińskie
+      - zmuszenie Polaków do wstąpienia do Armii Czerwonej
+      - zemsta za deportacje Ukraińców przeprowadzone przez NKWD
+      - przejęcie ziem przez niemieckich osadników
+    answer: 0
+    explanation: Ukraińscy nacjonaliści dążyli do „oczyszczenia” etnicznego terenów uważanych za ukraińskie przed końcem wojny i spodziewanym sporem o granice.
+
+  - id: hist-48-040
+    type: cloze
+    cke: P.XLVIII.4
+    info: hist-48-038
+    difficulty: 2
+    text: "Kulminacja rzezi wołyńskiej przypadła na [[11 lipca 1943|11 VII 1943|11.07.1943]] r."
+
+  - id: hist-48-041
+    type: tf
+    cke: P.XLVIII.4
+    info: hist-48-038
+    difficulty: 2
+    statement: Zbrodni na Polakach na Wołyniu dokonały oddziały Armii Czerwonej.
+    answer: false
+    explanation: Sprawcami byli ukraińscy nacjonaliści z OUN-B i UPA, wspierani przez część miejscowej ludności ukraińskiej.
+
+  - id: hist-48-042
+    type: card
+    cke: P.XLVIII.4
+    difficulty: 3
+    title: Przyczyny konfliktu polsko-ukraińskiego
+    body: |-
+      - dążenie ukraińskich nacjonalistów do niepodległego, jednolitego etnicznie państwa na ziemiach zamieszkanych także przez Polaków,
+      - spór o Lwów i Małopolskę Wschodnią z lat 1918–1919,
+      - napięcia w II RP: niespełnione obietnice autonomii, polityka wobec mniejszości, terror OUN i pacyfikacja z 1930 r.,
+      - wojna i okupacje: rozbicie państwa polskiego i brak ochrony, rozbudzanie wzajemnej wrogości przez okupantów.
+
+      Polskie samoobrony i oddziały AK podejmowały działania obronne, a także odwetowe, w których ginęli Ukraińcy.
+
+  - id: hist-48-043
+    type: mcq
+    cke: P.XLVIII.4
+    info: hist-48-042
+    difficulty: 2
+    question: Które wydarzenie z okresu II RP zaostrzyło stosunki polsko-ukraińskie przed wojną?
+    options:
+      - pacyfikacja Małopolski Wschodniej w 1930 r.
+      - przewrót majowy 1926 r.
+      - zaślubiny Polski z morzem w 1920 r.
+      - reforma Grabskiego
+    answer: 0
+    explanation: Pacyfikację przeprowadzono w odpowiedzi na akcje sabotażowe OUN; pogłębiła wzajemną wrogość. Pozostałe wydarzenia nie dotyczyły bezpośrednio kwestii ukraińskiej.
+
+  - id: hist-48-044
+    type: card
+    cke: XLVIII.2
+    difficulty: 3
+    title: Okupanci a relacje Polaków z sąsiadami
+    body: |-
+      - **ZSRS** w 1939 r. przedstawiał wkroczenie jako „wyzwolenie” Ukraińców i Białorusinów spod władzy polskich „panów”, popierał rozprawę z polskimi elitami i oddał Wilno Litwie,
+      - **Litwa** po przejęciu Wilna prowadziła lituanizację; w czasie okupacji niemieckiej litewskie formacje policyjne współpracowały z Niemcami (m.in. **Ponary**), co prowadziło do walk z AK,
+      - **Niemcy** wykorzystywali Ukraińców w policji pomocniczej i administracji, tworzyli dywizję SS „Galizien”, celowo podsycali konflikty, by skłócić podbite narody (zasada „dziel i rządź”).
+
+  - id: hist-48-045
+    type: mcq
+    cke: XLVIII.2
+    info: hist-48-044
+    difficulty: 3
+    question: Jaką metodą Niemcy zaogniali relacje polsko-ukraińskie i polsko-litewskie?
+    options:
+      - angażowali Ukraińców i Litwinów w formacje policyjne wykorzystywane przeciw Polakom, stosując zasadę „dziel i rządź”
+      - przyznali Litwie i Ukrainie pełną niepodległość pod protektoratem Rzeszy
+      - przesiedlali Ukraińców i Litwinów na ziemie wcielone do Rzeszy
+      - zakazali Ukraińcom i Litwinom kontaktów z ludnością polską pod karą śmierci
+    answer: 0
+    explanation: Niemcy nie dopuścili do powstania niepodległych państw, ale wykorzystywali kolaborujące formacje (np. policję litewską i ukraińską), by skłócać narody.
+
+  - id: hist-48-046
+    type: tf
+    cke: XLVIII.2
+    info: hist-48-044
+    difficulty: 2
+    statement: W 1939 r. propaganda sowiecka przedstawiała agresję na Polskę jako wyzwolenie Ukraińców i Białorusinów.
+    answer: true
+    explanation: Oficjalnym uzasadnieniem 17 IX 1939 r. była „ochrona” ludności ukraińskiej i białoruskiej, co podsycało niechęć do Polaków.
+
+  - id: hist-48-047
+    type: card
+    cke: XLVIII.3
+    difficulty: 3
+    title: Porównanie polityki obu okupantów
+    body: |-
+      **Wspólne**: zniszczenie państwa polskiego, wyniszczenie elit, terror, deportacje, rabunek mienia i kultury.
+
+      **III Rzesza**: ideologia **rasowa**; Polacy jako „podludzie” i tania siła robocza; ziemie wcielone germanizowano, GG eksploatowano; docelowo wyniszczenie i wysiedlenie (Generalplan Ost); Żydów skazano na zagładę.
+
+      **ZSRS**: ideologia **klasowa**; zwalczano „wrogów klasowych” (ziemian, oficerów, urzędników, policję); ziemie wcielono do ZSRS, a ludność **sowietyzowano** (obywatelstwo, kolektywizacja, ateizacja).
+
+  - id: hist-48-048
+    type: mcq
+    cke: XLVIII.3
+    info: hist-48-047
+    difficulty: 3
+    question: Która cecha odróżniała politykę ZSRS w okupowanej Polsce od polityki III Rzeszy?
+    options:
+      - represje wobec ludzi uznanych za „wrogów klasowych” i narzucenie obywatelstwa sowieckiego
+      - masowe deportacje ludności cywilnej
+      - mordowanie przedstawicieli polskich elit
+      - rabunek mienia i niszczenie polskiej kultury
+    answer: 0
+    explanation: Kryterium klasowe i sowietyzacja (obywatelstwo, kolektywizacja) były specyficzne dla ZSRS. Deportacje, mordy na elitach i rabunek stosowali obaj okupanci.
+
+  - id: hist-48-049
+    type: tf
+    cke: XLVIII.3
+    info: hist-48-047
+    difficulty: 2
+    statement: Podstawą polityki III Rzeszy wobec Polaków była ideologia rasowa, a ZSRS ideologia walki klas.
+    answer: true
+    explanation: Niemcy dzielili ludzi według „rasy”, Sowieci według pochodzenia społecznego i stosunku do nowej władzy.
+
+  - id: hist-48-050
+    type: card
+    cke: P.XLVIII.5
+    difficulty: 2
+    title: Postawy wobec okupantów
+    body: |-
+      - **opór**: konspiracja zbrojna, tajne nauczanie, prasa podziemna, **mały sabotaż**, bojkot zarządzeń okupanta,
+      - **przystosowanie**: większość ludności starała się przetrwać, pracując i omijając zakazy,
+      - **kolaboracja**: w Polsce nie powstał żaden rząd kolaboracyjny; występowały jednostkowe przypadki zdrady, donosicielstwa, **szmalcownictwa** (szantażowania ukrywających się Żydów i ich pomocników).
+
+      **Volkslista** (niemiecka lista narodowościowa) na ziemiach wcielonych: wpis na nią był często wymuszany.
+
+  - id: hist-48-051
+    type: mcq
+    cke: P.XLVIII.5
+    info: hist-48-050
+    difficulty: 2
+    question: Czym było szmalcownictwo?
+    options:
+      - szantażowaniem i wydawaniem ukrywających się Żydów oraz ich pomocników dla zysku
+      - nielegalnym handlem żywnością na czarnym rynku
+      - wpisywaniem się na niemiecką listę narodowościową
+      - przemycaniem broni dla oddziałów partyzanckich
+    answer: 0
+    explanation: Szmalcownicy wymuszali okup od ukrywających się Żydów i Polaków, którzy im pomagali; Polskie Państwo Podziemne karało ich śmiercią.
+
+  - id: hist-48-052
+    type: tf
+    cke: P.XLVIII.5
+    info: hist-48-050
+    difficulty: 2
+    statement: W okupowanej Polsce Niemcy utworzyli polski rząd kolaboracyjny podobny do francuskiego rządu Vichy.
+    answer: false
+    explanation: Niemcy nie zamierzali tworzyć żadnej polskiej państwowości, a polskie elity nie podjęły współpracy politycznej z okupantem.
+
+  - id: hist-48-053
+    type: card
+    cke: P.XLVIII.5
+    difficulty: 2
+    title: Przykłady heroizmu Polaków
+    body: |-
+      - **rtm. Witold Pilecki**: w 1940 r. dobrowolnie dał się aresztować, by w Auschwitz stworzyć konspirację i przekazać meldunki o obozie; uciekł w 1943 r.,
+      - **o. Maksymilian Kolbe**: w 1941 r. w Auschwitz oddał życie za współwięźnia skazanego na śmierć głodową,
+      - **Jan Karski**: kurier Polskiego Państwa Podziemnego, przekazał aliantom relację o Zagładzie Żydów,
+      - **Sprawiedliwi** ratujący Żydów z narażeniem życia, np. Irena Sendlerowa, rodzina Ulmów.
+
+  - id: hist-48-054
+    type: pairs
+    cke: P.XLVIII.5
+    info: hist-48-053
+    difficulty: 2
+    prompt: Dopasuj postać do czynu.
+    pairs:
+      - ['Witold Pilecki', 'dobrowolnie trafił do Auschwitz, by tworzyć tam konspirację']
+      - ['Maksymilian Kolbe', 'oddał życie za współwięźnia w Auschwitz']
+      - ['Jan Karski', 'przekazał aliantom relację o Zagładzie Żydów']
+      - ['Irena Sendlerowa', 'ratowała żydowskie dzieci z getta warszawskiego']
+
+  - id: hist-48-055
+    type: card
+    cke: P.XLVIII.6
+    difficulty: 2
+    title: Dzieci i młodzież pod okupacją
+    body: |-
+      - **tajne komplety**: nauka w konspiracji (Tajna Organizacja Nauczycielska), tajne uniwersytety,
+      - **Szare Szeregi**: konspiracyjne harcerstwo (Zawisza, Bojowe Szkoły, Grupy Szturmowe), mały sabotaż, udział w akcjach zbrojnych i powstaniu warszawskim,
+      - praca zarobkowa i szmugiel, by pomóc rodzinie; wywózki nastolatków na roboty,
+      - **germanizacja**: odbieranie rodzinom dzieci „wartościowych rasowo” (np. z Zamojszczyzny), obóz dla polskich dzieci w **Łodzi** (przy ul. Przemysłowej),
+      - pod okupacją sowiecką: sowiecka szkoła i ateizacja, deportacje całych rodzin z dziećmi.
+
+  - id: hist-48-056
+    type: mcq
+    cke: P.XLVIII.6
+    info: hist-48-055
+    difficulty: 2
+    question: Jak nazywała się konspiracyjna organizacja harcerska w okupowanej Polsce?
+    options:
+      - Szare Szeregi
+      - Związek Walki Zbrojnej
+      - Tajna Organizacja Nauczycielska
+      - Bataliony Chłopskie
+    answer: 0
+    explanation: Szare Szeregi skupiały konspiracyjne harcerstwo. ZWZ był organizacją wojskową, TON organizowała tajne nauczanie, a BCh były formacją ruchu ludowego.
+
+  - id: hist-48-057
+    type: tf
+    cke: P.XLVIII.6
+    info: hist-48-055
+    difficulty: 2
+    statement: Niemcy odbierali polskim rodzinom dzieci uznane za „wartościowe rasowo” i oddawali je do germanizacji.
+    answer: true
+    explanation: Dotyczyło to m.in. dzieci z Zamojszczyzny; po wojnie tylko część z nich udało się odnaleźć i sprowadzić do Polski.
+
+  - id: hist-48-058
+    type: card
+    cke: P.XLVIII.6
+    difficulty: 2
+    title: Mały sabotaż i akcja pod Arsenałem
+    body: |-
+      **Mały sabotaż** to akcje podtrzymujące ducha oporu: malowanie na murach **kotwicy Polski Walczącej** i haseł, zrywanie flag i niemieckich plakatów, gazowanie kin. Prowadziła go m.in. organizacja „**Wawer**” i Szare Szeregi.
+
+      **26 III 1943** Grupy Szturmowe Szarych Szeregów odbiły w **akcji pod Arsenałem** w Warszawie więźniów, m.in. **Jana Bytnara „Rudego”**, który zmarł wkrótce z powodu tortur.
+
+  - id: hist-48-059
+    type: mcq
+    cke: P.XLVIII.6
+    info: hist-48-058
+    difficulty: 2
+    question: Kogo odbito w akcji pod Arsenałem w 1943 r.?
+    options:
+      - Jana Bytnara „Rudego”
+      - gen. Stefana Roweckiego „Grota”
+      - Witolda Pileckiego
+      - Aleksandra Kamińskiego
+    answer: 0
+    explanation: Grupy Szturmowe Szarych Szeregów odbiły z rąk gestapo m.in. Jana Bytnara, który zmarł kilka dni później w wyniku tortur.
+
+  - id: hist-48-060
+    type: tf
+    cke: P.XLVIII.6
+    info: hist-48-058
+    difficulty: 1
+    statement: Mały sabotaż polegał przede wszystkim na wysadzaniu pociągów i atakach na niemieckie posterunki.
+    answer: false
+    explanation: To akcje dywersyjne i zbrojne. Mały sabotaż był niezbrojny (napisy i kotwice Polski Walczącej na murach, zrywanie flag i plakatów, gazowanie kin).
+
+  - id: hist-48-061
+    type: card
+    cke: P.XLVIII.7
+    difficulty: 2
+    title: Miejsca pamięci
+    body: |-
+      - **Muzeum Powstania Warszawskiego**: otwarte w **2004 r.** (60. rocznica powstania) w dawnej elektrowni tramwajowej na Woli; upamiętnia walkę powstańców i cierpienia ludności,
+      - **Państwowe Muzeum Auschwitz-Birkenau w Oświęcimiu**: utworzone ustawą Sejmu w **1947 r.** na terenie dawnego obozu; od **1979 r.** na Liście światowego dziedzictwa UNESCO,
+      - **Polski Cmentarz Wojenny w Katyniu**: otwarty w **2000 r.**; spoczywają tam oficerowie zamordowani przez NKWD w 1940 r.
+
+  - id: hist-48-062
+    type: pairs
+    cke: P.XLVIII.7
+    info: hist-48-061
+    difficulty: 2
+    prompt: Dopasuj miejsce pamięci do roku jego utworzenia lub otwarcia.
+    pairs:
+      - ['Państwowe Muzeum Auschwitz-Birkenau', '1947']
+      - ['Polski Cmentarz Wojenny w Katyniu', '2000']
+      - ['Muzeum Powstania Warszawskiego', '2004']
+
+  - id: hist-48-063
+    type: tf
+    cke: P.XLVIII.7
+    info: hist-48-061
+    difficulty: 2
+    statement: Teren dawnego obozu Auschwitz-Birkenau został wpisany na Listę światowego dziedzictwa UNESCO.
+    answer: true
+    explanation: Wpis nastąpił w 1979 r.; miejsce jest symbolem Holokaustu i zbrodni niemieckich.

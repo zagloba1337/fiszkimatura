@@ -1,0 +1,485 @@
+# Historia: epoka napoleońska, Legiony Polskie, Księstwo Warszawskie.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-epoka-napoleonska
+subject: historia
+title: Epoka napoleońska
+cke: XXIX. Epoka napoleońska
+order: 290
+items:
+  - id: hist-29-001
+    type: card
+    cke: P.XXIX.1
+    difficulty: 2
+    title: Droga Napoleona do władzy
+    body: |-
+      Napoleon Bonaparte zasłynął w kampanii włoskiej (1796–1797). **Zamachem stanu 18 brumaire’a (9 listopada 1799)** obalił Dyrektoriat i jako **pierwszy konsul** przejął władzę.
+
+      W **1804 r.** ogłosił się **cesarzem Francuzów** (koronacja w grudniu 1804 r. w Paryżu).
+
+  - id: hist-29-002
+    type: cloze
+    cke: P.XXIX.1
+    info: hist-29-001
+    difficulty: 1
+    text: 'Napoleon ogłosił się cesarzem Francuzów w [[1804]] r.'
+
+  - id: hist-29-003
+    type: mcq
+    cke: P.XXIX.1
+    info: hist-29-001
+    difficulty: 2
+    question: Jaki ustrój obalił Napoleon zamachem stanu 18 brumaire’a (1799)?
+    options:
+      - rządy Dyrektoriatu
+      - monarchię konstytucyjną Ludwika XVI
+      - dyktaturę jakobinów
+      - Cesarstwo Francuzów
+    answer: 0
+    explanation: 'Zamach z 9 listopada 1799 r. obalił Dyrektoriat; władzę objęli konsulowie z Napoleonem jako pierwszym konsulem. Monarchia upadła w 1792 r., jakobini w 1794 r., a cesarstwo Napoleon stworzył sam w 1804 r.'
+
+  - id: hist-29-004
+    type: card
+    cke: P.XXIX.1
+    difficulty: 2
+    title: Wojny Napoleona do 1807 r.
+    body: |-
+      - **Trafalgar (21 października 1805)**: flota brytyjska (Nelson) rozbiła flotę francusko-hiszpańską; Napoleon nie mógł zaatakować Wielkiej Brytanii.
+      - **Austerlitz (2 grudnia 1805)**: „bitwa trzech cesarzy”, zwycięstwo nad Austrią i Rosją.
+      - **Jena i Auerstedt (14 października 1806)**: klęska Prus.
+      - **Frydland (14 czerwca 1807)**: zwycięstwo nad Rosją, potem **pokój w Tylży (lipiec 1807)**.
+
+  - id: hist-29-005
+    type: pairs
+    cke: P.XXIX.1
+    info: hist-29-004
+    difficulty: 2
+    prompt: Dopasuj bitwę do jej wyniku.
+    pairs:
+      - ['Trafalgar 1805', 'przewaga floty brytyjskiej na morzu']
+      - ['Austerlitz 1805', 'zwycięstwo nad Austrią i Rosją']
+      - ['Jena i Auerstedt 1806', 'klęska Prus']
+      - ['Frydland 1807', 'zwycięstwo nad Rosją przed pokojem w Tylży']
+
+  - id: hist-29-006
+    type: tf
+    cke: P.XXIX.1
+    info: hist-29-004
+    difficulty: 2
+    statement: Bitwa pod Trafalgarem zakończyła się zwycięstwem floty francuskiej i otworzyła Napoleonowi drogę do inwazji na Wielką Brytanię.
+    answer: false
+    explanation: 'Pod Trafalgarem (1805) wygrała flota brytyjska Nelsona; Wielka Brytania zachowała panowanie na morzu.'
+
+  - id: hist-29-007
+    type: mcq
+    cke: P.XXIX.1
+    info: hist-29-004
+    difficulty: 2
+    question: Którą bitwę nazywa się „bitwą trzech cesarzy”?
+    options:
+      - Austerlitz
+      - Jena
+      - Frydland
+      - Wagram
+    answer: 0
+    explanation: 'Pod Austerlitz (2 XII 1805) Napoleon pokonał wojska cesarza Austrii i cara Rosji.'
+
+  - id: hist-29-008
+    type: card
+    cke: XXIX.1
+    difficulty: 2
+    title: System napoleoński w Europie
+    body: |-
+      - **Związek Reński (1806)**: państwa niemieckie pod protektoratem Napoleona; w tym samym roku przestało istnieć **Święte Cesarstwo Rzymskie**.
+      - **państwa zależne** rządzone przez krewnych Napoleona (np. bracia Józef, Ludwik, Hieronim) i sojuszników,
+      - **blokada kontynentalna** (dekret berliński, **1806**): zakaz handlu z Wielką Brytanią, by zniszczyć jej gospodarkę,
+      - przenoszenie do podbitych krajów **Kodeksu Napoleona** i francuskiej administracji.
+
+  - id: hist-29-009
+    type: mcq
+    cke: XXIX.1
+    info: hist-29-008
+    difficulty: 2
+    question: Jaki był cel blokady kontynentalnej ogłoszonej przez Napoleona w 1806 r.?
+    options:
+      - zniszczenie gospodarki Wielkiej Brytanii przez zakaz handlu z nią
+      - odcięcie Rosji od portów bałtyckich
+      - zatrzymanie emigracji z Francji do Ameryki
+      - ochrona francuskich kolonii przed Hiszpanią
+    answer: 0
+    explanation: 'Dekret berliński zakazywał krajom kontynentu handlu z Wielką Brytanią; Napoleon chciał w ten sposób pokonać ją gospodarczo.'
+
+  - id: hist-29-010
+    type: tf
+    cke: XXIX.1
+    info: hist-29-008
+    difficulty: 2
+    statement: Utworzenie Związku Reńskiego w 1806 r. przyczyniło się do likwidacji Świętego Cesarstwa Rzymskiego.
+    answer: true
+    explanation: 'Państwa niemieckie przeszły pod protektorat Napoleona i w 1806 r. Święte Cesarstwo Rzymskie przestało istnieć.'
+
+  - id: hist-29-011
+    type: card
+    cke: P.XXIX.1
+    difficulty: 2
+    title: Upadek Napoleona (1812–1815)
+    body: |-
+      - **1808–1814**: wojna w **Hiszpanii**, gdzie ludność prowadziła wojnę partyzancką (guerilla).
+      - **1812**: wyprawa na **Rosję**; po zajęciu Moskwy katastrofalny odwrót (przeprawa przez **Berezynę**).
+      - **Lipsk (16–19 października 1813)**: „bitwa narodów”, klęska Napoleona.
+      - **1814**: abdykacja i zesłanie na **Elbę**.
+      - **1815**: „sto dni”, klęska pod **Waterloo (18 czerwca 1815)**, zesłanie na **Wyspę Świętej Heleny** (zmarł tam w 1821 r.).
+
+  - id: hist-29-012
+    type: order
+    cke: P.XXIX.1
+    info: hist-29-011
+    difficulty: 2
+    prompt: Ułóż wydarzenia chronologicznie.
+    items:
+      - wyprawa na Moskwę
+      - bitwa narodów pod Lipskiem
+      - pierwsza abdykacja i zesłanie na Elbę
+      - bitwa pod Waterloo
+    explanation: '1812, 1813, 1814, 1815.'
+
+  - id: hist-29-013
+    type: mcq
+    cke: P.XXIX.1
+    info: hist-29-011
+    difficulty: 2
+    question: Którą bitwę nazywa się „bitwą narodów”?
+    options:
+      - pod Lipskiem (1813)
+      - pod Waterloo (1815)
+      - pod Austerlitz (1805)
+      - pod Borodino (1812)
+    answer: 0
+    explanation: 'Pod Lipskiem w październiku 1813 r. walczyły armie wielu narodów Europy; Napoleon przegrał.'
+
+  - id: hist-29-014
+    type: cloze
+    cke: P.XXIX.1
+    info: hist-29-011
+    difficulty: 1
+    text: 'Ostateczną klęskę w czasie „stu dni” Napoleon poniósł pod [[Waterloo]] w 1815 r.'
+
+  - id: hist-29-015
+    type: card
+    cke: P.XXIX.2
+    difficulty: 2
+    title: Legiony Polskie we Włoszech
+    body: |-
+      Na mocy umowy z **Republiką Lombardzką (9 stycznia 1797 r.)** gen. **Jan Henryk Dąbrowski** utworzył **Legiony Polskie** u boku Francji. Zaciągali się do nich m.in. jeńcy z armii austriackiej (Polacy z Galicji).
+
+      Na naramiennikach widniało hasło **„Ludzie wolni są braćmi”**. W **lipcu 1797 r.** w Reggio **Józef Wybicki** napisał *Pieśń Legionów Polskich we Włoszech*, czyli **Mazurek Dąbrowskiego** (obecny hymn).
+
+      Legioniści liczyli, że walcząc za Francję, wywalczą odbudowę Polski.
+
+  - id: hist-29-016
+    type: mcq
+    cke: P.XXIX.2
+    info: hist-29-015
+    difficulty: 1
+    question: Kto jest autorem słów Mazurka Dąbrowskiego?
+    options:
+      - Józef Wybicki
+      - Jan Henryk Dąbrowski
+      - Karol Kniaziewicz
+      - Julian Ursyn Niemcewicz
+    answer: 0
+    explanation: 'Pieśń napisał Józef Wybicki w Reggio w lipcu 1797 r.; nazwa pochodzi od dowódcy Legionów, gen. Dąbrowskiego.'
+
+  - id: hist-29-017
+    type: tf
+    cke: P.XXIX.2
+    info: hist-29-015
+    difficulty: 2
+    statement: Legiony Polskie we Włoszech powstały na mocy umowy gen. Dąbrowskiego z Republiką Lombardzką w 1797 r.
+    answer: true
+    explanation: 'Umowę zawarto 9 stycznia 1797 r.; Legiony walczyły u boku Francji.'
+
+  - id: hist-29-018
+    type: cloze
+    cke: P.XXIX.2
+    info: hist-29-015
+    difficulty: 2
+    text: 'Hasło na naramiennikach legionistów brzmiało: „Ludzie wolni są [[braćmi]]”.'
+
+  - id: hist-29-019
+    type: card
+    cke: XXIX.3
+    difficulty: 3
+    title: San Domingo i rozczarowanie legionistów
+    body: |-
+      Pokój w **Lunéville (1801)** zakończył wojnę Francji z Austrią i nie przyniósł nic sprawie polskiej.
+
+      W latach **1802–1803** Napoleon wysłał znaczną część legionistów na **San Domingo (Haiti)**, by tłumili powstanie miejscowej ludności. Większość z nich zginęła, głównie od chorób tropikalnych.
+
+      Pokazało to, że Napoleon traktował Polaków **instrumentalnie**, jako żołnierzy do własnych celów.
+
+  - id: hist-29-020
+    type: mcq
+    cke: XXIX.3
+    info: hist-29-019
+    difficulty: 2
+    question: Po co Napoleon wysłał legionistów polskich na San Domingo?
+    options:
+      - by tłumili powstanie miejscowej ludności w kolonii francuskiej
+      - by bronili wyspy przed desantem brytyjskim
+      - by założyli tam polską kolonię
+      - by walczyli z Hiszpanami o Kubę
+    answer: 0
+    explanation: 'Legioniści mieli stłumić powstanie na San Domingo (1802–1803); większość z nich zginęła, głównie od chorób.'
+
+  - id: hist-29-021
+    type: card
+    cke: P.XXIX.2
+    difficulty: 2
+    title: Polacy w armii Napoleona
+    body: |-
+      - **Somosierra (30 listopada 1808)**: szarża polskich szwoleżerów gwardii w Hiszpanii otworzyła Napoleonowi drogę na Madryt.
+      - **1809**: armia Księstwa Warszawskiego pod wodzą **ks. Józefa Poniatowskiego** walczyła z Austrią (**Raszyn**, 19 kwietnia 1809).
+      - **1812**: w wyprawie na Rosję wzięło udział ok. 100 tys. Polaków (**V korpus** Poniatowskiego); Napoleon nazwał ją „drugą wojną polską”.
+      - **Lipsk 1813**: Poniatowski, od kilku dni marszałek Francji, zginął w nurtach Elstery.
+
+  - id: hist-29-022
+    type: pairs
+    cke: P.XXIX.2
+    info: hist-29-021
+    difficulty: 2
+    prompt: Dopasuj miejsce do udziału Polaków w wojnach napoleońskich.
+    pairs:
+      - ['Somosierra', 'szarża szwoleżerów w Hiszpanii']
+      - ['Raszyn', 'walka armii Księstwa z Austriakami']
+      - ['Lipsk', 'śmierć ks. Józefa Poniatowskiego']
+      - ['Rosja 1812', 'V korpus Wielkiej Armii']
+
+  - id: hist-29-023
+    type: tf
+    cke: P.XXIX.2
+    info: hist-29-021
+    difficulty: 2
+    statement: Bitwa pod Somosierrą rozegrała się w czasie wyprawy Napoleona na Rosję.
+    answer: false
+    explanation: 'Somosierra to bitwa w Hiszpanii (30 listopada 1808 r.), gdzie polscy szwoleżerowie zdobyli przełęcz na drodze do Madrytu.'
+
+  - id: hist-29-024
+    type: card
+    cke: P.XXIX.3
+    difficulty: 2
+    title: Powstanie Księstwa Warszawskiego (1807)
+    body: |-
+      Księstwo Warszawskie utworzono na mocy **pokoju w Tylży (lipiec 1807)** z ziem **zaboru pruskiego**: niemal całych ziem II i III rozbioru (bez Gdańska, który stał się wolnym miastem, i okręgu białostockiego, który dostała Rosja) oraz południowej części ziem z I rozbioru (m.in. ziemi chełmińskiej).
+
+      Władcą (księciem warszawskim) został **król saski Fryderyk August**, a państwo połączyła z Saksonią unia personalna. Nazwa „Polska” nie pojawiła się, bo Napoleon nie chciał drażnić Rosji.
+
+  - id: hist-29-025
+    type: mcq
+    cke: P.XXIX.3
+    info: hist-29-024
+    difficulty: 2
+    question: Z jakich ziem utworzono w 1807 r. Księstwo Warszawskie?
+    options:
+      - z ziem zaboru pruskiego
+      - z ziem I i III zaboru austriackiego
+      - z ziem wszystkich trzech zaborów
+      - z ziem II zaboru rosyjskiego
+    answer: 0
+    explanation: 'W 1807 r. Księstwo powstało z ziem zaboru pruskiego (głównie z II i III rozbioru). Ziemie zaboru austriackiego doszły dopiero w 1809 r.'
+
+  - id: hist-29-026
+    type: tf
+    cke: P.XXIX.3
+    info: hist-29-024
+    difficulty: 2
+    statement: Władcą Księstwa Warszawskiego był ks. Józef Poniatowski.
+    answer: false
+    explanation: 'Księciem warszawskim był król saski Fryderyk August. Poniatowski był ministrem wojny i wodzem armii Księstwa.'
+
+  - id: hist-29-027
+    type: card
+    cke: P.XXIX.3
+    difficulty: 2
+    title: Ustrój Księstwa Warszawskiego
+    body: |-
+      **Konstytucję** nadał Napoleon w **Dreźnie 22 lipca 1807 r.** Najważniejsze zasady:
+      - **silna władza wykonawcza** księcia i ministrów, sejm dwuizbowy (senat i izba poselska) z ograniczonymi uprawnieniami,
+      - **równość wszystkich wobec prawa**,
+      - **zniesienie niewoli** (poddaństwa osobistego) chłopów, ale **bez nadania ziemi**, więc chłopi nadal odrabiali pańszczyznę,
+      - od 1808 r. obowiązywał **Kodeks Napoleona** (prawo cywilne, śluby cywilne).
+
+  - id: hist-29-028
+    type: mcq
+    cke: P.XXIX.3
+    info: hist-29-027
+    difficulty: 2
+    question: Jak konstytucja Księstwa Warszawskiego zmieniła położenie chłopów?
+    options:
+      - dała im wolność osobistą, ale bez ziemi na własność
+      - uwłaszczyła ich i zniosła pańszczyznę
+      - przywiązała ich do ziemi i zakazała opuszczania wsi
+      - dała im prawo wyboru posłów na równi ze szlachtą
+    answer: 0
+    explanation: 'Konstytucja z 1807 r. znosiła niewolę chłopów (poddaństwo osobiste), lecz ziemia należała do dworu i pańszczyzna trwała.'
+
+  - id: hist-29-029
+    type: cloze
+    cke: P.XXIX.3
+    info: hist-29-027
+    difficulty: 2
+    text: 'Konstytucję Księstwa Warszawskiego Napoleon nadał w 1807 r. w [[Dreźnie|Drezno]].'
+
+  - id: hist-29-030
+    type: card
+    cke: P.XXIX.3
+    difficulty: 2
+    title: Wojna 1809 r. i upadek Księstwa
+    body: |-
+      W **1809 r.** Austria zaatakowała Księstwo. Po bitwie pod **Raszynem** wojska ks. Józefa Poniatowskiego weszły do Galicji. **Pokój w Schönbrunn (1809)** przyłączył do Księstwa ziemie **III zaboru austriackiego** z **Krakowem i Lublinem**.
+
+      Po klęsce Napoleona w Rosji (1812) Księstwo zajęły wojska rosyjskie (1813). O jego losie zdecydował **kongres wiedeński**.
+
+  - id: hist-29-031
+    type: mcq
+    cke: P.XXIX.3
+    info: hist-29-030
+    difficulty: 2
+    question: Co uzyskało Księstwo Warszawskie na mocy pokoju w Schönbrunn (1809)?
+    options:
+      - ziemie zaboru austriackiego z Krakowem i Lublinem
+      - Gdańsk i dostęp do morza
+      - ziemie zabrane przez Rosję w II rozbiorze
+      - Wielkopolskę z Poznaniem
+    answer: 0
+    explanation: 'Po wojnie z Austrią Księstwo powiększyło się o ziemie III zaboru austriackiego (m.in. Kraków i Lublin). Poznań należał do Księstwa od 1807 r.'
+
+  - id: hist-29-032
+    type: order
+    cke: P.XXIX.3
+    info: hist-29-030
+    difficulty: 2
+    prompt: Ułóż wydarzenia z dziejów Księstwa Warszawskiego chronologicznie.
+    items:
+      - pokój w Tylży i utworzenie Księstwa
+      - bitwa pod Raszynem
+      - pokój w Schönbrunn
+      - zajęcie Księstwa przez wojska rosyjskie
+    explanation: '1807, kwiecień 1809, październik 1809, 1813.'
+
+  - id: hist-29-033
+    type: card
+    cke: XXIX.2
+    difficulty: 2
+    title: Polityka wewnętrzna Napoleona
+    body: |-
+      **Sukcesy**:
+      - **Kodeks Napoleona (1804)**: równość wobec prawa, ochrona własności, świeckie małżeństwo (śluby cywilne i rozwody),
+      - scentralizowana administracja z **prefektami** w departamentach,
+      - **Bank Francji (1800)**, stabilny pieniądz, licea państwowe,
+      - **konkordat z papieżem (1801)**: pojednanie z Kościołem.
+
+      **Porażki**: **cenzura** i policja polityczna, brak wolności politycznej, ciężar **poboru** i ciągłych wojen, przywrócenie **niewolnictwa w koloniach (1802)**.
+
+  - id: hist-29-034
+    type: mcq
+    cke: XXIX.2
+    info: hist-29-033
+    difficulty: 2
+    question: Które osiągnięcie Napoleona przetrwało jego upadek i wpłynęło na prawo wielu krajów Europy?
+    options:
+      - Kodeks cywilny (Kodeks Napoleona)
+      - blokada kontynentalna
+      - Związek Reński
+      - przywrócenie niewolnictwa w koloniach
+    answer: 0
+    explanation: 'Kodeks Napoleona (1804) z zasadą równości wobec prawa obowiązywał długo po 1815 r., m.in. na ziemiach polskich. Blokada i Związek Reński upadły razem z Napoleonem.'
+
+  - id: hist-29-035
+    type: tf
+    cke: XXIX.2
+    info: hist-29-033
+    difficulty: 2
+    statement: Konkordat z 1801 r. zakończył konflikt państwa francuskiego z Kościołem katolickim, który trwał od rewolucji.
+    answer: true
+    explanation: 'Napoleon porozumiał się z papieżem Piusem VII; katolicyzm uznano za wyznanie większości Francuzów.'
+
+  - id: hist-29-036
+    type: pairs
+    cke: XXIX.2
+    info: hist-29-033
+    difficulty: 2
+    prompt: Dopasuj element polityki Napoleona do jej oceny.
+    pairs:
+      - ['Kodeks cywilny 1804', 'sukces: równość wobec prawa']
+      - ['prefekci w departamentach', 'sukces: sprawna administracja']
+      - ['cenzura i policja polityczna', 'porażka: brak wolności politycznej']
+      - ['przywrócenie niewolnictwa w koloniach', 'porażka: odejście od haseł rewolucji']
+
+  - id: hist-29-037
+    type: card
+    cke: XXIX.3
+    difficulty: 3
+    title: Napoleon a sprawa polska
+    body: |-
+      Napoleon traktował sprawę polską **instrumentalnie**, podporządkowując ją interesom Francji:
+      - wykorzystał Legiony (San Domingo), nie zobowiązując się do odbudowy Polski,
+      - w Tylży utworzył tylko **Księstwo Warszawskie**, zależne od Francji, bez nazwy „Polska”, by nie zrażać Rosji,
+      - w 1812 r. nie ogłosił odbudowy Polski, choć Polacy masowo poszli z nim na Rosję.
+
+      Mimo to w okresie napoleońskim powstało pierwsze po rozbiorach polskie państwo z własną armią, administracją i nowoczesnym prawem.
+
+  - id: hist-29-038
+    type: mcq
+    cke: XXIX.3
+    info: hist-29-037
+    difficulty: 3
+    question: Które stwierdzenie najlepiej oddaje stosunek Napoleona do sprawy polskiej?
+    options:
+      - Wspierał Polaków, o ile służyło to interesom Francji, ale nie zobowiązał się do odbudowy Polski
+      - Konsekwentnie dążył do odbudowy Rzeczypospolitej w granicach z 1772 r.
+      - Był wrogi Polakom i nie przyjmował ich do swojej armii
+      - Odbudował Królestwo Polskie i nadał mu konstytucję w 1807 r.
+    answer: 0
+    explanation: 'Napoleon korzystał z polskich żołnierzy i stworzył zależne Księstwo Warszawskie, lecz unikał nazwy Polski i nie obiecał jej odbudowy, by nie zrywać z Rosją.'
+
+  - id: hist-29-039
+    type: tf
+    cke: XXIX.3
+    info: hist-29-037
+    difficulty: 2
+    statement: Księstwo Warszawskie nie nosiło nazwy Polski, ponieważ Napoleon nie chciał drażnić Rosji.
+    answer: true
+    explanation: 'W Tylży Napoleon zawierał pokój i sojusz z Aleksandrem I; nazwa „Polska” zagroziłaby temu porozumieniu.'
+
+  - id: hist-29-040
+    type: card
+    cke: P.XXIX.4
+    difficulty: 3
+    title: Znaczenie epoki napoleońskiej
+    body: |-
+      **Dla Francji**: utrwalenie części zdobyczy rewolucji (równość wobec prawa, zniesienie przywilejów stanowych) przy rezygnacji z wolności politycznej; nowoczesna administracja i prawo; ogromne straty ludzkie.
+
+      **Dla Europy**: koniec **Świętego Cesarstwa Rzymskiego**, zmiana mapy politycznej, rozpowszechnienie **Kodeksu Napoleona** i haseł równości, przebudzenie **nacjonalizmów** (opór Hiszpanów, Niemców), a po 1815 r. nowy ład ustalony na kongresie wiedeńskim.
+
+  - id: hist-29-041
+    type: mcq
+    cke: P.XXIX.4
+    info: hist-29-040
+    difficulty: 2
+    question: Który skutek epoki napoleońskiej dotyczy Europy, a nie tylko Francji?
+    options:
+      - rozbudzenie ruchów narodowych, np. w Hiszpanii i Niemczech
+      - utworzenie urzędu pierwszego konsula
+      - podpisanie konkordatu z papieżem
+      - założenie Banku Francji
+    answer: 0
+    explanation: 'Opór przeciw francuskiej dominacji wzmocnił poczucie narodowe w podbitych krajach. Pozostałe odpowiedzi to wewnętrzne sprawy Francji.'
+
+  - id: hist-29-042
+    type: tf
+    cke: P.XXIX.4
+    info: hist-29-040
+    difficulty: 2
+    statement: W epoce napoleońskiej upadło Święte Cesarstwo Rzymskie.
+    answer: true
+    explanation: 'Zostało rozwiązane w 1806 r., po utworzeniu Związku Reńskiego.'

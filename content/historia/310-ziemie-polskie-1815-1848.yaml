@@ -1,0 +1,681 @@
+# Historia: ziemie polskie i ich mieszkańcy w latach 1815–1848.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-ziemie-polskie-1815-1848
+subject: historia
+title: Ziemie polskie 1815–1848
+cke: XXXI. Ziemie polskie i ich mieszkańcy w latach 1815–1848
+order: 310
+items:
+  - id: hist-31-001
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Ustrój Królestwa Polskiego
+    body: |-
+      **Konstytucję** nadał car **Aleksander I** (27 listopada 1815 r.). Królestwo łączyła z Rosją **unia personalna**: królem był car.
+
+      - w Warszawie rządził **namiestnik** (gen. Józef Zajączek), armią dowodził brat cara, **wielki książę Konstanty**,
+      - **sejm** dwuizbowy (senat i izba poselska),
+      - własny rząd, wojsko, skarb i sądy, **język polski** urzędowy,
+      - swobody obywatelskie, m.in. wolność prasy i nietykalność osobista.
+
+      Była to jedna z najbardziej liberalnych konstytucji ówczesnej Europy.
+
+  - id: hist-31-002
+    type: mcq
+    cke: P.XXXI.1
+    info: hist-31-001
+    difficulty: 2
+    question: Jaki związek łączył Królestwo Polskie z Rosją według konstytucji z 1815 r.?
+    options:
+      - unia personalna, czyli wspólny monarcha
+      - unia realna ze wspólnym sejmem
+      - wcielenie do Rosji jako gubernia
+      - protektorat z rosyjskim gubernatorem
+    answer: 0
+    explanation: 'Królem Polski był car, ale Królestwo miało własną konstytucję, sejm, rząd, wojsko i skarb.'
+
+  - id: hist-31-003
+    type: tf
+    cke: P.XXXI.1
+    info: hist-31-001
+    difficulty: 2
+    statement: Wodzem naczelnym armii Królestwa Polskiego był wielki książę Konstanty, brat cara.
+    answer: true
+    explanation: 'Konstanty dowodził wojskiem polskim i miał duży wpływ na politykę w Królestwie.'
+
+  - id: hist-31-004
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Łamanie konstytucji i opozycja w Królestwie
+    body: |-
+      Władze coraz częściej łamały konstytucję: wprowadziły **cenzurę** (1819), a **artykuł dodatkowy** (1825) zniósł jawność obrad sejmu.
+
+      - **opozycja legalna**: **kaliszanie** (bracia **Wincenty i Bonawentura Niemojowscy**) bronili konstytucji na sejmie,
+      - **opozycja nielegalna**: tajne związki, np. **Towarzystwo Patriotyczne** (**Walerian Łukasiński**, aresztowany w 1822 r.).
+
+  - id: hist-31-005
+    type: pairs
+    cke: P.XXXI.1
+    info: hist-31-004
+    difficulty: 2
+    prompt: Dopasuj osobę lub grupę do opisu.
+    pairs:
+      - ['kaliszanie', 'legalna opozycja na sejmie']
+      - ['Walerian Łukasiński', 'tajne Towarzystwo Patriotyczne']
+      - ['artykuł dodatkowy 1825', 'zniesienie jawności obrad sejmu']
+
+  - id: hist-31-006
+    type: tf
+    cke: P.XXXI.1
+    info: hist-31-004
+    difficulty: 2
+    statement: Kaliszanie działali w tajnej organizacji spiskowej przygotowującej powstanie.
+    answer: false
+    explanation: 'Kaliszanie (bracia Niemojowscy) byli opozycją legalną, broniącą konstytucji na forum sejmu.'
+
+  - id: hist-31-007
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Gospodarka i kultura Królestwa Polskiego
+    body: |-
+      - **Ksawery Drucki-Lubecki**, minister skarbu: uzdrowił finanse, założył **Bank Polski** (1828),
+      - **Stanisław Staszic** rozwijał górnictwo i hutnictwo w **Staropolskim Okręgu Przemysłowym**,
+      - powstał ośrodek **włókienniczy w Łodzi**,
+      - **Uniwersytet Warszawski** (1816) i **Towarzystwo Przyjaciół Nauk** w Warszawie.
+
+  - id: hist-31-008
+    type: mcq
+    cke: P.XXXI.1
+    info: hist-31-007
+    difficulty: 2
+    question: Który minister skarbu Królestwa Polskiego założył Bank Polski?
+    options:
+      - Ksawery Drucki-Lubecki
+      - Stanisław Staszic
+      - Adam Jerzy Czartoryski
+      - Józef Zajączek
+    answer: 0
+    explanation: 'Drucki-Lubecki uzdrowił finanse i w 1828 r. założył Bank Polski. Staszic kierował rozwojem górnictwa, Czartoryski był politykiem i kuratorem wileńskim, Zajączek namiestnikiem.'
+
+  - id: hist-31-009
+    type: pairs
+    cke: P.XXXI.1
+    info: hist-31-007
+    difficulty: 2
+    prompt: Dopasuj miejsce do jego roli gospodarczej lub kulturalnej w Królestwie Polskim.
+    pairs:
+      - ['Łódź', 'ośrodek włókienniczy']
+      - ['Staropolski Okręg Przemysłowy', 'górnictwo i hutnictwo']
+      - ['Uniwersytet Warszawski', 'uczelnia założona w 1816 r.']
+
+  - id: hist-31-010
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Ziemie zabrane
+    body: |-
+      Tak nazywano ziemie dawnej Rzeczypospolitej wcielone do Rosji (Litwa, Białoruś, Ukraina). Nie obowiązywała tam konstytucja Królestwa, ale do 1830 r. kultura polska rozwijała się swobodnie:
+      - **Uniwersytet Wileński** (kuratorem okręgu był **Adam Jerzy Czartoryski**),
+      - **Liceum Krzemienieckie** na Wołyniu,
+      - tajne związki studentów: **filomaci i filareci** (m.in. **Adam Mickiewicz**), rozbite w procesie 1823–1824.
+
+      Po powstaniu listopadowym zamknięto Uniwersytet Wileński i Liceum Krzemienieckie, a w **1839 r.** zlikwidowano tam Kościół unicki.
+
+  - id: hist-31-011
+    type: mcq
+    cke: P.XXXI.1
+    info: hist-31-010
+    difficulty: 2
+    question: Do której organizacji należał w Wilnie młody Adam Mickiewicz?
+    options:
+      - do filomatów
+      - do kaliszan
+      - do Towarzystwa Demokratycznego Polskiego
+      - do Hotelu Lambert
+    answer: 0
+    explanation: 'Mickiewicz był filomatą; po procesie filomatów i filaretów (1823–1824) zesłano go w głąb Rosji. Kaliszanie działali w Królestwie, a TDP i Hotel Lambert to obozy Wielkiej Emigracji.'
+
+  - id: hist-31-012
+    type: tf
+    cke: P.XXXI.1
+    info: hist-31-010
+    difficulty: 2
+    statement: Konstytucja Królestwa Polskiego obowiązywała również na ziemiach zabranych.
+    answer: false
+    explanation: 'Ziemie zabrane były częścią Rosji i nie obejmowała ich konstytucja Królestwa.'
+
+  - id: hist-31-013
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Zabór pruski 1815–1848
+    body: |-
+      **Wielkie Księstwo Poznańskie** miało początkowo autonomię: namiestnikiem był Polak, **Antoni Radziwiłł**. Od **1823 r.** stopniowo **uwłaszczano chłopów** (za odszkodowaniem dla dworów, w ziemi lub pieniądzu).
+
+      Po powstaniu listopadowym naczelny prezes **Eduard Flottwell** prowadził politykę **germanizacji**.
+
+      Polacy odpowiedzieli **pracą organiczną**: **Karol Marcinkowski** założył **Bazar Poznański** i **Towarzystwo Naukowej Pomocy** (1841), **Hipolit Cegielski** rozwijał przedsiębiorczość, **Edward Raczyński** założył bibliotekę.
+
+  - id: hist-31-014
+    type: mcq
+    cke: P.XXXI.1
+    info: hist-31-013
+    difficulty: 2
+    question: Czym była praca organiczna w Wielkim Księstwie Poznańskim?
+    options:
+      - legalną działalnością gospodarczą, oświatową i społeczną wzmacniającą Polaków
+      - przygotowaniem powstania przez tajne organizacje
+      - współpracą z władzami pruskimi w germanizacji szkół
+      - emigracją do Francji w celu tworzenia legionów
+    answer: 0
+    explanation: 'Marcinkowski, Cegielski i inni rozwijali polską gospodarkę, oświatę i życie społeczne w sposób legalny (Bazar, Towarzystwo Naukowej Pomocy).'
+
+  - id: hist-31-015
+    type: pairs
+    cke: P.XXXI.1
+    info: hist-31-013
+    difficulty: 2
+    prompt: Dopasuj postać z zaboru pruskiego do jej roli.
+    pairs:
+      - ['Karol Marcinkowski', 'Bazar Poznański i Towarzystwo Naukowej Pomocy']
+      - ['Eduard Flottwell', 'germanizacja po 1830 r.']
+      - ['Antoni Radziwiłł', 'namiestnik Wielkiego Księstwa Poznańskiego']
+      - ['Hipolit Cegielski', 'przedsiębiorczość w duchu pracy organicznej']
+
+  - id: hist-31-016
+    type: card
+    cke: P.XXXI.1
+    difficulty: 2
+    title: Galicja i Wolne Miasto Kraków
+    body: |-
+      **Galicja** (zabór austriacki) była rządzona centralistycznie z **Wiednia**, przez urzędników niemieckich; sejm stanowy we **Lwowie** miał jedynie funkcje doradcze. Kraj był **rolniczy i zacofany**, chłopi odrabiali **pańszczyznę**. Ośrodkiem kultury było **Ossolineum** we Lwowie (ufundowane w 1817 r. przez Józefa Maksymiliana Ossolińskiego, otwarte w 1827 r.).
+
+      **Wolne Miasto Kraków** (1815–1846) miało własną konstytucję, senat i **Uniwersytet Jagielloński**, pod nadzorem trzech zaborców.
+
+  - id: hist-31-017
+    type: mcq
+    cke: P.XXXI.1
+    info: hist-31-016
+    difficulty: 2
+    question: Jaka instytucja kultury polskiej, ufundowana w 1817 r., działała we Lwowie?
+    options:
+      - Zakład Narodowy im. Ossolińskich (Ossolineum)
+      - Towarzystwo Przyjaciół Nauk
+      - Bazar Poznański
+      - Liceum Krzemienieckie
+    answer: 0
+    explanation: 'Ossolineum ufundował w 1817 r. Józef Maksymilian Ossoliński, a we Lwowie otwarto je w 1827 r. TPN działało w Warszawie, Bazar w Poznaniu, Liceum w Krzemieńcu.'
+
+  - id: hist-31-018
+    type: tf
+    cke: P.XXXI.1
+    info: hist-31-016
+    difficulty: 2
+    statement: W Galicji w I połowie XIX w. chłopi byli już uwłaszczeni, a władze austriackie prowadziły politykę autonomii.
+    answer: false
+    explanation: 'Do 1848 r. chłopi galicyjscy odrabiali pańszczyznę, a Galicją rządzono centralistycznie z Wiednia.'
+
+  - id: hist-31-019
+    type: card
+    cke: P.XXXI.2
+    difficulty: 2
+    title: Geneza powstania listopadowego
+    body: |-
+      - **łamanie konstytucji** (cenzura, ograniczenie sejmu) i despotyzm wielkiego księcia Konstantego,
+      - **rewolucja lipcowa we Francji** i **rewolucja w Belgii** (1830), które dawały nadzieję na zmiany,
+      - pogłoski, że **wojsko polskie ma tłumić rewolucje** na Zachodzie,
+      - groźba wykrycia spisku i aresztowań.
+
+      Powstanie zaczęło **Sprzysiężenie Podchorążych** (**Piotr Wysocki**): w **noc 29/30 listopada 1830 r.** zaatakowano **Belweder**, siedzibę Konstantego, i arsenał.
+
+  - id: hist-31-020
+    type: mcq
+    cke: P.XXXI.2
+    info: hist-31-019
+    difficulty: 2
+    question: Która przyczyna przyspieszyła wybuch powstania listopadowego?
+    options:
+      - pogłoski o użyciu wojska polskiego do tłumienia rewolucji na Zachodzie
+      - uwłaszczenie chłopów w Królestwie przez cara
+      - ogłoszenie Statutu organicznego
+      - wybuch wojny krymskiej
+    answer: 0
+    explanation: 'Po rewolucjach we Francji i Belgii spiskowcy obawiali się, że armia polska zostanie wysłana na Zachód. Statut organiczny był skutkiem powstania (1832), wojna krymska wybuchła w 1853 r.'
+
+  - id: hist-31-021
+    type: cloze
+    cke: P.XXXI.2
+    info: hist-31-019
+    difficulty: 1
+    text: 'Sprzysiężeniem Podchorążych, które rozpoczęło powstanie listopadowe, kierował Piotr [[Wysocki]].'
+
+  - id: hist-31-022
+    type: tf
+    cke: P.XXXI.2
+    info: hist-31-019
+    difficulty: 1
+    statement: Powstanie listopadowe wybuchło w nocy z 29 na 30 listopada 1830 r.
+    answer: true
+    explanation: 'Tej nocy podchorążowie zaatakowali Belweder, a inne grupy arsenał w Warszawie.'
+
+  - id: hist-31-023
+    type: card
+    cke: P.XXXI.3
+    difficulty: 2
+    title: Władze powstania listopadowego
+    body: |-
+      - **gen. Józef Chłopicki** objął **dyktaturę** (od grudnia 1830 do stycznia 1831 r.); liczył na ugodę z carem,
+      - **25 stycznia 1831 r.** sejm uchwalił **detronizację Mikołaja I**, co oznaczało wojnę z Rosją,
+      - powołano **Rząd Narodowy** z księciem **Adamem Jerzym Czartoryskim** na czele,
+      - wodzami naczelnymi byli kolejno m.in. **Michał Radziwiłł** i **Jan Skrzynecki**; w końcowej fazie (sierpień i wrzesień 1831 r.) prezesem rządu był gen. **Jan Krukowiecki**.
+
+  - id: hist-31-024
+    type: mcq
+    cke: P.XXXI.3
+    info: hist-31-023
+    difficulty: 2
+    question: Co oznaczała uchwała sejmu z 25 stycznia 1831 r.?
+    options:
+      - detronizację Mikołaja I i zerwanie z Rosją
+      - powołanie Chłopickiego na dyktatora
+      - kapitulację Warszawy
+      - uwłaszczenie chłopów w Królestwie
+    answer: 0
+    explanation: 'Sejm zdetronizował Mikołaja I jako króla Polski; ugoda stała się niemożliwa i rozpoczęła się wojna z Rosją.'
+
+  - id: hist-31-025
+    type: pairs
+    cke: P.XXXI.3
+    info: hist-31-023
+    difficulty: 2
+    prompt: Dopasuj postać do jej roli w powstaniu listopadowym.
+    pairs:
+      - ['Józef Chłopicki', 'dyktator powstania']
+      - ['Adam Jerzy Czartoryski', 'prezes Rządu Narodowego']
+      - ['Jan Skrzynecki', 'wódz naczelny w 1831 r.']
+      - ['Piotr Wysocki', 'przywódca Sprzysiężenia Podchorążych']
+
+  - id: hist-31-026
+    type: card
+    cke: P.XXXI.3
+    difficulty: 2
+    title: Walki w powstaniu listopadowym
+    body: |-
+      Była to **regularna wojna polsko-rosyjska**: walczyła armia Królestwa Polskiego.
+      - **Stoczek (14 lutego 1831)**: zwycięstwo gen. Dwernickiego,
+      - **Olszynka Grochowska (25 lutego 1831)**: krwawa bitwa, która zatrzymała Rosjan pod Warszawą,
+      - wiosną zwycięstwa pod **Wawrem, Dębem Wielkim, Iganiami**,
+      - **Ostrołęka (26 maja 1831)**: ciężka klęska,
+      - **szturm Warszawy (6–7 września 1831)**: obrona Woli (gen. Sowiński), kapitulacja stolicy.
+
+      Walki objęły też Litwę, Wołyń i Podole (m.in. **Emilia Plater**).
+
+  - id: hist-31-027
+    type: order
+    cke: P.XXXI.3
+    info: hist-31-026
+    difficulty: 2
+    prompt: Ułóż wydarzenia powstania listopadowego chronologicznie.
+    items:
+      - atak na Belweder
+      - detronizacja Mikołaja I
+      - bitwa o Olszynkę Grochowską
+      - bitwa pod Ostrołęką
+      - kapitulacja Warszawy
+    explanation: 'XI 1830, 25 I 1831, 25 II 1831, 26 V 1831, IX 1831.'
+
+  - id: hist-31-028
+    type: tf
+    cke: P.XXXI.3
+    info: hist-31-026
+    difficulty: 2
+    statement: Powstanie listopadowe miało charakter wojny partyzanckiej prowadzonej przez nieregularne oddziały.
+    answer: false
+    explanation: 'Główną siłą powstania była regularna armia Królestwa Polskiego; była to wojna polsko-rosyjska.'
+
+  - id: hist-31-029
+    type: card
+    cke: P.XXXI.3
+    difficulty: 2
+    title: Reakcja międzynarodowa na powstanie listopadowe
+    body: |-
+      - **społeczeństwa** Europy (Francja, Niemcy, Wielka Brytania) okazywały powstańcom **sympatię**, a potem gościnnie przyjmowały emigrantów,
+      - **rządy Francji i Wielkiej Brytanii** nie udzieliły pomocy,
+      - **Prusy i Austria** wspierały Rosję (Prusy m.in. utrudniały powstańcom zaopatrzenie przez granicę i internowały oddziały, które ją przekroczyły),
+      - **papież Grzegorz XVI** potępił powstanie (1832).
+
+  - id: hist-31-030
+    type: mcq
+    cke: P.XXXI.3
+    info: hist-31-029
+    difficulty: 2
+    question: Jak zachowały się rządy mocarstw zachodnich wobec powstania listopadowego?
+    options:
+      - nie udzieliły powstańcom pomocy
+      - wysłały korpus ekspedycyjny do Królestwa
+      - wypowiedziały wojnę Rosji
+      - uznały niepodległość Polski i Rząd Narodowy
+    answer: 0
+    explanation: 'Mimo sympatii opinii publicznej Francja i Wielka Brytania nie pomogły powstańcom; Prusy i Austria sprzyjały Rosji.'
+
+  - id: hist-31-031
+    type: tf
+    cke: P.XXXI.3
+    info: hist-31-029
+    difficulty: 2
+    statement: Prusy w czasie powstania listopadowego sprzyjały Rosji.
+    answer: true
+    explanation: 'Prusy utrudniały powstańcom zaopatrzenie przez granicę i internowały oddziały polskie, które ją przekroczyły.'
+
+  - id: hist-31-032
+    type: card
+    cke: P.XXXI.2
+    difficulty: 2
+    title: Następstwa powstania listopadowego
+    body: |-
+      - **Statut organiczny (1832)** zastąpił konstytucję: zlikwidowano **sejm i armię Królestwa**,
+      - namiestnikiem został **Iwan Paskiewicz**, w Warszawie zbudowano **Cytadelę**,
+      - zamknięto **Uniwersytet Warszawski** i **Uniwersytet Wileński**,
+      - **konfiskaty majątków**, zsyłki, wcielanie żołnierzy do armii rosyjskiej,
+      - **Wielka Emigracja**: tysiące uczestników powstania wyjechało na Zachód, głównie do **Francji**.
+
+  - id: hist-31-033
+    type: mcq
+    cke: P.XXXI.2
+    info: hist-31-032
+    difficulty: 2
+    question: Który akt zastąpił w 1832 r. konstytucję Królestwa Polskiego?
+    options:
+      - Statut organiczny
+      - artykuł dodatkowy
+      - ukaz o uwłaszczeniu
+      - konstytucja grudniowa
+    answer: 0
+    explanation: 'Statut organiczny (1832) zlikwidował sejm i armię Królestwa. Artykuł dodatkowy z 1825 r. jedynie ograniczył jawność obrad sejmu.'
+
+  - id: hist-31-034
+    type: tf
+    cke: P.XXXI.2
+    info: hist-31-032
+    difficulty: 1
+    statement: Po upadku powstania listopadowego tysiące jego uczestników wyemigrowało, głównie do Francji.
+    answer: true
+    explanation: 'To początek Wielkiej Emigracji.'
+
+  - id: hist-31-035
+    type: cloze
+    cke: P.XXXI.2
+    info: hist-31-032
+    difficulty: 2
+    text: 'Po powstaniu listopadowym namiestnikiem Królestwa Polskiego został Iwan [[Paskiewicz]].'
+
+  - id: hist-31-036
+    type: card
+    cke: XXXI.1
+    difficulty: 2
+    title: Obozy Wielkiej Emigracji
+    body: |-
+      - **Hotel Lambert** (obóz konserwatywno-liberalny): **książę Adam Jerzy Czartoryski**; monarchia konstytucyjna, odzyskanie niepodległości dzięki **dyplomacji** i pomocy mocarstw, **oczynszowanie**, a z czasem **stopniowe uwłaszczenie** na drodze umowy chłopa z dziedzicem.
+      - **Towarzystwo Demokratyczne Polskie** (1832): **Manifest Wielki (poitierski, 1836)**: **uwłaszczenie bez odszkodowania**, równość, **powstanie** z udziałem ludu; m.in. Wiktor Heltman, Ludwik Mierosławski.
+      - **Gromady Ludu Polskiego** (Anglia, 1835): **Stanisław Worcell**, **Tadeusz Krępowiecki**; radykalni, postulowali **zniesienie własności prywatnej** (wspólnota majątkowa).
+      - **Joachim Lelewel**: Komitet Narodowy Polski (1831), demokrata.
+
+  - id: hist-31-037
+    type: pairs
+    cke: XXXI.1
+    info: hist-31-036
+    difficulty: 2
+    prompt: Dopasuj obóz Wielkiej Emigracji do jego przedstawiciela.
+    pairs:
+      - ['Hotel Lambert', 'Adam Jerzy Czartoryski']
+      - ['Towarzystwo Demokratyczne Polskie', 'Wiktor Heltman']
+      - ['Gromady Ludu Polskiego', 'Stanisław Worcell']
+      - ['Komitet Narodowy Polski', 'Joachim Lelewel']
+
+  - id: hist-31-038
+    type: mcq
+    cke: XXXI.1
+    info: hist-31-036
+    difficulty: 2
+    question: Jak Hotel Lambert zamierzał odzyskać niepodległość?
+    options:
+      - przez działania dyplomatyczne i pomoc mocarstw zachodnich
+      - przez natychmiastowe powstanie ludowe z uwłaszczeniem bez odszkodowania
+      - przez rewolucję społeczną i zniesienie własności prywatnej
+      - przez ugodę z carem i rezygnację z niepodległości
+    answer: 0
+    explanation: 'Czartoryski stawiał na dyplomację i przyszły konflikt mocarstw. Powstanie ludowe głosiło TDP, a zniesienie własności prywatnej Gromady Ludu Polskiego.'
+
+  - id: hist-31-039
+    type: tf
+    cke: XXXI.1
+    info: hist-31-036
+    difficulty: 2
+    statement: Towarzystwo Demokratyczne Polskie postulowało uwłaszczenie chłopów bez odszkodowania dla właścicieli ziemskich.
+    answer: true
+    explanation: 'Tak zapisano w Manifeście Wielkim (poitierskim) z 1836 r.'
+
+  - id: hist-31-040
+    type: card
+    cke: XXXI.2
+    difficulty: 2
+    title: Powstanie krakowskie (1846)
+    body: |-
+      Emisariusze TDP planowali na **luty 1846 r.** powstanie we wszystkich trzech zaborach. Aresztowania w **Poznańskiem** (m.in. Ludwika Mierosławskiego) i w Królestwie udaremniły plan.
+
+      Powstanie wybuchło tylko w **Krakowie (22 lutego 1846 r.)**. **Rząd Narodowy** (dyktator **Jan Tyssowski**) ogłosił **manifest** zapowiadający **uwłaszczenie chłopów**. **Edward Dembowski** zginął 27 lutego w Podgórzu. Powstanie upadło po kilku dniach.
+
+      Skutek: **Austria wcieliła Kraków** do swojego państwa (listopad 1846); Wolne Miasto przestało istnieć.
+
+  - id: hist-31-041
+    type: mcq
+    cke: XXXI.2
+    info: hist-31-040
+    difficulty: 2
+    question: Jaki był skutek powstania krakowskiego dla Wolnego Miasta Krakowa?
+    options:
+      - zostało wcielone do Austrii
+      - zostało przyłączone do Królestwa Polskiego
+      - uzyskało pełną niepodległość
+      - przeszło pod władzę Prus
+    answer: 0
+    explanation: 'W listopadzie 1846 r. zaborcy zgodzili się na wcielenie Krakowa do Austrii.'
+
+  - id: hist-31-042
+    type: tf
+    cke: XXXI.2
+    info: hist-31-040
+    difficulty: 2
+    statement: Powstanie w 1846 r. wybuchło zgodnie z planem we wszystkich trzech zaborach.
+    answer: false
+    explanation: 'Aresztowania w Poznańskiem i Królestwie sprawiły, że powstanie wybuchło tylko w Krakowie.'
+
+  - id: hist-31-043
+    type: cloze
+    cke: XXXI.2
+    info: hist-31-040
+    difficulty: 2
+    text: 'Dyktatorem powstania krakowskiego był Jan [[Tyssowski]].'
+
+  - id: hist-31-044
+    type: card
+    cke: P.XXXI.4
+    difficulty: 2
+    title: Rabacja galicyjska (1846)
+    body: |-
+      W **lutym i marcu 1846 r.**, równocześnie z powstaniem krakowskim, chłopi w zachodniej Galicji (zwłaszcza w okolicach **Tarnowa**) napadali na dwory, zabijali szlachtę i wydawali powstańców władzom.
+
+      Okoliczności:
+      - **ciężka pańszczyzna** i nieufność chłopów wobec szlachty,
+      - chłopi uważali cesarza za obrońcę, a powstanie za sprawę „panów”,
+      - **władze austriackie** wykorzystały i podsycały te nastroje, kierując chłopów przeciw szlachcie.
+
+      Przywódcą był **Jakub Szela**.
+
+  - id: hist-31-045
+    type: mcq
+    cke: P.XXXI.4
+    info: hist-31-044
+    difficulty: 2
+    question: Dlaczego chłopi galicyjscy w 1846 r. wystąpili przeciwko szlachcie zamiast poprzeć powstanie?
+    options:
+      - z powodu ciężkiej pańszczyzny i nieufności do szlachty, podsycanej przez władze austriackie
+      - ponieważ powstańcy domagali się przywrócenia pańszczyzny zniesionej przez Austrię
+      - ponieważ chłopów powołano do armii pruskiej
+      - ponieważ szlachta odmówiła udziału w powstaniu
+    answer: 0
+    explanation: 'Chłopi nie ufali szlachcie, która ich wyzyskiwała pańszczyzną; władze austriackie wykorzystały i podsycały tę wrogość. Pańszczyzny w Galicji wtedy nie zniesiono.'
+
+  - id: hist-31-046
+    type: cloze
+    cke: P.XXXI.4
+    info: hist-31-044
+    difficulty: 1
+    text: 'Przywódcą rabacji galicyjskiej był Jakub [[Szela]].'
+
+  - id: hist-31-047
+    type: card
+    cke: XXXI.3
+    difficulty: 2
+    title: Wiosna Ludów w Wielkopolsce (1848)
+    body: |-
+      W marcu 1848 r. w Poznaniu powstał **Komitet Narodowy**; Polacy liczyli na **reorganizację narodową** Wielkiego Księstwa. Organizowano oddziały, którymi dowodził **Ludwik Mierosławski**.
+
+      Prusy szybko odstąpiły od obietnic. Doszło do walk: **zwycięstwo pod Miłosławiem (30 kwietnia 1848)**, potem **kapitulacja (9 maja 1848)**.
+
+      Skutki: Wielkie Księstwo straciło resztki autonomii i stało się zwykłą pruską prowincją; Polacy skupili się na działalności legalnej i pracy organicznej (np. **Liga Polska**).
+
+  - id: hist-31-048
+    type: mcq
+    cke: XXXI.3
+    info: hist-31-047
+    difficulty: 2
+    question: Kto dowodził oddziałami polskimi w Wielkopolsce w 1848 r.?
+    options:
+      - Ludwik Mierosławski
+      - Józef Bem
+      - Edward Dembowski
+      - Jan Tyssowski
+    answer: 0
+    explanation: 'Mierosławski dowodził pod Miłosławiem (30 IV 1848). Bem walczył w Wiedniu i na Węgrzech, Dembowski i Tyssowski działali w powstaniu krakowskim 1846 r.'
+
+  - id: hist-31-049
+    type: tf
+    cke: XXXI.3
+    info: hist-31-047
+    difficulty: 2
+    statement: Po Wiośnie Ludów Wielkie Księstwo Poznańskie uzyskało szerszą autonomię w ramach Prus.
+    answer: false
+    explanation: 'Stało się odwrotnie: po 1848 r. straciło resztki odrębności i stało się zwykłą prowincją pruską.'
+
+  - id: hist-31-050
+    type: card
+    cke: XXXI.3
+    difficulty: 2
+    title: Wiosna Ludów w Galicji (1848)
+    body: |-
+      W Krakowie i Lwowie powstały polskie **Komitety Narodowe**, a we Lwowie **Rada Narodowa**; domagały się m.in. zniesienia pańszczyzny.
+
+      Gubernator **Franz Stadion** uprzedził Polaków: **22 kwietnia 1848 r.** ogłosił **uwłaszczenie chłopów** w Galicji (za odszkodowaniem dla właścicieli ziemskich). Chłopi przypisywali ten dar cesarzowi.
+
+      Wojsko austriackie **zbombardowało Kraków** (kwiecień) i **Lwów** (listopad 1848) i rozwiązało polskie organizacje. Ruch narodowy rozwinęli też **Ukraińcy** (Główna Rada Ruska).
+
+  - id: hist-31-051
+    type: mcq
+    cke: XXXI.3
+    info: hist-31-050
+    difficulty: 2
+    question: Dlaczego gubernator Stadion ogłosił w kwietniu 1848 r. uwłaszczenie chłopów w Galicji?
+    options:
+      - by uprzedzić polskich działaczy i zjednać chłopów dla władz austriackich
+      - ponieważ zażądał tego parlament frankfurcki
+      - aby nagrodzić szlachtę za lojalność w 1846 r.
+      - na mocy postanowień kongresu wiedeńskiego
+    answer: 0
+    explanation: 'Polacy przygotowywali własne uwłaszczenie; Stadion wydał je wcześniej, by chłopi zawdzięczali wolność cesarzowi, nie szlachcie.'
+
+  - id: hist-31-052
+    type: order
+    cke: XXXI.3
+    info: hist-31-050
+    difficulty: 2
+    prompt: Ułóż wydarzenia chronologicznie.
+    items:
+      - powstanie listopadowe
+      - powstanie krakowskie i rabacja galicyjska
+      - uwłaszczenie chłopów w Galicji
+      - bombardowanie Lwowa przez Austriaków
+    explanation: '1830–1831, luty 1846, kwiecień 1848, listopad 1848.'
+
+  - id: hist-31-053
+    type: card
+    cke: P.XXXI.5
+    difficulty: 2
+    title: Romantyzm w kulturze polskiej
+    body: |-
+      Początek polskiego romantyzmu to **Ballady i romanse** Adama Mickiewicza (**1822**). Najważniejsze dzieła powstały na emigracji:
+      - **Adam Mickiewicz**: *Dziady* cz. III (1832), *Pan Tadeusz* (1834),
+      - **Juliusz Słowacki**: *Kordian* (1834),
+      - **Zygmunt Krasiński**: *Nie-Boska komedia* (1835),
+      - **Fryderyk Chopin**: muzyka (mazurki, polonezy) nawiązująca do tradycji narodowej,
+      - **Joachim Lelewel**: historyk, wykładowca w Wilnie i Warszawie.
+
+  - id: hist-31-054
+    type: pairs
+    cke: P.XXXI.5
+    info: hist-31-053
+    difficulty: 2
+    prompt: Dopasuj twórcę do dzieła.
+    pairs:
+      - ['Adam Mickiewicz', '*Pan Tadeusz*']
+      - ['Juliusz Słowacki', '*Kordian*']
+      - ['Zygmunt Krasiński', '*Nie-Boska komedia*']
+      - ['Fryderyk Chopin', 'mazurki i polonezy']
+
+  - id: hist-31-055
+    type: mcq
+    cke: P.XXXI.5
+    info: hist-31-053
+    difficulty: 2
+    question: Które wydarzenie uznaje się za początek romantyzmu w Polsce?
+    options:
+      - wydanie *Ballad i romansów* (1822)
+      - wydanie *Pana Tadeusza* (1834)
+      - wybuch powstania listopadowego (1830)
+      - wydanie *Kordiana* (1834)
+    answer: 0
+    explanation: 'Tomik *Ballady i romanse* Mickiewicza z 1822 r. otworzył epokę romantyzmu w literaturze polskiej.'
+
+  - id: hist-31-056
+    type: card
+    cke: P.XXXI.5
+    difficulty: 3
+    title: Romantyczny mesjanizm
+    body: |-
+      **Mesjanizm** to przekonanie, że naród polski ma szczególną misję wobec ludzkości: jak Chrystus cierpi niewinnie (rozbiory, klęski powstań), by przez to cierpienie przynieść **wyzwolenie wszystkim narodom**.
+
+      Hasło **„Polska Chrystusem narodów”** wyraził Mickiewicz w *Dziadach* cz. III (Widzenie księdza Piotra) i w *Księgach narodu polskiego i pielgrzymstwa polskiego* (1832). Mesjanizm dawał emigrantom sens klęski i nadzieję.
+
+  - id: hist-31-057
+    type: mcq
+    cke: P.XXXI.5
+    info: hist-31-056
+    difficulty: 2
+    question: Na czym polegała idea romantycznego mesjanizmu?
+    options:
+      - cierpienie Polski, jak męka Chrystusa, ma przynieść wyzwolenie wszystkim narodom
+      - Polacy powinni zrezygnować z walki i skupić się na pracy organicznej
+      - Polska odzyska niepodległość dzięki pomocy cara
+      - przyszłość Polski zależy wyłącznie od rozwoju gospodarczego
+    answer: 0
+    explanation: 'Mesjanizm porównywał losy Polski do męki Chrystusa i nadawał jej cierpieniu sens zbawczy dla ludzkości. Praca organiczna to program pozytywistyczny i poznański, nie mesjanistyczny.'
+
+  - id: hist-31-058
+    type: cloze
+    cke: P.XXXI.5
+    info: hist-31-056
+    difficulty: 2
+    text: 'Hasło romantycznego mesjanizmu brzmi: „Polska [[Chrystusem]] narodów”.'

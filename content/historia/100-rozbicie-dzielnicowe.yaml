@@ -1,0 +1,616 @@
+# Historia (matura, poziom rozszerzony): dział X wymagań, Polska w okresie rozbicia dzielnicowego.
+id: hist-rozbicie-dzielnicowe
+subject: historia
+title: Polska w okresie rozbicia dzielnicowego
+cke: X. Polska w okresie rozbicia dzielnicowego
+order: 100
+items:
+  - id: hist-10-001
+    type: card
+    cke: P.X.1
+    difficulty: 1
+    title: Statut Bolesława Krzywoustego (1138)
+    body: |-
+      Bolesław Krzywousty podzielił państwo między synów:
+      - **Władysław** (najstarszy): Śląsk,
+      - **Bolesław Kędzierzawy**: Mazowsze,
+      - **Mieszko (Stary)**: Wielkopolska,
+      - **Henryk**: ziemia sandomierska.
+
+      Najmłodszy Kazimierz nie dostał dzielnicy, a wdowa Salomea otrzymała ziemię łęczycką jako oprawę.
+
+      Istniała też **dzielnica senioralna** z **Krakowem**, którą zawsze miał rządzić senior.
+
+  - id: hist-10-002
+    type: pairs
+    cke: P.X.1
+    info: hist-10-001
+    difficulty: 2
+    prompt: Połącz syna Bolesława Krzywoustego z dzielnicą dziedziczną przydzieloną w 1138 r.
+    pairs:
+      - [Władysław, Śląsk]
+      - [Bolesław Kędzierzawy, Mazowsze]
+      - [Mieszko Stary, Wielkopolska]
+      - [Henryk, ziemia sandomierska]
+
+  - id: hist-10-003
+    type: cloze
+    cke: P.X.1
+    info: hist-10-001
+    difficulty: 1
+    text: 'Bolesław Krzywousty wydał statut sukcesyjny w [[1138|1138 r.]] r., a stolicą dzielnicy senioralnej był [[Kraków]].'
+
+  - id: hist-10-004
+    type: card
+    cke: P.X.1
+    difficulty: 2
+    title: Zasady senioratu i pryncypatu
+    body: |-
+      - **seniorat**: władzę zwierzchnią obejmuje **najstarszy** z rodu Piastów (senior), a nie najstarszy syn poprzedniego seniora,
+      - **pryncypat**: senior (*princeps*) jest zwierzchnikiem pozostałych książąt (juniorów), rządzi dzielnicą senioralną, reprezentuje państwo na zewnątrz i decyduje o wojnie i pokoju.
+
+      Statut miał zachować jedność państwa przy podziale ziem między synów.
+
+  - id: hist-10-005
+    type: mcq
+    cke: P.X.1
+    info: hist-10-004
+    difficulty: 2
+    question: Kto według zasady senioratu obejmował władzę zwierzchnią?
+    options:
+      - najstarszy członek rodu Piastów
+      - najstarszy syn poprzedniego seniora
+      - książę wybrany przez możnych krakowskich
+      - książę wyznaczony przez arcybiskupa gnieźnieńskiego
+    answer: 0
+    explanation: 'Seniorat dawał władzę najstarszemu w całej dynastii, a nie najstarszemu synowi; to częsty błąd.'
+
+  - id: hist-10-006
+    type: tf
+    cke: P.X.1
+    info: hist-10-004
+    difficulty: 2
+    statement: 'Zgodnie z zasadą pryncypatu senior był zwierzchnikiem książąt dzielnicowych i reprezentował państwo w polityce zagranicznej.'
+    answer: true
+    explanation: 'Princeps miał zwierzchnią władzę nad juniorami i decydował w sprawach zewnętrznych.'
+
+  - id: hist-10-007
+    type: card
+    cke: P.X.1
+    difficulty: 2
+    title: Przyczyny rozbicia dzielnicowego
+    body: |-
+      **Polityczne:**
+      - podział państwa przez statut z 1138 r. i rywalizacja książąt o tron krakowski,
+      - interesy **możnych**, którzy woleli słabszego księcia blisko siebie niż silnego monarchę,
+      - mieszanie się sąsiadów w spory Piastów.
+
+      **Społeczno-gospodarcze:**
+      - rozwój gospodarczy poszczególnych ziem i wzrost znaczenia lokalnych elit,
+      - rosnąca pozycja możnowładztwa i Kościoła, słabnięcie systemu prawa książęcego.
+
+  - id: hist-10-008
+    type: mcq
+    cke: P.X.1
+    info: hist-10-007
+    difficulty: 3
+    question: Która z przyczyn rozbicia dzielnicowego ma charakter społeczno-gospodarczy?
+    options:
+      - rozwój gospodarczy poszczególnych ziem i wzrost znaczenia lokalnych elit
+      - podział państwa w statucie Krzywoustego
+      - rywalizacja synów Krzywoustego o tron krakowski
+      - ingerencja sąsiadów w spory Piastów
+    answer: 0
+    explanation: 'Pozostałe odpowiedzi to przyczyny polityczne. Rozwój gospodarczy dzielnic sprawiał, że lokalne elity chciały mieć własnego księcia.'
+
+  - id: hist-10-009
+    type: tf
+    cke: P.X.1
+    info: hist-10-007
+    difficulty: 2
+    statement: 'Możni popierali rozbicie, bo słabszy książę dzielnicowy rezydujący blisko nich był łatwiejszy do kontrolowania.'
+    answer: true
+    explanation: 'Książę dzielnicowy potrzebował poparcia miejscowych możnych, więc ich wpływ rósł.'
+
+  - id: hist-10-010
+    type: card
+    cke: P.X.1
+    difficulty: 2
+    title: Następstwa rozbicia dzielnicowego
+    body: |-
+      **Negatywne:** osłabienie militarne, utrata ziem (Pomorze Zachodnie, ziemia lubuska, Pomorze Gdańskie), sprowadzenie Krzyżaków, bezradność wobec najazdów mongolskich.
+
+      **Pozytywne:** rozwój gospodarczy dzielnic, kolonizacja, rozwój miast i handlu, wzrost liczby ośrodków władzy i kultury.
+
+      Poczucie jedności podtrzymywały wspólna dynastia, jedna metropolia kościelna w Gnieźnie i nazwa *Polonia*.
+
+  - id: hist-10-011
+    type: mcq
+    cke: P.X.1
+    info: hist-10-010
+    difficulty: 2
+    question: Co w okresie rozbicia dzielnicowego podtrzymywało poczucie jedności ziem polskich?
+    options:
+      - jedna metropolia kościelna w Gnieźnie
+      - wspólny sejm walny wszystkich dzielnic
+      - wspólne wojsko pod dowództwem cesarza
+      - jednolite prawo miejskie we wszystkich dzielnicach
+    answer: 0
+    explanation: 'Wszystkie dzielnice podlegały arcybiskupowi gnieźnieńskiemu, a Piastowie byli jedną dynastią. Sejmu walnego wtedy nie było.'
+
+  - id: hist-10-012
+    type: tf
+    cke: P.X.1
+    info: hist-10-010
+    difficulty: 2
+    statement: 'Okres rozbicia dzielnicowego był wyłącznie czasem upadku gospodarczego ziem polskich.'
+    answer: false
+    explanation: 'Mimo słabości politycznej dzielnice rozwijały się gospodarczo: kolonizacja, nowe miasta, handel.'
+
+  - id: hist-10-013
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Walki o tron senioralny w XII w.
+    body: |-
+      - **Władysław II** próbował odebrać dzielnice braciom; w **1146 r.** wygnali go z kraju (stąd przydomek **Wygnaniec**),
+      - seniorem został **Bolesław Kędzierzawy** (do 1173),
+      - następny senior, **Mieszko III Stary**, rządził twardo; możni krakowscy obalili go i oddali władzę w Krakowie **Kazimierzowi Sprawiedliwemu**,
+      - na zjeździe w **Łęczycy (1180)** Kazimierz nadał przywileje Kościołowi, a w zamian uzyskał poparcie dla dziedziczenia Krakowa przez swoich synów, wbrew zasadzie senioratu.
+
+  - id: hist-10-014
+    type: order
+    cke: X.1
+    info: hist-10-013
+    difficulty: 2
+    prompt: Uporządkuj książąt krakowskich (seniorów) w kolejności objęcia władzy.
+    items:
+      - Władysław II Wygnaniec
+      - Bolesław Kędzierzawy
+      - Mieszko III Stary
+      - Kazimierz Sprawiedliwy
+
+  - id: hist-10-015
+    type: mcq
+    cke: X.1
+    info: hist-10-013
+    difficulty: 3
+    question: Dlaczego zjazd w Łęczycy (1180) uznaje się za naruszenie zasady senioratu?
+    options:
+      - Poparto dziedziczenie Krakowa przez synów Kazimierza Sprawiedliwego, a nie przez najstarszego Piasta
+      - Zjazd przywrócił władzę w Krakowie Władysławowi Wygnańcowi
+      - Zjazd zniósł urząd arcybiskupa gnieźnieńskiego
+      - Zjazd podporządkował dzielnicę senioralną cesarzowi
+    answer: 0
+    explanation: 'Zgodnie z senioratem tron krakowski powinien przejść na najstarszego w rodzie, a w Łęczycy poparto dziedziczenie go przez potomków Kazimierza.'
+
+  - id: hist-10-016
+    type: card
+    cke: X.1
+    difficulty: 2
+    title: Upadek zasady senioratu
+    body: |-
+      Na przełomie XII i XIII w. o Kraków walczyli Mieszko Stary i syn Kazimierza, **Leszek Biały**. W **1227 r.** podczas zjazdu książąt w **Gąsawie** Leszek Biały został zamordowany.
+
+      Potem o Kraków rywalizowali m.in. **Konrad Mazowiecki** i **Henryk Brodaty**. Zasada senioratu przestała działać: o tronie krakowskim decydowała siła i poparcie możnych.
+
+  - id: hist-10-017
+    type: cloze
+    cke: X.1
+    info: hist-10-016
+    difficulty: 2
+    text: 'W 1227 r. podczas zjazdu w [[Gąsawie|Gąsawa]] zamordowano księcia krakowskiego [[Leszka Białego|Leszek Biały]].'
+
+  - id: hist-10-018
+    type: tf
+    cke: X.1
+    info: hist-10-016
+    difficulty: 2
+    statement: 'Po zabójstwie Leszka Białego tron krakowski bez sporów przypadł najstarszemu Piastowi zgodnie z zasadą senioratu.'
+    answer: false
+    explanation: 'Po 1227 r. o Kraków toczyły się walki (m.in. Konrad Mazowiecki, Henryk Brodaty); zasada senioratu przestała działać.'
+
+  - id: hist-10-019
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Marchia Brandenburska
+    body: |-
+      Margrabiowie brandenburscy (dynastia Askańczyków) prowadzili ekspansję na wschód. W połowie XIII w. opanowali **ziemię lubuską**, a na pograniczu Wielkopolski i Pomorza Zachodniego tworzyli **Nową Marchię**.
+
+      W **1308 r.** Brandenburczycy najechali Pomorze Gdańskie; wezwani na pomoc przeciw nim Krzyżacy zajęli wtedy Gdańsk.
+
+  - id: hist-10-020
+    type: mcq
+    cke: X.2
+    info: hist-10-019
+    difficulty: 2
+    question: Którą ziemię Polska utraciła na rzecz Brandenburgii w połowie XIII w.?
+    options:
+      - ziemię lubuską
+      - ziemię chełmińską
+      - Grody Czerwieńskie
+      - ziemię sandomierską
+    answer: 0
+    explanation: 'Ziemię lubuską opanowała Brandenburgia. Ziemię chełmińską otrzymali Krzyżacy, Grody Czerwieńskie leżały na pograniczu z Rusią.'
+
+  - id: hist-10-021
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Zakon krzyżacki
+    body: |-
+      Ok. **1226 r.** książę **Konrad Mazowiecki** sprowadził Krzyżaków do walki z pogańskimi **Prusami**, nadając im **ziemię chełmińską**. Cesarz Fryderyk II **złotą bullą z Rimini** zatwierdził zakonowi ziemie, które zdobędzie w Prusach.
+
+      Krzyżacy podbili Prusów i utworzyli silne państwo zakonne. W **1308 r.** zajęli Gdańsk, a do **1309 r.** całe **Pomorze Gdańskie**; stolicą zakonu stał się **Malbork**.
+
+  - id: hist-10-022
+    type: mcq
+    cke: X.2
+    info: hist-10-021
+    difficulty: 1
+    question: Który książę sprowadził Krzyżaków do Polski?
+    options:
+      - Konrad Mazowiecki
+      - Henryk Brodaty
+      - Leszek Biały
+      - Władysław Łokietek
+    answer: 0
+    explanation: 'Konrad Mazowiecki sprowadził zakon ok. 1226 r. do walki z Prusami, którzy najeżdżali Mazowsze.'
+
+  - id: hist-10-023
+    type: order
+    cke: X.2
+    info: hist-10-021
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - nadanie Krzyżakom ziemi chełmińskiej przez Konrada Mazowieckiego
+      - podbój Prus przez zakon
+      - zajęcie Pomorza Gdańskiego przez Krzyżaków
+
+  - id: hist-10-024
+    type: tf
+    cke: X.2
+    info: hist-10-021
+    difficulty: 2
+    statement: 'Krzyżacy zajęli Pomorze Gdańskie w latach 1308–1309.'
+    answer: true
+    explanation: 'W 1308 r. zakon zajął Gdańsk, a w 1309 r. opanował całe Pomorze Gdańskie i przeniósł stolicę do Malborka.'
+
+  - id: hist-10-025
+    type: card
+    cke: X.2
+    difficulty: 2
+    title: Najazdy mongolskie
+    body: |-
+      W **1241 r.** Mongołowie (Tatarzy) najechali Małopolskę i Śląsk. W bitwie pod **Legnicą** zginął książę **Henryk Pobożny**, co przekreśliło zjednoczeniowe plany Henryków śląskich.
+
+      Kolejne najazdy w latach **1259–1260** i **1287–1288** niszczyły zwłaszcza Małopolskę. Wyludnienie zniszczonych ziem przyspieszyło sprowadzanie osadników.
+
+  - id: hist-10-026
+    type: mcq
+    cke: X.2
+    info: hist-10-025
+    difficulty: 2
+    question: Jaki był polityczny skutek bitwy pod Legnicą (1241)?
+    options:
+      - Śmierć Henryka Pobożnego przerwała jednoczenie ziem polskich przez Henryków śląskich
+      - Mongołowie przyłączyli Śląsk do swojego państwa
+      - Krzyżacy otrzymali ziemię chełmińską
+      - Kraków stał się lennem Złotej Ordy
+    answer: 0
+    explanation: 'Henryk Pobożny był najsilniejszym z Piastów; jego śmierć pod Legnicą zakończyła monarchię Henryków śląskich. Mongołowie nie zajęli ziem polskich na stałe.'
+
+  - id: hist-10-027
+    type: cloze
+    cke: X.2
+    info: hist-10-025
+    difficulty: 1
+    text: 'W bitwie z Mongołami pod [[Legnicą|Legnica]] w 1241 r. zginął Henryk Pobożny.'
+
+  - id: hist-10-028
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Lokacja wsi na prawie niemieckim
+    body: |-
+      - pan ziemi wystawiał **przywilej lokacyjny**, a **zasadźca** sprowadzał osadników,
+      - zasadźca zostawał dziedzicznym **sołtysem**: dostawał większe gospodarstwo i część czynszów, przewodniczył sądowi wiejskiemu,
+      - osadnicy dostawali **wolniznę**: lata wolne od świadczeń (na ziemiach nieuprawianych nawet 20–30),
+      - potem płacili **stały czynsz** w zbożu lub pieniądzu zamiast nieregularnych danin prawa książęcego,
+      - wieś miała **samorząd** i własny sąd (ława).
+
+  - id: hist-10-029
+    type: pairs
+    cke: X.3
+    info: hist-10-028
+    difficulty: 2
+    prompt: Połącz pojęcie z kolonizacji na prawie niemieckim z jego znaczeniem.
+    pairs:
+      - [zasadźca, 'organizator osadnictwa, sprowadzający osadników']
+      - [wolnizna, 'okres zwolnienia z czynszu i świadczeń']
+      - [przywilej lokacyjny, 'dokument określający prawa i obowiązki osady']
+      - [czynsz, 'stała opłata w zbożu lub pieniądzu']
+
+  - id: hist-10-030
+    type: tf
+    cke: X.3
+    info: hist-10-028
+    difficulty: 2
+    statement: 'Chłopi we wsi lokowanej na prawie niemieckim płacili stały czynsz zamiast nieregularnych danin prawa książęcego.'
+    answer: true
+    explanation: 'Stały, z góry określony czynsz był jedną z głównych zalet prawa niemieckiego dla osadników.'
+
+  - id: hist-10-031
+    type: card
+    cke: X.3
+    difficulty: 2
+    title: Lokacja miast
+    body: |-
+      Zasadźca miasta zostawał dziedzicznym **wójtem**. Miasto lokowane miało regularny plan: prostokątny **rynek** z ratuszem i siatkę ulic. Mieszczanie mieli **samorząd** (rada) i własne sądy (ława).
+
+      Wzorem było prawo **magdeburskie**; na jego podstawie powstały m.in. prawo **średzkie** i **chełmińskie** (przywilej chełmiński 1233 dla Chełmna i Torunia).
+
+      Lokacje: **Wrocław 1242**, **Poznań 1253**, **Kraków 1257**.
+
+  - id: hist-10-032
+    type: mcq
+    cke: X.3
+    info: hist-10-031
+    difficulty: 2
+    question: Kim zostawał zasadźca po lokacji miasta?
+    options:
+      - dziedzicznym wójtem
+      - dziedzicznym sołtysem
+      - kasztelanem
+      - burmistrzem wybieranym co roku
+    answer: 0
+    explanation: 'Zasadźca miasta zostawał wójtem, a zasadźca wsi sołtysem. Kasztelan to urzędnik książęcy.'
+
+  - id: hist-10-033
+    type: order
+    cke: X.3
+    info: hist-10-031
+    difficulty: 2
+    prompt: Uporządkuj lokacje miast chronologicznie.
+    items:
+      - Wrocław
+      - Poznań
+      - Kraków
+    explanation: '1242, 1253, 1257.'
+
+  - id: hist-10-034
+    type: card
+    cke: P.X.2
+    difficulty: 2
+    title: Przemiany gospodarcze w XIII w.
+    body: |-
+      Kolonizację na prawie niemieckim na dużą skalę prowadził na Śląsku od początku XIII w. książę **Henryk Brodaty**; w **1211 r.** nadał prawa miejskie **Złotoryi**, jednemu z pierwszych miast lokowanych na ziemiach polskich. Później kolonizacja objęła także wsie zamieszkane przez Polaków.
+
+      Skutki gospodarcze: karczowanie lasów i nowe wsie, upowszechnienie **trójpolówki** i pługa, wzrost plonów i liczby ludności, rozwój miast, rzemiosła, handlu i obiegu pieniądza.
+
+  - id: hist-10-035
+    type: tf
+    cke: P.X.2
+    info: hist-10-034
+    difficulty: 2
+    statement: 'Kolonizację na prawie niemieckim prowadził na dużą skalę na Śląsku na początku XIII w. książę Henryk Brodaty.'
+    answer: true
+    explanation: 'Henryk Brodaty sprowadzał osadników na Śląsk; w 1211 r. lokował Złotoryję, jedno z pierwszych miast na prawie niemieckim na ziemiach polskich.'
+
+  - id: hist-10-036
+    type: mcq
+    cke: P.X.2
+    info: hist-10-034
+    difficulty: 2
+    question: Który był gospodarczy skutek kolonizacji na prawie niemieckim?
+    options:
+      - upowszechnienie trójpolówki i wzrost plonów
+      - powrót do gospodarki naturalnej
+      - upadek miast i handlu
+      - zastąpienie czynszu pańszczyzną
+    answer: 0
+    explanation: 'Kolonizacja przyniosła nowe metody uprawy i rozwój gospodarki pieniężnej, a nie jej zanik.'
+
+  - id: hist-10-037
+    type: card
+    cke: P.X.2
+    difficulty: 3
+    title: Społeczno-kulturowe skutki kolonizacji
+    body: |-
+      - napływ osadników z Niemiec, zwłaszcza na Śląsk i do miast, co zróżnicowało społeczeństwo pod względem etnicznym i językowym,
+      - upowszechnienie nowych wzorców prawnych: samorząd miejski i wiejski, sądy ławnicze,
+      - wyraźniejsze oddzielenie prawne miast, wsi i rycerstwa,
+      - arcybiskup gnieźnieński **Jakub Świnka** przeciwstawiał się wpływom niemieckim, a synod w Łęczycy (1285) nakazał głoszenie kazań po polsku.
+
+  - id: hist-10-038
+    type: mcq
+    cke: P.X.2
+    info: hist-10-037
+    difficulty: 2
+    question: Który skutek kolonizacji na prawie niemieckim ma charakter społeczno-kulturowy?
+    options:
+      - zróżnicowanie etniczne i językowe mieszkańców wskutek napływu osadników z Niemiec
+      - wzrost plonów dzięki trójpolówce
+      - rozwój obiegu pieniądza
+      - karczowanie lasów pod nowe wsie
+    answer: 0
+    explanation: 'Zmiana składu etnicznego i językowego ludności to skutek społeczno-kulturowy; pozostałe odpowiedzi to skutki gospodarcze.'
+
+  - id: hist-10-039
+    type: tf
+    cke: P.X.2
+    info: hist-10-037
+    difficulty: 2
+    statement: 'Arcybiskup Jakub Świnka popierał wpływy niemieckie w Kościele w Polsce.'
+    answer: false
+    explanation: 'Jakub Świnka przeciwstawiał się wpływom niemieckim; synod w Łęczycy (1285) nakazał głoszenie kazań po polsku.'
+
+  - id: hist-10-040
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Społeczeństwo stanowe
+    body: |-
+      **Stan** to grupa społeczna o dziedzicznych, określonych prawem uprawnieniach i obowiązkach. W XIII–XIV w. w Polsce wykształciły się:
+      - **duchowieństwo**: immunitety, własne sądownictwo, przywileje kościelne,
+      - **rycerstwo** (z możnowładztwem): prawo rycerskie, obowiązek służby wojskowej, immunitety,
+      - **mieszczaństwo**: prawo miejskie i samorząd,
+      - **chłopi**: prawo wiejskie, czynsz, zależność od pana.
+
+  - id: hist-10-041
+    type: mcq
+    cke: X.4
+    info: hist-10-040
+    difficulty: 2
+    question: Co odróżnia stan od innych grup społecznych?
+    options:
+      - dziedziczne, określone prawem uprawnienia i obowiązki
+      - wyłącznie wysokość majątku
+      - wykonywany zawód, który można swobodnie zmienić
+      - miejsce zamieszkania w mieście lub na wsi bez względu na prawo
+    answer: 0
+    explanation: 'O przynależności do stanu decydowało urodzenie i prawo, a nie sam majątek czy zawód.'
+
+  - id: hist-10-042
+    type: pairs
+    cke: X.4
+    info: hist-10-040
+    difficulty: 2
+    prompt: Połącz stan z charakterystycznym dla niego uprawnieniem lub obowiązkiem.
+    pairs:
+      - [duchowieństwo, własne sądownictwo kościelne]
+      - [rycerstwo, obowiązek służby wojskowej]
+      - [mieszczaństwo, samorząd miejski]
+      - [chłopi, płacenie czynszu panu]
+
+  - id: hist-10-043
+    type: card
+    cke: X.4
+    difficulty: 2
+    title: Immunitety
+    body: |-
+      **Immunitet** to przywilej władcy wyłączający dobra spod jego władzy:
+      - **ekonomiczny**: zwolnienie ludności dóbr z ciężarów prawa książęcego,
+      - **sądowy**: przekazanie właścicielowi dóbr sądownictwa nad jego chłopami.
+
+      Najpierw uzyskiwał je **Kościół**, potem **rycerstwo**. Książęta nadawali je, by zyskać poparcie w walkach o władzę. Wzmacniało to panów wobec chłopów i osłabiało władzę książąt.
+
+  - id: hist-10-044
+    type: mcq
+    cke: X.4
+    info: hist-10-043
+    difficulty: 2
+    question: Na czym polegał immunitet sądowy?
+    options:
+      - na przekazaniu właścicielowi dóbr sądownictwa nad jego chłopami
+      - na zwolnieniu ludności dóbr z ciężarów prawa książęcego
+      - na prawie mieszczan do wyboru ławy miejskiej
+      - na obowiązku rycerzy stawienia się na wyprawę wojenną
+    answer: 0
+    explanation: 'Immunitet sądowy oddawał panu sądzenie jego poddanych. Zwolnienie z ciężarów prawa książęcego to immunitet ekonomiczny.'
+
+  - id: hist-10-045
+    type: tf
+    cke: X.4
+    info: hist-10-043
+    difficulty: 2
+    statement: 'Nadawanie immunitetów wzmacniało władzę książąt dzielnicowych kosztem Kościoła i rycerstwa.'
+    answer: false
+    explanation: 'Było odwrotnie: immunitety umacniały pozycję Kościoła i rycerstwa, a ograniczały dochody i władzę książąt.'
+
+  - id: hist-10-046
+    type: card
+    cke: P.X.3
+    difficulty: 2
+    title: Próby zjednoczenia w XIII w.
+    body: |-
+      - **Henrykowie śląscy** (Henryk Brodaty, Henryk Pobożny) panowali na Śląsku, w Krakowie i części Wielkopolski; ich plany przerwała śmierć Henryka Pobożnego pod Legnicą (1241),
+      - **Przemysł II**, książę wielkopolski, który przejął też Pomorze Gdańskie, koronował się w **Gnieźnie w 1295 r.**; w 1296 r. został zamordowany,
+      - czeski król **Wacław II** opanował Małopolskę i Wielkopolskę i w **1300 r.** koronował się na króla Polski.
+
+  - id: hist-10-047
+    type: order
+    cke: P.X.3
+    info: hist-10-046
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - śmierć Henryka Pobożnego pod Legnicą
+      - koronacja Przemysła II
+      - koronacja Wacława II na króla Polski
+    explanation: '1241, 1295, 1300.'
+
+  - id: hist-10-048
+    type: mcq
+    cke: P.X.3
+    info: hist-10-046
+    difficulty: 2
+    question: Który władca jako pierwszy w okresie rozbicia dzielnicowego koronował się na króla Polski?
+    options:
+      - Przemysł II
+      - Wacław II
+      - Władysław Łokietek
+      - Henryk Brodaty
+    answer: 0
+    explanation: 'Przemysł II koronował się w Gnieźnie w 1295 r., Wacław II w 1300 r., Łokietek w 1320 r. Henryk Brodaty nie był koronowany.'
+
+  - id: hist-10-049
+    type: card
+    cke: P.X.3
+    difficulty: 2
+    title: Władysław Łokietek
+    body: |-
+      Książę kujawski **Władysław Łokietek** po śmierci Wacława II (1305) opanował Małopolskę, a później Wielkopolskę. Nie zdołał obronić **Pomorza Gdańskiego**, które w latach 1308–1309 zajęli Krzyżacy.
+
+      W **1320 r.** koronował się w **Krakowie** na króla Polski. Koronację uznaje się za symboliczny koniec rozbicia dzielnicowego, choć Śląsk, Mazowsze i Pomorze Gdańskie pozostały poza królestwem.
+
+  - id: hist-10-050
+    type: cloze
+    cke: P.X.3
+    info: hist-10-049
+    difficulty: 1
+    text: 'Władysław Łokietek koronował się na króla Polski w [[1320|1320 r.]] r. w [[Krakowie|Kraków]].'
+
+  - id: hist-10-051
+    type: tf
+    cke: P.X.3
+    info: hist-10-049
+    difficulty: 2
+    statement: 'W chwili koronacji w 1320 r. Władysław Łokietek panował także nad Pomorzem Gdańskim.'
+    answer: false
+    explanation: 'Pomorze Gdańskie zajęli Krzyżacy w latach 1308–1309; Łokietek panował nad Małopolską i Wielkopolską.'
+
+  - id: hist-10-052
+    type: card
+    cke: P.X.3
+    difficulty: 2
+    title: Rola Kościoła w zjednoczeniu
+    body: |-
+      - **metropolia gnieźnieńska** obejmowała wszystkie dzielnice i była symbolem ich jedności,
+      - arcybiskup **Jakub Świnka** popierał zjednoczenie: koronował Przemysła II (1295) i bronił polskości w Kościele,
+      - kult **św. Stanisława** (kanonizowanego w 1253 r.): legenda o cudownym zrośnięciu się jego poćwiartowanego ciała stała się zapowiedzią zjednoczenia rozbitego kraju.
+
+  - id: hist-10-053
+    type: mcq
+    cke: P.X.3
+    info: hist-10-052
+    difficulty: 2
+    question: Który arcybiskup gnieźnieński wspierał dążenia zjednoczeniowe i koronował Przemysła II?
+    options:
+      - Jakub Świnka
+      - Radzim Gaudenty
+      - Jordan
+      - Otton z Bambergu
+    answer: 0
+    explanation: 'Jakub Świnka koronował Przemysła II w 1295 r. Radzim Gaudenty był pierwszym arcybiskupem (1000), Jordan pierwszym biskupem poznańskim, Otton z Bambergu misjonarzem Pomorza.'
+
+  - id: hist-10-054
+    type: tf
+    cke: P.X.3
+    info: hist-10-052
+    difficulty: 2
+    statement: 'Legenda o zrośnięciu się ciała św. Stanisława była odczytywana jako zapowiedź zjednoczenia ziem polskich.'
+    answer: true
+    explanation: 'Jak zrosło się poćwiartowane ciało świętego, tak miało się zjednoczyć rozbite królestwo.'

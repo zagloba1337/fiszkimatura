@@ -1,0 +1,345 @@
+# Historia (matura): stalinizm w Polsce i jego erozja (1948–1956).
+id: hist-stalinizm
+subject: historia
+title: Stalinizm w Polsce
+cke: LVI. Stalinizm w Polsce i jego erozja
+order: 560
+items:
+  - id: hist-56-001
+    type: card
+    cke: P.LVI.1
+    difficulty: 1
+    title: Sowietyzacja ustroju
+    body: |-
+      - **XII 1948**: z połączenia PPR i PPS powstaje **PZPR** (Polska Zjednoczona Partia Robotnicza), partia hegemoniczna; jej przywódcą był **Bolesław Bierut**.
+      - **1949**: radziecki marszałek **Konstanty Rokossowski** zostaje ministrem obrony narodowej; sowieccy oficerowie w wojsku.
+      - **22 lipca 1952**: **Konstytucja PRL** na wzór konstytucji ZSRS z 1936 r.; nazwa **Polska Rzeczpospolita Ludowa**, zamiast prezydenta kolegialna **Rada Państwa**.
+
+  - id: hist-56-002
+    type: order
+    cke: P.LVI.1
+    info: hist-56-001
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - powstanie PZPR z połączenia PPR i PPS
+      - Rokossowski ministrem obrony narodowej
+      - uchwalenie Konstytucji PRL
+
+  - id: hist-56-003
+    type: mcq
+    cke: P.LVI.1
+    info: hist-56-001
+    difficulty: 2
+    question: Który organ Konstytucja PRL z 1952 r. ustanowiła w miejsce urzędu prezydenta?
+    options:
+      - Radę Państwa
+      - Radę Ministrów
+      - Krajową Radę Narodową
+      - Komitet Centralny PZPR
+    answer: 0
+    explanation: 'Konstytucja z 22 lipca 1952 r. zniosła urząd prezydenta; funkcje głowy państwa pełniła kolegialna Rada Państwa. KRN działała w latach 1944–1947, a KC PZPR był organem partii, nie państwa.'
+
+  - id: hist-56-004
+    type: card
+    cke: P.LVI.1
+    difficulty: 2
+    title: Sowietyzacja gospodarki i wsi
+    body: |-
+      - **Gospodarka centralnie planowana**: państwowa własność przemysłu (nacjonalizacja z 1946 r.), plany odgórne, ceny ustalane przez państwo.
+      - **„Bitwa o handel”** (1947–1949): likwidacja większości prywatnego handlu i rzemiosła.
+      - **Kolektywizacja rolnictwa** (od 1948): przymusowe zakładanie **spółdzielni produkcyjnych** na wzór kołchozów, rozwój **PGR**; zamożnych chłopów piętnowano jako **„kułaków”**.
+      - **Dostawy obowiązkowe**: chłopi musieli oddawać państwu część plonów po niskich cenach.
+
+  - id: hist-56-005
+    type: tf
+    cke: P.LVI.1
+    info: hist-56-004
+    difficulty: 2
+    statement: W okresie stalinizmu władze dążyły do kolektywizacji rolnictwa, tworząc spółdzielnie produkcyjne na wzór sowieckich kołchozów.
+    answer: true
+    explanation: 'Od 1948 r. władze przymusowo zakładały spółdzielnie produkcyjne, a zamożnych chłopów („kułaków”) represjonowały. Większość spółdzielni rozpadła się po październiku 1956 r.'
+
+  - id: hist-56-006
+    type: pairs
+    cke: P.LVI.1
+    info: hist-56-004
+    difficulty: 2
+    prompt: Dopasuj pojęcie do opisu.
+    pairs:
+      - ['kułak', 'propagandowe określenie zamożnego chłopa jako wroga klasowego']
+      - ['dostawy obowiązkowe', 'przymus oddawania państwu części plonów po niskich cenach']
+      - ['bitwa o handel', 'likwidacja prywatnego handlu i rzemiosła w latach 1947–1949']
+      - ['PGR', 'państwowe gospodarstwo rolne']
+
+  - id: hist-56-007
+    type: card
+    cke: LVI.2
+    difficulty: 2
+    title: Plan sześcioletni (1950–1955)
+    body: |-
+      Cel: szybka **industrializacja**, priorytet **przemysłu ciężkiego** i zbrojeniowego (w czasie wojny koreańskiej). Symbol: **Nowa Huta** z kombinatem metalurgicznym pod Krakowem.
+
+      **Efekty**: rozbudowa przemysłu, migracja ze wsi do miast, awans społeczny części młodzieży wiejskiej. Zarazem: zaniedbanie rolnictwa i przemysłu konsumpcyjnego, braki towarów, **spadek płac realnych**, niska jakość produkcji.
+
+  - id: hist-56-008
+    type: mcq
+    cke: LVI.2
+    info: hist-56-007
+    difficulty: 2
+    question: Która ocena najlepiej oddaje skutki planu sześcioletniego?
+    options:
+      - Rozbudowano przemysł ciężki kosztem niedoborów towarów i spadku płac realnych.
+      - Przyspieszono rozwój rolnictwa kosztem zahamowania rozwoju przemysłu ciężkiego.
+      - Podniesiono poziom życia dzięki inwestycjom w przemysł konsumpcyjny.
+      - Zatrzymano migrację ze wsi do miast dzięki inwestycjom w rolnictwo.
+    answer: 0
+    explanation: 'Plan stawiał na przemysł ciężki i zbrojeniowy. Rolnictwo i produkcję dóbr konsumpcyjnych zaniedbano, płace realne spadły, a ludność wsi masowo przenosiła się do miast i na budowy.'
+
+  - id: hist-56-009
+    type: cloze
+    cke: LVI.2
+    info: hist-56-007
+    difficulty: 1
+    text: 'Symbolem planu sześcioletniego stała się [[Nowa Huta]], budowana od 1949 r. pod Krakowem wokół kombinatu metalurgicznego.'
+
+  - id: hist-56-010
+    type: card
+    cke: P.LVI.2
+    difficulty: 2
+    title: Terror stalinowski
+    body: |-
+      Narzędziem terroru było **Ministerstwo Bezpieczeństwa Publicznego** (MBP) i podległe mu **Urzędy Bezpieczeństwa** (UB) oraz Informacja Wojskowa. Stosowano tortury w śledztwach, procesy pokazowe, obozy pracy.
+
+      Ofiary sądowych zbrodni: rtm. **Witold Pilecki** (stracony 1948), gen. **August Emil Fieldorf „Nil”** (stracony 1953). Represje dotknęły też komunistów: **Władysław Gomułka** oskarżony o „odchylenie prawicowo-nacjonalistyczne” (1948), w 1951 r. aresztowany.
+
+  - id: hist-56-011
+    type: pairs
+    cke: P.LVI.2
+    info: hist-56-010
+    difficulty: 2
+    prompt: Dopasuj postać do jej losu w okresie stalinizmu.
+    pairs:
+      - ['Witold Pilecki', 'skazany na śmierć i stracony w 1948 r.']
+      - ['August Emil Fieldorf „Nil”', 'skazany na śmierć i stracony w 1953 r.']
+      - ['Władysław Gomułka', 'oskarżony o odchylenie prawicowo-nacjonalistyczne, aresztowany w 1951 r.']
+
+  - id: hist-56-012
+    type: tf
+    cke: P.LVI.2
+    info: hist-56-010
+    difficulty: 2
+    statement: Represje okresu stalinowskiego dotykały wyłącznie przeciwników komunizmu, nigdy samych członków partii komunistycznej.
+    answer: false
+    explanation: 'Ofiarą czystek padli też komuniści, np. Władysław Gomułka, oskarżony w 1948 r. o „odchylenie prawicowo-nacjonalistyczne” i aresztowany w 1951 r.'
+
+  - id: hist-56-013
+    type: card
+    cke: P.LVI.3
+    difficulty: 2
+    title: Państwo a Kościół w okresie stalinizmu
+    body: |-
+      - **14 IV 1950**: porozumienie Episkopatu z rządem; władze go nie przestrzegały. W tym samym roku przejęto kościelną organizację charytatywną **Caritas**.
+      - **9 II 1953**: dekret Rady Państwa dający władzom wpływ na obsadzanie stanowisk kościelnych.
+      - Odpowiedź biskupów: memoriał **„Non possumus”** („nie możemy”), maj 1953.
+      - **IX 1953**: prymas **Stefan Wyszyński** aresztowany i internowany (m.in. Stoczek, Komańcza); uwolniony w październiku 1956 r.
+
+  - id: hist-56-014
+    type: mcq
+    cke: P.LVI.3
+    info: hist-56-013
+    difficulty: 2
+    question: Na co odpowiedzią Episkopatu był memoriał „Non possumus” z 1953 r.?
+    options:
+      - na dekret o obsadzaniu stanowisk kościelnych
+      - na internowanie prymasa Stefana Wyszyńskiego
+      - na likwidację nauki religii w szkołach w 1961 r.
+      - na porozumienie Episkopatu z rządem z 1950 r.
+    answer: 0
+    explanation: 'Dekret z 9 lutego 1953 r. dawał władzom kontrolę nad nominacjami kościelnymi. Biskupi odpowiedzieli „Non possumus”; kilka miesięcy później (wrzesień 1953) prymasa internowano. Porozumienie z 1950 r. podpisał sam Episkopat.'
+
+  - id: hist-56-015
+    type: order
+    cke: P.LVI.3
+    info: hist-56-013
+    difficulty: 2
+    prompt: Ułóż wydarzenia z dziejów relacji państwa z Kościołem w kolejności chronologicznej.
+    items:
+      - porozumienie Episkopatu z rządem
+      - dekret o obsadzaniu stanowisk kościelnych
+      - internowanie prymasa Wyszyńskiego
+      - uwolnienie prymasa Wyszyńskiego
+
+  - id: hist-56-016
+    type: card
+    cke: LVI.1
+    difficulty: 2
+    title: Propaganda i socrealizm
+    body: |-
+      **Propaganda**: kult Stalina i Bieruta, obraz „wroga klasowego” (kułak, „imperialiści”, „reakcja”), współzawodnictwo pracy i kult **przodowników pracy** (zapoczątkował je górnik Wincenty Pstrowski).
+
+      **Socrealizm** (realizm socjalistyczny), narzucony w literaturze na zjeździe literatów w **Szczecinie (1949)**: sztuka „socjalistyczna w treści, narodowa w formie”, prosta, zrozumiała dla mas, z pozytywnym bohaterem (robotnik, przodownik). Architektura: monumentalizm, np. **Pałac Kultury i Nauki**, MDM w Warszawie.
+
+  - id: hist-56-017
+    type: mcq
+    cke: LVI.1
+    info: hist-56-016
+    difficulty: 2
+    question: Która cecha jest typowa dla sztuki socrealizmu?
+    options:
+      - pozytywny bohater, np. przodownik pracy budujący socjalizm
+      - abstrakcja i swobodne eksperymenty z formą
+      - nastrój pesymizmu i rozpadu wartości
+      - sztuka dla sztuki, wolna od celów politycznych
+    answer: 0
+    explanation: 'Socrealizm miał służyć propagandzie: prosta, realistyczna forma i optymistyczny przekaz z pozytywnym bohaterem. Eksperymenty formalne potępiano jako „formalizm”.'
+
+  - id: hist-56-018
+    type: flashcard
+    cke: LVI.1
+    info: hist-56-016
+    difficulty: 1
+    front: Jakie hasło streszczało zasadę socrealizmu i gdzie w 1949 r. narzucono go literaturze?
+    back: 'Sztuka „socjalistyczna w treści, narodowa w formie”; na zjeździe literatów w Szczecinie (styczeń 1949).'
+
+  - id: hist-56-019
+    type: card
+    cke: P.LVI.4
+    difficulty: 2
+    title: Erozja stalinizmu (1953–1956)
+    body: |-
+      - **5 III 1953**: śmierć Stalina.
+      - Ucieczka na Zachód wysokiego funkcjonariusza MBP **Józefa Światły**; jego audycje w **Radiu Wolna Europa** (od 1954) ujawniły kulisy terroru.
+      - **XII 1954**: likwidacja MBP; Gomułkę zwolniono z aresztu.
+      - **II 1956**: XX Zjazd KPZR, referat **Chruszczowa** potępiający „kult jednostki” Stalina.
+      - **III 1956**: śmierć Bieruta; amnestia, odwilż w kulturze.
+
+  - id: hist-56-020
+    type: mcq
+    cke: P.LVI.4
+    info: hist-56-019
+    difficulty: 2
+    question: Które wydarzenie przyczyniło się do likwidacji Ministerstwa Bezpieczeństwa Publicznego w 1954 r.?
+    options:
+      - audycje Józefa Światły w Radiu Wolna Europa
+      - referat Chruszczowa na XX Zjeździe KPZR
+      - poznański Czerwiec
+      - śmierć Bolesława Bieruta
+    answer: 0
+    explanation: 'MBP zlikwidowano w grudniu 1954 r., po audycjach zbiegłego Światły w RWE. Referat Chruszczowa (II 1956), śmierć Bieruta (III 1956) i poznański Czerwiec były później.'
+
+  - id: hist-56-021
+    type: tf
+    cke: P.LVI.4
+    info: hist-56-019
+    difficulty: 2
+    statement: Referat Chruszczowa potępiający kult jednostki Stalina wygłoszono na XX Zjeździe KPZR w 1956 r.
+    answer: true
+    explanation: 'Referat z lutego 1956 r. przyspieszył kryzys w PZPR; wkrótce potem zmarł Bolesław Bierut.'
+
+  - id: hist-56-022
+    type: card
+    cke: P.LVI.4
+    difficulty: 1
+    title: Poznański Czerwiec 1956
+    body: |-
+      **28 czerwca 1956** robotnicy Zakładów im. Stalina (Cegielskiego) w Poznaniu wyszli na ulice.
+
+      **Przyczyny**: niskie płace, podwyższane normy, złe warunki życia (kryzys gospodarczy po planie sześcioletnim).
+
+      **Postulaty**: najpierw ekonomiczne („Chcemy chleba!”), szybko także polityczne i religijne (wolne wybory, wycofanie Sowietów, wolność religii).
+
+      **Następstwa**: protest stłumiło wojsko i KBW; według ustaleń IPN zginęło **58 osób**, w tym 13-letni Romek Strzałkowski. Kryzys przyspieszył zmiany w PZPR.
+
+  - id: hist-56-023
+    type: mcq
+    cke: P.LVI.4
+    info: hist-56-022
+    difficulty: 2
+    question: Które stwierdzenie poprawnie opisuje poznański Czerwiec 1956 r.?
+    options:
+      - Protest zaczął się od postulatów ekonomicznych, a szybko objął też polityczne; stłumiło go wojsko.
+      - Protest wywołała podwyżka cen żywności, a władze cofnęły ją jeszcze tego samego dnia.
+      - Strajk zakończył się porozumieniem rządu z komitetem strajkowym bez użycia siły.
+      - Protest rozpoczęli studenci po zdjęciu ze sceny przedstawienia teatralnego.
+    answer: 0
+    explanation: 'Robotnicy żądali najpierw poprawy warunków pracy i płacy, potem wolności. Wojsko i KBW krwawo stłumiły wystąpienie. Opis z podwyżką cofniętą tego samego dnia pasuje do czerwca 1976 r., studenci i teatr do marca 1968 r.'
+
+  - id: hist-56-024
+    type: cloze
+    cke: P.LVI.4
+    info: hist-56-022
+    difficulty: 1
+    text: 'Robotnicze wystąpienie w Poznaniu wybuchło [[28 czerwca|28 VI]] 1956 r. i zaczęło się w Zakładach im. [[Stalina|Cegielskiego]].'
+
+  - id: hist-56-025
+    type: card
+    cke: P.LVI.4
+    difficulty: 2
+    title: Październik 1956
+    body: |-
+      **VIII Plenum KC PZPR (19–21 X 1956)**: I sekretarzem został **Władysław Gomułka**, choć do Warszawy przyleciał bez zapowiedzi **Chruszczow**, a wojska sowieckie ruszyły w stronę stolicy. Gomułka przekonał Sowietów, że Polska zostanie w bloku.
+
+      **24 X**: wielki wiec na placu Defilad. W listopadzie odwołano Rokossowskiego.
+
+      **Znaczenie**: koniec stalinizmu i „polska droga do socjalizmu” bez zmiany systemu, w przeciwieństwie do Węgier, gdzie powstanie stłumiła armia sowiecka.
+
+  - id: hist-56-026
+    type: tf
+    cke: P.LVI.4
+    info: hist-56-025
+    difficulty: 2
+    statement: Przemiany październikowe 1956 r. w Polsce oznaczały wyjście Polski z Układu Warszawskiego.
+    answer: false
+    explanation: 'Gomułka zapewnił Chruszczowa, że Polska pozostanie w bloku i w sojuszu z ZSRS. Wystąpienie z Układu Warszawskiego zapowiedział rząd Imre Nagya na Węgrzech, co skończyło się interwencją sowiecką.'
+
+  - id: hist-56-027
+    type: mcq
+    cke: P.LVI.4
+    info: hist-56-025
+    difficulty: 2
+    question: Kto został I sekretarzem KC PZPR na VIII Plenum w październiku 1956 r.?
+    options:
+      - Władysław Gomułka
+      - Edward Ochab
+      - Józef Cyrankiewicz
+      - Edward Gierek
+    answer: 0
+    explanation: 'Gomułka, wcześniej więziony, był symbolem zerwania ze stalinizmem. Ochab kierował partią od marca do października 1956 r., Cyrankiewicz był premierem, a Gierek objął władzę w 1970 r.'
+
+  - id: hist-56-028
+    type: card
+    cke: LVI.3
+    difficulty: 2
+    title: Odwilż popaździernikowa
+    body: |-
+      - uwolnienie prymasa Wyszyńskiego i powrót **religii do szkół** (jako przedmiotu nadobowiązkowego),
+      - rozwiązanie większości **spółdzielni produkcyjnych**, zniesienie przymusu kolektywizacji,
+      - **rady robotnicze** w zakładach pracy,
+      - rehabilitacje i zwolnienia więźniów politycznych, repatriacja części Polaków z ZSRS,
+      - swoboda w kulturze (jazz, sztuka abstrakcyjna, zachodnie filmy).
+
+      Odwilż szybko ograniczono: w 1957 r. zamknięto tygodnik **„Po prostu”**, czołowe pismo Października.
+
+  - id: hist-56-029
+    type: tf
+    cke: LVI.3
+    info: hist-56-028
+    difficulty: 2
+    statement: Po październiku 1956 r. rozwiązano większość spółdzielni produkcyjnych na wsi.
+    answer: true
+    explanation: 'Gomułka zrezygnował z przymusowej kolektywizacji; dominującą formą w polskim rolnictwie pozostały gospodarstwa indywidualne.'
+
+  - id: hist-56-030
+    type: mcq
+    cke: LVI.3
+    info: hist-56-028
+    difficulty: 3
+    question: Które wydarzenie świadczy o ograniczaniu odwilży przez ekipę Gomułki?
+    options:
+      - zamknięcie tygodnika „Po prostu” w 1957 r.
+      - uwolnienie prymasa Wyszyńskiego
+      - powrót religii do szkół jako przedmiotu nadobowiązkowego
+      - utworzenie rad robotniczych
+    answer: 0
+    explanation: 'Zamknięcie „Po prostu” (1957), symbolu Października, pokazało, że Gomułka nie zamierza zgadzać się na dalszą liberalizację. Pozostałe opcje to przejawy odwilży.'

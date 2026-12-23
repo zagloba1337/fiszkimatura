@@ -7,7 +7,7 @@ import { z } from 'zod';
  */
 
 // nowe przedmioty tylko na końcu: kolejność jest zapisana w kodach wyzwań (maska bitowa)
-export const SUBJECT_IDS = ['fizyka', 'matematyka', 'polski', 'angielski', 'geografia', 'biologia', 'chemia'] as const;
+export const SUBJECT_IDS = ['fizyka', 'matematyka', 'polski', 'angielski', 'geografia', 'biologia', 'chemia', 'historia', 'wos'] as const;
 export const subjectIdSchema = z.enum(SUBJECT_IDS);
 export type SubjectId = z.infer<typeof subjectIdSchema>;
 

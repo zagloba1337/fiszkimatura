@@ -1,0 +1,217 @@
+# Historia (rozszerzona): dział I podstawy programowej.
+id: hist-historia-jako-nauka
+subject: historia
+title: Historia jako nauka
+cke: I. Historia jako nauka
+order: 10
+items:
+  - id: hist-01-001
+    type: card
+    cke: P.I.1
+    difficulty: 1
+    title: Prehistoria, historia, historiografia
+    body: |-
+      **Prehistoria (pradzieje)**: dzieje ludzkości przed wynalezieniem pisma; poznajemy je głównie dzięki archeologii.
+
+      **Historia**: dzieje ludzkości od pojawienia się pisma (ok. 3500–3000 p.n.e. w Mezopotamii i Egipcie), a także nauka badająca przeszłość.
+
+      **Historiografia (dziejopisarstwo)**: piśmiennictwo historyczne, czyli ogół prac opisujących i interpretujących przeszłość, oraz dzieje samej nauki historycznej.
+
+  - id: hist-01-002
+    type: pairs
+    cke: P.I.1
+    info: hist-01-001
+    difficulty: 1
+    prompt: Dopasuj pojęcie do definicji.
+    pairs:
+      - [prehistoria, dzieje ludzkości przed wynalezieniem pisma]
+      - [historia, dzieje ludzkości od pojawienia się pisma i nauka o przeszłości]
+      - [historiografia, ogół prac opisujących i interpretujących przeszłość]
+
+  - id: hist-01-003
+    type: tf
+    cke: P.I.1
+    info: hist-01-001
+    difficulty: 1
+    statement: Granicą między prehistorią a historią jest pojawienie się pisma.
+    answer: true
+    explanation: Prehistoria to dzieje przed wynalezieniem pisma; od pojawienia się pisma (ok. 3500–3000 p.n.e. w Mezopotamii i Egipcie) mówimy o historii.
+
+  - id: hist-01-004
+    type: mcq
+    cke: P.I.1
+    info: hist-01-001
+    difficulty: 2
+    question: Czym jest historiografia?
+    options:
+      - piśmiennictwem historycznym, czyli ogółem prac opisujących i interpretujących przeszłość
+      - zbiorem wszystkich źródeł pisanych zachowanych z danej epoki
+      - nauką o dziejach ludzkości przed wynalezieniem pisma
+      - podziałem dziejów na umowne epoki i okresy
+    answer: 0
+    explanation: 'Historiografia to dziejopisarstwo: prace historyków o przeszłości. Zbiór źródeł to nie historiografia, dzieje przed pismem to prehistoria, a podział na epoki to periodyzacja.'
+
+  - id: hist-01-005
+    type: card
+    cke: P.I.1
+    difficulty: 1
+    title: Źródło historyczne i jego rodzaje
+    body: |-
+      **Źródło historyczne**: każdy ślad działalności człowieka, z którego można uzyskać wiedzę o przeszłości.
+
+      - **pisane**: kroniki, roczniki, dokumenty, akty prawne, listy, pamiętniki, inskrypcje,
+      - **niepisane**: materialne (archeologiczne, np. narzędzia, budowle, monety), ikonograficzne (obrazy, rzeźby, fotografie), kartograficzne (mapy), ustne (relacje, legendy), audiowizualne (nagrania, filmy).
+
+  - id: hist-01-006
+    type: mcq
+    cke: P.I.1
+    info: hist-01-005
+    difficulty: 1
+    question: Które z wymienionych źródeł jest źródłem pisanym?
+    options:
+      - kronika średniowieczna
+      - moneta z wizerunkiem władcy
+      - fotografia z epoki
+      - relacja ustna świadka wydarzeń
+    answer: 0
+    explanation: Kronika to tekst, więc źródło pisane. Moneta jest źródłem materialnym, fotografia ikonograficznym, a relacja przekazana ustnie źródłem ustnym (niepisanym).
+
+  - id: hist-01-007
+    type: pairs
+    cke: P.I.1
+    info: hist-01-005
+    difficulty: 2
+    prompt: Dopasuj źródło do rodzaju źródeł historycznych.
+    pairs:
+      - [narzędzie krzemienne z wykopalisk, źródło materialne]
+      - [obraz przedstawiający bitwę, źródło ikonograficzne]
+      - [akt nadania przywileju, źródło pisane]
+      - [mapa z epoki, źródło kartograficzne]
+      - [relacja świadka przekazywana z ust do ust, źródło ustne]
+
+  - id: hist-01-008
+    type: tf
+    cke: P.I.1
+    info: hist-01-005
+    difficulty: 1
+    statement: Źródłem historycznym mogą być tylko dokumenty pisane, bo tylko one przekazują informacje o przeszłości.
+    answer: false
+    explanation: Źródłem historycznym jest każdy ślad działalności człowieka, także budowla, narzędzie, moneta, obraz, mapa czy relacja ustna.
+
+  - id: hist-01-009
+    type: card
+    cke: P.I.2
+    difficulty: 1
+    title: Periodyzacja dziejów powszechnych
+    body: |-
+      Podział dziejów na epoki jest umowny; przyjmuje się wydarzenia przełomowe:
+
+      - **starożytność**: od wynalezienia pisma do upadku cesarstwa zachodniorzymskiego (**476**),
+      - **średniowiecze**: od 476 do odkrycia Ameryki przez Kolumba (**1492**); czasem jako koniec przyjmuje się upadek Konstantynopola (**1453**),
+      - **nowożytność**: od 1492 do rewolucji francuskiej (**1789**) albo kongresu wiedeńskiego (**1815**); w szerszym ujęciu aż do I wojny światowej, a wiek XIX bywa wyodrębniany osobno,
+      - **dzieje najnowsze (współczesność)**: od I wojny światowej (**1914** albo **1918**).
+
+  - id: hist-01-010
+    type: order
+    cke: P.I.2
+    info: hist-01-009
+    difficulty: 1
+    prompt: Ułóż w kolejności chronologicznej wydarzenia przyjmowane jako granice epok.
+    items:
+      - upadek cesarstwa zachodniorzymskiego
+      - upadek Konstantynopola
+      - odkrycie Ameryki przez Kolumba
+      - wybuch rewolucji francuskiej
+      - zakończenie I wojny światowej
+    explanation: 476, 1453, 1492, 1789, 1918.
+
+  - id: hist-01-011
+    type: cloze
+    cke: P.I.2
+    info: hist-01-009
+    difficulty: 1
+    text: 'Za koniec starożytności przyjmuje się upadek cesarstwa zachodniorzymskiego w [[476|476 r.]] roku, a za koniec średniowiecza najczęściej odkrycie Ameryki w [[1492|1492 r.]] roku.'
+
+  - id: hist-01-012
+    type: tf
+    cke: P.I.2
+    info: hist-01-009
+    difficulty: 2
+    statement: Granice epok historycznych są umowne, dlatego dla końca średniowiecza podaje się zarówno rok 1453, jak i 1492.
+    answer: true
+    explanation: Periodyzacja jest umowna; koniec średniowiecza wiąże się z upadkiem Konstantynopola (1453) albo z odkryciem Ameryki (1492).
+
+  - id: hist-01-013
+    type: card
+    cke: P.I.2
+    difficulty: 2
+    title: Periodyzacja dziejów Polski
+    body: |-
+      - **Polska Piastów**: od ok. połowy X w. do 1370 (śmierć Kazimierza Wielkiego); w tym **rozbicie dzielnicowe** 1138–1320,
+      - **Polska Jagiellonów**: 1386–1572,
+      - **Rzeczpospolita Obojga Narodów i królowie elekcyjni**: 1569/1573–1795,
+      - **okres zaborów**: 1795–1918,
+      - **II Rzeczpospolita**: 1918–1939, potem **II wojna światowa** 1939–1945,
+      - **Polska Ludowa (PRL)**: 1944/1945–1989,
+      - **III Rzeczpospolita**: od 1989.
+
+  - id: hist-01-014
+    type: order
+    cke: P.I.2
+    info: hist-01-013
+    difficulty: 1
+    prompt: Ułóż okresy dziejów Polski w kolejności chronologicznej.
+    items:
+      - rozbicie dzielnicowe
+      - Polska Jagiellonów
+      - okres zaborów
+      - II Rzeczpospolita
+      - Polska Ludowa (PRL)
+      - III Rzeczpospolita
+
+  - id: hist-01-015
+    type: pairs
+    cke: P.I.2
+    info: hist-01-013
+    difficulty: 2
+    prompt: Dopasuj okres dziejów Polski do jego ram czasowych.
+    pairs:
+      - [rozbicie dzielnicowe, 1138–1320]
+      - [panowanie Jagiellonów, 1386–1572]
+      - [okres zaborów, 1795–1918]
+      - [II Rzeczpospolita, 1918–1939]
+
+  - id: hist-01-016
+    type: card
+    cke: P.I.2
+    difficulty: 1
+    title: Rachuba lat i liczenie wieków
+    body: |-
+      Lata liczymy od umownej daty narodzin Chrystusa: **p.n.e.** (przed naszą erą) i **n.e.** (naszej ery). Roku zerowego nie ma: po 1 r. p.n.e. następuje 1 r. n.e.
+
+      **Wiek** to 100 lat: I w. n.e. obejmuje lata 1–100, XV w. lata 1401–1500. Rok 1500 należy więc do XV w., a rok 1501 do XVI w.
+
+      Przed naszą erą liczby lat maleją: wydarzenie z 490 p.n.e. jest wcześniejsze niż z 480 p.n.e.
+
+  - id: hist-01-017
+    type: mcq
+    cke: P.I.2
+    info: hist-01-016
+    difficulty: 2
+    question: Do którego wieku należy rok 1600?
+    options:
+      - XVI w.
+      - XVII w.
+      - XV w.
+      - XVIII w.
+    answer: 0
+    explanation: XVI w. obejmuje lata 1501–1600, więc rok 1600 jest jego ostatnim rokiem. XVII w. zaczyna się w 1601 r.
+
+  - id: hist-01-018
+    type: tf
+    cke: P.I.2
+    info: hist-01-016
+    difficulty: 2
+    statement: Wydarzenie z 490 p.n.e. nastąpiło później niż wydarzenie z 480 p.n.e.
+    answer: false
+    explanation: Przed naszą erą liczby lat maleją wraz z upływem czasu, więc rok 490 p.n.e. był o 10 lat wcześniej niż 480 p.n.e.

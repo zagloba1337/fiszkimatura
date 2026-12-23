@@ -8,8 +8,9 @@ import { SUBJECT_IDS, type SubjectId } from '../content/schema';
  *
  * Bity kodu (40) = 35 bitów danych + 5 bitów sumy kontrolnej. Dane zaczynają się od 2 bitów wersji:
  *  - wersja 0 (pierwsze 5 przedmiotów): przedmioty 5 | dział 6 (0 = wszystkie) | liczba pytań 2 | ziarno 20,
- *  - wersja 1 (z biologią i chemią):    przedmioty 7 | dział 6 | liczba pytań 2 | ziarno 18.
- * Nowe kody są w wersji 1; stare (wersja 0) dalej działają.
+ *  - wersja 1 (z biologią i chemią):    przedmioty 7 | dział 6 | liczba pytań 2 | ziarno 18,
+ *  - wersja 2 (z historią i WOS):       przedmioty 9 | dział 6 | liczba pytań 2 | ziarno 16.
+ * Nowe kody są w wersji 2; starsze (wersja 0 i 1) dalej działają.
  */
 export const COUNTS = [5, 10, 15, 20] as const;
 
@@ -30,8 +31,9 @@ const ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // Crockford: bez I, L, O, 
 const LAYOUT = [
   { mask: 2 ** 5, seed: 2 ** 20 },
   { mask: 2 ** 7, seed: 2 ** 18 },
+  { mask: 2 ** 9, seed: 2 ** 16 },
 ] as const;
-const VERSION = 1;
+const VERSION = 2;
 export const SEED_RANGE = LAYOUT[VERSION].seed;
 const DATA_BITS = 2 ** 33; // 35 bitów danych, z czego 2 najstarsze to wersja
 
@@ -73,7 +75,7 @@ export function decodeChallenge(raw: string): Challenge | null {
   let v = 0;
   for (const d of digits.slice(0, 7)) v = v * 32 + d;
   const version = Math.floor(v / DATA_BITS);
-  const L = LAYOUT[version as 0 | 1];
+  const L = LAYOUT[version as 0 | 1 | 2];
   if (!L) return null;
   v %= DATA_BITS;
   const seed = v % L.seed;

@@ -1,0 +1,531 @@
+# Historia: przemiany gospodarcze i społeczne, nowe prądy ideowe (dział XXXIV wymagań).
+id: hist-przemiany-i-ideologie
+subject: historia
+title: Przemiany XIX w. i nowe ideologie
+cke: XXXIV. Przemiany gospodarcze i społeczne. Nowe prądy ideowe
+order: 340
+items:
+  - id: hist-34-001
+    type: card
+    cke: P.XXXIV.1
+    difficulty: 2
+    title: Druga rewolucja przemysłowa
+    body: |-
+      W II połowie XIX w. nastąpiła **druga rewolucja przemysłowa**. Jej podstawą były **elektryczność**, **silnik spalinowy**, **ropa naftowa**, **stal** produkowana nowymi metodami i **przemysł chemiczny**.
+
+      Produkcja koncentrowała się w wielkich przedsiębiorstwach (**kartele, trusty**). Pod koniec XIX w. **USA** prześcignęły Wielką Brytanię pod względem produkcji przemysłowej, a **Niemcy** stały się jej głównym rywalem w Europie.
+
+  - id: hist-34-002
+    type: mcq
+    cke: P.XXXIV.1
+    info: hist-34-001
+    difficulty: 2
+    question: Co było charakterystyczne dla drugiej rewolucji przemysłowej?
+    options:
+      - zastosowanie elektryczności i silnika spalinowego
+      - wynalezienie maszyny parowej
+      - zastąpienie przemysłu włókienniczego manufakturami
+      - upadek wielkich przedsiębiorstw na rzecz warsztatów rzemieślniczych
+    answer: 0
+    explanation: 'Druga rewolucja przemysłowa opierała się na elektryczności, silniku spalinowym, stali i chemii. Maszyna parowa to symbol pierwszej rewolucji przemysłowej (XVIII w.).'
+
+  - id: hist-34-003
+    type: tf
+    cke: P.XXXIV.1
+    info: hist-34-001
+    difficulty: 2
+    statement: Pod koniec XIX w. Wielka Brytania pozostawała bezspornie największą potęgą przemysłową świata, daleko przed USA i Niemcami.
+    answer: false
+    explanation: 'Pod koniec XIX w. USA prześcignęły Wielką Brytanię pod względem produkcji przemysłowej, a Niemcy stały się jej głównym rywalem w Europie.'
+
+  - id: hist-34-004
+    type: flashcard
+    cke: P.XXXIV.1
+    info: hist-34-001
+    difficulty: 2
+    front: Czym były kartele i trusty?
+    back: Formy koncentracji kapitału w II połowie XIX w. Kartel to porozumienie firm z tej samej branży (np. co do cen, podziału rynku), trust powstaje przez połączenie się dotąd samodzielnych firm tej samej branży.
+
+  - id: hist-34-005
+    type: card
+    cke: P.XXXIV.1
+    difficulty: 1
+    title: Wynalazki techniczne
+    body: |-
+      - **telefon**: Alexander Graham **Bell** (1876),
+      - **żarówka** (praktyczna): Thomas **Edison** (1879),
+      - **samochód** z silnikiem spalinowym: Carl **Benz** (1886),
+      - **kinematograf**: bracia **Lumière** (1895),
+      - **radio** (telegraf bez drutu): Guglielmo **Marconi** (koniec XIX w.),
+      - **samolot**: bracia **Wright** (1903).
+
+  - id: hist-34-006
+    type: pairs
+    cke: P.XXXIV.1
+    info: hist-34-005
+    difficulty: 1
+    prompt: Przyporządkuj wynalazek do twórcy.
+    pairs:
+      - ['telefon', 'Alexander Graham Bell']
+      - ['żarówka', 'Thomas Edison']
+      - ['kinematograf', 'bracia Lumière']
+      - ['samolot', 'bracia Wright']
+      - ['samochód z silnikiem spalinowym', 'Carl Benz']
+      - ['radio', 'Guglielmo Marconi']
+
+  - id: hist-34-007
+    type: order
+    cke: P.XXXIV.1
+    info: hist-34-005
+    difficulty: 2
+    prompt: Ułóż wynalazki w kolejności chronologicznej.
+    items:
+      - telefon Bella
+      - samochód Benza
+      - kinematograf braci Lumière
+      - samolot braci Wright
+    explanation: '1876, 1886, 1895, 1903.'
+
+  - id: hist-34-008
+    type: card
+    cke: P.XXXIV.1
+    difficulty: 2
+    title: Odkrycia naukowe
+    body: |-
+      - **Karol Darwin**: teoria ewolucji (*O powstawaniu gatunków*, 1859),
+      - **Grzegorz Mendel**: prawa dziedziczenia,
+      - **Dmitrij Mendelejew**: układ okresowy pierwiastków (1869),
+      - **Ludwik Pasteur**: szczepionka przeciw wściekliźnie, pasteryzacja,
+      - **Robert Koch**: odkrycie prątków gruźlicy (1882),
+      - **Wilhelm Röntgen**: promienie X (1895),
+      - **Maria Skłodowska-Curie** i **Piotr Curie**: odkrycie polonu i radu (1898),
+      - **Albert Einstein**: szczególna teoria względności (1905).
+
+  - id: hist-34-009
+    type: pairs
+    cke: P.XXXIV.1
+    info: hist-34-008
+    difficulty: 2
+    prompt: Przyporządkuj uczonego do jego odkrycia.
+    pairs:
+      - ['Karol Darwin', 'teoria ewolucji']
+      - ['Dmitrij Mendelejew', 'układ okresowy pierwiastków']
+      - ['Robert Koch', 'prątki gruźlicy']
+      - ['Wilhelm Röntgen', 'promienie X']
+      - ['Ludwik Pasteur', 'szczepionka przeciw wściekliźnie']
+      - ['Grzegorz Mendel', 'prawa dziedziczenia']
+
+  - id: hist-34-010
+    type: tf
+    cke: P.XXXIV.1
+    info: hist-34-008
+    difficulty: 1
+    statement: Maria Skłodowska-Curie i Piotr Curie odkryli polon i rad.
+    answer: true
+    explanation: 'Oba pierwiastki odkryli w 1898 r.; polon nazwano na cześć Polski.'
+
+  - id: hist-34-011
+    type: card
+    cke: P.XXXIV.1
+    difficulty: 2
+    title: Migracje
+    body: |-
+      Industrializacja wywołała masowe migracje ze **wsi do miast** (urbanizacja).
+
+      Miliony Europejczyków (m.in. Irlandczycy, Polacy, Żydzi i Ukraińcy z Rosji) wyjechały **za ocean**, głównie do **USA**, a także do Kanady, Ameryki Południowej i Australii. Wyjeżdżali zwłaszcza mieszkańcy ubogich, przeludnionych terenów rolniczych bez silnego przemysłu (np. Galicji).
+
+      Z ziem polskich wyjeżdżano też do pracy w **Zagłębiu Ruhry** w Niemczech.
+
+  - id: hist-34-012
+    type: mcq
+    cke: P.XXXIV.1
+    info: hist-34-011
+    difficulty: 1
+    question: Do którego państwa kierowała się największa część emigrantów z Europy na przełomie XIX i XX w.?
+    options:
+      - Stanów Zjednoczonych
+      - Japonii
+      - Chin
+      - Indii
+    answer: 0
+    explanation: 'Głównym celem emigracji zarobkowej z Europy były USA; mniej osób wyjeżdżało do Kanady, Ameryki Południowej i Australii.'
+
+  - id: hist-34-013
+    type: tf
+    cke: P.XXXIV.1
+    info: hist-34-011
+    difficulty: 2
+    statement: Emigranci z ziem polskich wyjeżdżali za pracą wyłącznie za ocean.
+    answer: false
+    explanation: 'Polacy wyjeżdżali też w głąb Niemiec, m.in. do Zagłębia Ruhry.'
+
+  - id: hist-34-014
+    type: card
+    cke: P.XXXIV.2
+    difficulty: 2
+    title: Nacjonalizm
+    body: |-
+      **Nacjonalizm** stawia **interes narodu** ponad innymi wartościami. Pod koniec XIX w. często przybierał formę **szowinizmu** (wrogości do innych narodów) i **antysemityzmu** (np. sprawa Dreyfusa we Francji).
+
+      Odmiany: **pangermanizm** (zjednoczenie wszystkich Niemców), **panslawizm** (jedność Słowian pod przewodem Rosji), **syjonizm** (dążenie Żydów do własnego państwa w Palestynie).
+
+  - id: hist-34-015
+    type: mcq
+    cke: P.XXXIV.2
+    info: hist-34-014
+    difficulty: 2
+    question: Czym był syjonizm?
+    options:
+      - ruchem dążącym do utworzenia państwa żydowskiego w Palestynie
+      - ideą zjednoczenia wszystkich Słowian pod przewodem Rosji
+      - ruchem na rzecz asymilacji Żydów w Europie
+      - programem zjednoczenia wszystkich Niemców
+    answer: 0
+    explanation: 'Syjonizm postulował powrót Żydów do Palestyny i utworzenie tam ich państwa. Zjednoczenie Słowian to panslawizm, Niemców pangermanizm.'
+
+  - id: hist-34-016
+    type: pairs
+    cke: P.XXXIV.2
+    info: hist-34-014
+    difficulty: 2
+    prompt: Przyporządkuj odmianę nacjonalizmu do jej celu.
+    pairs:
+      - ['pangermanizm', 'zjednoczenie wszystkich Niemców']
+      - ['panslawizm', 'jedność Słowian pod przewodem Rosji']
+      - ['syjonizm', 'państwo żydowskie w Palestynie']
+
+  - id: hist-34-017
+    type: card
+    cke: P.XXXIV.2
+    difficulty: 2
+    title: Socjalizm i anarchizm
+    body: |-
+      **Karol Marks** i **Fryderyk Engels** (*Manifest komunistyczny*, 1848) głosili **walkę klas**, rewolucję proletariacką, **dyktaturę proletariatu** i uspołecznienie środków produkcji.
+
+      Pod koniec XIX w. socjaliści podzielili się na **rewolucjonistów** i **reformistów** (socjaldemokratów), którzy chcieli poprawiać los robotników drogą parlamentarną.
+
+      **Anarchiści** (m.in. **Michaił Bakunin**) dążyli do zniesienia państwa; część z nich stosowała terror.
+
+  - id: hist-34-018
+    type: mcq
+    cke: P.XXXIV.2
+    info: hist-34-017
+    difficulty: 2
+    question: Czym różnili się socjaldemokraci (reformiści) od rewolucyjnych marksistów?
+    options:
+      - chcieli zmieniać ustrój stopniowo, drogą parlamentarną i reform
+      - odrzucali wszelką władzę państwową
+      - bronili nienaruszalności własności prywatnej i liberalnego kapitalizmu
+      - opierali swój program na encyklice papieskiej
+    answer: 0
+    explanation: 'Reformiści zastąpili rewolucję stopniową walką parlamentarną. Odrzucenie państwa to anarchizm, a program oparty na encyklice to ruch chrześcijańsko-społeczny.'
+
+  - id: hist-34-019
+    type: flashcard
+    cke: P.XXXIV.2
+    info: hist-34-017
+    difficulty: 1
+    front: Jakie były główne założenia marksizmu?
+    back: Walka klas, rewolucja proletariacka, dyktatura proletariatu i uspołecznienie (zniesienie prywatnej własności) środków produkcji.
+
+  - id: hist-34-020
+    type: card
+    cke: P.XXXIV.2
+    difficulty: 2
+    title: Ruch chrześcijańsko-społeczny
+    body: |-
+      Podstawą była encyklika papieża **Leona XIII** *Rerum novarum* (**1891**). Krytykowała zarówno wyzysk robotników w liberalnym kapitalizmie, jak i socjalistyczny postulat zniesienia własności prywatnej.
+
+      Głosiła: prawo do **własności**, **sprawiedliwą płacę**, prawo robotników do **zrzeszania się**, obowiązek państwa dbania o słabszych i **współpracę klas** zamiast walki klas. Powstawały chrześcijańskie związki zawodowe i partie chadeckie.
+
+  - id: hist-34-021
+    type: mcq
+    cke: P.XXXIV.2
+    info: hist-34-020
+    difficulty: 2
+    question: Które stanowisko zawierała encyklika „Rerum novarum”?
+    options:
+      - uznanie prawa robotników do zrzeszania się przy obronie własności prywatnej
+      - wezwanie do zniesienia własności prywatnej
+      - poparcie dla walki klas jako drogi do sprawiedliwości
+      - potępienie wszelkiej działalności związków zawodowych
+    answer: 0
+    explanation: 'Leon XIII bronił własności prywatnej, ale uznał prawo robotników do zrzeszania się i sprawiedliwej płacy; odrzucał walkę klas.'
+
+  - id: hist-34-022
+    type: cloze
+    cke: P.XXXIV.2
+    info: hist-34-020
+    difficulty: 1
+    text: 'Encyklikę „Rerum novarum” ogłosił w 1891 r. papież [[Leon XIII]].'
+
+  - id: hist-34-023
+    type: card
+    cke: P.XXXIV.2
+    difficulty: 2
+    title: Emancypacja kobiet
+    body: |-
+      Kobiety walczyły o **prawa polityczne** (przede wszystkim wyborcze), dostęp do **wykształcenia**, w tym studiów, oraz do zawodów.
+
+      Najbardziej radykalne były brytyjskie **sufrażystki** (Emmeline **Pankhurst**), stosujące demonstracje, głodówki i niszczenie mienia.
+
+      Pierwszym krajem, w którym kobiety uzyskały prawo wyborcze w wyborach parlamentarnych, była **Nowa Zelandia** (1893, wówczas samorządna kolonia brytyjska); w Europie pierwsza była **Finlandia** (1906).
+
+  - id: hist-34-024
+    type: tf
+    cke: P.XXXIV.2
+    info: hist-34-023
+    difficulty: 2
+    statement: Jako pierwszy kraj prawo wyborcze w wyborach parlamentarnych przyznała kobietom Wielka Brytania.
+    answer: false
+    explanation: 'Pierwsza była Nowa Zelandia (1893), w Europie Finlandia (1906). Brytyjskie sufrażystki walczyły jeszcze przez wiele lat.'
+
+  - id: hist-34-025
+    type: flashcard
+    cke: P.XXXIV.2
+    info: hist-34-023
+    difficulty: 1
+    front: Kim były sufrażystki?
+    back: Uczestniczki ruchu na rzecz praw wyborczych kobiet, zwłaszcza w Wielkiej Brytanii (Emmeline Pankhurst), często stosujące radykalne metody.
+
+  - id: hist-34-026
+    type: card
+    cke: P.XXXIV.2
+    difficulty: 2
+    title: Początki kultury masowej
+    body: |-
+      Dzięki **powszechnemu szkolnictwu** rosła liczba umiejących czytać, co umożliwiło rozwój **taniej prasy** o wielkich nakładach.
+
+      Rozwijała się też tania literatura popularna. Pojawiły się nowe formy rozrywki: **kino**, sport (nowożytne **igrzyska olimpijskie** od 1896 r. z inicjatywy Pierre'a de **Coubertina**), turystyka. Narodziło się pojęcie **czasu wolnego**, który przestał być przywilejem klas wyższych.
+
+  - id: hist-34-027
+    type: mcq
+    cke: P.XXXIV.2
+    info: hist-34-026
+    difficulty: 2
+    question: Który czynnik umożliwił rozwój prasy masowej na przełomie XIX i XX w.?
+    options:
+      - wzrost liczby umiejących czytać dzięki powszechnemu szkolnictwu
+      - wynalezienie druku ruchomą czcionką
+      - zniesienie cenzury we wszystkich państwach Europy
+      - upowszechnienie radia
+    answer: 0
+    explanation: 'Dzięki upowszechnieniu szkolnictwa spadła liczba analfabetów i rósł rynek czytelniczy. Druk znano od XV w., a radio upowszechniło się dopiero w okresie międzywojennym.'
+
+  - id: hist-34-028
+    type: cloze
+    cke: P.XXXIV.2
+    info: hist-34-026
+    difficulty: 1
+    text: 'Pierwsze nowożytne igrzyska olimpijskie odbyły się w [[1896]] r. z inicjatywy Pierre''a de [[Coubertina|Coubertin]].'
+
+  - id: hist-34-029
+    type: card
+    cke: P.XXXIV.3
+    difficulty: 2
+    title: Demokratyzacja Europy Zachodniej
+    body: |-
+      - **Wielka Brytania**: kolejne reformy wyborcze (1832, 1867, 1884) stopniowo rozszerzały prawo wyborcze na mieszczan, robotników i mieszkańców wsi; wprowadzono **tajne głosowanie**; na początku XX w. ograniczono władzę **Izby Lordów**,
+      - **Francja**: po 1870 r. **III Republika** z powszechnym prawem wyborczym mężczyzn,
+      - **Niemcy**: **Reichstag** z wyborów powszechnych mężczyzn (od 1871).
+
+      Rosła rola **parlamentów** i masowych **partii politycznych**, rozszerzano wolność prasy i zgromadzeń.
+
+  - id: hist-34-030
+    type: mcq
+    cke: P.XXXIV.3
+    info: hist-34-029
+    difficulty: 2
+    question: Na czym polegała demokratyzacja ustroju Wielkiej Brytanii w XIX w.?
+    options:
+      - na stopniowym rozszerzaniu prawa wyborczego w kolejnych reformach
+      - na obaleniu monarchii i proklamowaniu republiki
+      - na przyznaniu pełni władzy Izbie Lordów
+      - na wprowadzeniu w jednej reformie powszechnego prawa wyborczego kobiet i mężczyzn
+    answer: 0
+    explanation: 'Reformy z 1832, 1867 i 1884 r. kolejno poszerzały krąg wyborców. Monarchia przetrwała, a kobiety uzyskały prawa wyborcze dopiero w XX w.'
+
+  - id: hist-34-031
+    type: tf
+    cke: P.XXXIV.3
+    info: hist-34-029
+    difficulty: 2
+    statement: W III Republice Francuskiej obowiązywało powszechne prawo wyborcze mężczyzn.
+    answer: true
+    explanation: 'Mężczyźni we Francji mieli powszechne prawo wyborcze; kobiety uzyskały je dopiero w 1944 r.'
+
+  - id: hist-34-032
+    type: card
+    cke: P.XXXIV.4
+    difficulty: 2
+    title: Organizacje robotnicze
+    body: |-
+      Robotnicy walczyli o lepsze warunki pracy, płacy i krótszy dzień pracy (hasło **ośmiogodzinnego dnia pracy**). Formy działalności:
+      - **związki zawodowe** (w Wielkiej Brytanii *trade unions*) i **strajki**,
+      - **partie robotnicze**: socjaldemokratyczne (np. niemiecka **SPD**), brytyjska **Partia Pracy**,
+      - współpraca międzynarodowa: **I Międzynarodówka** (1864) i **II Międzynarodówka** (1889), od 1890 r. obchody **1 Maja**.
+
+  - id: hist-34-033
+    type: mcq
+    cke: P.XXXIV.4
+    info: hist-34-032
+    difficulty: 2
+    question: Która forma działalności robotników służyła bezpośrednio walce o płace i warunki pracy w zakładach?
+    options:
+      - związki zawodowe i strajki
+      - ruch sufrażystek
+      - Kulturkampf
+      - konferencja berlińska
+    answer: 0
+    explanation: 'Związki zawodowe organizowały robotników danego zawodu, negocjowały z pracodawcami i prowadziły strajki.'
+
+  - id: hist-34-034
+    type: order
+    cke: P.XXXIV.4
+    info: hist-34-032
+    difficulty: 2
+    prompt: Ułóż wydarzenia z dziejów ruchu robotniczego w kolejności chronologicznej.
+    items:
+      - powstanie I Międzynarodówki
+      - powstanie II Międzynarodówki
+      - pierwsze obchody 1 Maja jako święta robotniczego
+    explanation: '1864, 1889, 1890.'
+
+  - id: hist-34-035
+    type: card
+    cke: XXXIV.1
+    difficulty: 3
+    title: Teoretycy i działacze nowych ideologii
+    body: |-
+      - **Karol Marks** i **Fryderyk Engels**: twórcy **komunizmu (marksizmu)**, *Manifest komunistyczny*, Marks: *Kapitał*,
+      - **Eduard Bernstein**: twórca **rewizjonizmu**, reformistycznej odmiany socjalizmu,
+      - **Włodzimierz Lenin**: przywódca **bolszewików**, zwolennik rewolucji kierowanej przez partię zawodowych rewolucjonistów,
+      - **Michaił Bakunin**: teoretyk **anarchizmu**,
+      - **Leon XIII**: encyklika *Rerum novarum*, podstawa **chrześcijańskiej demokracji**,
+      - **Teodor Herzl**: twórca **syjonizmu** politycznego.
+
+  - id: hist-34-036
+    type: pairs
+    cke: XXXIV.1
+    info: hist-34-035
+    difficulty: 2
+    prompt: Przyporządkuj postać do ideologii, z którą była związana.
+    pairs:
+      - ['Karol Marks', 'komunizm (marksizm)']
+      - ['Eduard Bernstein', 'rewizjonizm']
+      - ['Michaił Bakunin', 'anarchizm']
+      - ['Teodor Herzl', 'syjonizm']
+      - ['Leon XIII', 'chrześcijańska demokracja']
+      - ['Włodzimierz Lenin', 'bolszewizm']
+
+  - id: hist-34-037
+    type: mcq
+    cke: XXXIV.1
+    info: hist-34-035
+    difficulty: 3
+    question: Kto był twórcą rewizjonizmu, czyli reformistycznej odmiany socjalizmu?
+    options:
+      - Eduard Bernstein
+      - Włodzimierz Lenin
+      - Michaił Bakunin
+      - Fryderyk Engels
+    answer: 0
+    explanation: 'Bernstein zakwestionował nieuchronność rewolucji i proponował reformy. Lenin był rewolucjonistą, Bakunin anarchistą, a Engels współtwórcą marksizmu.'
+
+  - id: hist-34-038
+    type: card
+    cke: XXXIV.2
+    difficulty: 3
+    title: Ideologie a ruchy i organizacje
+    body: |-
+      - **nacjonalizm** napędzał **ruchy zjednoczeniowe** (Włochy, Niemcy) i **narodowowyzwoleńcze** (np. polskie powstania), a także partie narodowe,
+      - **socjalizm** dał podstawy **partiom socjaldemokratycznym** i **związkom zawodowym** (związki często współpracowały z partiami socjalistycznymi),
+      - **ruch chrześcijańsko-społeczny** tworzył **partie chadeckie** i chrześcijańskie związki zawodowe.
+
+  - id: hist-34-039
+    type: mcq
+    cke: XXXIV.2
+    info: hist-34-038
+    difficulty: 2
+    question: Z którą ideologią najsilniej wiązały się ruchy zjednoczeniowe we Włoszech i w Niemczech?
+    options:
+      - z nacjonalizmem
+      - z anarchizmem
+      - z marksizmem
+      - z ruchem chrześcijańsko-społecznym
+    answer: 0
+    explanation: 'Dążenie do zjednoczenia narodu w jednym państwie wynikało z idei narodowej.'
+
+  - id: hist-34-040
+    type: tf
+    cke: XXXIV.2
+    info: hist-34-038
+    difficulty: 2
+    statement: Związki zawodowe na przełomie XIX i XX w. tworzyli zarówno socjaliści, jak i działacze chrześcijańsko-społeczni.
+    answer: true
+    explanation: 'Obok związków socjalistycznych powstawały chrześcijańskie związki zawodowe, inspirowane m.in. encykliką „Rerum novarum”.'
+
+  - id: hist-34-041
+    type: card
+    cke: XXXIV.3
+    difficulty: 3
+    title: Laicyzacja i jej skutki
+    body: |-
+      **Laicyzacja** to ograniczanie wpływu religii i Kościoła na życie publiczne. Sprzyjał jej m.in. rozwój nauki i techniki.
+
+      Przejawy: **śluby cywilne**, **świeckie szkolnictwo** państwowe (we Francji bezpłatna, obowiązkowa i świecka szkoła podstawowa w latach 80. XIX w.), **Kulturkampf** w Niemczech, **rozdział Kościoła od państwa we Francji** (**1905**).
+
+  - id: hist-34-042
+    type: mcq
+    cke: XXXIV.3
+    info: hist-34-041
+    difficulty: 2
+    question: W którym państwie w 1905 r. uchwalono rozdział Kościoła od państwa?
+    options:
+      - we Francji
+      - w Niemczech
+      - w Austro-Węgrzech
+      - we Włoszech
+    answer: 0
+    explanation: 'Ustawa z 1905 r. we Francji zakończyła system, w którym państwo uznawało i finansowało wyznania.'
+
+  - id: hist-34-043
+    type: flashcard
+    cke: XXXIV.3
+    info: hist-34-041
+    difficulty: 1
+    front: Co to jest laicyzacja?
+    back: Proces ograniczania wpływu religii i Kościoła na życie publiczne, państwo, szkołę i obyczaje (np. śluby cywilne, świecka szkoła, rozdział Kościoła od państwa).
+
+  - id: hist-34-044
+    type: card
+    cke: XXXIV.3
+    difficulty: 3
+    title: Kościół wobec laicyzacji
+    body: |-
+      Papież **Pius IX** w *Syllabusie* (1864) potępił m.in. liberalizm, racjonalizm i socjalizm. **Sobór watykański I** (1869–1870) ogłosił dogmat o **nieomylności papieża** w sprawach wiary i moralności.
+
+      W **1870** r. Włosi zajęli Rzym i papież stracił **Państwo Kościelne**; uznał się za „więźnia Watykanu”.
+
+      Kościół odpowiedział też na kwestię społeczną encykliką *Rerum novarum* (1891).
+
+  - id: hist-34-045
+    type: pairs
+    cke: XXXIV.3
+    info: hist-34-044
+    difficulty: 3
+    prompt: Przyporządkuj wydarzenie do jego treści lub skutku.
+    pairs:
+      - ['Syllabus (1864)', 'potępienie liberalizmu i racjonalizmu']
+      - ['sobór watykański I', 'dogmat o nieomylności papieża']
+      - ['zajęcie Rzymu przez Włochów (1870)', 'utrata Państwa Kościelnego']
+      - ['Rerum novarum (1891)', 'nauczanie Kościoła w kwestii robotniczej']
+
+  - id: hist-34-046
+    type: tf
+    cke: XXXIV.3
+    info: hist-34-044
+    difficulty: 2
+    statement: Utrata Państwa Kościelnego przez papiestwo nastąpiła w wyniku zajęcia Rzymu przez Włochów w 1870 r.
+    answer: true
+    explanation: 'Po wycofaniu się wojsk francuskich z Rzymu (wojna z Prusami) Włosi zajęli miasto; papież nie uznał tego i nazwał się „więźniem Watykanu”.'

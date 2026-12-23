@@ -17,6 +17,8 @@ export const SUBJECTS: Record<SubjectId, SubjectMeta> = {
   geografia: { id: 'geografia', name: 'Geografia', level: 'rozszerzony', colorVar: '--subj-geografia', symbol: 'G' },
   biologia: { id: 'biologia', name: 'Biologia', level: 'rozszerzony', colorVar: '--subj-biologia', symbol: 'B' },
   chemia: { id: 'chemia', name: 'Chemia', level: 'rozszerzony', colorVar: '--subj-chemia', symbol: 'C' },
+  historia: { id: 'historia', name: 'Historia', level: 'rozszerzony', colorVar: '--subj-historia', symbol: 'H' },
+  wos: { id: 'wos', name: 'WOS', level: 'rozszerzony', colorVar: '--subj-wos', symbol: 'W' },
 };
 
 export const SUBJECT_LIST = Object.values(SUBJECTS);

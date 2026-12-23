@@ -1,0 +1,3003 @@
+# WOS (rozszerzony), dział XI: ustrój i system polityczny III Rzeczypospolitej. Konstytucja RP z 2 kwietnia 1997 r.
+# i ustawy w brzmieniu obowiązującym w grudniu 2026 r. (sprawdzone w tekstach jednolitych). Bez nazwisk osób
+# sprawujących obecnie urzędy i bez wyników wyborów.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: wos-ustroj-iii-rp
+subject: wos
+title: Ustrój III Rzeczypospolitej
+cke: 'XI. Ustrój i system polityczny III Rzeczypospolitej'
+order: 110
+items:
+  # XI.1 Demokratyczne państwo prawne
+  - id: wos-11-001
+    type: card
+    cke: XI.1
+    difficulty: 1
+    title: Demokratyczne państwo prawne
+    body: |-
+      Art. 2 Konstytucji: Rzeczpospolita Polska jest **demokratycznym państwem prawnym**, urzeczywistniającym zasady **sprawiedliwości społecznej**.
+
+      - **demokratyczne**: władza pochodzi od Narodu (art. 4), wybory są wolne i okresowe, istnieje pluralizm polityczny, szanuje się prawa mniejszości,
+      - **prawne**: władza działa na podstawie prawa i w jego granicach, a prawo chroni wolności i prawa jednostki, także przed samą władzą.
+
+      Elementy państwa prawnego zapisane w Konstytucji: **legalizm** (art. 7: organy władzy publicznej działają na podstawie i w granicach prawa), **konstytucjonalizm** (art. 8: Konstytucja jest najwyższym prawem i stosuje się ją bezpośrednio), podział władz, niezależne sądy, prawo do sądu.
+
+  - id: wos-11-002
+    type: cloze
+    cke: XI.1
+    info: wos-11-001
+    difficulty: 1
+    text: 'Art. 2 Konstytucji: Rzeczpospolita Polska jest demokratycznym państwem [[prawnym]], urzeczywistniającym zasady sprawiedliwości [[społecznej]].'
+
+  - id: wos-11-003
+    type: pairs
+    cke: XI.1
+    info: wos-11-001
+    difficulty: 2
+    prompt: Dopasuj zasadę do jej treści w Konstytucji RP.
+    pairs:
+      - ['legalizm (art. 7)', 'organy władzy publicznej działają na podstawie i w granicach prawa']
+      - ['konstytucjonalizm (art. 8)', 'Konstytucja jest najwyższym prawem i stosuje się ją bezpośrednio']
+      - ['suwerenność Narodu (art. 4)', 'władza zwierzchnia należy do Narodu']
+
+  - id: wos-11-004
+    type: card
+    cke: XI.1
+    difficulty: 2
+    title: Zasady państwa prawnego w orzecznictwie
+    body: |-
+      Trybunał Konstytucyjny wyprowadził z art. 2 Konstytucji szczegółowe zasady państwa prawnego:
+      - **zaufanie obywateli do państwa** i stanowionego przez nie prawa (lojalność państwa wobec obywatela),
+      - **niedziałanie prawa wstecz** (*lex retro non agit*), zwłaszcza gdy pogarsza ono sytuację obywateli,
+      - **odpowiednia vacatio legis**, czyli czas między ogłoszeniem a wejściem w życie przepisów, by adresaci mogli się do nich przygotować,
+      - **określoność przepisów**: prawo ma być jasne i zrozumiałe.
+
+  - id: wos-11-005
+    type: mcq
+    cke: XI.1
+    info: wos-11-004
+    difficulty: 2
+    question: 'Sejm uchwalił ustawę, która podnosi podatek za rok, który już się zakończył. Którą zasadę państwa prawnego narusza ta ustawa?'
+    options:
+      - 'zasadę niedziałania prawa wstecz'
+      - 'zasadę pluralizmu politycznego'
+      - 'zasadę decentralizacji władzy publicznej'
+      - 'zasadę społecznej gospodarki rynkowej'
+    answer: 0
+    explanation: 'Nakładanie nowych obciążeń za okres miniony narusza zasadę lex retro non agit, wynikającą z art. 2 Konstytucji.'
+
+  - id: wos-11-006
+    type: tf
+    cke: XI.1
+    info: wos-11-004
+    difficulty: 2
+    statement: 'Vacatio legis to okres między ogłoszeniem aktu prawnego a jego wejściem w życie, który ma pozwolić adresatom przygotować się do nowych przepisów.'
+    answer: true
+    explanation: 'Odpowiednia vacatio legis jest jednym z elementów zasady zaufania obywateli do państwa.'
+
+  - id: wos-11-007
+    type: card
+    cke: XI.1
+    difficulty: 1
+    title: Inne zasady ustroju RP (rozdział I Konstytucji)
+    body: |-
+      - **republikańska forma państwa**: Rzeczpospolita jest dobrem wspólnym wszystkich obywateli (art. 1),
+      - **państwo jednolite** (unitarne, art. 3),
+      - **suwerenność Narodu** (art. 4),
+      - **podział i równowaga władz** (art. 10),
+      - **pluralizm polityczny** (art. 11 i 12); zakazane są partie i organizacje odwołujące się do totalitarnych metod nazizmu, faszyzmu i komunizmu (art. 13),
+      - **decentralizacja** władzy i samorząd terytorialny (art. 15 i 16),
+      - **społeczna gospodarka rynkowa** (art. 20),
+      - **bezstronność** władz w sprawach przekonań religijnych i światopoglądowych (art. 25).
+
+  - id: wos-11-008
+    type: mcq
+    cke: XI.1
+    info: wos-11-007
+    difficulty: 1
+    question: 'Którą zasadę ustroju RP wyraża przepis: „Rzeczpospolita Polska jest państwem jednolitym”?'
+    options:
+      - 'zasadę unitarności państwa'
+      - 'zasadę decentralizacji'
+      - 'zasadę pluralizmu politycznego'
+      - 'zasadę podziału władz'
+    answer: 0
+    explanation: 'Art. 3 Konstytucji określa Polskę jako państwo jednolite (unitarne), w przeciwieństwie do państwa federalnego.'
+
+  - id: wos-11-009
+    type: tf
+    cke: XI.1
+    info: wos-11-007
+    difficulty: 2
+    statement: 'Konstytucja RP zakazuje istnienia partii, które odwołują się w programach do totalitarnych metod i praktyk działania nazizmu, faszyzmu i komunizmu.'
+    answer: true
+    explanation: 'Stanowi o tym art. 13 Konstytucji; zakaz obejmuje też organizacje dopuszczające nienawiść rasową i narodowościową lub przemoc w celu zdobycia władzy.'
+
+  # XI.2 Polskie tradycje konstytucyjne
+  - id: wos-11-010
+    type: card
+    cke: XI.2
+    difficulty: 1
+    title: Konstytucja 3 maja 1791 r.
+    body: |-
+      **Ustawa Rządowa z 3 maja 1791 r.**, uchwalona przez Sejm Czteroletni, to pierwsza w Europie i druga na świecie (po konstytucji USA) nowoczesna spisana konstytucja.
+
+      Najważniejsze postanowienia:
+      - **trójpodział władzy** (zgodnie z ideami Monteskiusza),
+      - monarchia **dziedziczna** zamiast wolnej elekcji,
+      - zniesienie **liberum veto** i konfederacji,
+      - ministrowie zasiadający w rządzie (Straży Praw) odpowiedzialni przed sejmem,
+      - wszelka władza pochodzi z **woli narodu**; religia katolicka panująca przy wolności innych wyznań.
+
+  - id: wos-11-011
+    type: mcq
+    cke: XI.2
+    info: wos-11-010
+    difficulty: 1
+    question: Które rozwiązanie wprowadziła Konstytucja 3 maja?
+    options:
+      - 'monarchię dziedziczną w miejsce wolnej elekcji'
+      - 'wybór prezydenta przez Zgromadzenie Narodowe'
+      - 'utrzymanie zasady liberum veto'
+      - 'powszechne prawo wyborcze dla wszystkich mieszkańców'
+    answer: 0
+    explanation: 'Konstytucja 3 maja zniosła wolną elekcję i liberum veto. Wybór prezydenta przez Zgromadzenie Narodowe przewidywała konstytucja marcowa z 1921 r.'
+
+  - id: wos-11-012
+    type: tf
+    cke: XI.2
+    info: wos-11-010
+    difficulty: 1
+    statement: 'Konstytucja 3 maja opierała ustrój państwa na zasadzie trójpodziału władzy.'
+    answer: true
+    explanation: 'Ustawa Rządowa przyjęła trójpodział władzy zgodnie z ideami Monteskiusza.'
+
+  - id: wos-11-013
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Konstytucje nadane w XIX w.
+    body: |-
+      Po upadku I Rzeczypospolitej ziemie polskie otrzymywały konstytucje **nadane** (oktrojowane) przez obcych władców:
+      - **Konstytucja Księstwa Warszawskiego** (1807), nadana przez **Napoleona**: zniosła poddaństwo osobiste chłopów, wprowadziła równość wobec prawa, silna władza monarchy,
+      - **Konstytucja Królestwa Polskiego** (1815), nadana przez cara **Aleksandra I**: liberalna, ale łamana przez władze rosyjskie (unia personalna z Rosją, car jako król Polski).
+
+  - id: wos-11-014
+    type: pairs
+    cke: XI.2
+    info: wos-11-013
+    difficulty: 2
+    prompt: Dopasuj konstytucję do władcy, który ją nadał.
+    pairs:
+      - ['Konstytucja Księstwa Warszawskiego (1807)', 'Napoleon']
+      - ['Konstytucja Królestwa Polskiego (1815)', 'Aleksander I']
+      - ['Ustawa Rządowa (1791)', 'uchwalona przez Sejm Czteroletni, nie nadana']
+
+  - id: wos-11-015
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: 'Konstytucje odrodzonej Polski: 1919 i 1921'
+    body: |-
+      - **Mała konstytucja** (20 lutego 1919): uchwała Sejmu Ustawodawczego, tymczasowy ustrój; Naczelnik Państwa odpowiedzialny przed Sejmem.
+      - **Konstytucja marcowa** (17 marca 1921): system **parlamentarno-gabinetowy** z przewagą parlamentu (sejmowładztwo); dwuizbowy parlament (Sejm i Senat), Sejm mógł się sam rozwiązać; **prezydent** o słabej pozycji, wybierany na **7 lat** przez **Zgromadzenie Narodowe**, jego akty wymagały kontrasygnaty; rząd odpowiedzialny przed Sejmem.
+
+  - id: wos-11-016
+    type: mcq
+    cke: XI.2
+    info: wos-11-015
+    difficulty: 2
+    question: 'Prezydent wybierany przez Zgromadzenie Narodowe na 7 lat, o słabej pozycji wobec silnego Sejmu: taki model głowy państwa przewidywała konstytucja:'
+    options:
+      - 'marcowa z 1921 r.'
+      - 'kwietniowa z 1935 r.'
+      - 'lipcowa z 1952 r.'
+      - 'obecna z 1997 r.'
+    answer: 0
+    explanation: 'Konstytucja marcowa ustanowiła system z przewagą parlamentu. Konstytucja kwietniowa wzmocniła prezydenta, a obecny prezydent jest wybierany w wyborach powszechnych na 5 lat.'
+
+  - id: wos-11-017
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Nowela sierpniowa i konstytucja kwietniowa
+    body: |-
+      - **Nowela sierpniowa** (1926), po przewrocie majowym: wzmocniła prezydenta (prawo rozwiązania Sejmu i Senatu, wydawania rozporządzeń z mocą ustawy), ograniczyła sejm.
+      - **Konstytucja kwietniowa** (23 kwietnia 1935): system **prezydencki** w wersji autorytarnej. Prezydent stał ponad innymi organami, skupiał w swej osobie „jednolitą i niepodzielną władzę państwową”, odpowiadał „przed Bogiem i historią”; miał prerogatywy niewymagające kontrasygnaty; prawa obywateli ograniczone względem **dobra powszechnego**.
+
+  - id: wos-11-018
+    type: tf
+    cke: XI.2
+    info: wos-11-017
+    difficulty: 2
+    statement: 'Konstytucja kwietniowa z 1935 r. wzmocniła pozycję Sejmu kosztem prezydenta.'
+    answer: false
+    explanation: 'Było odwrotnie: konstytucja kwietniowa uczyniła prezydenta nadrzędnym organem państwa, odpowiedzialnym „przed Bogiem i historią”.'
+
+  - id: wos-11-019
+    type: order
+    cke: XI.2
+    info: wos-11-017
+    difficulty: 2
+    prompt: Uporządkuj akty konstytucyjne chronologicznie.
+    items:
+      - 'Konstytucja 3 maja'
+      - 'Konstytucja Księstwa Warszawskiego'
+      - 'Konstytucja Królestwa Polskiego'
+      - 'konstytucja marcowa'
+      - 'nowela sierpniowa'
+      - 'konstytucja kwietniowa'
+
+  - id: wos-11-020
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Konstytucje Polski Ludowej
+    body: |-
+      - **Mała konstytucja** (19 lutego 1947): tymczasowy ustrój po wyborach do Sejmu Ustawodawczego; wprowadziła **Radę Państwa**; prezydenta wybierał Sejm.
+      - **Konstytucja lipcowa** (22 lipca 1952): ustanowiła **Polską Rzeczpospolitą Ludową** na wzór konstytucji ZSRS. Zasada **jednolitości władzy państwowej** zamiast trójpodziału, brak urzędu prezydenta (kolegialna Rada Państwa), rady narodowe w terenie.
+      - Nowelizacja z **1976 r.** wpisała do konstytucji **przewodnią (kierowniczą) rolę PZPR** i przyjaźń ze ZSRS.
+
+  - id: wos-11-021
+    type: mcq
+    cke: XI.2
+    info: wos-11-020
+    difficulty: 2
+    question: Która zasada ustrojowa zastąpiła w Konstytucji PRL z 1952 r. zasadę trójpodziału władzy?
+    options:
+      - 'zasada jednolitości władzy państwowej'
+      - 'zasada pomocniczości'
+      - 'zasada pluralizmu politycznego'
+      - 'zasada decentralizacji'
+    answer: 0
+    explanation: 'W PRL obowiązywała zasada jednolitości władzy państwowej zamiast trójpodziału władzy.'
+
+  - id: wos-11-022
+    type: tf
+    cke: XI.2
+    info: wos-11-020
+    difficulty: 2
+    statement: 'Przewodnią (kierowniczą) rolę PZPR wpisano do konstytucji PRL nowelizacją w 1976 r.'
+    answer: true
+    explanation: 'Nowelizacja z 1976 r. wpisała do konstytucji przewodnią rolę PZPR i przyjaźń ze ZSRS.'
+
+  - id: wos-11-023
+    type: card
+    cke: XI.2
+    difficulty: 2
+    title: Zmiany konstytucyjne 1989–1992
+    body: |-
+      - **Nowela kwietniowa** (7 kwietnia 1989), wynik Okrągłego Stołu: przywróciła **Senat** i urząd **prezydenta** (wybieranego wtedy przez Zgromadzenie Narodowe), zlikwidowała Radę Państwa.
+      - **Nowela grudniowa** (29 grudnia 1989): przywróciła nazwę **Rzeczpospolita Polska** i koronę w godle, wprowadziła zasadę **demokratycznego państwa prawnego**, usunęła kierowniczą rolę PZPR.
+      - Od 1990 r. prezydenta wybiera się w **wyborach powszechnych**.
+      - **Mała konstytucja** (17 października 1992): uregulowała stosunki między władzą ustawodawczą i wykonawczą oraz samorząd terytorialny do czasu uchwalenia nowej konstytucji.
+
+  - id: wos-11-024
+    type: pairs
+    cke: XI.2
+    info: wos-11-023
+    difficulty: 2
+    prompt: Dopasuj akt do wprowadzonej zmiany.
+    pairs:
+      - ['nowela kwietniowa 1989', 'przywrócenie Senatu i urzędu prezydenta']
+      - ['nowela grudniowa 1989', 'nazwa Rzeczpospolita Polska i zasada demokratycznego państwa prawnego']
+      - ['mała konstytucja 1992', 'uregulowanie relacji władzy ustawodawczej i wykonawczej do czasu nowej konstytucji']
+
+  - id: wos-11-025
+    type: mcq
+    cke: XI.2
+    info: wos-11-023
+    difficulty: 2
+    question: Który akt przywrócił nazwę państwa Rzeczpospolita Polska?
+    options:
+      - 'nowela grudniowa z 1989 r.'
+      - 'nowela kwietniowa z 1989 r.'
+      - 'mała konstytucja z 1992 r.'
+      - 'Konstytucja RP z 1997 r.'
+    answer: 0
+    explanation: 'Nowelizacja z 29 grudnia 1989 r. zmieniła nazwę PRL na Rzeczpospolita Polska i wprowadziła zasadę demokratycznego państwa prawnego.'
+
+  # XI.3 Uchwalenie Konstytucji z 1997 r.
+  - id: wos-11-026
+    type: card
+    cke: XI.3
+    difficulty: 2
+    title: Droga do Konstytucji z 1997 r.
+    body: |-
+      - 1992: **ustawa konstytucyjna o trybie przygotowania i uchwalenia Konstytucji** powierzyła to zadanie **Zgromadzeniu Narodowemu** (Sejm i Senat razem) i jego **Komisji Konstytucyjnej**; konstytucja miała zostać zatwierdzona w **referendum**.
+      - Nowelizacja z 1994 r. pozwoliła wnieść **obywatelski projekt** konstytucji (poparty przez co najmniej 500 000 obywateli); taki projekt przygotowała NSZZ „Solidarność”.
+      - **2 kwietnia 1997**: Zgromadzenie Narodowe uchwaliło Konstytucję.
+      - **25 maja 1997**: **referendum konstytucyjne**; za Konstytucją opowiedziało się ok. 53% ważnych głosów przy frekwencji ok. 43%; Sąd Najwyższy uznał referendum za ważne.
+      - **17 października 1997**: Konstytucja weszła w życie.
+
+  - id: wos-11-027
+    type: order
+    cke: XI.3
+    info: wos-11-026
+    difficulty: 2
+    prompt: Uporządkuj etapy przyjmowania Konstytucji RP chronologicznie.
+    items:
+      - 'ustawa konstytucyjna o trybie przygotowania i uchwalenia Konstytucji'
+      - 'uchwalenie Konstytucji przez Zgromadzenie Narodowe'
+      - 'referendum konstytucyjne'
+      - 'wejście Konstytucji w życie'
+
+  - id: wos-11-028
+    type: cloze
+    cke: XI.3
+    info: wos-11-026
+    difficulty: 1
+    text: 'Zgromadzenie Narodowe uchwaliło Konstytucję RP [[2 kwietnia]] 1997 r., a weszła ona w życie [[17 października]] 1997 r.'
+
+  - id: wos-11-029
+    type: mcq
+    cke: XI.3
+    info: wos-11-026
+    difficulty: 2
+    question: Który organ uchwalił Konstytucję RP z 1997 r. przed jej zatwierdzeniem w referendum?
+    options:
+      - 'Zgromadzenie Narodowe'
+      - 'Sejm Ustawodawczy'
+      - 'Rada Ministrów'
+      - 'Trybunał Konstytucyjny'
+    answer: 0
+    explanation: 'Zgodnie z ustawą konstytucyjną z 1992 r. Konstytucję przygotowała Komisja Konstytucyjna, a uchwaliło Zgromadzenie Narodowe (posłowie i senatorowie obradujący wspólnie).'
+
+  - id: wos-11-030
+    type: card
+    cke: XI.3
+    difficulty: 3
+    title: Spory wokół Konstytucji z 1997 r.
+    body: |-
+      Rozbita prawica przegrała wybory w 1993 r. i wiele jej ugrupowań znalazło się poza parlamentem. W Komisji Konstytucyjnej Zgromadzenia Narodowego przeważały więc SLD, PSL, Unia Wolności i Unia Pracy.
+
+      Krytykowano m.in. preambułę i sposób odwołania do Boga (*invocatio Dei*), brak ochrony życia od poczęcia oraz art. 90 (przekazanie kompetencji organów państwa organizacji międzynarodowej).
+
+      AWS, ROP i NSZZ „Solidarność” (autorka obywatelskiego projektu konstytucji) wzywały do głosowania **przeciw** Konstytucji w referendum. Konstytucję przyjęto niewielką większością (ok. 53% ważnych głosów) przy frekwencji poniżej 50%.
+
+  - id: wos-11-031
+    type: tf
+    cke: XI.3
+    info: wos-11-030
+    difficulty: 3
+    statement: 'NSZZ „Solidarność” poparła w referendum w 1997 r. projekt uchwalony przez Zgromadzenie Narodowe.'
+    answer: false
+    explanation: 'Solidarność, autorka obywatelskiego projektu konstytucji, wraz z AWS i ROP wzywała do głosowania przeciw Konstytucji.'
+
+  - id: wos-11-032
+    type: mcq
+    cke: XI.3
+    info: wos-11-030
+    difficulty: 3
+    question: Dlaczego w pracach nad Konstytucją z 1997 r. przeważały ugrupowania lewicy, ludowców i centrum?
+    options:
+      - 'bo rozbita prawica przegrała wybory w 1993 r. i wiele jej ugrupowań znalazło się poza parlamentem'
+      - 'bo Zgromadzenie Narodowe składało się wyłącznie z senatorów'
+      - 'bo członków Zgromadzenia Narodowego mianował Prezydent'
+      - 'bo skład Zgromadzenia Narodowego ustalono w referendum'
+    answer: 0
+    explanation: 'Konstytucję uchwalało Zgromadzenie Narodowe złożone z posłów i senatorów wybranych w 1993 r., gdy rozbita prawica przegrała wybory; przeważały więc SLD, PSL, Unia Wolności i Unia Pracy.'
+
+  # XI.4 Preambuła
+  - id: wos-11-033
+    type: card
+    cke: XI.4
+    difficulty: 2
+    title: 'Preambuła: kto ustanawia Konstytucję'
+    body: |-
+      Preambuła zaczyna się od słów „My, Naród Polski”, a Naród określa jako wszystkich obywateli Rzeczypospolitej. Obejmuje zarówno **wierzących w Boga**, będącego źródłem prawdy, sprawiedliwości, dobra i piękna, jak i **niepodzielających tej wiary**, którzy te uniwersalne wartości wywodzą z innych źródeł.
+
+      To kompromisowa formuła **invocatio Dei**: Konstytucja odwołuje się do Boga, ale nie wyklucza niewierzących. Na końcu preambuły twórcy ustanawiają Konstytucję „w poczuciu odpowiedzialności przed Bogiem lub przed własnym sumieniem”.
+
+      Naród w preambule to wspólnota **wszystkich obywateli** (ujęcie obywatelskie, a nie etniczne).
+
+  - id: wos-11-034
+    type: tf
+    cke: XI.4
+    info: wos-11-033
+    difficulty: 2
+    statement: 'W preambule Konstytucji RP „Naród Polski” to wszyscy obywatele Rzeczypospolitej, zarówno wierzący w Boga, jak i niepodzielający tej wiary.'
+    answer: true
+    explanation: 'Preambuła przyjmuje obywatelskie rozumienie narodu i kompromisową formułę invocatio Dei.'
+
+  - id: wos-11-035
+    type: mcq
+    cke: XI.4
+    info: wos-11-033
+    difficulty: 2
+    question: Jak w preambule Konstytucji RP określono odpowiedzialność, w poczuciu której ustanawia się Konstytucję?
+    options:
+      - 'odpowiedzialność przed Bogiem lub przed własnym sumieniem'
+      - 'odpowiedzialność wyłącznie przed Bogiem'
+      - 'odpowiedzialność przed Bogiem i historią'
+      - 'odpowiedzialność przed partią i narodem'
+    answer: 0
+    explanation: '„Przed Bogiem i historią” odpowiadał prezydent w konstytucji kwietniowej z 1935 r. Preambuła z 1997 r. mówi o odpowiedzialności przed Bogiem lub przed własnym sumieniem.'
+
+  - id: wos-11-036
+    type: card
+    cke: XI.4
+    difficulty: 2
+    title: 'Preambuła: tradycje, wartości i zasady'
+    body: |-
+      Preambuła:
+      - wyraża **wdzięczność przodkom** za pracę, walkę o niepodległość okupioną ofiarami, za kulturę zakorzenioną w **chrześcijańskim dziedzictwie Narodu** i ogólnoludzkich wartościach,
+      - nawiązuje do najlepszych tradycji **Pierwszej i Drugiej Rzeczypospolitej**,
+      - przypomina „gorzkie doświadczenia z czasów, gdy podstawowe wolności i prawa człowieka były w naszej Ojczyźnie łamane”,
+      - wspomina więź z **rodakami rozsianymi po świecie**,
+      - jako podstawę państwa wskazuje: poszanowanie **wolności i sprawiedliwości**, **współdziałanie władz**, **dialog społeczny** oraz **zasadę pomocniczości**,
+      - wzywa do poszanowania **przyrodzonej godności człowieka**, jego prawa do wolności i obowiązku **solidarności** z innymi.
+
+  - id: wos-11-037
+    type: mcq
+    cke: XI.4
+    info: wos-11-036
+    difficulty: 2
+    question: Do tradycji których okresów państwowości odwołuje się preambuła Konstytucji RP?
+    options:
+      - 'Pierwszej i Drugiej Rzeczypospolitej'
+      - 'Księstwa Warszawskiego i Królestwa Polskiego'
+      - 'Drugiej Rzeczypospolitej i Polski Ludowej'
+      - 'wyłącznie Drugiej Rzeczypospolitej'
+    answer: 0
+    explanation: 'Preambuła nawiązuje do najlepszych tradycji Pierwszej i Drugiej Rzeczypospolitej, a okres łamania praw człowieka wspomina jako gorzkie doświadczenie.'
+
+  - id: wos-11-038
+    type: pairs
+    cke: XI.4
+    info: wos-11-036
+    difficulty: 3
+    prompt: Dopasuj fragment preambuły do tego, co wyraża.
+    pairs:
+      - ['wdzięczność przodkom za walkę o niepodległość', 'odwołanie do tradycji i historii']
+      - ['gorzkie doświadczenia łamania praw człowieka', 'odcięcie się od okresu zniewolenia']
+      - ['zasada pomocniczości', 'umacnianie uprawnień obywateli i ich wspólnot']
+      - ['związek z rodakami rozsianymi po świecie', 'więź z Polonią']
+
+  - id: wos-11-039
+    type: tf
+    cke: XI.4
+    info: wos-11-036
+    difficulty: 2
+    statement: 'Preambuła Konstytucji RP wymienia zasadę pomocniczości wśród podstaw, na których opiera się Rzeczpospolita.'
+    answer: true
+    explanation: 'Preambuła mówi o zasadzie pomocniczości umacniającej uprawnienia obywateli i ich wspólnot, obok wolności, sprawiedliwości, współdziałania władz i dialogu społecznego.'
+
+  # XI.5 Organy władzy i relacje między nimi
+  - id: wos-11-040
+    type: card
+    cke: XI.5
+    difficulty: 1
+    title: Podział władz w Konstytucji RP
+    body: |-
+      Art. 10: ustrój RP opiera się na **podziale i równowadze** władzy ustawodawczej, wykonawczej i sądowniczej.
+      - władza **ustawodawcza**: **Sejm** i **Senat**,
+      - władza **wykonawcza**: **Prezydent RP** i **Rada Ministrów** (dualizm egzekutywy),
+      - władza **sądownicza**: **sądy** i **trybunały**.
+
+      Polska ma system **parlamentarno-gabinetowy** (zracjonalizowany): rząd powstaje przy udziale Sejmu i odpowiada politycznie przed Sejmem, a prezydent ma własne kompetencje i jest wybierany przez Naród.
+
+  - id: wos-11-041
+    type: pairs
+    cke: XI.5
+    info: wos-11-040
+    difficulty: 1
+    prompt: Dopasuj organ do władzy, którą sprawuje według art. 10 Konstytucji.
+    pairs:
+      - ['Sejm i Senat', 'władza ustawodawcza']
+      - ['Prezydent RP i Rada Ministrów', 'władza wykonawcza']
+      - ['sądy i trybunały', 'władza sądownicza']
+
+  - id: wos-11-042
+    type: tf
+    cke: XI.5
+    info: wos-11-040
+    difficulty: 1
+    statement: 'Według Konstytucji RP władzę wykonawczą sprawuje wyłącznie Rada Ministrów.'
+    answer: false
+    explanation: 'Władza wykonawcza jest dwuczłonowa: sprawują ją Prezydent RP i Rada Ministrów (art. 10 ust. 2).'
+
+  - id: wos-11-043
+    type: card
+    cke: XI.5
+    difficulty: 1
+    title: Sejm i Senat
+    body: |-
+      - **Sejm**: **460 posłów**, **Senat**: **100 senatorów**; kadencja obu izb trwa **4 lata** (rozpoczyna się z dniem pierwszego posiedzenia Sejmu).
+      - Posłowie są **przedstawicielami Narodu** i nie wiążą ich instrukcje wyborców (**mandat wolny**, art. 104).
+      - Nie można być jednocześnie posłem i senatorem (art. 102); mandatu nie można łączyć m.in. z funkcją Prezesa NBP, Prezesa NIK, RPO, członka KRRiT, ambasadora ani z zatrudnieniem w administracji rządowej, z wyjątkiem członków Rady Ministrów i sekretarzy stanu (**incompatibilitas**, art. 103).
+      - Sejm ma pozycję silniejszą niż Senat: kontroluje rząd i decyduje ostatecznie o treści ustaw.
+
+  - id: wos-11-044
+    type: cloze
+    cke: XI.5
+    info: wos-11-043
+    difficulty: 1
+    text: 'Sejm liczy [[460]] posłów, a Senat [[100]] senatorów; kadencja obu izb trwa [[4|cztery]] lata.'
+
+  - id: wos-11-045
+    type: mcq
+    cke: XI.5
+    info: wos-11-043
+    difficulty: 2
+    question: Którą funkcję można łączyć z mandatem posła?
+    options:
+      - 'członka Rady Ministrów'
+      - 'Prezesa Najwyższej Izby Kontroli'
+      - 'Rzecznika Praw Obywatelskich'
+      - 'senatora'
+    answer: 0
+    explanation: 'Art. 103 Konstytucji wyłącza z zakazu łączenia mandatu członków Rady Ministrów i sekretarzy stanu. Prezes NIK, RPO i senator nie mogą być jednocześnie posłami.'
+
+  - id: wos-11-046
+    type: tf
+    cke: XI.5
+    info: wos-11-043
+    difficulty: 2
+    statement: 'Zasada mandatu wolnego oznacza, że poseł jest przedstawicielem Narodu i nie wiążą go instrukcje wyborców.'
+    answer: true
+    explanation: 'Art. 104 Konstytucji: posłowie są przedstawicielami Narodu i nie wiążą ich instrukcje wyborców.'
+
+  - id: wos-11-047
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Immunitet parlamentarny
+    body: |-
+      Art. 105 Konstytucji (odpowiednio art. 108 dla senatorów):
+      - **immunitet materialny**: za działalność wchodzącą w zakres mandatu (np. wystąpienia w Sejmie, głosowania) poseł nie odpowiada ani w czasie mandatu, ani po jego wygaśnięciu; za naruszenie praw osób trzecich może odpowiadać tylko za zgodą Sejmu,
+      - **immunitet formalny**: od dnia ogłoszenia wyników wyborów do wygaśnięcia mandatu poseł nie może być pociągnięty do **odpowiedzialności karnej** bez zgody Sejmu; poseł może sam wyrazić zgodę na pociągnięcie go do odpowiedzialności,
+      - **nietykalność**: posła nie można zatrzymać ani aresztować bez zgody Sejmu, z wyjątkiem ujęcia na gorącym uczynku przestępstwa, gdy zatrzymanie jest niezbędne.
+
+  - id: wos-11-048
+    type: mcq
+    cke: XI.5
+    info: wos-11-047
+    difficulty: 2
+    question: 'Poseł chce odpowiadać przed sądem w sprawie o przestępstwo popełnione poza działalnością poselską. Co może zrobić?'
+    options:
+      - 'sam wyrazić zgodę na pociągnięcie go do odpowiedzialności karnej'
+      - 'nic, bo immunitet formalny chroni go dożywotnio'
+      - 'poprosić o zgodę Prezydenta RP'
+      - 'zrzec się immunitetu materialnego'
+    answer: 0
+    explanation: 'Art. 105 ust. 4 Konstytucji pozwala posłowi wyrazić zgodę na pociągnięcie go do odpowiedzialności karnej. Immunitet formalny obowiązuje tylko w czasie mandatu, a materialny dotyczy działalności poselskiej.'
+
+  - id: wos-11-049
+    type: tf
+    cke: XI.5
+    info: wos-11-047
+    difficulty: 2
+    statement: 'Immunitet materialny chroni posła przed odpowiedzialnością za działalność wchodzącą w zakres mandatu także po zakończeniu kadencji.'
+    answer: true
+    explanation: 'Za działalność w ramach mandatu poseł nie odpowiada ani w czasie jego trwania, ani po wygaśnięciu (z zastrzeżeniem naruszenia praw osób trzecich).'
+
+  - id: wos-11-050
+    type: card
+    cke: XI.5
+    difficulty: 1
+    title: 'Prezydent RP: pozycja i wybór'
+    body: |-
+      Art. 126: Prezydent jest **najwyższym przedstawicielem** RP i **gwarantem ciągłości władzy państwowej**; czuwa nad przestrzeganiem Konstytucji, stoi na straży suwerenności i bezpieczeństwa państwa oraz nienaruszalności i niepodzielności jego terytorium.
+
+      - wybierany przez Naród w **wyborach powszechnych** na **5 lat**, może być ponownie wybrany tylko **raz**,
+      - jest **zwierzchnikiem Sił Zbrojnych** (art. 134),
+      - reprezentuje państwo w stosunkach zewnętrznych, **ratyfikuje** umowy międzynarodowe, mianuje ambasadorów.
+
+      Gdy prezydent nie może sprawować urzędu, zastępuje go **Marszałek Sejmu**, a gdy ten nie może, **Marszałek Senatu** (art. 131).
+
+  - id: wos-11-051
+    type: mcq
+    cke: XI.5
+    info: wos-11-050
+    difficulty: 1
+    question: Kto zastępuje Prezydenta RP, gdy nie może on przejściowo sprawować urzędu?
+    options:
+      - 'Marszałek Sejmu'
+      - 'Prezes Rady Ministrów'
+      - 'Marszałek Senatu'
+      - 'Pierwszy Prezes Sądu Najwyższego'
+    answer: 0
+    explanation: 'Art. 131: obowiązki prezydenta przejmuje Marszałek Sejmu; Marszałek Senatu dopiero wtedy, gdy Marszałek Sejmu nie może tego zrobić.'
+
+  - id: wos-11-052
+    type: tf
+    cke: XI.5
+    info: wos-11-050
+    difficulty: 1
+    statement: 'Prezydent RP jest wybierany na 4 lata i może być wybierany wielokrotnie.'
+    answer: false
+    explanation: 'Prezydenta wybiera się na 5 lat i może być ponownie wybrany tylko raz (art. 127 ust. 2 Konstytucji).'
+
+  - id: wos-11-053
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Kontrasygnata i prerogatywy
+    body: |-
+      **Kontrasygnata** (art. 144 ust. 2): akty urzędowe prezydenta wymagają dla ważności podpisu **Prezesa Rady Ministrów**, który przez ten podpis bierze za nie odpowiedzialność przed Sejmem.
+
+      **Prerogatywy** to akty prezydenta zwolnione z kontrasygnaty (art. 144 ust. 3, 30 pozycji), np.:
+      - zarządzanie wyborów do Sejmu i Senatu, skracanie kadencji Sejmu,
+      - inicjatywa ustawodawcza, podpisanie ustawy albo **weto**, wniosek do Trybunału Konstytucyjnego,
+      - desygnowanie i powoływanie Prezesa Rady Ministrów,
+      - **prawo łaski**, nadawanie obywatelstwa, nadawanie orderów, powoływanie sędziów.
+
+      Wymagają kontrasygnaty np. ratyfikacja umów międzynarodowych i mianowanie ambasadorów.
+
+  - id: wos-11-054
+    type: mcq
+    cke: XI.5
+    info: wos-11-053
+    difficulty: 2
+    question: Który akt urzędowy Prezydenta RP wymaga kontrasygnaty Prezesa Rady Ministrów?
+    options:
+      - 'ratyfikacja umowy międzynarodowej'
+      - 'zastosowanie prawa łaski'
+      - 'odmowa podpisania ustawy (weto)'
+      - 'nadanie obywatelstwa polskiego'
+    answer: 0
+    explanation: 'Prawo łaski, weto i nadanie obywatelstwa to prerogatywy z art. 144 ust. 3. Ratyfikacji tam nie wymieniono, więc wymaga podpisu premiera.'
+
+  - id: wos-11-055
+    type: cloze
+    cke: XI.5
+    info: wos-11-053
+    difficulty: 2
+    text: 'Podpis Prezesa Rady Ministrów pod aktem urzędowym Prezydenta to [[kontrasygnata]], a akty, które jej nie wymagają, to [[prerogatywy]].'
+
+  - id: wos-11-056
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Rada Ministrów
+    body: |-
+      **Rada Ministrów** składa się z **Prezesa Rady Ministrów** i **ministrów**; mogą w niej zasiadać wicepremierzy i przewodniczący komitetów.
+
+      - prowadzi **politykę wewnętrzną i zagraniczną** RP i kieruje administracją rządową (art. 146),
+      - ma **domniemanie kompetencji**: należą do niej sprawy polityki państwa niezastrzeżone dla innych organów państwowych i samorządu terytorialnego,
+      - przygotowuje **projekt budżetu** i wykonuje budżet, wydaje rozporządzenia, zawiera umowy międzynarodowe wymagające ratyfikacji.
+
+      Prezes Rady Ministrów kieruje pracami rządu, reprezentuje go i jest zwierzchnikiem służbowym pracowników administracji rządowej.
+
+      **Rada Gabinetowa** (art. 141) to Rada Ministrów obradująca pod przewodnictwem Prezydenta w sprawach szczególnej wagi; nie ma kompetencji Rady Ministrów.
+
+  - id: wos-11-057
+    type: tf
+    cke: XI.5
+    info: wos-11-056
+    difficulty: 2
+    statement: 'Rada Gabinetowa, zwołana przez Prezydenta, może podejmować decyzje zastrzeżone dla Rady Ministrów.'
+    answer: false
+    explanation: 'Art. 141 ust. 2 Konstytucji: Radzie Gabinetowej nie przysługują kompetencje Rady Ministrów; to forma konsultacji prezydenta z rządem.'
+
+  - id: wos-11-058
+    type: mcq
+    cke: XI.5
+    info: wos-11-056
+    difficulty: 2
+    question: 'Do którego organu należą, zgodnie z zasadą domniemania kompetencji, sprawy polityki państwa niezastrzeżone dla innych organów państwowych i samorządu terytorialnego?'
+    options:
+      - 'do Rady Ministrów'
+      - 'do Prezydenta RP'
+      - 'do Sejmu'
+      - 'do Senatu'
+    answer: 0
+    explanation: 'Art. 146 ust. 2 Konstytucji przyznaje domniemanie kompetencji w sprawach polityki państwa Radzie Ministrów.'
+
+  - id: wos-11-059
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Powoływanie Rady Ministrów
+    body: |-
+      Konstytucja przewiduje trzy kolejne próby (art. 154 i 155):
+      1. **Prezydent** desygnuje premiera i powołuje rząd (w ciągu 14 dni od pierwszego posiedzenia Sejmu lub przyjęcia dymisji rządu); premier w ciągu 14 dni prosi Sejm o **wotum zaufania**, uchwalane **bezwzględną większością** głosów w obecności co najmniej połowy ustawowej liczby posłów.
+      2. Gdy się nie uda, **Sejm** w ciągu 14 dni sam wybiera premiera i ministrów **bezwzględną większością**; prezydent ich powołuje.
+      3. Gdy i to się nie uda, **Prezydent** w ciągu 14 dni powołuje rząd, a Sejm udziela mu wotum zaufania **zwykłą większością** w obecności co najmniej połowy posłów. Jeśli i tym razem nie udzieli, prezydent **skraca kadencję Sejmu** i zarządza wybory.
+
+  - id: wos-11-060
+    type: order
+    cke: XI.5
+    info: wos-11-059
+    difficulty: 2
+    prompt: Uporządkuj etapy tworzenia rządu według Konstytucji RP.
+    items:
+      - 'prezydent desygnuje premiera i powołuje rząd, Sejm głosuje wotum zaufania bezwzględną większością'
+      - 'Sejm sam wybiera premiera i ministrów bezwzględną większością'
+      - 'prezydent powołuje rząd, Sejm głosuje wotum zaufania zwykłą większością'
+      - 'prezydent skraca kadencję Sejmu i zarządza wybory'
+
+  - id: wos-11-061
+    type: mcq
+    cke: XI.5
+    info: wos-11-059
+    difficulty: 3
+    question: 'Jaką większością Sejm udziela wotum zaufania rządowi powołanemu przez prezydenta w trzecim etapie tworzenia rządu?'
+    options:
+      - 'zwykłą większością głosów w obecności co najmniej połowy ustawowej liczby posłów'
+      - 'bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów'
+      - 'większością 3/5 głosów'
+      - 'większością ustawowej liczby posłów'
+    answer: 0
+    explanation: 'W pierwszym i drugim etapie wymagana jest bezwzględna większość głosów, w trzecim wystarczy zwykła (art. 155 ust. 1).'
+
+  - id: wos-11-062
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Odpowiedzialność polityczna rządu
+    body: |-
+      Rząd odpowiada politycznie przed **Sejmem** (nie przed Senatem ani prezydentem):
+      - **konstruktywne wotum nieufności** (art. 158): wniosek co najmniej **46 posłów** musi wskazywać imiennie **kandydata na nowego premiera**; Sejm uchwala je **większością ustawowej liczby posłów** (co najmniej 231 głosów); głosowanie nie wcześniej niż 7 dni po zgłoszeniu wniosku; ponowny wniosek przed upływem 3 miesięcy wymaga podpisów co najmniej **115 posłów**,
+      - **wotum nieufności wobec ministra** (art. 159): wniosek co najmniej **69 posłów**, uchwała większością ustawowej liczby posłów; prezydent odwołuje ministra,
+      - **wotum zaufania** na wniosek premiera (art. 160): Sejm udziela go większością głosów w obecności co najmniej połowy posłów.
+
+      Rząd składa dymisję m.in. na pierwszym posiedzeniu nowo wybranego Sejmu.
+
+  - id: wos-11-063
+    type: mcq
+    cke: XI.5
+    info: wos-11-062
+    difficulty: 2
+    question: Na czym polega konstruktywny charakter wotum nieufności w Konstytucji RP?
+    options:
+      - 'wniosek musi wskazywać imiennie kandydata na nowego Prezesa Rady Ministrów'
+      - 'wniosek może zgłosić tylko Prezydent RP'
+      - 'wotum nieufności uchwala Zgromadzenie Narodowe'
+      - 'po uchwaleniu wotum nieufności prezydent musi rozwiązać Sejm'
+    answer: 0
+    explanation: 'Sejm, odwołując rząd, jednocześnie wybiera nowego premiera. To chroni przed sytuacją, w której rząd upada, a nie ma następcy.'
+
+  - id: wos-11-064
+    type: pairs
+    cke: XI.5
+    info: wos-11-062
+    difficulty: 3
+    prompt: Dopasuj wniosek do minimalnej liczby posłów potrzebnej do jego zgłoszenia.
+    pairs:
+      - ['konstruktywne wotum nieufności dla Rady Ministrów', '46 posłów']
+      - ['wotum nieufności dla ministra', '69 posłów']
+      - ['powtórny wniosek o wotum nieufności przed upływem 3 miesięcy', '115 posłów']
+
+  - id: wos-11-065
+    type: tf
+    cke: XI.5
+    info: wos-11-062
+    difficulty: 2
+    statement: 'Senat może wyrazić Radzie Ministrów wotum nieufności.'
+    answer: false
+    explanation: 'Rząd odpowiada politycznie tylko przed Sejmem; Senat nie ma takiej kompetencji.'
+
+  - id: wos-11-066
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Skrócenie kadencji Sejmu
+    body: |-
+      Kadencja Sejmu (i jednocześnie Senatu) może zostać skrócona:
+      - przez **sam Sejm**: uchwałą podjętą większością co najmniej **2/3 głosów** ustawowej liczby posłów (art. 98 ust. 3),
+      - przez **Prezydenta obowiązkowo**, gdy Sejm nie udzieli wotum zaufania rządowi w trzecim etapie jego tworzenia (art. 155 ust. 2),
+      - przez **Prezydenta fakultatywnie**, gdy w ciągu **4 miesięcy** od przedłożenia Sejmowi projektu ustawy budżetowej nie zostanie ona przedstawiona prezydentowi do podpisu (art. 225).
+
+  - id: wos-11-067
+    type: mcq
+    cke: XI.5
+    info: wos-11-066
+    difficulty: 3
+    question: W której sytuacji Prezydent RP MOŻE (ale nie musi) skrócić kadencję Sejmu?
+    options:
+      - 'gdy w ciągu 4 miesięcy od przedłożenia projektu ustawy budżetowej nie zostanie ona przedstawiona mu do podpisu'
+      - 'gdy Sejm nie udzieli wotum zaufania rządowi w trzecim etapie jego tworzenia'
+      - 'gdy Sejm odrzuci jego weto'
+      - 'gdy Sejm uchwali wotum nieufności wobec ministra'
+    answer: 0
+    explanation: 'Przypadek budżetowy (art. 225) jest fakultatywny. Po nieudanym trzecim etapie tworzenia rządu skrócenie kadencji jest obowiązkowe; odrzucenie weta i wotum nieufności nie dają podstawy do skrócenia kadencji.'
+
+  - id: wos-11-068
+    type: tf
+    cke: XI.5
+    info: wos-11-066
+    difficulty: 2
+    statement: 'Sejm może sam skrócić swoją kadencję uchwałą podjętą większością co najmniej 2/3 głosów ustawowej liczby posłów.'
+    answer: true
+    explanation: 'Przewiduje to art. 98 ust. 3 Konstytucji; wraz z kadencją Sejmu kończy się kadencja Senatu.'
+
+  - id: wos-11-069
+    type: card
+    cke: XI.5
+    difficulty: 2
+    title: Władza sądownicza
+    body: |-
+      Władzę sądowniczą sprawują **sądy i trybunały**; są one odrębne i niezależne od innych władz (art. 173).
+      - **sądy**: Sąd Najwyższy, sądy powszechne, sądy administracyjne (z Naczelnym Sądem Administracyjnym) i sądy wojskowe; wymiar sprawiedliwości sprawują sądy,
+      - **trybunały**: Trybunał Konstytucyjny i Trybunał Stanu,
+      - postępowanie sądowe jest co najmniej **dwuinstancyjne**.
+
+      Gwarancje **niezawisłości sędziów**: podlegają tylko Konstytucji i ustawom, są **nieusuwalni** (powoływani na czas nieoznaczony przez Prezydenta na wniosek **Krajowej Rady Sądownictwa**), mają **immunitet**, nie mogą należeć do partii ani związków zawodowych. **KRS** stoi na straży niezależności sądów i niezawisłości sędziów.
+
+  - id: wos-11-070
+    type: mcq
+    cke: XI.5
+    info: wos-11-069
+    difficulty: 2
+    question: Na czyj wniosek Prezydent RP powołuje sędziów?
+    options:
+      - 'Krajowej Rady Sądownictwa'
+      - 'Ministra Sprawiedliwości'
+      - 'Sejmu'
+      - 'Trybunału Konstytucyjnego'
+    answer: 0
+    explanation: 'Art. 179 Konstytucji: sędziów powołuje Prezydent na wniosek Krajowej Rady Sądownictwa, na czas nieoznaczony.'
+
+  - id: wos-11-071
+    type: tf
+    cke: XI.5
+    info: wos-11-069
+    difficulty: 2
+    statement: 'Sędziowie mogą należeć do partii politycznych, jeśli nie sprawują w nich funkcji kierowniczych.'
+    answer: false
+    explanation: 'Art. 178 ust. 3: sędzia nie może należeć do partii politycznej ani do związku zawodowego.'
+
+  # XI.6 Proces legislacyjny
+  - id: wos-11-072
+    type: card
+    cke: XI.6
+    difficulty: 1
+    title: Inicjatywa ustawodawcza
+    body: |-
+      Prawo zgłaszania projektów ustaw (art. 118) mają:
+      - **posłowie** (wg regulaminu Sejmu: komisja sejmowa albo co najmniej **15 posłów**),
+      - **Senat**,
+      - **Prezydent RP**,
+      - **Rada Ministrów**,
+      - grupa co najmniej **100 000 obywateli** mających prawo wybierania do Sejmu.
+
+      Wyłączną inicjatywę ma **Rada Ministrów** w sprawie ustawy budżetowej, prowizorium i zmian budżetu (art. 221). Projekt ustawy o zmianie Konstytucji może wnieść co najmniej 1/5 posłów, Senat lub Prezydent (art. 235).
+
+  - id: wos-11-073
+    type: mcq
+    cke: XI.6
+    info: wos-11-072
+    difficulty: 1
+    question: Kto ma wyłączne prawo inicjatywy ustawodawczej w sprawie ustawy budżetowej?
+    options:
+      - 'Rada Ministrów'
+      - 'Prezydent RP'
+      - 'Senat'
+      - 'Najwyższa Izba Kontroli'
+    answer: 0
+    explanation: 'Art. 221 Konstytucji: inicjatywa w sprawie ustawy budżetowej, prowizorium i zmian budżetu przysługuje wyłącznie Radzie Ministrów.'
+
+  - id: wos-11-074
+    type: tf
+    cke: XI.6
+    info: wos-11-072
+    difficulty: 1
+    statement: 'Obywatele mogą wnieść projekt ustawy do Sejmu, jeśli poprze go co najmniej 100 000 osób mających prawo wybierania do Sejmu.'
+    answer: true
+    explanation: 'To obywatelska inicjatywa ustawodawcza z art. 118 ust. 2 Konstytucji.'
+
+  - id: wos-11-075
+    type: mcq
+    cke: XI.6
+    info: wos-11-072
+    difficulty: 2
+    question: Który podmiot NIE ma prawa inicjatywy ustawodawczej?
+    options:
+      - 'Trybunał Konstytucyjny'
+      - 'Senat'
+      - 'Prezydent RP'
+      - 'grupa 15 posłów'
+    answer: 0
+    explanation: 'Inicjatywę ustawodawczą mają posłowie, Senat, Prezydent, Rada Ministrów i 100 000 obywateli. Trybunał Konstytucyjny orzeka o zgodności prawa z Konstytucją.'
+
+  - id: wos-11-076
+    type: card
+    cke: XI.6
+    difficulty: 1
+    title: Ustawa w Sejmie i w Senacie
+    body: |-
+      - **Sejm** rozpatruje projekt w **trzech czytaniach** (art. 119) i uchwala ustawę **zwykłą większością głosów** w obecności co najmniej **połowy ustawowej liczby posłów** (art. 120).
+      - Marszałek Sejmu przekazuje ustawę **Senatowi**, który w ciągu **30 dni** może: przyjąć ją bez zmian, wprowadzić **poprawki** albo **odrzucić** ją w całości. Jeśli Senat nie podejmie uchwały w ciągu 30 dni, ustawę uważa się za uchwaloną w brzmieniu sejmowym (art. 121).
+      - Sejm może odrzucić poprawki lub uchwałę odrzucającą Senatu **bezwzględną większością głosów** w obecności co najmniej połowy ustawowej liczby posłów.
+      - Następnie ustawa trafia do **Prezydenta**, a po podpisaniu jest **ogłaszana w Dzienniku Ustaw**.
+
+  - id: wos-11-077
+    type: mcq
+    cke: XI.6
+    info: wos-11-076
+    difficulty: 2
+    question: 'Senat nie podjął żadnej uchwały w sprawie ustawy w ciągu 30 dni od jej przekazania. Co to oznacza?'
+    options:
+      - 'ustawę uznaje się za uchwaloną w brzmieniu przyjętym przez Sejm'
+      - 'ustawa przepada i proces legislacyjny trzeba zacząć od nowa'
+      - 'ustawę rozpatruje Zgromadzenie Narodowe'
+      - 'ustawa trafia automatycznie do Trybunału Konstytucyjnego'
+    answer: 0
+    explanation: 'Art. 121 ust. 2 Konstytucji: brak uchwały Senatu w ciągu 30 dni oznacza przyjęcie ustawy w brzmieniu sejmowym.'
+
+  - id: wos-11-078
+    type: tf
+    cke: XI.6
+    info: wos-11-076
+    difficulty: 2
+    statement: 'Do odrzucenia poprawek Senatu Sejm potrzebuje bezwzględnej większości głosów w obecności co najmniej połowy ustawowej liczby posłów.'
+    answer: true
+    explanation: 'Uchwałę Senatu albo poprawkę uważa się za przyjętą, jeżeli Sejm nie odrzuci jej bezwzględną większością głosów (art. 121 ust. 3).'
+
+  - id: wos-11-079
+    type: order
+    cke: XI.6
+    info: wos-11-076
+    difficulty: 1
+    prompt: Uporządkuj etapy zwykłego procesu ustawodawczego.
+    items:
+      - 'wniesienie projektu przez podmiot z inicjatywą ustawodawczą'
+      - 'trzy czytania i uchwalenie ustawy w Sejmie'
+      - 'rozpatrzenie ustawy przez Senat'
+      - 'podpis prezydenta'
+      - 'ogłoszenie w Dzienniku Ustaw'
+
+  - id: wos-11-080
+    type: card
+    cke: XI.6
+    difficulty: 2
+    title: Rola Prezydenta w procesie legislacyjnym
+    body: |-
+      Prezydent ma **21 dni** na podpisanie ustawy (art. 122). Może:
+      - **podpisać** ustawę i zarządzić jej ogłoszenie w **Dzienniku Ustaw**,
+      - przed podpisaniem skierować ją do **Trybunału Konstytucyjnego** (kontrola prewencyjna); ustawy uznanej przez TK za zgodną z Konstytucją prezydent nie może odmówić podpisania,
+      - zwrócić ją Sejmowi z umotywowanym wnioskiem o ponowne rozpatrzenie (**weto**). Sejm może je odrzucić większością **3/5 głosów** w obecności co najmniej połowy ustawowej liczby posłów; wtedy prezydent podpisuje ustawę w ciągu **7 dni** i nie może już kierować jej do TK.
+
+      Prezydent nie może jednocześnie zawetować ustawy i skierować jej do TK: musi wybrać jedną drogę.
+
+  - id: wos-11-081
+    type: mcq
+    cke: XI.6
+    info: wos-11-080
+    difficulty: 2
+    question: Jaką większością Sejm może odrzucić weto Prezydenta RP?
+    options:
+      - '3/5 głosów w obecności co najmniej połowy ustawowej liczby posłów'
+      - 'bezwzględną większością głosów'
+      - '2/3 głosów w obecności co najmniej połowy ustawowej liczby posłów'
+      - 'zwykłą większością głosów'
+    answer: 0
+    explanation: 'Art. 122 ust. 5 Konstytucji wymaga do odrzucenia weta większości 3/5 głosów przy kworum połowy ustawowej liczby posłów.'
+
+  - id: wos-11-082
+    type: cloze
+    cke: XI.6
+    info: wos-11-080
+    difficulty: 1
+    text: 'Prezydent ma [[21]] dni na podpisanie ustawy; po odrzuceniu weta przez Sejm podpisuje ją w ciągu [[7|siedmiu]] dni.'
+
+  - id: wos-11-083
+    type: tf
+    cke: XI.6
+    info: wos-11-080
+    difficulty: 3
+    statement: 'Po odrzuceniu weta przez Sejm prezydent może jeszcze skierować ustawę do Trybunału Konstytucyjnego.'
+    answer: false
+    explanation: 'Art. 122 ust. 5: po ponownym uchwaleniu ustawy prezydent podpisuje ją w ciągu 7 dni i nie może już zwrócić się do TK.'
+
+  - id: wos-11-084
+    type: card
+    cke: XI.6
+    difficulty: 2
+    title: Ogłoszenie ustawy i tryb pilny
+    body: |-
+      Warunkiem wejścia w życie ustawy jest jej **ogłoszenie w Dzienniku Ustaw** (art. 88). Zwykle wchodzi ona w życie po **14 dniach** od ogłoszenia, chyba że sama określi inny termin (vacatio legis).
+
+      **Tryb pilny** (art. 123): Rada Ministrów może uznać swój projekt za pilny. Wtedy Senat ma **14 dni**, a prezydent **7 dni** na podpis. Za pilne nie mogą być uznane projekty: ustaw **podatkowych**, dotyczących **wyborów** (Prezydenta, Sejmu, Senatu, organów samorządu), **ustroju i właściwości władz publicznych** oraz **kodeksów**.
+
+  - id: wos-11-085
+    type: mcq
+    cke: XI.6
+    info: wos-11-084
+    difficulty: 2
+    question: Który projekt Rada Ministrów MOŻE uznać za pilny?
+    options:
+      - 'projekt ustawy o pomocy dla rolników poszkodowanych przez suszę'
+      - 'projekt nowelizacji Kodeksu karnego'
+      - 'projekt ustawy podatkowej'
+      - 'projekt ustawy o wyborach do Sejmu'
+    answer: 0
+    explanation: 'Art. 123 wyłącza z trybu pilnego ustawy podatkowe, wyborcze, ustrojowe i kodeksy. Pomoc dla poszkodowanych rolników do nich nie należy.'
+
+  - id: wos-11-086
+    type: tf
+    cke: XI.6
+    info: wos-11-084
+    difficulty: 2
+    statement: 'W trybie pilnym Senat ma 7 dni na rozpatrzenie ustawy, a prezydent 3 dni na jej podpisanie.'
+    answer: false
+    explanation: 'Art. 123 ust. 3 Konstytucji: w trybie pilnym Senat ma 14 dni, a prezydent 7 dni.'
+
+  - id: wos-11-087
+    type: card
+    cke: XI.6
+    difficulty: 3
+    title: Zmiana Konstytucji
+    body: |-
+      Art. 235:
+      - projekt może wnieść co najmniej **1/5 ustawowej liczby posłów**, **Senat** lub **Prezydent**,
+      - pierwsze czytanie nie wcześniej niż **30. dnia** od przedłożenia projektu,
+      - **Sejm** uchwala zmianę większością co najmniej **2/3 głosów** w obecności co najmniej połowy ustawowej liczby posłów, a **Senat** (w ciągu 60 dni) **bezwzględną większością** w obecności co najmniej połowy senatorów,
+      - zmiana rozdziałów **I, II lub XII** (zasady ustroju, wolności i prawa, zmiana Konstytucji): Sejm uchwala ją nie wcześniej niż 60. dnia po pierwszym czytaniu, a uprawnione podmioty mogą w ciągu 45 dni zażądać **referendum zatwierdzającego**,
+      - prezydent podpisuje ustawę w ciągu 21 dni od jej przedstawienia (Konstytucja nie przewiduje tu weta).
+
+  - id: wos-11-089
+    type: tf
+    cke: XI.6
+    info: wos-11-087
+    difficulty: 3
+    statement: 'Referendum zatwierdzające zmianę Konstytucji może zostać przeprowadzone, jeśli zmiana dotyczy rozdziału I, II lub XII.'
+    answer: true
+    explanation: 'Art. 235 ust. 6: przy zmianie tych rozdziałów 1/5 posłów, Senat lub prezydent mogą w ciągu 45 dni zażądać referendum zatwierdzającego.'
+
+  # XI.7 Organy kontroli państwowej i sądownictwo konstytucyjne
+  - id: wos-11-090
+    type: card
+    cke: XI.7
+    difficulty: 1
+    title: Najwyższa Izba Kontroli
+    body: |-
+      **NIK** to naczelny organ kontroli państwowej, podległy **Sejmowi**; działa na zasadzie **kolegialności** (art. 202).
+      - kontroluje działalność administracji rządowej, NBP, państwowych osób prawnych pod względem **legalności, gospodarności, celowości i rzetelności**,
+      - samorząd terytorialny może kontrolować pod względem **legalności, gospodarności i rzetelności** (bez celowości),
+      - przedstawia Sejmowi analizę wykonania budżetu państwa i opinię w sprawie **absolutorium** dla rządu.
+
+      **Prezesa NIK** powołuje **Sejm za zgodą Senatu** na **6 lat** (ponownie tylko raz); nie może on należeć do partii ani związku zawodowego.
+
+  - id: wos-11-091
+    type: mcq
+    cke: XI.7
+    info: wos-11-090
+    difficulty: 2
+    question: Którego kryterium NIK NIE stosuje przy kontroli samorządu terytorialnego?
+    options:
+      - 'celowości'
+      - 'legalności'
+      - 'gospodarności'
+      - 'rzetelności'
+    answer: 0
+    explanation: 'Art. 203 ust. 2: działalność samorządu NIK może kontrolować tylko pod względem legalności, gospodarności i rzetelności.'
+
+  - id: wos-11-092
+    type: cloze
+    cke: XI.7
+    info: wos-11-090
+    difficulty: 2
+    text: 'Prezesa NIK powołuje Sejm za zgodą [[Senatu]] na [[6|sześć]] lat.'
+
+  - id: wos-11-093
+    type: card
+    cke: XI.7
+    difficulty: 1
+    title: Rzecznik Praw Obywatelskich
+    body: |-
+      **RPO** stoi na straży **wolności i praw** człowieka i obywatela określonych w Konstytucji i innych aktach normatywnych (art. 208).
+      - powołuje go **Sejm za zgodą Senatu** na **5 lat**,
+      - jest **niezawisły** i niezależny od innych organów, odpowiada tylko przed Sejmem; ma immunitet, nie może należeć do partii,
+      - **każdy** może zwrócić się do RPO o pomoc w ochronie swoich wolności lub praw naruszonych przez organy władzy publicznej (art. 80),
+      - może m.in. badać sprawy, żądać wyjaśnień, wnosić do **Trybunału Konstytucyjnego** wnioski o zbadanie zgodności przepisów z Konstytucją.
+
+      Podobną rolę wobec dzieci pełni **Rzecznik Praw Dziecka** (art. 72).
+
+  - id: wos-11-094
+    type: tf
+    cke: XI.7
+    info: wos-11-093
+    difficulty: 1
+    statement: 'Z wnioskiem do Rzecznika Praw Obywatelskich może zwrócić się tylko obywatel polski.'
+    answer: false
+    explanation: 'Art. 80 Konstytucji: każdy (także cudzoziemiec) ma prawo wystąpić do RPO o pomoc w ochronie wolności lub praw naruszonych przez organy władzy publicznej.'
+
+  - id: wos-11-095
+    type: pairs
+    cke: XI.7
+    info: wos-11-093
+    difficulty: 2
+    prompt: Dopasuj organ do sposobu powołania i kadencji.
+    pairs:
+      - ['Rzecznik Praw Obywatelskich', 'Sejm za zgodą Senatu, 5 lat']
+      - ['Prezes NIK', 'Sejm za zgodą Senatu, 6 lat']
+      - ['sędzia Trybunału Konstytucyjnego', 'Sejm, 9 lat']
+
+  - id: wos-11-096
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: Krajowa Rada Radiofonii i Telewizji
+    body: |-
+      **KRRiT** stoi na straży **wolności słowa**, prawa do informacji oraz **interesu publicznego** w radiofonii i telewizji (art. 213). Należy do organów kontroli państwowej i ochrony prawa (rozdział IX Konstytucji).
+
+      Według ustawy o radiofonii i telewizji ma **5 członków**: 2 powołuje **Sejm**, 1 **Senat**, 2 **Prezydent**; kadencja trwa **6 lat**. KRRiT m.in. udziela **koncesji** na nadawanie programów radiowych i telewizyjnych.
+
+  - id: wos-11-097
+    type: mcq
+    cke: XI.7
+    info: wos-11-096
+    difficulty: 2
+    question: Który organ udziela koncesji na nadawanie programów radiowych i telewizyjnych?
+    options:
+      - 'Krajowa Rada Radiofonii i Telewizji'
+      - 'Rzecznik Praw Obywatelskich'
+      - 'Najwyższa Izba Kontroli'
+      - 'Państwowa Komisja Wyborcza'
+    answer: 0
+    explanation: 'Koncesje na nadawanie programów wydaje KRRiT, która stoi na straży wolności słowa i interesu publicznego w radiofonii i telewizji.'
+
+  - id: wos-11-098
+    type: tf
+    cke: XI.7
+    info: wos-11-096
+    difficulty: 3
+    statement: 'Członków KRRiT powołuje wyłącznie Sejm.'
+    answer: false
+    explanation: 'Według ustawy o radiofonii i telewizji Sejm powołuje 2 członków, Senat 1, a Prezydent 2.'
+
+  - id: wos-11-099
+    type: card
+    cke: XI.7
+    difficulty: 1
+    title: 'Trybunał Konstytucyjny: skład'
+    body: |-
+      **Trybunał Konstytucyjny** składa się z **15 sędziów**, wybieranych **indywidualnie przez Sejm** na **9 lat** spośród osób wyróżniających się wiedzą prawniczą; ponowny wybór jest niedopuszczalny (art. 194).
+
+      **Prezesa i Wiceprezesa TK** powołuje **Prezydent** spośród kandydatów przedstawionych przez Zgromadzenie Ogólne Sędziów TK.
+
+      Sędziowie TK są **niezawiśli** i podlegają tylko Konstytucji.
+
+  - id: wos-11-100
+    type: cloze
+    cke: XI.7
+    info: wos-11-099
+    difficulty: 1
+    text: 'Trybunał Konstytucyjny składa się z [[15|piętnastu]] sędziów wybieranych przez Sejm na [[9|dziewięć]] lat.'
+
+  - id: wos-11-101
+    type: mcq
+    cke: XI.7
+    info: wos-11-099
+    difficulty: 2
+    question: Kto powołuje Prezesa Trybunału Konstytucyjnego?
+    options:
+      - 'Prezydent RP spośród kandydatów przedstawionych przez Zgromadzenie Ogólne Sędziów TK'
+      - 'Sejm za zgodą Senatu'
+      - 'Prezes Rady Ministrów'
+      - 'Krajowa Rada Sądownictwa'
+    answer: 0
+    explanation: 'Art. 194 ust. 2 Konstytucji. Sędziów TK wybiera Sejm, ale prezesa i wiceprezesa powołuje Prezydent.'
+
+  - id: wos-11-102
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: 'Trybunał Konstytucyjny: kompetencje'
+    body: |-
+      TK orzeka (art. 188 i 189) w sprawach:
+      - **zgodności ustaw i umów międzynarodowych z Konstytucją**,
+      - zgodności ustaw z ratyfikowanymi umowami międzynarodowymi, których ratyfikacja wymagała zgody wyrażonej w ustawie,
+      - zgodności przepisów wydawanych przez centralne organy państwowe z Konstytucją, ratyfikowanymi umowami i ustawami,
+      - zgodności z Konstytucją **celów lub działalności partii politycznych**,
+      - **skarg konstytucyjnych**,
+      - **sporów kompetencyjnych** między centralnymi konstytucyjnymi organami państwa.
+
+      Orzeczenia TK są **powszechnie obowiązujące i ostateczne** (art. 190): nie można się od nich odwołać.
+
+  - id: wos-11-103
+    type: mcq
+    cke: XI.7
+    info: wos-11-102
+    difficulty: 2
+    question: Która sprawa NIE należy do kompetencji Trybunału Konstytucyjnego?
+    options:
+      - 'rozpatrywanie apelacji od wyroków sądów okręgowych'
+      - 'badanie zgodności ustawy z Konstytucją'
+      - 'orzekanie o zgodności z Konstytucją celów partii politycznej'
+      - 'rozstrzyganie sporów kompetencyjnych między centralnymi konstytucyjnymi organami państwa'
+    answer: 0
+    explanation: 'TK nie jest sądem odwoławczym w sprawach indywidualnych; apelacje rozpatrują sądy powszechne. TK bada hierarchiczną zgodność norm i rozstrzyga spory kompetencyjne.'
+
+  - id: wos-11-104
+    type: tf
+    cke: XI.7
+    info: wos-11-102
+    difficulty: 1
+    statement: 'Od orzeczenia Trybunału Konstytucyjnego można się odwołać do Sądu Najwyższego.'
+    answer: false
+    explanation: 'Art. 190 ust. 1: orzeczenia TK mają moc powszechnie obowiązującą i są ostateczne.'
+
+  - id: wos-11-105
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: Skarga konstytucyjna
+    body: |-
+      **Skarga konstytucyjna** (art. 79): każdy, czyje konstytucyjne wolności lub prawa zostały naruszone, może wnieść skargę do **Trybunału Konstytucyjnego** w sprawie zgodności z Konstytucją **ustawy lub innego aktu normatywnego**, na podstawie którego sąd lub organ administracji **ostatecznie** orzekł o jego wolnościach, prawach lub obowiązkach.
+
+      Warunki: najpierw trzeba uzyskać **ostateczne rozstrzygnięcie** w sprawie; skarga dotyczy **przepisu**, a nie samego wyroku. Skarga nie przysługuje w sprawie prawa azylu i statusu uchodźcy.
+
+  - id: wos-11-106
+    type: mcq
+    cke: XI.7
+    info: wos-11-105
+    difficulty: 3
+    question: Co jest przedmiotem skargi konstytucyjnej w Polsce?
+    options:
+      - 'przepis ustawy lub innego aktu normatywnego, na podstawie którego ostatecznie orzeczono o prawach skarżącego'
+      - 'sam wyrok sądu, który skarżący uważa za niesprawiedliwy'
+      - 'każda decyzja urzędnika, jeszcze przed jej uprawomocnieniem'
+      - 'zachowanie posła naruszające dobra osobiste skarżącego'
+    answer: 0
+    explanation: 'Polska skarga konstytucyjna ma charakter przepisowy: TK bada zgodność z Konstytucją przepisu, a nie rozstrzygnięcia w konkretnej sprawie.'
+
+  - id: wos-11-107
+    type: card
+    cke: XI.7
+    difficulty: 2
+    title: Trybunał Stanu
+    body: |-
+      **Trybunał Stanu** orzeka o **odpowiedzialności konstytucyjnej** (za naruszenie Konstytucji lub ustawy w związku z zajmowanym stanowiskiem) osób na najwyższych stanowiskach: Prezydenta, Prezesa Rady Ministrów i członków Rady Ministrów, Prezesa NBP, Prezesa NIK, członków KRRiT, Naczelnego Dowódcy Sił Zbrojnych; w ograniczonym zakresie także posłów i senatorów (art. 198).
+
+      Przewodniczy mu **Pierwszy Prezes Sądu Najwyższego**; pozostałych członków wybiera **Sejm** spoza posłów i senatorów na czas swojej kadencji.
+
+      Postawienie **Prezydenta** w stan oskarżenia uchwala **Zgromadzenie Narodowe** większością **2/3 ustawowej liczby członków** na wniosek co najmniej **140 członków** ZN (art. 145); z tą chwilą sprawowanie urzędu zostaje zawieszone.
+
+  - id: wos-11-108
+    type: mcq
+    cke: XI.7
+    info: wos-11-107
+    difficulty: 2
+    question: Kto przewodniczy Trybunałowi Stanu?
+    options:
+      - 'Pierwszy Prezes Sądu Najwyższego'
+      - 'Prezes Trybunału Konstytucyjnego'
+      - 'Marszałek Sejmu'
+      - 'Minister Sprawiedliwości'
+    answer: 0
+    explanation: 'Art. 199 ust. 2 Konstytucji: przewodniczącym Trybunału Stanu jest Pierwszy Prezes Sądu Najwyższego.'
+
+  - id: wos-11-109
+    type: tf
+    cke: XI.7
+    info: wos-11-107
+    difficulty: 3
+    statement: 'O postawieniu Prezydenta RP w stan oskarżenia przed Trybunałem Stanu decyduje Sejm bezwzględną większością głosów.'
+    answer: false
+    explanation: 'Decyduje Zgromadzenie Narodowe większością co najmniej 2/3 ustawowej liczby członków, na wniosek co najmniej 140 członków ZN (art. 145).'
+
+  # XI.8 Prawa i wolności w Konstytucji RP
+  - id: wos-11-110
+    type: card
+    cke: XI.8
+    difficulty: 1
+    title: Struktura rozdziału II Konstytucji
+    body: |-
+      Rozdział II „Wolności, prawa i obowiązki człowieka i obywatela” dzieli się na części:
+      - **zasady ogólne** (art. 30–37),
+      - **wolności i prawa osobiste** (art. 38–56),
+      - **wolności i prawa polityczne** (art. 57–63),
+      - **wolności i prawa ekonomiczne, socjalne i kulturalne** (art. 64–76),
+      - **środki ochrony wolności i praw** (art. 77–81),
+      - **obowiązki** (art. 82–86).
+
+      Konstytucja zaczyna katalog wolności osobistych od **ochrony życia** (art. 38).
+
+  - id: wos-11-111
+    type: order
+    cke: XI.8
+    info: wos-11-110
+    difficulty: 2
+    prompt: Uporządkuj części rozdziału II Konstytucji RP w kolejności, w jakiej występują.
+    items:
+      - 'zasady ogólne'
+      - 'wolności i prawa osobiste'
+      - 'wolności i prawa polityczne'
+      - 'wolności i prawa ekonomiczne, socjalne i kulturalne'
+      - 'środki ochrony wolności i praw'
+      - 'obowiązki'
+
+  - id: wos-11-112
+    type: card
+    cke: XI.8
+    difficulty: 1
+    title: 'Zasady ogólne: godność, wolność, równość'
+    body: |-
+      - **godność** (art. 30): przyrodzona i niezbywalna godność człowieka jest źródłem wolności i praw; jest nienaruszalna, a jej poszanowanie i ochrona to obowiązek władz publicznych,
+      - **wolność** (art. 31): wolność człowieka podlega ochronie prawnej; nikogo nie wolno zmuszać do czynienia tego, czego prawo mu nie nakazuje; ograniczenia tylko w ustawie i tylko gdy są konieczne,
+      - **równość** (art. 32): wszyscy są wobec prawa równi i mają prawo do równego traktowania; nikt nie może być dyskryminowany z jakiejkolwiek przyczyny,
+      - **równouprawnienie kobiet i mężczyzn** (art. 33),
+      - prawa **mniejszości narodowych i etnicznych** do zachowania języka, obyczajów, kultury (art. 35).
+
+  - id: wos-11-113
+    type: mcq
+    cke: XI.8
+    info: wos-11-112
+    difficulty: 1
+    question: 'Co według art. 30 Konstytucji RP jest źródłem wolności i praw człowieka i obywatela?'
+    options:
+      - 'przyrodzona i niezbywalna godność człowieka'
+      - 'obywatelstwo polskie'
+      - 'wola większości parlamentarnej'
+      - 'członkostwo w Unii Europejskiej'
+    answer: 0
+    explanation: 'Godność jest według Konstytucji źródłem wolności i praw; jest nienaruszalna, a władze publiczne mają obowiązek ją chronić.'
+
+  - id: wos-11-114
+    type: tf
+    cke: XI.8
+    info: wos-11-112
+    difficulty: 1
+    statement: 'Zgodnie z Konstytucją RP nikogo nie wolno zmuszać do czynienia tego, czego prawo mu nie nakazuje.'
+    answer: true
+    explanation: 'To fragment art. 31 ust. 2 Konstytucji, wyrażający liberalną koncepcję wolności.'
+
+  - id: wos-11-115
+    type: card
+    cke: XI.8
+    difficulty: 2
+    title: Ochrona życia i nietykalności
+    body: |-
+      - **Art. 38**: Rzeczpospolita Polska zapewnia **każdemu człowiekowi prawną ochronę życia**.
+      - **Art. 39**: nikt nie może być poddany eksperymentom naukowym, w tym medycznym, bez dobrowolnie wyrażonej zgody.
+      - **Art. 40**: nikt nie może być poddany **torturom** ani okrutnemu, nieludzkiemu lub poniżającemu traktowaniu i karaniu; zakazuje się stosowania **kar cielesnych**.
+      - **Art. 41**: każdemu zapewnia się **nietykalność osobistą** i wolność osobistą; zatrzymanego trzeba w ciągu **48 godzin** przekazać do dyspozycji sądu, a jeśli w ciągu kolejnych **24 godzin** nie otrzyma postanowienia o tymczasowym aresztowaniu, musi zostać zwolniony.
+
+  - id: wos-11-116
+    type: mcq
+    cke: XI.8
+    info: wos-11-115
+    difficulty: 1
+    question: 'Od którego prawa zaczyna się w Konstytucji RP katalog wolności i praw osobistych?'
+    options:
+      - 'od prawnej ochrony życia każdego człowieka'
+      - 'od wolności słowa'
+      - 'od prawa do sądu'
+      - 'od wolności sumienia i religii'
+    answer: 0
+    explanation: 'Art. 38, pierwszy w części o wolnościach i prawach osobistych, zapewnia każdemu człowiekowi prawną ochronę życia.'
+
+  - id: wos-11-117
+    type: cloze
+    cke: XI.8
+    info: wos-11-115
+    difficulty: 2
+    text: 'Zatrzymanego należy w ciągu [[48]] godzin przekazać do dyspozycji sądu; musi zostać zwolniony, jeśli w ciągu następnych [[24]] godzin nie otrzyma postanowienia o tymczasowym aresztowaniu.'
+
+  - id: wos-11-118
+    type: card
+    cke: XI.8
+    difficulty: 2
+    title: Inne wolności i prawa osobiste
+    body: |-
+      - **domniemanie niewinności** i prawo do obrony (art. 42),
+      - **prawo do sądu** (art. 45): sprawiedliwe i jawne rozpatrzenie sprawy przez niezależny sąd,
+      - **ochrona prywatności**, życia rodzinnego, czci i dobrego imienia (art. 47),
+      - **tajemnica komunikowania się** (art. 49), **nienaruszalność mieszkania** (art. 50),
+      - **wolność poruszania się** i wyboru miejsca pobytu (art. 52); obywatela nie można wydalić z kraju,
+      - **wolność sumienia i religii** (art. 53),
+      - **wolność wyrażania poglądów**, zakaz cenzury prewencyjnej (art. 54),
+      - prawo do **azylu** i statusu uchodźcy dla cudzoziemców (art. 56).
+
+  - id: wos-11-119
+    type: pairs
+    cke: XI.8
+    info: wos-11-118
+    difficulty: 2
+    prompt: Dopasuj wolność lub prawo do jego treści.
+    pairs:
+      - ['domniemanie niewinności', 'każdego uważa się za niewinnego, dopóki jego wina nie zostanie stwierdzona prawomocnym wyrokiem']
+      - ['nienaruszalność mieszkania', 'przeszukanie domu tylko w przypadkach określonych w ustawie']
+      - ['tajemnica komunikowania się', 'ochrona korespondencji i rozmów']
+      - ['prawo do sądu', 'sprawiedliwe i jawne rozpatrzenie sprawy przez niezależny sąd']
+
+  - id: wos-11-120
+    type: card
+    cke: XI.8
+    difficulty: 1
+    title: Wolności i prawa polityczne
+    body: |-
+      - **wolność zgromadzeń** pokojowych (art. 57),
+      - **wolność zrzeszania się** (art. 58),
+      - wolność tworzenia **związków zawodowych**, prawo do **strajku** (art. 59),
+      - prawo **dostępu do służby publicznej** na jednakowych zasadach (art. 60),
+      - **prawo do informacji** o działalności organów władzy publicznej (art. 61),
+      - **prawo wyborcze** i prawo udziału w referendum (art. 62),
+      - prawo składania **petycji, wniosków i skarg** (art. 63).
+
+  - id: wos-11-121
+    type: mcq
+    cke: XI.8
+    info: wos-11-120
+    difficulty: 1
+    question: Które prawo należy do wolności i praw politycznych w Konstytucji RP?
+    options:
+      - 'prawo do uzyskiwania informacji o działalności organów władzy publicznej'
+      - 'prawo do ochrony zdrowia'
+      - 'nienaruszalność mieszkania'
+      - 'prawo do nauki'
+    answer: 0
+    explanation: 'Prawo do informacji publicznej (art. 61) jest w części o wolnościach i prawach politycznych. Ochrona zdrowia i nauka to prawa socjalne i kulturalne, a nienaruszalność mieszkania to wolność osobista.'
+
+  - id: wos-11-122
+    type: tf
+    cke: XI.8
+    info: wos-11-120
+    difficulty: 1
+    statement: 'Wolność zgromadzeń należy w Konstytucji RP do wolności i praw politycznych.'
+    answer: true
+    explanation: 'Art. 57 (wolność pokojowych zgromadzeń) otwiera część o wolnościach i prawach politycznych.'
+
+  - id: wos-11-123
+    type: card
+    cke: XI.8
+    difficulty: 2
+    title: Prawa ekonomiczne, socjalne i kulturalne
+    body: |-
+      - prawo **własności** i dziedziczenia (art. 64),
+      - **wolność wyboru i wykonywania zawodu**, zakaz stałego zatrudniania dzieci poniżej 16 lat (art. 65), prawo do bezpiecznych warunków pracy i płatnego urlopu (art. 66),
+      - prawo do **zabezpieczenia społecznego** (art. 67),
+      - prawo do **ochrony zdrowia**, równy dostęp do świadczeń finansowanych ze środków publicznych (art. 68),
+      - prawo do **nauki**: nauka obowiązkowa do **18. roku życia**, bezpłatna w szkołach publicznych (art. 70),
+      - **wolność twórczości** i badań naukowych (art. 73),
+      - ochrona **środowiska** (art. 74), ochrona **konsumentów** (art. 76).
+
+      Części tych praw można dochodzić tylko **w granicach określonych w ustawie** (art. 81).
+
+  - id: wos-11-124
+    type: tf
+    cke: XI.8
+    info: wos-11-123
+    difficulty: 1
+    statement: 'Zgodnie z Konstytucją RP nauka jest obowiązkowa do 16. roku życia.'
+    answer: false
+    explanation: 'Art. 70 ust. 1 Konstytucji: nauka jest obowiązkowa do 18. roku życia. Granica 16 lat dotyczy zakazu stałego zatrudniania dzieci.'
+
+  - id: wos-11-125
+    type: pairs
+    cke: XI.8
+    info: wos-11-123
+    difficulty: 2
+    prompt: Dopasuj prawo do części rozdziału II Konstytucji.
+    pairs:
+      - ['prawo do ochrony zdrowia', 'prawa ekonomiczne, socjalne i kulturalne']
+      - ['wolność zrzeszania się', 'wolności i prawa polityczne']
+      - ['wolność sumienia i religii', 'wolności i prawa osobiste']
+      - ['skarga konstytucyjna', 'środki ochrony wolności i praw']
+
+  - id: wos-11-126
+    type: card
+    cke: XI.8
+    difficulty: 2
+    title: Środki ochrony wolności i praw
+    body: |-
+      - prawo do **wynagrodzenia szkody** wyrządzonej niezgodnym z prawem działaniem organu władzy publicznej (art. 77 ust. 1),
+      - zakaz zamykania **drogi sądowej** dochodzenia naruszonych wolności i praw (art. 77 ust. 2),
+      - prawo do **zaskarżenia** orzeczeń i decyzji wydanych w pierwszej instancji (art. 78),
+      - **skarga konstytucyjna** do Trybunału Konstytucyjnego (art. 79),
+      - wniosek do **Rzecznika Praw Obywatelskich** (art. 80).
+
+  - id: wos-11-127
+    type: mcq
+    cke: XI.8
+    info: wos-11-126
+    difficulty: 2
+    question: 'Który środek ochrony wolności i praw wymieniony w Konstytucji pozwala zakwestionować przepis ustawy, na podstawie którego ostatecznie rozstrzygnięto sprawę obywatela?'
+    options:
+      - 'skarga konstytucyjna'
+      - 'wniosek do Rzecznika Praw Obywatelskich'
+      - 'prawo do wynagrodzenia szkody'
+      - 'petycja'
+    answer: 0
+    explanation: 'Skarga konstytucyjna (art. 79) dotyczy zgodności z Konstytucją przepisu, na podstawie którego ostatecznie orzeczono o prawach skarżącego.'
+
+  - id: wos-11-128
+    type: card
+    cke: XI.8
+    difficulty: 1
+    title: Obowiązki obywateli
+    body: |-
+      Konstytucja nakłada obowiązki (art. 82–86):
+      - **wierność** Rzeczypospolitej i **troska o dobro wspólne** (obywatele),
+      - **przestrzeganie prawa** (każdy),
+      - ponoszenie **ciężarów i świadczeń publicznych**, w tym **podatków** określonych w ustawie (każdy),
+      - **obrona Ojczyzny** (obywatele),
+      - **dbałość o stan środowiska** i odpowiedzialność za jego pogorszenie (każdy).
+
+  - id: wos-11-129
+    type: tf
+    cke: XI.8
+    info: wos-11-128
+    difficulty: 2
+    statement: 'Obowiązek obrony Ojczyzny Konstytucja nakłada na każdego, kto przebywa na terytorium Polski, także na cudzoziemców.'
+    answer: false
+    explanation: 'Art. 85: obowiązkiem obywatela polskiego jest obrona Ojczyzny. Na „każdego” nałożono np. obowiązek przestrzegania prawa i płacenia podatków.'
+
+  - id: wos-11-130
+    type: card
+    cke: XI.8
+    difficulty: 3
+    title: Wolności i prawa w stanach nadzwyczajnych
+    body: |-
+      Konstytucja przewiduje trzy **stany nadzwyczajne** (art. 228): **stan wojenny**, **stan wyjątkowy** i **stan klęski żywiołowej**. W ich czasie można ograniczyć wolności i prawa, ale tylko w ustawie i proporcjonalnie do zagrożenia.
+
+      W stanie wojennym i wyjątkowym **nie wolno ograniczać** m.in. (art. 233 ust. 1): godności człowieka, obywatelstwa, **ochrony życia**, zakazu tortur, prawa do sądu, domniemania niewinności, wolności sumienia i religii, dóbr osobistych, prawa do petycji, praw rodziny i dziecka.
+
+      Przyczyny: **stan wojenny**: zewnętrzne zagrożenie państwa, zbrojna napaść na terytorium RP lub zobowiązanie do wspólnej obrony (art. 229); **stan wyjątkowy**: zagrożenie konstytucyjnego ustroju państwa, bezpieczeństwa obywateli lub porządku publicznego (art. 230); **stan klęski żywiołowej**: skutki katastrof naturalnych lub awarii technicznych (art. 232).
+
+      W czasie stanu nadzwyczajnego nie można zmieniać Konstytucji, ordynacji wyborczych ani ustaw o stanach nadzwyczajnych (art. 228 ust. 6). W jego trakcie i przez 90 dni po nim nie można skrócić kadencji Sejmu ani przeprowadzać wyborów i referendum ogólnokrajowego; kadencje organów ulegają przedłużeniu (art. 228 ust. 7).
+
+  - id: wos-11-131
+    type: mcq
+    cke: XI.8
+    info: wos-11-130
+    difficulty: 3
+    question: Którego prawa NIE wolno ograniczyć nawet w czasie stanu wojennego?
+    options:
+      - 'prawnej ochrony życia'
+      - 'wolności zgromadzeń'
+      - 'wolności poruszania się po kraju'
+      - 'prawa do strajku'
+    answer: 0
+    explanation: 'Art. 233 ust. 1 wymienia prawa nienaruszalne w stanie wojennym i wyjątkowym, m.in. ochronę życia. Wolność zgromadzeń, poruszania się i prawo do strajku mogą zostać ograniczone.'
+
+  - id: wos-11-132
+    type: pairs
+    cke: XI.8
+    info: wos-11-130
+    difficulty: 3
+    prompt: Dopasuj stan nadzwyczajny do jego przyczyny.
+    pairs:
+      - ['stan wojenny', 'zewnętrzne zagrożenie państwa, zbrojna napaść']
+      - ['stan wyjątkowy', 'zagrożenie ustroju, bezpieczeństwa obywateli lub porządku publicznego']
+      - ['stan klęski żywiołowej', 'katastrofa naturalna lub awaria techniczna']
+
+  # XI.9 Prawo wyborcze
+  - id: wos-11-133
+    type: card
+    cke: XI.9
+    difficulty: 1
+    title: Czynne i bierne prawo wyborcze
+    body: |-
+      - **czynne prawo wyborcze** (prawo wybierania): obywatel polski, który najpóźniej w dniu głosowania kończy **18 lat** (art. 62); nie mają go osoby **ubezwłasnowolnione** prawomocnym orzeczeniem sądu i pozbawione praw publicznych albo wyborczych prawomocnym orzeczeniem sądu lub Trybunału Stanu,
+      - **bierne prawo wyborcze** (prawo wybieralności): do Sejmu **21 lat**, do Senatu **30 lat**, na Prezydenta **35 lat**, na wójta (burmistrza, prezydenta miasta) **25 lat**, do rad gmin, powiatów i sejmików tak jak czynne (**18 lat**).
+
+      Nie może kandydować do Sejmu i Senatu osoba skazana prawomocnie na karę pozbawienia wolności za przestępstwo umyślne ścigane z oskarżenia publicznego (art. 99 ust. 3).
+
+  - id: wos-11-134
+    type: pairs
+    cke: XI.9
+    info: wos-11-133
+    difficulty: 1
+    prompt: Dopasuj urząd do minimalnego wieku kandydata.
+    pairs:
+      - ['poseł', '21 lat']
+      - ['senator', '30 lat']
+      - ['Prezydent RP', '35 lat']
+      - ['wójt', '25 lat']
+      - ['radny gminy', '18 lat']
+
+  - id: wos-11-135
+    type: tf
+    cke: XI.9
+    info: wos-11-133
+    difficulty: 2
+    statement: 'Osoba prawomocnie ubezwłasnowolniona nie ma czynnego prawa wyborczego.'
+    answer: true
+    explanation: 'Art. 62 ust. 2 Konstytucji odbiera prawo udziału w referendum i prawo wybierania osobom ubezwłasnowolnionym prawomocnym orzeczeniem sądowym.'
+
+  - id: wos-11-136
+    type: card
+    cke: XI.9
+    difficulty: 1
+    title: Wybory pięcioprzymiotnikowe
+    body: |-
+      Wybory do **Sejmu** są **powszechne, równe, bezpośrednie i proporcjonalne** i odbywają się w **głosowaniu tajnym** (art. 96):
+      - **powszechne**: prawo głosu ma każdy pełnoletni obywatel bez cenzusów (majątkowego, wykształcenia, płci),
+      - **równe**: każdy wyborca ma tyle samo głosów, a głosy mają w miarę równą wagę,
+      - **bezpośrednie**: wyborca sam wybiera przedstawicieli, bez pośredników (elektorów),
+      - **proporcjonalne**: mandaty dzieli się proporcjonalnie do liczby głosów oddanych na listy,
+      - **tajne**: nikt nie może poznać, jak głosował wyborca.
+
+      Wybory do **Senatu** Konstytucja określa jako **powszechne, bezpośrednie i tajne** (art. 97).
+
+  - id: wos-11-137
+    type: mcq
+    cke: XI.9
+    info: wos-11-136
+    difficulty: 2
+    question: Którego przymiotnika Konstytucja RP NIE używa wobec wyborów do Senatu?
+    options:
+      - 'proporcjonalne'
+      - 'powszechne'
+      - 'bezpośrednie'
+      - 'tajne'
+    answer: 0
+    explanation: 'Art. 97 mówi o wyborach do Senatu powszechnych, bezpośrednich i w głosowaniu tajnym. Senatorów wybiera się w okręgach jednomandatowych, większościowo.'
+
+  - id: wos-11-138
+    type: pairs
+    cke: XI.9
+    info: wos-11-136
+    difficulty: 1
+    prompt: Dopasuj zasadę prawa wyborczego do jej znaczenia.
+    pairs:
+      - ['powszechność', 'prawo głosu bez cenzusu majątku, wykształcenia czy płci']
+      - ['równość', 'każdy wyborca ma tyle samo głosów o równej wadze']
+      - ['bezpośredniość', 'wyborca sam wybiera przedstawicieli, bez elektorów']
+      - ['proporcjonalność', 'podział mandatów według liczby głosów oddanych na listy']
+      - ['tajność', 'nikt nie może poznać decyzji wyborcy']
+
+  - id: wos-11-139
+    type: card
+    cke: XI.9
+    difficulty: 2
+    title: System wyborczy do Sejmu
+    body: |-
+      - Polska jest podzielona na **41 okręgów wyborczych**; w każdym wybiera się co najmniej **7 posłów** (Kodeks wyborczy).
+      - Komitety zgłaszają **listy kandydatów**; wyborca stawia znak przy jednym kandydacie z jednej listy (głos liczy się też dla listy).
+      - Mandaty dzieli się między listy **metodą d’Hondta**: liczbę głosów każdej listy dzieli się kolejno przez 1, 2, 3, 4… i przydziela mandaty listom z największymi ilorazami. Metoda ta sprzyja większym ugrupowaniom.
+      - W ramach listy mandaty dostają kandydaci z największą liczbą głosów.
+
+  - id: wos-11-140
+    type: mcq
+    cke: XI.9
+    info: wos-11-139
+    difficulty: 2
+    question: Którą metodą dzieli się mandaty między listy w wyborach do Sejmu?
+    options:
+      - 'metodą d’Hondta'
+      - 'metodą Sainte-Laguë'
+      - 'zasadą większości względnej w okręgach jednomandatowych'
+      - 'metodą pojedynczego głosu przechodniego'
+    answer: 0
+    explanation: 'Kodeks wyborczy przewiduje podział mandatów metodą d’Hondta (dzielenie przez kolejne liczby naturalne), korzystną dla większych komitetów.'
+
+  - id: wos-11-141
+    type: cloze
+    cke: XI.9
+    info: wos-11-139
+    difficulty: 2
+    text: 'W wyborach do Sejmu jest [[41|czterdzieści jeden]] okręgów wyborczych, a w każdym wybiera się co najmniej [[7|siedmiu]] posłów.'
+
+  - id: wos-11-142
+    type: card
+    cke: XI.9
+    difficulty: 1
+    title: Próg wyborczy
+    body: |-
+      **Próg wyborczy** (klauzula zaporowa) to minimalne poparcie w skali kraju, które lista musi zdobyć, by uczestniczyć w podziale mandatów do Sejmu:
+      - **5%** ważnie oddanych głosów dla komitetu partii lub komitetu wyborców,
+      - **8%** dla **koalicyjnego** komitetu wyborczego,
+      - komitety **mniejszości narodowych** mogą zostać zwolnione z progu.
+
+      Próg ogranicza rozdrobnienie parlamentu i ułatwia tworzenie rządu, ale część głosów nie przekłada się na mandaty.
+
+  - id: wos-11-143
+    type: mcq
+    cke: XI.9
+    info: wos-11-142
+    difficulty: 1
+    question: Jaki próg wyborczy obowiązuje koalicyjne komitety wyborcze w wyborach do Sejmu?
+    options:
+      - '8% ważnie oddanych głosów w skali kraju'
+      - '5% ważnie oddanych głosów w skali kraju'
+      - '3% ważnie oddanych głosów w skali kraju'
+      - '10% ważnie oddanych głosów w skali kraju'
+    answer: 0
+    explanation: 'Kodeks wyborczy: 5% dla komitetów partii i wyborców, 8% dla koalicji; komitety mniejszości narodowych mogą być zwolnione z progu.'
+
+  - id: wos-11-144
+    type: tf
+    cke: XI.9
+    info: wos-11-142
+    difficulty: 2
+    statement: 'Komitety wyborcze mniejszości narodowych mogą zostać zwolnione z progu wyborczego w wyborach do Sejmu.'
+    answer: true
+    explanation: 'Kodeks wyborczy pozwala komitetom mniejszości narodowych, które zgłoszą taki zamiar, uczestniczyć w podziale mandatów bez spełnienia progu.'
+
+  - id: wos-11-145
+    type: card
+    cke: XI.9
+    difficulty: 2
+    title: Wybory do Senatu i wybory prezydenckie
+    body: |-
+      **Senat**: **100 okręgów jednomandatowych**, w każdym wybiera się jednego senatora; wygrywa kandydat, który zdobył **najwięcej głosów** (system **większościowy**, większość względna).
+
+      **Prezydent** (art. 127): kandydata zgłasza co najmniej **100 000 obywateli**; wybrany zostaje kandydat, który otrzymał **więcej niż połowę ważnie oddanych głosów** (większość bezwzględna). Jeśli nikt jej nie zdobędzie, **14. dnia** po pierwszym głosowaniu odbywa się **druga tura** z udziałem dwóch kandydatów z największą liczbą głosów; wygrywa ten, kto otrzyma więcej głosów.
+
+  - id: wos-11-146
+    type: mcq
+    cke: XI.9
+    info: wos-11-145
+    difficulty: 2
+    question: Ile głosów musi otrzymać kandydat, by zostać wybranym na Prezydenta RP w pierwszej turze?
+    options:
+      - 'więcej niż połowę ważnie oddanych głosów'
+      - 'najwięcej głosów spośród wszystkich kandydatów'
+      - 'co najmniej 2/3 ważnie oddanych głosów'
+      - 'głosy co najmniej połowy uprawnionych do głosowania'
+    answer: 0
+    explanation: 'Art. 127 ust. 4: w pierwszej turze potrzebna jest większość bezwzględna ważnych głosów; jeśli nikt jej nie uzyska, odbywa się druga tura.'
+
+  - id: wos-11-147
+    type: tf
+    cke: XI.9
+    info: wos-11-145
+    difficulty: 1
+    statement: 'Senatorów wybiera się w systemie proporcjonalnym w okręgach wielomandatowych.'
+    answer: false
+    explanation: 'Senatorów wybiera się w 100 okręgach jednomandatowych, w systemie większościowym (większość względna).'
+
+  - id: wos-11-148
+    type: card
+    cke: XI.9
+    difficulty: 2
+    title: Wybory samorządowe i do Parlamentu Europejskiego
+    body: |-
+      **Wybory samorządowe** (kadencja **5 lat**):
+      - rady gmin **do 20 000 mieszkańców**: okręgi **jednomandatowe**, system większościowy; w większych gminach okręgi 5–8-mandatowe i system **proporcjonalny**,
+      - rady powiatów i sejmiki województw: system proporcjonalny z progiem 5%,
+      - **wójt** (burmistrz, prezydent miasta): wybory **bezpośrednie**; potrzeba ponad połowy ważnych głosów, inaczej po **14 dniach** odbywa się druga tura; osoba dwukrotnie wybrana na wójta w danej gminie w wyborach zarządzonych na koniec kadencji nie może tam kandydować po raz trzeci (**dwukadencyjność**).
+
+      **Parlament Europejski**: kadencja **5 lat**, system proporcjonalny, w Polsce **13 okręgów**, próg **5%**.
+
+  - id: wos-11-149
+    type: mcq
+    cke: XI.9
+    info: wos-11-148
+    difficulty: 2
+    question: Jak wybiera się radnych w gminie liczącej do 20 000 mieszkańców?
+    options:
+      - 'w okręgach jednomandatowych, w systemie większościowym'
+      - 'z list w okręgach 5–8-mandatowych, w systemie proporcjonalnym'
+      - 'wybiera ich wójt spośród mieszkańców'
+      - 'wybiera ich rada powiatu'
+    answer: 0
+    explanation: 'Kodeks wyborczy (art. 418): w gminach do 20 000 mieszkańców w każdym okręgu wybiera się jednego radnego; w większych gminach działają okręgi wielomandatowe i system proporcjonalny.'
+
+  - id: wos-11-150
+    type: tf
+    cke: XI.9
+    info: wos-11-148
+    difficulty: 2
+    statement: 'Osoba, która dwukrotnie została wybrana na wójta w danej gminie w wyborach zarządzonych na koniec kadencji, nie może kandydować na to stanowisko w tej gminie po raz trzeci.'
+    answer: true
+    explanation: 'Zasada dwukadencyjności wynika z art. 11 § 4 Kodeksu wyborczego.'
+
+  - id: wos-11-151
+    type: cloze
+    cke: XI.9
+    info: wos-11-148
+    difficulty: 1
+    text: 'Kadencja organów samorządu terytorialnego trwa [[5|pięć]] lat, a posłów do Parlamentu Europejskiego wybiera się na [[5|pięć]] lat.'
+
+  # XI.10 Organy Sejmu i Senatu
+  - id: wos-11-152
+    type: card
+    cke: XI.10
+    difficulty: 1
+    title: Organy Sejmu
+    body: |-
+      - **Marszałek Sejmu**: przewodniczy obradom, strzeże praw Sejmu, reprezentuje go na zewnątrz; Sejm wybiera go ze swojego grona (art. 110),
+      - **Prezydium Sejmu**: Marszałek i wicemarszałkowie; ustala plan prac Sejmu, koordynuje pracę komisji,
+      - **Konwent Seniorów**: Marszałek, wicemarszałkowie, przewodniczący (lub wiceprzewodniczący) klubów oraz przedstawiciele porozumień i niektórych kół; zapewnia współdziałanie klubów w sprawach działalności i toku prac Sejmu,
+      - **komisje sejmowe**: rozpatrują sprawy i przygotowują je dla Sejmu.
+
+      Posłowie tworzą też **kluby** (co najmniej **15** posłów) i **koła** (co najmniej **3** posłów) oparte na zasadzie politycznej, ale nie są one organami Sejmu.
+
+  - id: wos-11-153
+    type: mcq
+    cke: XI.10
+    info: wos-11-152
+    difficulty: 2
+    question: Który organ Sejmu tworzą Marszałek, wicemarszałkowie oraz przewodniczący klubów, a także przedstawiciele porozumień i niektórych kół poselskich?
+    options:
+      - 'Konwent Seniorów'
+      - 'Prezydium Sejmu'
+      - 'Zgromadzenie Narodowe'
+      - 'Komisja Ustawodawcza'
+    answer: 0
+    explanation: 'Prezydium to Marszałek i wicemarszałkowie. Konwent Seniorów obejmuje dodatkowo przewodniczących klubów oraz przedstawicieli porozumień i niektórych kół.'
+
+  - id: wos-11-154
+    type: tf
+    cke: XI.10
+    info: wos-11-152
+    difficulty: 2
+    statement: 'Klub poselski może utworzyć już 3 posłów.'
+    answer: false
+    explanation: 'Według regulaminu Sejmu klub tworzy co najmniej 15 posłów; 3 posłów może utworzyć koło.'
+
+  - id: wos-11-155
+    type: card
+    cke: XI.10
+    difficulty: 2
+    title: Organy Senatu i Zgromadzenie Narodowe
+    body: |-
+      **Senat** ma podobne organy: **Marszałka Senatu**, **Prezydium Senatu** (Marszałek i wicemarszałkowie), **Konwent Seniorów** i **komisje senackie**. Senatorowie tworzą kluby (co najmniej 7 senatorów) i koła (co najmniej 3 senatorów).
+
+      **Zgromadzenie Narodowe** to Sejm i Senat obradujące wspólnie pod przewodnictwem **Marszałka Sejmu** (zastępuje go Marszałek Senatu). Zbiera się m.in., by:
+      - przyjąć **przysięgę** od nowo wybranego Prezydenta,
+      - postawić Prezydenta w **stan oskarżenia** przed Trybunałem Stanu,
+      - uznać **trwałą niezdolność** Prezydenta do sprawowania urzędu,
+      - wysłuchać **orędzia** Prezydenta.
+
+  - id: wos-11-156
+    type: mcq
+    cke: XI.10
+    info: wos-11-155
+    difficulty: 2
+    question: Kto przewodniczy obradom Zgromadzenia Narodowego?
+    options:
+      - 'Marszałek Sejmu'
+      - 'Marszałek Senatu'
+      - 'Prezydent RP'
+      - 'najstarszy wiekiem poseł'
+    answer: 0
+    explanation: 'Art. 114 ust. 1 Konstytucji: Zgromadzeniu Narodowemu przewodniczy Marszałek Sejmu, a w jego zastępstwie Marszałek Senatu.'
+
+  - id: wos-11-157
+    type: tf
+    cke: XI.10
+    info: wos-11-155
+    difficulty: 2
+    statement: 'Zgromadzenie Narodowe przyjmuje przysięgę od nowo wybranego Prezydenta RP.'
+    answer: true
+    explanation: 'Prezydent obejmuje urząd po złożeniu przysięgi wobec Zgromadzenia Narodowego (art. 130).'
+
+  # XI.12 Czytania ustaw w Sejmie
+  - id: wos-11-158
+    type: card
+    cke: XI.12
+    difficulty: 2
+    title: Pierwsze czytanie
+    body: |-
+      **Pierwsze czytanie** obejmuje: uzasadnienie projektu przez wnioskodawcę, pytania posłów i odpowiedzi, **debatę w sprawie ogólnych zasad** projektu.
+
+      Może odbyć się na **posiedzeniu Sejmu** albo w **komisji**. Na posiedzeniu Sejmu musi się odbyć pierwsze czytanie projektów: zmian **Konstytucji**, ustaw **budżetowych** i **podatkowych**, dotyczących **wyborów** Prezydenta, Sejmu, Senatu i organów samorządu, regulujących **ustrój i właściwość władz publicznych** oraz **kodeksów**.
+
+      Po pierwszym czytaniu Sejm może **odrzucić projekt w całości** albo skierować go do komisji.
+
+  - id: wos-11-159
+    type: mcq
+    cke: XI.12
+    info: wos-11-158
+    difficulty: 3
+    question: 'Pierwsze czytanie którego projektu musi się odbyć na posiedzeniu Sejmu, a nie w komisji?'
+    options:
+      - 'projektu ustawy podatkowej'
+      - 'projektu ustawy o ochronie zabytków'
+      - 'projektu ustawy o wsparciu sportu szkolnego'
+      - 'projektu ustawy o muzeach'
+    answer: 0
+    explanation: 'Regulamin Sejmu nakazuje przeprowadzić na posiedzeniu Sejmu pierwsze czytanie m.in. projektów zmian Konstytucji, budżetowych, podatkowych, wyborczych, ustrojowych i kodeksów.'
+
+  - id: wos-11-160
+    type: card
+    cke: XI.12
+    difficulty: 2
+    title: Drugie i trzecie czytanie
+    body: |-
+      **Drugie czytanie** (na posiedzeniu Sejmu): przedstawienie **sprawozdania komisji** o projekcie, **debata** i zgłaszanie **poprawek** i wniosków. Jeśli zgłoszono poprawki, projekt zwykle wraca do komisji.
+
+      **Trzecie czytanie**: przedstawienie **dodatkowego sprawozdania** komisji (o poprawkach) i **głosowanie**: najpierw nad wnioskiem o odrzucenie projektu w całości, potem nad poprawkami, na końcu nad **całością projektu**.
+
+      Po trzecim czytaniu ustawa jest **uchwalona przez Sejm** i trafia do Senatu.
+
+  - id: wos-11-161
+    type: pairs
+    cke: XI.12
+    info: wos-11-160
+    difficulty: 2
+    prompt: Dopasuj czytanie do tego, co się w nim przede wszystkim dzieje.
+    pairs:
+      - ['pierwsze czytanie', 'uzasadnienie projektu i debata nad jego ogólnymi zasadami']
+      - ['drugie czytanie', 'sprawozdanie komisji, debata i zgłaszanie poprawek']
+      - ['trzecie czytanie', 'głosowanie nad poprawkami i nad całością projektu']
+
+  - id: wos-11-162
+    type: tf
+    cke: XI.12
+    info: wos-11-160
+    difficulty: 2
+    statement: 'Poprawki do projektu ustawy posłowie zgłaszają przede wszystkim w drugim czytaniu.'
+    answer: true
+    explanation: 'Drugie czytanie obejmuje debatę i zgłaszanie poprawek; w trzecim czytaniu się nad nimi głosuje.'
+
+  # XI.13 Komisje
+  - id: wos-11-163
+    type: card
+    cke: XI.13
+    difficulty: 2
+    title: Komisje sejmowe i senackie
+    body: |-
+      **Komisje** to organy pomocnicze izby złożone z posłów (senatorów). Rodzaje komisji sejmowych:
+      - **stałe**: powoływane na całą kadencję, każda dla określonej dziedziny (np. finansów publicznych, obrony narodowej, ustawodawcza),
+      - **nadzwyczajne**: powoływane do konkretnej sprawy, np. jednego dużego projektu,
+      - **śledcze**: do zbadania określonej sprawy (art. 111 Konstytucji).
+
+      Rola w procesie legislacyjnym: komisje **szczegółowo rozpatrują projekty** (czasem przeprowadzają pierwsze czytanie), przygotowują **sprawozdania** i opiniują poprawki, mogą korzystać z ekspertyz i wysłuchań publicznych. **Komisje senackie** rozpatrują ustawy przekazane przez Sejm i proponują Senatowi poprawki albo odrzucenie ustawy.
+
+  - id: wos-11-164
+    type: mcq
+    cke: XI.13
+    info: wos-11-163
+    difficulty: 2
+    question: Jaką rolę pełnią komisje sejmowe w procesie legislacyjnym?
+    options:
+      - 'szczegółowo rozpatrują projekty i przygotowują sprawozdania dla Sejmu'
+      - 'ostatecznie uchwalają ustawy zamiast Sejmu'
+      - 'podpisują ustawy i zarządzają ich ogłoszenie'
+      - 'orzekają o zgodności ustaw z Konstytucją'
+    answer: 0
+    explanation: 'Komisje przygotowują pracę Sejmu, ale ustawę uchwala Sejm na posiedzeniu, podpisuje prezydent, a zgodność z Konstytucją bada TK.'
+
+  - id: wos-11-165
+    type: tf
+    cke: XI.13
+    info: wos-11-163
+    difficulty: 2
+    statement: 'Komisja nadzwyczajna jest powoływana na całą kadencję Sejmu do spraw jednej dziedziny, np. finansów publicznych.'
+    answer: false
+    explanation: 'To opis komisji stałej. Komisję nadzwyczajną powołuje się do rozpatrzenia konkretnej sprawy.'
+
+  - id: wos-11-166
+    type: card
+    cke: XI.13
+    difficulty: 2
+    title: Komisja śledcza
+    body: |-
+      **Komisję śledczą** Sejm może powołać do zbadania **określonej sprawy** (art. 111 Konstytucji). Tryb jej działania określa ustawa.
+
+      Komisja śledcza wzywa osoby, które mają obowiązek stawić się i złożyć zeznania, żąda dokumentów i wyjaśnień, może powoływać biegłych. Na koniec sporządza **sprawozdanie** ze swoim stanowiskiem, które przedstawia się Sejmowi. Nie wydaje wyroków: o karze porządkowej dla osoby uchylającej się od zeznań decyduje sąd na wniosek komisji, a jej ustalenia mogą być podstawą wstępnego wniosku o postawienie przed Trybunałem Stanu.
+
+      To narzędzie **funkcji kontrolnej** Sejmu; komisję śledczą może powołać tylko Sejm, nie Senat.
+
+  - id: wos-11-167
+    type: mcq
+    cke: XI.13
+    info: wos-11-166
+    difficulty: 2
+    question: Które stwierdzenie o sejmowej komisji śledczej jest prawdziwe?
+    options:
+      - 'bada określoną sprawę i przedstawia Sejmowi sprawozdanie, ale nie wydaje wyroków'
+      - 'może skazać winnych na karę pozbawienia wolności'
+      - 'może ją powołać także Senat'
+      - 'zastępuje Najwyższą Izbę Kontroli'
+    answer: 0
+    explanation: 'Komisja śledcza to narzędzie kontrolne Sejmu (art. 111); nie jest sądem, a powołuje ją tylko Sejm.'
+
+  # XI.14 Kworum
+  - id: wos-11-168
+    type: card
+    cke: XI.14
+    difficulty: 1
+    title: Kworum
+    body: |-
+      **Kworum** to minimalna liczba członków organu kolegialnego, których obecność jest potrzebna, aby jego uchwały były ważne.
+
+      Konstytucja zwykle wymaga obecności **co najmniej połowy ustawowej liczby** członków izby:
+      - w **Sejmie**: co najmniej **230** posłów (połowa z 460),
+      - w **Senacie**: co najmniej **50** senatorów (połowa ze 100).
+
+      Np. Sejm uchwala ustawy **zwykłą większością głosów w obecności co najmniej połowy ustawowej liczby posłów** (art. 120). Gdy kworum nie ma, głosowanie nie może się skutecznie odbyć.
+
+  - id: wos-11-169
+    type: cloze
+    cke: XI.14
+    info: wos-11-168
+    difficulty: 1
+    text: 'Kworum w Sejmie wynosi [[230]] posłów, a w Senacie [[50]] senatorów.'
+
+  - id: wos-11-170
+    type: tf
+    cke: XI.14
+    info: wos-11-168
+    difficulty: 1
+    statement: 'Kworum to liczba głosów potrzebna do przyjęcia uchwały.'
+    answer: false
+    explanation: 'Kworum dotyczy liczby obecnych członków organu, a nie liczby głosów za uchwałą; o przyjęciu decyduje wymagana większość.'
+
+  - id: wos-11-171
+    type: card
+    cke: XI.14
+    difficulty: 2
+    title: Rodzaje większości głosów
+    body: |-
+      - **większość zwykła**: głosów „za” jest więcej niż głosów „przeciw” (wstrzymujące się nie są liczone),
+      - **większość bezwzględna**: głosów „za” jest więcej niż połowa ważnie oddanych głosów (więcej niż „przeciw” i „wstrzymujących się” razem),
+      - **większość kwalifikowana**: określony ułamek głosów, np. **3/5** (odrzucenie weta) albo **2/3** (zmiana Konstytucji w Sejmie, samorozwiązanie Sejmu),
+      - **większość ustawowej liczby**: więcej niż połowa wszystkich członków izby, niezależnie od liczby obecnych; w Sejmie co najmniej **231** głosów (np. konstruktywne wotum nieufności).
+
+  - id: wos-11-172
+    type: mcq
+    cke: XI.14
+    info: wos-11-171
+    difficulty: 2
+    question: 'W głosowaniu wzięło udział 300 posłów: 140 za, 100 przeciw, 60 wstrzymało się. Która większość została osiągnięta?'
+    options:
+      - 'tylko większość zwykła'
+      - 'większość bezwzględna'
+      - 'większość 3/5 głosów'
+      - 'większość ustawowej liczby posłów'
+    answer: 0
+    explanation: '140 to więcej niż 100 głosów przeciw (większość zwykła), ale nie więcej niż połowa z 300 głosujących (bezwzględna wymagałaby co najmniej 151).'
+
+  - id: wos-11-173
+    type: pairs
+    cke: XI.14
+    info: wos-11-171
+    difficulty: 3
+    prompt: Dopasuj decyzję Sejmu do wymaganej większości.
+    pairs:
+      - ['uchwalenie zwykłej ustawy', 'zwykła większość głosów']
+      - ['odrzucenie poprawek Senatu', 'bezwzględna większość głosów']
+      - ['odrzucenie weta Prezydenta', '3/5 głosów']
+      - ['uchwalenie zmiany Konstytucji', '2/3 głosów']
+      - ['konstruktywne wotum nieufności', 'większość ustawowej liczby posłów']
+
+  # XI.15 Pozaustawodawcze znaczenie parlamentu
+  - id: wos-11-174
+    type: card
+    cke: XI.15
+    difficulty: 2
+    title: Funkcja kontrolna Sejmu
+    body: |-
+      Sejm sprawuje **kontrolę nad działalnością Rady Ministrów** (art. 95):
+      - **interpelacje** i **zapytania** poselskie: premier i ministrowie muszą odpowiedzieć w ciągu **21 dni** (art. 115),
+      - **pytania w sprawach bieżących** na każdym posiedzeniu Sejmu,
+      - **komisje śledcze**,
+      - **wotum nieufności** dla rządu i ministrów,
+      - **absolutorium** dla rządu po rozpatrzeniu sprawozdania z wykonania budżetu,
+      - wnioski o pociągnięcie członków rządu do odpowiedzialności przed **Trybunałem Stanu**.
+
+      Kontrolę w imieniu Sejmu prowadzi też **NIK**.
+
+  - id: wos-11-175
+    type: mcq
+    cke: XI.15
+    info: wos-11-174
+    difficulty: 2
+    question: Ile czasu mają premier i ministrowie na odpowiedź na interpelację poselską?
+    options:
+      - '21 dni'
+      - '7 dni'
+      - '30 dni'
+      - '14 dni'
+    answer: 0
+    explanation: 'Art. 115 ust. 1 Konstytucji: odpowiedzi na interpelacje i zapytania poselskie udziela się w ciągu 21 dni.'
+
+  - id: wos-11-176
+    type: tf
+    cke: XI.15
+    info: wos-11-174
+    difficulty: 2
+    statement: 'Kontrolę nad działalnością Rady Ministrów sprawuje Sejm, a nie Senat.'
+    answer: true
+    explanation: 'Art. 95 ust. 2 Konstytucji powierza kontrolę nad rządem Sejmowi; Senat nie może np. uchwalić wotum nieufności.'
+
+  - id: wos-11-177
+    type: card
+    cke: XI.15
+    difficulty: 2
+    title: Funkcja kreacyjna parlamentu
+    body: |-
+      Parlament **obsadza** (współobsadza) ważne stanowiska państwowe:
+      - **Sejm** wybiera: sędziów **Trybunału Konstytucyjnego**, członków **Trybunału Stanu**; za zgodą Senatu powołuje **RPO** i **Prezesa NIK**; na wniosek Prezydenta powołuje **Prezesa NBP**; współtworzy rząd (wotum zaufania),
+      - **Sejm i Senat** powołują część członków **KRRiT** (Sejm 2, Senat 1, Prezydent 2) i **Rady Polityki Pieniężnej** (Sejm, Senat i Prezydent po równo),
+      - posłowie i senatorowie zasiadają w **Krajowej Radzie Sądownictwa**.
+
+  - id: wos-11-178
+    type: mcq
+    cke: XI.15
+    info: wos-11-177
+    difficulty: 2
+    question: Który organ powołuje Prezesa Narodowego Banku Polskiego?
+    options:
+      - 'Sejm na wniosek Prezydenta RP'
+      - 'Prezydent RP na wniosek Prezesa Rady Ministrów'
+      - 'Senat na wniosek Sejmu'
+      - 'Rada Ministrów'
+    answer: 0
+    explanation: 'Art. 227 ust. 3 Konstytucji: Prezesa NBP powołuje Sejm na wniosek Prezydenta na 6 lat.'
+
+  - id: wos-11-179
+    type: card
+    cke: XI.15
+    difficulty: 2
+    title: Parlament, Polonia i dyplomacja
+    body: |-
+      Poza stanowieniem prawa i kontrolą parlament pełni zadania wobec rodaków za granicą i w polityce zagranicznej:
+      - **Senat** po odrodzeniu w 1989 r., nawiązując do tradycji międzywojennej, sprawuje **opiekę nad Polonią** i Polakami za granicą (m.in. wspieranie polskiej oświaty i kultury za granicą, współpraca z organizacjami polonijnymi); obie izby mają komisje do spraw łączności z Polakami za granicą,
+      - **dyplomacja parlamentarna**: wizyty marszałków i delegacji, **grupy bilateralne** (parlamentarne grupy przyjaźni z innymi państwami), udział delegacji w zgromadzeniach parlamentarnych organizacji międzynarodowych (np. Zgromadzenia Parlamentarnego NATO),
+      - uchwały okolicznościowe, np. ustanawianie przez Sejm patronów roku.
+
+      Konstytucja (art. 6 ust. 2) zobowiązuje państwo do pomocy Polakom za granicą w zachowaniu związków z dziedzictwem narodowym.
+
+  - id: wos-11-180
+    type: tf
+    cke: XI.15
+    info: wos-11-179
+    difficulty: 2
+    statement: 'Senat RP tradycyjnie sprawuje opiekę nad Polonią i Polakami mieszkającymi za granicą.'
+    answer: true
+    explanation: 'Po odrodzeniu w 1989 r. Senat, nawiązując do tradycji międzywojennej, objął patronat nad Polonią; obie izby mają komisje do spraw łączności z Polakami za granicą.'
+
+  - id: wos-11-181
+    type: mcq
+    cke: XI.15
+    info: wos-11-179
+    difficulty: 2
+    question: Które działanie należy do dyplomacji parlamentarnej?
+    options:
+      - 'współpraca polsko-zagranicznych grup parlamentarnych'
+      - 'ratyfikacja umowy przez Prezydenta'
+      - 'mianowanie ambasadorów'
+      - 'zawieranie umów międzynarodowych przez Radę Ministrów'
+    answer: 0
+    explanation: 'Grupy bilateralne, wizyty delegacji i udział w zgromadzeniach parlamentarnych to dyplomacja parlamentarna. Ratyfikacja i mianowanie ambasadorów należą do prezydenta, a zawieranie umów do rządu.'
+
+  # XI.16 Demokracja bezpośrednia
+  - id: wos-11-182
+    type: card
+    cke: XI.16
+    difficulty: 1
+    title: Referendum ogólnokrajowe
+    body: |-
+      Art. 4 ust. 2: Naród sprawuje władzę przez przedstawicieli **lub bezpośrednio**.
+
+      **Referendum ogólnokrajowe** (art. 125) przeprowadza się w sprawach o **szczególnym znaczeniu dla państwa**. Zarządza je:
+      - **Sejm** bezwzględną większością głosów w obecności co najmniej połowy ustawowej liczby posłów, albo
+      - **Prezydent** za **zgodą Senatu** wyrażoną bezwzględną większością głosów.
+
+      Wynik jest **wiążący**, jeśli wzięło udział **więcej niż połowa** uprawnionych. Ważność referendum stwierdza **Sąd Najwyższy**. Według ustawy obywatele (co najmniej **500 000** podpisów) mogą złożyć do Sejmu wniosek o referendum.
+
+  - id: wos-11-183
+    type: mcq
+    cke: XI.16
+    info: wos-11-182
+    difficulty: 2
+    question: Kiedy wynik referendum ogólnokrajowego jest wiążący?
+    options:
+      - 'gdy wzięła w nim udział więcej niż połowa uprawnionych do głosowania'
+      - 'gdy wzięło w nim udział co najmniej 30% uprawnionych'
+      - 'zawsze, niezależnie od frekwencji'
+      - 'gdy zatwierdzi go Sejm'
+    answer: 0
+    explanation: 'Art. 125 ust. 3 Konstytucji. Próg 30% dotyczy referendum lokalnego.'
+
+  - id: wos-11-184
+    type: tf
+    cke: XI.16
+    info: wos-11-182
+    difficulty: 2
+    statement: 'Prezydent RP może zarządzić referendum ogólnokrajowe samodzielnie, bez zgody innego organu.'
+    answer: false
+    explanation: 'Prezydent potrzebuje zgody Senatu wyrażonej bezwzględną większością głosów; Sejm może zarządzić referendum sam.'
+
+  - id: wos-11-185
+    type: card
+    cke: XI.16
+    difficulty: 2
+    title: Inne formy demokracji bezpośredniej w Konstytucji
+    body: |-
+      - **obywatelska inicjatywa ustawodawcza**: projekt ustawy poparty przez **100 000** obywateli (art. 118 ust. 2),
+      - **referendum konstytucyjne** (zatwierdzające) przy zmianie rozdziałów I, II lub XII (art. 235 ust. 6),
+      - **referendum w sprawie zgody na ratyfikację** umowy przekazującej kompetencje organów państwa organizacji międzynarodowej (art. 90 ust. 3); o wyborze trybu (ustawa albo referendum) decyduje Sejm,
+      - **referendum lokalne** (art. 170): członkowie wspólnoty samorządowej mogą decydować w sprawach jej dotyczących, w tym o **odwołaniu** organu samorządu pochodzącego z wyborów bezpośrednich.
+
+  - id: wos-11-186
+    type: pairs
+    cke: XI.16
+    info: wos-11-185
+    difficulty: 2
+    prompt: Dopasuj formę demokracji bezpośredniej do jej podstawy w Konstytucji.
+    pairs:
+      - ['obywatelska inicjatywa ustawodawcza', 'art. 118 ust. 2']
+      - ['referendum ogólnokrajowe', 'art. 125']
+      - ['referendum lokalne', 'art. 170']
+      - ['referendum zatwierdzające zmianę Konstytucji', 'art. 235 ust. 6']
+
+  - id: wos-11-187
+    type: mcq
+    cke: XI.16
+    info: wos-11-185
+    difficulty: 3
+    question: W jakim trybie może zostać wyrażona zgoda na ratyfikację umowy przekazującej organizacji międzynarodowej kompetencje organów władzy państwowej?
+    options:
+      - 'ustawą uchwaloną większością 2/3 w Sejmie i Senacie albo w referendum ogólnokrajowym'
+      - 'wyłącznie uchwałą Rady Ministrów'
+      - 'wyłącznie postanowieniem Prezydenta'
+      - 'zwykłą ustawą uchwaloną bez szczególnej większości'
+    answer: 0
+    explanation: 'Art. 90 Konstytucji: zgoda w ustawie uchwalonej większością 2/3 w obu izbach albo w referendum; tryb wybiera Sejm.'
+
+  - id: wos-11-188
+    type: card
+    cke: XI.16
+    difficulty: 2
+    title: Referendum lokalne
+    body: |-
+      Według ustawy o referendum lokalnym:
+      - referendum przeprowadza się z inicjatywy organu stanowiącego (rady, sejmiku) albo na **wniosek mieszkańców**: co najmniej **10%** uprawnionych w gminie lub powiecie, **5%** w województwie,
+      - referendum jest **ważne**, jeśli weźmie w nim udział co najmniej **30%** uprawnionych,
+      - referendum w sprawie **odwołania** organu pochodzącego z wyborów bezpośrednich (np. wójta) jest ważne, gdy weźmie w nim udział co najmniej **3/5 liczby osób, które głosowały przy wyborze** tego organu.
+
+  - id: wos-11-189
+    type: mcq
+    cke: XI.16
+    info: wos-11-188
+    difficulty: 2
+    question: Ilu uprawnionych mieszkańców gminy musi poprzeć wniosek o przeprowadzenie referendum gminnego?
+    options:
+      - 'co najmniej 10%'
+      - 'co najmniej 5%'
+      - 'co najmniej 30%'
+      - 'co najmniej połowa'
+    answer: 0
+    explanation: 'W gminie i powiecie wniosek musi poprzeć 10% uprawnionych, w województwie 5%. Próg 30% dotyczy ważności referendum.'
+
+  - id: wos-11-190
+    type: tf
+    cke: XI.16
+    info: wos-11-188
+    difficulty: 3
+    statement: 'Referendum w sprawie odwołania wójta jest ważne, jeśli weźmie w nim udział co najmniej 3/5 liczby osób, które głosowały przy jego wyborze.'
+    answer: true
+    explanation: 'Tak stanowi art. 55 ust. 2 ustawy o referendum lokalnym; w innych sprawach wystarczy 30% uprawnionych.'
+
+  # XI.17 Rodzina i małżeństwo w Konstytucji
+  - id: wos-11-191
+    type: card
+    cke: XI.17
+    difficulty: 1
+    title: Małżeństwo i rodzina w zasadach ustroju
+    body: |-
+      Art. 18 Konstytucji (rozdział I, zasady ustroju): **małżeństwo jako związek kobiety i mężczyzny**, **rodzina**, **macierzyństwo** i **rodzicielstwo** znajdują się pod **ochroną i opieką** Rzeczypospolitej Polskiej.
+
+      Art. 71: państwo w swojej polityce społecznej i gospodarczej **uwzględnia dobro rodziny**. Rodziny w trudnej sytuacji materialnej i społecznej, zwłaszcza **wielodzietne i niepełne**, mają prawo do szczególnej pomocy władz publicznych. **Matka** przed i po urodzeniu dziecka ma prawo do szczególnej pomocy władz publicznych, której zakres określa ustawa.
+
+  - id: wos-11-192
+    type: mcq
+    cke: XI.17
+    info: wos-11-191
+    difficulty: 1
+    question: Jak Konstytucja RP określa małżeństwo w art. 18?
+    options:
+      - 'jako związek kobiety i mężczyzny'
+      - 'jako związek dwojga ludzi, bez określenia płci'
+      - 'jako umowę cywilnoprawną zawieraną na czas określony'
+      - 'Konstytucja nie wspomina o małżeństwie'
+    answer: 0
+    explanation: 'Art. 18: małżeństwo jako związek kobiety i mężczyzny, rodzina, macierzyństwo i rodzicielstwo znajdują się pod ochroną i opieką RP.'
+
+  - id: wos-11-193
+    type: tf
+    cke: XI.17
+    info: wos-11-191
+    difficulty: 2
+    statement: 'Konstytucja RP przyznaje rodzinom wielodzietnym i niepełnym w trudnej sytuacji materialnej i społecznej prawo do szczególnej pomocy władz publicznych.'
+    answer: true
+    explanation: 'Stanowi o tym art. 71 ust. 1. Tego prawa można dochodzić w granicach określonych w ustawie (art. 81).'
+
+  - id: wos-11-194
+    type: card
+    cke: XI.17
+    difficulty: 2
+    title: Prawa rodziców i dzieci w Konstytucji
+    body: |-
+      - **art. 48**: rodzice mają prawo do **wychowania dzieci zgodnie z własnymi przekonaniami**, uwzględniając stopień dojrzałości dziecka, jego wolność sumienia i wyznania oraz przekonania; ograniczenie lub pozbawienie praw rodzicielskich może nastąpić tylko w przypadkach określonych w ustawie i tylko na podstawie **prawomocnego orzeczenia sądu**,
+      - **art. 53 ust. 3**: rodzice mają prawo zapewnić dzieciom **wychowanie i nauczanie moralne i religijne** zgodnie ze swoimi przekonaniami,
+      - **art. 72**: RP zapewnia **ochronę praw dziecka**; każdy może żądać od władz ochrony dziecka przed przemocą, okrucieństwem, wyzyskiem i demoralizacją; dziecko pozbawione opieki rodzicielskiej ma prawo do opieki i pomocy władz; władze mają obowiązek **wysłuchać i w miarę możliwości uwzględnić zdanie dziecka**; ustawa określa kompetencje **Rzecznika Praw Dziecka**.
+
+  - id: wos-11-195
+    type: mcq
+    cke: XI.17
+    info: wos-11-194
+    difficulty: 2
+    question: Na jakiej podstawie rodzice mogą zostać pozbawieni praw rodzicielskich według Konstytucji RP?
+    options:
+      - 'tylko na podstawie prawomocnego orzeczenia sądu, w przypadkach określonych w ustawie'
+      - 'na podstawie decyzji dyrektora szkoły'
+      - 'na podstawie decyzji wójta'
+      - 'na wniosek Rzecznika Praw Dziecka, bez udziału sądu'
+    answer: 0
+    explanation: 'Art. 48 ust. 2 Konstytucji wymaga ustawy i prawomocnego orzeczenia sądu.'
+
+  - id: wos-11-196
+    type: tf
+    cke: XI.17
+    info: wos-11-194
+    difficulty: 2
+    statement: 'Konstytucja RP zobowiązuje organy władzy publicznej do wysłuchania i w miarę możliwości uwzględnienia zdania dziecka w toku ustalania jego praw.'
+    answer: true
+    explanation: 'Przewiduje to art. 72 ust. 3 Konstytucji.'
+
+  - id: wos-11-197
+    type: pairs
+    cke: XI.17
+    info: wos-11-194
+    difficulty: 3
+    prompt: Dopasuj artykuł Konstytucji RP do jego treści.
+    pairs:
+      - ['art. 18', 'ochrona małżeństwa, rodziny, macierzyństwa i rodzicielstwa']
+      - ['art. 48', 'prawo rodziców do wychowania dzieci zgodnie z własnymi przekonaniami']
+      - ['art. 71', 'uwzględnianie dobra rodziny w polityce społecznej i gospodarczej']
+      - ['art. 72', 'ochrona praw dziecka i Rzecznik Praw Dziecka']
+
+  # XI.18 Samorząd terytorialny
+  - id: wos-11-198
+    type: card
+    cke: XI.18
+    difficulty: 1
+    title: Samorząd terytorialny
+    body: |-
+      **Samorząd terytorialny** to **wspólnota mieszkańców** jednostki podziału terytorialnego, która z mocy prawa (bez zapisywania się) wykonuje część zadań publicznych **w imieniu własnym i na własną odpowiedzialność** (art. 16).
+
+      W Polsce jest **trójstopniowy**: **gmina** (podstawowa jednostka, art. 164), **powiat**, **województwo**.
+
+      Cechy: **osobowość prawna** i własne mienie (art. 165), samodzielność chroniona przez sądy, **zadania własne** (zaspokajanie potrzeb wspólnoty) i **zlecone** (z zakresu administracji rządowej, przekazane ustawą), własne dochody. Samorząd to przejaw **decentralizacji** władzy (art. 15) i **zasady pomocniczości**: sprawy załatwia się możliwie blisko obywatela.
+
+  - id: wos-11-199
+    type: tf
+    cke: XI.18
+    info: wos-11-198
+    difficulty: 1
+    statement: 'Aby należeć do wspólnoty samorządowej gminy, mieszkaniec musi złożyć deklarację członkowską.'
+    answer: false
+    explanation: 'Ogół mieszkańców jednostki podziału terytorialnego tworzy wspólnotę samorządową z mocy prawa (art. 16 Konstytucji).'
+
+  - id: wos-11-200
+    type: mcq
+    cke: XI.18
+    info: wos-11-198
+    difficulty: 2
+    question: Która jednostka jest według Konstytucji RP podstawową jednostką samorządu terytorialnego?
+    options:
+      - 'gmina'
+      - 'powiat'
+      - 'województwo'
+      - 'sołectwo'
+    answer: 0
+    explanation: 'Art. 164 ust. 1: podstawową jednostką samorządu terytorialnego jest gmina. Sołectwo to jednostka pomocnicza gminy.'
+
+  - id: wos-11-201
+    type: pairs
+    cke: XI.18
+    info: wos-11-198
+    difficulty: 2
+    prompt: Dopasuj pojęcie do jego znaczenia.
+    pairs:
+      - ['zadania własne', 'zaspokajanie potrzeb wspólnoty samorządowej']
+      - ['zadania zlecone', 'zadania administracji rządowej przekazane samorządowi ustawą']
+      - ['decentralizacja', 'przekazanie części władzy publicznej jednostkom samorządu']
+
+  - id: wos-11-202
+    type: card
+    cke: XI.18
+    difficulty: 2
+    title: Nadzór nad samorządem
+    body: |-
+      Działalność samorządu podlega **nadzorowi** z punktu widzenia **legalności** (zgodności z prawem), a nie celowości (art. 171).
+
+      Organy nadzoru:
+      - **Prezes Rady Ministrów** i **wojewodowie**,
+      - w sprawach finansowych **regionalne izby obrachunkowe** (RIO).
+
+      Sejm, na wniosek Prezesa Rady Ministrów, może **rozwiązać organ stanowiący** samorządu, jeśli rażąco narusza on Konstytucję lub ustawy.
+
+  - id: wos-11-203
+    type: mcq
+    cke: XI.18
+    info: wos-11-202
+    difficulty: 2
+    question: Według jakiego kryterium sprawuje się nadzór nad działalnością samorządu terytorialnego?
+    options:
+      - 'legalności'
+      - 'celowości'
+      - 'gospodarności'
+      - 'zgodności z programem rządu'
+    answer: 0
+    explanation: 'Art. 171 ust. 1 Konstytucji: nadzór nad samorządem obejmuje tylko zgodność z prawem, by chronić samodzielność samorządu.'
+
+  - id: wos-11-204
+    type: tf
+    cke: XI.18
+    info: wos-11-202
+    difficulty: 2
+    statement: 'W sprawach finansowych nadzór nad samorządem sprawują regionalne izby obrachunkowe.'
+    answer: true
+    explanation: 'Art. 171 ust. 2: organami nadzoru są Prezes Rady Ministrów i wojewodowie, a w zakresie spraw finansowych regionalne izby obrachunkowe.'
+
+  - id: wos-11-205
+    type: card
+    cke: XI.18
+    difficulty: 2
+    title: Polskie tradycje samorządowe
+    body: |-
+      - **dawna Polska**: samorząd miast lokowanych na **prawie niemieckim** (najczęściej magdeburskim), z radą miejską i burmistrzem; w I Rzeczypospolitej samorząd szlachecki w **sejmikach ziemskich**,
+      - **II Rzeczpospolita**: samorząd gminny i powiatowy; jego ustrój na większości terytorium ujednoliciła ustawa scaleniowa z **1933 r.**, która zarazem wzmocniła nadzór państwa,
+      - **PRL**: samorząd zlikwidowano w **1950 r.**; w terenie działały **rady narodowe**,
+      - **1990**: ustawa z 8 marca 1990 r. (dziś: o samorządzie gminnym) przywróciła **samorząd gminny**; pierwsze wolne wybory do rad gmin odbyły się **27 maja 1990**,
+      - **1999**: reforma administracyjna wprowadziła **trójstopniowy** podział: **16 województw** (zamiast 49) i **powiaty**,
+      - od **2002 r.** wójtów, burmistrzów i prezydentów miast wybiera się w **wyborach bezpośrednich**.
+
+  - id: wos-11-206
+    type: order
+    cke: XI.18
+    info: wos-11-205
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia z dziejów polskiego samorządu chronologicznie.
+    items:
+      - 'ustawa scaleniowa ujednolicająca samorząd w II RP'
+      - 'likwidacja samorządu i rady narodowe w PRL'
+      - 'przywrócenie samorządu gminnego i pierwsze wolne wybory do rad gmin'
+      - 'wprowadzenie trójstopniowego podziału na gminy, powiaty i 16 województw'
+      - 'pierwsze bezpośrednie wybory wójtów, burmistrzów i prezydentów miast'
+
+  - id: wos-11-207
+    type: mcq
+    cke: XI.18
+    info: wos-11-205
+    difficulty: 2
+    question: Od kiedy w Polsce obowiązuje trójstopniowy podział terytorialny z powiatami i 16 województwami?
+    options:
+      - 'od 1999 r.'
+      - 'od 1990 r.'
+      - 'od 1975 r.'
+      - 'od 2002 r.'
+    answer: 0
+    explanation: 'Reforma wprowadzona 1 stycznia 1999 r. utworzyła powiaty i 16 województw w miejsce 49. W 1990 r. przywrócono samorząd gminny, a w 2002 r. wprowadzono bezpośrednie wybory wójtów.'
+
+  # XI.19 Organy gminy, powiatu i województwa
+  - id: wos-11-208
+    type: card
+    cke: XI.19
+    difficulty: 1
+    title: Organy gminy
+    body: |-
+      - **rada gminy** (w mieście: rada miasta): organ **stanowiący i kontrolny**; m.in. uchwala **statut** i **budżet**, udziela **absolutorium**, ustala wysokość podatków i opłat lokalnych w granicach ustaw, uchwala plany zagospodarowania przestrzennego,
+      - **wójt** (w gminie wiejskiej), **burmistrz** (gdy siedziba władz gminy jest w mieście) lub **prezydent miasta** (w miastach powyżej 100 000 mieszkańców): organ **wykonawczy**, wybierany bezpośrednio; wykonuje uchwały rady i budżet, kieruje **urzędem gminy**, reprezentuje gminę na zewnątrz.
+
+      Gmina może tworzyć **jednostki pomocnicze**: na wsi **sołectwa** (organ uchwałodawczy: **zebranie wiejskie**, wykonawczy: **sołtys**), w miastach **dzielnice i osiedla**.
+
+  - id: wos-11-209
+    type: pairs
+    cke: XI.19
+    info: wos-11-208
+    difficulty: 1
+    prompt: Dopasuj organ do jednostki, w której jest organem wykonawczym.
+    pairs:
+      - ['wójt', 'gmina wiejska']
+      - ['prezydent miasta', 'miasto powyżej 100 000 mieszkańców']
+      - ['sołtys', 'sołectwo']
+      - ['zarząd powiatu', 'powiat']
+      - ['zarząd województwa', 'samorząd województwa']
+
+  - id: wos-11-210
+    type: tf
+    cke: XI.19
+    info: wos-11-208
+    difficulty: 1
+    statement: 'Organem wykonawczym sołectwa jest wójt.'
+    answer: false
+    explanation: 'Organem wykonawczym sołectwa jest sołtys, a uchwałodawczym zebranie wiejskie. Wójt to organ wykonawczy gminy wiejskiej.'
+
+  - id: wos-11-211
+    type: card
+    cke: XI.19
+    difficulty: 2
+    title: Rada gminy kontroluje wójta
+    body: |-
+      - **raport o stanie gminy**: wójt co roku do **31 maja** przedstawia radzie raport o swojej działalności; po debacie (mogą w niej zabrać głos także mieszkańcy) rada głosuje nad **wotum zaufania** dla wójta (bezwzględną większością ustawowego składu rady),
+      - **absolutorium**: rada ocenia wykonanie budżetu i udziela albo nie udziela wójtowi absolutorium (bezwzględną większością ustawowego składu),
+      - uchwała o **nieudzieleniu absolutorium** oznacza podjęcie inicjatywy **referendum w sprawie odwołania wójta**; nieudzielenie **wotum zaufania w dwóch kolejnych latach** pozwala radzie podjąć uchwałę o takim referendum,
+      - pracę wójta i jednostek gminnych kontroluje **komisja rewizyjna** rady.
+
+  - id: wos-11-212
+    type: mcq
+    cke: XI.19
+    info: wos-11-211
+    difficulty: 2
+    question: 'Rada gminy po debacie nad raportem o stanie gminy nie udzieliła wójtowi wotum zaufania drugi rok z rzędu. Co może zrobić?'
+    options:
+      - 'podjąć uchwałę o przeprowadzeniu referendum w sprawie odwołania wójta'
+      - 'sama odwołać wójta uchwałą'
+      - 'powołać nowego wójta spośród radnych'
+      - 'wnieść o odwołanie wójta do Prezesa Rady Ministrów'
+    answer: 0
+    explanation: 'Wójta wybierają mieszkańcy, więc odwołać go mogą tylko oni w referendum. Rada może je zainicjować po nieudzieleniu wotum zaufania w dwóch kolejnych latach lub po nieudzieleniu absolutorium.'
+
+  - id: wos-11-213
+    type: tf
+    cke: XI.19
+    info: wos-11-211
+    difficulty: 2
+    statement: 'W debacie nad raportem o stanie gminy mogą zabierać głos również mieszkańcy gminy.'
+    answer: true
+    explanation: 'Ustawa o samorządzie gminnym pozwala mieszkańcom zabrać głos po zgłoszeniu poparciem odpowiedniej liczby podpisów.'
+
+  - id: wos-11-214
+    type: card
+    cke: XI.19
+    difficulty: 2
+    title: Organy powiatu
+    body: |-
+      - **rada powiatu**: organ **stanowiący i kontrolny**, wybierana w wyborach bezpośrednich na 5 lat,
+      - **zarząd powiatu** (3–5 osób) z **starostą** jako przewodniczącym: organ **wykonawczy**, wybierany przez radę powiatu (starostę rada wybiera bezwzględną większością głosów ustawowego składu); zarząd wykonuje zadania przy pomocy **starostwa powiatowego**.
+
+      **Miasto na prawach powiatu** wykonuje zadania gminy i powiatu; jego organami są **rada miasta** i **prezydent miasta**.
+
+      Zadania powiatu (o charakterze ponadgminnym) to m.in.: edukacja publiczna (np. szkoły ponadpodstawowe), ochrona zdrowia, pomoc społeczna, transport zbiorowy i drogi publiczne, przeciwdziałanie bezrobociu, ochrona przeciwpowodziowa.
+
+  - id: wos-11-215
+    type: mcq
+    cke: XI.19
+    info: wos-11-214
+    difficulty: 2
+    question: Kto wybiera starostę?
+    options:
+      - 'rada powiatu'
+      - 'mieszkańcy powiatu w wyborach bezpośrednich'
+      - 'wojewoda'
+      - 'sejmik województwa'
+    answer: 0
+    explanation: 'Starostę wybiera rada powiatu bezwzględną większością głosów ustawowego składu; bezpośrednio wybiera się tylko organy wykonawcze gmin.'
+
+  - id: wos-11-216
+    type: tf
+    cke: XI.19
+    info: wos-11-214
+    difficulty: 2
+    statement: 'W mieście na prawach powiatu zadania powiatu wykonują rada miasta i prezydent miasta.'
+    answer: true
+    explanation: 'Miasto na prawach powiatu to gmina wykonująca także zadania powiatu; nie ma osobnej rady powiatu ani starosty.'
+
+  - id: wos-11-217
+    type: card
+    cke: XI.19
+    difficulty: 2
+    title: Organy województwa i wojewoda
+    body: |-
+      Samorząd województwa:
+      - **sejmik województwa**: organ **stanowiący i kontrolny**, wybierany bezpośrednio na 5 lat; uchwala m.in. **strategię rozwoju województwa** i budżet,
+      - **zarząd województwa** (5 osób) z **marszałkiem województwa**: organ **wykonawczy**, wybierany przez sejmik; przygotowuje i wykonuje budżet, przygotowuje strategię rozwoju województwa i regionalne programy operacyjne (m.in. z funduszy UE).
+
+      **Wojewoda** to **przedstawiciel Rady Ministrów** w województwie, powoływany przez Prezesa Rady Ministrów; należy do **administracji rządowej**, nie samorządowej, i nadzoruje legalność działań samorządu.
+
+  - id: wos-11-218
+    type: mcq
+    cke: XI.19
+    info: wos-11-217
+    difficulty: 1
+    question: Który organ NIE należy do samorządu województwa?
+    options:
+      - 'wojewoda'
+      - 'sejmik województwa'
+      - 'marszałek województwa'
+      - 'zarząd województwa'
+    answer: 0
+    explanation: 'Wojewoda to przedstawiciel Rady Ministrów w województwie (administracja rządowa). Sejmik i zarząd z marszałkiem to organy samorządu.'
+
+  - id: wos-11-219
+    type: pairs
+    cke: XI.19
+    info: wos-11-217
+    difficulty: 2
+    prompt: Dopasuj organ stanowiący do organu wykonawczego tej samej jednostki samorządu.
+    pairs:
+      - ['rada gminy wiejskiej', 'wójt']
+      - ['rada powiatu', 'zarząd powiatu ze starostą']
+      - ['sejmik województwa', 'zarząd województwa z marszałkiem']
+
+  # XI.20 Finanse publiczne, polityka gospodarcza, polityki publiczne
+  - id: wos-11-220
+    type: card
+    cke: XI.20
+    difficulty: 2
+    title: Finanse publiczne
+    body: |-
+      **Finanse publiczne** to procesy związane z **gromadzeniem** środków publicznych i ich **rozdysponowywaniem** (ustawa o finansach publicznych): pobieranie dochodów (głównie podatków), wydatkowanie środków, finansowanie deficytu, zaciąganie i obsługa **długu publicznego**, rozliczenia z budżetem Unii Europejskiej.
+
+      **Sektor finansów publicznych** tworzą m.in. organy władzy publicznej, jednostki samorządu terytorialnego, ZUS, NFZ, publiczne uczelnie.
+
+      Najważniejszym planem finansowym państwa jest **budżet państwa**, uchwalany na **rok budżetowy**, który pokrywa się z rokiem kalendarzowym.
+
+  - id: wos-11-221
+    type: tf
+    cke: XI.20
+    info: wos-11-220
+    difficulty: 1
+    statement: 'Rok budżetowy w Polsce trwa od 1 lipca do 30 czerwca następnego roku.'
+    answer: false
+    explanation: 'Rok budżetowy w Polsce pokrywa się z rokiem kalendarzowym.'
+
+  - id: wos-11-222
+    type: card
+    cke: XI.20
+    difficulty: 2
+    title: Modele polityki gospodarczej państwa
+    body: |-
+      - **liberalny** (leseferyzm, monetaryzm): minimalna ingerencja państwa, wolny rynek, niskie podatki, prywatyzacja, dyscyplina budżetowa,
+      - **interwencjonistyczny** (keynesizm): państwo aktywnie pobudza gospodarkę wydatkami publicznymi i inwestycjami, zwłaszcza w kryzysie, by zwiększyć popyt i zmniejszyć bezrobocie, nawet kosztem deficytu (od nazwiska Johna Maynarda Keynesa),
+      - **społeczna gospodarka rynkowa**: rynek i własność prywatna połączone z polityką społeczną i dialogiem partnerów społecznych (model niemiecki); art. 20 Konstytucji RP uznaje ją za **podstawę ustroju gospodarczego** Polski.
+
+  - id: wos-11-223
+    type: mcq
+    cke: XI.20
+    info: wos-11-222
+    difficulty: 2
+    question: 'Rząd w czasie recesji zwiększa wydatki na inwestycje publiczne, akceptując wyższy deficyt, aby pobudzić popyt i zmniejszyć bezrobocie. Który model polityki gospodarczej realizuje?'
+    options:
+      - 'interwencjonizm (keynesizm)'
+      - 'liberalizm gospodarczy (leseferyzm)'
+      - 'monetaryzm'
+      - 'gospodarkę centralnie planowaną'
+    answer: 0
+    explanation: 'Pobudzanie popytu wydatkami publicznymi w kryzysie to recepta Keynesa. Liberałowie i monetaryści zalecają ograniczanie roli państwa i dyscyplinę budżetową.'
+
+  - id: wos-11-224
+    type: tf
+    cke: XI.20
+    info: wos-11-222
+    difficulty: 1
+    statement: 'Konstytucja RP wskazuje społeczną gospodarkę rynkową jako podstawę ustroju gospodarczego Polski.'
+    answer: true
+    explanation: 'Art. 20: społeczna gospodarka rynkowa oparta na wolności działalności gospodarczej, własności prywatnej oraz solidarności, dialogu i współpracy partnerów społecznych.'
+
+  - id: wos-11-225
+    type: card
+    cke: XI.20
+    difficulty: 2
+    title: Polityka fiskalna i pieniężna
+    body: |-
+      - **polityka fiskalna** (budżetowa): prowadzi ją **rząd** i parlament; narzędzia to **podatki** i **wydatki publiczne** (np. obniżenie podatków albo zwiększenie wydatków pobudza gospodarkę),
+      - **polityka pieniężna** (monetarna): prowadzi ją bank centralny, w Polsce **Narodowy Bank Polski**; **Rada Polityki Pieniężnej** ustala m.in. **stopy procentowe**. Celem jest **stabilność cen** (ograniczanie inflacji). NBP ma wyłączne prawo emisji pieniądza i odpowiada za wartość polskiego pieniądza (art. 227).
+
+      Podniesienie stóp procentowych podraża kredyt, co ogranicza popyt i z opóźnieniem hamuje inflację.
+
+  - id: wos-11-226
+    type: mcq
+    cke: XI.20
+    info: wos-11-225
+    difficulty: 2
+    question: Który organ ustala w Polsce wysokość stóp procentowych NBP?
+    options:
+      - 'Rada Polityki Pieniężnej'
+      - 'Minister Finansów'
+      - 'Sejm w ustawie budżetowej'
+      - 'Najwyższa Izba Kontroli'
+    answer: 0
+    explanation: 'Stopy procentowe ustala RPP, organ NBP. Minister Finansów i Sejm odpowiadają za politykę fiskalną.'
+
+  - id: wos-11-227
+    type: tf
+    cke: XI.20
+    info: wos-11-225
+    difficulty: 2
+    statement: 'Obniżenie podatków przez rząd jest narzędziem polityki pieniężnej.'
+    answer: false
+    explanation: 'Podatki i wydatki publiczne to narzędzia polityki fiskalnej. Polityka pieniężna posługuje się m.in. stopami procentowymi.'
+
+  - id: wos-11-228
+    type: card
+    cke: XI.20
+    difficulty: 2
+    title: Polityki publiczne
+    body: |-
+      **Polityka publiczna** to celowe działania władz publicznych (rządu, samorządów, agencji) podejmowane w celu rozwiązania określonego **problemu społecznego**, z użyciem środków publicznych i instrumentów prawnych.
+
+      Cykl polityki publicznej:
+      1. rozpoznanie problemu i wprowadzenie go do **agendy** (porządku spraw ważnych),
+      2. **formułowanie** możliwych rozwiązań,
+      3. **podjęcie decyzji**,
+      4. **wdrażanie** (implementacja),
+      5. **ewaluacja** (ocena skutków), która może prowadzić do zmiany polityki.
+
+      Rodzaje polityk publicznych: m.in. **społeczna**, **zdrowotna**, **edukacyjna**, **rodzinna**, **mieszkaniowa**, **rynku pracy**, **regionalna**, **ekologiczna**, **migracyjna**, **kulturalna**.
+
+  - id: wos-11-229
+    type: order
+    cke: XI.20
+    info: wos-11-228
+    difficulty: 2
+    prompt: Uporządkuj etapy cyklu polityki publicznej.
+    items:
+      - 'rozpoznanie problemu i wprowadzenie go do agendy'
+      - 'formułowanie możliwych rozwiązań'
+      - 'podjęcie decyzji'
+      - 'wdrażanie'
+      - 'ewaluacja'
+
+  - id: wos-11-230
+    type: mcq
+    cke: XI.20
+    info: wos-11-228
+    difficulty: 2
+    question: 'Ministerstwo po trzech latach bada, czy program dopłat do czynszów rzeczywiście poprawił sytuację mieszkaniową młodych rodzin. Który etap cyklu polityki publicznej to opisuje?'
+    options:
+      - 'ewaluację'
+      - 'wprowadzenie problemu do agendy'
+      - 'formułowanie rozwiązań'
+      - 'wdrażanie'
+    answer: 0
+    explanation: 'Ewaluacja to ocena skutków wdrożonej polityki; jej wyniki mogą prowadzić do zmiany lub zakończenia programu.'
+
+  # XI.21 Budżet państwa
+  - id: wos-11-231
+    type: card
+    cke: XI.21
+    difficulty: 2
+    title: Uchwalanie budżetu państwa
+    body: |-
+      - **Rada Ministrów** ma **wyłączną inicjatywę** i przedkłada Sejmowi projekt ustawy budżetowej najpóźniej **3 miesiące** przed rozpoczęciem roku budżetowego (art. 222),
+      - Sejm nie może uchwalić **większego deficytu**, niż przewidziała Rada Ministrów (art. 220),
+      - **Senat** ma **20 dni** na poprawki (art. 223),
+      - **Prezydent** podpisuje ustawę budżetową w ciągu **7 dni** i **nie może jej zawetować**; może skierować ją do TK (art. 224),
+      - jeśli budżet nie trafi do podpisu w ciągu **4 miesięcy** od przedłożenia projektu, prezydent może skrócić kadencję Sejmu (art. 225),
+      - po roku rząd składa **sprawozdanie z wykonania budżetu**, a Sejm, po opinii NIK, udziela albo odmawia **absolutorium** (art. 226).
+
+  - id: wos-11-232
+    type: tf
+    cke: XI.21
+    info: wos-11-231
+    difficulty: 2
+    statement: 'Prezydent RP może zawetować ustawę budżetową.'
+    answer: false
+    explanation: 'Art. 224: prezydent podpisuje ustawę budżetową w ciągu 7 dni; nie stosuje się do niej weta, może jedynie skierować ją do Trybunału Konstytucyjnego.'
+
+  - id: wos-11-233
+    type: mcq
+    cke: XI.21
+    info: wos-11-231
+    difficulty: 2
+    question: Ile dni ma Senat na rozpatrzenie ustawy budżetowej?
+    options:
+      - '20 dni'
+      - '30 dni'
+      - '14 dni'
+      - '7 dni'
+    answer: 0
+    explanation: 'Art. 223 Konstytucji: Senat może w ciągu 20 dni wprowadzić poprawki do ustawy budżetowej. Zwykłą ustawę Senat rozpatruje w 30 dni.'
+
+  - id: wos-11-234
+    type: card
+    cke: XI.21
+    difficulty: 1
+    title: Dochody budżetu państwa
+    body: |-
+      Główne źródła dochodów budżetu państwa:
+      - **dochody podatkowe** (zdecydowanie największe):
+        - **VAT** (podatek od towarów i usług): daje **najwięcej** wpływów,
+        - **podatek akcyzowy** (m.in. od paliw, napojów alkoholowych, wyrobów tytoniowych),
+        - **CIT** (podatek dochodowy od osób prawnych) i **PIT** (od osób fizycznych), którymi państwo dzieli się z samorządami,
+      - **dochody niepodatkowe**.
+
+      Środki z Unii Europejskiej ujmuje się w odrębnym **budżecie środków europejskich**.
+
+  - id: wos-11-235
+    type: mcq
+    cke: XI.21
+    info: wos-11-234
+    difficulty: 1
+    question: Który podatek przynosi budżetowi państwa największe wpływy?
+    options:
+      - 'podatek od towarów i usług (VAT)'
+      - 'podatek od nieruchomości'
+      - 'podatek rolny'
+      - 'podatek od spadków i darowizn'
+    answer: 0
+    explanation: 'VAT jest największym źródłem dochodów budżetu państwa. Podatek od nieruchomości, rolny oraz od spadków i darowizn to dochody gmin.'
+
+  - id: wos-11-236
+    type: pairs
+    cke: XI.21
+    info: wos-11-234
+    difficulty: 2
+    prompt: Dopasuj podatek do tego, czego dotyczy.
+    pairs:
+      - ['VAT', 'podatek od towarów i usług']
+      - ['akcyza', 'm.in. paliwa, napoje alkoholowe i wyroby tytoniowe']
+      - ['PIT', 'podatek dochodowy od osób fizycznych']
+      - ['CIT', 'podatek dochodowy od osób prawnych']
+
+  - id: wos-11-237
+    type: card
+    cke: XI.21
+    difficulty: 2
+    title: Wydatki budżetu, deficyt i dług
+    body: |-
+      Największe pozycje wydatków budżetu państwa to m.in. dotacje do **ubezpieczeń społecznych** (ZUS), **obrona narodowa** i **obsługa długu** Skarbu Państwa; budżet przekazuje też samorządom **subwencje i dotacje**.
+
+      Gdy wydatki są większe niż dochody, powstaje **deficyt budżetowy**; pokrywa się go m.in. emisją skarbowych papierów wartościowych i kredytami, co zwiększa **dług publiczny**.
+
+      Konstytucja zakazuje finansowania deficytu kredytem w NBP (art. 220) i zaciągania zobowiązań, przez które **państwowy dług publiczny przekroczyłby 3/5 PKB** (art. 216).
+
+  - id: wos-11-238
+    type: tf
+    cke: XI.21
+    info: wos-11-237
+    difficulty: 2
+    statement: 'Konstytucja RP zakazuje zaciągania zobowiązań, w następstwie których państwowy dług publiczny przekroczyłby 3/5 wartości rocznego PKB.'
+    answer: true
+    explanation: 'To tzw. konstytucyjny limit długu z art. 216 ust. 5 (60% PKB).'
+
+  - id: wos-11-239
+    type: mcq
+    cke: XI.21
+    info: wos-11-237
+    difficulty: 2
+    question: W jaki sposób Konstytucja RP NIE pozwala finansować deficytu budżetowego?
+    options:
+      - 'przez zaciąganie zobowiązań w Narodowym Banku Polskim'
+      - 'przez emisję obligacji skarbowych'
+      - 'przez kredyty w bankach komercyjnych'
+      - 'przez pożyczki od instytucji międzynarodowych'
+    answer: 0
+    explanation: 'Art. 220 ust. 2: ustawa budżetowa nie może przewidywać pokrywania deficytu przez zaciąganie zobowiązań w centralnym banku państwa; chroni to przed „dodrukiem” pieniądza i inflacją.'
+
+  # XI.22 Dochody i wydatki samorządu
+  - id: wos-11-240
+    type: card
+    cke: XI.22
+    difficulty: 1
+    title: Źródła dochodów samorządu terytorialnego
+    body: |-
+      Dochodami jednostek samorządu terytorialnego są (art. 167 Konstytucji, ustawa o dochodach JST z 2024 r.):
+      - **dochody własne**: podatki i opłaty lokalne, dochody z majątku, a także **udziały we wpływach z PIT i CIT**,
+      - **subwencja ogólna** z budżetu państwa: o jej przeznaczeniu **decyduje samorząd** (organ stanowiący),
+      - **dotacje celowe**: na **określony cel**, np. na zadania zlecone z zakresu administracji rządowej albo dofinansowanie zadań własnych; trzeba je wydać zgodnie z przeznaczeniem i rozliczyć.
+
+      Samorządy korzystają też ze **środków Unii Europejskiej**. Konstytucja wymaga, by dochody samorządu były **adekwatne do przypadających mu zadań**.
+
+  - id: wos-11-241
+    type: mcq
+    cke: XI.22
+    info: wos-11-240
+    difficulty: 2
+    question: Czym subwencja ogólna różni się od dotacji celowej?
+    options:
+      - 'o przeznaczeniu subwencji decyduje sam samorząd, a dotację trzeba wydać na określony cel'
+      - 'subwencja jest dochodem własnym, a dotacja nie'
+      - 'subwencję otrzymuje tylko województwo, a dotację tylko gmina'
+      - 'subwencję samorząd musi zwrócić, a dotacji nie'
+    answer: 0
+    explanation: 'Subwencja ogólna zasila budżet samorządu bez wskazania celu; dotacja celowa jest przeznaczona na konkretne zadanie i podlega rozliczeniu.'
+
+  - id: wos-11-242
+    type: pairs
+    cke: XI.22
+    info: wos-11-240
+    difficulty: 2
+    prompt: Dopasuj przykład do rodzaju dochodu gminy.
+    pairs:
+      - ['wpływy z podatku od nieruchomości', 'dochód własny']
+      - ['środki z budżetu państwa, o których przeznaczeniu decyduje rada gminy', 'subwencja ogólna']
+      - ['środki z budżetu państwa na zadanie zlecone z zakresu administracji rządowej', 'dotacja celowa']
+
+  - id: wos-11-243
+    type: card
+    cke: XI.22
+    difficulty: 2
+    title: Dochody własne gminy
+    body: |-
+      Źródła dochodów własnych **gminy** to m.in.:
+      - **podatki lokalne**: od **nieruchomości**, **rolny**, **leśny**, od **środków transportowych**; gmina otrzymuje też wpływy z podatku od spadków i darowizn oraz od czynności cywilnoprawnych,
+      - **opłaty**: skarbowa, **targowa**, **miejscowa**, uzdrowiskowa, **od posiadania psów**, reklamowa,
+      - **udział we wpływach z PIT i CIT**,
+      - dochody z **majątku gminy** (np. najem, sprzedaż nieruchomości), spadki i darowizny na rzecz gminy.
+
+      Wysokość podatków i opłat lokalnych ustala **rada gminy** w granicach określonych w ustawach. **Powiaty i województwa nie mają własnych podatków**: ich dochody własne to głównie udziały w PIT i CIT oraz dochody z majątku.
+
+  - id: wos-11-244
+    type: mcq
+    cke: XI.22
+    info: wos-11-243
+    difficulty: 2
+    question: Który podatek jest dochodem własnym gminy?
+    options:
+      - 'podatek od nieruchomości'
+      - 'podatek od towarów i usług (VAT)'
+      - 'podatek akcyzowy'
+      - 'cło'
+    answer: 0
+    explanation: 'Podatek od nieruchomości to podatek lokalny, którego stawki w granicach ustawy ustala rada gminy. VAT i akcyza są dochodami budżetu państwa, a cła trafiają głównie do budżetu UE.'
+
+  - id: wos-11-245
+    type: tf
+    cke: XI.22
+    info: wos-11-243
+    difficulty: 2
+    statement: 'Powiat pobiera własny podatek od nieruchomości od mieszkańców powiatu.'
+    answer: false
+    explanation: 'Podatek od nieruchomości jest dochodem gminy. Powiaty i województwa nie mają własnych podatków; mają m.in. udziały w PIT i CIT.'
+
+  - id: wos-11-246
+    type: card
+    cke: XI.22
+    difficulty: 2
+    title: Wydatki samorządów
+    body: |-
+      Wydatki samorządów wynikają z ich zadań:
+      - **gmina**: przedszkola i **szkoły podstawowe**, drogi gminne i lokalny transport, wodociągi, kanalizacja, odpady, pomoc społeczna, kultura (biblioteki, domy kultury), zieleń, sport,
+      - **powiat**: **szkoły ponadpodstawowe**, drogi powiatowe, ochrona zdrowia, pomoc społeczna, piecza zastępcza, przeciwdziałanie bezrobociu,
+      - **województwo**: drogi wojewódzkie i regionalny transport zbiorowy (np. koleje), ochrona zdrowia, szkolnictwo wyższe, kultura, rozwój regionalny i programy z funduszy UE.
+
+  - id: wos-11-247
+    type: pairs
+    cke: XI.22
+    info: wos-11-246
+    difficulty: 2
+    prompt: Dopasuj wydatek do jednostki samorządu, która go zwykle ponosi.
+    pairs:
+      - ['utrzymanie szkoły podstawowej', 'gmina']
+      - ['utrzymanie liceum ogólnokształcącego', 'powiat']
+      - ['regionalne przewozy kolejowe', 'województwo']
+
+  - id: wos-11-248
+    type: mcq
+    cke: XI.22
+    info: wos-11-246
+    difficulty: 2
+    question: Która jednostka samorządu odpowiada za szkoły ponadpodstawowe, np. licea?
+    options:
+      - 'powiat'
+      - 'gmina'
+      - 'województwo'
+      - 'sołectwo'
+    answer: 0
+    explanation: 'Szkoły ponadpodstawowe prowadzą powiaty (i miasta na prawach powiatu); przedszkola i szkoły podstawowe prowadzą gminy.'
+
+  # XI.23 Budżet gminy w praktyce
+  - id: wos-11-249
+    type: card
+    cke: XI.23
+    difficulty: 2
+    title: Budżet gminy i gdzie szukać informacji
+    body: |-
+      - Projekt budżetu przygotowuje **wójt** (burmistrz, prezydent miasta), który ma w tej sprawie **wyłączną inicjatywę**; **rada gminy** uchwala go w formie **uchwały budżetowej**, a projekt opiniuje **regionalna izba obrachunkowa**.
+      - Budżet wykonuje wójt; po roku przedstawia **sprawozdanie z wykonania budżetu**, a rada rozpatruje je i decyduje o **absolutorium**.
+      - Informacje o dochodach i wydatkach gminy są **jawne**: uchwała budżetowa, sprawozdania i raport o stanie gminy są publikowane w **Biuletynie Informacji Publicznej (BIP)** gminy.
+      - **Budżet obywatelski**: mieszkańcy w bezpośrednim głosowaniu decydują co roku o części wydatków gminy; w **miastach na prawach powiatu** jest **obowiązkowy** i wynosi co najmniej **0,5%** wydatków gminy.
+
+  - id: wos-11-250
+    type: mcq
+    cke: XI.23
+    info: wos-11-249
+    difficulty: 2
+    question: Kto ma wyłączną inicjatywę w sprawie projektu uchwały budżetowej gminy?
+    options:
+      - 'wójt (burmistrz, prezydent miasta)'
+      - 'rada gminy'
+      - 'regionalna izba obrachunkowa'
+      - 'wojewoda'
+    answer: 0
+    explanation: 'Projekt budżetu przygotowuje organ wykonawczy (wójt), a uchwala go rada gminy. RIO opiniuje projekt i nadzoruje finanse samorządu.'
+
+  - id: wos-11-251
+    type: tf
+    cke: XI.23
+    info: wos-11-249
+    difficulty: 2
+    statement: 'Budżet obywatelski jest obowiązkowy w każdej gminie wiejskiej.'
+    answer: false
+    explanation: 'Budżet obywatelski jest obowiązkowy w miastach na prawach powiatu (co najmniej 0,5% wydatków gminy); w pozostałych gminach jest dobrowolny.'
+
+  - id: wos-11-252
+    type: mcq
+    cke: XI.23
+    info: wos-11-249
+    difficulty: 1
+    question: Gdzie uczeń najłatwiej znajdzie oficjalne informacje o dochodach i wydatkach swojej gminy?
+    options:
+      - 'w Biuletynie Informacji Publicznej gminy'
+      - 'w Dzienniku Ustaw'
+      - 'w Monitorze Polskim'
+      - 'w sprawozdaniu NBP'
+    answer: 0
+    explanation: 'Uchwała budżetowa, sprawozdania z wykonania budżetu i raport o stanie gminy są publikowane w BIP. Dziennik Ustaw zawiera akty prawa powszechnego (np. ustawy).'

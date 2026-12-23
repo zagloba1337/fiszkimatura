@@ -1,0 +1,629 @@
+# Historia (matura): II wojna światowa i jej etapy.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-ii-wojna-swiatowa
+subject: historia
+title: II wojna światowa
+cke: XLVII. II wojna światowa i jej etapy
+order: 470
+items:
+  - id: hist-47-001
+    type: card
+    cke: P.XLVII.1
+    difficulty: 1
+    title: Agresje III Rzeszy przed wojną
+    body: |-
+      Hitler łamał postanowienia traktatu wersalskiego i stopniowo poszerzał terytorium Rzeszy:
+      - **marzec 1938**: Anschluss, czyli przyłączenie Austrii,
+      - **wrzesień 1938**: układ monachijski, Niemcy dostają **Sudety** kosztem Czechosłowacji,
+      - **marzec 1939**: zajęcie Czech i Moraw (Protektorat Czech i Moraw), Słowacja staje się państwem zależnym od Niemiec, Litwa oddaje Niemcom **Kłajpedę**.
+
+      Wielka Brytania i Francja prowadziły wobec tych żądań politykę **appeasementu** (ustępstw).
+
+  - id: hist-47-002
+    type: order
+    cke: P.XLVII.1
+    info: hist-47-001
+    difficulty: 2
+    prompt: Uporządkuj chronologicznie etapy ekspansji III Rzeszy.
+    items:
+      - Anschluss Austrii
+      - przyłączenie Sudetów po układzie monachijskim
+      - utworzenie Protektoratu Czech i Moraw
+      - atak na Polskę
+    explanation: Austria w marcu 1938, Sudety we wrześniu 1938, Protektorat w marcu 1939, atak na Polskę 1 IX 1939.
+
+  - id: hist-47-003
+    type: mcq
+    cke: P.XLVII.1
+    info: hist-47-001
+    difficulty: 2
+    question: Na mocy układu monachijskiego (wrzesień 1938) III Rzesza otrzymała
+    options:
+      - Sudety
+      - Kłajpedę
+      - Gdańsk
+      - Czechy i Morawy
+    answer: 0
+    explanation: W Monachium Wielka Brytania, Francja i Włochy zgodziły się na oddanie Niemcom Sudetów. Czechy i Morawy Niemcy zajęli zbrojnie w marcu 1939 r., a Kłajpedę wymusili na Litwie w tym samym miesiącu.
+
+  - id: hist-47-004
+    type: card
+    cke: P.XLVII.1
+    difficulty: 2
+    title: Agresje i aneksje ZSRS
+    body: |-
+      Na podstawie paktu z Niemcami ZSRS zajmował kolejne obszary:
+      - **17 IX 1939**: agresja na Polskę, aneksja jej ziem wschodnich,
+      - **XI 1939 – III 1940**: wojna zimowa z **Finlandią**; Finlandia zachowała niepodległość, ale oddała m.in. część Karelii, a ZSRS wykluczono z Ligi Narodów,
+      - **czerwiec 1940**: zajęcie **Litwy, Łotwy i Estonii** (w sierpniu 1940 włączone do ZSRS),
+      - **czerwiec 1940**: zabranie Rumunii **Besarabii** i północnej Bukowiny.
+
+  - id: hist-47-005
+    type: tf
+    cke: P.XLVII.1
+    info: hist-47-004
+    difficulty: 2
+    statement: W wyniku wojny zimowej (1939–1940) Finlandia została włączona do ZSRS jako republika związkowa.
+    answer: false
+    explanation: Finlandia obroniła niepodległość, choć musiała oddać ZSRS część terytorium (m.in. część Karelii). Do ZSRS w 1940 r. wcielono Litwę, Łotwę i Estonię.
+
+  - id: hist-47-006
+    type: mcq
+    cke: P.XLVII.1
+    info: hist-47-004
+    difficulty: 2
+    question: Które terytorium ZSRS zabrał Rumunii w czerwcu 1940 r.?
+    options:
+      - Besarabię
+      - Karelię
+      - Zakarpacie
+      - Kłajpedę
+    answer: 0
+    explanation: W czerwcu 1940 r. ZSRS zmusił Rumunię do oddania Besarabii i północnej Bukowiny. Karelię (jej część) zabrano Finlandii, a Kłajpedę Niemcy odebrali Litwie w 1939 r.
+
+  - id: hist-47-007
+    type: card
+    cke: XLVII.1
+    difficulty: 2
+    title: Pakt Ribbentrop-Mołotow
+    body: |-
+      **23 VIII 1939** Niemcy i ZSRS zawarły pakt o nieagresji (Ribbentrop-Mołotow). Jego **tajny protokół** dzielił Europę Środkowo-Wschodnią na strefy wpływów: granica w Polsce na linii Narwi, Wisły i Sanu, Łotwa, Estonia i Finlandia w strefie sowieckiej.
+
+      **28 IX 1939** traktat o granicach i przyjaźni przesunął granicę podziału Polski na Bug, a Litwę włączył do strefy sowieckiej.
+
+  - id: hist-47-008
+    type: mcq
+    cke: XLVII.1
+    info: hist-47-007
+    difficulty: 2
+    question: Co ustalał tajny protokół do paktu Ribbentrop-Mołotow z 23 VIII 1939 r.?
+    options:
+      - podział Europy Środkowo-Wschodniej na niemiecką i sowiecką strefę wpływów
+      - wspólne uderzenie Niemiec i ZSRS na Francję
+      - zobowiązanie ZSRS do pomocy Polsce w razie ataku Niemiec
+      - utworzenie Generalnego Gubernatorstwa pod wspólnym zarządem
+    answer: 0
+    explanation: Jawna część paktu była umową o nieagresji, a tajny protokół wyznaczał strefy wpływów, w tym linię podziału Polski.
+
+  - id: hist-47-009
+    type: cloze
+    cke: XLVII.1
+    info: hist-47-007
+    difficulty: 3
+    text: "Traktat niemiecko-sowiecki o granicach i przyjaźni zawarto [[28 września 1939|28 IX 1939|28.09.1939]] r.; przesunął on linię podziału Polski na rzekę [[Bug|Bugu]]."
+    explanation: W zamian za Lubelszczyznę i część Mazowsza, oddane Niemcom, ZSRS uzyskał Litwę w swojej strefie wpływów.
+
+  - id: hist-47-010
+    type: card
+    cke: XLVII.1
+    difficulty: 2
+    title: Współpraca Niemiec i ZSRS 1939–1941
+    body: |-
+      - wspólna agresja na Polskę i podział jej ziem,
+      - wspólna defilada wojsk niemieckich i sowieckich w **Brześciu** nad Bugiem (22 IX 1939),
+      - umowy gospodarcze: ZSRS dostarczał Niemcom surowce (m.in. ropę i zboże), Niemcy ZSRS maszyny i sprzęt.
+
+      Współpraca skończyła się atakiem Niemiec na ZSRS **22 VI 1941**.
+
+  - id: hist-47-011
+    type: tf
+    cke: XLVII.1
+    info: hist-47-010
+    difficulty: 2
+    statement: W latach 1939–1941 ZSRS dostarczał III Rzeszy surowce, m.in. ropę naftową i zboże.
+    answer: true
+    explanation: Umowy gospodarcze zawarte po pakcie Ribbentrop-Mołotow zapewniały Niemcom sowieckie surowce aż do ataku na ZSRS w czerwcu 1941 r.
+
+  - id: hist-47-012
+    type: mcq
+    cke: XLVII.1
+    info: hist-47-010
+    difficulty: 2
+    question: Które wydarzenie zakończyło współpracę III Rzeszy i ZSRS?
+    options:
+      - atak Niemiec na ZSRS 22 VI 1941 r.
+      - wojna zimowa ZSRS z Finlandią
+      - kapitulacja Francji w czerwcu 1940 r.
+      - przystąpienie USA do wojny w grudniu 1941 r.
+    answer: 0
+    explanation: Operacja „Barbarossa”, czyli atak Niemiec 22 VI 1941 r., zerwała współpracę trwającą od sierpnia 1939 r.
+
+  - id: hist-47-013
+    type: card
+    cke: P.XLVII.2
+    difficulty: 1
+    title: Pierwszy etap wojny w Europie (1939–1941)
+    body: |-
+      - **1 IX 1939**: atak Niemiec na Polskę; **3 IX** Wielka Brytania i Francja wypowiadają Niemcom wojnę,
+      - **IV 1940**: Niemcy atakują Danię i Norwegię,
+      - **10 V 1940**: uderzenie na Holandię, Belgię, Luksemburg i Francję; **22 VI 1940** Francja kapituluje (rozejm w Compiègne), na południu powstaje zależne od Niemiec państwo Vichy,
+      - **lato i jesień 1940**: **bitwa o Anglię**, pierwsza klęska Niemiec (Luftwaffe nie zdobywa panowania w powietrzu),
+      - **22 VI 1941**: atak Niemiec na ZSRS (operacja „Barbarossa”).
+
+  - id: hist-47-014
+    type: order
+    cke: P.XLVII.2
+    info: hist-47-013
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - atak Niemiec na Danię i Norwegię
+      - kapitulacja Francji
+      - bitwa o Anglię
+      - atak Niemiec na ZSRS
+    explanation: Kwiecień 1940, czerwiec 1940, lato i jesień 1940, 22 VI 1941.
+
+  - id: hist-47-015
+    type: tf
+    cke: P.XLVII.2
+    info: hist-47-013
+    difficulty: 1
+    statement: Bitwa o Anglię w 1940 r. zakończyła się zdobyciem przez Luftwaffe panowania w powietrzu nad Wielką Brytanią.
+    answer: false
+    explanation: Luftwaffe nie zdobyła panowania w powietrzu, dlatego Hitler odłożył inwazję na Wyspy; była to pierwsza klęska III Rzeszy.
+
+  - id: hist-47-016
+    type: card
+    cke: P.XLVII.2
+    difficulty: 2
+    title: Przełom w wojnie (1941–1943)
+    body: |-
+      - **XII 1941**: klęska Niemców pod **Moskwą**, pierwsze załamanie wojny błyskawicznej na wschodzie,
+      - **7 XII 1941**: japoński atak na **Pearl Harbor**, USA przystępują do wojny,
+      - **VI 1942**: bitwa o **Midway**, przełom na Pacyfiku,
+      - **X–XI 1942**: bitwa pod **El Alamein**, przełom w Afryce Północnej,
+      - **2 II 1943**: kapitulacja armii niemieckiej pod **Stalingradem**, przełom na froncie wschodnim,
+      - **VII 1943**: bitwa na **Łuku Kurskim**, ostatnia wielka ofensywa niemiecka na wschodzie.
+
+  - id: hist-47-017
+    type: pairs
+    cke: P.XLVII.2
+    info: hist-47-016
+    difficulty: 2
+    prompt: Dopasuj bitwę do frontu, na którym była przełomem.
+    pairs:
+      - ['Stalingrad', 'front wschodni']
+      - ['Midway', 'wojna na Pacyfiku']
+      - ['El Alamein', 'Afryka Północna']
+
+  - id: hist-47-018
+    type: cloze
+    cke: P.XLVII.2
+    info: hist-47-016
+    difficulty: 2
+    text: "Kapitulacja armii niemieckiej pod Stalingradem nastąpiła [[2 lutego 1943|2 II 1943|02.02.1943]] r."
+
+  - id: hist-47-019
+    type: mcq
+    cke: P.XLVII.2
+    info: hist-47-016
+    difficulty: 2
+    question: Co bezpośrednio spowodowało przystąpienie USA do II wojny światowej?
+    options:
+      - japoński atak na Pearl Harbor
+      - zatopienie Lusitanii przez niemiecki okręt podwodny
+      - podpisanie Karty Atlantyckiej
+      - klęska Niemców pod Moskwą
+    answer: 0
+    explanation: 7 XII 1941 r. Japonia zaatakowała bazę w Pearl Harbor; dzień później USA wypowiedziały wojnę Japonii, a 11 XII wojnę USA wypowiedziały Niemcy i Włochy. Lusitania to epizod I wojny światowej.
+
+  - id: hist-47-020
+    type: card
+    cke: P.XLVII.2
+    difficulty: 1
+    title: Koniec wojny (1943–1945)
+    body: |-
+      - **VII 1943**: lądowanie aliantów na Sycylii, upadek Mussoliniego; **IX 1943** kapitulacja Włoch,
+      - **6 VI 1944**: lądowanie aliantów w **Normandii** (operacja „Overlord”), otwarcie drugiego frontu,
+      - **IV–V 1945**: zdobycie Berlina przez Armię Czerwoną,
+      - **8 V 1945**: bezwarunkowa kapitulacja Niemiec (w ZSRS świętowana 9 V),
+      - **6 i 9 VIII 1945**: bomby atomowe na **Hiroszimę** i **Nagasaki**,
+      - **2 IX 1945**: kapitulacja Japonii, koniec II wojny światowej.
+
+  - id: hist-47-021
+    type: order
+    cke: P.XLVII.2
+    info: hist-47-020
+    difficulty: 2
+    prompt: Uporządkuj wydarzenia chronologicznie.
+    items:
+      - kapitulacja Włoch
+      - lądowanie aliantów w Normandii
+      - bezwarunkowa kapitulacja Niemiec
+      - zrzucenie bomby atomowej na Hiroszimę
+      - kapitulacja Japonii
+    explanation: IX 1943, 6 VI 1944, 8 V 1945, 6 VIII 1945, 2 IX 1945.
+
+  - id: hist-47-022
+    type: tf
+    cke: P.XLVII.2
+    info: hist-47-020
+    difficulty: 1
+    statement: Lądowanie aliantów w Normandii, które otworzyło drugi front, nastąpiło w 1943 r., jeszcze przed kapitulacją Włoch.
+    answer: false
+    explanation: Operacja „Overlord” zaczęła się 6 VI 1944 r.; Włochy skapitulowały wcześniej, we wrześniu 1943 r.
+
+  - id: hist-47-023
+    type: cloze
+    cke: P.XLVII.2
+    info: hist-47-020
+    difficulty: 1
+    text: "II wojna światowa zakończyła się kapitulacją Japonii [[2 września 1945|2 IX 1945|02.09.1945]] r."
+
+  - id: hist-47-024
+    type: card
+    cke: XLVII.2
+    difficulty: 2
+    title: Wojna na Dalekim Wschodzie
+    body: |-
+      Japonia walczyła z Chinami od **1937 r.** W **1940 r.** zawarła z Niemcami i Włochami **pakt trzech**.
+
+      Po ataku na **Pearl Harbor** (7 XII 1941) w kilka miesięcy zajęła m.in. Filipiny, Malaje, **Singapur**, Holenderskie Indie Wschodnie i Birmę.
+
+      Przełomem była bitwa o **Midway** (VI 1942), w której Japonia straciła cztery lotniskowce. Amerykanie zdobywali potem kolejne wyspy (taktyka „żabich skoków”: Guadalcanal, Iwo Jima, Okinawa). W sierpniu 1945 r. ZSRS wypowiedział Japonii wojnę i zajął Mandżurię.
+
+  - id: hist-47-025
+    type: mcq
+    cke: XLVII.2
+    info: hist-47-024
+    difficulty: 2
+    question: Która bitwa była przełomem w wojnie na Pacyfiku?
+    options:
+      - bitwa o Midway
+      - bitwa o Okinawę
+      - atak na Pearl Harbor
+      - bitwa o Singapur
+    answer: 0
+    explanation: Pod Midway w czerwcu 1942 r. Japonia straciła cztery lotniskowce i od tej pory to Amerykanie przejęli inicjatywę. Okinawa (1945) była już końcowym etapem wojny.
+
+  - id: hist-47-026
+    type: tf
+    cke: XLVII.2
+    info: hist-47-024
+    difficulty: 2
+    statement: ZSRS przystąpił do wojny z Japonią dopiero w sierpniu 1945 r.
+    answer: true
+    explanation: Zgodnie z ustaleniami z Jałty ZSRS wypowiedział Japonii wojnę w sierpniu 1945 r., trzy miesiące po kapitulacji Niemiec, i zajął Mandżurię.
+
+  - id: hist-47-027
+    type: card
+    cke: XLVII.2
+    difficulty: 2
+    title: Afryka, Atlantyk i Włochy
+    body: |-
+      - **Afryka Północna**: Niemcy (Afrika Korps gen. Rommla) i Włosi walczyli z Brytyjczykami; przełom pod **El Alamein** (X–XI 1942, gen. Montgomery); w XI 1942 alianci wylądowali w Maroku i Algierii; w **V 1943** siły Osi skapitulowały w Tunezji,
+      - **bitwa o Atlantyk**: niemieckie okręty podwodne (U-booty) atakowały konwoje do Wielkiej Brytanii; w 1943 r. alianci zyskali przewagę (radar, lotnictwo, łamanie szyfrów),
+      - **Włochy**: od VII 1943 (Sycylia) alianci walczyli na Półwyspie Apenińskim aż do 1945 r.
+
+  - id: hist-47-028
+    type: mcq
+    cke: XLVII.2
+    info: hist-47-027
+    difficulty: 2
+    question: Kto dowodził wojskami brytyjskimi w zwycięskiej bitwie pod El Alamein?
+    options:
+      - gen. Bernard Montgomery
+      - gen. Erwin Rommel
+      - gen. Dwight Eisenhower
+      - gen. Douglas MacArthur
+    answer: 0
+    explanation: Montgomery pokonał pod El Alamein siły niemiecko-włoskie dowodzone przez Rommla. Eisenhower dowodził inwazją w Normandii, MacArthur walczył na Pacyfiku.
+
+  - id: hist-47-029
+    type: tf
+    cke: XLVII.2
+    info: hist-47-027
+    difficulty: 2
+    statement: W bitwie o Atlantyk Niemcy atakowali okrętami podwodnymi konwoje płynące z zaopatrzeniem do Wielkiej Brytanii.
+    answer: true
+    explanation: Celem U-bootów było odcięcie Wielkiej Brytanii od dostaw z Ameryki; w 1943 r. alianci przełamali to zagrożenie.
+
+  - id: hist-47-030
+    type: card
+    cke: P.XLVII.3
+    difficulty: 2
+    title: Okupacja niemiecka na zachodzie i na wschodzie
+    body: |-
+      **Zachód i północ Europy** (Francja, Belgia, Holandia, Dania, Norwegia): okupacja surowa, ale bez planu wyniszczenia narodów; Niemcy często korzystali z miejscowych władz i kolaborantów (rząd **Vichy** marsz. Pétaina, **Quisling** w Norwegii).
+
+      **Wschód** (Polska, okupowane ziemie ZSRS): Słowian uznano za „podludzi”, a ziemie za **przestrzeń życiową** (Lebensraum) dla Niemców. Celem była eksploatacja, germanizacja i wyniszczenie ludności (**Generalplan Ost**), stąd masowe mordy i brak kolaboracyjnych rządów w Polsce.
+
+  - id: hist-47-031
+    type: mcq
+    cke: P.XLVII.3
+    info: hist-47-030
+    difficulty: 2
+    question: Czym różniła się niemiecka polityka okupacyjna w Polsce od polityki we Francji?
+    options:
+      - w Polsce dążono do wyniszczenia i germanizacji ludności, a we Francji współpracowano z rządem kolaboracyjnym
+      - w Polsce oparto się na rządzie kolaboracyjnym, a we Francji wprowadzono zarząd wojskowy bez udziału Francuzów
+      - w Polsce okupacja była łagodniejsza, bo Niemcy liczyli na sojusz przeciw ZSRS
+      - w obu krajach Niemcy pozostawili przedwojenne władze, zmieniając jedynie granice
+    answer: 0
+    explanation: Na wschodzie Niemcy realizowali ideę przestrzeni życiowej i wyniszczenia „podludzi”; we Francji działał kolaboracyjny rząd Vichy, a w Polsce Niemcy nie dopuścili do powstania żadnego polskiego rządu.
+
+  - id: hist-47-032
+    type: pairs
+    cke: P.XLVII.3
+    info: hist-47-030
+    difficulty: 2
+    prompt: Dopasuj pojęcie do wyjaśnienia.
+    pairs:
+      - ['Lebensraum', 'przestrzeń życiowa dla Niemców na wschodzie']
+      - ['Generalplan Ost', 'plan wysiedlenia i wyniszczenia ludności Europy Wschodniej']
+      - ['Vichy', 'kolaboracyjny rząd francuski marszałka Pétaina']
+      - ['Quisling', 'przywódca kolaboracyjnego rządu w Norwegii']
+
+  - id: hist-47-033
+    type: card
+    cke: P.XLVII.4
+    difficulty: 2
+    title: Przyczyny klęski państw Osi
+    body: |-
+      - przewaga aliantów w ludności, surowcach i produkcji przemysłowej (zwłaszcza **USA**: dostawy w ramach **Lend-Lease**),
+      - walka Niemiec jednocześnie na kilku frontach, a Japonii na rozległym Pacyfiku,
+      - słaba współpraca państw Osi (np. Japonia nie zaatakowała ZSRS),
+      - przewaga aliantów w powietrzu i na morzu, łamanie szyfrów (**Enigma**),
+      - ruch oporu w okupowanych krajach,
+      - zbrodnicza polityka okupacyjna, która zrażała podbite narody.
+
+  - id: hist-47-034
+    type: tf
+    cke: P.XLVII.4
+    info: hist-47-033
+    difficulty: 2
+    statement: Jedną z przyczyn klęski Niemiec była konieczność walki na kilku frontach jednocześnie.
+    answer: true
+    explanation: Od 1941 r. Niemcy walczyły na wschodzie, w Afryce i na Atlantyku, a od 1943–1944 także we Włoszech i we Francji.
+
+  - id: hist-47-035
+    type: mcq
+    cke: P.XLVII.4
+    info: hist-47-033
+    difficulty: 2
+    question: Który czynnik NIE należał do przyczyn klęski państw Osi?
+    options:
+      - przewaga Niemiec w produkcji przemysłowej nad USA
+      - dostawy sprzętu i surowców z USA w ramach Lend-Lease
+      - złamanie szyfrów Enigmy przez aliantów
+      - działalność ruchu oporu w okupowanej Europie
+    answer: 0
+    explanation: Było odwrotnie, to USA miały ogromną przewagę przemysłową nad Niemcami, co przesądziło o wyniku wojny.
+
+  - id: hist-47-036
+    type: card
+    cke: XLVII.3
+    difficulty: 2
+    title: Wielka Koalicja
+    body: |-
+      Sojusz Wielkiej Brytanii, ZSRS i USA, zwany **Wielką Koalicją**, powstawał stopniowo:
+      - **III 1941**: ustawa **Lend-Lease** (pożyczka i dzierżawa), USA dostarczają broń i surowce przeciwnikom Niemiec,
+      - **VII 1941**: porozumienie brytyjsko-sowieckie po ataku Niemiec na ZSRS,
+      - **14 VIII 1941**: **Karta Atlantycka** (Roosevelt i Churchill): rezygnacja ze zdobyczy terytorialnych, prawo narodów do wyboru ustroju,
+      - **1 I 1942**: **Deklaracja Narodów Zjednoczonych**, 26 państw (w tym Polska) zobowiązuje się walczyć do zwycięstwa i nie zawierać odrębnego pokoju.
+
+  - id: hist-47-037
+    type: mcq
+    cke: XLVII.3
+    info: hist-47-036
+    difficulty: 2
+    question: Kto podpisał Kartę Atlantycką w sierpniu 1941 r.?
+    options:
+      - Franklin D. Roosevelt i Winston Churchill
+      - Winston Churchill i Józef Stalin
+      - Franklin D. Roosevelt i Józef Stalin
+      - Winston Churchill i Władysław Sikorski
+    answer: 0
+    explanation: Karta Atlantycka była wspólną deklaracją prezydenta USA i premiera Wielkiej Brytanii; inne państwa przystąpiły do niej później.
+
+  - id: hist-47-038
+    type: tf
+    cke: XLVII.3
+    info: hist-47-036
+    difficulty: 2
+    statement: Sygnatariusze Deklaracji Narodów Zjednoczonych z 1 I 1942 r. zobowiązali się nie zawierać odrębnego pokoju z państwami Osi.
+    answer: true
+    explanation: Deklarację podpisało 26 państw, w tym Polska; zobowiązały się użyć wszystkich sił przeciw Osi i nie zawierać z nią osobnego pokoju.
+
+  - id: hist-47-039
+    type: cloze
+    cke: XLVII.3
+    info: hist-47-036
+    difficulty: 2
+    text: "Ustawa [[Lend-Lease|Lend Lease]] z 1941 r. pozwalała USA dostarczać broń i surowce państwom walczącym z Niemcami."
+
+  - id: hist-47-040
+    type: card
+    cke: P.XLVII.5
+    difficulty: 2
+    title: Konferencja w Teheranie (1943)
+    body: |-
+      **28 XI – 1 XII 1943**, Roosevelt, Churchill i Stalin. Armia Czerwona po Stalingradzie i Kursku szła na zachód, więc pozycja Stalina rosła.
+
+      Ustalenia:
+      - drugi front: lądowanie aliantów we **Francji** w 1944 r., a nie na Bałkanach (zgodnie z wolą Stalina),
+      - wstępna, tajna zgoda na wschodnią granicę Polski wzdłuż **linii Curzona**, z rekompensatą kosztem Niemiec,
+      - zapowiedź przystąpienia ZSRS do wojny z Japonią po pokonaniu Niemiec.
+
+      Rządu polskiego nie poinformowano o decyzjach w sprawie granic.
+
+  - id: hist-47-041
+    type: mcq
+    cke: P.XLVII.5
+    info: hist-47-040
+    difficulty: 2
+    question: Jaką decyzję w sprawie Polski podjęła Wielka Trójka w Teheranie?
+    options:
+      - wstępnie zgodziła się na wschodnią granicę Polski wzdłuż linii Curzona
+      - wyznaczyła zachodnią granicę Polski na Odrze i Nysie Łużyckiej
+      - uznała PKWN za jedyny legalny rząd Polski
+      - postanowiła utworzyć Tymczasowy Rząd Jedności Narodowej
+    answer: 0
+    explanation: W Teheranie zapadła tajna, wstępna zgoda na linię Curzona. Granicę na Odrze i Nysie ustalono w Poczdamie, a powołanie TRJN w Jałcie; PKWN powstał dopiero w 1944 r.
+
+  - id: hist-47-042
+    type: card
+    cke: P.XLVII.5
+    difficulty: 2
+    title: Konferencja w Jałcie (1945)
+    body: |-
+      **4–11 II 1945**, Roosevelt, Churchill i Stalin. Armia Czerwona zajmowała już niemal całą Polskę.
+
+      Ustalenia:
+      - wschodnia granica Polski wzdłuż **linii Curzona**, rekompensata na północy i zachodzie (bez wytyczenia granicy zachodniej),
+      - utworzenie **Tymczasowego Rządu Jedności Narodowej** przez poszerzenie rządu komunistycznego o polityków z kraju i emigracji; zapowiedź „wolnych wyborów”,
+      - podział Niemiec na **cztery strefy okupacyjne** (także Francja),
+      - zwołanie konferencji założycielskiej **ONZ**,
+      - przystąpienie ZSRS do wojny z Japonią.
+
+  - id: hist-47-043
+    type: tf
+    cke: P.XLVII.5
+    info: hist-47-042
+    difficulty: 2
+    statement: W Jałcie ustalono ostatecznie zachodnią granicę Polski na Odrze i Nysie Łużyckiej.
+    answer: false
+    explanation: W Jałcie zapowiedziano jedynie, że Polska otrzyma rekompensatę terytorialną na północy i zachodzie. Granicę na Odrze i Nysie Łużyckiej przyjęto w Poczdamie.
+
+  - id: hist-47-044
+    type: mcq
+    cke: P.XLVII.5
+    info: hist-47-042
+    difficulty: 2
+    question: W jaki sposób według ustaleń jałtańskich miał powstać Tymczasowy Rząd Jedności Narodowej?
+    options:
+      - przez reorganizację rządu działającego w Polsce (komunistycznego) z udziałem polityków z kraju i emigracji
+      - przez powrót do kraju rządu RP z Londynu i przejęcie przez niego władzy
+      - w drodze wolnych wyborów przeprowadzonych przed jego powołaniem
+      - przez mianowanie rządu przez Sojuszniczą Radę Kontroli
+    answer: 0
+    explanation: Podstawą TRJN miał być rząd tymczasowy kontrolowany przez komunistów, poszerzony o działaczy demokratycznych z kraju i z emigracji; wybory miały się odbyć później.
+
+  - id: hist-47-045
+    type: card
+    cke: P.XLVII.5
+    difficulty: 2
+    title: Konferencja w Poczdamie (1945)
+    body: |-
+      **17 VII – 2 VIII 1945**, po kapitulacji Niemiec. Stalin, prezydent **Harry Truman** (po śmierci Roosevelta) i Churchill, którego w trakcie zastąpił **Clement Attlee**.
+
+      Ustalenia:
+      - zachodnia granica Polski na **Odrze i Nysie Łużyckiej** (z zastrzeżeniem ostatecznego potwierdzenia na konferencji pokojowej); Polska dostaje też południową część Prus Wschodnich i Gdańsk, północna część z Królewcem przypada ZSRS,
+      - przesiedlenie ludności niemieckiej z Polski, Czechosłowacji i Węgier,
+      - zasady polityki wobec Niemiec: demilitaryzacja, denazyfikacja, demokratyzacja, dekartelizacja; reparacje.
+
+  - id: hist-47-046
+    type: pairs
+    cke: P.XLVII.5
+    info: hist-47-045
+    difficulty: 2
+    prompt: Dopasuj ustalenie do konferencji Wielkiej Trójki.
+    pairs:
+      - ['decyzja o lądowaniu aliantów we Francji', 'Teheran']
+      - ['powołanie Tymczasowego Rządu Jedności Narodowej', 'Jałta']
+      - ['granica Polski na Odrze i Nysie Łużyckiej', 'Poczdam']
+
+  - id: hist-47-047
+    type: mcq
+    cke: P.XLVII.5
+    info: hist-47-045
+    difficulty: 2
+    question: Kto reprezentował USA na konferencji w Poczdamie?
+    options:
+      - Harry Truman
+      - Franklin D. Roosevelt
+      - Dwight Eisenhower
+      - George Marshall
+    answer: 0
+    explanation: Roosevelt zmarł w kwietniu 1945 r.; w Poczdamie USA reprezentował jego następca, prezydent Harry Truman.
+
+  - id: hist-47-048
+    type: card
+    cke: XLVII.4
+    difficulty: 2
+    title: Ludność cywilna w czasie wojny
+    body: |-
+      Ludność cywilna ponosiła ogromne straty:
+      - **bombardowania miast** (Warszawa 1939, Rotterdam, Coventry, Londyn, Drezno, Hiroszima i Nagasaki),
+      - **blokada Leningradu** (1941–1944), w czasie której z głodu i zimna zmarły setki tysięcy mieszkańców,
+      - **pacyfikacje** jako odwet za ruch oporu: czeska wieś **Lidice** (1942, po zamachu na Heydricha), francuska **Oradour-sur-Glane** (1944), białoruski **Chatyń** (1943),
+      - masowe wywózki na **roboty przymusowe** do Rzeszy,
+      - Zagłada Żydów i mordy na innych grupach.
+
+  - id: hist-47-049
+    type: mcq
+    cke: XLVII.4
+    info: hist-47-048
+    difficulty: 2
+    question: Czeska wieś Lidice została zniszczona przez Niemców w 1942 r. w odwecie za
+    options:
+      - zamach na Reinharda Heydricha
+      - wybuch powstania praskiego
+      - pomoc udzielaną zestrzelonym lotnikom alianckim
+      - odmowę wyjazdu na roboty przymusowe
+    answer: 0
+    explanation: Po zamachu czeskich spadochroniarzy na Heydricha (protektora Czech i Moraw) Niemcy rozstrzelali mężczyzn z Lidic, kobiety i dzieci wywieźli, a wieś zrównali z ziemią. Powstanie praskie wybuchło dopiero w 1945 r.
+
+  - id: hist-47-050
+    type: tf
+    cke: XLVII.4
+    info: hist-47-048
+    difficulty: 2
+    statement: Oradour-sur-Glane to wieś zniszczona przez Niemców w odwecie za zamach na Reinharda Heydricha.
+    answer: false
+    explanation: Za zamach na Heydricha Niemcy zniszczyli czeskie Lidice (1942). Oradour-sur-Glane to francuska miejscowość, której mieszkańców wymordował oddział SS w czerwcu 1944 r.
+
+  - id: hist-47-051
+    type: card
+    cke: XLVII.4
+    difficulty: 3
+    title: Jeńcy wojenni
+    body: |-
+      Traktowanie jeńców regulowała **konwencja genewska z 1929 r.** Niemcy w przybliżeniu przestrzegali jej wobec jeńców z Wielkiej Brytanii i USA.
+
+      Wobec **jeńców sowieckich** jej nie stosowali: zmarło ich około 3 mln (z głodu, chorób i w egzekucjach). Mordowano też jeńców (np. polskich żołnierzy we wrześniu 1939 r.).
+
+      ZSRS zamordował wiosną 1940 r. polskich oficerów (**zbrodnia katyńska**), a Japonia (która nie ratyfikowała konwencji) traktowała jeńców bardzo okrutnie.
+
+  - id: hist-47-052
+    type: mcq
+    cke: XLVII.4
+    info: hist-47-051
+    difficulty: 3
+    question: Którzy jeńcy w niewoli niemieckiej ponieśli największe straty?
+    options:
+      - jeńcy sowieccy
+      - jeńcy brytyjscy
+      - jeńcy amerykańscy
+      - jeńcy francuscy
+    answer: 0
+    explanation: Niemcy nie stosowali konwencji genewskiej wobec jeńców sowieckich; zmarło ich około 3 mln.
+
+  - id: hist-47-053
+    type: tf
+    cke: XLVII.4
+    info: hist-47-051
+    difficulty: 2
+    statement: Traktowanie jeńców wojennych regulowała w czasie II wojny światowej konwencja genewska z 1929 r.
+    answer: true
+    explanation: Konwencja z 1929 r. obowiązywała w czasie wojny, ale Niemcy łamali ją wobec jeńców sowieckich, a ZSRS w ogóle jej nie podpisał.

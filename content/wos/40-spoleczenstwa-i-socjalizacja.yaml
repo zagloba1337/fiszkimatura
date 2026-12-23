@@ -1,0 +1,399 @@
+# WOS (rozszerzony), dział IV: społeczeństwa i socjalizacja.
+id: wos-socjalizacja
+subject: wos
+title: Społeczeństwa i socjalizacja
+cke: IV. Społeczeństwa i socjalizacja
+order: 40
+items:
+  # IV.1
+  - id: wos-04-001
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Społeczeństwa zbieracko-łowieckie
+    body: |-
+      Najstarsza forma społeczeństwa. Utrzymują się ze **zbieractwa**, **polowań** i rybołówstwa, używając prostych narzędzi z kamienia i drewna; nie uprawiają ziemi.
+      - konsumują to, co zdobędą, więc wymiana handlowa jest minimalna,
+      - nie występują w nich różnice społeczne (są **egalitarne**), przywództwo jest nieformalne,
+      - podział pracy, jeśli istnieje, opiera się na **płci i wieku**,
+      - duże znaczenie mają więzi rodzinne; są to społeczności przedpiśmienne.
+
+      Współcześnie: np. lud **Jarawa** w Indiach, **Nukak Maku** w dorzeczu Amazonki, w Afryce **San** (Buszmeni), **Hadza** i **Mbuti**.
+
+  - id: wos-04-002
+    type: tf
+    cke: IV.1
+    info: wos-04-001
+    difficulty: 1
+    statement: Społeczeństwa zbieracko-łowieckie są silnie zhierarchizowane, bo gromadzą duże nadwyżki żywności.
+    answer: false
+    explanation: 'Zbieracze i łowcy konsumują to, co zdobędą, i nie występują u nich różnice społeczne; są to społeczności egalitarne.'
+
+  - id: wos-04-003
+    type: mcq
+    cke: IV.1
+    info: wos-04-001
+    difficulty: 2
+    question: Który lud jest przykładem współczesnej społeczności zbieracko-łowieckiej?
+    options:
+      - San (Buszmeni)
+      - Tuaregowie
+      - Masajowie
+      - Mongołowie
+    answer: 0
+    explanation: 'San to afrykańska społeczność łowiecko-zbieracka. Tuaregowie i Mongołowie to współcześni nomadzi, a Masajowie to półkoczowniczy pasterze.'
+
+  - id: wos-04-004
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Społeczeństwa nomadyczne (pasterskie)
+    body: |-
+      Zamieszkiwały tereny mniej żyzne i utrzymywały się z **hodowli udomowionych zwierząt**, co dawało stabilne zapasy żywności. Pasterstwo wymusiło **koczowniczy tryb życia**: społeczność przemieszcza się, by zapewnić zwierzętom paszę.
+      - wędrówki sprzyjały kontaktom z innymi i **handlowi**,
+      - społeczność jest **zróżnicowana**: wyłaniają się rzemieślnicy, kapłani i potężni przywódcy.
+
+      Współcześnie: np. **Beduini**, **Tuaregowie**, **Mongołowie**; półkoczowniczymi pasterzami są **Masajowie** (Kenia, Tanzania).
+
+  - id: wos-04-005
+    type: mcq
+    cke: IV.1
+    info: wos-04-004
+    difficulty: 2
+    question: 'Na podstawie opisu wskaż typ społeczeństwa: ludzie wędrują ze stadami wielbłądów i kóz w poszukiwaniu pastwisk, a z czasem wyłaniają się wśród nich rzemieślnicy i potężni przywódcy.'
+    options:
+      - zbieracko-łowieckie
+      - nomadyczne
+      - rolnicze
+      - przemysłowe
+    answer: 1
+    explanation: 'Koczowniczy tryb życia związany z hodowlą zwierząt to cecha społeczeństw nomadycznych (pasterskich).'
+
+  - id: wos-04-006
+    type: tf
+    cke: IV.1
+    info: wos-04-004
+    difficulty: 2
+    statement: W społeczeństwach nomadycznych hodowla zwierząt wymusza koczowniczy tryb życia, bo społeczność musi szukać paszy dla stad.
+    answer: true
+    explanation: 'Pasterze przemieszczają się, by zapewnić zwierzętom pastwiska; stąd nazwa społeczeństwa nomadycznego (koczowniczego).'
+
+  - id: wos-04-007
+    type: card
+    cke: IV.1
+    difficulty: 2
+    title: Społeczeństwa rolnicze
+    body: |-
+      Rozwój społeczeństw opartych na uprawie roli wiąże się z **rewolucją neolityczną**; na dużą skalę rolnictwo rozwinęło się dzięki pługowi, zwierzętom pociągowym i narzędziom metalowym.
+      - większa wydajność produkcji żywności pozwoliła na **osiadły tryb życia**,
+      - nie wszyscy musieli uprawiać ziemię, więc pojawili się **rzemieślnicy i kapłani**,
+      - powstały stałe osady, a z czasem **miasta**,
+      - pojawiły się **nierówności majątkowe**, wyłoniły się elity, powstawały monarchie,
+      - role społeczne i hierarchie utrwalały **tradycja i religia**.
+
+  - id: wos-04-008
+    type: order
+    cke: IV.1
+    info: wos-04-007
+    difficulty: 2
+    prompt: Ułóż zjawiska w kolejności przyczynowo-skutkowej.
+    items:
+      - uprawa roli i hodowla zwierząt (rewolucja neolityczna)
+      - osiadły tryb życia i nadwyżki żywności
+      - podział pracy i rozwarstwienie społeczne
+      - powstanie miast i państw
+    explanation: 'Rolnictwo umożliwiło osiadłość i nadwyżki, nadwyżki pozwoliły na podział pracy i nierówności, a z nich wyrosły miasta i państwa.'
+
+  - id: wos-04-009
+    type: mcq
+    cke: IV.1
+    info: wos-04-007
+    difficulty: 2
+    question: Co w społeczeństwach rolniczych umożliwiło wyodrębnienie się rzemieślników i kapłanów?
+    options:
+      - koczowniczy tryb życia
+      - wzrost wydajności produkcji żywności
+      - brak własności ziemi
+      - małe, egalitarne grupy
+    answer: 1
+    explanation: 'Gdy rolnicy produkowali więcej, niż sami potrzebowali, część ludzi mogła zajmować się czymś innym niż zdobywanie żywności.'
+
+  # IV.2
+  - id: wos-04-010
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Wiejska społeczność tradycyjna
+    body: |-
+      Cechy tradycyjnej społeczności wiejskiej:
+      - **silne więzi wspólnotowe** i poczucie odrębności od reszty świata (podział na „my” i „oni”),
+      - ważna rola relacji **rodzinnych i sąsiedzkich**; ludzie razem wykonują potrzebne prace,
+      - silna **kontrola społeczna**, bo dużą wagę przywiązuje się do tradycji i utrwalonych zasad,
+      - utrzymanie głównie z uprawy roli i hodowli, **podział pracy według płci**,
+      - mała mobilność, role społeczne przypisane i utrwalone tradycją oraz religią.
+
+      **Ferdinand Tönnies** przeciwstawił **wspólnotę** (*Gemeinschaft*), opartą na więziach, podobnych wartościach i stylu życia, **stowarzyszeniu** (*Gesellschaft*), które łączy zróżnicowanych ludzi wokół wspólnego celu.
+
+  - id: wos-04-011
+    type: mcq
+    cke: IV.2
+    info: wos-04-010
+    difficulty: 2
+    question: Którą cechę Ferdinand Tönnies przypisywał wspólnocie (Gemeinschaft)?
+    options:
+      - więzi oparte na podobnych wartościach i stylu życia
+      - łączenie zróżnicowanych ludzi wokół wspólnego celu
+      - anonimowość członków
+      - kontrola sprawowana wyłącznie przez przepisy i urzędy
+    answer: 0
+    explanation: 'Wspólnotę tworzą więzi i podobne wartości. Łączenie zróżnicowanych ludzi wokół wspólnego celu to cecha stowarzyszenia (Gesellschaft).'
+
+  - id: wos-04-012
+    type: tf
+    cke: IV.2
+    info: wos-04-010
+    difficulty: 2
+    statement: W tradycyjnej społeczności wiejskiej kontrola społeczna opierała się przede wszystkim na przepisach i urzędach, a nie na tradycji.
+    answer: false
+    explanation: 'Kontrola społeczna na wsi wynika z przywiązania do tradycji i utrwalonych zasad, a nie z przepisów i urzędów.'
+
+  - id: wos-04-013
+    type: card
+    cke: IV.2
+    difficulty: 2
+    title: Społeczeństwo przemysłowe i poprzemysłowe
+    body: |-
+      **Przemysłowe** (od rewolucji przemysłowej, Anglia, XVIII w.): większość pracowników zatrudniona w **przemyśle**, zmechanizowana produkcja i ogromne nadwyżki dóbr, skomplikowany podział pracy, ludzie mieszkają głównie w **miastach** (wyludnianie się wsi), duża ruchliwość i duże nierówności społeczne.
+
+      **Poprzemysłowe** (postindustrialne, **Daniel Bell**): przewaga zatrudnienia w **usługach**, zwłaszcza wykwalifikowanych specjalistów; produkuje się głównie dobra niematerialne, a rośnie znaczenie **wiedzy i informacji** oraz wykształcenia.
+
+  - id: wos-04-014
+    type: mcq
+    cke: IV.2
+    info: wos-04-013
+    difficulty: 2
+    question: Co jest najważniejszym zasobem w społeczeństwie poprzemysłowym?
+    options:
+      - ziemia
+      - maszyny parowe i węgiel
+      - wiedza i informacja
+      - siła fizyczna robotników
+    answer: 2
+    explanation: 'W społeczeństwie postindustrialnym (Bell) gospodarka opiera się na usługach i wiedzy; ziemia była kluczowa w społeczeństwie rolniczym, a maszyny i surowce w przemysłowym.'
+
+  - id: wos-04-015
+    type: tf
+    cke: IV.2
+    info: wos-04-013
+    difficulty: 1
+    statement: W społeczeństwie poprzemysłowym większość ludzi pracuje w usługach.
+    answer: true
+    explanation: 'Przewaga zatrudnienia w sektorze usług to podstawowa cecha społeczeństwa poprzemysłowego.'
+
+  - id: wos-04-016
+    type: pairs
+    cke: IV.2
+    info: wos-04-013
+    difficulty: 2
+    prompt: Przyporządkuj cechę do typu społeczeństwa.
+    pairs:
+      - ['większość pracowników zatrudniona w przemyśle', 'przemysłowe']
+      - ['przewaga zatrudnienia w usługach, zwłaszcza specjalistów', 'poprzemysłowe']
+      - ['podział pracy według płci i role utrwalone tradycją', 'tradycyjne rolnicze']
+
+  # IV.3
+  - id: wos-04-017
+    type: card
+    cke: IV.3
+    difficulty: 1
+    title: Socjalizacja
+    body: |-
+      **Socjalizacja** to proces, w którym człowiek uczy się norm, wartości, ról i wzorów zachowań, stając się członkiem społeczeństwa.
+
+      - **pierwotna**: od narodzin, głównie w **rodzinie**; dziecko uczy się przez naśladownictwo i zabawę podstawowych umiejętności społecznych,
+      - **wtórna**: w **szkole** i grupach rówieśniczych, później w dorosłym życiu; przygotowuje do pełnienia ról dorosłych i trwa przy wchodzeniu w kolejne role,
+      - **resocjalizacja**: naprawa wadliwie przebiegłej socjalizacji, gdy jednostka nie przyswoiła części norm i wartości (np. praca wychowawców z osadzonymi w zakładzie karnym).
+
+  - id: wos-04-018
+    type: pairs
+    cke: IV.3
+    info: wos-04-017
+    difficulty: 1
+    prompt: Połącz przykład z rodzajem socjalizacji.
+    pairs:
+      - ['dziecko uczy się od rodziców języka i podstawowych zasad', 'socjalizacja pierwotna']
+      - ['nowy pracownik poznaje zasady obowiązujące w firmie', 'socjalizacja wtórna']
+      - ['skazany w zakładzie karnym uczy się z wychowawcami przestrzegać norm', 'resocjalizacja']
+
+  - id: wos-04-019
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Socjalizacja odwrócona
+    body: |-
+      **Socjalizacja odwrócona** (odwrotna) zachodzi, gdy to **młodsze pokolenie uczy starsze**, np. wnuczek uczy dziadków obsługi komputera.
+
+      Pojawia się, gdy rozwój społeczny **przyspiesza**: starsze pokolenia trafiają na obszary, w których sobie nie radzą, a doświadczenie starszych nie zawsze daje się przekazać młodszym.
+
+      **Margaret Mead** wyróżniła kultury: **postfiguratywną** (młodzi uczą się od starszych), **kofiguratywną** (od rówieśników) i **prefiguratywną** (starsi uczą się od młodych).
+
+  - id: wos-04-020
+    type: mcq
+    cke: IV.3
+    info: wos-04-019
+    difficulty: 1
+    question: Który przykład ilustruje socjalizację odwróconą?
+    options:
+      - babcia uczy wnuczkę gotować tradycyjne potrawy
+      - wnuczek uczy dziadka robić przelewy w aplikacji bankowej
+      - nauczyciel uczy uczniów historii
+      - starszy kolega wprowadza nowego pracownika w obowiązki
+    answer: 1
+    explanation: 'W socjalizacji odwróconej młodsze pokolenie przekazuje wiedzę starszemu; tu wnuczek uczy dziadka nowej technologii.'
+
+  - id: wos-04-021
+    type: pairs
+    cke: IV.3
+    info: wos-04-019
+    difficulty: 3
+    prompt: Połącz typ kultury według Margaret Mead z jej opisem.
+    pairs:
+      - ['postfiguratywna', 'młodzi uczą się od starszych']
+      - ['kofiguratywna', 'ludzie uczą się głównie od rówieśników']
+      - ['prefiguratywna', 'starsi uczą się od młodych']
+
+  - id: wos-04-022
+    type: card
+    cke: IV.3
+    difficulty: 2
+    title: Socjalizacja dziś i w pokoleniu rodziców
+    body: |-
+      W porównaniu z pokoleniem rodziców:
+      - szybki rozwój technologii informacyjnych zwiększa wpływ **środowiska internetowego** (media społecznościowe) na socjalizację młodzieży,
+      - pogłębia się **dystans pokoleniowy**, a rodzina rzadziej weryfikuje treści i normy poznawane poza domem,
+      - **rodzina** pozostaje jednak głównym czynnikiem wychowania,
+      - szybkie zmiany sprawiają, że rośnie znaczenie **socjalizacji odwróconej**.
+
+  - id: wos-04-023
+    type: tf
+    cke: IV.3
+    info: wos-04-022
+    difficulty: 2
+    statement: Szybki rozwój technologii informacyjnych zwiększa wpływ środowiska internetowego na socjalizację młodzieży.
+    answer: true
+    explanation: 'Internet i media społecznościowe stały się ważnym środowiskiem socjalizacji, a rodzina rzadziej weryfikuje treści poznawane poza domem.'
+
+  - id: wos-04-024
+    type: mcq
+    cke: IV.3
+    info: wos-04-022
+    difficulty: 2
+    question: Która zmiana najlepiej odróżnia socjalizację współczesnej młodzieży od socjalizacji pokolenia jej rodziców?
+    options:
+      - zanik roli rodziny jako środowiska socjalizacji
+      - większe znaczenie internetu i mediów społecznościowych
+      - zanik socjalizacji odwróconej
+      - mniejsze znaczenie technologii informacyjnych
+    answer: 1
+    explanation: 'Rodzina pozostaje głównym czynnikiem wychowania, a socjalizacja odwrócona zyskuje na znaczeniu; nową cechą jest przede wszystkim rola internetu i mediów społecznościowych.'
+
+  # IV.4
+  - id: wos-04-025
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Kapitał społeczny
+    body: |-
+      **Kapitał społeczny** to zasoby wynikające z **sieci relacji** między ludźmi, opartych na **zaufaniu** i **normach wzajemności**, które ułatwiają współpracę.
+
+      - **Pierre Bourdieu**: suma zasobów, które jednostka lub grupa ma dzięki trwałej sieci relacji, znajomości i wzajemnego uznania; obok kapitału **ekonomicznego** i **kulturowego** (np. wykształcenie).
+      - **Robert Putnam**: cecha wspólnoty politycznej (sieci, normy wzajemności, zaufanie); w książce *Samotna gra w kręgle* opisał zanik więzi i aktywności obywatelskiej w USA.
+
+  - id: wos-04-026
+    type: pairs
+    cke: IV.4
+    info: wos-04-025
+    difficulty: 2
+    prompt: Połącz rodzaj kapitału (wg Bourdieu) z przykładem.
+    pairs:
+      - ['ekonomiczny', 'pieniądze, mieszkanie, akcje']
+      - ['kulturowy', 'wykształcenie, oczytanie, znajomość języków']
+      - ['społeczny', 'sieć znajomych, którzy pomogą znaleźć pracę']
+
+  - id: wos-04-027
+    type: cloze
+    cke: IV.4
+    info: wos-04-025
+    difficulty: 2
+    text: 'Autorem książki *Samotna gra w kręgle* o zaniku kapitału społecznego w USA jest Robert [[Putnam]].'
+
+  - id: wos-04-028
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Kapitał wiążący i pomostowy
+    body: |-
+      Na podstawie koncepcji Putnama wyróżnia się m.in.:
+      - kapitał **wiążący** (spajający, *bonding*): silne, emocjonalne więzi wewnątrz grupy; wyklucza z relacji osoby spoza niej,
+      - kapitał **pomostowy** (*bridging*): rzeczowe, instrumentalne powiązania między różnymi grupami (rodzinami, grupami sąsiedzkimi, kręgami towarzyskimi); sprzyja komunikacji między grupami i działaniu na rzecz dobra wspólnego.
+
+      W Polsce badania CBOS wskazują na **silne zaufanie do rodziny** i **niski poziom zaufania** do ludzi w ogóle: większość badanych uważa, że w kontaktach z innymi trzeba być ostrożnym.
+
+  - id: wos-04-029
+    type: mcq
+    cke: IV.4
+    info: wos-04-028
+    difficulty: 2
+    question: Członkostwo w stowarzyszeniu skupiającym ludzi różnych zawodów, wyznań i poglądów buduje przede wszystkim kapitał
+    options:
+      - wiążący.
+      - pomostowy.
+      - ekonomiczny.
+      - kulturowy.
+    answer: 1
+    explanation: 'Powiązania między różnymi grupami to kapitał pomostowy; kapitał wiążący to silne więzi wewnątrz jednej grupy.'
+
+  - id: wos-04-030
+    type: tf
+    cke: IV.4
+    info: wos-04-028
+    difficulty: 2
+    statement: Badania społeczne w Polsce wskazują na wysoki poziom zaufania do obcych przy słabych więziach rodzinnych.
+    answer: false
+    explanation: 'Jest odwrotnie: zaufanie do rodziny jest bardzo wysokie, a do obcych niskie (badania CBOS: bardzo wysokie zaufanie do najbliższej rodziny, a większość uważa, że wobec ludzi trzeba być ostrożnym).'
+
+  - id: wos-04-031
+    type: card
+    cke: IV.4
+    difficulty: 2
+    title: Znaczenie kapitału społecznego
+    body: |-
+      Wysoki kapitał społeczny sprzyja:
+      - **gospodarce**: zaufanie obniża koszty zawierania i egzekwowania umów (koszty transakcyjne), ułatwia współpracę (F. Fukuyama),
+      - **sprawności demokracji i instytucji**: obywatele ufają sobie, angażują się i potrafią razem osiągać wspólne cele,
+      - **działaniu na rzecz dobra wspólnego** w społecznościach lokalnych.
+
+      Putnam (*Demokracja w działaniu*), badając regiony **Włoch**, wskazał, że samorządy działały sprawniej na północy, gdzie tradycje obywatelskie i zaufanie były silniejsze niż na południu.
+
+  - id: wos-04-032
+    type: mcq
+    cke: IV.4
+    info: wos-04-031
+    difficulty: 2
+    question: Dlaczego wysoki poziom zaufania społecznego sprzyja rozwojowi gospodarczemu?
+    options:
+      - bo zwiększa liczbę przepisów chroniących przedsiębiorców
+      - bo obniża koszty zawierania umów i kontroli, ułatwiając współpracę
+      - bo zastępuje potrzebę istnienia rynku
+      - bo zmniejsza liczbę organizacji pozarządowych
+    answer: 1
+    explanation: 'Gdy ludzie sobie ufają, łatwiej i taniej zawierają umowy i współpracują, co przyspiesza rozwój.'
+
+  - id: wos-04-033
+    type: tf
+    cke: IV.4
+    info: wos-04-031
+    difficulty: 3
+    statement: W badaniach włoskich regionów Robert Putnam wykazał, że samorządy działały sprawniej tam, gdzie tradycje obywatelskie i zaufanie były silniejsze.
+    answer: true
+    explanation: 'Putnam powiązał sprawność instytucji na północy Włoch z bogatszym kapitałem społecznym: zaufaniem, normami wzajemności i siecią zaangażowania obywatelskiego.'

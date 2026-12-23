@@ -1,0 +1,242 @@
+# WOS (rozszerzony), dział II: dobro wspólne.
+id: wos-dobro-wspolne
+subject: wos
+title: Dobro wspólne
+cke: II. Dobro wspólne
+order: 20
+items:
+  - id: wos-02-001
+    type: card
+    cke: II.1
+    difficulty: 2
+    title: Dobro wspólne (bonum commune)
+    body: |-
+      **Dobro wspólne** (łac. *bonum commune*) to dobro, które służy wszystkim członkom wspólnoty i z którego nikt nie powinien być wykluczony. Jest podstawą życia wspólnego.
+
+      W nauczaniu społecznym Kościoła (Sobór Watykański II) to **suma warunków życia społecznego**, dzięki którym zarówno grupy, jak i poszczególni ludzie mogą pełniej i łatwiej osiągać własną doskonałość.
+
+      Myśl ta sięga **Arystotelesa** (dobre ustroje służą dobru wspólnemu) i **Tomasza z Akwinu** (prawo ma służyć dobru wspólnemu).
+
+  - id: wos-02-002
+    type: mcq
+    cke: II.1
+    info: wos-02-001
+    difficulty: 2
+    question: Które określenie najlepiej oddaje pojęcie dobra wspólnego w nauczaniu społecznym Kościoła?
+    options:
+      - suma dochodów wszystkich obywateli państwa
+      - suma warunków życia społecznego, które pozwalają ludziom i grupom pełniej się rozwijać
+      - majątek należący do państwa i samorządów
+      - interes większości, który ma pierwszeństwo przed prawami mniejszości
+    answer: 1
+    explanation: 'Dobro wspólne to warunki rozwoju wszystkich (np. pokój, porządek prawny, edukacja), a nie suma dóbr materialnych ani wola większości.'
+
+  - id: wos-02-003
+    type: tf
+    cke: II.1
+    info: wos-02-001
+    difficulty: 2
+    statement: Według Arystotelesa ustroje poprawne różnią się od zwyrodniałych tym, że służą dobru wspólnemu, a nie tylko korzyści rządzących.
+    answer: true
+    explanation: 'Monarchia, arystokracja i politeja służą dobru wspólnemu; ich wypaczenia (tyrania, oligarchia, demokracja w złym sensie) służą interesowi rządzących.'
+
+  - id: wos-02-004
+    type: card
+    cke: II.1
+    difficulty: 1
+    title: Dobro wspólne różnych wspólnot
+    body: |-
+      Każda wspólnota ma swoje dobro wspólne:
+      - **rodzina**: dom, wzajemna troska, wychowanie dzieci,
+      - **wspólnota lokalna** (gmina): drogi, szkoły, czyste otoczenie, bezpieczeństwo,
+      - **naród**: język, kultura, pamięć historyczna,
+      - **państwo**: niepodległość, bezpieczeństwo, porządek prawny,
+      - **ludzkość**: pokój, czyste środowisko, klimat.
+
+      Konstytucja RP (art. 1): **Rzeczpospolita Polska jest dobrem wspólnym wszystkich obywateli**.
+
+  - id: wos-02-005
+    type: pairs
+    cke: II.1
+    info: wos-02-004
+    difficulty: 1
+    prompt: Połącz wspólnotę z przykładem jej dobra wspólnego.
+    pairs:
+      - ['rodzina', 'wychowanie dzieci i wzajemna troska']
+      - ['gmina', 'lokalne drogi i szkoły']
+      - ['naród', 'język i pamięć historyczna']
+      - ['ludzkość', 'pokój i stabilny klimat']
+
+  - id: wos-02-006
+    type: cloze
+    cke: II.1
+    info: wos-02-004
+    difficulty: 1
+    text: 'Art. 1 Konstytucji RP: „Rzeczpospolita Polska jest [[dobrem wspólnym]] wszystkich obywateli”.'
+
+  - id: wos-02-007
+    type: card
+    cke: II.2
+    difficulty: 2
+    title: Obowiązki jednostki wobec wspólnoty
+    body: |-
+      Z zasady dobra wspólnego wynika, że jednostka ma nie tylko prawa, lecz także **obowiązki wobec wspólnoty**, bo korzysta z dóbr, które wspólnota zapewnia.
+
+      Konstytucja RP wymienia obowiązki:
+      - **wierność Rzeczypospolitej i troskę o dobro wspólne** (obowiązek obywatela, art. 82),
+      - **przestrzeganie prawa** (art. 83),
+      - **ponoszenie ciężarów i świadczeń publicznych**, w tym podatków (art. 84),
+      - **obronę Ojczyzny** (obowiązek obywatela, art. 85),
+      - **dbałość o stan środowiska** (art. 86).
+
+  - id: wos-02-008
+    type: tf
+    cke: II.2
+    info: wos-02-007
+    difficulty: 2
+    statement: Konstytucja RP wymienia troskę o dobro wspólne jako obowiązek obywatela polskiego, obok wierności Rzeczypospolitej.
+    answer: true
+    explanation: 'Art. 82: obowiązkiem obywatela polskiego jest wierność Rzeczypospolitej Polskiej oraz troska o dobro wspólne.'
+
+  - id: wos-02-009
+    type: mcq
+    cke: II.2
+    info: wos-02-007
+    difficulty: 2
+    question: Który obowiązek Konstytucja RP nakłada wyłącznie na obywateli polskich, a nie na każdego?
+    options:
+      - przestrzeganie prawa Rzeczypospolitej
+      - ponoszenie ciężarów i świadczeń publicznych
+      - dbałość o stan środowiska
+      - obrona Ojczyzny
+    answer: 3
+    explanation: 'Obrona Ojczyzny (art. 85), podobnie jak wierność RP i troska o dobro wspólne (art. 82), to obowiązki obywatela. Przestrzegać prawa, płacić podatki i dbać o środowisko ma „każdy”.'
+
+  - id: wos-02-010
+    type: flashcard
+    cke: II.2
+    info: wos-02-007
+    difficulty: 1
+    front: Dlaczego z zasady dobra wspólnego wynikają obowiązki jednostki?
+    back: Jednostka korzysta z dóbr, które zapewnia wspólnota (bezpieczeństwo, prawo, infrastruktura), więc powinna przyczyniać się do ich utrzymania, np. przestrzegając prawa, płacąc podatki i broniąc Ojczyzny.
+
+  - id: wos-02-011
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Sprawiedliwość społeczna
+    body: |-
+      **Sprawiedliwość społeczna** to zasada, według której członkowie wspólnoty mają **sprawiedliwy udział w dobru wspólnym**: w jego tworzeniu (obowiązki) i w korzyściach (np. dostęp do edukacji, ochrony zdrowia, pomocy w trudnej sytuacji).
+
+      Arystoteles odróżniał sprawiedliwość **wymienną** (wyrównawczą: w stosunkach między jednostkami, np. zapłata za towar, zadośćuczynienie za szkodę) i **rozdzielczą** (podział dóbr wspólnoty według przyjętego kryterium; u Arystotelesa proporcjonalnie do zasług).
+
+      Konstytucja RP (art. 2): Polska jest demokratycznym państwem prawnym, **urzeczywistniającym zasady sprawiedliwości społecznej**.
+
+  - id: wos-02-012
+    type: mcq
+    cke: II.3
+    info: wos-02-011
+    difficulty: 2
+    question: Państwo przyznaje stypendia uczniom z rodzin o niskich dochodach. Jakiego rodzaju sprawiedliwość tu zastosowano?
+    options:
+      - wymienną
+      - rozdzielczą
+      - odwetową
+      - proceduralną
+    answer: 1
+    explanation: 'Podział dóbr wspólnoty według kryterium (tu: potrzeb) to sprawiedliwość rozdzielcza. Wymienna (wyrównawcza) dotyczy stosunków między jednostkami, np. zapłaty za towar.'
+
+  - id: wos-02-014
+    type: tf
+    cke: II.3
+    info: wos-02-011
+    difficulty: 2
+    statement: Sprawiedliwość społeczna oznacza, że każdy członek wspólnoty otrzymuje dokładnie tyle samo dóbr, niezależnie od potrzeb i wkładu.
+    answer: false
+    explanation: 'Sprawiedliwość społeczna dotyczy sprawiedliwego, a nie identycznego udziału w dobru wspólnym; podział może uwzględniać potrzeby i zasługi.'
+
+  - id: wos-02-015
+    type: card
+    cke: II.3
+    difficulty: 2
+    title: Kryteria sprawiedliwego podziału
+    body: |-
+      Dobra można dzielić według różnych zasad:
+      - **równości**: każdy dostaje tyle samo (np. jeden głos w wyborach),
+      - **potrzeb**: więcej dostaje ten, kto ma większe potrzeby (np. zasiłki, pomoc społeczna),
+      - **zasług**: więcej dostaje ten, kto więcej wnosi (np. wyższa płaca za trudniejszą pracę).
+
+  - id: wos-02-016
+    type: pairs
+    cke: II.3
+    info: wos-02-015
+    difficulty: 1
+    prompt: Połącz przykład z zasadą podziału dóbr.
+    pairs:
+      - ['każdy wyborca ma jeden głos', 'zasada równości']
+      - ['zasiłek dla rodziny w trudnej sytuacji materialnej', 'zasada potrzeb']
+      - ['premia dla najlepszego pracownika', 'zasada zasług']
+
+  - id: wos-02-017
+    type: card
+    cke: II.4
+    difficulty: 2
+    title: Indywidualizm i kolektywizm
+    body: |-
+      **Indywidualizm**: pierwszeństwo mają cele, prawa i autonomia **jednostki**; człowiek określa siebie jako „ja”, a więzi grupowe są luźniejsze i wybierane.
+
+      **Kolektywizm**: pierwszeństwo mają cele i harmonia **grupy** (rodziny, klanu, wspólnoty); człowiek określa siebie jako „my”, a lojalność wobec grupy jest silna i trwała.
+
+      Badania porównawcze kultur prowadził m.in. **Geert Hofstede**, dla którego indywidualizm i kolektywizm to jeden z wymiarów kultury.
+
+  - id: wos-02-018
+    type: tf
+    cke: II.4
+    info: wos-02-017
+    difficulty: 1
+    statement: W kulturze kolektywistycznej człowiek określa siebie przede wszystkim przez przynależność do grupy („my”).
+    answer: true
+    explanation: 'W kolektywizmie tożsamość jednostki wynika z przynależności do grupy, a cele grupy mają pierwszeństwo.'
+
+  - id: wos-02-019
+    type: cloze
+    cke: II.4
+    info: wos-02-017
+    difficulty: 2
+    text: 'Indywidualizm i kolektywizm to jeden z wymiarów kultury w badaniach holenderskiego psychologa [[Geerta Hofstedego|Hofstedego|Hofstede|Geert Hofstede]].'
+
+  - id: wos-02-020
+    type: card
+    cke: II.4
+    difficulty: 3
+    title: Przejawy indywidualizmu i kolektywizmu, zróżnicowanie świata
+    body: |-
+      Różnice widać m.in. w:
+      - **opisie siebie**: w kolektywizmie człowiek określa siebie głównie przez role i przynależność do grupy,
+      - **relacjach**: w kolektywizmie opierają się przede wszystkim na pokrewieństwie,
+      - **decyzjach o przyszłości dzieci** (edukacja, małżeństwo): w indywidualizmie podejmują je sami zainteresowani, w kolektywizmie decydują rodzice.
+
+      **Świat**: najwyższy wskaźnik indywidualizmu u Hofstedego mają kultury anglosaskie (USA, Australia, Wielka Brytania); bardziej kolektywistyczne są m.in. kultury Azji Wschodniej (Chiny, Korea, Wietnam) i Ameryki Łacińskiej (np. Gwatemala, Ekwador).
+
+  - id: wos-02-021
+    type: mcq
+    cke: II.4
+    info: wos-02-020
+    difficulty: 2
+    question: Który zestaw państw obejmuje kultury uważane w badaniach porównawczych za najbardziej indywidualistyczne?
+    options:
+      - Chiny, Korea Południowa, Wietnam
+      - USA, Wielka Brytania, Australia
+      - Gwatemala, Ekwador, Panama
+      - Chiny, Gwatemala, Wietnam
+    answer: 1
+    explanation: 'Najwyższy wskaźnik indywidualizmu u Hofstedego mają kultury anglosaskie (USA, Australia, Wielka Brytania). Kultury Azji Wschodniej i Ameryki Łacińskiej są bardziej kolektywistyczne.'
+
+  - id: wos-02-023
+    type: tf
+    cke: II.4
+    info: wos-02-020
+    difficulty: 2
+    statement: W kulturach kolektywistycznych o edukacji i małżeństwie dzieci często decydują rodzice.
+    answer: true
+    explanation: 'W kolektywizmie ważniejsza jest grupa, więc o przyszłości dzieci decydują rodzice. W indywidualizmie takie decyzje podejmują sami zainteresowani.'

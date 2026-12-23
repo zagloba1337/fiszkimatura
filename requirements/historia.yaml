@@ -1,0 +1,953 @@
+# Wymagania szczegółowe z historii (liceum), zakres podstawowy ORAZ rozszerzony, przepisane z podstawy
+# programowej w brzmieniu rozporządzenia MEN z 28 czerwca 2024 r. (Dz.U. 2024 poz. 1019), załącznik nr 1,
+# s. 148–170 („Treści nauczania – wymagania szczegółowe”, 59 działów I–LIX; tak liczy też sama podstawa).
+# Bez zmian w brzmieniu poza usunięciem podziałów stron i łamań wierszy (przeniesienia „Środkowo-/-Wschodniej”
+# złożone w jeden wyraz); średnik kończący punkt zamieniono na kropkę; na początku dopisano „Uczeń”.
+# Numeracja: P.<dział>.<nr> = kolumna ZAKRES PODSTAWOWY (np. P.II.1), <dział>.<nr> = kolumna ZAKRES
+# ROZSZERZONY, czyli punkty po „spełnia wymagania określone dla zakresu podstawowego, a ponadto:” (np. II.1).
+# Punkt rozszerzony nie zastępuje podstawowego: na zakresie rozszerzonym obowiązują oba.
+# Działy bez własnych punktów rozszerzonych (tylko „spełnia wymagania określone dla zakresu podstawowego.”):
+# I, XV, XIX. Punkty nienumerowane w źródle (jedyny punkt w kolumnie) dostały nr 1: XX.1, XXI.1 (rozszerzone,
+# „a ponadto charakteryzuje…”, „a ponadto ocenia…”) oraz P.XLIV.1 (podstawowy).
+# P.XLVIII.7 ma w źródle wyliczenie a)–c) w treści punktu; zostawiono je w jednym punkcie.
+# Uwagi z Informatora CKE (Informator o egzaminie maturalnym z historii w LO od roku szkolnego 2025/2026,
+# CKE 2024):
+#  - historię zdaje się „wyłącznie jako przedmiot dodatkowy na poziomie rozszerzonym” (180 minut, 60 pkt);
+#  - egzamin sprawdza wymagania „określone w podstawie programowej” (załącznik nr 1 do rozporządzenia
+#    z 2024 r.), ogólne i szczegółowe; przykładowe zadania powołują się zarówno na „Poziom podstawowy”, jak
+#    i „Poziom rozszerzony”, więc na maturze obowiązują punkty P. i rozszerzone;
+#  - Informator nie wyłącza z egzaminu żadnego punktu; w podstawie nie ma przypisów o wyłączeniu z matury.
+# Nie przepisano „Celów kształcenia – wymagań ogólnych” ani „Warunków i sposobu realizacji”.
+subject: historia
+source: 'Rozporządzenie Ministra Edukacji z dnia 28 czerwca 2024 r. zmieniające rozporządzenie w sprawie podstawy programowej kształcenia ogólnego dla liceum ogólnokształcącego, technikum oraz branżowej szkoły II stopnia (Dz.U. 2024 poz. 1019), załącznik nr 1: HISTORIA, zakres podstawowy i rozszerzony, treści nauczania – wymagania szczegółowe; Informator o egzaminie maturalnym z historii w liceum ogólnokształcącym od roku szkolnego 2025/2026 oraz w technikum od roku szkolnego 2026/2027, CKE, Warszawa 2024. https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001019 ; https://eli.gov.pl/eli/DU/2024/1019/ogl ; https://cke.gov.pl/egzamin-maturalny/egzamin-maturalny-w-formule-2023/informatory/'
+requirements:
+
+  # I. Historia jako nauka.
+  - id: P.I.1
+    text: 'Uczeń definiuje podstawowe pojęcia (prehistoria, historia, historiografia, źródło historyczne).'
+  - id: P.I.2
+    text: 'Uczeń przedstawia periodyzację dziejów powszechnych i ojczystych.'
+
+  # II. Pradzieje i historia starożytnego Wschodu.
+  - id: P.II.1
+    text: 'Uczeń wymienia najważniejsze cywilizacje starożytnego Bliskiego Wschodu (Sumerowie, Babilon, Egipt, Persja) oraz przedstawia ich wkład w kulturowe dziedzictwo ludzkości.'
+  - id: P.II.2
+    text: 'Uczeń omawia najważniejsze etapy w starożytnych dziejach narodu żydowskiego.'
+  - id: II.1
+    text: 'Uczeń wyjaśnia konsekwencje wprowadzenia rolnictwa, hodowli i przejścia do osiadłego trybu życia.'
+  - id: II.2
+    text: 'Uczeń charakteryzuje organizację państw i strukturę społeczeństw w cywilizacjach starożytnego Dalekiego Wschodu.'
+
+  # III. Świat starożytnych Greków.
+  - id: P.III.1
+    text: 'Uczeń porównuje organizację społeczeństw Aten i Sparty oraz formy ustrojowe greckich poleis.'
+  - id: P.III.2
+    text: 'Uczeń charakteryzuje kulturowe i polityczne konsekwencje wojen grecko-perskich oraz podbojów Aleksandra Macedońskiego.'
+  - id: P.III.3
+    text: 'Uczeń rozpoznaje osiągnięcia kulturowe starożytnych Greków w dziedzinie filozofii, teorii społecznych, literatury i sztuki, ze szczególnym uwzględnieniem ich wkładu w kulturę europejską.'
+  - id: III.1
+    text: 'Uczeń porównuje geograficzne uwarunkowania narodzin cywilizacji starożytnego Wschodu i starożytnej Grecji.'
+  - id: III.2
+    text: 'Uczeń charakteryzuje kolonizację grecką w basenie Morza Śródziemnego i Czarnego w odniesieniu do zasięgu oraz konsekwencji kulturowych, politycznych i gospodarczych.'
+  - id: III.3
+    text: 'Uczeń ocenia funkcjonowanie demokracji w Atenach czasów Peryklesa.'
+  - id: III.4
+    text: 'Uczeń wyjaśnia specyfikę kultury hellenistycznej oraz charakteryzuje założenia edukacji klasycznej i ideał paidei.'
+
+  # IV. Społeczeństwo, życie polityczne i kultura starożytnego Rzymu.
+  - id: P.IV.1
+    text: 'Uczeń charakteryzuje przemiany ustrojowe i społeczne (w tym problem niewolnictwa) w państwie rzymskim doby republiki oraz cesarstwa, z uwzględnieniem roli Juliusza Cezara i Oktawiana Augusta.'
+  - id: P.IV.2
+    text: 'Uczeń omawia kierunki i charakter ekspansji rzymskiej; wyjaśnia pojęcie imperium.'
+  - id: P.IV.3
+    text: 'Uczeń wyjaśnia genezę chrześcijaństwa i zmiany sytuacji chrześcijan w państwie rzymskim.'
+  - id: P.IV.4
+    text: 'Uczeń charakteryzuje kulturowe znaczenie chrześcijaństwa.'
+  - id: P.IV.5
+    text: 'Uczeń wyjaśnia wewnętrzne i zewnętrzne przyczyny upadku imperium rzymskiego i cesarstwa zachodniorzymskiego.'
+  - id: P.IV.6
+    text: 'Uczeń rozpoznaje osiągnięcia kulturowe starożytnych Rzymian i ich wkład w kulturę europejską.'
+  - id: IV.1
+    text: 'Uczeń omawia początki Rzymu.'
+  - id: IV.2
+    text: 'Uczeń wyjaśnia przyczyny kryzysu i upadku republiki rzymskiej.'
+  - id: IV.3
+    text: 'Uczeń charakteryzuje etapy ekspansji rzymskiej.'
+  - id: IV.4
+    text: 'Uczeń wyjaśnia pojęcia obywatela i obywatelstwa w polis ateńskiej i republikańskim Rzymie oraz wyjaśnia recepcję antycznego pojęcia obywatela w późniejszych epokach.'
+
+  # V. Bizancjum i świat islamu.
+  - id: P.V.1
+    text: 'Uczeń lokalizuje w czasie i przestrzeni cesarstwo bizantyjskie i charakteryzuje jego osiągnięcia w zakresie kultury.'
+  - id: P.V.2
+    text: 'Uczeń wyjaśnia genezę islamu i charakteryzuje główne zasady tej religii.'
+  - id: P.V.3
+    text: 'Uczeń przedstawia charakter i główne kierunki ekspansji arabskiej.'
+  - id: P.V.4
+    text: 'Uczeń opisuje charakterystyczne cechy kultury arabskiej.'
+  - id: V.1
+    text: 'Uczeń charakteryzuje etapy ekspansji Arabów i ocenia ich politykę wobec ludności podbitej.'
+  - id: V.2
+    text: 'Uczeń wyjaśnia wzajemne wpływy cywilizacji islamskiej, łacińskiej i bizantyjskiej.'
+
+  # VI. Europa wczesnego średniowiecza.
+  - id: P.VI.1
+    text: 'Uczeń opisuje zasięg terytorialny, organizację władzy, gospodarkę i kulturę państwa Franków, ze szczególnym uwzględnieniem polityki Karola Wielkiego.'
+  - id: P.VI.2
+    text: 'Uczeń charakteryzuje ideę odnowienia cesarstwa rzymskiego na przykładzie jej realizacji przez państwo Karolingów oraz Ottonów.'
+  - id: P.VI.3
+    text: 'Uczeń opisuje proces tworzenia się państw w Europie, z uwzględnieniem ich chrystianizacji.'
+  - id: VI.1
+    text: 'Uczeń charakteryzuje Słowiańszczyznę we wczesnym średniowieczu.'
+  - id: VI.2
+    text: 'Uczeń opisuje proces powstawania pierwszych państw w Europie Środkowo-Wschodniej.'
+  - id: VI.3
+    text: 'Uczeń ocenia znaczenie renesansu karolińskiego dla rozwoju kultury europejskiej.'
+
+  # VII. Europa w okresie krucjat.
+  - id: P.VII.1
+    text: 'Uczeń wyjaśnia przyczyny rywalizacji papiestwa z cesarstwem o przewodnictwo w christianitas.'
+  - id: P.VII.2
+    text: 'Uczeń charakteryzuje uwarunkowania wypraw krzyżowych do Ziemi Świętej oraz przedstawia ich skutki.'
+  - id: VII.1
+    text: 'Uczeń charakteryzuje istotę i przebieg reformy Kościoła w X i XI w. (reformy gregoriańskie).'
+  - id: VII.2
+    text: 'Uczeń wyjaśnia związek między reformami gregoriańskimi a powstaniem etosu rycerskiego i ruchem krucjatowym.'
+  - id: VII.3
+    text: 'Uczeń charakteryzuje i ocenia rolę zakonów w średniowiecznej Europie.'
+  - id: VII.4
+    text: 'Uczeń charakteryzuje uwarunkowania rekonkwisty i przedstawia jej skutki.'
+
+  # VIII. Gospodarcze i społeczne realia średniowiecznej Europy.
+  - id: P.VIII.1
+    text: 'Uczeń charakteryzuje funkcjonowanie władzy, struktur społecznych i gospodarki w systemie feudalnym.'
+  - id: P.VIII.2
+    text: 'Uczeń opisuje charakterystyczne przejawy ożywienia społeczno-gospodarczego w Europie XI–XIII w.'
+  - id: VIII.1
+    text: 'Uczeń opisuje formy produkcji i handlu w średniowieczu.'
+  - id: VIII.2
+    text: 'Uczeń charakteryzuje genezę, rozwój i rolę średniowiecznych miast, z uwzględnieniem miejskich republik kupieckich.'
+  - id: VIII.3
+    text: 'Uczeń wyjaśnia rolę zmian klimatycznych dla przemian gospodarczych w średniowiecznej Europie.'
+
+  # IX. Polska w okresie wczesnopiastowskim.
+  - id: P.IX.1
+    text: 'Uczeń wyjaśnia uwarunkowania powstania państwa polskiego i jego chrystianizacji, z uwzględnieniem roli Mieszka I i Bolesława Chrobrego.'
+  - id: P.IX.2
+    text: 'Uczeń wyjaśnia znaczenie organizacji kościelnej dla funkcjonowania państwa wczesnopiastowskiego.'
+  - id: P.IX.3
+    text: 'Uczeń opisuje zmiany terytorialne państwa polskiego w X–XII w.'
+  - id: IX.1
+    text: 'Uczeń charakteryzuje organizację państwa wczesnopiastowskiego.'
+  - id: IX.2
+    text: 'Uczeń dokonuje bilansu panowania władców piastowskich (do 1138 r.).'
+
+  # X. Polska w okresie rozbicia dzielnicowego.
+  - id: P.X.1
+    text: 'Uczeń wyjaśnia przyczyny polityczne i społeczno-gospodarcze oraz następstwa rozbicia dzielnicowego.'
+  - id: P.X.2
+    text: 'Uczeń opisuje przemiany społeczno-gospodarcze na ziemiach polskich oraz ocenia społeczno-kulturowe skutki kolonizacji na prawie niemieckim.'
+  - id: P.X.3
+    text: 'Uczeń charakteryzuje proces przezwyciężenia rozbicia politycznego ziem polskich ze wskazaniem na rolę władców i Kościoła.'
+  - id: X.1
+    text: 'Uczeń charakteryzuje przebieg walk o tron senioralny w kontekście postanowień tzw. testamentu Bolesława Krzywoustego.'
+  - id: X.2
+    text: 'Uczeń przedstawia zagrożenia zewnętrzne (Marchia Brandenburska, zakon krzyżacki, Mongołowie).'
+  - id: X.3
+    text: 'Uczeń charakteryzuje zasady kolonizacji na prawie niemieckim.'
+  - id: X.4
+    text: 'Uczeń charakteryzuje proces formowania się społeczeństwa stanowego w Polsce.'
+
+  # XI. Europa późnego średniowiecza.
+  - id: P.XI.1
+    text: 'Uczeń charakteryzuje przemiany społeczne i gospodarcze w Europie w późnym średniowieczu.'
+  - id: P.XI.2
+    text: 'Uczeń charakteryzuje następstwa upadku cesarstwa bizantyjskiego i ekspansji tureckiej dla Europy.'
+  - id: XI.1
+    text: 'Uczeń wyjaśnia przyczyny kryzysu idei władzy uniwersalnej w Europie późnego średniowiecza.'
+  - id: XI.2
+    text: 'Uczeń charakteryzuje kryzysy religijne, polityczne, społeczne i zdrowotne (czarna śmierć) późnego średniowiecza.'
+  - id: XI.3
+    text: 'Uczeń wyjaśnia proces powstawania monarchii stanowych w Europie.'
+
+  # XII. Polska w XIV i XV w.
+  - id: P.XII.1
+    text: 'Uczeń opisuje proces zjednoczeniowy i zmiany terytorialne państwa polskiego w XIV i XV w.'
+  - id: P.XII.2
+    text: 'Uczeń charakteryzuje rozwój monarchii stanowej w Polsce, uwzględniając strukturę społeczeństwa polskiego w późnym średniowieczu i rozwój przywilejów szlacheckich.'
+  - id: P.XII.3
+    text: 'Uczeń wyjaśnia międzynarodowe i wewnętrzne uwarunkowania związków Polski z Węgrami i Litwą w XIV i XV w.'
+  - id: P.XII.4
+    text: 'Uczeń charakteryzuje i ocenia stosunki polsko-krzyżackie na płaszczyźnie politycznej, gospodarczej i kulturowej.'
+  - id: XII.1
+    text: 'Uczeń ocenia znaczenie unii polsko-litewskiej z perspektywy obu narodów.'
+  - id: XII.2
+    text: 'Uczeń rozpoznaje polityczne i kulturowe znaczenie ekspansji wschodniej podjętej w okresie panowania ostatniego Piasta na polskim tronie.'
+  - id: XII.3
+    text: 'Uczeń wyjaśnia wpływ rozwoju przywilejów szlacheckich na sytuację gospodarczą państwa oraz utrwalenie unii polsko-litewskiej.'
+  - id: XII.4
+    text: 'Uczeń charakteryzuje i wyjaśnia znaczenie polskiej szkoły prawa międzynarodowego z XV w.'
+  - id: XII.5
+    text: 'Uczeń dokonuje bilansu panowania władców panujących w Polsce w XIV i XV w.'
+  - id: XII.6
+    text: 'Uczeń ocenia politykę dynastyczną Jagiellonów w XV w.'
+
+  # XIII. Kultura średniowiecza.
+  - id: P.XIII.1
+    text: 'Uczeń wyjaśnia uniwersalny charakter kultury zachodniego średniowiecza, wskazując na wyjątkową rolę chrześcijaństwa (christianitas, łacina, etos rycerski i sztuka).'
+  - id: P.XIII.2
+    text: 'Uczeń rozpoznaje dokonania okresu średniowiecza w dziedzinie kultury, z uwzględnieniem dorobku polskiego średniowiecza.'
+  - id: P.XIII.3
+    text: 'Uczeń określa znaczenie chrześcijaństwa w obrządku łacińskim dla rozwoju kultury polskiej.'
+  - id: P.XIII.4
+    text: 'Uczeń charakteryzuje sztukę romańską i gotycką w odniesieniu do swojego regionu.'
+  - id: XIII.1
+    text: 'Uczeń opisuje rolę uniwersytetów i ich organizację oraz wyjaśnia przyczyny trwałości idei uniwersyteckiej.'
+  - id: XIII.2
+    text: 'Uczeń charakteryzuje znaczenie scholastyki dla rozwoju teologii, filozofii i nauk przyrodniczych.'
+  - id: XIII.3
+    text: 'Uczeń charakteryzuje przemiany życia religijnego w okresie średniowiecza, w tym rolę franciszkanów i dominikanów.'
+
+  # XIV. Odkrycia geograficzne i europejski kolonializm doby nowożytnej.
+  - id: P.XIV.1
+    text: 'Uczeń charakteryzuje przyczyny, przebieg i skutki wypraw odkrywczych.'
+  - id: P.XIV.2
+    text: 'Uczeń wyjaśnia wpływ wielkich odkryć geograficznych na społeczeństwo, gospodarkę i kulturę Europy oraz obszarów pozaeuropejskich.'
+  - id: XIV.1
+    text: 'Uczeń charakteryzuje cywilizacje prekolumbijskie.'
+  - id: XIV.2
+    text: 'Uczeń przedstawia proces rozrostu posiadłości kolonialnych państw europejskich w XVI–XVIII w.'
+
+  # XV. Czasy renesansu.
+  - id: P.XV.1
+    text: 'Uczeń charakteryzuje główne prądy ideowe epoki.'
+  - id: P.XV.2
+    text: 'Uczeń rozpoznaje dokonania twórców renesansowych w dziedzinie kultury.'
+  - id: P.XV.3
+    text: 'Uczeń charakteryzuje sztukę renesansową w odniesieniu do swojego regionu.'
+
+  # XVI. Reformacja i jej skutki.
+  - id: P.XVI.1
+    text: 'Uczeń wyjaśnia religijne, polityczne, gospodarcze, społeczne, kulturowe uwarunkowania i następstwa reformacji, opisując jej główne nurty i postaci.'
+  - id: P.XVI.2
+    text: 'Uczeń wyjaśnia rolę soboru trydenckiego i opisuje różne aspekty reformy Kościoła katolickiego.'
+  - id: P.XVI.3
+    text: 'Uczeń opisuje mapę wyznaniową Europy w XVI w. i miejsce Rzeczypospolitej na niej.'
+  - id: XVI.1
+    text: 'Uczeń porównuje główne zasady luteranizmu, kalwinizmu, anglikanizmu.'
+  - id: XVI.2
+    text: 'Uczeń ocenia reformę katolicką oraz kontrreformacyjne działania Kościoła katolickiego, ze szczególnym uwzględnieniem roli jezuitów.'
+  - id: XVI.3
+    text: 'Uczeń wyjaśnia wpływ reformacji i kontrreformacji na kulturę.'
+  - id: XVI.4
+    text: 'Uczeń charakteryzuje najważniejsze wojny religijne.'
+
+  # XVII. Europa w XVI i XVII w.
+  - id: P.XVII.1
+    text: 'Uczeń wyjaśnia znaczenie wojny trzydziestoletniej.'
+  - id: P.XVII.2
+    text: 'Uczeń porównuje ewolucję ustroju Francji i Anglii w XVII w.'
+  - id: P.XVII.3
+    text: 'Uczeń opisuje przemiany w kulturze europejskiej w XVII w.'
+  - id: XVII.1
+    text: 'Uczeń opisuje proces kształtowania się państwa moskiewskiego/rosyjskiego w XVI i XVII w.'
+  - id: XVII.2
+    text: 'Uczeń charakteryzuje konflikty polityczne w Europie, w uwzględnieniem ekspansji tureckiej i charakteru wojny trzydziestoletniej.'
+  - id: XVII.3
+    text: 'Uczeń charakteryzuje przemiany kapitalistyczne w życiu gospodarczym Europy Zachodniej XVI i XVII w.'
+  - id: XVII.4
+    text: 'Uczeń wyjaśnia rolę zmian klimatycznych („mała epoka lodowcowa”) dla procesów gospodarczych w Europie.'
+  - id: XVII.5
+    text: 'Uczeń charakteryzuje sztukę barokową.'
+
+  # XVIII. Państwo polsko-litewskie w czasach ostatnich Jagiellonów.
+  - id: P.XVIII.1
+    text: 'Uczeń opisuje zmiany terytorialne państwa polsko-litewskiego i charakteryzuje jego stosunki z sąsiadami w XVI w.'
+  - id: P.XVIII.2
+    text: 'Uczeń ocenia funkcjonowanie najważniejszych instytucji życia politycznego w XVI-wiecznej Polsce.'
+  - id: P.XVIII.3
+    text: 'Uczeń omawia polską specyfikę w zakresie rozwiązań ustrojowych, struktury społecznej i modelu życia gospodarczego (gospodarka folwarczno-pańszczyźniana) na tle europejskim.'
+  - id: P.XVIII.4
+    text: 'Uczeń przedstawia sytuację wyznaniową na ziemiach państwa polsko-litewskiego w XVI w.'
+  - id: XVIII.1
+    text: 'Uczeń ocenia rozwiązanie problemu państw zakonnych w Prusach i Inflantach.'
+  - id: XVIII.2
+    text: 'Uczeń wyjaśnia program „zbierania ziem ruskich” i koncepcję „Trzeciego Rzymu” w polityce moskiewskiej w kontekście obecności Rzeczypospolitej na ziemiach litewsko-ruskich.'
+  - id: XVIII.3
+    text: 'Uczeń charakteryzuje ruch egzekucyjny szlachty i ocenia jego znaczenie dla rozwoju parlamentaryzmu w państwie polsko-litewskim.'
+  - id: XVIII.4
+    text: 'Uczeń charakteryzuje główne nurty reformacji w państwie polsko-litewskim.'
+
+  # XIX. Powstanie Rzeczypospolitej Obojga Narodów.
+  - id: P.XIX.1
+    text: 'Uczeń wyjaśnia przyczyny, okoliczności i następstwa zawarcia unii realnej między Koroną a Litwą.'
+  - id: P.XIX.2
+    text: 'Uczeń charakteryzuje ustrój Rzeczypospolitej Obojga Narodów w świetle postanowień unii lubelskiej.'
+  - id: P.XIX.3
+    text: 'Uczeń opisuje strukturę terytorialną i ludnościową Rzeczypospolitej Obojga Narodów.'
+  - id: P.XIX.4
+    text: 'Uczeń wyjaśnia prawne i kulturowe podstawy tolerancji religijnej na ziemiach Rzeczypospolitej Obojga Narodów w XVI w.'
+
+  # XX. Pierwsze wolne elekcje i ich następstwa.
+  - id: P.XX.1
+    text: 'Uczeń opisuje okoliczności, zasady, przebieg i następstwa pierwszych wolnych elekcji, uwzględniając artykuły henrykowskie i pacta conventa.'
+  - id: P.XX.2
+    text: 'Uczeń charakteryzuje działania Stefana Batorego w zakresie polityki wewnętrznej i zagranicznej.'
+  - id: XX.1
+    text: 'Uczeń charakteryzuje sytuację wewnętrzną i międzynarodową Rzeczypospolitej na początku panowania Zygmunta III Wazy.'
+
+  # XXI. Renesans w Polsce.
+  - id: P.XXI.1
+    text: 'Uczeń charakteryzuje i ocenia dorobek polskiej myśli politycznej doby renesansu.'
+  - id: P.XXI.2
+    text: 'Uczeń rozpoznaje dokonania twórców polskiego odrodzenia w dziedzinie kultury w odniesieniu do swojego regionu.'
+  - id: XXI.1
+    text: 'Uczeń ocenia wpływ reformacji i kontrreformacji na rozwój kultury w Rzeczypospolitej Obojga Narodów.'
+
+  # XXII. Polityka wewnętrzna i zagraniczna Rzeczypospolitej Obojga Narodów w XVII w.
+  - id: P.XXII.1
+    text: 'Uczeń omawia konflikty wewnętrzne i zewnętrzne Rzeczypospolitej Obojga Narodów w XVII w.'
+  - id: P.XXII.2
+    text: 'Uczeń ocenia znaczenie bitwy pod Wiedniem dla losów Rzeczypospolitej Obojga Narodów i Europy.'
+  - id: P.XXII.3
+    text: 'Uczeń charakteryzuje zmiany granic Rzeczypospolitej Obojga Narodów w XVII w.'
+  - id: XXII.1
+    text: 'Uczeń przedstawia przebieg wojen toczonych przez Rzeczpospolitą Obojga Narodów w XVII w., z uwzględnieniem roli wybitnych dowódców i polityków, w tym: Stanisława Żółkiewskiego, Jana Karola Chodkiewicza, Stefana Czarnieckiego i Jana III Sobieskiego.'
+  - id: XXII.2
+    text: 'Uczeń wyjaśnia okoliczności powstania i treść sarmackiej idei „przedmurza chrześcijaństwa”.'
+
+  # XXIII. Ustrój, społeczeństwo i kultura Rzeczypospolitej Obojga Narodów w XVII w.
+  - id: P.XXIII.1
+    text: 'Uczeń opisuje proces oligarchizacji życia politycznego Rzeczypospolitej Obojga Narodów, uwzględniając wpływy obce, liberum veto i rokosze.'
+  - id: P.XXIII.2
+    text: 'Uczeń wyjaśnia przyczyny kryzysów wewnętrznych oraz załamania gospodarczego Rzeczypospolitej Obojga Narodów w XVII w.'
+  - id: P.XXIII.3
+    text: 'Uczeń rozpoznaje dokonania twórców epoki baroku powstałe na terytorium Rzeczypospolitej Obojga Narodów.'
+  - id: XXIII.1
+    text: 'Uczeń charakteryzuje udział poszczególnych stanów w życiu gospodarczym Rzeczypospolitej Obojga Narodów.'
+  - id: XXIII.2
+    text: 'Uczeń opisuje i ocenia projekty wzmocnienia władzy królewskiej w Rzeczypospolitej Obojga Narodów.'
+  - id: XXIII.3
+    text: 'Uczeń charakteryzuje sarmatyzm.'
+  - id: XXIII.4
+    text: 'Uczeń charakteryzuje atrakcyjność kulturową Rzeczypospolitej dla ościennych narodów w XVII w.'
+
+  # XXIV. Europa w dobie oświecenia.
+  - id: P.XXIV.1
+    text: 'Uczeń charakteryzuje postęp techniczny i przemiany kapitalistyczne w Europie Zachodniej.'
+  - id: P.XXIV.2
+    text: 'Uczeń wyjaśnia główne idee oświecenia i rozpoznaje dokonania epoki w dziedzinie kultury.'
+  - id: P.XXIV.3
+    text: 'Uczeń charakteryzuje procesy modernizacyjne w państwach sąsiadujących z Rzecząpospolitą Obojga Narodów.'
+  - id: XXIV.1
+    text: 'Uczeń opisuje rozwój parlamentaryzmu i rewolucję przemysłową w Anglii.'
+  - id: XXIV.2
+    text: 'Uczeń charakteryzuje sztukę klasycystyczną.'
+  - id: XXIV.3
+    text: 'Uczeń charakteryzuje najważniejsze konflikty polityczne w Europie i na świecie w XVIII w.'
+
+  # XXV. Rewolucje XVIII w.
+  - id: P.XXV.1
+    text: 'Uczeń wyjaśnia genezę i skutki rewolucji amerykańskiej.'
+  - id: P.XXV.2
+    text: 'Uczeń charakteryzuje ustrój Stanów Zjednoczonych Ameryki w świetle założeń konstytucji amerykańskiej.'
+  - id: P.XXV.3
+    text: 'Uczeń wyjaśnia przyczyny i opisuje skutki rewolucji francuskiej.'
+  - id: P.XXV.4
+    text: 'Uczeń przedstawia wkład Polaków w walkę o niepodległość Stanów Zjednoczonych Ameryki.'
+  - id: XXV.1
+    text: 'Uczeń przedstawia etapy rewolucji francuskiej prowadzące do jej radykalizacji, z uwzględnieniem przyczyn i przebiegu wojny w Wandei.'
+  - id: XXV.2
+    text: 'Uczeń ocenia znaczenie amerykańskiej wojny o niepodległość i rewolucji francuskiej z perspektywy politycznej, gospodarczej i społecznej.'
+
+  # XXVI. Rzeczpospolita w XVIII w. (od czasów saskich do Konstytucji 3 maja).
+  - id: P.XXVI.1
+    text: 'Uczeń opisuje i ocenia sytuację wewnętrzną oraz międzynarodową Rzeczypospolitej w czasach saskich.'
+  - id: P.XXVI.2
+    text: 'Uczeń charakteryzuje politykę Rosji, Prus i Austrii wobec Rzeczypospolitej ze wskazaniem przejawów osłabienia suwerenności państwa polskiego.'
+  - id: P.XXVI.3
+    text: 'Uczeń przedstawia reformy z pierwszych lat panowania Stanisława Augusta.'
+  - id: P.XXVI.4
+    text: 'Uczeń wyjaśnia przyczyny i przedstawia zasięg terytorialny pierwszego rozbioru Rzeczypospolitej.'
+  - id: P.XXVI.5
+    text: 'Uczeń wyjaśnia okoliczności zwołania Sejmu Wielkiego i przedstawia jego reformy, ze szczególnym uwzględnieniem postanowień Konstytucji 3 maja.'
+  - id: XXVI.1
+    text: 'Uczeń charakteryzuje i ocenia projekty naprawy Rzeczypospolitej w I połowie XVIII w.'
+  - id: XXVI.2
+    text: 'Uczeń wyjaśnia znaczenie konfederacji barskiej.'
+  - id: XXVI.3
+    text: 'Uczeń charakteryzuje położenie międzynarodowe i sytuację wewnętrzną Rzeczypospolitej po pierwszym rozbiorze.'
+  - id: XXVI.4
+    text: 'Uczeń porównuje polskie rozwiązania konstytucyjne z amerykańskimi i francuskimi.'
+
+  # XXVII. Upadek Rzeczypospolitej (wojna z Rosją i powstanie kościuszkowskie).
+  - id: P.XXVII.1
+    text: 'Uczeń wyjaśnia wpływ konfederacji targowickiej na wybuch wojny z Rosją.'
+  - id: P.XXVII.2
+    text: 'Uczeń charakteryzuje przebieg powstania kościuszkowskiego, z uwzględnieniem roli jego przywódców.'
+  - id: P.XXVII.3
+    text: 'Uczeń opisuje zasięg terytorialny drugiego i trzeciego rozbioru Rzeczypospolitej.'
+  - id: P.XXVII.4
+    text: 'Uczeń przedstawia przyczyny upadku Rzeczypospolitej w XVIII w.'
+  - id: XXVII.1
+    text: 'Uczeń przedstawia przebieg wojny w obronie Konstytucji 3 maja.'
+  - id: XXVII.2
+    text: 'Uczeń ocenia rolę Tadeusza Kościuszki w walce o zachowanie niepodległości Polski oraz jako bohatera walki „za naszą i waszą wolność”.'
+  - id: XXVII.3
+    text: 'Uczeń charakteryzuje wewnętrzne i zewnętrzne przyczyny upadku Rzeczypospolitej w XVIII w.'
+  - id: XXVII.4
+    text: 'Uczeń charakteryzuje skutki upadku Rzeczypospolitej dla Europy.'
+
+  # XXVIII. Kultura doby oświecenia w Rzeczypospolitej.
+  - id: P.XXVIII.1
+    text: 'Uczeń rozpoznaje dokonania polskiego oświecenia w dziedzinie kultury w odniesieniu do swojego regionu.'
+  - id: P.XXVIII.2
+    text: 'Uczeń omawia rolę instytucji oświeceniowych (Komisja Edukacji Narodowej, Biblioteka Załuskich).'
+  - id: XXVIII.1
+    text: 'Uczeń wyjaśnia specyfikę oświecenia polskiego na tle europejskim.'
+  - id: XXVIII.2
+    text: 'Uczeń omawia rolę Stanisława Augusta jako mecenasa sztuki.'
+
+  # XXIX. Epoka napoleońska.
+  - id: P.XXIX.1
+    text: 'Uczeń charakteryzuje walkę Francji o dominację w Europie.'
+  - id: P.XXIX.2
+    text: 'Uczeń przedstawia przykłady zaangażowania się Polaków po stronie Napoleona, z uwzględnieniem Legionów Polskich we Włoszech.'
+  - id: P.XXIX.3
+    text: 'Uczeń charakteryzuje genezę, ustrój i dzieje Księstwa Warszawskiego.'
+  - id: P.XXIX.4
+    text: 'Uczeń ocenia znaczenie epoki napoleońskiej dla losów Francji i Europy.'
+  - id: XXIX.1
+    text: 'Uczeń wyjaśnia istotę systemu napoleońskiego w Europie.'
+  - id: XXIX.2
+    text: 'Uczeń przedstawia sukcesy i porażki wewnętrznej polityki Napoleona.'
+  - id: XXIX.3
+    text: 'Uczeń ocenia stosunek Napoleona do sprawy polskiej.'
+
+  # XXX. Europa i świat po kongresie wiedeńskim.
+  - id: P.XXX.1
+    text: 'Uczeń przedstawia decyzje kongresu wiedeńskiego w odniesieniu do Europy i świata, z uwzględnieniem podziału ziem polskich.'
+  - id: P.XXX.2
+    text: 'Uczeń przedstawia przebieg rewolucji przemysłowej oraz wskazuje jej najważniejsze konsekwencje społeczno-gospodarcze.'
+  - id: P.XXX.3
+    text: 'Uczeń omawia najważniejsze prądy kulturowe oraz nurty ideowe w I połowie XIX w.'
+  - id: P.XXX.4
+    text: 'Uczeń wyjaśnia genezę i skutki Wiosny Ludów.'
+  - id: P.XXX.5
+    text: 'Uczeń wyjaśnia znaczenie wojny krymskiej.'
+  - id: XXX.1
+    text: 'Uczeń ocenia rolę Świętego Przymierza.'
+  - id: XXX.2
+    text: 'Uczeń opisuje funkcjonowanie systemu wiedeńskiego i charakteryzuje próby jego podważenia.'
+  - id: XXX.3
+    text: 'Uczeń charakteryzuje ruchy społeczne i niepodległościowe w I połowie XIX w. w Europie i Ameryce Łacińskiej.'
+  - id: XXX.4
+    text: 'Uczeń wyjaśnia założenia doktryny Monroego.'
+  - id: XXX.5
+    text: 'Uczeń charakteryzuje przebieg Wiosny Ludów w Europie, uwzględniając udział Polaków.'
+
+  # XXXI. Ziemie polskie i ich mieszkańcy w latach 1815–1848.
+  - id: P.XXXI.1
+    text: 'Uczeń charakteryzuje sytuację polityczną, społeczno-gospodarczą i kulturową Królestwa Polskiego, ziem zabranych, zaboru pruskiego i austriackiego.'
+  - id: P.XXXI.2
+    text: 'Uczeń wyjaśnia genezę powstania listopadowego i opisuje jego następstwa.'
+  - id: P.XXXI.3
+    text: 'Uczeń opisuje działania władz powstańczych, charakter toczonych walk oraz międzynarodową reakcję na powstanie listopadowe.'
+  - id: P.XXXI.4
+    text: 'Uczeń wyjaśnia okoliczności, w jakich doszło do rabacji galicyjskiej.'
+  - id: P.XXXI.5
+    text: 'Uczeń rozpoznaje i charakteryzuje dorobek kultury polskiej w I połowie XIX w., z uwzględnieniem romantycznego mesjanizmu.'
+  - id: XXXI.1
+    text: 'Uczeń porównuje programy głównych obozów Wielkiej Emigracji i rozpoznaje ich przedstawicieli.'
+  - id: XXXI.2
+    text: 'Uczeń wyjaśnia okoliczności wybuchu powstania krakowskiego i opisuje jego skutki.'
+  - id: XXXI.3
+    text: 'Uczeń opisuje następstwa Wiosny Ludów na ziemiach polskich.'
+
+  # XXXII. Powstanie styczniowe i jego następstwa.
+  - id: P.XXXII.1
+    text: 'Uczeń wyjaśnia genezę powstania styczniowego i opisuje jego następstwa.'
+  - id: P.XXXII.2
+    text: 'Uczeń opisuje działania władz powstańczych, charakter toczonych walk oraz międzynarodową reakcję na powstanie (postawa Francji i Prus).'
+  - id: P.XXXII.3
+    text: 'Uczeń charakteryzuje organizację polskiego państwa podziemnego w okresie powstania styczniowego oraz rolę jego przywódców.'
+  - id: P.XXXII.4
+    text: 'Uczeń przedstawia problem uwłaszczenia chłopów w zaborze rosyjskim oraz porównuje go z procesem uwłaszczeniowym w pozostałych zaborach.'
+  - id: XXXII.1
+    text: 'Uczeń ocenia znaczenie powstania styczniowego dla kształtowania się nowoczesnego narodu polskiego.'
+  - id: XXXII.2
+    text: 'Uczeń opisuje przykłady działalności Polaków w czasie zesłania na Syberii.'
+
+  # XXXIII. Europa i świat w II połowie XIX i na początku XX w.
+  - id: P.XXXIII.1
+    text: 'Uczeń porównuje procesy zjednoczeniowe Włoch i Niemiec w XIX w.'
+  - id: P.XXXIII.2
+    text: 'Uczeń wyjaśnia przyczyny i skutki wojny secesyjnej w Stanach Zjednoczonych Ameryki.'
+  - id: P.XXXIII.3
+    text: 'Uczeń omawia przyczyny, zasięg i następstwa ekspansji kolonialnej państw europejskich, Stanów Zjednoczonych Ameryki i Japonii.'
+  - id: XXXIII.1
+    text: 'Uczeń charakteryzuje podział polityczny świata u schyłku XIX w.'
+  - id: XXXIII.2
+    text: 'Uczeń przedstawia reformy wewnętrzne w państwach zaborczych w II połowie XIX i na początku XX w.'
+  - id: XXXIII.3
+    text: 'Uczeń charakteryzuje proces modernizacji Japonii.'
+
+  # XXXIV. Przemiany gospodarcze i społeczne. Nowe prądy ideowe.
+  - id: P.XXXIV.1
+    text: 'Uczeń przedstawia przemiany gospodarcze w Europie i na świecie, wymienia najważniejsze odkrycia naukowe i dokonania techniczne; charakteryzuje procesy migracyjne.'
+  - id: P.XXXIV.2
+    text: 'Uczeń charakteryzuje nowe prądy ideowe (nacjonalizm, socjalizm, ruch chrześcijańsko-społeczny) i kulturowe, emancypację kobiet, przemiany obyczajowe i początki kultury masowej.'
+  - id: P.XXXIV.3
+    text: 'Uczeń wyjaśnia procesy demokratyzacji ustrojów państw Europy Zachodniej.'
+  - id: P.XXXIV.4
+    text: 'Uczeń charakteryzuje różne formy zorganizowanej działalności robotników.'
+  - id: XXXIV.1
+    text: 'Uczeń rozpoznaje wybitnych teoretyków i działaczy nowych ideologii; opisuje ich dokonania.'
+  - id: XXXIV.2
+    text: 'Uczeń wyjaśnia związki ideologii z ruchami narodowowyzwoleńczymi i zjednoczeniowymi, z działalnością partii politycznych oraz związków zawodowych.'
+  - id: XXXIV.3
+    text: 'Uczeń charakteryzuje kulturowe i polityczne skutki laicyzacji.'
+
+  # XXXV. Ziemie polskie pod zaborami w II połowie XIX i na początku XX w.
+  - id: P.XXXV.1
+    text: 'Uczeń wyjaśnia cele i porównuje metody polityki zaborców wobec mieszkańców ziem dawnej Rzeczypospolitej (w tym ziem zabranych) – rusyfikacja, germanizacja, autonomia galicyjska.'
+  - id: P.XXXV.2
+    text: 'Uczeń porównuje zmiany zachodzące w sytuacji społeczno-gospodarczej w trzech zaborach.'
+  - id: P.XXXV.3
+    text: 'Uczeń charakteryzuje postawy społeczeństwa polskiego w stosunku do zaborców.'
+  - id: P.XXXV.4
+    text: 'Uczeń charakteryzuje proces formowania się nowoczesnej świadomości narodowej Polaków i innych grup narodowych zamieszkujących tereny dawnej Rzeczypospolitej.'
+  - id: P.XXXV.5
+    text: 'Uczeń przedstawia genezę nowoczesnych ruchów politycznych (socjalizm, ruch ludowy, ruch narodowy), z uwzględnieniem ich przedstawicieli, w tym: Wincentego Witosa, Ignacego Daszyńskiego, Romana Dmowskiego, Józefa Piłsudskiego i Wojciecha Korfantego.'
+  - id: P.XXXV.6
+    text: 'Uczeń wyjaśnia genezę, charakter i skutki rewolucji w latach 1905–1907 w Królestwie Polskim.'
+  - id: XXXV.1
+    text: 'Uczeń charakteryzuje rozwój przemysłowy ziem polskich, z uwzględnieniem dokończenia procesów uwłaszczeniowych oraz urbanizacji.'
+  - id: XXXV.2
+    text: 'Uczeń charakteryzuje nowe klasy i warstwy społeczne.'
+  - id: XXXV.3
+    text: 'Uczeń porównuje programy nowoczesnych ruchów politycznych; charakteryzuje dokonania najważniejszych przedstawicieli tych ruchów.'
+  - id: XXXV.4
+    text: 'Uczeń rozpoznaje przejawy odradzania się polskości na Górnym Śląsku, Warmii i Mazurach.'
+  - id: XXXV.5
+    text: 'Uczeń porównuje przyczyny i przebieg rewolucji w latach 1905–1907 w Rosji i Królestwie Polskim.'
+  - id: XXXV.6
+    text: 'Uczeń przedstawia rezultaty wystąpień rewolucyjnych i ocenia ich znaczenie.'
+
+  # XXXVI. Kultura i nauka polska w II połowie XIX i na początku XX w.
+  - id: P.XXXVI.1
+    text: 'Uczeń wyjaśnia specyfikę polskiego pozytywizmu.'
+  - id: P.XXXVI.2
+    text: 'Uczeń rozpoznaje dorobek kultury polskiej doby pozytywizmu i Młodej Polski.'
+  - id: P.XXXVI.3
+    text: 'Uczeń rozpoznaje najważniejszych ludzi nauki oraz omawia ich dokonania.'
+  - id: XXXVI.1
+    text: 'Uczeń charakteryzuje podstawy ideowe i program polskiego pozytywizmu.'
+  - id: XXXVI.2
+    text: 'Uczeń charakteryzuje różne nurty w sztuce na przełomie XIX i XX w.'
+  - id: XXXVI.3
+    text: 'Uczeń ocenia rolę kultury polskiej w dziele zachowania tożsamości narodowej przez Polaków w dobie rusyfikacji i germanizacji.'
+  - id: XXXVI.4
+    text: 'Uczeń charakteryzuje przejawy ożywienia religijnego w społeczeństwie polskim.'
+
+  # XXXVII. I wojna światowa.
+  - id: P.XXXVII.1
+    text: 'Uczeń wyjaśnia pośrednie i bezpośrednie przyczyny wybuchu wojny.'
+  - id: P.XXXVII.2
+    text: 'Uczeń opisuje charakter działań wojennych na różnych frontach.'
+  - id: P.XXXVII.3
+    text: 'Uczeń wyjaśnia okoliczności przystąpienia Stanów Zjednoczonych Ameryki do wojny i ich rolę w konflikcie.'
+  - id: P.XXXVII.4
+    text: 'Uczeń przedstawia przyczyny i skutki rewolucji lutowej i październikowej w Rosji.'
+  - id: P.XXXVII.5
+    text: 'Uczeń wyjaśnia przyczyny klęski państw centralnych i Rosji.'
+  - id: XXXVII.1
+    text: 'Uczeń omawia najważniejsze konflikty polityczne i militarne poprzedzające I wojnę światową, z uwzględnieniem sytuacji na Bałkanach.'
+  - id: XXXVII.2
+    text: 'Uczeń przedstawia przebieg działań wojennych na najważniejszych frontach, dostrzegając zależności między nimi.'
+  - id: XXXVII.3
+    text: 'Uczeń charakteryzuje sytuację ludności cywilnej, z uwzględnieniem przykładów jej eksterminacji.'
+
+  # XXXVIII. Sprawa polska w przededniu i podczas I wojny światowej.
+  - id: P.XXXVIII.1
+    text: 'Uczeń omawia stosunek państw zaborczych do sprawy polskiej w przededniu i po wybuchu wojny, z uwzględnieniem poboru polskich rekrutów do walczących ze sobą armii.'
+  - id: P.XXXVIII.2
+    text: 'Uczeń przedstawia koncepcje polskich ugrupowań politycznych wobec nadciągającego konfliktu światowego.'
+  - id: P.XXXVIII.3
+    text: 'Uczeń analizuje umiędzynarodowienie sprawy polskiej.'
+  - id: P.XXXVIII.4
+    text: 'Uczeń charakteryzuje przykłady zaangażowania militarnego Polaków podczas wojny, ze szczególnym uwzględnieniem losów Legionów.'
+  - id: XXXVIII.1
+    text: 'Uczeń opisuje polskie przedsięwzięcia polityczne po stronie państw centralnych i ententy.'
+  - id: XXXVIII.2
+    text: 'Uczeń charakteryzuje skalę zniszczeń wojennych na ziemiach polskich.'
+
+  # XXXIX. Europa i świat po I wojnie światowej.
+  - id: P.XXXIX.1
+    text: 'Uczeń charakteryzuje polityczne, społeczne, gospodarcze i kulturowe następstwa I wojny światowej; ocenia straty wojenne.'
+  - id: P.XXXIX.2
+    text: 'Uczeń przedstawia postanowienia traktatu wersalskiego; wskazuje słabe strony ładu wersalskiego.'
+  - id: P.XXXIX.3
+    text: 'Uczeń wyjaśnia znaczenie układów z Rapallo i Locarno dla ładu międzynarodowego.'
+  - id: P.XXXIX.4
+    text: 'Uczeń charakteryzuje wielki kryzys gospodarczy.'
+  - id: P.XXXIX.5
+    text: 'Uczeń rozpoznaje dorobek okresu międzywojennego w dziedzinie kultury i nauki.'
+  - id: XXXIX.1
+    text: 'Uczeń przedstawia postanowienia traktatów pokojowych podpisanych z sojusznikami Niemiec.'
+  - id: XXXIX.2
+    text: 'Uczeń ocenia funkcjonowanie Ligi Narodów i skutki amerykańskiego izolacjonizmu.'
+  - id: XXXIX.3
+    text: 'Uczeń wyjaśnia przyczyny wielkiego kryzysu gospodarczego i ocenia skuteczność metod jego zwalczania na świecie.'
+  - id: XXXIX.4
+    text: 'Uczeń ocenia sytuację Niemiec w latach 20.'
+  - id: XXXIX.5
+    text: 'Uczeń charakteryzuje przemiany cywilizacyjne na świecie w okresie międzywojennym.'
+
+  # XL. Narodziny i rozwój totalitaryzmów w okresie międzywojennym.
+  - id: P.XL.1
+    text: 'Uczeń wyjaśnia genezę państwa sowieckiego i charakteryzuje jego politykę wewnętrzną i zagraniczną w okresie międzywojennym.'
+  - id: P.XL.2
+    text: 'Uczeń wyjaśnia genezę faszyzmu i charakteryzuje faszystowskie Włochy.'
+  - id: P.XL.3
+    text: 'Uczeń charakteryzuje genezę i główne idee niemieckiego narodowego socjalizmu oraz drogę Hitlera do władzy w Niemczech.'
+  - id: P.XL.4
+    text: 'Uczeń charakteryzuje politykę wewnętrzną i zagraniczną III Rzeszy Niemieckiej w latach 30.'
+  - id: P.XL.5
+    text: 'Uczeń porównuje funkcjonowanie aparatu terroru w ZSRS i III Rzeszy Niemieckiej.'
+  - id: XL.1
+    text: 'Uczeń wyjaśnia zjawisko totalitaryzmu; porównuje systemy totalitarne, charakteryzując ich imperialne cele.'
+  - id: XL.2
+    text: 'Uczeń wyjaśnia rolę ideologii w systemach totalitarnych i zjawisko kultu jednostki.'
+  - id: XL.3
+    text: 'Uczeń wyjaśnia przyczyny i opisuje przejawy kryzysu demokracji parlamentarnej w okresie międzywojennym.'
+  - id: XL.4
+    text: 'Uczeń charakteryzuje państwa autorytarne w Europie i na świecie; wyjaśnia różnice między totalitaryzmem a autorytaryzmem.'
+  - id: XL.5
+    text: 'Uczeń ukazuje skalę wewnętrznych represji w ZSRS w latach 30. (w tym tzw. operację polską NKWD 1937–1938).'
+
+  # XLI. Walka o odrodzenie państwa polskiego po I wojnie światowej.
+  - id: P.XLI.1
+    text: 'Uczeń analizuje proces formowania się centralnego ośrodka władzy państwowej.'
+  - id: P.XLI.2
+    text: 'Uczeń przedstawia postanowienia konferencji pokojowej w Paryżu dotyczące Polski.'
+  - id: P.XLI.3
+    text: 'Uczeń charakteryzuje proces kształtowania się polskiej granicy z Niemcami, z uwzględnieniem powstania wielkopolskiego, powstań śląskich i plebiscytów.'
+  - id: P.XLI.4
+    text: 'Uczeń charakteryzuje proces kształtowania się polskiej granicy wschodniej, ze szczególnym uwzględnieniem wojny polsko-bolszewickiej.'
+  - id: P.XLI.5
+    text: 'Uczeń porównuje kształt terytorialny I i II Rzeczypospolitej.'
+  - id: XLI.1
+    text: 'Uczeń wyjaśnia wewnętrzne i międzynarodowe uwarunkowania odzyskania niepodległości przez Polskę.'
+  - id: XLI.2
+    text: 'Uczeń wyjaśnia genezę powstania wielkopolskiego 1918–1919 i ocenia jego znaczenie dla przebiegu walk o granice i niepodległość Polski.'
+  - id: XLI.3
+    text: 'Uczeń opisuje genezę i przebieg wojny polsko-bolszewickiej oraz jej powiązanie z kwestią ukraińską i litewską.'
+  - id: XLI.4
+    text: 'Uczeń ocenia znaczenie bitwy warszawskiej.'
+  - id: XLI.5
+    text: 'Uczeń charakteryzuje proces formowania się granic z Czechosłowacją i Litwą.'
+  - id: XLI.6
+    text: 'Uczeń omawia sposoby upamiętnienia heroizmu Polaków na przykładzie Grobu Nieznanego Żołnierza, Cmentarza Obrońców Lwowa, Muzeum Powstań Śląskich, Muzeum Powstania Wielkopolskiego 1918– 1919.'
+
+  # XLII. Dzieje polityczne II Rzeczypospolitej.
+  - id: P.XLII.1
+    text: 'Uczeń charakteryzuje ustrój polityczny II Rzeczypospolitej na podstawie konstytucji marcowej z 1921 r.'
+  - id: P.XLII.2
+    text: 'Uczeń wyjaśnia przyczyny przewrotu majowego, charakteryzuje jego przebieg oraz ocenia skutki ustrojowe (nowela sierpniowa, konstytucja kwietniowa z 1935 r.).'
+  - id: P.XLII.3
+    text: 'Uczeń charakteryzuje życie polityczne w Polsce w czasie rządów sanacyjnych.'
+  - id: XLII.1
+    text: 'Uczeń porównuje ustrój i rzeczywistość polityczną w II Rzeczypospolitej przed przewrotem majowym i po nim.'
+  - id: XLII.2
+    text: 'Uczeń charakteryzuje politykę zagraniczną II Rzeczypospolitej.'
+  - id: XLII.3
+    text: 'Uczeń ocenia wpływ Józefa Piłsudskiego, Romana Dmowskiego oraz innych polityków na powstanie i kształt II Rzeczypospolitej; porównuje ich wizje Polski.'
+
+  # XLIII. Społeczeństwo i gospodarka II Rzeczypospolitej.
+  - id: P.XLIII.1
+    text: 'Uczeń charakteryzuje skalę i skutki wojennych zniszczeń oraz „dziedzictwo” pozaborowe.'
+  - id: P.XLIII.2
+    text: 'Uczeń charakteryzuje strukturę społeczeństwa II Rzeczypospolitej, uwzględniając jego wielonarodowy, wielokulturowy i wieloreligijny charakter.'
+  - id: P.XLIII.3
+    text: 'Uczeń omawia skutki światowego kryzysu gospodarczego na ziemiach polskich.'
+  - id: P.XLIII.4
+    text: 'Uczeń charakteryzuje i ocenia osiągnięcia gospodarcze II Rzeczypospolitej.'
+  - id: XLIII.1
+    text: 'Uczeń charakteryzuje przemiany społeczne i gospodarcze w II Rzeczypospolitej, z uwzględnieniem problemu reformy rolnej.'
+  - id: XLIII.2
+    text: 'Uczeń analizuje stosunki narodowościowe i religijne na obszarze II Rzeczypospolitej.'
+  - id: XLIII.3
+    text: 'Uczeń ocenia politykę gospodarczą i społeczną władz II Rzeczypospolitej.'
+
+  # XLIV. Kultura i nauka w okresie II Rzeczypospolitej.
+  - id: P.XLIV.1
+    text: 'Uczeń rozpoznaje osiągnięcia w dziedzinie kultury i nauki z okresu II Rzeczypospolitej oraz ich twórców.'
+  - id: XLIV.1
+    text: 'Uczeń opisuje proces upowszechniania oświaty w II Rzeczypospolitej.'
+  - id: XLIV.2
+    text: 'Uczeń charakteryzuje przejawy kultury masowej w Polsce międzywojennej.'
+
+  # XLV. Świat na drodze do II wojny światowej.
+  - id: P.XLV.1
+    text: 'Uczeń przedstawia ideologiczne, polityczne i gospodarcze przyczyny wybuchu II wojny światowej.'
+  - id: P.XLV.2
+    text: 'Uczeń wyjaśnia wpływ polityki hitlerowskich Niemiec oraz Związku Sowieckiego na rozbijanie systemu wersalskiego.'
+  - id: P.XLV.3
+    text: 'Uczeń charakteryzuje politykę appeasementu.'
+  - id: P.XLV.4
+    text: 'Uczeń wyjaśnia genezę paktu Ribbentrop-Mołotow i przedstawia jego postanowienia.'
+  - id: XLV.1
+    text: 'Uczeń charakteryzuje proces marginalizowania Ligi Narodów.'
+  - id: XLV.2
+    text: 'Uczeń charakteryzuje i ocenia ekspansję Włoch oraz wojnę domową w Hiszpanii i jej uwarunkowania wewnętrzne i zewnętrzne.'
+
+  # XLVI. Wojna obronna Polski w 1939 r. Agresja Niemiec (1 września) i Związku Sowieckiego (17 września).
+  - id: P.XLVI.1
+    text: 'Uczeń charakteryzuje położenie międzynarodowe Polski w przededniu wybuchu II wojny światowej.'
+  - id: P.XLVI.2
+    text: 'Uczeń wyjaśnia cele wojenne hitlerowskich Niemiec i ZSRS; charakteryzuje niemieckie i sowieckie uzasadnienia agresji na Polskę.'
+  - id: P.XLVI.3
+    text: 'Uczeń charakteryzuje etapy wojny obronnej, podaje przykłady bohaterstwa obrońców, uwzględniając żołnierzy i ludność cywilną oraz zbrodni wojennych dokonanych przez agresorów, z uwzględnieniem własnego regionu.'
+  - id: P.XLVI.4
+    text: 'Uczeń przedstawia podział ziem polskich między okupantów.'
+  - id: P.XLVI.5
+    text: 'Uczeń wyjaśnia znaczenie powołania polskich władz państwowych i sił zbrojnych na uchodźstwie.'
+  - id: P.XLVI.6
+    text: 'Uczeń wyjaśnia przyczyny przegrania przez Polskę wojny obronnej.'
+  - id: XLVI.1
+    text: 'Uczeń porównuje potencjał walczących stron.'
+  - id: XLVI.2
+    text: 'Uczeń ocenia zachowanie dowódców wojskowych i władz cywilnych podczas wojny obronnej w 1939 r.'
+  - id: XLVI.3
+    text: 'Uczeń przedstawia i ocenia zachowania innych państw wobec agresji hitlerowskich Niemiec i agresji sowieckiej.'
+  - id: XLVI.4
+    text: 'Uczeń wskazuje przykłady współpracy między okupantami.'
+
+  # XLVII. II wojna światowa i jej etapy.
+  - id: P.XLVII.1
+    text: 'Uczeń charakteryzuje etapy agresji i aneksji obu totalitarnych mocarstw.'
+  - id: P.XLVII.2
+    text: 'Uczeń sytuuje w czasie i przestrzeni przełomowe wydarzenia II wojny światowej (polityczne i militarne).'
+  - id: P.XLVII.3
+    text: 'Uczeń charakteryzuje politykę hitlerowskich Niemiec na terenach okupowanej Europy, z uwzględnieniem różnic w modelach polityki okupacyjnej realizowanej przez Niemcy na wschodzie i zachodzie.'
+  - id: P.XLVII.4
+    text: 'Uczeń wyjaśnia przyczyny klęski państw Osi.'
+  - id: P.XLVII.5
+    text: 'Uczeń opisuje uwarunkowania militarne i polityczne konferencji Wielkiej Trójki (Teheran, Jałta, Poczdam) oraz przedstawia ich ustalenia.'
+  - id: XLVII.1
+    text: 'Uczeń omawia współpracę hitlerowskich Niemiec i ZSRS w latach 1939–1941.'
+  - id: XLVII.2
+    text: 'Uczeń charakteryzuje przebieg działań wojennych na Dalekim Wschodzie i innych frontach II wojny światowej.'
+  - id: XLVII.3
+    text: 'Uczeń omawia narodziny i działalność Wielkiej Koalicji.'
+  - id: XLVII.4
+    text: 'Uczeń charakteryzuje sytuację ludności cywilnej oraz jeńców wojennych, z uwzględnieniem przykładów eksterminacji.'
+
+  # XLVIII. Polska pod okupacją niemiecką i sowiecką.
+  - id: P.XLVIII.1
+    text: 'Uczeń przedstawia realia życia codziennego w okupowanej Polsce.'
+  - id: P.XLVIII.2
+    text: 'Uczeń wymienia i charakteryzuje przykłady zbrodni niemieckich i sowieckich – zarówno tych o wymiarze ogólnokrajowym (np. zbrodnia katyńska, Auschwitz-Birkenau), jak i regionalnym (np. Palmiry, Piaśnica, Ponary).'
+  - id: P.XLVIII.3
+    text: 'Uczeń porównuje system sowieckich i niemieckich obozów pracy, obozów koncentracyjnych oraz obozów zagłady; omawia kwestie deportacji i wysiedleń ludności polskiej.'
+  - id: P.XLVIII.4
+    text: 'Uczeń wyjaśnia przyczyny i znaczenie konfliktu polsko-ukraińskiego, w tym ludobójstwa ludności polskiej na Wołyniu i w Małopolsce Wschodniej.'
+  - id: P.XLVIII.5
+    text: 'Uczeń charakteryzuje różne postawy polskiego społeczeństwa wobec polityki okupantów, wymienia przykłady heroizmu Polaków.'
+  - id: P.XLVIII.6
+    text: 'Uczeń charakteryzuje sytuację i postawy dzieci i młodzieży pod okupacją niemiecką i sowiecką.'
+  - id: P.XLVIII.7
+    text: 'Uczeń omawia sposoby upamiętnienia zbrodni obu okupantów oraz heroizmu Polaków na przykładzie: a) Muzeum Powstania Warszawskiego, b) Państwowego Muzeum Auschwitz-Birkenau w Oświęcimiu, c) Polskiego Cmentarza Wojennego w Katyniu.'
+  - id: XLVIII.1
+    text: 'Uczeń przedstawia decyzje władz okupacyjnych dotyczące terytorium Rzeczypospolitej i jej ludności.'
+  - id: XLVIII.2
+    text: 'Uczeń wyjaśnia rolę okupantów w zaognianiu trudnych relacji polsko-litewskich i polsko-ukraińskich.'
+  - id: XLVIII.3
+    text: 'Uczeń porównuje oraz ocenia założenia i metody polityki III Rzeszy Niemieckiej i Związku Sowieckiego w okupowanej Polsce.'
+
+  # XLIX. Niemiecka polityka eksterminacji.
+  - id: P.XLIX.1
+    text: 'Uczeń przedstawia ideologiczne podstawy eksterminacji Żydów oraz innych grup etnicznych i społecznych przez Niemcy hitlerowskie.'
+  - id: P.XLIX.2
+    text: 'Uczeń charakteryzuje etapy eksterminacji Żydów (dyskryminacja, stygmatyzacja, izolacja, zagłada).'
+  - id: P.XLIX.3
+    text: 'Uczeń opisuje położenie ludności żydowskiej oraz formy oporu, na przykładzie powstania w getcie warszawskim.'
+  - id: P.XLIX.4
+    text: 'Uczeń charakteryzuje postawy społeczeństwa polskiego i społeczności międzynarodowej wobec Holokaustu, z uwzględnieniem Sprawiedliwych, na przykładzie Ireny Sendlerowej, Antoniny i Jana Żabińskich oraz rodziny Ulmów.'
+  - id: XLIX.1
+    text: 'Uczeń wyjaśnia religijne, kulturowe i polityczne korzenie rasizmu i antysemityzmu oraz ich związek z hasłami naukowości, nowoczesności i postępu.'
+  - id: XLIX.2
+    text: 'Uczeń przedstawia i omawia działania rządu Rzeczypospolitej Polskiej wobec tragedii Zagłady.'
+
+  # L. Działalność władz Rzeczypospolitej Polskiej na uchodźstwie i w okupowanym kraju.
+  - id: P.L.1
+    text: 'Uczeń omawia działalność rządu Rzeczypospolitej Polskiej na uchodźstwie.'
+  - id: P.L.2
+    text: 'Uczeń ocenia znaczenie układu Sikorski-Majski dla obywateli polskich znajdujących się pod okupacją sowiecką.'
+  - id: P.L.3
+    text: 'Uczeń przedstawia przykłady bohaterstwa żołnierzy polskich na frontach II wojny światowej.'
+  - id: P.L.4
+    text: 'Uczeń analizuje politykę mocarstw wobec sprawy polskiej w czasie II wojny światowej.'
+  - id: P.L.5
+    text: 'Uczeń charakteryzuje organizację i cele Polskiego Państwa Podziemnego.'
+  - id: P.L.6
+    text: 'Uczeń charakteryzuje polityczną i militarną działalność Armii Krajowej oraz Narodowych Sił Zbrojnych i Batalionów Chłopskich; wskazuje różne formy oporu wobec okupantów.'
+  - id: P.L.7
+    text: 'Uczeń omawia uwarunkowania i cele akcji „Burza”.'
+  - id: P.L.8
+    text: 'Uczeń charakteryzuje powstanie warszawskie (uwarunkowania polityczne, charakter przebiegu walk, położenie ludności cywilnej, ludobójstwo na Woli, następstwa powstania, postawę aliantów zachodnich i Związku Sowieckiego).'
+  - id: L.1
+    text: 'Uczeń opisuje położenie rządu Rzeczypospolitej Polskiej na arenie międzynarodowej.'
+  - id: L.2
+    text: 'Uczeń charakteryzuje losy armii gen. Władysława Andersa.'
+  - id: L.3
+    text: 'Uczeń charakteryzuje działania polskich formacji wojskowych na różnych frontach II wojny światowej.'
+
+  # LI. Świat po II wojnie światowej. Początek zimnej wojny.
+  - id: P.LI.1
+    text: 'Uczeń charakteryzuje polityczne, społeczne, gospodarcze i kulturowe skutki II wojny światowej.'
+  - id: P.LI.2
+    text: 'Uczeń wyjaśnia genezę zimnej wojny i wskazuje najpoważniejsze punkty zapalne w pierwszej jej fazie (wojna w Korei, problem niemiecki).'
+  - id: P.LI.3
+    text: 'Uczeń wyjaśnia genezę NATO i Układu Warszawskiego.'
+  - id: P.LI.4
+    text: 'Uczeń omawia proces sowietyzacji państw Europy Środkowo-Wschodniej i opór wobec komunizmu (Berlin – 1953 r., Węgry – 1956 r., Czechosłowacja – 1968 r.).'
+  - id: P.LI.5
+    text: 'Uczeń charakteryzuje skutki przejęcia władzy w Chinach przez komunistów.'
+  - id: LI.1
+    text: 'Uczeń charakteryzuje zagadnienia związane z osądzeniem zbrodni wojennych popełnionych podczas II wojny światowej.'
+  - id: LI.2
+    text: 'Uczeń ocenia działalność Organizacji Narodów Zjednoczonych w powojennym świecie.'
+  - id: LI.3
+    text: 'Uczeń wyjaśnia okoliczności utworzenia państwa Izrael i genezę konfliktu arabsko-izraelskiego.'
+  - id: LI.4
+    text: 'Uczeń omawia przemiany w Chinach po II wojnie światowej; charakteryzuje system maoistowski.'
+  - id: LI.5
+    text: 'Uczeń przedstawia przemiany kulturowe i cywilizacyjne na świecie w latach zimnej wojny.'
+
+  # LII. Dekolonizacja, integracja i nowe konflikty.
+  - id: P.LII.1
+    text: 'Uczeń wyjaśnia genezę i skutki procesów dekolonizacyjnych w Azji i Afryce.'
+  - id: P.LII.2
+    text: 'Uczeń wyjaśnia przyczyny i przedstawia skutki konfliktów zimnowojennych, w tym: wojny w Wietnamie, kryzysu kubańskiego oraz wojny w Afganistanie.'
+  - id: P.LII.3
+    text: 'Uczeń wyjaśnia charakter konfliktów na Bliskim Wschodzie, ze szczególnym uwzględnieniem konfliktu arabsko-izraelskiego.'
+  - id: P.LII.4
+    text: 'Uczeń charakteryzuje genezę i etapy integracji europejskiej.'
+  - id: LII.1
+    text: 'Uczeń charakteryzuje tzw. rok Afryki.'
+  - id: LII.2
+    text: 'Uczeń wyjaśnia przyczyny i uwarunkowania rozwoju terroryzmu w Europie i na świecie.'
+
+  # LIII. Przemiany cywilizacyjne na świecie.
+  - id: P.LIII.1
+    text: 'Uczeń analizuje najważniejsze przemiany kulturowe i społeczne po II wojnie światowej.'
+  - id: P.LIII.2
+    text: 'Uczeń charakteryzuje tło kulturowe oraz konsekwencje rewolty studenckiej i rewolucji seksualnej przełomu lat 60. i 70.'
+  - id: LIII.1
+    text: 'Uczeń charakteryzuje najważniejsze współczesne zagrożenia cywilizacyjne.'
+  - id: LIII.2
+    text: 'Uczeń wyjaśnia znaczenie Soboru Watykańskiego II oraz tzw. reform posoborowych dla działalności Kościoła katolickiego w świecie i idei ekumenizmu.'
+  - id: LIII.3
+    text: 'Uczeń wyjaśnia przyczyny wzrostu znaczenia islamu we współczesnym świecie, z uwzględnieniem rozwoju ruchów fundamentalistycznych.'
+  - id: LIII.4
+    text: 'Uczeń charakteryzuje rolę kultury masowej i sportu we współczesnym świecie.'
+
+  # LIV. Świat na przełomie tysiącleci.
+  - id: P.LIV.1
+    text: 'Uczeń charakteryzuje przemiany społeczno-polityczne w Europie Środkowej i Wschodniej w latach 1989–1991.'
+  - id: P.LIV.2
+    text: 'Uczeń charakteryzuje procesy integracyjne oraz dezintegracyjne w Europie.'
+  - id: LIV.1
+    text: 'Uczeń porównuje proces obalania komunizmu w krajach Europy Środkowo-Wschodniej i transformacji ustrojowej tych państw.'
+  - id: LIV.2
+    text: 'Uczeń wyjaśnia przyczyny rosnącego znaczenia Chin w świecie współczesnym.'
+  - id: LIV.3
+    text: 'Uczeń charakteryzuje nowe zagrożenia dla ładu międzynarodowego.'
+
+  # LV. Proces przejmowania władzy przez komunistów w Polsce (1944–1948).
+  - id: P.LV.1
+    text: 'Uczeń opisuje straty demograficzne, terytorialne, gospodarcze i kulturowe po II wojnie światowej.'
+  - id: P.LV.2
+    text: 'Uczeń charakteryzuje okoliczności i etapy przejmowania władzy w Polsce przez komunistów.'
+  - id: P.LV.3
+    text: 'Uczeń omawia przejawy oporu społecznego wobec komunizmu, w tym działalność opozycji legalnej oraz podziemia antykomunistycznego.'
+  - id: P.LV.4
+    text: 'Uczeń charakteryzuje okres odbudowy oraz ocenia projekt i realizację reformy rolnej i nacjonalizacji przemysłu oraz handlu.'
+  - id: LV.1
+    text: 'Uczeń ocenia następstwa społeczno-gospodarcze zmiany granic państwa polskiego.'
+  - id: LV.2
+    text: 'Uczeń omawia sytuację polskiej emigracji politycznej.'
+
+  # LVI. Stalinizm w Polsce i jego erozja.
+  - id: P.LVI.1
+    text: 'Uczeń charakteryzuje proces sowietyzacji na płaszczyźnie ustrojowej, gospodarczo-społecznej i kulturowej.'
+  - id: P.LVI.2
+    text: 'Uczeń charakteryzuje terror stalinowski.'
+  - id: P.LVI.3
+    text: 'Uczeń opisuje relacje państwo – Kościół w okresie stalinizmu.'
+  - id: P.LVI.4
+    text: 'Uczeń wyjaśnia przyczyny, postulaty i następstwa poznańskiego czerwca oraz znaczenie wydarzeń październikowych 1956 r.'
+  - id: LVI.1
+    text: 'Uczeń wyjaśnia założenia propagandy komunistycznej i charakteryzuje cechy sztuki socrealizmu.'
+  - id: LVI.2
+    text: 'Uczeń ocenia efekty społeczne i gospodarcze planu sześcioletniego.'
+  - id: LVI.3
+    text: 'Uczeń charakteryzuje przejawy odwilży popaździernikowej.'
+
+  # LVII. Polska w latach 1957–1981.
+  - id: P.LVII.1
+    text: 'Uczeń charakteryzuje system władzy w latach 60. i 70. w PRL i stopień uzależnienia od ZSRS.'
+  - id: P.LVII.2
+    text: 'Uczeń opisuje proces industrializacji i funkcjonowanie gospodarki planowej.'
+  - id: P.LVII.3
+    text: 'Uczeń wyjaśnia genezę i następstwa kryzysów społecznych w latach 1968, 1970 i 1976.'
+  - id: P.LVII.4
+    text: 'Uczeń wyjaśnia społeczno-polityczną rolę Kościoła katolickiego, z uwzględnieniem roli prymasa Stefana Wyszyńskiego oraz papieża Jana Pawła II i jego wpływu na przemiany w Polsce.'
+  - id: P.LVII.5
+    text: 'Uczeń charakteryzuje i ocenia działalność opozycji politycznej w latach 1976– 1980.'
+  - id: P.LVII.6
+    text: 'Uczeń wyjaśnia przyczyny i następstwa strajków w 1980 r.'
+  - id: P.LVII.7
+    text: 'Uczeń charakteryzuje ruch społeczny „Solidarność” i ocenia jego wpływ na przemiany społeczno-polityczne w Polsce i w Europie.'
+  - id: LVII.1
+    text: 'Uczeń opisuje postawy społeczne wobec władzy komunistycznej (od negacji i oporu po przystosowanie i współpracę).'
+  - id: LVII.2
+    text: 'Uczeń przedstawia najważniejsze postacie „Solidarności” (z perspektywy ogólnopolskiej i lokalnej).'
+
+  # LVIII. Dekada 1981–1989.
+  - id: P.LVIII.1
+    text: 'Uczeń wyjaśnia przyczyny i skutki wprowadzenia stanu wojennego oraz formy oporu społecznego.'
+  - id: P.LVIII.2
+    text: 'Uczeń wyjaśnia przyczyny zawarcia porozumienia okrągłego stołu, opisuje i ocenia jego skutki.'
+  - id: P.LVIII.3
+    text: 'Uczeń rozpoznaje największe powojenne polskie osiągnięcia w dziedzinie kultury i nauki, z uwzględnieniem twórczości emigracyjnej.'
+  - id: LVIII.1
+    text: 'Uczeń ocenia międzynarodową reakcję na wprowadzenie stanu wojennego w Polsce.'
+  - id: LVIII.2
+    text: 'Uczeń opisuje relacje państwo – Kościół w latach 80., z uwzględnieniem postaci ks. Jerzego Popiełuszki.'
+  - id: LVIII.3
+    text: 'Uczeń opisuje znaczenie Kościoła katolickiego dla samoorganizacji Polaków po 13 grudnia 1981 r.'
+  - id: LVIII.4
+    text: 'Uczeń charakteryzuje realia życia codziennego w PRL lat 80.'
+
+  # LIX. Narodziny III Rzeczypospolitej i jej miejsce w świecie na przełomie XX i XXI w.
+  - id: P.LIX.1
+    text: 'Uczeń opisuje kluczowe przemiany ustrojowe w latach 1989–1997, wyjaśnia ich międzynarodowe uwarunkowania.'
+  - id: P.LIX.2
+    text: 'Uczeń ocenia proces transformacji ustrojowej i gospodarczej.'
+  - id: P.LIX.3
+    text: 'Uczeń charakteryzuje i ocenia polską politykę zagraniczną, w tym przystąpienie Polski do NATO i do Unii Europejskiej.'
+  - id: P.LIX.4
+    text: 'Uczeń charakteryzuje główne przemiany kulturowe, polityczne, społeczne i gospodarcze w Polsce w XXI w.'
+  - id: LIX.1
+    text: 'Uczeń wyjaśnia kontrowersje wokół problemu dekomunizacji i lustracji.'
+  - id: LIX.2
+    text: 'Uczeń charakteryzuje przemiany społeczno-polityczne, gospodarcze i kulturowe lat 90.'
+  - id: LIX.3
+    text: 'Uczeń charakteryzuje polityczne spory o kształt wolnej Polski.'
+  - id: LIX.4
+    text: 'Uczeń ocenia społeczne koszty transformacji.'
+  - id: LIX.5
+    text: 'Uczeń charakteryzuje stosunki Polski z państwami sąsiednimi.'

@@ -1,0 +1,699 @@
+# Historia (matura, poziom rozszerzony): świat po II wojnie światowej, początek zimnej wojny.
+# Status draft = wygenerowane, czeka na sprawdzenie przez człowieka.
+id: hist-swiat-po-1945
+subject: historia
+title: Świat po 1945 r. i początek zimnej wojny
+cke: LI. Świat po II wojnie światowej. Początek zimnej wojny.
+order: 510
+items:
+  # P.LI.1 skutki II wojny światowej
+  - id: hist-51-001
+    type: card
+    cke: P.LI.1
+    difficulty: 1
+    title: Polityczne skutki II wojny światowej
+    body: |-
+      - **świat dwubiegunowy**: dwa supermocarstwa, USA i ZSRS, przejęły rolę dawnych mocarstw europejskich,
+      - **upadek pozycji Europy Zachodniej**: osłabione Wielka Brytania i Francja zaczęły tracić kolonie (początek dekolonizacji),
+      - **podział Europy** na strefę wpływów sowieckich na wschodzie i państwa demokratyczne na zachodzie,
+      - **Niemcy** pod okupacją czterech mocarstw,
+      - nowa organizacja bezpieczeństwa: **ONZ** (1945).
+
+  - id: hist-51-002
+    type: mcq
+    cke: P.LI.1
+    info: hist-51-001
+    difficulty: 1
+    question: Który z wymienionych procesów był bezpośrednim politycznym skutkiem II wojny światowej?
+    options:
+      - powstanie świata dwubiegunowego z USA i ZSRS jako supermocarstwami
+      - wzrost potęgi kolonialnej Wielkiej Brytanii i Francji
+      - zjednoczenie Niemiec pod kontrolą czterech mocarstw
+      - utworzenie Ligi Narodów jako organizacji bezpieczeństwa
+    answer: 0
+    explanation: 'Po 1945 r. o losach świata decydowały USA i ZSRS. Wielka Brytania i Francja zostały osłabione i zaczęły tracić kolonie, Niemcy podzielono na strefy okupacyjne, a w miejsce Ligi Narodów (1919) powstała ONZ.'
+
+  - id: hist-51-003
+    type: tf
+    cke: P.LI.1
+    info: hist-51-001
+    difficulty: 1
+    statement: 'Osłabienie Wielkiej Brytanii i Francji w czasie II wojny światowej przyczyniło się do rozpoczęcia procesu dekolonizacji.'
+    answer: true
+    explanation: 'Wyczerpane wojną metropolie nie były w stanie utrzymać imperiów, a ruchy narodowe w koloniach się wzmocniły. Po 1945 r. zaczęła się dekolonizacja Azji, a potem Afryki.'
+
+  - id: hist-51-004
+    type: card
+    cke: P.LI.1
+    difficulty: 2
+    title: Społeczne i gospodarcze skutki wojny
+    body: |-
+      - **ofiary**: szacunkowo 50–70 mln zabitych, w tym ok. 6 mln Żydów zamordowanych w **Holokauście**; ofiar cywilnych było więcej niż żołnierzy,
+      - **migracje i przesiedlenia**: miliony uchodźców, wysiedlenie Niemców z Europy Środkowo-Wschodniej, przesunięcie granic,
+      - **zniszczenia** miast, przemysłu i komunikacji, zwłaszcza w Europie i Azji Wschodniej,
+      - **USA** wyszły z wojny z przewagą przemysłową i gospodarczą nad resztą świata, jako największa potęga gospodarcza (bez zniszczeń na swoim terytorium); finansowały odbudowę Europy Zachodniej (plan Marshalla).
+
+  - id: hist-51-005
+    type: tf
+    cke: P.LI.1
+    info: hist-51-004
+    difficulty: 2
+    statement: 'W czasie II wojny światowej zginęło więcej żołnierzy niż cywilów.'
+    answer: false
+    explanation: 'Było odwrotnie: większość ofiar stanowiła ludność cywilna (Holokaust, eksterminacja, bombardowania, głód).'
+
+  - id: hist-51-006
+    type: mcq
+    cke: P.LI.1
+    info: hist-51-004
+    difficulty: 2
+    question: Które państwo wyszło z II wojny światowej jako największa potęga gospodarcza świata?
+    options:
+      - Stany Zjednoczone
+      - Związek Sowiecki
+      - Wielka Brytania
+      - Francja
+    answer: 0
+    explanation: 'Terytorium USA (poza atakiem na Pearl Harbor na Hawajach) nie było zniszczone, a przemysł wojenny bardzo się rozwinął. ZSRS, Wielka Brytania i Francja poniosły ogromne straty materialne.'
+
+  - id: hist-51-007
+    type: card
+    cke: P.LI.1
+    difficulty: 2
+    title: Poczdam 1945 i podział Niemiec
+    body: |-
+      Na **konferencji poczdamskiej** (od lipca do sierpnia 1945) USA, ZSRS i Wielka Brytania ustaliły zasady wobec Niemiec, tzw. **4D**: **denazyfikacja, demilitaryzacja, demokratyzacja, dekartelizacja**.
+
+      Niemcy i Berlin podzielono na **cztery strefy okupacyjne** (amerykańską, brytyjską, francuską i sowiecką). Zgodzono się też na przesiedlenie ludności niemieckiej z Polski, Czechosłowacji i Węgier.
+
+  - id: hist-51-008
+    type: pairs
+    cke: P.LI.1
+    info: hist-51-007
+    difficulty: 2
+    prompt: Połącz zasadę konferencji poczdamskiej z jej celem.
+    pairs:
+      - ['denazyfikacja', 'usunięcie nazistów z życia publicznego']
+      - ['demilitaryzacja', 'rozbrojenie i likwidacja armii']
+      - ['dekartelizacja', 'rozbicie wielkich koncernów przemysłowych']
+      - ['demokratyzacja', 'odbudowa życia politycznego na zasadach demokracji']
+
+  - id: hist-51-009
+    type: tf
+    cke: P.LI.1
+    info: hist-51-007
+    difficulty: 1
+    statement: 'Po II wojnie światowej Niemcy zostały podzielone na trzy strefy okupacyjne: amerykańską, brytyjską i sowiecką.'
+    answer: false
+    explanation: 'Stref było cztery: do trzech wymienionych doszła strefa francuska (wydzielona ze stref zachodnich). Berlin także podzielono na cztery sektory.'
+
+  # P.LI.2 geneza zimnej wojny
+  - id: hist-51-010
+    type: card
+    cke: P.LI.2
+    difficulty: 2
+    title: Geneza zimnej wojny
+    body: |-
+      Po wojnie rozpadła się koalicja antyhitlerowska. ZSRS narzucał komunizm państwom Europy Środkowo-Wschodniej, a USA chciały powstrzymać jego ekspansję.
+
+      - **1946, Fulton**: Winston Churchill mówi o **„żelaznej kurtynie”** dzielącej Europę,
+      - **1947, doktryna Trumana**: pomoc USA dla państw zagrożonych komunizmem (Grecja, Turcja), polityka **powstrzymywania** (containment),
+      - **1947, plan Marshalla**: pomoc gospodarcza dla odbudowy Europy.
+
+  - id: hist-51-011
+    type: pairs
+    cke: P.LI.2
+    info: hist-51-010
+    difficulty: 2
+    prompt: Połącz wydarzenie z jego treścią.
+    pairs:
+      - ['przemówienie w Fulton', 'Churchill o „żelaznej kurtynie” w Europie']
+      - ['doktryna Trumana', 'pomoc dla Grecji i Turcji, powstrzymywanie komunizmu']
+      - ['plan Marshalla', 'amerykańska pomoc gospodarcza dla odbudowy Europy']
+
+  - id: hist-51-012
+    type: mcq
+    cke: P.LI.2
+    info: hist-51-010
+    difficulty: 2
+    question: Polityka powstrzymywania (containment) to założenie, że Stany Zjednoczone będą
+    options:
+      - wspierać państwa zagrożone przejęciem władzy przez komunistów
+      - wycofywać wojska z Europy w zamian za ustępstwa ZSRS
+      - dążyć do obalenia komunizmu w samym ZSRS siłą zbrojną
+      - zachowywać neutralność wobec konfliktów w Europie
+    answer: 0
+    explanation: 'Doktryna Trumana (1947) zakładała pomoc dla państw broniących się przed komunistami (najpierw Grecja i Turcja), aby nie dopuścić do dalszego rozszerzania się strefy wpływów ZSRS.'
+
+  - id: hist-51-013
+    type: card
+    cke: P.LI.2
+    difficulty: 2
+    title: Plan Marshalla i odpowiedź ZSRS
+    body: |-
+      **Plan Marshalla** (ogłoszony w 1947 r. przez sekretarza stanu USA George’a Marshalla) dawał Europie pomoc gospodarczą na odbudowę. Skorzystały z niego państwa Europy Zachodniej.
+
+      ZSRS uznał plan za narzędzie amerykańskich wpływów i zmusił państwa swojej strefy, w tym **Polskę i Czechosłowację**, do jego odrzucenia. W 1947 r. powstało **Kominform** (Biuro Informacyjne partii komunistycznych), a w 1949 r. **RWPG** (Rada Wzajemnej Pomocy Gospodarczej).
+
+  - id: hist-51-014
+    type: tf
+    cke: P.LI.2
+    info: hist-51-013
+    difficulty: 2
+    statement: 'Polska skorzystała z pomocy w ramach planu Marshalla, ponieważ ZSRS nie sprzeciwiał się udziałowi państw swojej strefy.'
+    answer: false
+    explanation: 'Polska i Czechosłowacja pod naciskiem ZSRS odrzuciły plan Marshalla (1947). Odpowiedzią bloku wschodniego było utworzenie RWPG w 1949 r.'
+
+  - id: hist-51-015
+    type: cloze
+    cke: P.LI.2
+    info: hist-51-013
+    difficulty: 2
+    text: 'Organizacją gospodarczą państw bloku wschodniego utworzoną w 1949 r. była [[RWPG|Rada Wzajemnej Pomocy Gospodarczej]].'
+
+  - id: hist-51-016
+    type: card
+    cke: P.LI.2
+    difficulty: 2
+    title: Problem niemiecki, blokada Berlina
+    body: |-
+      W 1948 r. mocarstwa zachodnie przeprowadziły w swoich strefach reformę walutową. ZSRS odpowiedział **blokadą Berlina Zachodniego** (od czerwca 1948 do maja 1949). USA i Wielka Brytania zaopatrywały miasto przez **most powietrzny**.
+
+      W 1949 r. powstały dwa państwa niemieckie: **RFN** (z trzech stref zachodnich, maj 1949) i **NRD** (ze strefy sowieckiej, październik 1949). Podział Niemiec stał się symbolem zimnej wojny.
+
+  - id: hist-51-017
+    type: mcq
+    cke: P.LI.2
+    info: hist-51-016
+    difficulty: 2
+    question: Jak mocarstwa zachodnie odpowiedziały na sowiecką blokadę Berlina Zachodniego (1948–1949)?
+    options:
+      - zaopatrywały miasto przez most powietrzny
+      - zbudowały mur oddzielający Berlin Zachodni
+      - przekazały Berlin Zachodni pod zarząd ONZ
+      - przełamały blokadę kolumnami czołgów
+    answer: 0
+    explanation: 'Samoloty amerykańskie i brytyjskie dostarczały żywność i opał przez prawie rok. ZSRS zniósł blokadę w maju 1949 r. Mur berliński zbudowała NRD dopiero w 1961 r.'
+
+  - id: hist-51-018
+    type: order
+    cke: P.LI.2
+    info: hist-51-016
+    difficulty: 2
+    prompt: Ułóż wydarzenia w kolejności chronologicznej.
+    items:
+      - przemówienie Churchilla w Fulton
+      - ogłoszenie planu Marshalla
+      - początek blokady Berlina Zachodniego
+      - powstanie NRD
+    explanation: 'Fulton: 1946; plan Marshalla: 1947; blokada Berlina: czerwiec 1948; NRD: październik 1949.'
+
+  - id: hist-51-019
+    type: card
+    cke: P.LI.2
+    difficulty: 2
+    title: Wojna w Korei (1950–1953)
+    body: |-
+      Po 1945 r. Korea została podzielona wzdłuż **38. równoleżnika**: północ pod wpływem ZSRS, południe pod wpływem USA.
+
+      W **1950 r.** komunistyczna Korea Północna zaatakowała Południe. Rada Bezpieczeństwa ONZ (pod nieobecność ZSRS) wysłała wojska pod dowództwem USA. Po stronie Północy włączyli się **chińscy „ochotnicy”**.
+
+      **Rozejm w 1953 r.** utrwalił podział w pobliżu 38. równoleżnika. Był to pierwszy wielki konflikt zbrojny zimnej wojny.
+
+  - id: hist-51-020
+    type: tf
+    cke: P.LI.2
+    info: hist-51-019
+    difficulty: 2
+    statement: 'Wojna koreańska zakończyła się zjednoczeniem Korei pod władzą komunistów.'
+    answer: false
+    explanation: 'Rozejm z 1953 r. zachował podział Korei w pobliżu 38. równoleżnika. Do dziś istnieją dwa państwa koreańskie.'
+
+  - id: hist-51-021
+    type: mcq
+    cke: P.LI.2
+    info: hist-51-019
+    difficulty: 3
+    question: Dlaczego w 1950 r. Rada Bezpieczeństwa ONZ mogła zdecydować o wysłaniu wojsk do Korei?
+    options:
+      - przedstawiciel ZSRS bojkotował wtedy posiedzenia Rady
+      - ZSRS poparł wniosek USA w zamian za uznanie NRD
+      - Rada Bezpieczeństwa nie miała jeszcze prawa weta
+      - decyzję podjęło Zgromadzenie Ogólne, a nie Rada
+    answer: 0
+    explanation: 'ZSRS bojkotował Radę Bezpieczeństwa, bo miejsce Chin zajmował rząd z Tajwanu, a nie komunistyczna ChRL. Dlatego nie zgłosił weta wobec rezolucji o pomocy dla Korei Południowej.'
+
+  # P.LI.3 NATO i Układ Warszawski
+  - id: hist-51-022
+    type: card
+    cke: P.LI.3
+    difficulty: 2
+    title: NATO i Układ Warszawski
+    body: |-
+      **NATO** (Pakt Północnoatlantycki) powstało **4 kwietnia 1949 r.** w Waszyngtonie (12 państw, m.in. USA, Kanada, Wielka Brytania, Francja). Geneza: zagrożenie ze strony ZSRS, blokada Berlina. Zasada wzajemnej pomocy: atak na jednego członka jest atakiem na wszystkich (art. 5).
+
+      **Układ Warszawski** zawarto **14 maja 1955 r.** w odpowiedzi na przyjęcie **RFN do NATO** (1955). Był sojuszem wojskowym ZSRS i państw bloku wschodniego, pod faktycznym dowództwem sowieckim.
+
+  - id: hist-51-023
+    type: mcq
+    cke: P.LI.3
+    info: hist-51-022
+    difficulty: 2
+    question: Bezpośrednim powodem utworzenia Układu Warszawskiego w 1955 r. było
+    options:
+      - przyjęcie Republiki Federalnej Niemiec do NATO
+      - wybuch wojny w Korei
+      - ogłoszenie doktryny Trumana
+      - powstanie Europejskiej Wspólnoty Węgla i Stali
+    answer: 0
+    explanation: 'RFN wstąpiła do NATO w maju 1955 r., a kilka dni później ZSRS i jego sojusznicy podpisali w Warszawie układ wojskowy. Wojna koreańska zakończyła się w 1953 r., doktryna Trumana pochodzi z 1947 r.'
+
+  - id: hist-51-024
+    type: cloze
+    cke: P.LI.3
+    info: hist-51-022
+    difficulty: 1
+    text: 'NATO powstało w [[1949]] r., a Układ Warszawski w [[1955]] r.'
+
+  - id: hist-51-025
+    type: tf
+    cke: P.LI.3
+    info: hist-51-022
+    difficulty: 2
+    statement: 'Artykuł 5 traktatu waszyngtońskiego mówi, że zbrojna napaść na jednego członka NATO jest uważana za napaść na wszystkich.'
+    answer: true
+    explanation: 'To zasada zbiorowej obrony, sedno sojuszu. Pierwszy raz powołano się na nią po zamachach z 11 września 2001 r.'
+
+  # P.LI.4 sowietyzacja i opór
+  - id: hist-51-026
+    type: card
+    cke: P.LI.4
+    difficulty: 2
+    title: Sowietyzacja Europy Środkowo-Wschodniej
+    body: |-
+      W latach 1944–1948 komuniści, wspierani przez Armię Czerwoną i NKWD, przejęli władzę w Polsce, Czechosłowacji, na Węgrzech, w Rumunii, Bułgarii i we wschodnich Niemczech. Metody: fałszowanie wyborów, terror policji politycznej, likwidacja opozycji, wchłonięcie partii socjalistycznych przez komunistyczne.
+
+      Ostatni etap to **przewrót w Czechosłowacji (luty 1948)**. Wyjątkiem była **Jugosławia Josipa Broz Tity**, która w 1948 r. zerwała ze Stalinem.
+
+      Ustrój wzorowano na ZSRS: monopol partii, gospodarka planowa, kolektywizacja, kult Stalina.
+
+  - id: hist-51-027
+    type: mcq
+    cke: P.LI.4
+    info: hist-51-026
+    difficulty: 2
+    question: Które państwo komunistyczne w 1948 r. zerwało z ZSRS i nie podporządkowało się Stalinowi?
+    options:
+      - Jugosławia
+      - Czechosłowacja
+      - Bułgaria
+      - Rumunia
+    answer: 0
+    explanation: 'Josip Broz Tito, który wyzwolił Jugosławię głównie siłami własnej partyzantki, nie zgodził się na podporządkowanie Moskwie. W 1948 r. Jugosławię wykluczono z Kominformu.'
+
+  - id: hist-51-028
+    type: tf
+    cke: P.LI.4
+    info: hist-51-026
+    difficulty: 2
+    statement: 'Komuniści przejęli pełnię władzy w Czechosłowacji w wyniku przewrotu w lutym 1948 r.'
+    answer: true
+    explanation: 'W lutym 1948 r. komuniści Klementa Gottwalda, przy groźbie użycia siły, zmusili prezydenta Beneša do przyjęcia rządu podporządkowanego ich partii.'
+
+  - id: hist-51-029
+    type: card
+    cke: P.LI.4
+    difficulty: 2
+    title: Opór wobec komunizmu, Berlin 1953 i Węgry 1956
+    body: |-
+      **NRD, 17 czerwca 1953 r.**: strajk robotników Berlina Wschodniego przeciw podwyżce norm pracy przerodził się w powstanie w całym kraju; stłumiły je wojska sowieckie.
+
+      **Węgry, jesień 1956 r.**: po odwilży (XX Zjazd KPZR, 1956) wybuchło powstanie. Premier **Imre Nagy** ogłosił wystąpienie z Układu Warszawskiego i neutralność. **4 listopada** Armia Czerwona zdławiła powstanie; władzę objął János Kádár, a Nagy został stracony (1958).
+
+  - id: hist-51-030
+    type: mcq
+    cke: P.LI.4
+    info: hist-51-029
+    difficulty: 2
+    question: Która decyzja rządu Imre Nagya w 1956 r. bezpośrednio poprzedziła drugą interwencję sowiecką na Węgrzech?
+    options:
+      - ogłoszenie wystąpienia z Układu Warszawskiego i neutralności
+      - wprowadzenie kolektywizacji rolnictwa
+      - przyjęcie pomocy w ramach planu Marshalla
+      - podpisanie układu o przyjaźni z RFN
+    answer: 0
+    explanation: 'Wystąpienie z Układu Warszawskiego oznaczało wyrwanie się z bloku sowieckiego, na co Moskwa nie mogła się zgodzić. 4 listopada 1956 r. wojska sowieckie zaatakowały Budapeszt.'
+
+  - id: hist-51-031
+    type: card
+    cke: P.LI.4
+    difficulty: 2
+    title: Praska Wiosna 1968
+    body: |-
+      W 1968 r. przywódca czechosłowackich komunistów **Alexander Dubček** rozpoczął reformy: zniesienie cenzury, swobodę dyskusji, **„socjalizm z ludzką twarzą”**.
+
+      W nocy z **20 na 21 sierpnia 1968 r.** wojska Układu Warszawskiego, **w tym Ludowe Wojsko Polskie**, wkroczyły do Czechosłowacji i przerwały reformy. Interwencję uzasadniała **doktryna Breżniewa**: ograniczona suwerenność państw socjalistycznych, gdy zagrożony jest socjalizm.
+
+  - id: hist-51-032
+    type: pairs
+    cke: P.LI.4
+    info: hist-51-031
+    difficulty: 2
+    prompt: Połącz wystąpienie przeciw komunizmowi z rokiem.
+    pairs:
+      - ['powstanie robotników w NRD', '1953']
+      - ['powstanie węgierskie', '1956']
+      - ['Praska Wiosna', '1968']
+
+  - id: hist-51-033
+    type: tf
+    cke: P.LI.4
+    info: hist-51-031
+    difficulty: 2
+    statement: 'Wojsko polskie nie brało udziału w interwencji Układu Warszawskiego w Czechosłowacji w 1968 r.'
+    answer: false
+    explanation: 'Ludowe Wojsko Polskie uczestniczyło w interwencji z sierpnia 1968 r., obok wojsk ZSRS, Węgier i Bułgarii.'
+
+  - id: hist-51-034
+    type: flashcard
+    cke: P.LI.4
+    info: hist-51-031
+    difficulty: 2
+    front: Doktryna Breżniewa
+    back: 'Zasada ograniczonej suwerenności państw bloku: gdy socjalizm w jednym z nich jest zagrożony, pozostałe mają prawo interweniować. Uzasadniała interwencję w Czechosłowacji (1968).'
+
+  # P.LI.5 i LI.4 Chiny
+  - id: hist-51-035
+    type: card
+    cke: P.LI.5
+    difficulty: 2
+    title: Komuniści przejmują władzę w Chinach
+    body: |-
+      Po wojnie domowej z Kuomintangiem **Mao Zedong** proklamował **1 października 1949 r. Chińską Republikę Ludową**. Rząd Kuomintangu (**Czang Kaj-szek**) uciekł na **Tajwan**.
+
+      Skutki: najludniejsze państwo świata w obozie komunistycznym, sojusz z ZSRS (1950), udział Chin w wojnie koreańskiej, wzrost napięcia w Azji. W latach 60. doszło jednak do **rozłamu chińsko-radzieckiego**.
+
+  - id: hist-51-036
+    type: mcq
+    cke: P.LI.5
+    info: hist-51-035
+    difficulty: 2
+    question: Gdzie schronił się rząd Kuomintangu po zwycięstwie komunistów w Chinach w 1949 r.?
+    options:
+      - na Tajwanie
+      - w Hongkongu
+      - w Korei Południowej
+      - w Mandżurii
+    answer: 0
+    explanation: 'Czang Kaj-szek i jego zwolennicy utworzyli na Tajwanie Republikę Chińską. Hongkong był wtedy kolonią brytyjską, a Mandżurię kontrolowali komuniści.'
+
+  - id: hist-51-037
+    type: tf
+    cke: P.LI.5
+    info: hist-51-035
+    difficulty: 2
+    statement: 'Zwycięstwo komunistów w Chinach w 1949 r. sprawiło, że Chiny i ZSRS pozostawały ścisłymi sojusznikami przez całą zimną wojnę.'
+    answer: false
+    explanation: 'Sojusz z 1950 r. nie przetrwał: w latach 60. doszło do rozłamu chińsko-radzieckiego, a w latach 70. Chiny zbliżyły się do USA.'
+
+  - id: hist-51-038
+    type: card
+    cke: LI.4
+    difficulty: 3
+    title: System maoistowski
+    body: |-
+      Cechy: dyktatura partii komunistycznej, **kult jednostki Mao**, mobilizacja mas, propaganda (*Czerwona książeczka*), terror wobec „wrogów klasowych”.
+
+      - **Wielki Skok Naprzód** (od 1958): przymusowe komuny ludowe i forsowna industrializacja; skutkiem była klęska głodu z dziesiątkami milionów ofiar,
+      - **rewolucja kulturalna** (1966–1976): czystki w partii i atak na inteligencję i tradycję, w którym brały udział młodzieżowe oddziały **hunwejbinów**.
+
+  - id: hist-51-039
+    type: pairs
+    cke: LI.4
+    info: hist-51-038
+    difficulty: 3
+    prompt: Połącz pojęcie z epoki maoizmu z wyjaśnieniem.
+    pairs:
+      - ['Wielki Skok Naprzód', 'komuny ludowe i forsowna industrializacja, klęska głodu']
+      - ['rewolucja kulturalna', 'czystki i atak na inteligencję oraz tradycję']
+      - ['hunwejbini', 'młodzieżowe oddziały działające na rzecz Mao']
+      - ['Czerwona książeczka', 'zbiór wypowiedzi Mao, narzędzie propagandy']
+
+  - id: hist-51-040
+    type: order
+    cke: LI.4
+    info: hist-51-038
+    difficulty: 2
+    prompt: Ułóż wydarzenia z dziejów Chin w kolejności chronologicznej.
+    items:
+      - proklamowanie Chińskiej Republiki Ludowej
+      - początek Wielkiego Skoku Naprzód
+      - początek rewolucji kulturalnej
+      - śmierć Mao Zedonga
+    explanation: 'ChRL: 1949; Wielki Skok: 1958; rewolucja kulturalna: 1966; śmierć Mao: 1976.'
+
+  # LI.1 zbrodnie wojenne
+  - id: hist-51-041
+    type: card
+    cke: LI.1
+    difficulty: 2
+    title: Proces norymberski
+    body: |-
+      **Międzynarodowy Trybunał Wojskowy** w Norymberdze (od listopada 1945 do października 1946), powołany przez USA, ZSRS, Wielką Brytanię i Francję, sądził głównych przywódców III Rzeszy.
+
+      Zarzuty: **spisek**, **zbrodnie przeciwko pokojowi** (planowanie i prowadzenie wojny napastniczej), **zbrodnie wojenne** (łamanie praw i zwyczajów wojennych), **zbrodnie przeciwko ludzkości** (m.in. eksterminacja i deportacje ludności cywilnej). Zapadło 12 wyroków śmierci (m.in. Ribbentrop, Keitel; Göring popełnił samobójstwo przed egzekucją). Za zbrodnicze uznano m.in. SS, gestapo i kierownictwo NSDAP.
+
+      Przywódców Japonii sądził trybunał w **Tokio** (1946–1948).
+
+  - id: hist-51-042
+    type: mcq
+    cke: LI.1
+    info: hist-51-041
+    difficulty: 2
+    question: Czym były „zbrodnie przeciwko pokojowi” w akcie oskarżenia przed trybunałem w Norymberdze?
+    options:
+      - planowaniem i prowadzeniem wojny napastniczej
+      - łamaniem praw i zwyczajów wojennych
+      - eksterminacją i deportacjami ludności cywilnej
+      - przynależnością do organizacji uznanej za zbrodniczą
+    answer: 0
+    explanation: 'Zbrodnie przeciwko pokojowi to rozpętanie wojny napastniczej. Łamanie praw wojennych to zbrodnie wojenne, a eksterminacja i deportacje ludności to zbrodnie przeciwko ludzkości.'
+
+  - id: hist-51-043
+    type: tf
+    cke: LI.1
+    info: hist-51-041
+    difficulty: 2
+    statement: 'Trybunał w Norymberdze uznał za organizacje zbrodnicze m.in. SS i gestapo.'
+    answer: true
+    explanation: 'Uznanie organizacji za zbrodnicze ułatwiało późniejsze procesy jej członków przed sądami poszczególnych państw.'
+
+  - id: hist-51-044
+    type: card
+    cke: LI.1
+    difficulty: 3
+    title: Dalsze rozliczanie zbrodni wojennych
+    body: |-
+      - w Polsce **Najwyższy Trybunał Narodowy** (1946–1948) skazał m.in. Arthura Greisera i komendanta Auschwitz **Rudolfa Hössa**,
+      - **proces Adolfa Eichmanna** w Jerozolimie (1961), organizatora deportacji Żydów, porwanego przez wywiad izraelski z Argentyny,
+      - ONZ przyjęła **konwencję w sprawie zapobiegania i karania zbrodni ludobójstwa** (1948); pojęcie ludobójstwa sformułował polski prawnik **Rafał Lemkin**.
+
+      Wielu zbrodniarzy uniknęło kary, uciekając m.in. do Ameryki Południowej.
+
+  - id: hist-51-045
+    type: mcq
+    cke: LI.1
+    info: hist-51-044
+    difficulty: 2
+    question: Który polski prawnik sformułował pojęcie ludobójstwa?
+    options:
+      - Rafał Lemkin
+      - Ludwik Rajchman
+      - Ignacy Daszyński
+      - Henryk Sienkiewicz
+    answer: 0
+    explanation: 'Rafał Lemkin ukuł termin „genocide” (ludobójstwo) i doprowadził do przyjęcia przez ONZ konwencji z 1948 r. Ludwik Rajchman był współtwórcą UNICEF.'
+
+  - id: hist-51-046
+    type: pairs
+    cke: LI.1
+    info: hist-51-044
+    difficulty: 3
+    prompt: Połącz zbrodniarza z sądem, który go skazał.
+    pairs:
+      - ['Rudolf Höss', 'Najwyższy Trybunał Narodowy w Polsce']
+      - ['Adolf Eichmann', 'sąd w Jerozolimie']
+      - ['Joachim von Ribbentrop', 'Międzynarodowy Trybunał Wojskowy w Norymberdze']
+
+  # LI.2 ONZ
+  - id: hist-51-047
+    type: card
+    cke: LI.2
+    difficulty: 1
+    title: Organizacja Narodów Zjednoczonych
+    body: |-
+      **Kartę Narodów Zjednoczonych** podpisano w **San Francisco** w czerwcu 1945 r.; ONZ działa od **24 października 1945 r.** Cele: utrzymanie pokoju i bezpieczeństwa, współpraca międzynarodowa, ochrona praw człowieka.
+
+      Najważniejsze organy: **Zgromadzenie Ogólne** (wszystkie państwa) i **Rada Bezpieczeństwa** z pięcioma stałymi członkami mającymi **prawo weta**: USA, ZSRS (dziś Rosja), Wielka Brytania, Francja, Chiny. W 1948 r. Zgromadzenie Ogólne uchwaliło **Powszechną Deklarację Praw Człowieka**.
+
+  - id: hist-51-048
+    type: mcq
+    cke: LI.2
+    info: hist-51-047
+    difficulty: 1
+    question: Które państwo NIE było stałym członkiem Rady Bezpieczeństwa ONZ w 1945 r.?
+    options:
+      - Niemcy
+      - Francja
+      - Chiny
+      - Wielka Brytania
+    answer: 0
+    explanation: 'Stałymi członkami zostały mocarstwa zwycięskiej koalicji: USA, ZSRS, Wielka Brytania, Francja i Chiny. Pokonane Niemcy nie były wtedy nawet członkiem ONZ (oba państwa niemieckie przyjęto w 1973 r.).'
+
+  - id: hist-51-049
+    type: cloze
+    cke: LI.2
+    info: hist-51-047
+    difficulty: 2
+    text: 'W 1948 r. Zgromadzenie Ogólne ONZ uchwaliło Powszechną Deklarację [[Praw Człowieka]].'
+
+  - id: hist-51-050
+    type: card
+    cke: LI.2
+    difficulty: 3
+    title: Ocena działalności ONZ
+    body: |-
+      **Osiągnięcia**: forum rozmów obu bloków, operacje pokojowe („błękitne hełmy”), pomoc humanitarna (np. UNICEF, UNHCR), wspieranie dekolonizacji, rozwój prawa międzynarodowego i praw człowieka.
+
+      **Słabości**: w czasie zimnej wojny Rada Bezpieczeństwa była często sparaliżowana przez **weto** USA lub ZSRS; ONZ nie zapobiegła wielu wojnom ani ludobójstwom (np. w Rwandzie w 1994 r.), a jej rezolucje bywały lekceważone.
+
+  - id: hist-51-051
+    type: tf
+    cke: LI.2
+    info: hist-51-050
+    difficulty: 2
+    statement: 'W czasie zimnej wojny prawo weta stałych członków często blokowało działania Rady Bezpieczeństwa ONZ.'
+    answer: true
+    explanation: 'Gdy interesy USA i ZSRS się wykluczały, każde z nich mogło zablokować rezolucję. To główny argument krytyków skuteczności ONZ w tym okresie.'
+
+  - id: hist-51-052
+    type: mcq
+    cke: LI.2
+    info: hist-51-050
+    difficulty: 2
+    question: Który argument przemawia za NISKĄ skutecznością ONZ w czasie zimnej wojny?
+    options:
+      - częste blokowanie decyzji Rady Bezpieczeństwa przez weto mocarstw
+      - prowadzenie operacji pokojowych w rejonach konfliktów
+      - wspieranie procesu dekolonizacji na forum Zgromadzenia Ogólnego
+      - pomoc dla uchodźców i dzieci prowadzona przez agendy ONZ
+    answer: 0
+    explanation: 'Pozostałe odpowiedzi to osiągnięcia ONZ. Weto USA lub ZSRS uniemożliwiało podjęcie działań w wielu konfliktach.'
+
+  # LI.3 Izrael
+  - id: hist-51-053
+    type: card
+    cke: LI.3
+    difficulty: 2
+    title: Powstanie państwa Izrael
+    body: |-
+      Tło: ruch **syjonistyczny** (powrót Żydów do Palestyny), brytyjski **mandat Palestyny** po I wojnie światowej, konflikty żydowsko-arabskie, a po wojnie dramat ocalałych z **Holokaustu**.
+
+      **29 listopada 1947 r.** Zgromadzenie Ogólne ONZ przyjęło plan podziału Palestyny na państwo żydowskie i arabskie. Arabowie go odrzucili. **14 maja 1948 r.** **Dawid Ben Gurion** proklamował **państwo Izrael**. Następnego dnia zaatakowały je państwa arabskie (I wojna izraelsko-arabska, 1948–1949), którą Izrael wygrał.
+
+  - id: hist-51-054
+    type: cloze
+    cke: LI.3
+    info: hist-51-053
+    difficulty: 1
+    text: 'Państwo Izrael proklamowano w [[1948]] r.; dokonał tego [[Dawid Ben Gurion|Ben Gurion]].'
+
+  - id: hist-51-055
+    type: mcq
+    cke: LI.3
+    info: hist-51-053
+    difficulty: 2
+    question: Jak państwa arabskie zareagowały na proklamowanie Izraela w maju 1948 r.?
+    options:
+      - zaatakowały Izrael, rozpoczynając pierwszą wojnę izraelsko-arabską
+      - uznały Izrael w zamian za utworzenie państwa palestyńskiego
+      - zwróciły się do Rady Bezpieczeństwa o unieważnienie proklamacji
+      - nałożyły embargo naftowe na państwa, które uznały Izrael
+    answer: 0
+    explanation: 'Wojska m.in. Egiptu, Jordanii, Syrii i Iraku wkroczyły do Palestyny. Izrael obronił się i zajął więcej terytorium, niż przewidywał plan ONZ. Embargo naftowe pojawiło się dopiero w 1973 r.'
+
+  - id: hist-51-056
+    type: card
+    cke: LI.3
+    difficulty: 2
+    title: Geneza konfliktu arabsko-izraelskiego
+    body: |-
+      Źródłem konfliktu są sprzeczne roszczenia Żydów i Arabów do tej samej ziemi.
+
+      Po wojnie 1948–1949 kilkaset tysięcy **Palestyńczyków** uciekło lub zostało wypędzonych (Arabowie nazywają to *Nakba*, czyli katastrofa). Powstał problem **uchodźców palestyńskich**. Państwo arabskie przewidziane w planie ONZ nie powstało: Zachodni Brzeg zajęła Jordania, a Strefę Gazy Egipt. Państwa arabskie przez lata nie uznawały Izraela.
+
+  - id: hist-51-057
+    type: tf
+    cke: LI.3
+    info: hist-51-056
+    difficulty: 2
+    statement: 'Po wojnie z lat 1948–1949 powstało państwo palestyńskie obejmujące Zachodni Brzeg Jordanu i Strefę Gazy.'
+    answer: false
+    explanation: 'Państwo arabskie z planu ONZ nie powstało. Zachodni Brzeg przejęła Jordania, a Strefę Gazy Egipt; setki tysięcy Palestyńczyków stały się uchodźcami.'
+
+  # LI.5 przemiany kulturowe i cywilizacyjne w latach zimnej wojny
+  - id: hist-51-058
+    type: card
+    cke: LI.5
+    difficulty: 2
+    title: Wyścig zbrojeń
+    body: |-
+      Monopol atomowy USA (1945) zakończył się w **1949 r.**, gdy ZSRS przeprowadził pierwszą próbę bomby atomowej. Później obie strony zbudowały bombę wodorową i rakiety międzykontynentalne.
+
+      Powstała **równowaga strachu**: wojna jądrowa oznaczałaby wzajemne zniszczenie, więc supermocarstwa unikały bezpośredniego starcia, rywalizując w konfliktach lokalnych, gospodarce, nauce i propagandzie.
+
+  - id: hist-51-059
+    type: mcq
+    cke: LI.5
+    info: hist-51-058
+    difficulty: 2
+    question: Co oznacza pojęcie „równowaga strachu” w dziejach zimnej wojny?
+    options:
+      - groźba wzajemnego zniszczenia bronią jądrową powstrzymywała supermocarstwa od bezpośredniej wojny
+      - państwa obu bloków miały takie same armie konwencjonalne
+      - USA i ZSRS zobowiązały się nie budować broni jądrowej
+      - mocarstwa podzieliły świat na strefy, w których nie było konfliktów
+    answer: 0
+    explanation: 'Gdy obie strony miały broń jądrową, atak oznaczałby odwet i zagładę obu. Dlatego rywalizacja przeniosła się na konflikty lokalne (Korea, Wietnam, Afganistan).'
+
+  - id: hist-51-060
+    type: card
+    cke: LI.5
+    difficulty: 1
+    title: Wyścig w kosmosie
+    body: |-
+      - **1957**: ZSRS wystrzelił pierwszego sztucznego satelitę Ziemi, **Sputnik**,
+      - **1961**: **Jurij Gagarin** (ZSRS) jako pierwszy człowiek odbył lot w kosmos,
+      - **1969**: amerykańska misja **Apollo 11**, **Neil Armstrong** pierwszym człowiekiem na Księżycu.
+
+      Podbój kosmosu był elementem rywalizacji propagandowej i technologicznej supermocarstw.
+
+  - id: hist-51-061
+    type: pairs
+    cke: LI.5
+    info: hist-51-060
+    difficulty: 1
+    prompt: Połącz wydarzenie z rokiem.
+    pairs:
+      - ['wystrzelenie Sputnika', '1957']
+      - ['lot Jurija Gagarina', '1961']
+      - ['lądowanie Apollo 11 na Księżycu', '1969']
+
+  - id: hist-51-062
+    type: tf
+    cke: LI.5
+    info: hist-51-060
+    difficulty: 1
+    statement: 'Pierwszym człowiekiem w przestrzeni kosmicznej był Amerykanin Neil Armstrong.'
+    answer: false
+    explanation: 'Pierwszy w kosmosie był Jurij Gagarin (ZSRS, 1961). Neil Armstrong jako pierwszy stanął na Księżycu (1969).'
