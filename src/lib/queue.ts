@@ -10,8 +10,9 @@ import { shuffle, weightedShuffle } from './random';
  *  - fresh — jeszcze nie ruszone,
  *  - later — termin jeszcze nie minął: bierzemy dopiero, gdy nic innego nie zostało
  *            (najpierw te z najbliższym terminem), żeby feed się nie kończył.
- * Pytanie należy do informacji (karty, pole `info`): pojawia się dopiero 15–40 przewinięć po jej karcie
- * (albo po innym pytaniu do niej), żeby sprawdzało pamięć z zaskoczenia. Kolejność jest losowa,
+ * Pytanie należy do informacji (karty, pole `info`). W feedzie zaraz po karcie idzie jedno pytanie do niej,
+ * a 15–25 przewinięć później pytanie przypominające (withFollowUps). Pozostałe pytania do informacji
+ * czekają co najmniej 15–25 przewinięć od jej ostatniego pokazania albo odpowiedzi. Kolejność jest losowa,
  * ale w feedzie działy, w których ostatnio częściej są pomyłki, wypadają częściej (topicWeights).
  * Quiz i sprint (pickByNeed) nie ważą działów.
  */
@@ -36,11 +37,10 @@ export function sortIntoBuckets(items: ItemRef[], p: Progress): Record<Bucket, I
 const soonest = (later: ItemRef[], p: Progress) => [...later].sort((a, b) => p.rep[a.item.id].due - p.rep[b.item.id].due);
 
 /**
- * Odstęp (w przewinięciach) między informacją a pytaniem do niej: 15–40, stały dla danego pytania
- * (z jego id), żeby pytanie pojawiało się „z zaskoczenia”, a nie zaraz po karcie. Ten sam odstęp
- * dzieli pytania do jednej informacji: po odpowiedzi na jedno kolejne czeka znów 15–40 slajdów.
+ * Odstęp (w przewinięciach) 15–25, stały dla danego id: po tylu slajdach od karty przychodzi pytanie
+ * przypominające, i tyle czekają inne pytania do informacji od jej ostatniego pokazania lub odpowiedzi.
  */
-export const INFO_GAP = [15, 40] as const;
+export const INFO_GAP = [15, 25] as const;
 export function gapFor(id: string): number {
   let h = 0;
   for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
@@ -117,8 +117,9 @@ function freshStream(fresh: ItemRef[], order: Order): ItemRef[] {
   for (const r of shuffle(fresh.filter((r) => r.item.type !== 'card'))) if (!byInfo.has(infoKey(r.item))) byInfo.set(infoKey(r.item), r);
   const questions = order([...byInfo.values()]);
   const out: ItemRef[] = [];
+  // 2 karty : 1 pytanie, bo każda karta i tak dostaje w feedzie pytanie od razu i przypomnienie
   for (let i = 0; cards.length + questions.length > 0; i++) {
-    const want = i % 2 === 0 ? cards : questions;
+    const want = i % 3 !== 2 ? cards : questions;
     out.push((want.length > 0 ? want : want === cards ? questions : cards).shift()!);
   }
   return out;
@@ -171,6 +172,77 @@ export function buildQueue(items: ItemRef[], p: Progress, { exclude = new Set(),
     }
   }
   return out;
+}
+
+/** Pytanie przypominające: ma przyjść `gap` slajdów po slajdzie `anchor` (pytaniu zaraz po karcie). */
+export interface Reminder {
+  anchor: ItemRef;
+  gap: number;
+  ref: ItemRef;
+}
+
+/** Najpierw pytania nieruszone, potem pomylone, na końcu opanowane; w obrębie grupy losowo. */
+function pickQuestion(qs: ItemRef[], p: Progress): ItemRef | undefined {
+  const rank = (r: ItemRef) => {
+    const s = p.rep[r.item.id];
+    return !s ? 0 : s.ok ? 2 : 1;
+  };
+  const best = Math.min(...qs.map(rank));
+  const top = qs.filter((r) => rank(r) === best);
+  return top[Math.floor(Math.random() * top.length)];
+}
+
+/**
+ * Dokłada porcję do feedu: po każdej karcie od razu jedno pytanie do niej, a pytanie przypominające
+ * (inne, jeśli informacja ma więcej pytań) planuje 15–25 slajdów po tamtym pytaniu. Przypomnienia,
+ * których miejsce już jest w kolejce, wstawia; dalsze zwraca w `pending` na następną porcję.
+ * `exclude`: id, których nie bierzemy (czekają w kolejce albo były przed chwilą).
+ */
+export function withFollowUps(
+  queue: readonly ItemRef[],
+  batch: readonly ItemRef[],
+  pool: readonly ItemRef[],
+  p: Progress,
+  pending: readonly Reminder[],
+  exclude: ReadonlySet<string> = new Set(),
+): { queue: ItemRef[]; pending: Reminder[] } {
+  const byInfo = new Map<string, ItemRef[]>();
+  for (const r of pool) if (r.item.type !== 'card' && r.item.info) byInfo.set(r.item.info, [...(byInfo.get(r.item.info) ?? []), r]);
+  const taken = new Set([...exclude, ...batch.map((r) => r.item.id), ...pending.map((x) => x.ref.item.id)]);
+  const out = [...queue];
+  const next = [...pending];
+  for (const r of batch) {
+    out.push(r);
+    if (r.item.type !== 'card') continue;
+    const qs = (byInfo.get(r.item.id) ?? []).filter((q) => !taken.has(q.item.id));
+    const now = pickQuestion(qs, p);
+    if (!now) continue;
+    // własna kopia slajdu: po niej (indexOf) liczymy odstęp do przypomnienia
+    const anchor = { ...now };
+    out.push(anchor);
+    taken.add(now.item.id);
+    const later = pickQuestion(qs.filter((q) => q !== now), p) ?? now;
+    taken.add(later.item.id);
+    next.push({ anchor, gap: gapFor(r.item.id), ref: later });
+  }
+  // Zawsze wstawiamy to z najbliższym miejscem: kolejne wstawki lądują dalej, więc nie rozsuwają
+  // już wstawionych i między pytaniem a przypomnieniem zostaje dokładnie `gap` slajdów.
+  // przypomnienie bez swojego pytania w kolejce (nie powinno się zdarzyć) przepada zamiast trafić w złe miejsce
+  let rest = next.filter((x) => out.includes(x.anchor));
+  for (;;) {
+    const posOf = (x: Reminder) => {
+      const pos = out.indexOf(x.anchor) + 1 + x.gap;
+      // nie rozdzielamy karty i jej pytania: wtedy o slajd dalej (albo bliżej, gdy odstęp już wynosi 25)
+      const splits = pos > 0 && pos < out.length && out[pos - 1].item.type === 'card' && out[pos].item.info === out[pos - 1].item.id;
+      return splits ? (x.gap < INFO_GAP[1] ? pos + 1 : pos - 1) : pos;
+    };
+    const ready = rest.filter((x) => posOf(x) <= out.length);
+    if (ready.length === 0) break;
+    const first = ready.reduce((a, b) => (posOf(b) < posOf(a) ? b : a));
+    out.splice(posOf(first), 0, first.ref);
+    rest = rest.filter((x) => x !== first);
+  }
+  return { queue: out, pending: rest };
 }
 
 /**

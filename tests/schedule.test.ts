@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { afterAnswer, afterInfoSeen, fromLegacy, infoAfterQuestion } from '../src/lib/schedule';
-import { buildQueue, gapFor, pickByNeed, sortIntoBuckets, topicWeights } from '../src/lib/queue';
+import { buildQueue, gapFor, pickByNeed, sortIntoBuckets, topicWeights, withFollowUps } from '../src/lib/queue';
 import { planReview } from '../src/lib/review';
 import type { ItemRef } from '../src/content';
 
@@ -131,5 +131,38 @@ describe('kolejka feedu', () => {
     expect(plan.due.map((r) => r.item.id)).toEqual(['a']);
     expect(plan.fresh.map((r) => r.item.id)).toEqual(['n']);
     expect(plan.nextIn).toBe(40);
+  });
+
+  it('feed: pytanie zaraz po karcie, przypomnienie 15–25 slajdów później', () => {
+    const pool = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'mcq', 'c1'), ref('c2', 'card')];
+    const fillers = Array.from({ length: 40 }, (_, i) => ref(`f${i}`, 'card'));
+    const first = withFollowUps([], [pool[0], pool[3]], pool, { rep: {}, tick: T }, []);
+    const ids = first.queue.map((r) => r.item.id);
+    expect(ids[0]).toBe('c1');
+    expect(['q1', 'q2']).toContain(ids[1]);
+    expect(ids[2]).toBe('c2');
+    expect(first.pending).toHaveLength(1);
+    const remind = first.pending[0].ref.item.id;
+    expect(remind).not.toBe(ids[1]);
+    const next = withFollowUps(first.queue, fillers, pool, { rep: {}, tick: T }, first.pending);
+    const pos = next.queue.findIndex((r, i) => i > 1 && r.item.id === remind);
+    // między pytaniem (slajd 1) a przypomnieniem jest dokładnie gapFor('c1') slajdów, czyli 15–25
+    expect(pos - 1 - 1).toBe(gapFor('c1'));
+    expect(gapFor('c1')).toBeGreaterThanOrEqual(15);
+    expect(gapFor('c1')).toBeLessThanOrEqual(25);
+    expect(next.pending).toHaveLength(0);
+  });
+
+  it('feed: karta z jednym pytaniem przypomina tym samym pytaniem; karta bez pytań nic nie dokłada', () => {
+    const pool = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('c3', 'card')];
+    const r = withFollowUps([], [pool[0], pool[2]], pool, { rep: {}, tick: T }, []);
+    expect(r.queue.map((x) => x.item.id)).toEqual(['c1', 'q1', 'c3']);
+    expect(r.pending.map((x) => x.ref.item.id)).toEqual(['q1']);
+  });
+
+  it('feed: najpierw pytanie jeszcze nieruszone', () => {
+    const pool = [ref('c1', 'card'), ref('q1', 'tf', 'c1'), ref('q2', 'tf', 'c1')];
+    const rep = { q1: at(T + 300, true) };
+    for (let n = 0; n < 10; n++) expect(withFollowUps([], [pool[0]], pool, { rep, tick: T }, []).queue[1].item.id).toBe('q2');
   });
 });

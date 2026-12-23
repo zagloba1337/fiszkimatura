@@ -4,7 +4,7 @@ import { Link, useParams } from 'react-router-dom';
 import { itemsIn, type ItemRef, type Scope } from '../content';
 import { FEED_TYPES, ItemView } from '../components/ItemView';
 import { advance, getProgress, markSeen } from '../lib/progress';
-import { buildQueue } from '../lib/queue';
+import { buildQueue, withFollowUps, type Reminder } from '../lib/queue';
 import { parseScope, scopeBackLink, scopeLabel } from '../lib/scope';
 import { NotFound } from './NotFound';
 
@@ -25,7 +25,12 @@ function Feed({ scope }: { scope: Scope }) {
 
   // Kolejka rośnie małymi porcjami liczonymi na bieżąco, więc pomyłki sprzed ok. 100 przewinięć
   // wskakują z powrotem, a już przewinięte slajdy nie zmieniają miejsca.
-  const [queue, setQueue] = useState<ItemRef[]>(() => buildQueue(pool, getProgress(), { limit: CHUNK * 2 }));
+  // Kolejka razem z pytaniami przypominającymi, których miejsce jest jeszcze za jej końcem.
+  const [state, setState] = useState<{ queue: ItemRef[]; pending: Reminder[] }>(() => {
+    const p = getProgress();
+    return withFollowUps([], buildQueue(pool, p, { limit: CHUNK * 2 }), pool, p, []);
+  });
+  const queue = state.queue;
   const [active, setActive] = useState(0);
   const container = useRef<HTMLDivElement>(null);
   const counted = useRef(new Set<number>());
@@ -57,12 +62,20 @@ function Feed({ scope }: { scope: Scope }) {
     if (active >= queue.length - 4) {
       const pending = queue.slice(active + 1).map((r) => r.item.id);
       const recent = queue.slice(Math.max(0, active - RECENT), active + 1).map((r) => r.item.id);
+      const waiting = state.pending.map((x) => x.ref.item.id);
       const p = getProgress();
-      let more = buildQueue(pool, p, { exclude: new Set([...pending, ...recent]), limit: CHUNK });
-      if (more.length === 0) more = buildQueue(pool, p, { exclude: new Set([...pending, queue[active]?.item.id ?? '']), limit: CHUNK });
-      if (more.length > 0) setQueue((q) => [...q, ...more]);
+      let more = buildQueue(pool, p, { exclude: new Set([...pending, ...recent, ...waiting]), limit: CHUNK });
+      if (more.length === 0) more = buildQueue(pool, p, { exclude: new Set([...pending, ...waiting, queue[active]?.item.id ?? '']), limit: CHUNK });
+      // po każdej karcie od razu pytanie do niej, a 15–25 slajdów dalej pytanie przypominające
+      const r = withFollowUps(queue, more, pool, p, state.pending, new Set([...pending, ...recent]));
+      // nic nowego do dobrania: zaległe przypomnienia idą od razu, żeby nie przepadły
+      if (r.queue.length === queue.length && r.pending.length > 0) {
+        r.queue.push(...r.pending.map((x) => x.ref));
+        r.pending = [];
+      }
+      if (r.queue.length > queue.length) setState(r);
     }
-  }, [active, queue, pool]);
+  }, [active, queue, state.pending, pool]);
 
   return (
     <div className="feed-shell">
