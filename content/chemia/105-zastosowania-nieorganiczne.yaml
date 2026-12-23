@@ -18,7 +18,7 @@ items:
     body: |-
       Tlenek krzemu(IV) $\mathrm{SiO_2}$ (krzemionka) tworzy **kryształ kowalencyjny**: każdy atom krzemu jest połączony wiązaniami kowalencyjnymi spolaryzowanymi z 4 atomami tlenu, a każdy atom tlenu z 2 atomami krzemu. Nie ma w nim oddzielnych cząsteczek $\mathrm{SiO_2}$.
 
-      Dlatego krzemionka jest **twarda** (kwarc ma twardość 7 w skali Mohsa), ma **bardzo wysoką temperaturę topnienia** (ok. 1700 °C), **nie rozpuszcza się w wodzie** i nie przewodzi prądu.
+      Dlatego krzemionka jest **twarda**, ma **bardzo wysoką temperaturę topnienia**, **nie rozpuszcza się w wodzie** i nie przewodzi prądu.
 
   - id: chem-zast-002
     type: mcq
@@ -84,7 +84,7 @@ items:
     cke: XI.1
     info: chem-zast-004
     difficulty: 2
-    text: 'W reakcji tlenku krzemu(IV) ze stopionym wodorotlenkiem sodu powstaje krzemian sodu i [[woda]], a jego stężony roztwór wodny to szkło [[wodne]].'
+    text: 'W reakcji tlenku krzemu(IV) ze stopionym wodorotlenkiem sodu powstaje krzemian sodu i [[woda]], co potwierdza [[kwasowy]] charakter tego tlenku.'
 
   - id: chem-zast-008
     type: card
@@ -92,25 +92,10 @@ items:
     difficulty: 1
     title: Odmiany tlenku krzemu(IV) w przyrodzie
     body: |-
-      - **kwarc**: krystaliczny $\mathrm{SiO_2}$, główny składnik piasku kwarcowego; jego odmiany to m.in. bezbarwny **kryształ górski** i fioletowy **ametyst**,
-      - **chalcedon**: drobnokrystaliczna odmiana krzemionki; jego warstwowana, pasiasta odmiana to **agat**,
-      - **krzemień**: skała zbudowana z drobnokrystalicznej krzemionki; w prehistorii surowiec na narzędzia,
-      - **opal**: bezpostaciowa, uwodniona krzemionka.
+      - **kwarc**: krystaliczny $\mathrm{SiO_2}$, główny składnik **piasku kwarcowego**, surowca do produkcji szkła i materiału budowlanego,
+      - odmiany krzemionki różnią się budową (krystaliczne, drobnokrystaliczne, bezpostaciowe) i barwą pochodzącą od domieszek; wiele z nich to kamienie ozdobne.
 
-      Zastosowania: piasek kwarcowy do produkcji szkła i w budownictwie, ametyst, agat i opal jako kamienie ozdobne, kwarc w optyce i elektronice.
-
-  - id: chem-zast-009
-    type: pairs
-    cke: XI.1
-    info: chem-zast-008
-    difficulty: 1
-    prompt: Dopasuj odmianę tlenku krzemu(IV) do jej opisu.
-    pairs:
-      - ['kryształ górski', 'bezbarwna odmiana kwarcu']
-      - ['ametyst', 'fioletowa odmiana kwarcu']
-      - ['agat', 'pasiasta odmiana chalcedonu']
-      - ['opal', 'bezpostaciowa, uwodniona krzemionka']
-      - ['piasek kwarcowy', 'surowiec do produkcji szkła']
+      Nazw poszczególnych odmian (np. ametyst, agat, opal) nie trzeba znać na pamięć: na maturze informacje o nich są podane w zadaniu.
 
   - id: chem-zast-010
     type: tf
@@ -133,20 +118,6 @@ items:
       Do wsadu dodaje się też stłuczkę szklaną (szkło nadaje się do recyklingu).
 
       Szkło jest substancją **bezpostaciową** (amorficzną): nie ma stałej temperatury topnienia, lecz podczas ogrzewania stopniowo mięknie, dzięki czemu można je formować, np. wydmuchiwać.
-
-  - id: chem-zast-012
-    type: mcq
-    cke: XI.2
-    info: chem-zast-011
-    difficulty: 1
-    question: Jakie surowce stapia się, aby otrzymać zwykłe szkło sodowo-wapniowe?
-    options:
-      - Piasek kwarcowy, sodę i wapień
-      - Piasek kwarcowy, gips i sól kamienną
-      - Glinę, sodę i węgiel
-      - Wapień, gips i tlenek ołowiu(II)
-    answer: 0
-    explanation: Szkło sodowo-wapniowe powstaje ze stopienia $\mathrm{SiO_2}$ (piasek kwarcowy), $\mathrm{Na_2CO_3}$ (soda) i $\mathrm{CaCO_3}$ (wapień).
 
   - id: chem-zast-013
     type: tf
@@ -171,45 +142,21 @@ items:
     difficulty: 2
     title: Rodzaje szkła
     body: |-
-      - **sodowo-wapniowe** (zwykłe): szyby, butelki, słoiki; to większość produkowanego szkła,
-      - **borokrzemianowe** (z dodatkiem tlenku boru): odporne na nagłe zmiany temperatury i na działanie chemikaliów; szkło laboratoryjne, naczynia żaroodporne,
-      - **ołowiowe** (kryształowe, z dodatkiem tlenku ołowiu(II)): duży współczynnik załamania światła, silny połysk, łatwe do szlifowania; wyroby kryształowe, osłony przed promieniowaniem rentgenowskim,
-      - **kwarcowe** (prawie czysty $\mathrm{SiO_2}$): wytrzymuje bardzo wysokie temperatury i gwałtowne ich zmiany, przepuszcza promieniowanie UV; lampy UV, aparatura do pracy w bardzo wysokiej temperaturze, optyka.
+      - **sodowo-wapniowe** (zwykłe): szyby, butelki, słoiki,
+      - **borokrzemianowe** (z dodatkiem tlenku boru): odporne na nagłe zmiany temperatury i na działanie chemikaliów; szkło laboratoryjne,
+      - **ołowiowe** (kryształowe, z dodatkiem tlenku ołowiu(II)): silny połysk; wyroby kryształowe,
+      - **kwarcowe** (prawie czysty $\mathrm{SiO_2}$): wytrzymuje bardzo wysokie temperatury.
 
-  - id: chem-zast-016
-    type: pairs
-    cke: XI.2
-    info: chem-zast-015
-    difficulty: 2
-    prompt: Dopasuj rodzaj szkła do jego typowego zastosowania.
-    pairs:
-      - ['sodowo-wapniowe', 'szyby okienne i butelki']
-      - ['borokrzemianowe', 'zlewki i kolby laboratoryjne']
-      - ['ołowiowe', 'szlifowane wyroby kryształowe']
-      - ['kwarcowe', 'elementy przepuszczające promieniowanie UV']
-
-  - id: chem-zast-017
-    type: mcq
-    cke: XI.2
-    info: chem-zast-015
-    difficulty: 2
-    question: Dodatek którego tlenku nadaje szkłu duży współczynnik załamania światła i połysk wyrobów kryształowych?
-    options:
-      - Tlenku ołowiu(II)
-      - Tlenku boru
-      - Tlenku wapnia
-      - Tlenku sodu
-    answer: 0
-    explanation: Szkło kryształowe to szkło ołowiowe. Tlenek boru daje szkło borokrzemianowe odporne na zmiany temperatury, a tlenki wapnia i sodu są składnikami zwykłego szkła sodowo-wapniowego.
+      Na maturze właściwości i zastosowania rodzajów szkła są podane w zadaniu; sprawdza się wnioskowanie z nich, a nie pamięć.
 
   - id: chem-zast-018
     type: tf
     cke: XI.2
     info: chem-zast-015
     difficulty: 2
-    statement: Szkło borokrzemianowe stosuje się na naczynia laboratoryjne, bo jest odporne na nagłe zmiany temperatury.
-    answer: true
-    explanation: Szkło z dodatkiem tlenku boru słabo rozszerza się podczas ogrzewania, więc nie pęka przy gwałtownych zmianach temperatury, i jest odporne chemicznie.
+    statement: 'Szkło borokrzemianowe słabo rozszerza się podczas ogrzewania, więc nie pęka przy gwałtownych zmianach temperatury; szkło sodowo-wapniowe rozszerza się znacznie silniej. Na kolby ogrzewane bezpośrednio w płomieniu palnika lepiej nadaje się szkło sodowo-wapniowe.'
+    answer: false
+    explanation: Przy nagłym ogrzaniu szkło, które silnie się rozszerza, pęka. Dlatego na naczynia laboratoryjne ogrzewane palnikiem stosuje się szkło borokrzemianowe.
 
   - id: chem-zast-019
     type: card
@@ -219,23 +166,11 @@ items:
     body: |-
       Głównym składnikiem **wapienia**, **kredy** i **marmuru** jest **węglan wapnia** $\mathrm{CaCO_3}$.
 
-      - **wapień**: skała osadowa, często powstała z muszli i szkieletów organizmów; surowiec do produkcji wapna, cementu i szkła, kamień budowlany,
-      - **kreda**: miękka, biała, porowata skała osadowa zbudowana z pancerzyków drobnych organizmów morskich,
-      - **marmur**: skała metamorficzna powstała z wapienia pod wpływem wysokiej temperatury i ciśnienia; krystaliczna, dobrze się poleruje; materiał rzeźbiarski i dekoracyjny.
+      - **wapień**: surowiec do produkcji wapna, cementu i szkła, kamień budowlany,
+      - **kreda**: miękka, biała, porowata skała,
+      - **marmur**: krystaliczna skała, która dobrze się poleruje; materiał rzeźbiarski i dekoracyjny.
 
-  - id: chem-zast-020
-    type: mcq
-    cke: XI.3
-    info: chem-zast-019
-    difficulty: 1
-    question: Która skała powstaje z wapienia pod wpływem wysokiej temperatury i ciśnienia?
-    options:
-      - Marmur
-      - Kreda
-      - Gips
-      - Krzemień
-    answer: 0
-    explanation: Marmur to skała metamorficzna powstała z przekrystalizowanego wapienia. Kreda jest skałą osadową, gips to uwodniony siarczan(VI) wapnia, a krzemień składa się z krzemionki.
+      Ich pochodzenia i zastosowań nie trzeba znać na pamięć; ważne, że wszystkie zawierają węglan wapnia i dlatego reagują z kwasami.
 
   - id: chem-zast-021
     type: tf
@@ -463,9 +398,9 @@ items:
       - **gips palony** (półwodny): $\mathrm{(CaSO_4)_2\cdot H_2O}$, na 2 mole $\mathrm{CaSO_4}$ przypada 1 mol wody,
       - **anhydryt**: bezwodny $\mathrm{CaSO_4}$.
 
-      Ogrzewanie gipsu w umiarkowanej temperaturze (nieco powyżej 100 °C, np. ok. 120 °C) daje gips palony:
+      Ogrzewanie gipsu w umiarkowanej temperaturze daje gips palony:
       $$\mathrm{2CaSO_4\cdot 2H_2O \rightarrow (CaSO_4)_2\cdot H_2O + 3H_2O}$$
-      W wyższej temperaturze (powyżej ok. 180 °C) gips traci całą wodę i powstaje bezwodny $\mathrm{CaSO_4}$.
+      W wyższej temperaturze gips traci całą wodę i powstaje bezwodny $\mathrm{CaSO_4}$. Konkretne temperatury, jeśli są potrzebne, podaje zadanie.
 
   - id: chem-zast-041
     type: pairs
@@ -511,48 +446,6 @@ items:
     answer: 0
     explanation: Gips palony przyłącza wodę i przechodzi w gips dwuwodny. Drugie równanie opisuje otrzymywanie gipsu palonego, a trzecie twardnienie zaprawy wapiennej.
 
-  - id: chem-zast-045
-    type: tf
-    cke: XI.5
-    info: chem-zast-043
-    difficulty: 2
-    statement: Twardniejąca zaprawa gipsowa nieznacznie zwiększa objętość, dzięki czemu dokładnie wypełnia formę.
-    answer: true
-    explanation: To dlatego gips palony nadaje się do odlewów i sztukaterii.
-
-  - id: chem-zast-046
-    type: card
-    cke: XI.5
-    difficulty: 1
-    title: Skały gipsowe i ich zastosowania
-    body: |-
-      Gips $\mathrm{CaSO_4\cdot 2H_2O}$ jest minerałem bardzo **miękkim** (twardość 2 w skali Mohsa, można go zarysować paznokciem) i słabo rozpuszczalnym w wodzie. Drobnoziarnista, biała odmiana gipsu to **alabaster** (materiał rzeźbiarski). W Polsce skały gipsowe występują m.in. w Niecce Nidziańskiej.
-
-      Zastosowania: produkcja gipsu palonego (tynki, płyty gipsowo-kartonowe, sztukateria, formy, opatrunki), dodatek do cementu regulujący czas jego wiązania.
-
-  - id: chem-zast-047
-    type: tf
-    cke: XI.5
-    info: chem-zast-046
-    difficulty: 1
-    statement: Gips jest minerałem twardszym od kwarcu.
-    answer: false
-    explanation: Gips ma twardość 2 w skali Mohsa i można go zarysować paznokciem; kwarc ma twardość 7.
-
-  - id: chem-zast-048
-    type: mcq
-    cke: XI.5
-    info: chem-zast-046
-    difficulty: 1
-    question: Jak nazywa się drobnoziarnista, biała odmiana gipsu używana w rzeźbiarstwie?
-    options:
-      - Alabaster
-      - Marmur
-      - Anhydryt
-      - Kreda
-    answer: 0
-    explanation: Alabaster to odmiana gipsu. Marmur i kreda to skały wapienne ($\mathrm{CaCO_3}$), a anhydryt to bezwodny $\mathrm{CaSO_4}$.
-
   - id: chem-zast-049
     type: card
     cke: XI.6
@@ -596,12 +489,12 @@ items:
     cke: XI.6
     info: chem-zast-051
     difficulty: 2
-    prompt: Dopasuj nawóz do grupy nawozów.
+    prompt: Na podstawie wzoru głównego składnika dopasuj nawóz do grupy nawozów.
     pairs:
-      - ['mocznik', 'azotowy']
-      - ['superfosfat', 'fosforowy']
-      - ['chlorek potasu', 'potasowy']
-      - ['saletra potasowa', 'wieloskładnikowy (N i K)']
+      - ['$\mathrm{CO(NH_2)_2}$', 'azotowy']
+      - ['$\mathrm{Ca(H_2PO_4)_2}$', 'fosforowy']
+      - ['$\mathrm{KCl}$', 'potasowy']
+      - ['$\mathrm{KNO_3}$', 'wieloskładnikowy (N i K)']
 
   - id: chem-zast-053
     type: tf

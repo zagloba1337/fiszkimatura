@@ -48,7 +48,7 @@ items:
     difficulty: 1
     title: Biotechnologia tradycyjna w przemyśle spożywczym
     body: |-
-      - **fermentacja alkoholowa** drożdży (*Saccharomyces cerevisiae*): pieczywo (wydzielany $\mathrm{CO_2}$ spulchnia ciasto), wino, piwo,
+      - **fermentacja alkoholowa** drożdży: pieczywo (wydzielany $\mathrm{CO_2}$ spulchnia ciasto), wino, piwo,
       - **fermentacja mlekowa** bakterii: jogurt, kefir (ziarna kefirowe zawierają bakterie i drożdże), kiszonki; kwas mlekowy obniża pH i hamuje rozwój drobnoustrojów psujących żywność,
       - **sery**: bakterie mlekowe zakwaszają mleko, a podpuszczka (preparat zawierający enzym chymozynę) ścina jego białka; niektóre sery dojrzewają z udziałem pleśni *Penicillium*,
       - **ocet**: bakterie octowe utleniają etanol do kwasu octowego.
@@ -77,7 +77,7 @@ items:
       - Bakterie octowe, które utleniają etanol do kwasu octowego
       - Pleśnie *Penicillium*, które rozkładają białka mąki
     answer: 1
-    explanation: Drożdże *Saccharomyces cerevisiae* fermentują cukry do etanolu i CO2, a pęcherzyki CO2 spulchniają ciasto.
+    explanation: Drożdże fermentują cukry do etanolu i CO2, a pęcherzyki CO2 spulchniają ciasto.
 
   - id: bio-biotech-007
     type: tf
@@ -260,9 +260,9 @@ items:
     cke: XV.3
     info: bio-biotech-022
     difficulty: 2
-    statement: Bakteria wytwarzająca enzym restrykcyjny chroni własne DNA przed jego działaniem, metylując rozpoznawane przez ten enzym sekwencje.
+    statement: Bakteria metyluje w swoim DNA sekwencje rozpoznawane przez jej enzym restrykcyjny, a enzym nie przecina sekwencji zmetylowanych. Dzięki temu enzym przecina DNA bakteriofaga, ale nie własne DNA bakterii.
     answer: true
-    explanation: Zmetylowane sekwencje nie są cięte przez enzym restrykcyjny, więc enzym niszczy tylko obce, niezmetylowane DNA.
+    explanation: DNA bakteriofaga nie jest zmetylowane w tych sekwencjach, więc enzym je przecina, a zmetylowane DNA bakterii pozostaje nienaruszone. Tak enzymy restrykcyjne chronią bakterię przed obcym DNA.
 
   - id: bio-biotech-025
     type: mcq
@@ -286,7 +286,7 @@ items:
     body: |-
       Gdy enzym przecina obie nici w miejscach przesuniętych względem siebie, powstają **lepkie końce**, czyli krótkie jednoniciowe odcinki. Np. *Eco*RI przecina sekwencję GAATTC między G i A, zostawiając jednoniciowe odcinki AATT. Lepkie końce powstałe po cięciu **tym samym enzymem** są komplementarne, więc fragmenty DNA z różnych źródeł (np. gen i plazmid) łatwo się łączą wiązaniami wodorowymi.
 
-      Gdy enzym przecina obie nici w tym samym miejscu, powstają **tępe końce** (np. enzym *Sma*I); łączą się one znacznie mniej wydajnie.
+      Gdy enzym przecina obie nici w tym samym miejscu, powstają **tępe końce**; łączą się one znacznie mniej wydajnie.
 
   - id: bio-biotech-027
     type: mcq
@@ -319,7 +319,7 @@ items:
     body: |-
       **Polimeraza DNA** dobudowuje nukleotydy komplementarne do nici matrycowej, wydłużając nową nić w kierunku 5' → 3'. Nie potrafi rozpocząć syntezy sama: potrzebuje **startera**, czyli krótkiego odcinka z wolną grupą 3'-OH.
 
-      W PCR stosuje się **polimerazę Taq** z bakterii *Thermus aquaticus*, żyjącej w gorących źródłach. Jest **termostabilna**: nie traci aktywności, gdy mieszaninę reakcyjną w każdym cyklu ogrzewa się do ok. 95 °C.
+      W PCR stosuje się **polimerazę Taq** z bakterii żyjącej w gorących źródłach. Jest **termostabilna**: nie traci aktywności, gdy mieszaninę reakcyjną w każdym cyklu ogrzewa się do ok. 95 °C.
 
   - id: bio-biotech-030
     type: mcq
@@ -789,7 +789,7 @@ items:
       - Bakteria z wprowadzonym genem insuliny człowieka
       - Roślina z wyłączonym własnym genem, bez wprowadzonych genów innych gatunków
       - Kukurydza z genem bakterii *Bacillus thuringiensis*
-      - Ryż z genami narcyza i bakterii
+      - Ryż z wprowadzonymi genami innych roślin i bakterii
     answer: 1
     explanation: Roślina z wyłączonym własnym genem ma zmieniony materiał genetyczny, ale nie zawiera genu innego gatunku. Pozostałe organizmy mają transgeny.
 
@@ -929,7 +929,7 @@ items:
     title: Produkty otrzymywane dzięki GMO, leki
     body: |-
       Mikroorganizmy z wprowadzonym genem człowieka wytwarzają białka lecznicze w hodowlach:
-      - **insulina ludzka**, produkowana w bakteriach *Escherichia coli*; była pierwszym lekiem otrzymanym metodami inżynierii genetycznej (dopuszczony do obrotu w 1982 r.),
+      - **insulina ludzka**, produkowana w bakteriach *Escherichia coli*,
       - **hormon wzrostu** (somatotropina), stosowany w leczeniu niedoboru u dzieci,
       - **antygen wirusa WZW typu B**, wytwarzany przez drożdże piekarskie i wykorzystywany jako szczepionka przeciw wirusowemu zapaleniu wątroby typu B.
 
@@ -966,7 +966,7 @@ items:
     body: |-
       - **kukurydza Bt** (także bawełna, soja): ma gen bakterii *Bacillus thuringiensis* kodujący białko toksyczne dla larw niektórych owadów, więc wymaga mniej insektycydów,
       - **rośliny odporne na herbicyd** (np. soja z bakteryjnym genem odporności na glifosat): po opryskaniu pola ginie chwast, a uprawa przeżywa,
-      - **złoty ryż**: ma wprowadzone geny innych roślin (w pierwszej wersji z narcyza, w nowszej z kukurydzy) i bakterii, dzięki którym gromadzi w bielmie beta-karoten (prowitaminę A); ma przeciwdziałać niedoborowi witaminy A,
+      - **złoty ryż**: ma wprowadzone geny innych roślin i bakterii, dzięki którym gromadzi w bielmie beta-karoten (prowitaminę A); ma przeciwdziałać niedoborowi witaminy A,
       - **chymozyna** (podpuszczka) do produkcji serów, wytwarzana przez zmodyfikowane mikroorganizmy zamiast pozyskiwania z żołądków cieląt.
 
   - id: bio-biotech-087
@@ -1076,7 +1076,7 @@ items:
 
       W **transferze jąder komórkowych** z komórki jajowej dawczyni usuwa się jądro, a na jego miejsce wprowadza jądro komórki somatycznej organizmu, który ma zostać sklonowany. Pobudzona do podziałów komórka tworzy zarodek, który wszczepia się matce zastępczej.
 
-      Powstały organizm ma jądrowy materiał genetyczny dawcy jądra, czyli jest jego klonem. Tak otrzymano w 1996 r. owcę Dolly, pierwszego ssaka sklonowanego z komórki somatycznej osobnika dorosłego.
+      Powstały organizm ma jądrowy materiał genetyczny dawcy jądra, czyli jest jego klonem. Tak otrzymano owcę Dolly, pierwszego ssaka sklonowanego z komórki somatycznej osobnika dorosłego.
 
   - id: bio-biotech-096
     type: mcq
@@ -1097,7 +1097,7 @@ items:
     cke: XV.8
     info: bio-biotech-095
     difficulty: 2
-    text: 'W klonowaniu metodą transferu jąder komórkowych z komórki jajowej usuwa się [[jądro|jadro]], a wprowadza się jądro komórki [[somatycznej]] klonowanego osobnika. Pierwszym ssakiem sklonowanym tą metodą z komórki osobnika dorosłego była owca [[Dolly]].'
+    text: 'W klonowaniu metodą transferu jąder komórkowych z komórki jajowej usuwa się [[jądro|jadro]], a wprowadza się jądro komórki [[somatycznej]] klonowanego osobnika. Powstały organizm ma więc taki sam jądrowy materiał genetyczny jak [[dawca jądra|dawca jadra|dawcy jądra]].'
 
   - id: bio-biotech-098
     type: tf
@@ -1150,7 +1150,7 @@ items:
       - **klonowanie reprodukcyjne**: celem jest urodzenie osobnika będącego klonem; stosuje się je w hodowli zwierząt o cennych cechach, w powielaniu zwierząt transgenicznych wytwarzających leki i w próbach ratowania gatunków zagrożonych,
       - **klonowanie terapeutyczne**: zarodka nie wszczepia się do macicy, lecz pozyskuje się z niego zarodkowe komórki macierzyste zgodne genetycznie z pacjentem, aby otrzymać z nich tkanki do przeszczepu.
 
-      Klonowanie reprodukcyjne człowieka jest w wielu krajach zakazane (zakazuje go m.in. Karta praw podstawowych Unii Europejskiej), a klonowanie terapeutyczne budzi spory etyczne, bo wiąże się ze zniszczeniem zarodka.
+      Klonowanie reprodukcyjne człowieka jest w wielu krajach zakazane, a klonowanie terapeutyczne budzi spory etyczne, bo wiąże się ze zniszczeniem zarodka.
 
   - id: bio-biotech-103
     type: mcq

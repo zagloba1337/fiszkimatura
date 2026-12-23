@@ -15,7 +15,7 @@ items:
     difficulty: 1
     title: Transport tlenu we krwi
     body: |-
-      Tlen słabo rozpuszcza się w osoczu: w postaci rozpuszczonej krew przenosi tylko ok. 1,5% tlenu. Pozostałe ok. 98,5% przenosi **hemoglobina** w erytrocytach.
+      Tlen słabo rozpuszcza się w osoczu, więc w postaci rozpuszczonej krew przenosi tylko niewielką część tlenu. Zdecydowaną większość przenosi **hemoglobina** w erytrocytach.
 
       Hemoglobina to białko złożone z czterech łańcuchów (globin); każdy z nich ma **hem** z jonem żelaza (Fe²⁺), który wiąże cząsteczkę tlenu. Jedna cząsteczka hemoglobiny może więc związać **4 cząsteczki O₂**. Połączenie hemoglobiny z tlenem to **oksyhemoglobina**; wiązanie jest odwracalne, dlatego tlen jest przyłączany w płucach i oddawany w tkankach.
 
@@ -31,7 +31,7 @@ items:
       - Jako karbaminohemoglobinę
       - Jako jony wodorowęglanowe w osoczu
     answer: 0
-    explanation: 'Ok. 98,5% tlenu jest związane z hemoglobiną (oksyhemoglobina). W osoczu rozpuszcza się tylko ok. 1,5% tlenu, a karbaminohemoglobina i jony wodorowęglanowe to postacie transportu CO₂.'
+    explanation: 'Zdecydowana większość tlenu jest związana z hemoglobiną (oksyhemoglobina). W osoczu rozpuszcza się tylko niewielka część tlenu, a karbaminohemoglobina i jony wodorowęglanowe to postacie transportu CO₂.'
 
   - id: bio-krz-003
     type: tf
@@ -60,8 +60,6 @@ items:
       - brak jądra i większości organelli zostawia miejsce na hemoglobinę,
       - brak mitochondriów: erytrocyty uzyskują energię w procesach beztlenowych, więc nie zużywają przenoszonego tlenu,
       - zawierają enzym **anhydrazę węglanową**, potrzebny do transportu CO₂.
-
-      Erytrocyty żyją do ok. 120 dni; zużyte usuwają makrofagi, głównie w śledzionie, wątrobie i szpiku kostnym.
 
   - id: bio-krz-006
     type: mcq
@@ -93,9 +91,9 @@ items:
     title: Transport dwutlenku węgla
     body: |-
       CO₂ z tkanek płynie do płuc w trzech postaciach:
-      - ok. 70% jako **jony wodorowęglanowe** (HCO₃⁻) w osoczu: CO₂ dyfunduje do erytrocytów, gdzie **anhydraza węglanowa** przyspiesza reakcję CO₂ z wodą; powstały kwas węglowy dysocjuje na H⁺ i HCO₃⁻, a jony HCO₃⁻ przechodzą do osocza,
-      - ok. 20% jako **karbaminohemoglobina** (CO₂ związany z hemoglobiną),
-      - ok. 7–10% jako CO₂ rozpuszczony w osoczu.
+      - najwięcej jako **jony wodorowęglanowe** (HCO₃⁻) w osoczu: CO₂ dyfunduje do erytrocytów, gdzie **anhydraza węglanowa** przyspiesza reakcję CO₂ z wodą; powstały kwas węglowy dysocjuje na H⁺ i HCO₃⁻, a jony HCO₃⁻ przechodzą do osocza,
+      - mniejsza część jako **karbaminohemoglobina** (CO₂ związany z hemoglobiną),
+      - niewielka część jako CO₂ rozpuszczony w osoczu.
 
       W płucach reakcje przebiegają w przeciwną stronę i uwolniony CO₂ dyfunduje do pęcherzyków płucnych.
 
@@ -111,7 +109,7 @@ items:
       - Jako CO₂ rozpuszczony w osoczu
       - Jako karboksyhemoglobinę
     answer: 0
-    explanation: 'Ok. 70% CO₂ płynie jako HCO₃⁻ w osoczu, ok. 20% jako karbaminohemoglobina, a ok. 7–10% w postaci rozpuszczonej. Karboksyhemoglobina to połączenie hemoglobiny z tlenkiem węgla (CO), nie z CO₂.'
+    explanation: 'Większość CO₂ płynie jako HCO₃⁻ w osoczu, mniejsza część jako karbaminohemoglobina, a najmniej w postaci rozpuszczonej. Karboksyhemoglobina to połączenie hemoglobiny z tlenkiem węgla (CO), nie z CO₂.'
 
   - id: bio-krz-010
     type: order
@@ -143,7 +141,7 @@ items:
     difficulty: 1
     statement: Karbaminohemoglobina to połączenie hemoglobiny z dwutlenkiem węgla.
     answer: true
-    explanation: W tej postaci krew przenosi ok. 20% dwutlenku węgla.
+    explanation: W tej postaci krew przenosi część dwutlenku węgla; większość płynie jako jony wodorowęglanowe w osoczu.
 
   - id: bio-krz-013
     type: card
@@ -235,7 +233,7 @@ items:
     title: Krzepnięcie a homeostaza
     body: |-
       Krzepnięcie chroni przed utratą krwi, a więc przed spadkiem jej objętości i ciśnienia, i zamyka drogę drobnoustrojom. Musi jednak zachodzić tylko w miejscu uszkodzenia:
-      - zbyt słabe krzepnięcie grozi krwotokami, np. w **hemofilii** (dziedziczny niedobór czynnika krzepnięcia VIII lub IX) albo przy niedoborze witaminy K,
+      - zbyt słabe krzepnięcie grozi krwotokami, np. w **hemofilii** (dziedziczny niedobór jednego z czynników krzepnięcia) albo przy niedoborze witaminy K,
       - nadmierne krzepnięcie prowadzi do powstawania **zakrzepów** w naczyniach; oderwany fragment zakrzepu, przeniesiony z prądem krwi, może zamknąć naczynie w innym miejscu (**zator**), np. w płucach lub w mózgu.
 
   - id: bio-krz-022
@@ -259,7 +257,7 @@ items:
     difficulty: 1
     statement: Hemofilia to choroba, w której krew krzepnie zbyt szybko, co prowadzi do zakrzepów.
     answer: false
-    explanation: W hemofilii brakuje czynnika krzepnięcia (VIII lub IX), więc krew krzepnie zbyt słabo i łatwo dochodzi do krwotoków.
+    explanation: W hemofilii brakuje jednego z czynników krzepnięcia, więc krew krzepnie zbyt słabo i łatwo dochodzi do krwotoków.
 
   - id: bio-krz-024
     type: flashcard
@@ -295,14 +293,14 @@ items:
     cke: XI.2.3.l
     info: bio-krz-025
     difficulty: 2
-    question: Do probówki z pobraną krwią dodano cytrynian sodu i krew nie skrzepła. Dlaczego?
+    question: Do probówki z pobraną krwią dodano cytrynian sodu, który wiąże jony wapnia (Ca²⁺). Krew nie skrzepła. Dlaczego?
     options:
-      - Cytrynian wiąże jony wapnia, które są niezbędne do krzepnięcia
-      - Cytrynian niszczy płytki krwi
-      - Cytrynian rozkłada włókna fibryny
-      - Cytrynian hamuje wytwarzanie fibrynogenu w wątrobie
+      - Bez wolnych jonów wapnia protrombina nie zmienia się w trombinę, więc nie powstaje fibryna
+      - Bez jonów wapnia fibryna rozpuszcza się w osoczu
+      - Jony wapnia są potrzebne wątrobie do wytwarzania fibrynogenu
+      - Związanie jonów wapnia niszczy erytrocyty, które tworzą skrzep
     answer: 0
-    explanation: 'Bez jonów Ca²⁺ nie zachodzi przekształcenie protrombiny w trombinę, więc nie powstaje fibryna. W probówce nie ma wątroby, a cytrynian nie działa przez niszczenie płytek ani fibryny.'
+    explanation: 'Jony Ca²⁺ są potrzebne do przekształcenia protrombiny w trombinę; bez trombiny fibrynogen nie zmienia się w fibrynę. W probówce nie ma wątroby, a skrzep tworzy sieć fibryny, nie same erytrocyty.'
 
   - id: bio-krz-028
     type: card
@@ -398,15 +396,6 @@ items:
       Dżdżownica (pierścienica) ma zamknięty układ krwionośny. Główne naczynia to **naczynie grzbietowe**, w którym krew płynie ku przodowi ciała, i **naczynie brzuszne**, w którym płynie ku tyłowi. Łączą je naczynia okrężne. Krew tłoczą kurczliwe naczynie grzbietowe i kilka par kurczliwych naczyń okrężnych w przedniej części ciała, zwanych **sercami**.
 
       Hemoglobina jest u dżdżownicy rozpuszczona w osoczu. Wymiana gazowa zachodzi przez wilgotną skórę, pod którą leży gęsta sieć naczyń włosowatych.
-
-  - id: bio-krz-037
-    type: tf
-    cke: XI.2.3.m
-    info: bio-krz-036
-    difficulty: 2
-    statement: U dżdżownicy krew w naczyniu grzbietowym płynie w kierunku tylnego końca ciała.
-    answer: false
-    explanation: W naczyniu grzbietowym krew płynie ku przodowi ciała, a w naczyniu brzusznym ku tyłowi.
 
   - id: bio-krz-038
     type: mcq
@@ -783,7 +772,7 @@ items:
     difficulty: 2
     title: Cykl pracy serca
     body: |-
-      Przy ok. 75 skurczach na minutę jeden cykl pracy serca trwa ok. 0,8 s. Obejmuje:
+      Jeden cykl pracy serca obejmuje:
       - **skurcz przedsionków**: dopełnia komory krwią (większość krwi wpływa do komór biernie, jeszcze przed tym skurczem),
       - **skurcz komór**: zamykają się zastawki przedsionkowo-komorowe; gdy ciśnienie w komorach przewyższy ciśnienie w tętnicach, otwierają się zastawki półksiężycowate i krew jest wyrzucana do aorty i pnia płucnego,
       - **rozkurcz**: zastawki półksiężycowate się zamykają, a krew napływa przez przedsionki do komór.
@@ -957,9 +946,9 @@ items:
     difficulty: 2
     title: Przewodzenie pobudzenia w sercu
     body: |-
-      Pobudzenie z **węzła zatokowo-przedsionkowego** obejmuje mięsień przedsionków i dociera do **węzła przedsionkowo-komorowego**. Tam jest opóźniane (ok. 0,1 s), dzięki czemu przedsionki kończą skurcz, zanim zaczną się kurczyć komory. Dalej biegnie **pęczkiem przedsionkowo-komorowym (Hisa)** w przegrodzie międzykomorowej, jego **odnogami** i **włóknami Purkinjego** do mięśnia komór.
+      Pobudzenie z **węzła zatokowo-przedsionkowego** obejmuje mięsień przedsionków i dociera do **węzła przedsionkowo-komorowego**. Tam jest opóźniane, dzięki czemu przedsionki kończą skurcz, zanim zaczną się kurczyć komory. Dalej biegnie **pęczkiem przedsionkowo-komorowym (Hisa)** w przegrodzie międzykomorowej, jego **odnogami** i **włóknami Purkinjego** do mięśnia komór.
 
-      Gdy węzeł zatokowo-przedsionkowy przestanie działać, rozrusznikiem staje się węzeł przedsionkowo-komorowy, ale narzuca wolniejszy rytm (ok. 40–60 skurczów na minutę).
+      Gdy węzeł zatokowo-przedsionkowy przestanie działać, rozrusznikiem staje się węzeł przedsionkowo-komorowy, ale narzuca wolniejszy rytm.
 
   - id: bio-krz-088
     type: order
@@ -987,7 +976,7 @@ items:
       - Zastawki przedsionkowo-komorowe nie zamykają się podczas skurczu komór
       - Serce może się kurczyć bez udziału węzła zatokowo-przedsionkowego
     answer: 0
-    explanation: Opóźnienie (ok. 0,1 s) sprawia, że przedsionki zdążą dopełnić komory krwią, zanim te zaczną się kurczyć.
+    explanation: Opóźnienie sprawia, że przedsionki zdążą dopełnić komory krwią, zanim te zaczną się kurczyć.
 
   - id: bio-krz-090
     type: tf
@@ -996,7 +985,7 @@ items:
     difficulty: 2
     statement: Po ustaniu pracy węzła zatokowo-przedsionkowego serce może się dalej kurczyć, ale wolniej.
     answer: true
-    explanation: Rolę rozrusznika przejmuje wtedy węzeł przedsionkowo-komorowy, który narzuca wolniejszy rytm, ok. 40–60 skurczów na minutę.
+    explanation: Rolę rozrusznika przejmuje wtedy węzeł przedsionkowo-komorowy, który narzuca wolniejszy rytm.
 
   - id: bio-krz-091
     type: cloze
@@ -1014,8 +1003,6 @@ items:
       Układ nerwowy i hormony nie wywołują skurczów serca, tylko zmieniają ich częstość i siłę:
       - **układ współczulny** (neuroprzekaźnik noradrenalina) i **adrenalina** z rdzenia nadnerczy przyspieszają pracę serca,
       - **układ przywspółczulny**, przez **nerw błędny** (neuroprzekaźnik acetylocholina), zwalnia pracę serca.
-
-      Spoczynkowa częstość skurczów serca dorosłego człowieka wynosi zwykle 60–100 na minutę.
 
   - id: bio-krz-093
     type: mcq
@@ -1114,13 +1101,6 @@ items:
     answer: false
     explanation: Tętnice wieńcowe odchodzą od aorty tuż nad zastawką aortalną, więc niosą krew natlenowaną.
 
-  - id: bio-krz-102
-    type: cloze
-    cke: XI.2.3.r
-    info: bio-krz-099
-    difficulty: 2
-    text: 'Ból w klatce piersiowej wywołany niedokrwieniem mięśnia sercowego, np. podczas wysiłku, to [[dławica piersiowa|dusznica bolesna]].'
-
   - id: bio-krz-103
     type: card
     cke: XI.2.3.r
@@ -1129,7 +1109,7 @@ items:
     body: |-
       Wynik pomiaru ciśnienia tętniczego to dwie liczby w mmHg: ciśnienie **skurczowe** (podczas skurczu komór) i **rozkurczowe** (podczas rozkurczu), u zdrowego dorosłego typowo ok. 120/80 mmHg.
 
-      **Nadciśnienie tętnicze** rozpoznaje się, gdy ciśnienie mierzone w gabinecie lekarskim wynosi 140/90 mmHg lub więcej. Często długo nie daje objawów, a uszkadza naczynia, serce, nerki i mózg; sprzyja miażdżycy, zawałowi, udarowi oraz niewydolności serca i nerek. Sprzyjają mu m.in. nadmiar soli w diecie, otyłość, alkohol, palenie tytoniu, brak ruchu i stres.
+      **Nadciśnienie tętnicze** to utrzymujące się podwyższone ciśnienie tętnicze (wartości graniczne są na maturze podawane w zadaniu). Często długo nie daje objawów, a uszkadza naczynia, serce, nerki i mózg; sprzyja miażdżycy, zawałowi, udarowi oraz niewydolności serca i nerek. Sprzyjają mu m.in. nadmiar soli w diecie, otyłość, alkohol, palenie tytoniu, brak ruchu i stres.
 
   - id: bio-krz-104
     type: mcq
@@ -1150,9 +1130,9 @@ items:
     cke: XI.2.3.r
     info: bio-krz-103
     difficulty: 1
-    statement: Ciśnienie 150/95 mmHg, stwierdzane w kolejnych pomiarach w gabinecie, spełnia kryterium nadciśnienia tętniczego.
+    statement: Nadciśnienie tętnicze rozpoznaje się, gdy w kolejnych pomiarach ciśnienie wynosi 140/90 mmHg lub więcej. Wynik 135/95 mmHg spełnia to kryterium.
     answer: true
-    explanation: Nadciśnienie rozpoznaje się przy wartościach 140/90 mmHg lub wyższych.
+    explanation: Wystarczy, że jedna z wartości osiąga próg; ciśnienie rozkurczowe 95 mmHg przekracza 90 mmHg, choć skurczowe (135) jest poniżej 140.
 
   - id: bio-krz-106
     type: tf
@@ -1170,19 +1150,10 @@ items:
     title: Udar mózgu
     body: |-
       **Udar** to nagłe zaburzenie pracy mózgu spowodowane zaburzeniem krążenia mózgowego:
-      - **niedokrwienny** (zdecydowana większość, ok. 80% przypadków): tętnicę zamyka zakrzep na blaszce miażdżycowej albo zator, np. skrzep powstały w sercu,
+      - **niedokrwienny**: tętnicę zamyka zakrzep na blaszce miażdżycowej albo zator, np. skrzep powstały w sercu,
       - **krwotoczny**: pęka naczynie i krew wylewa się do mózgu.
 
       Najważniejszym modyfikowalnym czynnikiem ryzyka obu rodzajów udaru jest **nadciśnienie tętnicze**; inne to m.in. miażdżyca, palenie tytoniu, cukrzyca i otyłość.
-
-  - id: bio-krz-108
-    type: tf
-    cke: XI.2.3.r
-    info: bio-krz-107
-    difficulty: 1
-    statement: Większość udarów mózgu to udary krwotoczne, spowodowane pęknięciem naczynia.
-    answer: false
-    explanation: Ok. 80% udarów to udary niedokrwienne, w których tętnicę zamyka zakrzep albo zator.
 
   - id: bio-krz-109
     type: mcq
@@ -1274,18 +1245,7 @@ items:
       - **zespół QRS**: depolaryzacja komór (w tym czasie zachodzi też repolaryzacja przedsionków, niewidoczna w zapisie),
       - **załamek T**: repolaryzacja komór.
 
-      EKG pozwala wykryć zaburzenia rytmu i przewodzenia pobudzeń, niedokrwienie mięśnia sercowego i zawał.
-
-  - id: bio-krz-117
-    type: pairs
-    cke: XI.2.3.r
-    info: bio-krz-116
-    difficulty: 2
-    prompt: Dopasuj element zapisu EKG do zjawiska w sercu.
-    pairs:
-      - ['Załamek P', 'Depolaryzacja przedsionków']
-      - ['Zespół QRS', 'Depolaryzacja komór']
-      - ['Załamek T', 'Repolaryzacja komór']
+      EKG pozwala wykryć zaburzenia rytmu i przewodzenia pobudzeń, niedokrwienie mięśnia sercowego i zawał. Na maturze opis elementów zapisu EKG jest zwykle podany przy schemacie.
 
   - id: bio-krz-118
     type: mcq
@@ -1352,7 +1312,7 @@ items:
     difficulty: 2
     title: Powstawanie limfy
     body: |-
-      W naczyniach włosowatych część osocza przesącza się do tkanek i tworzy **płyn tkankowy**. Większość tego płynu wraca do naczyń krwionośnych, a nadmiar (ok. 3 litry na dobę) zbierają ślepo zakończone **naczynia limfatyczne włosowate**. Płyn w naczyniach limfatycznych to **limfa** (chłonka); zawiera m.in. limfocyty.
+      W naczyniach włosowatych część osocza przesącza się do tkanek i tworzy **płyn tkankowy**. Większość tego płynu wraca do naczyń krwionośnych, a nadmiar zbierają ślepo zakończone **naczynia limfatyczne włosowate**. Płyn w naczyniach limfatycznych to **limfa** (chłonka); zawiera m.in. limfocyty.
 
       Bez odpływu limfy płyn gromadziłby się w tkankach, powodując **obrzęk**.
 
@@ -1394,7 +1354,7 @@ items:
     difficulty: 2
     title: Droga limfy
     body: |-
-      Limfa płynie naczyniami limfatycznymi o coraz większej średnicy, przechodząc po drodze przez **węzły chłonne**. Największe naczynie, **przewód piersiowy**, uchodzi do krwi żylnej w lewym kącie żylnym (połączenie lewej żyły szyjnej wewnętrznej z lewą żyłą podobojczykową); z prawej górnej części ciała limfa trafia do prawego kąta żylnego.
+      Limfa płynie naczyniami limfatycznymi o coraz większej średnicy, przechodząc po drodze przez **węzły chłonne**. Największe naczynie, **przewód piersiowy**, uchodzi do krwi w dużych żyłach u podstawy szyi.
 
       Układ limfatyczny nie ma narządu tłoczącego, takiego jak serce: limfę przesuwają m.in. skurcze mięśni szkieletowych i ruchy oddechowe, a **zastawki** w naczyniach nie pozwalają jej się cofać.
 
@@ -1408,7 +1368,7 @@ items:
       - Naczynia limfatyczne włosowate w tkankach
       - Większe naczynia limfatyczne z węzłami chłonnymi
       - Przewód piersiowy
-      - Krew żylna w lewym kącie żylnym
+      - Krew w dużych żyłach u podstawy szyi
 
   - id: bio-krz-129
     type: tf
@@ -1431,7 +1391,7 @@ items:
       - Do tętnic płucnych
       - Do pęcherza moczowego
     answer: 0
-    explanation: Przewód piersiowy i prawy przewód limfatyczny uchodzą do kątów żylnych, czyli połączeń żył szyjnych wewnętrznych z żyłami podobojczykowymi.
+    explanation: Największe naczynia limfatyczne, m.in. przewód piersiowy, uchodzą do dużych żył u podstawy szyi, więc limfa wraca do krwi.
 
   - id: bio-krz-131
     type: card

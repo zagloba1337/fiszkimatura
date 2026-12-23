@@ -11,7 +11,7 @@ items:
     difficulty: 1
     title: Zadanie pisemne na poziomie rozszerzonym
     body: |-
-      Jedno zadanie: **dwa tematy do wyboru** (polecenie po polsku), każdy z **dwoma elementami** do omówienia. Długość: **200–250 wyrazów**.
+      Jedno zadanie: **dwa tematy do wyboru** (polecenie po polsku), każdy z **dwoma elementami** do omówienia. Długość: **200–250 wyrazów**. Tematy, forma i wymagana długość są podane w poleceniu na arkuszu, więc tego nie trzeba pamiętać; trzeba umieć napisać każdą z tych form.
 
       Formy (tekst argumentacyjny): **rozprawka, artykuł publicystyczny, list formalny**.
 
@@ -118,18 +118,18 @@ items:
     explanation: "Na poziomie rozszerzonym zdający pisze tekst argumentacyjny: rozprawkę, artykuł publicystyczny albo list formalny. E-mail do kolegi to forma z poziomu podstawowego."
 
   - id: ang-wyp-010
-    cke: WP.1
-    info: ang-wyp-001
+    cke: WP.8
+    info: ang-wyp-023
     type: mcq
-    difficulty: 1
-    question: "Jaka jest wymagana długość wypowiedzi pisemnej na poziomie rozszerzonym?"
+    difficulty: 2
+    question: "Polecenie wymaga 200–250 wyrazów. Twoja rozprawka ma 150 wyrazów (formy skrócone policzone jako jeden wyraz). Jak zostanie oceniona?"
     options:
-      - 200–250 wyrazów
-      - 100–150 wyrazów
-      - 150–200 wyrazów
-      - 250–300 wyrazów
+      - tylko w kryterium zgodności z poleceniem
+      - we wszystkich kryteriach, bez żadnych konsekwencji
+      - na 0 punktów we wszystkich kryteriach
+      - tylko w kryteriach zakresu i poprawności środków językowych
     answer: 0
-    explanation: "Poziom rozszerzony: 200–250 wyrazów; poziom podstawowy: 100–150 wyrazów."
+    explanation: "Wypowiedź krótsza niż 160 wyrazów jest oceniana wyłącznie w kryterium zgodności z poleceniem; za spójność, zakres i poprawność nie dostanie punktów."
 
   - id: ang-wyp-011
     cke: V.13
@@ -264,6 +264,8 @@ items:
       - zakres środków językowych: 0–3 pkt
       - poprawność środków językowych: 0–3 pkt
 
+      W zgodności z poleceniem ocenia się m.in. wstęp, omówienie obu elementów tematu, zakończenie i elementy formy (np. teza we wstępie rozprawki, tytuł artykułu, zwroty w liście). Punktacji nie trzeba znać na pamięć; ważne, by wiedzieć, co jest oceniane.
+
   - id: ang-wyp-023
     cke: WP.8
     type: card
@@ -301,18 +303,18 @@ items:
     explanation: "*All things considered / To sum up / Taking everything into account* wprowadzają podsumowanie. Pozostałe zwroty dodają argument, przykład albo kontrargument."
 
   - id: ang-wyp-026
-    cke: WP.2
+    cke: WP.6
     info: ang-wyp-022
     type: mcq
     difficulty: 2
-    question: "Za które kryterium można dostać najwięcej punktów w wypowiedzi pisemnej na poziomie rozszerzonym?"
+    question: "Rozprawka ma 230 wyrazów i jest napisana bezbłędnie, ale w ogóle nie omawia drugiego elementu tematu z polecenia. W którym kryterium straci punkty?"
     options:
       - zgodność z poleceniem
       - spójność i logika wypowiedzi
       - zakres środków językowych
       - poprawność środków językowych
     answer: 0
-    explanation: "Zgodność z poleceniem: do 5 pkt; zakres i poprawność środków językowych: po 3 pkt; spójność i logika: 2 pkt."
+    explanation: "Omówienie każdego elementu tematu ocenia się w kryterium zgodności z poleceniem. Brak elementu nie jest błędem językowym ani usterką spójności."
 
   - id: ang-wyp-027
     cke: WP.8

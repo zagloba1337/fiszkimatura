@@ -79,14 +79,14 @@ items:
     cke: XII.1
     info: mat-prawd-022
     difficulty: 1
-    question: 'Zdarzenia $A$ i $B$ są rozłączne. Wtedy $P(A \cup B)$ jest równe:'
+    question: 'Zdarzenia $A$ i $B$ są rozłączne, $P(A) = 0{,}3$ i $P(B) = 0{,}5$. Ile wynosi prawdopodobieństwo, że nie zajdzie ani $A$, ani $B$?'
     options:
-      - $P(A) + P(B)$
-      - $P(A) + P(B) - P(A)P(B)$
-      - $P(A) \cdot P(B)$
-      - $1 - P(A) - P(B)$
+      - '$0{,}2$'
+      - '$0{,}8$'
+      - '$0{,}35$'
+      - '$0{,}85$'
     answer: 0
-    explanation: 'Dla zdarzeń rozłącznych $P(A \cap B) = 0$, więc ogólny wzór na sumę upraszcza się do $P(A) + P(B)$.'
+    explanation: 'Dla zdarzeń rozłącznych $P(A \cap B) = 0$, więc $P(A \cup B) = 0{,}3 + 0{,}5 = 0{,}8$, a zdarzenie przeciwne ma prawdopodobieństwo $1 - 0{,}8 = 0{,}2$. Wynik $0{,}35$ dostaje się, odejmując iloczyn $P(A)P(B)$, jakby zdarzenia były niezależne, a nie rozłączne.'
 
   - id: mat-prawd-009
     type: mcq
@@ -121,14 +121,14 @@ items:
     cke: XII.2
     info: mat-prawd-007
     difficulty: 2
-    question: 'Medianą zestawu o parzystej liczbie danych jest:'
+    question: 'Medianą zestawu danych 7, 2, 9, 4, 4, 10 jest:'
     options:
-      - średnia arytmetyczna dwóch środkowych wyrazów uporządkowanego zestawu
-      - większy z dwóch środkowych wyrazów
-      - średnia arytmetyczna wszystkich danych
-      - wartość występująca najczęściej
+      - '5,5'
+      - '6'
+      - '4'
+      - '6,5'
     answer: 0
-    explanation: 'Dane trzeba najpierw uporządkować. Wartość najczęstsza to dominanta.'
+    explanation: 'Po uporządkowaniu: 2, 4, 4, 7, 9, 10. Danych jest 6, więc mediana to średnia dwóch środkowych wyrazów: $\frac{4 + 7}{2} = 5{,}5$. Liczba 6 to średnia arytmetyczna, 4 to dominanta, a 6,5 to średnia środkowych wyrazów nieuporządkowanego zestawu (9 i 4).'
 
   - id: mat-prawd-012
     type: mcq
@@ -176,9 +176,9 @@ items:
     cke: XII.1
     info: mat-prawd-022
     difficulty: 2
-    statement: 'Dla dowolnych zdarzeń $A$ i $B$ zachodzi $P(A \cup B) = P(A) + P(B)$.'
+    statement: 'Jeśli $P(A) = 0{,}6$ i $P(B) = 0{,}7$, to zdarzenia $A$ i $B$ mogą być rozłączne.'
     answer: false
-    explanation: 'Ogólnie $P(A \cup B) = P(A) + P(B) - P(A \cap B)$. Prosta suma jest poprawna tylko wtedy, gdy $P(A \cap B) = 0$, np. dla zdarzeń rozłącznych.'
+    explanation: 'Z wzoru $P(A \cup B) = P(A) + P(B) - P(A \cap B)$ i warunku $P(A \cup B) \le 1$ wynika $P(A \cap B) \ge 0{,}6 + 0{,}7 - 1 = 0{,}3 > 0$. Dla zdarzeń rozłącznych byłoby $P(A \cap B) = 0$.'
 
   - id: mat-prawd-017
     type: tf
@@ -194,8 +194,8 @@ items:
     cke: XII.1R
     info: mat-prawd-004
     difficulty: 2
-    front: Założenia twierdzenia o prawdopodobieństwie całkowitym
-    back: 'Zdarzenia $B_1, \dots, B_n$ parami rozłączne, o dodatnich prawdopodobieństwach, w sumie dające $\Omega$.'
+    front: 'Rzucamy kostką. Gdy wypadnie 1 lub 2, losujemy kulę z urny I (prawdopodobieństwo kuli białej $\frac{1}{2}$), w przeciwnym razie z urny II (prawdopodobieństwo kuli białej $\frac{1}{4}$). Jakie jest prawdopodobieństwo wylosowania kuli białej?'
+    back: '$\frac{1}{3} \cdot \frac{1}{2} + \frac{2}{3} \cdot \frac{1}{4} = \frac{1}{6} + \frac{1}{6} = \frac{1}{3}$. To twierdzenie o prawdopodobieństwie całkowitym: zdarzenia „urna I” i „urna II” są rozłączne, mają dodatnie prawdopodobieństwa i razem dają $\Omega$.'
 
   - id: mat-prawd-019
     type: cloze

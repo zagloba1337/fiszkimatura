@@ -25,7 +25,7 @@ items:
     body: |-
       W Polsce dominuje zimowy smog typu londyńskiego, głównie z **niskiej emisji**, czyli spalania węgla i drewna w domowych piecach. Najgorzej bywa w miastach położonych w obniżeniach terenu, słabo przewietrzanych, np. w **Krakowie** w dolinie Wisły.
 
-      Przeciwdziałanie: wymiana starych pieców (kotłów), podłączanie budynków do sieci ciepłowniczej, termomodernizacja, uchwały antysmogowe (w Krakowie od września 2019 r. zakaz spalania paliw stałych), rozwój transportu publicznego.
+      Przeciwdziałanie: wymiana starych pieców (kotłów), podłączanie budynków do sieci ciepłowniczej, termomodernizacja, uchwały antysmogowe (np. zakaz spalania paliw stałych w Krakowie), rozwój transportu publicznego.
 
   - id: geo-crs-003
     type: mcq
@@ -74,7 +74,7 @@ items:
       Korzyści: energia elektryczna, ochrona przeciwpowodziowa, nawadnianie, żegluga, zaopatrzenie w wodę.
 
       Skutki negatywne:
-      - zalanie dolin, **przesiedlenia ludności** (Zapora Trzech Przełomów na Jangcy: ponad milion osób),
+      - zalanie dolin, **przesiedlenia ludności** (Zapora Trzech Przełomów na Jangcy),
       - **zatrzymanie namułów** w zbiorniku: mniej żyznych osadów na polach i cofanie się delty (Wysoka Tama w Asuanie na Nilu),
       - przerwanie wędrówek ryb, zmiana ekosystemów,
       - przy nawadnianiu w klimacie suchym: wtórne zasolenie gleb.
@@ -303,18 +303,23 @@ items:
     difficulty: 2
     title: Konflikty interesów człowiek a środowisko
     body: |-
-      Konflikt pojawia się, gdy cele gospodarcze lub społeczne (budowa drogi, kopalni, wycinka lasu, zabudowa) zagrażają wartościom przyrodniczym. Przykłady z Polski: przebieg obwodnicy Augustowa przez **dolinę Rospudy** (zmieniono go po protestach), wycinka w **Puszczy Białowieskiej** w 2017 r. (w 2018 r. TSUE uznał ją za naruszenie prawa UE).
+      Konflikt pojawia się, gdy cele gospodarcze lub społeczne (budowa drogi, kopalni, wycinka lasu, zabudowa) zagrażają wartościom przyrodniczym. Przykłady z Polski: przebieg obwodnicy Augustowa przez **dolinę Rospudy** (zmieniono go po protestach), spór o wycinkę w **Puszczy Białowieskiej** (Trybunał Sprawiedliwości UE uznał ją za naruszenie prawa UE).
 
       Sposoby rozwiązywania: zmiana lokalizacji lub wariantu inwestycji (np. estakada zamiast nasypu), zmiana technologii, kompensacja przyrodnicza, konsultacje społeczne, ocena oddziaływania na środowisko.
 
   - id: geo-crs-047
-    type: tf
+    type: mcq
     cke: XIII.8
     info: geo-crs-025
     difficulty: 2
-    statement: 'Po protestach przeciwko budowie obwodnicy Augustowa przez dolinę Rospudy zmieniono jej przebieg tak, by ominąć cenną przyrodniczo dolinę.'
-    answer: true
-    explanation: 'Konflikt o dolinę Rospudy zakończył się wyborem innego wariantu drogi. To przykład rozwiązania konfliktu przez zmianę lokalizacji inwestycji.'
+    question: 'Spór o budowę obwodnicy Augustowa przez cenną przyrodniczo dolinę Rospudy zakończył się wyborem innego wariantu drogi, omijającego dolinę. Który sposób rozwiązywania konfliktów to ilustruje?'
+    options:
+      - zmiana lokalizacji inwestycji
+      - kompensacja przyrodnicza
+      - zmiana technologii produkcji
+      - rezygnacja z inwestycji
+    answer: 0
+    explanation: 'Droga powstała, ale innym przebiegiem, który nie niszczy doliny. Kompensacja polega na odtworzeniu przyrody w innym miejscu, a rezygnacja oznaczałaby brak drogi.'
 
   - id: geo-crs-046
     type: card
@@ -356,22 +361,24 @@ items:
     title: Przykłady rewitalizacji w Polsce
     body: |-
       Dawne tereny przemysłowe zyskały nowe funkcje (handel, kultura, nauka, mieszkania):
-      - **Manufaktura** w Łodzi: dawne zakłady włókiennicze Izraela Poznańskiego,
+      - **Manufaktura** w Łodzi: dawne zakłady włókiennicze,
       - **EC1** w Łodzi: dawna elektrownia, dziś m.in. centrum nauki i techniki,
-      - **Strefa Kultury** w Katowicach: teren dawnej kopalni węgla kamiennego Katowice (Muzeum Śląskie, siedziba NOSPR),
+      - **Strefa Kultury** w Katowicach: teren dawnej kopalni węgla kamiennego (m.in. Muzeum Śląskie),
       - **Centrum Praskie Koneser** w Warszawie: dawna wytwórnia wódek.
 
   - id: geo-crs-029
-    type: pairs
+    type: mcq
     cke: XIII.9
     info: geo-crs-028
     difficulty: 2
-    prompt: 'Dopasuj obiekt do jego wcześniejszej funkcji przed rewitalizacją.'
-    pairs:
-      - ['Manufaktura w Łodzi', 'zakłady włókiennicze']
-      - ['Strefa Kultury w Katowicach', 'kopalnia węgla kamiennego']
-      - ['EC1 w Łodzi', 'elektrownia']
-      - ['Centrum Praskie Koneser w Warszawie', 'wytwórnia wódek']
+    question: 'W dawnych zakładach włókienniczych w Łodzi urządzono centrum handlowe, muzea i hotel (Manufaktura). Jaki proces ilustruje ten przykład?'
+    options:
+      - rewitalizację terenu poprzemysłowego
+      - rekultywację w kierunku leśnym
+      - suburbanizację
+      - gettoizację przestrzeni miasta
+    answer: 0
+    explanation: 'Zdegradowany teren poprzemysłowy zyskał nowe funkcje gospodarcze i kulturalne. Rekultywacja dotyczy głównie terenów pogórniczych, suburbanizacja to rozwój stref podmiejskich, a gettoizacja to izolacja ubogich dzielnic.'
 
   - id: geo-crs-048
     type: card
@@ -472,22 +479,24 @@ items:
 
       W planie miejscowym przeznaczenie terenu oznacza się symbolami literowymi, np. **MN** zabudowa mieszkaniowa jednorodzinna, **MW** wielorodzinna, **U** usługi, **P** produkcja i magazyny, **ZL** lasy, **R** tereny rolnicze, **KD** drogi publiczne.
 
+      Na maturze legenda planu z objaśnieniem symboli jest podana; trzeba umieć ją odczytać.
+
       Ocena: czy funkcje są zgodne z planem, czy sąsiadują ze sobą bez konfliktu (np. zakład obok osiedla), czy jest zieleń i dostęp do usług.
 
   - id: geo-crs-036
-    type: pairs
+    type: mcq
     cke: XVI.3R
     info: geo-crs-035
     difficulty: 2
-    prompt: 'Dopasuj symbol z miejscowego planu zagospodarowania przestrzennego do przeznaczenia terenu.'
-    pairs:
-      - ['MN', 'zabudowa mieszkaniowa jednorodzinna']
-      - ['MW', 'zabudowa mieszkaniowa wielorodzinna']
-      - ['U', 'zabudowa usługowa']
-      - ['ZL', 'lasy']
-      - ['R', 'tereny rolnicze']
+    question: 'Na fragmencie miejscowego planu zagospodarowania przestrzennego (legenda: MN: zabudowa mieszkaniowa jednorodzinna, P: produkcja i magazyny, ZL: lasy) teren P graniczy bezpośrednio z terenem MN. Na jaki problem zagospodarowania to wskazuje?'
+    options:
+      - konflikt sąsiadujących funkcji, np. hałas i ruch ciężarówek przy domach
+      - brak terenów przeznaczonych pod zabudowę mieszkaniową
+      - nadmiar terenów leśnych w gminie
+      - zbyt mała liczba dróg publicznych w lesie
+    answer: 0
+    explanation: 'Zakład produkcyjny obok osiedla domów może być uciążliwy dla mieszkańców. Plan przewiduje zabudowę mieszkaniową (MN), a o liczbie lasów i dróg ten fragment nic nie mówi.'
 
-  # ---------- XVI.4R zmiany układu przestrzennego ----------
   - id: geo-crs-037
     type: card
     cke: XVI.4R
@@ -525,7 +534,7 @@ items:
     body: |-
       Rewitalizacja to **kompleksowy proces** wyprowadzania obszaru ze stanu kryzysowego, łączący działania społeczne, gospodarcze, przestrzenne i środowiskowe, prowadzony z udziałem mieszkańców. Sam remont elewacji nią nie jest.
 
-      Według ustawy o rewitalizacji (2015) obszar zdegradowany to taki, w którym koncentrują się **negatywne zjawiska społeczne** (bezrobocie, ubóstwo, przestępczość) i co najmniej jedno inne: gospodarcze, środowiskowe, przestrzenno-funkcjonalne lub techniczne. Gmina przyjmuje **gminny program rewitalizacji**.
+      Według ustawy o rewitalizacji obszar zdegradowany to taki, w którym koncentrują się **negatywne zjawiska społeczne** (bezrobocie, ubóstwo, przestępczość) i co najmniej jedno inne: gospodarcze, środowiskowe, przestrzenno-funkcjonalne lub techniczne. Gmina przyjmuje **gminny program rewitalizacji**.
 
       Ryzyko: wypieranie dotychczasowych mieszkańców przez zamożniejszych (gentryfikacja).
 

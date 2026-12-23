@@ -181,15 +181,15 @@ items:
     type: mcq
     cke: IX.3
     info: geo-gosp-050
-    difficulty: 1
-    question: Które państwo jest największym eksporterem towarów na świecie?
+    difficulty: 2
+    question: 'Wartość handlu towarami w 2023 r. (bln USD, eksport / import): Chiny 3,4 / 2,6; USA 2,0 / 3,2; Niemcy 1,7 / 1,5. Które państwo miało ujemny bilans handlowy?'
     options:
-      - Chiny
       - USA
+      - Chiny
       - Niemcy
-      - Japonia
+      - żadne z tych państw
     answer: 0
-    explanation: 'Chiny wyprzedziły Niemcy w 2009 r. i od tego czasu są największym eksporterem towarów. USA są największym importerem.'
+    explanation: 'Bilans handlowy to eksport minus import. Dla USA wynosi ok. 2,0 − 3,2 = −1,2 bln USD (deficyt), a Chiny i Niemcy eksportują więcej, niż importują (nadwyżka).'
 
   - id: geo-gosp-016
     type: mcq
@@ -321,7 +321,7 @@ items:
     body: |-
       W społeczeństwie informacyjnym informacja i wiedza są głównymi zasobami, a technologie cyfrowe są powszechne.
 
-      Przejawy: e-administracja (np. aplikacja mObywatel; w Estonii od 2005 r. można głosować w wyborach przez internet, a większość spraw urzędowych załatwia się elektronicznie), e-handel, bankowość internetowa, nauka i praca zdalna, media społecznościowe.
+      Przejawy: e-administracja (np. aplikacja mObywatel; w Estonii można głosować w wyborach przez internet, a większość spraw urzędowych załatwia się elektronicznie), e-handel, bankowość internetowa, nauka i praca zdalna, media społecznościowe.
 
   - id: geo-gosp-028
     type: mcq
@@ -342,9 +342,9 @@ items:
     cke: IX.6
     info: geo-gosp-027
     difficulty: 2
-    statement: Estonia jest przykładem państwa o bardzo rozwiniętej e-administracji, w którym można głosować w wyborach przez internet.
+    statement: 'Załatwianie spraw urzędowych i głosowanie przez internet są przejawami kształtowania się społeczeństwa informacyjnego.'
     answer: true
-    explanation: 'Głosowanie przez internet działa tam od 2005 r., a większość spraw urzędowych można załatwić elektronicznie.'
+    explanation: 'W społeczeństwie informacyjnym technologie cyfrowe są powszechne, więc usługi publiczne przenoszą się do sieci (e-administracja, np. mObywatel w Polsce, głosowanie przez internet w Estonii).'
 
   - id: geo-gosp-030
     type: mcq
@@ -397,15 +397,6 @@ items:
       - górnictwo i wydobywanie
     answer: 0
     explanation: 'Akwakultura, tak jak połowy ryb, należy do sekcji A. Do przetwórstwa przemysłowego (C) zalicza się dopiero przetwarzanie ryb, np. produkcję konserw.'
-
-  - id: geo-gosp-034
-    type: tf
-    cke: IX.1R
-    info: geo-gosp-055
-    difficulty: 3
-    statement: W statystyce GUS do przemysłu zalicza się m.in. górnictwo i wydobywanie oraz przetwórstwo przemysłowe, ale nie budownictwo.
-    answer: true
-    explanation: 'Przemysł to sekcje B, C, D i E. Budownictwo (F) należy do sektora II, ale w statystyce jest liczone osobno.'
 
   - id: geo-gosp-035
     type: pairs
@@ -469,7 +460,7 @@ items:
     body: |-
       Przenoszenie produkcji do krajów o niskich kosztach pracy zmniejszyło zatrudnienie w przemyśle krajów bogatych, a zwiększyło je w Azji (Chiny, Wietnam, Bangladesz).
 
-      **Automatyzacja i robotyzacja** (najwięcej robotów na 10 tys. pracowników przemysłu ma Korea Południowa) zastępują głównie prostą, powtarzalną pracę. Maleje więc zapotrzebowanie na pracowników bez kwalifikacji, a rośnie na techników, programistów i inżynierów.
+      **Automatyzacja i robotyzacja** zastępują głównie prostą, powtarzalną pracę. Maleje więc zapotrzebowanie na pracowników bez kwalifikacji, a rośnie na techników, programistów i inżynierów.
 
   - id: geo-gosp-041
     type: mcq
@@ -570,7 +561,7 @@ items:
     difficulty: 1
     title: Najwięksi eksporterzy i bilans handlowy
     body: |-
-      Największym eksporterem towarów są **Chiny** (od 2009 r., gdy wyprzedziły Niemcy), dalej m.in. USA i Niemcy. Największym importerem towarów są **USA**.
+      Największym eksporterem towarów są **Chiny**, dalej m.in. USA i Niemcy. Największym importerem towarów są **USA**.
 
       **Bilans handlowy**: różnica między wartością eksportu a importu towarów. Dodatni oznacza nadwyżkę handlową (największą mają Chiny), ujemny deficyt (największy mają USA).
 
@@ -714,9 +705,9 @@ items:
     cke: IX.1
     info: geo-gosp-047
     difficulty: 2
-    statement: Udział rolnictwa w zatrudnieniu jest w Polsce niższy niż średnio w Unii Europejskiej.
-    answer: false
-    explanation: 'W Polsce w rolnictwie pracuje ok. 7% zatrudnionych, a średnio w UE ok. 4%, co wynika z dużej liczby małych gospodarstw rodzinnych.'
+    statement: Wyższy niż średnio w UE udział rolnictwa w zatrudnieniu w Polsce wynika głównie z dużej liczby małych gospodarstw rodzinnych.
+    answer: true
+    explanation: 'Rozdrobnione gospodarstwa rodzinne, zwłaszcza we wschodniej i południowo-wschodniej Polsce, zatrudniają wiele osób przy niskiej wydajności pracy. Dlatego udział rolnictwa w zatrudnieniu jest w Polsce wyższy niż średnio w UE.'
 
   - id: geo-gosp-064
     type: mcq
@@ -764,15 +755,6 @@ items:
     answer: false
     explanation: 'Przeważają wyroby przemysłu elektromaszynowego (maszyny, urządzenia, części samochodowe, pojazdy), a także meble, sprzęt AGD i żywność. Surowce mają w eksporcie mały udział.'
 
-  - id: geo-gosp-068
-    type: tf
-    cke: IX.3
-    info: geo-gosp-050
-    difficulty: 2
-    statement: Stany Zjednoczone są największym importerem towarów na świecie i mają ujemny bilans handlowy.
-    answer: true
-    explanation: 'USA importują więcej, niż eksportują, i mają największy deficyt handlowy, a Chiny są największym eksporterem z największą nadwyżką.'
-
   - id: geo-gosp-069
     type: mcq
     cke: IX.4
@@ -815,14 +797,14 @@ items:
     cke: IX.1R
     info: geo-gosp-055
     difficulty: 3
-    question: Uczeń porównuje zatrudnienie w przemyśle z danych GUS. Które sekcje PKD obejmuje przemysł w tej statystyce?
+    question: 'W statystyce GUS przemysł obejmuje sekcje PKD: górnictwo i wydobywanie; przetwórstwo przemysłowe; wytwarzanie i zaopatrywanie w energię elektryczną, gaz, parę wodną i gorącą wodę; dostawę wody, gospodarowanie ściekami i odpadami. Której działalności nie zalicza się w tej statystyce do przemysłu?'
     options:
-      - B, C, D i E
-      - A, B i C
-      - B, C i F
-      - C, F i H
+      - budowy drogi ekspresowej
+      - produkcji mebli
+      - prowadzenia składowiska odpadów
+      - wydobycia węgla kamiennego
     answer: 0
-    explanation: 'Przemysł to górnictwo i wydobywanie (B), przetwórstwo przemysłowe (C), wytwarzanie energii i gazu (D) oraz gospodarka wodna i odpadowa (E). Budownictwo (F) liczy się osobno, A to rolnictwo, a H transport.'
+    explanation: 'Budownictwo jest osobną sekcją PKD (F): należy do sektora II, ale w statystyce przemysłu się go nie liczy. Produkcja mebli to przetwórstwo przemysłowe, składowisko odpadów należy do sekcji gospodarki odpadami, a wydobycie węgla do górnictwa.'
 
   - id: geo-gosp-073
     type: tf

@@ -112,9 +112,9 @@ items:
       Nasienie skiełkuje tylko wtedy, gdy ma **żywy i w pełni rozwinięty zarodek**. Nawet w dobrych warunkach może nie kiełkować, gdy jest w stanie **spoczynku**, którego przyczynami są np.:
       - twarda łupina nieprzepuszczalna dla wody i gazów,
       - niedojrzały zarodek,
-      - inhibitory kiełkowania, głównie **kwas abscysynowy**.
+      - substancje hamujące kiełkowanie (inhibitory) w nasieniu.
 
-      **Gibereliny** sprzyjają kiełkowaniu. Spoczynek przerywa np. okres chłodu w wilgotnym podłożu (stratyfikacja) albo uszkodzenie łupiny (skaryfikacja).
+      Spoczynek przerywa np. okres chłodu w wilgotnym podłożu albo uszkodzenie łupiny. Na maturze działanie hormonów innych niż auksyny i etylen (np. giberelin, kwasu abscysynowego) jest opisane w treści zadania.
 
   - id: bio-rwzr-010
     type: card
@@ -202,7 +202,7 @@ items:
     cke: IX.6.2
     info: bio-rwzr-009
     difficulty: 3
-    question: Żywe, dojrzałe nasiona umieszczone w optymalnej temperaturze, wilgotności i z dostępem tlenu nie kiełkują. Co jest najbardziej prawdopodobną przyczyną?
+    question: 'Gibereliny sprzyjają kiełkowaniu nasion, a kwas abscysynowy je hamuje. Żywe, dojrzałe nasiona umieszczone w optymalnej temperaturze, wilgotności i z dostępem tlenu nie kiełkują. Co jest najbardziej prawdopodobną przyczyną?'
     options:
       - Stan spoczynku, np. z powodu nieprzepuszczalnej łupiny lub inhibitorów
       - Zbyt duża ilość giberelin w nasionach
@@ -210,23 +210,6 @@ items:
       - Zbyt niska temperatura podłoża
     answer: 0
     explanation: Nasiona w stanie spoczynku nie kiełkują nawet w dobrych warunkach. Gibereliny sprzyjają kiełkowaniu, kwas abscysynowy je hamuje (więc jego niedobór nie blokuje kiełkowania), a temperatura była optymalna.
-
-  - id: bio-rwzr-018
-    type: tf
-    cke: IX.6.2
-    info: bio-rwzr-009
-    difficulty: 2
-    statement: Kwas abscysynowy pobudza kiełkowanie nasion, a gibereliny je hamują.
-    answer: false
-    explanation: Jest odwrotnie. Kwas abscysynowy jest głównym inhibitorem kiełkowania i podtrzymuje spoczynek, a gibereliny sprzyjają kiełkowaniu.
-
-  - id: bio-rwzr-019
-    type: flashcard
-    cke: IX.6.2
-    info: bio-rwzr-009
-    difficulty: 3
-    front: Stratyfikacja nasion
-    back: Przetrzymywanie nasion przez pewien czas w chłodzie w wilgotnym podłożu, które przerywa ich spoczynek.
 
   - id: bio-rwzr-020
     type: mcq
@@ -309,7 +292,7 @@ items:
     difficulty: 2
     title: Auksyny
     body: |-
-      Główną naturalną auksyną jest **kwas indolilo-3-octowy (IAA)**. Powstaje głównie w wierzchołkach pędów, młodych liściach i rozwijających się nasionach. Jest transportowana **polarnie**, w pędzie od wierzchołka ku podstawie.
+      Auksyny powstają głównie w wierzchołkach pędów, młodych liściach i rozwijających się nasionach. Są transportowane **polarnie**, w pędzie od wierzchołka ku podstawie.
 
       Auksyny:
       - pobudzają **wydłużanie komórek**, m.in. przez rozluźnianie ściany komórkowej,
@@ -449,7 +432,7 @@ items:
       **Tropizmy** to ruchy wzrostowe, których **kierunek zależy od kierunku bodźca**: dodatnie (ku bodźcowi) lub ujemne (od bodźca).
       - **fototropizm** (światło): pęd wygina się ku światłu (dodatni),
       - **geotropizm**, czyli grawitropizm (grawitacja): korzeń główny rośnie w dół (dodatni), pęd główny w górę (ujemny),
-      - **chemotropizm** (substancje chemiczne): łagiewka pyłkowa rośnie ku woreczkowi zalążkowemu, kierowana substancjami z synergid,
+      - **chemotropizm** (substancje chemiczne): łagiewka pyłkowa rośnie ku woreczkowi zalążkowemu, kierowana substancjami wydzielanymi w zalążku,
       - **tigmotropizm**, czyli haptotropizm (dotyk): wąsy czepne, np. grochu, owijają się wokół podpory.
 
   - id: bio-rwzr-040
@@ -486,7 +469,7 @@ items:
       - Wyginanie się pędu ku oknu
       - Wzrost korzenia głównego w dół
     answer: 0
-    explanation: Łagiewkę pyłkową kierują substancje chemiczne wydzielane przez synergidy. Owijanie wąsów to tigmotropizm, wyginanie pędu ku światłu to fototropizm, a wzrost korzenia w dół to geotropizm.
+    explanation: Łagiewkę pyłkową kierują substancje chemiczne wydzielane w zalążku. Owijanie wąsów to tigmotropizm, wyginanie pędu ku światłu to fototropizm, a wzrost korzenia w dół to geotropizm.
 
   - id: bio-rwzr-043
     type: pairs
@@ -594,7 +577,7 @@ items:
     difficulty: 3
     title: Auksyna a geotropizm
     body: |-
-      Grawitację odbierają **statolity**, czyli plastydy wypełnione skrobią (amyloplasty), które opadają na dolną stronę komórek, np. w czapeczce korzenia. W poziomo ułożonym organie auksyna gromadzi się po jego **dolnej stronie**:
+      Grawitację odbierają m.in. komórki czapeczki korzenia. W poziomo ułożonym organie auksyna gromadzi się po jego **dolnej stronie**:
       - w **pędzie** pobudza tam wydłużanie komórek, dolna strona rośnie szybciej i pęd wygina się **w górę**,
       - w **korzeniu**, wrażliwszym na auksynę, to stężenie **hamuje** wydłużanie komórek dolnej strony; szybciej rośnie strona górna i korzeń wygina się **w dół**.
 
@@ -648,14 +631,6 @@ items:
       - Korzeń wygina się wyłącznie pod własnym ciężarem, bez udziału auksyny
     answer: 0
     explanation: Korzeń jest wrażliwszy na auksynę niż pęd. Jej podwyższone stężenie po dolnej stronie hamuje tam wydłużanie komórek, więc strona górna rośnie szybciej i korzeń wygina się w dół.
-
-  - id: bio-rwzr-057
-    type: flashcard
-    cke: IX.7.2
-    info: bio-rwzr-052
-    difficulty: 3
-    front: Statolity
-    back: Plastydy wypełnione skrobią (amyloplasty), które opadają na dolną stronę komórek, np. w czapeczce korzenia; dzięki nim roślina odbiera kierunek działania grawitacji.
 
   - id: bio-rwzr-058
     type: tf

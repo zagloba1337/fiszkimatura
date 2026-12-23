@@ -275,48 +275,33 @@ items:
     difficulty: 1
     title: Metanal i formalina
     body: |-
-      Metanal (formaldehyd) w temperaturze pokojowej jest bezbarwnym **gazem** o ostrym, drażniącym zapachu; jest toksyczny. Jego wodny roztwór o stężeniu ok. 35–40% to **formalina**, stosowana m.in. do konserwowania preparatów biologicznych. Metanal otrzymuje się przez utlenianie metanolu; jest surowcem do produkcji żywic syntetycznych.
+      Metanal (formaldehyd) w temperaturze pokojowej jest gazem; jego wodny roztwór to **formalina**. Metanal otrzymuje się przez utlenianie metanolu, a jako aldehyd daje pozytywny wynik prób Tollensa i Trommera.
 
-  - id: chem-karb-025
-    type: flashcard
-    cke: XV.3
-    info: chem-karb-024
-    difficulty: 1
-    front: Formalina
-    back: Wodny roztwór metanalu (formaldehydu) o stężeniu ok. 35–40%, stosowany m.in. do konserwowania preparatów biologicznych.
+      Właściwości i zastosowania konkretnych aldehydów i ketonów matura podaje w treści zadania.
 
   - id: chem-karb-026
     type: tf
-    cke: XV.3
+    cke: XV.2
     info: chem-karb-024
     difficulty: 1
-    statement: Metanal w temperaturze pokojowej jest cieczą, a formalina to czysty, nierozcieńczony metanal.
-    answer: false
-    explanation: Metanal w temperaturze pokojowej jest gazem, a formalina to jego wodny roztwór (ok. 35–40%).
+    statement: 'Formalina to wodny roztwór metanalu. Po ogrzaniu formaliny z odczynnikiem Tollensa na ściankach probówki powstaje lustro srebrne.'
+    answer: true
+    explanation: 'Metanal jest aldehydem, więc redukuje jony srebra(I) do metalicznego srebra, które osadza się na ściankach probówki.'
 
   - id: chem-karb-027
     type: card
-    cke: XV.3
+    cke: P.XV.2
     difficulty: 1
     title: Propanon (aceton)
     body: |-
-      Propanon (aceton) to bezbarwna, lotna ciecz (temperatura wrzenia ok. 56 °C), która miesza się z wodą w każdym stosunku. Jest ważnym **rozpuszczalnikiem**, m.in. składnikiem zmywaczy do paznokci. Można go otrzymać przez utlenienie propan-2-olu.
-
-  - id: chem-karb-028
-    type: tf
-    cke: XV.3
-    info: chem-karb-027
-    difficulty: 1
-    statement: Propanon (aceton) nie miesza się z wodą i tworzy z nią dwie warstwy.
-    answer: false
-    explanation: Propanon miesza się z wodą w każdym stosunku.
+      Propanon (aceton) to lotna ciecz, która miesza się z wodą w każdym stosunku; jest ważnym rozpuszczalnikiem. Otrzymuje się go przez utlenienie propan-2-olu (alkoholu II-rzędowego).
 
   - id: chem-karb-029
     type: mcq
-    cke: XV.3
+    cke: P.XV.2
     info: chem-karb-027
     difficulty: 1
-    question: Utlenienie którego alkoholu prowadzi do acetonu?
+    question: Utlenienie którego alkoholu prowadzi do propanonu (acetonu)?
     options:
       - propan-2-olu
       - propan-1-olu
@@ -327,7 +312,7 @@ items:
 
   - id: chem-karb-030
     type: card
-    cke: XV.3
+    cke: XII.6
     difficulty: 2
     title: Aldehydy i ketony, temperatura wrzenia i rozpuszczalność
     body: |-
@@ -337,7 +322,7 @@ items:
 
   - id: chem-karb-031
     type: mcq
-    cke: XV.3
+    cke: XII.6
     info: chem-karb-030
     difficulty: 2
     question: Dlaczego etanal wrze w znacznie niższej temperaturze niż etanol?
@@ -351,7 +336,7 @@ items:
 
   - id: chem-karb-032
     type: tf
-    cke: XV.3
+    cke: XII.6
     info: chem-karb-030
     difficulty: 2
     statement: Propanon rozpuszcza się w wodzie, ponieważ atom tlenu grupy karbonylowej tworzy wiązania wodorowe z cząsteczkami wody.

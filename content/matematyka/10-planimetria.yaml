@@ -24,6 +24,8 @@ items:
       Na czworokącie można opisać okrąg wtedy i tylko wtedy, gdy sumy miar jego przeciwległych kątów są równe $180^\circ$: $$\alpha + \gamma = \beta + \delta = 180^\circ$$
       Dlatego okrąg można opisać na każdym prostokącie i trapezie równoramiennym, ale nie na rombie, który nie jest kwadratem.
 
+      Ten warunek (i warunek wpisania okręgu w czworokąt) jest w karcie wybranych wzorów; na maturze trzeba umieć go zastosować.
+
   - id: mat-plan-003
     type: card
     cke: VIII.1R
@@ -81,15 +83,15 @@ items:
     type: mcq
     cke: VIII.5
     info: mat-plan-001
-    difficulty: 1
-    question: 'Kąt wpisany oparty na półokręgu ma miarę:'
+    difficulty: 2
+    question: 'Odcinek $AB$ jest średnicą okręgu, a punkt $C$ leży na tym okręgu. Wiadomo, że $|AC| = 6$ i $|BC| = 8$. Ile wynosi promień okręgu?'
     options:
-      - $90^\circ$
-      - $180^\circ$
-      - $45^\circ$
-      - zależną od promienia okręgu
+      - '5'
+      - '10'
+      - '7'
+      - '14'
     answer: 0
-    explanation: 'Odpowiadający mu kąt środkowy to kąt półpełny $180^\circ$, a kąt wpisany jest jego połową.'
+    explanation: 'Kąt $ACB$ jest kątem wpisanym opartym na półokręgu, więc jest prosty. Z twierdzenia Pitagorasa $|AB| = \sqrt{36 + 64} = 10$, a promień to połowa średnicy: 5.'
 
   - id: mat-plan-009
     type: mcq
@@ -124,14 +126,14 @@ items:
     cke: VIII.9
     info: mat-plan-026
     difficulty: 2
-    question: 'Figury są podobne w skali $k$. Stosunek ich pól wynosi:'
+    question: 'Dwa trójkąty podobne mają obwody 12 i 18. Pole mniejszego trójkąta jest równe 8. Ile wynosi pole większego?'
     options:
-      - $k^2$
-      - $k$
-      - $\sqrt{k}$
-      - $k^3$
+      - '18'
+      - '12'
+      - '27'
+      - '16'
     answer: 0
-    explanation: 'Pole zależy od iloczynu dwóch wymiarów liniowych, z których każdy zmienia się $k$ razy. $k^3$ dotyczy objętości brył podobnych.'
+    explanation: 'Skala podobieństwa to stosunek obwodów: $k = \frac{18}{12} = \frac{3}{2}$. Pola są w stosunku $k^2 = \frac{9}{4}$, więc większe pole to $8 \cdot \frac{9}{4} = 18$. Wynik 12 dostaje się, mnożąc pole przez $k$ zamiast przez $k^2$.'
 
   - id: mat-plan-012
     type: mcq
@@ -188,16 +190,16 @@ items:
     cke: VIII.1R
     info: mat-plan-002
     difficulty: 1
-    front: Warunek opisania okręgu na czworokącie
-    back: 'Sumy przeciwległych kątów równe $180^\circ$: $\alpha + \gamma = \beta + \delta = 180^\circ$.'
+    front: 'Czworokąt $ABCD$ jest wpisany w okrąg, $|\angle A| = 75^\circ$, $|\angle B| = 110^\circ$. Ile wynoszą kąty $C$ i $D$?'
+    back: '$|\angle C| = 105^\circ$, $|\angle D| = 70^\circ$, bo w czworokącie wpisanym w okrąg przeciwległe kąty sumują się do $180^\circ$ (warunek z karty wybranych wzorów).'
 
   - id: mat-plan-018
     type: flashcard
     cke: VIII.1R
     info: mat-plan-003
     difficulty: 2
-    front: Warunek wpisania okręgu w czworokąt wypukły
-    back: 'Sumy przeciwległych boków równe: $a + c = b + d$.'
+    front: 'W czworokąt wypukły o bokach (kolejno) 5, 7, 9 i $x$ wpisano okrąg. Ile wynosi $x$?'
+    back: '$x = 7$, bo w czworokącie opisanym na okręgu sumy przeciwległych boków są równe: $5 + 9 = 7 + x$ (warunek z karty wybranych wzorów).'
 
   - id: mat-plan-019
     type: cloze
@@ -378,9 +380,9 @@ items:
     cke: VIII.1
     info: mat-plan-027
     difficulty: 1
-    statement: 'Jeśli z punktu $P$ leżącego poza okręgiem poprowadzono dwie styczne, które dotykają okręgu w punktach $A$ i $B$, to $|PA| = |PB|$.'
+    statement: 'Z punktu $P$ poprowadzono dwie styczne do okręgu, dotykające go w punktach $A$ i $B$. Jeśli $|PA| = 5$ i $|\angle APB| = 60^\circ$, to $|AB| = 5$.'
     answer: true
-    explanation: 'Odcinki stycznych poprowadzonych z jednego punktu do okręgu są równe; trójkąt $PAB$ jest więc równoramienny.'
+    explanation: 'Odcinki stycznych z jednego punktu są równe, więc $|PB| = |PA| = 5$ i trójkąt $PAB$ jest równoramienny. Kąt między ramionami ma $60^\circ$, więc pozostałe kąty też mają po $60^\circ$: trójkąt jest równoboczny i $|AB| = 5$.'
 
   - id: mat-plan-036
     type: mcq
@@ -479,6 +481,6 @@ items:
     cke: VIII.5
     info: mat-plan-001
     difficulty: 1
-    statement: Kąt wpisany jest dwa razy większy od kąta środkowego opartego na tym samym łuku.
+    statement: 'Punkty $A$, $B$, $C$ leżą na okręgu o środku $O$, a kąt środkowy $AOB$ oparty na łuku $AB$ niezawierającym punktu $C$ ma miarę $70^\circ$. Wtedy $|\angle ACB| = 140^\circ$.'
     answer: false
-    explanation: 'Jest odwrotnie: kąt wpisany ma miarę równą połowie kąta środkowego opartego na tym samym łuku.'
+    explanation: 'Kąt wpisany ma miarę równą połowie (a nie podwojeniu) kąta środkowego opartego na tym samym łuku, więc $|\angle ACB| = 35^\circ$.'

@@ -104,8 +104,8 @@ items:
     body: |-
       Azot cząsteczkowy ($\mathrm{N_2}$) stanowi większość powietrza, ale rośliny i zwierzęta nie potrafią go wykorzystać. Wiążą go (redukują do amoniaku) tylko niektóre prokarionty:
       - **bakterie brodawkowe** (np. *Rhizobium*) w brodawkach korzeniowych roślin bobowatych,
-      - wolno żyjące bakterie glebowe, np. *Azotobacter*,
-      - **sinice** (np. *Nostoc*, *Anabaena*).
+      - niektóre wolno żyjące bakterie glebowe,
+      - **sinice** (część gatunków).
 
       Dzięki nim azot trafia do związków organicznych, a potem do kolejnych ogniw łańcuchów pokarmowych.
 
@@ -116,7 +116,7 @@ items:
     title: Amonifikacja, nitryfikacja, denitryfikacja
     body: |-
       - **Amonifikacja**: destruenci (bakterie, grzyby) rozkładają białka i inne związki azotowe ze szczątków i odchodów, uwalniając amoniak (jony amonowe).
-      - **Nitryfikacja**: bakterie nitryfikacyjne (chemosyntetyzujące) utleniają amoniak do azotanów(III), czyli azotynów (*Nitrosomonas*), a te do azotanów(V) (*Nitrobacter*).
+      - **Nitryfikacja**: bakterie nitryfikacyjne (chemosyntetyzujące) utleniają amoniak do azotanów(III), czyli azotynów, a te do azotanów(V).
       - **Przyswajanie**: rośliny pobierają azotany(V) i jony amonowe i budują z nich m.in. aminokwasy; zwierzęta pobierają azot z pokarmem.
       - **Denitryfikacja**: bakterie denitryfikacyjne w warunkach beztlenowych redukują azotany(V) do $\mathrm{N_2}$, który wraca do atmosfery; gleba traci wtedy przyswajalny azot.
 
@@ -356,7 +356,7 @@ items:
     difficulty: 2
     statement: Azot cząsteczkowy z powietrza mogą wiązać niektóre sinice.
     answer: true
-    explanation: Obok bakterii brodawkowych i wolno żyjących bakterii glebowych (np. Azotobacter) azot wiążą też sinice, np. Nostoc i Anabaena.
+    explanation: Obok bakterii brodawkowych i niektórych wolno żyjących bakterii glebowych azot cząsteczkowy wiążą też niektóre sinice.
 
   - id: bio-ekol-232
     type: order
@@ -369,7 +369,7 @@ items:
       - Utlenianie amoniaku do azotanów(III)
       - Utlenianie azotanów(III) do azotanów(V)
       - Redukcja azotanów(V) do azotu cząsteczkowego
-    explanation: Kolejno amonifikacja, dwa etapy nitryfikacji (Nitrosomonas, Nitrobacter) i denitryfikacja w warunkach beztlenowych.
+    explanation: Kolejno amonifikacja, dwa etapy nitryfikacji i denitryfikacja w warunkach beztlenowych.
 
   - id: bio-ekol-233
     type: pairs

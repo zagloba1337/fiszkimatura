@@ -157,6 +157,8 @@ items:
 
       Gdy stężenie glukozy we krwi spada, glikogenolizę w wątrobie pobudza glukagon; pobudza ją też adrenalina.
 
+      Na maturze przebieg glikogenolizy i glukoneogenezy (z nazwami enzymów i związków pośrednich) jest podany na schemacie; trzeba umieć go odczytać i powiązać z pozyskiwaniem energii.
+
   - id: bio-okom-014
     type: card
     cke: III.5.7
@@ -308,22 +310,22 @@ items:
     cke: III.5.2
     info: bio-okom-005
     difficulty: 2
-    question: Który zestaw produktów odpowiada jednemu obrotowi cyklu Krebsa?
+    question: 'Jeden obrót cyklu Krebsa daje 2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$ i 1 ATP. Ile cząsteczek NADH powstaje w samym cyklu Krebsa podczas utleniania jednej cząsteczki glukozy?'
     options:
-      - '2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 1 ATP'
-      - '3 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 1 ATP'
-      - '2 $\mathrm{CO_2}$, 2 NADH, 2 $\mathrm{FADH_2}$, 1 ATP'
-      - '2 $\mathrm{CO_2}$, 3 NADH, 1 $\mathrm{FADH_2}$, 2 ATP'
+      - '6'
+      - '3'
+      - '8'
+      - '10'
     answer: 0
-    explanation: Jeden obrót cyklu Krebsa utlenia jedną grupę acetylową i daje 2 cząsteczki dwutlenku węgla, 3 NADH, 1 FADH2 oraz 1 ATP (lub GTP).
+    explanation: Z jednej glukozy powstają w glikolizie 2 pirogroniany, a z nich w reakcji pomostowej 2 cząsteczki acetylo-CoA, więc cykl Krebsa wykonuje 2 obroty i daje 2 × 3 = 6 NADH. Liczby 8 i 10 obejmowałyby także NADH z reakcji pomostowej i glikolizy.
 
   - id: bio-okom-028
     type: cloze
     cke: III.5.2
     info: bio-okom-005
     difficulty: 2
-    text: 'Grupa acetylowa łączy się ze [[szczawiooctanem]], w wyniku czego powstaje [[cytrynian|kwas cytrynowy]].'
-    explanation: Szczawiooctan jest czterowęglowy, cytrynian sześciowęglowy; po dwóch dekarboksylacjach szczawiooctan zostaje odtworzony.
+    text: 'Dwuwęglowa grupa acetylowa łączy się z czterowęglowym szczawiooctanem, więc powstały cytrynian ma [[6|sześć]] atomów węgla. W dalszych reakcjach cyklu odłączają się [[2|dwie]] cząsteczki dwutlenku węgla i szczawiooctan zostaje odtworzony.'
+    explanation: 2 + 4 = 6 atomów węgla; odłączenie 2 cząsteczek dwutlenku węgla przywraca związek czterowęglowy, czyli szczawiooctan.
 
   - id: bio-okom-029
     type: tf
@@ -586,7 +588,7 @@ items:
     cke: III.5.7
     info: bio-okom-013
     difficulty: 2
-    question: Dlaczego glikogen mięśniowy nie podnosi stężenia glukozy we krwi?
+    question: W wątrobie glukozo-6-fosfataza odłącza fosforan od glukozo-6-fosforanu, a mięśnie nie mają tego enzymu. Dlaczego glikogen mięśniowy nie podnosi stężenia glukozy we krwi?
     options:
       - Mięśnie nie mają glukozo-6-fosfatazy, więc glukozo-6-fosforan zostaje w komórce i wchodzi do glikolizy
       - Mięśnie nie mają fosforylazy glikogenowej, więc nie rozkładają glikogenu
@@ -603,14 +605,6 @@ items:
     statement: Gdy stężenie glukozy we krwi spada, glukagon pobudza glikogenolizę w wątrobie.
     answer: true
     explanation: Glukoza uwolniona z glikogenu wątrobowego trafia do krwi i przywraca jej prawidłowe stężenie.
-
-  - id: bio-okom-054
-    type: cloze
-    cke: III.5.7
-    info: bio-okom-013
-    difficulty: 2
-    text: 'Fosforylaza glikogenowa odłącza reszty glukozy od glikogenu w postaci [[glukozo-1-fosforanu|glukozo 1-fosforanu]].'
-    explanation: Glukozo-1-fosforan przechodzi w glukozo-6-fosforan, który w wątrobie daje wolną glukozę, a w mięśniach wchodzi do glikolizy.
 
   - id: bio-okom-055
     type: mcq

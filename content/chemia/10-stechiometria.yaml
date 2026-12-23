@@ -72,6 +72,8 @@ items:
 
       Przykład: 1 mol cząsteczek $\mathrm{H_2O}$ zawiera 2 mole atomów wodoru i 1 mol atomów tlenu.
 
+      Wartość stałej Avogadra jest w tablicach CKE; trzeba umieć ją stosować w obliczeniach.
+
   - id: chem-stech-007
     type: mcq
     cke: I.1
@@ -262,7 +264,7 @@ items:
       Sztuczne reakcje jądrowe zachodzą, gdy jądra bombarduje się cząstkami (np. cząstkami α, protonami, neutronami). Obowiązują w nich te same zasady: suma liczb masowych i suma liczb atomowych po obu stronach są równe. Oznaczenia: proton ${}^{1}_{1}\mathrm{p}$ (albo ${}^{1}_{1}\mathrm{H}$), neutron ${}^{1}_{0}\mathrm{n}$.
 
       Przykłady:
-      - ${}^{14}_{7}\mathrm{N} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{17}_{8}\mathrm{O} + {}^{1}_{1}\mathrm{H}$ (pierwsza sztuczna przemiana pierwiastka, 1919),
+      - ${}^{14}_{7}\mathrm{N} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{17}_{8}\mathrm{O} + {}^{1}_{1}\mathrm{H}$,
       - ${}^{27}_{13}\mathrm{Al} + {}^{4}_{2}\mathrm{He} \rightarrow {}^{30}_{15}\mathrm{P} + {}^{1}_{0}\mathrm{n}$ (powstaje promieniotwórczy izotop fosforu).
 
   - id: chem-stech-025
@@ -502,6 +504,8 @@ items:
       - $T$: temperatura bezwzględna w kelwinach, $T = t + 273{,}15$,
       - $R$: stała gazowa, $8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$; przy $p$ w hPa i $V$ w dm³: $R = 83{,}14\ \mathrm{\frac{hPa\cdot dm^3}{mol\cdot K}}$.
 
+      Wartość $R = 8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$ jest w tablicach CKE; przeliczenie na hPa i dm³ ($1\ \mathrm{J} = 1\ \mathrm{Pa\cdot m^3} = 10\ \mathrm{hPa\cdot dm^3}$) trzeba umieć samodzielnie.
+
       Równanie obowiązuje w dowolnych warunkach, nie tylko normalnych. Dla stałej porcji gazu w stałej temperaturze objętość jest odwrotnie proporcjonalna do ciśnienia, a pod stałym ciśnieniem wprost proporcjonalna do temperatury bezwzględnej.
 
   - id: chem-stech-046
@@ -532,8 +536,8 @@ items:
     cke: I.8
     info: chem-stech-045
     difficulty: 2
-    front: Ile wynosi stała gazowa R, gdy ciśnienie wyrażamy w hPa, a objętość w dm³?
-    back: '$R = 83{,}14\ \mathrm{\frac{hPa\cdot dm^3}{mol\cdot K}}$ (w jednostkach SI: $8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$).'
+    front: 'Tablice CKE podają $R = 8{,}314\ \mathrm{\frac{J}{mol\cdot K}}$. Ile wynosi R, gdy ciśnienie wyrażamy w hPa, a objętość w dm³?'
+    back: '$R = 83{,}14\ \mathrm{\frac{hPa\cdot dm^3}{mol\cdot K}}$, bo $1\ \mathrm{J} = 1\ \mathrm{Pa\cdot m^3} = 0{,}01\ \mathrm{hPa}\cdot 1000\ \mathrm{dm^3} = 10\ \mathrm{hPa\cdot dm^3}$.'
 
   - id: chem-stech-049
     type: tf

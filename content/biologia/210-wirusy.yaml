@@ -139,23 +139,9 @@ items:
       Materiałem genetycznym wirusa jest DNA albo RNA. Kwas nukleinowy może być:
       - dwuniciowy albo jednoniciowy,
       - liniowy albo kolisty,
-      - jednoczęściowy albo podzielony na odcinki, np. genom wirusa grypy A to 8 odcinków jednoniciowego RNA.
+      - jednoczęściowy albo podzielony na odcinki, np. genom wirusa grypy składa się z kilku odcinków RNA.
 
-      Przykłady: bakteriofag T4 i adenowirusy mają dwuniciowe DNA, HPV dwuniciowe koliste DNA, a HIV, wirus grypy i wirus odry jednoniciowe RNA. Rodzaj kwasu nukleinowego jest jedną z podstaw podziału wirusów (wirusy DNA i wirusy RNA).
-
-  - id: bio-wir-014
-    type: mcq
-    cke: XII.2
-    info: bio-wir-013
-    difficulty: 2
-    question: Który wirus ma genom złożony z ośmiu odcinków jednoniciowego RNA?
-    options:
-      - Bakteriofag T4
-      - Wirus brodawczaka ludzkiego (HPV)
-      - Adenowirus
-      - Wirus grypy A
-    answer: 3
-    explanation: Genom wirusa grypy A to 8 odcinków jednoniciowego RNA. T4 i adenowirusy mają dwuniciowe DNA, a HPV dwuniciowe koliste DNA.
+      Przykłady: bakteriofag T4, adenowirusy i HPV mają DNA, a HIV, wirus grypy i wirus odry RNA. Rodzaj kwasu nukleinowego jest jedną z podstaw podziału wirusów (wirusy DNA i wirusy RNA).
 
   - id: bio-wir-015
     type: tf
@@ -165,15 +151,6 @@ items:
     statement: Materiałem genetycznym każdego wirusa jest DNA, a RNA pełni u wirusów tylko funkcję pośrednika w syntezie białek.
     answer: false
     explanation: U wielu wirusów (np. HIV, wirusa grypy, wirusa odry) materiałem genetycznym jest RNA.
-
-  - id: bio-wir-016
-    type: tf
-    cke: XII.2
-    info: bio-wir-013
-    difficulty: 2
-    statement: Wirus brodawczaka ludzkiego (HPV) ma materiał genetyczny w postaci dwuniciowego, kolistego DNA.
-    answer: true
-    explanation: HPV jest wirusem DNA z dwuniciowym, kolistym genomem.
 
   - id: bio-wir-017
     type: card
@@ -207,13 +184,6 @@ items:
     statement: O tym, jakie komórki zakaża dany wirus, decyduje przede wszystkim obecność na ich powierzchni receptorów rozpoznawanych przez białka wirusa.
     answer: true
     explanation: Białka kapsydu lub osłonki wirusa wiążą się ze swoistymi receptorami komórki; bez nich wirus nie przyłączy się do komórki.
-
-  - id: bio-wir-020
-    type: cloze
-    cke: XII.3
-    info: bio-wir-017
-    difficulty: 2
-    text: 'HIV przyłącza się do komórek, które mają na powierzchni białko [[CD4]].'
 
   - id: bio-wir-021
     type: card
@@ -312,7 +282,7 @@ items:
     difficulty: 2
     title: Cykl lizogeniczny
     body: |-
-      Fagi **łagodne (umiarkowane)**, np. fag λ (lambda), mogą przejść cykl lizogeniczny. DNA faga wbudowuje się do chromosomu bakterii i staje się **profagiem**. Geny faga pozostają nieaktywne, bakteria żyje normalnie, a przy każdym podziale profag jest replikowany razem z chromosomem i trafia do obu komórek potomnych.
+      Fagi **łagodne (umiarkowane)** mogą przejść cykl lizogeniczny. DNA faga wbudowuje się do chromosomu bakterii i staje się **profagiem**. Geny faga pozostają nieaktywne, bakteria żyje normalnie, a przy każdym podziale profag jest replikowany razem z chromosomem i trafia do obu komórek potomnych.
 
       Czynniki uszkadzające DNA (np. promieniowanie UV) mogą wywołać **indukcję**: profag wycina się z chromosomu i rozpoczyna się cykl lityczny. Fagi, które przechodzą wyłącznie cykl lityczny (np. T4), to fagi **zjadliwe (wirulentne)**.
 
@@ -584,7 +554,7 @@ items:
     body: |-
       Wirus brodawczaka ludzkiego (HPV) przenosi się głównie drogą płciową. Prezerwatywa zmniejsza ryzyko zakażenia, ale nie chroni całkowicie, bo nie zakrywa całej skóry okolic płciowych.
 
-      Przewlekłe zakażenie **onkogennymi** typami HPV (najważniejsze to 16 i 18) może prowadzić do raka szyjki macicy, a także m.in. raka odbytu, prącia i gardła. Inne typy (np. 6 i 11) powodują brodawki narządów płciowych (kłykciny kończyste).
+      Przewlekłe zakażenie **onkogennymi** typami HPV może prowadzić do raka szyjki macicy, a także innych nowotworów, również u mężczyzn. Inne typy powodują brodawki narządów płciowych (kłykciny kończyste).
 
       Profilaktyka: **szczepienie**, najlepiej przed rozpoczęciem współżycia (zapobiega zakażeniu, ale nie leczy już istniejącego), oraz regularne badania przesiewowe szyjki macicy (np. cytologia), które wykrywają zmiany przednowotworowe.
 
@@ -604,12 +574,12 @@ items:
     difficulty: 2
     question: Które stwierdzenie o HPV jest prawdziwe?
     options:
-      - Rak szyjki macicy rozwija się głównie po zakażeniu typami 6 i 11, wywołującymi kłykciny
+      - HPV szerzy się głównie drogą kropelkową
       - Prezerwatywa całkowicie chroni przed zakażeniem HPV
       - HPV jest związany wyłącznie z rakiem szyjki macicy, więc nie zagraża mężczyznom
-      - Przewlekłe zakażenie typami onkogennymi, np. 16 i 18, może prowadzić do raka
+      - Przewlekłe zakażenie typami onkogennymi HPV może prowadzić do raka
     answer: 3
-    explanation: Raka wywołują typy onkogenne (głównie 16 i 18), także raka odbytu, prącia i gardła. Typy 6 i 11 powodują kłykciny, a prezerwatywa zmniejsza ryzyko, ale nie chroni całkowicie.
+    explanation: Typy onkogenne HPV mogą wywołać raka szyjki macicy i inne nowotwory, także u mężczyzn. HPV szerzy się głównie drogą płciową, a prezerwatywa zmniejsza ryzyko zakażenia, ale nie chroni całkowicie.
 
   - id: bio-wir-056
     type: tf
@@ -628,7 +598,7 @@ items:
     body: |-
       Wirus grypy przenosi się drogą kropelkową i przez skażone powierzchnie. Niszczy nabłonek dróg oddechowych, co ułatwia nadkażenia bakteryjne; groźne powikłania to m.in. zapalenie płuc i zapalenie mięśnia sercowego.
 
-      Wirus ciągle się zmienia: mutacje genów białek powierzchniowych (hemaglutyniny i neuraminidazy) zmieniają jego antygeny, a u wirusa grypy A wymiana całych odcinków RNA między szczepami może dać nowy podtyp, zdolny wywołać pandemię. Dlatego skład szczepionki aktualizuje się co sezon i zaleca się **coroczne szczepienie**. Antybiotyki nie działają na wirusa grypy; stosuje się je tylko przy nadkażeniach bakteryjnych.
+      Wirus ciągle się zmienia: mutacje genów białek powierzchniowych zmieniają jego antygeny, a u wirusa grypy A wymiana całych odcinków RNA między szczepami może dać nowy podtyp, zdolny wywołać pandemię. Dlatego skład szczepionki aktualizuje się co sezon i zaleca się **coroczne szczepienie**. Antybiotyki nie działają na wirusa grypy; stosuje się je tylko przy nadkażeniach bakteryjnych.
 
   - id: bio-wir-058
     type: mcq
@@ -642,7 +612,7 @@ items:
       - Wirus grypy niszczy limfocyty pamięci, tak jak HIV niszczy limfocyty T pomocnicze
       - Szczepionka zawiera antybiotyk, który po roku przestaje działać
     answer: 0
-    explanation: Mutacje genów hemaglutyniny i neuraminidazy zmieniają antygeny wirusa, więc przeciwciała z poprzedniego sezonu mogą go słabo rozpoznawać.
+    explanation: Mutacje genów białek powierzchniowych zmieniają antygeny wirusa, więc przeciwciała z poprzedniego sezonu mogą go słabo rozpoznawać.
 
   - id: bio-wir-059
     type: tf
@@ -668,10 +638,10 @@ items:
     difficulty: 2
     title: Odra, świnka i różyczka
     body: |-
-      Wszystkie trzy szerzą się drogą kropelkową, a zapobiega im **szczepionka skojarzona MMR** (zawiera żywe, osłabione wirusy), w Polsce obowiązkowa dla dzieci (dwie dawki).
-      - **odra**: bardzo zaraźliwa; powikłania m.in. zapalenie płuc, zapalenie ucha środkowego, zapalenie mózgu,
-      - **świnka**: obrzęk ślinianek przyusznych; powikłania m.in. zapalenie opon mózgowo-rdzeniowych i zapalenie jąder (może prowadzić do niepłodności),
-      - **różyczka**: u dzieci zwykle łagodna, ale zakażenie w ciąży (zwłaszcza w pierwszym trymestrze) może spowodować poronienie lub wady płodu (serca, wzroku, słuchu).
+      Wszystkie trzy szerzą się drogą kropelkową, a zapobiega im **szczepionka skojarzona MMR** (zawiera żywe, osłabione wirusy), w Polsce obowiązkowa dla dzieci.
+      - **odra**: bardzo zaraźliwa, może dawać groźne powikłania,
+      - **świnka**: obrzęk ślinianek przyusznych,
+      - **różyczka**: u dzieci zwykle łagodna, ale wirus przechodzi przez łożysko, więc zakażenie w ciąży może spowodować poronienie lub wady płodu (serca, wzroku, słuchu).
 
   - id: bio-wir-062
     type: mcq
@@ -685,16 +655,7 @@ items:
       - Wirus różyczki wywołuje raka szyjki macicy
       - Różyczka powoduje zapalenie jajników prowadzące do niepłodności
     answer: 1
-    explanation: Wirus różyczki przechodzi przez łożysko i uszkadza płód, zwłaszcza w pierwszym trymestrze. Raka szyjki macicy wywołuje HPV, a niepłodność jako powikłanie (przez zapalenie jąder) kojarzy się ze świnką.
-
-  - id: bio-wir-063
-    type: tf
-    cke: XII.6
-    info: bio-wir-061
-    difficulty: 2
-    statement: Zapalenie jąder, które może prowadzić do niepłodności, jest typowym powikłaniem różyczki.
-    answer: false
-    explanation: Zapalenie jąder to powikłanie świnki. Różyczka jest groźna przede wszystkim dla płodu.
+    explanation: Wirus różyczki przechodzi przez łożysko i uszkadza płód. Raka szyjki macicy wywołuje HPV. Największe zagrożenie, jakie niesie różyczka, dotyczy płodu, a nie zdrowia samej kobiety.
 
   - id: bio-wir-064
     type: cloze
@@ -711,7 +672,7 @@ items:
     body: |-
       **Ospa wietrzna** szerzy się drogą kropelkową i przez bezpośredni kontakt z chorym; jest bardzo zaraźliwa. Po wyzdrowieniu wirus nie znika: pozostaje w organizmie w postaci utajonej (w komórkach nerwowych zwojów czuciowych) i przy spadku odporności może się uaktywnić, wywołując **półpasiec**. Zapobiega jej szczepionka z żywym, osłabionym wirusem.
 
-      **Ospę prawdziwą** (wywoływaną przez inny wirus) zlikwidowano dzięki światowej akcji szczepień: WHO ogłosiła jej eradykację w 1980 r.
+      **Ospę prawdziwą** (wywoływaną przez inny wirus) zlikwidowano na całym świecie dzięki powszechnym szczepieniom.
 
   - id: bio-wir-066
     type: mcq
@@ -734,7 +695,7 @@ items:
     difficulty: 1
     statement: Ospa prawdziwa została zlikwidowana na świecie dzięki szczepieniom.
     answer: true
-    explanation: Dzięki światowej akcji szczepień WHO ogłosiła w 1980 r. eradykację ospy prawdziwej.
+    explanation: Dzięki światowej akcji szczepień ospa prawdziwa przestała występować na świecie.
 
   - id: bio-wir-068
     type: card
@@ -744,21 +705,7 @@ items:
     body: |-
       Wirusowe zapalenia wątroby (WZW) wywołują różne wirusy, które łączy to, że atakują komórki wątroby.
       - **WZW A** szerzy się drogą pokarmową (brudne ręce, skażona woda i żywność). Nie przechodzi w postać przewlekłą. Zapobiegają mu higiena, bezpieczna woda i szczepienie.
-      - **WZW B** szerzy się przez krew (niejałowy sprzęt medyczny i kosmetyczny, wspólne igły), kontakty seksualne i z matki na dziecko przy porodzie. Może przejść w przewlekłe zapalenie, prowadzące do marskości i raka wątroby. W Polsce szczepienie jest obowiązkowe dla dzieci, a pierwszą dawkę noworodek dostaje zwykle już w pierwszej dobie życia.
-
-  - id: bio-wir-069
-    type: mcq
-    cke: XII.6
-    info: bio-wir-068
-    difficulty: 2
-    question: Przed którą chorobą chroni w Polsce obowiązkowe szczepienie, którego pierwszą dawkę noworodek dostaje zwykle już w pierwszej dobie życia?
-    options:
-      - WZW typu A
-      - WZW typu B
-      - WZW typu C
-      - AIDS
-    answer: 1
-    explanation: Szczepienie przeciw WZW B jest obowiązkowe dla dzieci i zwykle zaczyna się w pierwszej dobie życia, bo wirus może przejść z matki na dziecko przy porodzie. Przeciw WZW C i HIV nie ma szczepionki.
+      - **WZW B** szerzy się przez krew (niejałowy sprzęt medyczny i kosmetyczny, wspólne igły), kontakty seksualne i z matki na dziecko przy porodzie. Może przejść w przewlekłe zapalenie, prowadzące do marskości i raka wątroby. W Polsce szczepienie jest obowiązkowe dla dzieci i zaczyna się tuż po urodzeniu.
 
   - id: bio-wir-070
     type: tf
@@ -776,7 +723,7 @@ items:
     difficulty: 2
     statement: Wirus WZW typu B może zostać przeniesiony z zakażonej matki na dziecko podczas porodu.
     answer: true
-    explanation: Przeniesienie przy porodzie jest jedną z dróg zakażenia WZW B; dlatego szczepienie zaczyna się zwykle już w pierwszej dobie życia.
+    explanation: Przeniesienie przy porodzie jest jedną z dróg zakażenia WZW B; dlatego szczepienie noworodków zaczyna się tuż po urodzeniu.
 
   - id: bio-wir-072
     type: card
@@ -786,7 +733,7 @@ items:
     body: |-
       Wirus WZW C przenosi się głównie przez krew: przy zabiegach niejałowym sprzętem (medycznych, kosmetycznych, tatuażu), wspólnych igłach, dawniej przy przetaczaniu niebadanej krwi.
 
-      U większości zakażonych choroba przechodzi w postać przewlekłą, często przez lata bez objawów, i może prowadzić do marskości i raka wątroby. **Szczepionki przeciw WZW C nie ma**, ale nowoczesne leki przeciwwirusowe pozwalają wyleczyć ponad 95% chorych. Profilaktyka polega na unikaniu kontaktu z cudzą krwią i korzystaniu z jałowego sprzętu.
+      U większości zakażonych choroba przechodzi w postać przewlekłą, często przez lata bez objawów, i może prowadzić do marskości i raka wątroby. **Szczepionki przeciw WZW C nie ma**, ale nowoczesne leki przeciwwirusowe pozwalają wyleczyć większość chorych. Profilaktyka polega na unikaniu kontaktu z cudzą krwią i korzystaniu z jałowego sprzętu.
 
   - id: bio-wir-073
     type: tf
@@ -901,7 +848,7 @@ items:
       - **terapia fagowa**: bakteriofagi (zakażają tylko bakterie, nie komórki człowieka) służą do zwalczania bakterii, także opornych na antybiotyki,
       - zmodyfikowane wirusy są **wektorami** w inżynierii genetycznej i terapii genowej,
       - produkcja **szczepionek** (np. z osłabionych lub inaktywowanych wirusów),
-      - biologiczne zwalczanie szkodników (np. bakulowirusy zakażające owady),
+      - biologiczne zwalczanie szkodników (wirusy zakażające owady),
       - enzymy wirusowe, np. odwrotna transkryptaza do otrzymywania cDNA.
 
   - id: bio-wir-083
@@ -914,7 +861,7 @@ items:
       - [Terapia fagowa, Bakteriofagi niszczące bakterie chorobotwórcze]
       - [Terapia genowa, Zmodyfikowany wirus przenoszący gen do komórek]
       - [Otrzymywanie cDNA, Odwrotna transkryptaza retrowirusów]
-      - [Biologiczne zwalczanie szkodników, Bakulowirusy zakażające owady]
+      - [Biologiczne zwalczanie szkodników, Wirusy zakażające owady]
 
   - id: bio-wir-084
     type: tf

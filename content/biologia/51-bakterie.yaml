@@ -141,17 +141,7 @@ items:
 
       Gruba mureina **Gram-dodatnich** zatrzymuje fioletowy barwnik, więc są **fioletowe**. Z cienkiej mureiny **Gram-ujemnych** alkohol wypłukuje fiolet, więc przyjmują barwnik kontrastowy i są **różowoczerwone**.
 
-  - id: bio-bakt-013
-    type: order
-    cke: VI.1
-    info: bio-bakt-012
-    difficulty: 2
-    prompt: Uporządkuj etapy barwienia bakterii metodą Grama.
-    items:
-      - Barwienie fioletem krystalicznym
-      - Działanie płynem Lugola (jodem)
-      - Odbarwianie alkoholem
-      - Barwienie kontrastowe safraniną lub fuksyną
+      Na maturze przebieg barwienia jest opisany w zadaniu; trzeba umieć wyjaśnić wynik budową ściany.
 
   - id: bio-bakt-014
     type: mcq
@@ -173,32 +163,34 @@ items:
     difficulty: 3
     title: Bakterie o nietypowej ścianie lub bez ściany
     body: |-
-      **Prątki** (np. prątek gruźlicy) mają ścianę odmienną od ściany Gram-dodatnich i Gram-ujemnych: warstwę lipidów złożonych głównie z kwasów mykolowych, na której leży stosunkowo gruba błona zewnętrzna. Te dwie warstwy tworzą barierę, przez którą nie przenika wiele leków przeciwbakteryjnych.
+      **Prątki** (np. prątek gruźlicy) mają ścianę odmienną od ściany Gram-dodatnich i Gram-ujemnych: grubą warstwę lipidów, na której leży błona zewnętrzna. Te warstwy tworzą barierę, przez którą nie przenika wiele leków przeciwbakteryjnych.
 
       **Mykoplazmy** nie mają ściany komórkowej. Są więc niewrażliwe na antybiotyki hamujące syntezę mureiny, np. penicylinę.
+
+      Na maturze budowa takich nietypowych ścian jest opisana w zadaniu; trzeba umieć wyciągnąć z niej wnioski.
 
   - id: bio-bakt-016
     type: tf
     cke: VI.1
     info: bio-bakt-015
     difficulty: 3
-    statement: Penicylina, która hamuje syntezę mureiny, jest skuteczna przeciwko mykoplazmom.
+    statement: Mykoplazmy to bakterie bez ściany komórkowej. Penicylina, która hamuje syntezę mureiny, jest więc skuteczna przeciwko mykoplazmom.
     answer: false
-    explanation: Mykoplazmy nie mają ściany komórkowej, a więc i mureiny; antybiotyk działający na syntezę ściany nie ma w nich celu.
+    explanation: Skoro mykoplazmy nie mają ściany komórkowej, nie wytwarzają mureiny; antybiotyk działający na syntezę ściany nie ma w nich celu.
 
   - id: bio-bakt-017
     type: mcq
     cke: VI.1
     info: bio-bakt-015
     difficulty: 3
-    question: Co sprawia, że wiele leków przeciwbakteryjnych nie przenika do komórek prątka gruźlicy?
+    question: Ściana komórkowa prątka gruźlicy ma grubą warstwę lipidów, na której leży błona zewnętrzna. Który wniosek wynika z tej budowy?
     options:
-      - Warstwa lipidów (kwasów mykolowych) i leżąca na niej błona zewnętrzna
-      - Brak ściany komórkowej
-      - Gruba otoczka śluzowa zbudowana z białek
-      - Obecność błony jądrowej wokół nukleoidu
+      - Wiele leków rozpuszczalnych w wodzie słabo przenika do komórek prątka, co utrudnia leczenie
+      - Prątki są niewrażliwe na wysychanie, bo nie mają mureiny
+      - Prątki barwią się metodą Grama jak typowe bakterie Gram-dodatnie
+      - Prątki mogą pobierać pokarm przez fagocytozę
     answer: 0
-    explanation: Ściana prątków ma nietypową budowę. Warstwa lipidów, głównie kwasów mykolowych, wraz z błoną zewnętrzną tworzy barierę dla wielu leków.
+    explanation: Warstwy lipidowe tworzą barierę dla substancji rozpuszczalnych w wodzie, w tym wielu leków. Opis nie mówi o braku mureiny, a ściana prątków różni się od ścian Gram-dodatnich i Gram-ujemnych; bakterie nie przeprowadzają fagocytozy.
 
   - id: bio-bakt-018
     type: card
@@ -393,7 +385,7 @@ items:
     title: Chemoautotrofia u bakterii
     body: |-
       Chemoautotrofy utleniają związki nieorganiczne, a uwolnioną energię zużywają na wiązanie $\mathrm{CO_2}$. Przykłady:
-      - **bakterie nitryfikacyjne**: *Nitrosomonas* utlenia amoniak do azotynów, *Nitrobacter* azotyny do azotanów,
+      - **bakterie nitryfikacyjne**: jedne utleniają amoniak do azotynów, inne azotyny do azotanów,
       - **bakterie siarkowe**: utleniają siarkowodór do siarki,
       - **bakterie żelazowe**: utleniają związki żelaza(II) do związków żelaza(III),
       - **bakterie wodorowe**: utleniają wodór.
@@ -405,17 +397,17 @@ items:
     difficulty: 2
     prompt: Dopasuj bakterie chemoautotroficzne do utlenianego przez nie substratu.
     pairs:
-      - ['*Nitrosomonas*', 'Amoniak']
-      - ['*Nitrobacter*', 'Azotyny']
+      - ['Bakterie nitryfikacyjne', 'Amoniak i azotyny']
       - ['Bakterie siarkowe', 'Siarkowodór']
       - ['Bakterie żelazowe', 'Związki żelaza(II)']
+      - ['Bakterie wodorowe', 'Wodór']
 
   - id: bio-bakt-036
     type: cloze
     cke: VI.3
     info: bio-bakt-034
     difficulty: 2
-    text: 'W procesie nitryfikacji bakterie z rodzaju *Nitrosomonas* utleniają amoniak do [[azotynów|azotanów(III)]], a bakterie z rodzaju *Nitrobacter* utleniają je do [[azotanów|azotanów(V)]].'
+    text: 'W procesie nitryfikacji jedne bakterie utleniają amoniak do [[azotynów|azotanów(III)]], a inne utleniają azotyny do [[azotanów|azotanów(V)]].'
 
   - id: bio-bakt-037
     type: card
@@ -458,7 +450,7 @@ items:
     difficulty: 3
     title: 'Oddychanie beztlenowe: denitryfikacja i fermentacja'
     body: |-
-      **Denitryfikacja**: bakterie (np. *Pseudomonas*) w warunkach beztlenowych używają **azotanów** jako końcowego akceptora elektronów zamiast tlenu i redukują je do **azotu cząsteczkowego** ($\mathrm{N_2}$), który uchodzi do atmosfery. Zachodzi w glebach podmokłych i zbitych; zubaża glebę w azot, ale zamyka obieg azotu.
+      **Denitryfikacja**: bakterie w warunkach beztlenowych używają **azotanów** jako końcowego akceptora elektronów zamiast tlenu i redukują je do **azotu cząsteczkowego** ($\mathrm{N_2}$), który uchodzi do atmosfery. Zachodzi w glebach podmokłych i zbitych; zubaża glebę w azot, ale zamyka obieg azotu.
 
       **Fermentacja**: nie ma zewnętrznego akceptora elektronów, a ATP powstaje przez fosforylację substratową. W fermentacji mlekowej bakterii kwasu mlekowego ATP powstaje tylko w glikolizie, a pirogronian przekształca się w mleczan.
 
@@ -499,7 +491,7 @@ items:
     difficulty: 1
     title: Rozmnażanie bakterii i przetrwalniki
     body: |-
-      Bakterie rozmnażają się bezpłciowo, głównie przez **podział komórki** na dwie komórki potomne; podział poprzedza replikacja DNA. W dobrych warunkach podział może następować nawet co ok. 20 minut, dlatego bakterie bardzo szybko zwiększają liczebność.
+      Bakterie rozmnażają się bezpłciowo, głównie przez **podział komórki** na dwie komórki potomne; podział poprzedza replikacja DNA. W dobrych warunkach podziały następują bardzo często, dlatego bakterie szybko zwiększają liczebność.
 
       W niekorzystnych warunkach niektóre bakterie (np. laseczki) wytwarzają **przetrwalniki** (endospory) odporne na wysoką temperaturę i wysychanie. Z jednej komórki powstaje jeden przetrwalnik, więc **nie jest to rozmnażanie**.
 
@@ -602,23 +594,9 @@ items:
     title: Znaczenie bakterii w przyrodzie
     body: |-
       - **reducenci**: rozkładają martwą materię organiczną, dzięki czemu pierwiastki wracają do obiegu,
-      - **obieg azotu**: wiązanie azotu atmosferycznego (np. *Rhizobium* w brodawkach korzeniowych roślin bobowatych, wolno żyjący *Azotobacter*, sinice), nitryfikacja, denitryfikacja,
+      - **obieg azotu**: wiązanie azotu atmosferycznego (bakterie brodawkowe w korzeniach roślin bobowatych, wolno żyjące bakterie glebowe, sinice), nitryfikacja, denitryfikacja,
       - **producenci**: sinice wytwarzają materię organiczną i tlen,
       - **symbionty**: np. bakterie rozkładające celulozę w przewodzie pokarmowym przeżuwaczy, bakterie jelitowe człowieka wytwarzające witaminę K.
-
-  - id: bio-bakt-054
-    type: mcq
-    cke: VI.5
-    info: bio-bakt-053
-    difficulty: 2
-    question: Które bakterie żyją w symbiozie z roślinami bobowatymi i wiążą azot atmosferyczny?
-    options:
-      - Bakterie z rodzaju *Rhizobium*
-      - Bakterie z rodzaju *Nitrobacter*
-      - Bakterie z rodzaju *Pseudomonas*
-      - Bakterie z rodzaju *Nitrosomonas*
-    answer: 0
-    explanation: '*Rhizobium* tworzy brodawki korzeniowe bobowatych i wiąże azot atmosferyczny. *Nitrosomonas* i *Nitrobacter* przeprowadzają nitryfikację, a *Pseudomonas* m.in. denitryfikację.'
 
   - id: bio-bakt-055
     type: tf
@@ -638,7 +616,7 @@ items:
       **Korzystne**:
       - przemysł spożywczy: bakterie fermentacji mlekowej (jogurty, kefiry, sery, kiszonki),
       - biotechnologia: np. zmodyfikowane genetycznie *Escherichia coli* wytwarzają ludzką insulinę,
-      - antybiotyki z promieniowców (np. streptomycyna z *Streptomyces*),
+      - wytwarzanie antybiotyków (przez promieniowce),
       - oczyszczanie ścieków, wytwarzanie biogazu.
 
       **Szkodliwe**: choroby ludzi, zwierząt i roślin, psucie się żywności, toksyny sinic w czasie zakwitów wód.
@@ -652,19 +630,10 @@ items:
     options:
       - Kiszenie ogórków i kapusty
       - Produkcja ludzkiej insuliny przez *Escherichia coli*
-      - Wytwarzanie streptomycyny
+      - Wytwarzanie antybiotyków przez promieniowce
       - Oczyszczanie ścieków w warunkach tlenowych
     answer: 0
     explanation: Bakterie fermentacji mlekowej zakwaszają żywność kwasem mlekowym, co wykorzystuje się w kiszonkach i przetworach mlecznych.
-
-  - id: bio-bakt-058
-    type: tf
-    cke: VI.5
-    info: bio-bakt-056
-    difficulty: 2
-    statement: Streptomycyna jest antybiotykiem wytwarzanym przez promieniowce, czyli bakterie.
-    answer: true
-    explanation: Streptomycynę wytwarzają promieniowce z rodzaju *Streptomyces*, które są bakteriami.
 
   - id: bio-bakt-059
     type: card
@@ -672,7 +641,7 @@ items:
     difficulty: 2
     title: Gruźlica
     body: |-
-      Wywołuje ją **prątek gruźlicy** (*Mycobacterium tuberculosis*). Zakażenie szerzy się głównie **drogą kropelkową** (powietrzno-kropelkową), od osoby chorej na gruźlicę płuc. Najczęściej atakuje płuca, ale może objąć inne narządy. Większość zakażeń przebiega bezobjawowo, a choroba rozwija się tylko u części zakażonych.
+      Wywołuje ją **prątek gruźlicy**. Zakażenie szerzy się głównie **drogą kropelkową** (powietrzno-kropelkową), od osoby chorej na gruźlicę płuc. Najczęściej atakuje płuca, ale może objąć inne narządy. Większość zakażeń przebiega bezobjawowo, a choroba rozwija się tylko u części zakażonych.
 
       Profilaktyka: szczepionka **BCG** z żywymi, osłabionymi prątkami (chroni dzieci głównie przed najcięższymi postaciami gruźlicy), wczesne wykrywanie i leczenie chorych. Leczenie trwa wiele miesięcy i wymaga kilku leków naraz.
 
@@ -681,9 +650,9 @@ items:
     cke: VI.5
     info: bio-bakt-059
     difficulty: 2
-    statement: Szczepionka BCG zawiera żywe, osłabione prątki i nie powinna być podawana osobom z obniżoną odpornością.
+    statement: Szczepionka BCG zawiera żywe, osłabione prątki. Może być więc niebezpieczna dla osób z obniżoną odpornością.
     answer: true
-    explanation: Szczepionka zawierająca żywe bakterie może u osób z osłabioną odpornością wywołać zakażenie.
+    explanation: Żywe, osłabione bakterie u zdrowej osoby pobudzają odporność, ale u osoby z osłabioną odpornością mogą wywołać zakażenie.
 
   - id: bio-bakt-061
     type: mcq
@@ -705,9 +674,9 @@ items:
     difficulty: 2
     title: Tężec
     body: |-
-      Wywołuje go **laseczka tężca** (*Clostridium tetani*), bezwzględny beztlenowiec. Jej przetrwalniki są w glebie i dostają się do organizmu przez **rany zanieczyszczone ziemią**, szczególnie głębokie, z ograniczonym dostępem tlenu.
+      Wywołuje go **laseczka tężca**, bezwzględny beztlenowiec. Jej przetrwalniki są w glebie i dostają się do organizmu przez **rany zanieczyszczone ziemią**, szczególnie głębokie, z ograniczonym dostępem tlenu.
 
-      Bakterie wytwarzają **toksynę** działającą na układ nerwowy, która powoduje bolesne skurcze mięśni (m.in. szczękościsk). Tężec nie przenosi się z człowieka na człowieka.
+      Bakterie wytwarzają **toksynę** działającą na układ nerwowy, która powoduje bolesne skurcze mięśni. Tężec nie przenosi się z człowieka na człowieka.
 
       Profilaktyka: **szczepienia** (z dawkami przypominającymi), staranne oczyszczanie ran, po zranieniu u osób nieuodpornionych podanie gotowych przeciwciał.
 
@@ -758,14 +727,6 @@ items:
     answer: 0
     explanation: Krętki *Borrelia* przenoszą kleszcze żerujące na skórze człowieka.
 
-  - id: bio-bakt-067
-    type: flashcard
-    cke: VI.5
-    info: bio-bakt-065
-    difficulty: 2
-    front: Rumień wędrujący
-    back: Częsty wczesny objaw boreliozy; powiększająca się czerwona plama na skórze wokół miejsca ukłucia przez kleszcza.
-
   - id: bio-bakt-068
     type: card
     cke: VI.5
@@ -805,20 +766,11 @@ items:
     difficulty: 2
     title: Kiła
     body: |-
-      Wywołuje ją **krętek blady** (*Treponema pallidum*). Zakażenie następuje głównie **drogą płciową**; chora matka może zarazić płód przez łożysko (kiła wrodzona).
+      Wywołuje ją **krętek blady**. Zakażenie następuje głównie **drogą płciową**; chora matka może zarazić płód przez łożysko (kiła wrodzona).
 
-      W pierwszym okresie w miejscu wniknięcia bakterii pojawia się niebolesne owrzodzenie, które samo się goi, choć choroba trwa dalej. Nieleczona po latach może uszkodzić m.in. układ nerwowy i krwionośny. Leczy się ją antybiotykami (penicyliną).
+      Nieleczona po latach może uszkodzić m.in. układ nerwowy i krwionośny. Leczy się ją antybiotykami.
 
       Profilaktyka: unikanie przypadkowych kontaktów seksualnych, prezerwatywa, badania kobiet w ciąży.
-
-  - id: bio-bakt-072
-    type: tf
-    cke: VI.5
-    info: bio-bakt-071
-    difficulty: 2
-    statement: Zagojenie się owrzodzenia w pierwszym okresie kiły oznacza, że choroba minęła.
-    answer: false
-    explanation: Owrzodzenie goi się samo, ale krętki pozostają w organizmie i nieleczona choroba przechodzi w kolejne okresy.
 
   - id: bio-bakt-073
     type: mcq
@@ -840,9 +792,9 @@ items:
     difficulty: 2
     title: Rzeżączka
     body: |-
-      Wywołuje ją **dwoinka rzeżączki** (*Neisseria gonorrhoeae*), bakteria Gram-ujemna. Zakażenie następuje głównie **drogą płciową**. Noworodek może zarazić się od matki podczas porodu, co grozi ropnym zapaleniem spojówek.
+      Wywołuje ją **dwoinka rzeżączki**, bakteria Gram-ujemna. Zakażenie następuje głównie **drogą płciową**; noworodek może zarazić się od matki podczas porodu.
 
-      Objawy to m.in. ropna wydzielina z cewki moczowej i pieczenie przy oddawaniu moczu. Nieleczona może prowadzić do **niepłodności**. Leczy się ją antybiotykami.
+      Nieleczona może prowadzić do **niepłodności**. Leczy się ją antybiotykami.
 
       Profilaktyka: unikanie przypadkowych kontaktów seksualnych, prezerwatywa.
 
@@ -851,14 +803,14 @@ items:
     cke: VI.5
     info: bio-bakt-074
     difficulty: 2
-    question: Który czynnik wywołuje rzeżączkę?
+    question: Do której formy morfologicznej należy bakteria wywołująca rzeżączkę?
     options:
-      - Dwoinka *Neisseria gonorrhoeae*
-      - Krętek *Treponema pallidum*
-      - Prątek *Mycobacterium tuberculosis*
-      - Laseczka *Clostridium tetani*
+      - Dwoinki
+      - Krętki
+      - Prątki
+      - Laseczki
     answer: 0
-    explanation: Rzeżączkę wywołuje dwoinka rzeżączki. Krętek blady wywołuje kiłę, prątek gruźlicę, a laseczka tężec.
+    explanation: Rzeżączkę wywołuje dwoinka rzeżączki, czyli ziarniaki ułożone po dwa. Krętek blady wywołuje kiłę, prątek gruźlicę, a laseczka tężec.
 
   - id: bio-bakt-076
     type: tf

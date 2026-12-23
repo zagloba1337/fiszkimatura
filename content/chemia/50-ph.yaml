@@ -96,20 +96,20 @@ items:
     cke: VI.3
     info: chem-ph-007
     difficulty: 3
-    statement: Czysta woda w temperaturze 50°C ma pH mniejsze od 7, ale jej odczyn jest obojętny.
+    statement: 'W temperaturze 50°C $\mathrm{p}K_w \approx 13{,}3$. Czysta woda w tej temperaturze ma pH mniejsze od 7, ale jej odczyn jest obojętny.'
     answer: true
-    explanation: 'W 50°C $\mathrm{p}K_w \approx 13{,}3$, więc pH czystej wody wynosi ok. 6,6, a stężenia $\mathrm{H^+}$ i $\mathrm{OH^-}$ są nadal równe.'
+    explanation: 'W czystej wodzie $[\mathrm{H^+}] = [\mathrm{OH^-}]$, więc $\mathrm{pH} = \tfrac{1}{2}\mathrm{p}K_w \approx 6{,}6$. Stężenia obu jonów są równe, czyli odczyn jest obojętny, choć pH < 7.'
 
   - id: chem-ph-009
     type: mcq
     cke: VI.3
     info: chem-ph-007
     difficulty: 3
-    question: Jak zmienia się wartość pKw wody wraz ze wzrostem temperatury i dlaczego?
+    question: Autodysocjacja wody jest procesem endoenergetycznym. Jak zmienia się wartość pKw wody wraz ze wzrostem temperatury?
     options:
-      - maleje, bo autodysocjacja wody jest endoenergetyczna i Kw rośnie
-      - rośnie, bo autodysocjacja wody jest endoenergetyczna i Kw rośnie
-      - maleje, bo autodysocjacja wody jest egzoenergetyczna i Kw maleje
+      - maleje, bo równowaga przesuwa się w stronę jonów i Kw rośnie
+      - rośnie, bo równowaga przesuwa się w stronę jonów i Kw rośnie
+      - maleje, bo równowaga przesuwa się w stronę cząsteczek wody i Kw maleje
       - nie zmienia się, bo pKw zawsze wynosi 14
     answer: 0
     explanation: 'Dla procesu endoenergetycznego stała równowagi rośnie z temperaturą; skoro $K_w$ rośnie, to $\mathrm{p}K_w = -\log K_w$ maleje.'
@@ -210,14 +210,14 @@ items:
       - **fenoloftaleina**: zakres 8,0–10,0; poniżej **bezbarwna**, powyżej **różowoczerwona** (malinowa)
       - **błękit bromotymolowy**: zakres 6,0–7,6; poniżej **żółty**, powyżej **niebieski**
 
-      W zakresie zmiany barwy wskaźnik ma barwę przejściową.
+      W zakresie zmiany barwy wskaźnik ma barwę przejściową. Zakresy i barwy wskaźników są w tablicach CKE (tabela „Wybrane wskaźniki kwasowo-zasadowe”), więc na maturze trzeba umieć je odczytać i zastosować, a nie pamiętać liczby.
 
   - id: chem-ph-018
     type: pairs
     cke: VI.3
     info: chem-ph-017
     difficulty: 1
-    prompt: Dopasuj barwę do wskaźnika i roztworu.
+    prompt: 'Dopasuj barwę do wskaźnika i roztworu. Dane z tablic: oranż metylowy 3,1–4,4 (forma kwasowa czerwona, zasadowa żółta); fenoloftaleina 8,0–10,0 (bezbarwna, różowoczerwona); błękit bromotymolowy 6,0–7,6 (żółty, niebieski).'
     pairs:
       - ['oranż metylowy w roztworze o pH = 1', 'czerwona']
       - ['oranż metylowy w roztworze o pH = 12', 'żółta']
@@ -242,7 +242,7 @@ items:
     cke: VI.3
     info: chem-ph-019
     difficulty: 2
-    statement: Jeśli roztwór po dodaniu fenoloftaleiny pozostał bezbarwny, to jego odczyn jest na pewno kwasowy.
+    statement: 'Fenoloftaleina zmienia barwę z bezbarwnej na różowoczerwoną w zakresie pH 8,0–10,0. Jeśli roztwór po dodaniu fenoloftaleiny pozostał bezbarwny, to jego odczyn jest na pewno kwasowy.'
     answer: false
     explanation: Fenoloftaleina jest bezbarwna dla pH poniżej 8, więc także w roztworze obojętnym i bardzo słabo zasadowym.
 
@@ -251,7 +251,7 @@ items:
     cke: VI.3
     info: chem-ph-019
     difficulty: 2
-    question: Roztwór X zabarwił oranż metylowy na żółto, a fenoloftaleina pozostała w nim bezbarwna. W jakim przedziale leży pH roztworu X?
+    question: 'Oranż metylowy zmienia barwę z czerwonej na żółtą w zakresie pH 3,1–4,4, a fenoloftaleina z bezbarwnej na różowoczerwoną w zakresie 8,0–10,0. Roztwór X zabarwił oranż metylowy na żółto, a fenoloftaleina pozostała w nim bezbarwna. W jakim przedziale leży pH roztworu X?'
     options:
       - między 4,4 a 8,0
       - poniżej 3,1
@@ -265,7 +265,7 @@ items:
     cke: VI.3
     info: chem-ph-019
     difficulty: 2
-    question: Do roztworu o pH = 7 i do roztworu o pH = 12 dodano oranżu metylowego. Co zaobserwowano?
+    question: 'Oranż metylowy zmienia barwę z czerwonej na żółtą w zakresie pH 3,1–4,4. Do roztworu o pH = 7 i do roztworu o pH = 12 dodano oranżu metylowego. Co zaobserwowano?'
     options:
       - Oba roztwory zabarwiły się na żółto.
       - Roztwór o pH = 7 zabarwił się na czerwono, a o pH = 12 na żółto.
@@ -279,6 +279,6 @@ items:
     cke: VI.3
     info: chem-ph-017
     difficulty: 1
-    statement: 'Fenoloftaleina w roztworze o pH = 11 ma barwę różowoczerwoną.'
+    statement: 'Fenoloftaleina zmienia barwę z bezbarwnej na różowoczerwoną w zakresie pH 8,0–10,0. W roztworze o pH = 11 ma ona barwę różowoczerwoną.'
     answer: true
     explanation: 'pH = 11 leży powyżej zakresu zmiany barwy fenoloftaleiny (8,0–10,0), więc występuje ona w formie zasadowej, różowoczerwonej.'

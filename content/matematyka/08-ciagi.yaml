@@ -51,17 +51,17 @@ items:
 
   - id: mat-ciagi-005
     type: mcq
-    cke: VI.4
+    cke: VI.7
     info: mat-ciagi-001
     difficulty: 2
-    question: Który warunek (dla każdego $n \ge 2$) charakteryzuje ciąg arytmetyczny?
+    question: 'Liczby $x - 1$, $4$, $2x + 3$ są (w tej kolejności) trzema kolejnymi wyrazami ciągu arytmetycznego. Korzystając z własności sąsiednich wyrazów (karta wybranych wzorów), wyznacz $x$.'
     options:
-      - $2a_n = a_{n-1} + a_{n+1}$
-      - $a_n^2 = a_{n-1}\cdot a_{n+1}$
-      - $a_n = a_{n-1} + a_{n+1}$
-      - $a_{n+1} = 2a_n$
+      - '$x = 2$'
+      - '$x = 3$'
+      - '$x = \frac{4}{3}$'
+      - '$x = 6$'
     answer: 0
-    explanation: Każdy wyraz (od drugiego) jest średnią arytmetyczną sąsiadów. Warunek z kwadratem (średnia geometryczna) dotyczy ciągu geometrycznego o wyrazach niezerowych.
+    explanation: 'Środkowy wyraz jest średnią arytmetyczną sąsiadów: $2 \cdot 4 = (x - 1) + (2x + 3)$, czyli $8 = 3x + 2$ i $x = 2$. Sprawdzenie: $1, 4, 7$ (różnica 3). Warunek z kwadratem środkowego wyrazu dotyczy ciągu geometrycznego.'
 
   - id: mat-ciagi-006
     type: mcq
@@ -95,15 +95,15 @@ items:
     type: mcq
     cke: VI.1R
     info: mat-ciagi-017
-    difficulty: 1
-    question: Ile wynosi $\lim\limits_{n\to\infty} q^n$ dla $|q| < 1$?
+    difficulty: 2
+    question: 'Korzystając z tego, że $\lim\limits_{n\to\infty} q^n = 0$ dla $|q| < 1$ (karta wybranych wzorów), oblicz $\lim\limits_{n\to\infty} \frac{3^n + 2^n}{3^n}$.'
     options:
-      - '0'
       - '1'
-      - $q$
+      - '0'
+      - '$\frac{5}{3}$'
       - $+\infty$
     answer: 0
-    explanation: Potęgi liczby o module mniejszym od 1 zbliżają się do zera.
+    explanation: 'Dzielimy przez $3^n$: $\frac{3^n + 2^n}{3^n} = 1 + \left(\frac{2}{3}\right)^n$, a $\left(\frac{2}{3}\right)^n \to 0$, bo $\left|\frac{2}{3}\right| < 1$. Granica wynosi więc $1$.'
 
   - id: mat-ciagi-009
     type: tf
@@ -181,19 +181,21 @@ items:
       - $\lim q^n = 0$ dla $|q| < 1$
       - $\lim n^a = +\infty$ dla $a > 0$
 
+      Te granice są w karcie wybranych wzorów; na maturze trzeba umieć sprowadzić do nich dany ciąg.
+
   - id: mat-ciagi-018
     type: mcq
     cke: VI.1R
     info: mat-ciagi-017
     difficulty: 2
-    question: 'Ile wynosi $\lim\limits_{n\to\infty} \sqrt[n]{a}$ dla $a > 0$?'
+    question: 'Korzystając z tego, że $\lim\limits_{n\to\infty} \sqrt[n]{a} = 1$ dla $a > 0$ (karta wybranych wzorów), oblicz $\lim\limits_{n\to\infty} \sqrt[n]{7} \cdot \frac{3n + 1}{n}$.'
     options:
-      - '1'
+      - '3'
+      - '21'
       - '0'
-      - $a$
       - $+\infty$
     answer: 0
-    explanation: 'Pierwiastek coraz wyższego stopnia z ustalonej liczby dodatniej zbliża się do 1, zarówno dla $a > 1$ (z góry), jak i dla $0 < a < 1$ (z dołu).'
+    explanation: 'Oba ciągi są zbieżne: $\sqrt[n]{7} \to 1$ oraz $\frac{3n + 1}{n} = 3 + \frac{1}{n} \to 3$. Z twierdzenia o granicy iloczynu granica wynosi $1 \cdot 3 = 3$. Wynik 21 dostaje się, myląc $\sqrt[n]{7}$ z liczbą 7.'
 
   - id: mat-ciagi-019
     type: tf

@@ -41,7 +41,7 @@ items:
     cke: XXI.1
     info: chem-wokol-001
     difficulty: 2
-    statement: 'Witaminę D łatwiej przedawkować niż witaminę C, bo rozpuszcza się w tłuszczach i może się gromadzić w organizmie.'
+    statement: 'Witamina D rozpuszcza się w tłuszczach, a witamina C w wodzie. Wynika z tego, że witaminę D łatwiej przedawkować, bo może się gromadzić w organizmie.'
     answer: true
     explanation: 'Witaminy rozpuszczalne w tłuszczach (A, D) kumulują się w tkance tłuszczowej; nadmiar witaminy C, rozpuszczalnej w wodzie, jest usuwany z moczem.'
 
@@ -51,9 +51,11 @@ items:
     difficulty: 2
     title: Nikotyna i etanol
     body: |-
-      **Nikotyna** to alkaloid z liści tytoniu: silnie toksyczna i uzależniająca. Łatwo wnika do organizmu przez płuca, błony śluzowe jamy ustnej i przez skórę.
+      **Nikotyna** jest silnie toksyczna i uzależniająca; wnika do organizmu m.in. przez płuca i przez skórę.
 
-      **Etanol** wchłania się z żołądka i jelita cienkiego i działa depresyjnie na ośrodkowy układ nerwowy. Jest utleniany głównie w wątrobie: etanol $\rightarrow$ etanal (aldehyd octowy, toksyczny) $\rightarrow$ kwas octowy $\rightarrow$ tlenek węgla(IV) i woda.
+      **Etanol** jest utleniany głównie w wątrobie tak samo jak w probówce alkohol pierwszorzędowy: etanol $\rightarrow$ etanal (aldehyd octowy, toksyczny) $\rightarrow$ kwas octowy $\rightarrow$ tlenek węgla(IV) i woda.
+
+      Dane o działaniu i toksyczności konkretnych substancji matura podaje w tekście zadania; sprawdza chemię (np. utlenianie alkoholi, rozpuszczalność).
 
   - id: chem-wokol-006
     type: order
@@ -82,15 +84,6 @@ items:
     answer: 0
     explanation: 'Etanol utlenia się najpierw do etanalu (aldehydu octowego), a dopiero ten do kwasu octowego (etanowego).'
 
-  - id: chem-wokol-008
-    type: tf
-    cke: XXI.1
-    info: chem-wokol-005
-    difficulty: 1
-    statement: 'Nikotyna może przenikać do organizmu przez skórę.'
-    answer: true
-    explanation: 'Nikotyna wnika przez płuca, błony śluzowe jamy ustnej i przez skórę.'
-
   - id: chem-wokol-009
     type: card
     cke: XXI.2
@@ -99,7 +92,7 @@ items:
     body: |-
       **Węgiel aktywny** to porowata odmiana węgla o bardzo dużej powierzchni. Na swojej powierzchni zatrzymuje (**adsorbuje**) cząsteczki toksyn, gazów i barwników.
 
-      Podany doustnie przy zatruciach i biegunkach wiąże szkodliwe substancje w przewodzie pokarmowym. Sam nie wchłania się do krwi, tylko jest wydalany razem z zaadsorbowanymi substancjami. Jego działanie to zjawisko fizyczne (adsorpcja), a nie reakcja zobojętniania.
+      Podany doustnie przy zatruciach wiąże szkodliwe substancje w przewodzie pokarmowym. Jego działanie to zjawisko fizyczne (adsorpcja), a nie reakcja zobojętniania.
 
   - id: chem-wokol-010
     type: mcq
@@ -115,15 +108,6 @@ items:
     answer: 0
     explanation: 'Węgiel aktywny ma bardzo dużą powierzchnię, na której adsorbuje toksyny; nie wchłania się do krwi i nie zobojętnia ich chemicznie.'
 
-  - id: chem-wokol-011
-    type: tf
-    cke: XXI.2
-    info: chem-wokol-009
-    difficulty: 1
-    statement: 'Węgiel aktywny wchłania się do krwi i unieszkodliwia toksyny w całym organizmie.'
-    answer: false
-    explanation: 'Węgiel aktywny nie wchłania się; wiąże toksyny w przewodzie pokarmowym i jest wydalany razem z nimi.'
-
   - id: chem-wokol-012
     type: card
     cke: XXI.2
@@ -132,16 +116,16 @@ items:
     body: |-
       Kwas acetylosalicylowy ma wolną grupę karboksylową, a fenolowa grupa $\mathrm{-OH}$ kwasu salicylowego jest w nim **zestryfikowana** resztą kwasu octowego (to ester).
 
-      Działa przeciwbólowo, przeciwgorączkowo, przeciwzapalnie i zmniejsza krzepliwość krwi (hamuje zlepianie się płytek krwi); podrażnia błonę śluzową żołądka.
+      Działa przeciwbólowo, przeciwgorączkowo i przeciwzapalnie.
 
-      Ulega hydrolizie do kwasu salicylowego i kwasu octowego. Kwas salicylowy, mający wolną fenolową grupę $\mathrm{-OH}$, daje z $\mathrm{FeCl_3}$ fioletowe zabarwienie; czysty kwas acetylosalicylowy go nie daje.
+      Jako ester ulega hydrolizie do kwasu salicylowego i kwasu octowego. Kwas salicylowy, mający wolną fenolową grupę $\mathrm{-OH}$, daje z $\mathrm{FeCl_3}$ fioletowe zabarwienie; czysty kwas acetylosalicylowy go nie daje. Próba z $\mathrm{FeCl_3}$ nie jest w wymaganiach: na maturze jej opis jest podany w zadaniu.
 
   - id: chem-wokol-013
     type: mcq
     cke: XXI.2
     info: chem-wokol-012
     difficulty: 3
-    question: 'Dlaczego czysty kwas acetylosalicylowy nie daje fioletowego zabarwienia z roztworem $\mathrm{FeCl_3}$, a kwas salicylowy je daje?'
+    question: 'Fioletowe zabarwienie z roztworem $\mathrm{FeCl_3}$ dają związki z wolną fenolową grupą $\mathrm{-OH}$. Dlaczego czysty kwas acetylosalicylowy go nie daje, a kwas salicylowy daje?'
     options:
       - fenolowa grupa $\mathrm{-OH}$ jest w nim zestryfikowana
       - nie ma w cząsteczce grupy karboksylowej
@@ -157,15 +141,6 @@ items:
     difficulty: 2
     front: 'Jakie są produkty hydrolizy kwasu acetylosalicylowego?'
     back: 'Kwas salicylowy i kwas octowy (etanowy).'
-
-  - id: chem-wokol-015
-    type: tf
-    cke: XXI.2
-    info: chem-wokol-012
-    difficulty: 1
-    statement: 'Kwas acetylosalicylowy zmniejsza krzepliwość krwi.'
-    answer: true
-    explanation: 'Hamuje zlepianie się płytek krwi, dlatego działa przeciwzakrzepowo.'
 
   - id: chem-wokol-016
     type: card
@@ -214,41 +189,23 @@ items:
     difficulty: 1
     title: Kawa, herbata, napoje typu cola
     body: |-
-      Kawa i herbata zawierają **kofeinę** (w herbacie nazywaną dawniej teiną): alkaloid, który pobudza ośrodkowy układ nerwowy i działa moczopędnie. Herbata zawiera też **garbniki**, nadające jej cierpki smak.
+      Kawa i herbata zawierają **kofeinę**, która pobudza ośrodkowy układ nerwowy. Napoje typu cola zawierają kofeinę, cukier (albo słodziki), rozpuszczony $\mathrm{CO_2}$ oraz **kwas ortofosforowy(V)** $\mathrm{H_3PO_4}$, który nadaje im kwaśny odczyn.
 
-      Napoje typu cola zawierają kofeinę, cukier (albo słodziki), rozpuszczony $\mathrm{CO_2}$ oraz **kwas ortofosforowy(V)** $\mathrm{H_3PO_4}$, który nadaje im kwaśny odczyn.
+      Skład i działanie tych napojów matura podaje w tekście zadania; sprawdza chemię, np. odczyn, dysocjację kwasów, reakcje składników.
 
   - id: chem-wokol-021
     type: mcq
     cke: XXI.3
     info: chem-wokol-020
     difficulty: 1
-    question: 'Który kwas nieorganiczny jest typowym składnikiem napojów typu cola?'
+    question: 'Napoje typu cola zawierają kwas ortofosforowy(V). Który zapis przedstawia pierwszy etap jego dysocjacji?'
     options:
-      - kwas ortofosforowy(V)
-      - kwas siarkowy(VI)
-      - kwas azotowy(V)
-      - kwas chlorowodorowy
+      - '$\mathrm{H_3PO_4 \rightleftarrows H^+ + H_2PO_4^-}$'
+      - '$\mathrm{H_3PO_4 \rightleftarrows 3H^+ + PO_4^{3-}}$'
+      - '$\mathrm{H_3PO_4 \rightleftarrows H^+ + HPO_4^{2-}}$'
+      - '$\mathrm{H_3PO_4 \rightleftarrows H_2O + HPO_3}$'
     answer: 0
-    explanation: 'Kwaśny odczyn coli nadaje kwas ortofosforowy(V), $\mathrm{H_3PO_4}$ (obok rozpuszczonego $\mathrm{CO_2}$).'
-
-  - id: chem-wokol-022
-    type: tf
-    cke: XXI.3
-    info: chem-wokol-020
-    difficulty: 1
-    statement: 'Teina zawarta w herbacie to ten sam związek co kofeina.'
-    answer: true
-    explanation: 'Teina to dawna nazwa kofeiny występującej w herbacie.'
-
-  - id: chem-wokol-023
-    type: tf
-    cke: XXI.3
-    info: chem-wokol-020
-    difficulty: 1
-    statement: 'Kofeina działa uspokajająco na ośrodkowy układ nerwowy.'
-    answer: false
-    explanation: 'Kofeina pobudza ośrodkowy układ nerwowy i działa moczopędnie.'
+    explanation: 'Kwasy wieloprotonowe dysocjują stopniowo; w pierwszym etapie odłącza się jeden jon $\mathrm{H^+}$ i powstaje anion diwodorofosforanowy(V) $\mathrm{H_2PO_4^-}$.'
 
   - id: chem-wokol-024
     type: card
@@ -256,35 +213,13 @@ items:
     difficulty: 1
     title: Mleko i woda mineralna
     body: |-
-      **Mleko** zawiera białka (głównie **kazeinę**), cukier **laktozę** (disacharyd), tłuszcz w postaci emulsji oraz sole mineralne, zwłaszcza wapnia, potrzebnego do budowy kości i zębów.
+      **Mleko** zawiera białka (głównie kazeinę), cukier (laktozę, disacharyd), tłuszcz w postaci emulsji oraz sole mineralne, zwłaszcza wapnia.
 
       **Woda mineralna** zawiera rozpuszczone jony, m.in. $\mathrm{Ca^{2+}}$, $\mathrm{Mg^{2+}}$, $\mathrm{Na^+}$, $\mathrm{HCO_3^-}$. Woda o dużej zawartości jonów wapnia i magnezu jest **twarda**.
 
-  - id: chem-wokol-025
-    type: mcq
-    cke: XXI.3
-    info: chem-wokol-024
-    difficulty: 1
-    question: 'Które białko jest głównym białkiem mleka?'
-    options:
-      - kazeina
-      - keratyna
-      - kolagen
-      - hemoglobina
-    answer: 0
-    explanation: 'Głównym białkiem mleka jest kazeina.'
-
-  - id: chem-wokol-026
-    type: flashcard
-    cke: XXI.3
-    info: chem-wokol-024
-    difficulty: 1
-    front: 'Jak nazywa się cukier zawarty w mleku i do jakiej grupy cukrów należy?'
-    back: 'Laktoza, disacharyd.'
-
   - id: chem-wokol-027
     type: tf
-    cke: XXI.3
+    cke: XI.4
     info: chem-wokol-024
     difficulty: 1
     statement: 'Twardość wody wynika głównie z obecności jonów sodu i potasu.'
@@ -320,39 +255,16 @@ items:
     answer: false
     explanation: 'Wodorowęglan sodu rozkłada się z wydzieleniem tlenku węgla(IV): $\mathrm{2NaHCO_3 \rightarrow Na_2CO_3 + H_2O + CO_2}$.'
 
-  - id: chem-wokol-031
-    type: tf
-    cke: XXI.4
-    info: chem-wokol-028
-    difficulty: 1
-    statement: 'Etanol powstający w cieście drożdżowym w większości odparowuje podczas pieczenia.'
-    answer: true
-    explanation: 'W czasie pieczenia etanol odparowuje, a $\mathrm{CO_2}$ rozpręża się i spulchnia ciasto.'
-
   - id: chem-wokol-032
     type: card
     cke: XXI.4
     difficulty: 2
     title: Produkcja wina
     body: |-
-      Wino powstaje w wyniku **fermentacji alkoholowej** cukrów owoców (glukozy, fruktozy) przez drożdże; wydziela się $\mathrm{CO_2}$. Fermentacja ustaje, gdy zabraknie cukru albo gdy stężenie etanolu wzrośnie do kilkunastu procent, bo etanol hamuje działanie drożdży.
+      Wino powstaje w wyniku **fermentacji alkoholowej** cukrów owoców (glukozy, fruktozy) przez drożdże; wydziela się $\mathrm{CO_2}$.
 
       Wino pozostawione z dostępem powietrza kwaśnieje: **bakterie octowe** utleniają etanol do kwasu octowego (fermentacja octowa):
       $$\mathrm{C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O}$$
-
-  - id: chem-wokol-033
-    type: mcq
-    cke: XXI.4
-    info: chem-wokol-032
-    difficulty: 2
-    question: 'Dlaczego samą fermentacją nie da się otrzymać napoju o zawartości etanolu np. 40%?'
-    options:
-      - etanol w stężeniu kilkunastu procent hamuje działanie drożdży
-      - drożdże przekształcają nadmiar etanolu w kwas octowy
-      - etanol odparowuje z nastawu w miarę jego powstawania
-      - wydzielający się tlenek węgla(IV) utlenia etanol do etanalu
-    answer: 0
-    explanation: 'Fermentacja ustaje, gdy stężenie etanolu dojdzie do kilkunastu procent (albo gdy zabraknie cukru). Kwas octowy z etanolu wytwarzają bakterie octowe, nie drożdże.'
 
   - id: chem-wokol-034
     type: tf
@@ -373,7 +285,7 @@ items:
       $$\mathrm{C_6H_{12}O_6 \rightarrow 2CH_3CH(OH)COOH}$$
       Kwas obniża pH, przez co białko **kazeina wytrąca się** (koaguluje) i mleko gęstnieje: tak powstają kwaśne mleko i jogurt (z wybranymi kulturami bakterii).
 
-      Twaróg otrzymuje się przez kwasowe ścinanie mleka, a sery podpuszczkowe przez ścinanie mleka enzymem (podpuszczką).
+      Twaróg otrzymuje się przez kwasowe ścinanie mleka.
 
   - id: chem-wokol-036
     type: mcq
@@ -394,17 +306,8 @@ items:
     cke: XXI.4
     info: chem-wokol-035
     difficulty: 1
-    front: 'Wzór półstrukturalny i nazwa systematyczna kwasu mlekowego'
-    back: '$\mathrm{CH_3CH(OH)COOH}$, kwas 2-hydroksypropanowy.'
-
-  - id: chem-wokol-038
-    type: tf
-    cke: XXI.4
-    info: chem-wokol-035
-    difficulty: 2
-    statement: 'Sery podpuszczkowe otrzymuje się przez ścinanie mleka enzymem.'
-    answer: true
-    explanation: 'Podpuszczka to preparat enzymatyczny ścinający mleko; twaróg powstaje natomiast przez kwasowe ścinanie mleka.'
+    front: 'Kwas mlekowy ma wzór $\mathrm{CH_3CH(OH)COOH}$. Jaka jest jego nazwa systematyczna?'
+    back: 'Kwas 2-hydroksypropanowy: łańcuch trzech atomów węgla z grupą karboksylową (C1) i grupą $\mathrm{-OH}$ przy C2. Wzór kwasu mlekowego jest też w tablicach CKE.'
 
   - id: chem-wokol-039
     type: card
@@ -461,20 +364,6 @@ items:
       Ciemny nalot na srebrze to głównie **siarczek srebra** $\mathrm{Ag_2S}$. Srebro zanurzone w gorącym roztworze soli kuchennej lub sody, w kontakcie z folią aluminiową, odzyskuje połysk: glin redukuje jony srebra do metalicznego srebra.
 
       Tlenki z powierzchni miedzi i mosiądzu usuwa się słabymi kwasami (ocet, kwas cytrynowy).
-
-  - id: chem-wokol-044
-    type: mcq
-    cke: XXI.5
-    info: chem-wokol-043
-    difficulty: 1
-    question: 'Ciemny nalot na srebrnej biżuterii to głównie:'
-    options:
-      - siarczek srebra
-      - tlenek srebra
-      - chlorek srebra
-      - węglan srebra
-    answer: 0
-    explanation: 'Srebro czernieje głównie wskutek powstawania siarczku srebra $\mathrm{Ag_2S}$.'
 
   - id: chem-wokol-045
     type: tf

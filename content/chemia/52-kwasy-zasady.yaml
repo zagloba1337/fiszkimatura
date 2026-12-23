@@ -233,14 +233,14 @@ items:
     body: |-
       Gdy z wodą reagują **oba jony** soli, o odczynie decyduje porównanie mocy: $K_a$ kationu jako kwasu i $K_b$ anionu jako zasady. W $\mathrm{CH_3COONH_4}$ stałe dysocjacji kwasu octowego ($1{,}75\cdot 10^{-5}$) i amoniaku ($1{,}78\cdot 10^{-5}$) są prawie równe, więc odczyn jest praktycznie **obojętny**.
 
-      Podobnie w wodorosolach: jon $\mathrm{HCO_3^-}$ silniej przyłącza proton ($K_b = K_w : K_{a1} \approx 2{,}2\cdot 10^{-8}$), niż go oddaje ($K_{a2} = 4{,}68\cdot 10^{-11}$), więc roztwór $\mathrm{NaHCO_3}$ ma odczyn **słabo zasadowy**.
+      Podobnie w wodorosolach: jon $\mathrm{HCO_3^-}$ silniej przyłącza proton ($K_b = K_w : K_{a1} \approx 2{,}2\cdot 10^{-8}$), niż go oddaje ($K_{a2} = 4{,}68\cdot 10^{-11}$), więc roztwór $\mathrm{NaHCO_3}$ ma odczyn **słabo zasadowy**. Stałe dysocjacji odczytuje się z tablic CKE.
 
   - id: chem-bro-022
     type: tf
     cke: VI.8
     info: chem-bro-021
     difficulty: 3
-    statement: Wodny roztwór wodorowęglanu sodu ma odczyn kwasowy, bo jon wodorowęglanowy zawiera atom wodoru, który może oddać.
+    statement: 'Dla kwasu węglowego $K_{a1} = 4{,}47\cdot 10^{-7}$ i $K_{a2} = 4{,}68\cdot 10^{-11}$, więc jon $\mathrm{HCO_3^-}$ jako zasada ma $K_b = K_w : K_{a1} \approx 2{,}2\cdot 10^{-8}$. Wodny roztwór wodorowęglanu sodu ma odczyn kwasowy, bo jon wodorowęglanowy zawiera atom wodoru, który może oddać.'
     answer: false
     explanation: 'Jon $\mathrm{HCO_3^-}$ jest amfiprotyczny, ale jako zasada działa silniej niż jako kwas ($K_b > K_{a2}$), dlatego roztwór $\mathrm{NaHCO_3}$ jest słabo zasadowy.'
 
@@ -249,7 +249,7 @@ items:
     cke: VI.8
     info: chem-bro-021
     difficulty: 3
-    question: 'Dlaczego roztwór octanu amonu ma odczyn praktycznie obojętny?'
+    question: 'Stała dysocjacji kwasu octowego wynosi $K_a = 1{,}75\cdot 10^{-5}$, a amoniaku $K_b = 1{,}78\cdot 10^{-5}$. Dlaczego roztwór octanu amonu ma odczyn praktycznie obojętny?'
     options:
       - Kation i anion reagują z wodą w podobnym stopniu, bo Ka kwasu octowego i Kb amoniaku są prawie równe.
       - Ani kation, ani anion nie reagują z wodą.

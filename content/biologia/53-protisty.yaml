@@ -52,7 +52,7 @@ items:
     body: |-
       - **jednokomórkowe**: ameboidalne (pełzakowate, bez stałego kształtu, np. ameba), wiciowe (np. euglena), orzęsione (np. pantofelek), okryte pancerzykiem lub skorupką (np. okrzemki, otwornice),
       - **kolonijne**: skupienia połączonych ze sobą, słabo zróżnicowanych komórek (np. łańcuszkowate kolonie niektórych okrzemek),
-      - **wielokomórkowe**: plechy nitkowate lub duże, rozgałęzione albo listkowate, np. brunatnice; plecha listownicy może mieć kilka metrów długości.
+      - **wielokomórkowe**: plechy nitkowate lub duże, rozgałęzione albo listkowate, np. brunatnice (listownica).
 
   - id: bio-prot-005
     type: pairs
@@ -333,40 +333,21 @@ items:
       - Komar pobiera gametocyty z krwią; w jego jelicie powstają gamety i zachodzi zapłodnienie.
       - Zygota przechodzi mejozę, a w **oocyście** na ścianie jelita powstają sporozoity, które wędrują do gruczołów ślinowych komara.
 
-  - id: bio-prot-030
-    type: order
-    cke: VIII.4
-    info: bio-prot-029
-    difficulty: 3
-    prompt: "Ułóż etapy cyklu rozwojowego zarodźca malarii, zaczynając od ukłucia człowieka przez komara."
-    items:
-      - "Wprowadzenie sporozoitów do krwi człowieka"
-      - "Namnażanie w komórkach wątroby"
-      - "Namnażanie w krwinkach czerwonych"
-      - "Powstanie gametocytów"
-      - "Zapłodnienie w jelicie komara"
-      - "Powstanie sporozoitów w oocyście"
+      Na maturze przebieg cyklu jest przedstawiony na schemacie; trzeba umieć go odczytać, wskazać fazy jądrowe i żywicieli.
 
   - id: bio-prot-031
     type: mcq
     cke: VIII.4
     info: bio-prot-029
     difficulty: 2
-    question: "W których komórkach człowieka zarodziec malarii namnaża się najpierw po ukłuciu przez komara?"
+    question: "Zarodziec malarii jest haplontem. Sporozoity namnażają się w komórkach wątroby człowieka przez schizogonię, a powstałe merozoity w krwinkach czerwonych. Jakie podziały jądra zachodzą podczas schizogonii?"
     options:
-      - "W komórkach wątroby"
-      - "W krwinkach czerwonych"
-      - "W krwinkach białych"
-      - "W komórkach śródbłonka naczyń"
+      - "Mitotyczne, bo komórki pasożyta w organizmie człowieka są haploidalne"
+      - "Mejotyczne, bo powstaje wiele komórek potomnych"
+      - "Mejotyczne, bo komórki pasożyta w organizmie człowieka są diploidalne"
+      - "Mitotyczne, bo w wątrobie powstają gamety"
     answer: 0
-    explanation: "Sporozoity najpierw wnikają do komórek wątroby. Dopiero uwolnione z nich merozoity atakują krwinki czerwone."
-
-  - id: bio-prot-032
-    type: cloze
-    cke: VIII.4
-    info: bio-prot-029
-    difficulty: 2
-    text: "Napady gorączki w malarii są związane z cyklicznym rozpadem [[krwinek czerwonych|erytrocytów]], z których uwalniają się [[merozoity]]."
+    explanation: "U haplonta jedynym stadium diploidalnym jest zygota (w komarze). Haploidalne stadia w człowieku namnażają się przez podziały mitotyczne; w schizogonii nie powstają gamety."
 
   - id: bio-prot-033
     type: card
@@ -383,16 +364,16 @@ items:
     cke: VIII.4
     info: bio-prot-033
     difficulty: 2
-    statement: "Człowiek jest żywicielem ostatecznym zarodźca malarii, ponieważ w jego krwi powstają gametocyty."
+    statement: "Gametocyty zarodźca malarii powstają we krwi człowieka, a gamety i zapłodnienie w jelicie komara. Wynika z tego, że człowiek jest żywicielem ostatecznym zarodźca."
     answer: false
-    explanation: "Gametocyty tylko powstają we krwi człowieka; gamety i zapłodnienie są w komarze. Żywicielem ostatecznym jest komar."
+    explanation: "Żywicielem ostatecznym jest ten, w którym pasożyt rozmnaża się płciowo. Zapłodnienie zachodzi w komarze, więc to komar jest żywicielem ostatecznym, a człowiek pośrednim."
 
   - id: bio-prot-035
     type: mcq
     cke: VIII.4
     info: bio-prot-033
     difficulty: 3
-    question: "Które stadium zarodźca malarii jest diploidalne?"
+    question: "Zarodziec malarii jest haplontem. Które jego stadium jest diploidalne?"
     options:
       - "Zygota"
       - "Sporozoit"
@@ -488,7 +469,7 @@ items:
     difficulty: 2
     title: Lamblioza
     body: |-
-      Wywołuje ją wiciowiec *Giardia intestinalis* (lamblia). Żyje w jelicie cienkim człowieka, przyczepiając się do nabłonka krążkiem przyssawkowym; powoduje biegunki, bóle brzucha i zaburzenia wchłaniania.
+      Wywołuje ją wiciowiec lamblia, pasożytujący w jelicie człowieka; powoduje biegunki i bóle brzucha.
 
       Zarażenie następuje drogą pokarmową: przez połknięcie **cyst** wydalanych z kałem zarażonego, z zanieczyszczoną wodą, żywnością albo przez brudne ręce. Cysty długo przeżywają w wodzie.
 
@@ -507,13 +488,6 @@ items:
       - "Przez zjedzenie surowego mięsa z cystami tkankowymi"
     answer: 0
     explanation: "Lamblioza to choroba brudnych rąk i skażonej wody: zaraża się przez połknięcie cyst wydalanych z kałem."
-
-  - id: bio-prot-045
-    type: cloze
-    cke: VIII.5
-    info: bio-prot-043
-    difficulty: 2
-    text: "Lamblie żyją w jelicie [[cienkim]] człowieka, a do zarażenia dochodzi przez połknięcie ich [[cyst|cysty]]."
 
   - id: bio-prot-046
     type: card

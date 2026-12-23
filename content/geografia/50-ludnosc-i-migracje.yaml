@@ -57,7 +57,7 @@ items:
     difficulty: 1
     title: Najludniejsze państwa świata
     body: |-
-      Kolejność (2024): Indie, Chiny, USA, Indonezja, Pakistan.
+      Najludniejsze są Indie i Chiny (każde ponad 1,4 mld mieszkańców, 2024).
 
       Według szacunków ONZ Indie wyprzedziły Chiny w 2023 r. W Chinach liczba ludności zaczęła maleć wskutek bardzo niskiej dzietności.
 
@@ -79,24 +79,10 @@ items:
     type: tf
     cke: VIII.1
     info: geo-demo-071
-    difficulty: 1
-    statement: Według szacunków ONZ od 2023 r. najludniejszym państwem świata są Indie.
+    difficulty: 2
+    statement: 'Ludność Chin zaczęła maleć, choć kraj ten nie ma dużej emigracji. Wynika to głównie z dzietności od lat znacznie niższej od progu zastępowalności pokoleń.'
     answer: true
-    explanation: 'Indie wyprzedziły Chiny, w których liczba ludności zaczęła maleć wskutek bardzo niskiej dzietności.'
-
-  - id: geo-demo-093
-    type: mcq
-    cke: VIII.1
-    info: geo-demo-071
-    difficulty: 1
-    question: Które państwo zajmuje trzecie miejsce na świecie pod względem liczby ludności (2024)?
-    options:
-      - Stany Zjednoczone
-      - Indonezja
-      - Pakistan
-      - Brazylia
-    answer: 0
-    explanation: 'Po Indiach i Chinach trzecie są USA, czwarta Indonezja, a piąty Pakistan. Brazylia ma mniej mieszkańców niż te państwa.'
+    explanation: 'Gdy przez wiele lat rodzi się mniej dzieci, niż potrzeba do zastąpienia pokolenia rodziców, a społeczeństwo się starzeje, zgonów zaczyna być więcej niż urodzeń. Ludność Indii wciąż rośnie, więc w 2023 r. Indie wyprzedziły Chiny pod względem liczby ludności.'
 
   - id: geo-demo-005
     type: mcq
@@ -249,9 +235,9 @@ items:
     cke: VIII.2
     info: geo-demo-074
     difficulty: 2
-    statement: Według prognoz ONZ (2024) liczba ludności świata będzie rosła przez cały XXI w.
-    answer: false
-    explanation: 'Prognoza zakłada maksimum ok. 10,3 mld w latach 80. XXI w., a potem powolny spadek.'
+    statement: 'Według prognozy ONZ (2024) liczba ludności świata osiągnie maksimum ok. 10,3 mld w latach 80. XXI w., a potem zacznie maleć. Wynika z tego, że do tego czasu tempo wzrostu liczby ludności będzie stopniowo spadać.'
+    answer: true
+    explanation: 'Skoro liczba ludności ma dojść do maksimum, roczny przyrost musi stopniowo maleć do zera. Już dziś tempo wzrostu jest niższe niż 1% rocznie, a w latach 60. XX w. wynosiło ok. 2%.'
 
   - id: geo-demo-010
     type: card
@@ -392,14 +378,14 @@ items:
     cke: VIII.4
     info: geo-demo-076
     difficulty: 2
-    question: W którym państwie współczynnik dzietności należy do najniższych na świecie (ok. 0,7 w 2023 r.)?
+    question: 'Współczynnik dzietności w Korei Południowej wynosił ok. 0,7 (2023). Co oznacza ta wartość?'
     options:
-      - w Korei Południowej
-      - w Japonii
-      - we Włoszech
-      - w Polsce
+      - Pokolenie dzieci będzie mniej więcej trzy razy mniej liczne niż pokolenie rodziców
+      - Na 1000 mieszkańców rodzi się w ciągu roku 0,7 dziecka
+      - Dzietność jest nieznacznie poniżej progu zastępowalności pokoleń
+      - Na jedną kobietę przypada średnio 7 dzieci
     answer: 0
-    explanation: 'Korea Południowa ma najniższą dzietność na świecie. W Japonii, we Włoszech i w Polsce dzietność też jest bardzo niska, ale wyższa, ok. 1,1 do 1,3.'
+    explanation: 'Do zastąpienia pokolenia rodziców potrzeba ok. 2,1 dziecka na kobietę, a 0,7 to ok. jedna trzecia tej wartości. Dzietność to liczba dzieci na kobietę, a nie na 1000 mieszkańców (to współczynnik urodzeń).'
 
   - id: geo-demo-017
     type: card
@@ -782,14 +768,14 @@ items:
     cke: VIII.8
     info: geo-demo-035
     difficulty: 2
-    question: Do którego państwa uciekła w 2017 r. większość Rohingya, muzułmańskiej mniejszości prześladowanej w Mjanmie?
+    question: 'Rohingya, muzułmańska mniejszość w Mjanmie, w 2017 r. masowo uciekli przed prześladowaniami do sąsiedniego Bangladeszu. Dlaczego są uchodźcami, a nie migrantami ekonomicznymi?'
     options:
-      - Bangladeszu
-      - Tajlandii
-      - Indii
-      - Malezji
+      - opuścili swój kraj z uzasadnionej obawy przed prześladowaniem
+      - wyjechali w poszukiwaniu lepiej płatnej pracy
+      - przenieśli się do innego regionu własnego państwa
+      - przekroczyli granicę legalnie, z paszportami i wizami
     answer: 0
-    explanation: 'Uchodźcy przekroczyli granicę z sąsiednim Bangladeszem, gdzie w pobliżu granicy powstały jedne z największych obozów uchodźców na świecie.'
+    explanation: 'O statusie uchodźcy decyduje przymusowy wyjazd za granicę z powodu prześladowań. Wyjazd za pracą to migracja ekonomiczna, ucieczka w obrębie kraju to wewnętrzne przesiedlenie, a sposób przekroczenia granicy nie przesądza o statusie.'
 
   - id: geo-demo-105
     type: tf
@@ -1056,14 +1042,14 @@ items:
     cke: XXI.5R
     info: geo-demo-054
     difficulty: 2
-    question: W którym dziale gospodarki pracuje największa część dzieci wykonujących pracę na świecie?
+    question: 'Według ILO i UNICEF (2024) ok. 60% dzieci wykonujących pracę niedozwoloną pracuje w rolnictwie. Co najlepiej to wyjaśnia?'
     options:
-      - w rolnictwie
-      - w przemyśle odzieżowym
-      - w górnictwie
-      - w handlu i gastronomii
+      - w najbiedniejszych krajach większość ludzi utrzymuje się z rolnictwa, a dzieci pomagają w gospodarstwach rodzinnych i na plantacjach
+      - rolnictwo jest najbardziej zmechanizowanym działem gospodarki
+      - praca w rolnictwie wymaga kwalifikacji, które dzieci zdobywają w szkole
+      - w krajach biednych rolnictwo daje najwyższe płace
     answer: 0
-    explanation: 'Według ILO i UNICEF ok. 60% pracujących dzieci (2024) pracuje w rolnictwie, często w gospodarstwach rodzinnych i na plantacjach. Pozostałe działy zatrudniają znacznie mniejszą część.'
+    explanation: 'Praca dzieci dotyczy głównie krajów biednych, w których przeważa ludność rolnicza, a rodziny potrzebują rąk do pracy. Rolnictwo jest tam słabo zmechanizowane i nie wymaga formalnych kwalifikacji.'
 
   - id: geo-demo-108
     type: tf
@@ -1087,13 +1073,18 @@ items:
       Przeciwdziałanie: kodeksy postępowania korporacji, kontrole dostawców, porozumienia o bezpieczeństwie budynków, certyfikaty sprawiedliwego handlu, świadome wybory konsumentów.
 
   - id: geo-demo-057
-    type: tf
+    type: mcq
     cke: XXI.5R
     info: geo-demo-055
     difficulty: 2
-    statement: Katastrofa budynku Rana Plaza w 2013 r. pochłonęła ofiary wśród pracowników szwalni w Bangladeszu.
-    answer: true
-    explanation: 'W budynku działały zakłady szyjące odzież dla zachodnich marek. Katastrofa zwróciła uwagę na warunki pracy w krajach o niskich kosztach pracy.'
+    question: 'W 2013 r. w Bangladeszu zawalił się budynek Rana Plaza, w którym działały szwalnie szyjące odzież dla zachodnich marek; zginęło ponad 1100 osób. Które działanie najbardziej zmniejsza ryzyko podobnych katastrof?'
+    options:
+      - kontrole bezpieczeństwa budynków i warunków pracy u dostawców, wymagane przez zamawiające firmy
+      - przeniesienie produkcji do krajów o jeszcze niższych kosztach pracy
+      - wydłużenie czasu pracy w szwalniach
+      - zakaz zrzeszania się pracowników w związkach zawodowych
+    answer: 0
+    explanation: 'Porozumienia o bezpieczeństwie budynków i kontrole dostawców wymuszają poprawę warunków pracy. Pozostałe działania pogarszają sytuację pracowników w krajach o niskich kosztach pracy.'
 
   - id: geo-demo-058
     type: card
@@ -1174,14 +1165,14 @@ items:
     cke: XXI.6R
     info: geo-demo-059
     difficulty: 2
-    question: W którym z wymienionych państw UE bezrobocie wśród młodych od lat należy do najwyższych?
+    question: 'Stopa bezrobocia osób w wieku 15–24 lata wynosiła w 2023 r. w Hiszpanii ok. 29%, a w Niemczech ok. 6%. Co najlepiej wyjaśnia niskie bezrobocie młodych w Niemczech?'
     options:
-      - w Hiszpanii
-      - w Niemczech
-      - w Czechach
-      - w Holandii
+      - rozwinięte kształcenie zawodowe połączone z praktyką u pracodawców
+      - najwyższy w UE współczynnik dzietności
+      - duży udział rolnictwa w zatrudnieniu
+      - zakaz zatrudniania imigrantów
     answer: 0
-    explanation: 'Hiszpania (obok Grecji) od lat ma jedno z najwyższych w UE bezrobocie młodych. Niemcy, Czechy i Holandia mają je znacznie niższe.'
+    explanation: 'Młodzi Niemcy często uczą się zawodu w szkole i jednocześnie u pracodawcy, więc mają doświadczenie i kwalifikacje dopasowane do rynku pracy. Dzietność w Niemczech jest niska, rolnictwo zatrudnia mało osób, a imigranci pracują tam legalnie.'
 
   - id: geo-demo-110
     type: tf

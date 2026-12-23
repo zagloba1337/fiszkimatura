@@ -575,19 +575,6 @@ items:
     answer: 0
     explanation: Wznosząc się, wilgotne powietrze ochładza się wolno (ok. 0,6°C na 100 m), bo kondensacja oddaje ciepło. Po zejściu ze szczytu suche już powietrze ogrzewa się o ok. 1°C na 100 m.
 
-  - id: geo-atm-050
-    type: pairs
-    cke: III.3R
-    info: geo-atm-067
-    difficulty: 2
-    prompt: Dopasuj wiatr lokalny do jego opisu.
-    pairs:
-      - [Halny, Ciepły suchy wiatr typu fen w Tatrach]
-      - [Bora, Zimny wiatr spadający z gór nad Adriatyk]
-      - [Mistral, Zimny wiatr wiejący doliną Rodanu]
-      - [Sirocco, Gorący wiatr znad Sahary nad południowe Włochy]
-      - [Harmattan, Suchy pylisty wiatr znad Sahary w Afryce Zachodniej]
-
   - id: geo-atm-051
     type: mcq
     cke: III.5
@@ -777,18 +764,6 @@ items:
       **Inwersja temperatury** to wzrost temperatury z wysokością (odwrotnie niż zwykle w troposferze). Tworzy się np. w pogodne, bezwietrzne noce w dolinach i kotlinach, gdzie spływa chłodne, cięższe powietrze.
 
       Chłodne powietrze leży wtedy pod cieplejszym i nie unosi się, więc pionowe mieszanie jest słabe. Inwersja sprzyja mgłom i gromadzeniu się zanieczyszczeń przy ziemi (smog).
-
-  - id: geo-atm-067
-    type: card
-    cke: III.3R
-    difficulty: 2
-    title: Wybrane wiatry lokalne
-    body: |-
-      - **halny**: ciepły, suchy wiatr typu fen w Tatrach,
-      - **bora**: zimny wiatr spadający z gór nad Adriatyk,
-      - **mistral**: zimny wiatr wiejący doliną Rodanu,
-      - **sirocco**: gorący wiatr znad Sahary nad południowe Włochy,
-      - **harmattan**: suchy, pylisty wiatr znad Sahary w Afryce Zachodniej.
 
   - id: geo-atm-068
     type: card

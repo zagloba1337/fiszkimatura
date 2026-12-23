@@ -19,7 +19,7 @@ items:
       - materiał zapasowy: skrobię gromadzoną w chloroplastach,
       - ścianę komórkową z celulozą.
 
-      Żyją w wodach słodkich i morskich oraz w wilgotnych miejscach na lądzie. Mają różne formy: jednokomórkowe (zawłotnia), kolonijne (toczek), nitkowate (skrętnica), plechowate (sałata morska).
+      Żyją w wodach słodkich i morskich oraz w wilgotnych miejscach na lądzie. Mają różne formy: jednokomórkowe, kolonijne, nitkowate i plechowate.
 
   - id: bio-rosl-002
     type: tf
@@ -29,13 +29,6 @@ items:
     statement: "Zielenice mają chlorofil a i b, podobnie jak rośliny lądowe."
     answer: true
     explanation: "Taki sam zestaw chlorofili i skrobia w chloroplastach to jedne z cech świadczących o pokrewieństwie zielenic z roślinami lądowymi."
-
-  - id: bio-rosl-003
-    type: cloze
-    cke: IX.1.1
-    info: bio-rosl-001
-    difficulty: 1
-    text: "Skrętnica jest zielenicą o plesze [[nitkowatej]], a toczek tworzy [[kolonie|kolonię]]."
 
   - id: bio-rosl-004
     type: card
@@ -95,13 +88,12 @@ items:
     body: |-
       **Krasnorosty**:
       - z ich ścian komórkowych otrzymuje się **agar** (podłoża do hodowli mikroorganizmów, środek żelujący w żywności) i **karageny** (zagęstniki),
-      - niektóre są jadalne, np. nori, w którą zawija się sushi,
+      - niektóre są jadalne,
       - krasnorosty wapienne współtworzą rafy.
 
       **Zielenice**:
       - są producentami w wodach, źródłem tlenu i pokarmu dla zwierząt wodnych,
       - często są partnerem fotosyntetyzującym w porostach,
-      - niektóre (np. chlorella) spożywa się jako suplement diety,
       - przy nadmiarze biogenów w wodzie powodują jej zakwity.
 
   - id: bio-rosl-009
@@ -215,7 +207,7 @@ items:
       - nie mają korzeni ani typowych tkanek przewodzących (drewna i łyka), dlatego są niskie,
       - do zapłodnienia potrzebują wody.
 
-      Rodzime przykłady: płonnik pospolity (*Polytrichum commune*), torfowce (*Sphagnum*), budujące torfowiska.
+      Rodzime przykłady: płonnik pospolity, torfowce budujące torfowiska.
 
   - id: bio-rosl-018
     type: mcq
@@ -251,7 +243,7 @@ items:
       - łodygi rozgałęziają się **widlasto** (dychotomicznie), często płożą się po ziemi,
       - zarodnie powstają u nasady liści; u widłaka goździstego są zebrane w **kłosy zarodnionośne** na szczytach pędów.
 
-      Rodzime przykłady: widłak goździsty (*Lycopodium clavatum*), widłak jałowcowaty, wroniec widlasty.
+      Rodzime przykłady: widłak goździsty, widłak jałowcowaty, wroniec widlasty.
 
   - id: bio-rosl-021
     type: mcq
@@ -276,7 +268,7 @@ items:
       - dominuje **sporofit**; łodyga wyraźnie **członowana** (węzły i międzywęźla), bruzdowana, sztywna dzięki **krzemionce** w ścianach komórek,
       - drobne liście są zrośnięte w **pochewki** otaczające węzły, a boczne gałązki wyrastają **okółkami**; fotosyntezę prowadzi głównie zielona łodyga,
       - zarodnie są zebrane w **kłos zarodnionośny** na szczycie pędu,
-      - u skrzypu polnego (*Equisetum arvense*) wiosną wyrastają brunatne pędy zarodnionośne bez chlorofilu, a później zielone pędy płonne (bez zarodni).
+      - u skrzypu polnego wiosną wyrastają brunatne pędy zarodnionośne bez chlorofilu, a później zielone pędy płonne (bez zarodni).
 
       Inne rodzime: skrzyp leśny, skrzyp błotny.
 
@@ -294,14 +286,14 @@ items:
     cke: IX.2.2
     info: bio-rosl-022
     difficulty: 2
-    question: "Jak wyglądają wiosenne pędy skrzypu polnego?"
+    question: "Skrzyp polny wiosną wytwarza brunatne pędy bez chlorofilu, a później zielone pędy z okółkami gałązek. Jaką funkcję pełnią pędy wiosenne?"
     options:
-      - "Są brunatne, bez chlorofilu, zakończone kłosem zarodnionośnym"
-      - "Są zielone, z okółkami gałązek i kłosem zarodnionośnym"
-      - "Są zielone, z okółkami gałązek, bez kłosa"
-      - "Są brunatne, bez chlorofilu, z kupkami zarodni na liściach"
+      - "Wytwarzają zarodniki"
+      - "Prowadzą fotosyntezę"
+      - "Wytwarzają nasiona"
+      - "Pobierają wodę z gleby"
     answer: 0
-    explanation: "Skrzyp polny wiosną wytwarza brunatne pędy zarodnionośne, a dopiero potem zielone pędy płonne z okółkami gałązek."
+    explanation: "Pędy bez chlorofilu nie fotosyntetyzują; są to pędy zarodnionośne z kłosem na szczycie. Skrzypy nie wytwarzają nasion, a wodę pobierają korzenie."
 
   - id: bio-rosl-025
     type: card
@@ -314,7 +306,7 @@ items:
       - zarodnie są zwykle zebrane w kupki (**sorusy**) na spodniej stronie liści, często osłonięte **zawijką**,
       - gametofit to małe, samodzielne **przedrośle**; do zapłodnienia potrzebna jest woda.
 
-      Rodzime przykłady: nerecznica samcza (*Dryopteris filix-mas*), orlica pospolita (*Pteridium aquilinum*), paprotka zwyczajna (*Polypodium vulgare*).
+      Rodzime przykłady: nerecznica samcza, orlica pospolita, paprotka zwyczajna.
 
   - id: bio-rosl-026
     type: mcq
@@ -444,7 +436,7 @@ items:
     body: |-
       - **pokarm**: zboża (pszenica, ryż, kukurydza) i inne rośliny uprawne to podstawa wyżywienia ludzi i zwierząt hodowlanych,
       - **surowce**: drewno (budownictwo, papier, opał), włókna (len, bawełna), oleje roślinne,
-      - **leki**: np. z naparstnicy otrzymuje się leki nasercowe, a z cisu paklitaksel, lek przeciwnowotworowy,
+      - **leki** pochodzenia roślinnego,
       - **paliwa kopalne**: węgiel kamienny powstał głównie z drzewiastych widłaków, skrzypów i paproci z karbonu, a torf ze szczątków torfowców i innych roślin bagiennych,
       - tlen z fotosyntezy, ochrona gleby przed erozją, rośliny ozdobne.
 
@@ -461,12 +453,3 @@ items:
       - "Z traw z okresu po wymarciu dinozaurów"
     answer: 0
     explanation: "Węgiel kamienny pochodzi głównie z karbońskich lasów drzewiastych widłaków, skrzypów i paproci. Ze szczątków torfowców tworzy się torf."
-
-  - id: bio-rosl-039
-    type: tf
-    cke: IX.2.8
-    info: bio-rosl-037
-    difficulty: 2
-    statement: "Paklitaksel, stosowany w leczeniu nowotworów, otrzymuje się z cisu."
-    answer: true
-    explanation: "Paklitaksel pochodzi z cisu, a z naparstnicy otrzymuje się leki nasercowe."

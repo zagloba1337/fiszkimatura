@@ -58,7 +58,7 @@ items:
     difficulty: 1
     title: Przysadka i jej hormony
     body: |-
-      **Przysadka** leży u podstawy mózgu, w zagłębieniu kości klinowej (siodło tureckie), i jest połączona szypułą z podwzgórzem.
+      **Przysadka** leży u podstawy mózgu i jest połączona szypułą z podwzgórzem.
       - **przedni płat** wydziela: hormon wzrostu (GH), TSH, ACTH, FSH, LH i prolaktynę,
       - **tylny płat** sam nie wytwarza hormonów: magazynuje i uwalnia do krwi wazopresynę (ADH) i oksytocynę wytworzone w podwzgórzu.
 
@@ -299,7 +299,7 @@ items:
     title: Niedoczynność tarczycy
     body: |-
       Niedobór T3 i T4 spowalnia metabolizm.
-      - u dorosłych: spowolnienie, senność, przyrost masy ciała, uczucie zimna, wolna akcja serca, sucha skóra, **obrzęk śluzowaty**; częstą przyczyną jest autoimmunologiczne zapalenie tarczycy (**choroba Hashimoto**),
+      - u dorosłych: spowolnienie, senność, przyrost masy ciała, uczucie zimna, wolna akcja serca, sucha skóra; częstą przyczyną jest autoimmunologiczne zapalenie tarczycy,
       - u dzieci (wrodzona niedoczynność): zahamowanie wzrostu i upośledzenie rozwoju umysłowego (**kretynizm**); dlatego u noworodków wykonuje się badania przesiewowe w kierunku tej choroby.
 
   - id: bio-horm-028
@@ -310,7 +310,7 @@ items:
     body: |-
       Nadmiar T3 i T4 przyspiesza metabolizm: chudnięcie mimo dobrego apetytu, przyspieszona akcja serca, nadpobudliwość i drażliwość, drżenie rąk, nadmierna potliwość, złe znoszenie ciepła.
 
-      Częstą przyczyną jest **choroba Gravesa-Basedowa**: organizm wytwarza przeciwciała, które pobudzają receptory dla TSH w tarczycy tak jak sam TSH. Charakterystycznym objawem tej choroby (choć nie u każdego chorego) jest wytrzeszcz oczu.
+      Częstą przyczyną jest **choroba Gravesa-Basedowa**: organizm wytwarza przeciwciała, które pobudzają receptory dla TSH w tarczycy tak jak sam TSH. Na maturze opis takiej choroby jest podany w zadaniu, a sprawdzane jest rozumowanie (np. jak zmieni się wydzielanie TSH).
 
   - id: bio-horm-029
     type: card
@@ -472,7 +472,7 @@ items:
     info: bio-horm-005
     difficulty: 1
     front: Gdzie leży przysadka?
-    back: U podstawy mózgu, w zagłębieniu kości klinowej (siodło tureckie); jest połączona szypułą z podwzgórzem.
+    back: U podstawy mózgu, pod podwzgórzem, z którym jest połączona szypułą.
 
   - id: bio-horm-044
     type: mcq
@@ -1109,27 +1109,19 @@ items:
     answer: true
     explanation: To kretynizm; dlatego u noworodków wykonuje się badania przesiewowe w kierunku tej choroby.
 
-  - id: bio-horm-104
-    type: flashcard
-    cke: XI.2.5.i
-    info: bio-horm-027
-    difficulty: 2
-    front: Choroba Hashimoto
-    back: Autoimmunologiczne zapalenie tarczycy; częsta przyczyna niedoczynności tarczycy u dorosłych.
-
   - id: bio-horm-105
     type: mcq
     cke: XI.2.5.i
     info: bio-horm-028
     difficulty: 2
-    question: Na czym polega choroba Gravesa-Basedowa?
+    question: W chorobie Gravesa-Basedowa organizm wytwarza przeciwciała, które pobudzają receptory dla TSH w tarczycy tak jak sam TSH. Jak zmienią się u chorego stężenie T3 i T4 oraz wydzielanie TSH przez przysadkę?
     options:
-      - Przeciwciała pobudzają receptory dla TSH w tarczycy
-      - Przeciwciała niszczą tarczycę, co prowadzi do jej niedoczynności
-      - Przysadka wydziela za mało TSH
-      - Niedobór jodu w diecie wywołuje rozrost tarczycy
+      - Stężenie T3 i T4 wzrośnie, a wydzielanie TSH spadnie
+      - Stężenie T3 i T4 wzrośnie i wydzielanie TSH także wzrośnie
+      - Stężenie T3 i T4 spadnie, a wydzielanie TSH wzrośnie
+      - Stężenie T3 i T4 i wydzielanie TSH nie zmienią się
     answer: 0
-    explanation: Przeciwciała działają jak TSH i pobudzają tarczycę do nadmiernego wydzielania T3 i T4, czyli wywołują nadczynność.
+    explanation: Przeciwciała pobudzają tarczycę niezależnie od TSH, więc wydziela ona za dużo T3 i T4 (nadczynność). Wysokie stężenie T3 i T4 hamuje w ujemnym sprzężeniu zwrotnym wydzielanie TRH i TSH.
 
   - id: bio-horm-106
     type: tf

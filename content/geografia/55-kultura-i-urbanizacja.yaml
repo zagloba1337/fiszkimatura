@@ -61,14 +61,14 @@ items:
     cke: VIII.9
     info: geo-kult-059
     difficulty: 2
-    question: W którym państwie mieszkało najwięcej muzułmanów (2020)?
+    question: 'Najwięcej muzułmanów na świecie mieszka w Indonezji, a nie w państwach Bliskiego Wschodu. Co to wyjaśnia?'
     options:
-      - w Indonezji
-      - w Arabii Saudyjskiej
-      - w Iranie
-      - w Egipcie
+      - Indonezja jest jednym z najludniejszych państw świata, a muzułmanie stanowią tam zdecydowaną większość
+      - w Indonezji islam powstał wcześniej niż na Półwyspie Arabskim
+      - Indonezja jest największym państwem szyickim
+      - w państwach Bliskiego Wschodu muzułmanie są mniejszością
     answer: 0
-    explanation: 'Indonezja jest jednym z najludniejszych państw świata, a muzułmanie stanowią tam zdecydowaną większość. Arabia Saudyjska, Iran i Egipt mają znacznie mniej mieszkańców.'
+    explanation: 'O liczbie wyznawców decyduje zarówno ich odsetek, jak i liczba ludności państwa. Islam powstał na Półwyspie Arabskim, największym państwem szyickim jest Iran, a na Bliskim Wschodzie muzułmanie przeważają.'
 
   - id: geo-kult-005
     type: mcq
@@ -146,7 +146,7 @@ items:
     body: |-
       Większość mieszkańców deklaruje przynależność do Kościoła rzymskokatolickiego (ok. 71% w spisie z 2021 r.).
 
-      Mniejszości religijne: **prawosławni** (głównie województwo podlaskie, przy granicy z Białorusią), **luteranie** (zwłaszcza Śląsk Cieszyński), grekokatolicy, świadkowie Jehowy, **muzułmanie** (m.in. Tatarzy polscy z zabytkowymi meczetami w Bohonikach i Kruszynianach na Podlasiu), wyznawcy judaizmu.
+      Mniejszości religijne: **prawosławni** (głównie województwo podlaskie, przy granicy z Białorusią), **luteranie** (zwłaszcza Śląsk Cieszyński), grekokatolicy, świadkowie Jehowy, **muzułmanie** (m.in. Tatarzy polscy na Podlasiu), wyznawcy judaizmu.
 
   - id: geo-kult-007
     type: mcq
@@ -161,15 +161,6 @@ items:
       - na Podhalu
     answer: 0
     explanation: 'Prawosławni skupiają się w województwie podlaskim, przy granicy z Białorusią. Śląsk Cieszyński wyróżnia się ewangelikami (luteranami), a Kaszuby i Podhale są w przewadze katolickie.'
-
-  - id: geo-kult-078
-    type: tf
-    cke: VIII.9
-    info: geo-kult-003
-    difficulty: 2
-    statement: Zabytkowe meczety Tatarów polskich w Bohonikach i Kruszynianach leżą na Śląsku Cieszyńskim.
-    answer: false
-    explanation: 'Bohoniki i Kruszyniany leżą na Podlasiu. Śląsk Cieszyński wyróżnia się w Polsce dużym udziałem luteranów.'
 
   - id: geo-kult-008
     type: card
@@ -317,14 +308,14 @@ items:
     cke: VIII.11
     info: geo-kult-073
     difficulty: 2
-    question: Które województwo ma najwyższy wskaźnik urbanizacji w Polsce?
+    question: 'Województwo śląskie ma najwyższy w Polsce wskaźnik urbanizacji (ok. 76%). Co najlepiej to wyjaśnia?'
     options:
-      - śląskie
-      - mazowieckie
-      - podkarpackie
-      - małopolskie
+      - na bazie górnictwa i przemysłu wyrosła tam konurbacja wielu zrośniętych miast
+      - w województwie śląskim przeważają gospodarstwa rolne o dużej powierzchni
+      - województwo śląskie ma najmniejszą liczbę ludności w Polsce
+      - na Śląsku nie ma gmin wiejskich
     answer: 0
-    explanation: 'W śląskim w miastach mieszka ok. 76% ludności, co wiąże się z konurbacją górnośląską. Podkarpackie ma najniższy wskaźnik w kraju (ok. 41%).'
+    explanation: 'Rozwój wydobycia węgla i hutnictwa w XIX i XX w. przyciągał ludność do miast Górnego Śląska, które zrosły się w konurbację. Śląskie jest jednym z najludniejszych województw i ma też gminy wiejskie.'
 
   - id: geo-kult-013
     type: card
@@ -395,7 +386,7 @@ items:
     body: |-
       Kluczowe są dostęp do wody, nawozów i kredytu, reformy rolne oraz telefonia komórkowa (informacje o cenach, płatności).
 
-      **Mikrokredyty** to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności. Spopularyzował je Grameen Bank w Bangladeszu; jego twórca Muhammad Yunus otrzymał Pokojową Nagrodę Nobla (2006).
+      **Mikrokredyty** to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności. Spopularyzował je Grameen Bank w Bangladeszu.
 
   - id: geo-kult-019
     type: flashcard
@@ -424,9 +415,9 @@ items:
     cke: VIII.12
     info: geo-kult-064
     difficulty: 2
-    statement: Mikrokredyty to niewielkie pożyczki dla najuboższych, często kobiet, na rozpoczęcie drobnej działalności; spopularyzował je Grameen Bank w Bangladeszu.
+    statement: 'Mikrokredyty, czyli niewielkie pożyczki dla najuboższych, pozwalają mieszkańcom wsi bez majątku rozpocząć drobną działalność.'
     answer: true
-    explanation: 'Mikrokredyty pozwalają mieszkańcom wsi bez majątku i historii kredytowej rozpocząć działalność, np. hodowlę czy rzemiosło. Twórca Grameen Bank, Muhammad Yunus, otrzymał za tę ideę Pokojową Nagrodę Nobla (2006).'
+    explanation: 'Najubożsi nie mają zabezpieczenia ani historii kredytowej, więc zwykły bank nie udzieli im pożyczki. Mikrokredyt pozwala np. kupić zwierzęta lub narzędzia i zacząć zarabiać.'
 
   - id: geo-kult-022
     type: card
@@ -489,14 +480,14 @@ items:
     cke: VIII.1R
     info: geo-kult-025
     difficulty: 2
-    question: W którym państwie żyje ponad 250 grup etnicznych, a największe z nich to Hausa, Joruba i Igbo?
+    question: 'W Nigerii żyje ponad 250 grup etnicznych, a trzy największe (Hausa, Joruba i Igbo) zamieszkują różne części kraju i różnią się językiem oraz religią. Jakim problemem grozi taka struktura?'
     options:
-      - w Nigerii
-      - w Kenii
-      - w Etiopii
-      - w RPA
+      - napięciami i konfliktami etnicznymi oraz dążeniami separatystycznymi
+      - niedoborem ludności w wieku produkcyjnym
+      - szybkim spadkiem liczby ludności
+      - brakiem jakiegokolwiek języka urzędowego
     answer: 0
-    explanation: 'Hausa, Joruba i Igbo to trzy największe ludy Nigerii, najludniejszego państwa Afryki.'
+    explanation: 'W państwach zróżnicowanych etnicznie grupy rywalizują o władzę i zasoby, co sprzyja konfliktom i separatyzmom. Nigeria ma młode, szybko rosnące społeczeństwo, a językiem urzędowym jest angielski.'
 
   - id: geo-kult-028
     type: mcq
@@ -570,8 +561,6 @@ items:
     body: |-
       Najwięcej **rodzimych** użytkowników ma chiński mandaryński. Angielski prowadzi dopiero wtedy, gdy liczy się także osoby posługujące się nim jako drugim językiem.
 
-      Języki urzędowe ONZ: angielski, francuski, hiszpański, rosyjski, chiński, arabski. Nie należy do nich np. portugalski, choć używa go ponad 200 mln ludzi.
-
   - id: geo-kult-033
     type: pairs
     cke: VIII.2R
@@ -585,20 +574,6 @@ items:
       - [indonezyjski, austronezyjska]
       - [hindi, indoeuropejska]
       - [tamilski, drawidyjska]
-
-  - id: geo-kult-032
-    type: mcq
-    cke: VIII.2R
-    info: geo-kult-066
-    difficulty: 2
-    question: Który język nie jest językiem urzędowym ONZ?
-    options:
-      - portugalski
-      - arabski
-      - rosyjski
-      - chiński
-    answer: 0
-    explanation: 'Językami urzędowymi ONZ są angielski, francuski, hiszpański, rosyjski, chiński i arabski. Portugalski, choć używany przez ponad 200 mln ludzi, do nich nie należy.'
 
   - id: geo-kult-034
     type: tf
@@ -627,7 +602,7 @@ items:
     body: |-
       **Pozytywne**: łatwiejsza komunikacja w handlu, nauce i turystyce.
 
-      **Negatywne**: zanikanie języków lokalnych (ponad 40% z ok. 7,2 tys. języków świata jest zagrożonych wymarciem, Ethnologue 2025) i ujednolicanie kultury.
+      **Negatywne**: zanikanie języków lokalnych (wiele z kilku tysięcy języków świata jest zagrożonych wymarciem) i ujednolicanie kultury.
 
   - id: geo-kult-083
     type: mcq
@@ -650,7 +625,7 @@ items:
     difficulty: 1
     statement: Upowszechnianie się języków globalnych, takich jak angielski, sprzyja zanikaniu języków lokalnych.
     answer: true
-    explanation: 'Młode pokolenia przechodzą na języki dające lepsze możliwości edukacji i pracy, więc wiele małych języków traci użytkowników. Ponad 40% języków świata jest zagrożonych (2025).'
+    explanation: 'Młode pokolenia przechodzą na języki dające lepsze możliwości edukacji i pracy, więc wiele małych języków traci użytkowników.'
 
   - id: geo-kult-035
     type: card
@@ -748,13 +723,18 @@ items:
     explanation: 'Ponad 95% mieszkańców Japonii to Japończycy. Belgia, Hiszpania i Szwajcaria są zróżnicowane narodowościowo i językowo.'
 
   - id: geo-kult-041
-    type: tf
+    type: mcq
     cke: VIII.4R
     info: geo-kult-069
     difficulty: 2
-    statement: W referendum w 2014 r. większość głosujących mieszkańców Szkocji opowiedziała się za niepodległością.
-    answer: false
-    explanation: 'Ok. 55% głosujących było przeciw oderwaniu się od Wielkiej Brytanii, więc Szkocja pozostała w jej składzie.'
+    question: 'Które zjawisko jest przykładem separatyzmu?'
+    options:
+      - dążenie części mieszkańców Katalonii do oderwania regionu od Hiszpanii
+      - przyjęcie przez państwo wspólnej waluty euro
+      - przeprowadzki mieszkańców miast na przedmieścia
+      - przystąpienie państwa do organizacji międzynarodowej
+    answer: 0
+    explanation: 'Separatyzm to dążenie grupy zamieszkującej region do oderwania go od państwa, np. w Katalonii, Szkocji czy Quebecu. Pozostałe zjawiska nie dotyczą zmiany granic państwa.'
 
   - id: geo-kult-040
     type: mcq

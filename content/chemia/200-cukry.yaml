@@ -45,12 +45,12 @@ items:
     difficulty: 1
     question: Który cukier nie ulega hydrolizie?
     options:
-      - ryboza
+      - fruktoza
       - sacharoza
       - celobioza
       - skrobia
     answer: 0
-    explanation: Ryboza jest monosacharydem. Sacharoza i celobioza (disacharydy) oraz skrobia (polisacharyd) hydrolizują do cukrów prostych.
+    explanation: Fruktoza jest monosacharydem. Sacharoza i celobioza (disacharydy) oraz skrobia (polisacharyd) hydrolizują do cukrów prostych.
 
   - id: chem-cukr-005
     type: card
@@ -73,8 +73,8 @@ items:
     difficulty: 2
     prompt: Dopasuj monosacharyd do jego klasy.
     pairs:
-      - [aldehyd glicerynowy, aldotrioza]
-      - [ryboza, aldopentoza]
+      - ['$\mathrm{CH_2OH{-}CHOH{-}CHO}$', aldotrioza]
+      - ['$\mathrm{CH_2OH{-}(CHOH)_3{-}CHO}$', aldopentoza]
       - [glukoza, aldoheksoza]
       - [fruktoza, ketoheksoza]
 
@@ -363,15 +363,6 @@ items:
     answer: 0
     explanation: W fotosyntezie z $\mathrm{CO_2}$ i wody powstaje glukoza, a wydziela się tlen. $\mathrm{CO_2}$ i woda są substratami.
 
-  - id: chem-cukr-031
-    type: tf
-    cke: XX.2
-    info: chem-cukr-029
-    difficulty: 1
-    statement: Celuloza jest dla roślin materiałem zapasowym, a skrobia budulcem ścian komórkowych.
-    answer: false
-    explanation: 'Jest odwrotnie: skrobia to materiał zapasowy, a celuloza buduje ściany komórkowe.'
-
   - id: chem-cukr-032
     type: card
     cke: XX.4
@@ -560,16 +551,19 @@ items:
       - **celobioza**: dwie reszty glukozy, wiązanie **β-1,4**,
       - **sacharoza**: reszta glukozy i reszta fruktozy, wiązanie między C1 glukozy i C2 fruktozy (**α-1,β-2**).
 
+      Na maturze wzory disacharydów i polisacharydów są podane; trzeba umieć wskazać na nich wiązanie O-glikozydowe i ustalić, które atomy węgla (i jaki anomer) ono łączy.
+
   - id: chem-cukr-050
     type: pairs
     cke: XX.6
     info: chem-cukr-049
     difficulty: 2
-    prompt: Dopasuj disacharyd do wiązania O-glikozydowego w jego cząsteczce.
+    prompt: Dopasuj opis połączenia reszt cukrów (odczytany ze wzoru) do nazwy wiązania O-glikozydowego.
     pairs:
-      - [maltoza, 'α-1,4 między dwiema resztami glukozy']
-      - [celobioza, 'β-1,4 między dwiema resztami glukozy']
-      - [sacharoza, 'α-1,β-2 między resztą glukozy i resztą fruktozy']
+      - ['atom C1 reszty α-glukozy połączony przez atom O z C4 drugiej reszty', 'wiązanie α-1,4']
+      - ['atom C1 reszty β-glukozy połączony przez atom O z C4 drugiej reszty', 'wiązanie β-1,4']
+      - ['atom C1 reszty α-glukozy połączony przez atom O z C6 drugiej reszty', 'wiązanie α-1,6']
+      - ['atom C1 reszty α-glukozy połączony przez atom O z C2 reszty β-fruktozy', 'wiązanie α-1,β-2']
 
   - id: chem-cukr-051
     type: mcq

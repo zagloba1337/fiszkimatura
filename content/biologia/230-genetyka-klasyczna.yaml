@@ -202,7 +202,7 @@ items:
     body: |-
       Przy **dominacji niepełnej** heterozygota ma fenotyp pośredni między fenotypami obu homozygot.
 
-      Przykład: dziwaczek (*Mirabilis jalapa*). Skrzyżowanie roślin o kwiatach czerwonych (RR) i białych (rr) daje w F1 rośliny o kwiatach różowych (Rr). W F2 (Rr × Rr) pojawiają się kwiaty czerwone, różowe i białe w stosunku **1 : 2 : 1**, czyli stosunek fenotypów jest taki sam jak stosunek genotypów, bo każdy genotyp ma inny fenotyp.
+      Przykład: dziwaczek. Skrzyżowanie roślin o kwiatach czerwonych (RR) i białych (rr) daje w F1 rośliny o kwiatach różowych (Rr). W F2 (Rr × Rr) pojawiają się kwiaty czerwone, różowe i białe w stosunku **1 : 2 : 1**, czyli stosunek fenotypów jest taki sam jak stosunek genotypów, bo każdy genotyp ma inny fenotyp.
 
   - id: bio-gen-019
     type: mcq
@@ -313,7 +313,7 @@ items:
     body: |-
       Jedna cecha może zależeć od dwóch lub więcej genów (**współdziałanie genów**). Wtedy w krzyżówce dwóch dwuheterozygot zamiast 9 : 3 : 3 : 1 pojawiają się inne stosunki fenotypów, ale zawsze w 16 częściach.
 
-      **Geny dopełniające się (komplementarne)**: cecha ujawnia się tylko wtedy, gdy obecny jest co najmniej jeden allel dominujący **każdego** z dwóch genów (np. oba geny kodują enzymy kolejnych etapów syntezy barwnika). U groszku pachnącego (*Lathyrus odoratus*) skrzyżowanie dwóch odmian o kwiatach białych (CCpp i ccPP) dało w F1 kwiaty barwne (CcPp), a w F2 barwne : białe = **9 : 7**.
+      **Geny dopełniające się (komplementarne)**: cecha ujawnia się tylko wtedy, gdy obecny jest co najmniej jeden allel dominujący **każdego** z dwóch genów (np. oba geny kodują enzymy kolejnych etapów syntezy barwnika). U groszku pachnącego skrzyżowanie dwóch odmian o kwiatach białych (CCpp i ccPP) dało w F1 kwiaty barwne (CcPp), a w F2 barwne : białe = **9 : 7**.
 
   - id: bio-gen-029
     type: mcq
@@ -356,7 +356,7 @@ items:
     cke: XIV.1.2
     info: bio-gen-031
     difficulty: 3
-    question: 'Jaki stosunek fenotypów (czarne : brązowe : żółte) daje krzyżówka dwóch labradorów o genotypie EeBb?'
+    question: 'U labradorów allel B warunkuje czarny barwnik sierści, a allel b brązowy. Psy o genotypie ee są żółte niezależnie od genotypu genu B. Jaki stosunek fenotypów (czarne : brązowe : żółte) daje krzyżówka dwóch psów o genotypie EeBb?'
     options:
       - '9 : 3 : 3 : 1'
       - '9 : 3 : 4'
@@ -392,7 +392,7 @@ items:
     cke: XIV.1.1
     info: bio-gen-034
     difficulty: 3
-    question: Ciemnorudą świnię duroc BbDd skrzyżowano z białą (bbdd). Jakie jest prawdopodobieństwo, że prosię będzie piaskowe?
+    question: U świń rasy duroc umaszczenie ciemnorude mają osobniki B_D_, piaskowe osobniki B_dd i bbD_, a białe osobniki bbdd. Ciemnorudą świnię BbDd skrzyżowano z białą (bbdd). Jakie jest prawdopodobieństwo, że prosię będzie piaskowe?
     options:
       - '1/4'
       - '3/4'
@@ -406,7 +406,7 @@ items:
     cke: XIV.1.2
     info: bio-gen-034
     difficulty: 3
-    statement: Skrzyżowanie dwóch piaskowych świń duroc o genotypach BBdd i bbDD daje potomstwo wyłącznie ciemnorude.
+    statement: U świń rasy duroc umaszczenie ciemnorude mają osobniki z co najmniej jednym allelem dominującym każdego z genów B i D, a piaskowe osobniki z dwoma allelami recesywnymi tylko jednego genu. Skrzyżowanie dwóch piaskowych świń o genotypach BBdd i bbDD daje potomstwo wyłącznie ciemnorude.
     answer: true
     explanation: Wszystkie prosięta mają genotyp BbDd, czyli co najmniej jeden allel dominujący każdego genu, a to warunkuje umaszczenie ciemnorude.
 
@@ -569,7 +569,7 @@ items:
     body: |-
       Własne DNA mają też **mitochondria** oraz **plastydy** (u roślin). Geny tego DNA dziedziczą się poza jądrem (**dziedziczenie pozajądrowe**, cytoplazmatyczne) i nie podlegają prawom Mendla.
 
-      Zarodek otrzymuje cytoplazmę, a z nią mitochondria, praktycznie tylko z komórki jajowej, więc takie cechy przekazuje **matka**. U człowieka chorobę wywołaną mutacją w mtDNA (np. dziedziczną neuropatię nerwu wzrokowego Lebera) matka może przekazać dzieciom obu płci, a chory ojciec nie przekazuje jej dzieciom.
+      Zarodek otrzymuje cytoplazmę, a z nią mitochondria, praktycznie tylko z komórki jajowej, więc takie cechy przekazuje **matka**. U człowieka chorobę wywołaną mutacją w mtDNA matka może przekazać dzieciom obu płci, a chory ojciec nie przekazuje jej dzieciom.
 
       U dziwaczka pstrość liści (dziedziczenie plastydów) zależy wyłącznie od rośliny matecznej, co ujawniają krzyżówki odwrotne.
 
@@ -627,9 +627,9 @@ items:
     cke: XIV.1.6
     info: bio-gen-053
     difficulty: 2
-    statement: O rozwoju jąder u zarodka człowieka decyduje gen SRY leżący w chromosomie X.
+    statement: Gen SRY, którego produkt uruchamia rozwój jąder, leży w chromosomie Y. Osoba o kariotypie 45,X rozwija się więc jako mężczyzna.
     answer: false
-    explanation: Gen SRY leży w chromosomie Y. Dlatego decyduje obecność chromosomu Y, a nie liczba chromosomów X.
+    explanation: Osoba 45,X nie ma chromosomu Y, a więc i genu SRY, dlatego rozwija się jako kobieta (zespół Turnera). O płci męskiej decyduje obecność chromosomu Y, a nie liczba chromosomów X.
 
   - id: bio-gen-056
     type: card
@@ -648,13 +648,13 @@ items:
     cke: XIV.1.6
     info: bio-gen-056
     difficulty: 2
-    prompt: Dopasuj organizm do sposobu determinacji płci.
+    prompt: Dopasuj sposób determinacji płci do jego opisu.
     pairs:
-      - [kura, 'samica ZW, samiec ZZ']
-      - [człowiek, 'samica XX, samiec XY']
-      - [pszczoła miodna, samce haploidalne z niezapłodnionych jaj]
-      - [krokodyl, temperatura inkubacji jaj]
-      - [konik polny, 'samica XX, samiec X0']
+      - [typ XY, 'samiec heterogametyczny XY, samica XX']
+      - [typ ZW, 'samica heterogametyczna ZW, samiec ZZ']
+      - [typ X0, samiec ma jeden chromosom X i nie ma chromosomu Y]
+      - [haplodiploidalność, samce haploidalne rozwijają się z niezapłodnionych jaj]
+      - [determinacja środowiskowa, płeć zależy od temperatury inkubacji jaj]
 
   - id: bio-gen-058
     type: tf
@@ -696,7 +696,7 @@ items:
     cke: XIV.1.7
     info: bio-gen-059
     difficulty: 1
-    statement: Chory na hemofilię ojciec może przekazać allel hemofilii swojemu synowi.
+    statement: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Chory na hemofilię ojciec może przekazać allel hemofilii swojemu synowi.
     answer: false
     explanation: Syn otrzymuje od ojca chromosom Y, a allel hemofilii leży w chromosomie X. Synowie chorego ojca odziedziczą chromosom X od matki.
 
@@ -721,7 +721,7 @@ items:
     cke: XIV.1.7
     info: bio-gen-062
     difficulty: 2
-    question: Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich syn będzie chory?
+    question: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich syn będzie chory?
     options:
       - '0'
       - '1/4'
@@ -735,7 +735,7 @@ items:
     cke: XIV.1.7
     info: bio-gen-062
     difficulty: 2
-    statement: Wszystkie córki chorego na hemofilię mężczyzny i zdrowej kobiety niebędącej nosicielką są nosicielkami allelu hemofilii.
+    statement: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Wszystkie córki chorego na hemofilię mężczyzny i zdrowej kobiety niebędącej nosicielką są nosicielkami allelu hemofilii.
     answer: true
     explanation: 'Każda córka otrzymuje od ojca jego jedyny chromosom X, a z nim allel $h$, a od matki allel $H$: genotyp $X^H X^h$.'
 
@@ -744,7 +744,7 @@ items:
     cke: XIV.1.7
     info: bio-gen-062
     difficulty: 3
-    question: Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich kolejne dziecko (płeć nieznana) będzie chorym chłopcem?
+    question: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Matka jest nosicielką hemofilii, a ojciec jest zdrowy. Jakie jest prawdopodobieństwo, że ich kolejne dziecko (płeć nieznana) będzie chorym chłopcem?
     options:
       - '1/2'
       - '1/4'
@@ -1046,7 +1046,7 @@ items:
       - **mutacja zmiany sensu (missense)**: nowy kodon koduje inny aminokwas; skutek zależy od miejsca i rodzaju zmiany,
       - **mutacja nonsensowna**: powstaje kodon STOP, białko jest skrócone i zwykle niefunkcjonalne.
 
-      Przykład mutacji zmiany sensu: w anemii sierpowatej zamiana jednego nukleotydu w genie β-globiny powoduje, że w pozycji 6 łańcucha zamiast kwasu glutaminowego jest walina.
+      Przykład mutacji zmiany sensu: w anemii sierpowatej zamiana jednego nukleotydu w genie β-globiny powoduje, że w łańcuchu zamiast kwasu glutaminowego jest walina.
 
   - id: bio-gen-092
     type: pairs
@@ -1078,9 +1078,9 @@ items:
     cke: XIV.2.5
     info: bio-gen-091
     difficulty: 2
-    statement: Anemia sierpowata jest wynikiem mutacji nonsensownej, która skraca łańcuch β-globiny.
+    statement: W anemii sierpowatej zamiana jednego nukleotydu w genie β-globiny powoduje, że w łańcuchu zamiast kwasu glutaminowego występuje walina, a długość łańcucha się nie zmienia. Jest to mutacja nonsensowna.
     answer: false
-    explanation: 'To mutacja zmiany sensu: zamiana jednego nukleotydu powoduje, że w pozycji 6 β-globiny zamiast kwasu glutaminowego występuje walina. Łańcuch nie jest skrócony.'
+    explanation: 'To mutacja zmiany sensu: zmieniony kodon koduje inny aminokwas. Mutacja nonsensowna tworzy kodon STOP i skraca łańcuch.'
 
   - id: bio-gen-095
     type: card
@@ -1090,7 +1090,7 @@ items:
     body: |-
       **Insercja** to wstawienie, a **delecja** usunięcie nukleotydów. Jeśli ich liczba **nie jest wielokrotnością trzech**, zmienia się ramka odczytu: wszystkie kodony za miejscem mutacji są odczytywane inaczej (**mutacja przesuwająca ramkę odczytu**). Białko ma zmienioną sekwencję i zwykle jest niefunkcjonalne, często skrócone przez przypadkowy kodon STOP.
 
-      Insercja lub delecja trzech nukleotydów (lub ich wielokrotności) nie przesuwa ramki, tylko dodaje lub usuwa aminokwasy. Przykład: najczęstsza mutacja w mukowiscydozie usuwa z białka CFTR jeden aminokwas.
+      Insercja lub delecja trzech nukleotydów (lub ich wielokrotności) nie przesuwa ramki, tylko dodaje lub usuwa aminokwasy.
 
   - id: bio-gen-096
     type: mcq
@@ -1125,7 +1125,7 @@ items:
       - **inwersja**: fragment zostaje odwrócony i ponownie wbudowany w to samo miejsce,
       - **translokacja**: fragment przenosi się na inny, niehomologiczny chromosom.
 
-      Skutki zależą od tego, czy materiał genetyczny zostaje utracony lub dodany. Przykład delecji: **zespół kociego krzyku** (brak fragmentu krótkiego ramienia chromosomu 5) z charakterystycznym płaczem niemowlęcia i niepełnosprawnością intelektualną. Translokacja **zrównoważona** (bez utraty i nadmiaru materiału) zwykle nie daje objawów u nosiciela, ale może prowadzić do niezrównoważonego kariotypu u potomstwa.
+      Skutki zależą od tego, czy materiał genetyczny zostaje utracony lub dodany. Przykład delecji: **zespół kociego krzyku** (brak fragmentu krótkiego ramienia chromosomu 5). Translokacja **zrównoważona** (bez utraty i nadmiaru materiału) zwykle nie daje objawów u nosiciela, ale może prowadzić do niezrównoważonego kariotypu u potomstwa.
 
   - id: bio-gen-099
     type: pairs
@@ -1153,14 +1153,14 @@ items:
     cke: XIV.2.6
     info: bio-gen-098
     difficulty: 2
-    question: Jaki rodzaj aberracji powoduje zespół kociego krzyku?
+    question: W kariotypie dziecka z zespołem kociego krzyku jest 46 chromosomów, ale krótkie ramię jednego z chromosomów 5 jest wyraźnie krótsze niż u jego homologu. Jaki rodzaj aberracji wywołuje ten zespół?
     options:
       - Trisomia chromosomu 5
       - Delecja fragmentu chromosomu 5
       - Inwersja fragmentu chromosomu 5
       - Duplikacja fragmentu chromosomu 5
     answer: 1
-    explanation: Zespół kociego krzyku wywołuje utrata (delecja) fragmentu krótkiego ramienia chromosomu 5.
+    explanation: Liczba chromosomów jest prawidłowa, a jednemu chromosomowi 5 brakuje fragmentu ramienia, czyli zaszła delecja. Trisomia zmieniłaby liczbę chromosomów, a duplikacja wydłużyłaby chromosom.
 
   - id: bio-gen-102
     type: card
@@ -1203,7 +1203,7 @@ items:
     body: |-
       Aberracje liczbowe mogą też dotyczyć **całych zestawów** chromosomów. Organizmy mające więcej niż dwa zestawy to **poliploidy** (np. 3n, 4n, 6n).
 
-      Poliploidia jest częsta u roślin i ważna w hodowli: wiele roślin uprawnych to poliploidy (np. pszenica zwyczajna ma 6 zestawów chromosomów). Poliploidy często mają większe komórki i organy. Poliploidię można wywołać **kolchicyną**, która blokuje tworzenie wrzeciona podziałowego, więc zreplikowane chromosomy nie rozchodzą się do komórek potomnych.
+      Poliploidia jest częsta u roślin i ważna w hodowli: wiele roślin uprawnych to poliploidy (np. pszenica zwyczajna). Poliploidy często mają większe komórki i organy. Poliploidię można wywołać **kolchicyną**, która blokuje tworzenie wrzeciona podziałowego, więc zreplikowane chromosomy nie rozchodzą się do komórek potomnych.
 
       U człowieka poliploidia zarodka (np. triploidia) prowadzi zwykle do poronienia.
 
@@ -1212,14 +1212,14 @@ items:
     cke: XIV.2.6
     info: bio-gen-105
     difficulty: 2
-    question: Dlaczego kolchicyna wywołuje poliploidię u roślin?
+    question: Kolchicyna blokuje tworzenie wrzeciona podziałowego. Co powstanie, jeśli zadziała na diploidalną (2n) komórkę rośliny po replikacji DNA, a przed rozejściem się chromosomów?
     options:
-      - Uszkadza wybrane geny i zmienia ich sekwencję
-      - Blokuje tworzenie wrzeciona podziałowego, więc zreplikowane chromosomy nie rozchodzą się do komórek potomnych
-      - Powoduje nierozejście się jednej pary chromosomów homologicznych
-      - Przyspiesza replikację DNA w interfazie
+      - Komórka aneuploidalna z jednym dodatkowym chromosomem
+      - Komórka tetraploidalna (4n), bo chromosomy nie rozejdą się do komórek potomnych
+      - Dwie komórki haploidalne (n)
+      - Dwie komórki diploidalne z mutacjami genowymi
     answer: 1
-    explanation: Bez wrzeciona podziałowego chromosomy nie są rozdzielane, więc komórka zachowuje podwojoną liczbę chromosomów (np. 2n przechodzi w 4n). Nierozejście się jednej pary daje aneuploidię, a nie poliploidię.
+    explanation: Bez wrzeciona podziałowego chromosomy nie są rozdzielane do komórek potomnych, więc komórka zachowuje podwojoną liczbę chromosomów (2n przechodzi w 4n). To poliploidia, bo zmienia się liczba całych zestawów chromosomów, a nie pojedynczych chromosomów.
 
   - id: bio-gen-107
     type: tf
@@ -1236,30 +1236,32 @@ items:
     difficulty: 2
     title: Mukowiscydoza
     body: |-
-      **Mukowiscydoza** jest chorobą **autosomalną recesywną**, wywołaną mutacjami genu **CFTR** w chromosomie 7. Białko CFTR to kanał transportujący jony chlorkowe przez błony komórek wydzielających śluz, pot i soki trawienne. Przy jego wadzie śluz jest gęsty i lepki: zalega w drogach oddechowych (przewlekłe zakażenia płuc) i w przewodach trzustki (zaburzenia trawienia).
+      **Mukowiscydoza** jest chorobą **autosomalną recesywną**. Zmutowany gen koduje wadliwe białko kanału transportującego jony chlorkowe przez błony komórek, przez co śluz jest gęsty i lepki i zalega m.in. w drogach oddechowych.
 
       Chorują homozygoty recesywne; heterozygoty są zdrowymi nosicielami. Dwoje nosicieli ma przy każdym dziecku 1/4 szans na chore dziecko.
+
+      Na maturze opis chorób genetycznych jest podany w zadaniu. Trzeba umieć na podstawie rodowodu, krzyżówki lub kariotypu ustalić ich podłoże genetyczne i obliczyć prawdopodobieństwo.
 
   - id: bio-gen-109
     type: mcq
     cke: XIV.2.7
     info: bio-gen-108
     difficulty: 2
-    question: Który opis podłoża mukowiscydozy jest poprawny?
+    question: Mukowiscydoza jest chorobą autosomalną recesywną. Zdrowi rodzice mają dziecko chore na mukowiscydozę. Jakie jest prawdopodobieństwo, że ich kolejne dziecko będzie zdrowym nosicielem?
     options:
-      - Dziedziczenie autosomalne dominujące, mutacja genu kanału chlorkowego CFTR
-      - Dziedziczenie recesywne sprzężone z chromosomem X, mutacja genu CFTR
-      - Dziedziczenie autosomalne recesywne, mutacja genu enzymu przekształcającego fenyloalaninę
-      - Dziedziczenie autosomalne recesywne, mutacja genu kanału chlorkowego CFTR
-    answer: 3
-    explanation: Mukowiscydoza jest dziedziczona autosomalnie recesywnie, a gen CFTR (chromosom 7) koduje kanał chlorkowy. Mutacje genu enzymu przekształcającego fenyloalaninę powodują fenyloketonurię.
+      - '1/4'
+      - '1/2'
+      - '2/3'
+      - '3/4'
+    answer: 1
+    explanation: 'Oboje rodzice są nosicielami (Aa). Krzyżówka Aa × Aa daje AA : Aa : aa = 1 : 2 : 1, więc każde kolejne dziecko jest nosicielem z prawdopodobieństwem 2/4 = 1/2. Wartość 2/3 dotyczy tylko dziecka, o którym już wiadomo, że jest zdrowe.'
 
   - id: bio-gen-110
     type: tf
     cke: XIV.2.7
     info: bio-gen-108
     difficulty: 1
-    statement: Zdrowi rodzice mogą mieć dziecko chore na mukowiscydozę.
+    statement: Mukowiscydoza jest dziedziczona autosomalnie recesywnie. Zdrowi rodzice mogą mieć dziecko chore na mukowiscydozę.
     answer: true
     explanation: Mukowiscydoza jest autosomalna recesywna. Jeśli oboje rodzice są nosicielami (heterozygotami), każde dziecko ma 1/4 szans na genotyp homozygoty recesywnej.
 
@@ -1269,32 +1271,32 @@ items:
     difficulty: 2
     title: Fenyloketonuria
     body: |-
-      **Fenyloketonuria** jest chorobą **autosomalną recesywną**, wywołaną mutacjami genu **PAH** w chromosomie 12. Gen ten koduje enzym hydroksylazę fenyloalaninową, która przekształca aminokwas fenyloalaninę w tyrozynę. Gdy enzym nie działa, fenyloalanina gromadzi się we krwi i tkankach i uszkadza rozwijający się mózg (niepełnosprawność intelektualna).
+      **Fenyloketonuria** jest chorobą **autosomalną recesywną**. Zmutowany gen koduje niedziałający enzym, który w zdrowym organizmie przekształca aminokwas fenyloalaninę w tyrozynę. Fenyloalanina gromadzi się wtedy w organizmie i uszkadza rozwijający się mózg, dlatego chorzy muszą ograniczać ją w diecie.
 
-      Chorobę wykrywa się w **badaniach przesiewowych noworodków**. Leczenie to dieta ubogobiałkowa z ograniczeniem fenyloalaniny (także bez słodzika aspartamu), dzięki której dziecko może rozwijać się prawidłowo.
+      Chorują homozygoty recesywne, a zdrowi rodzice, którzy są nosicielami, mogą mieć chore dziecko.
 
   - id: bio-gen-112
     type: mcq
     cke: XIV.2.7
     info: bio-gen-111
     difficulty: 2
-    question: Na czym polega leczenie fenyloketonurii?
+    question: Fenyloketonuria jest chorobą autosomalną recesywną. Zdrowa kobieta ma zdrowych rodziców i brata chorego na fenyloketonurię. Jakie jest prawdopodobieństwo, że jest ona nosicielką allelu fenyloketonurii?
     options:
-      - Na podawaniu brakującego czynnika krzepnięcia
-      - Na diecie z ograniczeniem fenyloalaniny
-      - Na diecie bogatej w białko zwierzęce
-      - Na podawaniu dodatkowej fenyloalaniny
-    answer: 1
-    explanation: Chorzy nie przekształcają fenyloalaniny, więc ogranicza się jej ilość w diecie (dieta ubogobiałkowa, bez aspartamu). Czynniki krzepnięcia podaje się w hemofilii.
+      - '1/4'
+      - '1/2'
+      - '2/3'
+      - '1'
+    answer: 2
+    explanation: 'Rodzice chorego brata są nosicielami (Aa × Aa). Wśród ich zdrowych dzieci genotypy AA i Aa występują w stosunku 1 : 2, więc zdrowa siostra jest nosicielką z prawdopodobieństwem 2/3.'
 
   - id: bio-gen-113
     type: tf
     cke: XIV.2.7
     info: bio-gen-111
     difficulty: 2
-    statement: W fenyloketonurii fenyloalanina gromadzi się w organizmie, bo nie działa enzym przekształcający ją w tyrozynę.
-    answer: true
-    explanation: Mutacje genu PAH powodują brak lub silne obniżenie aktywności hydroksylazy fenyloalaninowej, a nadmiar fenyloalaniny uszkadza mózg.
+    statement: Fenyloketonuria jest chorobą autosomalną recesywną. Kobieta chora na fenyloketonurię i mężczyzna, który nie jest nosicielem, mogą mieć chore dziecko.
+    answer: false
+    explanation: Chora matka (aa) przekaże każdemu dziecku allel a, ale ojciec (AA) zawsze przekaże allel A, więc wszystkie dzieci będą zdrowymi nosicielami (Aa).
 
   - id: bio-gen-114
     type: card
@@ -1302,30 +1304,30 @@ items:
     difficulty: 2
     title: Pląsawica Huntingtona
     body: |-
-      **Pląsawica Huntingtona** (choroba Huntingtona) jest chorobą **autosomalną dominującą**: do zachorowania wystarcza jeden zmutowany allel genu **HTT** w chromosomie 4. Mutacja polega na zwielokrotnieniu powtórzeń trójki nukleotydów **CAG** (prawidłowo ok. 10–35 powtórzeń, przy 40 i więcej choroba rozwija się prawie zawsze).
+      **Pląsawica Huntingtona** (choroba Huntingtona) jest chorobą **autosomalną dominującą**: do zachorowania wystarcza jeden zmutowany allel. Choroba stopniowo niszczy komórki nerwowe mózgu.
 
-      Choroba niszczy komórki nerwowe mózgu: pojawiają się mimowolne ruchy, zaburzenia psychiczne i otępienie. Objawy zwykle zaczynają się w wieku ok. 30–50 lat, często już po urodzeniu dzieci. Każde dziecko chorego rodzica (heterozygoty) ma 1/2 szans na odziedziczenie mutacji.
+      Objawy pojawiają się zwykle dopiero w wieku dorosłym, często już po urodzeniu dzieci, więc chory może przekazać allel potomstwu, zanim dowie się o chorobie. Każde dziecko chorego rodzica (heterozygoty) i zdrowej osoby ma 1/2 szans na odziedziczenie mutacji.
 
   - id: bio-gen-115
     type: mcq
     cke: XIV.2.7
     info: bio-gen-114
     difficulty: 2
-    question: Jaki jest sposób dziedziczenia pląsawicy Huntingtona i rodzaj wywołującej ją mutacji?
+    question: W rodowodzie rodziny z pląsawicą Huntingtona choroba występuje w każdym pokoleniu, chorują kobiety i mężczyźni, chory ojciec przekazał ją synowi, a dwoje chorych rodziców ma zdrową córkę. Jaki sposób dziedziczenia wynika z tego rodowodu?
     options:
-      - Autosomalny recesywny, zwielokrotnienie powtórzeń trójki CAG w genie HTT
-      - Autosomalny dominujący, zwielokrotnienie powtórzeń trójki CAG w genie HTT
-      - Recesywny sprzężony z chromosomem X, zwielokrotnienie powtórzeń CAG
-      - Autosomalny dominujący, trisomia chromosomu 4
+      - Autosomalny recesywny
+      - Autosomalny dominujący
+      - Recesywny sprzężony z chromosomem X
+      - Dominujący sprzężony z chromosomem X
     answer: 1
-    explanation: Pląsawicę Huntingtona dziedziczy się autosomalnie dominująco (wystarcza jeden zmutowany allel), a mutacja polega na zwielokrotnieniu powtórzeń CAG w genie HTT w chromosomie 4.
+    explanation: Zdrowe dziecko dwojga chorych rodziców oznacza, że allel choroby jest dominujący, a rodzice są heterozygotami. Przekazanie choroby z ojca na syna wyklucza sprzężenie z chromosomem X, bo syn dostaje od ojca chromosom Y.
 
   - id: bio-gen-116
     type: tf
     cke: XIV.2.7
     info: bio-gen-114
     difficulty: 2
-    statement: Dziecko chorego na pląsawicę Huntingtona heterozygoty i zdrowej osoby ma 1/4 szans na odziedziczenie mutacji.
+    statement: Pląsawica Huntingtona jest chorobą autosomalną dominującą. Dziecko chorego na nią heterozygoty i zdrowej osoby ma 1/4 szans na odziedziczenie mutacji.
     answer: false
     explanation: Choroba jest autosomalna dominująca. Chory heterozygota przekazuje zmutowany allel połowie gamet, więc każde dziecko ma 1/2 szans.
 
@@ -1335,32 +1337,32 @@ items:
     difficulty: 2
     title: Hemofilia
     body: |-
-      **Hemofilia** to zaburzenie krzepnięcia krwi dziedziczone **recesywnie w sprzężeniu z chromosomem X**. Hemofilię A wywołują mutacje genu czynnika krzepnięcia **VIII**, a hemofilię B genu czynnika **IX**; oba geny leżą w chromosomie X.
+      **Hemofilia** to zaburzenie krzepnięcia krwi dziedziczone **recesywnie w sprzężeniu z chromosomem X**.
 
-      Chorują głównie mężczyźni (hemizygoty $X^h Y$). Kobiety heterozygoty są zwykle nosicielkami. Chorym grożą przedłużające się krwawienia i wylewy krwi do stawów; leczenie polega na podawaniu brakującego czynnika krzepnięcia.
+      Chorują głównie mężczyźni (hemizygoty $X^h Y$). Kobiety heterozygoty ($X^H X^h$) są zwykle zdrowymi nosicielkami; kobieta choruje tylko jako homozygota $X^h X^h$.
 
   - id: bio-gen-118
     type: mcq
     cke: XIV.2.7
     info: bio-gen-117
     difficulty: 2
-    question: Co jest przyczyną hemofilii A?
+    question: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Chory na hemofilię mężczyzna ma dzieci z kobietą nosicielką. Jakie jest prawdopodobieństwo, że ich córka będzie chora?
     options:
-      - Mutacja genu czynnika krzepnięcia VIII w chromosomie X
-      - Mutacja genu czynnika krzepnięcia VIII w chromosomie Y
-      - Mutacja genu czynnika krzepnięcia IX w chromosomie X
-      - Brak jednego chromosomu X w kariotypie
-    answer: 0
-    explanation: Hemofilia A wynika z mutacji genu czynnika VIII leżącego w chromosomie X. Mutacje genu czynnika IX powodują hemofilię B.
+      - '0'
+      - '1/4'
+      - '1/2'
+      - '1'
+    answer: 2
+    explanation: Każda córka dostaje od ojca chromosom $X^h$, a od matki $X^H$ albo $X^h$ z równym prawdopodobieństwem. Chora jest córka $X^h X^h$, czyli połowa córek.
 
   - id: bio-gen-119
     type: tf
     cke: XIV.2.7
     info: bio-gen-117
     difficulty: 1
-    statement: Hemofilia występuje znacznie częściej u mężczyzn niż u kobiet.
+    statement: Hemofilia jest cechą recesywną sprzężoną z chromosomem X. Zdrowi rodzice mogą mieć syna chorego na hemofilię.
     answer: true
-    explanation: Geny czynników krzepnięcia VIII i IX leżą w chromosomie X, a mężczyzna jako hemizygota choruje już przy jednym allelu recesywnym.
+    explanation: Jeśli matka jest nosicielką ($X^H X^h$), syn z prawdopodobieństwem 1/2 otrzyma od niej $X^h$ i jako hemizygota $X^h Y$ będzie chory, choć ojciec jest zdrowy.
 
   - id: bio-gen-120
     type: card
@@ -1368,16 +1370,16 @@ items:
     difficulty: 2
     title: Daltonizm
     body: |-
-      **Daltonizm** (zaburzenie rozróżniania barwy czerwonej i zielonej) wynika z mutacji genów barwników światłoczułych czopków, leżących w chromosomie **X**. Dziedziczy się **recesywnie w sprzężeniu z chromosomem X**.
+      **Daltonizm** (zaburzenie rozróżniania barwy czerwonej i zielonej) dziedziczy się **recesywnie w sprzężeniu z chromosomem X**.
 
-      Dlatego występuje znacznie częściej u mężczyzn niż u kobiet (w populacjach północnoeuropejskich ok. 1 na 12 mężczyzn i ok. 1 na 200 kobiet). Kobieta daltonistka ma allel daltonizmu w obu chromosomach X, więc jej ojciec jest daltonistą, a wszyscy jej synowie też będą daltonistami.
+      Dlatego występuje znacznie częściej u mężczyzn niż u kobiet. Kobieta daltonistka ma allel daltonizmu w obu chromosomach X, więc jej ojciec jest daltonistą, a wszyscy jej synowie też będą daltonistami.
 
   - id: bio-gen-121
     type: mcq
     cke: XIV.2.7
     info: bio-gen-120
     difficulty: 3
-    question: Kobieta daltonistka ma dzieci z mężczyzną o prawidłowym widzeniu barw. Co można powiedzieć o ich dzieciach?
+    question: Daltonizm jest cechą recesywną sprzężoną z chromosomem X. Kobieta daltonistka ma dzieci z mężczyzną o prawidłowym widzeniu barw. Co można powiedzieć o ich dzieciach?
     options:
       - Wszyscy synowie będą daltonistami, a córki nosicielkami
       - Wszystkie dzieci będą daltonistami
@@ -1391,7 +1393,7 @@ items:
     cke: XIV.2.7
     info: bio-gen-120
     difficulty: 2
-    statement: Ojciec kobiety daltonistki musi być daltonistą.
+    statement: Daltonizm jest cechą recesywną sprzężoną z chromosomem X. Ojciec kobiety daltonistki musi być daltonistą.
     answer: true
     explanation: Kobieta daltonistka ma allel daltonizmu w obu chromosomach X, a jeden z nich otrzymała od ojca. Ojciec ma tylko jeden chromosom X, więc jest daltonistą.
 
@@ -1403,9 +1405,7 @@ items:
     body: |-
       **Zespół Downa** wywołuje nadmiar materiału chromosomu 21. Najczęściej jest to **trisomia 21**: kariotyp 47,XX,+21 lub 47,XY,+21, powstały zwykle wskutek nondysjunkcji w mejozie (głównie przy powstawaniu komórki jajowej). Ryzyko rośnie z wiekiem matki. Ta postać nie jest dziedziczona po rodzicach.
 
-      Rzadziej występuje **postać translokacyjna**: dodatkowa kopia chromosomu 21 (cała lub jej część) jest przyłączona do innego chromosomu (najczęściej 14), więc kariotyp ma 46 chromosomów. Ta postać może być dziedziczona po zdrowym rodzicu, który jest nosicielem zrównoważonej translokacji.
-
-      Objawy: niepełnosprawność intelektualna, charakterystyczne rysy twarzy, często wady serca.
+      Rzadziej występuje **postać translokacyjna**: dodatkowa kopia chromosomu 21 (cała lub jej część) jest przyłączona do innego chromosomu, więc kariotyp ma 46 chromosomów. Ta postać może być dziedziczona po zdrowym rodzicu, który jest nosicielem zrównoważonej translokacji.
 
   - id: bio-gen-124
     type: mcq
@@ -1437,8 +1437,8 @@ items:
     title: Zespoły Klinefeltera i Turnera
     body: |-
       Aneuploidie chromosomów płci, powstające zwykle wskutek nondysjunkcji i niedziedziczone po rodzicach:
-      - **zespół Klinefeltera**: kariotyp **47,XXY**, mężczyzna (ma chromosom Y z genem SRY); małe jądra, niedobór testosteronu, zwykle niepłodność,
-      - **zespół Turnera**: kariotyp **45,X** (monosomia chromosomu X), kobieta; niski wzrost, niewykształcone jajniki, zwykle niepłodność i brak samoistnego dojrzewania płciowego, częste wady serca.
+      - **zespół Klinefeltera**: kariotyp **47,XXY**, mężczyzna (ma chromosom Y z genem SRY), zwykle niepłodny,
+      - **zespół Turnera**: kariotyp **45,X** (monosomia chromosomu X), kobieta, zwykle niepłodna.
 
   - id: bio-gen-127
     type: pairs
@@ -1466,14 +1466,14 @@ items:
     cke: XIV.2.7
     info: bio-gen-126
     difficulty: 2
-    question: Która cecha jest typowa dla zespołu Turnera?
+    question: Wskutek nondysjunkcji chromosomów płci powstała komórka jajowa bez chromosomu X. Zapłodnił ją plemnik z chromosomem X. Jaki kariotyp będzie miała zygota?
     options:
-      - Kariotyp 47,XXY i płeć męska
-      - Kariotyp 45,X, niski wzrost i niewykształcone jajniki
-      - Kariotyp 47,XX,+21 i niepełnosprawność intelektualna
-      - Kariotyp 45,X i płeć męska
-    answer: 1
-    explanation: Zespół Turnera to monosomia chromosomu X (45,X) u kobiet, z niskim wzrostem i niewykształconymi jajnikami. Bez chromosomu Y (genu SRY) nie rozwija się płeć męska; 47,XXY to zespół Klinefeltera.
+      - '45,X, zespół Turnera'
+      - '47,XXY, zespół Klinefeltera'
+      - '46,XX, prawidłowy kariotyp kobiety'
+      - '47,XX,+21, zespół Downa'
+    answer: 0
+    explanation: Komórka jajowa bez chromosomu płci (n − 1) i plemnik z chromosomem X dają zygotę z jednym chromosomem X, czyli 45,X. To monosomia chromosomu X, zespół Turnera; bez chromosomu Y (genu SRY) rozwija się płeć żeńska.
 
   - id: bio-gen-130
     type: card
@@ -1582,7 +1582,7 @@ items:
     difficulty: 2
     title: Geny supresorowe i geny naprawy DNA
     body: |-
-      **Geny supresorowe** kodują białka **hamujące** podziały. Przykład: gen **TP53** i białko p53, zwane „strażnikiem genomu”: przy uszkodzeniu DNA zatrzymuje cykl komórkowy do czasu naprawy, a gdy naprawa jest niemożliwa, uruchamia **apoptozę**. Mutacje TP53 występują w ok. połowie nowotworów człowieka. Do utraty hamowania zwykle potrzebna jest mutacja **obu alleli** genu supresorowego.
+      **Geny supresorowe** kodują białka **hamujące** podziały. Przykład: gen **TP53** i białko p53, zwane „strażnikiem genomu”: przy uszkodzeniu DNA zatrzymuje cykl komórkowy do czasu naprawy, a gdy naprawa jest niemożliwa, uruchamia **apoptozę**. Do utraty hamowania zwykle potrzebna jest mutacja **obu alleli** genu supresorowego.
 
       **Geny naprawy DNA** (np. BRCA1, BRCA2) kodują białka usuwające uszkodzenia DNA. Gdy nie działają, mutacje w innych genach, w tym w protoonkogenach i genach supresorowych, gromadzą się szybciej. Odziedziczenie zmutowanego allelu BRCA1 lub BRCA2 znacznie zwiększa ryzyko raka piersi.
 

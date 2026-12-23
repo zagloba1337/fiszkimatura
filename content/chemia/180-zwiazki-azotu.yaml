@@ -413,6 +413,8 @@ items:
 
       Przy pH niższym od pI przeważa kation, który wędruje do katody (elektrody ujemnej); przy pH wyższym od pI przeważa anion, wędrujący do anody (elektrody dodatniej).
 
+      Wartości pI wybranych aminokwasów są w tablicach CKE, więc nie trzeba ich pamiętać.
+
   - id: chem-azot-037
     type: mcq
     cke: XVIII.7
@@ -523,31 +525,21 @@ items:
       - seryna: R = $\mathrm{{-}CH_2OH}$,
       - cysteina: R = $\mathrm{{-}CH_2SH}$.
 
-  - id: chem-azot-047
-    type: pairs
-    cke: XVIII.9
-    info: chem-azot-046
-    difficulty: 2
-    prompt: Dopasuj podstawnik R do aminokwasu.
-    pairs:
-      - ['$\mathrm{{-}H}$', glicyna]
-      - ['$\mathrm{{-}CH_3}$', alanina]
-      - ['$\mathrm{{-}CH_2OH}$', seryna]
-      - ['$\mathrm{{-}CH_2SH}$', cysteina]
+      Wzory aminokwasów białkowych są w tablicach CKE dostępnych na maturze, więc nie trzeba uczyć się podstawników na pamięć; trzeba umieć znaleźć resztę w peptydzie i porównać ją z tablicami.
 
   - id: chem-azot-048
     type: mcq
     cke: XVIII.9
     info: chem-azot-046
     difficulty: 2
-    question: 'Z reszt jakich aminokwasów zbudowany jest dipeptyd $\mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH(CH_2OH){-}COOH}$ (w kolejności od N-końca)?'
+    question: 'Alanina ma podstawnik R = $\mathrm{{-}CH_3}$, a seryna R = $\mathrm{{-}CH_2OH}$. Jak zapisać skrótem dipeptyd $\mathrm{H_2N{-}CH(CH_3){-}CO{-}NH{-}CH(CH_2OH){-}COOH}$ (od N-końca)?'
     options:
-      - 'alaniny i seryny'
-      - 'seryny i alaniny'
-      - 'glicyny i seryny'
-      - 'alaniny i cysteiny'
+      - 'Ala-Ser'
+      - 'Ser-Ala'
+      - 'Ala-Ala'
+      - 'Ser-Ser'
     answer: 0
-    explanation: 'Reszta z wolną grupą aminową ma R = $\mathrm{CH_3}$ (alanina), a reszta z wolną grupą karboksylową R = $\mathrm{CH_2OH}$ (seryna); to Ala-Ser.'
+    explanation: 'Peptyd zapisuje się od N-końca. Reszta z wolną grupą aminową ma R = $\mathrm{CH_3}$ (alanina), a reszta z wolną grupą karboksylową R = $\mathrm{CH_2OH}$ (seryna); to Ala-Ser.'
 
   - id: chem-azot-049
     type: card

@@ -479,6 +479,8 @@ items:
 
       Kolejne energie jonizacji tego samego atomu są coraz większe. U pierwiastków bloków s i p wyraźny skok następuje po oderwaniu wszystkich elektronów walencyjnych, np. dla magnezu trzecia energia jonizacji jest kilkukrotnie większa od drugiej.
 
+      Wartości energii jonizacji (tabela albo wykres) matura podaje w zadaniu; trzeba umieć je zinterpretować.
+
   - id: chem-atom-042
     type: tf
     cke: II.4
@@ -493,9 +495,9 @@ items:
     cke: II.4
     info: chem-atom-041
     difficulty: 3
-    statement: Pierwsza energia jonizacji tlenu jest większa niż azotu.
-    answer: false
-    explanation: 'To jedna z nieregularności w okresie: pierwsza energia jonizacji azotu jest większa niż tlenu (N > O), choć tlen leży dalej w okresie.'
+    statement: 'Pierwsza energia jonizacji azotu wynosi 1402 kJ/mol, a tlenu 1314 kJ/mol. Ta nieregularność wynika z tego, że w atomie tlenu jeden z orbitali 2p jest obsadzony parą elektronów, które się odpychają, więc łatwiej oderwać jeden z nich.'
+    answer: true
+    explanation: 'Azot ma konfigurację $\mathrm{2p^3}$: trzy elektrony niesparowane na trzech orbitalach. W tlenie ($\mathrm{2p^4}$) czwarty elektron 2p trafia na orbital już zajęty; odpychanie elektronów tej pary ułatwia oderwanie jednego z nich, dlatego energia jonizacji tlenu jest mniejsza, choć tlen leży dalej w okresie.'
 
   - id: chem-atom-044
     type: mcq

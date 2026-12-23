@@ -48,9 +48,6 @@ items:
       - **submetacentryczne**: centromer nieco poza środkiem, ramiona nierównej długości,
       - **akrocentryczne**: centromer blisko końca, jedno ramię bardzo krótkie,
       - **telocentryczne**: centromer na samym końcu, widoczne tylko jedno ramię.
-
-      W kariotypie człowieka chromosomów telocentrycznych nie ma (występują np. u myszy domowej).
-
   - id: bio-podz-005
     type: card
     cke: IV.1
@@ -310,7 +307,7 @@ items:
     body: |-
       **Apoptoza** to kontrolowana genetycznie, uporządkowana śmierć komórki, przeprowadzana przez samą komórkę. Przebieg:
       - komórka traci wodę i się kurczy, chromatyna kondensuje,
-      - enzymy (nukleazy) tną DNA na fragmenty, a proteazy (kaspazy) rozkładają białka komórki,
+      - enzymy (nukleazy) tną DNA na fragmenty, a proteazy rozkładają białka komórki,
       - komórka rozpada się na otoczone błoną **ciałka apoptotyczne**,
       - ciałka pochłaniają komórki żerne (fagocyty), więc zawartość komórki nie wylewa się i nie powstaje stan zapalny.
 
@@ -330,7 +327,7 @@ items:
     title: Znaczenie apoptozy
     body: |-
       Apoptoza warunkuje prawidłowy rozwój i funkcjonowanie organizmów wielokomórkowych:
-      - w rozwoju zarodkowym kształtuje narządy, np. usuwa komórki między zawiązkami palców (gdy zawiedzie, palce pozostają zrośnięte, czyli występuje syndaktylia) i nadmiar neuronów w rozwijającym się mózgu,
+      - w rozwoju zarodkowym kształtuje narządy, np. usuwa komórki między zawiązkami palców (gdy zawiedzie, palce pozostają zrośnięte) i nadmiar neuronów w rozwijającym się mózgu,
       - u płazów bezogonowych (np. żab) usuwa ogon kijanki podczas przeobrażenia,
       - usuwa komórki uszkodzone i nowotworowe.
 
@@ -443,15 +440,6 @@ items:
       - Telocentryczny
     answer: 0
     explanation: W chromosomie telocentrycznym centromer leży na samym końcu i widać jedno ramię; w submetacentrycznym leży nieco poza środkiem, a w metacentrycznym w środku.
-
-  - id: bio-podz-040
-    type: tf
-    cke: IV.1
-    info: bio-podz-004
-    difficulty: 2
-    statement: W kariotypie człowieka występują chromosomy telocentryczne.
-    answer: false
-    explanation: Człowiek ma chromosomy metacentryczne, submetacentryczne i akrocentryczne. Telocentryczne występują np. u myszy domowej.
 
   - id: bio-podz-041
     type: tf
@@ -724,14 +712,14 @@ items:
     cke: IV.3
     info: bio-podz-013
     difficulty: 3
-    question: Co jest sprawdzane w punkcie kontrolnym w metafazie?
+    question: Punkt kontrolny w metafazie nie dopuszcza do anafazy, dopóki wszystkie chromosomy nie są przyczepione do wrzeciona podziałowego. Jaki będzie skutek działania związku, który uniemożliwia tworzenie mikrotubul wrzeciona?
     options:
-      - Czy wszystkie chromosomy są przyczepione do wrzeciona podziałowego
-      - Czy replikacja DNA całkowicie się zakończyła
-      - Czy komórka osiągnęła odpowiednią wielkość
-      - Czy zakończyła się cytokineza
+      - Komórki zatrzymają się w fazie M, przed rozdzieleniem chromatyd siostrzanych
+      - Komórki zatrzymają się w fazie S, bo nie dojdzie do replikacji DNA
+      - Komórki zatrzymają się w fazie G1, przed replikacją DNA
+      - Komórki przejdą anafazę, ale nie przejdą cytokinezy
     answer: 0
-    explanation: Zakończenie replikacji jest sprawdzane w G2, a wielkość komórki i warunki w G1. Punkt kontrolny w metafazie nie dopuszcza do anafazy, dopóki wszystkie chromosomy nie są połączone z wrzecionem.
+    explanation: Bez mikrotubul chromosomy nie przyczepią się do wrzeciona, więc punkt kontrolny w metafazie zatrzyma podział przed anafazą. Związek nie wpływa na replikację DNA w fazie S ani na przebieg fazy G1.
 
   - id: bio-podz-066
     type: tf

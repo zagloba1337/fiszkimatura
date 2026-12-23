@@ -20,19 +20,6 @@ items:
       - wymienna (jonowymienna): wymiana jonów między roztworem glebowym a koloidami,
       - biologiczna: pobieranie składników przez organizmy glebowe i rośliny.
 
-  - id: chem-srod-002
-    type: pairs
-    cke: XXII.1
-    info: chem-srod-001
-    difficulty: 2
-    prompt: 'Dopasuj rodzaj sorpcji glebowej do jej opisu.'
-    pairs:
-      - ['mechaniczna', 'zatrzymywanie cząstek większych niż pory gleby']
-      - ['fizyczna', 'przyciąganie cząsteczek do powierzchni koloidów']
-      - ['chemiczna', 'powstawanie trudno rozpuszczalnych związków']
-      - ['wymienna', 'wymiana jonów między roztworem glebowym a koloidami']
-      - ['biologiczna', 'pobieranie składników przez organizmy i rośliny']
-
   - id: chem-srod-003
     type: tf
     cke: XXII.1
@@ -242,30 +229,7 @@ items:
     body: |-
       **Gazy cieplarniane** (m.in. $\mathrm{CO_2}$, $\mathrm{CH_4}$, para wodna, $\mathrm{N_2O}$, freony) przepuszczają promieniowanie słoneczne, ale pochłaniają promieniowanie podczerwone wysyłane przez powierzchnię Ziemi. Wzrost ich stężenia przez działalność człowieka nasila efekt cieplarniany i ociepla klimat.
 
-      Źródła: $\mathrm{CO_2}$ ze spalania paliw kopalnych i wylesiania, $\mathrm{CH_4}$ z hodowli bydła, upraw ryżu, składowisk odpadów i wycieków gazu ziemnego.
-
-  - id: chem-srod-023
-    type: mcq
-    cke: XXII.2
-    info: chem-srod-022
-    difficulty: 1
-    question: 'Który gaz cieplarniany pochodzi m.in. z hodowli bydła, upraw ryżu i składowisk odpadów?'
-    options:
-      - metan
-      - tlenek siarki(IV)
-      - tlenek węgla(II)
-      - ozon
-    answer: 0
-    explanation: 'Metan wydziela się m.in. z hodowli bydła, pól ryżowych i składowisk odpadów oraz z wycieków gazu ziemnego.'
-
-  - id: chem-srod-024
-    type: tf
-    cke: XXII.2
-    info: chem-srod-022
-    difficulty: 2
-    statement: 'Gazy cieplarniane pochłaniają promieniowanie podczerwone wysyłane przez powierzchnię Ziemi.'
-    answer: true
-    explanation: 'Przepuszczają promieniowanie słoneczne, a zatrzymują podczerwone, co ogrzewa dolną atmosferę.'
+      Źródła: $\mathrm{CO_2}$ głównie ze spalania paliw kopalnych (węgiel z paliwa utlenia się do $\mathrm{CO_2}$), $\mathrm{CH_4}$ m.in. z rolnictwa, składowisk odpadów i wycieków gazu ziemnego. Szczegóły dotyczące klimatu matura podaje w tekście zadania.
 
   - id: chem-srod-025
     type: tf
@@ -274,7 +238,7 @@ items:
     difficulty: 1
     statement: 'Głównym źródłem tlenku węgla(IV) pochodzącego z działalności człowieka jest hodowla bydła.'
     answer: false
-    explanation: 'Tlenek węgla(IV) pochodzi głównie ze spalania paliw kopalnych (i z wylesiania); z hodowli bydła pochodzi metan.'
+    explanation: 'Tlenek węgla(IV) pochodzi głównie ze spalania paliw kopalnych: zawarty w nich węgiel utlenia się do $\mathrm{CO_2}$.'
 
   - id: chem-srod-026
     type: card
@@ -284,14 +248,14 @@ items:
     body: |-
       **Freony** to chlorofluoropochodne węglowodorów (np. $\mathrm{CCl_2F_2}$), dawniej stosowane w lodówkach, aerozolach i do produkcji pianek. W stratosferze promieniowanie UV odrywa z nich **atomy chloru**, które katalitycznie rozkładają ozon.
 
-      **Warstwa ozonowa** pochłania szkodliwe promieniowanie UV, więc jej zubożenie (dziura ozonowa) zwiększa m.in. ryzyko nowotworów skóry. Produkcję freonów ograniczył protokół montrealski (1987).
+      **Warstwa ozonowa** pochłania szkodliwe promieniowanie UV, więc jej zubożenie (dziura ozonowa) jest groźne dla organizmów.
 
   - id: chem-srod-027
     type: mcq
     cke: XXII.2
     info: chem-srod-026
     difficulty: 2
-    question: 'Które drobiny uwalniane z freonów w stratosferze rozkładają ozon?'
+    question: 'W stratosferze promieniowanie UV rozrywa w cząsteczkach freonów (np. $\mathrm{CCl_2F_2}$) najsłabsze wiązania $\mathrm{C{-}Cl}$. Jakie drobiny powstają i rozkładają potem ozon?'
     options:
       - atomy chloru
       - cząsteczki tlenku węgla(IV)
@@ -299,15 +263,6 @@ items:
       - cząsteczki metanu
     answer: 0
     explanation: 'Promieniowanie UV odrywa z cząsteczek freonów atomy chloru, które katalitycznie rozkładają ozon.'
-
-  - id: chem-srod-028
-    type: tf
-    cke: XXII.2
-    info: chem-srod-026
-    difficulty: 1
-    statement: 'Warstwa ozonowa w stratosferze chroni Ziemię, pochłaniając promieniowanie podczerwone.'
-    answer: false
-    explanation: 'Warstwa ozonowa pochłania szkodliwe promieniowanie UV.'
 
   - id: chem-srod-029
     type: cloze
@@ -324,7 +279,6 @@ items:
     body: |-
       Azotany(V) i fosforany(V) trafiają do wód ze spływem nawozów z pól, ze ściekami komunalnymi (m.in. ze środków piorących z fosforanami) i z hodowli. Nadmiar tych biogenów powoduje **eutrofizację**: masowy rozwój glonów i sinic (zakwity), a po ich obumarciu rozkład biomasy zużywa tlen rozpuszczony w wodzie. Powstają strefy beztlenowe, giną ryby.
 
-      Azotany(V) w wodzie pitnej są też szkodliwe dla zdrowia, zwłaszcza niemowląt.
 
   - id: chem-srod-031
     type: order
@@ -359,18 +313,9 @@ items:
     difficulty: 2
     title: Metale ciężkie
     body: |-
-      Metale ciężkie, np. **ołów, kadm i rtęć**, pochodzą z przemysłu, górnictwa i hutnictwa, spalania węgla, zużytych baterii i akumulatorów (ołów dawniej także z benzyny).
+      Metale ciężkie, np. **ołów, kadm i rtęć**, pochodzą z przemysłu, górnictwa i hutnictwa, spalania węgla, zużytych baterii i akumulatorów.
 
-      Nie ulegają rozkładowi biologicznemu i kumulują się w organizmach (**bioakumulacja**). Niektóre, zwłaszcza rtęć, osiągają coraz wyższe stężenia w kolejnych ogniwach łańcucha pokarmowego. Działają toksycznie, m.in. powodują denaturację białek (także enzymów).
-
-  - id: chem-srod-034
-    type: tf
-    cke: XXII.2
-    info: chem-srod-033
-    difficulty: 1
-    statement: 'Stężenie rtęci w organizmach rośnie w kolejnych ogniwach łańcucha pokarmowego.'
-    answer: true
-    explanation: 'Rtęć kumuluje się w organizmach (bioakumulacja) i jest przekazywana dalej w łańcuchu pokarmowym, osiągając coraz wyższe stężenia.'
+      Są pierwiastkami, więc nie ulegają rozkładowi i kumulują się w organizmach. Działają toksycznie, m.in. powodują denaturację białek (także enzymów).
 
   - id: chem-srod-035
     type: tf
@@ -389,59 +334,15 @@ items:
     front: 'Dlaczego zużytych baterii nie wyrzuca się do zwykłych odpadów?'
     back: 'Zawierają metale ciężkie (np. kadm, ołów, rtęć), które nie ulegają rozkładowi, przenikają do gleby i wód i kumulują się w organizmach.'
 
-  - id: chem-srod-037
-    type: card
-    cke: XXII.2
-    difficulty: 2
-    title: Pyły i smog
-    body: |-
-      **Pyły zawieszone** (PM10, PM2,5) pochodzą ze spalania paliw stałych w domowych piecach, z transportu i przemysłu; najdrobniejsze cząstki wnikają głęboko do płuc.
-
-      **Smog typu londyńskiego** powstaje zimą: dym, sadza i $\mathrm{SO_2}$ łączą się z mgłą. **Smog fotochemiczny** powstaje w słoneczne, upalne dni: z tlenków azotu i węglowodorów ze spalin pod wpływem promieniowania UV tworzy się m.in. ozon.
-
-  - id: chem-srod-038
-    type: pairs
-    cke: XXII.2
-    info: chem-srod-037
-    difficulty: 2
-    prompt: 'Dopasuj zanieczyszczenie do jego opisu.'
-    pairs:
-      - ['smog londyński', 'zima, dym, sadza, tlenek siarki(IV) i mgła']
-      - ['smog fotochemiczny', 'słoneczne lato, tlenki azotu, węglowodory, ozon']
-      - ['pył PM2,5', 'drobne cząstki wnikające głęboko do płuc']
-
-  - id: chem-srod-039
-    type: tf
-    cke: XXII.2
-    info: chem-srod-037
-    difficulty: 2
-    statement: 'Ozon jest jednym ze składników smogu fotochemicznego.'
-    answer: true
-    explanation: 'W smogu fotochemicznym ozon tworzy się z tlenków azotu i węglowodorów pod wpływem promieniowania UV.'
-
   - id: chem-srod-040
     type: card
     cke: XXII.2
     difficulty: 1
     title: Tlenek węgla(II) i ropa naftowa
     body: |-
-      **Tlenek węgla(II)** (czad) powstaje przy niecałkowitym spalaniu paliw, np. w źle wentylowanych piecach. Jest trujący, bo wiąże się z hemoglobiną trwalej niż tlen, przez co krew przenosi mniej tlenu.
+      **Tlenek węgla(II)** (czad) powstaje przy niecałkowitym spalaniu paliw (przy niedomiarze tlenu), np. w źle wentylowanych piecach; jest silnie trujący.
 
       **Ropa naftowa** z wycieków (np. z tankowców) jest nierozpuszczalna w wodzie i lżejsza od niej, więc tworzy na powierzchni warstwę utrudniającą wymianę gazów między wodą a powietrzem; oblepia też pióra ptaków.
-
-  - id: chem-srod-041
-    type: mcq
-    cke: XXII.2
-    info: chem-srod-040
-    difficulty: 1
-    question: 'Dlaczego tlenek węgla(II) jest trujący?'
-    options:
-      - wiąże się z hemoglobiną trwalej niż tlen
-      - tworzy z wodą we krwi kwas węglowy
-      - niszczy warstwę ozonową w płucach
-      - utlenia hemoglobinę do tlenku węgla(IV)
-    answer: 0
-    explanation: 'CO wiąże się z hemoglobiną trwalej niż tlen, więc krew przenosi mniej tlenu.'
 
   - id: chem-srod-042
     type: tf
@@ -460,7 +361,7 @@ items:
     body: |-
       W elektrowniach **odsiarcza się spaliny**, np. zawiesiną wapienia; produktem jest siarczan(VI) wapnia, który w postaci gipsu wykorzystuje się w budownictwie:
       $$\mathrm{2CaCO_3 + 2SO_2 + O_2 \rightarrow 2CaSO_4 + 2CO_2}$$
-      W samochodach **katalizator trójdrożny** (Pt, Pd, Rh) utlenia $\mathrm{CO}$ do $\mathrm{CO_2}$ i niespalone węglowodory do $\mathrm{CO_2}$ i $\mathrm{H_2O}$, a tlenki azotu redukuje do azotu, np.:
+      W samochodach **katalizator** utlenia $\mathrm{CO}$ do $\mathrm{CO_2}$ i niespalone węglowodory do $\mathrm{CO_2}$ i $\mathrm{H_2O}$, a tlenki azotu redukuje do azotu, np.:
       $$\mathrm{2CO + 2NO \rightarrow 2CO_2 + N_2}$$
 
   - id: chem-srod-044
@@ -507,17 +408,6 @@ items:
       - **chemicznie**: m.in. strąca się fosforany(V) solami żelaza lub glinu w postaci trudno rozpuszczalnych soli.
 
       Usuwanie związków azotu i fosforu ze ścieków ogranicza eutrofizację wód.
-
-  - id: chem-srod-048
-    type: pairs
-    cke: XXII.3
-    info: chem-srod-047
-    difficulty: 1
-    prompt: 'Dopasuj etap oczyszczania ścieków do tego, co się w nim dzieje.'
-    pairs:
-      - ['mechaniczny', 'kraty i osadniki zatrzymują ciała stałe']
-      - ['biologiczny', 'mikroorganizmy rozkładają związki organiczne']
-      - ['chemiczny', 'strącanie fosforanów(V) solami żelaza lub glinu']
 
   - id: chem-srod-049
     type: tf
@@ -620,7 +510,7 @@ items:
     difficulty: 2
     title: Zasady zielonej chemii
     body: |-
-      **Zielona chemia** (12 zasad P. Anastasa i J. Warnera) to projektowanie procesów i produktów tak, by były jak najmniej szkodliwe dla ludzi i środowiska. Najważniejsze zasady:
+      **Zielona chemia** to projektowanie procesów i produktów tak, by były jak najmniej szkodliwe dla ludzi i środowiska. Najważniejsze zasady:
       - lepiej zapobiegać powstawaniu odpadów, niż je potem unieszkodliwiać,
       - jak najwięcej atomów substratów w produkcie (ekonomia atomowa),
       - bezpieczniejsze substancje i rozpuszczalniki (np. woda zamiast toksycznych),
@@ -660,7 +550,7 @@ items:
     difficulty: 1
     statement: 'Zielona chemia zaleca korzystanie z surowców odnawialnych.'
     answer: true
-    explanation: 'Surowce odnawialne to jedna z 12 zasad zielonej chemii.'
+    explanation: 'Korzystanie z surowców odnawialnych to jedna z zasad zielonej chemii.'
 
   - id: chem-srod-062
     type: card

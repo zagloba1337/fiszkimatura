@@ -106,7 +106,7 @@ items:
       - odcinek **szyjny**: umożliwia ruchy głowy względem tułowia,
       - odcinek **krzyżowy**: łączy obręcz miedniczną z kręgosłupem, dzięki czemu ciężar ciała przenosi się na kończyny tylne.
 
-      U płazów odcinek szyjny ma jeden krąg, a odcinek krzyżowy zwykle też jeden (płazy beznogie nie mają odcinka krzyżowego).
+      Na maturze budowę szkieletu analizuje się zwykle na podanym schemacie lub zdjęciu: liczby kręgów w odcinkach u różnych gromad nie trzeba pamiętać.
 
   - id: bio-ruch-010
     type: card
@@ -220,7 +220,7 @@ items:
       - Przyłączenie nowej cząsteczki **ATP** odłącza główkę od aktyny.
       - Hydroliza ATP do ADP i fosforanu przywraca główkę do położenia wyjściowego.
 
-      Cykl powtarza się, dopóki w cytoplazmie włókna są jony $\mathrm{Ca^{2+}}$ i ATP.
+      Cykl powtarza się, dopóki w cytoplazmie włókna są jony $\mathrm{Ca^{2+}}$ i ATP. Na maturze cykl jest zwykle przedstawiony na schemacie; trzeba umieć go odczytać i wyjaśnić rolę ATP.
 
   - id: bio-ruch-020
     type: card
@@ -242,7 +242,7 @@ items:
 
       fosfokreatyna + ADP $\rightarrow$ kreatyna + ATP
 
-      Proces jest beztlenowy i bardzo szybki, ale zapas fosfokreatyny wystarcza tylko na kilkanaście sekund (ok. 10–15 s) maksymalnego wysiłku (np. sprint na 100 m, skok). Fosfokreatyna odnawia się w czasie odpoczynku kosztem ATP z oddychania tlenowego.
+      Proces jest beztlenowy i bardzo szybki, ale zapas fosfokreatyny wystarcza tylko na kilkanaście sekund maksymalnego wysiłku (np. sprint na 100 m, skok). Fosfokreatyna odnawia się w czasie odpoczynku kosztem ATP z oddychania tlenowego.
 
   - id: bio-ruch-022
     type: card
@@ -384,7 +384,7 @@ items:
     body: |-
       - **ramię**: kość ramienna,
       - **przedramię**: kość łokciowa i kość promieniowa,
-      - **ręka**: 8 kości nadgarstka, 5 kości śródręcza i 14 paliczków palców (kciuk ma 2 paliczki, pozostałe palce po 3).
+      - **ręka**: kości nadgarstka, kości śródręcza i paliczki palców.
 
       Kość ramienna łączy się z łopatką w stawie ramiennym, a z kośćmi przedramienia w stawie łokciowym.
 
@@ -397,7 +397,7 @@ items:
       - **udo**: kość udowa, najdłuższa kość człowieka; łączy się z kością miedniczną w stawie biodrowym,
       - **rzepka**: leży z przodu stawu kolanowego, w ścięgnie mięśnia czworogłowego uda,
       - **goleń**: piszczel i strzałka,
-      - **stopa**: 7 kości stępu (m.in. kość skokowa i piętowa), 5 kości śródstopia i 14 paliczków.
+      - **stopa**: kości stępu (m.in. kość skokowa i piętowa), kości śródstopia i paliczki.
 
   - id: bio-ruch-036
     type: card
@@ -510,14 +510,14 @@ items:
     cke: XI.2.7.b
     info: bio-ruch-003
     difficulty: 2
-    question: W jaki sposób poruszają się drobne wirki (wolno żyjące płazińce)?
+    question: Drobny wirek (wolno żyjący płaziniec) ma ciało pokryte licznymi rzęskami i ślizga się po wydzielanym śluzie. Jaki rodzaj ruchu wykonuje i dlaczego jest on skuteczny właśnie u niego?
     options:
-      - Ślizgają się po wydzielanym śluzie dzięki biciu rzęsek
-      - Pełzają dzięki naprzemiennym skurczom mięśni okrężnych i podłużnych
-      - Wyginają ciało dzięki skurczom samych mięśni podłużnych
-      - Kroczą na członowanych odnóżach pokrytych oskórkiem
+      - Ruch rzęskowy, skuteczny tylko u małych zwierząt w wodzie lub na warstwie śluzu
+      - Ruch mięśniowy oparty na szkielecie hydraulicznym, skuteczny u zwierząt każdej wielkości
+      - Ruch rzęskowy, skuteczny u zwierząt każdej wielkości, także dużych zwierząt wodnych
+      - Ruch mięśniowy oparty na szkielecie zewnętrznym, bo śluz twardnieje w oskórek
     answer: 0
-    explanation: Drobne wirki poruszają się ruchem rzęskowym, ślizgając się po warstwie śluzu. Pozostałe opisy dotyczą dżdżownic, nicieni i stawonogów.
+    explanation: Bicie rzęsek wytwarza małą siłę, więc przesuwa tylko drobne ciała w wodzie lub na śluzie; większe zwierzęta poruszają się ruchem mięśniowym.
 
   - id: bio-ruch-047
     type: tf
@@ -686,15 +686,6 @@ items:
     statement: Kręgosłup ryb składa się z odcinka tułowiowego i ogonowego.
     answer: true
     explanation: Ryby nie mają odcinka szyjnego ani krzyżowego; te odcinki pojawiają się u czworonogów lądowych.
-
-  - id: bio-ruch-063
-    type: tf
-    cke: XI.2.7.d
-    info: bio-ruch-009
-    difficulty: 2
-    statement: U płazów odcinek szyjny i odcinek krzyżowy kręgosłupa mają po kilka kręgów.
-    answer: false
-    explanation: U płazów odcinek szyjny ma jeden krąg, a odcinek krzyżowy zwykle też jeden.
 
   - id: bio-ruch-064
     type: mcq
@@ -937,35 +928,23 @@ items:
     cke: XI.2.7.g
     info: bio-ruch-018
     difficulty: 2
-    question: Z którym białkiem wiążą się jony wapnia, co rozpoczyna skurcz mięśnia szkieletowego?
+    question: W rozkurczonym mięśniu tropomiozyna zasłania na aktynie miejsca wiązania miozyny, a jony wapnia, wiążąc się z troponiną, powodują ich odsłonięcie. Jaki skutek będzie miała substancja, która wiąże jony wapnia w cytoplazmie włókna mięśniowego?
     options:
-      - Z troponiną
-      - Z tropomiozyną
-      - Z miozyną
-      - Z aktyną
+      - Mięsień nie skurczy się, bo miejsca wiązania na aktynie pozostaną zasłonięte
+      - Mięsień skurczy się silniej, bo tropomiozyna odłączy się od aktyny
+      - Mięsień pozostanie stale skurczony, bo główki miozyny nie odłączą się od aktyny
+      - Skurcz nie zmieni się, bo jony wapnia nie biorą udziału w skurczu
     answer: 0
-    explanation: Jony wapnia wiążą się z troponiną, która przesuwa tropomiozynę i odsłania miejsca wiązania miozyny na aktynie.
+    explanation: Bez wolnych jonów wapnia troponina nie przesunie tropomiozyny, więc główki miozyny nie utworzą mostków poprzecznych z aktyną.
 
   - id: bio-ruch-087
     type: tf
     cke: XI.2.7.g
     info: bio-ruch-018
     difficulty: 3
-    statement: W rozkurczonym mięśniu miejsca wiązania miozyny na aktynie zasłania troponina, a jony wapnia wiążą się z tropomiozyną.
-    answer: false
-    explanation: 'Odwrotnie: miejsca wiązania zasłania tropomiozyna, a jony wapnia wiążą się z troponiną.'
-
-  - id: bio-ruch-088
-    type: order
-    cke: XI.2.7.g
-    info: bio-ruch-019
-    difficulty: 3
-    prompt: Ułóż w kolejności etapy cyklu mostka poprzecznego, zaczynając od połączenia główki miozyny z aktyną.
-    items:
-      - Główka miozyny z ADP i fosforanem łączy się z aktyną
-      - Odłączenie fosforanu przechyla główkę, która przesuwa filament aktynowy, po czym odłącza się ADP
-      - Przyłączenie ATP odłącza główkę od aktyny
-      - Hydroliza ATP przywraca główkę do położenia wyjściowego
+    statement: Jony wapnia odsłaniają miejsca wiązania miozyny na aktynie. Gdyby nie były wpompowywane z powrotem do siateczki sarkoplazmatycznej, mięsień nie mógłby się rozkurczyć.
+    answer: true
+    explanation: Dopóki w cytoplazmie są jony wapnia, tropomiozyna nie zasłania miejsc wiązania i wciąż powstają mostki poprzeczne; rozkurcz wymaga usunięcia jonów wapnia.
 
   - id: bio-ruch-089
     type: tf
@@ -1125,9 +1104,9 @@ items:
     cke: XI.2.7.i
     info: bio-ruch-025
     difficulty: 2
-    statement: Mięsień dwugłowy ramienia i mięsień ramienny są antagonistami.
+    statement: Mięsień dwugłowy ramienia i mięsień ramienny zginają przedramię w stawie łokciowym, więc są antagonistami.
     answer: false
-    explanation: Oba zginają przedramię, więc są synergistami. Antagonistą mięśnia dwugłowego ramienia jest mięsień trójgłowy ramienia.
+    explanation: Mięśnie wykonujące ten sam ruch są synergistami. Antagonistą mięśnia dwugłowego ramienia jest prostujący przedramię mięsień trójgłowy ramienia.
 
   - id: bio-ruch-105
     type: flashcard
@@ -1362,15 +1341,6 @@ items:
       - Kość ramienna i kość promieniowa
     answer: 0
     explanation: Kość ramienna tworzy szkielet ramienia, a kości nadgarstka należą do ręki.
-
-  - id: bio-ruch-126
-    type: tf
-    cke: XI.2.7.k
-    info: bio-ruch-034
-    difficulty: 2
-    statement: Szkielet ręki człowieka tworzy 8 kości nadgarstka, 5 kości śródręcza i 14 paliczków.
-    answer: true
-    explanation: Kciuk ma 2 paliczki, a pozostałe cztery palce po 3, razem 14.
 
   - id: bio-ruch-127
     type: pairs

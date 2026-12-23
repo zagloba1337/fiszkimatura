@@ -54,20 +54,21 @@ items:
 
       Zapis „mN” to milinewton. Iloczyn jednostek zapisuje się z kropką lub odstępem, np. N·m (niutonometr).
 
+      Pełna tabela przedrostków jest w karcie wybranych wzorów i stałych, którą dostaje się na maturze. Trzeba umieć sprawnie przeliczać jednostki.
+
   - id: fiz-przekr-018
-    type: pairs
+    type: mcq
     cke: I.1
     info: fiz-przekr-024
     difficulty: 1
-    prompt: Dopasuj przedrostek do mnożnika
-    pairs:
-      - [piko (p), 10⁻¹²]
-      - [nano (n), 10⁻⁹]
-      - [mikro (µ), 10⁻⁶]
-      - [mili (m), 10⁻³]
-      - [kilo (k), 10³]
-      - [mega (M), 10⁶]
-      - [giga (G), 10⁹]
+    question: 'Przedrostek mili (m) oznacza $10^{-3}$, a mikro (µ) $10^{-6}$. Ile mikrosekund to 2,5 ms?'
+    options:
+      - 2500 µs
+      - 250 µs
+      - 25 µs
+      - '$2{,}5\cdot 10^{6}$ µs'
+    answer: 0
+    explanation: '$2{,}5\,\mathrm{ms} = 2{,}5\cdot 10^{-3}\,\mathrm{s}$, a $1\,\mathrm{µs} = 10^{-6}\,\mathrm{s}$, więc $2{,}5\cdot 10^{-3} / 10^{-6} = 2500$ µs. Jedna milisekunda to tysiąc mikrosekund.'
 
   - id: fiz-przekr-022
     type: tf

@@ -53,19 +53,6 @@ items:
 
       Np. $\mathrm{CH_3{-}CH(CH_3){-}COOH}$ to kwas 2-metylopropanowy.
 
-  - id: chem-kwas-005
-    type: pairs
-    cke: XII.1
-    info: chem-kwas-004
-    difficulty: 1
-    prompt: Dopasuj nazwę systematyczną kwasu do nazwy zwyczajowej.
-    pairs:
-      - [kwas metanowy, kwas mrówkowy]
-      - [kwas etanowy, kwas octowy]
-      - [kwas butanowy, kwas masłowy]
-      - [kwas etanodiowy, kwas szczawiowy]
-      - [kwas benzenokarboksylowy, kwas benzoesowy]
-
   - id: chem-kwas-006
     type: mcq
     cke: XII.1
@@ -129,9 +116,9 @@ items:
     cke: XVI.2
     info: chem-kwas-009
     difficulty: 2
-    statement: 'Fermentacja octowa polega na beztlenowym przekształceniu glukozy w kwas octowy.'
-    answer: false
-    explanation: 'W fermentacji octowej bakterie octowe utleniają etanol tlenem z powietrza do kwasu octowego.'
+    statement: 'W fermentacji octowej bakterie utleniają etanol tlenem z powietrza do kwasu octowego. W tej przemianie z jednej cząsteczki etanolu powstają jedna cząsteczka kwasu octowego i jedna cząsteczka wody.'
+    answer: true
+    explanation: 'Bilans: $\mathrm{C_2H_5OH + O_2 \rightarrow CH_3COOH + H_2O}$; po obu stronach są 2 atomy C, 6 atomów H i 3 atomy O.'
 
   - id: chem-kwas-012
     type: flashcard
@@ -395,7 +382,7 @@ items:
     difficulty: 2
     title: Moc kwasów a długość łańcucha
     body: |-
-      Im mniejsze $\mathrm{p}K_a$ (większe $K_a$), tym mocniejszy kwas. Według tablic CKE: kwas metanowy 3,75, etanowy 4,76, propanowy 4,87, benzoesowy 4,20.
+      Im mniejsze $\mathrm{p}K_a$ (większe $K_a$), tym mocniejszy kwas. Według tablic CKE: kwas metanowy 3,75, etanowy 4,76, propanowy 4,87, benzoesowy 4,20. Te wartości są w tablicach, które zdający dostaje na egzaminie; z pamięci trzeba znać tylko kierunek zmian.
 
       Kwas metanowy jest ok. 10 razy mocniejszy od etanowego: grupa alkilowa przesuwa elektrony w stronę grupy karboksylowej i utrudnia odłączenie $\mathrm{H^+}$. Przy dalszym wydłużaniu łańcucha różnice są już niewielkie.
 
@@ -433,9 +420,9 @@ items:
       - kwas metanowy
       - kwas etanowy
       - kwas propanowy
-      - kwas benzoesowy
+      - kwas butanowy
     answer: 0
-    explanation: 'Kwas metanowy ma najmniejsze $\mathrm{p}K_a$ (3,75); kwas benzoesowy (4,20) jest od niego słabszy, ale mocniejszy od etanowego i propanowego.'
+    explanation: 'W kwasie metanowym grupa karboksylowa jest połączona z atomem wodoru, a nie z grupą alkilową, która przesuwa elektrony w stronę grupy -COOH i utrudnia odłączenie $\mathrm{H^+}$. Dlatego kwas metanowy jest najmocniejszy.'
 
   - id: chem-kwas-039
     type: card
@@ -444,8 +431,8 @@ items:
     title: Moc kwasów a podstawniki polarne
     body: |-
       Silnie elektroujemny atom (np. Cl) w pobliżu grupy $\mathrm{{-}COOH}$ odciąga elektrony, stabilizuje anion i zwiększa moc kwasu:
-      - im więcej atomów chloru, tym mocniejszy kwas ($\mathrm{p}K_a$): etanowy 4,76, chloroetanowy 2,86, dichloroetanowy 1,29, trichloroetanowy 0,65,
-      - im bliżej grupy karboksylowej, tym silniejszy efekt: kwas 2-chlorobutanowy (2,84) jest mocniejszy od 3-chlorobutanowego (4,06), a ten od 4-chlorobutanowego (4,52).
+      - im więcej atomów chloru, tym mocniejszy kwas: etanowy < chloroetanowy < dichloroetanowy < trichloroetanowy,
+      - im bliżej grupy karboksylowej, tym silniejszy efekt: kwas 2-chlorobutanowy jest mocniejszy od 3-chlorobutanowego, a ten od 4-chlorobutanowego.
 
   - id: chem-kwas-040
     type: order
@@ -481,7 +468,7 @@ items:
     difficulty: 2
     statement: 'Kwas chloroetanowy jest mocniejszy od kwasu etanowego.'
     answer: true
-    explanation: 'Atom chloru odciąga elektrony od grupy karboksylowej i stabilizuje anion ($\mathrm{p}K_a$ 2,86 wobec 4,76).'
+    explanation: 'Atom chloru odciąga elektrony od grupy karboksylowej, ułatwia odłączenie $\mathrm{H^+}$ i stabilizuje anion.'
 
   - id: chem-kwas-043
     type: card
@@ -531,9 +518,10 @@ items:
     title: Zastosowania kwasów karboksylowych
     body: |-
       - kwas octowy: jego rozcieńczony roztwór wodny to **ocet**, przyprawa i środek konserwujący żywność; surowiec do produkcji octanów i estrów,
-      - kwas mrówkowy: występuje w jadzie mrówek; ma działanie bakteriobójcze,
       - kwas benzoesowy i benzoesan sodu: środki konserwujące żywność,
       - wyższe kwasy tłuszczowe: ich sole sodowe i potasowe to mydła.
+
+      Szczegóły zastosowań matura podaje w treści zadania; sprawdza raczej wzory i równania reakcji.
 
   - id: chem-kwas-048
     type: mcq
@@ -551,12 +539,12 @@ items:
 
   - id: chem-kwas-049
     type: tf
-    cke: XVI.7
+    cke: XVI.4
     info: chem-kwas-047
     difficulty: 1
-    statement: 'Benzoesan sodu jest stosowany jako środek konserwujący żywność.'
+    statement: 'Benzoesan sodu, stosowany jako środek konserwujący żywność, ma wzór $\mathrm{C_6H_5COONa}$ i można go otrzymać w reakcji kwasu benzoesowego z wodorotlenkiem sodu.'
     answer: true
-    explanation: 'Kwas benzoesowy i jego sól sodowa hamują rozwój drobnoustrojów, dlatego stosuje się je jako konserwanty.'
+    explanation: 'Kwas benzoesowy $\mathrm{C_6H_5COOH}$ zobojętniony NaOH daje sól i wodę: $\mathrm{C_6H_5COOH + NaOH \rightarrow C_6H_5COONa + H_2O}$.'
 
   - id: chem-kwas-050
     type: card
@@ -565,13 +553,14 @@ items:
     title: 'Hydroksykwasy: budowa i występowanie'
     body: |-
       Hydroksykwasy mają w cząsteczce grupy $\mathrm{{-}OH}$ i $\mathrm{{-}COOH}$.
-      - kwas mlekowy (2-hydroksypropanowy) $\mathrm{CH_3{-}CH(OH){-}COOH}$: powstaje w fermentacji mlekowej (kwaśne mleko, kiszonki) i w mięśniach podczas intensywnego wysiłku; jego cząsteczka jest chiralna,
-      - kwas salicylowy (2-hydroksybenzoesowy): surowiec do otrzymywania aspiryny (kwasu acetylosalicylowego),
-      - kwas cytrynowy (owoce cytrusowe), winowy (winogrona), jabłkowy (jabłka).
+      - kwas mlekowy (2-hydroksypropanowy) $\mathrm{CH_3{-}CH(OH){-}COOH}$: powstaje m.in. w fermentacji mlekowej; jego cząsteczka jest chiralna,
+      - kwas salicylowy (2-hydroksybenzoesowy): surowiec do otrzymywania aspiryny (kwasu acetylosalicylowego).
+
+      Występowanie i zastosowania hydroksykwasów matura podaje w treści zadania; trzeba umieć wskazać grupy funkcyjne i napisać wzór na podstawie nazwy.
 
   - id: chem-kwas-051
     type: mcq
-    cke: XVI.8
+    cke: XII.1
     info: chem-kwas-050
     difficulty: 1
     question: Który wzór przedstawia kwas 2-hydroksypropanowy (mlekowy)?
@@ -582,18 +571,6 @@ items:
       - '$\mathrm{CH_3{-}CH(NH_2){-}COOH}$'
     answer: 0
     explanation: 'Grupa $\mathrm{{-}OH}$ jest przy C2, czyli przy atomie węgla sąsiadującym z grupą karboksylową. Drugi wzór to kwas 3-hydroksypropanowy, trzeci ma grupę karbonylową, czwarty to aminokwas.'
-
-  - id: chem-kwas-052
-    type: pairs
-    cke: XVI.8
-    info: chem-kwas-050
-    difficulty: 1
-    prompt: Dopasuj hydroksykwas do miejsca występowania lub zastosowania.
-    pairs:
-      - [kwas mlekowy, kwaśne mleko i kiszonki]
-      - [kwas cytrynowy, owoce cytrusowe]
-      - [kwas winowy, winogrona]
-      - [kwas salicylowy, surowiec do produkcji aspiryny]
 
   - id: chem-kwas-053
     type: card

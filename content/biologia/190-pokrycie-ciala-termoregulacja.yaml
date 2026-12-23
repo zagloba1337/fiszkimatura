@@ -130,7 +130,7 @@ items:
     body: |-
       **Drżenie mięśniowe**: szybkie, mimowolne skurcze mięśni szkieletowych wytwarzają ciepło.
 
-      **Termogeneza bezdrżeniowa** w **brunatnej tkance tłuszczowej**: jej komórki mają bardzo dużo mitochondriów z białkiem **termogeniną**. Termogenina pozwala protonom wracać do macierzy mitochondrium z pominięciem syntazy ATP, więc energia utleniania jest uwalniana jako **ciepło** zamiast magazynowana w ATP. Brunatnej tkanki tłuszczowej jest dużo u **noworodków** i u **ssaków hibernujących**.
+      **Termogeneza bezdrżeniowa** w **brunatnej tkance tłuszczowej**: jej komórki mają bardzo dużo mitochondriów z białkiem **termogeniną**. Termogenina pozwala protonom wracać do macierzy mitochondrium z pominięciem syntazy ATP, więc energia utleniania jest uwalniana jako **ciepło** zamiast magazynowana w ATP. Brunatnej tkanki tłuszczowej jest dużo u **noworodków** i u **ssaków hibernujących**. Na maturze nazwa termogeniny i opis jej działania są zwykle podane w zadaniu.
 
   - id: bio-skora-012
     type: card
@@ -194,8 +194,7 @@ items:
     title: Promieniowanie UV a nowotwory skóry
     body: |-
       UV uszkadza DNA komórek skóry, co może prowadzić do **mutacji** i nowotworów:
-      - **rak podstawnokomórkowy**: najczęstszy, rzadko daje przerzuty,
-      - **rak kolczystokomórkowy**: groźniejszy, może dawać przerzuty,
+      - **raki skóry** wywodzące się z komórek naskórka,
       - **czerniak**: wywodzi się z **melanocytów** (część czerniaków rozwija się ze znamienia barwnikowego), szybko daje przerzuty, to najgroźniejszy nowotwór skóry.
 
       Ryzyko zwiększają częste **oparzenia słoneczne** (zwłaszcza w dzieciństwie), korzystanie z **solarium** i jasna karnacja (mało melaniny).
@@ -208,7 +207,7 @@ items:
     body: |-
       Ochrona: unikanie słońca w godzinach największego natężenia UV (ok. 10–16), odzież, kapelusz i okulary przeciwsłoneczne, kremy z filtrem chroniącym przed **UVA i UVB**, rezygnacja z solarium.
 
-      Znamiona warto regularnie oglądać według reguły **ABCDE**: **A**symetria, nieregularne **B**rzegi, niejednolity **C**olor (barwa), **D**uża średnica (ponad 6 mm), **E**wolucja (zmiana wyglądu). Zmiana z takimi cechami wymaga konsultacji z lekarzem, bo wcześnie wykryty czerniak zwykle daje się wyleczyć.
+      Znamiona warto regularnie oglądać według reguły **ABCDE**: **A**symetria, nieregularne **B**rzegi, niejednolity **C**olor (barwa), **D**uża średnica, **E**wolucja (zmiana wyglądu). Zmiana z takimi cechami wymaga konsultacji z lekarzem, bo wcześnie wykryty czerniak zwykle daje się wyleczyć.
 
   - id: bio-skora-019
     type: mcq
@@ -528,14 +527,14 @@ items:
     cke: XI.2.8.c
     info: bio-skora-011
     difficulty: 3
-    question: Dlaczego w brunatnej tkance tłuszczowej utlenianie tłuszczów wytwarza głównie ciepło, a nie ATP?
+    question: W mitochondriach brunatnej tkanki tłuszczowej występuje termogenina, białko, przez które protony wracają do macierzy z pominięciem syntazy ATP. Jaki jest skutek jej działania?
     options:
-      - Termogenina pozwala protonom wracać do macierzy mitochondrium z pominięciem syntazy ATP
-      - Jej komórki nie mają mitochondriów i rozkładają tłuszcz w cytozolu
-      - Jej mitochondria nie mają łańcucha oddechowego
-      - Termogenina hamuje rozkład tłuszczów i zatrzymuje oddychanie komórkowe
+      - Energia gradientu protonów uwalnia się jako ciepło, a powstaje mniej ATP
+      - Powstaje więcej ATP, bo protony szybciej wracają do macierzy
+      - Ustaje łańcuch oddechowy i komórki przestają zużywać tlen
+      - Komórki przestają utleniać tłuszcze i gromadzą je jako zapas
     answer: 0
-    explanation: Termogenina rozprasza gradient protonów; energia nie zostaje zmagazynowana w ATP, lecz uwalnia się jako ciepło. Komórki brunatnej tkanki mają bardzo dużo mitochondriów.
+    explanation: Protony omijające syntazę ATP nie napędzają syntezy ATP, więc energia utleniania tłuszczów rozprasza się jako ciepło; łańcuch oddechowy działa dalej i zużywa tlen.
 
   - id: bio-skora-048
     type: tf
@@ -714,15 +713,6 @@ items:
     answer: 0
     explanation: Czerniak to nowotwór komórek barwnikowych (melanocytów); część czerniaków rozwija się ze znamienia barwnikowego.
 
-  - id: bio-skora-065
-    type: tf
-    cke: XI.2.8.d
-    info: bio-skora-017
-    difficulty: 1
-    statement: Rak podstawnokomórkowy jest najczęstszym nowotworem skóry, ale rzadko daje przerzuty.
-    answer: true
-    explanation: Najgroźniejszy, bo szybko dający przerzuty, jest czerniak.
-
   - id: bio-skora-066
     type: tf
     cke: XI.2.8.d
@@ -731,19 +721,6 @@ items:
     statement: Korzystanie z solarium nie zwiększa ryzyka nowotworów skóry, bo lampy emitują tylko bezpieczne promieniowanie.
     answer: false
     explanation: Lampy solarium emitują promieniowanie UV, które uszkadza DNA; korzystanie z solarium zwiększa ryzyko nowotworów skóry, w tym czerniaka.
-
-  - id: bio-skora-067
-    type: pairs
-    cke: XI.2.8.d
-    info: bio-skora-018
-    difficulty: 1
-    prompt: Dopasuj literę reguły ABCDE do cechy znamienia, która powinna zaniepokoić.
-    pairs:
-      - [A, Asymetria]
-      - [B, Nieregularne brzegi]
-      - [C, Niejednolita barwa]
-      - [D, Średnica ponad 6 mm]
-      - [E, Zmiana wyglądu w czasie]
 
   - id: bio-skora-068
     type: mcq

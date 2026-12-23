@@ -175,7 +175,7 @@ items:
 
   - id: chem-wegl-015
     type: card
-    cke: XIII.2
+    cke: XII.7
     difficulty: 3
     title: Mechanizm rodnikowy chlorowania
     body: |-
@@ -186,7 +186,7 @@ items:
 
   - id: chem-wegl-016
     type: mcq
-    cke: XIII.2
+    cke: XII.7
     info: chem-wegl-015
     difficulty: 3
     question: Na którym etapie rodnikowego chlorowania metanu powstaje etan jako produkt uboczny?
@@ -200,7 +200,7 @@ items:
 
   - id: chem-wegl-017
     type: tf
-    cke: XIII.2
+    cke: XII.7
     info: chem-wegl-015
     difficulty: 2
     statement: W etapie inicjacji chlorowania metanu światło powoduje rozpad cząsteczki metanu na rodnik metylowy i atom wodoru.
@@ -209,7 +209,7 @@ items:
 
   - id: chem-wegl-018
     type: cloze
-    cke: XIII.2
+    cke: XII.7
     info: chem-wegl-015
     difficulty: 2
     text: 'Etap, w którym rodnik chloru reaguje z cząsteczką metanu, a powstały rodnik metylowy z cząsteczką chloru, odtwarzając rodnik chloru, to [[propagacja|propagacji]].'
@@ -303,7 +303,7 @@ items:
 
   - id: chem-wegl-026
     type: card
-    cke: XIII.3
+    cke: XII.7
     difficulty: 3
     title: Mechanizm addycji elektrofilowej
     body: |-
@@ -313,7 +313,7 @@ items:
 
   - id: chem-wegl-027
     type: mcq
-    cke: XIII.3
+    cke: XII.7
     info: chem-wegl-026
     difficulty: 2
     question: Jaki jest typ i mechanizm reakcji propenu z bromowodorem?
@@ -327,7 +327,7 @@ items:
 
   - id: chem-wegl-028
     type: tf
-    cke: XIII.3
+    cke: XII.7
     info: chem-wegl-026
     difficulty: 2
     statement: W pierwszym etapie addycji HBr do alkenu do wiązania podwójnego przyłącza się anion bromkowy.
@@ -539,12 +539,14 @@ items:
 
       Np. z 2-bromobutanu powstaje głównie but-2-en, a ubocznie but-1-en.
 
+      Reguły Zajcewa nie ma w wymaganiach: gdy zadanie każe ustalić produkt główny eliminacji, reguła jest opisana w jego treści.
+
   - id: chem-wegl-048
     type: mcq
     cke: XIII.4
     info: chem-wegl-047
     difficulty: 3
-    question: 'Jaki jest produkt główny eliminacji HCl z 2-chloro-2-metylobutanu $\mathrm{CH_3{-}CCl(CH_3){-}CH_2{-}CH_3}$ (KOH, etanol)?'
+    question: 'Zgodnie z regułą Zajcewa w eliminacji powstaje głównie alken z wiązaniem podwójnym między atomami węgla o wyższej rzędowości. Jaki jest produkt główny eliminacji HCl z 2-chloro-2-metylobutanu $\mathrm{CH_3{-}CCl(CH_3){-}CH_2{-}CH_3}$ (KOH, etanol)?'
     options:
       - 2-metylobut-2-en
       - 2-metylobut-1-en
@@ -558,17 +560,9 @@ items:
     cke: XIII.4
     info: chem-wegl-047
     difficulty: 2
-    statement: Eliminacja HBr z 2-bromobutanu daje jako produkt główny but-1-en.
+    statement: 'Według reguły Zajcewa w eliminacji powstaje głównie alken z wiązaniem podwójnym między atomami węgla o wyższej rzędowości. Zatem eliminacja HBr z 2-bromobutanu daje jako produkt główny but-1-en.'
     answer: false
-    explanation: Zgodnie z regułą Zajcewa produktem głównym jest but-2-en; but-1-en jest produktem ubocznym.
-
-  - id: chem-wegl-050
-    type: flashcard
-    cke: XIII.4
-    info: chem-wegl-047
-    difficulty: 2
-    front: Reguła Zajcewa
-    back: W reakcji eliminacji powstaje głównie alken z wiązaniem podwójnym przy atomach węgla o wyższej rzędowości (atom wodoru odszczepia się od sąsiedniego atomu węgla uboższego w wodór).
+    explanation: W but-2-enie wiązanie podwójne łączy dwa atomy węgla II-rzędowe, a w but-1-enie atom I-rzędowy z II-rzędowym, więc produktem głównym jest but-2-en; but-1-en jest produktem ubocznym.
 
   - id: chem-wegl-051
     type: card
@@ -865,16 +859,6 @@ items:
     answer: 0
     explanation: Chlorowodór może powstać tylko z polimeru zawierającego chlor. Tlenki węgla i para wodna powstają przy spalaniu obu polimerów.
 
-  - id: chem-wegl-076
-    type: tf
-    cke: XIII.7
-    info: chem-wegl-074
-    difficulty: 1
-    statement: Spalanie tworzyw zawierających chlor może prowadzić do powstawania dioksyn.
-    answer: true
-    explanation: Dioksyny to bardzo toksyczne chloropochodne powstające m.in. przy spalaniu odpadów z PVC.
-
-  # --- XIII.8 benzen ---
   - id: chem-wegl-077
     type: card
     cke: XIII.8
@@ -1131,7 +1115,7 @@ items:
 
       $\mathrm{2C_6H_6 + 15O_2 \rightarrow 12CO_2 + 6H_2O}$
 
-      W powietrzu pali się silnie kopcącym płomieniem, bo ma dużą zawartość procentową węgla (ok. 92% masowych); przy niedoborze tlenu powstają tlenek węgla(II) i sadza.
+      W powietrzu pali się silnie kopcącym płomieniem, bo ma dużą zawartość procentową węgla; przy niedoborze tlenu powstają tlenek węgla(II) i sadza.
 
   - id: chem-wegl-101
     type: mcq
@@ -1246,7 +1230,7 @@ items:
     difficulty: 1
     title: Piroliza węgla kamiennego
     body: |-
-      **Piroliza** (koksowanie, sucha destylacja) węgla kamiennego to ogrzewanie go do ok. 1000°C bez dostępu powietrza. Produkty:
+      **Piroliza** (koksowanie, sucha destylacja) węgla kamiennego to ogrzewanie go w wysokiej temperaturze bez dostępu powietrza. Produkty:
       - koks (stały, głównie węgiel pierwiastkowy): paliwo i reduktor w hutnictwie (wielki piec),
       - gaz koksowniczy: paliwo gazowe,
       - smoła węglowa: źródło węglowodorów aromatycznych (np. benzenu, naftalenu),

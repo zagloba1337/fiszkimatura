@@ -264,6 +264,8 @@ items:
       - **narząd Jacobsona** (lemieszowo-nosowy) węży i jaszczurek: chemoreceptory, do których rozwidlony język wnosi cząsteczki zapachowe,
       - **oczy złożone** owadów: fotoreceptory.
 
+      Na maturze nazwy takich narządów i opis bodźca są zwykle podane w zadaniu; trzeba umieć przypisać receptor do rodzaju bodźca.
+
   - id: bio-nerw-024
     type: card
     cke: XI.2.6.h
@@ -391,7 +393,7 @@ items:
     difficulty: 1
     title: Higiena słuchu
     body: |-
-      Długotrwały hałas (ok. 85 dB i więcej, np. głośna muzyka w słuchawkach) uszkadza komórki rzęsate ślimaka. Zniszczone komórki się nie odtwarzają, więc taki ubytek słuchu jest trwały. Zasady:
+      Długotrwały, głośny hałas (np. głośna muzyka w słuchawkach) uszkadza komórki rzęsate ślimaka. Zniszczone komórki się nie odtwarzają, więc taki ubytek słuchu jest trwały. Zasady:
       - ograniczać głośność i czas słuchania przez słuchawki, w hałasie stosować ochronniki słuchu,
       - nie wkładać patyczków w głąb przewodu słuchowego: wpychają woskowinę i mogą uszkodzić błonę bębenkową,
       - leczyć infekcje gardła i ucha, regularnie badać słuch.
@@ -422,11 +424,11 @@ items:
     difficulty: 2
     title: Fazy snu
     body: |-
-      Sen składa się z cykli trwających ok. 90 minut, powtarzanych w nocy 4–6 razy. Każdy cykl obejmuje:
+      Sen składa się z kilku cykli powtarzanych w ciągu nocy. Każdy cykl obejmuje:
       - **fazę NREM**: od snu płytkiego do głębokiego (wolnofalowego),
       - **fazę REM**: szybkie ruchy gałek ocznych, żywe marzenia senne, aktywny mózg i zwiotczenie większości mięśni szkieletowych.
 
-      Sen głęboki przeważa w pierwszej części nocy, a fazy REM wydłużają się nad ranem. Rytm snu i czuwania reguluje zegar biologiczny w podwzgórzu i **melatonina**, wydzielana przez szyszynkę w ciemności.
+      Rytm snu i czuwania reguluje zegar biologiczny w podwzgórzu i **melatonina**, wydzielana przez szyszynkę w ciemności.
 
   - id: bio-nerw-039
     type: card
@@ -436,7 +438,7 @@ items:
     body: |-
       Podczas snu organizm się regeneruje: w głębokim śnie wydziela się najwięcej hormonu wzrostu, w mózgu utrwalają się ślady pamięciowe (co sprzyja uczeniu się), a sen wspiera odporność.
 
-      Nastolatek potrzebuje ok. 8–10 godzin snu na dobę, dorosły co najmniej 7 godzin. Przewlekły niedobór snu pogarsza koncentrację, pamięć i nastrój, wydłuża czas reakcji (ryzyko wypadków), osłabia odporność i zwiększa ryzyko otyłości, cukrzycy typu 2 i chorób serca.
+      Przewlekły niedobór snu pogarsza koncentrację, pamięć i nastrój, wydłuża czas reakcji (ryzyko wypadków), osłabia odporność i zwiększa ryzyko otyłości, cukrzycy typu 2 i chorób serca.
 
   - id: bio-nerw-040
     type: card
@@ -497,7 +499,7 @@ items:
     body: |-
       W **chorobie Parkinsona** obumierają neurony **istoty czarnej** w śródmózgowiu, które wytwarzają **dopaminę**; jej niedobór zaburza kontrolę ruchów. Objawy: drżenie spoczynkowe (np. rąk), sztywność mięśni, spowolnienie ruchów, zaburzenia postawy i chodu.
 
-      Choroby nie da się wyleczyć. Podaje się **L-DOPA** (lewodopę), prekursor dopaminy: przenika ona z krwi do mózgu i tam jest przekształcana w dopaminę. Sama dopamina nie przechodzi przez barierę krew-mózg.
+      Choroby nie da się wyleczyć. Podaje się **L-DOPA** (lewodopę), prekursor dopaminy: przenika ona z krwi do mózgu i tam jest przekształcana w dopaminę. Sama dopamina nie przechodzi przez barierę krew-mózg. Na maturze takie informacje o leczeniu są zwykle podane w zadaniu.
 
   - id: bio-nerw-046
     type: card
@@ -687,9 +689,9 @@ items:
     cke: XI.2.6.a
     info: bio-nerw-006
     difficulty: 3
-    statement: Olbrzymie aksony kałamarnic przewodzą impulsy szybko dzięki grubej osłonce mielinowej.
-    answer: false
-    explanation: Aksony olbrzymie kałamarnic nie mają mieliny; szybkie przewodzenie zawdzięczają dużej średnicy.
+    statement: Olbrzymie aksony kałamarnic nie mają osłonki mielinowej, a mimo to przewodzą impulsy szybko, co wynika z ich dużej średnicy.
+    answer: true
+    explanation: We włóknach bez mieliny impuls szerzy się w sposób ciągły, a szybkość takiego przewodzenia rośnie wraz ze średnicą aksonu.
 
   - id: bio-nerw-064
     type: order
@@ -902,20 +904,6 @@ items:
     answer: true
     explanation: Odruchy warunkowe są podstawą nawyków i umiejętności ruchowych, czyli wielu form uczenia się.
 
-  - id: bio-nerw-083
-    type: mcq
-    cke: XI.2.6.e
-    info: bio-nerw-014
-    difficulty: 1
-    question: Ile par nerwów rdzeniowych ma człowiek?
-    options:
-      - '31'
-      - '12'
-      - '24'
-      - '33'
-    answer: 0
-    explanation: Od rdzenia kręgowego odchodzi 31 par nerwów rdzeniowych; 12 par to nerwy czaszkowe.
-
   - id: bio-nerw-084
     type: tf
     cke: XI.2.6.e
@@ -985,7 +973,7 @@ items:
     cke: XI.2.6.e
     info: bio-nerw-016
     difficulty: 2
-    question: W którym płacie kory leży ośrodek rozumienia mowy (Wernickego)?
+    question: W którym płacie kory, obok ośrodka słuchu, leży ośrodek rozumienia mowy?
     options:
       - W skroniowym
       - W czołowym
@@ -1165,35 +1153,35 @@ items:
     cke: XI.2.6.g
     info: bio-nerw-023
     difficulty: 2
-    prompt: Dopasuj narząd zmysłu zwierzęcia do rodzaju jego receptorów.
+    prompt: Dopasuj opisany narząd zmysłu zwierzęcia do rodzaju jego receptorów.
     pairs:
-      - [Linia boczna ryb, Mechanoreceptory]
-      - [Ampułki Lorenziniego rekinów, Elektroreceptory]
-      - [Narządy jamkowe grzechotników, Termoreceptory]
-      - [Narząd Jacobsona węży, Chemoreceptory]
+      - [Linia boczna ryb wykrywa ruchy i drgania wody, Mechanoreceptory]
+      - [Ampułki Lorenziniego rekinów wyczuwają słabe pola elektryczne ofiar, Elektroreceptory]
+      - [Narządy jamkowe grzechotników wyczuwają promieniowanie cieplne ofiar, Termoreceptory]
+      - [Narząd Jacobsona węży odbiera cząsteczki zapachowe wniesione językiem, Chemoreceptory]
 
   - id: bio-nerw-107
     type: tf
     cke: XI.2.6.g
     info: bio-nerw-023
     difficulty: 2
-    statement: Linia boczna ryb to zespół chemoreceptorów wykrywających substancje rozpuszczone w wodzie.
+    statement: Linia boczna ryb wykrywa ruchy i drgania wody, więc jej receptory należą do chemoreceptorów.
     answer: false
-    explanation: Linia boczna zawiera mechanoreceptory, które wykrywają ruchy i drgania wody.
+    explanation: Receptory reagujące na ruch i drgania (bodźce mechaniczne) to mechanoreceptory; chemoreceptory reagują na substancje chemiczne.
 
   - id: bio-nerw-108
     type: mcq
     cke: XI.2.6.g
     info: bio-nerw-023
     difficulty: 2
-    question: Dzięki czemu grzechotnik wykrywa w ciemności ciepłe ofiary?
+    question: Grzechotnik wykrywa w ciemności ciepłe ofiary dzięki narządom jamkowym, które odbierają ich promieniowanie podczerwone. Do jakiego rodzaju należą receptory tych narządów?
     options:
-      - Dzięki termoreceptorom w narządach jamkowych
-      - Dzięki chemoreceptorom w narządzie Jacobsona
-      - Dzięki elektroreceptorom w ampułkach Lorenziniego
-      - Dzięki mechanoreceptorom w linii bocznej
+      - Do termoreceptorów
+      - Do chemoreceptorów
+      - Do fotoreceptorów
+      - Do mechanoreceptorów
     answer: 0
-    explanation: Narządy jamkowe między okiem a nozdrzem wyczuwają promieniowanie podczerwone (cieplne) ofiar.
+    explanation: Narządy jamkowe reagują na ciepło (promieniowanie podczerwone), więc ich receptory to termoreceptory, a nie fotoreceptory odbierające światło widzialne.
 
   - id: bio-nerw-109
     type: pairs
@@ -1600,35 +1588,12 @@ items:
     answer: 0
     explanation: W fazie REM mózg jest aktywny, pojawiają się żywe marzenia senne, a mięśnie szkieletowe są w większości zwiotczałe. Sen wolnofalowy to głęboki NREM, przeważający na początku nocy.
 
-  - id: bio-nerw-145
-    type: tf
-    cke: XI.2.6.k
-    info: bio-nerw-038
-    difficulty: 2
-    statement: Fazy REM są najdłuższe na początku nocy, a nad ranem przeważa sen głęboki.
-    answer: false
-    explanation: 'Jest odwrotnie: sen głęboki przeważa w pierwszej części nocy, a fazy REM wydłużają się nad ranem.'
-
   - id: bio-nerw-146
     type: cloze
     cke: XI.2.6.k
     info: bio-nerw-038
     difficulty: 1
     text: 'Hormon wydzielany przez szyszynkę w ciemności, który reguluje rytm snu i czuwania, to [[melatonina]].'
-
-  - id: bio-nerw-147
-    type: mcq
-    cke: XI.2.6.k
-    info: bio-nerw-039
-    difficulty: 1
-    question: Ile snu na dobę potrzebuje nastolatek?
-    options:
-      - Ok. 8–10 godzin
-      - Ok. 5–6 godzin
-      - Ok. 6–7 godzin
-      - Ok. 12–14 godzin
-    answer: 0
-    explanation: Nastolatkom zaleca się ok. 8–10 godzin snu na dobę, dorosłym co najmniej 7 godzin.
 
   - id: bio-nerw-148
     type: tf
@@ -1777,14 +1742,14 @@ items:
     cke: XI.2.6.m
     info: bio-nerw-045
     difficulty: 3
-    question: Dlaczego chorym na Parkinsona podaje się L-DOPA, a nie samą dopaminę?
+    question: Chorym na Parkinsona podaje się L-DOPA, prekursor dopaminy, który w odróżnieniu od dopaminy przenika z krwi do mózgu. Dlaczego takie leczenie łagodzi objawy, ale nie wyleczy choroby?
     options:
-      - Dopamina nie przechodzi przez barierę krew-mózg, a L-DOPA przechodzi i w mózgu zmienia się w dopaminę
-      - L-DOPA odbudowuje obumarłe neurony istoty czarnej
-      - Dopamina działa w mózgu hamująco, a L-DOPA pobudzająco
-      - L-DOPA blokuje wychwyt zwrotny serotoniny
+      - W mózgu L-DOPA zmienia się w dopaminę i uzupełnia jej niedobór, ale nie zatrzymuje obumierania neuronów istoty czarnej
+      - L-DOPA odbudowuje obumarłe neurony istoty czarnej, ale zbyt wolno, by usunąć objawy
+      - Dopamina powstała z L-DOPA działa wyłącznie poza mózgiem, w mięśniach szkieletowych
+      - L-DOPA blokuje wychwyt zwrotny serotoniny, a objawy choroby wynikają z niedoboru dopaminy
     answer: 0
-    explanation: Lewodopa jest prekursorem dopaminy, który przenika do mózgu; nie zatrzymuje jednak obumierania neuronów, więc choroba pozostaje nieuleczalna.
+    explanation: Lewodopa uzupełnia brakującą dopaminę, więc łagodzi zaburzenia ruchowe, ale neurony istoty czarnej dalej obumierają, dlatego choroba pozostaje nieuleczalna.
 
   - id: bio-nerw-163
     type: tf

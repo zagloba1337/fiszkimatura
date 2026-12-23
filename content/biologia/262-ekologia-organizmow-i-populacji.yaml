@@ -98,6 +98,8 @@ items:
       - mniej odporne **listkowate**,
       - najwrażliwsze są porosty **krzaczkowate**, rosnące tylko przy czystym powietrzu.
 
+      Na maturze skala porostowa (kolejność wrażliwości porostów) jest zwykle podana w zadaniu; trzeba umieć z niej wnioskować.
+
   - id: bio-ekol-009
     type: card
     cke: XVII.1.4
@@ -106,7 +108,9 @@ items:
     body: |-
       Stan wód płynących ocenia się m.in. na podstawie bezkręgowców dna:
       - larwy **widelnic** i **jętek** potrzebują wody czystej i dobrze natlenionej (podobnie jak np. pstrąg potokowy), więc ich obecność wskazuje na dobrą jakość wody,
-      - **rureczniki** (skąposzczety z rodzaju *Tubifex*) znoszą bardzo mało tlenu i licznie występują w wodach silnie zanieczyszczonych materią organiczną.
+      - **rureczniki** (skąposzczety) znoszą bardzo mało tlenu i licznie występują w wodach silnie zanieczyszczonych materią organiczną.
+
+      Na maturze wymagania konkretnych organizmów wskaźnikowych są podawane w zadaniu; trzeba umieć ocenić na ich podstawie stan wody.
 
   - id: bio-ekol-010
     type: card
@@ -329,14 +333,14 @@ items:
     cke: XVII.1.3
     info: bio-ekol-004
     difficulty: 2
-    question: Co głosi prawo tolerancji Shelforda?
+    question: W doświadczeniu rośliny tego samego gatunku uprawiano przy różnej wilgotności gleby. Najsłabiej rosły rośliny w glebie najsuchszej i w glebie stale zalanej wodą. Który wniosek jest poprawny?
     options:
       - Czynnikiem ograniczającym może być zarówno niedobór, jak i nadmiar danego czynnika
-      - O rozwoju organizmu decyduje czynnik, którego jest najmniej w stosunku do potrzeb
-      - Organizmy o szerokim zakresie tolerancji są najlepszymi bioindykatorami
-      - Każdy gatunek zajmuje inną niszę ekologiczną niż jego konkurenci
+      - Wzrost roślin ogranicza tylko niedobór wody, a jej nadmiar nigdy nie szkodzi
+      - Wilgotność gleby nie wpływa na wzrost tych roślin
+      - Optimum wilgotności dla tego gatunku leży w glebie stale zalanej wodą
     answer: 0
-    explanation: 'Shelford rozszerzył myśl Liebiga: ograniczać może także nadmiar czynnika. Drugie zdanie to prawo minimum Liebiga.'
+    explanation: 'Wzrost był najsłabszy na obu krańcach zakresu, więc ograniczał go i niedobór, i nadmiar wody (prawo tolerancji Shelforda). Optimum leży między tymi skrajnościami.'
 
   - id: bio-ekol-031
     type: tf
@@ -352,22 +356,14 @@ items:
     cke: XVII.1.3
     info: bio-ekol-005
     difficulty: 2
-    question: Na polu brakuje fosforu, a azotu i potasu jest pod dostatkiem. Rolnik dosypał nawozu azotowego, ale plon się nie zwiększył. Które prawo to wyjaśnia?
+    question: Na polu brakuje fosforu, a azotu i potasu jest pod dostatkiem. Rolnik dosypał nawozu azotowego, ale plon się nie zwiększył. Dlaczego?
     options:
-      - Prawo minimum Liebiga
-      - Prawo tolerancji Shelforda
-      - Zasada konkurencyjnego wypierania Gausego
-      - Prawo Hardy'ego i Weinberga
+      - Wzrost roślin ogranicza fosfor, którego jest najmniej w stosunku do potrzeb, więc dodatek azotu nic nie zmienia
+      - Azot jest dla roślin pierwiastkiem zbędnym
+      - Nadmiar fosforu w glebie hamuje pobieranie azotu
+      - Rośliny pobierają azot wyłącznie z powietrza
     answer: 0
-    explanation: Wzrost ogranicza czynnik w minimum (fosfor); dodanie czynnika, którego jest dość, nic nie zmienia.
-
-  - id: bio-ekol-033
-    type: flashcard
-    cke: XVII.1.3
-    info: bio-ekol-005
-    difficulty: 1
-    front: Prawo minimum Liebiga
-    back: O wzroście i rozwoju organizmu decyduje czynnik, którego jest najmniej w stosunku do potrzeb, nawet gdy pozostałych jest pod dostatkiem.
+    explanation: Wzrost ogranicza czynnik w minimum (fosfor); dodanie czynnika, którego jest dość, nic nie zmienia (prawo minimum Liebiga).
 
   - id: bio-ekol-034
     type: tf
@@ -415,61 +411,42 @@ items:
     answer: true
     explanation: Stan organizmów odzwierciedla długotrwałe działanie warunków; dokładne wartości stężeń dają pomiary fizykochemiczne.
 
-  - id: bio-ekol-038
-    type: order
-    cke: XVII.1.4
-    info: bio-ekol-008
-    difficulty: 2
-    prompt: Ułóż grupy porostów od najbardziej odpornej na zanieczyszczenie powietrza dwutlenkiem siarki do najbardziej wrażliwej.
-    items:
-      - Porosty skorupiaste
-      - Porosty listkowate
-      - Porosty krzaczkowate
-    explanation: Skorupiaste rosną nawet przy dość dużym stężeniu SO2, krzaczkowate tylko przy czystym powietrzu.
-
   - id: bio-ekol-039
     type: mcq
     cke: XVII.1.4
     info: bio-ekol-008
     difficulty: 2
-    question: Na pniach drzew w parku miejskim rosną tylko porosty skorupiaste, a w odległym lesie także liczne porosty krzaczkowate. Jaki wniosek jest poprawny?
+    question: Porosty skorupiaste są najbardziej odporne na zanieczyszczenie powietrza dwutlenkiem siarki, a krzaczkowate najbardziej wrażliwe. Na pniach drzew w parku miejskim rosną tylko porosty skorupiaste, a w odległym lesie także liczne porosty krzaczkowate. Jaki wniosek jest poprawny?
     options:
       - Powietrze w parku jest bardziej zanieczyszczone dwutlenkiem siarki niż w lesie
       - Powietrze w parku jest czystsze niż w lesie
-      - W parku jest za mało światła dla porostów krzaczkowatych
-      - Porosty krzaczkowate są najbardziej odporne na zanieczyszczenia
+      - Porosty skorupiaste rosną tylko w powietrzu silnie zanieczyszczonym
+      - Obecność porostów skorupiastych dowodzi, że powietrze w parku jest czyste
     answer: 0
-    explanation: Porosty krzaczkowate są najwrażliwsze na SO2; ich brak przy obecności skorupiastych wskazuje na większe zanieczyszczenie.
-
-  - id: bio-ekol-040
-    type: cloze
-    cke: XVII.1.4
-    info: bio-ekol-008
-    difficulty: 2
-    text: 'Obszar, na którym z powodu silnego zanieczyszczenia powietrza nie rosną żadne porosty, nazywamy [[pustynią porostową|pustynia porostowa]].'
+    explanation: Brak najwrażliwszych porostów krzaczkowatych przy obecności odpornych skorupiastych wskazuje na większe zanieczyszczenie. Porosty skorupiaste rosną także przy czystym powietrzu, więc same nie dowodzą czystości.
 
   - id: bio-ekol-041
     type: tf
     cke: XVII.1.4
     info: bio-ekol-009
     difficulty: 2
-    statement: Liczne larwy widelnic i jętek w potoku wskazują, że woda jest silnie zanieczyszczona materią organiczną.
+    statement: Larwy widelnic żyją tylko w wodzie czystej i dobrze natlenionej, a rureczniki także w wodzie bardzo ubogiej w tlen. Dlatego to rureczniki są lepszym wskaźnikiem czystej wody niż larwy widelnic.
     answer: false
-    explanation: Larwy widelnic i jętek wymagają wody czystej i dobrze natlenionej. Na silne zanieczyszczenie organiczne wskazują np. liczne rureczniki.
+    explanation: Dobrym wskaźnikiem jest organizm o wąskim zakresie tolerancji. Larwy widelnic (stenobionty) występują tylko w czystej wodzie, a rureczniki żyją w szerokim zakresie warunków, więc ich obecność nie świadczy o czystości wody.
 
   - id: bio-ekol-042
     type: mcq
     cke: XVII.1.4
     info: bio-ekol-009
     difficulty: 2
-    question: Który organizm licznie występujący na dnie rzeki wskazuje na silne zanieczyszczenie wody materią organiczną i mało tlenu?
+    question: Rureczniki znoszą bardzo małą zawartość tlenu w wodzie, a larwy widelnic i jętek wymagają wody czystej i dobrze natlenionej. Na odcinku A rzeki dominowały rureczniki i nie znaleziono larw widelnic ani jętek, a na odcinku B larwy widelnic i jętek były liczne. Który wniosek jest poprawny?
     options:
-      - Rurecznik
-      - Larwa widelnicy
-      - Larwa jętki
-      - Pstrąg potokowy
+      - Woda na odcinku A jest bardziej zanieczyszczona materią organiczną i uboższa w tlen niż na odcinku B
+      - Woda na odcinku B jest bardziej zanieczyszczona niż na odcinku A
+      - Na obu odcinkach woda ma taką samą jakość
+      - Rureczniki są stenobiontami wymagającymi dużej zawartości tlenu
     answer: 0
-    explanation: Rureczniki znoszą bardzo niską zawartość tlenu. Larwy widelnic i jętek oraz pstrąg wymagają wody czystej i natlenionej.
+    explanation: Brak wrażliwych larw widelnic i jętek przy masowym występowaniu rureczników wskazuje na mało tlenu, typowe dla wód zanieczyszczonych materią organiczną, której rozkład zużywa tlen.
 
   - id: bio-ekol-043
     type: mcq

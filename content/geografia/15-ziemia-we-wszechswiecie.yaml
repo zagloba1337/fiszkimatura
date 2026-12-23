@@ -23,9 +23,9 @@ items:
     difficulty: 1
     title: Ruch obrotowy Ziemi
     body: |-
-      Ziemia obraca się wokół osi z zachodu na wschód (patrząc znad bieguna północnego: przeciwnie do ruchu wskazówek zegara). Doba gwiazdowa trwa ok. 23 h 56 min, doba słoneczna 24 h.
+      Ziemia obraca się wokół osi z zachodu na wschód (patrząc znad bieguna północnego: przeciwnie do ruchu wskazówek zegara). Doba słoneczna trwa 24 h.
 
-      Prędkość kątowa jest wszędzie jednakowa (15° na godzinę), a prędkość liniowa maleje od ok. 465 m/s na równiku do zera na biegunach, bo punkty bliżej biegunów zataczają w ciągu doby coraz mniejsze okręgi.
+      Prędkość kątowa jest wszędzie jednakowa (15° na godzinę), a prędkość liniowa maleje od największej na równiku do zera na biegunach, bo punkty bliżej biegunów zataczają w ciągu doby coraz mniejsze okręgi.
 
   - id: geo-zw-003
     type: card
@@ -45,7 +45,7 @@ items:
     difficulty: 1
     title: Ruch obiegowy Ziemi
     body: |-
-      Ziemia obiega Słońce po lekko eliptycznej orbicie w ciągu ok. 365,25 doby, ze średnią prędkością ok. 30 km/s. Najbliżej Słońca (peryhelium) jest na początku stycznia, najdalej (aphelium) na początku lipca.
+      Ziemia obiega Słońce po lekko eliptycznej orbicie w ciągu ok. 365,25 doby. Najbliżej Słońca (peryhelium) jest na początku stycznia, najdalej (aphelium) na początku lipca.
 
       Oś Ziemi jest nachylona do płaszczyzny orbity pod kątem 66°33′ i zachowuje stały kierunek w przestrzeni.
 
@@ -106,7 +106,7 @@ items:
     difficulty: 2
     title: Planety karłowate i planetoidy
     body: |-
-      - **Planety karłowate** (np. Pluton, Ceres): krążą wokół Słońca i są prawie kuliste, ale w odróżnieniu od planet nie oczyściły otoczenia swojej orbity z innych ciał. Mogą mieć księżyce (Pluton ma m.in. Charona).
+      - **Planety karłowate** (np. Pluton, Ceres): krążą wokół Słońca i są prawie kuliste, ale w odróżnieniu od planet nie oczyściły otoczenia swojej orbity z innych ciał. Mogą mieć księżyce.
       - **Planetoidy**: skaliste lub metaliczne bryły, głównie w pasie między orbitami Marsa i Jowisza (główny pas planetoid).
 
       Za orbitą Neptuna leży **Pas Kuipera**, pas lodowych ciał, do którego należy m.in. Pluton.
@@ -121,7 +121,7 @@ items:
 
       Dowody: oddalanie się galaktyk (przesunięcie ku czerwieni w ich widmach, prawo Hubble'a), mikrofalowe promieniowanie tła (reliktowe), przewaga wodoru i helu w składzie Wszechświata.
 
-      Zwykła materia to tylko ok. 5% zawartości Wszechświata; resztę stanowią słabo poznane **ciemna materia** i **ciemna energia**.
+      Zwykła materia to niewielka część zawartości Wszechświata; resztę stanowią słabo poznane **ciemna materia** i **ciemna energia**.
 
   - id: geo-zw-011
     type: card
@@ -129,9 +129,9 @@ items:
     difficulty: 1
     title: Droga Mleczna
     body: |-
-      **Droga Mleczna** to galaktyka spiralna z poprzeczką, licząca setki miliardów gwiazd. Układ Słoneczny leży nie w centrum, lecz w jednym z jej ramion, ok. 26 tys. lat świetlnych od centrum, w którym znajduje się supermasywna czarna dziura. Droga Mleczna należy do Grupy Lokalnej galaktyk, razem m.in. z Galaktyką Andromedy.
+      **Droga Mleczna** to galaktyka spiralna z poprzeczką, licząca setki miliardów gwiazd. Układ Słoneczny leży nie w centrum, lecz w jednym z jej ramion.
 
-      **Rok świetlny** to jednostka odległości (nie czasu): droga, jaką światło przebywa w próżni w ciągu roku, ok. 9,46 bln km.
+      **Rok świetlny** to jednostka odległości (nie czasu): droga, jaką światło przebywa w próżni w ciągu roku.
 
   - id: geo-zw-012
     type: card
@@ -153,7 +153,7 @@ items:
     body: |-
       Część gwiazdozbiorów widać w Polsce tylko w niektórych porach roku, bo w ruchu obiegowym Ziemi nocna strona zwraca się ku innym obszarom nieba.
 
-      - **Lato**: wysoko na niebie Trójkąt Letni z jasnych gwiazd trzech gwiazdozbiorów: Wega (Lutnia), Deneb (Łabędź), Altair (Orzeł).
+      - **Lato**: wysoko na niebie Trójkąt Letni z jasnych gwiazd trzech gwiazdozbiorów: Lutni, Łabędzia i Orła.
       - **Zima**: **Orion** z charakterystycznym pasem trzech gwiazd ustawionych w linii; obok Byk i Bliźnięta. Orion leży w pobliżu równika niebieskiego, więc nie jest gwiazdozbiorem okołobiegunowym.
 
   - id: geo-zw-014
@@ -202,7 +202,7 @@ items:
     difficulty: 1
     title: Teoria heliocentryczna Kopernika
     body: |-
-      Mikołaj Kopernik w dziele „O obrotach sfer niebieskich” (1543) przedstawił **teorię heliocentryczną**:
+      Mikołaj Kopernik w dziele „O obrotach sfer niebieskich” przedstawił **teorię heliocentryczną**:
       - w centrum jest Słońce, a Ziemia jest jedną z planet, które je obiegają,
       - Ziemia obraca się wokół własnej osi, co wyjaśnia dobowy ruch nieba,
       - pozorne pętle (ruchy wsteczne) planet na niebie wynikają z ruchu samej Ziemi,
@@ -390,28 +390,14 @@ items:
     cke: II.3
     info: geo-zw-059
     difficulty: 2
-    question: Która planeta ma najwyższą średnią temperaturę powierzchni?
+    question: 'Merkury leży bliżej Słońca niż Wenus i prawie nie ma atmosfery. Wenus ma bardzo gęstą atmosferę złożoną głównie z dwutlenku węgla, a średnia temperatura jej powierzchni jest wyższa niż na Merkurym. Co najlepiej to wyjaśnia?'
     options:
-      - Wenus
-      - Merkury
-      - Mars
-      - Jowisz
+      - 'Silny efekt cieplarniany gęstej atmosfery Wenus, która zatrzymuje ciepło'
+      - 'Mniejsza odległość Wenus od Słońca niż Merkurego'
+      - 'Szybszy ruch obrotowy Wenus, który równomiernie rozprowadza ciepło'
+      - 'Brak pierścieni wokół Wenus, które mogłyby zasłaniać Słońce'
     answer: 0
-    explanation: Merkury jest bliżej Słońca, ale nie ma gęstej atmosfery i szybko traci ciepło. Gęsta atmosfera Wenus, złożona głównie z dwutlenku węgla, wywołuje bardzo silny efekt cieplarniany.
-
-  - id: geo-zw-034
-    type: pairs
-    cke: II.3
-    info: geo-zw-059
-    difficulty: 2
-    prompt: Dopasuj planetę do jej cechy.
-    pairs:
-      - [Jowisz, Największa planeta Układu Słonecznego]
-      - [Saturn, Średnia gęstość mniejsza od gęstości wody]
-      - [Mars, Olympus Mons i dwa małe księżyce]
-      - [Uran, Oś obrotu prawie leżąca w płaszczyźnie orbity]
-      - [Merkury, Najmniejsza planeta i najbliższa Słońcu]
-      - [Wenus, Bardzo gęsta atmosfera z dwutlenku węgla]
+    explanation: 'Dopływ energii na Merkurym jest większy, ale bez atmosfery planeta szybko traci ciepło. Dwutlenek węgla w gęstej atmosferze Wenus pochłania promieniowanie długofalowe powierzchni, więc ciepło jest zatrzymywane (efekt cieplarniany). Wenus leży dalej od Słońca niż Merkury.'
 
   - id: geo-zw-035
     type: tf
@@ -471,7 +457,7 @@ items:
     difficulty: 1
     statement: Układ Słoneczny znajduje się w centrum Drogi Mlecznej.
     answer: false
-    explanation: Układ Słoneczny leży w jednym z ramion galaktyki, ok. 26 tys. lat świetlnych od jej centrum.
+    explanation: Układ Słoneczny leży w jednym z ramion galaktyki, daleko od jej centrum.
 
   - id: geo-zw-040
     type: flashcard
@@ -479,7 +465,7 @@ items:
     info: geo-zw-011
     difficulty: 1
     front: Rok świetlny
-    back: Jednostka odległości (nie czasu); droga, jaką światło przebywa w próżni w ciągu roku, ok. 9,46 bln km.
+    back: Jednostka odległości (nie czasu); droga, jaką światło przebywa w próżni w ciągu roku.
 
   - id: geo-zw-041
     type: mcq
@@ -622,7 +608,7 @@ items:
     cke: II.4R
     info: geo-zw-017
     difficulty: 1
-    text: 'Dzieło Mikołaja Kopernika „O obrotach sfer niebieskich”, przedstawiające teorię [[heliocentryczną]], ukazało się w [[1543]] roku.'
+    text: 'W teorii [[heliocentrycznej]] Mikołaja Kopernika w centrum znajduje się [[Słońce]], a Ziemia jest jedną z obiegających je planet.'
 
   - id: geo-zw-054
     type: pairs
@@ -691,10 +677,11 @@ items:
     body: |-
       - **Merkury**: najmniejsza planeta, najbliżej Słońca; prawie bez atmosfery, więc szybko traci ciepło.
       - **Wenus**: najgorętsza powierzchnia w Układzie Słonecznym, bo bardzo gęsta atmosfera z dwutlenku węgla wywołuje silny efekt cieplarniany.
-      - **Mars**: czerwonawa powierzchnia, wulkan Olympus Mons, dwa małe księżyce.
+      - **Mars**: czerwonawa powierzchnia, cienka atmosfera.
       - **Jowisz**: największa planeta.
       - **Saturn**: średnia gęstość mniejsza od gęstości wody, wyraźne pierścienie.
-      - **Uran**: oś obrotu prawie leżąca w płaszczyźnie orbity.
+
+      Na maturze szczegółowe dane o planetach (temperatury, rozmiary, liczby księżyców) są podawane w tabelach lub opisach; ważne jest umieć je porównać i wyjaśnić różnice.
 
   - id: geo-zw-060
     type: card
@@ -704,7 +691,7 @@ items:
     body: |-
       **Komety** mają jądra z lodu i pyłu. W pobliżu Słońca lód paruje i powstaje głowa (koma) oraz warkocz. Warkocz jest odpychany przez wiatr słoneczny i ciśnienie promieniowania, dlatego zawsze jest skierowany od Słońca, niezależnie od kierunku ruchu komety.
 
-      Komety pochodzą z Pasa Kuipera i z obłoku Oorta na obrzeżach Układu Słonecznego.
+      Komety pochodzą z odległych obrzeży Układu Słonecznego.
 
   - id: geo-zw-061
     type: card
@@ -722,7 +709,7 @@ items:
     difficulty: 1
     title: Słońce
     body: |-
-      **Słońce** to przeciętna gwiazda (żółty karzeł) w wieku ok. 4,6 mld lat. Świeci dzięki syntezie termojądrowej: w jego jądrze, w bardzo wysokiej temperaturze i pod ogromnym ciśnieniem, jądra wodoru łączą się w hel i wydziela się energia.
+      **Słońce** to przeciętna gwiazda. Świeci dzięki syntezie termojądrowej: w jego jądrze, w bardzo wysokiej temperaturze i pod ogromnym ciśnieniem, jądra wodoru łączą się w hel i wydziela się energia.
 
   - id: geo-zw-063
     type: card
@@ -823,7 +810,7 @@ items:
       - Nie krąży bezpośrednio wokół Słońca
       - Nie ma żadnego naturalnego satelity
     answer: 0
-    explanation: Planeta karłowata krąży wokół Słońca i jest prawie kulista, ale w odróżnieniu od planety nie oczyściła otoczenia orbity z innych ciał. Pluton ma zresztą księżyce, m.in. Charona.
+    explanation: Planeta karłowata krąży wokół Słońca i jest prawie kulista, ale w odróżnieniu od planety nie oczyściła otoczenia orbity z innych ciał. Pluton ma zresztą księżyce.
 
   - id: geo-zw-072
     type: mcq

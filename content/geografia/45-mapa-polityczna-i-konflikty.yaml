@@ -50,7 +50,7 @@ items:
     difficulty: 2
     title: Państwa śródlądowe
     body: |-
-      **Państwo śródlądowe** nie ma dostępu do morza: płaci więcej za transport w handlu zagranicznym i zależy od tranzytu przez sąsiadów (np. Etiopia korzysta głównie z portu w Dżibuti). Największe państwo śródlądowe to Kazachstan.
+      **Państwo śródlądowe** nie ma dostępu do morza: płaci więcej za transport w handlu zagranicznym i zależy od tranzytu przez sąsiadów (np. Etiopia korzysta głównie z portu w Dżibuti). Śródlądowy jest też np. Kazachstan, bo Morze Kaspijskie, nad którym leży, to jezioro bez połączenia z oceanem.
 
       W Europie śródlądowe są m.in. Austria, Czechy, Słowacja, Węgry, Szwajcaria, Serbia i Macedonia Północna. Słowenia nie jest śródlądowa: ma krótkie wybrzeże Adriatyku z portem Koper.
 
@@ -73,14 +73,14 @@ items:
     cke: VII.1
     info: geo-polit-002
     difficulty: 2
-    question: Które państwo jest największym pod względem powierzchni państwem śródlądowym świata?
+    question: 'Kazachstan leży nad Morzem Kaspijskim, a mimo to zalicza się go do państw śródlądowych. Dlaczego?'
     options:
-      - Kazachstan
-      - Mongolia
-      - Czad
-      - Boliwia
+      - Morze Kaspijskie jest jeziorem bez połączenia z oceanem
+      - Wybrzeże Kazachstanu jest przez cały rok skute lodem
+      - Kazachstan nie ma nad tym wybrzeżem żadnych miast
+      - Cały brzeg Morza Kaspijskiego należy do Rosji
     answer: 0
-    explanation: 'Kazachstan nie ma dostępu do oceanu (Morze Kaspijskie to jezioro bez połączenia z oceanem) i jest największym państwem śródlądowym. Mongolia, Czad i Boliwia też są śródlądowe, ale mniejsze.'
+    explanation: 'Państwo śródlądowe nie ma dostępu do oceanu. Morze Kaspijskie, mimo nazwy, jest bezodpływowym jeziorem, więc statki nie wypłyną z niego na ocean.'
 
   - id: geo-polit-048
     type: card
@@ -333,16 +333,7 @@ items:
     body: |-
       Języki dawnych metropolii są nadal urzędowe w wielu dawnych koloniach: angielski w Indiach i Nigerii, francuski w Senegalu, portugalski w Brazylii i Angoli, hiszpański w większości Ameryki Łacińskiej.
 
-      Łączą je organizacje: **Wspólnota Narodów** (Commonwealth), **Frankofonia**, **Wspólnota Państw Języka Portugalskiego**. Do Wspólnoty Narodów przyjęto też państwa bez brytyjskiej przeszłości kolonialnej, np. Mozambik i Rwandę.
-
-  - id: geo-polit-016
-    type: tf
-    cke: VII.1R
-    info: geo-polit-015
-    difficulty: 3
-    statement: Do Wspólnoty Narodów (Commonwealth) należą wyłącznie państwa, które były koloniami lub terytoriami zależnymi Wielkiej Brytanii.
-    answer: false
-    explanation: 'Do Wspólnoty przyjęto także państwa bez brytyjskiej przeszłości kolonialnej, np. Mozambik (dawna kolonia portugalska) i Rwandę (dawna kolonia niemiecka, potem belgijska).'
+      Łączą je organizacje: **Wspólnota Narodów** (Commonwealth), **Frankofonia**, **Wspólnota Państw Języka Portugalskiego**.
 
   - id: geo-polit-017
     type: mcq
@@ -373,14 +364,14 @@ items:
     cke: VII.1R
     info: geo-polit-058
     difficulty: 2
-    question: Do którego państwa europejskiego, swojej dawnej metropolii, emigrowało wielu mieszkańców Surinamu?
+    question: 'Surinam był kolonią holenderską, a jego językiem urzędowym jest niderlandzki. Dokąd najprawdopodobniej kierowała się większość emigrantów z Surinamu do Europy?'
     options:
-      - do Holandii
-      - do Portugalii
-      - do Francji
-      - do Belgii
+      - do Holandii, z którą łączą go język i więzi z czasów kolonialnych
+      - do Portugalii, bo portugalski jest językiem urzędowym Surinamu
+      - do Francji, bo Surinam jest jej terytorium zależnym
+      - do Belgii, bo niderlandzki jest tam jedynym językiem urzędowym
     answer: 0
-    explanation: 'Surinam był kolonią holenderską, dlatego jego mieszkańcy migrowali głównie do Holandii. Portugalia, Francja i Belgia przyjmowały migrantów ze swoich dawnych kolonii.'
+    explanation: 'Migranci z dawnych kolonii wybierają zwykle dawną metropolię: znają jej język, mają tam rodziny i łatwiej im się zaaklimatyzować. Surinam jest niepodległy, a w Belgii obok niderlandzkiego urzędowe są francuski i niemiecki.'
 
   - id: geo-polit-018
     type: card
@@ -437,10 +428,10 @@ items:
     difficulty: 2
     title: NATO, OPEC, WTO i OECD
     body: |-
-      - **NATO** (1949, siedziba w Brukseli): sojusz obronny, Polska należy od 1999 r.
-      - **OPEC** (1960, siedziba w Wiedniu): organizacja państw eksportujących ropę naftową.
-      - **WTO** (Światowa Organizacja Handlu, Genewa): ustala zasady handlu międzynarodowego i rozstrzyga spory handlowe.
-      - **OECD** (Paryż): państwa wysoko rozwinięte, Polska należy od 1996 r.
+      - **NATO**: sojusz obronny, Polska należy od 1999 r.
+      - **OPEC**: organizacja państw eksportujących ropę naftową.
+      - **WTO** (Światowa Organizacja Handlu): ustala zasady handlu międzynarodowego i rozstrzyga spory handlowe.
+      - **OECD**: państwa wysoko rozwinięte, w tym Polska.
 
   - id: geo-polit-062
     type: pairs
@@ -481,14 +472,14 @@ items:
     cke: VII.2R
     info: geo-polit-021
     difficulty: 2
-    question: Które państwo jest największym beneficjentem polityki spójności UE w kolejnych budżetach od 2007 r.?
+    question: 'Polska jest największym beneficjentem polityki spójności UE w kolejnych budżetach od 2007 r. Co najlepiej to wyjaśnia?'
     options:
-      - Polska
-      - Hiszpania
-      - Rumunia
-      - Grecja
+      - Polska ma dużo ludności, a większość jej regionów ma PKB na mieszkańca wyraźnie niższy od średniej UE
+      - Polska ma najwyższy w UE PKB na mieszkańca
+      - Polska należy do strefy euro
+      - Polska wpłaca do budżetu UE najwyższą składkę
     answer: 0
-    explanation: 'Polska otrzymuje najwięcej środków polityki spójności, m.in. na drogi, koleje i ochronę środowiska. Hiszpania, Rumunia i Grecja też są dużymi beneficjentami, ale dostają mniej.'
+    explanation: 'Środki polityki spójności trafiają głównie do regionów słabiej rozwiniętych, by wyrównywać różnice. Duży kraj z wieloma takimi regionami otrzymuje więc łącznie najwięcej. Polska nie należy do strefy euro, a największe składki wpłacają najbogatsze państwa.'
 
   - id: geo-polit-023
     type: card
@@ -518,7 +509,7 @@ items:
     title: Skutki konfliktów zbrojnych
     body: |-
       - zmiany granic (np. powstanie Sudanu Południowego),
-      - fale uchodźców: z Syrii w latach 2010. najwięcej trafiło do Turcji, wielu także do Libanu, Jordanii i Europy,
+      - fale uchodźców: z Syrii w latach 2010. głównie do państw sąsiednich (Turcja, Liban, Jordania), część do Europy,
       - zniszczenie gospodarki i infrastruktury,
       - zmiany struktury ludności: zgony młodych mężczyzn, ucieczka wykształconych,
       - niszczenie i skażenie środowiska (np. pożary szybów naftowych w Kuwejcie w 1991 r.).
@@ -528,14 +519,14 @@ items:
     cke: VII.3R
     info: geo-polit-064
     difficulty: 2
-    question: Które państwo przyjęło w latach 2010. najwięcej uchodźców z ogarniętej wojną Syrii?
+    question: 'Liczba uchodźców z Syrii przyjętych przez wybrane państwa (ok. 2020 r., w mln): Turcja 3,6; Liban 0,9; Jordania 0,7; Niemcy 0,6. Który wniosek wynika z tych danych?'
     options:
-      - Turcja
-      - Niemcy
-      - Jordania
-      - Liban
+      - Większość uchodźców schroniła się w państwach sąsiadujących z Syrią
+      - Niemcy przyjęły więcej uchodźców niż Liban i Jordania razem
+      - Najwięcej uchodźców trafiło do Europy Zachodniej
+      - Liban przyjął więcej uchodźców niż Turcja
     answer: 0
-    explanation: 'Najwięcej Syryjczyków schroniło się w sąsiedniej Turcji. Liban i Jordania przyjęły ich mniej, choć w stosunku do własnej ludności bardzo dużo, a Niemcy były głównym celem w Europie.'
+    explanation: 'Turcja, Liban i Jordania razem przyjęły ok. 5,2 mln osób, a Niemcy ok. 0,6 mln. Uchodźcy uciekają najczęściej do najbliższych bezpiecznych państw, bo droga jest krótsza i tańsza.'
 
   - id: geo-polit-065
     type: card
@@ -550,14 +541,14 @@ items:
     cke: VII.3R
     info: geo-polit-065
     difficulty: 3
-    question: 'Budowa Wielkiej Tamy Odrodzenia na Nilu Błękitnym jest źródłem sporu o wodę przede wszystkim między:'
+    question: 'Etiopia zbudowała w górnym biegu Nilu Błękitnego Wielką Tamę Odrodzenia. Dlaczego budowa wywołała spór z Egiptem?'
     options:
-      - Etiopią a Egiptem
-      - Ugandą a Kenią
-      - Sudanem Południowym a Sudanem
-      - Egiptem a Libią
+      - Egipt leży w dolnym biegu Nilu, jest niemal całkowicie zależny od jego wód i obawia się zmniejszenia przepływu
+      - Zbiornik zaporowy zalał część terytorium Egiptu
+      - Tama zablokowała Egiptowi żeglugę na Morzu Czerwonym
+      - Egipt chciał zbudować tę tamę na swoim terytorium
     answer: 0
-    explanation: 'Zapora powstała w Etiopii, w górnym biegu Nilu Błękitnego. Egipt (i Sudan), położony w dolnym biegu Nilu i niemal całkowicie zależny od jego wód, obawia się zmniejszenia przepływu.'
+    explanation: 'To typowy konflikt o wodę między państwem w górnym biegu rzeki, które może regulować przepływ, a państwem w dolnym biegu. Egipt leży na obszarze pustynnym, więc Nil jest dla niego głównym źródłem wody.'
 
   - id: geo-polit-066
     type: card
@@ -572,9 +563,9 @@ items:
     cke: VII.3R
     info: geo-polit-066
     difficulty: 2
-    statement: Sprzedaż tzw. krwawych diamentów finansowała wojny domowe m.in. w Sierra Leone i Angoli.
+    statement: 'Kontrola nad złożami cennych surowców, np. diamentów, może przedłużać wojny domowe, bo daje ugrupowaniom zbrojnym pieniądze na broń.'
     answer: true
-    explanation: 'Kontrola nad złożami diamentów dawała ugrupowaniom zbrojnym pieniądze na broń. Odpowiedzią był system certyfikacji pochodzenia diamentów (proces z Kimberley).'
+    explanation: 'Tak było np. w Sierra Leone i Angoli (tzw. krwawe diamenty). Dlatego wprowadzono certyfikację pochodzenia diamentów (proces z Kimberley).'
 
   - id: geo-polit-026
     type: card
@@ -752,15 +743,6 @@ items:
       - wejście Polski do NATO
       - wejście Polski do Unii Europejskiej
     explanation: 'Kolejno: listopad 1989, październik 1990, grudzień 1991, 1 stycznia 1993, 1999, 1 maja 2004.'
-
-  - id: geo-polit-033
-    type: tf
-    cke: XX.2R
-    info: geo-polit-074
-    difficulty: 2
-    statement: Układ Warszawski i Rada Wzajemnej Pomocy Gospodarczej (RWPG) zostały rozwiązane w 1991 r.
-    answer: true
-    explanation: 'Obie organizacje bloku wschodniego rozwiązano w 1991 r., co otworzyło państwom regionu drogę do współpracy z NATO i Wspólnotami Europejskimi.'
 
   - id: geo-polit-034
     type: card

@@ -299,10 +299,12 @@ items:
     difficulty: 1
     title: Rola głównych składników pokarmowych
     body: |-
-      - **Węglowodany**: główne i najszybciej dostępne źródło energii (ok. 17 kJ, czyli ok. 4 kcal z 1 g).
-      - **Tłuszcze**: najbardziej skoncentrowane źródło energii (ok. 38 kJ, czyli ok. 9 kcal z 1 g), materiał zapasowy, izolacja cieplna, rozpuszczalnik witamin A, D, E, K.
-      - **Białka**: przede wszystkim materiał budulcowy, a także enzymy, hormony, przeciwciała; w mniejszym stopniu źródło energii (ok. 17 kJ z 1 g).
+      - **Węglowodany**: główne i najszybciej dostępne źródło energii.
+      - **Tłuszcze**: najbardziej skoncentrowane źródło energii (z 1 g ponad dwa razy więcej energii niż z 1 g węglowodanów lub białek), materiał zapasowy, izolacja cieplna, rozpuszczalnik witamin A, D, E, K.
+      - **Białka**: przede wszystkim materiał budulcowy, a także enzymy, hormony, przeciwciała; w mniejszym stopniu źródło energii.
       - **Woda i sole mineralne** nie dostarczają energii, ale są niezbędne: woda to środowisko reakcji i transportu, sole budują np. kości i regulują procesy życiowe.
+
+      Wartości energetyczne składników (w kJ lub kcal na 1 g) są na maturze podawane w zadaniu.
 
   - id: bio-odz-027
     type: mcq
@@ -316,7 +318,7 @@ items:
       - białka
       - woda
     answer: 0
-    explanation: 'Z 1 g tłuszczu organizm uzyskuje ok. 38 kJ, ponad dwa razy więcej niż z 1 g węglowodanów lub białek (ok. 17 kJ). Woda nie dostarcza energii.'
+    explanation: 'Z 1 g tłuszczu organizm uzyskuje ponad dwa razy więcej energii niż z 1 g węglowodanów lub białek. Woda nie dostarcza energii.'
 
   - id: bio-odz-028
     type: tf
@@ -384,7 +386,7 @@ items:
     cke: XI.2.1.c
     info: bio-odz-030
     difficulty: 2
-    text: 'Białka zbóż są ubogie w [[lizynę|lizyne|lizyna]], dlatego warto łączyć je w diecie z roślinami [[strączkowymi|straczkowymi]].'
+    text: 'Białka zbóż są ubogie w lizynę, a białka roślin strączkowych zawierają jej dużo. Łącząc te produkty w diecie, uzupełnia się braki aminokwasów [[egzogennych|egzogenne]] i uzyskuje skład zbliżony do białka [[pełnowartościowego|pelnowartosciowego]].'
 
   - id: bio-odz-035
     type: card
@@ -396,7 +398,7 @@ items:
 
       Źródła: oleje roślinne (np. rzepakowy, lniany, słonecznikowy), orzechy, nasiona, tłuste ryby morskie (kwasy omega-3).
 
-      Znaczenie: są składnikami fosfolipidów błon komórkowych (ważne m.in. dla mózgu i siatkówki) i substratami do wytwarzania **eikozanoidów** (np. prostaglandyn), cząsteczek sygnałowych regulujących m.in. stan zapalny.
+      Znaczenie: są składnikami fosfolipidów błon komórkowych (ważne m.in. dla mózgu i siatkówki) i substratami do wytwarzania cząsteczek sygnałowych regulujących m.in. stan zapalny.
 
   - id: bio-odz-036
     type: mcq
@@ -420,13 +422,6 @@ items:
     statement: Organizm człowieka wytwarza NNKT z glukozy, więc ich brak w diecie nie jest groźny.
     answer: false
     explanation: 'NNKT są niezbędne właśnie dlatego, że organizm nie potrafi ich wytworzyć; muszą pochodzić z pożywienia.'
-
-  - id: bio-odz-038
-    type: cloze
-    cke: XI.2.1.c
-    info: bio-odz-035
-    difficulty: 2
-    text: 'NNKT są składnikami fosfolipidów błon komórkowych oraz substratami do wytwarzania [[eikozanoidów|eikozanoidow|eikozanoidy]], np. prostaglandyn.'
 
   - id: bio-odz-039
     type: card
@@ -1152,7 +1147,7 @@ items:
     cke: XI.2.1.f
     info: bio-odz-100
     difficulty: 2
-    text: 'Lipaza trzustkowa hydrolizuje triacyloglicerole do kwasów tłuszczowych i [[monoacylogliceroli]].'
+    text: 'Tłuszcze najpierw [[emulguje]] żółć, a potem lipaza [[trzustkowa]] hydrolizuje je do kwasów tłuszczowych i monoacylogliceroli.'
 
   - id: bio-odz-104
     type: card
@@ -1465,18 +1460,21 @@ items:
       - **grelina**, hormon wydzielany głównie przez pusty żołądek, pobudza łaknienie,
       - **leptyna**, hormon tkanki tłuszczowej, hamuje łaknienie (informuje o zapasach tłuszczu).
 
-      Na apetyt wpływają też nawyki, emocje, stres oraz widok i zapach jedzenia.
+      Na apetyt wpływają też nawyki, emocje, stres oraz widok i zapach jedzenia. Działanie hormonów takich jak grelina i leptyna jest na maturze opisywane w treści zadania.
 
   - id: bio-odz-132
-    type: pairs
+    type: mcq
     cke: XI.2.1.j
     info: bio-odz-131
     difficulty: 2
-    prompt: Dopasuj element regulacji przyjmowania pokarmu do jego opisu.
-    pairs:
-      - [grelina, hormon z żołądka pobudzający łaknienie]
-      - [leptyna, hormon tkanki tłuszczowej hamujący łaknienie]
-      - [podwzgórze, miejsce ośrodków głodu i sytości]
+    question: 'Grelina to hormon wydzielany głównie przez pusty żołądek; pobudza ośrodek głodu. Jak zmienia się jej wydzielanie po obfitym posiłku i jaki ma to skutek?'
+    options:
+      - maleje, więc ośrodek głodu jest słabiej pobudzany i łaknienie słabnie
+      - rośnie, więc łaknienie się nasila
+      - maleje, więc łaknienie się nasila
+      - nie zmienia się, bo grelina działa niezależnie od wypełnienia żołądka
+    answer: 0
+    explanation: 'Grelina powstaje głównie w pustym żołądku. Po posiłku żołądek jest wypełniony, wydzielanie greliny spada, a ośrodek głodu w podwzgórzu jest słabiej pobudzany.'
 
   - id: bio-odz-133
     type: tf
@@ -1502,7 +1500,7 @@ items:
     difficulty: 1
     title: 'Zasady zdrowego żywienia: Talerz Zdrowego Żywienia'
     body: |-
-      Aktualne polskie zalecenia dla dorosłych to **Talerz Zdrowego Żywienia** (2020), opracowany w Narodowym Instytucie Zdrowia Publicznego PZH (Państwowym Instytucie Badawczym) i upowszechniany przez Narodowe Centrum Edukacji Żywieniowej. Zastąpił wcześniejszą piramidę żywienia dla dorosłych. Proporcje na talerzu:
+      Aktualne polskie zalecenia dla dorosłych przedstawia **Talerz Zdrowego Żywienia**, który zastąpił wcześniejszą piramidę żywienia. Proporcje na talerzu (na maturze grafika z zaleceniami jest zwykle podana, ważne jest rozumienie zasad):
       - **połowa**: warzywa i owoce, z przewagą warzyw,
       - **ćwierć**: produkty zbożowe, przede wszystkim pełnoziarniste,
       - **ćwierć**: produkty białkowe: ryby, jaja, nasiona roślin strączkowych, nabiał, orzechy, w mniejszych ilościach chude mięso.
@@ -1514,23 +1512,23 @@ items:
     cke: XI.2.1.k
     info: bio-odz-135
     difficulty: 1
-    statement: Według Talerza Zdrowego Żywienia produkty zbożowe powinny zajmować połowę talerza.
-    answer: false
-    explanation: 'Połowę talerza zajmują warzywa i owoce, z przewagą warzyw. Produkty zbożowe, najlepiej pełnoziarniste, to ćwierć talerza.'
+    statement: W racjonalnym żywieniu produkty zbożowe powinny być przede wszystkim pełnoziarniste, a nie z oczyszczonej mąki.
+    answer: true
+    explanation: 'Produkty pełnoziarniste zawierają więcej błonnika, witamin z grupy B i składników mineralnych niż produkty z mąki oczyszczonej.'
 
   - id: bio-odz-137
     type: mcq
     cke: XI.2.1.k
     info: bio-odz-135
     difficulty: 1
-    question: Jaką część talerza powinny zajmować warzywa i owoce według Talerza Zdrowego Żywienia?
+    question: 'Według Talerza Zdrowego Żywienia połowę talerza powinny zajmować warzywa i owoce (z przewagą warzyw), ćwierć produkty zbożowe pełnoziarniste, a ćwierć produkty białkowe. Który obiad najlepiej spełnia te zalecenia?'
     options:
-      - połowę, z przewagą warzyw
-      - połowę, z przewagą owoców
-      - ćwierć, z przewagą warzyw
-      - trzy czwarte, z przewagą owoców
+      - duża porcja surówki i warzyw gotowanych, kasza gryczana, pieczona ryba
+      - duża porcja białego makaronu z sosem śmietanowym i boczkiem
+      - dwa kotlety schabowe smażone w panierce, ziemniaki, mała porcja ogórków
+      - naleśniki z dżemem i słodzony sok owocowy
     answer: 0
-    explanation: 'Warzywa i owoce mają zajmować połowę talerza, a warzyw powinno być więcej niż owoców.'
+    explanation: 'Warzywa zajmują tu największą część posiłku, kasza gryczana to produkt pełnoziarnisty, a ryba to zalecane źródło białka. Pozostałe obiady mają za mało warzyw, a za dużo tłuszczu zwierzęcego, przetworzonego mięsa lub cukru.'
 
   - id: bio-odz-138
     type: tf
@@ -1549,21 +1547,7 @@ items:
     body: |-
       Energia z pożywienia powinna równoważyć jej wydatek: nadwyżka odkłada się głównie jako tłuszcz, niedobór prowadzi do chudnięcia. Zapotrzebowanie energetyczne zależy od wieku, płci, masy ciała, aktywności fizycznej i stanu fizjologicznego (np. wzrost, ciąża).
 
-      Zalecenia żywieniowe uzupełniają codzienna aktywność fizyczna i utrzymywanie prawidłowej masy ciała. WHO zaleca spożycie soli poniżej 5 g dziennie.
-
-  - id: bio-odz-140
-    type: mcq
-    cke: XI.2.1.k
-    info: bio-odz-135
-    difficulty: 1
-    question: Które produkty, obok produktów zbożowych, powinny zajmować ćwierć talerza według Talerza Zdrowego Żywienia?
-    options:
-      - produkty białkowe, np. ryby, jaja, nasiona roślin strączkowych, nabiał
-      - owoce
-      - tłuszcze roślinne
-      - przetworzone mięso i wędliny
-    answer: 0
-    explanation: 'Ćwierć talerza to produkty białkowe. Owoce należą do połowy talerza razem z warzywami, tłuszcze roślinne są tylko niewielkim uzupełnieniem, a przetworzone mięso należy ograniczać.'
+      Zalecenia żywieniowe uzupełniają codzienna aktywność fizyczna i utrzymywanie prawidłowej masy ciała.
 
   - id: bio-odz-141
     type: tf
@@ -1573,13 +1557,6 @@ items:
     statement: Zapotrzebowanie energetyczne człowieka nie zależy od jego aktywności fizycznej.
     answer: false
     explanation: 'Zapotrzebowanie zależy m.in. od aktywności fizycznej, wieku, płci, masy ciała i stanu fizjologicznego.'
-
-  - id: bio-odz-142
-    type: cloze
-    cke: XI.2.1.k
-    info: bio-odz-139
-    difficulty: 1
-    text: 'WHO zaleca spożywanie mniej niż [[5]] g soli dziennie.'
 
   - id: bio-odz-143
     type: card
@@ -1653,7 +1630,7 @@ items:
     difficulty: 1
     title: Otyłość i jej przyczyny
     body: |-
-      **Otyłość** to nadmierne nagromadzenie tkanki tłuszczowej. U dorosłych ocenia się ją wskaźnikiem **BMI**: masa ciała w kilogramach podzielona przez kwadrat wzrostu w metrach. Wg WHO: BMI 25 i więcej to nadwaga, 30 i więcej otyłość (wartości prawidłowe: 18,5–24,9).
+      **Otyłość** to nadmierne nagromadzenie tkanki tłuszczowej. U dorosłych ocenia się ją wskaźnikiem **BMI**: masa ciała w kilogramach podzielona przez kwadrat wzrostu w metrach. Wg WHO: BMI 25 i więcej to nadwaga, 30 i więcej otyłość (wartości prawidłowe: 18,5–24,9). Na maturze progi BMI są podawane w zadaniu; trzeba umieć obliczyć wskaźnik i go zinterpretować.
 
       Główna przyczyna to dodatni bilans energetyczny: nadmiar kalorycznego, przetworzonego jedzenia (cukry, tłuszcze, słodkie napoje) przy małej aktywności fizycznej. Sprzyjają jej też skłonności genetyczne, niektóre choroby hormonalne (np. niedoczynność tarczycy), niektóre leki, stres i zbyt krótki sen.
 
@@ -1662,14 +1639,14 @@ items:
     cke: XI.2.1.m
     info: bio-odz-149
     difficulty: 1
-    question: Dorosły ma BMI równe 32. Wg kryteriów WHO oznacza to
+    question: 'Wg WHO BMI 18,5–24,9 to masa prawidłowa, 25–29,9 nadwaga, a 30 i więcej otyłość. Dorosły waży 98 kg i ma 1,75 m wzrostu. Jak należy ocenić jego masę ciała?'
     options:
       - otyłość
-      - nadwagę
-      - prawidłową masę ciała
-      - niedowagę
+      - nadwaga
+      - prawidłowa masa ciała
+      - niedowaga
     answer: 0
-    explanation: 'BMI 30 i więcej oznacza otyłość; nadwaga to BMI od 25 do poniżej 30.'
+    explanation: 'BMI = masa w kg podzielona przez kwadrat wzrostu w metrach: 98 : (1,75 · 1,75) = 98 : 3,0625 ≈ 32, czyli więcej niż 30, a więc otyłość.'
 
   - id: bio-odz-151
     type: tf

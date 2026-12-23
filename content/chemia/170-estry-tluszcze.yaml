@@ -61,30 +61,21 @@ items:
 
       $\mathrm{CH_3COOH + C_2H_5OH \rightleftarrows CH_3COOC_2H_5 + H_2O}$
 
-      Z kwasem karboksylowym woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu wodoru grupy hydroksylowej alkoholu. Dowiedziono tego, stosując alkohol znakowany izotopem $\mathrm{^{18}O}$: znakowany tlen znajduje się potem w estrze, a nie w wodzie.
+      Z kwasem karboksylowym woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu wodoru grupy hydroksylowej alkoholu. Dowiedziono tego, stosując alkohol znakowany izotopem $\mathrm{^{18}O}$: znakowany tlen znajduje się potem w estrze, a nie w wodzie. Na maturze taki szczegół przebiegu reakcji jest podawany w treści zadania.
 
   - id: chem-ester-006
     type: mcq
     cke: XVII.2
     info: chem-ester-005
     difficulty: 2
-    question: 'Kwas etanowy poddano estryfikacji etanolem, w którego grupie hydroksylowej był izotop $\mathrm{^{18}O}$. Gdzie znajdzie się znakowany tlen?'
+    question: 'W estryfikacji kwasem karboksylowym woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu wodoru grupy hydroksylowej alkoholu. Kwas etanowy, w którego grupie karboksylowej oba atomy tlenu to izotop $\mathrm{^{18}O}$, poddano estryfikacji zwykłym etanolem. Gdzie znajdą się atomy $\mathrm{^{18}O}$?'
     options:
-      - w cząsteczkach estru
-      - w cząsteczkach wody
-      - po połowie w estrze i w wodzie
-      - w cząsteczkach kwasu siarkowego(VI)
+      - jeden w estrze (w grupie $\mathrm{C{=}O}$), drugi w cząsteczce wody
+      - oba w cząsteczce estru
+      - oba w cząsteczkach wody
+      - jeden w estrze (w wiązaniu $\mathrm{C{-}O{-}C}$), drugi w etanolu
     answer: 0
-    explanation: 'Woda powstaje z grupy $\mathrm{{-}OH}$ kwasu i atomu H alkoholu, więc atom tlenu alkoholu zostaje w estrze jako tlen wiązania estrowego.'
-
-  - id: chem-ester-007
-    type: tf
-    cke: XVII.2
-    info: chem-ester-005
-    difficulty: 2
-    statement: 'W estryfikacji kwasem karboksylowym cząsteczka wody powstaje z grupy hydroksylowej alkoholu i atomu wodoru grupy karboksylowej.'
-    answer: false
-    explanation: 'Jest odwrotnie: odłącza się grupa $\mathrm{{-}OH}$ kwasu i atom wodoru grupy hydroksylowej alkoholu (potwierdza to doświadczenie z tlenem $\mathrm{^{18}O}$ w alkoholu).'
+    explanation: 'Kwas traci całą grupę $\mathrm{{-}OH}$ (z jednym atomem $\mathrm{^{18}O}$), która z atomem H alkoholu tworzy wodę. Drugi atom $\mathrm{^{18}O}$ zostaje w grupie karbonylowej estru, a tlen wiązania $\mathrm{C{-}O{-}C}$ pochodzi z etanolu.'
 
   - id: chem-ester-008
     type: flashcard
@@ -294,19 +285,19 @@ items:
       - oleinowy $\mathrm{C_{17}H_{33}COOH}$: jedno wiązanie podwójne $\mathrm{C{=}C}$,
       - linolowy $\mathrm{C_{17}H_{31}COOH}$: dwa wiązania podwójne.
 
-      W jednej cząsteczce tłuszczu mogą być reszty różnych kwasów.
+      W jednej cząsteczce tłuszczu mogą być reszty różnych kwasów. Ze wzoru kwasu odczytasz liczbę wiązań $\mathrm{C{=}C}$: kwas nasycony ma wzór $\mathrm{C_nH_{2n+1}COOH}$, a każde wiązanie podwójne to o 2 atomy wodoru mniej.
 
   - id: chem-ester-026
     type: pairs
     cke: XVII.5
     info: chem-ester-025
     difficulty: 2
-    prompt: Dopasuj kwas tłuszczowy do jego wzoru.
+    prompt: Dopasuj wzór kwasu tłuszczowego do liczby wiązań C=C w jego cząsteczce.
     pairs:
-      - ['kwas palmitynowy', '$\mathrm{C_{15}H_{31}COOH}$']
-      - ['kwas stearynowy', '$\mathrm{C_{17}H_{35}COOH}$']
-      - ['kwas oleinowy', '$\mathrm{C_{17}H_{33}COOH}$']
-      - ['kwas linolowy', '$\mathrm{C_{17}H_{31}COOH}$']
+      - ['$\mathrm{C_{17}H_{35}COOH}$', 'kwas nasycony (brak wiązań C=C)']
+      - ['$\mathrm{C_{17}H_{33}COOH}$', 'jedno wiązanie C=C']
+      - ['$\mathrm{C_{17}H_{31}COOH}$', 'dwa wiązania C=C']
+      - ['$\mathrm{C_{17}H_{29}COOH}$', 'trzy wiązania C=C']
 
   - id: chem-ester-027
     type: tf
@@ -366,7 +357,7 @@ items:
     difficulty: 2
     title: Utwardzanie tłuszczów
     body: |-
-      **Utwardzanie** to uwodornienie olejów: wodór przyłącza się do wiązań $\mathrm{C{=}C}$ reszt kwasów nienasyconych w obecności katalizatora niklowego, w podwyższonej temperaturze i pod zwiększonym ciśnieniem. Reszty kwasów nienasyconych przechodzą w nasycone, a ciekły olej w tłuszcz stały (tak produkuje się np. margaryny).
+      **Utwardzanie** to uwodornienie olejów: wodór przyłącza się do wiązań $\mathrm{C{=}C}$ reszt kwasów nienasyconych w obecności katalizatora (np. niklu). Reszty kwasów nienasyconych przechodzą w nasycone, a ciekły olej w tłuszcz stały (tak produkuje się np. margaryny).
 
       Przykład: trioleinian glicerolu przyłącza 3 cząsteczki $\mathrm{H_2}$ i przechodzi w tristearynian glicerolu.
 
@@ -375,7 +366,7 @@ items:
     cke: XVII.9
     info: chem-ester-032
     difficulty: 2
-    text: "Utwardzanie olejów polega na przyłączaniu [[wodoru]] do wiązań podwójnych w obecności katalizatora [[niklowego|niklu|Ni]]; z trioleinianu glicerolu powstaje [[tristearynian glicerolu|tristearynian]]."
+    text: "Utwardzanie olejów polega na przyłączaniu [[wodoru]] do wiązań podwójnych $\\mathrm{C{=}C}$; z trioleinianu glicerolu (reszty $\\mathrm{C_{17}H_{33}COO{-}}$) powstaje tłuszcz o resztach $\\mathrm{C_{17}H_{35}COO{-}}$, czyli [[tristearynian glicerolu|tristearynian]]."
 
   - id: chem-ester-034
     type: tf
@@ -396,7 +387,7 @@ items:
 
       $\mathrm{(C_{17}H_{35}COO)_3C_3H_5 + 3NaOH \rightarrow C_3H_5(OH)_3 + 3C_{17}H_{35}COONa}$
 
-      Mydła sodowe są stałe (mydła twarde), a potasowe miękkie lub ciekłe (mydła maziste). W hydrolizie kwasowej tłuszczu zamiast soli powstają wolne kwasy tłuszczowe i glicerol.
+      W hydrolizie kwasowej tłuszczu zamiast soli powstają wolne kwasy tłuszczowe i glicerol.
 
   - id: chem-ester-036
     type: mcq
@@ -411,15 +402,6 @@ items:
       - 'glicerolan sodu i kwas stearynowy'
     answer: 0
     explanation: 'Zasadowa hydroliza (zmydlanie) tłuszczu daje glicerol i sól sodową kwasu tłuszczowego, czyli mydło. Wolny kwas stearynowy powstałby w hydrolizie kwasowej.'
-
-  - id: chem-ester-037
-    type: tf
-    cke: XVII.4
-    info: chem-ester-035
-    difficulty: 1
-    statement: 'Mydła potasowe są stałe, a mydła sodowe ciekłe lub maziste.'
-    answer: false
-    explanation: 'Jest odwrotnie: mydła sodowe są stałe (twarde), a potasowe miękkie lub ciekłe.'
 
   - id: chem-ester-038
     type: cloze
@@ -451,15 +433,6 @@ items:
       - 'między cząsteczkami estru występują wiązania jonowe'
     answer: 0
     explanation: 'Izomery mają tę samą masę molową. Cząsteczki kwasu łączą się wiązaniami wodorowymi dzięki grupie $\mathrm{{-}COOH}$, a cząsteczki estru nie mają grupy $\mathrm{{-}OH}$, więc oddziałują słabiej.'
-
-  - id: chem-ester-041
-    type: tf
-    cke: XVII.9
-    info: chem-ester-039
-    difficulty: 1
-    statement: 'Estry o małych cząsteczkach są lotnymi cieczami o owocowym zapachu i są stosowane jako rozpuszczalniki.'
-    answer: true
-    explanation: 'Takie estry (np. octan etylu) są lotne, pachną owocowo i dobrze rozpuszczają wiele substancji organicznych.'
 
   - id: chem-ester-042
     type: card

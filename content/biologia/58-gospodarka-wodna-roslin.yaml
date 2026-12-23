@@ -624,39 +624,31 @@ items:
     difficulty: 3
     title: Objawy niedoboru makroelementów
     body: |-
-      - **azot**: równomierne żółknięcie (chloroza) liści, zahamowanie wzrostu,
-      - **magnez**: chloroza między nerwami liści (nerwy pozostają zielone),
-      - **potas**: żółknięcie i brązowienie (zamieranie) brzegów liści,
-      - **fosfor**: zahamowany wzrost, ciemnozielone liście, często z czerwonofioletowym przebarwieniem (antocyjany).
+      Objawy niedoboru wynikają z roli pierwiastka:
+      - **azot** i **magnez** są potrzebne do syntezy chlorofilu, więc ich niedobór powoduje żółknięcie liści (chlorozę); brak azotu hamuje też wzrost, bo ogranicza syntezę białek i kwasów nukleinowych,
+      - **fosfor** jest składnikiem ATP i kwasów nukleinowych, więc jego niedobór hamuje wzrost.
 
-      Azot, fosfor, potas i magnez są w roślinie ruchliwe: przy ich niedoborze roślina przemieszcza je ze starszych liści do młodszych. Dlatego objawy pojawiają się najpierw na **starszych** (dolnych) liściach.
+      Pierwiastki ruchliwe roślina przy niedoborze przemieszcza ze starszych liści do młodszych, dlatego objawy pojawiają się najpierw na **starszych** liściach. Na maturze szczegółowy opis objawów niedoboru i informacja o ruchliwości pierwiastka są podawane w zadaniu.
 
   - id: bio-rwod-056
     type: mcq
     cke: IX.3.7
     info: bio-rwod-055
     difficulty: 3
-    question: Na starszych liściach rośliny pojawiło się żółknięcie między nerwami, a same nerwy pozostały zielone. Niedobór którego pierwiastka najpewniej to spowodował?
+    question: Roślinę uprawiano na pożywce pozbawionej magnezu. Po kilku tygodniach jej liście pożółkły. Jak wyjaśnić ten objaw?
     options:
-      - Magnezu
-      - Azotu
-      - Potasu
-      - Fosforu
+      - Magnez jest atomem centralnym chlorofilu, więc bez niego roślina wytwarza za mało chlorofilu
+      - Magnez jest składnikiem karotenoidów, które nadają liściom zieloną barwę
+      - Bez magnezu nie zamykają się aparaty szparkowe i liście tracą wodę
+      - Magnez wchodzi w skład cysteiny i metioniny, z których powstaje chlorofil
     answer: 0
-    explanation: Chloroza międzynerwowa to typowy objaw niedoboru magnezu. Przy niedoborze azotu liście żółkną równomiernie, przy niedoborze potasu zamierają brzegi liści, a niedobór fosforu daje ciemnozielone liście z czerwonofioletowym przebarwieniem.
+    explanation: Magnez jest atomem centralnym cząsteczki chlorofilu. Przy jego niedoborze synteza chlorofilu jest ograniczona, a w liściach widać żółte barwniki, np. karotenoidy. Turgor komórek szparkowych reguluje potas, a cysteina i metionina zawierają siarkę.
 
   - id: bio-rwod-057
     type: tf
     cke: IX.3.7
     info: bio-rwod-055
     difficulty: 2
-    statement: Objawy niedoboru azotu pojawiają się najpierw na najmłodszych liściach rośliny.
+    statement: 'Azot jest w roślinie pierwiastkiem ruchliwym: przy jego niedoborze roślina przemieszcza go ze starszych liści do młodszych. Wynika z tego, że objawy niedoboru azotu pojawiają się najpierw na najmłodszych liściach.'
     answer: false
     explanation: 'Azot jest ruchliwy: roślina przemieszcza go ze starszych liści do młodszych, więc objawy niedoboru widać najpierw na liściach starszych.'
-
-  - id: bio-rwod-058
-    type: cloze
-    cke: IX.3.7
-    info: bio-rwod-055
-    difficulty: 2
-    text: 'Zahamowany wzrost i ciemnozielone liście z czerwonofioletowym przebarwieniem wskazują na niedobór [[fosforu|fosfor]].'

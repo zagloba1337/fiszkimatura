@@ -615,9 +615,11 @@ items:
     difficulty: 2
     title: Wymiana gazowa w płucach i tkankach
     body: |-
-      Tlen i CO₂ dyfundują zgodnie z różnicą ciśnień parcjalnych (wartości przybliżone, w mm Hg):
-      - **w płucach** (wymiana zewnętrzna): powietrze pęcherzykowe ma pO₂ ok. 100 i pCO₂ ok. 40, a napływająca krew odtlenowana pO₂ ok. 40 i pCO₂ ok. 45; tlen przechodzi do krwi, CO₂ do pęcherzyków,
-      - **w tkankach** (wymiana wewnętrzna): krew natlenowana ma pO₂ ok. 100, a w komórkach, które zużywają tlen i wytwarzają CO₂, pO₂ wynosi ok. 40 lub mniej, a pCO₂ 45 i więcej; tlen przechodzi do komórek, CO₂ do krwi.
+      Tlen i CO₂ dyfundują zgodnie z różnicą ciśnień parcjalnych:
+      - **w płucach** (wymiana zewnętrzna): w powietrzu pęcherzykowym pO₂ jest wyższe, a pCO₂ niższe niż w napływającej krwi odtlenowanej; tlen przechodzi do krwi, CO₂ do pęcherzyków,
+      - **w tkankach** (wymiana wewnętrzna): komórki zużywają tlen i wytwarzają CO₂, więc pO₂ jest w nich niższe, a pCO₂ wyższe niż w napływającej krwi natlenowanej; tlen przechodzi do komórek, CO₂ do krwi.
+
+      Konkretne wartości ciśnień parcjalnych są na maturze podawane w zadaniu (np. w tabeli); trzeba umieć z nich wywnioskować kierunek dyfuzji.
 
   - id: bio-odd-058
     type: tf
@@ -640,7 +642,7 @@ items:
       - Z krwi do pęcherzyków dzięki transportowi aktywnemu
       - Z pęcherzyków do krwi dzięki transportowi aktywnemu
     answer: 0
-    explanation: 'Krew odtlenowana ma pCO₂ ok. 45 mm Hg, a powietrze pęcherzykowe ok. 40 mm Hg, więc CO₂ dyfunduje do pęcherzyków. Wymiana gazowa to dyfuzja, a nie transport aktywny.'
+    explanation: 'Krew odtlenowana niesie CO₂ z tkanek, więc ma wyższe pCO₂ niż powietrze pęcherzykowe i CO₂ dyfunduje do pęcherzyków. Wymiana gazowa to dyfuzja, a nie transport aktywny.'
 
   - id: bio-odd-060
     type: cloze
@@ -813,7 +815,7 @@ items:
     body: |-
       **Tlenek węgla (CO)** to gaz bezbarwny i bezwonny, powstający przy niecałkowitym spalaniu (piecyki gazowe i węglowe przy złej wentylacji, spaliny, dym tytoniowy).
 
-      Hemoglobina wiąże CO ok. 200–250 razy silniej niż tlen, tworząc trwałą **karboksyhemoglobinę** (HbCO). Zablokowana hemoglobina nie przenosi tlenu, więc dochodzi do niedotlenienia tkanek, zwłaszcza mózgu i serca. Zatrutego trzeba jak najszybciej wynieść na świeże powietrze; leczenie polega na podawaniu tlenu.
+      Hemoglobina wiąże CO wielokrotnie silniej niż tlen, tworząc trwałą **karboksyhemoglobinę** (HbCO). Zablokowana hemoglobina nie przenosi tlenu, więc dochodzi do niedotlenienia tkanek, zwłaszcza mózgu i serca. Zatrutego trzeba jak najszybciej wynieść na świeże powietrze; leczenie polega na podawaniu tlenu.
 
   - id: bio-odd-076
     type: mcq
@@ -852,7 +854,7 @@ items:
     difficulty: 2
     title: Dym tytoniowy a układ oddechowy
     body: |-
-      Dym tytoniowy zawiera m.in. tlenek węgla, substancje drażniące i rakotwórcze (np. wielopierścieniowe węglowodory aromatyczne, w tym benzo[a]piren). Skutki:
+      Dym tytoniowy zawiera m.in. tlenek węgla, substancje drażniące i rakotwórcze. Skutki:
       - uszkodzenie migawek nabłonka i nadmierne wydzielanie śluzu: drogi oddechowe słabiej się oczyszczają, pojawia się przewlekły kaszel i częstsze infekcje,
       - **przewlekła obturacyjna choroba płuc (POChP)**, w tym **rozedma**: niszczenie ścian pęcherzyków, które zmniejsza powierzchnię wymiany gazowej,
       - **rak płuca**: palenie jest jego główną przyczyną.
@@ -888,18 +890,18 @@ items:
     difficulty: 2
     title: Pyły zawieszone i smog
     body: |-
-      **Pyły zawieszone** dzieli się według średnicy cząstek: PM10 (do 10 µm) i drobniejsze PM2,5 (do 2,5 µm). Im mniejsze cząstki, tym głębiej wnikają: PM2,5 docierają do pęcherzyków płucnych, a najdrobniejsze cząstki mogą przenikać do krwi. Pyły nasilają astmę i POChP, zwiększają ryzyko raka płuca i chorób układu krążenia.
+      **Pyły zawieszone** dzieli się według średnicy cząstek (np. PM10 i drobniejsze PM2,5; liczba to maksymalna średnica w µm, oznaczenia są na maturze objaśniane). Im mniejsze cząstki, tym głębiej wnikają: najdrobniejsze docierają do pęcherzyków płucnych, a nawet mogą przenikać do krwi. Pyły nasilają astmę i POChP, zwiększają ryzyko raka płuca i chorób układu krążenia.
 
-      Zimowy **smog** w Polsce powstaje głównie z niskiej emisji (ogrzewanie domów, m.in. węglem) i zawiera pyły oraz benzo[a]piren. Długotrwałe wdychanie pyłu w pracy (np. przez górników) wywołuje **pylicę płuc**.
+      Zimowy **smog** w Polsce powstaje głównie z niskiej emisji (ogrzewanie domów, m.in. węglem) i zawiera pyły oraz substancje rakotwórcze. Długotrwałe wdychanie pyłu w pracy (np. przez górników) wywołuje **pylicę płuc**.
 
   - id: bio-odd-083
     type: tf
     cke: XI.2.3.i
     info: bio-odd-082
     difficulty: 2
-    statement: Pyły PM2,5 są groźniejsze od większych cząstek pyłu, bo docierają aż do pęcherzyków płucnych.
+    statement: 'Pył PM2,5 to cząstki o średnicy do 2,5 µm, a PM10 do 10 µm. Pył PM2,5 jest groźniejszy, bo jego cząstki wnikają głębiej w drogi oddechowe, aż do pęcherzyków płucnych.'
     answer: true
-    explanation: 'Im mniejsze cząstki, tym głębiej wnikają. Frakcja PM2,5 dociera do pęcherzyków, a najdrobniejsze cząstki mogą przenikać do krwi.'
+    explanation: 'Im mniejsze cząstki, tym słabiej zatrzymują je śluz i migawki w drogach oddechowych i tym głębiej wnikają. Drobny pył dociera do pęcherzyków, a najdrobniejsze cząstki mogą przenikać do krwi.'
 
   - id: bio-odd-084
     type: mcq
@@ -913,7 +915,7 @@ items:
       - Para wodna z elektrowni wodnych
       - Freony z lodówek
     answer: 0
-    explanation: 'Zimą w powietrzu zalegają pyły i benzo[a]piren ze spalania paliw w domowych piecach i kotłach, czyli z niskiej emisji.'
+    explanation: 'Zimą w powietrzu zalegają pyły i substancje rakotwórcze ze spalania paliw w domowych piecach i kotłach, czyli z niskiej emisji.'
 
   - id: bio-odd-085
     type: flashcard
@@ -977,7 +979,7 @@ items:
       - **objętość zapasowa wdechowa** i **wydechowa**: ile można dodatkowo wciągnąć po spokojnym wdechu i wydmuchać po spokojnym wydechu,
       - **pojemność życiowa płuc**: suma tych trzech objętości, czyli powietrze wydmuchane po najgłębszym wdechu.
 
-      Po maksymalnym wydechu w płucach zostaje **objętość zalegająca**, której spirometria nie mierzy. **FEV1** to objętość wydmuchana w pierwszej sekundzie natężonego wydechu; maleje przy zwężeniu oskrzeli (astma, POChP).
+      Po maksymalnym wydechu w płucach zostaje **objętość zalegająca**, której spirometria nie mierzy. Zwężenie oskrzeli (astma, POChP) spowalnia wydech, co widać we wskaźnikach przepływu w spirometrii; ich definicje (np. FEV1) matura podaje w zadaniu.
 
   - id: bio-odd-091
     type: tf
@@ -1000,7 +1002,7 @@ items:
     cke: XI.2.3.j
     info: bio-odd-090
     difficulty: 3
-    question: Na co może wskazywać zmniejszona wartość FEV1 w spirometrii?
+    question: 'FEV1 to objętość powietrza wydmuchana w pierwszej sekundzie natężonego wydechu. Na co może wskazywać zmniejszona wartość FEV1 w spirometrii?'
     options:
       - Na zwężenie oskrzeli utrudniające wydech, np. w astmie lub POChP
       - Na zatrucie tlenkiem węgla

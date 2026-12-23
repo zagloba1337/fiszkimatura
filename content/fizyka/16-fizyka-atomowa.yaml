@@ -330,30 +330,21 @@ items:
       - **Balmera**: przejścia na $n = 2$ (m.in. linie widzialne),
       - **Paschena**: przejścia na $n = 3$ (podczerwień).
 
+      Na maturze zwykle jest podane, którym przejściom odpowiada dana seria. Trzeba umieć policzyć energie i długości fal jej linii z $E_n = -13{,}6\,\mathrm{eV}/n^2$.
+
   - id: fiz-atom-011
     type: mcq
     cke: XI.4
     info: fiz-atom-038
     difficulty: 2
-    question: Którym przejściom w atomie wodoru odpowiadają linie serii Balmera?
+    question: 'Linie serii Balmera powstają przy przejściach elektronu w atomie wodoru z wyższych poziomów na poziom $n = 2$. Któremu przejściu odpowiada linia tej serii o największej długości fali?'
     options:
-      - Przejściom z wyższych poziomów na poziom $n = 2$
-      - Przejściom z wyższych poziomów na poziom $n = 1$
-      - Przejściom z poziomu $n = 2$ na poziomy wyższe
-      - Przejściom z wyższych poziomów na poziom $n = 3$
+      - Z poziomu $n = 3$ na $n = 2$
+      - Z poziomu $n = 4$ na $n = 2$
+      - Z poziomu $n = 6$ na $n = 2$
+      - Z poziomu $n = 2$ na $n = 1$
     answer: 0
-    explanation: Seria Balmera to emisja przy przejściach na drugi poziom; część jej linii leży w zakresie widzialnym. Przejścia na $n = 1$ to seria Lymana, a na $n = 3$ seria Paschena.
-
-  - id: fiz-atom-018
-    type: pairs
-    cke: XI.4
-    info: fiz-atom-038
-    difficulty: 2
-    prompt: Dopasuj serię widmową wodoru do przejść i zakresu widma
-    pairs:
-      - [Seria Lymana, Przejścia na poziom n = 1 (nadfiolet)]
-      - [Seria Balmera, Przejścia na poziom n = 2 (m.in. światło widzialne)]
-      - [Seria Paschena, Przejścia na poziom n = 3 (podczerwień)]
+    explanation: 'Największa długość fali to najmniejsza energia fotonu, czyli najmniejsza różnica poziomów: $E_3 - E_2 = 13{,}6\,\mathrm{eV}\,(\tfrac14 - \tfrac19) \approx 1{,}9\,\mathrm{eV}$. Przejście na $n = 1$ nie należy do serii Balmera.'
 
   - id: fiz-atom-005
     type: card

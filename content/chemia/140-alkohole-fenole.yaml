@@ -135,9 +135,9 @@ items:
     body: |-
       Etano-1,2-diol (glikol etylenowy), propano-1,2-diol (glikol propylenowy) i propano-1,2,3-triol (glicerol) to bezbarwne, lepkie ciecze, mieszające się z wodą w każdym stosunku.
 
-      Więcej grup -OH w cząsteczce oznacza więcej wiązań wodorowych, dlatego wrą znacznie wyżej niż etanol (ok. 78 °C): glikol etylenowy ok. 197 °C, glicerol ok. 290 °C.
+      Więcej grup -OH w cząsteczce oznacza więcej wiązań wodorowych, dlatego wrą znacznie wyżej niż etanol, a glicerol wyżej niż glikol etylenowy.
 
-      Glikol etylenowy jest **trujący** (składnik płynów do chłodnic), a glikol propylenowy i glicerol są mało szkodliwe (kosmetyki, żywność).
+      Informacje o toksyczności i zastosowaniach tych alkoholi (np. trujący glikol etylenowy) matura podaje w treści zadania.
 
   - id: chem-alk-013
     type: order
@@ -149,24 +149,7 @@ items:
       - etanol
       - etano-1,2-diol
       - propano-1,2,3-triol
-    explanation: Im więcej grup -OH, tym więcej wiązań wodorowych między cząsteczkami (ok. 78 °C, 197 °C i 290 °C).
-
-  - id: chem-alk-014
-    type: tf
-    cke: XIV.3
-    info: chem-alk-012
-    difficulty: 1
-    statement: Glikol etylenowy, podobnie jak glicerol, jest praktycznie nieszkodliwy i dlatego dodaje się go do kosmetyków.
-    answer: false
-    explanation: Glikol etylenowy (etano-1,2-diol) jest trujący. W kosmetykach i żywności stosuje się glicerol oraz glikol propylenowy (propano-1,2-diol).
-
-  - id: chem-alk-015
-    type: flashcard
-    cke: XIV.3
-    info: chem-alk-012
-    difficulty: 1
-    front: Który alkohol polihydroksylowy jest trujący i jest składnikiem płynów do chłodnic?
-    back: Etano-1,2-diol (glikol etylenowy).
+    explanation: Im więcej grup -OH w cząsteczce, tym więcej wiązań wodorowych między cząsteczkami i tym wyższa temperatura wrzenia.
 
   - id: chem-alk-016
     type: card
@@ -724,8 +707,8 @@ items:
     cke: XIV.6
     info: chem-alk-063
     difficulty: 2
-    front: Kwas pikrynowy, nazwa systematyczna i sposób otrzymania
-    back: 2,4,6-Trinitrofenol; powstaje w reakcji fenolu ze stężonym kwasem azotowym(V).
+    front: Jaki produkt powstaje w reakcji fenolu z nadmiarem stężonego kwasu azotowego(V)?
+    back: 2,4,6-Trinitrofenol; grupa -OH kieruje grupy nitrowe w pozycje orto i para (2, 4 i 6).
 
   - id: chem-alk-066
     type: card
@@ -856,57 +839,20 @@ items:
       **Etanol** otrzymuje się m.in. przez fermentację alkoholową cukrów (pod wpływem enzymów drożdży) oraz przez przyłączenie wody do etenu:
       $\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$
 
-      **Metanol** produkuje się z gazu syntezowego (katalizator, podwyższone ciśnienie):
-      $\mathrm{CO + 2H_2 \rightarrow CH_3OH}$
+      **Metanol** jest silnie trujący.
 
-      Metanol jest silnie trujący: spożycie nawet niewielkiej ilości może spowodować ślepotę lub śmierć.
-
-  - id: chem-alk-077
-    type: tf
-    cke: XIV.9
-    info: chem-alk-076
-    difficulty: 1
-    statement: Metanol otrzymuje się przemysłowo w fermentacji alkoholowej cukrów.
-    answer: false
-    explanation: W fermentacji alkoholowej cukrów powstaje etanol. Metanol produkuje się z gazu syntezowego (CO i H2).
+      Metody otrzymywania i zastosowania alkoholi matura podaje w treści zadania; trzeba umieć napisać równanie opisanej przemiany.
 
   - id: chem-alk-078
     type: mcq
     cke: XIV.9
     info: chem-alk-076
     difficulty: 1
-    question: Jakie produkty powstają w fermentacji alkoholowej glukozy?
+    question: 'W fermentacji alkoholowej z jednej cząsteczki glukozy $\mathrm{C_6H_{12}O_6}$ powstają dwie cząsteczki etanolu i dwie cząsteczki gazowego produktu. Jaki to gaz?'
     options:
-      - etanol i tlenek węgla(IV)
-      - etanol i woda
-      - metanol i tlenek węgla(IV)
-      - kwas etanowy i woda
+      - tlenek węgla(IV)
+      - tlenek węgla(II)
+      - wodór
+      - metan
     answer: 0
-    explanation: '$\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$: z jednej cząsteczki glukozy powstają dwie cząsteczki etanolu i dwie tlenku węgla(IV).'
-
-  - id: chem-alk-079
-    type: card
-    cke: XIV.9
-    difficulty: 1
-    title: Fenol, właściwości i zastosowania
-    body: |-
-      Fenol (benzenol) w temperaturze pokojowej to bezbarwne kryształy (temperatura topnienia ok. 41 °C), różowiejące na powietrzu wskutek częściowego utlenienia. W zimnej wodzie rozpuszcza się w ograniczonym stopniu, w gorącej znacznie lepiej.
-
-      Jest **trujący i żrący**; jego wodny roztwór (karbol) dawniej służył do dezynfekcji. Fenol jest surowcem m.in. do produkcji żywic fenolowo-formaldehydowych, leków i barwników.
-
-  - id: chem-alk-080
-    type: tf
-    cke: XIV.9
-    info: chem-alk-079
-    difficulty: 1
-    statement: Fenol w temperaturze pokojowej jest bezbarwną cieczą, która miesza się z zimną wodą w każdym stosunku.
-    answer: false
-    explanation: Fenol w temperaturze pokojowej jest ciałem stałym (bezbarwne kryształy, temperatura topnienia ok. 41 °C) i w zimnej wodzie rozpuszcza się w ograniczonym stopniu.
-
-  - id: chem-alk-081
-    type: flashcard
-    cke: XIV.9
-    info: chem-alk-079
-    difficulty: 1
-    front: Do produkcji jakich tworzyw jest surowcem fenol?
-    back: Żywic fenolowo-formaldehydowych (fenol jest też surowcem do produkcji leków i barwników).
+    explanation: 'Po odjęciu dwóch cząsteczek etanolu ($\mathrm{2C_2H_6O}$) od $\mathrm{C_6H_{12}O_6}$ zostaje $\mathrm{C_2O_4}$, czyli dwie cząsteczki $\mathrm{CO_2}$: $\mathrm{C_6H_{12}O_6 \rightarrow 2C_2H_5OH + 2CO_2}$.'

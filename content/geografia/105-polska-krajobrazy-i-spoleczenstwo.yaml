@@ -167,23 +167,9 @@ items:
     body: |-
       - formy ochrony przyrody: parki narodowe i krajobrazowe, obszary chronionego krajobrazu,
       - ochrona zabytków: rejestr zabytków, **pomniki historii**, **parki kulturowe** (tworzone przez radę gminy),
-      - **audyt krajobrazowy**: sporządza go samorząd województwa nie rzadziej niż raz na 20 lat; wskazuje m.in. krajobrazy priorytetowe,
+      - **audyt krajobrazowy**: sporządza go samorząd województwa; wskazuje m.in. krajobrazy priorytetowe,
       - **uchwała krajobrazowa** gminy (reklamy, ogrodzenia) i **miejscowe plany zagospodarowania przestrzennego**,
       - rekultywacja i rewitalizacja terenów zdegradowanych, wspieranie tradycyjnej zabudowy i rolnictwa.
-
-  - id: geo-pks-013
-    type: mcq
-    cke: XIV.4R
-    info: geo-pks-012
-    difficulty: 3
-    question: 'Który dokument identyfikuje krajobrazy występujące w województwie i wskazuje krajobrazy priorytetowe?'
-    options:
-      - 'audyt krajobrazowy'
-      - 'miejscowy plan zagospodarowania przestrzennego'
-      - 'uchwała krajobrazowa gminy'
-      - 'decyzja o warunkach zabudowy'
-    answer: 0
-    explanation: 'Audyt krajobrazowy sporządza samorząd województwa. Plan miejscowy i uchwała krajobrazowa działają na poziomie gminy, a decyzja o warunkach zabudowy dotyczy pojedynczej inwestycji.'
 
   - id: geo-pks-014
     type: tf
@@ -201,9 +187,9 @@ items:
     difficulty: 2
     title: Regiony etnograficzne Polski
     body: |-
-      - **Kaszuby**: język kaszubski, ustawowo uznany **język regionalny** (od 2005 r.), haft kaszubski,
+      - **Kaszuby**: język kaszubski, ustawowo uznany **język regionalny**, haft kaszubski,
       - **Kurpie** (Puszcza Zielona i Biała): wycinanki, palmy wielkanocne, tradycje bartnicze,
-      - **Podhale**: górale, gwara, haft **parzenica** na spodniach, budownictwo drewniane i **styl zakopiański** (Stanisław Witkiewicz),
+      - **Podhale**: górale, gwara, haft **parzenica** na spodniach, budownictwo drewniane i **styl zakopiański**,
       - **Księstwo Łowickie**: barwne **pasiaki**, wycinanki łowickie, procesja Bożego Ciała w strojach,
       - **Górny Śląsk**: odrębna mowa (etnolekt śląski), osiedla robotnicze,
       - **Łemkowie** (Beskid Niski): mniejszość etniczna, drewniane cerkwie.
@@ -215,7 +201,7 @@ items:
     difficulty: 2
     prompt: 'Dopasuj element kultury ludowej do regionu.'
     pairs:
-      - ['język regionalny uznany ustawą z 2005 r.', 'Kaszuby']
+      - ['język regionalny uznany ustawą', 'Kaszuby']
       - ['parzenica i styl zakopiański', 'Podhale']
       - ['barwne pasiaki i procesje w strojach ludowych', 'Łowicz i okolice']
       - ['wycinanki i palmy z Puszczy Zielonej', 'Kurpie']
@@ -274,11 +260,11 @@ items:
     difficulty: 2
     title: Zachowania prokreacyjne Polaków
     body: |-
-      - dzietność jest niska w całym kraju, a kobiety coraz później rodzą pierwsze dziecko (średnio ok. 28–29 lat, 2022); późniejszy start skraca czas na kolejne dzieci, co zmniejsza liczbę urodzeń,
+      - dzietność jest niska w całym kraju, a kobiety coraz później rodzą pierwsze dziecko; późniejszy start skraca czas na kolejne dzieci, co zmniejsza liczbę urodzeń,
       - stosunkowo wysokim przyrostem naturalnym wyróżniają się m.in. **Kaszuby** (np. powiat kartuski) i strefy podmiejskie dużych miast, do których przenoszą się młode rodziny,
       - niskie wartości mają regiony starzejące się i tracące młodych przez migracje.
 
-      Uwarunkowania: model rodziny i tradycje, religijność, wykształcenie i aktywność zawodowa kobiet, sytuacja mieszkaniowa, dostęp do żłobków i przedszkoli, polityka prorodzinna (od 2024 r. świadczenie 800+).
+      Uwarunkowania: model rodziny i tradycje, religijność, wykształcenie i aktywność zawodowa kobiet, sytuacja mieszkaniowa, dostęp do żłobków i przedszkoli, polityka prorodzinna (np. świadczenia na dzieci).
 
   - id: geo-pks-022
     type: mcq
@@ -466,7 +452,7 @@ items:
     body: |-
       **Partycypacja**: udział mieszkańców w podejmowaniu decyzji i działaniach dotyczących ich otoczenia.
 
-      Formy: **budżet obywatelski** (w miastach na prawach powiatu obowiązkowy od 2019 r., co najmniej 0,5% wydatków gminy), konsultacje społeczne (np. planów miejscowych), rady osiedli i sołectwa, inicjatywa lokalna, organizacje pozarządowe, wolontariat, lokalne grupy działania na wsi.
+      Formy: **budżet obywatelski** (w dużych miastach obowiązkowy), konsultacje społeczne (np. planów miejscowych), rady osiedli i sołectwa, inicjatywa lokalna, organizacje pozarządowe, wolontariat, lokalne grupy działania na wsi.
 
       Korzyści: lepiej dopasowane inwestycje, poczucie wpływu i odpowiedzialności, więzi sąsiedzkie, wyższa jakość życia.
 
@@ -496,14 +482,16 @@ items:
       - **relatywne**: wydatki poniżej połowy średnich wydatków gospodarstw domowych,
       - **ustawowe**: wydatki poniżej kwoty, która według ustawy o pomocy społecznej uprawnia do świadczenia pieniężnego.
 
+      Na maturze definicje granic ubóstwa są zwykle podane przy danych; trzeba umieć je zinterpretować.
+
   - id: geo-pks-045
     type: tf
     cke: XV.9R
     info: geo-pks-037
     difficulty: 2
-    statement: 'Granicą ubóstwa relatywnego w badaniach GUS jest połowa średnich wydatków gospodarstw domowych.'
+    statement: 'Granicą ubóstwa relatywnego jest połowa średnich wydatków gospodarstw domowych. Jeśli średnie wydatki ogółu gospodarstw wyraźnie wzrosną, a wydatki najuboższych pozostaną takie same, zasięg ubóstwa relatywnego może się zwiększyć.'
     answer: true
-    explanation: 'Ubóstwo relatywne odnosi się do poziomu życia ogółu społeczeństwa: obejmuje gospodarstwa, których wydatki są niższe niż połowa średnich wydatków. Ubóstwo skrajne wyznacza minimum egzystencji.'
+    explanation: 'Granica relatywna przesuwa się razem ze średnią: gdy średnia rośnie, granica idzie w górę, więc więcej gospodarstw o niezmienionych wydatkach znajdzie się poniżej niej.'
 
   - id: geo-pks-044
     type: card

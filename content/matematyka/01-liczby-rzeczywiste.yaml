@@ -165,9 +165,9 @@ items:
     cke: I.7
     info: mat-licz-001
     difficulty: 2
-    statement: 'Dla dowolnych liczb rzeczywistych $a$, $b$ zachodzi $|a+b| \le |a| + |b|$.'
-    answer: true
-    explanation: 'To nierówność trójkąta. Równość zachodzi, gdy $ab \ge 0$; np. dla $a = 1$, $b = -1$ nierówność jest ostra: $0 < 2$.'
+    statement: 'Nierówność trójkąta $|a+b| \le |a| + |b|$ (jest w karcie wybranych wzorów) staje się dla $a = 3$ i $b = -5$ równością.'
+    answer: false
+    explanation: 'Lewa strona to $|-2| = 2$, a prawa $3 + 5 = 8$, więc nierówność jest ostra. Równość zachodzi dokładnie wtedy, gdy $ab \ge 0$ (liczby tego samego znaku albo jedna z nich jest zerem), a tu $ab = -15 < 0$.'
 
   - id: mat-licz-015
     type: tf
@@ -200,8 +200,8 @@ items:
     cke: I.R
     info: mat-licz-024
     difficulty: 2
-    front: 'Ile wynosi $\log_a b \cdot \log_b a$?'
-    back: '$1$ (dla $a, b > 0$, $a \neq 1$, $b \neq 1$), bo ze wzoru na zamianę podstawy $\log_a b = \frac{1}{\log_b a}$.'
+    front: 'Oblicz $\log_2 5 \cdot \log_5 8$.'
+    back: '$3$. Ze wzoru na zamianę podstawy (karta wybranych wzorów): $\log_5 8 = \frac{\log_2 8}{\log_2 5}$, więc iloczyn to $\log_2 8 = 3$.'
 
   - id: mat-licz-019
     type: cloze

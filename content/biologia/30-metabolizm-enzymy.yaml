@@ -26,8 +26,7 @@ items:
 
       Przykłady:
       - **cykl Krebsa**: odtwarzany jest szczawiooctan,
-      - **cykl Calvina**: odtwarzany jest RuBP (rybulozo-1,5-bisfosforan),
-      - **cykl mocznikowy**: odtwarzana jest ornityna.
+      - **cykl Calvina**: odtwarzany jest RuBP (rybulozo-1,5-bisfosforan).
 
   - id: bio-enz-003
     type: card
@@ -127,7 +126,7 @@ items:
       - **apoenzymu**: części białkowej,
       - **kofaktora**: części niebiałkowej, niezbędnej do działania (jon metalu albo związek organiczny).
 
-      Kofaktor związany z apoenzymem trwale to **grupa prostetyczna** (np. hem w katalazie). Kofaktor organiczny związany nietrwale, odłączający się po reakcji, to **koenzym** (np. $\mathrm{NAD^+}$). Wiele koenzymów powstaje z witamin, np. $\mathrm{NAD^+}$ z witaminy B3 (PP), a FAD z witaminy B2.
+      Kofaktor związany z apoenzymem trwale to **grupa prostetyczna** (np. hem w katalazie). Kofaktor organiczny związany nietrwale, odłączający się po reakcji, to **koenzym** (np. $\mathrm{NAD^+}$). Wiele koenzymów powstaje z witamin (głównie z grupy B), dlatego niedobór witaminy może ograniczać działanie enzymów.
 
   - id: bio-enz-012
     type: card
@@ -234,7 +233,7 @@ items:
     body: |-
       W **ujemnym sprzężeniu zwrotnym** produkt końcowy szlaku hamuje enzym katalizujący jedną z pierwszych reakcji tego szlaku (zwykle jako inhibitor allosteryczny). Gdy produktu jest dużo, szlak zwalnia; gdy produkt zostanie zużyty, hamowanie ustępuje i szlak przyspiesza.
 
-      Zapobiega to nadprodukcji i marnowaniu substratów oraz energii. Przykład: izoleucyna hamuje enzym katalizujący pierwszą reakcję szlaku jej syntezy z treoniny.
+      Zapobiega to nadprodukcji i marnowaniu substratów oraz energii. Przykład: izoleucyna hamuje enzym katalizujący pierwszą reakcję szlaku jej syntezy.
 
   - id: bio-enz-022
     type: card
@@ -285,7 +284,7 @@ items:
     difficulty: 2
     title: Doświadczenie z proteinazą
     body: |-
-      Świeży ananas zawiera **bromelainę**, enzym rozkładający białka (proteinazę). Podobne enzymy mają kiwi i papaja.
+      Świeży ananas zawiera **bromelainę**, enzym rozkładający białka (proteinazę).
 
       Do roztworu żelatyny (białka) dodaje się świeży sok z ananasa: galaretka nie tężeje, bo enzym rozkłada żelatynę na krótkie fragmenty. Z sokiem wcześniej ugotowanym albo z ananasem z puszki galaretka tężeje, bo ogrzewanie zdenaturowało enzym.
 
@@ -331,17 +330,6 @@ items:
     statement: W cyklu metabolicznym związek rozpoczynający cykl jest zużywany w całości i każdy obrót wymaga dostarczenia jego nowej porcji z zewnątrz.
     answer: false
     explanation: W cyklu związek wyjściowy odtwarza się w ostatniej reakcji i wchodzi w kolejny obrót, dlatego jego niewielka ilość wystarcza do przekształcania dużej ilości substratu.
-
-  - id: bio-enz-031
-    type: pairs
-    cke: III.1.1
-    info: bio-enz-002
-    difficulty: 2
-    prompt: Dopasuj cykl metaboliczny do związku, który jest w nim odtwarzany.
-    pairs:
-      - [Cykl Krebsa, Szczawiooctan]
-      - [Cykl Calvina, RuBP]
-      - [Cykl mocznikowy, Ornityna]
 
   - id: bio-enz-032
     type: mcq
@@ -633,14 +621,14 @@ items:
     cke: III.3.1
     info: bio-enz-011
     difficulty: 3
-    question: Niedobór której witaminy może ograniczać wytwarzanie koenzymu NAD⁺?
+    question: Koenzym NAD⁺ powstaje w organizmie z witaminy B3 (PP). Jaki skutek może mieć długotrwały niedobór tej witaminy?
     options:
-      - Witaminy B3 (PP)
-      - Witaminy B2
-      - Witaminy C
-      - Witaminy D
+      - Spowolnienie reakcji utleniania, w których elektrony przejmuje NAD⁺, np. w glikolizie i cyklu Krebsa
+      - Całkowite zatrzymanie syntezy wszystkich enzymów białkowych
+      - Przyspieszenie syntezy ATP w łańcuchu oddechowym
+      - Utrata swoistości substratowej przez enzymy zależne od NAD⁺
     answer: 0
-    explanation: NAD⁺ powstaje z witaminy B3 (PP, niacyny). Z witaminy B2 powstaje FAD.
+    explanation: Bez wystarczającej ilości koenzymu enzymy (dehydrogenazy) zależne od NAD⁺ nie mogą odłączać elektronów od substratów, więc te reakcje zwalniają, a do łańcucha oddechowego trafia mniej NADH. Witamina nie jest potrzebna do syntezy samych apoenzymów i nie decyduje o ich swoistości.
 
   - id: bio-enz-060
     type: mcq
@@ -820,16 +808,16 @@ items:
     cke: III.3.3
     info: bio-enz-017
     difficulty: 2
-    statement: Malonian hamuje dehydrogenazę bursztynianową, ponieważ jest podobny do bursztynianu i wiąże się w centrum aktywnym tego enzymu.
+    statement: Malonian, podobny budową do bursztynianu, wiąże się w centrum aktywnym dehydrogenazy bursztynianowej. Hamowanie tego enzymu przez malonian słabnie, gdy wzrasta stężenie bursztynianu.
     answer: true
-    explanation: 'To klasyczny przykład inhibicji kompetycyjnej: inhibitor podobny do substratu konkuruje z nim o centrum aktywne.'
+    explanation: 'To inhibicja kompetycyjna: inhibitor podobny do substratu konkuruje z nim o centrum aktywne, więc nadmiar substratu (bursztynianu) wypiera inhibitor i osłabia hamowanie.'
 
   - id: bio-enz-077
     type: mcq
     cke: III.3.3
     info: bio-enz-017
     difficulty: 3
-    question: Dlaczego przy zatruciu metanolem podaje się etanol?
+    question: Metanol i etanol są przekształcane w wątrobie przez ten sam enzym, dehydrogenazę alkoholową, a szkodliwe są dopiero produkty przemiany metanolu. Dlaczego przy zatruciu metanolem podaje się etanol?
     options:
       - Etanol konkuruje z metanolem o centrum aktywne dehydrogenazy alkoholowej
       - Etanol nieodwracalnie unieczynnia dehydrogenazę alkoholową
@@ -922,9 +910,9 @@ items:
     cke: III.3.3
     info: bio-enz-020
     difficulty: 2
-    statement: Związki fosforoorganiczne, np. niektóre środki owadobójcze, nieodwracalnie hamują acetylocholinoesterazę.
-    answer: true
-    explanation: Wiążą się trwale z enzymem i go unieczynniają, dlatego są silnymi truciznami.
+    statement: Związki fosforoorganiczne wiążą się z acetylocholinoesterazą trwale, wiązaniem kowalencyjnym. Po usunięciu tych związków z organizmu aktywność już zahamowanych cząsteczek enzymu szybko wraca.
+    answer: false
+    explanation: 'Trwałe, kowalencyjne związanie to inhibicja nieodwracalna: zahamowane cząsteczki enzymu pozostają nieaktywne, a aktywność wraca dopiero, gdy komórki wytworzą nowe cząsteczki enzymu.'
 
   - id: bio-enz-086
     type: cloze
@@ -974,7 +962,7 @@ items:
     cke: III.3.4
     info: bio-enz-021
     difficulty: 2
-    text: "Izoleucyna hamuje enzym katalizujący pierwszą reakcję szlaku jej syntezy z [[treoniny]]; jest to przykład ujemnego [[sprzężenia zwrotnego]]."
+    text: "Izoleucyna, produkt końcowy szlaku, hamuje enzym katalizujący pierwszą reakcję tego szlaku. Gdy stężenie izoleucyny spada, szlak [[przyspiesza]]; jest to przykład ujemnego [[sprzężenia zwrotnego]]."
 
   - id: bio-enz-091
     type: mcq
@@ -1013,11 +1001,11 @@ items:
     cke: III.3.5
     info: bio-enz-023
     difficulty: 2
-    prompt: Dopasuj enzym do przybliżonego optimum pH.
+    prompt: Dopasuj enzym trawienny do środowiska, w którym działa najaktywniej.
     pairs:
-      - [Pepsyna, ok. 2]
-      - [Amylaza ślinowa, ok. 7]
-      - [Trypsyna, 'ok. 8,5']
+      - [Pepsyna, Silnie kwaśne (żołądek)]
+      - [Amylaza ślinowa, Obojętne (jama ustna)]
+      - [Trypsyna, Lekko zasadowe (jelito cienkie)]
 
   - id: bio-enz-095
     type: mcq
@@ -1108,7 +1096,7 @@ items:
     cke: III.3.5
     info: bio-enz-026
     difficulty: 2
-    question: Dlaczego galaretka z żelatyny nie tężeje po dodaniu świeżego soku z ananasa?
+    question: Świeży sok z ananasa zawiera bromelainę, enzym z grupy proteinaz. Dlaczego galaretka z żelatyny nie tężeje po dodaniu tego soku?
     options:
       - Bromelaina z ananasa rozkłada białko żelatyny na krótkie fragmenty
       - Kwasy z ananasa rozkładają skrobię, która zagęszcza galaretkę

@@ -218,7 +218,7 @@ items:
       - **elongacja**: polimeraza przesuwa się wzdłuż genu i wydłuża RNA, a za nią DNA ponownie zwija się w podwójną helisę,
       - **terminacja**: po przepisaniu sekwencji sygnalizującej koniec RNA i polimeraza odłączają się od DNA.
 
-      Prokarioty mają jeden rodzaj polimerazy RNA, który syntetyzuje wszystkie rodzaje RNA. U eukariotów w jądrze działają trzy: polimeraza RNA I (większość rRNA), II (pre-mRNA) i III (tRNA i najmniejsze rRNA).
+      Prokarioty mają jeden rodzaj polimerazy RNA, który syntetyzuje wszystkie rodzaje RNA. U eukariotów w jądrze działa kilka rodzajów polimeraz RNA, a różne rodzaje RNA (mRNA, tRNA, rRNA) syntetyzują różne polimerazy.
 
   - id: bio-ekspr-021
     type: order
@@ -231,20 +231,6 @@ items:
       - Rozplecenie fragmentu DNA
       - Wydłużanie RNA komplementarnego do nici matrycowej
       - Odłączenie RNA i polimerazy od DNA
-
-  - id: bio-ekspr-022
-    type: mcq
-    cke: XIII.2
-    info: bio-ekspr-020
-    difficulty: 3
-    question: Który enzym syntetyzuje pre-mRNA w jądrze komórki eukariotycznej?
-    options:
-      - Polimeraza RNA I
-      - Polimeraza RNA III
-      - Prymaza
-      - Polimeraza RNA II
-    answer: 3
-    explanation: Pre-mRNA syntetyzuje polimeraza RNA II. Polimeraza I wytwarza większość rRNA, polimeraza III tRNA i najmniejsze rRNA, a prymaza tworzy startery podczas replikacji DNA.
 
   - id: bio-ekspr-023
     type: tf
@@ -262,8 +248,8 @@ items:
     title: Obróbka potranskrypcyjna pre-mRNA
     body: |-
       U eukariotów produktem transkrypcji genu kodującego białko jest **pre-mRNA**, które w jądrze dojrzewa do mRNA:
-      - na końcu 5' przyłączana jest **czapeczka** (7-metyloguanozyna): chroni mRNA przed rozkładem i umożliwia przyłączenie rybosomu,
-      - na końcu 3' dobudowywany jest **ogon poli(A)** z ok. 200 nukleotydów adeninowych: zwiększa trwałość mRNA i ułatwia jego transport z jądra,
+      - na końcu 5' przyłączana jest **czapeczka** (zmodyfikowany nukleotyd guaninowy): chroni mRNA przed rozkładem i umożliwia przyłączenie rybosomu,
+      - na końcu 3' dobudowywany jest **ogon poli(A)** z wielu nukleotydów adeninowych: zwiększa trwałość mRNA i ułatwia jego transport z jądra,
       - zachodzi **splicing (składanie)**: wycięcie intronów i połączenie eksonów, przeprowadzane przez spliceosomy (kompleksy białek i małych cząsteczek RNA).
 
       Dojrzałe mRNA przechodzi przez pory jądrowe do cytoplazmy. U prokariotów mRNA nie przechodzi takiej obróbki.
@@ -354,6 +340,8 @@ items:
       - 3 kodony **stop** (UAA, UAG, UGA) nie kodują aminokwasów, tylko kończą translację,
       - kodon **start** AUG rozpoczyna translację i koduje metioninę.
 
+      Na maturze tabela kodu genetycznego (przyporządkowanie kodonów aminokwasom) jest podawana w zadaniu; trzeba umieć z niej korzystać.
+
   - id: bio-ekspr-033
     type: mcq
     cke: XIII.4
@@ -382,7 +370,7 @@ items:
     cke: XIII.4
     info: bio-ekspr-032
     difficulty: 1
-    text: 'Kodony UAA, UAG i UGA nie kodują aminokwasów, tylko kończą translację; są to kodony [[stop|terminacyjne|nonsensowne]].'
+    text: 'Kodony, które nie kodują aminokwasów, tylko kończą translację, to kodony [[stop|terminacyjne|nonsensowne]].'
 
   - id: bio-ekspr-036
     type: card
@@ -392,11 +380,11 @@ items:
     body: |-
       - **trójkowy**: aminokwas koduje trójka nukleotydów (kodon),
       - **jednoznaczny**: dany kodon oznacza zawsze ten sam aminokwas,
-      - **zdegenerowany**: jeden aminokwas może być kodowany przez kilka kodonów (np. leucynę koduje 6 kodonów), dlatego część zamian nukleotydów nie zmienia białka,
+      - **zdegenerowany**: jeden aminokwas może być kodowany przez kilka kodonów, dlatego część zamian nukleotydów nie zmienia białka,
       - **bezprzecinkowy**: między kodonami nie ma nukleotydów rozdzielających,
       - **niezachodzący**: każdy nukleotyd należy tylko do jednego kodonu,
       - **kolinearny**: kolejność kodonów w mRNA odpowiada kolejności aminokwasów w białku,
-      - **uniwersalny**: u niemal wszystkich organizmów kodony znaczą to samo; wyjątków jest niewiele, np. w mitochondriach kręgowców UGA koduje tryptofan zamiast być kodonem stop.
+      - **uniwersalny**: u niemal wszystkich organizmów kodony znaczą to samo; wyjątków jest niewiele (np. w mitochondriach).
 
   - id: bio-ekspr-037
     type: pairs
@@ -434,15 +422,6 @@ items:
     statement: Jednoznaczność kodu genetycznego oznacza, że każdy aminokwas jest kodowany przez dokładnie jeden kodon.
     answer: false
     explanation: Jednoznaczność oznacza, że dany kodon koduje zawsze ten sam aminokwas. To, że aminokwas może mieć kilka kodonów, to zdegenerowanie kodu.
-
-  - id: bio-ekspr-040
-    type: tf
-    cke: XIII.4
-    info: bio-ekspr-036
-    difficulty: 3
-    statement: W mitochondriach kręgowców kodon UGA koduje tryptofan, co jest wyjątkiem od uniwersalności kodu genetycznego.
-    answer: true
-    explanation: W standardowym kodzie UGA jest kodonem stop, a w mitochondriach kręgowców oznacza tryptofan.
 
   - id: bio-ekspr-041
     type: card

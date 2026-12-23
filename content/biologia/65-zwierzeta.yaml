@@ -201,21 +201,21 @@ items:
       - pierwouste to m.in. płazińce, pierścienice, mięczaki oraz liniejące **wylinkowce**: nicienie i stawonogi,
       - wtórouste to **szkarłupnie i strunowce** (w tym kręgowce).
 
-      Szkarłupnie są więc bliżej spokrewnione z kręgowcami niż ze stawonogami czy mięczakami.
+      Szkarłupnie są więc bliżej spokrewnione z kręgowcami niż ze stawonogami czy mięczakami. Na maturze drzewo filogenetyczne jest podane w zadaniu, a ocenia się umiejętność odczytania z niego pokrewieństwa.
 
   - id: bio-zwierz-018
     type: mcq
     cke: X.1
     info: bio-zwierz-017
     difficulty: 2
-    question: Z którą grupą zwierząt najbliżej spokrewnione są strunowce?
+    question: 'Na drzewie filogenetycznym zwierzęta trójwarstwowe dzielą się na dwie linie: pierwouste (m.in. pierścienice, mięczaki, stawonogi) i wtórouste (szkarłupnie i strunowce). Który z wymienionych organizmów jest najbliżej spokrewniony z człowiekiem?'
     options:
-      - Ze szkarłupniami
-      - Ze stawonogami
-      - Z mięczakami
-      - Z pierścienicami
+      - Rozgwiazda (szkarłupień)
+      - Mucha (stawonóg)
+      - Winniczek (mięczak)
+      - Dżdżownica (pierścienica)
     answer: 0
-    explanation: Strunowce i szkarłupnie to wtórouste. Stawonogi, mięczaki i pierścienice należą do pierwoustych.
+    explanation: Człowiek jest strunowcem, a strunowce i szkarłupnie należą do tej samej linii wtóroustych. Stawonogi, mięczaki i pierścienice należą do pierwoustych, czyli oddzieliły się od linii człowieka wcześniej.
 
   - id: bio-zwierz-019
     type: tf
@@ -231,14 +231,14 @@ items:
     cke: X.1
     info: bio-zwierz-017
     difficulty: 3
-    question: Którą parę grup łączy w jedną linię ewolucyjną (wylinkowce) okresowe linienie oskórka?
+    question: 'Na drzewie filogenetycznym nicienie i stawonogi tworzą wspólną grupę wylinkowców, a pierścienice należą do innej linii pierwoustych. Który wniosek wynika z tego drzewa?'
     options:
-      - Nicienie i stawonogi
-      - Płazińce i nicienie
-      - Pierścienice i stawonogi
-      - Mięczaki i nicienie
+      - Stawonogi są bliżej spokrewnione z nicieniami niż z pierścienicami, mimo że ciało pierścienic też jest członowane
+      - Stawonogi są bliżej spokrewnione z pierścienicami, bo obie grupy mają ciało członowane
+      - Nicienie są bliżej spokrewnione z pierścienicami niż ze stawonogami
+      - Nicienie, stawonogi i pierścienice są spokrewnione w jednakowym stopniu
     answer: 0
-    explanation: Nicienie i stawonogi należą do wylinkowców, czyli pierwoustych zrzucających oskórek. Płazińce, pierścienice i mięczaki należą do drugiej linii pierwoustych, mimo że pierścienice, podobnie jak stawonogi, mają ciało członowane.
+    explanation: Nicienie i stawonogi mają wspólnego przodka, którego nie mają pierścienice, więc są ze sobą bliżej spokrewnione. Członowanie ciała pierścienic i stawonogów nie świadczy o bliższym pokrewieństwie.
 
   - id: bio-zwierz-021
     type: card
@@ -250,29 +250,16 @@ items:
       - pozostałe czworonogi to **owodniowce**: z jednej linii wywodzą się ssaki, z drugiej gady i ptaki,
       - **ptaki** wywodzą się od gadów (dinozaurów); ze współczesnych gadów są najbliżej spokrewnione z **krokodylami**.
 
-      Dlatego gady bez ptaków są grupą parafiletyczną, a ptaki są bliżej spokrewnione z krokodylami niż krokodyle z jaszczurkami.
+      Dlatego gady bez ptaków są grupą parafiletyczną, a ptaki są bliżej spokrewnione z krokodylami niż krokodyle z jaszczurkami. Na maturze takie pokrewieństwo odczytuje się z drzewa podanego w zadaniu.
 
   - id: bio-zwierz-022
     type: tf
     cke: X.1
     info: bio-zwierz-021
     difficulty: 3
-    statement: Krokodyle są bliżej spokrewnione z jaszczurkami niż z ptakami.
+    statement: 'Na drzewie filogenetycznym krokodyle i ptaki mają wspólnego przodka, od którego wcześniej oddzieliła się linia jaszczurek. Wynika z tego, że krokodyle są bliżej spokrewnione z jaszczurkami niż z ptakami.'
     answer: false
-    explanation: Ptaki wywodzą się od dinozaurów, a krokodyle są ich najbliższymi współczesnymi krewnymi wśród gadów. Jaszczurki należą do dalszej linii.
-
-  - id: bio-zwierz-023
-    type: order
-    cke: X.1
-    info: bio-zwierz-021
-    difficulty: 2
-    prompt: Ułóż grupy od najdalej do najbliżej spokrewnionej z ptakami.
-    items:
-      - Ryby
-      - Płazy
-      - Ssaki
-      - Krokodyle
-    explanation: Od linii prowadzącej do ptaków najpierw oddzieliły się ryby, potem płazy, następnie ssaki (u podstawy owodniowców); krokodyle i ptaki mają najbliższego wspólnego przodka.
+    explanation: Bliżej spokrewnione są grupy o najmłodszym wspólnym przodku. Krokodyle mają go z ptakami, a linia jaszczurek oddzieliła się wcześniej, więc krokodyle są bliżej spokrewnione z ptakami.
 
   - id: bio-zwierz-024
     type: card
@@ -482,14 +469,14 @@ items:
     cke: X.3
     info: bio-zwierz-040
     difficulty: 2
-    question: Który mięczak nie ma tarki i odżywia się, odfiltrowując pokarm z wody?
+    question: Która grupa mięczaków nie ma tarki i odżywia się, odfiltrowując pokarm z wody?
     options:
-      - Szczeżuja
-      - Winniczek
-      - Ośmiornica
-      - Błotniarka
+      - Małże
+      - Ślimaki lądowe
+      - Ślimaki wodne
+      - Głowonogi
     answer: 0
-    explanation: Szczeżuja jest małżem; małże nie mają tarki ani głowy i są filtratorami. Ślimaki (winniczek, błotniarka) i głowonogi (ośmiornica) mają tarkę.
+    explanation: Małże, np. szczeżuja, nie mają tarki ani wyodrębnionej głowy i są filtratorami. Ślimaki (wodne i lądowe) oraz głowonogi mają tarkę.
 
   - id: bio-zwierz-043
     type: flashcard

@@ -491,7 +491,7 @@ items:
 
       Działanie: opłaszczają bakterie, co ułatwia fagocytozę (opsonizacja), aktywują dopełniacz, uczestniczą w krzepnięciu krwi (fibrynogen).
 
-      Stężenie **CRP** jest badanym w laboratorium **wskaźnikiem stanu zapalnego**: zaczyna rosnąć już kilka godzin po początku ostrego zakażenia i może wzrosnąć nawet kilkaset razy (szczyt po ok. 2 dobach).
+      Stężenie **CRP** jest badanym w laboratorium **wskaźnikiem stanu zapalnego**: przy ostrym zakażeniu szybko i wielokrotnie rośnie.
 
   - id: bio-odp-043
     type: mcq
@@ -530,12 +530,11 @@ items:
     title: Cytokiny
     body: |-
       Cytokiny to białka sygnałowe wydzielane przez komórki układu odpornościowego (i inne), które regulują rodzaj i siłę odpowiedzi. Należą do nich:
-      - **interleukiny**: przekazują sygnały między leukocytami; np. IL-2 z limfocytów Th pobudza podziały limfocytów,
+      - **interleukiny**: przekazują sygnały między leukocytami; np. interleukiny z limfocytów Th pobudzają podziały limfocytów,
       - **interferony**: wydzielane przez komórki zakażone wirusem, chronią sąsiednie komórki, hamując namnażanie wirusa,
-      - **chemokiny**: kierują leukocyty do miejsca zakażenia,
-      - **TNF** (czynnik martwicy nowotworów).
+      - **chemokiny**: kierują leukocyty do miejsca zakażenia.
 
-      Interleukiny 1 i 6 z makrofagów działają na ośrodek termoregulacji w podwzgórzu (**gorączka**) i pobudzają wątrobę do wytwarzania białek ostrej fazy.
+      Interleukiny z makrofagów działają na ośrodek termoregulacji w podwzgórzu (**gorączka**) i pobudzają wątrobę do wytwarzania białek ostrej fazy. Działanie konkretnych, numerowanych interleukin matura opisuje w zadaniu.
 
   - id: bio-odp-047
     type: mcq
@@ -558,7 +557,7 @@ items:
     difficulty: 2
     statement: Gorączka przy zakażeniu powstaje m.in. dlatego, że interleukiny wydzielane przez makrofagi działają na ośrodek termoregulacji w podwzgórzu.
     answer: true
-    explanation: 'Interleukiny 1 i 6 z makrofagów działają na ośrodek termoregulacji w podwzgórzu, co podnosi temperaturę ciała; pobudzają też wątrobę do wytwarzania białek ostrej fazy.'
+    explanation: 'Interleukiny z makrofagów działają na ośrodek termoregulacji w podwzgórzu, co podnosi temperaturę ciała; pobudzają też wątrobę do wytwarzania białek ostrej fazy.'
 
   - id: bio-odp-049
     type: pairs
@@ -569,8 +568,7 @@ items:
     pairs:
       - [Interferony, hamowanie namnażania wirusów w sąsiednich komórkach]
       - [Chemokiny, kierowanie leukocytów do miejsca zakażenia]
-      - [Interleukina 2, pobudzanie podziałów limfocytów]
-      - [Interleukiny 1 i 6, wywołanie gorączki i wytwarzania białek ostrej fazy]
+      - [Interleukiny, przekazywanie sygnałów między leukocytami]
 
   - id: bio-odp-050
     type: card
@@ -582,7 +580,7 @@ items:
       - **MHC klasy I**: na wszystkich komórkach jądrzastych; rozpoznają je limfocyty Tc,
       - **MHC klasy II**: na komórkach prezentujących antygen (np. makrofagi, komórki dendrytyczne); rozpoznają je limfocyty Th.
 
-      Geny HLA (na chromosomie 6) mają bardzo wiele alleli, więc każdy człowiek ma niemal niepowtarzalny zestaw tych białek. **Zgodność tkankowa** to podobieństwo antygenów HLA dawcy i biorcy.
+      Geny HLA mają bardzo wiele alleli, więc każdy człowiek ma niemal niepowtarzalny zestaw tych białek. **Zgodność tkankowa** to podobieństwo antygenów HLA dawcy i biorcy.
 
   - id: bio-odp-051
     type: mcq
@@ -702,7 +700,7 @@ items:
     difficulty: 2
     title: Immunoglobulina anty-D
     body: |-
-      Konfliktowi zapobiega podanie **matce Rh-** gotowych przeciwciał anty-D (**immunoglobuliny anty-D**): **do 72 godzin po porodzie** dziecka Rh+, a zapobiegawczo także w trakcie ciąży (między 28. a 30. tygodniem).
+      Konfliktowi zapobiega podanie **matce Rh-** gotowych przeciwciał anty-D (**immunoglobuliny anty-D**): **krótko po porodzie** dziecka Rh+, a zapobiegawczo także w trakcie ciąży.
 
       Podane przeciwciała wiążą erytrocyty płodu, które trafiły do krwi matki, i prowadzą do ich usunięcia, **zanim jej układ odpornościowy je rozpozna**. Matka nie wytwarza więc własnych przeciwciał ani komórek pamięci. Podane przeciwciała są potem rozkładane, więc nie zagrażają kolejnemu dziecku. To przykład sztucznej odporności biernej.
 
@@ -727,14 +725,7 @@ items:
     difficulty: 1
     statement: Immunoglobulinę anty-D podaje się noworodkowi Rh+, aby chronić jego erytrocyty.
     answer: false
-    explanation: 'Immunoglobulinę anty-D podaje się matce Rh- (do 72 godzin po porodzie dziecka Rh+ oraz zapobiegawczo w ciąży), aby nie wytworzyła własnych przeciwciał anty-D.'
-
-  - id: bio-odp-064
-    type: cloze
-    cke: XI.2.2.f
-    info: bio-odp-061
-    difficulty: 2
-    text: 'Immunoglobulinę anty-D podaje się matce Rh- najpóźniej w ciągu [[72]] godzin po porodzie dziecka Rh+.'
+    explanation: 'Immunoglobulinę anty-D podaje się matce Rh- (krótko po porodzie dziecka Rh+ oraz zapobiegawczo w ciąży), aby nie wytworzyła własnych przeciwciał anty-D.'
 
   - id: bio-odp-065
     type: card
@@ -796,17 +787,7 @@ items:
       - **stwardnienie rozsiane**: niszczenie osłonek mielinowych włókien nerwowych,
       - **reumatoidalne zapalenie stawów (RZS)**: przewlekłe zapalenie stawów.
 
-  - id: bio-odp-070
-    type: pairs
-    cke: XI.2.2.g
-    info: bio-odp-069
-    difficulty: 2
-    prompt: Dopasuj chorobę autoimmunologiczną do struktury atakowanej przez układ odpornościowy.
-    pairs:
-      - [Cukrzyca typu 1, komórki β wysp trzustki]
-      - [Choroba Hashimoto, tarczyca]
-      - [Stwardnienie rozsiane, osłonki mielinowe włókien nerwowych]
-      - [Reumatoidalne zapalenie stawów, stawy]
+      Na maturze opis konkretnej choroby jest podany w zadaniu; trzeba rozpoznać mechanizm (reakcja na własne antygeny) i przewidzieć skutki.
 
   - id: bio-odp-071
     type: tf

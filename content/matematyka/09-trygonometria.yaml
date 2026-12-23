@@ -153,14 +153,14 @@ items:
     cke: VII.7R
     info: mat-tryg-008
     difficulty: 2
-    question: 'W twierdzeniu sinusów $\frac{a}{\sin\alpha} = 2R$ litera $R$ oznacza:'
+    question: 'W trójkącie bok o długości 6 leży naprzeciw kąta $30^\circ$. Korzystając z twierdzenia sinusów (karta wybranych wzorów), wyznacz promień okręgu opisanego na tym trójkącie.'
     options:
-      - promień okręgu opisanego na trójkącie
-      - promień okręgu wpisanego w trójkąt
-      - połowę obwodu trójkąta
-      - wysokość opuszczoną na bok $a$
+      - '6'
+      - '12'
+      - '3'
+      - '$6\sqrt{3}$'
     answer: 0
-    explanation: 'Stosunek boku do sinusa przeciwległego kąta to średnica okręgu opisanego. Promień okręgu wpisanego oznacza się małą literą $r$.'
+    explanation: 'Z twierdzenia sinusów $\frac{6}{\sin 30^\circ} = 2R$, czyli $\frac{6}{\frac{1}{2}} = 12 = 2R$ i $R = 6$. Wynik 12 to średnica, a nie promień.'
 
   - id: mat-tryg-014
     type: tf
@@ -273,14 +273,14 @@ items:
     cke: VII.4R
     info: mat-tryg-004
     difficulty: 2
-    question: 'Dla kąta ostrego $\alpha$ wyrażenie $\cos(90^\circ + \alpha)$ jest równe:'
+    question: 'Korzystając ze wzorów redukcyjnych, oblicz $\cos 150^\circ$.'
     options:
-      - '$-\sin\alpha$'
-      - '$\sin\alpha$'
-      - '$-\cos\alpha$'
-      - '$\cos\alpha$'
+      - '$-\frac{\sqrt{3}}{2}$'
+      - '$\frac{\sqrt{3}}{2}$'
+      - '$-\frac{1}{2}$'
+      - '$\frac{1}{2}$'
     answer: 0
-    explanation: 'Przy $90^\circ + \alpha$ cosinus zmienia się na sinus. Kąt $90^\circ + \alpha$ leży w II ćwiartce, gdzie cosinus jest ujemny, więc wynik ma znak minus.'
+    explanation: '$\cos 150^\circ = \cos(180^\circ - 30^\circ) = -\cos 30^\circ = -\frac{\sqrt{3}}{2}$. Kąt $150^\circ$ leży w II ćwiartce, gdzie cosinus jest ujemny. Ten sam wynik daje $\cos(90^\circ + 60^\circ) = -\sin 60^\circ$.'
 
   - id: mat-tryg-026
     type: tf

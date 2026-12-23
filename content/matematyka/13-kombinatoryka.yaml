@@ -133,9 +133,9 @@ items:
     cke: XI.1R
     info: mat-komb-002
     difficulty: 1
-    statement: 'Przyjmuje się, że $0! = 1$.'
+    statement: 'Ze wzoru $\binom{n}{k} = \frac{n!}{k!\,(n-k)!}$ wynika, że $\binom{6}{6} = 1$.'
     answer: true
-    explanation: 'Dzięki tej umowie wzory działają też dla skrajnych przypadków, np. $\binom{n}{0} = \binom{n}{n} = 1$.'
+    explanation: '$\binom{6}{6} = \frac{6!}{6! \cdot 0!} = 1$ dzięki umowie $0! = 1$ (jest w karcie wybranych wzorów). Zgadza się to z interpretacją: wszystkie 6 elementów można wybrać tylko na jeden sposób.'
 
   - id: mat-komb-012
     type: tf
@@ -151,9 +151,9 @@ items:
     cke: XI.1R
     info: mat-komb-003
     difficulty: 2
-    statement: 'Liczba $k$-wyrazowych ciągów o wyrazach ze zbioru $n$-elementowego, w których wyrazy mogą się powtarzać, wynosi $n^k$.'
+    statement: 'Liczb trzycyfrowych, których wszystkie cyfry są nieparzyste, jest $5^3 = 125$.'
     answer: true
-    explanation: 'Na każde z $k$ miejsc wybieramy dowolny z $n$ elementów, a reguła mnożenia daje $n \cdot n \cdot \ldots \cdot n = n^k$.'
+    explanation: 'Na każde z 3 miejsc wybieramy jedną z 5 cyfr nieparzystych (1, 3, 5, 7, 9), cyfry mogą się powtarzać (wariacje z powtórzeniami). Zera wśród nich nie ma, więc pierwsza cyfra nie wymaga osobnego warunku.'
 
   - id: mat-komb-014
     type: tf

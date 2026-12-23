@@ -17,7 +17,7 @@ items:
       $$F = G\frac{m_1 m_2}{r^2}$$
       gdzie:
       - $F$: wartość siły grawitacji [N]
-      - $G$: stała grawitacji, ok. $6{,}67\cdot10^{-11}\,\mathrm{N\cdot m^2/kg^2}$, ta sama w całym Wszechświecie
+      - $G$: stała grawitacji, ta sama w całym Wszechświecie; jej wartość ($6{,}674\cdot10^{-11}\,\mathrm{N\cdot m^2/kg^2}$) jest w karcie wybranych wzorów i stałych
       - $m_1$, $m_2$: masy ciał [kg]
       - $r$: odległość ciał; dla jednorodnych kul jest to odległość ich **środków** [m], np. dla satelity na wysokości $h$ nad planetą o promieniu $R$: $r = R + h$
 
@@ -194,7 +194,7 @@ items:
       - w tę samą stronę, w którą obraca się Ziemia,
       - z okresem równym okresowi obrotu Ziemi (ok. 24 h).
 
-      Taki okres wyznacza jeden promień orbity: satelita jest ok. 36 tys. km nad powierzchnią Ziemi. Wykorzystuje się go m.in. w telewizji satelitarnej i łączności.
+      Taki okres wyznacza (z III prawa Keplera) jeden promień orbity. Wykorzystuje się go m.in. w telewizji satelitarnej i łączności.
 
   - id: fiz-graw-035
     type: mcq
@@ -217,7 +217,7 @@ items:
     difficulty: 3
     statement: Satelitę geostacjonarnego można umieścić na orbicie o dowolnie wybranym promieniu, jeśli nada mu się odpowiednią prędkość.
     answer: false
-    explanation: 'Okres orbity kołowej zależy od jej promienia, a okres satelity geostacjonarnego jest ustalony (obrót Ziemi). Dlatego pasuje tylko jeden promień, ok. 36 tys. km nad powierzchnią.'
+    explanation: 'Okres orbity kołowej zależy od jej promienia, a okres satelity geostacjonarnego jest ustalony (obrót Ziemi). Dlatego pasuje tylko jeden promień orbity.'
 
   - id: fiz-graw-004
     type: card
@@ -417,6 +417,8 @@ items:
 
       **Układ Słoneczny** (Słońce i krążące wokół niego ciała) jest małą częścią **Galaktyki** (Drogi Mlecznej): Słońce to jedna z miliardów jej gwiazd. Galaktyka jest jedną z wielu galaktyk we Wszechświecie.
 
+      Dokładne wartości jednostki astronomicznej i roku świetlnego są w karcie wybranych wzorów i stałych. Trzeba wiedzieć, co te jednostki oznaczają.
+
   - id: fiz-graw-014
     type: tf
     cke: IV.9
@@ -487,11 +489,11 @@ items:
     difficulty: 2
     title: Wielki Wybuch i prawo Hubble’a
     body: |-
-      Znany nam Wszechświat zaczął się od Wielkiego Wybuchu około 13,8 mld lat temu (Układ Słoneczny jest znacznie młodszy, ma ok. 4,6 mld lat) i nadal się rozszerza.
+      Znany nam Wszechświat zaczął się od Wielkiego Wybuchu około 13,8 mld lat temu i nadal się rozszerza.
 
       **Prawo Hubble’a**: dalekie galaktyki oddalają się od nas z prędkością proporcjonalną do odległości:
       $$v = H\,d$$
-      gdzie $v$ to prędkość oddalania się galaktyki [km/s], $d$ to jej odległość [Mpc], a $H$ to stała Hubble’a, ok. 70 (km/s)/Mpc. Świadczy o tym przesunięcie linii w widmach galaktyk ku czerwieni.
+      gdzie $v$ to prędkość oddalania się galaktyki [km/s], $d$ to jej odległość [Mpc], a $H$ to stała Hubble’a (ok. 70 (km/s)/Mpc, wartość podana w karcie wybranych wzorów i stałych). Świadczy o tym przesunięcie linii w widmach galaktyk ku czerwieni.
 
   - id: fiz-graw-024
     type: mcq
@@ -528,4 +530,4 @@ items:
       - Ok. 1,38 mld lat temu
       - Ok. 138 mld lat temu
     answer: 0
-    explanation: 'Wiek Wszechświata to ok. 13,8 mld lat. Około 4,6 mld lat ma Układ Słoneczny.'
+    explanation: 'Wiek Wszechświata to ok. 13,8 mld lat. Ten przybliżony wiek wymaganie IV.10 każe znać z pamięci.'

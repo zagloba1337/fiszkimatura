@@ -51,7 +51,7 @@ items:
       - **anteny** (kompleksu antenowego): wiele cząsteczek barwników pochłania światło i przekazuje energię wzbudzenia do centrum reakcji,
       - **centrum reakcji**: para cząsteczek chlorofilu a, która po wzbudzeniu oddaje elektron **pierwotnemu akceptorowi elektronów**.
 
-      Centrum reakcji **fotosystemu II** to **P680**, a **fotosystemu I** to **P700**; liczba oznacza długość fali (w nm), przy której barwnik najsilniej pochłania światło.
+      Centrum reakcji **fotosystemu II** oznacza się **P680**, a **fotosystemu I** **P700**; takie oznaczenia pojawiają się na schematach w zadaniach maturalnych.
 
   - id: bio-fot-005
     type: card
@@ -77,6 +77,8 @@ items:
       woda, PSII (P680), przenośniki elektronów w błonie tylakoidu, PSI (P700), kolejne przenośniki (m.in. ferredoksyna), $\mathrm{NADP^+}$.
 
       Energia elektronów płynących przez przenośniki od PSII do PSI służy do przepompowania protonów do wnętrza tylakoidu (synteza ATP). Na końcu elektrony trafiają na $\mathrm{NADP^+}$, który przechodzi w NADPH. Produkty: ATP, NADPH i $\mathrm{O_2}$.
+
+      Na maturze schemat przepływu elektronów (z nazwami przenośników) jest podany w zadaniu; trzeba umieć go odczytać i wyjaśnić.
 
   - id: bio-fot-007
     type: card
@@ -241,8 +243,7 @@ items:
     difficulty: 2
     prompt: Dopasuj element fotosystemu do jego opisu.
     pairs:
-      - ['P680', 'Centrum reakcji fotosystemu II']
-      - ['P700', 'Centrum reakcji fotosystemu I']
+      - ['Centrum reakcji', 'Para cząsteczek chlorofilu a, która po wzbudzeniu oddaje elektron']
       - ['Antena', 'Pochłania światło i przekazuje energię do centrum reakcji']
       - ['Pierwotny akceptor elektronów', 'Przyjmuje elektron od wzbudzonego chlorofilu a']
 
@@ -259,15 +260,6 @@ items:
       - Chlorofil a przyjmuje elektron od ferredoksyny
     answer: 0
     explanation: Wzbudzona para cząsteczek chlorofilu a w centrum reakcji oddaje elektron pierwotnemu akceptorowi. To początek transportu elektronów w błonie tylakoidu.
-
-  - id: bio-fot-023
-    type: tf
-    cke: III.4.2
-    info: bio-fot-004
-    difficulty: 2
-    statement: Oznaczenie P700 wskazuje, że centrum reakcji fotosystemu I najsilniej pochłania światło o długości fali ok. 700 nm.
-    answer: true
-    explanation: Liczby w nazwach P680 i P700 to długości fali (w nanometrach), przy których barwniki centrów reakcji najsilniej pochłaniają światło.
 
   - id: bio-fot-024
     type: mcq
@@ -333,9 +325,9 @@ items:
     cke: III.4.5
     info: bio-fot-006
     difficulty: 2
-    statement: W fotofosforylacji niecyklicznej elektrony z ferredoksyny wracają do fotosystemu I.
+    statement: W fotofosforylacji niecyklicznej elektrony wybite z fotosystemu I wracają do fotosystemu I.
     answer: false
-    explanation: W fotofosforylacji niecyklicznej elektrony płyną jednokierunkowo od wody do NADP+ i nie wracają do fotosystemów.
+    explanation: W fotofosforylacji niecyklicznej elektrony płyną jednokierunkowo od wody przez fotosystem II i fotosystem I do NADP+. Elektrony z fotosystemu I trafiają na NADP+ i nie wracają do fotosystemu I; tak jest tylko w fotofosforylacji cyklicznej.
 
   - id: bio-fot-030
     type: mcq
@@ -417,7 +409,7 @@ items:
     cke: III.4.3
     info: bio-fot-009
     difficulty: 2
-    question: Jaką reakcję katalizuje enzym RuBisCO?
+    question: Enzym RuBisCO katalizuje pierwszy etap cyklu Calvina. Jaka to reakcja?
     options:
       - Przyłączenie dwutlenku węgla do RuBP
       - Redukcję PGA do PGAL
@@ -431,8 +423,8 @@ items:
     cke: III.4.3
     info: bio-fot-009
     difficulty: 2
-    text: 'Akceptorem dwutlenku węgla w cyklu Calvina jest [[RuBP|rybulozo-1,5-bisfosforan|rybulozobisfosforan]], a bezpośrednim produktem cyklu jest [[PGAL|aldehyd 3-fosfoglicerynowy]].'
-    explanation: Pięciowęglowy RuBP wiąże dwutlenek węgla, a z cyklu wychodzi trójwęglowy PGAL, z którego roślina wytwarza m.in. glukozę.
+    text: 'W cyklu Calvina dwutlenek węgla jest przyłączany do RuBP w etapie [[karboksylacji]], a zużyty RuBP jest odtwarzany z PGAL w etapie [[regeneracji|regeneracji RuBP]].'
+    explanation: Karboksylacja wiąże dwutlenek węgla z RuBP, a regeneracja odtwarza RuBP, dzięki czemu cykl może się powtarzać.
 
   - id: bio-fot-039
     type: tf
@@ -471,9 +463,9 @@ items:
     cke: III.4.3
     info: bio-fot-010
     difficulty: 3
-    statement: Do związania 6 cząsteczek dwutlenku węgla i wytworzenia jednej heksozy cykl Calvina zużywa 12 ATP i 18 NADPH.
+    statement: Na związanie 1 cząsteczki dwutlenku węgla cykl Calvina zużywa 3 ATP i 2 NADPH. Do wytworzenia jednej heksozy (6 cząsteczek dwutlenku węgla) potrzeba więc 12 ATP i 18 NADPH.
     answer: false
-    explanation: Liczby są odwrócone. Na 1 cząsteczkę dwutlenku węgla cykl zużywa 3 ATP i 2 NADPH, czyli na 6 cząsteczek 18 ATP i 12 NADPH.
+    explanation: Liczby są odwrócone. Skoro na 1 cząsteczkę dwutlenku węgla przypadają 3 ATP i 2 NADPH, to na 6 cząsteczek potrzeba 18 ATP i 12 NADPH.
 
   - id: bio-fot-043
     type: mcq
